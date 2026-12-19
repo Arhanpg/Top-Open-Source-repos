@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:12:52+00:00'
+evidence_fingerprint: eb8e130afdd843b7cc01cca835b4515f47fb2ced653c8ccadd7aca9bbdb81783
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzurePolicyAgents
+  repository_id: 1009586133
+  url: https://github.com/Azure/AzurePolicyAgents
+  description: Agents for Azure Policy development, testing, and implementation
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-14T17:23:14Z'
+  stars: 40
+  readme_url: https://github.com/Azure/AzurePolicyAgents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae2e114c457f899df0e219bdac3528d6d9583541
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - .github/scripts/get-changed-files.sh
+  repository_tree:
+    status: captured
+    sha: b8d35af016ef395ec3c24837b4d0a80d98fcfab6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A comprehensive toolkit for automated Azure Policy development, testing, and validation using GitHub
+    Actions and Azure AI Foundry agents.
+  why_used: Agents for Azure Policy development, testing, and implementation
+  core_features:
+  - name: '**🔄 Automated GitHub Workflows**: Deploy and test policies on PR creation with AI-powered analysis'
+    description: '**🔄 Automated GitHub Workflows**: Deploy and test policies on PR creation with AI-powered analysis'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**🤖 AI-Powered Policy Analysis**: Generate intelligent test scenarios and validate policy behavior'
+    description: '**🤖 AI-Powered Policy Analysis**: Generate intelligent test scenarios and validate policy behavior'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**🛠️ Development Tools**: Bicep templates, PowerShell utilities, and VS Code integration'
+    description: '**🛠️ Development Tools**: Bicep templates, PowerShell utilities, and VS Code integration'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '**📊 Detailed Reporting**: Comprehensive feedback on policy effectiveness and best practices'
+    description: '**📊 Detailed Reporting**: Comprehensive feedback on policy effectiveness and best practices'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - PowerShell
+    - Bicep
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/get-changed-files.sh'
+  setup_and_usage:
+  - '🚀 Quick Start: 1. **Use this repository as a template** to create your own Azure Policy Agents repository'
+  - '🚀 Quick Start: 2. **Deploy the Azure AI infrastructure** using the provided Bicep templates'
+  - '🚀 Quick Start: 3. **Configure GitHub authentication** with federated identity credentials'
+  - '🚀 Quick Start: 4. **Add your policy definitions** to the policyDefinitions/ folder'
+  - '🚀 Quick Start: 5. **Create pull requests** to automatically test your policies'
+  - '🚀 Quick Start: **Prerequisites**: Azure subscription with Owner permissions, Azure CLI or PowerShell'
+  - '🚀 Quick Start: 📖 **Complete Setup Guide** - Step-by-step instructions with commands and screenshots'
+  limitations:
+  - '🌟 Current Limitations: - Only supports JSON policy definition files in policyDefinitions/ folder'
+  - '🌟 Current Limitations: - Requires manual setup of Azure AI Foundry infrastructure via Bicep deployment'
+  - '🌟 Current Limitations: - AI-generated tests are simulated and may not cover all real-world scenarios'
+  - '🌟 Current Limitations: - Limited to pull request and main branch workflow triggers'
+  - '🌟 Current Limitations: - Requires federated identity configuration for each repository'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzurePolicyAgents/blob/main/README.md
+  path: README.md
+  blob_sha: ae2e114c457f899df0e219bdac3528d6d9583541
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 48522976d3ea5676ec5aef80f3536fddc575c588
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 268572
+    Bicep: 38130
+    HCL: 7739
+    Dockerfile: 832
+- type: Git tree
+  status: captured
+  sha: b8d35af016ef395ec3c24837b4d0a80d98fcfab6
+  truncated: false
+- type: source_file
+  path: .github/scripts/get-changed-files.sh
+  blob_sha: 631fec196bf55061000e73257263176827c0e827
+  retrieved: true

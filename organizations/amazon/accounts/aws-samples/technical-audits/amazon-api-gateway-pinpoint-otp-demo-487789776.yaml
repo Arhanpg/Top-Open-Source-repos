@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:50:37+00:00'
+evidence_fingerprint: d5f6de08eb8c1485f296a46a7f7a2850244ad8e0a8d0005eee9bab86a7720d82
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-api-gateway-pinpoint-otp-demo
+  repository_id: 487789776
+  url: https://github.com/aws-samples/amazon-api-gateway-pinpoint-otp-demo
+  description: This application demonstrates how you can leverage Amazon Pinpoint's One Time Password (OTP) feature,
+    to authenticate Amazon API Gateway requests.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-21T07:01:58Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-api-gateway-pinpoint-otp-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a9a060531f5552c604c1e28c732657e06a2456a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/authorizer.js
+  - src/get.js
+  - src/login.js
+  - src/verify.js
+  repository_tree:
+    status: captured
+    sha: 37f0186b82dad2d1fc5cec5903f0855b096808fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application demonstrates how you can leverage Amazon Pinpoint's One Time Password (OTP) feature,
+    to authenticate Amazon API Gateway requests. It uses a Lambda Authorizer to authenticate incoming requests,
+    and calls the SendOTPMessage and VerifyOTPMessage APIs in Amazon Pinpoint to validate OTPs and exchange the
+    verification for an API key.
+  why_used: This application demonstrates how you can leverage Amazon Pinpoint's One Time Password (OTP) feature,
+    to authenticate Amazon API Gateway requests.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/authorizer.js,
+    src/get.js, src/login.js, src/verify.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-api-gateway-pinpoint-otp-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 4a9a060531f5552c604c1e28c732657e06a2456a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a0a0b34643bbdc98c5ac49b91f456d53253504e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4524
+- type: Git tree
+  status: captured
+  sha: 37f0186b82dad2d1fc5cec5903f0855b096808fb
+  truncated: false
+- type: source_file
+  path: src/authorizer.js
+  blob_sha: 39e082a15ca631e0dd113fab39c3730b0cd1af40
+  retrieved: true
+- type: source_file
+  path: src/get.js
+  blob_sha: fab5c00a8a1ee1fe1a01fb5d3bde3072ea516fd0
+  retrieved: true
+- type: source_file
+  path: src/login.js
+  blob_sha: 3d64df223dcfe0d12d3fe4f474b2762aa90ce2fc
+  retrieved: true
+- type: source_file
+  path: src/verify.js
+  blob_sha: 08a71b630557a2df8abf72138e14c5ee943356e5
+  retrieved: true

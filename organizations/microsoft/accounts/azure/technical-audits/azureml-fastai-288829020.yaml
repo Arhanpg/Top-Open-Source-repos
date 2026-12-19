@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:58:52+00:00'
+evidence_fingerprint: bb09b2b3ec935820270f7ca0310d9b7093059e40e9258fa2755ed7ddc9c06799
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureML-fastai
+  repository_id: 288829020
+  url: https://github.com/Azure/AzureML-fastai
+  description: Example code showing how to run FastAI examples on Azure ML
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-20T22:44:41Z'
+  stars: 6
+  readme_url: https://github.com/Azure/AzureML-fastai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 30a6baf3170f03f828db773db313a3522a56f7bc
+  manifest_paths: []
+  source_files_inspected:
+  - fastaionAMLCI.sh
+  repository_tree:
+    status: captured
+    sha: 21f255ecb560e5aba5308d708d909f2608e3708b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository has examples showing you how to use FastAI on Azure ML.
+  why_used: Example code showing how to run FastAI examples on Azure ML
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fastaionAMLCI.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureML-fastai/blob/main/README.md
+  path: README.md
+  blob_sha: 30a6baf3170f03f828db773db313a3522a56f7bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 447
+- type: Git tree
+  status: captured
+  sha: 21f255ecb560e5aba5308d708d909f2608e3708b
+  truncated: false
+- type: source_file
+  path: fastaionAMLCI.sh
+  blob_sha: e3daad730ff882a502b14e480aec85d9aaf952b8
+  retrieved: true

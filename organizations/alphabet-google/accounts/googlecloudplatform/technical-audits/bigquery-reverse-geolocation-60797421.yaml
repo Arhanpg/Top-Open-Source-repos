@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:04:13+00:00'
+evidence_fingerprint: 7cc7bd5e814b0a339c954973b33aa16fd005446c62eaaf0a6960547a64e4b10f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-reverse-geolocation
+  repository_id: 60797421
+  url: https://github.com/GoogleCloudPlatform/bigquery-reverse-geolocation
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-06-17T11:31:19Z'
+  stars: 43
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-reverse-geolocation/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5a51b066b36a44680bad4f45968b301b4b1dc26
+  manifest_paths:
+  - resources/requirements.txt
+  - Docker/pull_pubsub_docker/Dockerfile
+  - Docker/pull_pubsub_docker/requirements.txt
+  - Docker/push_pubsub_docker/Dockerfile
+  - Docker/push_pubsub_docker/requirements.txt
+  source_files_inspected:
+  - config_geo_pubsub_pull.py
+  - config_geo_pubsub_push.py
+  - Docker/pull_pubsub_docker/config_geo_pubsub_pull.py
+  - Docker/push_pubsub_docker/config_geo_pubsub_push.py
+  repository_tree:
+    status: captured
+    sha: e13d6445433abdbd7226e2551009943b3976f1dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: -->
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - gcloud
+    - google-api-python-client
+    - google-apitools
+    - googlemaps
+    - httplib2
+    - oauth2client
+    - pyYAML
+    - python-dateutil
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config_geo_pubsub_pull.py,
+    config_geo_pubsub_push.py, Docker/pull_pubsub_docker/config_geo_pubsub_pull.py, Docker/push_pubsub_docker/config_geo_pubsub_push.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-reverse-geolocation/blob/master/README.md
+  path: README.md
+  blob_sha: a5a51b066b36a44680bad4f45968b301b4b1dc26
+  retrieved: true
+- type: manifest
+  path: resources/requirements.txt
+  blob_sha: 332de52b473eb8d22e510c60804e74d4f89af63a
+  retrieved: true
+- type: manifest
+  path: Docker/pull_pubsub_docker/Dockerfile
+  blob_sha: a273ae64094ac120a8d5c66371aae1efbf9c6239
+  retrieved: true
+- type: manifest
+  path: Docker/pull_pubsub_docker/requirements.txt
+  blob_sha: 332de52b473eb8d22e510c60804e74d4f89af63a
+  retrieved: true
+- type: manifest
+  path: Docker/push_pubsub_docker/Dockerfile
+  blob_sha: 03c48959f8079294a83033f7452ab022b379c1c8
+  retrieved: true
+- type: manifest
+  path: Docker/push_pubsub_docker/requirements.txt
+  blob_sha: 332de52b473eb8d22e510c60804e74d4f89af63a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31728
+    HTML: 6045
+    Shell: 762
+- type: Git tree
+  status: captured
+  sha: e13d6445433abdbd7226e2551009943b3976f1dd
+  truncated: false
+- type: source_file
+  path: config_geo_pubsub_pull.py
+  blob_sha: 8c50457ba63d844502a135533c171fdd18a83a9a
+  retrieved: true
+- type: source_file
+  path: config_geo_pubsub_push.py
+  blob_sha: c71d3496a924088c66649527338ec195be848927
+  retrieved: true
+- type: source_file
+  path: Docker/pull_pubsub_docker/config_geo_pubsub_pull.py
+  blob_sha: db193c2b308ef6583c7c541580c6e43293071c02
+  retrieved: true
+- type: source_file
+  path: Docker/push_pubsub_docker/config_geo_pubsub_push.py
+  blob_sha: f363e7bc855fde6b8ee96d8487d8a788253fd48f
+  retrieved: true

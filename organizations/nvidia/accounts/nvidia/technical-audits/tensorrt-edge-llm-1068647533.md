@@ -1,51 +1,82 @@
 # NVIDIA/TensorRT-Edge-LLM
 
 - Company: NVIDIA
-- GitHub account: [NVIDIA](https://github.com/NVIDIA)
+- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/TensorRT-Edge-LLM
-- Default branch inspected: main
-- Repository ID: 1068647533
-- Licence: Apache-2.0
-- Audit status: manual_reviewed
-- Manual review date: 2026-12-18
-- Confidence: high for package/configuration and selected policy contract; model performance and robot safety not independently assessed.
+- Default branch: main
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-18T23:55:25+00:00
 
 ## Project purpose
 
-TensorRT Edge-LLM is NVIDIA's high-performance LLM/VLM inference and model-building framework for edge and physical-AI platforms such as Jetson and RTX Spark.
+**High-Performance Large Language Model Inference Framework for NVIDIA Edge Platforms**
+
+## Why this project is used
+
+High-performance, light-weight C++ LLM and VLM Inference Software for Physical AI
 
 ## Core features
 
-- Python model export/build workflows with C++ TensorRT inference runtimes.
-- LLM and VLM serving, streaming chat and OpenAI-compatible API endpoints.
-- Quantization, LoRA processing, model conversion and speculative decoding.
-- Support for supported model families including GR00T N1.7 physical-AI workflows.
-- Safety inference runtime with explicit initialization, operational, closed and terminal failed lifecycle states.
+- TensorRT Edge-LLM Jetson AI Lab tutorial: TensorRT Edge-LLM Jetson AI Lab tutorial
+  - Evidence: README.md#Featured Websites
+- Run AI Models for Edge Application Development with Just a Few Commands: Run AI Models for Edge Application Development with Just a Few Commands
+  - Evidence: README.md#Featured Websites
+- Maximizing Memory Efficiency to Run Bigger Models on NVIDIA Jetson: Maximizing Memory Efficiency to Run Bigger Models on NVIDIA Jetson
+  - Evidence: README.md#Featured Websites
+- Build Next-Gen Physical AI with Edge-First LLMs for Autonomous Vehicles and Robotics: Build Next-Gen Physical AI with Edge-First LLMs for Autonomous Vehicles and Robotics
+  - Evidence: README.md#Featured Websites
+- Accelerate AI Inference for Edge and Robotics with NVIDIA Jetson T4000 and NVIDIA JetPack 7.1: Accelerate AI Inference for Edge and Robotics with NVIDIA Jetson T4000 and NVIDIA JetPack 7.1
+  - Evidence: README.md#Featured Websites
+- Accelerating LLM and VLM Inference for Automotive and Robotics with NVIDIA TensorRT Edge-LLM: Accelerating LLM and VLM Inference for Automotive and Robotics with NVIDIA TensorRT Edge-LLM
+  - Evidence: README.md#Featured Websites
 
-## Technology stack and architecture
+## Technology stack
 
-- C++, CUDA, Python and CMake; Python project requires >=3.10 and cuda-python >=12.6,<14.
-- Optional quantization and ONNX extras pin PyTorch, Transformers, Model Optimizer, ONNX and related packages to a tested matrix.
-- The current README announces release 0.12.2 in December 2026, including RTX Spark Windows ARM64 native Python workflows and an experimental direct checkpoint-to-engine builder.
-- Server configuration validates in-flight-batching scheduler options, including integer ranges and permitted values, before engine construction. Non-default scheduling settings are rejected unless in-flight batching is explicitly enabled.
-- GR00T policy-contract source converts embodiment-specific joint/statistics metadata into action observation contracts and normalization bounds; unsupported checkpoint transforms are rejected.
+- Languages: Python, C++, Cuda, CMake, Shell, Standard ML, C, Dockerfile
+- Frameworks/libraries: Unknown / not established
+- Dependency names: autodoc_pydantic, breathe, cuda-python, myst_parser, nanobind-backend, numpy, nvidia-sphinx-theme, prompt-toolkit, pygit2, sphinx, sphinx-argparse, sphinx-click, sphinx-copybutton, sphinx-togglebutton, sphinxcontrib_mermaid
+- Build/package tools: CMake configuration, Python project manifest, pip requirements file
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
 
-## Security and operational observations
+## Architecture
 
-- Follow the official support matrix exactly; the CUDA/TensorRT/OS/GPU matrix is release-specific and optional dependency groups intentionally pin compatible model/export stacks.
-- A validated server launch configuration reduces accidental invalid combinations but does not provide API authentication or deployment network isolation by itself; configure server binding, gateway auth and firewall rules for the actual deployment.
-- A robot action normalization contract is not a functional safety certification. Validate embodiment, units, action limits, calibration and physical safety interlocks independently before connecting a real robot.
-- Model checkpoints and third-party data sources require their own provenance/licensing checks; Apache-2.0 source code does not automatically grant rights to model weights.
-- No confirmed vulnerability was established by this selected static review.
+Architecture is not interpreted in evidence-only mode. Sampled source files: tensorrt_edgellm/server/__main__.py, tensorrt_edgellm/server/api/app.py, tensorrt_edgellm/server/cli.py, experimental/checkpoint_converters/cli.py
 
-## Evidence and review boundary
+## Setup and usage
 
-- [README](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md)
-- [Apache-2.0 LICENSE](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/LICENSE)
-- [SECURITY.md](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/SECURITY.md)
-- [pyproject.toml](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/pyproject.toml)
-- [Inference server configuration validation](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/tensorrt_edgellm/server/config.py)
-- [GR00T embodiment policy contract](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/tensorrt_edgellm/models/gr00t_n1d7/policy_contract.py)
-- [Safety runtime lifecycle state](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/cpp/safety_inference/runtime/lifecycleState.h)
+- Getting Started: For a supported target, install a published Python wheel
+- Getting Started: without compiling Edge-LLM. Use tensorrt-edgellm[runtime] for the high-level
+- Getting Started: Python API and HTTP serving. See Optional Python dependencies
+- Getting Started: for additional tools, or Install without optional dependencies
+- Getting Started: for the base installation.
+- Getting Started: Follow the Quick Start Guide
+- Getting Started: to start a chat or send an inference request. Checkpoint IDs are listed in
+- Getting Started: For C++ source builds on Windows, follow the
 
-No build, engine conversion, GPU inference, model download, robot execution, accuracy/safety validation or penetration test was performed.
+## Limitations and caveats
+
+No explicit limitations extracted; this does not mean none exist.
+
+## Evidence and provenance
+
+- README: https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md
+- README SHA: d76c3c74e6d6a9e47238b0e4ebee537206526431
+- Manifests: CMakeLists.txt, pyproject.toml, cpp/CMakeLists.txt, docs/Makefile, docs/requirements.txt, examples/CMakeLists.txt
+- Sampled source files: tensorrt_edgellm/server/__main__.py, tensorrt_edgellm/server/api/app.py, tensorrt_edgellm/server/cli.py, experimental/checkpoint_converters/cli.py
+- Git tree state: captured
+- Evidence fingerprint: 71f89a1f4c91430b442294e3a1e4f81cc4de6d84c06b9184e9921f2c7d0c5238
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

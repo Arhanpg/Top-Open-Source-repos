@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:03:42+00:00'
+evidence_fingerprint: ccfc78f4872ad90b974bde7e32db126d5ccf27ae4467ba5a54bc3b4f360c80f1
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/sap-community-activity-badges
+  repository_id: 392830407
+  url: https://github.com/SAP-samples/sap-community-activity-badges
+  description: Display your SAP Community public activity, badges, and Devtoberfest contest progress as graphical
+    badges that you can add to any profile that allows for displaying of images, including your GitHub profile README.md.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-04T20:15:08Z'
+  stars: 23
+  readme_url: https://github.com/SAP-samples/sap-community-activity-badges/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7bba6e28551abb825f616bf9a606c8528cf15c0b
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  - srv/package.json
+  - srv/app/profile-vue/package.json
+  source_files_inspected:
+  - srv/app/profile-vue/src/i18n/index.ts
+  - srv/app/profile-vue/src/router/index.ts
+  - srv/index.js
+  - srv/app/flp/boot.js
+  repository_tree:
+    status: captured
+    sha: 261c9dd061cdfd25c83a51908f0b0c37499b1e13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This service creates cards as images (svg or png) to display your SAP Community activity and achievements.
+    Now you can share you SAP Community pride in other locations, such as you GitHub README. It also contains the
+    service for the Devtoberfest 2021 Gameboard
+  why_used: Display your SAP Community public activity, badges, and Devtoberfest contest progress as graphical badges
+    that you can add to any profile that allows for displaying of images, including your GitHub profile README.md.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Vue
+    - HTML
+    - EJS
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cloudnative/health-connect'
+    - '@eslint/js'
+    - '@inquirer/search'
+    - '@pinia/testing'
+    - '@playwright/test'
+    - '@sap-theming/theming-base-content'
+    - '@sap/logging'
+    - '@sap/textbundle'
+    - '@types/node'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - '@vitejs/plugin-vue'
+    - '@vue/test-utils'
+    - accept-language-parser
+    - concurrently
+    - cors
+    - debug
+    - ejs
+    - eslint
+    - event-loop-lag
+    - express
+    - glob
+    - got
+    - jsdom
+    - lodash
+    - marked
+    - mbt
+    - multer
+    - mustache
+    - nocache
+    - node-xlsx
+    - nodemon
+    - overload-protection
+    - pinia
+    - serve-favicon
+    - sharp
+    - swagger-jsdoc
+    - swagger-ui-express
+    - text-wrapper
+    - then-request
+    - typescript
+    - upath
+    - vite
+    - vitest
+    - vue
+    - vue-i18n
+    - vue-router
+    - vue-tsc
+    - wait-on
+    - xml-escape
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: srv/app/profile-vue/src/i18n/index.ts,
+    srv/app/profile-vue/src/router/index.ts, srv/index.js, srv/app/flp/boot.js'
+  setup_and_usage:
+  - 'Download and Installation: We have a hosted version of this service at https://devrel-tools-prod-scn-badges-srv.cfapps.eu10.hana.ondemand.com/.
+    However the project is also setup so that you can host your own version (or forked version). An mta.yaml for
+    the project is included and you can build the MTAR and deploy to SAP BTP, Cloud Foundry environment. Or you
+    can use the pre-'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/sap-community-activity-badges/blob/main/README.md
+  path: README.md
+  blob_sha: 7bba6e28551abb825f616bf9a606c8528cf15c0b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f4a48f47f2564e8c526fe0e55563947efaa139a9
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 46eee9ab6da3f3be47bf98145f15849c526650e3
+  retrieved: true
+- type: manifest
+  path: srv/package.json
+  blob_sha: bc01b1adb07a61f2aa6cbf067c764ff8d85eae0e
+  retrieved: true
+- type: manifest
+  path: srv/app/profile-vue/package.json
+  blob_sha: 686f3f0c1bd08b6a5fa783969abb9154a123fa42
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 175296
+    TypeScript: 57718
+    Vue: 27382
+    HTML: 16797
+    EJS: 9198
+    CSS: 5711
+    Dockerfile: 1008
+- type: Git tree
+  status: captured
+  sha: 261c9dd061cdfd25c83a51908f0b0c37499b1e13
+  truncated: false
+- type: source_file
+  path: srv/app/profile-vue/src/i18n/index.ts
+  blob_sha: cd560b8d79c1fddcfd563a764354e5e1443d9a07
+  retrieved: true
+- type: source_file
+  path: srv/app/profile-vue/src/router/index.ts
+  blob_sha: 07e3e4dd089e1e9d5892d678f4f3f7bbe89d944d
+  retrieved: true
+- type: source_file
+  path: srv/index.js
+  blob_sha: 6f7f388da2c3ed8723f8d1a56f5f8e68e317dac4
+  retrieved: true
+- type: source_file
+  path: srv/app/flp/boot.js
+  blob_sha: b40a5f1d28807e2527e40b6b8393b65f431288fe
+  retrieved: true

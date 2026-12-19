@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:58:21+00:00'
+evidence_fingerprint: 9332da2146bd5053d5b9c3454aa83ae0ba99af197da8f098272b908946e5759b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/few-shot-object-detection-benchmark
+  repository_id: 514326218
+  url: https://github.com/amazon-science/few-shot-object-detection-benchmark
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-20T05:05:50Z'
+  stars: 13
+  readme_url: https://github.com/amazon-science/few-shot-object-detection-benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8be6a6cd3acf36e205fb1f6a3ba1dd2a1aafe09f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - common/openimages_dataset.py
+  - datasets/clipart/conversion.py
+  - datasets/clipart/pascal_voc_io.py
+  - datasets/crowdhuman/conversion.py
+  repository_tree:
+    status: captured
+    sha: bdbaa5134ab5c1de30186a06381758c848fad2bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the PyTorch implementation of Our ECCV paper. It proposes a benchmark for multi-domain few-shot
+    object detection.
+  why_used: This is the PyTorch implementation of Our ECCV paper. It proposes a benchmark for multi-domain few-shot
+    object detection.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - lxml
+    - pandas
+    - pycocotools
+    - sklearn
+    - xml
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/openimages_dataset.py,
+    datasets/clipart/conversion.py, datasets/clipart/pascal_voc_io.py, datasets/crowdhuman/conversion.py'
+  setup_and_usage:
+  - 'Installation: In this repo, we mainly provide the scripts needed to run MoFSOD benchmarks on top of several
+    few-shot/general detection methods.'
+  - 'Installation: To run baselines in the paper, you need to checkout these repos:'
+  - 'Installation: Please follow each repo''s instructions to install.'
+  - 'Installation: All of the above codebasese are based on Detectron2.'
+  - 'Installation: Due to compatibility issues, we use Detectron2-v0.3 for FSCE and FsDet,'
+  - 'Installation: and Detectron2-v0.5 for DeFRCN, UniDet and Detic. Our suggestions is to build two docker images,
+    one with Detectron2-v0.3 and the other with'
+  - 'Installation: Detectron2-v0.5 and use separate dockers for different experiments.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/few-shot-object-detection-benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: 8be6a6cd3acf36e205fb1f6a3ba1dd2a1aafe09f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 07e562a02a8f1870bf5d16e76c7fefbe7969e21d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 157975
+- type: Git tree
+  status: captured
+  sha: bdbaa5134ab5c1de30186a06381758c848fad2bc
+  truncated: false
+- type: source_file
+  path: common/openimages_dataset.py
+  blob_sha: dca5ee8a83ffe61e87693f681553ce02142f2f62
+  retrieved: true
+- type: source_file
+  path: datasets/clipart/conversion.py
+  blob_sha: 91c2a3651f8078b628f9a8b06e6b78ab0fcbd3a4
+  retrieved: true
+- type: source_file
+  path: datasets/clipart/pascal_voc_io.py
+  blob_sha: 517ba6db3023c61e3404cbed839576327ff97714
+  retrieved: true
+- type: source_file
+  path: datasets/crowdhuman/conversion.py
+  blob_sha: b7416301226706afcc663de709d82d274c5fb42a
+  retrieved: true

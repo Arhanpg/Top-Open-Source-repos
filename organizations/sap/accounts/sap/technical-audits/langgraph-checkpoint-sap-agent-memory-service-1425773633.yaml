@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:13:33+00:00'
+evidence_fingerprint: 72eff1b497578d6a2ac71010afce41d15dcff4182071033cf49bc494a26e75b3
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/langgraph-checkpoint-sap-agent-memory-service
+  repository_id: 1425773633
+  url: https://github.com/SAP/langgraph-checkpoint-sap-agent-memory-service
+  description: A free, open-source LangGraph's checkpoint saver that uses SAP Agent Memory Service. It enables state
+    persistence backed by SAP Agent Memory Service for durable, long-running workflows and agents.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T10:46:34Z'
+  stars: 0
+  readme_url: https://github.com/SAP/langgraph-checkpoint-sap-agent-memory-service/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6d59aca62cd627d980dc7f33267650c3c65cf597
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - langgraph/checkpoint/sap/agent_memory/__init__.py
+  - langgraph/checkpoint/sap/agent_memory/_http.py
+  - langgraph/checkpoint/sap/agent_memory/checkpointer.py
+  repository_tree:
+    status: captured
+    sha: b0caef20bfa40b5c2a400bc6dcb1aa4cceeaab97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provides an implementation of LangGraph's checkpoint saver backed by the SAP HANA Agent
+    Memory Service. Use it when you want LangGraph state persistence backed by SAP Agent Memory Service for durable,
+    long-running workflows and agents.
+  why_used: A free, open-source LangGraph's checkpoint saver that uses SAP Agent Memory Service. It enables state
+    persistence backed by SAP Agent Memory Service for durable, long-running workflows and agents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - httpx
+    - langgraph-checkpoint
+    - urllib3
+    - uuid6
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: langgraph/checkpoint/sap/agent_memory/__init__.py,
+    langgraph/checkpoint/sap/agent_memory/_http.py, langgraph/checkpoint/sap/agent_memory/checkpointer.py'
+  setup_and_usage:
+  - 'Installation: pip install langgraph-checkpoint-sap-agent-memory-service # Using pip'
+  - 'Installation: uv add langgraph-checkpoint-sap-agent-memory-service # Using uv'
+  - 'Quick start: Declare the auth flow explicitly with auth= — choose **XSUAA** or **IAS** depending on how your
+    service instance is configured:'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/langgraph-checkpoint-sap-agent-memory-service/blob/main/README.md
+  path: README.md
+  blob_sha: 6d59aca62cd627d980dc7f33267650c3c65cf597
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 17268981d8a9a7930db01c3bf4712c2ec244f6b0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6282fc35c5722fd43b5add94fcf832f18eb8ffa4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 165070
+    Makefile: 379
+- type: Git tree
+  status: captured
+  sha: b0caef20bfa40b5c2a400bc6dcb1aa4cceeaab97
+  truncated: false
+- type: source_file
+  path: langgraph/checkpoint/sap/agent_memory/__init__.py
+  blob_sha: a5e0cf061a549edf8c133940e5367834e866ac80
+  retrieved: true
+- type: source_file
+  path: langgraph/checkpoint/sap/agent_memory/_http.py
+  blob_sha: 9a90d24e2982a1a6827b846836c01af0ab258649
+  retrieved: true
+- type: source_file
+  path: langgraph/checkpoint/sap/agent_memory/checkpointer.py
+  blob_sha: 9b812c0eb29c0754fad6b4168099e65a2c533981
+  retrieved: true

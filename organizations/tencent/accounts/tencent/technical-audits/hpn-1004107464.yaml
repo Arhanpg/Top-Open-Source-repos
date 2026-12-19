@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:07:57+00:00'
+evidence_fingerprint: 2a285a1985a32925593b53e3e57e47c9db070e5f6682b13bb2790a81c41a4472
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/hpn
+  repository_id: 1004107464
+  url: https://github.com/Tencent/hpn
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-07T13:04:09Z'
+  stars: 23
+  readme_url: https://github.com/Tencent/hpn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b2b68f72b6c9ae09845376099f18970b60e753af
+  manifest_paths:
+  - src/code/issue10/Makefile
+  source_files_inspected:
+  - src/code/issue1/main.cpp
+  - src/code/issue2/main.cpp
+  - src/code/issue3/main.cpp
+  - src/code/issue10/comm.h
+  repository_tree:
+    status: captured
+    sha: 902e56951ce2e7327d15861b2094ea25b03b9673
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 星脉网络是面向AI大模型量身定制的高性能算力网络, 为大模型业务提供极致性能、极致可靠的网络底座.
+  why_used: 星脉网络是面向AI大模型量身定制的高性能算力网络, 为大模型业务提供极致性能、极致可靠的网络底座.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Makefile
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/code/issue1/main.cpp,
+    src/code/issue2/main.cpp, src/code/issue3/main.cpp, src/code/issue10/comm.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/hpn/blob/main/README.md
+  path: README.md
+  blob_sha: b2b68f72b6c9ae09845376099f18970b60e753af
+  retrieved: true
+- type: manifest
+  path: src/code/issue10/Makefile
+  blob_sha: 35e23c2b2220d597f64e5de3d41b543c6d823163
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 279498
+    Python: 44221
+    Makefile: 5259
+    C: 1498
+    Shell: 1050
+- type: Git tree
+  status: captured
+  sha: 902e56951ce2e7327d15861b2094ea25b03b9673
+  truncated: false
+- type: source_file
+  path: src/code/issue1/main.cpp
+  blob_sha: 1a96336df39ed53ddc5b58ea8bc26aa896832a83
+  retrieved: true
+- type: source_file
+  path: src/code/issue2/main.cpp
+  blob_sha: ae14c49f3630f86e67adcd72742d804f9a1ee69d
+  retrieved: true
+- type: source_file
+  path: src/code/issue3/main.cpp
+  blob_sha: c1775f5de6cab323da57fdacbed4afa13ab4c37f
+  retrieved: true
+- type: source_file
+  path: src/code/issue10/comm.h
+  blob_sha: 0292f0654b3491d84f224b01482f457dd3d8fa42
+  retrieved: true

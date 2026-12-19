@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:07:09+00:00'
+evidence_fingerprint: 4520a71ebc8a84a9ab601a3752743a50fa5744446c20bb9bdf67265a8958e359
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-OSX
+  repository_id: 34414596
+  url: https://github.com/microsoft/ApplicationInsights-OSX
+  description: Microsoft Application Insights SDK for OS X
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-26T23:18:31Z'
+  stars: 21
+  readme_url: https://github.com/microsoft/ApplicationInsights-OSX/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1bfc916a3e7c58ac5dfe92dfca7160ae1a9ba50c
+  manifest_paths: []
+  source_files_inspected:
+  - Classes/ApplicationInsights.h
+  - Classes/ApplicationInsightsFeatureConfig.h
+  - Classes/ApplicationInsightsOSX.h
+  - Classes/ApplicationInsightsPrivate.h
+  repository_tree:
+    status: captured
+    sha: 81309b1df7a49b9bef4847e36e8fe51cbe85da69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This SDK is officially deprecated. Please switch to HockeyApp or consider MobileCenter.
+  why_used: Microsoft Application Insights SDK for OS X
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Ruby
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Classes/ApplicationInsights.h,
+    Classes/ApplicationInsightsFeatureConfig.h, Classes/ApplicationInsightsOSX.h, Classes/ApplicationInsightsPrivate.h'
+  setup_and_usage:
+  - '6. Basic Usage: **[NOTE]** The SDK is optimized to defer everything possible to a later time while making sure
+    e.g. crashes on startup can also be caught and each module executes other code with a delay of some seconds.
+    This ensures that applicationDidFinishLaunching: will process as fast as possible and the SDK will not block
+    the startup sequence resulting in a p'
+  - '6. Basic Usage: After you have set up the SDK as described above, the MSAITelemetryManager-instance is the
+    central interface to track events, traces, metrics, or page views.'
+  - '6. Basic Usage: For an overview of how to use the API and view the results in the Application Insights resource,
+    see API Overview. The examples are in Java, but the principles are the same.'
+  - '7. Advanced Usage: The SDK also allows for some more advanced usages.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-OSX/blob/master/README.md
+  path: README.md
+  blob_sha: 1bfc916a3e7c58ac5dfe92dfca7160ae1a9ba50c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 430114
+    Ruby: 1196
+    C: 982
+- type: Git tree
+  status: captured
+  sha: 81309b1df7a49b9bef4847e36e8fe51cbe85da69
+  truncated: false
+- type: source_file
+  path: Classes/ApplicationInsights.h
+  blob_sha: 2d0b8c7113f34272a21aaba0146f208133bc4ab4
+  retrieved: true
+- type: source_file
+  path: Classes/ApplicationInsightsFeatureConfig.h
+  blob_sha: 369fcb11c5a055612e6c36695376338db5d10fc7
+  retrieved: true
+- type: source_file
+  path: Classes/ApplicationInsightsOSX.h
+  blob_sha: 2b405d5d022b2b4d1176f3a1f891414c96ee6bda
+  retrieved: true
+- type: source_file
+  path: Classes/ApplicationInsightsPrivate.h
+  blob_sha: 709ea973e1d89c14b992182849b90df25e6cc369
+  retrieved: true

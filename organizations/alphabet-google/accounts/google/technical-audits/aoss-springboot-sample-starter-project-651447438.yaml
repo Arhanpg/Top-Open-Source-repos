@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:56:05+00:00'
+evidence_fingerprint: 1117917ab7bf318589fe9958c52397ef0380abd54101149c7f383ab6d051e51b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aoss-springboot-sample-starter-project
+  repository_id: 651447438
+  url: https://github.com/google/aoss-springboot-sample-starter-project
+  description: A simple “Hello-World” SpringBoot application written in Java, which downloads the required and available
+    packages from Assured OSS and the rest non-available packages from Open Source.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-28T06:52:58Z'
+  stars: 8
+  readme_url: https://github.com/google/aoss-springboot-sample-starter-project/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 66c5097ba934bf4667546ac74331345326f9423d
+  manifest_paths:
+  - maven/pom.xml
+  - gradle/app/build.gradle
+  source_files_inspected:
+  - gradle/app/generate_report.sh
+  - gradle/app/src/main/java/com/helloworld/App.java
+  - maven/src/main/java/com/helloworld/HelloWorld.java
+  - gradle/setup.sh
+  repository_tree:
+    status: captured
+    sha: e7285fe69859a7471847d0a858e0a546dfde6cc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple “Hello-World” SpringBoot application written in Java, which downloads the required and
+    available packages from Assured OSS and the rest non-available packages from Maven Central Repository (open-source).
+    The aim of this document is to define how to start working on sample starter project which can help a user to
+    quickly start using Assured OSS with minimal friction. Users can refer to Assured Open Source Software for further
+    reading and information about Assured OSS.
+  why_used: A simple “Hello-World” SpringBoot application written in Java, which downloads the required and available
+    packages from Assured OSS and the rest non-available packages from Open Source.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aoss-java
+    - artifactregistry-maven-wagon
+    - log4j-api
+    - log4j-core
+    - spring-boot-starter
+    - spring-boot-starter-web
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gradle/app/generate_report.sh,
+    gradle/app/src/main/java/com/helloworld/App.java, maven/src/main/java/com/helloworld/HelloWorld.java, gradle/setup.sh'
+  setup_and_usage:
+  - 'Installation :: Run the following command to clone the project in your local setup:'
+  - 'Installation :: git clone https://github.com/google/aoss-springboot-sample-starter-project.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aoss-springboot-sample-starter-project/blob/main/README.md
+  path: README.md
+  blob_sha: 66c5097ba934bf4667546ac74331345326f9423d
+  retrieved: true
+- type: manifest
+  path: maven/pom.xml
+  blob_sha: 436779f0c5e3a9d92ec7c64522d551ef6083a89c
+  retrieved: true
+- type: manifest
+  path: gradle/app/build.gradle
+  blob_sha: 3e10effe3131231b819119d4941b694cb8cd799e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 11641
+    Java: 2692
+- type: Git tree
+  status: captured
+  sha: e7285fe69859a7471847d0a858e0a546dfde6cc1
+  truncated: false
+- type: source_file
+  path: gradle/app/generate_report.sh
+  blob_sha: c8bba5dcd3af5fe369815abc45d337b55be4b27d
+  retrieved: true
+- type: source_file
+  path: gradle/app/src/main/java/com/helloworld/App.java
+  blob_sha: 5df30073ce8c04b1bde6acf4d9bfaa446bc2a177
+  retrieved: true
+- type: source_file
+  path: maven/src/main/java/com/helloworld/HelloWorld.java
+  blob_sha: 77218f4bd0d322b45901e6e84a2a44b5be700dc5
+  retrieved: true
+- type: source_file
+  path: gradle/setup.sh
+  blob_sha: 9e8537917f830c955ede73509ac6ef6788a0cb7a
+  retrieved: true

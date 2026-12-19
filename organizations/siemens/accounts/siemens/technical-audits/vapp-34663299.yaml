@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:57:49+00:00'
+evidence_fingerprint: 7b529da7ac68f9537dd464b7ff6322a83d4594268f92070926f1c09d5b27bf05
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/vapp
+  repository_id: 34663299
+  url: https://github.com/siemens/vapp
+  description: Vhost-user reference server and testcase
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2015-04-27T11:47:55Z'
+  stars: 0
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - main.c
+  - client.c
+  - client.h
+  - common.c
+  repository_tree:
+    status: captured
+    sha: d72abf937c269b2626bb81b85c652f8e6afe9480
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Vhost-user reference server and testcase
+  why_used: Vhost-user reference server and testcase
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.c, client.c,
+    client.h, common.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: manifest
+  path: Makefile
+  blob_sha: b128f5b4108bc83a36e1c8e3710209d2f1f0f7de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 69682
+    Makefile: 457
+- type: Git tree
+  status: captured
+  sha: d72abf937c269b2626bb81b85c652f8e6afe9480
+  truncated: false
+- type: source_file
+  path: main.c
+  blob_sha: 8cbfac204419645345367d1b04e7720faf577a1f
+  retrieved: true
+- type: source_file
+  path: client.c
+  blob_sha: 02869ff2a47d1846f5cc6916d476715898291f44
+  retrieved: true
+- type: source_file
+  path: client.h
+  blob_sha: 3e9481b0d236806e07ae2ce82d92fd1b91b9ce0f
+  retrieved: true
+- type: source_file
+  path: common.c
+  blob_sha: dcaa1f6ecd17287f1e5328fb1bc080593a6214b6
+  retrieved: true

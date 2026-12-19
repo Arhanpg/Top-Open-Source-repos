@@ -1,0 +1,209 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:56:46+00:00'
+evidence_fingerprint: 44927ed52b60fc454e305d743e50805614ceef56bc6bbb82dbd7dcdbb59604cf
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/automated-security-helper
+  repository_id: 497513024
+  url: https://github.com/awslabs/automated-security-helper
+  description: ASH is an extensible, open source SAST, SCA, and IaC security scanner orchestration engine.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T18:23:29Z'
+  stars: 724
+  readme_url: https://github.com/awslabs/automated-security-helper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b5b6306d32781b83eceb31d83c4087e122de236
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - automated_security_helper/assets/Gemfile
+  - deploy/cdk-constructs/package.json
+  - deploy/cdk/package.json
+  - docs/editor-tests/package.json
+  source_files_inspected:
+  - deploy/cdk-constructs/src/index.ts
+  - ash-agent-plugins/agentic-coding/transpiler/transpiler/cli.py
+  - automated_security_helper/cli/main.py
+  - automated_security_helper/core/__init__.py
+  repository_tree:
+    status: captured
+    sha: ca9495711bc4b1b51712c1c9692314b0d4e60b72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Automated Security Helper, the agentic security harness: open-source orchestration for code, infrastructure,
+    secret, and dependency scanners.'
+  why_used: ASH is an extensible, open source SAST, SCA, and IaC security scanner orchestration engine.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HTML
+    - Shell
+    - HCL
+    - PowerShell
+    - Dockerfile
+    - Ruby
+    - Jupyter Notebook
+    - Nix
+    - CSS
+    - JavaScript
+    - Jinja
+    - Go
+    - Groovy
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - GitPython
+    - attrs
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - cattrs
+    - cdk-nag
+    - cfn-flip
+    - constructs
+    - cryptography
+    - defusedxml
+    - detect-secrets
+    - docker
+    - email-validator
+    - gitdb
+    - igittigitt
+    - importlib-metadata
+    - jest
+    - jsii
+    - jsii-pacmak
+    - jsii-rosetta
+    - jsonpatch
+    - jsonschema
+    - junitparser
+    - markdown-it-py
+    - mcp
+    - packaging
+    - polars
+    - psutil
+    - pydantic
+    - pyjwt
+    - pyrsistent
+    - python-multipart
+    - requests
+    - rich
+    - textual
+    - tomli
+    - ts-jest
+    - ts-node
+    - typer
+    - typescript
+    - uv
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy/cdk-constructs/src/index.ts,
+    ash-agent-plugins/agentic-coding/transpiler/transpiler/cli.py, automated_security_helper/cli/main.py, automated_security_helper/core/__init__.py'
+  setup_and_usage:
+  - 'Quick start: Use Python 3.11 to 3.14 and pipx.'
+  - 'Quick start: For container mode, also install an OCI-compatible runtime such as Docker,'
+  - 'Quick start: pipx install git+https://github.com/awslabs/automated-security-helper.git@v3.8.0'
+  limitations:
+  - 'Automated Security Helper (ASH): Automated Security Helper, the agentic security harness: open-source orchestration
+    for code, infrastructure, secret, and dependency scanners.'
+  - 'Automated Security Helper (ASH): [](https://github.com/awslabs/automated-security-helper/actions/workflows/ash-unified-ci.yml)'
+  - 'Automated Security Helper (ASH): [](https://github.com/awslabs/automated-security-helper/actions/workflows/ash-install-methods.yml)'
+  - 'Automated Security Helper (ASH): Quick start · Reports · Integrations · Configuration · Documentation'
+  - 'yaml-language-server: $schema=https://raw.githubusercontent.com/awslabs/automated-security-helper/refs/heads/main/automated_security_helper/schemas/AshConfig.json:
+    project_name: my-project'
+  - 'yaml-language-server: $schema=https://raw.githubusercontent.com/awslabs/automated-security-helper/refs/heads/main/automated_security_helper/schemas/AshConfig.json:
+    severity_threshold: MEDIUM'
+  - 'yaml-language-server: $schema=https://raw.githubusercontent.com/awslabs/automated-security-helper/refs/heads/main/automated_security_helper/schemas/AshConfig.json:
+    confidence_level: high'
+  - 'yaml-language-server: $schema=https://raw.githubusercontent.com/awslabs/automated-security-helper/refs/heads/main/automated_security_helper/schemas/AshConfig.json:
+    include_detailed_findings: true'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/automated-security-helper/blob/main/README.md
+  path: README.md
+  blob_sha: 6b5b6306d32781b83eceb31d83c4087e122de236
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 51312c6d48b0e6bf5d4948e44c6c61108ff52b13
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b76dd1d0767f0481783366bf26d128b3e2420ba3
+  retrieved: true
+- type: manifest
+  path: automated_security_helper/assets/Gemfile
+  blob_sha: 1e336f191cab7d648bedf6395fb947bf72bcc77f
+  retrieved: true
+- type: manifest
+  path: deploy/cdk-constructs/package.json
+  blob_sha: 2b9e8c86b1312a5c65be8cca0b48dc0fe48ea3eb
+  retrieved: true
+- type: manifest
+  path: deploy/cdk/package.json
+  blob_sha: 0f1060568eae9b825b91f0750ab514f873c0cbf6
+  retrieved: true
+- type: manifest
+  path: docs/editor-tests/package.json
+  blob_sha: f3bb842fb5bd76ee100788f1e78258dc9c8b3e02
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 77978095
+    TypeScript: 882157
+    HTML: 727576
+    Shell: 269963
+    HCL: 222292
+    PowerShell: 151875
+    Dockerfile: 63175
+    Ruby: 46472
+    Jupyter Notebook: 27242
+    Nix: 24693
+    CSS: 14545
+    JavaScript: 11741
+    Jinja: 4317
+    Go: 997
+    Groovy: 490
+    Rust: 220
+- type: Git tree
+  status: captured
+  sha: ca9495711bc4b1b51712c1c9692314b0d4e60b72
+  truncated: false
+- type: source_file
+  path: deploy/cdk-constructs/src/index.ts
+  blob_sha: 8ad54917ab57c1d001be68a5c008d5126e3f1d52
+  retrieved: true
+- type: source_file
+  path: ash-agent-plugins/agentic-coding/transpiler/transpiler/cli.py
+  blob_sha: 84c86e10922a8a75615d1f9b4783698e8049c23e
+  retrieved: true
+- type: source_file
+  path: automated_security_helper/cli/main.py
+  blob_sha: 734c0277c34b7e3d4f012ccf9e0100f5fe61405c
+  retrieved: true
+- type: source_file
+  path: automated_security_helper/core/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:56:13+00:00'
+evidence_fingerprint: 19f60389aed2212e5806829f568f13f1d11749626662f6f54cbfad0e1091139c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-notebooks
+  repository_id: 382156491
+  url: https://github.com/GoogleCloudPlatform/bigquery-notebooks
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-23T17:45:57Z'
+  stars: 19
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-notebooks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 23e81a0cba4326e845b214444e3eb597e5ea2919
+  manifest_paths:
+  - .cloud-build/requirements.txt
+  - .github/workflows/linter/requirements.txt
+  - notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-mlops/dockerfile
+  - notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-scann/requirements.txt
+  - notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-mlops/part_2/Dockerfile
+  - notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-mlops/part_3/Dockerfile
+  source_files_inspected:
+  - notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-scann/index_server/main.py
+  - .cloud-build/check_python_version.py
+  - .cloud-build/execute_changed_notebooks.py
+  - .cloud-build/execute_notebook.py
+  repository_tree:
+    status: captured
+    sha: 0fd4a49211a1fad0e749f45038948898017c4d48
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Google Cloud BigQuery Notebooks sample repository.
+  why_used: Welcome to the Google Cloud BigQuery Notebooks sample repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-beam
+    - black
+    - flake8
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-cloud-bigquery
+    - ipython
+    - isort
+    - jupyter
+    - kfp
+    - nbconvert
+    - nbqa
+    - numpy
+    - pandas
+    - papermill
+    - pyarrow
+    - pyupgrade
+    - scann
+    - tensorflow
+    - tfx
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-scann/index_server/main.py,
+    .cloud-build/check_python_version.py, .cloud-build/execute_changed_notebooks.py, .cloud-build/execute_notebook.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-notebooks/blob/main/README.md
+  path: README.md
+  blob_sha: 23e81a0cba4326e845b214444e3eb597e5ea2919
+  retrieved: true
+- type: manifest
+  path: .cloud-build/requirements.txt
+  blob_sha: c6a9a18ac5f4c44bee35025dbcd4fdac110af446
+  retrieved: true
+- type: manifest
+  path: .github/workflows/linter/requirements.txt
+  blob_sha: 2f011649c636852d3f797ad3424f258c5a5a2ea6
+  retrieved: true
+- type: manifest
+  path: notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-mlops/dockerfile
+  blob_sha: 272c1daf7c280d68520beb732b72122cd8bc5231
+  retrieved: true
+- type: manifest
+  path: notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-scann/requirements.txt
+  blob_sha: 51cd132746c8056c901eee35173f4ff4ec369d8c
+  retrieved: true
+- type: manifest
+  path: notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-mlops/part_2/Dockerfile
+  blob_sha: c730010810cf90b82c80336569907d7940181597
+  retrieved: true
+- type: manifest
+  path: notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-mlops/part_3/Dockerfile
+  blob_sha: e5ec6b328165ba1e18b445b61da9894b2976d372
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1444576
+    Python: 84484
+    Shell: 8111
+    Dockerfile: 1269
+- type: Git tree
+  status: captured
+  sha: 0fd4a49211a1fad0e749f45038948898017c4d48
+  truncated: false
+- type: source_file
+  path: notebooks/community/analytics-componetized-patterns/retail/recommendation-system/bqml-scann/index_server/main.py
+  blob_sha: a4fd746b6f97dacf97c1b376f1c865727d1ebcf0
+  retrieved: true
+- type: source_file
+  path: .cloud-build/check_python_version.py
+  blob_sha: d2c5420880ea172e0c6bdcf21944c21b9290a38c
+  retrieved: true
+- type: source_file
+  path: .cloud-build/execute_changed_notebooks.py
+  blob_sha: e5c8ea64907f0569d2675de3796678560399ad6b
+  retrieved: true
+- type: source_file
+  path: .cloud-build/execute_notebook.py
+  blob_sha: 3fdda714ab440186bcc3c5f49701f66fffb23f09
+  retrieved: true

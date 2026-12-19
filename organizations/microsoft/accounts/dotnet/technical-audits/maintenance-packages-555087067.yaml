@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:59:01+00:00'
+evidence_fingerprint: 659546590a305e4a249edd570686f11389e72e9e3688134838b75b6c09eedde1
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/maintenance-packages
+  repository_id: 555087067
+  url: https://github.com/dotnet/maintenance-packages
+  description: Repository that hosts packages from the .NET platform whose original home/branch is not building
+    any longer.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T19:04:20Z'
+  stars: 45
+  readme_url: https://github.com/dotnet/maintenance-packages/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f540c0363fcd5ca0e2d9c416b446bc19d421e620
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.FileTypes.cs
+  - src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.GetFileType_SafeHandle.cs
+  - src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.SetThreadErrorMode.cs
+  - src/Common/src/CoreLib/Microsoft/Win32/SafeHandles/SafeLibraryHandle.cs
+  repository_tree:
+    status: captured
+    sha: dafc213fbd5a404c33cc9dec353f452ffaa7fa05
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains packages that are in maintenance and primarily updated for security servicing, as
+    opposed to new features. They were previously hosted in repos or branches that are no longer active.
+  why_used: Repository that hosts packages from the .NET platform whose original home/branch is not building any
+    longer.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - 1C Enterprise
+    - PowerShell
+    - Shell
+    - TSQL
+    - IL Assembly
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.FileTypes.cs,
+    src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.GetFileType_SafeHandle.cs, src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.SetThreadErrorMode.cs,
+    src/Common/src/CoreLib/Microsoft/Win32/SafeHandles/SafeLibraryHandle.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Package support policy: This repo follows the .NET Release policies document for release, servicing and support
+    rules.'
+  - 'Package support policy: For additional, specific rules that belong to this repo, please consult Package support
+    policy for maintenance-packages.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/maintenance-packages/blob/main/README.md
+  path: README.md
+  blob_sha: f540c0363fcd5ca0e2d9c416b446bc19d421e620
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 10582949
+    1C Enterprise: 280724
+    PowerShell: 196990
+    Shell: 151085
+    TSQL: 96941
+    IL Assembly: 25340
+    Python: 17004
+    CMake: 15442
+    Batchfile: 1812
+- type: Git tree
+  status: captured
+  sha: dafc213fbd5a404c33cc9dec353f452ffaa7fa05
+  truncated: false
+- type: source_file
+  path: src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.FileTypes.cs
+  blob_sha: 9d52f1f4f42d4c4f49047806bcbe2bf0ece9746c
+  retrieved: true
+- type: source_file
+  path: src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.GetFileType_SafeHandle.cs
+  blob_sha: faa57cc2f12103bb67618b7aceb40775e4ebd2b9
+  retrieved: true
+- type: source_file
+  path: src/Common/src/CoreLib/Interop/Windows/Kernel32/Interop.SetThreadErrorMode.cs
+  blob_sha: 123eb75d7beeb3ff4b486d7aa39fcd188ac802be
+  retrieved: true
+- type: source_file
+  path: src/Common/src/CoreLib/Microsoft/Win32/SafeHandles/SafeLibraryHandle.cs
+  blob_sha: 3be2e354abf383281b92dd03435787c283122322
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:54:05+00:00'
+evidence_fingerprint: b3b7577e66d392b531c13fd0d7aba5fa49a6b3a21be08f39e41563fb5a5a6c36
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aoss-django-sample-starter-project
+  repository_id: 651451323
+  url: https://github.com/google/aoss-django-sample-starter-project
+  description: A simple “Hello-World” Django application written in Python, which downloads the required and available
+    packages from Assured OSS and the rest non-available packages from Open Source.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-10T21:47:39Z'
+  stars: 6
+  readme_url: https://github.com/google/aoss-django-sample-starter-project/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87e4d96a793c3ec4dab95e78f520492e80ec491a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - build.py
+  - generate_report.sh
+  - helloworld/asgi.py
+  repository_tree:
+    status: captured
+    sha: 0a926778e5a7f7b5dce79f6f482dc5267f599c3e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple “Hello-World” Django application written in Python, which downloads the required and
+    available packages from Assured OSS and the rest non-available packages from PyPi Repository (open-source).
+    The aim of this document is to define how to start working on sample starter project which can help a user to
+    quickly start using Assured OSS with minimal friction. Users can refer to Assured Open Source Software for further
+    reading and information about Assured OSS.
+  why_used: A simple “Hello-World” Django application written in Python, which downloads the required and available
+    packages from Assured OSS and the rest non-available packages from Open Source.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Django
+    - loguru
+    - python-decouple
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.py, generate_report.sh,
+    helloworld/__init__.py, helloworld/asgi.py'
+  setup_and_usage:
+  - 'Installation :: Run the following command to clone the project in your local setup:'
+  - 'Installation :: git clone https://github.com/google/aoss-django-sample-starter-project.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aoss-django-sample-starter-project/blob/main/README.md
+  path: README.md
+  blob_sha: 87e4d96a793c3ec4dab95e78f520492e80ec491a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2569c9d760aa8b6c9a21162aa3bac880bb79ef13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6142
+    Python: 5873
+- type: Git tree
+  status: captured
+  sha: 0a926778e5a7f7b5dce79f6f482dc5267f599c3e
+  truncated: false
+- type: source_file
+  path: build.py
+  blob_sha: 8fc88395fc5e6384517e670ad5bb760e5a32f390
+  retrieved: true
+- type: source_file
+  path: generate_report.sh
+  blob_sha: 414f2df1f7103cb735a21b527d2cd0c3a81ca58c
+  retrieved: true
+- type: source_file
+  path: helloworld/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: helloworld/asgi.py
+  blob_sha: f470f35b19883b923a0e0f93014fec87db5c9516
+  retrieved: true

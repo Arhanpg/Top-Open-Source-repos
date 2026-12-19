@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:14:13+00:00'
+evidence_fingerprint: b39c042603e08f1e2ceae01a8ce2962ec658c43f0fcd9115cd2bd5814d6efea7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-workflows-load
+  repository_id: 346600612
+  url: https://github.com/GoogleCloudPlatform/bigquery-workflows-load
+  description: Load data in BigQuery using Cloud Workflows, Firestore and Cloud Functions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-12T21:30:43Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-workflows-load/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d27fb50ec575ed25288699163e9c9815a8f9fb90
+  manifest_paths:
+  - file_change_handler/requirements.txt
+  - generator/requirements.txt
+  - workflow_handlers/requirements.txt
+  source_files_inspected:
+  - file_change_handler/main.py
+  - workflow_handlers/main.py
+  - build.sh
+  - generator/gen.py
+  repository_tree:
+    status: captured
+    sha: b065f20e72e67f6f5773d69831e410b6218dce3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This guide explains how to serverlessly perform scheduled data load from Cloud Storage and transform
+    in BigQuery using Cloud Workflows, Cloud Functions and Firestore
+  why_used: Load data in BigQuery using Cloud Workflows, Firestore and Cloud Functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - StringGenerator
+    - avro-python3
+    - google-cloud-bigquery
+    - google-cloud-firestore
+    - google-cloud-storage
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: file_change_handler/main.py,
+    workflow_handlers/main.py, build.sh, generator/gen.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-workflows-load/blob/main/README.md
+  path: README.md
+  blob_sha: d27fb50ec575ed25288699163e9c9815a8f9fb90
+  retrieved: true
+- type: manifest
+  path: file_change_handler/requirements.txt
+  blob_sha: 793affb44903c22c7ba9c81eebd98df896b9f59a
+  retrieved: true
+- type: manifest
+  path: generator/requirements.txt
+  blob_sha: 36ffb6348a60ac67200275a699c708479c889501
+  retrieved: true
+- type: manifest
+  path: workflow_handlers/requirements.txt
+  blob_sha: 8b3104514c3622dd8cbb363ae05559b91d6d3625
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 14610
+    HCL: 10448
+    Shell: 834
+- type: Git tree
+  status: captured
+  sha: b065f20e72e67f6f5773d69831e410b6218dce3c
+  truncated: false
+- type: source_file
+  path: file_change_handler/main.py
+  blob_sha: 477b9f2ce9ca9bfab3c6b4d6b2af740fe5f571ce
+  retrieved: true
+- type: source_file
+  path: workflow_handlers/main.py
+  blob_sha: 34a136cb740da49afe4ef85d1a28d73a6d99af7e
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 61100bb975f309b77dfe04d7bc8257b6305fa18c
+  retrieved: true
+- type: source_file
+  path: generator/gen.py
+  blob_sha: ae3902e221ee1f8ed83ceee3c4b1c6e382d2894c
+  retrieved: true

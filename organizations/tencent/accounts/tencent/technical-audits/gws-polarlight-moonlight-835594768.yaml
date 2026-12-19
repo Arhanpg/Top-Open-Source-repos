@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:59:57+00:00'
+evidence_fingerprint: 72d4232b5d57a0bd926b723f84b76321fe30705197da5bec966d9201e08c4f17
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/gws-polarlight-moonlight
+  repository_id: 835594768
+  url: https://github.com/Tencent/gws-polarlight-moonlight
+  description: null
+  default_branch: main
+  license_spdx: GPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-16T08:38:47Z'
+  stars: 3
+  readme_url: https://github.com/Tencent/gws-polarlight-moonlight/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50e65618d91fdfe47dbdb38160cbfcb216c3fed2
+  manifest_paths:
+  - moonlight-common-c/moonlight-common-c/CMakeLists.txt
+  source_files_inspected:
+  - app/main.cpp
+  - config.tests/EGL/main.cpp
+  - config.tests/SL/main.cpp
+  - app/backend/boxartmanager.cpp
+  repository_tree:
+    status: captured
+    sha: 09735fa67360c761731f413f9378de5f37ad5147
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Moonlight PC is an open source PC client for NVIDIA GameStream, as used by the NVIDIA Shield.
+  why_used: Moonlight PC is an open source PC client for NVIDIA GameStream, as used by the NVIDIA Shield.
+  core_features:
+  - name: Hardware accelerated video decoding on Windows, Mac, and Linux
+    description: Hardware accelerated video decoding on Windows, Mac, and Linux
+    evidence:
+    - README.md#Features
+  - name: Supports streaming at up to 120 FPS (high refresh rate monitor recommended)
+    description: Supports streaming at up to 120 FPS (high refresh rate monitor recommended)
+    evidence:
+    - README.md#Features
+  - name: Supports streaming at 720p, 1080p, 1440p, 4K, and the client PC's native screen resolution
+    description: Supports streaming at 720p, 1080p, 1440p, 4K, and the client PC's native screen resolution
+    evidence:
+    - README.md#Features
+  - name: HDR streaming support
+    description: HDR streaming support
+    evidence:
+    - README.md#Features
+  - name: 7.1 surround sound audio support
+    description: 7.1 surround sound audio support
+    evidence:
+    - README.md#Features
+  - name: Support for both pointer capture (for games) and direct mouse control (for remote desktop)
+    description: Support for both pointer capture (for games) and direct mouse control (for remote desktop)
+    evidence:
+    - README.md#Features
+  - name: Support for passing system-wide keyboard shortcuts like Alt+Tab to the host
+    description: Support for passing system-wide keyboard shortcuts like Alt+Tab to the host
+    evidence:
+    - README.md#Features
+  - name: Direct touchscreen mouse control
+    description: Direct touchscreen mouse control
+    evidence:
+    - README.md#Features
+  - name: HEVC support for better image quality at reduced bandwidth
+    description: HEVC support for better image quality at reduced bandwidth
+    evidence:
+    - README.md#Features
+  - name: Gamepad support with force feedback for up to 4 players
+    description: Gamepad support with force feedback for up to 4 players
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Objective-C++
+    - QMake
+    - Shell
+    - HTML
+    - Batchfile
+    - JavaScript
+    - Groovy
+    - CMake
+    - HLSL
+    - GLSL
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/main.cpp, config.tests/EGL/main.cpp,
+    config.tests/SL/main.cpp, app/backend/boxartmanager.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/gws-polarlight-moonlight/blob/main/README.md
+  path: README.md
+  blob_sha: 50e65618d91fdfe47dbdb38160cbfcb216c3fed2
+  retrieved: true
+- type: manifest
+  path: moonlight-common-c/moonlight-common-c/CMakeLists.txt
+  blob_sha: 6316e78559f39316677d8dae9204b8bb625fc4c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1567552
+    C: 88503
+    Objective-C++: 30053
+    QMake: 26051
+    Shell: 21285
+    HTML: 18053
+    Batchfile: 13562
+    JavaScript: 13233
+    Groovy: 12323
+    CMake: 3614
+    HLSL: 2015
+    GLSL: 1488
+    PowerShell: 1425
+- type: Git tree
+  status: captured
+  sha: 09735fa67360c761731f413f9378de5f37ad5147
+  truncated: false
+- type: source_file
+  path: app/main.cpp
+  blob_sha: 07df82995fc003e25c2a2f345ed9c02bde3b46c4
+  retrieved: true
+- type: source_file
+  path: config.tests/EGL/main.cpp
+  blob_sha: 1ad9236d07ea847624307b0510da65c130cd888e
+  retrieved: true
+- type: source_file
+  path: config.tests/SL/main.cpp
+  blob_sha: 995cf62f1fba7e78558356c7a991e3d608f68c73
+  retrieved: true
+- type: source_file
+  path: app/backend/boxartmanager.cpp
+  blob_sha: 929b1e1f3a3bb06885d3d16bc12f36138bbf42ad
+  retrieved: true

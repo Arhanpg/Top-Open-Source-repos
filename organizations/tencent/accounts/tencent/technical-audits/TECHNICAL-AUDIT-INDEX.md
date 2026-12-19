@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-18T19:32:54+00:00
+Updated: 2026-12-19T00:14:47+00:00
 
 ## Status counts
 
-- evidence_only: 221
+- evidence_only: 234
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -83,24 +83,37 @@ Updated: 2026-12-18T19:32:54+00:00
 | game-creation-agents-1413006394 | evidence_only | [game-creation-agents-1413006394.md](game-creation-agents-1413006394.md) | [game-creation-agents-1413006394.yaml](game-creation-agents-1413006394.yaml) |
 | game-log-sdk-c-1435470751 | evidence_only | [game-log-sdk-c-1435470751.md](game-log-sdk-c-1435470751.md) | [game-log-sdk-c-1435470751.yaml](game-log-sdk-c-1435470751.yaml) |
 | game-log-sdk-csharp-1435469608 | evidence_only | [game-log-sdk-csharp-1435469608.md](game-log-sdk-csharp-1435469608.md) | [game-log-sdk-csharp-1435469608.yaml](game-log-sdk-csharp-1435469608.yaml) |
+| game-log-sdk-go-943710016 | evidence_only | [game-log-sdk-go-943710016.md](game-log-sdk-go-943710016.md) | [game-log-sdk-go-943710016.yaml](game-log-sdk-go-943710016.yaml) |
+| game-log-sdk-java-1435470026 | evidence_only | [game-log-sdk-java-1435470026.md](game-log-sdk-java-1435470026.md) | [game-log-sdk-java-1435470026.yaml](game-log-sdk-java-1435470026.yaml) |
+| game-log-sdk-proto-943710436 | evidence_only | [game-log-sdk-proto-943710436.md](game-log-sdk-proto-943710436.md) | [game-log-sdk-proto-943710436.yaml](game-log-sdk-proto-943710436.yaml) |
 | gameaisdk-287203686 | evidence_only | [gameaisdk-287203686.md](gameaisdk-287203686.md) | [gameaisdk-287203686.yaml](gameaisdk-287203686.yaml) |
 | gamersiharnessdemo-1468393622 | evidence_only | [gamersiharnessdemo-1468393622.md](gamersiharnessdemo-1468393622.md) | [gamersiharnessdemo-1468393622.yaml](gamersiharnessdemo-1468393622.yaml) |
 | gautomator-75371470 | evidence_only | [gautomator-75371470.md](gautomator-75371470.md) | [gautomator-75371470.yaml](gautomator-75371470.yaml) |
 | github-1010860903 | evidence_only | [github-1010860903.md](github-1010860903.md) | [github-1010860903.yaml](github-1010860903.yaml) |
+| gnes-backup-216897802 | evidence_only | [gnes-backup-216897802.md](gnes-backup-216897802.md) | [gnes-backup-216897802.yaml](gnes-backup-216897802.yaml) |
+| goom-721911152 | evidence_only | [goom-721911152.md](goom-721911152.md) | [goom-721911152.yaml](goom-721911152.yaml) |
 | groupassistbench-1445586242 | evidence_only | [groupassistbench-1445586242.md](groupassistbench-1445586242.md) | [groupassistbench-1445586242.yaml](groupassistbench-1445586242.yaml) |
 | gt-49566965 | evidence_only | [gt-49566965.md](gt-49566965.md) | [gt-49566965.yaml](gt-49566965.yaml) |
+| gws-polarlight-moonlight-835594768 | evidence_only | [gws-polarlight-moonlight-835594768.md](gws-polarlight-moonlight-835594768.md) | [gws-polarlight-moonlight-835594768.yaml](gws-polarlight-moonlight-835594768.yaml) |
+| gws-polarlight-sunshine-835597165 | evidence_only | [gws-polarlight-sunshine-835597165.md](gws-polarlight-sunshine-835597165.md) | [gws-polarlight-sunshine-835597165.yaml](gws-polarlight-sunshine-835597165.yaml) |
 | habomalhunter-78715010 | evidence_only | [habomalhunter-78715010.md](habomalhunter-78715010.md) | [habomalhunter-78715010.yaml](habomalhunter-78715010.yaml) |
 | haplovlm-947000460 | evidence_only | [haplovlm-947000460.md](haplovlm-947000460.md) | [haplovlm-947000460.yaml](haplovlm-947000460.yaml) |
 | hardcoder-211025728 | evidence_only | [hardcoder-211025728.md](hardcoder-211025728.md) | [hardcoder-211025728.yaml](hardcoder-211025728.yaml) |
+| hel-519673781 | evidence_only | [hel-519673781.md](hel-519673781.md) | [hel-519673781.yaml](hel-519673781.yaml) |
 | hippy-221822577 | evidence_only | [hippy-221822577.md](hippy-221822577.md) | [hippy-221822577.yaml](hippy-221822577.yaml) |
+| hpc-ops-1138010384 | evidence_only | [hpc-ops-1138010384.md](hpc-ops-1138010384.md) | [hpc-ops-1138010384.yaml](hpc-ops-1138010384.yaml) |
+| hpn-1004107464 | evidence_only | [hpn-1004107464.md](hpn-1004107464.md) | [hpn-1004107464.yaml](hpn-1004107464.yaml) |
 | hunyuan-turbos-939353129 | evidence_only | [hunyuan-turbos-939353129.md](hunyuan-turbos-939353129.md) | [hunyuan-turbos-939353129.yaml](hunyuan-turbos-939353129.yaml) |
+| ihearing-179256698 | evidence_only | [ihearing-179256698.md](ihearing-179256698.md) | [ihearing-179256698.yaml](ihearing-179256698.yaml) |
 | injectfix-206516093 | evidence_only | [injectfix-206516093.md](injectfix-206516093.md) | [injectfix-206516093.yaml](injectfix-206516093.yaml) |
 | issueshoot-1059209478 | evidence_only | [issueshoot-1059209478.md](issueshoot-1059209478.md) | [issueshoot-1059209478.yaml](issueshoot-1059209478.yaml) |
 | itersynth-1383308154 | evidence_only | [itersynth-1383308154.md](itersynth-1383308154.md) | [itersynth-1383308154.yaml](itersynth-1383308154.yaml) |
+| kbone-195499749 | evidence_only | [kbone-195499749.md](kbone-195499749.md) | [kbone-195499749.yaml](kbone-195499749.yaml) |
 | knowgpo-1444216101 | evidence_only | [knowgpo-1444216101.md](knowgpo-1444216101.md) | [knowgpo-1444216101.yaml](knowgpo-1444216101.yaml) |
 | knvprotoengine-49566906 | evidence_only | [knvprotoengine-49566906.md](knvprotoengine-49566906.md) | [knvprotoengine-49566906.yaml](knvprotoengine-49566906.yaml) |
 | ksanadit-1151060455 | evidence_only | [ksanadit-1151060455.md](ksanadit-1151060455.md) | [ksanadit-1151060455.yaml](ksanadit-1151060455.yaml) |
 | ksanallm-804132831 | evidence_only | [ksanallm-804132831.md](ksanallm-804132831.md) | [ksanallm-804132831.yaml](ksanallm-804132831.yaml) |
+| kuberay-1166218847 | evidence_only | [kuberay-1166218847.md](kuberay-1166218847.md) | [kuberay-1166218847.yaml](kuberay-1166218847.yaml) |
 | lichee-418327577 | evidence_only | [lichee-418327577.md](lichee-418327577.md) | [lichee-418327577.yaml](lichee-418327577.yaml) |
 | light-sq-1293256827 | evidence_only | [light-sq-1293256827.md](light-sq-1293256827.md) | [light-sq-1293256827.yaml](light-sq-1293256827.yaml) |
 | lightdiffusionflow-693072929 | evidence_only | [lightdiffusionflow-693072929.md](lightdiffusionflow-693072929.md) | [lightdiffusionflow-693072929.yaml](lightdiffusionflow-693072929.yaml) |

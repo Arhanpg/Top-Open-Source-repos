@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:08:20+00:00'
+evidence_fingerprint: 3312cb127fc47c969f9c69fd671e7300005a31ee4394a97d59eaf0100220db52
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/foundcause
+  repository_id: 1270755163
+  url: https://github.com/amazon-science/foundcause
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T22:13:46Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/foundcause/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1119ea526394211a18626505574863c33c881c4
+  manifest_paths: []
+  source_files_inspected:
+  - predict.py
+  repository_tree:
+    status: captured
+    sha: a6ea41b2fe338a81ee97bdbbcfff2a6fd95b24a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pretrained foundation model for causal discovery. Load a CSV of observational data and get back a predicted
+    directed acyclic graph and a hidden-confounder matrix in a single forward pass.
+  why_used: Pretrained foundation model for causal discovery. Load a CSV of observational data and get back a predicted
+    directed acyclic graph and a hidden-confounder matrix in a single forward pass.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: predict.py'
+  setup_and_usage:
+  - 'Installation: pip install torch numpy pandas networkx'
+  - 'Usage: python predict.py --data path/to/your_data.csv'
+  - 'Usage: The CSV should have one row per observation and one column per variable. The'
+  - 'Usage: delimiter (comma, semicolon, tab, pipe or space) is detected from the first line.'
+  - 'Usage: A header row is optional: the first row is the header if any of its cells is not'
+  - 'Usage: a number, or if it is exactly 0,1,2,... (pandas'' default header); any other'
+  - 'Usage: header made only of numbers is read as data. Empty cells, NA,'
+  - 'Usage: NaN, ? and infinite values are treated as missing; every other cell must be a'
+  limitations:
+  - 'Limitations: - Trained on 2 to 50 variables; larger graphs work but degrade monotonically.'
+  - 'Limitations: - Trained on 100 to 600 samples per dataset; very small datasets are unreliable.'
+  - 'Limitations: - Observational data only; pass control-only data if your dataset has interventions.'
+  - 'Limitations: - The predicted graph can contain cycles. Use --enforce-dag for an acyclic graph.'
+  - 'Limitations: - Computations run in float32: rescale columns with values beyond about ±1e6 (e.g. to unit scale);
+    larger magnitudes change the results.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/foundcause/blob/main/README.md
+  path: README.md
+  blob_sha: a1119ea526394211a18626505574863c33c881c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 112760
+- type: Git tree
+  status: captured
+  sha: a6ea41b2fe338a81ee97bdbbcfff2a6fd95b24a3
+  truncated: false
+- type: source_file
+  path: predict.py
+  blob_sha: 6973a5ee7bc46f234b009c6f096593c3ac25ad10
+  retrieved: true

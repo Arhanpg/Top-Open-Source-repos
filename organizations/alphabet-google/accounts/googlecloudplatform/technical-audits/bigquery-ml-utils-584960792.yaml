@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:54:13+00:00'
+evidence_fingerprint: cc04ceb8e0fecb811d39e6f6ecd348d5650761a9b932631a7b3682d3071b9bb6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-ml-utils
+  repository_id: 584960792
+  url: https://github.com/GoogleCloudPlatform/bigquery-ml-utils
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T00:45:10Z'
+  stars: 47
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-ml-utils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a929c4b90a9abaf6d93dc54dadff1206e180bb45
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - __init__.py
+  - build_pip_pkg.sh
+  - configure.py
+  - inference/__init__.py
+  repository_tree:
+    status: captured
+    sha: d871a3e54f819dbfced9593f0005f4031e906e75
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BigQuery ML (aka. BQML) lets you create and execute machine learning models in BigQuery using standard
+    SQL queries. The BigQuery ML Utils library is an integrated suite of machine learning tools for building and
+    using BigQuery ML models.
+  why_used: BigQuery ML (aka. BQML) lets you create and execute machine learning models in BigQuery using standard
+    SQL queries. The BigQuery ML Utils library is an integrated suite of machine learning tools for building and
+    using BigQuery ML models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C++
+    - Python
+    - Starlark
+    - Shell
+    - Smarty
+    - C
+    - PureBasic
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - mock
+    - numpy
+    - pytest
+    - tensorflow
+    - tensorflow-hub
+    - tensorflow-text
+    - tzdata
+    - xgboost
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, build_pip_pkg.sh,
+    configure.py, inference/__init__.py'
+  setup_and_usage:
+  - 'Installation: Install this library in a virtualenv'
+  - 'Installation: using pip. virtualenv is a tool to'
+  - 'Installation: create isolated Python environments. The basic problem it addresses is one of'
+  - 'Installation: dependencies and versions, and indirectly permissions.'
+  - 'Installation: With virtualenv, it''s possible to'
+  - 'Installation: install this library without needing system install permissions, and without'
+  - 'Installation: clashing with the installed system'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-ml-utils/blob/master/README.md
+  path: README.md
+  blob_sha: a929c4b90a9abaf6d93dc54dadff1206e180bb45
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 30d312da6d294d44183b0f867b32b034cf9c8904
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9b9d3daae0af48124baff6fbeb528be7da591e0e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1507469
+    C++: 1301869
+    Python: 602355
+    Starlark: 28758
+    Shell: 28193
+    Smarty: 1723
+    C: 1022
+    PureBasic: 334
+- type: Git tree
+  status: captured
+  sha: d871a3e54f819dbfced9593f0005f4031e906e75
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 0d518723005201dffe7d35782a1f58d25071433c
+  retrieved: true
+- type: source_file
+  path: build_pip_pkg.sh
+  blob_sha: 3b3096856b9a5f2e71599a33ba5bee4dcac4afd5
+  retrieved: true
+- type: source_file
+  path: configure.py
+  blob_sha: 7d175102a4eded930d4cd441a18983e3bb4bab5c
+  retrieved: true
+- type: source_file
+  path: inference/__init__.py
+  blob_sha: 6d6d1266c329fd60129d68b2a80179e0102633e0
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:00:12+00:00'
+evidence_fingerprint: 60d690331b5810ea9b13dc807e779e80b7798fc1a23be31bc03ac697c6bb3e53
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-record-manager
+  repository_id: 462547638
+  url: https://github.com/GoogleCloudPlatform/bigquery-record-manager
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T18:08:49Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-record-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 141d4ffcdc3f284e62cf2b75a3555a31ac955b46
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - Service.py
+  repository_tree:
+    status: captured
+    sha: 512dd383b001b9f4cdf64813a0ba7e8aa512bcc5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the Record Manager service for BigQuery, an open-source extension to BQ that
+    automates the purging and archiving of BQ tables to Google Cloud Storage. The service takes as input a set of
+    BQ tables that are tagged with a data retention policy. It reads the tags from Data Catalog and executes the
+    policies specified in the tags.
+  why_used: This repository contains the Record Manager service for BigQuery, an open-source extension to BQ that
+    automates the purging and archiving of BQ tables to Google Cloud Storage. The service takes as input a set of
+    BQ tables that are tagged with a data retention policy. It reads the tags from Data Catalog and executes the
+    policies specified in the tags.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-bigquery
+    - google-cloud-datacatalog
+    - google-cloud-logging
+    - google-cloud-storage
+    - pytz
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Service.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-record-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 141d4ffcdc3f284e62cf2b75a3555a31ac955b46
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 93c0773f26cb445a25a44bb69730eb3cc91cd42a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f10948c12c7448eadd9a60185f939d03958e1c3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18940
+    Dockerfile: 379
+- type: Git tree
+  status: captured
+  sha: 512dd383b001b9f4cdf64813a0ba7e8aa512bcc5
+  truncated: false
+- type: source_file
+  path: Service.py
+  blob_sha: d8bf8ee52841493b3b3735e2d358a1f95202349e
+  retrieved: true

@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:08:29+00:00'
+evidence_fingerprint: 3ff17c9a0302c5d982746f1370826002f3f5548cd84e08070e40638b6a75f812
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-greengrass-core-sdk-c
+  repository_id: 133737218
+  url: https://github.com/aws/aws-greengrass-core-sdk-c
+  description: SDK to use with functions running on Greengrass Core using C
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-25T20:28:51Z'
+  stars: 26
+  readme_url: https://github.com/aws/aws-greengrass-core-sdk-c/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 47100493f92a9fcf7f856faf027af2773ff7379a
+  manifest_paths:
+  - CMakeLists.txt
+  - aws-greengrass-core-sdk-c-example/CMakeLists.txt
+  - aws-greengrass-core-sdk-c/CMakeLists.txt
+  - aws-greengrass-core-sdk-c-example/tes/CMakeLists.txt
+  source_files_inspected:
+  - aws-greengrass-core-sdk-c-example/tes/main.c
+  - aws-greengrass-core-sdk-c/lib/greengrasssdk.c
+  - aws-greengrass-core-sdk-c-example/hello_world.c
+  - aws-greengrass-core-sdk-c-example/invoke/invokee.c
+  repository_tree:
+    status: captured
+    sha: 1d4804669fe0356990af89490e292f8225eff0b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Greengrass Core SDK for C provides an interface to interact with the Greengrass Core system on
+    the edge. It is c89 compliant and is meant to be performant while minimizing dependencies.
+  why_used: SDK to use with functions running on Greengrass Core using C
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-greengrass-core-sdk-c-example/tes/main.c,
+    aws-greengrass-core-sdk-c/lib/greengrasssdk.c, aws-greengrass-core-sdk-c-example/hello_world.c, aws-greengrass-core-sdk-c-example/invoke/invokee.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-greengrass-core-sdk-c/blob/master/README.md
+  path: README.md
+  blob_sha: 47100493f92a9fcf7f856faf027af2773ff7379a
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: df870fa3ffafe4b2b1c73aa70f2528b2a0950220
+  retrieved: true
+- type: manifest
+  path: aws-greengrass-core-sdk-c-example/CMakeLists.txt
+  blob_sha: 81834583de3af89954b4e976a77212ef048abaf4
+  retrieved: true
+- type: manifest
+  path: aws-greengrass-core-sdk-c/CMakeLists.txt
+  blob_sha: f2156eb6b549f2e457d493b2431466d1c1f3251f
+  retrieved: true
+- type: manifest
+  path: aws-greengrass-core-sdk-c-example/tes/CMakeLists.txt
+  blob_sha: 9ac6b3d4ff4615cd4a2b0ca07478f1b628e6b4b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 41161
+    CMake: 3804
+    C++: 1181
+- type: Git tree
+  status: captured
+  sha: 1d4804669fe0356990af89490e292f8225eff0b0
+  truncated: false
+- type: source_file
+  path: aws-greengrass-core-sdk-c-example/tes/main.c
+  blob_sha: d21677d68dd6aa6e1c9e1a2b8b13d696979ec2bd
+  retrieved: true
+- type: source_file
+  path: aws-greengrass-core-sdk-c/lib/greengrasssdk.c
+  blob_sha: 232e4ed791bc3bb0825579af13ae67fca41122ab
+  retrieved: true
+- type: source_file
+  path: aws-greengrass-core-sdk-c-example/hello_world.c
+  blob_sha: 31a78f55f7969e6acce8a4338472f7d00634cda4
+  retrieved: true
+- type: source_file
+  path: aws-greengrass-core-sdk-c-example/invoke/invokee.c
+  blob_sha: c184df3a331224c994165a76a193f98426ec5e69
+  retrieved: true

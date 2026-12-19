@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:48+00:00'
+evidence_fingerprint: 43c6536f6491e18347daf888fba6b51867eacfd90d3944460695c1f0ee375c2b
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/visual-coverage
+  repository_id: 157211901
+  url: https://github.com/siemens/visual-coverage
+  description: Visual Studio coverage converter tool. Converts Visual Studio Coverage files (*.coverage) to clover
+    or html format.
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2019-12-20T11:54:35Z'
+  stars: 2
+  readme_url: https://github.com/siemens/visual-coverage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 438ea539b8f214cc06e43ef3ab2042d8fdc29894
+  manifest_paths: []
+  source_files_inspected:
+  - src/CommonAssemblyInfo.cs
+  - src/VisualCoverage.Console/CmdDriver.cs
+  - src/VisualCoverage.Console/CommandLine/CommandLine.cs
+  - src/VisualCoverage.Console/CommandLine/CommandLineText.cs
+  repository_tree:
+    status: captured
+    sha: 3812ce0e419ba1c6ffc614ca780dbe5b18674515
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Visual Coverage ===============
+  why_used: Visual Studio coverage converter tool. Converts Visual Studio Coverage files (*.coverage) to clover
+    or html format.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CommonAssemblyInfo.cs,
+    src/VisualCoverage.Console/CmdDriver.cs, src/VisualCoverage.Console/CommandLine/CommandLine.cs, src/VisualCoverage.Console/CommandLine/CommandLineText.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/visual-coverage/blob/master/README.md
+  path: README.md
+  blob_sha: 438ea539b8f214cc06e43ef3ab2042d8fdc29894
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 175938
+    XSLT: 5378
+- type: Git tree
+  status: captured
+  sha: 3812ce0e419ba1c6ffc614ca780dbe5b18674515
+  truncated: false
+- type: source_file
+  path: src/CommonAssemblyInfo.cs
+  blob_sha: 454d069f4ca353bbe72bd8cd5c06b1ed433ffb2b
+  retrieved: true
+- type: source_file
+  path: src/VisualCoverage.Console/CmdDriver.cs
+  blob_sha: 3b153a98abe3f4d0a0a669d0b0e63b15ed18ae5a
+  retrieved: true
+- type: source_file
+  path: src/VisualCoverage.Console/CommandLine/CommandLine.cs
+  blob_sha: e61372a70111c1715e1f2d30be61b8b1e52ee7ad
+  retrieved: true
+- type: source_file
+  path: src/VisualCoverage.Console/CommandLine/CommandLineText.cs
+  blob_sha: bfc0c09ab9b5b48537363ed7c227aeafede1276d
+  retrieved: true

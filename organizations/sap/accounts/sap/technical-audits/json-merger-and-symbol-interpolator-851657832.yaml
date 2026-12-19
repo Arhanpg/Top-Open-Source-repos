@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:53:33+00:00'
+evidence_fingerprint: 7ec864c736757d1f5cf8705cc9b4f807fa834b7d0bd7e57dac5ddb80d3723ff8
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/json-merger-and-symbol-interpolator
+  repository_id: 851657832
+  url: https://github.com/SAP/json-merger-and-symbol-interpolator
+  description: Command line tools to merge json files and to replace symbols in json files.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-11T13:29:12Z'
+  stars: 1
+  readme_url: https://github.com/SAP/json-merger-and-symbol-interpolator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e14a86d0f135e3643c2227ef479a655cb7694357
+  manifest_paths: []
+  source_files_inspected:
+  - py/act/factorjson.py
+  - py/act/mergeall.py
+  - py/act/mergejson.py
+  - py/act/sub.py
+  repository_tree:
+    status: captured
+    sha: 87866c8a9e0bfb690d14badfa47889e56638ded0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Command line tools to merge json files and to replace symbols in json files.
+  why_used: Command line tools to merge json files and to replace symbols in json files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: py/act/factorjson.py,
+    py/act/mergeall.py, py/act/mergejson.py, py/act/sub.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/json-merger-and-symbol-interpolator/blob/main/README.md
+  path: README.md
+  blob_sha: e14a86d0f135e3643c2227ef479a655cb7694357
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 142256
+- type: Git tree
+  status: captured
+  sha: 87866c8a9e0bfb690d14badfa47889e56638ded0
+  truncated: false
+- type: source_file
+  path: py/act/factorjson.py
+  blob_sha: d0c795124a7b2fbf4b71384022a7421c37a93ea9
+  retrieved: true
+- type: source_file
+  path: py/act/mergeall.py
+  blob_sha: 3389a746c8a129694bd73277ffb08f7086f1d354
+  retrieved: true
+- type: source_file
+  path: py/act/mergejson.py
+  blob_sha: 2cac16ef39476d749a9edfef34bda69e1abc89a7
+  retrieved: true
+- type: source_file
+  path: py/act/sub.py
+  blob_sha: 187218d368c7ccec7cad2b1e0ec0432d74a55272
+  retrieved: true

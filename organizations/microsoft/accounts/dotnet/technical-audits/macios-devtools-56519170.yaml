@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:55:01+00:00'
+evidence_fingerprint: ebe7ddf471be4d88aa720395aba9cd84c02eafdabcd46eb829120ed6bb00b566
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/macios-devtools
+  repository_id: 56519170
+  url: https://github.com/dotnet/macios-devtools
+  description: Support libraries for xamarin-macios
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T07:35:16Z'
+  stars: 27
+  readme_url: https://github.com/dotnet/macios-devtools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 001097ed8d0708b37a80f89e34cb56a39fbcc965
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - eng/common/build.sh
+  - eng/common/cibuild.sh
+  - eng/common/cross/build-android-rootfs.sh
+  - eng/common/cross/build-rootfs.sh
+  repository_tree:
+    status: captured
+    sha: ba76f8805e7aac2dfcc41847872bc3a2191d03ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module is a support repository used by both **Xamarin.iOS** and **Xamarin.Mac**.
+  why_used: Support libraries for xamarin-macios
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Python
+    - CMake
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eng/common/build.sh,
+    eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh, eng/common/cross/build-rootfs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/macios-devtools/blob/main/README.md
+  path: README.md
+  blob_sha: 001097ed8d0708b37a80f89e34cb56a39fbcc965
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ec6a519c1526450c68f459bded9df229380e60b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 745862
+    PowerShell: 186367
+    Shell: 148021
+    Python: 17004
+    CMake: 15442
+    Makefile: 1380
+    Batchfile: 713
+- type: Git tree
+  status: captured
+  sha: ba76f8805e7aac2dfcc41847872bc3a2191d03ed
+  truncated: false
+- type: source_file
+  path: eng/common/build.sh
+  blob_sha: c8bea7cbc2dfeb57cc55403268a2cbb988286df7
+  retrieved: true
+- type: source_file
+  path: eng/common/cibuild.sh
+  blob_sha: 66e3b0ac61c365f8670fbd6acafdd09f6783b051
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-android-rootfs.sh
+  blob_sha: fbd8d80848a6ce28721615baa1321cccefd0d12e
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-rootfs.sh
+  blob_sha: 3150ccac6fcd7859a55e10fa0742cfc4de5e3075
+  retrieved: true

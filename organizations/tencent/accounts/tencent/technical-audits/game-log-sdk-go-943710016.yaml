@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:49:57+00:00'
+evidence_fingerprint: 1fec4e424bf300501d0fc18aaee4865ac522f4afcf7d04f727c199cdd62bf990
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/game-log-sdk-go
+  repository_id: 943710016
+  url: https://github.com/Tencent/game-log-sdk-go
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-17T04:29:00Z'
+  stars: 28
+  readme_url: https://github.com/Tencent/game-log-sdk-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60c880e845bbef5eafaef07771181de3ea49dc08
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - bufferpool/buffer_pool.go
+  - bytecloser/bytecloser.go
+  - connpool/connpool.go
+  - connpool/connpool_test.go
+  repository_tree:
+    status: captured
+    sha: 56b051727d7eae74eb4135bfdec52bdfbcd6f5fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 中文
+  why_used: English | 中文
+  core_features:
+  - name: Domain-based backend RS refresh support
+    description: Domain-based backend RS refresh support
+    evidence:
+    - README.md#Features
+  - name: Synchronous reporting support
+    description: Synchronous reporting support
+    evidence:
+    - README.md#Features
+  - name: Batch asynchronous reporting support
+    description: Batch asynchronous reporting support
+    evidence:
+    - README.md#Features
+  - name: TGLog V1 protocol compatibility
+    description: TGLog V1 protocol compatibility
+    evidence:
+    - README.md#Features
+  - name: TGLog V3 protocol support
+    description: TGLog V3 protocol support
+    evidence:
+    - README.md#Features
+  - name: Compression and encryption support (V3 protocol)
+    description: Compression and encryption support (V3 protocol)
+    evidence:
+    - README.md#Features
+  - name: Graceful shutdown support
+    description: Graceful shutdown support
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/beorn7/perks
+    - github.com/bwmarrin/snowflake
+    - github.com/cespare/xxhash/v2
+    - github.com/gogo/protobuf
+    - github.com/google/uuid
+    - github.com/juju/ratelimit
+    - github.com/klauspost/compress
+    - github.com/munnerz/goautoneg
+    - github.com/oxtoacart/bpool
+    - github.com/panjf2000/ants/v2
+    - github.com/panjf2000/gnet/v2
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rogpeppe/go-internal
+    - github.com/tencent/game-log-sdk-proto
+    - github.com/valyala/bytebufferpool
+    - github.com/zentures/cityhash
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - google.golang.org/protobuf
+    - gopkg.in/natefinch/lumberjack.v2
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bufferpool/buffer_pool.go,
+    bytecloser/bytecloser.go, connpool/connpool.go, connpool/connpool_test.go'
+  setup_and_usage:
+  - 'Usage: For detailed examples, please refer to: tglog/example_test.go or test/test.go'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/game-log-sdk-go/blob/main/README.md
+  path: README.md
+  blob_sha: 60c880e845bbef5eafaef07771181de3ea49dc08
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: f3a43fbb736d7790c3944c8f72da66450865be3f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 828a2f7e88baeddc4331c32d09a0045558fd1578
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 189297
+    Makefile: 201
+- type: Git tree
+  status: captured
+  sha: 56b051727d7eae74eb4135bfdec52bdfbcd6f5fe
+  truncated: false
+- type: source_file
+  path: bufferpool/buffer_pool.go
+  blob_sha: ec9d75e0d685c26f3b54ee8c32b9f7e4ab9c7752
+  retrieved: true
+- type: source_file
+  path: bytecloser/bytecloser.go
+  blob_sha: 1d2aa6e7260819fec0f57f244000cac28a491eb1
+  retrieved: true
+- type: source_file
+  path: connpool/connpool.go
+  blob_sha: 65ed97cf61cdc5bbdc0b410c1c073df4bc9afdc7
+  retrieved: true
+- type: source_file
+  path: connpool/connpool_test.go
+  blob_sha: bf44f748b265e02385120fc7942a48c2d7c5e35e
+  retrieved: true

@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:58+00:00'
+evidence_fingerprint: 974968869c10820d566d373b160aa0ef9672d1fcd478addefc5f7fbd62136cb8
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/gws-polarlight-sunshine
+  repository_id: 835597165
+  url: https://github.com/Tencent/gws-polarlight-sunshine
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-16T08:25:44Z'
+  stars: 3
+  readme_url: https://github.com/Tencent/gws-polarlight-sunshine/blob/main/Polarlight-Halo/README.md
+  readme_path: Polarlight-Halo/README.md
+  readme_sha: 84a2a8d74a5ba6c88fc34017d691c893a93728ca
+  manifest_paths:
+  - Polarlight-Halo/CMakeLists.txt
+  - Polarlight-Halo/package.json
+  - Polarlight-Sunshine/CMakeLists.txt
+  - Polarlight-Sunshine/package.json
+  - Polarlight-Halo/docs/Makefile
+  - Polarlight-Halo/docs/requirements.txt
+  source_files_inspected:
+  - Polarlight-Sunshine/src/main.cpp
+  - PolarlightBuild/Polarlight-HBridge/Main.cpp
+  - PolarlightBuild/Polarlight-PBridge/Main.cpp
+  - Polarlight-Halo/src/cbs.cpp
+  repository_tree:
+    status: captured
+    sha: cfa9f6e28a487c6a41620769329e0f720e9957f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: the interface layer split from sunshine
+  why_used: the interface layer split from sunshine
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - HTML
+    - CMake
+    - C
+    - Dockerfile
+    - Python
+    - HLSL
+    - Objective-C++
+    - Objective-C
+    - Cuda
+    - Batchfile
+    - Shell
+    - Tcl
+    - GLSL
+    - Logos
+    - Makefile
+    - Rust
+    - RPC
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fortawesome/fontawesome-free'
+    - Sphinx
+    - bootstrap
+    - breathe
+    - furo
+    - m2r2
+    - sphinx-copybutton
+    - vue
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Polarlight-Sunshine/src/main.cpp,
+    PolarlightBuild/Polarlight-HBridge/Main.cpp, PolarlightBuild/Polarlight-PBridge/Main.cpp, Polarlight-Halo/src/cbs.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/gws-polarlight-sunshine/blob/main/Polarlight-Halo/README.md
+  path: Polarlight-Halo/README.md
+  blob_sha: 84a2a8d74a5ba6c88fc34017d691c893a93728ca
+  retrieved: true
+- type: manifest
+  path: Polarlight-Halo/CMakeLists.txt
+  blob_sha: a3f7b9bc2f54e225f2a04493347dcf8c3bae1ac3
+  retrieved: true
+- type: manifest
+  path: Polarlight-Halo/package.json
+  blob_sha: 3b6d33ada01ce477bab63439b4ab0301a715498c
+  retrieved: true
+- type: manifest
+  path: Polarlight-Sunshine/CMakeLists.txt
+  blob_sha: 9c28067d93932e4daae455b415769b88e2b66715
+  retrieved: true
+- type: manifest
+  path: Polarlight-Sunshine/package.json
+  blob_sha: 3b6d33ada01ce477bab63439b4ab0301a715498c
+  retrieved: true
+- type: manifest
+  path: Polarlight-Halo/docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: Polarlight-Halo/docs/requirements.txt
+  blob_sha: 6160650a168839a61871b4bd6031f7dd5a9df5fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1447521
+    HTML: 172196
+    CMake: 61842
+    C: 55007
+    Dockerfile: 48092
+    Python: 19684
+    HLSL: 18718
+    Objective-C++: 17589
+    Objective-C: 14135
+    Cuda: 10797
+    Batchfile: 9433
+    Shell: 7566
+    Tcl: 2413
+    GLSL: 2375
+    Logos: 1825
+    Makefile: 1276
+    Rust: 126
+    RPC: 84
+- type: Git tree
+  status: captured
+  sha: cfa9f6e28a487c6a41620769329e0f720e9957f7
+  truncated: false
+- type: source_file
+  path: Polarlight-Sunshine/src/main.cpp
+  blob_sha: 0f897fb44437ca8a81b1e28d73643c14dd3fd9c9
+  retrieved: true
+- type: source_file
+  path: PolarlightBuild/Polarlight-HBridge/Main.cpp
+  blob_sha: 936aaaa214738a67d4da685dad556e2b145beef2
+  retrieved: true
+- type: source_file
+  path: PolarlightBuild/Polarlight-PBridge/Main.cpp
+  blob_sha: 711699d92f2ceb7cf8cb72e64a4dd9ffce67cb65
+  retrieved: true
+- type: source_file
+  path: Polarlight-Halo/src/cbs.cpp
+  blob_sha: eedaaff0877382ae77798ba6c19359b1249dda05
+  retrieved: true

@@ -1,0 +1,182 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:52:21+00:00'
+evidence_fingerprint: a1d4ad72f28d41cbd756cd70a594526d84a4c0e1c0b58aa51dd3586f76f8112d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fast-rl-with-slow-updates
+  repository_id: 543821323
+  url: https://github.com/amazon-science/fast-rl-with-slow-updates
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-07T18:24:41Z'
+  stars: 18
+  readme_url: https://github.com/amazon-science/fast-rl-with-slow-updates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 765acb8f06125ebf6625cf200bf0b27a9deb32a7
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docker/atari/Dockerfile
+  - docker/core/Dockerfile
+  - docker/mujoco/Dockerfile
+  - dopamine/labs/tandem_dqn/requirements.txt
+  source_files_inspected:
+  - dopamine/__init__.py
+  - dopamine/agents/__init__.py
+  - dopamine/agents/dqn/__init__.py
+  - dopamine/agents/dqn/dqn_agent.py
+  repository_tree:
+    status: captured
+    sha: 562c15cf779a13e8f515748b4b02455b5d467cbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official repository for our paper "Faster deep reinforcement learning with slower online
+    network", which we presented at NeurIPS 2022. We built on the Dopamine, which is a research framework for fast
+    prototyping of reinforcement learning algorithms.
+  why_used: This is the official repository for our paper "Faster deep reinforcement learning with slower online
+    network", which we presented at NeurIPS 2022. We built on the Dopamine, which is a research framework for fast
+    prototyping of reinforcement learning algorithms.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Keras-Preprocessing
+    - Markdown
+    - Pillow
+    - Werkzeug
+    - absl-py
+    - astunparse
+    - atari-py
+    - cachetools
+    - certifi
+    - chardet
+    - cloudpickle
+    - cycler
+    - dopamine-rl
+    - flax
+    - future
+    - gast
+    - gin-config
+    - google-auth
+    - google-auth-oauthlib
+    - google-pasta
+    - grpcio
+    - gym
+    - h5py
+    - idna
+    - jax
+    - jaxlib
+    - kiwisolver
+    - matplotlib
+    - msgpack
+    - numpy
+    - oauthlib
+    - opencv-python
+    - opt-einsum
+    - pandas
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pygame
+    - pyglet
+    - pyparsing
+    - python-dateutil
+    - pytz
+    - requests
+    - requests-oauthlib
+    - rsa
+    - scipy
+    - setuptools
+    - six
+    - tensorboard
+    - tensorboard-plugin-wit
+    - tensorflow
+    - tensorflow-estimator
+    - tensorflow-probability
+    - termcolor
+    - tf-slim
+    - urllib3
+    - wrapt
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dopamine/__init__.py,
+    dopamine/agents/__init__.py, dopamine/agents/dqn/__init__.py, dopamine/agents/dqn/dqn_agent.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fast-rl-with-slow-updates/blob/master/README.md
+  path: README.md
+  blob_sha: 765acb8f06125ebf6625cf200bf0b27a9deb32a7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ff0c9f4b9fd8e04b266964e457efc70226c74ce0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f0b507e6476360e574810a94aa1a3e9bd2cd8a82
+  retrieved: true
+- type: manifest
+  path: docker/atari/Dockerfile
+  blob_sha: f883fd3dae9eee9c00da4bc3c69e67a83b51c06f
+  retrieved: true
+- type: manifest
+  path: docker/core/Dockerfile
+  blob_sha: d44bc923065b18f202eeb293455f9c964609d7a4
+  retrieved: true
+- type: manifest
+  path: docker/mujoco/Dockerfile
+  blob_sha: 81947a6eacd86b6a9a64afe3c1128f9bebd5ee09
+  retrieved: true
+- type: manifest
+  path: dopamine/labs/tandem_dqn/requirements.txt
+  blob_sha: 90ce9366a5a3fb0302e002b11f4129f5d672db0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2808120
+    Python: 736992
+    Dockerfile: 2666
+    Shell: 383
+- type: Git tree
+  status: captured
+  sha: 562c15cf779a13e8f515748b4b02455b5d467cbd
+  truncated: false
+- type: source_file
+  path: dopamine/__init__.py
+  blob_sha: f2b5d904bd17da3627a6355c007591ae6c9d9dc2
+  retrieved: true
+- type: source_file
+  path: dopamine/agents/__init__.py
+  blob_sha: 920cbb5e21e088e6e16c5f1dd0c8e991c4dc9136
+  retrieved: true
+- type: source_file
+  path: dopamine/agents/dqn/__init__.py
+  blob_sha: 920cbb5e21e088e6e16c5f1dd0c8e991c4dc9136
+  retrieved: true
+- type: source_file
+  path: dopamine/agents/dqn/dqn_agent.py
+  blob_sha: 75627c91598cfb3205f04b9867c410880fd31258
+  retrieved: true

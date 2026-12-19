@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-18T19:33:00+00:00
+Updated: 2026-12-19T00:14:48+00:00
 
 ## Status counts
 
-- evidence_only: 282
+- evidence_only: 296
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -196,10 +196,24 @@ Updated: 2026-12-18T19:33:00+00:00
 | fair-ordinal-regression-456432080 | evidence_only | [fair-ordinal-regression-456432080.md](fair-ordinal-regression-456432080.md) | [fair-ordinal-regression-456432080.yaml](fair-ordinal-regression-456432080.yaml) |
 | fair-pca-601563216 | evidence_only | [fair-pca-601563216.md](fair-pca-601563216.md) | [fair-pca-601563216.yaml](fair-pca-601563216.yaml) |
 | fairgen-1058454473 | evidence_only | [fairgen-1058454473.md](fairgen-1058454473.md) | [fairgen-1058454473.yaml](fairgen-1058454473.yaml) |
+| faithful-and-efficient-api-call-generation-911371373 | evidence_only | [faithful-and-efficient-api-call-generation-911371373.md](faithful-and-efficient-api-call-generation-911371373.md) | [faithful-and-efficient-api-call-generation-911371373.yaml](faithful-and-efficient-api-call-generation-911371373.yaml) |
+| faithful-summarization-generation-609615469 | evidence_only | [faithful-summarization-generation-609615469.md](faithful-summarization-generation-609615469.md) | [faithful-summarization-generation-609615469.yaml](faithful-summarization-generation-609615469.yaml) |
+| fast-label-488901430 | evidence_only | [fast-label-488901430.md](fast-label-488901430.md) | [fast-label-488901430.yaml](fast-label-488901430.yaml) |
+| fast-rl-with-slow-updates-543821323 | evidence_only | [fast-rl-with-slow-updates-543821323.md](fast-rl-with-slow-updates-543821323.md) | [fast-rl-with-slow-updates-543821323.yaml](fast-rl-with-slow-updates-543821323.yaml) |
 | featgraph-304761402 | evidence_only | [featgraph-304761402.md](featgraph-304761402.md) | [featgraph-304761402.yaml](featgraph-304761402.yaml) |
+| few-shot-baseline-399971819 | evidence_only | [few-shot-baseline-399971819.md](few-shot-baseline-399971819.md) | [few-shot-baseline-399971819.yaml](few-shot-baseline-399971819.yaml) |
+| few-shot-object-detection-benchmark-514326218 | evidence_only | [few-shot-object-detection-benchmark-514326218.md](few-shot-object-detection-benchmark-514326218.md) | [few-shot-object-detection-benchmark-514326218.yaml](few-shot-object-detection-benchmark-514326218.yaml) |
+| fewshotqa-525936003 | evidence_only | [fewshotqa-525936003.md](fewshotqa-525936003.md) | [fewshotqa-525936003.yaml](fewshotqa-525936003.yaml) |
+| fleet2d-712204817 | evidence_only | [fleet2d-712204817.md](fleet2d-712204817.md) | [fleet2d-712204817.yaml](fleet2d-712204817.yaml) |
 | flirt-865637800 | evidence_only | [flirt-865637800.md](flirt-865637800.md) | [flirt-865637800.yaml](flirt-865637800.yaml) |
+| fmcore-913650393 | evidence_only | [fmcore-913650393.md](fmcore-913650393.md) | [fmcore-913650393.yaml](fmcore-913650393.yaml) |
+| food-ordering-semantic-parsing-dataset-496745406 | evidence_only | [food-ordering-semantic-parsing-dataset-496745406.md](food-ordering-semantic-parsing-dataset-496745406.md) | [food-ordering-semantic-parsing-dataset-496745406.yaml](food-ordering-semantic-parsing-dataset-496745406.yaml) |
+| foundcause-1270755163 | evidence_only | [foundcause-1270755163.md](foundcause-1270755163.md) | [foundcause-1270755163.yaml](foundcause-1270755163.yaml) |
+| fpgan-control-740950339 | evidence_only | [fpgan-control-740950339.md](fpgan-control-740950339.md) | [fpgan-control-740950339.yaml](fpgan-control-740950339.yaml) |
+| fq-bank-598783209 | evidence_only | [fq-bank-598783209.md](fq-bank-598783209.md) | [fq-bank-598783209.yaml](fq-bank-598783209.yaml) |
 | fqgan-908138901 | evidence_only | [fqgan-908138901.md](fqgan-908138901.md) | [fqgan-908138901.yaml](fqgan-908138901.yaml) |
 | frameselect-1438002956 | evidence_only | [frameselect-1438002956.md](frameselect-1438002956.md) | [frameselect-1438002956.yaml](frameselect-1438002956.yaml) |
+| fraud-dataset-benchmark-507952196 | evidence_only | [fraud-dataset-benchmark-507952196.md](fraud-dataset-benchmark-507952196.md) | [fraud-dataset-benchmark-507952196.yaml](fraud-dataset-benchmark-507952196.yaml) |
 | freeevolve-1443504588 | evidence_only | [freeevolve-1443504588.md](freeevolve-1443504588.md) | [freeevolve-1443504588.yaml](freeevolve-1443504588.yaml) |
 | garage-996002768 | evidence_only | [garage-996002768.md](garage-996002768.md) | [garage-996002768.yaml](garage-996002768.yaml) |
 | generative-vs-discriminative-classifiers-1060515788 | evidence_only | [generative-vs-discriminative-classifiers-1060515788.md](generative-vs-discriminative-classifiers-1060515788.md) | [generative-vs-discriminative-classifiers-1060515788.yaml](generative-vs-discriminative-classifiers-1060515788.yaml) |

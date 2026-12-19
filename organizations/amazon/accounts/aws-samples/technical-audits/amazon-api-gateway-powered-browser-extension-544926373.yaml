@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:52:36+00:00'
+evidence_fingerprint: 2b41dabf6cdcae9f804f5082cde60e6a995d3fe561f568643b4b723288334727
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-api-gateway-powered-browser-extension
+  repository_id: 544926373
+  url: https://github.com/aws-samples/amazon-api-gateway-powered-browser-extension
+  description: Deploy a browser extension powered by Amazon API Gateway and AWS Lambda
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-03T14:12:13Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-api-gateway-powered-browser-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d852a0c129789756ef592db898b6197bbd8080f0
+  manifest_paths: []
+  source_files_inspected:
+  - extension/background_script.js
+  - extension/content_script.js
+  repository_tree:
+    status: captured
+    sha: 1ec747c518c8df2877d3f0ecf631d0fc211231b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample code allows you to quickly deploy a Firefox Extension that uses Serverless AWS Services as
+    a backend. This example allows users to translate selected text on a loaded webpage.
+  why_used: Deploy a browser extension powered by Amazon API Gateway and AWS Lambda
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: extension/background_script.js,
+    extension/content_script.js'
+  setup_and_usage:
+  - 'Usage: Once the extension is loaded you should see an Orange border around any open webpages. This is a sign
+    that the Extension was correctly loaded.'
+  - 'Usage: From any webpage (e.g. http://www.example.com/) highlight some text then right click on it and select
+    "Translate selected text"'
+  - 'Usage: The text should then be switched with its French equivalent.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-api-gateway-powered-browser-extension/blob/main/README.md
+  path: README.md
+  blob_sha: d852a0c129789756ef592db898b6197bbd8080f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1975
+- type: Git tree
+  status: captured
+  sha: 1ec747c518c8df2877d3f0ecf631d0fc211231b4
+  truncated: false
+- type: source_file
+  path: extension/background_script.js
+  blob_sha: 6281e6a48233dd111a71e26f4ca6ffcb346f738f
+  retrieved: true
+- type: source_file
+  path: extension/content_script.js
+  blob_sha: 8a7508e1bea1ac3c495dee23895d72f1746dad5c
+  retrieved: true

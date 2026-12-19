@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:12:45+00:00'
+evidence_fingerprint: d7a3ffd791555029821936bc464edbdeb4e38673641c7fe167acbf7ebcd628e3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-alb-route-directive-adapter-for-istio
+  repository_id: 284815972
+  url: https://github.com/awslabs/aws-alb-route-directive-adapter-for-istio
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-04T17:28:54Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-alb-route-directive-adapter-for-istio/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e9fcbcbc7efc2d55c7c1690f320331c357f032d4
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - main/main.go
+  - authzadaptor.go
+  - config/config.pb.go
+  - template_handler.gen.go
+  repository_tree:
+    status: captured
+    sha: 774127f6a09c2acad0ea1573846927ecca965f94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS alb route directive adapter for istio is used in Kubeflow AWS Coginito manifest as part of the Authentication
+    and Authorization offering.
+  why_used: AWS alb route directive adapter for istio is used in Kubeflow AWS Coginito manifest as part of the Authentication
+    and Authorization offering.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main/main.go, authzadaptor.go,
+    config/config.pb.go, template_handler.gen.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-alb-route-directive-adapter-for-istio/blob/master/README.md
+  path: README.md
+  blob_sha: e9fcbcbc7efc2d55c7c1690f320331c357f032d4
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a53d6ced27d4fca2e8e175a171e36d7669a3c46c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 7575
+    HTML: 1296
+    Dockerfile: 85
+- type: Git tree
+  status: captured
+  sha: 774127f6a09c2acad0ea1573846927ecca965f94
+  truncated: false
+- type: source_file
+  path: main/main.go
+  blob_sha: 547a5d7c476e355084e29100d03ca9763232b333
+  retrieved: true
+- type: source_file
+  path: authzadaptor.go
+  blob_sha: f5f7479cb309a3a21f534b8cd124f992500b1aba
+  retrieved: true
+- type: source_file
+  path: config/config.pb.go
+  blob_sha: b0cb2ce5fb8772e77f7e01f6a1c93f2fbb3e4b79
+  retrieved: true
+- type: source_file
+  path: template_handler.gen.go
+  blob_sha: beebf2aa982b7fb4c7ae02b91270742aba7f24b4
+  retrieved: true

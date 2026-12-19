@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:03:33+00:00'
+evidence_fingerprint: 6fa9679c5dc665914c80add68b334dda5426f46aaad09d6217e4de1b1249f1e8
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/knn-sampler
+  repository_id: 793491789
+  url: https://github.com/SAP/knn-sampler
+  description: Machine learning imputation method to recover the distribution of missing values, based on kNN. This
+    method can be enabled to be used as multiple imputation and provide uncertainty quantification.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T01:26:21Z'
+  stars: 10
+  readme_url: https://github.com/SAP/knn-sampler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b017c507857ac5505f854d111717a550d8650595
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - main.py
+  - src/data_preparation/data_description.py
+  repository_tree:
+    status: captured
+    sha: 5f0faddb136c0dd52556628fd85cc557f07b9a31
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project is a Python application for missing-value imputation and for reproducing the experiments
+    from the publication kNNSampler: Stochastic Imputations for Recovering Missing Value Distributions. It''s a
+    joint work by SAP SE and Eurecom with funding support from the ANRT.'
+  why_used: Machine learning imputation method to recover the distribution of missing values, based on kNN. This
+    method can be enabled to be used as multiple imputation and provide uncertainty quantification.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - openpyxl
+    - pandas
+    - scikit-learn
+    - scipy
+    - seaborn
+    - tabulate
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, src/__init__.py,
+    src/data_preparation/__init__.py, src/data_preparation/data_description.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find a bug that may pose a security issue, follow our security policy instructions
+    to report it. Do not open GitHub issues for security reports.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/knn-sampler/blob/main/README.md
+  path: README.md
+  blob_sha: b017c507857ac5505f854d111717a550d8650595
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 885559bdaee0076e79dab47a89f9cbc0cf33c2fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 965366
+    Python: 272497
+- type: Git tree
+  status: captured
+  sha: 5f0faddb136c0dd52556628fd85cc557f07b9a31
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: b1086114c0e877d35109edcaa7bcfd5042771fa8
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/data_preparation/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/data_preparation/data_description.py
+  blob_sha: ef236bce64a9517729577c133fab7213e167eee0
+  retrieved: true

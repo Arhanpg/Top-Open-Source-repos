@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:11:09+00:00'
+evidence_fingerprint: c00194692564d39289820ef7d70cf6a02ead572e487fd5d17ed289dbd54b15fd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Profiler-AspNetCore
+  repository_id: 124134867
+  url: https://github.com/microsoft/ApplicationInsights-Profiler-AspNetCore
+  description: Application Insights Profiler sample and documentation
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T07:06:07Z'
+  stars: 72
+  readme_url: https://github.com/microsoft/ApplicationInsights-Profiler-AspNetCore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0a1cc928bdb5e3f8d06d3a0ffaed9ba2529be959
+  manifest_paths:
+  - examples/EnableServiceProfilerCLR2_1/Dockerfile
+  - examples/EnableServiceProfilerForAzureFunction/Dockerfile
+  - examples/EnableServiceProfilerForContainerApp/Dockerfile
+  - examples/EnableServiceProfilerForContainerAppNet6/dockerfile
+  - examples/EnableServiceProfilerNet7/dockerfile
+  - examples/HostingStartupCLR3/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 83f17612113556f02fac50c0e72b703c280c2279
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the home page of Microsoft Application Insights Profiler for ASP.NET Core. Enable profiler,
+    integrate seamlessly with your Application Insights resource, and unlock powerful Code Optimizations for your
+    .NET applications.
+  why_used: Application Insights Profiler sample and documentation
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: > ⚠️ These instructions are for **ASP.NET Core applications**. For **Worker Services**, refer
+    to this example. If you are using **OpenTelemetry** instead of **application insights SDK**, please go to Azure
+    Monitor OpenTelemetry Profiler.'
+  - 'Getting Started: 1. **Create a New Application**'
+  - 'Getting Started: 1. **Add NuGet Packages**'
+  - 'Getting Started: dotnet add package Microsoft.ApplicationInsights.AspNetCore --version 2.23.0'
+  - 'Getting Started: dotnet add package Microsoft.ApplicationInsights.Profiler.AspNetCore'
+  - 'Getting Started: 1. **Enable Application Insights Profiler**'
+  - 'Getting Started: Modify Startup.cs or Program.cs to include:'
+  - 'Getting Started: public void ConfigureServices(IServiceCollection services)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Profiler-AspNetCore/blob/main/README.md
+  path: README.md
+  blob_sha: 0a1cc928bdb5e3f8d06d3a0ffaed9ba2529be959
+  retrieved: true
+- type: manifest
+  path: examples/EnableServiceProfilerCLR2_1/Dockerfile
+  blob_sha: 9dc6075ee80aeb43be92769c5ee47cb1bbe552c9
+  retrieved: true
+- type: manifest
+  path: examples/EnableServiceProfilerForAzureFunction/Dockerfile
+  blob_sha: e0a369475c0fcf0390945d081504aaf98cb01425
+  retrieved: true
+- type: manifest
+  path: examples/EnableServiceProfilerForContainerApp/Dockerfile
+  blob_sha: 424ff343951b6278481c8eb824aa2da96a95d8fe
+  retrieved: true
+- type: manifest
+  path: examples/EnableServiceProfilerForContainerAppNet6/dockerfile
+  blob_sha: e1bf461f635dc6a577a7b156dcbe4c79a0044b2e
+  retrieved: true
+- type: manifest
+  path: examples/EnableServiceProfilerNet7/dockerfile
+  blob_sha: 3505867cce79344e72b2f1431e4f7336a3d16b8d
+  retrieved: true
+- type: manifest
+  path: examples/HostingStartupCLR3/Dockerfile
+  blob_sha: 9f45bda969c9969b136df9494eda2bd53fa82215
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 83f17612113556f02fac50c0e72b703c280c2279
+  truncated: false

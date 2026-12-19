@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:32+00:00'
+evidence_fingerprint: 41a4cefd2671b2f30f010d017fe697b02235bd297c5f539b6873039de4f847d2
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/kafka-operator-helm
+  repository_id: 1355014346
+  url: https://github.com/SAP/kafka-operator-helm
+  description: Helm chart for https://github.com/sap/kafka-operator
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T07:24:44Z'
+  stars: 0
+  readme_url: https://github.com/SAP/kafka-operator-helm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ccd4d2b0223864dbc58aeec71f8810eec0f51349
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d55a6ff4eb139ddb11f6ed4989ab478ac435453d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Helm chart for https://github.com/sap/kafka-operator.
+  why_used: Helm chart for https://github.com/sap/kafka-operator
+  core_features: []
+  technology_stack:
+    languages:
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/kafka-operator-helm/blob/main/README.md
+  path: README.md
+  blob_sha: ccd4d2b0223864dbc58aeec71f8810eec0f51349
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go Template: 1536
+- type: Git tree
+  status: captured
+  sha: d55a6ff4eb139ddb11f6ed4989ab478ac435453d
+  truncated: false

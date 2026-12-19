@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:09:33+00:00'
+evidence_fingerprint: 6f0a99ffdbf1008c98e2091320ab7a3cc90d0ed5d949d7e20d34a4b40a158059
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/langchain-integration-for-sap-hana-cloud
+  repository_id: 914959378
+  url: https://github.com/SAP/langchain-integration-for-sap-hana-cloud
+  description: Integrates LangChain with SAP HANA Cloud to make use of vector search, knowledge graph, and further
+    in-database capabilities as part of LLM-driven applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T13:15:45Z'
+  stars: 19
+  readme_url: https://github.com/SAP/langchain-integration-for-sap-hana-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 72929f000d712676b70873e0f79897e497bf232e
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - .github/scripts/check_prerelease_dependencies.py
+  - langchain_hana/__init__.py
+  - langchain_hana/agents/__init__.py
+  - langchain_hana/agents/graph_qa/__init__.py
+  repository_tree:
+    status: captured
+    sha: b78ac16d822e8b51fac9baa6d8848e817c17c5ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > > **Legacy Version** > > Langchain 0.3.x compatible version of this package is maintained
+    in the > 0.3.x branch: > > 0.3.x branch'
+  why_used: Integrates LangChain with SAP HANA Cloud to make use of vector search, knowledge graph, and further
+    in-database capabilities as part of LLM-driven applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - hdbcli
+    - langchain
+    - langchain-classic
+    - langchain-core
+    - numpy
+    - rdflib
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/check_prerelease_dependencies.py,
+    langchain_hana/__init__.py, langchain_hana/agents/__init__.py, langchain_hana/agents/graph_qa/__init__.py'
+  setup_and_usage:
+  - 'Installation: Install the LangChain SAP HANA Cloud integration package using pip:'
+  - 'Installation: pip install -U langchain-hana'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/langchain-integration-for-sap-hana-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 72929f000d712676b70873e0f79897e497bf232e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 527bcdc7f90fbf77b2c395c7c0e1255014cf8d04
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 856606d6b3b4d004b9fcfc265bece9c2d658916a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 435406
+    Makefile: 3487
+    Shell: 497
+- type: Git tree
+  status: captured
+  sha: b78ac16d822e8b51fac9baa6d8848e817c17c5ee
+  truncated: false
+- type: source_file
+  path: .github/scripts/check_prerelease_dependencies.py
+  blob_sha: d8566403ddc4b939935b62906eebe794c1cc17d3
+  retrieved: true
+- type: source_file
+  path: langchain_hana/__init__.py
+  blob_sha: ba4d9c3939000fe61568be879211b56df021360f
+  retrieved: true
+- type: source_file
+  path: langchain_hana/agents/__init__.py
+  blob_sha: b959518a340d8d4d427f437c467e8b1339497bdd
+  retrieved: true
+- type: source_file
+  path: langchain_hana/agents/graph_qa/__init__.py
+  blob_sha: 2374bbc9b3fc4629da48697fc2158c966c2873f6
+  retrieved: true

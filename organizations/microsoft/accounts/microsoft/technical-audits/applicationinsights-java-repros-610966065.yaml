@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:09+00:00'
+evidence_fingerprint: 76280d0ead51bbfcfcdf25c625c94b8a3c63b3fcdb5d0d00207d007abd7d2af0
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Java-Repros
+  repository_id: 610966065
+  url: https://github.com/microsoft/ApplicationInsights-Java-Repros
+  description: ApplicationInsights-Java-Repros repo is created for Application Insights Java customers who can upload
+    their sample apps for us to reproduce issues.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-01T19:44:05Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/ApplicationInsights-Java-Repros/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eecc7cffd9c775246d2b75dc9a1b49bac13b6c4a
+  manifest_paths:
+  - EventHubSamplingOverrides/pom.xml
+  - gradle/build.gradle
+  - issue-2808/pom.xml
+  - maven/pom.xml
+  - SpringBoot3xSupport/build.gradle
+  source_files_inspected:
+  - issue-2808/src/main/java/com/example/issue2808/Application.java
+  - EventHubSamplingOverrides/src/main/java/com/example/ExampleApplication.java
+  - EventHubSamplingOverrides/src/main/java/com/example/ExampleController.java
+  - gradle/src/main/java/com/example/demo/app/insights/DemoAppInsightsApplication.java
+  repository_tree:
+    status: captured
+    sha: 342c53159b9c77a9a900d00b114ab504510ae275
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Do you have an issue with Application Insights? It may be a bug or a configuration issue. A reproduction
+    example in this repository would make it easier for the Application Insights maintainers to help you!
+  why_used: ApplicationInsights-Java-Repros repo is created for Application Insights Java customers who can upload
+    their sample apps for us to reproduce issues.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - EventHubSamplingOverrides
+    - applicationinsights-agent
+    - azure-core-tracing-opentelemetry
+    - azure-messaging-eventhubs
+    - azure-messaging-servicebus
+    - issue-2808
+    - logback-classic
+    - maven
+    - maven-dependency-plugin
+    - maven-resources-plugin
+    - opentelemetry-sdk
+    - slf4j-api
+    - spring-boot-maven-plugin
+    - spring-boot-starter
+    - spring-boot-starter-parent
+    - spring-boot-starter-web
+    - spring-cloud-azure-stream-binder-eventhubs
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: issue-2808/src/main/java/com/example/issue2808/Application.java,
+    EventHubSamplingOverrides/src/main/java/com/example/ExampleApplication.java, EventHubSamplingOverrides/src/main/java/com/example/ExampleController.java,
+    gradle/src/main/java/com/example/demo/app/insights/DemoAppInsightsApplication.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Java-Repros/blob/main/README.md
+  path: README.md
+  blob_sha: eecc7cffd9c775246d2b75dc9a1b49bac13b6c4a
+  retrieved: true
+- type: manifest
+  path: EventHubSamplingOverrides/pom.xml
+  blob_sha: 0c8009de482bc61641188293f42a790499be287c
+  retrieved: true
+- type: manifest
+  path: gradle/build.gradle
+  blob_sha: b98045b5f74d4f9703d8f6db4d260382c0ef9542
+  retrieved: true
+- type: manifest
+  path: issue-2808/pom.xml
+  blob_sha: 18faf20704294503dad70691af2c6c8f65a64c69
+  retrieved: true
+- type: manifest
+  path: maven/pom.xml
+  blob_sha: 590b0276674df8b33c2a9c468353210c5b7b3eba
+  retrieved: true
+- type: manifest
+  path: SpringBoot3xSupport/build.gradle
+  blob_sha: feb22e05e059a7e37e1d852f7daaacefb79139ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 11306
+- type: Git tree
+  status: captured
+  sha: 342c53159b9c77a9a900d00b114ab504510ae275
+  truncated: false
+- type: source_file
+  path: issue-2808/src/main/java/com/example/issue2808/Application.java
+  blob_sha: 3d516dc0d51ebf199ed94387a413692f562bafdd
+  retrieved: true
+- type: source_file
+  path: EventHubSamplingOverrides/src/main/java/com/example/ExampleApplication.java
+  blob_sha: 8740019fc294efa7d0d27a2e4d8c579ebcdf399c
+  retrieved: true
+- type: source_file
+  path: EventHubSamplingOverrides/src/main/java/com/example/ExampleController.java
+  blob_sha: 44845a41969f78127fffb442fc81662c8de3adff
+  retrieved: true
+- type: source_file
+  path: gradle/src/main/java/com/example/demo/app/insights/DemoAppInsightsApplication.java
+  blob_sha: dd3ab13d29c119b326efa022fac7f05c8412012e
+  retrieved: true

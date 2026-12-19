@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:11:41+00:00'
+evidence_fingerprint: 0d932a3f73f4be6e529f0de8000ee1891a533793f2fba4e886fa15ced6b895eb
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/sap-rpt-samples
+  repository_id: 1118913412
+  url: https://github.com/SAP-samples/sap-rpt-samples
+  description: API collection and samples for using SAP's Relational Pretrained Transformer (SAP-RPT) models
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T07:44:51Z'
+  stars: 4
+  readme_url: https://github.com/SAP-samples/sap-rpt-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cff68dc585fb4b0c122a82f217f44fe075f84fd9
+  manifest_paths:
+  - rpt-playground/requirements.txt
+  - sap-rpt-decisions/requirements.txt
+  source_files_inspected:
+  - sap-rpt-1.6/code_samples/java/Predict.java
+  - sap-rpt-1.6/code_samples/java/PredictParquet.java
+  - sap-rpt-1.6/code_samples/python/predict.py
+  - sap-rpt-1.6/code_samples/python/predict_parquet.py
+  repository_tree:
+    status: captured
+    sha: c9e3012d51284b715cef5dff36ae692409a9437f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Bruno API collections and code samples for using SAP Relational Pretrained Transformer
+    (RPT) models.
+  why_used: API collection and samples for using SAP's Relational Pretrained Transformer (SAP-RPT) models
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Java
+    - Bru
+    frameworks_and_libraries: []
+    dependencies:
+    - httpx
+    - jupyterlab
+    - pandas
+    - pyarrow
+    - python-dotenv
+    - requests
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sap-rpt-1.6/code_samples/java/Predict.java,
+    sap-rpt-1.6/code_samples/java/PredictParquet.java, sap-rpt-1.6/code_samples/python/predict.py, sap-rpt-1.6/code_samples/python/predict_parquet.py'
+  setup_and_usage:
+  - 'Usage: The Bruno API collections and code in the model subdirectories (e.g. /sap-rpt-1.6) show how to make
+    predictions on tabular data using SAP RPT models. Please note that you need a service instance of SAP AI Core
+    (service plan "extended") and a deployment of the model (for example sap-rpt-1.6 - see SAP AI Core documentation
+    and tutorials).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/sap-rpt-samples/blob/main/README.md
+  path: README.md
+  blob_sha: cff68dc585fb4b0c122a82f217f44fe075f84fd9
+  retrieved: true
+- type: manifest
+  path: rpt-playground/requirements.txt
+  blob_sha: c37ed5c8bced077f0dc1b0b549cb6daeb8522658
+  retrieved: true
+- type: manifest
+  path: sap-rpt-decisions/requirements.txt
+  blob_sha: 24501aad75ec6a88adb56a6e6d1df6ff3b39b516
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 46528
+    Python: 30515
+    Java: 21626
+    Bru: 9093
+- type: Git tree
+  status: captured
+  sha: c9e3012d51284b715cef5dff36ae692409a9437f
+  truncated: false
+- type: source_file
+  path: sap-rpt-1.6/code_samples/java/Predict.java
+  blob_sha: d985827d9c500e8bf0a6a998ff91658bd4bca267
+  retrieved: true
+- type: source_file
+  path: sap-rpt-1.6/code_samples/java/PredictParquet.java
+  blob_sha: 2155fac342c3d100fb65850e551ac4c5ef5dcfdc
+  retrieved: true
+- type: source_file
+  path: sap-rpt-1.6/code_samples/python/predict.py
+  blob_sha: 5c0b36fd6013e756b1186b14cf86b47eef92a6d4
+  retrieved: true
+- type: source_file
+  path: sap-rpt-1.6/code_samples/python/predict_parquet.py
+  blob_sha: b884522d03a15ae507d5c77b9ea47032c8e38da4
+  retrieved: true

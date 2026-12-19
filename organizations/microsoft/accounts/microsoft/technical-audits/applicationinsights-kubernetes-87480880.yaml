@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:03:10+00:00'
+evidence_fingerprint: 1e6d45ca1eeaa8dbf635688f64b5fbaf815b2701129f909ddd110dff00327d38
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Kubernetes
+  repository_id: 87480880
+  url: https://github.com/microsoft/ApplicationInsights-Kubernetes
+  description: Enrich the telemetry data for .NET applications running inside containers that are managed by Kubernetes.
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T16:04:59Z'
+  stars: 145
+  readme_url: https://github.com/microsoft/ApplicationInsights-Kubernetes/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: f8fe3356522e1d44749202dc5c7334b828f1e425
+  manifest_paths:
+  - Dockerfile
+  - dev/F5WebApi/dockerfile
+  - examples/BasicConsoleAppILogger/Dockerfile
+  - examples/BuildOutOfContainer/Dockerfile
+  - examples/GetK8sInfoByCode/dockerfile
+  - examples/MultipleIKeys/dockerfile
+  source_files_inspected:
+  - src/ApplicationInsights.Kubernetes.HostingStartup/ApplicationInsightsForK8sHostingStartup.cs
+  - src/ApplicationInsights.Kubernetes.HostingStartup/AssemblyInfo.cs
+  - src/ApplicationInsights.Kubernetes/AssemblyInfo.cs
+  - src/ApplicationInsights.Kubernetes/ClusterEnvironmentCheck.cs
+  repository_tree:
+    status: captured
+    sha: 80bcd490cede4755fd002bcd8083b055f3429bf5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Application Insights for Kubernetes enhances telemetries with K8s properties, works for .NET Core/.NET
+    6 applications in Kubernetes clusters.
+  why_used: Enrich the telemetry data for .NET applications running inside containers that are managed by Kubernetes.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ApplicationInsights.Kubernetes.HostingStartup/ApplicationInsightsForK8sHostingStartup.cs,
+    src/ApplicationInsights.Kubernetes.HostingStartup/AssemblyInfo.cs, src/ApplicationInsights.Kubernetes/AssemblyInfo.cs,
+    src/ApplicationInsights.Kubernetes/ClusterEnvironmentCheck.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Kubernetes/blob/develop/README.md
+  path: README.md
+  blob_sha: f8fe3356522e1d44749202dc5c7334b828f1e425
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f7d9c8aed47eafd19232a8069107c5210359975a
+  retrieved: true
+- type: manifest
+  path: dev/F5WebApi/dockerfile
+  blob_sha: c248332703a692308839fe97776543278089d61f
+  retrieved: true
+- type: manifest
+  path: examples/BasicConsoleAppILogger/Dockerfile
+  blob_sha: c3eb95385d5d91a07352139cb5d9b762397a3f29
+  retrieved: true
+- type: manifest
+  path: examples/BuildOutOfContainer/Dockerfile
+  blob_sha: 8bb5262da17a23dc46de00662e669dd3b16e5772
+  retrieved: true
+- type: manifest
+  path: examples/GetK8sInfoByCode/dockerfile
+  blob_sha: eaa5576a49de5b50c9fd1bc6ef7548c32358cc0b
+  retrieved: true
+- type: manifest
+  path: examples/MultipleIKeys/dockerfile
+  blob_sha: 45a88e1e29bdc93c8692f4fc86a69501923a0b13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 175387
+    Dockerfile: 1203
+    Batchfile: 1065
+- type: Git tree
+  status: captured
+  sha: 80bcd490cede4755fd002bcd8083b055f3429bf5
+  truncated: false
+- type: source_file
+  path: src/ApplicationInsights.Kubernetes.HostingStartup/ApplicationInsightsForK8sHostingStartup.cs
+  blob_sha: 9818dd321aa890d9e4af8806b3cce9bb708d4ea7
+  retrieved: true
+- type: source_file
+  path: src/ApplicationInsights.Kubernetes.HostingStartup/AssemblyInfo.cs
+  blob_sha: bc3063f844d4dad5cc42fa91eedcd72dca5d0247
+  retrieved: true
+- type: source_file
+  path: src/ApplicationInsights.Kubernetes/AssemblyInfo.cs
+  blob_sha: ca1463f61e79dbfa0fc722559588a0826cbecf5b
+  retrieved: true
+- type: source_file
+  path: src/ApplicationInsights.Kubernetes/ClusterEnvironmentCheck.cs
+  blob_sha: 0c755e4968d54181673dc60a70b970ea9e59cce0
+  retrieved: true

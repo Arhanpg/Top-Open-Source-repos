@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-18T19:33:05+00:00
+Updated: 2026-12-19T00:14:45+00:00
 
 ## Status counts
 
-- evidence_only: 211
+- evidence_only: 225
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -200,6 +200,20 @@ Updated: 2026-12-18T19:33:05+00:00
 | bigquery-geo-viz-158281693 | evidence_only | [bigquery-geo-viz-158281693.md](bigquery-geo-viz-158281693.md) | [bigquery-geo-viz-158281693.yaml](bigquery-geo-viz-158281693.yaml) |
 | bigquery-geotools-564879061 | evidence_only | [bigquery-geotools-564879061.md](bigquery-geotools-564879061.md) | [bigquery-geotools-564879061.yaml](bigquery-geotools-564879061.yaml) |
 | bigquery-ingest-avro-dataflow-sample-236922349 | evidence_only | [bigquery-ingest-avro-dataflow-sample-236922349.md](bigquery-ingest-avro-dataflow-sample-236922349.md) | [bigquery-ingest-avro-dataflow-sample-236922349.yaml](bigquery-ingest-avro-dataflow-sample-236922349.yaml) |
+| bigquery-jupyter-plugin-819547757 | evidence_only | [bigquery-jupyter-plugin-819547757.md](bigquery-jupyter-plugin-819547757.md) | [bigquery-jupyter-plugin-819547757.yaml](bigquery-jupyter-plugin-819547757.yaml) |
+| bigquery-long-running-jobs-metric-exporter-707587429 | evidence_only | [bigquery-long-running-jobs-metric-exporter-707587429.md](bigquery-long-running-jobs-metric-exporter-707587429.md) | [bigquery-long-running-jobs-metric-exporter-707587429.yaml](bigquery-long-running-jobs-metric-exporter-707587429.yaml) |
+| bigquery-ml-templates-178271897 | evidence_only | [bigquery-ml-templates-178271897.md](bigquery-ml-templates-178271897.md) | [bigquery-ml-templates-178271897.yaml](bigquery-ml-templates-178271897.yaml) |
+| bigquery-ml-utils-584960792 | evidence_only | [bigquery-ml-utils-584960792.md](bigquery-ml-utils-584960792.md) | [bigquery-ml-utils-584960792.yaml](bigquery-ml-utils-584960792.yaml) |
+| bigquery-notebooks-382156491 | evidence_only | [bigquery-notebooks-382156491.md](bigquery-notebooks-382156491.md) | [bigquery-notebooks-382156491.yaml](bigquery-notebooks-382156491.yaml) |
+| bigquery-oreilly-book-159218948 | evidence_only | [bigquery-oreilly-book-159218948.md](bigquery-oreilly-book-159218948.md) | [bigquery-oreilly-book-159218948.yaml](bigquery-oreilly-book-159218948.yaml) |
+| bigquery-record-manager-462547638 | evidence_only | [bigquery-record-manager-462547638.md](bigquery-record-manager-462547638.md) | [bigquery-record-manager-462547638.yaml](bigquery-record-manager-462547638.yaml) |
+| bigquery-remote-mcp-1197617885 | evidence_only | [bigquery-remote-mcp-1197617885.md](bigquery-remote-mcp-1197617885.md) | [bigquery-remote-mcp-1197617885.yaml](bigquery-remote-mcp-1197617885.yaml) |
+| bigquery-reverse-geolocation-60797421 | evidence_only | [bigquery-reverse-geolocation-60797421.md](bigquery-reverse-geolocation-60797421.md) | [bigquery-reverse-geolocation-60797421.yaml](bigquery-reverse-geolocation-60797421.yaml) |
+| bigquery-samples-1395618843 | evidence_only | [bigquery-samples-1395618843.md](bigquery-samples-1395618843.md) | [bigquery-samples-1395618843.yaml](bigquery-samples-1395618843.yaml) |
+| bigquery-slot-analysis-598573347 | evidence_only | [bigquery-slot-analysis-598573347.md](bigquery-slot-analysis-598573347.md) | [bigquery-slot-analysis-598573347.yaml](bigquery-slot-analysis-598573347.yaml) |
+| bigquery-udf-test-tool-41179854 | evidence_only | [bigquery-udf-test-tool-41179854.md](bigquery-udf-test-tool-41179854.md) | [bigquery-udf-test-tool-41179854.yaml](bigquery-udf-test-tool-41179854.yaml) |
+| bigquery-utils-201975309 | evidence_only | [bigquery-utils-201975309.md](bigquery-utils-201975309.md) | [bigquery-utils-201975309.yaml](bigquery-utils-201975309.yaml) |
+| bigquery-workflows-load-346600612 | evidence_only | [bigquery-workflows-load-346600612.md](bigquery-workflows-load-346600612.md) | [bigquery-workflows-load-346600612.yaml](bigquery-workflows-load-346600612.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |

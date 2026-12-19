@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:51:08+00:00'
+evidence_fingerprint: cebb2911cd1c62b90ae6ed6023e252ade103bdd6d624cca6ff1ead0f53a83c70
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Docker-Dockerfile
+  repository_id: 46649936
+  url: https://github.com/microsoft/ApplicationInsights-Docker-Dockerfile
+  description: Continues integration for Application Insights for Docker image
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-13T17:53:38Z'
+  stars: 14
+  readme_url: https://github.com/microsoft/ApplicationInsights-Docker-Dockerfile/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7cdbcef0e4b315730ebb694634e74f8b69c82885
+  manifest_paths:
+  - 0.9.0/Dockerfile
+  - 0.9.1/Dockerfile
+  - 0.9.2/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2bb9fe29ff6a2dba59d74737b40f40c65208d557
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is not currently maintained or supported by Microsoft. Check out our official documentation
+    for the latest investments in container monitoring.
+  why_used: Continues integration for Application Insights for Docker image
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Docker-Dockerfile/blob/master/README.md
+  path: README.md
+  blob_sha: 7cdbcef0e4b315730ebb694634e74f8b69c82885
+  retrieved: true
+- type: manifest
+  path: 0.9.0/Dockerfile
+  blob_sha: 0419e989bf9b96ca5f1787cba440adff80629c8f
+  retrieved: true
+- type: manifest
+  path: 0.9.1/Dockerfile
+  blob_sha: f6720793c047e9cb90756a344f09306b91e7383b
+  retrieved: true
+- type: manifest
+  path: 0.9.2/Dockerfile
+  blob_sha: 75ed20e66d15c8a0659e7ab248c8c47a3a47cb5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 3279
+- type: Git tree
+  status: captured
+  sha: 2bb9fe29ff6a2dba59d74737b40f40c65208d557
+  truncated: false

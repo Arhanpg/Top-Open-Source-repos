@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:08:36+00:00'
+evidence_fingerprint: 030d9597e7a2d7b25edce0f4641a3b1676d77e4f4477174e89800593dcd58316
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-apigw-account-creation-go-tf
+  repository_id: 523572409
+  url: https://github.com/aws-samples/amazon-apigw-account-creation-go-tf
+  description: This repo provides resources for creating AWS accounts using an Amazon API Gateway and AWS Lambda.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-13T23:55:17Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-apigw-account-creation-go-tf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aac9608cc3acb424210985acd73eaddc0441aa1d
+  manifest_paths: []
+  source_files_inspected:
+  - source/modules/src/go-account-automation-create/Handler.go
+  - source/modules/src/go-account-automation-create/handler_test.go
+  - source/modules/src/go-account-automation-create/testutil.go
+  - source/modules/src/go-account-automation-update/handler.go
+  repository_tree:
+    status: captured
+    sha: 2b49a1b2dc3429ee1b9e40da2099ecc422d9ab95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides resources for creating AWS accounts using an Amazon API Gateway and AWS Lambda. If
+    you're trying to automate the way application teams request AWS accounts in your organization, such as a ticketing
+    system, this automation can be utilized by other automation. For instance, if a ticket to request a new AWS
+    account by an application team is created and approved - you can create automation to strip required fields
+    from the ticket and then invoke this Amazon API Gateway with those values in the request to create an account
+    and place it in the correct Workloads OU.
+  why_used: This repo provides resources for creating AWS accounts using an Amazon API Gateway and AWS Lambda.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/modules/src/go-account-automation-create/Handler.go,
+    source/modules/src/go-account-automation-create/handler_test.go, source/modules/src/go-account-automation-create/testutil.go,
+    source/modules/src/go-account-automation-update/handler.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Consult with your security teams to to ensure you meet the required security controls for securing
+    an API Gateway. For some more documentation on best practices for API Gateway and Lambda, see the below documents:'
+  - 'Security: 1. Add a AWS Lambda Authorizer or Authentication/Authorization to Amazon API Gateway.'
+  - 'Security: 2. Add Access Logging to the Amazon API Gateway.'
+  - 'Security: 3. Add a WAF to the Amazon API Gateway.'
+  - 'Security: 4. Add Lambdas to a VPC.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-apigw-account-creation-go-tf/blob/main/README.md
+  path: README.md
+  blob_sha: aac9608cc3acb424210985acd73eaddc0441aa1d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 26490
+    HCL: 11775
+- type: Git tree
+  status: captured
+  sha: 2b49a1b2dc3429ee1b9e40da2099ecc422d9ab95
+  truncated: false
+- type: source_file
+  path: source/modules/src/go-account-automation-create/Handler.go
+  blob_sha: c5fa84775501fac6cff9b67e609fe37c1e3c2a79
+  retrieved: true
+- type: source_file
+  path: source/modules/src/go-account-automation-create/handler_test.go
+  blob_sha: 6a9aaa40658922cf5e2e4e0bcf6206306354197d
+  retrieved: true
+- type: source_file
+  path: source/modules/src/go-account-automation-create/testutil.go
+  blob_sha: 2eddb596b42f9dd5f19a8e34dd427f60d023f46c
+  retrieved: true
+- type: source_file
+  path: source/modules/src/go-account-automation-update/handler.go
+  blob_sha: 8f92abdd32a0f6b6097fa7c28303eb3e121bbc11
+  retrieved: true

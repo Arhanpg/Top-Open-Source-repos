@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:55:33+00:00'
+evidence_fingerprint: 4b1b9929f5a1a856cf67c15f4c5a5d689e63631a574dfd4ca823e3c7b14e7043
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/k8s-resource-validator
+  repository_id: 696700266
+  url: https://github.com/SAP/k8s-resource-validator
+  description: A Go library that retrieves resources from a Kubernetes cluster and verifies their validity. Invalid
+    resources are logged as such.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T15:44:56Z'
+  stars: 4
+  readme_url: https://github.com/SAP/k8s-resource-validator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25424c92fbab194d90980a0b4653bf5c2dc95089
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/sample.go
+  - pkg/common/common_test.go
+  - pkg/common/types.go
+  - pkg/common/utils.go
+  repository_tree:
+    status: captured
+    sha: 5ed56d1bd40dab7854b466e4c1174b607daf75c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Go library that retrieves resources from a Kubernetes cluster and verifies their validity. Invalid
+    resources are logged as such.
+  why_used: A Go library that retrieves resources from a Kubernetes cluster and verifies their validity. Invalid
+    resources are logged as such.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/PuerkitoBio/purell
+    - github.com/PuerkitoBio/urlesc
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-task/slim-sprig
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/pprof
+    - github.com/imdario/mergo
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/knadh/koanf/maps
+    - github.com/knadh/koanf/parsers/yaml
+    - github.com/knadh/koanf/providers/file
+    - github.com/knadh/koanf/providers/rawbytes
+    - github.com/knadh/koanf/v2
+    - github.com/mailru/easyjson
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/mapstructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pkg/errors
+    - github.com/spf13/afero
+    - github.com/spf13/pflag
+    - github.com/tonglil/buflogr
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google.golang.org/protobuf
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/structured-merge-diff/v4
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/sample.go, pkg/common/common_test.go,
+    pkg/common/types.go, pkg/common/utils.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/k8s-resource-validator/blob/main/README.md
+  path: README.md
+  blob_sha: 25424c92fbab194d90980a0b4653bf5c2dc95089
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3df160335f99b69a59da1d9d5a3971a04121505e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 915cfc81f3239e3679e6d54208f24c3d075ae135
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 90237
+    Makefile: 144
+- type: Git tree
+  status: captured
+  sha: 5ed56d1bd40dab7854b466e4c1174b607daf75c9
+  truncated: false
+- type: source_file
+  path: cmd/sample.go
+  blob_sha: b9ddced275909a5dcbbebff825105bc171fe5274
+  retrieved: true
+- type: source_file
+  path: pkg/common/common_test.go
+  blob_sha: e4f4f07437b938e648d0dbc074c59898293024be
+  retrieved: true
+- type: source_file
+  path: pkg/common/types.go
+  blob_sha: f79f33276a2724660d02ce7773fd1766243f5103
+  retrieved: true
+- type: source_file
+  path: pkg/common/utils.go
+  blob_sha: 84f94af757f73854cd5131a9a55ec12aa1fe9580
+  retrieved: true

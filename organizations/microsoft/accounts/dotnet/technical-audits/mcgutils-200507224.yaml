@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:09:00+00:00'
+evidence_fingerprint: 74cae504367ef0c39c1cc58c8301f970938b8a2bda83f4a5d02102f6148bc07c
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/mcgutils
+  repository_id: 200507224
+  url: https://github.com/dotnet/mcgutils
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2016-05-27T22:59:52Z'
+  stars: 2
+  readme_url: https://github.com/dotnet/mcgutils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 323551c178c9ab49ddd9a885a2e7d27ca06eff89
+  manifest_paths: []
+  source_files_inspected:
+  - src/analyze/analyze.cs
+  - src/cijobs/cijobs.cs
+  - src/corediff/corediff.cs
+  - src/mcgdiff/mcgdiff.cs
+  repository_tree:
+    status: captured
+    sha: 4179846ce02d570795784690d1500e3f37d23134
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo holds a collection of utilites used by the Managed CodeGen team to automate tasks when working
+    on CoreCLR. Initial utilies are around producing diffs of codegen changes.
+  why_used: This repo holds a collection of utilites used by the Managed CodeGen team to automate tasks when working
+    on CoreCLR. Initial utilies are around producing diffs of codegen changes.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/analyze/analyze.cs,
+    src/cijobs/cijobs.cs, src/corediff/corediff.cs, src/mcgdiff/mcgdiff.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/mcgutils/blob/master/README.md
+  path: README.md
+  blob_sha: 323551c178c9ab49ddd9a885a2e7d27ca06eff89
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 99871
+    Shell: 5145
+    Batchfile: 2673
+- type: Git tree
+  status: captured
+  sha: 4179846ce02d570795784690d1500e3f37d23134
+  truncated: false
+- type: source_file
+  path: src/analyze/analyze.cs
+  blob_sha: d9d30242bb9e8e83b6337cd305a8e201f7dc3598
+  retrieved: true
+- type: source_file
+  path: src/cijobs/cijobs.cs
+  blob_sha: 96aac4f98b177789379da56d63a6f4abc7497e74
+  retrieved: true
+- type: source_file
+  path: src/corediff/corediff.cs
+  blob_sha: 9059f2291848df1dfb7af9b1965f481f7ad4fc7d
+  retrieved: true
+- type: source_file
+  path: src/mcgdiff/mcgdiff.cs
+  blob_sha: 1e83912fe75c6c8b45abb1c2db908680343dcd9d
+  retrieved: true

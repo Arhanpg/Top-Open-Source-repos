@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-18T19:33:11+00:00
+Updated: 2026-12-19T00:14:40+00:00
 
 ## Status counts
 
-- evidence_only: 138
+- evidence_only: 151
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -156,6 +156,19 @@ Updated: 2026-12-18T19:33:11+00:00
 | java-integration-for-sap-mobile-services-495759712 | evidence_only | [java-integration-for-sap-mobile-services-495759712.md](java-integration-for-sap-mobile-services-495759712.md) | [java-integration-for-sap-mobile-services-495759712.yaml](java-integration-for-sap-mobile-services-495759712.yaml) |
 | jcomigrationhelperplugin-53429784 | evidence_only | [jcomigrationhelperplugin-53429784.md](jcomigrationhelperplugin-53429784.md) | [jcomigrationhelperplugin-53429784.yaml](jcomigrationhelperplugin-53429784.yaml) |
 | jenkins-library-107318996 | evidence_only | [jenkins-library-107318996.md](jenkins-library-107318996.md) | [jenkins-library-107318996.yaml](jenkins-library-107318996.yaml) |
+| jfrevents-880744334 | evidence_only | [jfrevents-880744334.md](jfrevents-880744334.md) | [jfrevents-880744334.yaml](jfrevents-880744334.yaml) |
+| jmc-456843017 | evidence_only | [jmc-456843017.md](jmc-456843017.md) | [jmc-456843017.yaml](jmc-456843017.yaml) |
+| json-merger-and-symbol-interpolator-851657832 | evidence_only | [json-merger-and-symbol-interpolator-851657832.md](json-merger-and-symbol-interpolator-851657832.md) | [json-merger-and-symbol-interpolator-851657832.yaml](json-merger-and-symbol-interpolator-851657832.yaml) |
+| k8s-resource-validator-696700266 | evidence_only | [k8s-resource-validator-696700266.md](k8s-resource-validator-696700266.md) | [k8s-resource-validator-696700266.yaml](k8s-resource-validator-696700266.yaml) |
+| kafka-operator-1355014307 | evidence_only | [kafka-operator-1355014307.md](kafka-operator-1355014307.md) | [kafka-operator-1355014307.yaml](kafka-operator-1355014307.yaml) |
+| kafka-operator-cop-1359901959 | evidence_only | [kafka-operator-cop-1359901959.md](kafka-operator-cop-1359901959.md) | [kafka-operator-cop-1359901959.yaml](kafka-operator-cop-1359901959.yaml) |
+| kafka-operator-helm-1355014346 | evidence_only | [kafka-operator-helm-1355014346.md](kafka-operator-helm-1355014346.md) | [kafka-operator-helm-1355014346.yaml](kafka-operator-helm-1355014346.yaml) |
+| knn-sampler-793491789 | evidence_only | [knn-sampler-793491789.md](knn-sampler-793491789.md) | [knn-sampler-793491789.yaml](knn-sampler-793491789.yaml) |
+| kubeapps-1050898823 | evidence_only | [kubeapps-1050898823.md](kubeapps-1050898823.md) | [kubeapps-1050898823.yaml](kubeapps-1050898823.yaml) |
+| kubectl-container-757425291 | evidence_only | [kubectl-container-757425291.md](kubectl-container-757425291.md) | [kubectl-container-757425291.yaml](kubectl-container-757425291.yaml) |
+| langchain-integration-for-sap-hana-cloud-914959378 | evidence_only | [langchain-integration-for-sap-hana-cloud-914959378.md](langchain-integration-for-sap-hana-cloud-914959378.md) | [langchain-integration-for-sap-hana-cloud-914959378.yaml](langchain-integration-for-sap-hana-cloud-914959378.yaml) |
+| langchainjs-integration-for-sap-hana-cloud-1075392597 | evidence_only | [langchainjs-integration-for-sap-hana-cloud-1075392597.md](langchainjs-integration-for-sap-hana-cloud-1075392597.md) | [langchainjs-integration-for-sap-hana-cloud-1075392597.yaml](langchainjs-integration-for-sap-hana-cloud-1075392597.yaml) |
+| langgraph-checkpoint-sap-agent-memory-service-1425773633 | evidence_only | [langgraph-checkpoint-sap-agent-memory-service-1425773633.md](langgraph-checkpoint-sap-agent-memory-service-1425773633.md) | [langgraph-checkpoint-sap-agent-memory-service-1425773633.yaml](langgraph-checkpoint-sap-agent-memory-service-1425773633.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

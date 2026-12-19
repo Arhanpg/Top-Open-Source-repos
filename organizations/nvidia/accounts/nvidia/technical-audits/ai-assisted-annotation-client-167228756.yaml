@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:13:25+00:00'
+evidence_fingerprint: dd3734b8d14b5eec0297a186448962ff8ab675c7a315f17c7799b23477b16d8d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ai-assisted-annotation-client
+  repository_id: 167228756
+  url: https://github.com/NVIDIA/ai-assisted-annotation-client
+  description: Client side integration example source code and libraries for AI-Assisted Annotation SDK
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-23T06:52:45Z'
+  stars: 321
+  readme_url: https://github.com/NVIDIA/ai-assisted-annotation-client/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5ac26f712150e1107bf5e09fa9dbf22ee3876aff
+  manifest_paths:
+  - CMakeLists.txt
+  - setup.py
+  - cpp-client/CMakeLists.txt
+  - docs/Makefile
+  - py_client/requirements.txt
+  - slicer-plugin/CMakeLists.txt
+  source_files_inspected:
+  - cpp-client/src/aiaautils.cpp
+  - cpp-client/src/client.cpp
+  - cpp-client/src/curlutils.cpp
+  - cpp-client/src/imageinfo.cpp
+  repository_tree:
+    status: captured
+    sha: 0815ae46dbbd6b90cbb9d75cc59099edd2d93221
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA AI-Assisted Annotation SDK follows a client-server approach to integrate into an application.
+    Clara Train SDK container on ngc.nvidia.com is generally available for download, annotation server is included
+    in the package. Once a user has setup the AI-Assisted Annotation Server, user can use either C++ or Python client
+    to integrate the SDK into an existing medical imaging application.
+  why_used: Client side integration example source code and libraries for AI-Assisted Annotation SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - SimpleITK
+    - numpy
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp-client/src/aiaautils.cpp,
+    cpp-client/src/client.cpp, cpp-client/src/curlutils.cpp, cpp-client/src/imageinfo.cpp'
+  setup_and_usage:
+  - 'Quick Start: Follow the Quick Start guide to build/install AI-Assisted Annotation Client Libraries for C++
+    and run some basic tools to verify few important functionalities like *dextr3D*, *segmentation*, *fixPolygon*
+    over an existing AI-Assisted Annotation Server.'
+  - 'Quick Start: >C++ Client Library provides support for CMake project'
+  - 'Quick Start: For installing py\_client:'
+  limitations:
+  - 'Supported Platforms: AI-Assisted Annotation is a cross-platform C++/Python Client API to communicate with AI-Assisted
+    Annotation Server for NVIDIA and it officially supports:'
+  - 'Supported Platforms: - macOS (High Sierra and above)'
+  - 'Supported Platforms: - Windows (Windows 10)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ai-assisted-annotation-client/blob/master/README.md
+  path: README.md
+  blob_sha: 5ac26f712150e1107bf5e09fa9dbf22ee3876aff
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: aaa60c8dcb4bc4d825cb3ad385a2c10878f2abac
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5784d15f8675bfa6fc19e8d7532923b864b99997
+  retrieved: true
+- type: manifest
+  path: cpp-client/CMakeLists.txt
+  blob_sha: ed5d78d92da91408d9b5fecae81c21357c399213
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 9eea37ff3d1f4fd9d0654010cb01f95c84427917
+  retrieved: true
+- type: manifest
+  path: py_client/requirements.txt
+  blob_sha: a0bfc8de37889a5cf605b73d5a0bda0f75165234
+  retrieved: true
+- type: manifest
+  path: slicer-plugin/CMakeLists.txt
+  blob_sha: 02b6e30ae954194ba26a161c8cd0ac8f6bbc73fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 288485
+    Python: 100239
+    CMake: 46856
+    C: 1852
+- type: Git tree
+  status: captured
+  sha: 0815ae46dbbd6b90cbb9d75cc59099edd2d93221
+  truncated: false
+- type: source_file
+  path: cpp-client/src/aiaautils.cpp
+  blob_sha: e614e89904c0a1869a6c6d79a10be451096954b4
+  retrieved: true
+- type: source_file
+  path: cpp-client/src/client.cpp
+  blob_sha: c11c77734ec601b1dde18c022eadc753b7bf5018
+  retrieved: true
+- type: source_file
+  path: cpp-client/src/curlutils.cpp
+  blob_sha: 774ddd08ff55a1db46fed0505c8253d770571ca4
+  retrieved: true
+- type: source_file
+  path: cpp-client/src/imageinfo.cpp
+  blob_sha: 1ddc17438616d9cbfc4da74df17e31711543692e
+  retrieved: true

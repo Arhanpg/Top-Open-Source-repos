@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:59:49+00:00'
+evidence_fingerprint: 03e4cf22ba4abd6e98f8a108e0c13a2017d1234cc4fe65e8c541406530a83629
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/vilocify-sdk-python
+  repository_id: 967349644
+  url: https://github.com/siemens/vilocify-sdk-python
+  description: The Python SDK for Vilocify, built using Vilocify's APIv2 JSON:API. This project also includes a
+    CLI tool to manage Vilocify Monitoring Lists.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T18:55:13Z'
+  stars: 5
+  readme_url: https://github.com/siemens/vilocify-sdk-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e43cd23c661a79b22f06beae391e8710ab2a6abe
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - vilocify/cli.py
+  - scripts/lint.sh
+  - scripts/release.sh
+  - vilocify/__init__.py
+  repository_tree:
+    status: captured
+    sha: 23badf3359f56c3406e5acc60ad74824e20baa60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Python SDK for Vilocify, built using Vilocify's APIv2 JSON:API. This project also includes a CLI
+    tool to manage Vilocify Monitoring Lists e.g. to update or create lists from CycloneDX SBOM files.
+  why_used: The Python SDK for Vilocify, built using Vilocify's APIv2 JSON:API. This project also includes a CLI
+    tool to manage Vilocify Monitoring Lists.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - cyclonedx-python-lib
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: vilocify/cli.py, scripts/lint.sh,
+    scripts/release.sh, vilocify/__init__.py'
+  setup_and_usage:
+  - 'CLI usage: 2. Install the CLI with pipx install vilocify-sdk'
+  - 'CLI usage: 3. Run vilocify --help for documentation of the CLI tool'
+  - 'SDK usage: The SDK is built on Vilocify''s API.'
+  - 'SDK usage: We recommend you also take a quick look at the raw API docs at https://portal.vilocify.com/documentation.'
+  - 'SDK usage: In particular, study the "API resources" section and filter[...][...] parameters of main resources.'
+  - 'SDK usage: Those will come in handy for understanding the models of the SDK and arguments that can be used
+    in .where() methods.'
+  - 'Installation: Get vilocify-sdk from PyPI.'
+  - 'Installation: If you use Poetry get it with poetry add vilocify-sdk.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/vilocify-sdk-python/blob/main/README.md
+  path: README.md
+  blob_sha: e43cd23c661a79b22f06beae391e8710ab2a6abe
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2029fa3864531a22e0c33eb1dc0c24cbaae7279b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60335
+    Shell: 1960
+- type: Git tree
+  status: captured
+  sha: 23badf3359f56c3406e5acc60ad74824e20baa60
+  truncated: false
+- type: source_file
+  path: vilocify/cli.py
+  blob_sha: d5aa3be898c7c6799f4583b7beceb0d9a2ab72df
+  retrieved: true
+- type: source_file
+  path: scripts/lint.sh
+  blob_sha: 02c3ef9ec243cd75aa8b3031888f0b0d0957270a
+  retrieved: true
+- type: source_file
+  path: scripts/release.sh
+  blob_sha: 288b1a4a7e5f41de83a46df710b062ff7e611e79
+  retrieved: true
+- type: source_file
+  path: vilocify/__init__.py
+  blob_sha: dfabe6b1d45cd076a944dd70d6d05c53a5368f71
+  retrieved: true

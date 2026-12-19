@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:10:36+00:00'
+evidence_fingerprint: 6f368c02e5bbabbec86abc67d8df42ec38829000926234b1a8f73dfb6f742346
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-appflow
+  repository_id: 292131056
+  url: https://github.com/aws-samples/amazon-appflow
+  description: 'Sample codes, blogs, and demos on how to use Amazon AppFlow. '
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-21T06:56:05Z'
+  stars: 26
+  readme_url: https://github.com/aws-samples/amazon-appflow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7ff567fd4ba2b79558fe4ab49fec604247690f6d
+  manifest_paths: []
+  source_files_inspected:
+  - appflow-time-automation/lambda-trigger.py
+  repository_tree:
+    status: captured
+    sha: 966104328013ffb1b59eebea33f77610ba072fc3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains example code snippets, blogs and demos for showing how Amazon AppFlow can be
+    used to securely transfer data between SaaS applications (like Salesforce, Marketo, Slack, etc.) and AWS services
+    (like Amazon S3 and Amazon Redshift).
+  why_used: Sample codes, blogs, and demos on how to use Amazon AppFlow.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appflow-time-automation/lambda-trigger.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-appflow/blob/master/README.md
+  path: README.md
+  blob_sha: 7ff567fd4ba2b79558fe4ab49fec604247690f6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 17777
+    HCL: 11015
+    Python: 3035
+- type: Git tree
+  status: captured
+  sha: 966104328013ffb1b59eebea33f77610ba072fc3
+  truncated: false
+- type: source_file
+  path: appflow-time-automation/lambda-trigger.py
+  blob_sha: ee7142df04f4e366d3a596d59978f635ee842f62
+  retrieved: true

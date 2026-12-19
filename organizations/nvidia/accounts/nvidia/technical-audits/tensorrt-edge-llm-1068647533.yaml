@@ -1,7 +1,6 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T19:28:00+05:30'
-manual_reviewed_at: '2026-12-18T19:28:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:55:25+00:00'
 evidence_fingerprint: 71f89a1f4c91430b442294e3a1e4f81cc4de6d84c06b9184e9921f2c7d0c5238
 repository_metadata:
   company: NVIDIA
@@ -19,7 +18,7 @@ repository_metadata:
   stars: 670
   readme_url: https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md
   readme_path: README.md
-  readme_sha: 'd76c3c74e6d6a9e47238b0e4ebee537206526431'
+  readme_sha: d76c3c74e6d6a9e47238b0e4ebee537206526431
   manifest_paths:
   - CMakeLists.txt
   - pyproject.toml
@@ -34,7 +33,7 @@ repository_metadata:
   - experimental/checkpoint_converters/cli.py
   repository_tree:
     status: captured
-    sha: 9780dbdb32768b64004589d99827723a700a026a
+    sha: 4aa6481f26b61080d2fe2e629ccccab906c12800
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -116,34 +115,19 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected upstream documentation, licence/security guidance, manifests and implementation files were inspected manually; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, tests, runtime, deployment, model inference/training, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'TensorRT Edge-LLM provides Python model export/build workflows and C++ TensorRT inference runtimes for edge LLM/VLM and physical-AI workloads.'
-    - 'Current README announces release 0.12.2 in December 2026; pyproject requires Python >=3.10 and cuda-python >=12.6,<14, with pinned optional PyTorch/Transformers/ONNX stacks.'
-    - 'Server config validates in-flight-batching scheduler options, int32 ranges and option dependencies before engine construction; non-default scheduler values require explicit IFB enablement.'
-    - 'The GR00T policy contract translates embodiment-specific observation/action metadata and normalization statistics; unsupported transforms are rejected.'
-    - 'The C++ safety inference lifecycle has initialization, operational, closed and terminal failed states; a fatal error takes the lifecycle to a terminal failure state.'
-  limitations:
-    - 'Release compatibility is hardware/OS/CUDA/TensorRT-specific; consult the 0.12.2 support matrix and use matching extras/containers.'
-    - 'Configuration validation is not API authentication, network isolation, or functional safety certification for robot actions.'
-    - 'Model checkpoints and datasets have separate terms from the source repository licence.'
-    - 'No model conversion, engine build, inference, robot execution or benchmark was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md
   path: README.md
-  blob_sha: af11f5222bc261d3bc125467764f481a5c28484d
+  blob_sha: d76c3c74e6d6a9e47238b0e4ebee537206526431
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: bb4536318c28c2498f4a23ac5237b7f06046cb26
+  blob_sha: 1c3feee65c185ee673e52bd97f6c348569a8120a
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 186ff248d2fd397d64d255725c318baad5b611bb
+  blob_sha: 9279b29509487abbe65e1da1562fdf525b0fa84e
   retrieved: true
 - type: manifest
   path: cpp/CMakeLists.txt
@@ -173,7 +157,7 @@ evidence_sources:
     Dockerfile: 3506
 - type: Git tree
   status: captured
-  sha: 9780dbdb32768b64004589d99827723a700a026a
+  sha: 4aa6481f26b61080d2fe2e629ccccab906c12800
   truncated: false
 - type: source_file
   path: tensorrt_edgellm/server/__main__.py
@@ -191,38 +175,3 @@ evidence_sources:
   path: experimental/checkpoint_converters/cli.py
   blob_sha: 22f466fa09e114586b5938b24527b575c7b6b875
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: 'd76c3c74e6d6a9e47238b0e4ebee537206526431'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: 'a3fa249590ac80b5a7c9419c2c5adcaf45659f3e'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: '39d3b405df7a76d2e1e6cbd84a41e993fc2e9007'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/pyproject.toml'
-    path: 'pyproject.toml'
-    blob_sha: '9279b29509487abbe65e1da1562fdf525b0fa84e'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/tensorrt_edgellm/server/config.py'
-    path: 'tensorrt_edgellm/server/config.py'
-    blob_sha: '713b5abd7127886b5b050eb19a247aa636e23b3c'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/tensorrt_edgellm/models/gr00t_n1d7/policy_contract.py'
-    path: 'tensorrt_edgellm/models/gr00t_n1d7/policy_contract.py'
-    blob_sha: '3453144d3241ac49c84b2d99b5166ba291890f92'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/cpp/safety_inference/runtime/lifecycleState.h'
-    path: 'cpp/safety_inference/runtime/lifecycleState.h'
-    blob_sha: '30d839ba45069e1a51a6b7e3a935067d119efc31'
-    retrieved: true

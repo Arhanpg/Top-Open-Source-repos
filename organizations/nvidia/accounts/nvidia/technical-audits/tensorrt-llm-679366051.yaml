@@ -1,10 +1,7 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T18:25:00+05:30'
-manual_reviewed_at: '2026-12-18T18:25:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:57:26+00:00'
 evidence_fingerprint: b163379dc171c8cdea7035301a05bf2644b9af2458e2600d946f23a3b91b175c
-review_scope: 'Manual static review of upstream README, licence/security guidance, build/package metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
-confidence: 'high'
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -24,7 +21,7 @@ repository_metadata:
   stars: 15257
   readme_url: https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md
   readme_path: README.md
-  readme_sha: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
+  readme_sha: 85ec9e829bc1343cb929ba52655259cdea842fbd
   manifest_paths:
   - pyproject.toml
   - requirements.txt
@@ -39,7 +36,7 @@ repository_metadata:
   - agent-flow/agent_flow/workflows/perf_analyze/cli.py
   repository_tree:
     status: captured
-    sha: 901b378af1db196e0acde69bbdd7a2dfd379a1f8
+    sha: efd1d22a124e434bcc954eda9f912cb7b748a7d4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -181,24 +178,11 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, test suite, model inference/training, deployment, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'TensorRT-LLM provides Python/C++ LLM inference runtimes and GPU-optimized kernels, including distributed execution and multimodal tensor paths.'
-    - 'Selected RPCServer implementation defaults to tcp://*:5555; when used with this default it binds all interfaces unless configured otherwise.'
-    - 'RPC implementation supports HMAC and generates a random key if one is not supplied; protect key distribution and restrict network exposure independently.'
-    - 'Root LICENSE is mixed: Apache-2.0 generally, but selected generated kernel/library/cubin directories are under NVIDIA Software License Agreement and product-specific AI terms; third-party licences also apply.'
-  limitations:
-    - 'If remote RPC is enabled, default all-interface binding requires explicit network hardening and protected HMAC key distribution.'
-    - 'Only selected RPC/transport modules were inspected in this very large codebase.'
-    - 'No inference, engine build, network test, fuzzing or penetration test was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md
   path: README.md
-  blob_sha: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
+  blob_sha: 85ec9e829bc1343cb929ba52655259cdea842fbd
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -206,7 +190,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: c160257be75b9853bbd0919ea42db0a299960e27
+  blob_sha: 1d62d7445ec481ce4631755919c9bf49841f6753
   retrieved: true
 - type: manifest
   path: setup.py
@@ -222,7 +206,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cpp/CMakeLists.txt
-  blob_sha: e4eaf62071b2580cb08ecc2b95e126e2cf8786c4
+  blob_sha: 73052e5fd37a8fa0114b42402b61984de71adef2
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -240,7 +224,7 @@ evidence_sources:
     Linker Script: 907
 - type: Git tree
   status: captured
-  sha: 901b378af1db196e0acde69bbdd7a2dfd379a1f8
+  sha: efd1d22a124e434bcc954eda9f912cb7b748a7d4
   truncated: false
 - type: source_file
   path: scripts/attribution/sbom/src/trtllm_sbom/cli.py
@@ -258,33 +242,3 @@ evidence_sources:
   path: agent-flow/agent_flow/workflows/perf_analyze/cli.py
   blob_sha: 8f04f3476ededc94f77f9934a80462b2a530ca4a
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: 'fac94ba1fb1b2f390f89a4d114d88cff80a8d324'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: '786e717ed7df492850c33d889a911358f1a6a11e'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/TensorRT-LLM/blob/main/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: 'f56e6311ffb30cf9f8587ae0075cd16ea25b13f2'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/TensorRT-LLM/blob/main/pyproject.toml'
-    path: 'pyproject.toml'
-    blob_sha: 'f11380f2d98cea12f943153b5ff3eacb9fdc367f'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/TensorRT-LLM/blob/main/tensorrt_llm/executor/rpc/rpc_server.py'
-    path: 'tensorrt_llm/executor/rpc/rpc_server.py'
-    blob_sha: '95a65407a6da253d6facc6ce3d5cf19e108f1284'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/TensorRT-LLM/blob/main/tensorrt_llm/executor/zmq_wire/codec.py'
-    path: 'tensorrt_llm/executor/zmq_wire/codec.py'
-    blob_sha: 'f22892d74b90d8bd3884f62b41e568c92173b902'
-    retrieved: true

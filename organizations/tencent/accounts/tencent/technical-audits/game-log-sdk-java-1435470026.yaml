@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:51:57+00:00'
+evidence_fingerprint: 7276cd0fa896d8971eeaf048b7ac98f0b3f433ad6b5e9ec58af6f5f4e445a3f2
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/game-log-sdk-java
+  repository_id: 1435470026
+  url: https://github.com/Tencent/game-log-sdk-java
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T09:13:43Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/game-log-sdk-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3812c464d54105db904411070b5be47147416bcc
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/integration-test/java/com/tencent/tglog/CallbackValidationTest.java
+  - src/integration-test/java/com/tencent/tglog/ComprehensiveTest.java
+  - src/integration-test/java/com/tencent/tglog/ConcurrentSendTest.java
+  - src/integration-test/java/com/tencent/tglog/FlexibleFormatTest.java
+  repository_tree:
+    status: captured
+    sha: bda20775e5ad27aa9d2724d8c66c728ada47ad9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 高性能纯Java实现的TGLog日志客户端，专为游戏服务器设计。
+  why_used: 高性能纯Java实现的TGLog日志客户端，专为游戏服务器设计。
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - build-helper-maven-plugin
+    - checkstyle
+    - guava
+    - junit
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-pmd-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - simpleclient
+    - slf4j-api
+    - slf4j-simple
+    - spotbugs-annotations
+    - spotbugs-maven-plugin
+    - tglog-java
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/integration-test/java/com/tencent/tglog/CallbackValidationTest.java,
+    src/integration-test/java/com/tencent/tglog/ComprehensiveTest.java, src/integration-test/java/com/tencent/tglog/ConcurrentSendTest.java,
+    src/integration-test/java/com/tencent/tglog/FlexibleFormatTest.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/game-log-sdk-java/blob/main/README.md
+  path: README.md
+  blob_sha: 3812c464d54105db904411070b5be47147416bcc
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 31a09bec92cdd088886bcdaf9de71b5542b9873e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 303699
+    Shell: 11413
+- type: Git tree
+  status: captured
+  sha: bda20775e5ad27aa9d2724d8c66c728ada47ad9a
+  truncated: false
+- type: source_file
+  path: src/integration-test/java/com/tencent/tglog/CallbackValidationTest.java
+  blob_sha: 32ea049f146ddbc8f3b424f18eee940bbb80725f
+  retrieved: true
+- type: source_file
+  path: src/integration-test/java/com/tencent/tglog/ComprehensiveTest.java
+  blob_sha: 16a26b6eb48e7648dcac323d09fb73af7cf6c205
+  retrieved: true
+- type: source_file
+  path: src/integration-test/java/com/tencent/tglog/ConcurrentSendTest.java
+  blob_sha: ffc85a543559b241471b99df6d6fa63a25aaa22d
+  retrieved: true
+- type: source_file
+  path: src/integration-test/java/com/tencent/tglog/FlexibleFormatTest.java
+  blob_sha: 588ced79e39bdd5379590d9cee05713b5c388097
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:52:05+00:00'
+evidence_fingerprint: 9ecf980ae7eab31d77d33b635c519f23d67bbd8fd7f05d2ac24a0d5ad0a21596
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/anvil-build
+  repository_id: 3975462
+  url: https://github.com/google/anvil-build
+  description: A parallel build system and content pipeline
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-08-27T00:30:42Z'
+  stars: 57
+  readme_url: https://github.com/google/anvil-build/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f72b99814bce17097aed9492996aa071e8c96f2c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - anvil-local.sh
+  - anvil/__init__.py
+  - anvil/async.py
+  - anvil/async_test.py
+  repository_tree:
+    status: captured
+    sha: c869d8a7e4f58d266ad03bae12aa1f787c04a85c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Anvil - a modern build system -----------------------------
+  why_used: A parallel build system and content pipeline
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: anvil-local.sh, anvil/__init__.py,
+    anvil/async.py, anvil/async_test.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/anvil-build/blob/master/README.md
+  path: README.md
+  blob_sha: f72b99814bce17097aed9492996aa071e8c96f2c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f5a1ee3e2a266a1ed196add7bfe0ef67ca253ae8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 317656
+    Shell: 2713
+    Batchfile: 1179
+- type: Git tree
+  status: captured
+  sha: c869d8a7e4f58d266ad03bae12aa1f787c04a85c
+  truncated: false
+- type: source_file
+  path: anvil-local.sh
+  blob_sha: ca5ef3d5dcdc6e41ce04057b5b2ac08800ec1bae
+  retrieved: true
+- type: source_file
+  path: anvil/__init__.py
+  blob_sha: 7b692e2caffb3c586c16cb2d8b2f1b1b031a199b
+  retrieved: true
+- type: source_file
+  path: anvil/async.py
+  blob_sha: f60d6f75d40fec2c7a7c860af015ba03f1db3f80
+  retrieved: true
+- type: source_file
+  path: anvil/async_test.py
+  blob_sha: 3e10564ea194ae8f3160044229bd9014dc0e2163
+  retrieved: true

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:53:56+00:00'
+evidence_fingerprint: aa9a3005fbd4abf0505c0b83c20d4cae6c9cfc0eaf4a13fb22adcbef2d5eba1d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/game-log-sdk-proto
+  repository_id: 943710436
+  url: https://github.com/Tencent/game-log-sdk-proto
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-09T02:45:51Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/game-log-sdk-proto/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab242a53b299d5b495fec3a8a0820263261b2017
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - c/tglog_v3.pb-c.c
+  - c/tglog_v3.pb-c.h
+  repository_tree:
+    status: captured
+    sha: a140f4a49df9f3efc4d9b9b6b698c43f1aece349
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 本仓库保存TGLogV3版本的协议，作为客户端和服务器端共享的通信协议，单独用一个仓库保存，使用的时候，C/C++/JAVA语言请用***submoule***的方式引用特定版本到客户端或者服务器端的项目中再使用，Go语言请直接import生成的代码。
+  why_used: 本仓库保存TGLogV3版本的协议，作为客户端和服务器端共享的通信协议，单独用一个仓库保存，使用的时候，C/C++/JAVA语言请用***submoule***的方式引用特定版本到客户端或者服务器端的项目中再使用，Go语言请直接import生成的代码。
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/davecgh/go-spew
+    - github.com/gogo/protobuf
+    - github.com/google/go-cmp
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: c/tglog_v3.pb-c.c,
+    c/tglog_v3.pb-c.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/game-log-sdk-proto/blob/main/README.md
+  path: README.md
+  blob_sha: ab242a53b299d5b495fec3a8a0820263261b2017
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 83f27f885f9bbffda8f9b53eb0be79ba57c10b05
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a8697ed419c32bf8583199ff1f725121b48b0b74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 50489
+    Go: 1519
+    Makefile: 1363
+- type: Git tree
+  status: captured
+  sha: a140f4a49df9f3efc4d9b9b6b698c43f1aece349
+  truncated: false
+- type: source_file
+  path: c/tglog_v3.pb-c.c
+  blob_sha: d125d017a29447377b1949f0a4576eab10539ec5
+  retrieved: true
+- type: source_file
+  path: c/tglog_v3.pb-c.h
+  blob_sha: cb01aeb6096c1eae14e2e781b69e1181fdee4072
+  retrieved: true

@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:02:21+00:00'
+evidence_fingerprint: 2c1f7c5ed5b3d51e6143b12883bcf3fd21395ad817f860239246c3f97befa8e7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fleet2d
+  repository_id: 712204817
+  url: https://github.com/amazon-science/fleet2d
+  description: 'Fleet2D: A lightweight, 2D simulator for fast, long-term, consumer robotics applications.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-24T18:52:17Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/fleet2d/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cfc7723d765f105dc3e7db886979f7d3d04fa4aa
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - src/setup.py
+  source_files_inspected:
+  - src/f2d/entity/base_entity.py
+  - src/f2d/entity/robot_loader.py
+  repository_tree:
+    status: captured
+    sha: ac21bfdc26192a314ad5addf12869fc792e6250c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Fleet2D is a simulation framework for testing long time-horizon algorithms.
+  why_used: 'Fleet2D: A lightweight, 2D simulator for fast, long-term, consumer robotics applications.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - matplotlib
+    - mpmath
+    - numpy
+    - opencv-python
+    - pathos
+    - pytest
+    - pytest-cov
+    - scikit-image
+    - setuptools
+    - sortedcontainers
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/f2d/__init__.py,
+    src/f2d/entity/__init__.py, src/f2d/entity/base_entity.py, src/f2d/entity/robot_loader.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fleet2d/blob/main/README.md
+  path: README.md
+  blob_sha: cfc7723d765f105dc3e7db886979f7d3d04fa4aa
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8176f820100bbf8be998817783e69a1fb2d16d8e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 737718a9cabd5c9391fb4aa19c4f7224a85dcf4f
+  retrieved: true
+- type: manifest
+  path: src/setup.py
+  blob_sha: a92f652f7439b384a2204ac3442920b2dac0abdb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71217
+    C++: 23481
+    C: 819
+- type: Git tree
+  status: captured
+  sha: ac21bfdc26192a314ad5addf12869fc792e6250c
+  truncated: false
+- type: source_file
+  path: src/f2d/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/f2d/entity/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/f2d/entity/base_entity.py
+  blob_sha: 4c625cdbe692ccbfc82f25c51d82c36700696b80
+  retrieved: true
+- type: source_file
+  path: src/f2d/entity/robot_loader.py
+  blob_sha: 5a355a5359082fcec782185e5efa86db1afa2f1b
+  retrieved: true

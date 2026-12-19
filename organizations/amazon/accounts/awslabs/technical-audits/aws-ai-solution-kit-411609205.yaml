@@ -1,0 +1,207 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:06:45+00:00'
+evidence_fingerprint: 269864a28ef555a3395a685fa30d63d5f6e1a626b1108a0d33c45355517e8d28
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-ai-solution-kit
+  repository_id: 411609205
+  url: https://github.com/awslabs/aws-ai-solution-kit
+  description: 'Machine Learning APIs for common use cases, include: General OCR (Simplified/Traditional Chinese),
+    Custom OCR, Image Similarity, Object Recognition, Face Detection, Face Comparison, Human Image Segmentation,
+    Human Attribute Recognition, Pornography Detection, Image Super Resolution, Text Similarity, Car License Plate,
+    etc.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-25T04:57:31Z'
+  stars: 186
+  readme_url: https://github.com/awslabs/aws-ai-solution-kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a5397c9eb0f9ef6dc4f4e1b0928952c740875bd
+  manifest_paths:
+  - package.json
+  - applications/ai-photo-booth/package.json
+  - applications/ai-photo-booth/reactStaticWebsite/package.json
+  - applications/search-for-images-by-image/cdk/package.json
+  - applications/search-for-images-by-image/python/requirements.txt
+  - src/containers/image-pii-detection/requirements.txt
+  source_files_inspected:
+  - src/api-deployment/features/api-explorer/app.js
+  - src/containers/custom-ocr/model-blank/main.py
+  - src/containers/custom-ocr/model-sm/main.py
+  - src/containers/custom-ocr/model/main.py
+  repository_tree:
+    status: captured
+    sha: e113732f3716d9ace2ea4e78cb608adb15311a18
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: 'Machine Learning APIs for common use cases, include: General OCR (Simplified/Traditional Chinese),
+    Custom OCR, Image Similarity, Object Recognition, Face Detection, Face Comparison, Human Image Segmentation,
+    Human Attribute Recognition, Pornography Detection, Image Super Resolution, Text Similarity, Car License Plate,
+    etc.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Go
+    - HTML
+    - Jupyter Notebook
+    - JavaScript
+    - Shell
+    - CSS
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - Pillow
+    - Shapely
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - base64image
+    - boto3
+    - bs4
+    - cdk-bootstrapless-synthesizer
+    - certifi
+    - chardet
+    - constructs
+    - deasync
+    - elasticsearch
+    - esbuild
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - express
+    - fastapi
+    - idna
+    - jest
+    - jest-junit
+    - json-schema
+    - mangum
+    - npm-check-updates
+    - numpy
+    - onnxruntime
+    - opencv-python-headless
+    - pandas
+    - projen
+    - pyclipper
+    - pypdf
+    - python-dateutil
+    - python-docx
+    - python-magic
+    - react
+    - react-dom
+    - react-scripts
+    - react-webcam
+    - requests
+    - requests-aws4auth
+    - serverless-http
+    - six
+    - source-map-support
+    - swagger-ui-express
+    - ts-jest
+    - ts-node
+    - typescript
+    - urllib3
+    - uvicorn
+    - web-vitals
+    - yamljs
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/api-deployment/features/api-explorer/app.js,
+    src/containers/custom-ocr/model-blank/main.py, src/containers/custom-ocr/model-sm/main.py, src/containers/custom-ocr/model/main.py'
+  setup_and_usage: []
+  limitations:
+  - 'Authorization and Security: By default, the AI Gateway will enable the IAM authorization and Enable the CloudWatch
+    Logs for accessing and debugging.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-ai-solution-kit/blob/main/README.md
+  path: README.md
+  blob_sha: 7a5397c9eb0f9ef6dc4f4e1b0928952c740875bd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 97c091f2c85794f38b0878048b3634217d0c93c0
+  retrieved: true
+- type: manifest
+  path: applications/ai-photo-booth/package.json
+  blob_sha: db77044d0e1b04bbaca10f95bd8711ee58432970
+  retrieved: true
+- type: manifest
+  path: applications/ai-photo-booth/reactStaticWebsite/package.json
+  blob_sha: f35e847d8b85f7c0c132a6e2af5b89246af2f326
+  retrieved: true
+- type: manifest
+  path: applications/search-for-images-by-image/cdk/package.json
+  blob_sha: d75001f9d8e9d586c12534c9b7e9ffe6d98411ef
+  retrieved: true
+- type: manifest
+  path: applications/search-for-images-by-image/python/requirements.txt
+  blob_sha: f750ee192949e111d894b125e68edb0c0957391a
+  retrieved: true
+- type: manifest
+  path: src/containers/image-pii-detection/requirements.txt
+  blob_sha: 722721c8acdbaf5389fa9ce35535f2b99f34ae56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 767646
+    TypeScript: 132537
+    Go: 56322
+    HTML: 26838
+    Jupyter Notebook: 17899
+    JavaScript: 15541
+    Shell: 3120
+    CSS: 3057
+    Makefile: 945
+    Dockerfile: 482
+- type: Git tree
+  status: captured
+  sha: e113732f3716d9ace2ea4e78cb608adb15311a18
+  truncated: false
+- type: source_file
+  path: src/api-deployment/features/api-explorer/app.js
+  blob_sha: a1b5a3b766af57b9e1b4c319e9c5600ca9501d53
+  retrieved: true
+- type: source_file
+  path: src/containers/custom-ocr/model-blank/main.py
+  blob_sha: 7db2ad6e539c330f81819d5c82ea8ec565ec42ef
+  retrieved: true
+- type: source_file
+  path: src/containers/custom-ocr/model-sm/main.py
+  blob_sha: 67eeab6ed9a1532cbe724f5102adb011248a6300
+  retrieved: true
+- type: source_file
+  path: src/containers/custom-ocr/model/main.py
+  blob_sha: 630fb53b9b08cbc6172372f77ff8a1fea69879db
+  retrieved: true

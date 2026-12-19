@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:00:45+00:00'
+evidence_fingerprint: 62108c4915dc86cf6ca2a8165bcc5fa5d9de9cdb9beefe0e6d0c79e66a46bf40
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/avp-local-agent
+  repository_id: 712518398
+  url: https://github.com/awslabs/avp-local-agent
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-14T03:12:14Z'
+  stars: 20
+  readme_url: https://github.com/awslabs/avp-local-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: caaa134f505d4cd21425c954914e7af85af4c5e2
+  manifest_paths:
+  - Cargo.toml
+  - examples/simple_semver_check/Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  - src/private/mod.rs
+  - src/private/sources/cache/mod.rs
+  - src/private/sources/mod.rs
+  repository_tree:
+    status: captured
+    sha: c484610549f9a455981a0c0f99174fcb100f9541
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This crate is experimental.
+  why_used: This crate is experimental.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - async-trait
+    - avp-local-agent
+    - aws-config
+    - aws-credential-types
+    - aws-sdk-verifiedpermissions
+    - aws-smithy-async
+    - aws-smithy-runtime
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - aws-types
+    - backon
+    - cedar-local-agent
+    - cedar-policy
+    - chrono
+    - derive_builder
+    - nom
+    - serde
+    - serde_json
+    - thiserror
+    - tokio
+    - tracing
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/private/mod.rs,
+    src/private/sources/cache/mod.rs, src/private/sources/mod.rs'
+  setup_and_usage:
+  - 'Usage: Amazon Verified Permissions agent can be used in your application by depending'
+  - 'Usage: on the avp-local-agent crate.'
+  - 'Usage: Add avp-local-agent as a dependency in your Cargo.toml file. For example:'
+  - 'Usage: avp-local-agent = "2"'
+  - 'Usage: Note: AWS dependencies required for specifying the region and optionally building'
+  - 'Usage: a credentials'' provider. See Managing AWS Credentials below for more details on how to configure AWS
+    credentials.'
+  - 'Quick Start: Build an authorizer that uses an existing Amazon Verified Permissions'
+  - 'Quick Start: Build an Amazon Verified Permissions client:'
+  limitations:
+  - 'General Security Notes: The following is a high level description of some security concerns to keep in mind
+    when using the avp-local-agent'
+  - 'General Security Notes: to enable local evaluation of Cedar policies stored in Amazon Verified Permissions
+    Policy Stores.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/avp-local-agent/blob/main/README.md
+  path: README.md
+  blob_sha: caaa134f505d4cd21425c954914e7af85af4c5e2
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: cfdae5e3b93092be91f4fafcc424e90991399ea8
+  retrieved: true
+- type: manifest
+  path: examples/simple_semver_check/Cargo.toml
+  blob_sha: d96d5cd58fe7bf11f1e2f6bbbf472cf7edc301a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 214614
+    Shell: 1840
+- type: Git tree
+  status: captured
+  sha: c484610549f9a455981a0c0f99174fcb100f9541
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 937aa44ef2ab16503d82339ad0dbe2908834b3e3
+  retrieved: true
+- type: source_file
+  path: src/private/mod.rs
+  blob_sha: 2670f05e3722e28f631410a7ee09d710de4e1e8f
+  retrieved: true
+- type: source_file
+  path: src/private/sources/cache/mod.rs
+  blob_sha: 8acb08d63cb51616247265a41aa32ae383bcef9f
+  retrieved: true
+- type: source_file
+  path: src/private/sources/mod.rs
+  blob_sha: 4e30d95a973dad579d3fa2a3c0a6d15460950404
+  retrieved: true

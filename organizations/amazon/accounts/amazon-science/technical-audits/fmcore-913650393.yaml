@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:04:21+00:00'
+evidence_fingerprint: a169f437d0909b2ccd9c441f1354344d30c1e744b195d9c5cf6dcca78431d0e6
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fmcore
+  repository_id: 913650393
+  url: https://github.com/amazon-science/fmcore
+  description: Running Foundation Models at every scale, on every modality. Includes reinforcement tuning, supervised
+    fine-tuning, distillation, inference, upcoming research.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T07:51:31Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/fmcore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3401ff387e7d1e8db4cef0702df7dd9483580aae
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/fmcore/__init__.py
+  - src/fmcore/algorithm/__init__.py
+  - src/fmcore/algorithm/bedrock.py
+  - src/fmcore/algorithm/huggingface/__init__.py
+  repository_tree:
+    status: captured
+    sha: b71c8cf4ca5a4d72e388560247dfd34e2691ed5d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: fmcore is a specialized toolkit that empowers AI scientists to break new ground by simplifying large-scale
+    experimentation with massive Foundation Models and datasets.
+  why_used: Running Foundation Models at every scale, on every modality. Includes reinforcement tuning, supervised
+    fine-tuning, distillation, inference, upcoming research.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - autoenum
+    - bears
+    - pyyaml
+    - requests
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/fmcore/__init__.py,
+    src/fmcore/algorithm/__init__.py, src/fmcore/algorithm/bedrock.py, src/fmcore/algorithm/huggingface/__init__.py'
+  setup_and_usage:
+  - 'Installation: The minimal fmcore package can be installed from PyPI:'
+  - 'Installation: To get all features, we recommend installing in a new Conda environment:'
+  - 'Installation: conda create -n fmcore python=3.11 --yes'
+  - 'Installation: conda activate fmcore'
+  - 'Installation: uv pip install "fmcore[all]"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fmcore/blob/main/README.md
+  path: README.md
+  blob_sha: 3401ff387e7d1e8db4cef0702df7dd9483580aae
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 46351d7c550a0e67d11b357dc052672b76c71e03
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 947858
+- type: Git tree
+  status: captured
+  sha: b71c8cf4ca5a4d72e388560247dfd34e2691ed5d
+  truncated: false
+- type: source_file
+  path: src/fmcore/__init__.py
+  blob_sha: 060e9e12b4bd791b637dba32c6a9bb69dda94825
+  retrieved: true
+- type: source_file
+  path: src/fmcore/algorithm/__init__.py
+  blob_sha: eec692d8866f5f2ef190ba14fc702df628996c6a
+  retrieved: true
+- type: source_file
+  path: src/fmcore/algorithm/bedrock.py
+  blob_sha: 0ac601dfb6474dc7df0ad54fe5e456d48351607f
+  retrieved: true
+- type: source_file
+  path: src/fmcore/algorithm/huggingface/__init__.py
+  blob_sha: 5bd03e4c0d9eac8a347ee5148e7de2a224fe81e2
+  retrieved: true

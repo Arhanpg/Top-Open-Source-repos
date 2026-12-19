@@ -1,10 +1,7 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T18:25:00+05:30'
-manual_reviewed_at: '2026-12-18T18:25:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:51:25+00:00'
 evidence_fingerprint: 567f8e1067dbc71d40bf3c7bcf5259d72aa7d540c763b59be06577443914fdfe
-review_scope: 'Manual static review of upstream README, licence/security guidance, build/package metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
-confidence: 'high'
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -23,7 +20,7 @@ repository_metadata:
   stars: 29609
   readme_url: https://github.com/NVIDIA/SkillSpector/blob/main/README.md
   readme_path: README.md
-  readme_sha: 85d5f6b3c90431806fa6b8c409dbd3b3e634c8f5
+  readme_sha: c22af3ab1ef3720e7cde8b83635585d204bf928f
   manifest_paths:
   - Dockerfile
   - Makefile
@@ -36,7 +33,7 @@ repository_metadata:
   - src/skillspector/baseline_tokens.py
   repository_tree:
     status: captured
-    sha: 8f9bc9f4af6914b3b7e15a9c2d0d42f0023c0133
+    sha: 1d8728f376689dc196ca35653f3b2551c0c3f862
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -152,24 +149,11 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, test suite, model inference/training, deployment, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'README documents 71 static detection patterns across 17 categories plus optional LLM semantic analysis and SARIF/JSON/Markdown output.'
-    - 'The dependency analysis worker uses a Linux syscall allowlist to deny filesystem, network, process creation and execution after trusted imports; unsupported platforms fail closed.'
-    - 'Resource-bound documentation defines limits for bundle discovery, files, nested artifacts, parsers, reports and model inputs; reaching a limit produces partial-analysis evidence, not a clean result.'
-    - 'Scanner results do not prove a skill safe; review completeness and unsupported-format findings and gate installation on both severity and coverage.'
-  limitations:
-    - 'Static analysis is not proof of safety; dynamic behavior, unsupported content and false negatives remain possible.'
-    - 'Dependency sandbox implementation reviewed here is Linux-specific, not a universal cross-platform isolation guarantee.'
-    - 'No scanner execution, efficacy test or penetration test was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/SkillSpector/blob/main/README.md
   path: README.md
-  blob_sha: 85d5f6b3c90431806fa6b8c409dbd3b3e634c8f5
+  blob_sha: c22af3ab1ef3720e7cde8b83635585d204bf928f
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -198,7 +182,7 @@ evidence_sources:
     Dockerfile: 683
 - type: Git tree
   status: captured
-  sha: 8f9bc9f4af6914b3b7e15a9c2d0d42f0023c0133
+  sha: 1d8728f376689dc196ca35653f3b2551c0c3f862
   truncated: false
 - type: source_file
   path: src/skillspector/__init__.py
@@ -216,33 +200,3 @@ evidence_sources:
   path: src/skillspector/baseline_tokens.py
   blob_sha: fdb73ac19c48ec1891b4fdc85f331b15c5441a11
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/SkillSpector/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: '85d5f6b3c90431806fa6b8c409dbd3b3e634c8f5'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/SkillSpector/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: '48afca9e235dc4e1c05cf1aca7b111328ce6fa86'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/SkillSpector/blob/main/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: '9000efe9886413e0bbc258e5bdabd2938a8a9a0a'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/SkillSpector/blob/main/pyproject.toml'
-    path: 'pyproject.toml'
-    blob_sha: '98e0d2ed6381157becc70d5bd8f3f9e24dfcf2a8'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/SkillSpector/blob/main/src/skillspector/dependency_sandbox.py'
-    path: 'src/skillspector/dependency_sandbox.py'
-    blob_sha: '09f4944080624a9cf62527df3a291e93bf71a809'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/SkillSpector/blob/main/docs/ANALYSIS_RESOURCE_BOUNDS.md'
-    path: 'docs/ANALYSIS_RESOURCE_BOUNDS.md'
-    blob_sha: 'c06b5d9f2019becca891b86cb37be7e59b3fe236'
-    retrieved: true

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:48:53+00:00'
+evidence_fingerprint: 1cdbee4e6bc6b1e189b0e703108ac035f8a92687deab82ef55297b93dd1e6255
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureLocal-LENS-Workbook
+  repository_id: 1143667124
+  url: https://github.com/Azure/AzureLocal-LENS-Workbook
+  description: Azure Local LENS (Lifecycle, Events & Notification Status) Dashboard | Azure Workbook
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T09:55:39Z'
+  stars: 22
+  readme_url: https://github.com/Azure/AzureLocal-LENS-Workbook/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a908622ef1cb70668809bde096791e8244a7391
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/add-no-data-messages.js
+  - scripts/add-show-analytics.js
+  - scripts/add-show-export-to-excel.js
+  - scripts/analyze-workbook.js
+  repository_tree:
+    status: captured
+    sha: 4b01dee822f0221f013db78adef8c9bf17d29e3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 📥 **Copy / Paste (or download) the latest Workbook JSON**
+  why_used: Azure Local LENS (Lifecycle, Events & Notification Status) Dashboard | Azure Workbook
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/add-no-data-messages.js,
+    scripts/add-show-analytics.js, scripts/add-show-export-to-excel.js, scripts/analyze-workbook.js'
+  setup_and_usage:
+  - 'Usage Tips: - Use the subscription filter to focus on specific environments (e.g., production vs. development)'
+  - 'Usage Tips: - Regularly check the System Health tab before scheduling maintenance windows'
+  - 'Usage Tips: - Monitor the ARB Status tab to ensure Azure Arc connectivity is healthy'
+  - 'Usage Tips: - Export data to Excel using the export button on grids for reporting purposes'
+  - 'Usage Tips: - Set up Azure Monitor alerts based on the queries in this workbook for proactive monitoring'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureLocal-LENS-Workbook/blob/main/README.md
+  path: README.md
+  blob_sha: 7a908622ef1cb70668809bde096791e8244a7391
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 322751
+    PowerShell: 147087
+- type: Git tree
+  status: captured
+  sha: 4b01dee822f0221f013db78adef8c9bf17d29e3a
+  truncated: false
+- type: source_file
+  path: scripts/add-no-data-messages.js
+  blob_sha: 69114d3a451888a63dc590c7d29f323cd3f718d0
+  retrieved: true
+- type: source_file
+  path: scripts/add-show-analytics.js
+  blob_sha: aab423cb7e5c3e865d4155003a7ffb250235f1ba
+  retrieved: true
+- type: source_file
+  path: scripts/add-show-export-to-excel.js
+  blob_sha: 14566e7b47371d8b62600e8ff9bfd1e8da72a774
+  retrieved: true
+- type: source_file
+  path: scripts/analyze-workbook.js
+  blob_sha: 5a5425ee2c2eab47f0fdff81ca89ca6a6ab59dc9
+  retrieved: true

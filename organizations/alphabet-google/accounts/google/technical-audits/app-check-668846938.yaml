@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:10:05+00:00'
+evidence_fingerprint: b47155b06c13af1ed44499ca59d44f695893b342eb621bb3c04e655ad8061df2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/app-check
+  repository_id: 668846938
+  url: https://github.com/google/app-check
+  description: Google-internal core components of Firebase App Check.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T14:53:11Z'
+  stars: 50
+  readme_url: https://github.com/google/app-check/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c1dcbdd4cfb784e2ef3437e035cc85ca74bce035
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - AppCheckCore/Sources/Core/APIService/AppCheckCoreAPIService.swift
+  - AppCheckCore/Sources/Core/APIService/AppCheckCoreToken+APIResponse.swift
+  - AppCheckCore/Sources/Core/APIService/AppCheckCoreURLSessionDataResponse.swift
+  - AppCheckCore/Sources/Core/AppCheckCore.swift
+  repository_tree:
+    status: captured
+    sha: 60abab787cf1559808187e5ea380276173e10cf1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library is for internal Google use only. It contains core components of FirebaseAppCheck, from the
+    firebase-ios-sdk project, for use in other Google SDKs. External developers should integrate directly with the
+    Firebase App Check SDK.
+  why_used: Google-internal core components of Firebase App Check.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Objective-C
+    - Shell
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AppCheckCore/Sources/Core/APIService/AppCheckCoreAPIService.swift,
+    AppCheckCore/Sources/Core/APIService/AppCheckCoreToken+APIResponse.swift, AppCheckCore/Sources/Core/APIService/AppCheckCoreURLSessionDataResponse.swift,
+    AppCheckCore/Sources/Core/AppCheckCore.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/app-check/blob/main/README.md
+  path: README.md
+  blob_sha: c1dcbdd4cfb784e2ef3437e035cc85ca74bce035
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 118d3289e31e7f7f8b5d3d373ed514b80d934bab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 450250
+    Objective-C: 18493
+    Shell: 6437
+    Ruby: 3751
+- type: Git tree
+  status: captured
+  sha: 60abab787cf1559808187e5ea380276173e10cf1
+  truncated: false
+- type: source_file
+  path: AppCheckCore/Sources/Core/APIService/AppCheckCoreAPIService.swift
+  blob_sha: ae948fc5cb062c226306810d87251ddeffd352a4
+  retrieved: true
+- type: source_file
+  path: AppCheckCore/Sources/Core/APIService/AppCheckCoreToken+APIResponse.swift
+  blob_sha: 484db28204aaaeddf5a51a68185e21e5fc5bc54a
+  retrieved: true
+- type: source_file
+  path: AppCheckCore/Sources/Core/APIService/AppCheckCoreURLSessionDataResponse.swift
+  blob_sha: 6a9264e1f60a0a0c3855b8b4343c0fa24e843a08
+  retrieved: true
+- type: source_file
+  path: AppCheckCore/Sources/Core/AppCheckCore.swift
+  blob_sha: 87a90a50169ab18d0136e2ce92d8ce7769a487c6
+  retrieved: true

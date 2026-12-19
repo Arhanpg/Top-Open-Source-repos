@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:03:25+00:00'
+evidence_fingerprint: 6f10cacb78a22387d0df4ba50ad05f008f5b3e911ae7ce9b693656bebdad2e52
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aerial-omniverse-digital-twin
+  repository_id: 1256498050
+  url: https://github.com/NVIDIA/aerial-omniverse-digital-twin
+  description: Aerial Omniverse Digital Twin (AODT)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T00:46:39Z'
+  stars: 40
+  readme_url: https://github.com/NVIDIA/aerial-omniverse-digital-twin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 897eb2c99a3e2dce1bd0087ea3dd839eda20225f
+  manifest_paths:
+  - client/CMakeLists.txt
+  - client/pyproject.toml
+  - gis/CMakeLists.txt
+  - gis/Dockerfile
+  - gis/pyproject.toml
+  - mobility/pyproject.toml
+  source_files_inspected:
+  - viewer/app/constants/index.ts
+  - viewer/app/hooks/cesium/index.ts
+  - viewer/app/hooks/database/index.ts
+  - viewer/app/hooks/entities/index.ts
+  repository_tree:
+    status: captured
+    sha: 3d318a7af0548cc4b6f906ef33a5b86fed3695a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'NVIDIA Aerial™ Omniverse™ Digital Twin (AODT) is a GPU-accelerated, physics-based simulation platform
+    for radio propagation in large, detailed 3D environments. At its core is a high-fidelity electromagnetic (EM)
+    solver that uses ray tracing to model how radio signals interact with the physical world: reflection, wall transmission,
+    diffraction, diffuse scattering and vegetation attenuation. It accounts for realistic geometry built from detailed
+    geospatial data covering buildings, terrain and vegetation, along with material properties, which can be calibrated
+    from field measurements.'
+  why_used: Aerial Omniverse Digital Twin (AODT)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - C++
+    - Shell
+    - CMake
+    - C
+    - Jupyter Notebook
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - dracopy
+    - gpxpy
+    - numpy
+    - omegaconf
+    - osmium
+    - pillow
+    - pyproj
+    - pyyaml
+    - rasterio
+    - requests
+    - s2sphere
+    - scipy
+    - shapely
+    - temporalio
+    - trimesh
+    - warp-lang
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: viewer/app/constants/index.ts,
+    viewer/app/hooks/cesium/index.ts, viewer/app/hooks/database/index.ts, viewer/app/hooks/entities/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aerial-omniverse-digital-twin/blob/main/README.md
+  path: README.md
+  blob_sha: 897eb2c99a3e2dce1bd0087ea3dd839eda20225f
+  retrieved: true
+- type: manifest
+  path: client/CMakeLists.txt
+  blob_sha: 1014d682f606a95a0251f2dfb20a31828cd14b9e
+  retrieved: true
+- type: manifest
+  path: client/pyproject.toml
+  blob_sha: 8cde1f30b514319b8e76c14f3fc8c8c79a64f5ba
+  retrieved: true
+- type: manifest
+  path: gis/CMakeLists.txt
+  blob_sha: 6c046957af1cd343ea2a4dafbd4230a0fff2510f
+  retrieved: true
+- type: manifest
+  path: gis/Dockerfile
+  blob_sha: 518d50378dc2fe0276e3f40debed9888d3fce84a
+  retrieved: true
+- type: manifest
+  path: gis/pyproject.toml
+  blob_sha: 939590862c00bd735a867a80bbd6150728922c49
+  retrieved: true
+- type: manifest
+  path: mobility/pyproject.toml
+  blob_sha: 860ec85587a3f237b0e3cc83a112da67303f1132
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6329403
+    TypeScript: 1502222
+    C++: 1417861
+    Shell: 135176
+    CMake: 70674
+    C: 38431
+    Jupyter Notebook: 28606
+    Dockerfile: 14648
+    CSS: 4335
+- type: Git tree
+  status: captured
+  sha: 3d318a7af0548cc4b6f906ef33a5b86fed3695a6
+  truncated: false
+- type: source_file
+  path: viewer/app/constants/index.ts
+  blob_sha: 7f4f42c6cb5f64560a1620395ccd640a74a2863b
+  retrieved: true
+- type: source_file
+  path: viewer/app/hooks/cesium/index.ts
+  blob_sha: a2ce317656f8d583f2dd8b249f90ae47e7cc0795
+  retrieved: true
+- type: source_file
+  path: viewer/app/hooks/database/index.ts
+  blob_sha: 18164c1e5cd82dd6052698e68226a079c38c64b0
+  retrieved: true
+- type: source_file
+  path: viewer/app/hooks/entities/index.ts
+  blob_sha: 10d10e344f9cf14e0a4ed1fbe994fa4505bd3ac4
+  retrieved: true

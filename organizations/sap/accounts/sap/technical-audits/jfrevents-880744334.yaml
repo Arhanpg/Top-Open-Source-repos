@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:49:33+00:00'
+evidence_fingerprint: 61fb8ad45e887cc8b9f101da29cbaa45936c84787f8c4ab1afbc9259d7dba36e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/jfrevents
+  repository_id: 880744334
+  url: https://github.com/SAP/jfrevents
+  description: ' Collection of information on JFR events '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T13:59:18Z'
+  stars: 0
+  readme_url: https://github.com/SAP/jfrevents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 74c7e23ccfead2328fb83dd376e078e1a28e0f7f
+  manifest_paths:
+  - pom.xml
+  - website/pom.xml
+  source_files_inspected:
+  - src/main/java/jfr_sample/Main.java
+  - src/main/java/jfr_sample/NativeMain.java
+  - src/main/kotlin/me/bechberger/collector/AdditionalDescriptionAdder.kt
+  - src/main/kotlin/me/bechberger/collector/AIDescriptionAdder.kt
+  repository_tree:
+    status: captured
+    sha: bbfcbd62f4a856eb3cefc8482f453561dfac0c9c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JFR Event Collector =====================
+  why_used: Collection of information on JFR events
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Kotlin
+    - Python
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - batik-codec
+    - batik-transcoder
+    - central-publishing-maven-plugin
+    - commonmark
+    - compiler
+    - dokka-maven-plugin
+    - jackson-core
+    - jackson-dataformat-xml
+    - jackson-module-kotlin
+    - jfreventcollection
+    - jfreventcollector
+    - jfrevents-site-generator
+    - json
+    - jtokkit
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - kotlin-maven-plugin
+    - kotlin-stdlib
+    - kotlin-stdlib-jdk8
+    - kotlin-test-junit5
+    - maven-assembly-plugin
+    - maven-deploy-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - okhttp
+    - picocli
+    - slf4j-simple
+    - spoon-core
+    - woodstox-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/jfr_sample/Main.java,
+    src/main/java/jfr_sample/NativeMain.java, src/main/kotlin/me/bechberger/collector/AdditionalDescriptionAdder.kt,
+    src/main/kotlin/me/bechberger/collector/AIDescriptionAdder.kt'
+  setup_and_usage:
+  - 'Usage of the JFR processor: The default processor run by the JAR processes a JFR file and prints all available
+    information.'
+  - 'Usage of the Event Adder: This adds the events found in the passed JDK source folder.'
+  - 'Usage of the Event Adder: java -cp jfreventcollector.jar me.bechberger.collector.EventAdderKt \'
+  - 'Usage of the Example Adder: This adds examples from the passed JFR file to the passed metadata file.'
+  - 'Usage of the Example Adder: java -cp jfreventcollector.jar me.bechberger.collector.ExampleAdderKt \'
+  - 'Usage of the SinceAdder: This adds jdks attributes to fields and events based on the passed metadata files.'
+  - 'Usage of the SinceAdder: java -cp jfreventcollector.jar me.bechberger.collector.SinceAdderKt \'
+  - 'Usage of the AdditionalDescriptionAdder: This adds additional descriptions to events and fields based on the
+    passed metadata files.'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at'
+  - 'Security / Disclosure: in our security policy on how to report it.'
+  - 'Security / Disclosure: Please do not create GitHub issues for security-related doubts or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/jfrevents/blob/main/README.md
+  path: README.md
+  blob_sha: 74c7e23ccfead2328fb83dd376e078e1a28e0f7f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 995d96a25d77cf1ea425f1a60b0dc95bed466d3a
+  retrieved: true
+- type: manifest
+  path: website/pom.xml
+  blob_sha: 80da0586e760bf9de2ff6fde4c51831fa71fa3a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 197956
+    Kotlin: 147337
+    Python: 41554
+    Java: 29148
+    CSS: 9373
+- type: Git tree
+  status: captured
+  sha: bbfcbd62f4a856eb3cefc8482f453561dfac0c9c
+  truncated: false
+- type: source_file
+  path: src/main/java/jfr_sample/Main.java
+  blob_sha: 5201201b4adceb5ece82fc3bfd7ded3d8e0fc460
+  retrieved: true
+- type: source_file
+  path: src/main/java/jfr_sample/NativeMain.java
+  blob_sha: e6d61b280449f60d84c8888d70551c1b23eb2fab
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/me/bechberger/collector/AdditionalDescriptionAdder.kt
+  blob_sha: 90dcd6d2096cf9e4c8d06a551bde65b80bf61ecd
+  retrieved: true
+- type: source_file
+  path: src/main/kotlin/me/bechberger/collector/AIDescriptionAdder.kt
+  blob_sha: 1f5a20bbd41c4ed2f61bf402bec64cbe05aee4c4
+  retrieved: true

@@ -1,0 +1,199 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:50:30+00:00'
+evidence_fingerprint: 9ff996e459fc813a7ba3b9815f450c934635222df0c0113107bf541afb97b139
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-fpga
+  repository_id: 72888735
+  url: https://github.com/aws/aws-fpga
+  description: Official repository of the AWS EC2 FPGA Hardware and Software Development Kit
+  default_branch: f2
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T23:04:28Z'
+  stars: 1702
+  readme_url: https://github.com/aws/aws-fpga/blob/f2/README.md
+  readme_path: README.md
+  readme_sha: 82da1faffaa3e7c7fda0cb87e7e9e930f0dd028a
+  manifest_paths:
+  - docs-rtd/Makefile
+  - docs-rtd/requirements.txt
+  - developer_resources/runtime_ami_builder/package.json
+  - sdk/apps/msix-interrupts/Makefile
+  - sdk/userspace/cython_bindings/setup.py
+  - sdk/userspace/utils/Makefile
+  source_files_inspected:
+  - hdk/common/software/src/main.c
+  - developer_resources/runtime_ami_builder/lib/components.ts
+  - developer_resources/runtime_ami_builder/lib/exampleLibraryUsage.ts
+  - developer_resources/runtime_ami_builder/lib/runtimeAmiBuilder.ts
+  repository_tree:
+    status: captured
+    sha: 2772b7ce9c5c0f8c625926f2fe403485510cdb26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The F2 FPGA Development Kit is a hardware-software development kit that enables developers to create
+    accelerators for the high-performance accelerator cards on EC2 F2 instances. Using the development kit, you
+    can architect, simulate, optimize, and test your designs.
+  why_used: Official repository of the AWS EC2 FPGA Hardware and Software Development Kit
+  core_features: []
+  technology_stack:
+    languages:
+    - SystemVerilog
+    - C
+    - Verilog
+    - Python
+    - Tcl
+    - Shell
+    - Filebench WML
+    - Jupyter Notebook
+    - Makefile
+    - C++
+    - BitBake
+    - Cython
+    - TypeScript
+    - Perl
+    - Pascal
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - accessible-pygments
+    - alabaster
+    - aws-cdk
+    - aws-cdk-lib
+    - babel
+    - beautifulsoup4
+    - certifi
+    - charset-normalizer
+    - constructs
+    - docutils
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-react
+    - idna
+    - imagesize
+    - jest
+    - jinja2
+    - jsonc-parser
+    - markupsafe
+    - packaging
+    - prettier
+    - pydata-sphinx-theme
+    - pyenchant
+    - pygments
+    - requests
+    - snowballstemmer
+    - soupsieve
+    - source-map-support
+    - sphinx
+    - sphinx-book-theme
+    - sphinx-copybutton
+    - sphinx-last-updated-by-git
+    - sphinx-sitemap
+    - sphinxcontrib-applehelp
+    - sphinxcontrib-devhelp
+    - sphinxcontrib-htmlhelp
+    - sphinxcontrib-jsmath
+    - sphinxcontrib-qthelp
+    - sphinxcontrib-serializinghtml
+    - sphinxcontrib-spelling
+    - ts-jest
+    - ts-node
+    - typescript
+    - typing-extensions
+    - urllib3
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hdk/common/software/src/main.c,
+    developer_resources/runtime_ami_builder/lib/components.ts, developer_resources/runtime_ami_builder/lib/exampleLibraryUsage.ts,
+    developer_resources/runtime_ami_builder/lib/runtimeAmiBuilder.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-fpga/blob/f2/README.md
+  path: README.md
+  blob_sha: 82da1faffaa3e7c7fda0cb87e7e9e930f0dd028a
+  retrieved: true
+- type: manifest
+  path: docs-rtd/Makefile
+  blob_sha: 58841b24f24f95d41dd77dd811d9b181aceabd44
+  retrieved: true
+- type: manifest
+  path: docs-rtd/requirements.txt
+  blob_sha: 996d051a75354296eab1eb5ded440b357cf81348
+  retrieved: true
+- type: manifest
+  path: developer_resources/runtime_ami_builder/package.json
+  blob_sha: 7fbcdcccd4b12cf5047f645b59de8ea04720d760
+  retrieved: true
+- type: manifest
+  path: sdk/apps/msix-interrupts/Makefile
+  blob_sha: 8c3f675c7f8abe21bd7f9840d68d2e9db98360d5
+  retrieved: true
+- type: manifest
+  path: sdk/userspace/cython_bindings/setup.py
+  blob_sha: 549de76a6e9853a52aa16849fd0432f135edc420
+  retrieved: true
+- type: manifest
+  path: sdk/userspace/utils/Makefile
+  blob_sha: 676dc420bcb09f446c1f81fd1a618320d0ab63a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    SystemVerilog: 3067569
+    C: 604082
+    Verilog: 252001
+    Python: 224287
+    Tcl: 178154
+    Shell: 116152
+    Filebench WML: 50171
+    Jupyter Notebook: 44205
+    Makefile: 36321
+    C++: 34922
+    BitBake: 19977
+    Cython: 18840
+    TypeScript: 17754
+    Perl: 14698
+    Pascal: 13848
+    HTML: 236
+- type: Git tree
+  status: captured
+  sha: 2772b7ce9c5c0f8c625926f2fe403485510cdb26
+  truncated: false
+- type: source_file
+  path: hdk/common/software/src/main.c
+  blob_sha: ca53f249b580bbb351d67a322cbecd0ef1c512a7
+  retrieved: true
+- type: source_file
+  path: developer_resources/runtime_ami_builder/lib/components.ts
+  blob_sha: 993d7499a598715eb8d8276ed5d667f77b8cb1e7
+  retrieved: true
+- type: source_file
+  path: developer_resources/runtime_ami_builder/lib/exampleLibraryUsage.ts
+  blob_sha: c2de96fd42641ed31e597f6cc31dfec618967615
+  retrieved: true
+- type: source_file
+  path: developer_resources/runtime_ami_builder/lib/runtimeAmiBuilder.ts
+  blob_sha: ac1c6fbd9ab3c80699c43c2c5107e96bbe4cd7a9
+  retrieved: true

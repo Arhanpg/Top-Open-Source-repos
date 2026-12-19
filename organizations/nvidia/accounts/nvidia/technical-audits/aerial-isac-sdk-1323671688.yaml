@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:25+00:00'
+evidence_fingerprint: 009c698e81195f5eb5a4c24f2c1b1183387c2d31b5f99fc1129e5de114c2857c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aerial-isac-sdk
+  repository_id: 1323671688
+  url: https://github.com/NVIDIA/aerial-isac-sdk
+  description: A GPU-accelerated SDK for integrated sensing and communication (ISAC) in 5G/6G networks
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-28T22:43:06Z'
+  stars: 154
+  readme_url: https://github.com/NVIDIA/aerial-isac-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05d57d7328a7a595d6fb6d43cbdb4839470a493e
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - dapps/isac-dapp-001/CMakeLists.txt
+  - dapps/isac-dapp-001/Dockerfile
+  - dapps/isac-dapp-002/CMakeLists.txt
+  - dapps/isac-dapp-002/Dockerfile
+  source_files_inspected:
+  - src/aerial_isac/pipeline/cli.py
+  - src/aerial_isac/pipeline/neural_mti/cli.py
+  - src/aerial_isac/pipeline/__init__.py
+  - src/aerial_isac/pipeline/association.py
+  repository_tree:
+    status: captured
+    sha: 2e681e436a91f80f79af2ddd808d3190ac1274da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0'
+  why_used: A GPU-accelerated SDK for integrated sensing and communication (ISAC) in 5G/6G networks
+  core_features:
+  - name: detect the SRS signal and form a Least-Squares channel estimate,
+    description: detect the SRS signal and form a Least-Squares channel estimate,
+    evidence:
+    - README.md#Sensing functionality
+  - name: mitigate RF effects (frequency offset and timing drift),
+    description: mitigate RF effects (frequency offset and timing drift),
+    evidence:
+    - README.md#Sensing functionality
+  - name: remove static clutter,
+    description: remove static clutter,
+    evidence:
+    - README.md#Sensing functionality
+  - name: apply windowing to suppress sidelobes,
+    description: apply windowing to suppress sidelobes,
+    evidence:
+    - README.md#Sensing functionality
+  - name: compute the Range-Doppler maps (and, in isac-dapp-001, the power-delay profile).
+    description: compute the Range-Doppler maps (and, in isac-dapp-001, the power-delay profile).
+    evidence:
+    - README.md#Sensing functionality
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - C++
+    - Shell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - array-api-compat
+    - drjit
+    - imageio
+    - ipykernel
+    - ipywidgets
+    - jupyterlab
+    - matplotlib
+    - mitsuba
+    - msgpack
+    - numpy
+    - plotly
+    - pytest
+    - scipy
+    - sionna
+    - sionna-rt
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aerial_isac/pipeline/cli.py,
+    src/aerial_isac/pipeline/neural_mti/cli.py, src/aerial_isac/pipeline/__init__.py, src/aerial_isac/pipeline/association.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aerial-isac-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 05d57d7328a7a595d6fb6d43cbdb4839470a493e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9bbcc579c3365e1fc8981cf0ef6b89b7493a946a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 97c3baf3aef538a8f59d76513e217d5708164de2
+  retrieved: true
+- type: manifest
+  path: dapps/isac-dapp-001/CMakeLists.txt
+  blob_sha: 2cef8be1c4449f068a1783d41c558f75677fb69f
+  retrieved: true
+- type: manifest
+  path: dapps/isac-dapp-001/Dockerfile
+  blob_sha: fabf5cdf989422ca55f44f9138843334f11c9d1a
+  retrieved: true
+- type: manifest
+  path: dapps/isac-dapp-002/CMakeLists.txt
+  blob_sha: fb8ea340f05ed4d37f5e8280a6193db68f17071a
+  retrieved: true
+- type: manifest
+  path: dapps/isac-dapp-002/Dockerfile
+  blob_sha: 3ea6459ff0f6ac5cc984086e2292dc72c0f2841f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3267842
+    HTML: 123242
+    C++: 99983
+    Shell: 32185
+    CMake: 6717
+    Dockerfile: 5568
+- type: Git tree
+  status: captured
+  sha: 2e681e436a91f80f79af2ddd808d3190ac1274da
+  truncated: false
+- type: source_file
+  path: src/aerial_isac/pipeline/cli.py
+  blob_sha: 0499b23b1b622d573a81374a3a02a0846c280896
+  retrieved: true
+- type: source_file
+  path: src/aerial_isac/pipeline/neural_mti/cli.py
+  blob_sha: c61c50658565cbae5c19307ca332cca077e2ccb8
+  retrieved: true
+- type: source_file
+  path: src/aerial_isac/pipeline/__init__.py
+  blob_sha: 24b1baa8034796a35384d9eeb75ea91a705e0dec
+  retrieved: true
+- type: source_file
+  path: src/aerial_isac/pipeline/association.py
+  blob_sha: 3714c35fc7a66a71c978561c9c29bc98c38d7fca
+  retrieved: true

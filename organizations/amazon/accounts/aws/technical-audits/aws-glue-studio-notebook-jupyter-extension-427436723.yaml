@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:04:29+00:00'
+evidence_fingerprint: 6c0c969fecbf9ed7fa1e54ecd1154ec561168ed19522a51cec1805ec6a893a76
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-glue-studio-notebook-jupyter-extension
+  repository_id: 427436723
+  url: https://github.com/aws/aws-glue-studio-notebook-jupyter-extension
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T19:00:38Z'
+  stars: 2
+  readme_url: https://github.com/aws/aws-glue-studio-notebook-jupyter-extension/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5df080f28255337d597f903801fb02a04a1ec84
+  manifest_paths:
+  - package.json
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - src/index.ts
+  - style/index.js
+  - src/events.ts
+  - src/kernels.ts
+  repository_tree:
+    status: captured
+    sha: 057dd10d67db79693ca6a540288aa707d8992bd1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A JupyterLab extension.
+  why_used: A JupyterLab extension.
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - TypeScript
+    - Python
+    - JavaScript
+    - Perl
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fortawesome/fontawesome-free'
+    - '@jupyterlab/application'
+    - '@jupyterlab/builder'
+    - '@jupyterlab/docmanager'
+    - '@jupyterlab/notebook'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - npm-run-all
+    - prettier
+    - rimraf
+    - stylelint
+    - stylelint-config-prettier
+    - stylelint-config-standard
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, style/index.js,
+    src/events.ts, src/kernels.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-glue-studio-notebook-jupyter-extension/blob/main/README.md
+  path: README.md
+  blob_sha: f5df080f28255337d597f903801fb02a04a1ec84
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6acfd2ce6ec28237cd7cd6eec9440caa4f9844b6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e7afa9f21993823c9c58b655b47e07d6ab702b32
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5688336584cdb8b2bf44e83ca58f3803e93c2ae9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 25910
+    TypeScript: 14813
+    Python: 4056
+    JavaScript: 938
+    Perl: 690
+- type: Git tree
+  status: captured
+  sha: 057dd10d67db79693ca6a540288aa707d8992bd1
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 20b7d55060ec306aa17f1a950556a173f3aad663
+  retrieved: true
+- type: source_file
+  path: style/index.js
+  blob_sha: 6a9a4b132858ddbd0732679a976ffdb822698374
+  retrieved: true
+- type: source_file
+  path: src/events.ts
+  blob_sha: 3cc6e9e5ec734b2b66550aa49f83cd3e1c6abd64
+  retrieved: true
+- type: source_file
+  path: src/kernels.ts
+  blob_sha: 9bc9386c1c2537f36b850b1688bc9baed4741e2d
+  retrieved: true

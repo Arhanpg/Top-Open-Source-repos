@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:51:51+00:00'
+evidence_fingerprint: ffc6538e9a534cb8a5dd43feb16e837766e365732b36a65a90f031cb27d8ba5a
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/u-boot
+  repository_id: 10684017
+  url: https://github.com/siemens/u-boot
+  description: U-Boot
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-10T05:54:32Z'
+  stars: 20
+  readme_url: https://github.com/siemens/u-boot/blob/master/README
+  readme_path: README
+  readme_sha: 4be1e8c22a0a5ab20532199864349e37bd4a7e4f
+  manifest_paths:
+  - Makefile
+  - api/Makefile
+  - boot/Makefile
+  - cmd/Makefile
+  - common/Makefile
+  - disk/Makefile
+  source_files_inspected:
+  - common/main.c
+  - drivers/ddr/fsl/main.c
+  - tools/binman/main.py
+  - tools/buildman/main.py
+  repository_tree:
+    status: captured
+    sha: b49e2ae7f28a6990ca498a5c41ea58858f1cc63e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Summary: ========'
+  why_used: U-Boot
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - Assembly
+    - Makefile
+    - Perl
+    - Pawn
+    - ASL
+    - Shell
+    - C++
+    - Yacc
+    - SmPL
+    - Lex
+    - Smarty
+    - Dockerfile
+    - Roff
+    - Batchfile
+    - GDB
+    - Awk
+    - sed
+    - CSS
+    - Tcl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/main.c, drivers/ddr/fsl/main.c,
+    tools/binman/main.py, tools/buildman/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/u-boot/blob/master/README
+  path: README
+  blob_sha: 4be1e8c22a0a5ab20532199864349e37bd4a7e4f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: da32324647befe916629584b22339e965abcffb4
+  retrieved: true
+- type: manifest
+  path: api/Makefile
+  blob_sha: bd2d035fcdbdd09d6f9cb58ce312b8ac49d18f8f
+  retrieved: true
+- type: manifest
+  path: boot/Makefile
+  blob_sha: f4675d6ffd5015e270b23c9ec53c9b98ba2a3a67
+  retrieved: true
+- type: manifest
+  path: cmd/Makefile
+  blob_sha: 91227f1249cbda5f7b383e8865c8cc23f3ad5f44
+  retrieved: true
+- type: manifest
+  path: common/Makefile
+  blob_sha: d871113cbb97654ba980b9ca8dd710b33b598f10
+  retrieved: true
+- type: manifest
+  path: disk/Makefile
+  blob_sha: 45588cf66e4bc645fe0def04291f9ca7592202f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 99591364
+    Python: 3100930
+    Assembly: 761115
+    Makefile: 608194
+    Perl: 409789
+    Pawn: 151676
+    ASL: 148246
+    Shell: 142131
+    C++: 116131
+    Yacc: 27522
+    SmPL: 19159
+    Lex: 15484
+    Smarty: 11422
+    Dockerfile: 11194
+    Roff: 7742
+    Batchfile: 7381
+    GDB: 3642
+    Awk: 2609
+    sed: 1886
+    CSS: 1391
+    Tcl: 963
+- type: Git tree
+  status: captured
+  sha: b49e2ae7f28a6990ca498a5c41ea58858f1cc63e
+  truncated: false
+- type: source_file
+  path: common/main.c
+  blob_sha: b0b6e74f5d3d385df0be498240d9001dfa2c5136
+  retrieved: true
+- type: source_file
+  path: drivers/ddr/fsl/main.c
+  blob_sha: 888dfb7ff33f06628193cfdd71600c53aadfa0df
+  retrieved: true
+- type: source_file
+  path: tools/binman/main.py
+  blob_sha: dc817ddcd42bfc02162b16db88b92e7dcebd9644
+  retrieved: true
+- type: source_file
+  path: tools/buildman/main.py
+  blob_sha: 3cf877e5e6889c3b67aff7eedad68196341d0214
+  retrieved: true

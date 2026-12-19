@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:02+00:00'
+evidence_fingerprint: 10cf6a9c276eaa17e84c9b65928b17bcb1655e87eed34d1599d2de0cb92d2e4c
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/maui
+  repository_id: 262395224
+  url: https://github.com/dotnet/maui
+  description: .NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications
+    spanning mobile, tablet, and desktop.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T14:52:35Z'
+  stars: 23327
+  readme_url: https://github.com/dotnet/maui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3471deed28e81b8ff2c7a77a1e403d3d77137a3a
+  manifest_paths:
+  - src/Core/AndroidNative/build.gradle
+  - src/Core/AndroidNative/maui/build.gradle
+  source_files_inspected:
+  - src/BlazorWebView/samples/BlazorWinFormsApp/AppState.cs
+  - src/BlazorWebView/samples/BlazorWinFormsApp/CustomFilesBlazorWebView.cs
+  - src/BlazorWebView/samples/BlazorWinFormsApp/Form1.cs
+  - src/BlazorWebView/samples/BlazorWinFormsApp/Form1.designer.cs
+  repository_tree:
+    status: captured
+    sha: 561512ea747e5d51d351c8e2f48bb1c51624280b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET Multi-platform App UI (.NET MAUI) is a cross-platform framework for creating mobile and desktop
+    apps with C# and XAML. Using .NET MAUI, you can develop apps that can run on Android, iOS, iPadOS, macOS, and
+    Windows from a single shared codebase.
+  why_used: .NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning
+    mobile, tablet, and desktop.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Java
+    - Python
+    - HTML
+    - CSS
+    - Batchfile
+    - CMake
+    - JavaScript
+    - TypeScript
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/BlazorWebView/samples/BlazorWinFormsApp/AppState.cs,
+    src/BlazorWebView/samples/BlazorWinFormsApp/CustomFilesBlazorWebView.cs, src/BlazorWebView/samples/BlazorWinFormsApp/Form1.cs,
+    src/BlazorWebView/samples/BlazorWinFormsApp/Form1.designer.cs'
+  setup_and_usage:
+  - 'Getting Started: * .NET MAUI Documentation'
+  - 'Getting Started: Create a new app with dotnet new maui -n NewApp or a sample app with dotnet new maui -n NewApp
+    -sc that includes the open-source Syncfusion Toolkit for .NET MAUI with over 30 additional controls, the .NET
+    MAUI Community Toolkit with tons of helpers and views, and MVVM Toolkit.'
+  - 'Getting Started: **Note:** If the maui template is not available, first install the .NET MAUI workload with
+    dotnet workload install maui.'
+  limitations:
+  - '.NET Multi-platform App UI (.NET MAUI): .NET Multi-platform App UI (.NET MAUI) is a cross-platform framework
+    for creating mobile and desktop apps with C# and XAML. Using .NET MAUI, you can develop apps that can run on
+    Android, iOS, iPadOS, macOS, and Windows from a single shared codebase.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/maui/blob/main/README.md
+  path: README.md
+  blob_sha: 3471deed28e81b8ff2c7a77a1e403d3d77137a3a
+  retrieved: true
+- type: manifest
+  path: src/Core/AndroidNative/build.gradle
+  blob_sha: bfb34d3b8106a5b227bd9965ab7e8af1db31f12b
+  retrieved: true
+- type: manifest
+  path: src/Core/AndroidNative/maui/build.gradle
+  blob_sha: e257d3f87ee13a36f3ad57f4a73f738957243c63
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 42892491
+    PowerShell: 675363
+    Shell: 229243
+    Java: 141898
+    Python: 111398
+    HTML: 100322
+    CSS: 27467
+    Batchfile: 25139
+    CMake: 15510
+    JavaScript: 15141
+    TypeScript: 12388
+    Swift: 5119
+- type: Git tree
+  status: captured
+  sha: 561512ea747e5d51d351c8e2f48bb1c51624280b
+  truncated: false
+- type: source_file
+  path: src/BlazorWebView/samples/BlazorWinFormsApp/AppState.cs
+  blob_sha: 96a7958541be0195577334ac5e64a8bf90f725ce
+  retrieved: true
+- type: source_file
+  path: src/BlazorWebView/samples/BlazorWinFormsApp/CustomFilesBlazorWebView.cs
+  blob_sha: d06f9b9ff95d4ab9e16b2db3bbc2c11a0a839f7f
+  retrieved: true
+- type: source_file
+  path: src/BlazorWebView/samples/BlazorWinFormsApp/Form1.cs
+  blob_sha: 3b946337adcb6bc1c7873ba47b13fc2e58c49901
+  retrieved: true
+- type: source_file
+  path: src/BlazorWebView/samples/BlazorWinFormsApp/Form1.designer.cs
+  blob_sha: 357656360687f5b4fda23630bf49a53094b56127
+  retrieved: true

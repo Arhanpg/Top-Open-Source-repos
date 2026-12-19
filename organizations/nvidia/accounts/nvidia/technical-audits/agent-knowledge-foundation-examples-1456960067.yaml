@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:07:25+00:00'
+evidence_fingerprint: e27ae5164819e715a52799776434aea1f5dbcadbb58b89236214737f1a3c1fd0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/agent-knowledge-foundation-examples
+  repository_id: 1456960067
+  url: https://github.com/NVIDIA/agent-knowledge-foundation-examples
+  description: 'Agent Knowledge Foundation examples: supply-chain allocation, market analysis and provider billing
+    integrity, each with an eval kit'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T00:49:59Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA/agent-knowledge-foundation-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 47ff4a7c00a781c633b3322dfb4fce95a4a27359
+  manifest_paths:
+  - examples/market-analysis/utilities/requirements.txt
+  - examples/provider-billing-integrity/utilities/requirements.txt
+  - evals/supply-chain-analytics-stack/gym/resources_servers/analysis_questions/requirements.txt
+  - evals/supply-chain-analytics-stack/gym/resources_servers/supply_decision/requirements.txt
+  source_files_inspected:
+  - evals/supply-chain-analytics-stack/gym/resources_servers/analysis_questions/app.py
+  - evals/supply-chain-analytics-stack/gym/resources_servers/supply_decision/app.py
+  - .agents/skills/accelerated-computing-cudf/evals/files/cudf-apply-udf/code/generate_data.py
+  - .agents/skills/accelerated-computing-cudf/evals/files/cudf-apply-udf/code/udf_pipeline.py
+  repository_tree:
+    status: captured
+    sha: 65da86b798c751fc2226a27d5fcf5a2a059972d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'NVIDIA Agent Knowledge Foundation is a set of open models and accelerated CUDA-X libraries that help
+    enterprise AI agents turn company data into knowledge. With it, agents can retrieve relevant context, give answers
+    grounded in company data, analyze and predict outcomes, and optimize actions. The components are modular: teams
+    can adopt any one on its own or combine them, and none requires replacing an existing data platform, ontology,
+    vector database, or agent framework.'
+  why_used: 'Agent Knowledge Foundation examples: supply-chain allocation, market analysis and provider billing
+    integrity, each with an eval kit'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Standard ML
+    - C
+    - Cuda
+    - Mathematical Programming System
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - kumo-relational-client
+    - nemo-gym
+    - networkx
+    - numpy
+    - pandas
+    - pydantic
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/supply-chain-analytics-stack/gym/resources_servers/analysis_questions/app.py,
+    evals/supply-chain-analytics-stack/gym/resources_servers/supply_decision/app.py, .agents/skills/accelerated-computing-cudf/evals/files/cudf-apply-udf/code/generate_data.py,
+    .agents/skills/accelerated-computing-cudf/evals/files/cudf-apply-udf/code/udf_pipeline.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/agent-knowledge-foundation-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 47ff4a7c00a781c633b3322dfb4fce95a4a27359
+  retrieved: true
+- type: manifest
+  path: examples/market-analysis/utilities/requirements.txt
+  blob_sha: 92a9afb808cef7f035e688e495ca7c9bef069d87
+  retrieved: true
+- type: manifest
+  path: examples/provider-billing-integrity/utilities/requirements.txt
+  blob_sha: 102795339fd4ef5da2461fac735110f7f47f0da6
+  retrieved: true
+- type: manifest
+  path: evals/supply-chain-analytics-stack/gym/resources_servers/analysis_questions/requirements.txt
+  blob_sha: 700540d128ab291851c67d20c1515035089d3810
+  retrieved: true
+- type: manifest
+  path: evals/supply-chain-analytics-stack/gym/resources_servers/supply_decision/requirements.txt
+  blob_sha: 700540d128ab291851c67d20c1515035089d3810
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3145157
+    Standard ML: 83304
+    C: 18262
+    Cuda: 4006
+    Mathematical Programming System: 3224
+    Shell: 2135
+- type: Git tree
+  status: captured
+  sha: 65da86b798c751fc2226a27d5fcf5a2a059972d4
+  truncated: false
+- type: source_file
+  path: evals/supply-chain-analytics-stack/gym/resources_servers/analysis_questions/app.py
+  blob_sha: 49cde4a4f933537c229c0bf57ca23ab732f8bc61
+  retrieved: true
+- type: source_file
+  path: evals/supply-chain-analytics-stack/gym/resources_servers/supply_decision/app.py
+  blob_sha: 667dd10feff682b83b57d8f10a1cf813c58e51ee
+  retrieved: true
+- type: source_file
+  path: .agents/skills/accelerated-computing-cudf/evals/files/cudf-apply-udf/code/generate_data.py
+  blob_sha: 3020bc411f3696927fad9f5f716372d666db43ea
+  retrieved: true
+- type: source_file
+  path: .agents/skills/accelerated-computing-cudf/evals/files/cudf-apply-udf/code/udf_pipeline.py
+  blob_sha: 15bd87f06f27daac67aa759c072f7baf46025fc2
+  retrieved: true

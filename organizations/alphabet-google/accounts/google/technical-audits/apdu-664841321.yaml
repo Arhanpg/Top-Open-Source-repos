@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:00:05+00:00'
+evidence_fingerprint: 5e1794ffeaa23a564b3066278dc1c82cbb3e42ae43375f77e9f05c6d6cecb138
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/apdu
+  repository_id: 664841321
+  url: https://github.com/google/apdu
+  description: A Kotlin APDU parsing/serialization library with extended-length fields
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-14T20:38:42Z'
+  stars: 10
+  readme_url: https://github.com/google/apdu/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2d438c981ad29278400fb5016c696970dcc4555
+  manifest_paths:
+  - build.gradle
+  - apdu/build.gradle
+  source_files_inspected:
+  - apdu/src/main/java/com/google/nfc/apdu/ApduCommand.kt
+  - apdu/src/main/java/com/google/nfc/apdu/ApduResponse.kt
+  - apdu/src/main/java/com/google/nfc/apdu/ByteTools.kt
+  repository_tree:
+    status: captured
+    sha: bef547c14b5843eaba5eff7f8e3baf0a15462a86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: APDU Library ============
+  why_used: A Kotlin APDU parsing/serialization library with extended-length fields
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apdu/src/main/java/com/google/nfc/apdu/ApduCommand.kt,
+    apdu/src/main/java/com/google/nfc/apdu/ApduResponse.kt, apdu/src/main/java/com/google/nfc/apdu/ByteTools.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/apdu/blob/main/README.md
+  path: README.md
+  blob_sha: c2d438c981ad29278400fb5016c696970dcc4555
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: d0c7c9f2ecf1501868bccdbe6a489d50a6ccc00e
+  retrieved: true
+- type: manifest
+  path: apdu/build.gradle
+  blob_sha: ea05e835ddd9e0016b5da0f6c83e1c80a3b32455
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 27500
+- type: Git tree
+  status: captured
+  sha: bef547c14b5843eaba5eff7f8e3baf0a15462a86
+  truncated: false
+- type: source_file
+  path: apdu/src/main/java/com/google/nfc/apdu/ApduCommand.kt
+  blob_sha: a44ac61919ac8bcb2a84582214c2e3aef70d5678
+  retrieved: true
+- type: source_file
+  path: apdu/src/main/java/com/google/nfc/apdu/ApduResponse.kt
+  blob_sha: f091f734f533a7935d2cb7f02465a50c8f471379
+  retrieved: true
+- type: source_file
+  path: apdu/src/main/java/com/google/nfc/apdu/ByteTools.kt
+  blob_sha: 6d272e17fcdcac4fcd002d581655be38a7997739
+  retrieved: true

@@ -1,0 +1,270 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:05:35+00:00'
+evidence_fingerprint: 9006f30ddb0b0bbf5af695f19226188376cfb5dfcf8eac97e17e9af716f62b4e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/kubeapps
+  repository_id: 1050898823
+  url: https://github.com/SAP/kubeapps
+  description: A web-based UI for deploying and managing applications in Kubernetes clusters
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-03T16:58:18Z'
+  stars: 31
+  readme_url: https://github.com/SAP/kubeapps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 63434d03465a99aaa8e73a5593a00f07ab644fd2
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - dashboard/Dockerfile
+  - dashboard/package.json
+  - integration/Dockerfile
+  - integration/Makefile
+  source_files_inspected:
+  - cmd/apprepository-controller/main.go
+  - cmd/asset-syncer/main.go
+  - cmd/kubeapps-apis/main.go
+  - cmd/kubeapps-apis/plugins/fluxv2/packages/v1alpha1/main.go
+  repository_tree:
+    status: captured
+    sha: abe1e9a0cc16cc7dcd9447592235b5a50e548423
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!CAUTION] > The original Kubeapps project was deprecated and archived by its former maintainers on
+    August 25, 2025. This fork is now maintained by SAP SE (see the *Fork* section below) with a focus on essential
+    upkeep: security fixes, compatibility updates, and critical bug resolution. New feature development is not guaranteed.
+    Community contributions are welcome—please submit pull requests for maintenance, documentation improvements,
+    and clearly scoped enhancements.'
+  why_used: A web-based UI for deploying and managing applications in Kubernetes clusters
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Go
+    - Go Template
+    - Shell
+    - Rust
+    - JavaScript
+    - SCSS
+    - Makefile
+    - Dockerfile
+    - CSS
+    - MDX
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/parser'
+    - '@babel/plugin-proposal-private-property-in-object'
+    - '@bufbuild/buf'
+    - '@bufbuild/protobuf'
+    - '@bufbuild/protoc-gen-es'
+    - '@cds/city'
+    - '@cds/core'
+    - '@cds/react'
+    - '@clr/ui'
+    - '@connectrpc/connect'
+    - '@connectrpc/connect-web'
+    - '@connectrpc/protoc-gen-connect-es'
+    - '@craco/craco'
+    - '@formatjs/cli'
+    - '@paciolan/remote-component'
+    - '@redux-devtools/extension'
+    - '@reduxjs/toolkit'
+    - '@tanstack/match-sorter-utils'
+    - '@tanstack/react-table'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/enzyme'
+    - '@types/jest'
+    - '@types/jsonwebtoken'
+    - '@types/lodash'
+    - '@types/qs'
+    - '@types/react'
+    - '@types/react-copy-to-clipboard'
+    - '@types/react-dom'
+    - '@types/react-helmet'
+    - '@types/react-router-dom'
+    - '@types/react-router-hash-link'
+    - '@types/react-transition-group'
+    - '@types/redux-mock-store'
+    - '@types/swagger-ui-react'
+    - '@wojtekmaj/enzyme-adapter-react-17'
+    - ajv
+    - axios
+    - axios-mock-adapter
+    - cross-env
+    - dario.cat/mergo
+    - enzyme
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-prettier
+    - eslint-plugin-redos
+    - fast-json-patch
+    - github.com/AdaLogics/go-fuzz-headers
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/go-ansiterm
+    - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/BurntSushi/toml
+    - github.com/DATA-DOG/go-sqlmock
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/adhocore/gronx
+    - github.com/ahmetb/go-linq/v3
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/bufbuild/connect-go
+    - github.com/bufbuild/connect-grpchealth-go
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/containerd/containerd
+    - github.com/containerd/errdefs
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/dgryski/go-rendezvous
+    - github.com/disintegration/imaging
+    - github.com/distribution/reference
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go-connections
+    - github.com/docker/go-metrics
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/camelcase
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fluxcd/helm-controller/api
+    - github.com/fluxcd/pkg/apis/acl
+    - github.com/fluxcd/pkg/apis/kustomize
+    - github.com/fluxcd/pkg/apis/meta
+    - github.com/fluxcd/pkg/oci
+    - github.com/fluxcd/pkg/version
+    - github.com/fluxcd/source-controller/api
+    - github.com/fsnotify/fsnotify
+    - github.com/fvbommel/sortorder
+    - github.com/go-errors/errors
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/apprepository-controller/main.go,
+    cmd/asset-syncer/main.go, cmd/kubeapps-apis/main.go, cmd/kubeapps-apis/plugins/fluxv2/packages/v1alpha1/main.go'
+  setup_and_usage:
+  - 'Getting started with Kubeapps: Installing Kubeapps is as simple as:'
+  - 'Getting started with Kubeapps: kubectl create namespace kubeapps'
+  - 'Getting started with Kubeapps: helm install kubeapps --namespace kubeapps oci://ghcr.io/sap/kubeapps/kubeapps'
+  - 'Getting started with Kubeapps: See the Getting Started Guide for detailed instructions on how to install and
+    use Kubeapps.'
+  - 'Getting started with Kubeapps: > Kubeapps is deployed using the official Bitnami Kubeapps chart from the separate
+    Bitnami charts repository. Although the Kubeapps repository also defines a chart, this is intended for development
+    purposes only.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/kubeapps/blob/main/README.md
+  path: README.md
+  blob_sha: 63434d03465a99aaa8e73a5593a00f07ab644fd2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: b986bb328b07ae3a6ff7bc9a148b9f5b520b87e1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: b785afb87f4e0a3c289c7cd007f279f3483e6846
+  retrieved: true
+- type: manifest
+  path: dashboard/Dockerfile
+  blob_sha: 77bb36681625ebfcdb52711f1e7c99351a92f4ca
+  retrieved: true
+- type: manifest
+  path: dashboard/package.json
+  blob_sha: c17e297c6efcec76343b1a8acd0f06a91239bcc4
+  retrieved: true
+- type: manifest
+  path: integration/Dockerfile
+  blob_sha: 555e30745c07af5046a4a5794ed2d8fe5d315431
+  retrieved: true
+- type: manifest
+  path: integration/Makefile
+  blob_sha: 7b9e31d07691b5f59ba7e39357f772a6bdbcf6fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2098592
+    Go: 2024345
+    Go Template: 182577
+    Shell: 140161
+    Rust: 83437
+    JavaScript: 58175
+    SCSS: 33922
+    Makefile: 20251
+    Dockerfile: 11151
+    CSS: 2409
+    MDX: 512
+    HTML: 395
+- type: Git tree
+  status: captured
+  sha: abe1e9a0cc16cc7dcd9447592235b5a50e548423
+  truncated: false
+- type: source_file
+  path: cmd/apprepository-controller/main.go
+  blob_sha: 6cd42c14e2981507eef70f600cebd7203e1f8b81
+  retrieved: true
+- type: source_file
+  path: cmd/asset-syncer/main.go
+  blob_sha: 3a6586ab7a277363cc1f297a00b5c6412a568dd2
+  retrieved: true
+- type: source_file
+  path: cmd/kubeapps-apis/main.go
+  blob_sha: 9cf173956b955574f4ee16a45edf3a8c4abbe0b8
+  retrieved: true
+- type: source_file
+  path: cmd/kubeapps-apis/plugins/fluxv2/packages/v1alpha1/main.go
+  blob_sha: 6e73576b0764b77636eaa11117a596eb935d5607
+  retrieved: true

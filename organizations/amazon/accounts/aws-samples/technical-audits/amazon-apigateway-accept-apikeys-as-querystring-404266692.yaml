@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:02:37+00:00'
+evidence_fingerprint: c09e9e9d2b86e256241039b6b2ec2d933ab82ffb6621a46291027d2153e13a36
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-apigateway-accept-apikeys-as-querystring
+  repository_id: 404266692
+  url: https://github.com/aws-samples/amazon-apigateway-accept-apikeys-as-querystring
+  description: 'This repository contains code associated with an AWS a blog which demonstrates how you can accept
+    API keys as a query string parameter in Amazon API Gateway. '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-18T17:29:48Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-apigateway-accept-apikeys-as-querystring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6752ff660ff710a04c334f918da6b18b901a386
+  manifest_paths:
+  - auth_function/requirements.txt
+  - hello_world/requirements.txt
+  - tests/requirements.txt
+  source_files_inspected:
+  - auth_function/app.py
+  - hello_world/app.py
+  repository_tree:
+    status: captured
+    sha: c32eddd61875975fb6c0cea027953d14c1884484
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a sample AWS SAM application which demonstrates how you can accept API Keys
+    in Amazon API Gateway as query string parameters.
+  why_used: This repository contains code associated with an AWS a blog which demonstrates how you can accept API
+    keys as a query string parameter in Amazon API Gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - pytest
+    - pytest-mock
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auth_function/app.py,
+    hello_world/app.py, __init__.py, hello_world/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-apigateway-accept-apikeys-as-querystring/blob/main/README.md
+  path: README.md
+  blob_sha: d6752ff660ff710a04c334f918da6b18b901a386
+  retrieved: true
+- type: manifest
+  path: auth_function/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: hello_world/requirements.txt
+  blob_sha: 663bd1f6a2ae02f29df59fb4963c17934034f731
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: a9dc15caa9cd2da66414fe20a03fe7d51abf615e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13817
+- type: Git tree
+  status: captured
+  sha: c32eddd61875975fb6c0cea027953d14c1884484
+  truncated: false
+- type: source_file
+  path: auth_function/app.py
+  blob_sha: c9c164f7ee7f8f4ba9e46cfcffe66d66699e6f32
+  retrieved: true
+- type: source_file
+  path: hello_world/app.py
+  blob_sha: d64d222a78406ebb4450b8bab9540ea20e8c57f4
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: hello_world/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

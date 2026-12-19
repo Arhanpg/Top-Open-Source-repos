@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:48:21+00:00'
+evidence_fingerprint: 1789378311e005f31392b6bd7e92de8954cab69b333d814f240b0faea529006f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/faithful-summarization-generation
+  repository_id: 609615469
+  url: https://github.com/amazon-science/faithful-summarization-generation
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-27T22:09:26Z'
+  stars: 16
+  readme_url: https://github.com/amazon-science/faithful-summarization-generation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e2795bf0c0531d2c6d0ecd81923bfef672ea4b00
+  manifest_paths: []
+  source_files_inspected:
+  - teacher-student/src/data.py
+  - teacher-student/src/run_summarization.py
+  - teacher-student/src/trainer.py
+  - lookahead/generation.py
+  repository_tree:
+    status: captured
+    sha: a5a2ad37fd8ba58a0d41462a2825412ecf57ec49
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the paper "Faithfulness-Aware Decoding Strategies for Abstractive
+    Summarization."
+  why_used: This repository contains the code for the paper "Faithfulness-Aware Decoding Strategies for Abstractive
+    Summarization."
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: teacher-student/src/data.py,
+    teacher-student/src/run_summarization.py, teacher-student/src/trainer.py, lookahead/generation.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/faithful-summarization-generation/blob/main/README.md
+  path: README.md
+  blob_sha: e2795bf0c0531d2c6d0ecd81923bfef672ea4b00
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 172005
+    Shell: 1097
+- type: Git tree
+  status: captured
+  sha: a5a2ad37fd8ba58a0d41462a2825412ecf57ec49
+  truncated: false
+- type: source_file
+  path: teacher-student/src/data.py
+  blob_sha: 16afee9fc63043f17f5ecea1862f656f92ddb2e3
+  retrieved: true
+- type: source_file
+  path: teacher-student/src/run_summarization.py
+  blob_sha: 816fb7a40d28ce39404bd385b3f2975793952258
+  retrieved: true
+- type: source_file
+  path: teacher-student/src/trainer.py
+  blob_sha: 5682fea0f49cd8d88045dad7b74fdb2a6b6a43ea
+  retrieved: true
+- type: source_file
+  path: lookahead/generation.py
+  blob_sha: c5ddca1c187ae46a90291855cfdf7220161d3dec
+  retrieved: true

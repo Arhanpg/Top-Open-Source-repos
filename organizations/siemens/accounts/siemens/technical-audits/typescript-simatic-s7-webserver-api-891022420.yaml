@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:49:49+00:00'
+evidence_fingerprint: 96d46e1795f176ddc958d3c21fd655c3822f821505c16ebc74746cdb00b79cd8
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/typescript-simatic-s7-webserver-api
+  repository_id: 891022420
+  url: https://github.com/siemens/typescript-simatic-s7-webserver-api
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-24T15:33:04Z'
+  stars: 16
+  readme_url: https://github.com/siemens/typescript-simatic-s7-webserver-api/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 577f6511b668d6b7bb4fe6df128c7365e5b06120
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/alarms.ts
+  - src/api.ts
+  - src/datalogs.ts
+  repository_tree:
+    status: captured
+    sha: 22b94de806626ed99e87eb07a45bf0061d5bb9ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The S71500 Web API Client is a TypeScript library designed to interact with the SIMATIC S7 web server.
+    It provides a set of functions to access various features and data from the server.
+  why_used: The S71500 Web API Client is a TypeScript library designed to interact with the SIMATIC S7 web server.
+    It provides a set of functions to access various features and data from the server.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/moment'
+    - '@types/node'
+    - '@types/pino'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - eslint
+    - eslint-config-semistandard
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    - jest
+    - moment
+    - pino
+    - rimraf
+    - ts-jest
+    - typedoc
+    - typedoc-plugin-markdown
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/alarms.ts,
+    src/api.ts, src/datalogs.ts'
+  setup_and_usage:
+  - 'Usage: To use the S71500 Web API Client, you first need to install the package via npm:'
+  - 'Usage: npm install @siemens/simatic-s7-webserver-api'
+  - 'Usage: **WARNING - DEPENDENCIES**'
+  - 'Usage: Note on ESLint Version Compatibility'
+  - 'Usage: When running npm install, you may encounter warnings related to ESLint and its dependencies. This is
+    due to certain devDependencies, such as eslint-config-semistandard and eslint-config-standard, not fully supporting
+    ESLint 9.0.0 yet. These warnings are expected and will persist until the necessary updates are made for compatibility.'
+  - 'Usage: To ensure stability, this project is currently using ESLint version 8.57.1 and related configurations.
+    Once support for ESLint 9.0.0 is available across all dependencies, the project will be updated accordingly.'
+  - 'Usage: Feel free to follow the progress of updates from these packages to keep track of when ESLint 9.0.0 becomes
+    fully compatible with these configurations.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/typescript-simatic-s7-webserver-api/blob/main/README.md
+  path: README.md
+  blob_sha: 577f6511b668d6b7bb4fe6df128c7365e5b06120
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b66f6e8649ad8357e165f415e8c2b52a7766affc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 190027
+    JavaScript: 1475
+- type: Git tree
+  status: captured
+  sha: 22b94de806626ed99e87eb07a45bf0061d5bb9ec
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: df9307c8e577d429a29162da28e5bafb8c485d00
+  retrieved: true
+- type: source_file
+  path: src/alarms.ts
+  blob_sha: e813372af7ad7ad97af6a9ef89c9e33706a29dd4
+  retrieved: true
+- type: source_file
+  path: src/api.ts
+  blob_sha: c0fa3d4c67eb46468a3ca030de51d19a5e3b0d92
+  retrieved: true
+- type: source_file
+  path: src/datalogs.ts
+  blob_sha: fab6ba5b65fade9b379eace68655fdb0fbdabb01
+  retrieved: true

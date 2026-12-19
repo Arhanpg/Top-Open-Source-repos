@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-18T19:32:53+00:00
+Updated: 2026-12-19T00:14:43+00:00
 
 ## Status counts
 
-- evidence_only: 200
+- evidence_only: 214
 
 ## Repository dossiers
 
@@ -127,6 +127,20 @@ Updated: 2026-12-18T19:32:53+00:00
 | amazon-api-gateway-custom-request-response-204043780 | evidence_only | [amazon-api-gateway-custom-request-response-204043780.md](amazon-api-gateway-custom-request-response-204043780.md) | [amazon-api-gateway-custom-request-response-204043780.yaml](amazon-api-gateway-custom-request-response-204043780.yaml) |
 | amazon-api-gateway-header-based-versioning-395610365 | evidence_only | [amazon-api-gateway-header-based-versioning-395610365.md](amazon-api-gateway-header-based-versioning-395610365.md) | [amazon-api-gateway-header-based-versioning-395610365.yaml](amazon-api-gateway-header-based-versioning-395610365.yaml) |
 | amazon-api-gateway-mutating-webhook-for-k8-188136473 | evidence_only | [amazon-api-gateway-mutating-webhook-for-k8-188136473.md](amazon-api-gateway-mutating-webhook-for-k8-188136473.md) | [amazon-api-gateway-mutating-webhook-for-k8-188136473.yaml](amazon-api-gateway-mutating-webhook-for-k8-188136473.yaml) |
+| amazon-api-gateway-onpremises-integration-381111158 | evidence_only | [amazon-api-gateway-onpremises-integration-381111158.md](amazon-api-gateway-onpremises-integration-381111158.md) | [amazon-api-gateway-onpremises-integration-381111158.yaml](amazon-api-gateway-onpremises-integration-381111158.yaml) |
+| amazon-api-gateway-pinpoint-otp-demo-487789776 | evidence_only | [amazon-api-gateway-pinpoint-otp-demo-487789776.md](amazon-api-gateway-pinpoint-otp-demo-487789776.md) | [amazon-api-gateway-pinpoint-otp-demo-487789776.yaml](amazon-api-gateway-pinpoint-otp-demo-487789776.yaml) |
+| amazon-api-gateway-powered-browser-extension-544926373 | evidence_only | [amazon-api-gateway-powered-browser-extension-544926373.md](amazon-api-gateway-powered-browser-extension-544926373.md) | [amazon-api-gateway-powered-browser-extension-544926373.yaml](amazon-api-gateway-powered-browser-extension-544926373.yaml) |
+| amazon-api-gateway-step-functions-xml-588675674 | evidence_only | [amazon-api-gateway-step-functions-xml-588675674.md](amazon-api-gateway-step-functions-xml-588675674.md) | [amazon-api-gateway-step-functions-xml-588675674.yaml](amazon-api-gateway-step-functions-xml-588675674.yaml) |
+| amazon-api-gateway-url-shortener-232184404 | evidence_only | [amazon-api-gateway-url-shortener-232184404.md](amazon-api-gateway-url-shortener-232184404.md) | [amazon-api-gateway-url-shortener-232184404.yaml](amazon-api-gateway-url-shortener-232184404.yaml) |
+| amazon-api-gateway-websocket-api-and-unity-websocket-client-component-713126993 | evidence_only | [amazon-api-gateway-websocket-api-and-unity-websocket-client-component-713126993.md](amazon-api-gateway-websocket-api-and-unity-websocket-client-component-713126993.md) | [amazon-api-gateway-websocket-api-and-unity-websocket-client-component-713126993.yaml](amazon-api-gateway-websocket-api-and-unity-websocket-client-component-713126993.yaml) |
+| amazon-api-gateway-websocket-feature-toggles-350399671 | evidence_only | [amazon-api-gateway-websocket-feature-toggles-350399671.md](amazon-api-gateway-websocket-feature-toggles-350399671.md) | [amazon-api-gateway-websocket-feature-toggles-350399671.yaml](amazon-api-gateway-websocket-feature-toggles-350399671.yaml) |
+| amazon-apigateway-accept-apikeys-as-querystring-404266692 | evidence_only | [amazon-apigateway-accept-apikeys-as-querystring-404266692.md](amazon-apigateway-accept-apikeys-as-querystring-404266692.md) | [amazon-apigateway-accept-apikeys-as-querystring-404266692.yaml](amazon-apigateway-accept-apikeys-as-querystring-404266692.yaml) |
+| amazon-apigateway-amazon-s3-upload-373649001 | evidence_only | [amazon-apigateway-amazon-s3-upload-373649001.md](amazon-apigateway-amazon-s3-upload-373649001.md) | [amazon-apigateway-amazon-s3-upload-373649001.yaml](amazon-apigateway-amazon-s3-upload-373649001.yaml) |
+| amazon-apigateway-ingress-controller-blog-233908840 | evidence_only | [amazon-apigateway-ingress-controller-blog-233908840.md](amazon-apigateway-ingress-controller-blog-233908840.md) | [amazon-apigateway-ingress-controller-blog-233908840.yaml](amazon-apigateway-ingress-controller-blog-233908840.yaml) |
+| amazon-apigw-account-creation-go-tf-523572409 | evidence_only | [amazon-apigw-account-creation-go-tf-523572409.md](amazon-apigw-account-creation-go-tf-523572409.md) | [amazon-apigw-account-creation-go-tf-523572409.yaml](amazon-apigw-account-creation-go-tf-523572409.yaml) |
+| amazon-appflow-292131056 | evidence_only | [amazon-appflow-292131056.md](amazon-appflow-292131056.md) | [amazon-appflow-292131056.yaml](amazon-appflow-292131056.yaml) |
+| amazon-appflow-custom-jdbc-connector-458378801 | evidence_only | [amazon-appflow-custom-jdbc-connector-458378801.md](amazon-appflow-custom-jdbc-connector-458378801.md) | [amazon-appflow-custom-jdbc-connector-458378801.yaml](amazon-appflow-custom-jdbc-connector-458378801.yaml) |
+| amazon-appflow-petstore-custom-connector-example-730639957 | evidence_only | [amazon-appflow-petstore-custom-connector-example-730639957.md](amazon-appflow-petstore-custom-connector-example-730639957.md) | [amazon-appflow-petstore-custom-connector-example-730639957.yaml](amazon-appflow-petstore-custom-connector-example-730639957.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |

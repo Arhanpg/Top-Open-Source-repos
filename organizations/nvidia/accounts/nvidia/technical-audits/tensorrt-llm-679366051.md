@@ -1,50 +1,66 @@
 # NVIDIA/TensorRT-LLM
 
 - Company: NVIDIA
-- GitHub account: [NVIDIA](https://github.com/NVIDIA)
+- Account: NVIDIA
 - Repository: https://github.com/NVIDIA/TensorRT-LLM
-- Default branch inspected: main
-- Repository ID: 679366051
-- Licence: NOASSERTION at repository level; root LICENSE contains Apache-2.0 material plus explicitly excluded NVIDIA Software License Agreement / AI product terms directories and third-party licences.
-- Audit status: manual_reviewed
-- Confidence: high for selected RPC and licence observations; not exhaustive across the large runtime.
-- Manual review date: 2026-12-18
+- Default branch: main
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-18T23:57:26+00:00
 
 ## Project purpose
 
-TensorRT-LLM is an inference framework for LLMs and visual-generation models, combining specialized GPU kernels, serving/runtime components and a Python API for defining and optimizing model inference.
+TensorRT LLM ===========================
+
+## Why this project is used
+
+TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
 
 ## Core features
 
-- Python and C++ inference runtimes for NVIDIA GPU acceleration.
-- Optimized transformer kernels, quantized inference and model-specific execution paths.
-- Model serving and distributed orchestration components, including executor/RPC, ZeroMQ transport and worker processes.
-- Multimodal payload support and tensor-transfer mechanisms documented in the wire codec, including inline, shared-memory, CUDA IPC and blob-fetch forms.
+No separately supported feature list extracted.
 
-## Technology and architecture
+## Technology stack
 
-- Python, C++, CUDA, CMake and extensive GPU/runtime dependencies.
-- Current README advertises Python 3.12/3.14, CUDA 13.5 and a release-candidate 1.4.0 series; confirm the selected release matrix and supported hardware before installation.
-- The selected RPCServer implementation defaults to tcp://*:5555. When that RPC server is used with the default, it binds all interfaces unless the caller supplies another address.
-- The same implementation accepts an HMAC key, generates a random key if one is not supplied and uses the repository ZeroMQ queue with HMAC protection. The key must be securely shared with the intended client; HMAC is not a substitute for network access controls or key management.
-- The wire codec supports complex tensor/multimodal message structures and several transport/storage representations, so callers should treat RPC peers and inbound payloads as trusted infrastructure unless additional controls are applied.
+- Languages: Python, C++, Cuda, C, Groovy, CMake, Shell, Jinja, Makefile, JavaScript, Standard ML, Linker Script
+- Frameworks/libraries: Unknown / not established
+- Dependency names: PyNvVideoCodec, StrEnum, accelerate, aenum, anyio, apache-tvm-ffi, backoff, backports.zstd, blake3, blobfile, build, cache-dit, claude-agent-sdk, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops, etcd-sdk-python, evaluate, fastapi, filelock, fla-core, flash-attn-4, flashinfer-python, ftfy, graphviz, grpcio, grpcio-health-checking, h5py, jinja2, jsonschema, lazy_loader, librosa, llguidance, matplotlib, mcp, meson, mistral-common, mooncake-transfer-engine-cuda13, mpi4py, mpmath, msgpack, msgspec, nccl4py, ninja, numexpr, numpy, nvidia-cuda-nvrtc, nvidia-cuda-tileiras, nvidia-cudnn-frontend, nvidia-cutlass-dsl, nvidia-matmul-heuristics, nvidia-ml-py, nvidia-nccl-cu13, nvtx, openai, openai-codex, openai-harmony, ordered-set, packaging, pandas, partial_json_parser, patchelf, peft, pillow, plotly, polygraphy, prometheus_client, prometheus_fastapi_instrumentator, protobuf, psutil, pydantic, python-multipart, pyyaml, pyzmq, quack-kernels, rich, safetensors, sentencepiece, setuptools, soundfile, starlette, tiktoken, torch, torch-c-dlpack-ext, torchao, torchvision, transformers, triton, uvicorn, uvloop, xgrammar
+- Build/package tools: CMake configuration, Python project manifest, pip requirements file
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
 
-## Security and licence observations
+## Architecture
 
-- Do not expose a serving/executor RPC listener publicly without verifying the exact bind address, peer authentication, HMAC distribution and network policy for the deployed configuration.
-- The root LICENSE identifies specific generated kernel/library/cubin directories under NVIDIA Software License Agreement and product-specific AI terms, while other code is under Apache-2.0 unless otherwise specified. Third-party components also carry separate notices. The repository should not be described as uniformly Apache-2.0.
-- NVIDIA SECURITY.md directs vulnerability reports to private PSIRT channels.
-- No confirmed vulnerability was established by the selected static review.
+Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py, agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py, agent-flow/agent_flow/workflows/perf_analyze/cli.py
 
-## Evidence
+## Setup and usage
 
-- [README](https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md)
-- [Root licence and excluded directories](https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE)
-- [SECURITY.md](https://github.com/NVIDIA/TensorRT-LLM/blob/main/SECURITY.md)
-- [pyproject.toml](https://github.com/NVIDIA/TensorRT-LLM/blob/main/pyproject.toml)
-- [RPC server](https://github.com/NVIDIA/TensorRT-LLM/blob/main/tensorrt_llm/executor/rpc/rpc_server.py)
-- [ZeroMQ wire codec](https://github.com/NVIDIA/TensorRT-LLM/blob/main/tensorrt_llm/executor/zmq_wire/codec.py)
+- Getting Started: To get started with TensorRT-LLM, visit our documentation:
+- Getting Started: - Supported Hardware, Models, and other Software
+- Getting Started: - Benchmarking Performance
 
-## Review boundary
+## Limitations and caveats
 
-Manual static review of README, licence, package manifest, security policy, RPC listener and wire codec. No GPU inference, engine build, model conversion, RPC connection, endpoint exposure, HMAC client validation, fuzzing, benchmark or penetration test was performed.
+No explicit limitations extracted; this does not mean none exist.
+
+## Evidence and provenance
+
+- README: https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md
+- README SHA: 85ec9e829bc1343cb929ba52655259cdea842fbd
+- Manifests: pyproject.toml, requirements.txt, setup.py, 3rdparty/CMakeLists.txt, agent-flow/pyproject.toml, cpp/CMakeLists.txt
+- Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py, agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py, agent-flow/agent_flow/workflows/perf_analyze/cli.py
+- Git tree state: captured
+- Evidence fingerprint: b163379dc171c8cdea7035301a05bf2644b9af2458e2600d946f23a3b91b175c
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

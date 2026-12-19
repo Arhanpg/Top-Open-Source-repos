@@ -1,12 +1,11 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-18T19:32:50+00:00
+Updated: 2026-12-19T00:14:41+00:00
 
 ## Status counts
 
-- evidence_only: 133
+- evidence_only: 146
 - manual_reviewed: 38
-- unknown: 6
 
 ## Repository dossiers
 
@@ -22,6 +21,13 @@ Updated: 2026-12-18T19:32:50+00:00
 | adlr-131557694 | evidence_only | [adlr-131557694.md](adlr-131557694.md) | [adlr-131557694.yaml](adlr-131557694.yaml) |
 | aerial-cuda-accelerated-ran-1080750691 | manual_reviewed | [aerial-cuda-accelerated-ran-1080750691.md](aerial-cuda-accelerated-ran-1080750691.md) | [aerial-cuda-accelerated-ran-1080750691.yaml](aerial-cuda-accelerated-ran-1080750691.yaml) |
 | aerial-framework-1108809755 | evidence_only | [aerial-framework-1108809755.md](aerial-framework-1108809755.md) | [aerial-framework-1108809755.yaml](aerial-framework-1108809755.yaml) |
+| aerial-isac-sdk-1323671688 | evidence_only | [aerial-isac-sdk-1323671688.md](aerial-isac-sdk-1323671688.md) | [aerial-isac-sdk-1323671688.yaml](aerial-isac-sdk-1323671688.yaml) |
+| aerial-omniverse-digital-twin-1256498050 | evidence_only | [aerial-omniverse-digital-twin-1256498050.md](aerial-omniverse-digital-twin-1256498050.md) | [aerial-omniverse-digital-twin-1256498050.yaml](aerial-omniverse-digital-twin-1256498050.yaml) |
+| aerial-sample-apps-1204255808 | evidence_only | [aerial-sample-apps-1204255808.md](aerial-sample-apps-1204255808.md) | [aerial-sample-apps-1204255808.yaml](aerial-sample-apps-1204255808.yaml) |
+| agent-knowledge-foundation-examples-1456960067 | evidence_only | [agent-knowledge-foundation-examples-1456960067.md](agent-knowledge-foundation-examples-1456960067.md) | [agent-knowledge-foundation-examples-1456960067.yaml](agent-knowledge-foundation-examples-1456960067.yaml) |
+| agent-package-spec-1380523623 | evidence_only | [agent-package-spec-1380523623.md](agent-package-spec-1380523623.md) | [agent-package-spec-1380523623.yaml](agent-package-spec-1380523623.yaml) |
+| agent-policy-fabric-1409483917 | evidence_only | [agent-policy-fabric-1409483917.md](agent-policy-fabric-1409483917.md) | [agent-policy-fabric-1409483917.yaml](agent-policy-fabric-1409483917.yaml) |
+| ai-assisted-annotation-client-167228756 | evidence_only | [ai-assisted-annotation-client-167228756.md](ai-assisted-annotation-client-167228756.md) | [ai-assisted-annotation-client-167228756.yaml](ai-assisted-annotation-client-167228756.yaml) |
 | ai-factory-operations-agent-1266698124 | evidence_only | [ai-factory-operations-agent-1266698124.md](ai-factory-operations-agent-1266698124.md) | [ai-factory-operations-agent-1266698124.yaml](ai-factory-operations-agent-1266698124.yaml) |
 | amgx-105789598 | manual_reviewed | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
 | audio2face-3d-1058223147 | evidence_only | [audio2face-3d-1058223147.md](audio2face-3d-1058223147.md) | [audio2face-3d-1058223147.yaml](audio2face-3d-1058223147.yaml) |
@@ -162,8 +168,8 @@ Updated: 2026-12-18T19:32:50+00:00
 | ska-gpu-multiscale-clean-65234298 | evidence_only | [ska-gpu-multiscale-clean-65234298.md](ska-gpu-multiscale-clean-65234298.md) | [ska-gpu-multiscale-clean-65234298.yaml](ska-gpu-multiscale-clean-65234298.yaml) |
 | ska-gpu-reproject-65234212 | evidence_only | [ska-gpu-reproject-65234212.md](ska-gpu-reproject-65234212.md) | [ska-gpu-reproject-65234212.yaml](ska-gpu-reproject-65234212.yaml) |
 | ska-gpu-stefcal-65234174 | evidence_only | [ska-gpu-stefcal-65234174.md](ska-gpu-stefcal-65234174.md) | [ska-gpu-stefcal-65234174.yaml](ska-gpu-stefcal-65234174.yaml) |
-| skillevaluator-1278676884 | unknown | [skillevaluator-1278676884.md](skillevaluator-1278676884.md) | [skillevaluator-1278676884.yaml](skillevaluator-1278676884.yaml) |
-| skillspector-1187630119 | unknown | [skillspector-1187630119.md](skillspector-1187630119.md) | [skillspector-1187630119.yaml](skillspector-1187630119.yaml) |
+| skillevaluator-1278676884 | evidence_only | [skillevaluator-1278676884.md](skillevaluator-1278676884.md) | [skillevaluator-1278676884.yaml](skillevaluator-1278676884.yaml) |
+| skillspector-1187630119 | evidence_only | [skillspector-1187630119.md](skillspector-1187630119.md) | [skillspector-1187630119.yaml](skillspector-1187630119.yaml) |
 | sol-execbench-1173029243 | manual_reviewed | [sol-execbench-1173029243.md](sol-execbench-1173029243.md) | [sol-execbench-1173029243.yaml](sol-execbench-1173029243.yaml) |
 | spatial-iq-1277059539 | evidence_only | [spatial-iq-1277059539.md](spatial-iq-1277059539.md) | [spatial-iq-1277059539.yaml](spatial-iq-1277059539.yaml) |
 | stable-diffusion-webui-tensorrt-702791636 | manual_reviewed | [stable-diffusion-webui-tensorrt-702791636.md](stable-diffusion-webui-tensorrt-702791636.md) | [stable-diffusion-webui-tensorrt-702791636.yaml](stable-diffusion-webui-tensorrt-702791636.yaml) |
@@ -171,16 +177,16 @@ Updated: 2026-12-18T19:32:50+00:00
 | streamlift-1135263787 | evidence_only | [streamlift-1135263787.md](streamlift-1135263787.md) | [streamlift-1135263787.yaml](streamlift-1135263787.yaml) |
 | symnmf-factors-1311287704 | evidence_only | [symnmf-factors-1311287704.md](symnmf-factors-1311287704.md) | [symnmf-factors-1311287704.yaml](symnmf-factors-1311287704.yaml) |
 | tamingaistoragesystems-1382983958 | evidence_only | [tamingaistoragesystems-1382983958.md](tamingaistoragesystems-1382983958.md) | [tamingaistoragesystems-1382983958.yaml](tamingaistoragesystems-1382983958.yaml) |
-| tensorrt-184657328 | unknown | [tensorrt-184657328.md](tensorrt-184657328.md) | [tensorrt-184657328.yaml](tensorrt-184657328.yaml) |
-| tensorrt-edge-llm-1068647533 | unknown | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
+| tensorrt-184657328 | evidence_only | [tensorrt-184657328.md](tensorrt-184657328.md) | [tensorrt-184657328.yaml](tensorrt-184657328.yaml) |
+| tensorrt-edge-llm-1068647533 | evidence_only | [tensorrt-edge-llm-1068647533.md](tensorrt-edge-llm-1068647533.md) | [tensorrt-edge-llm-1068647533.yaml](tensorrt-edge-llm-1068647533.yaml) |
 | tensorrt-incubator-836372209 | evidence_only | [tensorrt-incubator-836372209.md](tensorrt-incubator-836372209.md) | [tensorrt-incubator-836372209.yaml](tensorrt-incubator-836372209.yaml) |
-| tensorrt-llm-679366051 | unknown | [tensorrt-llm-679366051.md](tensorrt-llm-679366051.md) | [tensorrt-llm-679366051.yaml](tensorrt-llm-679366051.yaml) |
+| tensorrt-llm-679366051 | evidence_only | [tensorrt-llm-679366051.md](tensorrt-llm-679366051.md) | [tensorrt-llm-679366051.yaml](tensorrt-llm-679366051.yaml) |
 | tensorrt-model-connect-1216320259 | manual_reviewed | [tensorrt-model-connect-1216320259.md](tensorrt-model-connect-1216320259.md) | [tensorrt-model-connect-1216320259.yaml](tensorrt-model-connect-1216320259.yaml) |
 | tensorrt-rtx-997005405 | evidence_only | [tensorrt-rtx-997005405.md](tensorrt-rtx-997005405.md) | [tensorrt-rtx-997005405.yaml](tensorrt-rtx-997005405.yaml) |
 | tensorrt-rtx-ep-abi-1197045311 | evidence_only | [tensorrt-rtx-ep-abi-1197045311.md](tensorrt-rtx-ep-abi-1197045311.md) | [tensorrt-rtx-ep-abi-1197045311.yaml](tensorrt-rtx-ep-abi-1197045311.yaml) |
 | tilegym-1095536676 | manual_reviewed | [tilegym-1095536676.md](tilegym-1095536676.md) | [tilegym-1095536676.yaml](tilegym-1095536676.yaml) |
 | torchfort-673490352 | evidence_only | [torchfort-673490352.md](torchfort-673490352.md) | [torchfort-673490352.yaml](torchfort-673490352.yaml) |
-| transformerengine-539057023 | unknown | [transformerengine-539057023.md](transformerengine-539057023.md) | [transformerengine-539057023.yaml](transformerengine-539057023.yaml) |
+| transformerengine-539057023 | evidence_only | [transformerengine-539057023.md](transformerengine-539057023.md) | [transformerengine-539057023.yaml](transformerengine-539057023.yaml) |
 | trustworthy-ai-873273446 | evidence_only | [trustworthy-ai-873273446.md](trustworthy-ai-873273446.md) | [trustworthy-ai-873273446.yaml](trustworthy-ai-873273446.yaml) |
 | unsupervisedlandmarklearning-233710742 | evidence_only | [unsupervisedlandmarklearning-233710742.md](unsupervisedlandmarklearning-233710742.md) | [unsupervisedlandmarklearning-233710742.yaml](unsupervisedlandmarklearning-233710742.yaml) |
 | variantworks-223247686 | evidence_only | [variantworks-223247686.md](variantworks-223247686.md) | [variantworks-223247686.yaml](variantworks-223247686.yaml) |

@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:05:25+00:00'
+evidence_fingerprint: c14bc415e52d8a69f3c06ad846929b9d6f74fedcc8a57f8cc00e9186fee9f127
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aerial-sample-apps
+  repository_id: 1204255808
+  url: https://github.com/NVIDIA/aerial-sample-apps
+  description: A collection of sample applications using the NVIDIA AI Aerial platform. Includes dApps (distributed
+    applications using the E3 interface), utilities, and reference implementations for building AI-powered RAN.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T14:01:00Z'
+  stars: 33
+  readme_url: https://github.com/NVIDIA/aerial-sample-apps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 918d414f5d6a7e211f8b3d5fd147525fdb2fe8f9
+  manifest_paths:
+  - asim-mc/CMakeLists.txt
+  - asim-ran/CMakeLists.txt
+  - asim-ran/pyproject.toml
+  - dapps/CMakeLists.txt
+  - asim-ran/container/Dockerfile
+  - asim-ran/src_ran_ctrl/CMakeLists.txt
+  source_files_inspected:
+  - asim-ran/main.py
+  - asim-mc/src/aerial_mutual_coupling.cpp
+  - asim-mc/src/array_wire.cpp
+  - asim-mc/src/array_wire.h
+  repository_tree:
+    status: captured
+    sha: 235393a200d6b569a7f057631ea52123a773962e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of example applications and reference implementations for the NVIDIA AI Aerial platform.
+  why_used: A collection of sample applications using the NVIDIA AI Aerial platform. Includes dApps (distributed
+    applications using the E3 interface), utilities, and reference implementations for building AI-powered RAN.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - Shell
+    - PowerShell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - pyarrow
+    - pyyaml
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: asim-ran/main.py,
+    asim-mc/src/aerial_mutual_coupling.cpp, asim-mc/src/array_wire.cpp, asim-mc/src/array_wire.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Please do not report security vulnerabilities through GitHub. Use the contact points in'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aerial-sample-apps/blob/main/README.md
+  path: README.md
+  blob_sha: 918d414f5d6a7e211f8b3d5fd147525fdb2fe8f9
+  retrieved: true
+- type: manifest
+  path: asim-mc/CMakeLists.txt
+  blob_sha: 3f69e535ee1605984342b2092733375ff78918da
+  retrieved: true
+- type: manifest
+  path: asim-ran/CMakeLists.txt
+  blob_sha: 7cbcb3f516308e92258369ee111c54daeb300529
+  retrieved: true
+- type: manifest
+  path: asim-ran/pyproject.toml
+  blob_sha: d3436e2c4c6ae4ddfd2d330990f169b127ef20cc
+  retrieved: true
+- type: manifest
+  path: dapps/CMakeLists.txt
+  blob_sha: fd3057c422a94a685c97af41a388b6974af89796
+  retrieved: true
+- type: manifest
+  path: asim-ran/container/Dockerfile
+  blob_sha: 267bcc3505d5df9a2435aa417696183d692e3bdc
+  retrieved: true
+- type: manifest
+  path: asim-ran/src_ran_ctrl/CMakeLists.txt
+  blob_sha: e00b27331da1187a2b731c751c94205b7b66a2dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1152249
+    Python: 693946
+    Cuda: 562109
+    Shell: 84317
+    PowerShell: 57004
+    CMake: 28856
+    Dockerfile: 13392
+- type: Git tree
+  status: captured
+  sha: 235393a200d6b569a7f057631ea52123a773962e
+  truncated: false
+- type: source_file
+  path: asim-ran/main.py
+  blob_sha: 5116f5de0bbf13d9bf6ac838f63f920446b9c42c
+  retrieved: true
+- type: source_file
+  path: asim-mc/src/aerial_mutual_coupling.cpp
+  blob_sha: 8b69799bcd10244981b9137a4a35bb0a7d2add47
+  retrieved: true
+- type: source_file
+  path: asim-mc/src/array_wire.cpp
+  blob_sha: a2871ae60e06c03517ad7a8e2f6c1c496012466b
+  retrieved: true
+- type: source_file
+  path: asim-mc/src/array_wire.h
+  blob_sha: b906de948d0fc8c5e248a53c16f69adedfae9dcf
+  retrieved: true

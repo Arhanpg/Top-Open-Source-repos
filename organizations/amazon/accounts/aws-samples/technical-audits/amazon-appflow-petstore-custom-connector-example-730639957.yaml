@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:14:37+00:00'
+evidence_fingerprint: 3782120da49d28f7d2235802e50f9aa80fe15f1938f72a3c85c4accede126752
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-appflow-petstore-custom-connector-example
+  repository_id: 730639957
+  url: https://github.com/aws-samples/amazon-appflow-petstore-custom-connector-example
+  description: Amazon AppFlow custom connector example in Python. The source connector reads from an example PetStore
+    API.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-21T07:06:13Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-appflow-petstore-custom-connector-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46c8ddfecd156bd962158012b5fbd07cb7f48ba2
+  manifest_paths:
+  - consumer-l1/package.json
+  - consumer-l2/package.json
+  - provider/package.json
+  - provider/lambdas/connector/requirements.txt
+  source_files_inspected:
+  - consumer-l2/lib/petstore/index.ts
+  - consumer-l1/lib/petstore-connector-consumer-stack.ts
+  - consumer-l2/lib/pestore-connector-consumer-stack.ts
+  - consumer-l2/lib/petstore/profile.ts
+  repository_tree:
+    status: captured
+    sha: bfd826353d7df28dec5fce511efe3c2da5832110
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a sample presenting how to use Amazon AppFlow Custom Connector SDK for Python
+    with AWS CDK in order to implement, build and deploy an Amazon AppFlow custom connector using the *Infrastructure-as-Code*
+    paradigm for repeatibility and immutability.
+  why_used: Amazon AppFlow custom connector example in Python. The source connector reads from an example PetStore
+    API.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@cdklabs/cdk-appflow'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - custom-connector-sdk
+    - eslint
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    - jest
+    - requests
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: consumer-l2/lib/petstore/index.ts,
+    consumer-l1/lib/petstore-connector-consumer-stack.ts, consumer-l2/lib/pestore-connector-consumer-stack.ts, consumer-l2/lib/petstore/profile.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-appflow-petstore-custom-connector-example/blob/main/README.md
+  path: README.md
+  blob_sha: 46c8ddfecd156bd962158012b5fbd07cb7f48ba2
+  retrieved: true
+- type: manifest
+  path: consumer-l1/package.json
+  blob_sha: 2d151f87e4d75675bd477885b1cdab8d3fd5f408
+  retrieved: true
+- type: manifest
+  path: consumer-l2/package.json
+  blob_sha: 1f1ed4928025a135a849b93b251fe766ff2d64d3
+  retrieved: true
+- type: manifest
+  path: provider/package.json
+  blob_sha: 57dce3a55fea2023fceadd0e27df4ca8f452ca6f
+  retrieved: true
+- type: manifest
+  path: provider/lambdas/connector/requirements.txt
+  blob_sha: 4498f6347daa69134e68798af8de5235c6865e6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11240
+    Python: 8401
+    JavaScript: 1608
+- type: Git tree
+  status: captured
+  sha: bfd826353d7df28dec5fce511efe3c2da5832110
+  truncated: false
+- type: source_file
+  path: consumer-l2/lib/petstore/index.ts
+  blob_sha: 76a24de90ccec04aee800486844e07d3b712b3c0
+  retrieved: true
+- type: source_file
+  path: consumer-l1/lib/petstore-connector-consumer-stack.ts
+  blob_sha: 180926b316dd6cf18718db127339599ef3934417
+  retrieved: true
+- type: source_file
+  path: consumer-l2/lib/pestore-connector-consumer-stack.ts
+  blob_sha: 7a9d2c5c82b6a0b2734e2e2c801c866ca6a36e0b
+  retrieved: true
+- type: source_file
+  path: consumer-l2/lib/petstore/profile.ts
+  blob_sha: 77f862942afaeb199acbe2a0187e692d543a3bf1
+  retrieved: true

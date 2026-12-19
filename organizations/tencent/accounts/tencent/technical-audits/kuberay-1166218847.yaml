@@ -1,0 +1,262 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:13:58+00:00'
+evidence_fingerprint: e071f0c46746f73af332b6072eb767e4483acecd5b60cca8eadb1e87eac60f7c
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/kuberay
+  repository_id: 1166218847
+  url: https://github.com/Tencent/kuberay
+  description: A toolkit to run Ray applications on Kubernetes
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-02-24T05:42:34Z'
+  stars: 2
+  readme_url: https://github.com/Tencent/kuberay/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c7f8bfa269be73a00606712a8761f877676529e6
+  manifest_paths:
+  - go.mod
+  - apiserver/Dockerfile
+  - apiserver/Makefile
+  - apiserversdk/Makefile
+  - dashboard/Dockerfile
+  - dashboard/package.json
+  source_files_inspected:
+  - apiserver/cmd/main.go
+  - experimental/cmd/main.go
+  - historyserver/cmd/collector/main.go
+  - historyserver/cmd/historyserver/main.go
+  repository_tree:
+    status: captured
+    sha: 75212992aaa5aaeb50f936c089bc2954e5c8cec6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'KubeRay is a powerful, open-source Kubernetes operator that simplifies the deployment and management
+    of Ray applications on Kubernetes. It offers several key components:'
+  why_used: A toolkit to run Ray applications on Kubernetes
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - TypeScript
+    - Makefile
+    - Shell
+    - Mustache
+    - Dockerfile
+    - Go Template
+    - Awk
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@eslint/js'
+    - '@kubernetes/client-node'
+    - '@mui/icons-material'
+    - '@mui/joy'
+    - '@mui/material'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - autoprefixer
+    - dayjs
+    - eslint
+    - eslint-config-next
+    - github.com/Azure/go-ansiterm
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/semver/v3
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/davecgh/go-spew
+    - github.com/dustinkirkland/golang-petname
+    - github.com/elazarl/go-bindata-assetfs
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/camelcase
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-logr/zerologr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonname
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/gogo/protobuf
+    - github.com/golang/mock
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/gregjones/httpcache
+    - github.com/grpc-ecosystem/go-grpc-middleware
+    - github.com/grpc-ecosystem/go-grpc-prometheus
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/golang-lru/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/liggitt/tabwriter
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/go-wordwrap
+    - github.com/moby/spdystream
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/mxk/go-flowrate
+    - github.com/novln/docker-parser
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/peterbourgon/diskv
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/ray-project/kuberay/ray-operator
+    - github.com/robfig/cron/v3
+    - github.com/rs/cors
+    - github.com/rs/zerolog
+    - github.com/russross/blackfriday/v2
+    - github.com/smallnest/chanx
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - next
+    - postcss
+    - prettier
+    - react
+    - react-dom
+    - swr
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apiserver/cmd/main.go,
+    experimental/cmd/main.go, historyserver/cmd/collector/main.go, historyserver/cmd/historyserver/main.go'
+  setup_and_usage:
+  - 'Quick Start: * RayCluster Quickstart'
+  - 'Quick Start: * RayService Quickstart'
+  limitations:
+  - 'Security: If you discover a potential security issue in this project, or think you may'
+  - 'Security: have discovered a security issue, we ask that you notify KubeRay Security via our'
+  - 'Security: Please do **not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/kuberay/blob/master/README.md
+  path: README.md
+  blob_sha: c7f8bfa269be73a00606712a8761f877676529e6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ce5e233a9903e640f09633433fee4aed90ba2dae
+  retrieved: true
+- type: manifest
+  path: apiserver/Dockerfile
+  blob_sha: bcd2e1a50da3dad47131556234c6c6d5fd2e5808
+  retrieved: true
+- type: manifest
+  path: apiserver/Makefile
+  blob_sha: f63eff2e41f8c3bd04ad51fed9885c865a88a6bd
+  retrieved: true
+- type: manifest
+  path: apiserversdk/Makefile
+  blob_sha: b5ecc719c20643cd0c632ba7b121c1be4e9784fd
+  retrieved: true
+- type: manifest
+  path: dashboard/Dockerfile
+  blob_sha: ae4bd3a4022088c82cf19a33ebf09960ea860950
+  retrieved: true
+- type: manifest
+  path: dashboard/package.json
+  blob_sha: f0de346ea7cc15326f5c3c1ae7a886d59122758f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3539073
+    Python: 305135
+    TypeScript: 128671
+    Makefile: 40120
+    Shell: 18170
+    Mustache: 9518
+    Dockerfile: 7317
+    Go Template: 1882
+    Awk: 1479
+    JavaScript: 915
+    CSS: 90
+- type: Git tree
+  status: captured
+  sha: 75212992aaa5aaeb50f936c089bc2954e5c8cec6
+  truncated: false
+- type: source_file
+  path: apiserver/cmd/main.go
+  blob_sha: 91597fb808cd51d9cb4d8ad5efc5ed2b9ab1a742
+  retrieved: true
+- type: source_file
+  path: experimental/cmd/main.go
+  blob_sha: 4d5c237f9c43b06addd4034331f6d583fc568318
+  retrieved: true
+- type: source_file
+  path: historyserver/cmd/collector/main.go
+  blob_sha: a4c3c65bb5941f13c2ac11eee306777eb43d3769
+  retrieved: true
+- type: source_file
+  path: historyserver/cmd/historyserver/main.go
+  blob_sha: 541a02115d281d090fb3bddf14a1464edcbebea5
+  retrieved: true

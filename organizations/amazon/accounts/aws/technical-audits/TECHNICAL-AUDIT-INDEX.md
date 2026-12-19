@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-18T19:32:56+00:00
+Updated: 2026-12-19T00:14:49+00:00
 
 ## Status counts
 
-- evidence_only: 178
+- evidence_only: 192
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -192,6 +192,20 @@ Updated: 2026-12-18T19:32:56+00:00
 | aws-encryption-sdk-javascript-142222854 | evidence_only | [aws-encryption-sdk-javascript-142222854.md](aws-encryption-sdk-javascript-142222854.md) | [aws-encryption-sdk-javascript-142222854.yaml](aws-encryption-sdk-javascript-142222854.yaml) |
 | aws-encryption-sdk-python-79851305 | evidence_only | [aws-encryption-sdk-python-79851305.md](aws-encryption-sdk-python-79851305.md) | [aws-encryption-sdk-python-79851305.yaml](aws-encryption-sdk-python-79851305.yaml) |
 | aws-extensions-for-dotnet-cli-110167859 | evidence_only | [aws-extensions-for-dotnet-cli-110167859.md](aws-extensions-for-dotnet-cli-110167859.md) | [aws-extensions-for-dotnet-cli-110167859.yaml](aws-extensions-for-dotnet-cli-110167859.yaml) |
+| aws-for-fluent-bit-216632843 | evidence_only | [aws-for-fluent-bit-216632843.md](aws-for-fluent-bit-216632843.md) | [aws-for-fluent-bit-216632843.yaml](aws-for-fluent-bit-216632843.yaml) |
+| aws-fpga-72888735 | evidence_only | [aws-fpga-72888735.md](aws-fpga-72888735.md) | [aws-fpga-72888735.yaml](aws-fpga-72888735.yaml) |
+| aws-fpga-f1-u200-479151519 | evidence_only | [aws-fpga-f1-u200-479151519.md](aws-fpga-f1-u200-479151519.md) | [aws-fpga-f1-u200-479151519.yaml](aws-fpga-f1-u200-479151519.yaml) |
+| aws-fpga-resources-948633308 | evidence_only | [aws-fpga-resources-948633308.md](aws-fpga-resources-948633308.md) | [aws-fpga-resources-948633308.yaml](aws-fpga-resources-948633308.yaml) |
+| aws-gamekit-404920973 | evidence_only | [aws-gamekit-404920973.md](aws-gamekit-404920973.md) | [aws-gamekit-404920973.yaml](aws-gamekit-404920973.yaml) |
+| aws-gamekit-unity-523138303 | evidence_only | [aws-gamekit-unity-523138303.md](aws-gamekit-unity-523138303.md) | [aws-gamekit-unity-523138303.yaml](aws-gamekit-unity-523138303.yaml) |
+| aws-gamekit-unreal-404920283 | evidence_only | [aws-gamekit-unreal-404920283.md](aws-gamekit-unreal-404920283.md) | [aws-gamekit-unreal-404920283.yaml](aws-gamekit-unreal-404920283.yaml) |
+| aws-glue-databrew-jupyter-extension-307541336 | evidence_only | [aws-glue-databrew-jupyter-extension-307541336.md](aws-glue-databrew-jupyter-extension-307541336.md) | [aws-glue-databrew-jupyter-extension-307541336.yaml](aws-glue-databrew-jupyter-extension-307541336.yaml) |
+| aws-glue-studio-notebook-jupyter-extension-427436723 | evidence_only | [aws-glue-studio-notebook-jupyter-extension-427436723.md](aws-glue-studio-notebook-jupyter-extension-427436723.md) | [aws-glue-studio-notebook-jupyter-extension-427436723.yaml](aws-glue-studio-notebook-jupyter-extension-427436723.yaml) |
+| aws-graviton-getting-started-236841928 | evidence_only | [aws-graviton-getting-started-236841928.md](aws-graviton-getting-started-236841928.md) | [aws-graviton-getting-started-236841928.yaml](aws-graviton-getting-started-236841928.yaml) |
+| aws-greengrass-core-sdk-c-133737218 | evidence_only | [aws-greengrass-core-sdk-c-133737218.md](aws-greengrass-core-sdk-c-133737218.md) | [aws-greengrass-core-sdk-c-133737218.yaml](aws-greengrass-core-sdk-c-133737218.yaml) |
+| aws-greengrass-core-sdk-java-192816480 | evidence_only | [aws-greengrass-core-sdk-java-192816480.md](aws-greengrass-core-sdk-java-192816480.md) | [aws-greengrass-core-sdk-java-192816480.yaml](aws-greengrass-core-sdk-java-192816480.yaml) |
+| aws-greengrass-core-sdk-js-191425391 | evidence_only | [aws-greengrass-core-sdk-js-191425391.md](aws-greengrass-core-sdk-js-191425391.md) | [aws-greengrass-core-sdk-js-191425391.yaml](aws-greengrass-core-sdk-js-191425391.yaml) |
+| aws-greengrass-core-sdk-python-97050658 | evidence_only | [aws-greengrass-core-sdk-python-97050658.md](aws-greengrass-core-sdk-python-97050658.md) | [aws-greengrass-core-sdk-python-97050658.yaml](aws-greengrass-core-sdk-python-97050658.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

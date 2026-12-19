@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:55:50+00:00'
+evidence_fingerprint: e47d26970259be93256164b644282c78d2f5e31eeed66804bbed8d7683fbac95
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/vanilc
+  repository_id: 31022681
+  url: https://github.com/siemens/vanilc
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2015-03-03T11:27:41Z'
+  stars: 2
+  readme_url: https://github.com/siemens/vanilc/blob/master/readme.txt
+  readme_path: readme.txt
+  readme_sha: 70a0dbf5637de96f7183cfa2e22e74ff1579dd0b
+  manifest_paths:
+  - CMakeLists.txt
+  - 3rdParty/opencv/CMakeLists.txt
+  - 3rdParty/opencv/apps/CMakeLists.txt
+  - 3rdParty/opencv/data/CMakeLists.txt
+  - 3rdParty/opencv/doc/CMakeLists.txt
+  - 3rdParty/opencv/include/CMakeLists.txt
+  source_files_inspected:
+  - 3rdParty/opencv/modules/dynamicuda/src/main.cpp
+  - 3rdParty/opencv/modules/core/include/opencv2/core/affine.hpp
+  - 3rdParty/opencv/modules/core/include/opencv2/core/core_c.h
+  - 3rdParty/opencv/modules/core/include/opencv2/core/cuda_devptrs.hpp
+  repository_tree:
+    status: captured
+    sha: 2fe1f898336c34caa61c701e213077201fb7b3a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'License ------- Copyright (c) 2015 Siemens AG, Author: Andreas Weinlich'
+  why_used: 'License ------- Copyright (c) 2015 Siemens AG, Author: Andreas Weinlich'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Objective-C++
+    - Cuda
+    - Python
+    - Objective-C
+    - Shell
+    - ApacheConf
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3rdParty/opencv/modules/dynamicuda/src/main.cpp,
+    3rdParty/opencv/modules/core/include/opencv2/core/affine.hpp, 3rdParty/opencv/modules/core/include/opencv2/core/core_c.h,
+    3rdParty/opencv/modules/core/include/opencv2/core/cuda_devptrs.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/vanilc/blob/master/readme.txt
+  path: readme.txt
+  blob_sha: 70a0dbf5637de96f7183cfa2e22e74ff1579dd0b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 105022a617c191e19653dc2704761185820fe1e8
+  retrieved: true
+- type: manifest
+  path: 3rdParty/opencv/CMakeLists.txt
+  blob_sha: b610ecf971b14d863cfc73e61b948c3ad2ad9e55
+  retrieved: true
+- type: manifest
+  path: 3rdParty/opencv/apps/CMakeLists.txt
+  blob_sha: 347dbac7f53a95a0c6576960dfcf222d102f7902
+  retrieved: true
+- type: manifest
+  path: 3rdParty/opencv/data/CMakeLists.txt
+  blob_sha: 998e78520cc1c7d1b3781096bd40a42009da096a
+  retrieved: true
+- type: manifest
+  path: 3rdParty/opencv/doc/CMakeLists.txt
+  blob_sha: 3557a2bd2c9851457c7a5c3b05cd5633125451bc
+  retrieved: true
+- type: manifest
+  path: 3rdParty/opencv/include/CMakeLists.txt
+  blob_sha: b4e48e6fa7f0134e206ff31384517251e9efef85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 23553341
+    C: 257926
+    Objective-C++: 154566
+    Cuda: 17037
+    Python: 15079
+    Objective-C: 5343
+    Shell: 4336
+    ApacheConf: 1989
+- type: Git tree
+  status: captured
+  sha: 2fe1f898336c34caa61c701e213077201fb7b3a5
+  truncated: false
+- type: source_file
+  path: 3rdParty/opencv/modules/dynamicuda/src/main.cpp
+  blob_sha: 0c74ecb34a217048d82944629940192097d47696
+  retrieved: true
+- type: source_file
+  path: 3rdParty/opencv/modules/core/include/opencv2/core/affine.hpp
+  blob_sha: 827d044b8718cd9814bbd8494cd1e215be6d8ace
+  retrieved: true
+- type: source_file
+  path: 3rdParty/opencv/modules/core/include/opencv2/core/core_c.h
+  blob_sha: 38abfc409bd3e210dc6a02691fc1ce3c7e3bfb45
+  retrieved: true
+- type: source_file
+  path: 3rdParty/opencv/modules/core/include/opencv2/core/cuda_devptrs.hpp
+  blob_sha: 15340455e24f1efdbba6fcba5e9c626520fea7df
+  retrieved: true

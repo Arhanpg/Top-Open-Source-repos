@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-18T19:32:57+00:00
+Updated: 2026-12-19T00:14:39+00:00
 
 ## Status counts
 
-- evidence_only: 200
+- evidence_only: 213
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -213,6 +213,19 @@ Updated: 2026-12-18T19:32:57+00:00
 | tslib-5982350 | evidence_only | [tslib-5982350.md](tslib-5982350.md) | [tslib-5982350.yaml](tslib-5982350.yaml) |
 | tstomp-4625971 | evidence_only | [tstomp-4625971.md](tstomp-4625971.md) | [tstomp-4625971.yaml](tstomp-4625971.yaml) |
 | turtlefinder-691054487 | evidence_only | [turtlefinder-691054487.md](turtlefinder-691054487.md) | [turtlefinder-691054487.yaml](turtlefinder-691054487.yaml) |
+| typescript-simatic-s7-webserver-api-891022420 | evidence_only | [typescript-simatic-s7-webserver-api-891022420.md](typescript-simatic-s7-webserver-api-891022420.md) | [typescript-simatic-s7-webserver-api-891022420.yaml](typescript-simatic-s7-webserver-api-891022420.yaml) |
+| u-boot-10684017 | evidence_only | [u-boot-10684017.md](u-boot-10684017.md) | [u-boot-10684017.yaml](u-boot-10684017.yaml) |
+| uaa-119992156 | evidence_only | [uaa-119992156.md](uaa-119992156.md) | [uaa-119992156.yaml](uaa-119992156.yaml) |
 | ubuntu22-cis-656668399 | evidence_only | [ubuntu22-cis-656668399.md](ubuntu22-cis-656668399.md) | [ubuntu22-cis-656668399.yaml](ubuntu22-cis-656668399.yaml) |
 | ubuntu24-cis-1113118825 | evidence_only | [ubuntu24-cis-1113118825.md](ubuntu24-cis-1113118825.md) | [ubuntu24-cis-1113118825.yaml](ubuntu24-cis-1113118825.yaml) |
+| vanilc-31022681 | evidence_only | [vanilc-31022681.md](vanilc-31022681.md) | [vanilc-31022681.yaml](vanilc-31022681.yaml) |
+| vapp-34663299 | evidence_only | [vapp-34663299.md](vapp-34663299.md) | [vapp-34663299.yaml](vapp-34663299.yaml) |
+| vilocify-sdk-python-967349644 | evidence_only | [vilocify-sdk-python-967349644.md](vilocify-sdk-python-967349644.md) | [vilocify-sdk-python-967349644.yaml](vilocify-sdk-python-967349644.yaml) |
+| visual-coverage-157211901 | evidence_only | [visual-coverage-157211901.md](visual-coverage-157211901.md) | [visual-coverage-157211901.yaml](visual-coverage-157211901.yaml) |
+| vllm-928165215 | evidence_only | [vllm-928165215.md](vllm-928165215.md) | [vllm-928165215.yaml](vllm-928165215.yaml) |
+| vpnc-script-114004663 | evidence_only | [vpnc-script-114004663.md](vpnc-script-114004663.md) | [vpnc-script-114004663.yaml](vpnc-script-114004663.yaml) |
+| wasm-micro-runtime-674551080 | evidence_only | [wasm-micro-runtime-674551080.md](wasm-micro-runtime-674551080.md) | [wasm-micro-runtime-674551080.yaml](wasm-micro-runtime-674551080.yaml) |
+| wazuh-documentation-272663912 | evidence_only | [wazuh-documentation-272663912.md](wazuh-documentation-272663912.md) | [wazuh-documentation-272663912.yaml](wazuh-documentation-272663912.yaml) |
+| wfx-639902873 | evidence_only | [wfx-639902873.md](wfx-639902873.md) | [wfx-639902873.yaml](wfx-639902873.yaml) |
+| xenomai-16726314 | evidence_only | [xenomai-16726314.md](xenomai-16726314.md) | [xenomai-16726314.yaml](xenomai-16726314.yaml) |
 | zapsmtp-360866919 | evidence_only | [zapsmtp-360866919.md](zapsmtp-360866919.md) | [zapsmtp-360866919.yaml](zapsmtp-360866919.yaml) |

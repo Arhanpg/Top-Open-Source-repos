@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:48:36+00:00'
+evidence_fingerprint: a41de20c3dfd79a18baad5fb38ad124ca2e9b5fabff2bdac1fc1dfcc379e1eed
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-api-gateway-onpremises-integration
+  repository_id: 381111158
+  url: https://github.com/aws-samples/amazon-api-gateway-onpremises-integration
+  description: Integrating Amazon API Gateway private endpoints with on-premises networks
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-09T15:18:16Z'
+  stars: 12
+  readme_url: https://github.com/aws-samples/amazon-api-gateway-onpremises-integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9749d80cdfd168828509af56b3ce1b2c6fbba726
+  manifest_paths:
+  - hello_world/requirements.txt
+  source_files_inspected:
+  - hello_world/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: c33e1f418f63e28590487f77a11ae0842bb96fc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read the blog about this application: Integrating Amazon API Gateway private endpoints with on-premises
+    networks'
+  why_used: Integrating Amazon API Gateway private endpoints with on-premises networks
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hello_world/lambda_function.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-api-gateway-onpremises-integration/blob/main/README.md
+  path: README.md
+  blob_sha: 9749d80cdfd168828509af56b3ce1b2c6fbba726
+  retrieved: true
+- type: manifest
+  path: hello_world/requirements.txt
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 452
+- type: Git tree
+  status: captured
+  sha: c33e1f418f63e28590487f77a11ae0842bb96fc1
+  truncated: false
+- type: source_file
+  path: hello_world/lambda_function.py
+  blob_sha: 5843e7fa464c8b452d0dce9bf416444f0d14ff53
+  retrieved: true

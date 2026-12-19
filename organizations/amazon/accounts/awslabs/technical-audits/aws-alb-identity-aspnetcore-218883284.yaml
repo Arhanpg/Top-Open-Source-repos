@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:10:44+00:00'
+evidence_fingerprint: e1d39bf6a6ca728af561255cc5e32e563b278248a475335da8a733836ebc1e35
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-alb-identity-aspnetcore
+  repository_id: 218883284
+  url: https://github.com/awslabs/aws-alb-identity-aspnetcore
+  description: Identity Middleware for ASP.NET Core web applications running behind an Application Load Balancer
+    (ALB) configured with the OpenID Connect authentication feature.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-09T18:55:45Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-alb-identity-aspnetcore/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 77072e0e092223cb6eef5c02cdc7b2c7eaf9180b
+  manifest_paths: []
+  source_files_inspected:
+  - Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/CustomWebAppFactory.cs
+  - Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/FunctionTests.cs
+  - Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/MiddlewareTests.cs
+  - Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/TestConstants.cs
+  repository_tree:
+    status: captured
+    sha: 1a3ced2c1ce7cbc3a63523619b53d515e83b421f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package contains Middleware that can be used in conjunction with the Application Load Balancer (ALB)
+    OpenId Connect integration
+  why_used: Identity Middleware for ASP.NET Core web applications running behind an Application Load Balancer (ALB)
+    configured with the OpenID Connect authentication feature.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/CustomWebAppFactory.cs,
+    Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/FunctionTests.cs, Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/MiddlewareTests.cs,
+    Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/TestConstants.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-alb-identity-aspnetcore/blob/master/README.md
+  path: README.md
+  blob_sha: 77072e0e092223cb6eef5c02cdc7b2c7eaf9180b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 25065
+- type: Git tree
+  status: captured
+  sha: 1a3ced2c1ce7cbc3a63523619b53d515e83b421f
+  truncated: false
+- type: source_file
+  path: Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/CustomWebAppFactory.cs
+  blob_sha: c3c2fc6b855daa08b70324be0024fe098a9db371
+  retrieved: true
+- type: source_file
+  path: Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/FunctionTests.cs
+  blob_sha: 7bed86f36efda875a9ac78be2530735098c5fa60
+  retrieved: true
+- type: source_file
+  path: Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/MiddlewareTests.cs
+  blob_sha: 5e35d862455dd664e4d37a51b1cbc2d1ef941177
+  retrieved: true
+- type: source_file
+  path: Amazon.ApplicationLoadBalancer.Identity.AspNetCore.Tests/TestConstants.cs
+  blob_sha: 937cce993ba10bffbcaf80d9afc7ef046df04b99
+  retrieved: true

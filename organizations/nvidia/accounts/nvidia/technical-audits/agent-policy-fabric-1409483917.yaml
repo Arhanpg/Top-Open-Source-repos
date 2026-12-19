@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:11:25+00:00'
+evidence_fingerprint: dfb4196ef4eaa52137e9dc7d046c9af8cdd76caba14dee8ef2cd74bbedea2d6f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/agent-policy-fabric
+  repository_id: 1409483917
+  url: https://github.com/NVIDIA/agent-policy-fabric
+  description: 'APF is the enterprise policy layer for agentic workloads: one signed policy, enforced at admission
+    and on every request.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T20:11:22Z'
+  stars: 13
+  readme_url: https://github.com/NVIDIA/agent-policy-fabric/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24e89fbee328ca3cd576461e56d2262a4700a122
+  manifest_paths:
+  - Cargo.toml
+  - xtask/Cargo.toml
+  - crates/apf-audit/Cargo.toml
+  - crates/apf-bundle/Cargo.toml
+  - crates/apf-compile/Cargo.toml
+  - crates/apf-compiler/Cargo.toml
+  source_files_inspected:
+  - crates/apf-audit/src/lib.rs
+  - crates/apf-bundle/src/lib.rs
+  - crates/apf-bundle/src/signing/mod.rs
+  - crates/apf-compile/src/main.rs
+  repository_tree:
+    status: captured
+    sha: d54e21bd06b11d297d1b67fbe9669f5093fd11e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Project status:** APF is developed primarily by NVIDIA and follows internal roadmaps and development
+    priorities. Community contributions are welcome and reviewed, but acceptance depends on how well they fit with
+    project goals. See CONTRIBUTING.md before opening a pull request.'
+  why_used: 'APF is the enterprise policy layer for agentic workloads: one signed policy, enforced at admission
+    and on every request.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Python
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - apf-bundle
+    - apf-compiler
+    - apf-policy-eval
+    - apf-proto
+    - apf-types
+    - base64
+    - chrono
+    - clap
+    - ed25519-dalek
+    - getrandom
+    - hex
+    - jsonschema
+    - nix
+    - p256
+    - prost
+    - prost-types
+    - rand
+    - semver
+    - serde
+    - serde_json
+    - serde_yaml
+    - sha2
+    - tempfile
+    - thiserror
+    - time
+    - toml
+    - tracing
+    - tracing-subscriber
+    - uuid
+    - yaml-sigil-core
+    - yaml-sigil-signing
+    - yaml-sigil-traits
+    - yaml-sigil-verification
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/apf-audit/src/lib.rs,
+    crates/apf-bundle/src/lib.rs, crates/apf-bundle/src/signing/mod.rs, crates/apf-compile/src/main.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/agent-policy-fabric/blob/main/README.md
+  path: README.md
+  blob_sha: 24e89fbee328ca3cd576461e56d2262a4700a122
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 416be281db47478d7509b8e87ffb6fd53bcb67bd
+  retrieved: true
+- type: manifest
+  path: xtask/Cargo.toml
+  blob_sha: 66ed2a360483cd8a024208268765cd4bf0da5882
+  retrieved: true
+- type: manifest
+  path: crates/apf-audit/Cargo.toml
+  blob_sha: 6779263ed30693f4d9b3689aac2107c9045a27ca
+  retrieved: true
+- type: manifest
+  path: crates/apf-bundle/Cargo.toml
+  blob_sha: 1d0fcc87399b9cb6d54e905c2d2420bfd846e81e
+  retrieved: true
+- type: manifest
+  path: crates/apf-compile/Cargo.toml
+  blob_sha: 957ffc882630133cee804d724b4db1749c4844d8
+  retrieved: true
+- type: manifest
+  path: crates/apf-compiler/Cargo.toml
+  blob_sha: dc3dcad1f1b0b43ad8759ca4be0d3604d23e4d6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2006521
+    Shell: 142043
+    Python: 47838
+    Dockerfile: 4607
+    Go Template: 3282
+- type: Git tree
+  status: captured
+  sha: d54e21bd06b11d297d1b67fbe9669f5093fd11e1
+  truncated: false
+- type: source_file
+  path: crates/apf-audit/src/lib.rs
+  blob_sha: 104bae043ca7c74e404b8e89b4c4d041a3637238
+  retrieved: true
+- type: source_file
+  path: crates/apf-bundle/src/lib.rs
+  blob_sha: 2321bcd8f35566ea909762af3c816f7520aa7c93
+  retrieved: true
+- type: source_file
+  path: crates/apf-bundle/src/signing/mod.rs
+  blob_sha: dc14d8f709afa395283aaee82d0aefbfaa8dfa7c
+  retrieved: true
+- type: source_file
+  path: crates/apf-compile/src/main.rs
+  blob_sha: 56f8fd6b2be943df365466843a1b506ca3fa37d3
+  retrieved: true

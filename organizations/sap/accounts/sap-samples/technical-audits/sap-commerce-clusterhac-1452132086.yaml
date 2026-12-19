@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:01:41+00:00'
+evidence_fingerprint: 5e960bf7ac48a33079a31ce9876b8edc9dea51273c45755cee62a4b27e8ddd21
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/sap-commerce-clusterhac
+  repository_id: 1452132086
+  url: https://github.com/SAP-samples/sap-commerce-clusterhac
+  description: Adds cluster-aware administration tabs to SAP Commerce HAC, letting operators broadcast Groovy scripts,
+    thread dumps, cache inspection, config changes, SQL logging, and heap dump triggers across all cluster nodes
+    at once.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T03:14:57Z'
+  stars: 4
+  readme_url: https://github.com/SAP-samples/sap-commerce-clusterhac/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f79f677e2903867a007f4ee050271e11b230fe45
+  manifest_paths: []
+  source_files_inspected:
+  - clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterCacheController.java
+  - clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterConfigurationController.java
+  - clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterDatabaseController.java
+  - clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterHacController.java
+  repository_tree:
+    status: captured
+    sha: 87d61c5978e5fdeb1d17051c5741e2c0b0debb0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Hybris Administration Console (HAC) is an essential tool for managing and monitoring an SAP Commerce
+    Cloud infrastructure. In a CCv2 environment, HAC cannot be deployed on frontend (API) or background processing
+    nodes, which makes it difficult to apply the same changes — property configuration, script execution, cache
+    management, thread dumps, JDBC logging — across all nodes simultaneously.
+  why_used: Adds cluster-aware administration tabs to SAP Commerce HAC, letting operators broadcast Groovy scripts,
+    thread dumps, cache inspection, config changes, SQL logging, and heap dump triggers across all cluster nodes
+    at once.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - CSS
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterCacheController.java,
+    clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterConfigurationController.java, clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterDatabaseController.java,
+    clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterHacController.java'
+  setup_and_usage:
+  - 'Download and Installation: 1. Copy the clusterhac extension folder (in this repository) into hybris/bin/custom/.'
+  - 'Download and Installation: 2. Add clusterhac to the localextensions.xml:'
+  - 'Download and Installation: 3. Run a system update or build and deploy.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/sap-commerce-clusterhac/blob/main/README.md
+  path: README.md
+  blob_sha: f79f677e2903867a007f4ee050271e11b230fe45
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 251642
+    JavaScript: 94367
+    CSS: 66629
+    Groovy: 10301
+- type: Git tree
+  status: captured
+  sha: 87d61c5978e5fdeb1d17051c5741e2c0b0debb0e
+  truncated: false
+- type: source_file
+  path: clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterCacheController.java
+  blob_sha: d47ddc4966acb45b11e8c98ec321e410597b291f
+  retrieved: true
+- type: source_file
+  path: clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterConfigurationController.java
+  blob_sha: 6bf850ab1c19c66a4773fa04c03582de92a401ec
+  retrieved: true
+- type: source_file
+  path: clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterDatabaseController.java
+  blob_sha: 19225261e2e1da0f2893c7234e830d29f1f4f0a3
+  retrieved: true
+- type: source_file
+  path: clusterhac/hac/src/de/hybris/platform/hac/controller/ClusterHacController.java
+  blob_sha: 664e900a139459189e0d3f0270bb90c5a27ffdb1
+  retrieved: true

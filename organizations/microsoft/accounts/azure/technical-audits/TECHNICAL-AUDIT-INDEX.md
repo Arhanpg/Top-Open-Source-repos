@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-18T19:32:59+00:00
+Updated: 2026-12-19T00:14:46+00:00
 
 ## Status counts
 
-- evidence_only: 204
+- evidence_only: 217
 
 ## Repository dossiers
 
@@ -211,6 +211,19 @@ Updated: 2026-12-18T19:32:59+00:00
 | azurejanitor-285072917 | evidence_only | [azurejanitor-285072917.md](azurejanitor-285072917.md) | [azurejanitor-285072917.yaml](azurejanitor-285072917.yaml) |
 | azurekeyvault-187983539 | evidence_only | [azurekeyvault-187983539.md](azurekeyvault-187983539.md) | [azurekeyvault-187983539.yaml](azurekeyvault-187983539.yaml) |
 | azurekusto-187983887 | evidence_only | [azurekusto-187983887.md](azurekusto-187983887.md) | [azurekusto-187983887.yaml](azurekusto-187983887.yaml) |
+| azurelocal-lens-workbook-1143667124 | evidence_only | [azurelocal-lens-workbook-1143667124.md](azurelocal-lens-workbook-1143667124.md) | [azurelocal-lens-workbook-1143667124.yaml](azurelocal-lens-workbook-1143667124.yaml) |
+| azurelocal-supportability-778104272 | evidence_only | [azurelocal-supportability-778104272.md](azurelocal-supportability-778104272.md) | [azurelocal-supportability-778104272.yaml](azurelocal-supportability-778104272.yaml) |
+| azureml-containers-168063528 | evidence_only | [azureml-containers-168063528.md](azureml-containers-168063528.md) | [azureml-containers-168063528.yaml](azureml-containers-168063528.yaml) |
+| azureml-fastai-288829020 | evidence_only | [azureml-fastai-288829020.md](azureml-fastai-288829020.md) | [azureml-fastai-288829020.yaml](azureml-fastai-288829020.yaml) |
+| azureml-modules-263559005 | evidence_only | [azureml-modules-263559005.md](azureml-modules-263559005.md) | [azureml-modules-263559005.yaml](azureml-modules-263559005.yaml) |
+| azureml-recommendation-rrs-122760932 | evidence_only | [azureml-recommendation-rrs-122760932.md](azureml-recommendation-rrs-122760932.md) | [azureml-recommendation-rrs-122760932.yaml](azureml-recommendation-rrs-122760932.yaml) |
+| azuremlgallery-299238568 | evidence_only | [azuremlgallery-299238568.md](azuremlgallery-299238568.md) | [azuremlgallery-299238568.yaml](azuremlgallery-299238568.yaml) |
+| azuremonitor-864288430 | evidence_only | [azuremonitor-864288430.md](azuremonitor-864288430.md) | [azuremonitor-864288430.yaml](azuremonitor-864288430.yaml) |
+| azuremonitorforvms-armtemplates-215594239 | evidence_only | [azuremonitorforvms-armtemplates-215594239.md](azuremonitorforvms-armtemplates-215594239.md) | [azuremonitorforvms-armtemplates-215594239.yaml](azuremonitorforvms-armtemplates-215594239.yaml) |
+| azuremonitorstarterpacks-664310472 | evidence_only | [azuremonitorstarterpacks-664310472.md](azuremonitorstarterpacks-664310472.md) | [azuremonitorstarterpacks-664310472.yaml](azuremonitorstarterpacks-664310472.yaml) |
+| azurenamingtool-657701319 | evidence_only | [azurenamingtool-657701319.md](azurenamingtool-657701319.md) | [azurenamingtool-657701319.yaml](azurenamingtool-657701319.yaml) |
+| azurenotificationhubs-260327018 | evidence_only | [azurenotificationhubs-260327018.md](azurenotificationhubs-260327018.md) | [azurenotificationhubs-260327018.yaml](azurenotificationhubs-260327018.yaml) |
+| azurepolicyagents-1009586133 | evidence_only | [azurepolicyagents-1009586133.md](azurepolicyagents-1009586133.md) | [azurepolicyagents-1009586133.yaml](azurepolicyagents-1009586133.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

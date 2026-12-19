@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:13:40+00:00'
+evidence_fingerprint: 1fc2cd0b18f484454ccd4ccfa7766355c7fe0fd46637492885b6ec7b12ae634f
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/sap-sfm-integration-accelerator
+  repository_id: 940667040
+  url: https://github.com/SAP-samples/sap-sfm-integration-accelerator
+  description: Accelerate integration of SAP Sustainability Footprint Management (SFM) to SAP ECC and older version
+    of S/4 HANA  with prebuilt integration content  for seamless data replication. Easily extract, transform, and
+    push relevant data to the SFM cloud application using standard push APIs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T20:11:10Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/sap-sfm-integration-accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f6cdcea0f535aa9e1f4880ec45725501f53799c
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 01547b1e428e3a904877bed55abcd0fa9861a2ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SAP Sustainability Footprint Management (SFM) Integration Accelerator is an ABAP package designed
+    to streamline the integration of SAP SFM with backend ECC systems or older S/4HANA systems. The package includes
+    prebuilt integration content that allows for selection, extraction, and replication of relevant data into the
+    cloud-based SFM solution via standard SFM push APIs.
+  why_used: Accelerate integration of SAP Sustainability Footprint Management (SFM) to SAP ECC and older version
+    of S/4 HANA  with prebuilt integration content  for seamless data replication. Easily extract, transform, and
+    push relevant data to the SFM cloud application using standard push APIs.
+  core_features:
+  - name: Preconfigured ABAP reports for data replication.
+    description: Preconfigured ABAP reports for data replication.
+    evidence:
+    - README.md#Features
+  - name: Compatibility with master data and transactional data.
+    description: Compatibility with master data and transactional data.
+    evidence:
+    - README.md#Features
+  - name: Support for both initial and delta data loads as well as single entity reload.
+    description: Support for both initial and delta data loads as well as single entity reload.
+    evidence:
+    - README.md#Features
+  - name: Error handling and logging capabilities, including reprocessing failed payloads.
+    description: Error handling and logging capabilities, including reprocessing failed payloads.
+    evidence:
+    - README.md#Features
+  - name: Extensibility for customer-specific adaptations and sample BAdI implementation
+    description: Extensibility for customer-specific adaptations and sample BAdI implementation
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - ABAP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Download and Installation: To install/update the SFM Integration Accelerator package:'
+  - 'Download and Installation: 1. Upload the provided transport files using transaction **CG3Z** or any relevant
+    function modules/tcodes in your system.'
+  - 'Download and Installation: 2. Import transport requests in the specified sequence (see installation steps ).'
+  - 'Download and Installation: 3. Perform the configuration steps described in the SFM Integration Accelerator
+    Guide.'
+  - 'Download and Installation: - Ensure all prerequisites for initial setup on BTP account and subaccount are fulfilled
+    (More details on BTP configurations ).'
+  - 'Download and Installation: - Configure RFC destinations (**SM59**) for HTTPS communication with the SFM API.'
+  - 'Download and Installation: - Maintain service path prefixes (optional).'
+  - 'Download and Installation: - Create and activate change pointers (optional).'
+  limitations:
+  - 'Security: All replication endpoints are secured using TLS (HTTPS) to ensure encryption of customer data during
+    transmission.'
+  - 'Security: SSL certificates and the TLS handshake process establish trust between the communicating systems.'
+  - 'Security: Access to the API is secured using authorization mechanisms based on the XSUAA (SAP Authorization
+    and Trust Management) component, leveraging the OAuth 2.0 client credentials grant.'
+  - 'Security: XSUAA serves as the central identity provider on SAP BTP, managing authentication and authorization.'
+  - 'Security: Through the SFM service broker, customers create a service instance, allowing them to obtain an access
+    token for replication.'
+  - 'Known Issues: - Only English and Japanese languages are supported as of now.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/sap-sfm-integration-accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 5f6cdcea0f535aa9e1f4880ec45725501f53799c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 10262
+- type: Git tree
+  status: captured
+  sha: 01547b1e428e3a904877bed55abcd0fa9861a2ae
+  truncated: false

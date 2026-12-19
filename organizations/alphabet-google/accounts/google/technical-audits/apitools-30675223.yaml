@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:08:05+00:00'
+evidence_fingerprint: 7c913c2800323cc70d7c73a49bf013104852393dd94e2d6374230eabde84cc2b
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/apitools
+  repository_id: 30675223
+  url: https://github.com/google/apitools
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T21:17:46Z'
+  stars: 159
+  readme_url: https://github.com/google/apitools/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: c087aeebe53dee7771acd2d48da6ca3556c9ed17
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - apitools/__init__.py
+  - apitools/base/__init__.py
+  - apitools/base/protorpclite/__init__.py
+  - apitools/base/protorpclite/descriptor.py
+  repository_tree:
+    status: captured
+    sha: d26c8a956fda97fc3d7dae7a1cbb4a096c5f6ab0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**DEPRECATED - Please see alternatives below**'
+  why_used: '**DEPRECATED - Please see alternatives below**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apitools/__init__.py,
+    apitools/base/__init__.py, apitools/base/protorpclite/__init__.py, apitools/base/protorpclite/descriptor.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/apitools/blob/master/README.rst
+  path: README.rst
+  blob_sha: c087aeebe53dee7771acd2d48da6ca3556c9ed17
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: bd23267776a2a54c3fc64d04a6e59c2695bd4dfc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 833926
+- type: Git tree
+  status: captured
+  sha: d26c8a956fda97fc3d7dae7a1cbb4a096c5f6ab0
+  truncated: false
+- type: source_file
+  path: apitools/__init__.py
+  blob_sha: 463cb42a5a1a8f3760503619ef124a25adba7f3b
+  retrieved: true
+- type: source_file
+  path: apitools/base/__init__.py
+  blob_sha: 463cb42a5a1a8f3760503619ef124a25adba7f3b
+  retrieved: true
+- type: source_file
+  path: apitools/base/protorpclite/__init__.py
+  blob_sha: 224d433eace4227f87f06d271b5580fa41300979
+  retrieved: true
+- type: source_file
+  path: apitools/base/protorpclite/descriptor.py
+  blob_sha: dd91649fff4ebf28b42e8007b1c42468d4fe2883
+  retrieved: true

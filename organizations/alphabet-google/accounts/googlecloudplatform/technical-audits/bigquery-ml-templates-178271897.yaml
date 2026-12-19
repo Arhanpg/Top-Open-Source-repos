@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:52:12+00:00'
+evidence_fingerprint: f412ae6c712c2f8f1a1eed30f2eae198d3c4fd5273c638fc534aec4af43f3385
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-ml-templates
+  repository_id: 178271897
+  url: https://github.com/GoogleCloudPlatform/bigquery-ml-templates
+  description: BigQuery ML SQL templates for common marketing use cases
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-10T15:44:50Z'
+  stars: 176
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-ml-templates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7283fd62551683fffb738caece33866679708ceb
+  manifest_paths: []
+  source_files_inspected:
+  - mock_data_generators/channel_program_name_gen.py
+  - mock_data_generators/club_ga360.py
+  - mock_data_generators/ga360_gen.py
+  - mock_data_generators/generate_normal.py
+  repository_tree:
+    status: captured
+    sha: 95283e07b51751d67c8950e8593e492803b8026a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The repository contains BigQuery ML templates for common marketing machine learning use cases. The templates
+    use synthetic data, which was generated as per below use case and schema.
+  why_used: BigQuery ML SQL templates for common marketing use cases
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mock_data_generators/channel_program_name_gen.py,
+    mock_data_generators/club_ga360.py, mock_data_generators/ga360_gen.py, mock_data_generators/generate_normal.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-ml-templates/blob/master/README.md
+  path: README.md
+  blob_sha: 7283fd62551683fffb738caece33866679708ceb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7949
+- type: Git tree
+  status: captured
+  sha: 95283e07b51751d67c8950e8593e492803b8026a
+  truncated: false
+- type: source_file
+  path: mock_data_generators/channel_program_name_gen.py
+  blob_sha: 35f943e68ac20fbb3087b20af1e5d28a700f016c
+  retrieved: true
+- type: source_file
+  path: mock_data_generators/club_ga360.py
+  blob_sha: 8cb7dd511666ca44fa81a22af4259f6719412742
+  retrieved: true
+- type: source_file
+  path: mock_data_generators/ga360_gen.py
+  blob_sha: 2caa5f298c30e63e5415721a6e5197af23df8019
+  retrieved: true
+- type: source_file
+  path: mock_data_generators/generate_normal.py
+  blob_sha: cbf42d637f72347141a1a7a7abaee056ca53b37d
+  retrieved: true

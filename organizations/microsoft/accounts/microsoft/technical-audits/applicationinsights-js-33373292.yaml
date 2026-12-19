@@ -1,0 +1,201 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:55:09+00:00'
+evidence_fingerprint: 770b1c5ddfe784cb7f1dba85d42d3c87c2b7c8ab4f8a582d503781fccb08a7ca
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-JS
+  repository_id: 33373292
+  url: https://github.com/microsoft/ApplicationInsights-JS
+  description: Microsoft Application Insights SDK for JavaScript
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T23:53:24Z'
+  stars: 689
+  readme_url: https://github.com/microsoft/ApplicationInsights-JS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b599055de0c49ac4004e939e343a6903ddbb12d7
+  manifest_paths:
+  - package.json
+  - AISKU/package.json
+  - AISKULight/package.json
+  - channels/1ds-post-js/package.json
+  - channels/applicationinsights-channel-js/package.json
+  - channels/offline-channel-js/package.json
+  source_files_inspected:
+  - AISKULight/src/index.ts
+  - channels/1ds-post-js/src/Index.ts
+  - shared/1ds-core-js/src/Index.ts
+  - shared/AppInsightsCore/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 48a93d238cd7a903c9533bc4cc2c69db8808dff6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: pageTitle="Application Insights SDK JavaScript API" description="Reference doc" services="application-insights"
+    documentationCenter=".net" />
+  why_used: Microsoft Application Insights SDK for JavaScript
+  core_features:
+  - name: A default value of none means the SDK may automatically enable this feature in the future. To explicitly
+      prevent this, set the feature to disable using FeatureO
+    description: A default value of none means the SDK may automatically enable this feature in the future. To explicitly
+      prevent this, set the feature to disable using FeatureOptInMode.disable.
+    evidence:
+    - README.md#Available Feature Flags
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - PowerShell
+    - HTML
+    - CSS
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/ai-test-framework'
+    - '@microsoft/api-extractor'
+    - '@microsoft/applicationinsights-analytics-js'
+    - '@microsoft/applicationinsights-cfgsync-js'
+    - '@microsoft/applicationinsights-channel-js'
+    - '@microsoft/applicationinsights-core-js'
+    - '@microsoft/applicationinsights-dependencies-js'
+    - '@microsoft/applicationinsights-offlinechannel-js'
+    - '@microsoft/applicationinsights-osplugin-js'
+    - '@microsoft/applicationinsights-properties-js'
+    - '@microsoft/applicationinsights-rollup-es5'
+    - '@microsoft/applicationinsights-rollup-plugin-uglify3-js'
+    - '@microsoft/applicationinsights-shims'
+    - '@microsoft/dynamicproto-js'
+    - '@microsoft/opentelemetry-browser'
+    - '@microsoft/rush'
+    - '@nevware21/grunt-eslint-ts'
+    - '@nevware21/grunt-ts-plugin'
+    - '@nevware21/ts-async'
+    - '@nevware21/ts-utils'
+    - '@opentelemetry/api'
+    - '@opentelemetry/api-logs'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-replace'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - acorn
+    - archiver
+    - connect
+    - eslint
+    - eslint-plugin-security
+    - eventemitter2
+    - finalhandler
+    - globby
+    - grunt
+    - grunt-cli
+    - grunt-contrib-connect
+    - grunt-contrib-copy
+    - grunt-contrib-uglify
+    - magic-string
+    - pako
+    - puppeteer
+    - rollup
+    - rollup-plugin-cleanup
+    - rollup-plugin-sourcemaps
+    - selenium-server-standalone-jar
+    - serve-static
+    - sinon
+    - source-map
+    - tslib
+    - typedoc
+    - typescript
+    - whatwg-fetch
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AISKULight/src/index.ts,
+    channels/1ds-post-js/src/Index.ts, shared/1ds-core-js/src/Index.ts, shared/AppInsightsCore/src/index.ts'
+  setup_and_usage:
+  - 'Before Getting Started: This SDK is intended for browser environments and is not suitable for other environments,
+    like Node.js applications.'
+  - 'Before Getting Started: For instrumenting a Node.js app, the recommended SDK is the ApplicationInsights-node.js
+    repository.'
+  - 'Before Getting Started: ES3 support has been removed from the latest version (v3.x), if required [see for ES3/IE8
+    Support](https://microsoft.github.io/ApplicationInsights-JS/es3_Support.html'
+  - 'Getting Started: 1. Create an Application Insights resource in Azure by following these instructions.'
+  - 'Getting Started: 2. Grab the _Connection String_ from the resource you created in'
+  - 'Getting Started: step 1. Later, you''ll add it to the connectionString setting of the Application Insights
+    JavaScript SDK.'
+  - 'Getting Started: 3. Add Application Insights to your app. **There are 2 ways to do this.**'
+  - 'Getting Started: - Install via NPM. Then, set up an instance of Application Insights in your app.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-JS/blob/main/README.md
+  path: README.md
+  blob_sha: b599055de0c49ac4004e939e343a6903ddbb12d7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 44d98211ac043c3e7b0ee093e88199271cf5a216
+  retrieved: true
+- type: manifest
+  path: AISKU/package.json
+  blob_sha: 6c07d07da3732c31c47fb18fe47471b988f9645f
+  retrieved: true
+- type: manifest
+  path: AISKULight/package.json
+  blob_sha: ed15b001959346b7f1bb93569734e2471bd6aaf0
+  retrieved: true
+- type: manifest
+  path: channels/1ds-post-js/package.json
+  blob_sha: 86aa5f4b9176c37a3ef5fa711b21ffdd80780813
+  retrieved: true
+- type: manifest
+  path: channels/applicationinsights-channel-js/package.json
+  blob_sha: 8378ae36cb3789b8a504c1159b3239baf01776b2
+  retrieved: true
+- type: manifest
+  path: channels/offline-channel-js/package.json
+  blob_sha: 4b52818db3d223dad7c59f39ccdffe477a7cdeef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 7106115
+    JavaScript: 4080287
+    PowerShell: 173029
+    HTML: 129553
+    CSS: 7441
+    Shell: 1544
+    Batchfile: 392
+- type: Git tree
+  status: captured
+  sha: 48a93d238cd7a903c9533bc4cc2c69db8808dff6
+  truncated: false
+- type: source_file
+  path: AISKULight/src/index.ts
+  blob_sha: f5ed392f67d0a454855c45dc4c01f619090dddff
+  retrieved: true
+- type: source_file
+  path: channels/1ds-post-js/src/Index.ts
+  blob_sha: 708cc6d3e4f4ef15fb8f3f1762394db3124d5423
+  retrieved: true
+- type: source_file
+  path: shared/1ds-core-js/src/Index.ts
+  blob_sha: b9a84629d17fa6816e615bab2375cc5a6ee2e913
+  retrieved: true
+- type: source_file
+  path: shared/AppInsightsCore/src/index.ts
+  blob_sha: 3de937eb6a64bafc158c4a068159b13609b621ea
+  retrieved: true

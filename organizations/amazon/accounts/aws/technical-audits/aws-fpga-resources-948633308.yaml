@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:54:29+00:00'
+evidence_fingerprint: dca2266bd1a387c7b6aac63816b58f08394824c958ced65948c2efbf5af2efa7
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-fpga-resources
+  repository_id: 948633308
+  url: https://github.com/aws/aws-fpga-resources
+  description: null
+  default_branch: Vivado_2025.2-hdk/common/ip
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-07T17:19:00Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-fpga-resources/blob/Vivado_2025.2-hdk/common/ip/README.md
+  readme_path: README.md
+  readme_sha: 48c9036461085bebdc8216997c7d5e29afe28ffb
+  manifest_paths: []
+  source_files_inspected:
+  - cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect/src/axi_crossbar.cpp
+  - cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect/src/axi_crossbar.h
+  - cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect_64G_ddr/src/axi_crossbar.cpp
+  - cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect_64G_ddr/src/axi_crossbar.h
+  repository_tree:
+    status: captured
+    sha: ccd4ad58214410089c43d2e97efd6b018518bd2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is intended to contain, under its various branches, resources required for full functionality
+    of the aws-fpga repo. This repo is intended to be used as a Git submodule for the aws-fpga repo.
+  why_used: This repo is intended to contain, under its various branches, resources required for full functionality
+    of the aws-fpga repo. This repo is intended to be used as a Git submodule for the aws-fpga repo.
+  core_features: []
+  technology_stack:
+    languages:
+    - SystemVerilog
+    - C++
+    - Shell
+    - Tcl
+    - Verilog
+    - VHDL
+    - Stata
+    - Makefile
+    - Pascal
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect/src/axi_crossbar.cpp,
+    cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect/src/axi_crossbar.h, cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect_64G_ddr/src/axi_crossbar.cpp,
+    cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect_64G_ddr/src/axi_crossbar.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-fpga-resources/blob/Vivado_2025.2-hdk/common/ip/README.md
+  path: README.md
+  blob_sha: 48c9036461085bebdc8216997c7d5e29afe28ffb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    SystemVerilog: 12834645
+    C++: 5906130
+    Shell: 2870150
+    Tcl: 1079732
+    Verilog: 738543
+    VHDL: 666517
+    Stata: 621360
+    Makefile: 639
+    Pascal: 284
+- type: Git tree
+  status: captured
+  sha: ccd4ad58214410089c43d2e97efd6b018518bd2f
+  truncated: false
+- type: source_file
+  path: cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect/src/axi_crossbar.cpp
+  blob_sha: c06ef948257c152815414132c8aa4c9f1e575952
+  retrieved: true
+- type: source_file
+  path: cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect/src/axi_crossbar.h
+  blob_sha: 252e7b7346d9911f5e27f9b9602568c5fcd0519f
+  retrieved: true
+- type: source_file
+  path: cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect_64G_ddr/src/axi_crossbar.cpp
+  blob_sha: c06ef948257c152815414132c8aa4c9f1e575952
+  retrieved: true
+- type: source_file
+  path: cl_ip/cl_ip.gen/sources_1/ip/cl_axi_interconnect_64G_ddr/src/axi_crossbar.h
+  blob_sha: 252e7b7346d9911f5e27f9b9602568c5fcd0519f
+  retrieved: true

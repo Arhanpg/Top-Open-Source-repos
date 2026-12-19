@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:56:20+00:00'
+evidence_fingerprint: 66de640483bb360e7f0a23a173e206ab96d406eb144bb6d7cb99d1137f6e9507
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/few-shot-baseline
+  repository_id: 399971819
+  url: https://github.com/amazon-science/few-shot-baseline
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-25T22:50:26Z'
+  stars: 28
+  readme_url: https://github.com/amazon-science/few-shot-baseline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff499e11ec6d922eec996744e12ff96a24a909a0
+  manifest_paths: []
+  source_files_inspected:
+  - CIFAR-FS/prepare.py
+  - FC-100/prepare.py
+  - finetune.py
+  - Mini-ImageNet/prepare.py
+  repository_tree:
+    status: captured
+    sha: e6f6f6f8cd0609e13fc9be6f769804ed1fdff974
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code for the paper:'
+  why_used: 'This repository contains the code for the paper:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CIFAR-FS/prepare.py,
+    FC-100/prepare.py, finetune.py, Mini-ImageNet/prepare.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/few-shot-baseline/blob/main/README.md
+  path: README.md
+  blob_sha: ff499e11ec6d922eec996744e12ff96a24a909a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31836
+- type: Git tree
+  status: captured
+  sha: e6f6f6f8cd0609e13fc9be6f769804ed1fdff974
+  truncated: false
+- type: source_file
+  path: CIFAR-FS/prepare.py
+  blob_sha: 23b7d7c817e867198d4743f7c195b08a462bdf17
+  retrieved: true
+- type: source_file
+  path: FC-100/prepare.py
+  blob_sha: b4cf2d49989929a250f57a7696dc087a6e4c3e34
+  retrieved: true
+- type: source_file
+  path: finetune.py
+  blob_sha: 4f4cbc140160d8fd871011ee1e92643848bcab14
+  retrieved: true
+- type: source_file
+  path: Mini-ImageNet/prepare.py
+  blob_sha: 3e6ef6369c8e9e9eb0274459e6d0c91e0807b563
+  retrieved: true

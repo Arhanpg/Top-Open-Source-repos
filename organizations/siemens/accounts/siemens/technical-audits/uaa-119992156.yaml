@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:53:50+00:00'
+evidence_fingerprint: 8ca3c6fd09cc97b8315a5af78595a4247ae2661e39e44034727dbf78f70aa226
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/uaa
+  repository_id: 119992156
+  url: https://github.com/siemens/uaa
+  description: CloudFoundry User Account and Authentication (UAA) Server
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2021-07-13T09:11:22Z'
+  stars: 2
+  readme_url: https://github.com/siemens/uaa/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 98da219241bc7c1c3fa905444cc08d30d6b12a80
+  manifest_paths:
+  - build.gradle
+  - metrics-data/build.gradle
+  - model/build.gradle
+  - server/build.gradle
+  - statsd/build.gradle
+  - uaa/build.gradle
+  source_files_inspected:
+  - statsd/src/main/java/org/cloudfoundry/identity/statsd/Application.java
+  - metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/MetricsQueue.java
+  - metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/MetricsUtil.java
+  - metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/QueryMetric.java
+  repository_tree:
+    status: captured
+    sha: eee2433a5ad0cb444b2f8b6cf91e598ba91a4faf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The UAA is a multi tenant identity management service, used in Cloud Foundry, but also available as a
+    stand alone OAuth2 server. It's primary role is as an OAuth2 provider, issuing tokens for client applications
+    to use when they act on behalf of Cloud Foundry users. It can also authenticate users with their Cloud Foundry
+    credentials, and can act as an SSO service using those credentials (or others). It has endpoints for managing
+    user accounts and for registering OAuth2 clients, as well as various other management functions.
+  why_used: CloudFoundry User Account and Authentication (UAA) Server
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    - PLSQL
+    - Ruby
+    - Python
+    - SQLPL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: statsd/src/main/java/org/cloudfoundry/identity/statsd/Application.java,
+    metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/MetricsQueue.java, metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/MetricsUtil.java,
+    metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/QueryMetric.java'
+  setup_and_usage:
+  - 'Quick Start: If this works you are in business:'
+  - 'Quick Start: $ git clone git://github.com/cloudfoundry/uaa.git'
+  - 'Quick Start: NOTE: Recent changes removed default keys and default users from the UAA.'
+  - 'Quick Start: We currently enable default keys using the LOGIN_CONFIG_URL variable and load'
+  - 'Quick Start: default sample data is loaded using the default spring profile (spring.profiles.active).'
+  - 'Quick Start: In the gradle script we set LOGIN_CONFIG_URL=file://$PWD/uaa/src/main/resources/required_configuration.yml'
+  - 'Quick Start: The apps all work together with the apps running on the same port'
+  - 'Quick Start: (8080) as /uaa, /app and /api.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/uaa/blob/master/README.md
+  path: README.md
+  blob_sha: 98da219241bc7c1c3fa905444cc08d30d6b12a80
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 2730028c24d5f05f8e9c6981919250b6fb1b2e38
+  retrieved: true
+- type: manifest
+  path: metrics-data/build.gradle
+  blob_sha: bab54ee947034eb5a55122430597a000aedeace3
+  retrieved: true
+- type: manifest
+  path: model/build.gradle
+  blob_sha: 94d580f16b9e115bac1f9f7b8ce100a5a8101563
+  retrieved: true
+- type: manifest
+  path: server/build.gradle
+  blob_sha: 021c6e313857fa1dd4ea2abe23d8f3f4a85d77f9
+  retrieved: true
+- type: manifest
+  path: statsd/build.gradle
+  blob_sha: 17acf66b184502888856120aa7eee052f07de01b
+  retrieved: true
+- type: manifest
+  path: uaa/build.gradle
+  blob_sha: 8d9d0f684f19a865af859cb62d085464f23cb7a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 9177032
+    JavaScript: 374420
+    CSS: 266397
+    HTML: 220111
+    Shell: 24293
+    PLSQL: 10400
+    Ruby: 7920
+    Python: 3418
+    SQLPL: 556
+- type: Git tree
+  status: captured
+  sha: eee2433a5ad0cb444b2f8b6cf91e598ba91a4faf
+  truncated: false
+- type: source_file
+  path: statsd/src/main/java/org/cloudfoundry/identity/statsd/Application.java
+  blob_sha: d12f6823485b82a8a73848b59ed218dc8a56de31
+  retrieved: true
+- type: source_file
+  path: metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/MetricsQueue.java
+  blob_sha: 561438ee2e7199b4407a98f479390052bc40a679
+  retrieved: true
+- type: source_file
+  path: metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/MetricsUtil.java
+  blob_sha: c88b8ffcbe69b2bffe24127b389da07b5b77d1f0
+  retrieved: true
+- type: source_file
+  path: metrics-data/src/main/java/org/cloudfoundry/identity/uaa/metrics/QueryMetric.java
+  blob_sha: 1e92d7defb900251a6659b6da7d9d2a1c199f003
+  retrieved: true

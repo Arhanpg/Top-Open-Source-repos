@@ -1,0 +1,239 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:07:50+00:00'
+evidence_fingerprint: 195d8a458829b70a9af09cf2baabcf09c4b75f68b575f9fd6c02aef6bd7ae13d
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/wasm-micro-runtime
+  repository_id: 674551080
+  url: https://github.com/siemens/wasm-micro-runtime
+  description: WebAssembly Micro Runtime (WAMR)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-09T15:45:52Z'
+  stars: 10
+  readme_url: https://github.com/siemens/wasm-micro-runtime/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e5d72eb612f6c7f845aa74c7512767ea77c6d8f8
+  manifest_paths:
+  - CMakeLists.txt
+  - .devcontainer/Dockerfile
+  - .devcontainer/requirements.txt
+  - build-scripts/requirements.txt
+  - wamr-compiler/CMakeLists.txt
+  - wamr-wasi-extensions/CMakeLists.txt
+  source_files_inspected:
+  - product-mini/platforms/alios-things/src/main.c
+  - product-mini/platforms/zephyr/simple-file/src/main.c
+  - product-mini/platforms/zephyr/simple-http/src/main.c
+  - product-mini/platforms/zephyr/simple/src/main.c
+  repository_tree:
+    status: captured
+    sha: 7c210ea36cb06cc62f097c3b68bad7faf98ef107
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WAMR has arrived to its new home. Honestly, you shouldn’t see much of a difference. Github’s tools mean
+    that the repositories and forks you have of the WAMR project should continue to work with no changes. However,
+    if you run into any difficulty at all the table below should help. – If you are still stuck, please do send
+    us an email to this google message group and we’ll do our best to help.
+  why_used: WebAssembly Micro Runtime (WAMR)
+  core_features:
+  - name: Full compliant to the W3C Wasm MVP
+    description: Full compliant to the W3C Wasm MVP
+    evidence:
+    - README.md#Key features
+  - name: Small runtime binary size (core vmlib on cortex-m4f with tail-call/bulk memory/shared memory support,
+      text size from bloaty)
+    description: Small runtime binary size (core vmlib on cortex-m4f with tail-call/bulk memory/shared memory support,
+      text size from bloaty)
+    evidence:
+    - README.md#Key features
+  - name: ~58.9K for fast interpreter
+    description: ~58.9K for fast interpreter
+    evidence:
+    - README.md#Key features
+  - name: ~56.3K for classic interpreter
+    description: ~56.3K for classic interpreter
+    evidence:
+    - README.md#Key features
+  - name: ~29.4K for aot runtime
+    description: ~29.4K for aot runtime
+    evidence:
+    - README.md#Key features
+  - name: ~21.4K for libc-wasi library
+    description: ~21.4K for libc-wasi library
+    evidence:
+    - README.md#Key features
+  - name: ~3.7K for libc-builtin library
+    description: ~3.7K for libc-builtin library
+    evidence:
+    - README.md#Key features
+  - name: Near to native speed by AOT and JIT
+    description: Near to native speed by AOT and JIT
+    evidence:
+    - README.md#Key features
+  - name: Self-implemented AOT module loader to enable AOT working on Linux, Windows, MacOS, Android, SGX and MCU
+      systems
+    description: Self-implemented AOT module loader to enable AOT working on Linux, Windows, MacOS, Android, SGX
+      and MCU systems
+    evidence:
+    - README.md#Key features
+  - name: 'Choices of Wasm application libc support: the built-in libc subset for the embedded environment or WASI
+      for the standard libc'
+    description: 'Choices of Wasm application libc support: the built-in libc subset for the embedded environment
+      or WASI for the standard libc'
+    evidence:
+    - README.md#Key features
+  - name: The simple C APIs to embed WAMR into host environment, see how to integrate WAMR and the API list
+    description: The simple C APIs to embed WAMR into host environment, see how to integrate WAMR and the API list
+    evidence:
+    - README.md#Key features
+  - name: The mechanism to export native APIs to Wasm applications, see how to register native APIs
+    description: The mechanism to export native APIs to Wasm applications, see how to register native APIs
+    evidence:
+    - README.md#Key features
+  - name: Multiple modules as dependencies, ref to document and sample
+    description: Multiple modules as dependencies, ref to document and sample
+    evidence:
+    - README.md#Key features
+  - name: Multi-thread, pthread APIs and thread management, ref to document and sample
+    description: Multi-thread, pthread APIs and thread management, ref to document and sample
+    evidence:
+    - README.md#Key features
+  - name: wasi-threads, ref to document and sample
+    description: wasi-threads, ref to document and sample
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - WebAssembly
+    - Python
+    - CMake
+    - Shell
+    - TypeScript
+    - Assembly
+    - Go
+    - Makefile
+    - Dockerfile
+    - HTML
+    - Batchfile
+    - JavaScript
+    - CSS
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - gcovr
+    - nose
+    - pycparser
+    - pylint
+    - requests
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: product-mini/platforms/alios-things/src/main.c,
+    product-mini/platforms/zephyr/simple-file/src/main.c, product-mini/platforms/zephyr/simple-http/src/main.c,
+    product-mini/platforms/zephyr/simple/src/main.c'
+  setup_and_usage:
+  - 'Getting started: - Build VM core and Build wamrc AOT compiler'
+  - 'Getting started: - Build iwasm (mini product): Linux, SGX, MacOS and Windows'
+  - 'Getting started: - Embed into C/C++, Embed into Python, Embed into Go, Embed in Rust'
+  - 'Getting started: - Register native APIs for Wasm applications'
+  - 'Getting started: - Build wamrc AOT compiler'
+  - 'Getting started: - Build Wasm applications'
+  - 'Getting started: - Port WAMR to a new platform'
+  - 'Getting started: - VS Code development container'
+  limitations:
+  - 'Supported architectures and platforms: The WAMR VMcore supports the following architectures:'
+  - 'Supported architectures and platforms: - ARM, THUMB (ARMV7 Cortex-M7 and Cortex-A15 are tested)'
+  - 'Supported architectures and platforms: - AArch64 (Cortex-A57 and Cortex-A53 are tested)'
+  - 'Supported architectures and platforms: - RISCV64, RISCV32 (RISC-V LP64 and RISC-V LP64D are tested)'
+  - 'Supported architectures and platforms: The following platforms are supported, click each link below for how
+    to build iwasm on that platform. Refer to WAMR porting guide for how to port WAMR to a new platform.'
+  - 'Supported architectures and platforms: - Linux, Linux SGX (Intel Software Guard Extension), MacOS, Android,
+    Windows, Windows (MinGW, MSVC)'
+  - 'Supported architectures and platforms: - Zephyr, AliOS-Things, VxWorks, NuttX, RT-Thread, ESP-IDF(FreeRTOS)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/wasm-micro-runtime/blob/main/README.md
+  path: README.md
+  blob_sha: e5d72eb612f6c7f845aa74c7512767ea77c6d8f8
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3872b2c9c762fa30ba1a9fcc3367950dc0675904
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 689205cb80aacb6e025bd6630d5a54e8bd87eb78
+  retrieved: true
+- type: manifest
+  path: .devcontainer/requirements.txt
+  blob_sha: 075d11dd1f15c9e69b016e2119b04696cd328628
+  retrieved: true
+- type: manifest
+  path: build-scripts/requirements.txt
+  blob_sha: 7ab693c816e3ce7b91d725a202ec9da5c60ff51a
+  retrieved: true
+- type: manifest
+  path: wamr-compiler/CMakeLists.txt
+  blob_sha: 894783e7f258565c29de626fc01af3d9cd7ebdab
+  retrieved: true
+- type: manifest
+  path: wamr-wasi-extensions/CMakeLists.txt
+  blob_sha: bed9f6780e21001ba34c44e4d5d823df1cb28584
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 7307525
+    C++: 1107168
+    WebAssembly: 809832
+    Python: 672665
+    CMake: 326408
+    Shell: 211781
+    TypeScript: 95855
+    Assembly: 43610
+    Go: 33047
+    Makefile: 29843
+    Dockerfile: 12748
+    HTML: 4688
+    Batchfile: 3437
+    JavaScript: 2039
+    CSS: 1163
+    Rust: 811
+- type: Git tree
+  status: captured
+  sha: 7c210ea36cb06cc62f097c3b68bad7faf98ef107
+  truncated: false
+- type: source_file
+  path: product-mini/platforms/alios-things/src/main.c
+  blob_sha: f2c6f85c165be1bc0367e504773cc677d338d662
+  retrieved: true
+- type: source_file
+  path: product-mini/platforms/zephyr/simple-file/src/main.c
+  blob_sha: 7b0a990d23dda5ac976f2560b43a3d7b4de72fd6
+  retrieved: true
+- type: source_file
+  path: product-mini/platforms/zephyr/simple-http/src/main.c
+  blob_sha: f1f87179249f0ee843b0815e05db70437ae12adf
+  retrieved: true
+- type: source_file
+  path: product-mini/platforms/zephyr/simple/src/main.c
+  blob_sha: cce4b92c57e32a4280593227e07e052efbb7b22b
+  retrieved: true

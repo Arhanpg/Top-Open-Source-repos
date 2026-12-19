@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:12:14+00:00'
+evidence_fingerprint: f01723c1845dd7ce06dca6c4e9d6ead007ed27a9676f6ee63121090d4f814bf7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-utils
+  repository_id: 201975309
+  url: https://github.com/GoogleCloudPlatform/bigquery-utils
+  description: Useful scripts, udfs, views, and other utilities for migration and data warehouse operations in BigQuery.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-03T02:33:41Z'
+  stars: 1322
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-utils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 04012d94f350b92b889b7ff1fbfeeaf177ce2d09
+  manifest_paths:
+  - tools/automatic_query_fixer/build.gradle
+  - tools/custom_java_jdbc_client/pom.xml
+  - tools/export_schemas/requirements.txt
+  - tools/protobuf_export/package.json
+  - tools/query_breakdown/pom.xml
+  - tools/query_verification/pom.xml
+  source_files_inspected:
+  - tools/query_breakdown/src/main/java/com/google/bigquery/Main.java
+  - tools/query_verification/src/main/java/com/google/bigquery/Main.java
+  - tools/cloud_functions/bq_table_snapshots/bq_backup_create_snapshots/main.py
+  - tools/cloud_functions/bq_table_snapshots/bq_backup_fetch_tables_names/main.py
+  repository_tree:
+    status: captured
+    sha: 2712b4f15094f32292418b8235740f0270dabd6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BigQuery is a serverless, highly-scalable, and cost-effective cloud data warehouse with an in-memory
+    BI Engine and machine learning built in. This repository provides useful utilities to assist you in migration
+    and usage of BigQuery.
+  why_used: Useful scripts, udfs, views, and other utilities for migration and data warehouse operations in BigQuery.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Java
+    - Python
+    - JavaScript
+    - Kotlin
+    - C++
+    - Shell
+    - TypeScript
+    - HCL
+    - Starlark
+    - HTML
+    - Go
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - auto-value
+    - auto-value-annotations
+    - avro
+    - bigquery-simba-jdbc
+    - calcite-babel
+    - commons-cli
+    - exec-maven-plugin
+    - google-cloud-bigquery
+    - google-cloud-bigquerystorage
+    - googlebigquery-jdbc42
+    - gson
+    - guava
+    - jackson-databind
+    - joda-time
+    - json-simple
+    - junit
+    - junit-jupiter
+    - libraries-bom
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - protobufjs
+    - query_breakdown
+    - query_verification
+    - raw-loader
+    - slf4j-api
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/query_breakdown/src/main/java/com/google/bigquery/Main.java,
+    tools/query_verification/src/main/java/com/google/bigquery/Main.java, tools/cloud_functions/bq_table_snapshots/bq_backup_create_snapshots/main.py,
+    tools/cloud_functions/bq_table_snapshots/bq_backup_fetch_tables_names/main.py'
+  setup_and_usage:
+  - 'Getting Started: This repository is broken up into:'
+  - 'Getting Started: * Dashboards - Pre-built dashboards for common use cases'
+  - 'Getting Started: * System Tables - Looker Studio Dashboards built on BigQuery''s INFORMATION_SCHEMA metadata
+    views to understand organization''s slot and reservation utilization, job execution, and job errors.'
+  - 'Getting Started: * Notebooks - Colab notebooks for various BigQuery related use cases.'
+  - 'Getting Started: * BigQuery Frequent Items Sketches Demo - Calculating TopN file extensions in Git repos from
+    public Github Dataset.'
+  - 'Getting Started: * BigQuery KLL Sketches Demo - Calculating Quantiles over user defined time-windows.'
+  - 'Getting Started: * BigQuery Theta Sketches Demo - Calculating Distinct User Logins over different months.'
+  - 'Getting Started: * Geospatial - Colab notebooks for Geospatial Analytics.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-utils/blob/master/README.md
+  path: README.md
+  blob_sha: 04012d94f350b92b889b7ff1fbfeeaf177ce2d09
+  retrieved: true
+- type: manifest
+  path: tools/automatic_query_fixer/build.gradle
+  blob_sha: a130accb0e2057e6d2fcbf98df971f2ad050537f
+  retrieved: true
+- type: manifest
+  path: tools/custom_java_jdbc_client/pom.xml
+  blob_sha: e14e2e955fb3be3ced8aded5232b1e91ce1554ff
+  retrieved: true
+- type: manifest
+  path: tools/export_schemas/requirements.txt
+  blob_sha: 3eacc595387ed7a038c2a98f9f85eb1a3ee7e9b4
+  retrieved: true
+- type: manifest
+  path: tools/protobuf_export/package.json
+  blob_sha: f8ac678dec4d080c3f2fe63e38ecf076b857acd8
+  retrieved: true
+- type: manifest
+  path: tools/query_breakdown/pom.xml
+  blob_sha: 8496176ab5d61534d4c0d84de3c3b382b655f5e3
+  retrieved: true
+- type: manifest
+  path: tools/query_verification/pom.xml
+  blob_sha: deb16bbf6f6279af1502f6baed3a7811a0571621
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 3113564
+    Java: 426886
+    Python: 272749
+    JavaScript: 149448
+    Kotlin: 75146
+    C++: 63548
+    Shell: 47175
+    TypeScript: 34337
+    HCL: 28684
+    Starlark: 11353
+    HTML: 2080
+    Go: 1696
+    Dockerfile: 829
+- type: Git tree
+  status: captured
+  sha: 2712b4f15094f32292418b8235740f0270dabd6f
+  truncated: false
+- type: source_file
+  path: tools/query_breakdown/src/main/java/com/google/bigquery/Main.java
+  blob_sha: e6091df072e3cbd9e4a9f896a788f1547d30024b
+  retrieved: true
+- type: source_file
+  path: tools/query_verification/src/main/java/com/google/bigquery/Main.java
+  blob_sha: e20cc9a1095c73f1f6709a5856c37485e383846f
+  retrieved: true
+- type: source_file
+  path: tools/cloud_functions/bq_table_snapshots/bq_backup_create_snapshots/main.py
+  blob_sha: b59a817a5e1366f4acd3023f9b48551337cfdf15
+  retrieved: true
+- type: source_file
+  path: tools/cloud_functions/bq_table_snapshots/bq_backup_fetch_tables_names/main.py
+  blob_sha: a5437edd5ad8330c5da7371ae66b1c50e4bc9267
+  retrieved: true

@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:11:57+00:00'
+evidence_fingerprint: 140a31e8f3b66b037626156c62261d32a5829902fd44abf1d5f9efb27448699b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/kbone
+  repository_id: 195499749
+  url: https://github.com/Tencent/kbone
+  description: 一个致力于微信小程序和 Web 端同构的解决方案
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-20T11:15:24Z'
+  stars: 4919
+  readme_url: https://github.com/Tencent/kbone/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: e840ab596de091856df2eac199f004ab2a072049
+  manifest_paths:
+  - package.json
+  - examples/demo1/package.json
+  - examples/demo10/package.json
+  - examples/demo11/package.json
+  - examples/demo12/package.json
+  - examples/demo13/package.json
+  source_files_inspected:
+  - packages/file-wrapper-loader/src/index.js
+  - packages/html-to-js-loader/src/index.js
+  - packages/kbone-tool/src/index.js
+  - packages/kbone-ui/src/components/wx-animation/index.js
+  repository_tree:
+    status: captured
+    sha: 47beb8eb8c676dfa96338c28773b84e7dc30d2f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: kbone 是一个致力于微信小程序和 Web 端同构的解决方案。
+  why_used: 一个致力于微信小程序和 Web 端同构的解决方案
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Less
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - babel-core
+    - babel-loader
+    - babel-preset-env
+    - babel-preset-stage-3
+    - cross-env
+    - css-loader
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-loader
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - file-loader
+    - html-webpack-plugin
+    - lerna
+    - mini-css-extract-plugin
+    - mp-webpack-plugin
+    - optimize-css-assets-webpack-plugin
+    - stylehacks
+    - vue
+    - vue-loader
+    - vue-router
+    - vue-template-compiler
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/file-wrapper-loader/src/index.js,
+    packages/html-to-js-loader/src/index.js, packages/kbone-tool/src/index.js, packages/kbone-ui/src/components/wx-animation/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/kbone/blob/develop/README.md
+  path: README.md
+  blob_sha: e840ab596de091856df2eac199f004ab2a072049
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 568408513e8e22a366b1657b8cf9b21d8181967a
+  retrieved: true
+- type: manifest
+  path: examples/demo1/package.json
+  blob_sha: 2edb72b719d041d8b36e9b30ffefa0fe31e421a5
+  retrieved: true
+- type: manifest
+  path: examples/demo10/package.json
+  blob_sha: ac97b98476d1f45572c9d814bc57a004a2f45b92
+  retrieved: true
+- type: manifest
+  path: examples/demo11/package.json
+  blob_sha: ac97b98476d1f45572c9d814bc57a004a2f45b92
+  retrieved: true
+- type: manifest
+  path: examples/demo12/package.json
+  blob_sha: 96d5552e02456d5967fc358d3c9aa1b3b8ab593e
+  retrieved: true
+- type: manifest
+  path: examples/demo13/package.json
+  blob_sha: 9a69c4471c36834bad91021ee380f99ffe3a38fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1290963
+    Less: 164961
+    HTML: 11940
+- type: Git tree
+  status: captured
+  sha: 47beb8eb8c676dfa96338c28773b84e7dc30d2f7
+  truncated: false
+- type: source_file
+  path: packages/file-wrapper-loader/src/index.js
+  blob_sha: 7696067483005fcb8c8b18fe45fb5137fe7ce4b9
+  retrieved: true
+- type: source_file
+  path: packages/html-to-js-loader/src/index.js
+  blob_sha: 2ea8a309d6c9c568489a702b5e9e3c202fcc3c45
+  retrieved: true
+- type: source_file
+  path: packages/kbone-tool/src/index.js
+  blob_sha: 71494f50b83bfd24fffec72644c44fee44399fe3
+  retrieved: true
+- type: source_file
+  path: packages/kbone-ui/src/components/wx-animation/index.js
+  blob_sha: 7a72003c8be58a4d79d20bda5c220a964970a892
+  retrieved: true

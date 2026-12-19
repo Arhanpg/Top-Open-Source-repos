@@ -1,10 +1,7 @@
 schema_version: '1.0'
-audit_status: manual_reviewed
-generated_at: '2026-12-18T18:38:00+05:30'
-manual_reviewed_at: '2026-12-18T18:38:00+05:30'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:49:25+00:00'
 evidence_fingerprint: 38561f81af81df35307b158bf8efb6c1c8851692f3cf123e977fdf95eaa32400
-review_scope: 'Manual static review of upstream README, licence/security guidance, package/build metadata and selected implementation files listed in evidence_sources; no local execution or deployment.'
-confidence: high
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -37,7 +34,7 @@ repository_metadata:
   - src/skillevaluator/_ci_onboarding_all_tiers.py
   repository_tree:
     status: captured
-    sha: 3f7d767e52f21bc9c910424e8154879126782fe9
+    sha: 6eb0ff879b5c1744449b81023679f9d4287cfd44
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -93,19 +90,6 @@ analysis:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
-manual_review:
-  scope: 'Selected README, licence/security, package/build metadata and implementation files were manually inspected; this is not an exhaustive repository-wide audit.'
-  execution: 'No local build, test suite, model run, deployment, benchmark, fuzzing or penetration test was performed.'
-  findings:
-    - 'Base installation is static-validation capable and keeps Harbor/LLM dependencies behind optional extras.'
-    - 'The local sandbox uses Bubblewrap on Linux and Seatbelt on macOS; require is the default fail-closed mode, prefer degrades to advisory-only guardrails, and off is trusted mode.'
-    - 'The macOS Seatbelt backend is described as lacking a PID namespace and cannot guarantee cleanup of detached descendants.'
-    - 'Sandbox source intentionally omits RLIMIT_AS and RLIMIT_NPROC; cgroups/containers should be used for stronger memory/process controls.'
-  limitations:
-    - 'prefer and off weaken or remove kernel-enforced sandboxing; do not use them for untrusted execution if isolation is mandatory.'
-    - 'Shared model egress can remain available in configured environments; apply outbound network and secret policies separately.'
-    - 'No skill scan, Harbor execution, agent run, sandbox escape test or CI action was performed.'
-
 evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md
@@ -139,7 +123,7 @@ evidence_sources:
     Makefile: 252
 - type: Git tree
   status: captured
-  sha: 3f7d767e52f21bc9c910424e8154879126782fe9
+  sha: 6eb0ff879b5c1744449b81023679f9d4287cfd44
   truncated: false
 - type: source_file
   path: src/skillevaluator/registry_overlap/__main__.py
@@ -157,28 +141,3 @@ evidence_sources:
   path: src/skillevaluator/_ci_onboarding_all_tiers.py
   blob_sha: 90d77b0b3e506e1a0556158e28e0736a11e03386
   retrieved: true
-  - type: README
-    url: 'https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md'
-    path: 'README.md'
-    blob_sha: '0c1620b91705c850a7d151802d5c147213ab6aba'
-    retrieved: true
-  - type: license
-    url: 'https://github.com/NVIDIA/SkillEvaluator/blob/main/LICENSE'
-    path: 'LICENSE'
-    blob_sha: 'b43024732d67072a617e1658d4ea112f56148341'
-    retrieved: true
-  - type: security_policy
-    url: 'https://github.com/NVIDIA/SkillEvaluator/blob/main/SECURITY.md'
-    path: 'SECURITY.md'
-    blob_sha: '0ea71efdecb5ca400a7ef6d148d35c22c482f342'
-    retrieved: true
-  - type: manifest
-    url: 'https://github.com/NVIDIA/SkillEvaluator/blob/main/pyproject.toml'
-    path: 'pyproject.toml'
-    blob_sha: '4cc79268f0661e17de1246cda0e86a5f7e3d2aab'
-    retrieved: true
-  - type: source_file
-    url: 'https://github.com/NVIDIA/SkillEvaluator/blob/main/src/skillevaluator/tier3/harbor/local_sandbox.py'
-    path: 'src/skillevaluator/tier3/harbor/local_sandbox.py'
-    blob_sha: '13158dc688d2e324a415980403b152fc8456e5c2'
-    retrieved: true

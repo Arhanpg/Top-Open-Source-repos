@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-18T19:33:02+00:00
+Updated: 2026-12-19T00:14:42+00:00
 
 ## Status counts
 
-- evidence_only: 169
+- evidence_only: 182
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -159,9 +159,22 @@ Updated: 2026-12-18T19:33:02+00:00
 | machinelearning-132021166 | evidence_only | [machinelearning-132021166.md](machinelearning-132021166.md) | [machinelearning-132021166.yaml](machinelearning-132021166.yaml) |
 | machinelearning-modelbuilder-186917455 | evidence_only | [machinelearning-modelbuilder-186917455.md](machinelearning-modelbuilder-186917455.md) | [machinelearning-modelbuilder-186917455.yaml](machinelearning-modelbuilder-186917455.yaml) |
 | machinelearning-public-datasets-204076316 | insufficient_evidence | [machinelearning-public-datasets-204076316.md](machinelearning-public-datasets-204076316.md) | [machinelearning-public-datasets-204076316.yaml](machinelearning-public-datasets-204076316.yaml) |
+| machinelearning-samples-134892705 | evidence_only | [machinelearning-samples-134892705.md](machinelearning-samples-134892705.md) | [machinelearning-samples-134892705.yaml](machinelearning-samples-134892705.yaml) |
+| machinelearning-testdata-146017489 | evidence_only | [machinelearning-testdata-146017489.md](machinelearning-testdata-146017489.md) | [machinelearning-testdata-146017489.yaml](machinelearning-testdata-146017489.yaml) |
+| macios-56710511 | evidence_only | [macios-56710511.md](macios-56710511.md) | [macios-56710511.yaml](macios-56710511.yaml) |
+| macios-devtools-56519170 | evidence_only | [macios-devtools-56519170.md](macios-devtools-56519170.md) | [macios-devtools-56519170.yaml](macios-devtools-56519170.yaml) |
+| macios-samples-880287513 | evidence_only | [macios-samples-880287513.md](macios-samples-880287513.md) | [macios-samples-880287513.yaml](macios-samples-880287513.yaml) |
+| maintenance-packages-555087067 | evidence_only | [maintenance-packages-555087067.md](maintenance-packages-555087067.md) | [maintenance-packages-555087067.yaml](maintenance-packages-555087067.yaml) |
+| maui-262395224 | evidence_only | [maui-262395224.md](maui-262395224.md) | [maui-262395224.yaml](maui-262395224.yaml) |
+| maui-labs-1177984407 | evidence_only | [maui-labs-1177984407.md](maui-labs-1177984407.md) | [maui-labs-1177984407.yaml](maui-labs-1177984407.yaml) |
+| maui-samples-255952484 | evidence_only | [maui-samples-255952484.md](maui-samples-255952484.md) | [maui-samples-255952484.yaml](maui-samples-255952484.yaml) |
+| mbmlbook-173785725 | evidence_only | [mbmlbook-173785725.md](mbmlbook-173785725.md) | [mbmlbook-173785725.yaml](mbmlbook-173785725.yaml) |
+| mcgutils-200507224 | evidence_only | [mcgutils-200507224.md](mcgutils-200507224.md) | [mcgutils-200507224.yaml](mcgutils-200507224.yaml) |
+| metadata-tools-86009918 | evidence_only | [metadata-tools-86009918.md](metadata-tools-86009918.md) | [metadata-tools-86009918.yaml](metadata-tools-86009918.yaml) |
 | microsoft-data-sqlite-apidocs-109081462 | evidence_only | [microsoft-data-sqlite-apidocs-109081462.md](microsoft-data-sqlite-apidocs-109081462.md) | [microsoft-data-sqlite-apidocs-109081462.yaml](microsoft-data-sqlite-apidocs-109081462.yaml) |
 | microsoft-maui-graphics-307816689 | evidence_only | [microsoft-maui-graphics-307816689.md](microsoft-maui-graphics-307816689.md) | [microsoft-maui-graphics-307816689.yaml](microsoft-maui-graphics-307816689.yaml) |
 | microsoft-maui-graphics-controls-322394142 | evidence_only | [microsoft-maui-graphics-controls-322394142.md](microsoft-maui-graphics-controls-322394142.md) | [microsoft-maui-graphics-controls-322394142.yaml](microsoft-maui-graphics-controls-322394142.yaml) |
+| ml-api-docs-127821139 | evidence_only | [ml-api-docs-127821139.md](ml-api-docs-127821139.md) | [ml-api-docs-127821139.yaml](ml-api-docs-127821139.yaml) |
 | mobileblazorbindings-201976298 | evidence_only | [mobileblazorbindings-201976298.md](mobileblazorbindings-201976298.md) | [mobileblazorbindings-201976298.yaml](mobileblazorbindings-201976298.yaml) |
 | mqttnet-85242321 | evidence_only | [mqttnet-85242321.md](mqttnet-85242321.md) | [mqttnet-85242321.yaml](mqttnet-85242321.yaml) |
 | mvpsummithackathon2016-72705864 | evidence_only | [mvpsummithackathon2016-72705864.md](mvpsummithackathon2016-72705864.md) | [mvpsummithackathon2016-72705864.yaml](mvpsummithackathon2016-72705864.yaml) |

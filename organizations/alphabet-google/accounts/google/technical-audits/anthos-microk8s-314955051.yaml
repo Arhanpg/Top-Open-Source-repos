@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:50:04+00:00'
+evidence_fingerprint: 223687a417daac339083c312f603c29db258bae5bfa86a988db8df3c3a61a685
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/anthos-microk8s
+  repository_id: 314955051
+  url: https://github.com/google/anthos-microk8s
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-28T23:42:12Z'
+  stars: 29
+  readme_url: https://github.com/google/anthos-microk8s/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 88142c5a841319e17f119e51476e3152419a5df8
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: aa7d1d40fcd69b1384732c43e5ce81bf7055545c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Anthos Config Management enables you to automate policy and security at scale for your hybrid and multi-cloud
+    Kubernetes deployments. At a high level, you commit your Kubernetes code to a central Git repository and Anthos
+    Config Management deploys the code to all of the registered clusters. In short, Anthos Config Management allows
+    you to bring GitOps practices to multi-cloud container management.
+  why_used: Anthos Config Management enables you to automate policy and security at scale for your hybrid and multi-cloud
+    Kubernetes deployments. At a high level, you commit your Kubernetes code to a central Git repository and Anthos
+    Config Management deploys the code to all of the registered clusters. In short, Anthos Config Management allows
+    you to bring GitOps practices to multi-cloud container management.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/anthos-microk8s/blob/main/README.md
+  path: README.md
+  blob_sha: 88142c5a841319e17f119e51476e3152419a5df8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 25452
+    Shell: 1350
+- type: Git tree
+  status: captured
+  sha: aa7d1d40fcd69b1384732c43e5ce81bf7055545c
+  truncated: false

@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-18T19:33:09+00:00
+Updated: 2026-12-19T00:14:50+00:00
 
 ## Status counts
 
-- evidence_only: 219
+- evidence_only: 232
 
 ## Repository dossiers
 
@@ -228,4 +228,17 @@ Updated: 2026-12-18T19:33:09+00:00
 | recap2026-cap-level-data-federation-1291040272 | evidence_only | [recap2026-cap-level-data-federation-1291040272.md](recap2026-cap-level-data-federation-1291040272.md) | [recap2026-cap-level-data-federation-1291040272.yaml](recap2026-cap-level-data-federation-1291040272.yaml) |
 | recap2026-latest-and-greatest-cap-features-1291045488 | evidence_only | [recap2026-latest-and-greatest-cap-features-1291045488.md](recap2026-latest-and-greatest-cap-features-1291045488.md) | [recap2026-latest-and-greatest-cap-features-1291045488.yaml](recap2026-latest-and-greatest-cap-features-1291045488.yaml) |
 | robust-pypi-detector-1064620211 | evidence_only | [robust-pypi-detector-1064620211.md](robust-pypi-detector-1064620211.md) | [robust-pypi-detector-1064620211.yaml](robust-pypi-detector-1064620211.yaml) |
+| s4hana-avc-ui-extension-template-551559957 | evidence_only | [s4hana-avc-ui-extension-template-551559957.md](s4hana-avc-ui-extension-template-551559957.md) | [s4hana-avc-ui-extension-template-551559957.yaml](s4hana-avc-ui-extension-template-551559957.yaml) |
+| s4hana-gcts-badi-513002724 | evidence_only | [s4hana-gcts-badi-513002724.md](s4hana-gcts-badi-513002724.md) | [s4hana-gcts-badi-513002724.yaml](s4hana-gcts-badi-513002724.yaml) |
+| s4hana-hana-audit-policies-383866726 | evidence_only | [s4hana-hana-audit-policies-383866726.md](s4hana-hana-audit-policies-383866726.md) | [s4hana-hana-audit-policies-383866726.yaml](s4hana-hana-audit-policies-383866726.yaml) |
+| sales-and-service-cloud-extensions-696500892 | evidence_only | [sales-and-service-cloud-extensions-696500892.md](sales-and-service-cloud-extensions-696500892.md) | [sales-and-service-cloud-extensions-696500892.yaml](sales-and-service-cloud-extensions-696500892.yaml) |
+| salt-879967554 | evidence_only | [salt-879967554.md](salt-879967554.md) | [salt-879967554.yaml](salt-879967554.yaml) |
+| sap-btp-ai-best-practices-944542015 | evidence_only | [sap-btp-ai-best-practices-944542015.md](sap-btp-ai-best-practices-944542015.md) | [sap-btp-ai-best-practices-944542015.yaml](sap-btp-ai-best-practices-944542015.yaml) |
+| sap-commerce-clusterhac-1452132086 | evidence_only | [sap-commerce-clusterhac-1452132086.md](sap-commerce-clusterhac-1452132086.md) | [sap-commerce-clusterhac-1452132086.yaml](sap-commerce-clusterhac-1452132086.yaml) |
+| sap-community-activity-badges-392830407 | evidence_only | [sap-community-activity-badges-392830407.md](sap-community-activity-badges-392830407.md) | [sap-community-activity-badges-392830407.yaml](sap-community-activity-badges-392830407.yaml) |
+| sap-devs-cli-1216089000 | evidence_only | [sap-devs-cli-1216089000.md](sap-devs-cli-1216089000.md) | [sap-devs-cli-1216089000.yaml](sap-devs-cli-1216089000.yaml) |
+| sap-rdp-integration-accelerator-951124075 | evidence_only | [sap-rdp-integration-accelerator-951124075.md](sap-rdp-integration-accelerator-951124075.md) | [sap-rdp-integration-accelerator-951124075.yaml](sap-rdp-integration-accelerator-951124075.yaml) |
+| sap-rpt-1-oss-993063967 | evidence_only | [sap-rpt-1-oss-993063967.md](sap-rpt-1-oss-993063967.md) | [sap-rpt-1-oss-993063967.yaml](sap-rpt-1-oss-993063967.yaml) |
+| sap-rpt-samples-1118913412 | evidence_only | [sap-rpt-samples-1118913412.md](sap-rpt-samples-1118913412.md) | [sap-rpt-samples-1118913412.yaml](sap-rpt-samples-1118913412.yaml) |
+| sap-sfm-integration-accelerator-940667040 | evidence_only | [sap-sfm-integration-accelerator-940667040.md](sap-sfm-integration-accelerator-940667040.md) | [sap-sfm-integration-accelerator-940667040.yaml](sap-sfm-integration-accelerator-940667040.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |

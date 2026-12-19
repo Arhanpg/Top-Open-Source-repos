@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:03:49+00:00'
+evidence_fingerprint: 6fddd40fced196afa63e7f965a1507f6a26f60e4a85c0ddb2a94b89820e8e978
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/vllm
+  repository_id: 928165215
+  url: https://github.com/siemens/vllm
+  description: A high-throughput and memory-efficient inference and serving engine for LLMs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2025-10-30T03:22:19Z'
+  stars: 0
+  readme_url: https://github.com/siemens/vllm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b4a3583c214cf8c51674a183534b53441f3df133
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - setup.py
+  - .buildkite/pyproject.toml
+  - benchmarks/pyproject.toml
+  - docker/Dockerfile
+  source_files_inspected:
+  - vllm/entrypoints/cli/benchmark/main.py
+  - vllm/entrypoints/cli/main.py
+  - csrc/core/exception.hpp
+  - csrc/core/math.hpp
+  repository_tree:
+    status: captured
+    sha: 296d8239662221b51a0f665304e891d2caebc860
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Easy, fast, and cheap LLM serving for everyone
+  why_used: A high-throughput and memory-efficient inference and serving engine for LLMs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - Shell
+    - C
+    - CMake
+    - Dockerfile
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: vllm/entrypoints/cli/benchmark/main.py,
+    vllm/entrypoints/cli/main.py, csrc/core/exception.hpp, csrc/core/math.hpp'
+  setup_and_usage:
+  - 'Getting Started: Install vLLM with pip or from source:'
+  - 'Getting Started: Visit our documentation to learn more.'
+  - 'Getting Started: - List of Supported Models'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/vllm/blob/main/README.md
+  path: README.md
+  blob_sha: b4a3583c214cf8c51674a183534b53441f3df133
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3f1f9a781a07a83a5c274209bba65fe6dbc542f5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 416423abcad88d0c9866ea8e91579ae5eb074287
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: eb313b7d219c72ee7360bfde40867c6a7e913cf2
+  retrieved: true
+- type: manifest
+  path: .buildkite/pyproject.toml
+  blob_sha: d5cad1c73c6f895d446dd2b594915d7af8ac9f7a
+  retrieved: true
+- type: manifest
+  path: benchmarks/pyproject.toml
+  blob_sha: 65b1e09a247e2d74e31b616c38a8544de75ad525
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 307e9658f7175fa7a6ebbaad4d26cad6dc0525f2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19700876
+    Cuda: 1777628
+    C++: 946713
+    Shell: 160339
+    C: 93411
+    CMake: 71855
+    Dockerfile: 23516
+    Jinja: 5945
+- type: Git tree
+  status: captured
+  sha: 296d8239662221b51a0f665304e891d2caebc860
+  truncated: false
+- type: source_file
+  path: vllm/entrypoints/cli/benchmark/main.py
+  blob_sha: 87fb9f351464589d3cd561554fc3bbbae0f959f0
+  retrieved: true
+- type: source_file
+  path: vllm/entrypoints/cli/main.py
+  blob_sha: fed3ea6504050c65f684287341684aa97e9db921
+  retrieved: true
+- type: source_file
+  path: csrc/core/exception.hpp
+  blob_sha: f3b2ffaef6cce0b85f25fdd5090a227b581d4d3f
+  retrieved: true
+- type: source_file
+  path: csrc/core/math.hpp
+  blob_sha: 6764e1fd60545ad89d809934d6be02b04475ed2d
+  retrieved: true

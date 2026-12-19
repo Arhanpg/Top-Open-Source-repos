@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-18T19:33:12+00:00
+Updated: 2026-12-19T00:14:38+00:00
 
 ## Status counts
 
-- evidence_only: 205
+- evidence_only: 218
 
 ## Repository dossiers
 
@@ -181,8 +181,21 @@ Updated: 2026-12-18T19:33:12+00:00
 | aurora-dsql-sqlalchemy-982335097 | evidence_only | [aurora-dsql-sqlalchemy-982335097.md](aurora-dsql-sqlalchemy-982335097.md) | [aurora-dsql-sqlalchemy-982335097.yaml](aurora-dsql-sqlalchemy-982335097.yaml) |
 | aurora-dsql-starter-kit-1113325940 | evidence_only | [aurora-dsql-starter-kit-1113325940.md](aurora-dsql-starter-kit-1113325940.md) | [aurora-dsql-starter-kit-1113325940.yaml](aurora-dsql-starter-kit-1113325940.yaml) |
 | aurora-dsql-tools-1115456731 | evidence_only | [aurora-dsql-tools-1115456731.md](aurora-dsql-tools-1115456731.md) | [aurora-dsql-tools-1115456731.yaml](aurora-dsql-tools-1115456731.yaml) |
+| aurora-dsql-tortoise-orm-1131324367 | evidence_only | [aurora-dsql-tortoise-orm-1131324367.md](aurora-dsql-tortoise-orm-1131324367.md) | [aurora-dsql-tortoise-orm-1131324367.yaml](aurora-dsql-tortoise-orm-1131324367.yaml) |
+| aurora-snapshot-tool-103461008 | evidence_only | [aurora-snapshot-tool-103461008.md](aurora-snapshot-tool-103461008.md) | [aurora-snapshot-tool-103461008.yaml](aurora-snapshot-tool-103461008.yaml) |
+| auto-check-in-app-215408778 | evidence_only | [auto-check-in-app-215408778.md](auto-check-in-app-215408778.md) | [auto-check-in-app-215408778.yaml](auto-check-in-app-215408778.yaml) |
 | autocorrode-957787612 | evidence_only | [autocorrode-957787612.md](autocorrode-957787612.md) | [autocorrode-957787612.yaml](autocorrode-957787612.yaml) |
 | autohelix-1292818025 | evidence_only | [autohelix-1292818025.md](autohelix-1292818025.md) | [autohelix-1292818025.yaml](autohelix-1292818025.yaml) |
+| automated-account-configuration-371231518 | evidence_only | [automated-account-configuration-371231518.md](automated-account-configuration-371231518.md) | [automated-account-configuration-371231518.yaml](automated-account-configuration-371231518.yaml) |
+| automated-security-helper-497513024 | evidence_only | [automated-security-helper-497513024.md](automated-security-helper-497513024.md) | [automated-security-helper-497513024.yaml](automated-security-helper-497513024.yaml) |
+| autonomous-driving-data-framework-506734262 | evidence_only | [autonomous-driving-data-framework-506734262.md](autonomous-driving-data-framework-506734262.md) | [autonomous-driving-data-framework-506734262.yaml](autonomous-driving-data-framework-506734262.yaml) |
+| avp-local-agent-712518398 | evidence_only | [avp-local-agent-712518398.md](avp-local-agent-712518398.md) | [avp-local-agent-712518398.yaml](avp-local-agent-712518398.yaml) |
+| aws-academy-educator-toolkit-203857628 | evidence_only | [aws-academy-educator-toolkit-203857628.md](aws-academy-educator-toolkit-203857628.md) | [aws-academy-educator-toolkit-203857628.yaml](aws-academy-educator-toolkit-203857628.yaml) |
+| aws-account-migration-automation-388905688 | evidence_only | [aws-account-migration-automation-388905688.md](aws-account-migration-automation-388905688.md) | [aws-account-migration-automation-388905688.yaml](aws-account-migration-automation-388905688.yaml) |
+| aws-ai-solution-kit-411609205 | evidence_only | [aws-ai-solution-kit-411609205.md](aws-ai-solution-kit-411609205.md) | [aws-ai-solution-kit-411609205.yaml](aws-ai-solution-kit-411609205.yaml) |
+| aws-akka-firehose-51168832 | evidence_only | [aws-akka-firehose-51168832.md](aws-akka-firehose-51168832.md) | [aws-akka-firehose-51168832.yaml](aws-akka-firehose-51168832.yaml) |
+| aws-alb-identity-aspnetcore-218883284 | evidence_only | [aws-alb-identity-aspnetcore-218883284.md](aws-alb-identity-aspnetcore-218883284.md) | [aws-alb-identity-aspnetcore-218883284.yaml](aws-alb-identity-aspnetcore-218883284.yaml) |
+| aws-alb-route-directive-adapter-for-istio-284815972 | evidence_only | [aws-alb-route-directive-adapter-for-istio-284815972.md](aws-alb-route-directive-adapter-for-istio-284815972.md) | [aws-alb-route-directive-adapter-for-istio-284815972.yaml](aws-alb-route-directive-adapter-for-istio-284815972.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-18T19:33:08+00:00
+Updated: 2026-12-19T00:14:44+00:00
 
 ## Status counts
 
-- evidence_only: 222
+- evidence_only: 236
 - insufficient_evidence: 3
 - manual_reviewed: 8
 
@@ -155,6 +155,20 @@ Updated: 2026-12-18T19:33:08+00:00
 | anneal-1470611610 | evidence_only | [anneal-1470611610.md](anneal-1470611610.md) | [anneal-1470611610.yaml](anneal-1470611610.yaml) |
 | anonymous-counting-tokens-629481008 | evidence_only | [anonymous-counting-tokens-629481008.md](anonymous-counting-tokens-629481008.md) | [anonymous-counting-tokens-629481008.yaml](anonymous-counting-tokens-629481008.yaml) |
 | anonymous-tokens-611869821 | evidence_only | [anonymous-tokens-611869821.md](anonymous-tokens-611869821.md) | [anonymous-tokens-611869821.yaml](anonymous-tokens-611869821.yaml) |
+| ansicolor-dart-11430627 | evidence_only | [ansicolor-dart-11430627.md](ansicolor-dart-11430627.md) | [ansicolor-dart-11430627.yaml](ansicolor-dart-11430627.yaml) |
+| anthos-microk8s-314955051 | evidence_only | [anthos-microk8s-314955051.md](anthos-microk8s-314955051.md) | [anthos-microk8s-314955051.yaml](anthos-microk8s-314955051.yaml) |
+| anvil-build-3975462 | evidence_only | [anvil-build-3975462.md](anvil-build-3975462.md) | [anvil-build-3975462.yaml](anvil-build-3975462.yaml) |
+| aoss-django-sample-starter-project-651451323 | evidence_only | [aoss-django-sample-starter-project-651451323.md](aoss-django-sample-starter-project-651451323.md) | [aoss-django-sample-starter-project-651451323.yaml](aoss-django-sample-starter-project-651451323.yaml) |
+| aoss-springboot-sample-starter-project-651447438 | evidence_only | [aoss-springboot-sample-starter-project-651447438.md](aoss-springboot-sample-starter-project-651447438.md) | [aoss-springboot-sample-starter-project-651447438.yaml](aoss-springboot-sample-starter-project-651447438.yaml) |
+| aoss-verifier-652963841 | evidence_only | [aoss-verifier-652963841.md](aoss-verifier-652963841.md) | [aoss-verifier-652963841.yaml](aoss-verifier-652963841.yaml) |
+| apdu-664841321 | evidence_only | [apdu-664841321.md](apdu-664841321.md) | [apdu-664841321.yaml](apdu-664841321.yaml) |
+| aperture-supervision-131043524 | evidence_only | [aperture-supervision-131043524.md](aperture-supervision-131043524.md) | [aperture-supervision-131043524.yaml](aperture-supervision-131043524.yaml) |
+| apilark-761911212 | evidence_only | [apilark-761911212.md](apilark-761911212.md) | [apilark-761911212.yaml](apilark-761911212.yaml) |
+| apis-client-generator-32189163 | evidence_only | [apis-client-generator-32189163.md](apis-client-generator-32189163.md) | [apis-client-generator-32189163.yaml](apis-client-generator-32189163.yaml) |
+| apitools-30675223 | evidence_only | [apitools-30675223.md](apitools-30675223.md) | [apitools-30675223.yaml](apitools-30675223.yaml) |
+| app-check-668846938 | evidence_only | [app-check-668846938.md](app-check-668846938.md) | [app-check-668846938.yaml](app-check-668846938.yaml) |
+| app-metadata-encoder-616654873 | evidence_only | [app-metadata-encoder-616654873.md](app-metadata-encoder-616654873.md) | [app-metadata-encoder-616654873.yaml](app-metadata-encoder-616654873.yaml) |
+| app-resource-bundle-24914439 | evidence_only | [app-resource-bundle-24914439.md](app-resource-bundle-24914439.md) | [app-resource-bundle-24914439.yaml](app-resource-bundle-24914439.yaml) |
 | appspeedindex-27512198 | evidence_only | [appspeedindex-27512198.md](appspeedindex-27512198.md) | [appspeedindex-27512198.yaml](appspeedindex-27512198.yaml) |
 | appupdatetrackerlib-51965847 | evidence_only | [appupdatetrackerlib-51965847.md](appupdatetrackerlib-51965847.md) | [appupdatetrackerlib-51965847.yaml](appupdatetrackerlib-51965847.yaml) |
 | arc-gen-920759800 | evidence_only | [arc-gen-920759800.md](arc-gen-920759800.md) | [arc-gen-920759800.yaml](arc-gen-920759800.yaml) |

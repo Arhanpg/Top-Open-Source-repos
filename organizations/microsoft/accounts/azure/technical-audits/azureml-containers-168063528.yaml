@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:52:52+00:00'
+evidence_fingerprint: b07229285a77aa54168346c0aa321bde8af86424c46c9f4827369a83e56787fa
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureML-Containers
+  repository_id: 168063528
+  url: https://github.com/Azure/AzureML-Containers
+  description: Docker containers for running training scripts on AzureML
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-11T11:20:39Z'
+  stars: 241
+  readme_url: https://github.com/Azure/AzureML-Containers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c4cafcd46c0b2a5496331c62800c6bae5b2de7a2
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 68b6331635109affd14f6fbef4e34bc7bc9c394a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the release notes for the base images utilized in Azure Machine Learning.
+  why_used: Docker containers for running training scripts on AzureML
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility and Support: AzureML does not guarantee backward compatibility. Images are provided “as-is” with
+    a minimal set of installed packages to support most AzureML scenarios. AzureML images can be deprecated at any
+    time without notice for security or compliance reasons. All released image versions remain available after the
+    deprecation date, but no new versions will b'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureML-Containers/blob/master/README.md
+  path: README.md
+  blob_sha: c4cafcd46c0b2a5496331c62800c6bae5b2de7a2
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 68b6331635109affd14f6fbef4e34bc7bc9c394a
+  truncated: false

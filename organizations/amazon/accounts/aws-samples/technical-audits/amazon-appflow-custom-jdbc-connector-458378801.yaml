@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:12:37+00:00'
+evidence_fingerprint: 26da5c5debe8164ee4412ae64752eb3988d2197cf403a480545c91f9c75b691a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-appflow-custom-jdbc-connector
+  repository_id: 458378801
+  url: https://github.com/aws-samples/amazon-appflow-custom-jdbc-connector
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-16T21:44:02Z'
+  stars: 21
+  readme_url: https://github.com/aws-samples/amazon-appflow-custom-jdbc-connector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db0559976383402fa24b53075454fa8721c29424
+  manifest_paths:
+  - Dockerfile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/org/custom/connector/jdbc/client/AbstractFactory.java
+  - src/main/java/org/custom/connector/jdbc/client/JDBCClient.java
+  - src/main/java/org/custom/connector/jdbc/client/JDBCClientFactory.java
+  - src/main/java/org/custom/connector/jdbc/client/MySQLClient.java
+  repository_tree:
+    status: captured
+    sha: 6d4e4d5aae115507f9f600b51847e52f7acf35a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains source code and supporting files that implements Amazon Custom Connector SDK and
+    represents a JDBC connector example. You can deploy this the SAM CLI. It includes the following files and folders.
+  why_used: This project contains source code and supporting files that implements Amazon Custom Connector SDK and
+    represents a JDBC connector example. You can deploy this the SAM CLI. It includes the following files and folders.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - appflow-custom-jdbc-connector
+    - aws-custom-connector-sdk
+    - commons-collections4
+    - commons-text
+    - json
+    - junit-jupiter
+    - junit-jupiter-engine
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - mockito-junit-jupiter
+    - mysql-connector-java
+    - netty-nio-client
+    - secretsmanager
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/custom/connector/jdbc/client/AbstractFactory.java,
+    src/main/java/org/custom/connector/jdbc/client/JDBCClient.java, src/main/java/org/custom/connector/jdbc/client/JDBCClientFactory.java,
+    src/main/java/org/custom/connector/jdbc/client/MySQLClient.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-appflow-custom-jdbc-connector/blob/main/README.md
+  path: README.md
+  blob_sha: db0559976383402fa24b53075454fa8721c29424
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: bc741ad06ef6b86b90bab1c548ebf7e131cb0ac9
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f5772cc4e705d5537834a8df5bf41b9d97b19c0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 49080
+    Dockerfile: 306
+- type: Git tree
+  status: captured
+  sha: 6d4e4d5aae115507f9f600b51847e52f7acf35a8
+  truncated: false
+- type: source_file
+  path: src/main/java/org/custom/connector/jdbc/client/AbstractFactory.java
+  blob_sha: 53afb17fc65eb1ff184731d0ae8b60c80e7196b9
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/custom/connector/jdbc/client/JDBCClient.java
+  blob_sha: d2d3376cf3d357dae074646e3d978180b404cd0c
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/custom/connector/jdbc/client/JDBCClientFactory.java
+  blob_sha: d56fac46e6cd2ce99dfe18ea145deef1e7328b2f
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/custom/connector/jdbc/client/MySQLClient.java
+  blob_sha: c7118f7df0e1151f563f433c79aba0e882f92fb2
+  retrieved: true

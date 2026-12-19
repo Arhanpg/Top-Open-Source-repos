@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:48:29+00:00'
+evidence_fingerprint: b037e6f2d0ae5658aa9bfe1711658fe1b1545c00e37f41d3fd9953c1cc1475a3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-for-fluent-bit
+  repository_id: 216632843
+  url: https://github.com/aws/aws-for-fluent-bit
+  description: The source of the amazon/aws-for-fluent-bit container image
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T18:21:25Z'
+  stars: 523
+  readme_url: https://github.com/aws/aws-for-fluent-bit/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: b3ddddf0fc723f8b630ca6de879e4ba7b588e02e
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - load_tests/pyproject.toml
+  - load_tests/requirements.txt
+  - integ/clean_cloudwatch/Dockerfile
+  - integ/emf_logger/Dockerfile
+  source_files_inspected:
+  - integ/test_init/integ_test/app.py
+  - load_tests/create_testing_resources/ecs/app.py
+  - load_tests/create_testing_resources/eks/app.py
+  - load_tests/create_testing_resources/kinesis_s3_firehose/app.py
+  repository_tree:
+    status: captured
+    sha: 51835a266f39798414b6722cecd0cd03552fef77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > The 2.x AWS for Fluent Bit image is based on Amazon Linux 2 (AL2) and now only receives
+    updates when the AL2 base image is updated. > aws-for-fluent-bit v2 will reach its end of life on June 30, 2026,
+    mirroring the upstream Amazon Linux 2 EOL date. After this date, 2.x image updates will stop if AL2 base image
+    updates cease. > We encourage customers to migrate to the 3.x image, which is based on Amazon Linux 2023 and
+    includes long-term support through 2028.'
+  why_used: The source of the amazon/aws-for-fluent-bit container image
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go
+    - PowerShell
+    - C++
+    - Python
+    - Makefile
+    - Java
+    - Lua
+    - Dockerfile
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - aws-cdk.aws_autoscaling
+    - aws-cdk.aws_ec2
+    - aws-cdk.aws_ecs
+    - aws-cdk.aws_iam
+    - aws-cdk.aws_kinesis
+    - aws-cdk.aws_kinesisfirehose
+    - aws-cdk.aws_logs
+    - aws-cdk.aws_s3
+    - aws-cdk.core
+    - boto3
+    - constructs
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/feature/s3/manager
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/pmezard/go-difflib
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/testify
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integ/test_init/integ_test/app.py,
+    load_tests/create_testing_resources/ecs/app.py, load_tests/create_testing_resources/eks/app.py, load_tests/create_testing_resources/kinesis_s3_firehose/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-for-fluent-bit/blob/mainline/README.md
+  path: README.md
+  blob_sha: b3ddddf0fc723f8b630ca6de879e4ba7b588e02e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 0ecb6ab99aceaaf513fa18a44292a3e543892295
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 67b401991e9963416cf13452a292d601bf3442fb
+  retrieved: true
+- type: manifest
+  path: load_tests/pyproject.toml
+  blob_sha: a411ec4e8416d270cf665a1081e19426ade9fc0a
+  retrieved: true
+- type: manifest
+  path: load_tests/requirements.txt
+  blob_sha: ae5e2215557f142a72c1009e9c11ec49809029eb
+  retrieved: true
+- type: manifest
+  path: integ/clean_cloudwatch/Dockerfile
+  blob_sha: 518558fd136661f154ff78ca5cf83d62d4b35a14
+  retrieved: true
+- type: manifest
+  path: integ/emf_logger/Dockerfile
+  blob_sha: 17046c5a3c5077cbd8fe44414e7b6db56deaacbe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 177013
+    Go: 66789
+    PowerShell: 63297
+    C++: 58724
+    Python: 58101
+    Makefile: 13007
+    Java: 10841
+    Lua: 9159
+    Dockerfile: 6098
+    C: 2395
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: 51835a266f39798414b6722cecd0cd03552fef77
+  truncated: false
+- type: source_file
+  path: integ/test_init/integ_test/app.py
+  blob_sha: 57b9de09c950ca3166588e193ddb89a6ddbabe8c
+  retrieved: true
+- type: source_file
+  path: load_tests/create_testing_resources/ecs/app.py
+  blob_sha: 9ca085981b9bf7fa7e8f0fa028bd6b310aa3545e
+  retrieved: true
+- type: source_file
+  path: load_tests/create_testing_resources/eks/app.py
+  blob_sha: 1213b91af1f1e4d01d749644adcf0b845de7a03e
+  retrieved: true
+- type: source_file
+  path: load_tests/create_testing_resources/kinesis_s3_firehose/app.py
+  blob_sha: ff6e4efa18cf4c8c06888edc39ca6d3b58fe7e83
+  retrieved: true

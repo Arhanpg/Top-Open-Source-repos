@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:54:21+00:00'
+evidence_fingerprint: adea042d50a5907871b674b7714b66303d6fe5087463dab2826fe32c8f2ba8a0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fast_label
+  repository_id: 488901430
+  url: https://github.com/amazon-science/fast_label
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-05T16:00:41Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/fast_label/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54f9f11d55d51fdfd3119be96ebb724289790208
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/dataloaders/multiatis.py
+  - src/fast_label/fast_label.py
+  repository_tree:
+    status: captured
+    sha: 25729a86d086012c0fd8ebde45444aaf0e0a4241
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: FastLabel builds upon fast_align and constraints the alignment optimization in order to maximize label
+    transfer accuracy. For more information, see our publication [Constraining word alignments with posterior regularization
+    for label transfer ](https://www.amazon.science/publications/constraining-word-alignments-with-posterior-regularization-for-label-transfer)
+  why_used: FastLabel builds upon fast_align and constraints the alignment optimization in order to maximize label
+    transfer accuracy. For more information, see our publication [Constraining word alignments with posterior regularization
+    for label transfer ](https://www.amazon.science/publications/constraining-word-alignments-with-posterior-regularization-for-label-transfer)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - loguru
+    - numpy
+    - scipy
+    - torch
+    - torchtext
+    - torchvision
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dataloaders/__init__.py,
+    src/dataloaders/multiatis.py, src/fast_label/__init__.py, src/fast_label/fast_label.py'
+  setup_and_usage:
+  - 'Usage: $ python utils/run_fast_label.py --help (base)'
+  - 'Usage: usage: run_fast_label.py [-h] [-s SOURCE] [-t TARGET] [-v] [-n] [-k PERC_LM_SAMPLES] [-l {unigram,bigram,trigram}]
+    [-m MODEL] [-o OUTPUT_FILE]'
+  - 'Usage: -h, --help show this help message and exit'
+  - 'Usage: -s SOURCE, --source SOURCE'
+  - 'Usage: The source language id. eg: ''en'' for English, ''fr'' for French and so on'
+  - 'Usage: -t TARGET, --target TARGET'
+  - 'Usage: The target language id. Eg: ''it'' for Italian'
+  - 'Usage: -n, --align_null If true, null alignments are given the label ''O'' (for ''other'')'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fast_label/blob/main/README.md
+  path: README.md
+  blob_sha: 54f9f11d55d51fdfd3119be96ebb724289790208
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 08850cd444ba447ede1b781d287fa11e41d3ac20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 82962
+- type: Git tree
+  status: captured
+  sha: 25729a86d086012c0fd8ebde45444aaf0e0a4241
+  truncated: false
+- type: source_file
+  path: src/dataloaders/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/dataloaders/multiatis.py
+  blob_sha: dfad67da0cc837b72c55dfd38d17dd2d073932ce
+  retrieved: true
+- type: source_file
+  path: src/fast_label/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/fast_label/fast_label.py
+  blob_sha: cf1862f436375dab489a91359e24443abaf30ad0
+  retrieved: true

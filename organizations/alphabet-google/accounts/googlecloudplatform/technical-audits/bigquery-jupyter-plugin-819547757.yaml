@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:48:13+00:00'
+evidence_fingerprint: eafc686f298c8f0fb6bcbba471edca5e56c7441a5593ad3f23cf7d1df3933ded
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-jupyter-plugin
+  repository_id: 819547757
+  url: https://github.com/GoogleCloudPlatform/bigquery-jupyter-plugin
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T04:00:16Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-jupyter-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 635c3fea7fa1f1eca3193a5bbe276b05ede72fd7
+  manifest_paths:
+  - package.json
+  - pyproject.toml
+  - setup.py
+  - ui-tests/package.json
+  source_files_inspected:
+  - src/index.ts
+  - style/index.js
+  - src/common/dataframe.ts
+  - src/common/format.spec.ts
+  repository_tree:
+    status: captured
+    sha: 34f1715bbe8b35beab82e4d3adf238fb960cca1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BigQuery JupyterLab Plugin
+  why_used: BigQuery JupyterLab Plugin
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - CSS
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@codemirror/lang-sql'
+    - '@codemirror/language'
+    - '@codemirror/state'
+    - '@codemirror/view'
+    - '@jupyterlab/application'
+    - '@jupyterlab/apputils'
+    - '@jupyterlab/builder'
+    - '@jupyterlab/codeeditor'
+    - '@jupyterlab/coreutils'
+    - '@jupyterlab/galata'
+    - '@jupyterlab/launcher'
+    - '@jupyterlab/services'
+    - '@jupyterlab/settingregistry'
+    - '@jupyterlab/statedb'
+    - '@jupyterlab/testutils'
+    - '@jupyterlab/ui-components'
+    - '@lezer/highlight'
+    - '@lumino/messaging'
+    - '@lumino/widgets'
+    - '@playwright/test'
+    - '@tanstack/react-query'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/jest'
+    - '@types/json-schema'
+    - '@types/react'
+    - '@types/react-addons-linked-state-mixin'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - css-loader
+    - dataproc-jupyter-plugin
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - generate-license-file
+    - google-cloud-bigquery
+    - jest
+    - jupyter_server
+    - mkdirp
+    - npm-run-all
+    - prettier
+    - react
+    - react-dom
+    - rimraf
+    - source-map-loader
+    - sql-formatter
+    - style-loader
+    - stylelint
+    - stylelint-config-recommended
+    - stylelint-config-standard
+    - stylelint-csstree-validator
+    - stylelint-prettier
+    - typescript
+    - yjs
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, style/index.js,
+    src/common/dataframe.ts, src/common/format.spec.ts'
+  setup_and_usage:
+  - 'Usage telemetry: On Vertex AI Workbench instances with usage telemetry turned on, the plugin'
+  - 'Usage telemetry: records which features are used (for example formatting SQL or copying a table'
+  - 'Usage telemetry: ID) and, for each query it runs, the outcome, duration, bytes processed and'
+  - 'Usage telemetry: whether the result came from cache. It never records SQL, project, dataset,'
+  - 'Usage telemetry: table or column names, job IDs, error text, search terms, or anything you type.'
+  - 'Usage telemetry: On any other machine it records nothing.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-jupyter-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 635c3fea7fa1f1eca3193a5bbe276b05ede72fd7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5bbcbe1d243ddfdc5c1e98b2c2f0b9869791cc1c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 12928f91bd7e230e2602c773ea29946fa86dcedc
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2f1ed94246bd0c629e54a6fcbc1244c0162a8b91
+  retrieved: true
+- type: manifest
+  path: ui-tests/package.json
+  blob_sha: 7a2f1ce5194773cb5cbc11baba2ac91a8b244f4b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 236382
+    Python: 119195
+    CSS: 30167
+    Shell: 2703
+    JavaScript: 2393
+- type: Git tree
+  status: captured
+  sha: 34f1715bbe8b35beab82e4d3adf238fb960cca1c
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 07b0e2d7c82884ce6f81bd0530be4f4f6bef0081
+  retrieved: true
+- type: source_file
+  path: style/index.js
+  blob_sha: 0090136458a7ded105c53cd3fe8f51ccec80e68b
+  retrieved: true
+- type: source_file
+  path: src/common/dataframe.ts
+  blob_sha: 499516ba3722be9543be78e28614eda18ac27a27
+  retrieved: true
+- type: source_file
+  path: src/common/format.spec.ts
+  blob_sha: d6c3ab6aa9cd8790e854415dcdca9bdb641e01b3
+  retrieved: true

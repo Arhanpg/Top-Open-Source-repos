@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:53:02+00:00'
+evidence_fingerprint: 2591294240909e2f057f2dcb53faf92c77c0db7836e9ba0dd2641616091c68f5
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/macios
+  repository_id: 56710511
+  url: https://github.com/dotnet/macios
+  description: .NET for iOS, Mac Catalyst, macOS, and tvOS provide open-source bindings of the Apple SDKs for use
+    with .NET managed languages such as C#
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T07:35:48Z'
+  stars: 2919
+  readme_url: https://github.com/dotnet/macios/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 00760da1d66a5801d336b9340cc91268b1b47660
+  manifest_paths:
+  - Makefile
+  - builds/Makefile
+  - dotnet/Makefile
+  - msbuild/Makefile
+  - runtime/Makefile
+  - src/Makefile
+  source_files_inspected:
+  - builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/AssemblyResolver.cs
+  - builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/MethodDefinitionExtensions.cs
+  - builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/TypeReferenceExtensions.cs
+  - builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/tuner/Mono.Tuner/CecilRocks.cs
+  repository_tree:
+    status: captured
+    sha: 4d5b80934aedc4c65e9051c235576cbd636d8528
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This module is the main repository for:'
+  why_used: .NET for iOS, Mac Catalyst, macOS, and tvOS provide open-source bindings of the Apple SDKs for use with
+    .NET managed languages such as C#
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C
+    - C++
+    - PowerShell
+    - Shell
+    - Makefile
+    - Objective-C
+    - Python
+    - M
+    - Assembly
+    - CMake
+    - Visual Basic .NET
+    - Swift
+    - F#
+    - JavaScript
+    - XSLT
+    - jq
+    - CSS
+    - Metal
+    - Pawn
+    - Batchfile
+    - HTML
+    - IL Assembly
+    - Limbo
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/AssemblyResolver.cs,
+    builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/MethodDefinitionExtensions.cs, builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/TypeReferenceExtensions.cs,
+    builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/tuner/Mono.Tuner/CecilRocks.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/macios/blob/main/README.md
+  path: README.md
+  blob_sha: 00760da1d66a5801d336b9340cc91268b1b47660
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9456658a829daee06a9680be8e27caf01f161aaa
+  retrieved: true
+- type: manifest
+  path: builds/Makefile
+  blob_sha: 0de5d714cbcff6e082626b2cd3184fce8038d3ba
+  retrieved: true
+- type: manifest
+  path: dotnet/Makefile
+  blob_sha: f3e163d4bc8a601c7d321c4538d500a2879349c5
+  retrieved: true
+- type: manifest
+  path: msbuild/Makefile
+  blob_sha: cc7c889285d0b44eb18546e62410e731d3d47b4c
+  retrieved: true
+- type: manifest
+  path: runtime/Makefile
+  blob_sha: 757b043cbedf2655a11dbb1f0122476afde5fb10
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 3ae43e703573b4fe98469fab0e86d48535d9a7cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 40133990
+    C: 14123145
+    C++: 1720741
+    PowerShell: 481494
+    Shell: 362423
+    Makefile: 250257
+    Objective-C: 224390
+    Python: 51736
+    M: 34152
+    Assembly: 19186
+    CMake: 14295
+    Visual Basic .NET: 13203
+    Swift: 11862
+    F#: 9949
+    JavaScript: 5673
+    XSLT: 4192
+    jq: 2435
+    CSS: 1589
+    Metal: 1491
+    Pawn: 751
+    Batchfile: 713
+    HTML: 293
+    IL Assembly: 202
+    Limbo: 103
+- type: Git tree
+  status: captured
+  sha: 4d5b80934aedc4c65e9051c235576cbd636d8528
+  truncated: false
+- type: source_file
+  path: builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/AssemblyResolver.cs
+  blob_sha: 0b7367539c006f792ca338cbbd724bbbfc533797
+  retrieved: true
+- type: source_file
+  path: builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/MethodDefinitionExtensions.cs
+  blob_sha: 40c8ec1efcd29568865811f51f6c5db1a1c255dc
+  retrieved: true
+- type: source_file
+  path: builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/linker/Linker/TypeReferenceExtensions.cs
+  blob_sha: b5a1cfbb22c644c4ec0ea0201f4e020d999a53d6
+  retrieved: true
+- type: source_file
+  path: builds/mono-ios-sdk-destdir/ios-sources/external/linker/src/tuner/Mono.Tuner/CecilRocks.cs
+  blob_sha: 1366300288a6532e45e58ce0cd20bca5a959b3a3
+  retrieved: true

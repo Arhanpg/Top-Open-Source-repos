@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:13:09+00:00'
+evidence_fingerprint: f166354990dca678a818ef6d1453fe82e4bebf4754baa2ad1faac0bb325bf75e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Python
+  repository_id: 26877260
+  url: https://github.com/microsoft/ApplicationInsights-Python
+  description: Azure Monitor Distro for OpenTelemetry Python
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-24T16:00:08Z'
+  stars: 145
+  readme_url: https://github.com/microsoft/ApplicationInsights-Python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25ddcaa093fb71524fd47446eb7110c45ea453a9
+  manifest_paths:
+  - pyproject.toml
+  - azure-monitor-events-extension/setup.py
+  source_files_inspected:
+  - azure-monitor-events-extension/azure/monitor/events/extension/__init__.py
+  repository_tree:
+    status: captured
+    sha: 34cb3f2c467e4ea859cf35ec7c059482e1a8155f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds components that enable telemetry scenarios for your Python applications to send
+    to [Azure Application Insights][azure_application_insights].
+  why_used: Azure Monitor Distro for OpenTelemetry Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: azure-monitor-events-extension/azure/__init__.py,
+    azure-monitor-events-extension/azure/monitor/__init__.py, azure-monitor-events-extension/azure/monitor/events/__init__.py,
+    azure-monitor-events-extension/azure/monitor/events/extension/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Python/blob/main/README.md
+  path: README.md
+  blob_sha: 25ddcaa093fb71524fd47446eb7110c45ea453a9
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 94dff56767d1aabcc931953e5474fc6a08ad37ba
+  retrieved: true
+- type: manifest
+  path: azure-monitor-events-extension/setup.py
+  blob_sha: 2867b410bcff731eebb97f8a49dcbe1da0cc9c71
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4857
+    Shell: 693
+- type: Git tree
+  status: captured
+  sha: 34cb3f2c467e4ea859cf35ec7c059482e1a8155f
+  truncated: false
+- type: source_file
+  path: azure-monitor-events-extension/azure/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: azure-monitor-events-extension/azure/monitor/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: azure-monitor-events-extension/azure/monitor/events/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: azure-monitor-events-extension/azure/monitor/events/extension/__init__.py
+  blob_sha: b20eda5fc4d6c1af92545fa9673711add0de05e9
+  retrieved: true

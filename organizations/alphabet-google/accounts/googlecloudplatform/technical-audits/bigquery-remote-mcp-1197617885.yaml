@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:02:12+00:00'
+evidence_fingerprint: 5a90a39221842cef67632311c105fe224a32277e60539d923d4310ec212bde5c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-remote-mcp
+  repository_id: 1197617885
+  url: https://github.com/GoogleCloudPlatform/bigquery-remote-mcp
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-07T15:35:51Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-remote-mcp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1dfeb0568b25d006d64eabf126de03853063a607
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ee5aa742cdb11e7e860608b892a261ae16e7f239
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Preview:** This product is subject to the "Pre-GA Offerings Terms" in the General Service Terms
+    section of the Service Specific Terms. Pre-GA products and features are available "as is" and might have limited
+    support. For more information, see the launch stage descriptions.'
+  why_used: '> **Preview:** This product is subject to the "Pre-GA Offerings Terms" in the General Service Terms
+    section of the Service Specific Terms. Pre-GA products and features are available "as is" and might have limited
+    support. For more information, see the launch stage descriptions.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The BigQuery MCP tools are subject to the following limitations:'
+  - 'Limitations: - The execute_sql tool doesn''t support querying Google Drive external tables.'
+  - 'Limitations: - By default, the execute_sql tool limits query processing time to three minutes. Queries that
+    run longer than three minutes are automatically canceled.'
+  - 'Limitations: - Query results are limited to a maximum of 3,000 rows.'
+  - 'Optional security and safety configurations: MCP introduces new security risks and considerations due to the
+    wide variety of actions that you can take with MCP tools. To minimize and manage these risks, Google Cloud offers
+    defaults and customizable policies to control the use of MCP tools in your Google Cloud organization or project.'
+  - 'Optional security and safety configurations: For more information about MCP security and governance, see AI
+    security and safety.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-remote-mcp/blob/main/README.md
+  path: README.md
+  blob_sha: 1dfeb0568b25d006d64eabf126de03853063a607
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: ee5aa742cdb11e7e860608b892a261ae16e7f239
+  truncated: false

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:56:29+00:00'
+evidence_fingerprint: 05a8107f5c6a5fee548a57343d04ab28419762c2ca5ba02f15a34505dfb6849a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-gamekit
+  repository_id: 404920973
+  url: https://github.com/aws/aws-gamekit
+  description: A C++ Library for AWS GameKit
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-30T21:51:15Z'
+  stars: 25
+  readme_url: https://github.com/aws/aws-gamekit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9f688882e8682081df24934997b5a7fbb83358aa
+  manifest_paths:
+  - CMakeLists.txt
+  - aws-gamekit-achievements/CMakeLists.txt
+  - aws-gamekit-authentication/CMakeLists.txt
+  - aws-gamekit-core/CMakeLists.txt
+  - aws-gamekit-game-saving/CMakeLists.txt
+  - aws-gamekit-identity/CMakeLists.txt
+  source_files_inspected:
+  - aws_gamekit_py/main.cpp
+  - aws-gamekit-core/include/aws/gamekit/core/api.h
+  - aws-gamekit-core/include/aws/gamekit/core/aws_region_mappings.h
+  - aws-gamekit-core/include/aws/gamekit/core/awsclients/api_initializer.h
+  repository_tree:
+    status: captured
+    sha: 7f9954bbd85731389f7445979149e4f5934bb2f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Download and Install CMake v3.21 Some versions of aws-sdk-cpp have a known issue compiling with CMake
+    3.22 or later.
+  why_used: A C++ Library for AWS GameKit
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - CMake
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_gamekit_py/main.cpp,
+    aws-gamekit-core/include/aws/gamekit/core/api.h, aws-gamekit-core/include/aws/gamekit/core/aws_region_mappings.h,
+    aws-gamekit-core/include/aws/gamekit/core/awsclients/api_initializer.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-gamekit/blob/main/README.md
+  path: README.md
+  blob_sha: 9f688882e8682081df24934997b5a7fbb83358aa
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 90982fbc2e44636c0f8b61416a22acf39ad3ab62
+  retrieved: true
+- type: manifest
+  path: aws-gamekit-achievements/CMakeLists.txt
+  blob_sha: fa7797d4aad5fbaf3f2120bf4db50df5f0d0653e
+  retrieved: true
+- type: manifest
+  path: aws-gamekit-authentication/CMakeLists.txt
+  blob_sha: 736f45e01a2bea6634a70b71f152810f26b53474
+  retrieved: true
+- type: manifest
+  path: aws-gamekit-core/CMakeLists.txt
+  blob_sha: d202b6e48ab7d7cba23ef769ea53bb63b3afafe1
+  retrieved: true
+- type: manifest
+  path: aws-gamekit-game-saving/CMakeLists.txt
+  blob_sha: 26282a2d96840b971bd688f5575fe73f91ba7af7
+  retrieved: true
+- type: manifest
+  path: aws-gamekit-identity/CMakeLists.txt
+  blob_sha: 1d62c6c03c104869c0a086f26ce932fb1247998c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1535379
+    C: 98420
+    Python: 59423
+    CMake: 38301
+    Batchfile: 9040
+    Shell: 2702
+- type: Git tree
+  status: captured
+  sha: 7f9954bbd85731389f7445979149e4f5934bb2f5
+  truncated: false
+- type: source_file
+  path: aws_gamekit_py/main.cpp
+  blob_sha: 115634aecf9deb4d25137f31555de23e0545c73a
+  retrieved: true
+- type: source_file
+  path: aws-gamekit-core/include/aws/gamekit/core/api.h
+  blob_sha: 8542fa8f3957d5d02ee3bbe7d7d0ee8c2c860968
+  retrieved: true
+- type: source_file
+  path: aws-gamekit-core/include/aws/gamekit/core/aws_region_mappings.h
+  blob_sha: 5b97da3288e0176811adc44b46aa3b8583eb4abf
+  retrieved: true
+- type: source_file
+  path: aws-gamekit-core/include/aws/gamekit/core/awsclients/api_initializer.h
+  blob_sha: 88c09e89a991dc796b39c19aa9dc3a683c79f501
+  retrieved: true

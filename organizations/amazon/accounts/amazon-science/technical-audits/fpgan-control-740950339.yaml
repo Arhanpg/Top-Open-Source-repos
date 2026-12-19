@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:10:21+00:00'
+evidence_fingerprint: 55407098e59c59dc235529b4ee3eb0b2f2cb5cf26c78b68ee0436d2e2f7ca747
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/fpgan-control
+  repository_id: 740950339
+  url: https://github.com/amazon-science/fpgan-control
+  description: 'This package provides a pythorch implementation of "FPGAN-Control: A Controllable Fingerprint Generator
+    for Training with Synthetic Data", WACV 2024.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-09T17:02:58Z'
+  stars: 18
+  readme_url: https://github.com/amazon-science/fpgan-control/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 733ab5466c9be8660b4fecd3376c5f63d9a6252f
+  manifest_paths: []
+  source_files_inspected:
+  - src/evaluation/inference_class.py
+  repository_tree:
+    status: captured
+    sha: aaac60b0098c899be573c953699f1ad5a0a99d68
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a PyTorch implementation of the following paper:'
+  why_used: 'This package provides a pythorch implementation of "FPGAN-Control: A Controllable Fingerprint Generator
+    for Training with Synthetic Data", WACV 2024.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/evaluation/__init__.py,
+    src/evaluation/inference_class.py, src/models/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/fpgan-control/blob/main/README.md
+  path: README.md
+  blob_sha: 733ab5466c9be8660b4fecd3376c5f63d9a6252f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53880
+- type: Git tree
+  status: captured
+  sha: aaac60b0098c899be573c953699f1ad5a0a99d68
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/evaluation/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/evaluation/inference_class.py
+  blob_sha: 847e62058db94d2d7a6857efbe24e1d0aa3a8dec
+  retrieved: true
+- type: source_file
+  path: src/models/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

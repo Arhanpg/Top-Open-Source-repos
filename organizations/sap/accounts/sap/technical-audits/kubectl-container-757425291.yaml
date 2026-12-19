@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:07:32+00:00'
+evidence_fingerprint: 52671bc250703b97830a9e8b93bd4f5dcb12d7e7895afd2f27f46fcbd81b7c9e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/kubectl-container
+  repository_id: 757425291
+  url: https://github.com/SAP/kubectl-container
+  description: A lightweight container housing kubectl and curl for easy interaction with Kubernetes and other APIs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T05:07:31Z'
+  stars: 2
+  readme_url: https://github.com/SAP/kubectl-container/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e13b1c2f131cd5f6cc224ce33cecea9537f7e366
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: ecb5ecbefb2e44168f231bdda6f140989a882d6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An alpine based container housing kubectl, curl and openssl for easy interaction with Kubernetes and
+    APIs.
+  why_used: A lightweight container housing kubectl and curl for easy interaction with Kubernetes and other APIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Example usage: docker run ghcr.io/sap/kubectl-container:v get pods'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/kubectl-container/blob/main/README.md
+  path: README.md
+  blob_sha: e13b1c2f131cd5f6cc224ce33cecea9537f7e366
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6a8eda0121a3566eeaacb1e2776d2778d70515b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 382
+- type: Git tree
+  status: captured
+  sha: ecb5ecbefb2e44168f231bdda6f140989a882d6e
+  truncated: false

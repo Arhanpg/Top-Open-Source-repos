@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:00:29+00:00'
+evidence_fingerprint: 015832b73cd6aa8871b9d79f83f6ed68ca724accf72f93cca043f3a0532dbd6d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-gamekit-unreal
+  repository_id: 404920283
+  url: https://github.com/aws/aws-gamekit-unreal
+  description: The AWS GameKit Plugin for Unreal
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-01T23:48:10Z'
+  stars: 69
+  readme_url: https://github.com/aws/aws-gamekit-unreal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1d317cfb17e435753fe39db35b1c8d10de1ac561
+  manifest_paths:
+  - AwsGameKit/Resources/cloudResources/requirements.txt
+  - AwsGameKit/Resources/cloudResources/policies/requirements.txt
+  - AwsGameKit/Resources/cloudResources/tools/requirements.txt
+  - AwsGameKit/Resources/cloudResources/layers/main/CommonLambdaLayer/pyproject.toml
+  - AwsGameKit/Resources/cloudResources/layers/main/ResourceManagementLambdaLayer/pyproject.toml
+  source_files_inspected:
+  - AwsGameKit/Resources/cloudResources/layers/main/ImageProcessingLambdaLayer/python/PIL/__main__.py
+  - AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitCoreWrapper.cpp
+  - AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitErrorCodes.cpp
+  - AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitLibraryWrapper.cpp
+  repository_tree:
+    status: captured
+    sha: 07804101d246203d35580520acb97bda6e12d24e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The plugin is developed using Unreal version 5.0. Install before proceeding.**'
+  why_used: The AWS GameKit Plugin for Unreal
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - boto3
+    - botocore
+    - cryptography
+    - numpy
+    - python-jose
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AwsGameKit/Resources/cloudResources/layers/main/ImageProcessingLambdaLayer/python/PIL/__main__.py,
+    AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitCoreWrapper.cpp, AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitErrorCodes.cpp,
+    AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitLibraryWrapper.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-gamekit-unreal/blob/main/README.md
+  path: README.md
+  blob_sha: 1d317cfb17e435753fe39db35b1c8d10de1ac561
+  retrieved: true
+- type: manifest
+  path: AwsGameKit/Resources/cloudResources/requirements.txt
+  blob_sha: f6a5d3819ece787c8de8e543cd52ce473b7f380b
+  retrieved: true
+- type: manifest
+  path: AwsGameKit/Resources/cloudResources/policies/requirements.txt
+  blob_sha: 1db657b6b33513004179265762389a4e67e19f9f
+  retrieved: true
+- type: manifest
+  path: AwsGameKit/Resources/cloudResources/tools/requirements.txt
+  blob_sha: 32448f1385528cf1cba1ca9d41ca522e7d84dd19
+  retrieved: true
+- type: manifest
+  path: AwsGameKit/Resources/cloudResources/layers/main/CommonLambdaLayer/pyproject.toml
+  blob_sha: b5a3c468d9e85e7fa7469c3a90d47b48ab93e54a
+  retrieved: true
+- type: manifest
+  path: AwsGameKit/Resources/cloudResources/layers/main/ResourceManagementLambdaLayer/pyproject.toml
+  blob_sha: b5a3c468d9e85e7fa7469c3a90d47b48ab93e54a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3388922
+    C++: 1068162
+    C: 47770
+    C#: 28238
+    Batchfile: 2518
+- type: Git tree
+  status: captured
+  sha: 07804101d246203d35580520acb97bda6e12d24e
+  truncated: false
+- type: source_file
+  path: AwsGameKit/Resources/cloudResources/layers/main/ImageProcessingLambdaLayer/python/PIL/__main__.py
+  blob_sha: a05323f93b6850c2f86aedb3b1a5dee16358027f
+  retrieved: true
+- type: source_file
+  path: AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitCoreWrapper.cpp
+  blob_sha: 9226ae5a49940ab60dce67e4fa042365a98540e9
+  retrieved: true
+- type: source_file
+  path: AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitErrorCodes.cpp
+  blob_sha: e4a4aa159550cc50655206674c29f9dfc6730020
+  retrieved: true
+- type: source_file
+  path: AwsGameKit/Source/AwsGameKitCore/Private/Core/AwsGameKitLibraryWrapper.cpp
+  blob_sha: e0265edcec1605ef9088bc5c0ef18fa33834efbc
+  retrieved: true

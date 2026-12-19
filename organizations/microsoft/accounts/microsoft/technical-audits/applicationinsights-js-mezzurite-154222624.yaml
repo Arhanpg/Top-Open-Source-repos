@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:57:08+00:00'
+evidence_fingerprint: 4de33cef399a226571330ea1cfe91917365f6e92aa782c84c94ce39db658862f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-JS-Mezzurite
+  repository_id: 154222624
+  url: https://github.com/microsoft/ApplicationInsights-JS-Mezzurite
+  description: Application insights extension of Mezzurite
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-12T11:05:42Z'
+  stars: 12
+  readme_url: https://github.com/microsoft/ApplicationInsights-JS-Mezzurite/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e08a5b2ed734d61be73b2b859ed03641ce053324
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/Mezzurite.ts
+  - rollup.config.js
+  repository_tree:
+    status: captured
+    sha: 6b2d36891df624d8ff5cdb99daf0882bf6bb9738
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the Application Insights Plugin for the Mezzurite Timing tool. This plugin enables Mezzurite
+    timings to be sent to your Application Insights log storage.
+  why_used: Application insights extension of Mezzurite
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/applicationinsights-analytics-js'
+    - '@microsoft/applicationinsights-common'
+    - '@microsoft/applicationinsights-core-js'
+    - qunit
+    - rollup
+    - rollup-plugin-json
+    - rollup-plugin-typescript2
+    - rollup-plugin-uglify-es
+    - shx
+    - tslint
+    - tslint-config-semistandard
+    - typescript
+    - vsts-npm-auth
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/Mezzurite.ts,
+    rollup.config.js'
+  setup_and_usage:
+  - 'Getting Started: This logger is designed to forward Mezzurite Metrics to Application Insights for monitoring
+    and analytics.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-JS-Mezzurite/blob/master/README.md
+  path: README.md
+  blob_sha: e08a5b2ed734d61be73b2b859ed03641ce053324
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fe84cb060a02dd0018239a1e50598899f15bf0a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 8868
+    TypeScript: 6273
+    JavaScript: 783
+- type: Git tree
+  status: captured
+  sha: 6b2d36891df624d8ff5cdb99daf0882bf6bb9738
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 85539d1fc0c667d0bb20144dfbc0c746d4040a11
+  retrieved: true
+- type: source_file
+  path: src/Mezzurite.ts
+  blob_sha: ee7847b3c8f7de36beaf83adbdd023d9b59ee1c5
+  retrieved: true
+- type: source_file
+  path: rollup.config.js
+  blob_sha: 954ef1f418159e6ccaffc3f7c7dda913dfd31623
+  retrieved: true

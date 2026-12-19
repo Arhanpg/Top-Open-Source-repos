@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:11:17+00:00'
+evidence_fingerprint: 4b5c6512a2e56b1d856fd3e275e233fd53e2fc5fa1643872bebe551dec80e6f4
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/km
+  repository_id: 280283187
+  url: https://github.com/MicrosoftDocs/km
+  description: Labs for Knowledge Mining modules
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-10T00:36:31Z'
+  stars: 8
+  readme_url: https://github.com/MicrosoftDocs/km/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b922d46f8ebbe51b8383a0fa64ae86b2e315858f
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - 01-Create-a-search-solution/Python/search-client/app.py
+  - 02-Create an enrichment pipeline/Python/enriched-search-client/app.py
+  - 01-Create-a-search-solution/C-Sharp/search-client/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - 01-Create-a-search-solution/C-Sharp/search-client/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  repository_tree:
+    status: captured
+    sha: 866992a449d83b93f9c4fbcefd0eb3d1ea4acac6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code files required to complete exercises in the Implement knowledge mining with
+    Azure Cognitive Search Microsoft Learn modules.
+  why_used: Labs for Knowledge Mining modules
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - Python
+    - Shell
+    - CSS
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 01-Create-a-search-solution/Python/search-client/app.py,
+    02-Create an enrichment pipeline/Python/enriched-search-client/app.py, 01-Create-a-search-solution/C-Sharp/search-client/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    01-Create-a-search-solution/C-Sharp/search-client/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/km/blob/main/README.md
+  path: README.md
+  blob_sha: b922d46f8ebbe51b8383a0fa64ae86b2e315858f
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 9f705ccf91f66297e4b82d7fcdd14e00daae2c11
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 64881
+    HTML: 26365
+    Python: 16721
+    Shell: 6270
+    CSS: 5835
+    Dockerfile: 4226
+    JavaScript: 452
+- type: Git tree
+  status: captured
+  sha: 866992a449d83b93f9c4fbcefd0eb3d1ea4acac6
+  truncated: false
+- type: source_file
+  path: 01-Create-a-search-solution/Python/search-client/app.py
+  blob_sha: 9585036ab926fc6d0027d661865405e4a0e7cc45
+  retrieved: true
+- type: source_file
+  path: 02-Create an enrichment pipeline/Python/enriched-search-client/app.py
+  blob_sha: d1db0b3deff2ef780cfc8cb14ec128306ed706de
+  retrieved: true
+- type: source_file
+  path: 01-Create-a-search-solution/C-Sharp/search-client/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: 01-Create-a-search-solution/C-Sharp/search-client/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 57e8b2e475d66846218245e26c6b7d2744d14c72
+  retrieved: true

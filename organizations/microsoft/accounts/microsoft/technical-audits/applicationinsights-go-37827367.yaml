@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:53:09+00:00'
+evidence_fingerprint: d6d48bcf936bef164b50f3c02e270877ac440504582ad73b426ab7648c47b44f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Go
+  repository_id: 37827367
+  url: https://github.com/microsoft/ApplicationInsights-Go
+  description: Microsoft Application Insights SDK for Go
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:14:21Z'
+  stars: 161
+  readme_url: https://github.com/microsoft/ApplicationInsights-Go/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2427f1ce227b4b54584ec54902330d42603d7664
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - appinsights/client.go
+  - appinsights/client_test.go
+  - appinsights/clock.go
+  - appinsights/clock_test.go
+  repository_tree:
+    status: captured
+    sha: a39e55b1bb247025ed7ede21294cc4aa40518971
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides a Go SDK for Application Insights. Application Insights is a service that allows
+    developers to keep their applications available, performant, and successful. This go package will allow you
+    to send telemetry of various kinds (event, metric, trace) to the Application Insights service where they can
+    be visualized in the Azure Portal.
+  why_used: Microsoft Application Insights SDK for Go
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - code.cloudfoundry.org/clock
+    - github.com/gofrs/uuid
+    - github.com/kr/pretty
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/tedsuo/ifrit
+    - gopkg.in/check.v1
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appinsights/client.go,
+    appinsights/client_test.go, appinsights/clock.go, appinsights/clock_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Go/blob/master/README.md
+  path: README.md
+  blob_sha: 2427f1ce227b4b54584ec54902330d42603d7664
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5a9d4d0a94212339d8c781cc380d4c9ef623ff6f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 196847
+    PowerShell: 2404
+- type: Git tree
+  status: captured
+  sha: a39e55b1bb247025ed7ede21294cc4aa40518971
+  truncated: false
+- type: source_file
+  path: appinsights/client.go
+  blob_sha: d532e03a009f736908d56ca591081e866b16cf8d
+  retrieved: true
+- type: source_file
+  path: appinsights/client_test.go
+  blob_sha: 05e064fb9d17439e627c3315ff856c70fbc60e10
+  retrieved: true
+- type: source_file
+  path: appinsights/clock.go
+  blob_sha: 1178b9eaa74d9ed36431bc612ca6bb7935440086
+  retrieved: true
+- type: source_file
+  path: appinsights/clock_test.go
+  blob_sha: 8da85b6f9a4b8d0cc6cd355d74df90cb4188139c
+  retrieved: true

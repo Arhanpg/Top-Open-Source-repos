@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-18T23:50:13+00:00'
+evidence_fingerprint: 5a7255b7afce26143d0b084e5d229487ce6d7751ce9f18025aa504f02adc83c4
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bigquery-long-running-jobs-metric-exporter
+  repository_id: 707587429
+  url: https://github.com/GoogleCloudPlatform/bigquery-long-running-jobs-metric-exporter
+  description: Google Cloud Workflow that exports a custom metric into Google Cloud Monitoring for "long running
+    jobs". A job is defined as long running if it is still running at the point the Workflow executes, and it has
+    been running for longer than the defined threshold.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-23T20:16:22Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/bigquery-long-running-jobs-metric-exporter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c6464607198a92f0caa422b08b43bc946247225
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: a06c9ca306a2a8758fbc4948fc0a4a33cbc17caf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a Google Cloud Workflow that monitors and exports a custom metric into Google
+    Cloud Monitoring for "long running jobs". The definition of a long running job is configurable. A job is defined
+    as long running if it is still running at the point the Workflow executes, and it has been running for longer
+    than the defined threshold.
+  why_used: Google Cloud Workflow that exports a custom metric into Google Cloud Monitoring for "long running jobs".
+    A job is defined as long running if it is still running at the point the Workflow executes, and it has been
+    running for longer than the defined threshold.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bigquery-long-running-jobs-metric-exporter/blob/main/README.md
+  path: README.md
+  blob_sha: 1c6464607198a92f0caa422b08b43bc946247225
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 14303
+- type: Git tree
+  status: captured
+  sha: a06c9ca306a2a8758fbc4948fc0a4a33cbc17caf
+  truncated: false

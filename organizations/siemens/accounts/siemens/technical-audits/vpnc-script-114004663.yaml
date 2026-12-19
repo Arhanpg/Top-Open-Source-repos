@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T00:05:49+00:00'
+evidence_fingerprint: 447d7339a04bebc947c064961410406ed60167fe06026ebd7870dccb6e64d908
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/vpnc-script
+  repository_id: 114004663
+  url: https://github.com/siemens/vpnc-script
+  description: Clone of http://git.infradead.org/users/dwmw2/vpnc-scripts.git/
+  default_branch: master
+  license_spdx: GPL-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-12-12T15:13:38Z'
+  stars: 0
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths: []
+  source_files_inspected:
+  - netunshare.c
+  - vpnc-script-win.js
+  repository_tree:
+    status: captured
+    sha: 8570df32dcdc2ce8c6f6585a01eccba52caf0700
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Clone of http://git.infradead.org/users/dwmw2/vpnc-scripts.git/
+  why_used: Clone of http://git.infradead.org/users/dwmw2/vpnc-scripts.git/
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - JavaScript
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: netunshare.c, vpnc-script-win.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Shell: 41401
+    JavaScript: 6523
+    C: 463
+- type: Git tree
+  status: captured
+  sha: 8570df32dcdc2ce8c6f6585a01eccba52caf0700
+  truncated: false
+- type: source_file
+  path: netunshare.c
+  blob_sha: 6c3fbfd427723a5f584fe8c580a71042bdd2d895
+  retrieved: true
+- type: source_file
+  path: vpnc-script-win.js
+  blob_sha: a3a0974384a97d87a97270e0c52948b7aff9cda9
+  retrieved: true

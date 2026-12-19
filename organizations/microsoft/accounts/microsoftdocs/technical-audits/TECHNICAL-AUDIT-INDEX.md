@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-18T19:33:04+00:00
+Updated: 2026-12-19T00:14:40+00:00
 
 ## Status counts
 
-- evidence_only: 230
+- evidence_only: 243
 - insufficient_evidence: 9
 
 ## Repository dossiers
@@ -147,11 +147,24 @@ Updated: 2026-12-18T19:33:04+00:00
 | functions-dotnet-codercards-100080520 | evidence_only | [functions-dotnet-codercards-100080520.md](functions-dotnet-codercards-100080520.md) | [functions-dotnet-codercards-100080520.yaml](functions-dotnet-codercards-100080520.yaml) |
 | gestures-docs-114623482 | evidence_only | [gestures-docs-114623482.md](gestures-docs-114623482.md) | [gestures-docs-114623482.yaml](gestures-docs-114623482.yaml) |
 | github-194900040 | evidence_only | [github-194900040.md](github-194900040.md) | [github-194900040.yaml](github-194900040.yaml) |
+| globalization-95807117 | evidence_only | [globalization-95807117.md](globalization-95807117.md) | [globalization-95807117.yaml](globalization-95807117.yaml) |
+| groove-api-sdk-csharp-88167237 | evidence_only | [groove-api-sdk-csharp-88167237.md](groove-api-sdk-csharp-88167237.md) | [groove-api-sdk-csharp-88167237.yaml](groove-api-sdk-csharp-88167237.yaml) |
 | hemant-test6-6-190575859 | evidence_only | [hemant-test6-6-190575859.md](hemant-test6-6-190575859.md) | [hemant-test6-6-190575859.yaml](hemant-test6-6-190575859.yaml) |
 | hhosokaitest1-pr-298164346 | evidence_only | [hhosokaitest1-pr-298164346.md](hhosokaitest1-pr-298164346.md) | [hhosokaitest1-pr-298164346.yaml](hhosokaitest1-pr-298164346.yaml) |
 | hhosokaitest3-pr-298409044 | evidence_only | [hhosokaitest3-pr-298409044.md](hhosokaitest3-pr-298409044.md) | [hhosokaitest3-pr-298409044.yaml](hhosokaitest3-pr-298409044.yaml) |
 | hhosokaitest4-pr-298410331 | evidence_only | [hhosokaitest4-pr-298410331.md](hhosokaitest4-pr-298410331.md) | [hhosokaitest4-pr-298410331.yaml](hhosokaitest4-pr-298410331.yaml) |
+| hpc-docs-sdk-dotnet-134727740 | evidence_only | [hpc-docs-sdk-dotnet-134727740.md](hpc-docs-sdk-dotnet-134727740.md) | [hpc-docs-sdk-dotnet-134727740.yaml](hpc-docs-sdk-dotnet-134727740.yaml) |
+| intellicode-141760199 | evidence_only | [intellicode-141760199.md](intellicode-141760199.md) | [intellicode-141760199.yaml](intellicode-141760199.yaml) |
+| intelligent-asset-manager-140032928 | evidence_only | [intelligent-asset-manager-140032928.md](intelligent-asset-manager-140032928.md) | [intelligent-asset-manager-140032928.yaml](intelligent-asset-manager-140032928.yaml) |
+| intellisense-loc-214103516 | evidence_only | [intellisense-loc-214103516.md](intellisense-loc-214103516.md) | [intellisense-loc-214103516.yaml](intellisense-loc-214103516.yaml) |
 | intune-and-entra-rhel-private-preview-804457329 | evidence_only | [intune-and-entra-rhel-private-preview-804457329.md](intune-and-entra-rhel-private-preview-804457329.md) | [intune-and-entra-rhel-private-preview-804457329.yaml](intune-and-entra-rhel-private-preview-804457329.yaml) |
+| java-ref-template-107617742 | evidence_only | [java-ref-template-107617742.md](java-ref-template-107617742.md) | [java-ref-template-107617742.yaml](java-ref-template-107617742.yaml) |
+| juchen-deleteme-617-272962574 | evidence_only | [juchen-deleteme-617-272962574.md](juchen-deleteme-617-272962574.md) | [juchen-deleteme-617-272962574.yaml](juchen-deleteme-617-272962574.yaml) |
+| juchen-test-provision-2-01-283950090 | evidence_only | [juchen-test-provision-2-01-283950090.md](juchen-test-provision-2-01-283950090.md) | [juchen-test-provision-2-01-283950090.yaml](juchen-test-provision-2-01-283950090.yaml) |
+| juchen-test-sa-283088740 | evidence_only | [juchen-test-sa-283088740.md](juchen-test-sa-283088740.md) | [juchen-test-sa-283088740.yaml](juchen-test-sa-283088740.yaml) |
+| kaizala-docs-82671691 | evidence_only | [kaizala-docs-82671691.md](kaizala-docs-82671691.md) | [kaizala-docs-82671691.yaml](kaizala-docs-82671691.yaml) |
+| km-280283187 | evidence_only | [km-280283187.md](km-280283187.md) | [km-280283187.yaml](km-280283187.yaml) |
+| labs-129130865 | evidence_only | [labs-129130865.md](labs-129130865.md) | [labs-129130865.yaml](labs-129130865.yaml) |
 | linux-compliance-private-preview-439057669 | evidence_only | [linux-compliance-private-preview-439057669.md](linux-compliance-private-preview-439057669.md) | [linux-compliance-private-preview-439057669.yaml](linux-compliance-private-preview-439057669.yaml) |
 | loganalyticsexamples-99692528 | evidence_only | [loganalyticsexamples-99692528.md](loganalyticsexamples-99692528.md) | [loganalyticsexamples-99692528.yaml](loganalyticsexamples-99692528.yaml) |
 | microsoft-mpi-146494052 | evidence_only | [microsoft-mpi-146494052.md](microsoft-mpi-146494052.md) | [microsoft-mpi-146494052.yaml](microsoft-mpi-146494052.yaml) |
