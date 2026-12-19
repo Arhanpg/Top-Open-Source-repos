@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-19T19:08:34+00:00
+Updated: 2026-12-19T23:41:10+00:00
 
 ## Status counts
 
-- evidence_only: 260
+- evidence_only: 274
 
 ## Repository dossiers
 
@@ -238,6 +238,20 @@ Updated: 2026-12-19T19:08:34+00:00
 | aws-cloudformation-iam-policy-validator-390451289 | evidence_only | [aws-cloudformation-iam-policy-validator-390451289.md](aws-cloudformation-iam-policy-validator-390451289.md) | [aws-cloudformation-iam-policy-validator-390451289.yaml](aws-cloudformation-iam-policy-validator-390451289.yaml) |
 | aws-cloudformation-stacks-graph-401781946 | evidence_only | [aws-cloudformation-stacks-graph-401781946.md](aws-cloudformation-stacks-graph-401781946.md) | [aws-cloudformation-stacks-graph-401781946.yaml](aws-cloudformation-stacks-graph-401781946.yaml) |
 | aws-cloudformation-template-builder-173165381 | evidence_only | [aws-cloudformation-template-builder-173165381.md](aws-cloudformation-template-builder-173165381.md) | [aws-cloudformation-template-builder-173165381.yaml](aws-cloudformation-template-builder-173165381.yaml) |
+| aws-cloudformation-template-formatter-173164152 | evidence_only | [aws-cloudformation-template-formatter-173164152.md](aws-cloudformation-template-formatter-173164152.md) | [aws-cloudformation-template-formatter-173164152.yaml](aws-cloudformation-template-formatter-173164152.yaml) |
+| aws-cloudmap-prometheus-sd-246699431 | evidence_only | [aws-cloudmap-prometheus-sd-246699431.md](aws-cloudmap-prometheus-sd-246699431.md) | [aws-cloudmap-prometheus-sd-246699431.yaml](aws-cloudmap-prometheus-sd-246699431.yaml) |
+| aws-cloudsaga-462040356 | evidence_only | [aws-cloudsaga-462040356.md](aws-cloudsaga-462040356.md) | [aws-cloudsaga-462040356.yaml](aws-cloudsaga-462040356.yaml) |
+| aws-cloudwatch-metrics-custom-spark-listener-249892131 | evidence_only | [aws-cloudwatch-metrics-custom-spark-listener-249892131.md](aws-cloudwatch-metrics-custom-spark-listener-249892131.md) | [aws-cloudwatch-metrics-custom-spark-listener-249892131.yaml](aws-cloudwatch-metrics-custom-spark-listener-249892131.yaml) |
+| aws-clustered-video-streams-204525601 | evidence_only | [aws-clustered-video-streams-204525601.md](aws-clustered-video-streams-204525601.md) | [aws-clustered-video-streams-204525601.yaml](aws-clustered-video-streams-204525601.yaml) |
+| aws-code-habits-557053665 | evidence_only | [aws-code-habits-557053665.md](aws-code-habits-557053665.md) | [aws-code-habits-557053665.yaml](aws-code-habits-557053665.yaml) |
+| aws-codebuild-jenkins-plugin-75122259 | evidence_only | [aws-codebuild-jenkins-plugin-75122259.md](aws-codebuild-jenkins-plugin-75122259.md) | [aws-codebuild-jenkins-plugin-75122259.yaml](aws-codebuild-jenkins-plugin-75122259.yaml) |
+| aws-codedeploy-new-instance-sync-lambda-115566818 | evidence_only | [aws-codedeploy-new-instance-sync-lambda-115566818.md](aws-codedeploy-new-instance-sync-lambda-115566818.md) | [aws-codedeploy-new-instance-sync-lambda-115566818.yaml](aws-codedeploy-new-instance-sync-lambda-115566818.yaml) |
+| aws-codedeploy-plugin-26547717 | evidence_only | [aws-codedeploy-plugin-26547717.md](aws-codedeploy-plugin-26547717.md) | [aws-codedeploy-plugin-26547717.yaml](aws-codedeploy-plugin-26547717.yaml) |
+| aws-codepipeline-custom-job-worker-38643205 | evidence_only | [aws-codepipeline-custom-job-worker-38643205.md](aws-codepipeline-custom-job-worker-38643205.md) | [aws-codepipeline-custom-job-worker-38643205.yaml](aws-codepipeline-custom-job-worker-38643205.yaml) |
+| aws-codepipeline-governance-370497417 | evidence_only | [aws-codepipeline-governance-370497417.md](aws-codepipeline-governance-370497417.md) | [aws-codepipeline-governance-370497417.yaml](aws-codepipeline-governance-370497417.yaml) |
+| aws-codepipeline-jenkins-aws-codedeploy-linux-38643581 | evidence_only | [aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.md](aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.md) | [aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.yaml](aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.yaml) |
+| aws-codepipeline-plugin-for-jenkins-38643321 | evidence_only | [aws-codepipeline-plugin-for-jenkins-38643321.md](aws-codepipeline-plugin-for-jenkins-38643321.md) | [aws-codepipeline-plugin-for-jenkins-38643321.yaml](aws-codepipeline-plugin-for-jenkins-38643321.yaml) |
+| aws-codeseeder-445552314 | evidence_only | [aws-codeseeder-445552314.md](aws-codeseeder-445552314.md) | [aws-codeseeder-445552314.yaml](aws-codeseeder-445552314.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

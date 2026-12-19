@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:27:57+00:00'
+evidence_fingerprint: 874e4bcfc6ea58d29d35cb36d2f5a18a44e17cd7809dc627b7fcd3935cd1e8e3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-open-domain-table-reasoner
+  repository_id: 778090389
+  url: https://github.com/amazon-science/llm-open-domain-table-reasoner
+  description: Official implementation of OpenTab (ICLR2024)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-27T18:17:19Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/llm-open-domain-table-reasoner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2fdceb1dfaf653f7bc13efc11437679cac34bb34
+  manifest_paths: []
+  source_files_inspected:
+  - datasets/wikitq.py
+  - generation/generator.py
+  - generation/prompt.py
+  repository_tree:
+    status: captured
+    sha: 69d823b207526f642cc3f550726634520d02f135
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official repository of [[ICLR2024] OpenTab: Advancing Large Language Models as Open-domain
+    Table Reasoners](https://arxiv.org/abs/2402.14361).'
+  why_used: Official implementation of OpenTab (ICLR2024)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets/wikitq.py,
+    generation/__init__.py, generation/generator.py, generation/prompt.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-open-domain-table-reasoner/blob/main/README.md
+  path: README.md
+  blob_sha: 2fdceb1dfaf653f7bc13efc11437679cac34bb34
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 200693
+    Jupyter Notebook: 8875
+- type: Git tree
+  status: captured
+  sha: 69d823b207526f642cc3f550726634520d02f135
+  truncated: false
+- type: source_file
+  path: datasets/wikitq.py
+  blob_sha: 872bb0c662203bf5797c88e7c7782087ccdc9008
+  retrieved: true
+- type: source_file
+  path: generation/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: generation/generator.py
+  blob_sha: 20e61f07da806ab66c2f1e00e0d0ff13c3fb0ff9
+  retrieved: true
+- type: source_file
+  path: generation/prompt.py
+  blob_sha: fdfc4b4c39a4cc1369e29e0af3d55dc5c2bc3dd7
+  retrieved: true

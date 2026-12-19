@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:32:41+00:00'
+evidence_fingerprint: 3bc2489078cd335086111d8fb89c14b432ac62f6775087f70bc459694b43a67e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cheminformatics
+  repository_id: 299982132
+  url: https://github.com/NVIDIA/cheminformatics
+  description: Facilitates searching, screening, and organizing large chemical databases
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-01T15:56:26Z'
+  stars: 182
+  readme_url: https://github.com/NVIDIA/cheminformatics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8e92f69a9fee47a5179ce86f3d7a88e68dccb657
+  manifest_paths:
+  - common/requirements.txt
+  - common/setup.py
+  - cuchem/requirements.txt
+  - setup/triton/Dockerfile
+  source_files_inspected:
+  - ci/checks/changelog.sh
+  - ci/checks/check_copyright.py
+  - ci/checks/style.sh
+  - ci/commons/common.sh
+  repository_tree:
+    status: captured
+    sha: 3946336283f1991352427d296992e261076ffd4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Facilitates searching, screening, and organizing large chemical databases
+  core_features:
+  - name: Cluster molecules from ChEMBL using the embedding generated from Morgan Fingerprints --> PCA --> UMAP
+    description: Cluster molecules from ChEMBL using the embedding generated from Morgan Fingerprints --> PCA -->
+      UMAP
+    evidence:
+    - README.md#Features
+  - name: Ability to color the clustered molecules based on molecular properties
+    description: Ability to color the clustered molecules based on molecular properties
+    evidence:
+    - README.md#Features
+  - name: Ability to recluster on user selected subsets of molecules or specific clusters
+    description: Ability to recluster on user selected subsets of molecules or specific clusters
+    evidence:
+    - README.md#Features
+  - name: Designate and track molecules of interest during the analysis
+    description: Designate and track molecules of interest during the analysis
+    evidence:
+    - README.md#Features
+  - name: Generate new molecules by linearly interpolating the latent space between two selected molecules or sampling
+      arround a selected molecule
+    description: Generate new molecules by linearly interpolating the latent space between two selected molecules
+      or sampling arround a selected molecule
+    evidence:
+    - README.md#Features
+  - name: Export generated molecules in SDF format
+    description: Export generated molecules in SDF format
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - autopep8
+    - chembl_webresource_client
+    - dash
+    - dash_bootstrap_components
+    - dash_core_components
+    - dash_html_components
+    - dask
+    - dask_ml
+    - distributed
+    - flask-restplus
+    - grpcio
+    - hydra-core
+    - jupyter-dash
+    - locust
+    - matplotlib
+    - openpyxl
+    - plotly
+    - progressbar2
+    - protobuf
+    - pytest
+    - sqlalchemy
+    - tables
+    - tabulate
+    - tensorflow-gpu
+    - umap-learn
+    - waitress
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/checks/changelog.sh,
+    ci/checks/check_copyright.py, ci/checks/style.sh, ci/commons/common.sh'
+  setup_and_usage:
+  - 'Getting Started: Please install NGC CLI from https://ngc.nvidia.com/setup/installers/cli. And obtain a NGC
+    Key from https://ngc.nvidia.com/setup/api-key.'
+  - 'Getting Started: Once your environment is setup, the following commands should be all you need.'
+  - 'Getting Started: Build your container:'
+  - 'Getting Started: Download the ChEMBL database (version 27):'
+  - 'Getting Started: Launch the interactive ChEMBL exploration tool:'
+  - 'Getting Started: -h, --help show this help message and exit'
+  - 'Getting Started: -b, --benchmark Execute for benchmark'
+  - 'Getting Started: -p PCA_COMPS, --pca_comps PCA_COMPS'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cheminformatics/blob/master/README.md
+  path: README.md
+  blob_sha: 8e92f69a9fee47a5179ce86f3d7a88e68dccb657
+  retrieved: true
+- type: manifest
+  path: common/requirements.txt
+  blob_sha: f538d5e2562d9abc14477eee875830e9b3bd9147
+  retrieved: true
+- type: manifest
+  path: common/setup.py
+  blob_sha: 9fcf6f1efb628a332321f22494501f8df6690f57
+  retrieved: true
+- type: manifest
+  path: cuchem/requirements.txt
+  blob_sha: 5dab0b9ad0acf2a22cbea575c3f2293b32039480
+  retrieved: true
+- type: manifest
+  path: setup/triton/Dockerfile
+  blob_sha: be950a7c1620cfce84f0c27066228d4233e9f1cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 12896160
+    Python: 314501
+    Shell: 28511
+    Dockerfile: 1381
+- type: Git tree
+  status: captured
+  sha: 3946336283f1991352427d296992e261076ffd4d
+  truncated: false
+- type: source_file
+  path: ci/checks/changelog.sh
+  blob_sha: 6b55a0583ad8fe5309f60b316fb417c22fbb0844
+  retrieved: true
+- type: source_file
+  path: ci/checks/check_copyright.py
+  blob_sha: 458be5b3463ba3b6f186aebc0c235b6a70651121
+  retrieved: true
+- type: source_file
+  path: ci/checks/style.sh
+  blob_sha: 9613edec998a8a3d1fbd9f3df88967227a8825cd
+  retrieved: true
+- type: source_file
+  path: ci/commons/common.sh
+  blob_sha: 9b63ba4350ee6bd9da008e6a0aa8813baf62c503
+  retrieved: true

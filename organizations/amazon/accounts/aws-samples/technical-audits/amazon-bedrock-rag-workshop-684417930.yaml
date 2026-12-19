@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:39:13+00:00'
+evidence_fingerprint: b2aa9245f5c026a12e749d3666923649e652f613f2f8fb788f38bd80d3b610b4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-rag-workshop
+  repository_id: 684417930
+  url: https://github.com/aws-samples/amazon-bedrock-rag-workshop
+  description: Workshop Studio
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-05T23:10:58Z'
+  stars: 158
+  readme_url: https://github.com/aws-samples/amazon-bedrock-rag-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 626670efd473585e7128844384d09c66b2414af5
+  manifest_paths: []
+  source_files_inspected:
+  - 04_Semantic_Search_with_Document_Summaries/util/llama_custom_parse_choice_select_answer_fn.py
+  - utils/__init__.py
+  - utils/bedrock.py
+  - utils/TokenCounterHandler.py
+  repository_tree:
+    status: captured
+    sha: 16d095c6fbfd7330321186bf7c88a6761acff5b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of this workshop is to give you hands-on experience leveraging foundation models (FMs) and retrieval-augmented
+    generation (RAG) with Amazon Bedrock. Amazon Bedrock is a fully managed service that provides access to FMs
+    from third-party providers and Amazon; available via an API. With Bedrock, you can choose from a variety of
+    models to find the one that’s best suited for your use case.
+  why_used: Workshop Studio
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 04_Semantic_Search_with_Document_Summaries/util/llama_custom_parse_choice_select_answer_fn.py,
+    utils/__init__.py, utils/bedrock.py, utils/TokenCounterHandler.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-rag-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 626670efd473585e7128844384d09c66b2414af5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1238054
+    Python: 7566
+- type: Git tree
+  status: captured
+  sha: 16d095c6fbfd7330321186bf7c88a6761acff5b4
+  truncated: false
+- type: source_file
+  path: 04_Semantic_Search_with_Document_Summaries/util/llama_custom_parse_choice_select_answer_fn.py
+  blob_sha: 44d851ca493c8fd3d2df399e89061a2928130432
+  retrieved: true
+- type: source_file
+  path: utils/__init__.py
+  blob_sha: b03ad2c10ab676f480ddeef9c22d7a04b3c36c5f
+  retrieved: true
+- type: source_file
+  path: utils/bedrock.py
+  blob_sha: 49858cea9b83441b3997ec74f71d45d4e379bc55
+  retrieved: true
+- type: source_file
+  path: utils/TokenCounterHandler.py
+  blob_sha: 4fdfd57939f804dbcf7bfeda7e2c9c5552260255
+  retrieved: true

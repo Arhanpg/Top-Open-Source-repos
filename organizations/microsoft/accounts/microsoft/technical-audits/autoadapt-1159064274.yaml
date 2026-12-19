@@ -1,0 +1,194 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:15:41+00:00'
+evidence_fingerprint: e0dbf1bba2053bff906d7a1b0a7016b4992319e28ea24d7d81137b2c67421b48
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AutoAdapt
+  repository_id: 1159064274
+  url: https://github.com/microsoft/AutoAdapt
+  description: 'AutoAdapt: An Automated Domain Adaptation Framework for Large Language Models'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T10:02:40Z'
+  stars: 34
+  readme_url: https://github.com/microsoft/AutoAdapt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2eb4502a922805010f59b75b671300e747237f5d
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - app/react/backend/requirements.txt
+  - app/react/frontend/package.json
+  source_files_inspected:
+  - app/react/backend/main.py
+  - src/autoadapt/cli.py
+  - src/autoadapt/template/dpo/main.py
+  - src/autoadapt/template/rag/main.py
+  repository_tree:
+    status: captured
+    sha: f0b3389e26d8dd61ed8a8e9b120b8cb3cea0e667
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official implementation of AutoAdapt: An Automated Domain Adaptation Framework for Large
+    Language Models'
+  why_used: 'AutoAdapt: An Automated Domain Adaptation Framework for Large Language Models'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - Levenshtein
+    - PyYAML
+    - accelerate
+    - arxivloader
+    - autogen-core
+    - autogen-ext
+    - autoprefixer
+    - azure-ai-projects
+    - azure-cognitiveservices-search-websearch
+    - azure-identity
+    - bitsandbytes
+    - bs4
+    - chromadb
+    - cmaes
+    - colorama
+    - datasets
+    - deepcore
+    - dspy
+    - eslint
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - evaluate
+    - faiss-cpu
+    - fastapi
+    - fuzzywuzzy
+    - google-search-results
+    - gpytorch
+    - graphviz
+    - hydra-core
+    - langchain-huggingface
+    - langchain_community
+    - nest_asyncio
+    - nltk
+    - nvidia-ml-py
+    - omegaconf
+    - optuna
+    - optunahub
+    - pandas
+    - pdfminer.six
+    - peft
+    - postcss
+    - pydantic
+    - pydash
+    - pyfiglet
+    - python-multipart
+    - rank_bm25
+    - ray
+    - react
+    - react-dom
+    - react-markdown
+    - rehype-raw
+    - remark-gfm
+    - rich
+    - rouge_score
+    - sentence_transformers
+    - serpapi
+    - streamlit
+    - tailwindcss
+    - terser
+    - tqdm
+    - transformers
+    - trl
+    - typescript
+    - uvicorn
+    - vite
+    - vllm
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/react/backend/main.py,
+    src/autoadapt/cli.py, src/autoadapt/template/dpo/main.py, src/autoadapt/template/rag/main.py'
+  setup_and_usage:
+  - 'Installation and Quick Start: We recommend using a conda environment:'
+  - 'Installation and Quick Start: conda create --name autoadapt python=3.12.3'
+  - 'Installation and Quick Start: To install AutoAdapt, execute the following command, after cloning the repository:'
+  - 'Usage: AutoAdapt supports **two ways of usage**:'
+  - 'Usage: 1. A **Command Line Interface (CLI)**'
+  - 'Usage: 2. A **React-based UI** that runs locally in your browser'
+  - 'Usage: Choose the option that best fits your needs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AutoAdapt/blob/main/README.md
+  path: README.md
+  blob_sha: 2eb4502a922805010f59b75b671300e747237f5d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8f20da53e989ef2f736a3d0a93ebf78327f62a72
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6021ac92cbbf4d7fc354916543fde0864de13a00
+  retrieved: true
+- type: manifest
+  path: app/react/backend/requirements.txt
+  blob_sha: 5fe5e5b8b3d30fa09f4012640b1e4e68e0452b0e
+  retrieved: true
+- type: manifest
+  path: app/react/frontend/package.json
+  blob_sha: 6fed96352ff452f67d4881264bb6ff5e305e09fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 619573
+    TypeScript: 230142
+    Shell: 5117
+    JavaScript: 2515
+    HTML: 905
+    CSS: 257
+- type: Git tree
+  status: captured
+  sha: f0b3389e26d8dd61ed8a8e9b120b8cb3cea0e667
+  truncated: false
+- type: source_file
+  path: app/react/backend/main.py
+  blob_sha: d0747aa5b0e71fc0eef4ec649f56e6072fe03033
+  retrieved: true
+- type: source_file
+  path: src/autoadapt/cli.py
+  blob_sha: 7d5a67fd72b6ad799a93e0cf65f8ec7308d88471
+  retrieved: true
+- type: source_file
+  path: src/autoadapt/template/dpo/main.py
+  blob_sha: 293864627502f7d177d999f4474075711203aa3c
+  retrieved: true
+- type: source_file
+  path: src/autoadapt/template/rag/main.py
+  blob_sha: 00a756e3a620d3ed099555880bc5bb4b92eceea3
+  retrieved: true

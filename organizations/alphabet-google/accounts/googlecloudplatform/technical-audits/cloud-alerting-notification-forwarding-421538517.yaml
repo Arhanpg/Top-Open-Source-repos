@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:24:05+00:00'
+evidence_fingerprint: a5cac06281e79126564dc4fc1dc675b98f68d50183d21ad2e3e1fb0e3e98af5e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-alerting-notification-forwarding
+  repository_id: 421538517
+  url: https://github.com/GoogleCloudPlatform/cloud-alerting-notification-forwarding
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-31T22:23:09Z'
+  stars: 35
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-alerting-notification-forwarding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13935c92d7a30e597ec3e08f31585d56dec5c9c5
+  manifest_paths:
+  - notification_integration/Dockerfile
+  - notification_integration/requirements.txt
+  source_files_inspected:
+  - notification_integration/main.py
+  - deploy.py
+  - deploy.sh
+  - notification_integration/utilities/__init__.py
+  repository_tree:
+    status: captured
+    sha: 38882c718d3005d5e485e5f91fcd7ab28199fcfe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product.**'
+  why_used: '**This is not an officially supported Google product.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Werkzeug
+    - google-cloud-logging
+    - google-cloud-storage
+    - gunicorn
+    - httplib2
+    - jinja2
+    - pylint
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: notification_integration/main.py,
+    deploy.py, deploy.sh, notification_integration/utilities/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-alerting-notification-forwarding/blob/main/README.md
+  path: README.md
+  blob_sha: 13935c92d7a30e597ec3e08f31585d56dec5c9c5
+  retrieved: true
+- type: manifest
+  path: notification_integration/Dockerfile
+  blob_sha: 295b5627b37d11e8ed8b30a247084381a323e31d
+  retrieved: true
+- type: manifest
+  path: notification_integration/requirements.txt
+  blob_sha: cc768bd5e868c9c8aa4eeb1542041e2e27b0217b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 106543
+    HCL: 37394
+    Shell: 4180
+    Dockerfile: 1781
+- type: Git tree
+  status: captured
+  sha: 38882c718d3005d5e485e5f91fcd7ab28199fcfe
+  truncated: false
+- type: source_file
+  path: notification_integration/main.py
+  blob_sha: e644a87f6acd824eacbd6b0342cdf0ec88d696a7
+  retrieved: true
+- type: source_file
+  path: deploy.py
+  blob_sha: c988c51f832b1cbf5e06d1ee468e9c69205ede3b
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: 5bac11880491555913bae4cd355c94e563f340b8
+  retrieved: true
+- type: source_file
+  path: notification_integration/utilities/__init__.py
+  blob_sha: 8230342bd5e30ba0d913232f8cf63160ffe72966
+  retrieved: true

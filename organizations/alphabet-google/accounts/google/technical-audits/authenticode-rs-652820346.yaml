@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:25:49+00:00'
+evidence_fingerprint: 3cce36d9dc4fb7ab69d590630ea96cfd20a6d22e2290adaf34563f3a91cc6778
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/authenticode-rs
+  repository_id: 652820346
+  url: https://github.com/google/authenticode-rs
+  description: Rust tools for working with Authenticode
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T21:00:20Z'
+  stars: 37
+  readme_url: https://github.com/google/authenticode-rs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c892ad8d5dfab5cc6e901ae86bb46310e09028fc
+  manifest_paths:
+  - Cargo.toml
+  - authenticode-tool/Cargo.toml
+  - authenticode/Cargo.toml
+  - xtask/Cargo.toml
+  source_files_inspected:
+  - authenticode-tool/src/main.rs
+  - authenticode/src/lib.rs
+  - xtask/src/main.rs
+  - authenticode/src/authenticode_digest.rs
+  repository_tree:
+    status: captured
+    sha: 8ad44ddde8493539ff2d8bb038dab25e870c0a3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains tools for working with authenticode signatures as defined in the [PE format]. There
+    are two Rust packages:'
+  why_used: Rust tools for working with Authenticode
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - authenticode
+    - base16ct
+    - clap
+    - cms
+    - const-oid
+    - der
+    - digest
+    - fs-err
+    - object
+    - sha1
+    - sha2
+    - spki
+    - tempfile
+    - x509-cert
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: authenticode-tool/src/main.rs,
+    authenticode/src/lib.rs, xtask/src/main.rs, authenticode/src/authenticode_digest.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/authenticode-rs/blob/main/README.md
+  path: README.md
+  blob_sha: c892ad8d5dfab5cc6e901ae86bb46310e09028fc
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: a1f8a800fd6aa683e34f30cf58b2d52001d25dcd
+  retrieved: true
+- type: manifest
+  path: authenticode-tool/Cargo.toml
+  blob_sha: 7d6bda441c79f4d8ff99155c5560a69e8e45e144
+  retrieved: true
+- type: manifest
+  path: authenticode/Cargo.toml
+  blob_sha: 7ec138fad46a02198305df9eb89c5e37d6120b19
+  retrieved: true
+- type: manifest
+  path: xtask/Cargo.toml
+  blob_sha: eece8b42b14ac75198e795a56b241f6c8d67ee5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 53086
+- type: Git tree
+  status: captured
+  sha: 8ad44ddde8493539ff2d8bb038dab25e870c0a3f
+  truncated: false
+- type: source_file
+  path: authenticode-tool/src/main.rs
+  blob_sha: 4188192ae0343691192ef1ab7c07bb530149844a
+  retrieved: true
+- type: source_file
+  path: authenticode/src/lib.rs
+  blob_sha: 0c902f6e74734ebde35a2a951a5f9d68b6cbb34b
+  retrieved: true
+- type: source_file
+  path: xtask/src/main.rs
+  blob_sha: 6e4547df51e363d9f3eaf054fbb3a83fd6468823
+  retrieved: true
+- type: source_file
+  path: authenticode/src/authenticode_digest.rs
+  blob_sha: e1187d1ed783bcae83811d12a9f88930e093d3c0
+  retrieved: true

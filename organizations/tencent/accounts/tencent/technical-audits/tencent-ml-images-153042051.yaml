@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:38:33+00:00'
+evidence_fingerprint: ee626f1a649976229525a74a84805edd18b2a38ab63faf98c2537d54035089c3
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tencent-ml-images
+  repository_id: 153042051
+  url: https://github.com/Tencent/tencent-ml-images
+  description: Largest multi-label image database; ResNet-101 model; 80.73% top-1 acc on ImageNet
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-20T07:00:12Z'
+  stars: 3065
+  readme_url: https://github.com/Tencent/tencent-ml-images/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cf879e1a6885892eafd225fc30530bc69aece43f
+  manifest_paths: []
+  source_files_inspected:
+  - data/download_urls_multithreading.py
+  - data/download_urls_multithreading.sh
+  - data/tfrecord.py
+  - data/tfrecord.sh
+  repository_tree:
+    status: captured
+    sha: ad23712336624100e0e9fc78df6af5d5cf964302
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository introduces the open-source project dubbed **Tencent ML-Images**, which publishes
+  why_used: Largest multi-label image database; ResNet-101 model; 80.73% top-1 acc on ImageNet
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/download_urls_multithreading.py,
+    data/download_urls_multithreading.sh, data/tfrecord.py, data/tfrecord.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tencent-ml-images/blob/master/README.md
+  path: README.md
+  blob_sha: cf879e1a6885892eafd225fc30530bc69aece43f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 61796
+    Shell: 2907
+- type: Git tree
+  status: captured
+  sha: ad23712336624100e0e9fc78df6af5d5cf964302
+  truncated: false
+- type: source_file
+  path: data/download_urls_multithreading.py
+  blob_sha: 48eefb7db183f0cf92325d049354c20426da4582
+  retrieved: true
+- type: source_file
+  path: data/download_urls_multithreading.sh
+  blob_sha: 8f914c41ac657c3ade0e377a0cfffdd732cd5e58
+  retrieved: true
+- type: source_file
+  path: data/tfrecord.py
+  blob_sha: 5d7c2453c3af9200febe04e592556bf17ab5abbb
+  retrieved: true
+- type: source_file
+  path: data/tfrecord.sh
+  blob_sha: 23431681372bbfdad4f710fff98b280601b7125c
+  retrieved: true

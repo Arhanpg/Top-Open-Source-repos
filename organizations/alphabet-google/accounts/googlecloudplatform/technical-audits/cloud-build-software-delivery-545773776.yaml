@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:35:09+00:00'
+evidence_fingerprint: 672973c979d73d1a951b677f07c1496c5faddb20085d0af4f2419eb7c772b6a1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-build-software-delivery
+  repository_id: 545773776
+  url: https://github.com/GoogleCloudPlatform/cloud-build-software-delivery
+  description: A walkthrough of setting up a secure CI/CD pipeline for a containerized workloads using Google Cloud
+    Build
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-01T17:56:21Z'
+  stars: 24
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-build-software-delivery/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9850fa08c3d4d1e131beab1bee74eed13362ca8a
+  manifest_paths:
+  - build.gradle
+  - Dockerfile
+  source_files_inspected:
+  - src/main/java/main.java
+  - main.go
+  repository_tree:
+    status: captured
+    sha: d6843ca07b2caeecef546a11dcd626ebdaeea61b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this document is to provide a step by step guide and related artifacts to set up a secured
+    CI/CD pipeline for a containerized workload. While the overall ecosystem security involves multiple layers,
+    from securing underline physical infrastructure to actual code, this document focuses on the Application/Container
+    security that can be automated in the CI/CD pipeline.
+  why_used: A walkthrough of setting up a secure CI/CD pipeline for a containerized workloads using Google Cloud
+    Build
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Smarty
+    - Dockerfile
+    - Go
+    - Open Policy Agent
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/main.java,
+    main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-build-software-delivery/blob/main/README.md
+  path: README.md
+  blob_sha: 9850fa08c3d4d1e131beab1bee74eed13362ca8a
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: c7b554fc96041550462e7ec3eaed64a810a0e34e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6fee2894886f036ea7094e5e09126fc92a4529bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1448
+    Smarty: 1104
+    Dockerfile: 1038
+    Go: 948
+    Open Policy Agent: 216
+- type: Git tree
+  status: captured
+  sha: d6843ca07b2caeecef546a11dcd626ebdaeea61b
+  truncated: false
+- type: source_file
+  path: src/main/java/main.java
+  blob_sha: c2a90f2c322de7115ee5a1172016bb50ffa2c7fb
+  retrieved: true
+- type: source_file
+  path: main.go
+  blob_sha: bd84cd84948089af224b2b7009ef9699be6d49e5
+  retrieved: true

@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:17:01+00:00'
+evidence_fingerprint: ccb8a52d54d45e82da01dfee61814723c153f0b78bc5322da20530c8d2b74532
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-industry-use-cases
+  repository_id: 774488230
+  url: https://github.com/aws-samples/amazon-bedrock-industry-use-cases
+  description: Pre-built examples of Generative AI agents with Bedrock across multiple industries.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T01:45:20Z'
+  stars: 60
+  readme_url: https://github.com/aws-samples/amazon-bedrock-industry-use-cases/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24c84745b84fd3f68e7f9fa93a001988184217f0
+  manifest_paths:
+  - auto-manufacturing/chatbot-realtime-smart-monitoring/package.json
+  - energy-and-utilities/well-reports-bda/requirements.txt
+  - healthcare-life-sciences/automate-discharge-instructions/package.json
+  - travel-hospitality/travel-planner/package.json
+  - auto-manufacturing/chatbot-realtime-smart-monitoring/index-custom-resource/Dockerfile
+  - auto-manufacturing/chatbot-realtime-smart-monitoring/index-custom-resource/requirements.txt
+  source_files_inspected:
+  - healthcare-life-sciences/automate-discharge-instructions/src/get-patient/index.ts
+  - energy-and-utilities/well-reports-bda/app.py
+  - auto-manufacturing/chatbot-realtime-smart-monitoring/lib/api-stack.ts
+  - auto-manufacturing/chatbot-realtime-smart-monitoring/lib/bedrock-stack.ts
+  repository_tree:
+    status: captured
+    sha: 772f9fcf1afbfca85dbcba3548632f8110a55cbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains pre-built examples to help developers get started with Generative AI agents
+    with Bedrock across multiple industries. The purpose of these templates are to enable GenAI developers and engineers
+    with the proper resources and templates that can be customized with their own proprietary data to be used across
+    various industries.
+  why_used: Pre-built examples of Generative AI agents with Bedrock across multiple industries.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - TypeScript
+    - HTML
+    - JavaScript
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-bedrock-agent-runtime'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/lib-dynamodb'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - bedrock-agents-cdk
+    - boto3
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-eslint-comments
+    - eslint-plugin-import
+    - eslint-plugin-unused-imports
+    - glob
+    - jest
+    - opensearch-py
+    - pandas
+    - prettier
+    - pydantic
+    - requests-aws4auth
+    - source-map-support
+    - streamlit
+    - ts-jest
+    - ts-node
+    - typescript
+    - upsert-slr
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: healthcare-life-sciences/automate-discharge-instructions/src/get-patient/index.ts,
+    energy-and-utilities/well-reports-bda/app.py, auto-manufacturing/chatbot-realtime-smart-monitoring/lib/api-stack.ts,
+    auto-manufacturing/chatbot-realtime-smart-monitoring/lib/bedrock-stack.ts'
+  setup_and_usage:
+  - 'Getting Started: To get started with the code examples, ensure you have access to Amazon Bedrock. Then clone
+    this repo and navigate to one of the folders above. Detailed instructions are provided in each folder''s README.
+    Make sure to configure the AWS CLI in your environment.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-industry-use-cases/blob/main/README.md
+  path: README.md
+  blob_sha: 24c84745b84fd3f68e7f9fa93a001988184217f0
+  retrieved: true
+- type: manifest
+  path: auto-manufacturing/chatbot-realtime-smart-monitoring/package.json
+  blob_sha: 2d89e0b5ba2f332feb91beff9baab15de6757187
+  retrieved: true
+- type: manifest
+  path: energy-and-utilities/well-reports-bda/requirements.txt
+  blob_sha: dbcc694a776896f108c0357ce1feaac7ff4a34c3
+  retrieved: true
+- type: manifest
+  path: healthcare-life-sciences/automate-discharge-instructions/package.json
+  blob_sha: 8e004c577cd0394942d3d9ae42aedbc89ab656b5
+  retrieved: true
+- type: manifest
+  path: travel-hospitality/travel-planner/package.json
+  blob_sha: 7c1d75632a9b3297b387f5b97054504e432583cb
+  retrieved: true
+- type: manifest
+  path: auto-manufacturing/chatbot-realtime-smart-monitoring/index-custom-resource/Dockerfile
+  blob_sha: ee87c2df0fea0a1f9c768947bc6af8c7b2743d10
+  retrieved: true
+- type: manifest
+  path: auto-manufacturing/chatbot-realtime-smart-monitoring/index-custom-resource/requirements.txt
+  blob_sha: e4ecf4fe8afae6b36520bf1163abb8f9a459ccc2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 231736
+    Jupyter Notebook: 188726
+    TypeScript: 45858
+    HTML: 26268
+    JavaScript: 12842
+    CSS: 8163
+    Dockerfile: 1851
+- type: Git tree
+  status: captured
+  sha: 772f9fcf1afbfca85dbcba3548632f8110a55cbd
+  truncated: false
+- type: source_file
+  path: healthcare-life-sciences/automate-discharge-instructions/src/get-patient/index.ts
+  blob_sha: 8f37a87836aca69745a78d17d58aee6d1157d0c0
+  retrieved: true
+- type: source_file
+  path: energy-and-utilities/well-reports-bda/app.py
+  blob_sha: 23a8ab969e02aafd0832485d131b62195ac38573
+  retrieved: true
+- type: source_file
+  path: auto-manufacturing/chatbot-realtime-smart-monitoring/lib/api-stack.ts
+  blob_sha: e9438642f5f55f931a265d1f2abfbb04e3cfd2c4
+  retrieved: true
+- type: source_file
+  path: auto-manufacturing/chatbot-realtime-smart-monitoring/lib/bedrock-stack.ts
+  blob_sha: 8806254a4beef2fc485dc902db93583852509f32
+  retrieved: true

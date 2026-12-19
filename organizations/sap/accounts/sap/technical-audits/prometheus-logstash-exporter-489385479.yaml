@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:17:57+00:00'
+evidence_fingerprint: 4cbf3be09d723b0a1939702a161757fa76f1ac387fec9711627ba057ae0303dd
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/prometheus-logstash-exporter
+  repository_id: 489385479
+  url: https://github.com/SAP/prometheus-logstash-exporter
+  description: Prometheus exporter for Logstash metrics
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-09T04:07:55Z'
+  stars: 19
+  readme_url: https://github.com/SAP/prometheus-logstash-exporter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f79e5f94620b34ca13398cfe0b6463690b9b48e
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  repository_tree:
+    status: captured
+    sha: 1a491412dead7706335340d909864d8a994c1543
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Prometheus exporter for metrics provided by Node Stats API of Logstash.
+  why_used: Prometheus exporter for Logstash metrics
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/munnerz/goautoneg
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - golang.org/x/sys
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/prometheus-logstash-exporter/blob/main/README.md
+  path: README.md
+  blob_sha: 4f79e5f94620b34ca13398cfe0b6463690b9b48e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b178d16c65f6c2194dce9ad1b0c06439607359db
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 48a2e5979e6d301975995992e175f28cf2004ff3
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 938fb1b00f194dbac16c0dddd693e3605dece221
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 8089
+    Makefile: 734
+    Dockerfile: 396
+- type: Git tree
+  status: captured
+  sha: 1a491412dead7706335340d909864d8a994c1543
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 4d958fe9a686747c9b00b7fde8b0d9fa07e9f5ab
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-19T19:08:38+00:00
+Updated: 2026-12-19T23:40:58+00:00
 
 ## Status counts
 
-- evidence_only: 193
+- evidence_only: 207
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -211,6 +211,20 @@ Updated: 2026-12-19T19:08:38+00:00
 | project-operator-653122942 | evidence_only | [project-operator-653122942.md](project-operator-653122942.md) | [project-operator-653122942.yaml](project-operator-653122942.yaml) |
 | project-operator-cop-653122959 | evidence_only | [project-operator-cop-653122959.md](project-operator-cop-653122959.md) | [project-operator-cop-653122959.yaml](project-operator-cop-653122959.yaml) |
 | project-operator-helm-653122977 | evidence_only | [project-operator-helm-653122977.md](project-operator-helm-653122977.md) | [project-operator-helm-653122977.yaml](project-operator-helm-653122977.yaml) |
+| project-portal-for-innersource-317539399 | evidence_only | [project-portal-for-innersource-317539399.md](project-portal-for-innersource-317539399.md) | [project-portal-for-innersource-317539399.yaml](project-portal-for-innersource-317539399.yaml) |
+| prometheus-logstash-exporter-489385479 | evidence_only | [prometheus-logstash-exporter-489385479.md](prometheus-logstash-exporter-489385479.md) | [prometheus-logstash-exporter-489385479.yaml](prometheus-logstash-exporter-489385479.yaml) |
+| pull-request-semver-bumper-1109037433 | evidence_only | [pull-request-semver-bumper-1109037433.md](pull-request-semver-bumper-1109037433.md) | [pull-request-semver-bumper-1109037433.yaml](pull-request-semver-bumper-1109037433.yaml) |
+| pylint-per-file-ignores-1040041260 | evidence_only | [pylint-per-file-ignores-1040041260.md](pylint-per-file-ignores-1040041260.md) | [pylint-per-file-ignores-1040041260.yaml](pylint-per-file-ignores-1040041260.yaml) |
+| python-pyodata-158290900 | evidence_only | [python-pyodata-158290900.md](python-pyodata-158290900.md) | [python-pyodata-158290900.yaml](python-pyodata-158290900.yaml) |
+| reactivejob-operator-652954149 | evidence_only | [reactivejob-operator-652954149.md](reactivejob-operator-652954149.md) | [reactivejob-operator-652954149.yaml](reactivejob-operator-652954149.yaml) |
+| reactivejob-operator-cop-652954175 | evidence_only | [reactivejob-operator-cop-652954175.md](reactivejob-operator-cop-652954175.md) | [reactivejob-operator-cop-652954175.yaml](reactivejob-operator-cop-652954175.yaml) |
+| reactivejob-operator-helm-652954163 | evidence_only | [reactivejob-operator-helm-652954163.md](reactivejob-operator-helm-652954163.md) | [reactivejob-operator-helm-652954163.yaml](reactivejob-operator-helm-652954163.yaml) |
+| readiness-assessment-service-for-sap-business-data-cloud-1098913073 | evidence_only | [readiness-assessment-service-for-sap-business-data-cloud-1098913073.md](readiness-assessment-service-for-sap-business-data-cloud-1098913073.md) | [readiness-assessment-service-for-sap-business-data-cloud-1098913073.yaml](readiness-assessment-service-for-sap-business-data-cloud-1098913073.yaml) |
+| readiness-tool-for-joule-1374138379 | evidence_only | [readiness-tool-for-joule-1374138379.md](readiness-tool-for-joule-1374138379.md) | [readiness-tool-for-joule-1374138379.yaml](readiness-tool-for-joule-1374138379.yaml) |
+| redis-operator-649561623 | evidence_only | [redis-operator-649561623.md](redis-operator-649561623.md) | [redis-operator-649561623.yaml](redis-operator-649561623.yaml) |
+| redis-operator-cop-649561978 | evidence_only | [redis-operator-cop-649561978.md](redis-operator-cop-649561978.md) | [redis-operator-cop-649561978.yaml](redis-operator-cop-649561978.yaml) |
+| redis-operator-helm-649562083 | evidence_only | [redis-operator-helm-649562083.md](redis-operator-helm-649562083.md) | [redis-operator-helm-649562083.yaml](redis-operator-helm-649562083.yaml) |
+| registry-credential-injector-652954005 | evidence_only | [registry-credential-injector-652954005.md](registry-credential-injector-652954005.md) | [registry-credential-injector-652954005.yaml](registry-credential-injector-652954005.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

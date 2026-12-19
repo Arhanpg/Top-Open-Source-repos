@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:40:33+00:00'
+evidence_fingerprint: 925f3fa61eb7d4434ccbcfe3034a1b2dab20938ce772025ef6adea05f9721439
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/autobound
+  repository_id: 569558428
+  url: https://github.com/google/autobound
+  description: AutoBound automatically computes upper and lower bounds on functions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-24T17:41:52Z'
+  stars: 367
+  readme_url: https://github.com/google/autobound/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b7f94e0664c9ed5ca1ee7f3f7d72f7a505ffdc0
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - autobound/__init__.py
+  - autobound/elementwise_functions.py
+  - autobound/elementwise_functions_test.py
+  - autobound/enclosure_arithmetic.py
+  repository_tree:
+    status: captured
+    sha: fa43ed12301a76b1f20132ec015dc98e54ca7cfa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AutoBound is a generalization of automatic differentiation. In addition to computing a Taylor polynomial
+    approximation of a function, it computes upper and lower bounds that are guaranteed to hold over a user-specified
+    _trust region_.
+  why_used: AutoBound automatically computes upper and lower bounds on functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - jax
+    - typing_extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: autobound/__init__.py,
+    autobound/elementwise_functions.py, autobound/elementwise_functions_test.py, autobound/enclosure_arithmetic.py'
+  setup_and_usage:
+  - 'Installation: Assuming you have installed pip, you can install this package directly from GitHub with'
+  - 'Installation: pip install git+https://github.com/google/autobound.git'
+  - 'Installation: pip install autobound'
+  - 'Installation: You may need to upgrade pip before running these commands.'
+  limitations:
+  - 'Limitations: The current code has a few limitations:'
+  - 'Limitations: * Only JAX-traceable functions can be automatically bounded.'
+  - 'Limitations: * Many JAX library functions are not yet supported. What _is_'
+  - 'Limitations: supported is bounding the squared error loss of a multi-layer perceptron or convolutional neural
+    network that uses the jax.nn.sigmoid, jax.nn.softplus, or jax.nn.swish activation functions.'
+  - 'Limitations: * To compute accurate bounds for deeper neural networks, you may need to use'
+  - 'Limitations: float64 rather than float32.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/autobound/blob/main/README.md
+  path: README.md
+  blob_sha: 6b7f94e0664c9ed5ca1ee7f3f7d72f7a505ffdc0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: de55e2ce68c5de6fe09bf05729f620a27e66e563
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 218409
+    Jupyter Notebook: 161768
+- type: Git tree
+  status: captured
+  sha: fa43ed12301a76b1f20132ec015dc98e54ca7cfa
+  truncated: false
+- type: source_file
+  path: autobound/__init__.py
+  blob_sha: 55c1ba573c1ba63d68f6fb64302e7bef4ad3b89b
+  retrieved: true
+- type: source_file
+  path: autobound/elementwise_functions.py
+  blob_sha: 07efe06d4848ba9657446f16dc58b7bc0826e1b5
+  retrieved: true
+- type: source_file
+  path: autobound/elementwise_functions_test.py
+  blob_sha: 89a418c24c790867d7a0512e66bd50c542e7f3d2
+  retrieved: true
+- type: source_file
+  path: autobound/enclosure_arithmetic.py
+  blob_sha: ba2891e30b804efad5a1c9a80d41966f8c5346aa
+  retrieved: true

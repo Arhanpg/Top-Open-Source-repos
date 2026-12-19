@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-19T19:08:35+00:00
+Updated: 2026-12-19T23:41:01+00:00
 
 ## Status counts
 
-- evidence_only: 259
+- evidence_only: 273
 
 ## Repository dossiers
 
@@ -267,5 +267,19 @@ Updated: 2026-12-19T19:08:35+00:00
 | businesscontinuityguide-681144546 | evidence_only | [businesscontinuityguide-681144546.md](businesscontinuityguide-681144546.md) | [businesscontinuityguide-681144546.yaml](businesscontinuityguide-681144546.yaml) |
 | cae-bits-543570268 | evidence_only | [cae-bits-543570268.md](cae-bits-543570268.md) | [cae-bits-543570268.yaml](cae-bits-543570268.yaml) |
 | caf-sql-solutionfactory-280503510 | evidence_only | [caf-sql-solutionfactory-280503510.md](caf-sql-solutionfactory-280503510.md) | [caf-sql-solutionfactory-280503510.yaml](caf-sql-solutionfactory-280503510.yaml) |
+| caf-wvd-solutionfactory-280503586 | evidence_only | [caf-wvd-solutionfactory-280503586.md](caf-wvd-solutionfactory-280503586.md) | [caf-wvd-solutionfactory-280503586.yaml](caf-wvd-solutionfactory-280503586.yaml) |
+| canadapubsecalz-402766001 | evidence_only | [canadapubsecalz-402766001.md](canadapubsecalz-402766001.md) | [canadapubsecalz-402766001.yaml](canadapubsecalz-402766001.yaml) |
+| carml-learn-450595746 | evidence_only | [carml-learn-450595746.md](carml-learn-450595746.md) | [carml-learn-450595746.yaml](carml-learn-450595746.yaml) |
+| ccoinsights-153304113 | evidence_only | [ccoinsights-153304113.md](ccoinsights-153304113.md) | [ccoinsights-153304113.yaml](ccoinsights-153304113.yaml) |
+| ccotemp-506324264 | evidence_only | [ccotemp-506324264.md](ccotemp-506324264.md) | [ccotemp-506324264.yaml](ccotemp-506324264.yaml) |
+| cerberus-utility-741536574 | evidence_only | [cerberus-utility-741536574.md](cerberus-utility-741536574.md) | [cerberus-utility-741536574.yaml](cerberus-utility-741536574.yaml) |
+| changeanalysisinsights-236767785 | evidence_only | [changeanalysisinsights-236767785.md](changeanalysisinsights-236767785.md) | [changeanalysisinsights-236767785.yaml](changeanalysisinsights-236767785.yaml) |
+| changetrackingandinventory-908530379 | evidence_only | [changetrackingandinventory-908530379.md](changetrackingandinventory-908530379.md) | [changetrackingandinventory-908530379.yaml](changetrackingandinventory-908530379.yaml) |
+| china-ai-solutions-106537211 | evidence_only | [china-ai-solutions-106537211.md](china-ai-solutions-106537211.md) | [china-ai-solutions-106537211.yaml](china-ai-solutions-106537211.yaml) |
+| ciqs-azure-cli-extension-135754607 | evidence_only | [ciqs-azure-cli-extension-135754607.md](ciqs-azure-cli-extension-135754607.md) | [ciqs-azure-cli-extension-135754607.yaml](ciqs-azure-cli-extension-135754607.yaml) |
+| cis-extension-iot-solution-predictive-maintenance-67829589 | evidence_only | [cis-extension-iot-solution-predictive-maintenance-67829589.md](cis-extension-iot-solution-predictive-maintenance-67829589.md) | [cis-extension-iot-solution-predictive-maintenance-67829589.yaml](cis-extension-iot-solution-predictive-maintenance-67829589.yaml) |
+| convex-275003611 | evidence_only | [convex-275003611.md](convex-275003611.md) | [convex-275003611.yaml](convex-275003611.yaml) |
+| csapi-289801281 | evidence_only | [csapi-289801281.md](csapi-289801281.md) | [csapi-289801281.yaml](csapi-289801281.yaml) |
+| csu-blogs-470690681 | evidence_only | [csu-blogs-470690681.md](csu-blogs-470690681.md) | [csu-blogs-470690681.yaml](csu-blogs-470690681.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

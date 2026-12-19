@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:40:57+00:00'
+evidence_fingerprint: 6e95f5a966a3d44bfb6209f997e13a7040f8379319a6a20c5b8c270466b8f1ec
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-nitro-enclaves-samples
+  repository_id: 305778023
+  url: https://github.com/aws/aws-nitro-enclaves-samples
+  description: Provides samples that can help developers get started with Nitro Enclaves.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-31T07:13:42Z'
+  stars: 73
+  readme_url: https://github.com/aws/aws-nitro-enclaves-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2d1067a39482d38f6857d5bd0c3621dc92ee6f6d
+  manifest_paths:
+  - att_doc_retriever_sample/Dockerfile
+  - att_doc_retriever_sample/rs/Cargo.toml
+  - multiple-enclaves/client/Dockerfile
+  - multiple-enclaves/server/Dockerfile
+  - vsock_sample/rs/Cargo.toml
+  - vsock_sample/rs/Makefile
+  source_files_inspected:
+  - att_doc_retriever_sample/rs/src/main.rs
+  - multiple-enclaves/server/server.py
+  - vsock_sample/rs/src/lib.rs
+  - vsock_sample/rs/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 815880a84048e2eddb2b6f9b1a0d043753d7eb8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CONTRIBUTING for more information.
+  why_used: Provides samples that can help developers get started with Nitro Enclaves.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - byteorder
+    - clap
+    - log
+    - nix
+    - nsm-driver
+    - nsm-io
+    - serde_bytes
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: att_doc_retriever_sample/rs/src/main.rs,
+    multiple-enclaves/server/server.py, vsock_sample/rs/src/lib.rs, vsock_sample/rs/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-nitro-enclaves-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 2d1067a39482d38f6857d5bd0c3621dc92ee6f6d
+  retrieved: true
+- type: manifest
+  path: att_doc_retriever_sample/Dockerfile
+  blob_sha: 8f50aad903a2e2e0e4ee96eb4edbf9805a1b082d
+  retrieved: true
+- type: manifest
+  path: att_doc_retriever_sample/rs/Cargo.toml
+  blob_sha: a5f92b2c219dcc8e167decb11a11219d22724ed8
+  retrieved: true
+- type: manifest
+  path: multiple-enclaves/client/Dockerfile
+  blob_sha: 8dc9c6fca7a56137eea454007c9a10615535df26
+  retrieved: true
+- type: manifest
+  path: multiple-enclaves/server/Dockerfile
+  blob_sha: 56c5b7145ab13bc8e34749a17ca48b7514d67343
+  retrieved: true
+- type: manifest
+  path: vsock_sample/rs/Cargo.toml
+  blob_sha: a0623fb97e8e3f8c4bd3ace5b18ff4c6137a1e26
+  retrieved: true
+- type: manifest
+  path: vsock_sample/rs/Makefile
+  blob_sha: f0d786fcf46324ad576d2d8b618faf49913e58bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10338
+    Rust: 9946
+    Dockerfile: 1873
+    Makefile: 978
+- type: Git tree
+  status: captured
+  sha: 815880a84048e2eddb2b6f9b1a0d043753d7eb8b
+  truncated: false
+- type: source_file
+  path: att_doc_retriever_sample/rs/src/main.rs
+  blob_sha: c928aa51b36b371fb76c312bfa53d913b98aee8c
+  retrieved: true
+- type: source_file
+  path: multiple-enclaves/server/server.py
+  blob_sha: bdaf981c688d90ea7b9d3360da3c3ccb5310877a
+  retrieved: true
+- type: source_file
+  path: vsock_sample/rs/src/lib.rs
+  blob_sha: 5d94456572e81701fc1f479cce737c28940524dc
+  retrieved: true
+- type: source_file
+  path: vsock_sample/rs/src/main.rs
+  blob_sha: b14f8f0cb3e47d797892aa086ffae375b9a6339f
+  retrieved: true

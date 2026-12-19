@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:33:05+00:00'
+evidence_fingerprint: f1f2b112e0dd447730d9db7ef1f781813019e6876596513543b40ebb32dc3cd4
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/teamai-cli
+  repository_id: 1222364235
+  url: https://github.com/Tencent/teamai-cli
+  description: Make Every Team AI Native
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T14:21:56Z'
+  stars: 6056
+  readme_url: https://github.com/Tencent/teamai-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dbf7574c2ece807fe34a0cc60eb58286a798e88d
+  manifest_paths:
+  - package.json
+  - website/package.json
+  - packages/provider-core/package.json
+  - packages/provider-git/package.json
+  - packages/runtime-kit/package.json
+  - packages/runtime-paseo/package.json
+  source_files_inspected:
+  - packages/provider-git/src/index.ts
+  - packages/runtime-tools/src/index.ts
+  - packages/tool-agy/src/index.ts
+  - packages/tool-claude/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 894fe284ba415192ff3e0ad6437e316e658f3b25
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**TeamAI manages a team''s skills, rules, agents, learnings, models, MCP, and other agent resources
+    in a git repo.**'
+  why_used: Make Every Team AI Native
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/parser'
+    - '@babel/types'
+    - '@getpaseo/client'
+    - '@getpaseo/protocol'
+    - '@oxlint/plugins'
+    - '@types/cross-spawn'
+    - '@types/fs-extra'
+    - '@types/mdast'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/ws'
+    - '@vercel/sandbox'
+    - '@vitest/coverage-v8'
+    - acorn
+    - chalk
+    - commander
+    - cross-spawn
+    - decode-named-character-reference
+    - esbuild
+    - fast-check
+    - fflate
+    - fs-extra
+    - gray-matter
+    - json5
+    - jsonc-parser
+    - listr2
+    - mdast-util-from-markdown
+    - opencode-ai
+    - ora
+    - oxlint
+    - oxlint-tsgolint
+    - semver
+    - simple-git
+    - smol-toml
+    - standard-version
+    - tree-sitter-wasms
+    - tsup
+    - typescript
+    - vitest
+    - web-tree-sitter
+    - ws
+    - yaml
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/provider-git/src/index.ts,
+    packages/runtime-tools/src/index.ts, packages/tool-agy/src/index.ts, packages/tool-claude/src/index.ts'
+  setup_and_usage:
+  - 'Quick Start: Send this one line to your AI tool:'
+  - 'Quick Start: Install the teamai skill: https://github.com/Tencent/teamai-cli/tree/main/skills/teamai , load
+    the teamai skill, then set up TeamAI for my team from scratch.'
+  - 'Quick Start: Once TeamAI is set up, just talk to the /teamai skill in your AI tool:'
+  - 'Quick Start: **Set up a team from scratch**'
+  - 'Quick Start: /teamai Help me set up TeamAI for my team from scratch'
+  - 'Quick Start: /teamai Help me join my team''s TeamAI, repo URL is https://github.com/your-org/your-repo'
+  - 'Quick Start: **Share with the team**'
+  - 'Quick Start: Skills, rules, MCP servers, and other agent resources can all be shared:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/teamai-cli/blob/main/README.md
+  path: README.md
+  blob_sha: dbf7574c2ece807fe34a0cc60eb58286a798e88d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 109015cb40ba048b2bd113f7723a2bf46a373e11
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 561be9cac2ba61290700b0b2a1513e46275ea681
+  retrieved: true
+- type: manifest
+  path: packages/provider-core/package.json
+  blob_sha: f945acf0d85f5abc9438ac80c59f1f4860855d89
+  retrieved: true
+- type: manifest
+  path: packages/provider-git/package.json
+  blob_sha: bef4448124df274a3501df5547c1e8bfc0f09494
+  retrieved: true
+- type: manifest
+  path: packages/runtime-kit/package.json
+  blob_sha: fc49548d6e9b687c2fb0a7a26c0f7efab1a74389
+  retrieved: true
+- type: manifest
+  path: packages/runtime-paseo/package.json
+  blob_sha: 3cbdb7c46c70e065b72b7455d518e9c3ea02d541
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 37833252
+    JavaScript: 410623
+    Python: 17214
+    HTML: 8517
+- type: Git tree
+  status: captured
+  sha: 894fe284ba415192ff3e0ad6437e316e658f3b25
+  truncated: false
+- type: source_file
+  path: packages/provider-git/src/index.ts
+  blob_sha: 4026b654102428b8cbc511b6feb0fc80f24938d0
+  retrieved: true
+- type: source_file
+  path: packages/runtime-tools/src/index.ts
+  blob_sha: 8ba2e2c36068c1bff2f162cd574c56a760e85161
+  retrieved: true
+- type: source_file
+  path: packages/tool-agy/src/index.ts
+  blob_sha: f634731ef058e1cc19e3e31a43adc44d1884f36d
+  retrieved: true
+- type: source_file
+  path: packages/tool-claude/src/index.ts
+  blob_sha: 335e4c0bb9c27f165986624cb5ddeed9780ab0bc
+  retrieved: true

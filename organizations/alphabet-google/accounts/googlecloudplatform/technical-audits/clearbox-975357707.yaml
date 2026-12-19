@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:14:45+00:00'
+evidence_fingerprint: a5bed2db094d65352514f729b1d9a0db30a9fd031a356503ad1565aac1ccd2e2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/clearbox
+  repository_id: 975357707
+  url: https://github.com/GoogleCloudPlatform/clearbox
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-30T07:35:07Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/clearbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 763709fadae417c40d1c332e9ce31061384b3f51
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - clearbox/features.py
+  - clearbox/features_test.py
+  - clearbox/formula.py
+  - clearbox/formula_test.py
+  repository_tree:
+    status: captured
+    sha: f6a20477e0673a8961726e62e77414527f2589ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ClearBox provides advanced customization capabilities for the ranking formula within Vertex AI Search.
+    Refine result relevance by adjusting weights and incorporating new signals tailored to your specific dataset
+    and user requirements.
+  why_used: ClearBox provides advanced customization capabilities for the ranking formula within Vertex AI Search.
+    Refine result relevance by adjusting weights and incorporating new signals tailored to your specific dataset
+    and user requirements.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - IPython
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit-learn
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clearbox/features.py,
+    clearbox/features_test.py, clearbox/formula.py, clearbox/formula_test.py'
+  setup_and_usage:
+  - 'Installation: pip install "git+https://github.com/GoogleCloudPlatform/clearbox.git"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/clearbox/blob/main/README.md
+  path: README.md
+  blob_sha: 763709fadae417c40d1c332e9ce31061384b3f51
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a9d1bf5619806cbc4d0b90738e88b3f52f2ae0d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 129896
+- type: Git tree
+  status: captured
+  sha: f6a20477e0673a8961726e62e77414527f2589ba
+  truncated: false
+- type: source_file
+  path: clearbox/features.py
+  blob_sha: 6c7b9d9175a1ba27dba92bfe944a8a51679a6b44
+  retrieved: true
+- type: source_file
+  path: clearbox/features_test.py
+  blob_sha: ef9d8756fb2394f45cba4d9b5a81cbf8df9ae8e3
+  retrieved: true
+- type: source_file
+  path: clearbox/formula.py
+  blob_sha: ee858092c4df991485274fc4e98cb4d68d71001a
+  retrieved: true
+- type: source_file
+  path: clearbox/formula_test.py
+  blob_sha: 60bceb3bf0ecc1fcd8f8d573c746ce8db71454ee
+  retrieved: true

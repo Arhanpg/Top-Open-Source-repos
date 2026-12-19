@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:31:29+00:00'
+evidence_fingerprint: bcd6ddade5974312032ad1e62c8231954bfa5290dcce46bdc093a839e5b077b2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-build-notifiers
+  repository_id: 251435088
+  url: https://github.com/GoogleCloudPlatform/cloud-build-notifiers
+  description: Notifier images for Cloud Build, complete with build status filtering and Google Secret Manager integration
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T21:46:28Z'
+  stars: 160
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-build-notifiers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5f39d05c7602271563fb968a93cd00921db3c27f
+  manifest_paths:
+  - go.mod
+  - bigquery/Dockerfile
+  - githubissues/Dockerfile
+  - googlechat/Dockerfile
+  - http/Dockerfile
+  - slack/Dockerfile
+  source_files_inspected:
+  - bigquery/main.go
+  - githubissues/main.go
+  - googlechat/main.go
+  - http/main.go
+  repository_tree:
+    status: captured
+    sha: 663cb15ab9ee80802c4df3b7bb460ecc2a2aa385
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides deployable notifier images and sources, as well as libraries for creating new notifiers.
+  why_used: Notifier images for Cloud Build, complete with build status filtering and Google Secret Manager integration
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/bigquery
+    - cloud.google.com/go/cloudbuild
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/secretmanager
+    - cloud.google.com/go/storage
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/antlr4-go/antlr/v4
+    - github.com/apache/arrow/go/v15
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker-credential-helpers
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/goccy/go-json
+    - github.com/golang/glog
+    - github.com/google/cel-go
+    - github.com/google/flatbuffers
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/websocket
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/mitchellh/go-homedir
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pierrec/lz4/v4
+    - github.com/planetscale/vtprotobuf
+    - github.com/sirupsen/logrus
+    - github.com/slack-go/slack
+    - github.com/spiffe/go-spiffe/v2
+    - github.com/stoewer/go-strcase
+    - github.com/vbatts/tar-split
+    - github.com/zeebo/xxh3
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/telemetry
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    - gotest.tools/v3
+    - k8s.io/client-go
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bigquery/main.go,
+    githubissues/main.go, googlechat/main.go, http/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-build-notifiers/blob/master/README.md
+  path: README.md
+  blob_sha: 5f39d05c7602271563fb968a93cd00921db3c27f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 30b6075dcb6ee5ebe9106c66eaad05039d574ce5
+  retrieved: true
+- type: manifest
+  path: bigquery/Dockerfile
+  blob_sha: e3ef0ee28b9e179f6dbbd49e9ecde3351bca8ed1
+  retrieved: true
+- type: manifest
+  path: githubissues/Dockerfile
+  blob_sha: b3dd360b19f0f0fed7d504592aabfb9e9850473a
+  retrieved: true
+- type: manifest
+  path: googlechat/Dockerfile
+  blob_sha: c2acd54080e21a300234a580f765343a88a20868
+  retrieved: true
+- type: manifest
+  path: http/Dockerfile
+  blob_sha: 1bfe4916786108398d0089f15c730d44ff5285ca
+  retrieved: true
+- type: manifest
+  path: slack/Dockerfile
+  blob_sha: 5a3cf355bd47ba33a1c874350eab3d1114f0a12c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 142305
+    Shell: 10217
+    Dockerfile: 6203
+- type: Git tree
+  status: captured
+  sha: 663cb15ab9ee80802c4df3b7bb460ecc2a2aa385
+  truncated: false
+- type: source_file
+  path: bigquery/main.go
+  blob_sha: 32ccbeed9f8236e031ff71bbb619bb1d9e3bf4bf
+  retrieved: true
+- type: source_file
+  path: githubissues/main.go
+  blob_sha: 9e76079097e0899b4257df7eb50db67a6529f0b5
+  retrieved: true
+- type: source_file
+  path: googlechat/main.go
+  blob_sha: 331683a44c165d9f48c2948c8f82c0d95b23dc0d
+  retrieved: true
+- type: source_file
+  path: http/main.go
+  blob_sha: e30d40fbd9656aa9f5e5135447cc48928d31caa0
+  retrieved: true

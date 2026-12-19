@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:22:53+00:00'
+evidence_fingerprint: 09f1be0e1b7c091639126fa12d28b555d549e53484c7e998be7de21396a93477
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/CIQS-Azure-Cli-Extension
+  repository_id: 135754607
+  url: https://github.com/Azure/CIQS-Azure-Cli-Extension
+  description: Implementation of CIQS(Cloud Intelligence Quickstart) Azure Cli extension
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-31T18:48:17Z'
+  stars: 1
+  readme_url: https://github.com/Azure/CIQS-Azure-Cli-Extension/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 353c7bb31c5fffa88994795a1eeada68f691d34f
+  manifest_paths:
+  - src/CIQS-CLI-Extension/setup.py
+  source_files_inspected:
+  - src/CIQS-CLI-Extension/azext_ciqs/__init__.py
+  - src/CIQS-CLI-Extension/azext_ciqs/api.py
+  - src/CIQS-CLI-Extension/azext_ciqs/custom.py
+  - src/CIQS-CLI-Extension/azext_ciqs/format.py
+  repository_tree:
+    status: captured
+    sha: 80068f4f78c316439a4a7a5acd99ca4372bb04ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the implementation of CIQS(Cloud Intelligence Quickstart) Azure Cli extension.
+    It help AI solution authoring and provisioning platform (a.k.a CIQS) reach out to a broader set of customers,
+    including data scientists, data engineers, developers and ISVs.
+  why_used: Implementation of CIQS(Cloud Intelligence Quickstart) Azure Cli extension
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CIQS-CLI-Extension/azext_ciqs/__init__.py,
+    src/CIQS-CLI-Extension/azext_ciqs/api.py, src/CIQS-CLI-Extension/azext_ciqs/custom.py, src/CIQS-CLI-Extension/azext_ciqs/format.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/CIQS-Azure-Cli-Extension/blob/master/README.md
+  path: README.md
+  blob_sha: 353c7bb31c5fffa88994795a1eeada68f691d34f
+  retrieved: true
+- type: manifest
+  path: src/CIQS-CLI-Extension/setup.py
+  blob_sha: 96899be7bce228fc14eed73c6598b64ede21f074
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 124550
+    PowerShell: 3958
+- type: Git tree
+  status: captured
+  sha: 80068f4f78c316439a4a7a5acd99ca4372bb04ec
+  truncated: false
+- type: source_file
+  path: src/CIQS-CLI-Extension/azext_ciqs/__init__.py
+  blob_sha: 80837178d89621172f4cc4a73a5b5a1e2e6c898f
+  retrieved: true
+- type: source_file
+  path: src/CIQS-CLI-Extension/azext_ciqs/api.py
+  blob_sha: 5e4e0eebeba3207125392f8e3321b8726fa40966
+  retrieved: true
+- type: source_file
+  path: src/CIQS-CLI-Extension/azext_ciqs/custom.py
+  blob_sha: 75b6983a6862089a683b8d5453e0d83a5c66a97b
+  retrieved: true
+- type: source_file
+  path: src/CIQS-CLI-Extension/azext_ciqs/format.py
+  blob_sha: 742b34476b49bbe15aaa2e9393e6c71562dae6af
+  retrieved: true

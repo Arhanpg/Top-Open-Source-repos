@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:18:37+00:00'
+evidence_fingerprint: 2c2d22f2b337f7e424167dd2a991dc6ac1559c2240a8c50ec0846ad297efe08c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-arbiter-cluster-management
+  repository_id: 1490610117
+  url: https://github.com/amazon-science/llm-arbiter-cluster-management
+  description: Replication package for "LLM-Guided Cluster Lifecycle Management" (arXiv:2611.17616), an LLM arbiter
+    that decides when to split, merge, retire or create behavioral clusters.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T17:45:30Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/llm-arbiter-cluster-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 766103cdfff28c96a7f75d0303dcf182f9fb6d99
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - lifecycle/__init__.py
+  - lifecycle/arbiter.py
+  - lifecycle/baselines/__init__.py
+  - lifecycle/baselines/full_retrain.py
+  repository_tree:
+    status: captured
+    sha: 47240a81160eed45744c5c529bc7e59ba582b483
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**License:** this project is released under the Creative Commons Attribution-NonCommercial 4.0 International
+    License (CC BY-NC 4.0). You may use, share and adapt it for non-commercial purposes, with attribution. See LICENSE
+    and the License section below.'
+  why_used: Replication package for "LLM-Guided Cluster Lifecycle Management" (arXiv:2611.17616), an LLM arbiter
+    that decides when to split, merge, retire or create behavioral clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - anthropic
+    - boto3
+    - joblib
+    - kagglehub
+    - matplotlib
+    - numpy
+    - pandas
+    - py7zr
+    - pyarrow
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lifecycle/__init__.py,
+    lifecycle/arbiter.py, lifecycle/baselines/__init__.py, lifecycle/baselines/full_retrain.py'
+  setup_and_usage:
+  - 'Quick start: pip install -r requirements.txt # Python 3.12'
+  - 'Quick start: python scripts/00_download_data.py --yoochoose-archive /path/to/yoochoose-data.7z'
+  - 'Quick start: python scripts/01_prepare_data.py --dataset all # ~15-20 min CPU, no LLM'
+  - 'Quick start: python scripts/02_inject_drift.py --dataset all # 15 seeds, ~4 GB on disk, no LLM'
+  - 'Quick start: python scripts/03_run_experiment.py --dataset all --skip-llm # baselines (~15-45 min per dataset,
+    no LLM)'
+  - 'Quick start: python scripts/07_compare_to_paper.py # baselines should be EXACT'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-arbiter-cluster-management/blob/main/README.md
+  path: README.md
+  blob_sha: 766103cdfff28c96a7f75d0303dcf182f9fb6d99
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f69d9f99b04650f8924d4ed210ab906275afb356
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 342153
+- type: Git tree
+  status: captured
+  sha: 47240a81160eed45744c5c529bc7e59ba582b483
+  truncated: false
+- type: source_file
+  path: lifecycle/__init__.py
+  blob_sha: 6543caeb407451436ab6ee552da79adf2026443a
+  retrieved: true
+- type: source_file
+  path: lifecycle/arbiter.py
+  blob_sha: 7f74356accbc188202a2164d41ad112b8582b3e1
+  retrieved: true
+- type: source_file
+  path: lifecycle/baselines/__init__.py
+  blob_sha: 687a7b0abc1e061b5b5054922aa76e9125c7d85c
+  retrieved: true
+- type: source_file
+  path: lifecycle/baselines/full_retrain.py
+  blob_sha: 60625d2941084f1c8ba4183d4f05bf88d2c8fb78
+  retrieved: true

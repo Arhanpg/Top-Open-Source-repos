@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:35:48+00:00'
+evidence_fingerprint: 9d91aa87c34d1d3302e21676bd5d7de41f4accd505e24a5d8a6665b04e7339fb
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ChangeAnalysisInsights
+  repository_id: 236767785
+  url: https://github.com/Azure/ChangeAnalysisInsights
+  description: Application Change Analysis Insights
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-30T01:16:09Z'
+  stars: 1
+  readme_url: https://github.com/Azure/ChangeAnalysisInsights/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b44c51749767a57cc425c05457e8ac519f242c89
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f7d47f853b4b8ca54db80927cb2e0884cd0024eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'sh [ { "ResourceProvider": "Microsoft.Web", "ResourceType": "sites", "JsonPath": "value[*].properties.alwaysOn",
+    "DataSource": "ARM", "Title": "AlwaysOn disabled, End users may experience longer response time while site resumes.",
+    "Category": "Performance Impact", "Reference": "https://docs.microsoft.com/en-us/azure/app-service/faq-availability-performance-application-issues#how-do-i-decrease-the-response-time-for-the-first-request-after-idle-time",
+    "Info": "If the site is inactive for an extended period of time, the process associated with it is shut down
+    to conserve resources. Subsequent requests following a long idle time, may take longer to respond as the process
+    has to be re-started and the site re-initialized.", "Conditions": [ { "OldValue": "false", "NewValue": "true"
+    } ] } ]'
+  why_used: Application Change Analysis Insights
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ChangeAnalysisInsights/blob/master/README.md
+  path: README.md
+  blob_sha: b44c51749767a57cc425c05457e8ac519f242c89
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f7d47f853b4b8ca54db80927cb2e0884cd0024eb
+  truncated: false

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:20:45+00:00'
+evidence_fingerprint: 016c23b9a2285cd792d6b4c42a7efa229287635a5987b699154f0a6bf25b8906
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-kendra-lex-chatbot
+  repository_id: 706834646
+  url: https://github.com/aws-samples/amazon-bedrock-kendra-lex-chatbot
+  description: The repository offers a base implementation of incorporating an Amazon Bedrock based chatbot with
+    Amazon Lex.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-23T17:15:55Z'
+  stars: 59
+  readme_url: https://github.com/aws-samples/amazon-bedrock-kendra-lex-chatbot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c61260f247914443a6b415112dae5ae75353151
+  manifest_paths:
+  - lambda/Dockerfile
+  - lambda/requirements.txt
+  source_files_inspected:
+  - lambda/app.py
+  - helper.sh
+  repository_tree:
+    status: captured
+    sha: c88da33744896db7e0d18cea06ce713ef8341273
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Retrieval Augmented Generation (RAG) chatbot, written in Python, is designed to answer user prompts
+    against specific documents by harnessing AWS Lambda, Amazon Lex, Amazon Kendra, Langchain, and a Large Language
+    Model (LLM) hosted on Amazon Bedrock. The bot UI is hosted through Amazon Lex, and uses a Lambda invocation
+    via fallback intents to facilitate interactions between a user and the LLM. As our retrieval source we are using
+    Amazon Kendra, as it offers robust Natural Language Processing (NLP) indexing of text data, allowing us to retrieve
+    results based on semantic similarity without having to worry about vector embeddings, chunking strategies, and
+    managing external vector datastores. Data indexed by Kendra can be in various text formats such as PDF, txt,
+    doc, and others, and can be indexed either manually, or with the help of the built in web crawler.
+  why_used: The repository offers a base implementation of incorporating an Amazon Bedrock based chatbot with Amazon
+    Lex.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - langchain
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/app.py, helper.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-kendra-lex-chatbot/blob/main/README.md
+  path: README.md
+  blob_sha: 8c61260f247914443a6b415112dae5ae75353151
+  retrieved: true
+- type: manifest
+  path: lambda/Dockerfile
+  blob_sha: 80117962cfd3b8d0b32116a5d12f005fffb30233
+  retrieved: true
+- type: manifest
+  path: lambda/requirements.txt
+  blob_sha: 5ce4a58c305e0640fe6aeb54d716847070c31257
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5046
+    Shell: 3942
+    Dockerfile: 424
+- type: Git tree
+  status: captured
+  sha: c88da33744896db7e0d18cea06ce713ef8341273
+  truncated: false
+- type: source_file
+  path: lambda/app.py
+  blob_sha: 7ef73849020e6a86f29db3704a7a466d17182281
+  retrieved: true
+- type: source_file
+  path: helper.sh
+  blob_sha: 6ee3e6550cbe6343b309fd62bd16a37f26fd8493
+  retrieved: true

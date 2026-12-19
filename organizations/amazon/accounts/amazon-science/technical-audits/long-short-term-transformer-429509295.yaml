@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:37:05+00:00'
+evidence_fingerprint: fa4769d5532df22e1dbe51605047c277af25b521ee20fa7fb4236fee625b7c86
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/long-short-term-transformer
+  repository_id: 429509295
+  url: https://github.com/amazon-science/long-short-term-transformer
+  description: '[NeurIPS 2021 Spotlight] Official implementation of Long Short-Term Transformer for Online Action
+    Detection'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T10:47:38Z'
+  stars: 141
+  readme_url: https://github.com/amazon-science/long-short-term-transformer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 260a19dc859845d4b1a5d15ed3b11d7113ff4399
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/rekognition_online_action_detection/__init__.py
+  - src/rekognition_online_action_detection/config/__init__.py
+  - src/rekognition_online_action_detection/config/defaults.py
+  repository_tree:
+    status: captured
+    sha: ecf204ccd78fad9714372fc432bf4f12abdeea4f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a PyTorch implementation for our NeurIPS 2021 Spotlight paper "Long Short-Term Transformer for
+    Online Action Detection".
+  why_used: '[NeurIPS 2021 Spotlight] Official implementation of Long Short-Term Transformer for Online Action Detection'
+  core_features:
+  - name: Download the THUMOS'14 and TVSeries datasets.
+    description: Download the THUMOS'14 and TVSeries datasets.
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: Extract feature representations for video frames.
+    description: Extract feature representations for video frames.
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: For **ActivityNet** pretrained features, we use the ResNet-50 model for the RGB and optical flow inputs.
+      We recommend to use this checkpoint in MMAction2.
+    description: For **ActivityNet** pretrained features, we use the ResNet-50 model for the RGB and optical flow
+      inputs. We recommend to use this checkpoint in MMAction2.
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: For **Kinetics** pretrained features, we use the ResNet-50 model for the RGB inputs. We recommend to use
+      this checkpoint in MMAction2. We use the BN-Inception m
+    description: For **Kinetics** pretrained features, we use the ResNet-50 model for the RGB inputs. We recommend
+      to use this checkpoint in MMAction2. We use the BN-Inception model for the optical flow inputs. We recommend
+      to use the model here.
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: 'If you want to use our dataloaders, please make sure to put the files as the following structure:'
+    description: 'If you want to use our dataloaders, please make sure to put the files as the following structure:'
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: 'THUMOS''14 dataset:'
+    description: 'THUMOS''14 dataset:'
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: 'TVSeries dataset:'
+    description: 'TVSeries dataset:'
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  - name: 'Create softlinks of datasets:'
+    description: 'Create softlinks of datasets:'
+    evidence:
+    - 'README.md#Option1: Prepare the features and targets by yourself.'
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - opencv-python
+    - scikit-image
+    - scikit-learn
+    - torch
+    - torchvision
+    - tqdm
+    - yacs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/rekognition_online_action_detection/__init__.py,
+    src/rekognition_online_action_detection/config/__init__.py, src/rekognition_online_action_detection/config/defaults.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/long-short-term-transformer/blob/main/README.md
+  path: README.md
+  blob_sha: 260a19dc859845d4b1a5d15ed3b11d7113ff4399
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6caa793c41326800c66330eb46e7dd64c5981a79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 96881
+- type: Git tree
+  status: captured
+  sha: ecf204ccd78fad9714372fc432bf4f12abdeea4f
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: src/rekognition_online_action_detection/__init__.py
+  blob_sha: 04f8b7b7668285eb867a67ab787dd82a55cf1625
+  retrieved: true
+- type: source_file
+  path: src/rekognition_online_action_detection/config/__init__.py
+  blob_sha: 880ba93104eda16d176417453781dcb67df2c69d
+  retrieved: true
+- type: source_file
+  path: src/rekognition_online_action_detection/config/defaults.py
+  blob_sha: d724a429d07818323afc2acf73a88a9eec624f12
+  retrieved: true

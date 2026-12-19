@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:19:49+00:00'
+evidence_fingerprint: 4e549e8bf8d91ab9fc0a8bec1db82c1b0f60fd222f747f02eac8eeac0c6bcab4
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/pull-request-semver-bumper
+  repository_id: 1109037433
+  url: https://github.com/SAP/pull-request-semver-bumper
+  description: An extensible suite of GitHub Actions for semantic version bumping using Conventional Commits. Powered
+    by a flexible JavaScript core, it supports Python, Maven, NPM out-of-the-box and is easily adapted for any build
+    system.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T06:43:28Z'
+  stars: 4
+  readme_url: https://github.com/SAP/pull-request-semver-bumper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8692340b1462dda1aaa0c85290c663edb7def028
+  manifest_paths:
+  - test-resources/maven/pom.xml
+  - test-resources/npm/package.json
+  - test-resources/python/pyproject.toml
+  - .github/actions/core/package.json
+  - .github/actions/core/dist/package.json
+  source_files_inspected:
+  - .github/actions/core/src/index.ts
+  - .github/actions/core/__mocks__/@actions/core.ts
+  - .github/actions/core/jest.config.js
+  - .github/actions/core/src/git/git.test.ts
+  repository_tree:
+    status: captured
+    sha: e4879840854bd62c71b5372e5eb3a451ae4a0846
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a suite of **Composite GitHub Actions** that automate semantic version bumping
+    directly within your Pull Requests. By handling versioning before the merge, it ensures your main branch is
+    always clean, versioned, and ready for deployment.
+  why_used: An extensible suite of GitHub Actions for semantic version bumping using Conventional Commits. Powered
+    by a flexible JavaScript core, it supports Python, Maven, NPM out-of-the-box and is easily adapted for any build
+    system.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/exec'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@types/semver'
+    - '@vercel/ncc'
+    - actions-toolkit
+    - husky
+    - jest
+    - js-yaml
+    - mentions-regex
+    - parse-commit-message
+    - pom-parser
+    - semver
+    - simple-git
+    - test
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/core/src/index.ts,
+    .github/actions/core/__mocks__/@actions/core.ts, .github/actions/core/jest.config.js, .github/actions/core/src/git/git.test.ts'
+  setup_and_usage:
+  - 'GitHub Marketplace Usage: You can use this action directly from the GitHub Marketplace. It supports multiple
+    project types via the type input.'
+  - 'GitHub Marketplace Usage: uses: sap/pull-request-semver-bumper@v1'
+  - 'GitHub Marketplace Usage: type: ''npm'' # Options: npm, maven, python, version-file, helm'
+  - 'GitHub Marketplace Usage: token: ${{ secrets.GITHUB_TOKEN }}'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/pull-request-semver-bumper/blob/main/README.md
+  path: README.md
+  blob_sha: 8692340b1462dda1aaa0c85290c663edb7def028
+  retrieved: true
+- type: manifest
+  path: test-resources/maven/pom.xml
+  blob_sha: 4826d705a875e79551cb095ee901eccd854f86db
+  retrieved: true
+- type: manifest
+  path: test-resources/npm/package.json
+  blob_sha: ef8f4b6abcff0a05f3b0fc7d441ae5f7a04dd948
+  retrieved: true
+- type: manifest
+  path: test-resources/python/pyproject.toml
+  blob_sha: edfb8b45791056da0825b60f76f21c43aa7a6c1b
+  retrieved: true
+- type: manifest
+  path: .github/actions/core/package.json
+  blob_sha: 5371ba0b6318ca37f65ba6826765d3e89aac059b
+  retrieved: true
+- type: manifest
+  path: .github/actions/core/dist/package.json
+  blob_sha: 3dbc1ca591c0557e35b6004aeba250e6a70b56e3
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: e4879840854bd62c71b5372e5eb3a451ae4a0846
+  truncated: false
+- type: source_file
+  path: .github/actions/core/src/index.ts
+  blob_sha: 534acd07049ed651ac91b02294e08280bbeaafba
+  retrieved: true
+- type: source_file
+  path: .github/actions/core/__mocks__/@actions/core.ts
+  blob_sha: 92a8ac12aa3dd5ae585f3517c0d92a087ed08a33
+  retrieved: true
+- type: source_file
+  path: .github/actions/core/jest.config.js
+  blob_sha: 96d7e7705dce833ff5fe2b6a70d5b51f00276aff
+  retrieved: true
+- type: source_file
+  path: .github/actions/core/src/git/git.test.ts
+  blob_sha: 1d34b67db0c599c6de4c51918f26dc140a2ab259
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-19T19:08:37+00:00
+Updated: 2026-12-19T23:41:08+00:00
 
 ## Status counts
 
-- evidence_only: 223
+- evidence_only: 237
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -227,9 +227,23 @@ Updated: 2026-12-19T19:08:37+00:00
 | scaffolding-21291278 | evidence_only | [scaffolding-21291278.md](scaffolding-21291278.md) | [scaffolding-21291278.yaml](scaffolding-21291278.yaml) |
 | scenario-tests-668033794 | evidence_only | [scenario-tests-668033794.md](scenario-tests-668033794.md) | [scenario-tests-668033794.yaml](scenario-tests-668033794.yaml) |
 | sdk-63984307 | evidence_only | [sdk-63984307.md](sdk-63984307.md) | [sdk-63984307.yaml](sdk-63984307.yaml) |
+| sdk-container-builds-492869611 | evidence_only | [sdk-container-builds-492869611.md](sdk-container-builds-492869611.md) | [sdk-container-builds-492869611.yaml](sdk-container-builds-492869611.yaml) |
+| sign-67908016 | evidence_only | [sign-67908016.md](sign-67908016.md) | [sign-67908016.yaml](sign-67908016.yaml) |
+| signalr-client-swift-885214938 | evidence_only | [signalr-client-swift-885214938.md](signalr-client-swift-885214938.md) | [signalr-client-swift-885214938.yaml](signalr-client-swift-885214938.yaml) |
 | silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |
+| skills-1149257427 | evidence_only | [skills-1149257427.md](skills-1149257427.md) | [skills-1149257427.yaml](skills-1149257427.yaml) |
+| skills-data-1257049875 | evidence_only | [skills-data-1257049875.md](skills-data-1257049875.md) | [skills-data-1257049875.yaml](skills-data-1257049875.yaml) |
+| smartcomponents-768051415 | evidence_only | [smartcomponents-768051415.md](smartcomponents-768051415.md) | [smartcomponents-768051415.yaml](smartcomponents-768051415.yaml) |
+| source-build-65490742 | evidence_only | [source-build-65490742.md](source-build-65490742.md) | [source-build-65490742.yaml](source-build-65490742.yaml) |
+| source-build-assets-176748372 | evidence_only | [source-build-assets-176748372.md](source-build-assets-176748372.md) | [source-build-assets-176748372.yaml](source-build-assets-176748372.yaml) |
+| source-build-externals-455745498 | evidence_only | [source-build-externals-455745498.md](source-build-externals-455745498.md) | [source-build-externals-455745498.yaml](source-build-externals-455745498.yaml) |
+| source-indexer-70289307 | evidence_only | [source-indexer-70289307.md](source-indexer-70289307.md) | [source-indexer-70289307.yaml](source-indexer-70289307.yaml) |
 | sourcebrowser-70542262 | evidence_only | [sourcebrowser-70542262.md](sourcebrowser-70542262.md) | [sourcebrowser-70542262.yaml](sourcebrowser-70542262.yaml) |
+| sourcelink-130140573 | evidence_only | [sourcelink-130140573.md](sourcelink-130140573.md) | [sourcelink-130140573.yaml](sourcelink-130140573.yaml) |
+| spa-templates-360322631 | evidence_only | [spa-templates-360322631.md](spa-templates-360322631.md) | [spa-templates-360322631.yaml](spa-templates-360322631.yaml) |
+| spark-182849051 | evidence_only | [spark-182849051.md](spark-182849051.md) | [spark-182849051.yaml](spark-182849051.yaml) |
 | sqlclient-173170791 | evidence_only | [sqlclient-173170791.md](sqlclient-173170791.md) | [sqlclient-173170791.yaml](sqlclient-173170791.yaml) |
+| standard-67071145 | evidence_only | [standard-67071145.md](standard-67071145.md) | [standard-67071145.yaml](standard-67071145.yaml) |
 | syndicationfeedreaderwriter-102564329 | evidence_only | [syndicationfeedreaderwriter-102564329.md](syndicationfeedreaderwriter-102564329.md) | [syndicationfeedreaderwriter-102564329.yaml](syndicationfeedreaderwriter-102564329.yaml) |
 | torchsharp-152770407 | evidence_only | [torchsharp-152770407.md](torchsharp-152770407.md) | [torchsharp-152770407.yaml](torchsharp-152770407.yaml) |
 | torchsharpexamples-414263802 | evidence_only | [torchsharpexamples-414263802.md](torchsharpexamples-414263802.md) | [torchsharpexamples-414263802.yaml](torchsharpexamples-414263802.yaml) |

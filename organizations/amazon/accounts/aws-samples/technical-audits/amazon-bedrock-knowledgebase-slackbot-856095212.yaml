@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:24:29+00:00'
+evidence_fingerprint: 856f6b2e49f012b716a053bdf99686a33931e3f45517d4ca9c6343bbe28fff6b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-knowledgebase-slackbot
+  repository_id: 856095212
+  url: https://github.com/aws-samples/amazon-bedrock-knowledgebase-slackbot
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-16T08:26:03Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-bedrock-knowledgebase-slackbot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28976cca50add5cb5ec56a71d445079fdc2dcfb3
+  manifest_paths:
+  - package.json
+  - lambda/BedrockKbSlackbotFunction/requirements.txt
+  source_files_inspected:
+  - lib/amazon-bedrock-knowledgebase-slackbot-stack.ts
+  - bin/amazon-bedrock-knowledgebase-slackbot.ts
+  - jest.config.js
+  - lambda/BedrockKbSlackbotFunction/index.py
+  repository_tree:
+    status: captured
+    sha: 7aa82c4bea498d9e92127b2a3a757f368bfd1cbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project deploys a Slack ChatBot integration to a managed RAG service provided by Amazon Bedrock
+    Knowledge base. All resources are deployed and managed using the AWS Cloud Development Kit (CDK). In this solution,
+    an AWS API Gateway and AWS Lambda provide an interface to an Amazon Bedrock Knowledge base consisting of a vector
+    database using AWS Opensearch serverless (AOSS) and an AOSS index via a custom resource.
+  why_used: This project deploys a Slack ChatBot integration to a managed RAG service provided by Amazon Bedrock
+    Knowledge base. All resources are deployed and managed using the AWS Cloud Development Kit (CDK). In this solution,
+    an AWS API Gateway and AWS Lambda provide an interface to an Amazon Bedrock Knowledge base consisting of a vector
+    database using AWS Opensearch serverless (AOSS) and an AOSS index via a custom resource.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cdklabs/generative-ai-cdk-constructs'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - slack-bolt
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/amazon-bedrock-knowledgebase-slackbot-stack.ts,
+    bin/amazon-bedrock-knowledgebase-slackbot.ts, jest.config.js, lambda/BedrockKbSlackbotFunction/index.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See Security Issue Notifications for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-knowledgebase-slackbot/blob/main/README.md
+  path: README.md
+  blob_sha: 28976cca50add5cb5ec56a71d445079fdc2dcfb3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 92637263d7d0621870265991c5a7e6d181449af5
+  retrieved: true
+- type: manifest
+  path: lambda/BedrockKbSlackbotFunction/requirements.txt
+  blob_sha: 7332bd750585c6d84175cccb76bbb02eb2bdac00
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 28242
+    Python: 13080
+    Shell: 2409
+    JavaScript: 621
+- type: Git tree
+  status: captured
+  sha: 7aa82c4bea498d9e92127b2a3a757f368bfd1cbd
+  truncated: false
+- type: source_file
+  path: lib/amazon-bedrock-knowledgebase-slackbot-stack.ts
+  blob_sha: 7c0ba122e91cd243227d1336a41ae041d8b88cf6
+  retrieved: true
+- type: source_file
+  path: bin/amazon-bedrock-knowledgebase-slackbot.ts
+  blob_sha: 7f47c3a4b52447e4b4583e861a7448d63da13522
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true
+- type: source_file
+  path: lambda/BedrockKbSlackbotFunction/index.py
+  blob_sha: c4939e65a0702ccbba8133b03d14ffdfeacf003b
+  retrieved: true

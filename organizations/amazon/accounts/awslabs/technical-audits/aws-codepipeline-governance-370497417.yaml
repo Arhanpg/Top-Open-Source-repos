@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:33:53+00:00'
+evidence_fingerprint: 730823b69b3178c1b705daa2e507b96c8d828e643de4cac8cb531101bdf1c669
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-codepipeline-governance
+  repository_id: 370497417
+  url: https://github.com/awslabs/aws-codepipeline-governance
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T22:54:30Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-codepipeline-governance/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c89f958614ea8ff222aa85e916a73a3b8b1ee0e4
+  manifest_paths:
+  - src/requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/client_session_helper.py
+  - src/cp_helper.py
+  repository_tree:
+    status: captured
+    sha: dc2550442c977a9df0ee31b0c052954420117a73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Ensure all AWS CodePipelines have mandatory actions being run in the Orchestration Pipeline.
+  why_used: Ensure all AWS CodePipelines have mandatory actions being run in the Orchestration Pipeline.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - cfn-flip
+    - cfn-tools
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/__init__.py,
+    src/client_session_helper.py, src/cp_helper.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-codepipeline-governance/blob/main/README.md
+  path: README.md
+  blob_sha: c89f958614ea8ff222aa85e916a73a3b8b1ee0e4
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: e230f49dd951bcacf133065a5f6514a72110da4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 28672
+    Shell: 5059
+- type: Git tree
+  status: captured
+  sha: dc2550442c977a9df0ee31b0c052954420117a73
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: e3ded99923083ab4d9984f29279c35713db65a19
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/client_session_helper.py
+  blob_sha: a224a83138283836427e8ba04ad39b6c06971b73
+  retrieved: true
+- type: source_file
+  path: src/cp_helper.py
+  blob_sha: 1ef9c9ffc2c454c6e2ad0735e387bc7241bd51fe
+  retrieved: true

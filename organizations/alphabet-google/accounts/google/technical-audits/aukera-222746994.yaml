@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:22:05+00:00'
+evidence_fingerprint: a200a5ae6ef00276f781ae160ea56861f857245b948cf27a5b98ed92a859f93e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aukera
+  repository_id: 222746994
+  url: https://github.com/google/aukera
+  description: Aukera is a tool for managing computer maintenance windows.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T15:08:38Z'
+  stars: 42
+  readme_url: https://github.com/google/aukera/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c195d9d603156befe83d962e051bdd8c48028b8c
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - server/server.go
+  - server/server_test.go
+  - auklib/auklib.go
+  repository_tree:
+    status: captured
+    sha: 075186f56eeaa7cd3bc02f01d4bf7c64d479a857
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Aukera is a tool developed at Google for scheduling maintenance windows discoverable via a local API.
+  why_used: Aukera is a tool for managing computer maintenance windows.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-chi/chi/v5
+    - github.com/google/cabbie
+    - github.com/google/deck
+    - github.com/google/go-cmp
+    - github.com/robfig/cron/v3
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, server/server.go,
+    server/server_test.go, auklib/auklib.go'
+  setup_and_usage:
+  - 'Getting Started: Pre-compiled binaries are available as'
+  - 'Getting Started: Building Aukera manually:'
+  - 'Getting Started: 1. Clone the repository'
+  - 'Getting Started: 1. Install any missing imports with go get -u'
+  - 'Getting Started: 1. Run go build C:\Path\to\aukera\src'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aukera/blob/master/README.md
+  path: README.md
+  blob_sha: c195d9d603156befe83d962e051bdd8c48028b8c
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 27b2ecad414bf5cf8526088be60e462766e1a635
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 87994
+- type: Git tree
+  status: captured
+  sha: 075186f56eeaa7cd3bc02f01d4bf7c64d479a857
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: c9d93da0eaf7eccb4cf384a831490fbaeda1c1a0
+  retrieved: true
+- type: source_file
+  path: server/server.go
+  blob_sha: 921fd527c84e40845e092fe1748075ddf6714fc2
+  retrieved: true
+- type: source_file
+  path: server/server_test.go
+  blob_sha: 9e18508f75c562660930a4fa38b84babc41fe2ee
+  retrieved: true
+- type: source_file
+  path: auklib/auklib.go
+  blob_sha: 5bc3fb3114deea0bd59842f71d10e6661dd5b329
+  retrieved: true

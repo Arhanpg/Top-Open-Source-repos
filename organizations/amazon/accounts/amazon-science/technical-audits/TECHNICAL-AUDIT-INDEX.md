@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-19T19:08:57+00:00
+Updated: 2026-12-19T23:41:04+00:00
 
 ## Status counts
 
-- evidence_only: 341
+- evidence_only: 356
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -276,11 +276,26 @@ Updated: 2026-12-19T19:08:57+00:00
 | lc-loss-635158947 | evidence_only | [lc-loss-635158947.md](lc-loss-635158947.md) | [lc-loss-635158947.yaml](lc-loss-635158947.yaml) |
 | lc-plm-911354783 | evidence_only | [lc-plm-911354783.md](lc-plm-911354783.md) | [lc-plm-911354783.yaml](lc-plm-911354783.yaml) |
 | learning-to-generate-answers-with-citations-827581124 | evidence_only | [learning-to-generate-answers-with-citations-827581124.md](learning-to-generate-answers-with-citations-827581124.md) | [learning-to-generate-answers-with-citations-827581124.yaml](learning-to-generate-answers-with-citations-827581124.yaml) |
+| learning-under-noisy-labels-1159788875 | evidence_only | [learning-under-noisy-labels-1159788875.md](learning-under-noisy-labels-1159788875.md) | [learning-under-noisy-labels-1159788875.yaml](learning-under-noisy-labels-1159788875.yaml) |
 | libevolutioneval-1117891286 | evidence_only | [libevolutioneval-1117891286.md](libevolutioneval-1117891286.md) | [libevolutioneval-1117891286.yaml](libevolutioneval-1117891286.yaml) |
+| listen-know-spell-dataset-483828261 | evidence_only | [listen-know-spell-dataset-483828261.md](listen-know-spell-dataset-483828261.md) | [listen-know-spell-dataset-483828261.yaml](listen-know-spell-dataset-483828261.yaml) |
 | listqa-eval-1416212186 | evidence_only | [listqa-eval-1416212186.md](listqa-eval-1416212186.md) | [listqa-eval-1416212186.yaml](listqa-eval-1416212186.yaml) |
 | llm-accuracy-stats-1151431147 | evidence_only | [llm-accuracy-stats-1151431147.md](llm-accuracy-stats-1151431147.md) | [llm-accuracy-stats-1151431147.yaml](llm-accuracy-stats-1151431147.yaml) |
+| llm-arbiter-cluster-management-1490610117 | evidence_only | [llm-arbiter-cluster-management-1490610117.md](llm-arbiter-cluster-management-1490610117.md) | [llm-arbiter-cluster-management-1490610117.yaml](llm-arbiter-cluster-management-1490610117.yaml) |
+| llm-asymptotic-decoding-867249606 | evidence_only | [llm-asymptotic-decoding-867249606.md](llm-asymptotic-decoding-867249606.md) | [llm-asymptotic-decoding-867249606.yaml](llm-asymptotic-decoding-867249606.yaml) |
+| llm-code-preference-876971321 | evidence_only | [llm-code-preference-876971321.md](llm-code-preference-876971321.md) | [llm-code-preference-876971321.yaml](llm-code-preference-876971321.yaml) |
+| llm-hallucinations-factual-qa-802057904 | evidence_only | [llm-hallucinations-factual-qa-802057904.md](llm-hallucinations-factual-qa-802057904.md) | [llm-hallucinations-factual-qa-802057904.yaml](llm-hallucinations-factual-qa-802057904.yaml) |
+| llm-interpret-575149218 | evidence_only | [llm-interpret-575149218.md](llm-interpret-575149218.md) | [llm-interpret-575149218.yaml](llm-interpret-575149218.yaml) |
+| llm-open-domain-table-reasoner-778090389 | evidence_only | [llm-open-domain-table-reasoner-778090389.md](llm-open-domain-table-reasoner-778090389.md) | [llm-open-domain-table-reasoner-778090389.yaml](llm-open-domain-table-reasoner-778090389.yaml) |
+| llm-pieval-879451900 | evidence_only | [llm-pieval-879451900.md](llm-pieval-879451900.md) | [llm-pieval-879451900.yaml](llm-pieval-879451900.yaml) |
+| llm-qmia-871317511 | evidence_only | [llm-qmia-871317511.md](llm-qmia-871317511.md) | [llm-qmia-871317511.yaml](llm-qmia-871317511.yaml) |
+| llm-rank-pruning-895966140 | evidence_only | [llm-rank-pruning-895966140.md](llm-rank-pruning-895966140.md) | [llm-rank-pruning-895966140.yaml](llm-rank-pruning-895966140.yaml) |
 | llmquantileregressionpricing-1171194246 | evidence_only | [llmquantileregressionpricing-1171194246.md](llmquantileregressionpricing-1171194246.md) | [llmquantileregressionpricing-1171194246.yaml](llmquantileregressionpricing-1171194246.yaml) |
 | llmzero-1372198032 | evidence_only | [llmzero-1372198032.md](llmzero-1372198032.md) | [llmzero-1372198032.yaml](llmzero-1372198032.yaml) |
+| long-context-hallucination-detection-942211506 | evidence_only | [long-context-hallucination-detection-942211506.md](long-context-hallucination-detection-942211506.md) | [long-context-hallucination-detection-942211506.yaml](long-context-hallucination-detection-942211506.yaml) |
+| long-short-term-transformer-429509295 | evidence_only | [long-short-term-transformer-429509295.md](long-short-term-transformer-429509295.md) | [long-short-term-transformer-429509295.yaml](long-short-term-transformer-429509295.yaml) |
+| long-tailed-ood-detection-501844557 | evidence_only | [long-tailed-ood-detection-501844557.md](long-tailed-ood-detection-501844557.md) | [long-tailed-ood-detection-501844557.yaml](long-tailed-ood-detection-501844557.yaml) |
+| lume-llm-unlearning-935679288 | evidence_only | [lume-llm-unlearning-935679288.md](lume-llm-unlearning-935679288.md) | [lume-llm-unlearning-935679288.yaml](lume-llm-unlearning-935679288.yaml) |
 | macro-1446763263 | evidence_only | [macro-1446763263.md](macro-1446763263.md) | [macro-1446763263.yaml](macro-1446763263.yaml) |
 | magid-814416683 | evidence_only | [magid-814416683.md](magid-814416683.md) | [magid-814416683.yaml](magid-814416683.yaml) |
 | massive-amr-791914895 | evidence_only | [massive-amr-791914895.md](massive-amr-791914895.md) | [massive-amr-791914895.yaml](massive-amr-791914895.yaml) |

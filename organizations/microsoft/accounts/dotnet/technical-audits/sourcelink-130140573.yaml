@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:34:09+00:00'
+evidence_fingerprint: d48b7d90a7e41b604dd533ac75be0ac0ae67fd62a80093ec4c09a3e2c3c981cd
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/sourcelink
+  repository_id: 130140573
+  url: https://github.com/dotnet/sourcelink
+  description: Source Link enables a great source debugging experience for your users, by adding source control
+    metadata to your built assets
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T05:43:44Z'
+  stars: 1352
+  readme_url: https://github.com/dotnet/sourcelink/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fe8c7f00d8e507596ff2a2494701d56626dbfbcd
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/Common/AzureDevOps/AzureDevOpsUrlParser.cs
+  - src/Common/GitProvider/GetSourceLinkUrlGitTask.cs
+  - src/Common/GitProvider/TranslateRepositoryUrlGitTask.cs
+  - src/Common/Utilities/GitUtilities.cs
+  repository_tree:
+    status: captured
+    sha: a6f16e6528b5f92ab82eb32d514783d48ee6138a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source Link is a language- and source-control agnostic system for providing first-class source debugging
+    experiences for binaries. The goal of the project is to enable anyone building NuGet libraries to provide source
+    debugging for their users with almost no effort. Microsoft libraries, such as .NET Core and Roslyn have enabled
+    Source Link. Source Link is supported by Microsoft.
+  why_used: Source Link enables a great source debugging experience for your users, by adding source control metadata
+    to your built assets
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/AzureDevOps/AzureDevOpsUrlParser.cs,
+    src/Common/GitProvider/GetSourceLinkUrlGitTask.cs, src/Common/GitProvider/TranslateRepositoryUrlGitTask.cs,
+    src/Common/Utilities/GitUtilities.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues: - Issue when building WPF projects with embedding sources on and BaseIntermediateOutputPath not
+    a subdirectory of the project directory: https://github.com/dotnet/sourcelink/issues/492'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/sourcelink/blob/main/README.md
+  path: README.md
+  blob_sha: fe8c7f00d8e507596ff2a2494701d56626dbfbcd
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 556404d4a2b40c95f5ef3bdbb4f6c5a10a20138d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 853627
+    Shell: 159125
+    PowerShell: 150192
+    Python: 17130
+    CMake: 14295
+    Batchfile: 1292
+    Dockerfile: 924
+- type: Git tree
+  status: captured
+  sha: a6f16e6528b5f92ab82eb32d514783d48ee6138a
+  truncated: false
+- type: source_file
+  path: src/Common/AzureDevOps/AzureDevOpsUrlParser.cs
+  blob_sha: 729e3696d96aad86ac3ceaafb05d3249f752588e
+  retrieved: true
+- type: source_file
+  path: src/Common/GitProvider/GetSourceLinkUrlGitTask.cs
+  blob_sha: 0a840ce09f584d6ad89be19a1bea8f34c6ece832
+  retrieved: true
+- type: source_file
+  path: src/Common/GitProvider/TranslateRepositoryUrlGitTask.cs
+  blob_sha: fd7208df5852ab3715789494b85e69f03874225f
+  retrieved: true
+- type: source_file
+  path: src/Common/Utilities/GitUtilities.cs
+  blob_sha: 6015caa1207bffc391c989c46d908d7c077f219a
+  retrieved: true

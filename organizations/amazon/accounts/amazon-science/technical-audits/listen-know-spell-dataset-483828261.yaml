@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:16:44+00:00'
+evidence_fingerprint: 7f075bb66b691777fb973dc7086a957cbe8acf3e780e2f0b8ee189d5491acc19
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/listen-know-spell-dataset
+  repository_id: 483828261
+  url: https://github.com/amazon-science/listen-know-spell-dataset
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-20T22:40:35Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/listen-know-spell-dataset/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68a9046469238aa8385e710a2a2d96a26b90489d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f09a36f3411f0e58b823865868f004de65e84f41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This dataset contains ~2M (paried audio-text) samples of data used in [1]. Speech utterances used in
+    our experiments include data from Mozilla’s Common Voice [2] and TED-LIUM [3] datasets, as well as TTS data
+    generated from Wikidata5M dataset[4]. We considered speech examples containing at least 1 pair of related entities
+    for this dataset generation. We found that there is a dearth of such speech examples in public datasets. For
+    instance, the TED-LIUM test set has less than 50 samples that mention a pair of related entities. We overcame
+    this challenge by generating TTS data containing named entities using the publicly available Amazon Polly service
+    [5]. First, we leveraged the open-sourced Wikidata5M dataset [4] that provides a semantically annotated text
+    corpus of Wikipedia descriptions. We extracted ∼19M sentences by splitting the description paragraphs to obtain
+    short utterances. We t
+  why_used: This dataset contains ~2M (paried audio-text) samples of data used in [1]. Speech utterances used in
+    our experiments include data from Mozilla’s Common Voice [2] and TED-LIUM [3] datasets, as well as TTS data
+    generated from Wikidata5M dataset[4]. We considered speech examples containing at least 1 pair of related entities
+    for this dataset generation. We found that there is a dearth of such speech examples in public datasets. For
+    instance, the TED-LIUM test set has less than 50 samples that mention a pair of related entities. We overcame
+    this challenge by generating TTS data containing named entities using the publicly available Amazon Polly service
+    [5]. First, we leveraged the open-sourced Wikidata5M dataset [4] that provides a semantically annotated text
+    corpus of Wikipedia descriptions. We extracted ∼19M sentences by splitting the description paragraphs to obtain
+    short utterances. We t
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/listen-know-spell-dataset/blob/main/README.md
+  path: README.md
+  blob_sha: 68a9046469238aa8385e710a2a2d96a26b90489d
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: f09a36f3411f0e58b823865868f004de65e84f41
+  truncated: false

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:19:01+00:00'
+evidence_fingerprint: d4fc6dbf8d0da0e77e93401e22165d5e55dd24c5230df896467eb4c4806e6765
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudsaga
+  repository_id: 462040356
+  url: https://github.com/awslabs/aws-cloudsaga
+  description: AWS CloudSaga - Simulate security events in AWS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T23:05:23Z'
+  stars: 481
+  readme_url: https://github.com/awslabs/aws-cloudsaga/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24431e94b9ed138bcaf0f64f47c7ed5834caf005
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - cloudsaga/cloudsaga.py
+  - cloudsaga/scenarios/iam_credentials.py
+  repository_tree:
+    status: captured
+    sha: 09c0ccffaeb5c043e42f6ffb7145c56073f1f395
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS CloudSaga is for customers to test security controls and alerts within their Amazon Web Services
+    (AWS) environment, using generated alerts based on security events seen by the AWS Customer Incident Response
+    Team (CIRT).
+  why_used: AWS CloudSaga - Simulate security events in AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudsaga/__init__.py,
+    cloudsaga/cloudsaga.py, cloudsaga/scenarios/__init__.py, cloudsaga/scenarios/iam_credentials.py'
+  setup_and_usage:
+  - 'Usage: ___ ____ __ ____ _______.'
+  - 'Usage: / ^ \ \ \/ \/ / | (----'
+  - 'Usage: / _____ \ \ /\ / .----) |'
+  - 'Usage: /__/ \__\ \__/ \__/ |_______/'
+  - 'Usage: ______ __ ______ __ __ _______ _______. ___ _______ ___'
+  - 'Usage: / || | / __ \ | | | | | \ / | / \ / _____| / \'
+  - 'Usage: | ,----''| | | | | | | | | | | .--. | | (---- / ^ \ | | __ / ^ \'
+  - 'Usage: | | | | | | | | | | | | | | | | \ \ / /_\ \ | | |_ | / /_\ \'
+  limitations:
+  - 'AWS CloudSaga - Simulate security events in AWS: AWS CloudSaga is for customers to test security controls and
+    alerts within their Amazon Web Services (AWS) environment, using generated alerts based on security events seen
+    by the AWS Customer Incident Response Team (CIRT).'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudsaga/blob/main/README.md
+  path: README.md
+  blob_sha: 24431e94b9ed138bcaf0f64f47c7ed5834caf005
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8c13a2e5cddfee4269084a13ec291cbf9e68c384
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27873
+- type: Git tree
+  status: captured
+  sha: 09c0ccffaeb5c043e42f6ffb7145c56073f1f395
+  truncated: false
+- type: source_file
+  path: cloudsaga/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: cloudsaga/cloudsaga.py
+  blob_sha: 109e2d81f972667f3a6d7e758fe4740311cef247
+  retrieved: true
+- type: source_file
+  path: cloudsaga/scenarios/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: cloudsaga/scenarios/iam_credentials.py
+  blob_sha: 683965c837e5ae8109efd0a9f0b445433e025f89
+  retrieved: true

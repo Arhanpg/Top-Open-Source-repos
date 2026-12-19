@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:24:13+00:00'
+evidence_fingerprint: f77048443999e42c302d4a780e035c8da0cb20d2ae146bd59db65abd0dbb179b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-hallucinations-factual-qa
+  repository_id: 802057904
+  url: https://github.com/amazon-science/llm-hallucinations-factual-qa
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-08T17:20:54Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/llm-hallucinations-factual-qa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e703c9a739cc1409312ea7b398a3c49d29840e2a
+  manifest_paths: []
+  source_files_inspected:
+  - result_collector.py
+  - setup.sh
+  - trex_parser.py
+  repository_tree:
+    status: captured
+    sha: e93c4adf4dee40f1398f155e7fa5c02205624b37
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Set up the conda env by running setup.sh It brings in basic plotting packages as well as captum, which
+    is needed for collecting the token attributions.
+  why_used: Set up the conda env by running setup.sh It brings in basic plotting packages as well as captum, which
+    is needed for collecting the token attributions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: result_collector.py,
+    setup.sh, trex_parser.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-hallucinations-factual-qa/blob/main/README.md
+  path: README.md
+  blob_sha: e703c9a739cc1409312ea7b398a3c49d29840e2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 56636
+    Python: 17903
+    Shell: 532
+- type: Git tree
+  status: captured
+  sha: e93c4adf4dee40f1398f155e7fa5c02205624b37
+  truncated: false
+- type: source_file
+  path: result_collector.py
+  blob_sha: b08e446d6c308bb72224c8315e242868886e9357
+  retrieved: true
+- type: source_file
+  path: setup.sh
+  blob_sha: 530da472deb8e864276928b52e83f3fb50013822
+  retrieved: true
+- type: source_file
+  path: trex_parser.py
+  blob_sha: 1a2d96428189d8deaab4958fae372228f324a956
+  retrieved: true

@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:39:45+00:00'
+evidence_fingerprint: e525708e736be50c039b2d570b2ce6719ea1e7774ea4a705ee2be72393ed13b4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AutonomousDrivingCookbook
+  repository_id: 112659144
+  url: https://github.com/microsoft/AutonomousDrivingCookbook
+  description: Scenarios, tutorials and demos for Autonomous Driving
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-25T19:22:56Z'
+  stars: 2443
+  readme_url: https://github.com/microsoft/AutonomousDrivingCookbook/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9a9b8fcdad7a129b15589aaa6b3b0825540aae22
+  manifest_paths: []
+  source_files_inspected:
+  - DistributedRL/Share/scripts_downpour/app/airsim_client.py
+  - DistributedRL/Share/scripts_downpour/app/distributed_agent.py
+  - DistributedRL/Share/scripts_downpour/app/rl_model.py
+  - DistributedRL/Share/scripts_downpour/app/views.py
+  repository_tree:
+    status: captured
+    sha: 93b4d04674f8e1ac76a2773a7e675dfc8201c05a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '------'
+  why_used: Scenarios, tutorials and demos for Autonomous Driving
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DistributedRL/Share/scripts_downpour/app/airsim_client.py,
+    DistributedRL/Share/scripts_downpour/app/distributed_agent.py, DistributedRL/Share/scripts_downpour/app/rl_model.py,
+    DistributedRL/Share/scripts_downpour/app/views.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AutonomousDrivingCookbook/blob/master/README.md
+  path: README.md
+  blob_sha: 9a9b8fcdad7a129b15589aaa6b3b0825540aae22
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 824179
+    Python: 113599
+    PowerShell: 1414
+- type: Git tree
+  status: captured
+  sha: 93b4d04674f8e1ac76a2773a7e675dfc8201c05a
+  truncated: false
+- type: source_file
+  path: DistributedRL/Share/scripts_downpour/app/airsim_client.py
+  blob_sha: 5217e8873d9498ed780d5b9f4929d3948e3b39d3
+  retrieved: true
+- type: source_file
+  path: DistributedRL/Share/scripts_downpour/app/distributed_agent.py
+  blob_sha: 34c47bc20012efc4cbe5e89a3b2be5a485233273
+  retrieved: true
+- type: source_file
+  path: DistributedRL/Share/scripts_downpour/app/rl_model.py
+  blob_sha: 513663f00e541940b5393f2e643c2e57262d1507
+  retrieved: true
+- type: source_file
+  path: DistributedRL/Share/scripts_downpour/app/views.py
+  blob_sha: 122b2e324e03cfe506d68c684ed2cd50b75512c9
+  retrieved: true

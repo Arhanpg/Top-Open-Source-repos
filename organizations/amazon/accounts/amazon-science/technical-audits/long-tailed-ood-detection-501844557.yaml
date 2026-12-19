@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:38:57+00:00'
+evidence_fingerprint: 469eaf79a48c6f1cfcce07080ba8a15d925ebc9341923d46aa0a377000e31dbe
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/long-tailed-ood-detection
+  repository_id: 501844557
+  url: https://github.com/amazon-science/long-tailed-ood-detection
+  description: Official implementation for "Partial and Asymmetric Contrastive Learning for Out-of-Distribution
+    Detection in Long-Tailed Recognition" (ICML'22 Long Presentation)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-15T14:26:15Z'
+  stars: 42
+  readme_url: https://github.com/amazon-science/long-tailed-ood-detection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 644a8606590b559dacf101cde17086a44b500265
+  manifest_paths: []
+  source_files_inspected:
+  - datasets/ClassAwareSampler.py
+  - datasets/ClassPrioritySampler.py
+  - datasets/extract_extra_imagenet_1k.py
+  - datasets/extract_ood_test_imagenet_1k.py
+  repository_tree:
+    status: captured
+    sha: 54e5d0e5ae8be32be4affb2f51e403316a91ae6d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official implementation of the Partial and Asymmetric Contrastive Learning for Out-of-Distribution
+    Detection in Long-Tailed Recognition paper at ICML 22 (Long Presentation).
+  why_used: Official implementation for "Partial and Asymmetric Contrastive Learning for Out-of-Distribution Detection
+    in Long-Tailed Recognition" (ICML'22 Long Presentation)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets/ClassAwareSampler.py,
+    datasets/ClassPrioritySampler.py, datasets/extract_extra_imagenet_1k.py, datasets/extract_ood_test_imagenet_1k.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/long-tailed-ood-detection/blob/main/README.md
+  path: README.md
+  blob_sha: 644a8606590b559dacf101cde17086a44b500265
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 292810
+    Shell: 488
+- type: Git tree
+  status: captured
+  sha: 54e5d0e5ae8be32be4affb2f51e403316a91ae6d
+  truncated: false
+- type: source_file
+  path: datasets/ClassAwareSampler.py
+  blob_sha: 295d5df15c4face3b892198ab97f790b989272d0
+  retrieved: true
+- type: source_file
+  path: datasets/ClassPrioritySampler.py
+  blob_sha: 47fbbb8f00c513477572d067aff44dc310a50dc8
+  retrieved: true
+- type: source_file
+  path: datasets/extract_extra_imagenet_1k.py
+  blob_sha: 8d4a3367197e866597c8b85ced16ce24c35be18e
+  retrieved: true
+- type: source_file
+  path: datasets/extract_ood_test_imagenet_1k.py
+  blob_sha: ed55d5f9ad858f0c480dd6345f680fbd8e63845b
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-19T19:08:52+00:00
+Updated: 2026-12-19T23:41:03+00:00
 
 ## Status counts
 
-- evidence_only: 274
+- evidence_only: 288
 - insufficient_evidence: 2
 - manual_reviewed: 7
 
@@ -228,8 +228,22 @@ Updated: 2026-12-19T19:08:52+00:00
 | tdesign-icons-425728625 | evidence_only | [tdesign-icons-425728625.md](tdesign-icons-425728625.md) | [tdesign-icons-425728625.yaml](tdesign-icons-425728625.yaml) |
 | tdesign-miniprogram-438903468 | evidence_only | [tdesign-miniprogram-438903468.md](tdesign-miniprogram-438903468.md) | [tdesign-miniprogram-438903468.yaml](tdesign-miniprogram-438903468.yaml) |
 | tdesign-miniprogram-starter-retail-475860324 | evidence_only | [tdesign-miniprogram-starter-retail-475860324.md](tdesign-miniprogram-starter-retail-475860324.md) | [tdesign-miniprogram-starter-retail-475860324.yaml](tdesign-miniprogram-starter-retail-475860324.yaml) |
+| tdesign-mobile-react-436596112 | evidence_only | [tdesign-mobile-react-436596112.md](tdesign-mobile-react-436596112.md) | [tdesign-mobile-react-436596112.yaml](tdesign-mobile-react-436596112.yaml) |
+| tdesign-mobile-vue-439279367 | evidence_only | [tdesign-mobile-vue-439279367.md](tdesign-mobile-vue-439279367.md) | [tdesign-mobile-vue-439279367.yaml](tdesign-mobile-vue-439279367.yaml) |
+| tdesign-react-438782840 | evidence_only | [tdesign-react-438782840.md](tdesign-react-438782840.md) | [tdesign-react-438782840.yaml](tdesign-react-438782840.yaml) |
+| tdesign-react-starter-462378188 | evidence_only | [tdesign-react-starter-462378188.md](tdesign-react-starter-462378188.md) | [tdesign-react-starter-462378188.yaml](tdesign-react-starter-462378188.yaml) |
+| tdesign-starter-cli-438252671 | evidence_only | [tdesign-starter-cli-438252671.md](tdesign-starter-cli-438252671.md) | [tdesign-starter-cli-438252671.yaml](tdesign-starter-cli-438252671.yaml) |
+| tdesign-vue-425765784 | evidence_only | [tdesign-vue-425765784.md](tdesign-vue-425765784.md) | [tdesign-vue-425765784.yaml](tdesign-vue-425765784.yaml) |
+| tdesign-vue-next-438886855 | evidence_only | [tdesign-vue-next-438886855.md](tdesign-vue-next-438886855.md) | [tdesign-vue-next-438886855.yaml](tdesign-vue-next-438886855.yaml) |
+| tdesign-vue-next-starter-438296603 | evidence_only | [tdesign-vue-next-starter-438296603.md](tdesign-vue-next-starter-438296603.md) | [tdesign-vue-next-starter-438296603.yaml](tdesign-vue-next-starter-438296603.yaml) |
+| tdesign-vue-starter-438291803 | evidence_only | [tdesign-vue-starter-438291803.md](tdesign-vue-starter-438291803.md) | [tdesign-vue-starter-438291803.yaml](tdesign-vue-starter-438291803.yaml) |
 | tdsframework-962423805 | evidence_only | [tdsframework-962423805.md](tdsframework-962423805.md) | [tdsframework-962423805.yaml](tdsframework-962423805.yaml) |
 | teaf-58355277 | evidence_only | [teaf-58355277.md](teaf-58355277.md) | [teaf-58355277.yaml](teaf-58355277.yaml) |
+| teamai-cli-1222364235 | evidence_only | [teamai-cli-1222364235.md](teamai-cli-1222364235.md) | [teamai-cli-1222364235.yaml](teamai-cli-1222364235.yaml) |
+| tencent-edgeone-agent-plugins-1213079565 | evidence_only | [tencent-edgeone-agent-plugins-1213079565.md](tencent-edgeone-agent-plugins-1213079565.md) | [tencent-edgeone-agent-plugins-1213079565.yaml](tencent-edgeone-agent-plugins-1213079565.yaml) |
+| tencent-github-io-718997390 | evidence_only | [tencent-github-io-718997390.md](tencent-github-io-718997390.md) | [tencent-github-io-718997390.yaml](tencent-github-io-718997390.yaml) |
+| tencent-goosefs-rust-sdk-1306377795 | evidence_only | [tencent-goosefs-rust-sdk-1306377795.md](tencent-goosefs-rust-sdk-1306377795.md) | [tencent-goosefs-rust-sdk-1306377795.yaml](tencent-goosefs-rust-sdk-1306377795.yaml) |
+| tencent-ml-images-153042051 | evidence_only | [tencent-ml-images-153042051.md](tencent-ml-images-153042051.md) | [tencent-ml-images-153042051.yaml](tencent-ml-images-153042051.yaml) |
 | tencent-xr-3dgen-933935464 | evidence_only | [tencent-xr-3dgen-933935464.md](tencent-xr-3dgen-933935464.md) | [tencent-xr-3dgen-933935464.yaml](tencent-xr-3dgen-933935464.yaml) |
 | tencent-yuanbao-reranker-v1-5-1477324060 | evidence_only | [tencent-yuanbao-reranker-v1-5-1477324060.md](tencent-yuanbao-reranker-v1-5-1477324060.md) | [tencent-yuanbao-reranker-v1-5-1477324060.yaml](tencent-yuanbao-reranker-v1-5-1477324060.yaml) |
 | tencentkona-11-344089867 | evidence_only | [tencentkona-11-344089867.md](tencentkona-11-344089867.md) | [tencentkona-11-344089867.yaml](tencentkona-11-344089867.yaml) |

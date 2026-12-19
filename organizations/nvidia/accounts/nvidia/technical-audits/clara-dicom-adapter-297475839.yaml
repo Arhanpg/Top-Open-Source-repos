@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:34:33+00:00'
+evidence_fingerprint: 31404eb1998a389b2ce48718b2463001cf0748d916ed10595d74b213ab94f5ea
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-dicom-adapter
+  repository_id: 297475839
+  url: https://github.com/NVIDIA/clara-dicom-adapter
+  description: DICOM Adapter is a component of the Clara Deploy SDK which facilitates integration with DICOM compliant
+    systems, enables ingestion of imaging data, helps triggering of jobs with configurable rules and offers pushing
+    the output of jobs to PACS  systems.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-08T11:39:05Z'
+  stars: 39
+  readme_url: https://github.com/NVIDIA/clara-dicom-adapter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13fffebfacff9d9b24f26e61fe39af8d93e4d1a9
+  manifest_paths:
+  - Dockerfile
+  - test/dicom-test-pipeline/Dockerfile
+  - test/dicom-test-pipeline/requirements.txt
+  source_files_inspected:
+  - src/API/AssemblyInfo.cs
+  - src/API/BaseApplicationEntity.cs
+  - src/API/ClaraApplicationEntity.cs
+  - src/API/DestinationApplicationEntity.cs
+  repository_tree:
+    status: captured
+    sha: 3dc37e0eabf2fdd7d28fe883c1b9b7015e294a78
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Designed for the Clara Deploy SDK, the Clara DICOM Adapter implements the necessary DICOM services for
+    interoperability between Clara and other medical devices. The Clara DICOM Adapter allows you to send/receive
+    DICOM objects using standard DICOM protocols and interpret standard DICOM part-10 formats.
+  why_used: DICOM Adapter is a component of the Clara Deploy SDK which facilitates integration with DICOM compliant
+    systems, enables ingestion of imaging data, helps triggering of jobs with configurable rules and offers pushing
+    the output of jobs to PACS  systems.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - Dockerfile
+    - Mustache
+    frameworks_and_libraries: []
+    dependencies:
+    - pydicom
+    - pylint
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/API/AssemblyInfo.cs,
+    src/API/BaseApplicationEntity.cs, src/API/ClaraApplicationEntity.cs, src/API/DestinationApplicationEntity.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-dicom-adapter/blob/main/README.md
+  path: README.md
+  blob_sha: 13fffebfacff9d9b24f26e61fe39af8d93e4d1a9
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6f757bed0971e221102fff67b61b9ac415e75b20
+  retrieved: true
+- type: manifest
+  path: test/dicom-test-pipeline/Dockerfile
+  blob_sha: 8d8c888a497d83a388e21519699cfe580f4eca7f
+  retrieved: true
+- type: manifest
+  path: test/dicom-test-pipeline/requirements.txt
+  blob_sha: d925083049fee2d673d59180428625d5859e7c5e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1084773
+    Shell: 11514
+    Dockerfile: 2621
+    Mustache: 1063
+- type: Git tree
+  status: captured
+  sha: 3dc37e0eabf2fdd7d28fe883c1b9b7015e294a78
+  truncated: false
+- type: source_file
+  path: src/API/AssemblyInfo.cs
+  blob_sha: 0b2159451afd08e5cd3e1828e89ae38d2ea8279e
+  retrieved: true
+- type: source_file
+  path: src/API/BaseApplicationEntity.cs
+  blob_sha: 75ecb0ec93f74e69c9e8a268a5d3cdd486ee3d20
+  retrieved: true
+- type: source_file
+  path: src/API/ClaraApplicationEntity.cs
+  blob_sha: 26d063bdae325bb4492713152955b9834d0a7b43
+  retrieved: true
+- type: source_file
+  path: src/API/DestinationApplicationEntity.cs
+  blob_sha: cb1eb02d1be76e52f25c2caae24dfab7994f45e8
+  retrieved: true

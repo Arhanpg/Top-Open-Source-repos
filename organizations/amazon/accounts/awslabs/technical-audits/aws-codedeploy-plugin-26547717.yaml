@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:30:12+00:00'
+evidence_fingerprint: 0d562f2bec38e5d178bda859a7cff4c1c32a97a314902125a1a4499d8d8423d8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-codedeploy-plugin
+  repository_id: 26547717
+  url: https://github.com/awslabs/aws-codedeploy-plugin
+  description: Jenkins plugin for AWS CodeDeploy
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-16T16:32:27Z'
+  stars: 157
+  readme_url: https://github.com/awslabs/aws-codedeploy-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c1ddf4cccaddcb4944531bdeaa1d179a84ba9c78
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/codedeploy/AWSClients.java
+  - src/main/java/com/amazonaws/codedeploy/AWSCodeDeployPublisher.java
+  repository_tree:
+    status: captured
+    sha: c416d5fba3c0e8567771736fa29ecfb89cede0c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS CodeDeploy Jenkins Plugin =============================
+  why_used: Jenkins plugin for AWS CodeDeploy
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk
+    - codedeploy
+    - maven-release-plugin
+    - plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/codedeploy/AWSClients.java,
+    src/main/java/com/amazonaws/codedeploy/AWSCodeDeployPublisher.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-codedeploy-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: c1ddf4cccaddcb4944531bdeaa1d179a84ba9c78
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 18e77ffd621b26bf0cf30035c5007c0ec45fa7a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 36052
+    HTML: 5282
+- type: Git tree
+  status: captured
+  sha: c416d5fba3c0e8567771736fa29ecfb89cede0c3
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/codedeploy/AWSClients.java
+  blob_sha: d7fb709ef8ad831aeada970f4abdeb6748525bc1
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/codedeploy/AWSCodeDeployPublisher.java
+  blob_sha: e39fe9e6383c34e05c726e2728861705d70eb0ad
+  retrieved: true

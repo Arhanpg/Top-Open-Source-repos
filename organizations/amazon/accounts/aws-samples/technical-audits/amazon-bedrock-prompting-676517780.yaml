@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:33:45+00:00'
+evidence_fingerprint: c867e0a902fcd6c0d93070e85f19b8d53b207c74c0e63982755524ec5b460a5c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-prompting
+  repository_id: 676517780
+  url: https://github.com/aws-samples/amazon-bedrock-prompting
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-25T15:25:31Z'
+  stars: 77
+  readme_url: https://github.com/aws-samples/amazon-bedrock-prompting/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3a80f349afda9e9338fcb3484604762459136d61
+  manifest_paths: []
+  source_files_inspected:
+  - auto_prompting/app.py
+  - auto_prompting/simple_app.py
+  - auto_prompting/simple_chat_app.py
+  - content_analyzer/content_analyzer.py
+  repository_tree:
+    status: captured
+    sha: 3ad560eb972d86d6768fd7d92803697384e4459a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo has a set of prompt engineering examples and prompting tools for working with Amazon Bedrock.
+  why_used: This repo has a set of prompt engineering examples and prompting tools for working with Amazon Bedrock.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auto_prompting/app.py,
+    auto_prompting/simple_app.py, auto_prompting/simple_chat_app.py, content_analyzer/content_analyzer.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-prompting/blob/main/README.md
+  path: README.md
+  blob_sha: 3a80f349afda9e9338fcb3484604762459136d61
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 946571
+    Python: 75817
+    Shell: 551
+- type: Git tree
+  status: captured
+  sha: 3ad560eb972d86d6768fd7d92803697384e4459a
+  truncated: false
+- type: source_file
+  path: auto_prompting/app.py
+  blob_sha: 7363023774f4fde5828ed41e9236528c9be26812
+  retrieved: true
+- type: source_file
+  path: auto_prompting/simple_app.py
+  blob_sha: 905fe63e237c0b337c5287d0e94eb92be2652379
+  retrieved: true
+- type: source_file
+  path: auto_prompting/simple_chat_app.py
+  blob_sha: 12f8d75360f071a917060f1697337d60fdea704f
+  retrieved: true
+- type: source_file
+  path: content_analyzer/content_analyzer.py
+  blob_sha: f1133da2dcbb6b722d8e7219a255821412723946
+  retrieved: true

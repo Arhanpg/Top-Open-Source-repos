@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:27:41+00:00'
+evidence_fingerprint: 5412e0006448b1dd925671c20c2cf286f9b9efaacf8768cbceed2a1523b92411
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/auto
+  repository_id: 10230369
+  url: https://github.com/google/auto
+  description: A collection of source code generators for Java.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T19:11:39Z'
+  stars: 10564
+  readme_url: https://github.com/google/auto/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 22dc684def3c46d6003549fad45bc4e2c2b089a8
+  manifest_paths:
+  - common/pom.xml
+  - factory/pom.xml
+  - service/pom.xml
+  - value/pom.xml
+  - service/annotations/pom.xml
+  - service/processor/pom.xml
+  source_files_inspected:
+  - common/src/main/java/com/google/auto/common/AnnotationMirrors.java
+  - common/src/main/java/com/google/auto/common/AnnotationOutput.java
+  - common/src/main/java/com/google/auto/common/AnnotationValues.java
+  - common/src/main/java/com/google/auto/common/BasicAnnotationProcessor.java
+  repository_tree:
+    status: captured
+    sha: da563f27261d630010572f7e32aa31d56bdd9000
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of source code generators for [Java][java].
+  why_used: A collection of source code generators for Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - artifactregistry-maven-wagon
+    - auto-common
+    - auto-factory
+    - auto-service
+    - auto-service-aggregator
+    - auto-service-annotations
+    - auto-value
+    - auto-value-annotations
+    - auto-value-parent
+    - central-publishing-maven-plugin
+    - checker-compat-qual
+    - compile-testing
+    - ecj
+    - guava
+    - guava-gwt
+    - guava-testlib
+    - incap
+    - incap-processor
+    - jakarta.inject-api
+    - javapoet
+    - javax.inject
+    - jspecify
+    - jsr305
+    - junit
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-gpg-plugin
+    - maven-invoker-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - test-parameter-injector
+    - truth
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/src/main/java/com/google/auto/common/AnnotationMirrors.java,
+    common/src/main/java/com/google/auto/common/AnnotationOutput.java, common/src/main/java/com/google/auto/common/AnnotationValues.java,
+    common/src/main/java/com/google/auto/common/BasicAnnotationProcessor.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/auto/blob/main/README.md
+  path: README.md
+  blob_sha: 22dc684def3c46d6003549fad45bc4e2c2b089a8
+  retrieved: true
+- type: manifest
+  path: common/pom.xml
+  blob_sha: cde46d674883bf2c18b2727249a0fba4957779a7
+  retrieved: true
+- type: manifest
+  path: factory/pom.xml
+  blob_sha: 16acc85fcb105e689cf733903f5398e9a091d069
+  retrieved: true
+- type: manifest
+  path: service/pom.xml
+  blob_sha: 6d00160796181214ad4a7e6d91fa8057a9e4ea0e
+  retrieved: true
+- type: manifest
+  path: value/pom.xml
+  blob_sha: 73ca69689a9f5e73cf421833fdacb3f14c3531be
+  retrieved: true
+- type: manifest
+  path: service/annotations/pom.xml
+  blob_sha: f3c45baf54876ef7312646d43e4192e07928816d
+  retrieved: true
+- type: manifest
+  path: service/processor/pom.xml
+  blob_sha: e8045096e2430d8486d12b150d0d9a7217352015
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2258766
+    Kotlin: 34689
+    Shell: 836
+- type: Git tree
+  status: captured
+  sha: da563f27261d630010572f7e32aa31d56bdd9000
+  truncated: false
+- type: source_file
+  path: common/src/main/java/com/google/auto/common/AnnotationMirrors.java
+  blob_sha: 5aea73156e06a748ca2471fbed5c4f17bc90f313
+  retrieved: true
+- type: source_file
+  path: common/src/main/java/com/google/auto/common/AnnotationOutput.java
+  blob_sha: 21be87a3b01c4c1bdb614fef5fe360617a54b76d
+  retrieved: true
+- type: source_file
+  path: common/src/main/java/com/google/auto/common/AnnotationValues.java
+  blob_sha: c6ba416b4f609f8c27e66126e97289c452edc7b9
+  retrieved: true
+- type: source_file
+  path: common/src/main/java/com/google/auto/common/BasicAnnotationProcessor.java
+  blob_sha: fcbe29495bd3b8ca96acae0ec6ad0e0378ab3c7e
+  retrieved: true

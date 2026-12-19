@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:25:17+00:00'
+evidence_fingerprint: 97533b54538dc7463ccdaf46dad603c98db026c17c4f4c2f403d62894e326527
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cdf-simulation
+  repository_id: 1242993496
+  url: https://github.com/NVIDIA/cdf-simulation
+  description: Synthetic data generation engine using NVIDIA Isaac Sim and Omniverse Replicator to render photorealistic,
+    fully labeled PCB inspection imagery, including golden and defect boards
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T03:44:48Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/cdf-simulation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d66ab405ca6131b1fdb55c48972ffa959812398e
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - docs/tutorials/sim2real-qwen-image-edit/requirements.txt
+  - pcb_aoi/solder_evolver/third_party/evolver/upstream/src/Makefile
+  source_files_inspected:
+  - cdf/config/__main__.py
+  - cdf/config/cli.py
+  - cdf/__init__.py
+  - cdf/api_version.py
+  repository_tree:
+    status: captured
+    sha: 3d8b5396784666a8c8e6a52c68aa20bd3bff51af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Package:** cdf-simulation · **Version:** 1.2.0 · **CDF authoring API:** 1.0.0 (released)'
+  why_used: Synthetic data generation engine using NVIDIA Isaac Sim and Omniverse Replicator to render photorealistic,
+    fully labeled PCB inspection imagery, including golden and defect boards
+  core_features:
+  - name: Loads local, S3, or ZIP-packaged USD scenes and board metadata.
+    description: Loads local, S3, or ZIP-packaged USD scenes and board metadata.
+    evidence:
+    - README.md#What it does
+  - name: Configures AOI ring, Modus, dome, white, and authored USD lighting.
+    description: Configures AOI ring, Modus, dome, white, and authored USD lighting.
+    evidence:
+    - README.md#What it does
+  - name: Generates shift, tombstone, sideflip, reverse-polarity, and missing-component
+    description: Generates shift, tombstone, sideflip, reverse-polarity, and missing-component
+    evidence:
+    - README.md#What it does
+  - name: Varies through-hole pins and generates procedural or Surface Evolver solder,
+    description: Varies through-hole pins and generates procedural or Surface Evolver solder,
+    evidence:
+    - README.md#What it does
+  - name: Captures RGB, segmentation, bounding boxes, and metadata over single views,
+    description: Captures RGB, segmentation, bounding boxes, and metadata over single views,
+    evidence:
+    - README.md#What it does
+  - name: Post-processes captures into component crops, stitched images, joint ROIs,
+    description: Post-processes captures into component crops, stitched images, joint ROIs,
+    evidence:
+    - README.md#What it does
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Standard ML
+    - Kit
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyYAML
+    - accelerate
+    - boto3
+    - coacd
+    - diffusers
+    - huggingface-hub
+    - ipykernel
+    - jupyterlab
+    - manifold3d
+    - numpy
+    - peft
+    - pillow
+    - pydantic
+    - safetensors
+    - scikit-image
+    - scipy
+    - sentencepiece
+    - torch
+    - torchvision
+    - transformers
+    - trimesh
+    - usd-core
+    - warp-lang
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdf/config/__main__.py,
+    cdf/config/cli.py, cdf/__init__.py, cdf/api_version.py'
+  setup_and_usage:
+  - 'Quick start: render a prepared board: A job is one declaration across six authoring areas (scene / appearance
+    /'
+  - 'Quick start: render a prepared board: operations / annotations / capture / postprocess) plus execution'
+  - 'Quick start: render a prepared board: output, written either as versioned YAML or as Python. Both compile to
+    the same'
+  - 'Quick start: render a prepared board: JobOrderPlan, so the two are interchangeable spellings of one job. Runnable'
+  - 'Quick start: render a prepared board: YAML examples live in'
+  - 'Quick start: render a prepared board: pcb_aoi/config/examples/ and Python'
+  - 'Quick start: render a prepared board: scripts in pcb_aoi/examples/. Several examples'
+  - 'Quick start: render a prepared board: retain the declarations used during development, but their board-derived
+    test'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cdf-simulation/blob/main/README.md
+  path: README.md
+  blob_sha: d66ab405ca6131b1fdb55c48972ffa959812398e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: bcc1eae165b4c9915c764f47921b4a2ec1fbb90b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 84a61d4240f428e436010688b7004f98e363c1d0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a06eb97ea7e3587ca5458a74bf11ff9c38107bef
+  retrieved: true
+- type: manifest
+  path: docs/tutorials/sim2real-qwen-image-edit/requirements.txt
+  blob_sha: 70f0e9236cedbeda089fa11ef39e42c160a638df
+  retrieved: true
+- type: manifest
+  path: pcb_aoi/solder_evolver/third_party/evolver/upstream/src/Makefile
+  blob_sha: b40504dd543141a06d099eea38b3325559ec7b14
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4430177
+    Dockerfile: 11325
+    Standard ML: 10382
+    Kit: 2987
+    Shell: 2400
+- type: Git tree
+  status: captured
+  sha: 3d8b5396784666a8c8e6a52c68aa20bd3bff51af
+  truncated: false
+- type: source_file
+  path: cdf/config/__main__.py
+  blob_sha: c91a070c13ac9280ce205554fd8d69e222463c53
+  retrieved: true
+- type: source_file
+  path: cdf/config/cli.py
+  blob_sha: fbd7513b2eb539a644434e31f2bea7d0fa9ac46e
+  retrieved: true
+- type: source_file
+  path: cdf/__init__.py
+  blob_sha: 8683c0d67cb3279296875558f2607f5e4b14d51a
+  retrieved: true
+- type: source_file
+  path: cdf/api_version.py
+  blob_sha: edf930052f379b8772b55697ba1ff92e422d5b9c
+  retrieved: true

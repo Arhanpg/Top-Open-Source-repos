@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:15:01+00:00'
+evidence_fingerprint: f123b0583f8508e8bf93238b17d4969754bfe810293c5b71c4353c4e32512e20
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-msk-iam-auth
+  repository_id: 292053394
+  url: https://github.com/aws/aws-msk-iam-auth
+  description: Enables developers to use AWS Identity and Access Management (IAM) to connect to their Amazon Managed
+    Streaming for Apache Kafka (Amazon MSK) clusters.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T23:38:23Z'
+  stars: 172
+  readme_url: https://github.com/aws/aws-msk-iam-auth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d5e4bb04f84bffec3d33fe69fe6d0e9b27ad6e8e
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/software/amazon/msk/auth/iam/IAMClientCallbackHandler.java
+  - src/main/java/software/amazon/msk/auth/iam/IAMLoginModule.java
+  - src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerLoginCallbackHandler.java
+  - src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerToken.java
+  repository_tree:
+    status: captured
+    sha: 46499e47ac5f8a250e528ab39f8c751b18a13755
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is licensed under the Apache-2.0 License.
+  why_used: Enables developers to use AWS Identity and Access Management (IAM) to connect to their Amazon Managed
+    Streaming for Apache Kafka (Amazon MSK) clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/msk/auth/iam/IAMClientCallbackHandler.java,
+    src/main/java/software/amazon/msk/auth/iam/IAMLoginModule.java, src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerLoginCallbackHandler.java,
+    src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerToken.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-msk-iam-auth/blob/main/README.md
+  path: README.md
+  blob_sha: d5e4bb04f84bffec3d33fe69fe6d0e9b27ad6e8e
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 5e419c882570b1312fed789ebc8532536425f5c9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 325933
+- type: Git tree
+  status: captured
+  sha: 46499e47ac5f8a250e528ab39f8c751b18a13755
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/msk/auth/iam/IAMClientCallbackHandler.java
+  blob_sha: f49d50660a8b82dc9162efe7a0b31b88b2de7a82
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/msk/auth/iam/IAMLoginModule.java
+  blob_sha: 9e725d1761372ea1da258bbad2b1a48f68105c19
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerLoginCallbackHandler.java
+  blob_sha: 377ebe104416f71013a091bd4ce1834377ff1353
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerToken.java
+  blob_sha: 7127938c4c6da758016ff18a5104934ccc2afa0c
+  retrieved: true

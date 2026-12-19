@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:39:29+00:00'
+evidence_fingerprint: 5968e95f68b971d81102ab5a8050c776f355bcaaeefa28e54edfa880438e8af9
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/China-AI-Solutions
+  repository_id: 106537211
+  url: https://github.com/Azure/China-AI-Solutions
+  description: 'Used for China Cloud Group AI Solutions '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:46:11Z'
+  stars: 3
+  readme_url: https://github.com/Azure/China-AI-Solutions/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 72f1506a93b5de771514c8f36d70a9b7e4a95561
+  manifest_paths:
+  - ImageClassification/Deploy/PredictWebApps/requirements.txt
+  - ImageClassification/Deploy/TrainingDSVM/requirements.txt
+  source_files_inspected:
+  - ImageClassification/Deploy/PredictWebApps/WebApp/model.py
+  - ImageClassification/Deploy/PredictWebApps/WebApp/runserver.py
+  repository_tree:
+    status: captured
+    sha: 9612373b1f9e883a0e6f981d4f498459a4e7b13a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Used for China Cloud Group AI Solutions
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - PowerShell
+    - Batchfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - azure.storage.blob
+    - flask-cors
+    - ggplot
+    - h5py
+    - imutils
+    - keras
+    - matplotlib
+    - numpy
+    - opencv-python
+    - scikit-learn
+    - scikit_image
+    - scipy
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ImageClassification/Deploy/PredictWebApps/WebApp/model.py,
+    ImageClassification/Deploy/PredictWebApps/WebApp/runserver.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/China-AI-Solutions/blob/master/README.md
+  path: README.md
+  blob_sha: 72f1506a93b5de771514c8f36d70a9b7e4a95561
+  retrieved: true
+- type: manifest
+  path: ImageClassification/Deploy/PredictWebApps/requirements.txt
+  blob_sha: 404e4a32d87889e6e35d6d6f3bd656606ce77e52
+  retrieved: true
+- type: manifest
+  path: ImageClassification/Deploy/TrainingDSVM/requirements.txt
+  blob_sha: d8b3093bd591fa17d7cd790acd4602b9610133a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 212054
+    HTML: 9822
+    PowerShell: 3970
+    Batchfile: 3386
+    Python: 1457
+- type: Git tree
+  status: captured
+  sha: 9612373b1f9e883a0e6f981d4f498459a4e7b13a
+  truncated: false
+- type: source_file
+  path: ImageClassification/Deploy/PredictWebApps/WebApp/model.py
+  blob_sha: c169f732a8beb5ec5d4e70bdff30b60e1bf29d00
+  retrieved: true
+- type: source_file
+  path: ImageClassification/Deploy/PredictWebApps/WebApp/runserver.py
+  blob_sha: d4f9729ee478c50ed747ff12b502908580eb52cd
+  retrieved: true

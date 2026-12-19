@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-19T19:08:47+00:00
+Updated: 2026-12-19T23:41:11+00:00
 
 ## Status counts
 
-- evidence_only: 188
+- evidence_only: 202
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -81,7 +81,21 @@ Updated: 2026-12-19T19:08:47+00:00
 | cccl-devcontainers-607281910 | evidence_only | [cccl-devcontainers-607281910.md](cccl-devcontainers-607281910.md) | [cccl-devcontainers-607281910.yaml](cccl-devcontainers-607281910.yaml) |
 | cccl-gha-831144275 | evidence_only | [cccl-gha-831144275.md](cccl-gha-831144275.md) | [cccl-gha-831144275.yaml](cccl-gha-831144275.yaml) |
 | ccluster-1300595549 | evidence_only | [ccluster-1300595549.md](ccluster-1300595549.md) | [ccluster-1300595549.yaml](ccluster-1300595549.yaml) |
+| cdf-anomalygen-1242995566 | evidence_only | [cdf-anomalygen-1242995566.md](cdf-anomalygen-1242995566.md) | [cdf-anomalygen-1242995566.yaml](cdf-anomalygen-1242995566.yaml) |
+| cdf-augmentation-1242992297 | evidence_only | [cdf-augmentation-1242992297.md](cdf-augmentation-1242992297.md) | [cdf-augmentation-1242992297.yaml](cdf-augmentation-1242992297.yaml) |
+| cdf-auto-labeling-1242976011 | evidence_only | [cdf-auto-labeling-1242976011.md](cdf-auto-labeling-1242976011.md) | [cdf-auto-labeling-1242976011.yaml](cdf-auto-labeling-1242976011.yaml) |
+| cdf-curation-and-retrieval-1279542564 | evidence_only | [cdf-curation-and-retrieval-1279542564.md](cdf-curation-and-retrieval-1279542564.md) | [cdf-curation-and-retrieval-1279542564.yaml](cdf-curation-and-retrieval-1279542564.yaml) |
+| cdf-orchestration-1266318312 | evidence_only | [cdf-orchestration-1266318312.md](cdf-orchestration-1266318312.md) | [cdf-orchestration-1266318312.yaml](cdf-orchestration-1266318312.yaml) |
+| cdf-simulation-1242993496 | evidence_only | [cdf-simulation-1242993496.md](cdf-simulation-1242993496.md) | [cdf-simulation-1242993496.yaml](cdf-simulation-1242993496.yaml) |
+| cdt-gdb-adapter-622011077 | evidence_only | [cdt-gdb-adapter-622011077.md](cdt-gdb-adapter-622011077.md) | [cdt-gdb-adapter-622011077.yaml](cdt-gdb-adapter-622011077.yaml) |
+| cdt-nsight-2264312 | evidence_only | [cdt-nsight-2264312.md](cdt-nsight-2264312.md) | [cdt-nsight-2264312.yaml](cdt-nsight-2264312.yaml) |
+| cell-eval-1226712269 | evidence_only | [cell-eval-1226712269.md](cell-eval-1226712269.md) | [cell-eval-1226712269.yaml](cell-eval-1226712269.yaml) |
 | chatrtx-706696555 | evidence_only | [chatrtx-706696555.md](chatrtx-706696555.md) | [chatrtx-706696555.yaml](chatrtx-706696555.yaml) |
+| cheminformatics-299982132 | evidence_only | [cheminformatics-299982132.md](cheminformatics-299982132.md) | [cheminformatics-299982132.yaml](cheminformatics-299982132.yaml) |
+| clara-dicom-adapter-297475839 | evidence_only | [clara-dicom-adapter-297475839.md](clara-dicom-adapter-297475839.md) | [clara-dicom-adapter-297475839.yaml](clara-dicom-adapter-297475839.yaml) |
+| clara-ia-484176208 | evidence_only | [clara-ia-484176208.md](clara-ia-484176208.md) | [clara-ia-484176208.yaml](clara-ia-484176208.yaml) |
+| clara-pipeline-operator-sizing-tool-393485387 | evidence_only | [clara-pipeline-operator-sizing-tool-393485387.md](clara-pipeline-operator-sizing-tool-393485387.md) | [clara-pipeline-operator-sizing-tool-393485387.yaml](clara-pipeline-operator-sizing-tool-393485387.yaml) |
+| clara-platform-ansible-playbooks-385333488 | evidence_only | [clara-platform-ansible-playbooks-385333488.md](clara-platform-ansible-playbooks-385333488.md) | [clara-platform-ansible-playbooks-385333488.yaml](clara-platform-ansible-playbooks-385333488.yaml) |
 | cleanunet-510902455 | evidence_only | [cleanunet-510902455.md](cleanunet-510902455.md) | [cleanunet-510902455.yaml](cleanunet-510902455.yaml) |
 | cloud-trust-scripts-601713461 | evidence_only | [cloud-trust-scripts-601713461.md](cloud-trust-scripts-601713461.md) | [cloud-trust-scripts-601713461.yaml](cloud-trust-scripts-601713461.yaml) |
 | comd-cuda-14217748 | evidence_only | [comd-cuda-14217748.md](comd-cuda-14217748.md) | [comd-cuda-14217748.yaml](comd-cuda-14217748.yaml) |

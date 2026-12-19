@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:36:45+00:00'
+evidence_fingerprint: 2bde961e2a2738ee1861f8d7935ad2b34815c4002090dab916ed9ca3474417b3
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tencent-goosefs-rust-sdk
+  repository_id: 1306377795
+  url: https://github.com/Tencent/tencent-goosefs-rust-sdk
+  description: 'Tencent Cloud GooseFS RUST SDK '
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T08:17:26Z'
+  stars: 6
+  readme_url: https://github.com/Tencent/tencent-goosefs-rust-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 62f001788b660b085928cc8c52d7a90266a6dedc
+  manifest_paths:
+  - Cargo.toml
+  - website/package.json
+  - bindings/python/Cargo.toml
+  - bindings/python/pyproject.toml
+  source_files_inspected:
+  - bindings/python/src/lib.rs
+  - src/auth/mod.rs
+  - src/block/mod.rs
+  - src/cache/mod.rs
+  repository_tree:
+    status: captured
+    sha: b7d0118b8f3c274e030d98909a270f7abb8cb82a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A native Rust client library that communicates directly with Goosefs Master/Worker via gRPC (tonic/protobuf).
+  why_used: Tencent Cloud GooseFS RUST SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - Shell
+    - TypeScript
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/plugin-pwa'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@mdx-js/react'
+    - arc-swap
+    - async-trait
+    - bytes
+    - clsx
+    - criterion
+    - dashmap
+    - fastrand
+    - foyer-common
+    - foyer-memory
+    - futures
+    - goosefs-sdk
+    - hostname
+    - itoa
+    - lru
+    - prism-react-renderer
+    - prost
+    - pyo3
+    - pyo3-async-runtimes
+    - rand
+    - react
+    - react-dom
+    - reqwest
+    - serde
+    - thiserror
+    - tokio
+    - tokio-stream
+    - tonic
+    - tonic-prost
+    - tonic-prost-build
+    - tracing
+    - tracing-subscriber
+    - typescript
+    - uuid
+    - xxhash-rust
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bindings/python/src/lib.rs,
+    src/auth/mod.rs, src/block/mod.rs, src/cache/mod.rs'
+  setup_and_usage: []
+  limitations:
+  - 'goosefs.security.authentication.type=NOSASL: > **Important:** After changing the authentication type, you must
+    restart the Goosefs cluster for the change to take effect.'
+  - 'goosefs.security.authentication.type=NOSASL: **Client-Side Configuration**'
+  - 'goosefs.security.authentication.type=NOSASL: use goosefs_sdk::auth::AuthType;'
+  - 'goosefs.security.authentication.type=NOSASL: use goosefs_sdk::config::GoosefsConfig;'
+  - 'goosefs.security.authentication.type=NOSASL: use std::time::Duration;'
+  - 'goosefs.security.authentication.type=NOSASL: // ── SIMPLE mode (default) ──'
+  - 'goosefs.security.authentication.type=NOSASL: // GoosefsConfig::new() defaults to SIMPLE + current OS username.'
+  - 'goosefs.security.authentication.type=NOSASL: // No extra configuration needed in most cases.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tencent-goosefs-rust-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 62f001788b660b085928cc8c52d7a90266a6dedc
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 3d01bb35d326697638502b4705e6538920524b80
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 8520b9fb38d071812215aff4f99691145cf754f4
+  retrieved: true
+- type: manifest
+  path: bindings/python/Cargo.toml
+  blob_sha: 4e906a6cd5cc309932c5df5e63101f4b0780f0e1
+  retrieved: true
+- type: manifest
+  path: bindings/python/pyproject.toml
+  blob_sha: 2816867497e9b5e78df7e18024c8c9325fd51506
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2103445
+    Python: 325096
+    Shell: 47153
+    TypeScript: 4711
+    CSS: 4313
+    JavaScript: 89
+- type: Git tree
+  status: captured
+  sha: b7d0118b8f3c274e030d98909a270f7abb8cb82a
+  truncated: false
+- type: source_file
+  path: bindings/python/src/lib.rs
+  blob_sha: 47d999181a10b22838c99e0c689119601a73612c
+  retrieved: true
+- type: source_file
+  path: src/auth/mod.rs
+  blob_sha: 35d5d554541c6834f7822d8223ae43269ad15a7e
+  retrieved: true
+- type: source_file
+  path: src/block/mod.rs
+  blob_sha: 9940575bacd088f188011c70c021e229c3b80cc7
+  retrieved: true
+- type: source_file
+  path: src/cache/mod.rs
+  blob_sha: a56d74de983a7cb857ee015a0fdbe6286666e846
+  retrieved: true

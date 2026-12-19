@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:29:02+00:00'
+evidence_fingerprint: 594fbd1cdd8880ab8cca6cda56102654716079846657d63b3149f3cad82f1ab6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cdt-nsight
+  repository_id: 2264312
+  url: https://github.com/NVIDIA/cdt-nsight
+  description: C/C++ Development Tooling (CDT) project repository (cdt)
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2013-10-18T16:06:14Z'
+  stars: 8
+  readme_url: https://github.com/NVIDIA/cdt-nsight/blob/master/dsf/org.eclipse.cdt.tests.dsf/README.txt
+  readme_path: dsf/org.eclipse.cdt.tests.dsf/README.txt
+  readme_sha: 41fd8b61c1bed2f8ea54696785f75914b0689de5
+  manifest_paths:
+  - pom.xml
+  - build/org.eclipse.cdt.gnu.build-feature/pom.xml
+  - build/org.eclipse.cdt.gnu.build.source-feature/pom.xml
+  - build/org.eclipse.cdt.make.core/pom.xml
+  - build/org.eclipse.cdt.make.ui/pom.xml
+  - build/org.eclipse.cdt.managedbuilder.core.tests/pom.xml
+  source_files_inspected:
+  - core/org.eclipse.cdt.core.tests/resources/exe/main.c
+  - core/org.eclipse.cdt.core.tests/resources/exebig/main.c
+  - core/org.eclipse.cdt.core.tests/resources/pdomtests/searchTests/main.cpp
+  - core/org.eclipse.cdt.core.tests/suite/org/eclipse/cdt/core/testplugin/Main.java
+  repository_tree:
+    status: captured
+    sha: c7991ea81721ac1feeaba8b0a9152f23ed7c65c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This plugin depends on Eclipse performance test plugins which are not available via update sites.
+  why_used: C/C++ Development Tooling (CDT) project repository (cdt)
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C
+    - C++
+    - CSS
+    - D
+    - Shell
+    - Perl
+    - Assembly
+    - Fortran
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - cdt-parent
+    - ide
+    - maven-osgi-packaging-plugin
+    - org.eclipse.cdt.gnu.build
+    - org.eclipse.cdt.gnu.build.source
+    - org.eclipse.cdt.make.core
+    - org.eclipse.cdt.make.ui
+    - org.eclipse.cdt.managedbuilder.core.tests
+    - tycho-surefire-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/org.eclipse.cdt.core.tests/resources/exe/main.c,
+    core/org.eclipse.cdt.core.tests/resources/exebig/main.c, core/org.eclipse.cdt.core.tests/resources/pdomtests/searchTests/main.cpp,
+    core/org.eclipse.cdt.core.tests/suite/org/eclipse/cdt/core/testplugin/Main.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cdt-nsight/blob/master/dsf/org.eclipse.cdt.tests.dsf/README.txt
+  path: dsf/org.eclipse.cdt.tests.dsf/README.txt
+  blob_sha: 41fd8b61c1bed2f8ea54696785f75914b0689de5
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7f7ee1c2d9b102044d534ce494a87b37253c7539
+  retrieved: true
+- type: manifest
+  path: build/org.eclipse.cdt.gnu.build-feature/pom.xml
+  blob_sha: 459d3c2509f409ddf31811ad38569f876dafe5e8
+  retrieved: true
+- type: manifest
+  path: build/org.eclipse.cdt.gnu.build.source-feature/pom.xml
+  blob_sha: 389fe4cd4e9c19f8d6ca3f8ad971f944ed7540f1
+  retrieved: true
+- type: manifest
+  path: build/org.eclipse.cdt.make.core/pom.xml
+  blob_sha: edd26a16741934847c97daf4e3d4aa06bceb8f97
+  retrieved: true
+- type: manifest
+  path: build/org.eclipse.cdt.make.ui/pom.xml
+  blob_sha: ef774808250cbe5820dde656b89c6ab96ec92a04
+  retrieved: true
+- type: manifest
+  path: build/org.eclipse.cdt.managedbuilder.core.tests/pom.xml
+  blob_sha: 32803c0f4c023f1d43f500222dd314546c5ae1a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 50053393
+    C: 226135
+    C++: 144197
+    CSS: 15260
+    D: 5505
+    Shell: 2216
+    Perl: 1030
+    Assembly: 842
+    Fortran: 570
+    Ruby: 47
+- type: Git tree
+  status: captured
+  sha: c7991ea81721ac1feeaba8b0a9152f23ed7c65c7
+  truncated: false
+- type: source_file
+  path: core/org.eclipse.cdt.core.tests/resources/exe/main.c
+  blob_sha: 6295263975435cf01498935696f1bb7003ca89be
+  retrieved: true
+- type: source_file
+  path: core/org.eclipse.cdt.core.tests/resources/exebig/main.c
+  blob_sha: ce93b899e092f028a0d33f650934b815415c88f5
+  retrieved: true
+- type: source_file
+  path: core/org.eclipse.cdt.core.tests/resources/pdomtests/searchTests/main.cpp
+  blob_sha: 821e3bfcd70a38e8938d844ba1e0078a78b373dc
+  retrieved: true
+- type: source_file
+  path: core/org.eclipse.cdt.core.tests/suite/org/eclipse/cdt/core/testplugin/Main.java
+  blob_sha: 8bee56345cb030cb5ece75f1067f0972cf9b8e83
+  retrieved: true

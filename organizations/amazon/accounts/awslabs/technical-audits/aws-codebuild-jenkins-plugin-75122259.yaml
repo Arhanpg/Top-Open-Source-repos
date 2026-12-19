@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:26:29+00:00'
+evidence_fingerprint: 47a810793bd74b575a245883651e51987a0f9065efdab4a5204b0f84f89ef426
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-codebuild-jenkins-plugin
+  repository_id: 75122259
+  url: https://github.com/awslabs/aws-codebuild-jenkins-plugin
+  description: AWS CodeBuild integration as a Jenkins build step.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-24T00:25:50Z'
+  stars: 157
+  readme_url: https://github.com/awslabs/aws-codebuild-jenkins-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 686a7bffe8c34b51a232fd595cd9e31380abe67f
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/AWSClientFactory.java
+  - src/main/java/CloudWatchMonitor.java
+  - src/main/java/CodeBuildAction.java
+  - src/main/java/CodeBuildClientRetryCondition.java
+  repository_tree:
+    status: captured
+    sha: 27f7139b3f8fa61d2b72e8fec0595919dd893a71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS CodeBuild plugin for Jenkins provides a build step for your Jenkins project.
+  why_used: AWS CodeBuild integration as a Jenkins build step.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-codebuild
+    - aws-java-sdk
+    - cloudbees-folder
+    - credentials
+    - ion-java
+    - jackson-databind
+    - jacoco-maven-plugin
+    - joda-time
+    - lombok
+    - maven-compiler-plugin
+    - maven-hpi-plugin
+    - maven-release-plugin
+    - mockito-core
+    - objenesis
+    - plugin
+    - powermock-api-mockito2
+    - powermock-module-junit4
+    - script-security
+    - spotbugs-maven-plugin
+    - workflow-step-api
+    - zip4j
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/AWSClientFactory.java,
+    src/main/java/CloudWatchMonitor.java, src/main/java/CodeBuildAction.java, src/main/java/CodeBuildClientRetryCondition.java'
+  setup_and_usage:
+  - 'Plugin Installation: If you already have a Jenkins setup and would like to only install the AWS CodeBuild plugin,
+    then the recommended approach would be to search for "AWS CodeBuild" in the Plugin Manager on your Jenkins instance.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-codebuild-jenkins-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 686a7bffe8c34b51a232fd595cd9e31380abe67f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: e8ff33965273da406d04a9200e212628c940b48e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 317687
+    HTML: 56868
+- type: Git tree
+  status: captured
+  sha: 27f7139b3f8fa61d2b72e8fec0595919dd893a71
+  truncated: false
+- type: source_file
+  path: src/main/java/AWSClientFactory.java
+  blob_sha: dccdae6e1f376f95cb2164bea109643023594401
+  retrieved: true
+- type: source_file
+  path: src/main/java/CloudWatchMonitor.java
+  blob_sha: baf4aeb12b9270fd7e8a1721b6ec41595334ce82
+  retrieved: true
+- type: source_file
+  path: src/main/java/CodeBuildAction.java
+  blob_sha: 8398b3ca28e2449c88d7e6c20a433a2bfc7ee8a3
+  retrieved: true
+- type: source_file
+  path: src/main/java/CodeBuildClientRetryCondition.java
+  blob_sha: 64760f9d544b2e9c889aea3b25ef1f12d46ff30b
+  retrieved: true

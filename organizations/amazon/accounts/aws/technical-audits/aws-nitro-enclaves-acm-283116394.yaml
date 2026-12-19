@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:31:45+00:00'
+evidence_fingerprint: fbc6b4a69991ba591382b26bb539fc9a75bd1d02f969146aa95252fa82216c82
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-nitro-enclaves-acm
+  repository_id: 283116394
+  url: https://github.com/aws/aws-nitro-enclaves-acm
+  description: AWS Certificate Manager for Nitro Enclaves allows the use of public and private SSL/TLS certificates
+    with web applications and web servers running on Amazon EC2 instances with AWS Nitro Enclaves.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T10:51:51Z'
+  stars: 84
+  readme_url: https://github.com/aws/aws-nitro-enclaves-acm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6ec292d64257ad5d61334824163801fda07726f0
+  manifest_paths:
+  - Cargo.toml
+  - cdk/package.json
+  - env/eif/Dockerfile
+  - env/enclave/Dockerfile
+  - env/parent/Dockerfile
+  - src/vtok_agent/Cargo.toml
+  source_files_inspected:
+  - src/vtok_agent/src/agent/mod.rs
+  - src/vtok_agent/src/main.rs
+  - src/vtok_common/src/lib.rs
+  - src/vtok_common/src/util/mod.rs
+  repository_tree:
+    status: captured
+    sha: e95505b3143dd324f1eb25142954a37b69fffa26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a PKCS#11 provider intended to be executed within the confines of a Nitro Enclave.
+  why_used: AWS Certificate Manager for Nitro Enclaves allows the use of public and private SSL/TLS certificates
+    with web applications and web servers running on Amazon EC2 instances with AWS Nitro Enclaves.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk-lib
+    - commander
+    - constructs
+    - dotenv
+    - jest
+    - lazy_static
+    - log
+    - nix
+    - serde
+    - serde_json
+    - serde_yaml
+    - ts-jest
+    - ts-node
+    - typescript
+    - vtok_common
+    - vtok_rpc
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/vtok_agent/src/agent/mod.rs,
+    src/vtok_agent/src/main.rs, src/vtok_common/src/lib.rs, src/vtok_common/src/util/mod.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security issue notifications: If you discover a potential security issue in ACM for Nitro Enclaves, we ask
+    that you notify AWS'
+  - 'Security issue notifications: vulnerability reporting page.'
+  - 'Security issue notifications: Please do **not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-nitro-enclaves-acm/blob/main/README.md
+  path: README.md
+  blob_sha: 6ec292d64257ad5d61334824163801fda07726f0
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 700c8ab35dfa1123a8bc9444311576ab8191474c
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: 079325bf347b7d2ec2ccc69674699c1982fa7cfb
+  retrieved: true
+- type: manifest
+  path: env/eif/Dockerfile
+  blob_sha: 35656163b94d45e9d79a13cb0e36251851ed4b29
+  retrieved: true
+- type: manifest
+  path: env/enclave/Dockerfile
+  blob_sha: 33baa4d9222621c374dd64b975ac2040333dae5a
+  retrieved: true
+- type: manifest
+  path: env/parent/Dockerfile
+  blob_sha: 9edb4dac39d3b3ea1d8bbc32d40dc0f89b6a01c0
+  retrieved: true
+- type: manifest
+  path: src/vtok_agent/Cargo.toml
+  blob_sha: e88771a5e9c9abf75965416fc04d44fe90f25298
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 556339
+    Shell: 105682
+    TypeScript: 23970
+    JavaScript: 157
+- type: Git tree
+  status: captured
+  sha: e95505b3143dd324f1eb25142954a37b69fffa26
+  truncated: false
+- type: source_file
+  path: src/vtok_agent/src/agent/mod.rs
+  blob_sha: ba6c4c015d758f7c39bcdce3ba98753018243b24
+  retrieved: true
+- type: source_file
+  path: src/vtok_agent/src/main.rs
+  blob_sha: bae9131035958d0be297e6c19136c44fda8f0d53
+  retrieved: true
+- type: source_file
+  path: src/vtok_common/src/lib.rs
+  blob_sha: e10f44d0ec9bb91da94e3f4d00bd4aae42b64b99
+  retrieved: true
+- type: source_file
+  path: src/vtok_common/src/util/mod.rs
+  blob_sha: 86461204674ddd271c68931f7fa68a6b76a79a16
+  retrieved: true

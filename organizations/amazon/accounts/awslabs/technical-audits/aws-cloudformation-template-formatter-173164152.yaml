@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:15:17+00:00'
+evidence_fingerprint: 1970277a4c309de3f5eb6cbc340a60ed075beaf98650e6e61ce6b360fbad0109
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudformation-template-formatter
+  repository_id: 173164152
+  url: https://github.com/awslabs/aws-cloudformation-template-formatter
+  description: cfn-format is a command line tool and Go library that pretty-prints CloudFormation, adhering to the
+    standards used in AWS documentation.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-03T21:45:10Z'
+  stars: 161
+  readme_url: https://github.com/awslabs/aws-cloudformation-template-formatter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ea82d7b8c7edc9231d7033afe3ce19963952e93e
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - cmd/cfn-format/main.go
+  - build.sh
+  - test.sh
+  - test_part.sh
+  repository_tree:
+    status: captured
+    sha: 7c00a3c58e81497589e05f486b0303766b0f7842
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTICE:** AWS CloudFormation Template Formatter is now *deprecated*.'
+  why_used: cfn-format is a command line tool and Go library that pretty-prints CloudFormation, adhering to the
+    standards used in AWS documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/andrew-d/go-termutil
+    - github.com/aws-cloudformation/rain
+    - github.com/spf13/pflag
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cfn-format/main.go,
+    build.sh, test.sh, test_part.sh'
+  setup_and_usage:
+  - 'Installation: You can install cfn-format in one of the following three ways:'
+  - 'Installation: * Use the snap package'
+  - 'Installation: * Download the latest release for your operating system.'
+  - 'Installation: * If you have Go (v1.12 or higher) installed, run the following:'
+  - 'Installation: GO111MODULE=on go get github.com/awslabs/aws-cloudformation-template-formatter/cmd/cfn-format'
+  - 'Usage: If you''re using vim, you can add the following to your .vimrc to automate running cfn-format when you
+    save a .template file:'
+  - 'Usage: autocmd BufWritePost *.template silent !cfn-format -w % 2>/dev/null'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudformation-template-formatter/blob/master/README.md
+  path: README.md
+  blob_sha: ea82d7b8c7edc9231d7033afe3ce19963952e93e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7b2e887fc12e56723fdd950cf7e09e6d6819790a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: eeb19751273375d723e0d90b9e2de14fcb1a6841
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2798
+    Shell: 2200
+    Dockerfile: 256
+- type: Git tree
+  status: captured
+  sha: 7c00a3c58e81497589e05f486b0303766b0f7842
+  truncated: false
+- type: source_file
+  path: cmd/cfn-format/main.go
+  blob_sha: f26944f46451f51f29ba002423b601a6f5418019
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: dd9ce5c74e2a3f7608a949b89b801e0d619bf657
+  retrieved: true
+- type: source_file
+  path: test.sh
+  blob_sha: c5cba12f6afada24b9d7593ebdc87a9dc08b8e28
+  retrieved: true
+- type: source_file
+  path: test_part.sh
+  blob_sha: c689dba90fb366441191248ec2dcda277cf961df
+  retrieved: true

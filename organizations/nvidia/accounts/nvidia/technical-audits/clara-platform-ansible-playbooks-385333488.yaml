@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:40:00+00:00'
+evidence_fingerprint: 532be80f2b4b0cea0e9291737d1c61014a67125a19d5308481184a7179f552cf
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-platform-ansible-playbooks
+  repository_id: 385333488
+  url: https://github.com/NVIDIA/clara-platform-ansible-playbooks
+  description: Ansible playbooks to install Clara Deploy Platform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-30T20:37:03Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/clara-platform-ansible-playbooks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4a277d7b3c18981677e7845ef605e802e9fb4488
+  manifest_paths: []
+  source_files_inspected:
+  - playbooks/roles/install-nvidia-driver/files/cuda-vars.sh
+  repository_tree:
+    status: captured
+    sha: 1d964f7174e1b1cbe5baf3e7fab7727b6ac86570
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Ansible playbooks to install Clara Deploy Platform.
+  why_used: Ansible playbooks to install Clara Deploy Platform
+  core_features: []
+  technology_stack:
+    languages:
+    - Jinja
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: playbooks/roles/install-nvidia-driver/files/cuda-vars.sh'
+  setup_and_usage:
+  - 'Getting Started: For detailed help or guidance, read through our Getting Started Guide or pick one of the deployment
+    options documented below.'
+  - 'Installation Components: The Clara Ansible Playbooks will install the following components either on a remote,
+    or a local system:'
+  - 'Installation Components: - Additional Python libraries to enable the k8s Ansible module'
+  - 'Installation Components: - Kubernetes (kubeadm, kubectl, kubelet)'
+  - 'Installation Components: - NGC CLI (note: you will need an API key from NGC)'
+  limitations:
+  - 'Clara Platform Ansible Playbooks: This repository contains Ansible playbooks to install Clara Deploy Platform.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-platform-ansible-playbooks/blob/main/README.md
+  path: README.md
+  blob_sha: 4a277d7b3c18981677e7845ef605e802e9fb4488
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jinja: 6213
+    Shell: 155
+- type: Git tree
+  status: captured
+  sha: 1d964f7174e1b1cbe5baf3e7fab7727b6ac86570
+  truncated: false
+- type: source_file
+  path: playbooks/roles/install-nvidia-driver/files/cuda-vars.sh
+  blob_sha: 80515fc3769d9408904b92bd22ab64b87fb25fac
+  retrieved: true

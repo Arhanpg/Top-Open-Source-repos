@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:32:01+00:00'
+evidence_fingerprint: b824e5accb5a3c729334144d0a3e1ea20944d72553da6d814433392fbab03f94
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-codepipeline-custom-job-worker
+  repository_id: 38643205
+  url: https://github.com/awslabs/aws-codepipeline-custom-job-worker
+  description: Use this sample to help you develop your own job worker when creating a custom action for AWS CodePipeline.
+    For more information, see Create a Custom Action for a Pipeline. http://docs.aws.amazon.com/codepipeline/latest/userguide/how-to-create-custom-action.html
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-06T03:24:41Z'
+  stars: 31
+  readme_url: https://github.com/awslabs/aws-codepipeline-custom-job-worker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4f16e6b53239bb2ccba0b860fce58b365a14a136
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/codepipeline/jobworker/CodePipelineJobPoller.java
+  - src/main/java/com/amazonaws/codepipeline/jobworker/CodePipelineJobProcessor.java
+  - src/main/java/com/amazonaws/codepipeline/jobworker/configuration/CustomActionJobWorkerConfiguration.java
+  - src/main/java/com/amazonaws/codepipeline/jobworker/configuration/DefaultJobWorkerConfiguration.java
+  repository_tree:
+    status: captured
+    sha: 3792337d4cad71d2e07cd49d8efffb9b44782f1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read more about CodePipeline: http://aws.amazon.com/codepipeline/'
+  why_used: Use this sample to help you develop your own job worker when creating a custom action for AWS CodePipeline.
+    For more information, see Create a Custom Action for a Pipeline. http://docs.aws.amazon.com/codepipeline/latest/userguide/how-to-create-custom-action.html
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-codepipeline
+    - commons-daemon
+    - jobworker
+    - junit
+    - log4j-api
+    - log4j-core
+    - maven-compiler-plugin
+    - maven-release-plugin
+    - mockito-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/codepipeline/jobworker/CodePipelineJobPoller.java,
+    src/main/java/com/amazonaws/codepipeline/jobworker/CodePipelineJobProcessor.java, src/main/java/com/amazonaws/codepipeline/jobworker/configuration/CustomActionJobWorkerConfiguration.java,
+    src/main/java/com/amazonaws/codepipeline/jobworker/configuration/DefaultJobWorkerConfiguration.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-codepipeline-custom-job-worker/blob/master/README.md
+  path: README.md
+  blob_sha: 4f16e6b53239bb2ccba0b860fce58b365a14a136
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 29d9d62f18f6dc7f14f8ac2f6a767712ed456b23
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 112869
+    Shell: 3121
+- type: Git tree
+  status: captured
+  sha: 3792337d4cad71d2e07cd49d8efffb9b44782f1b
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/codepipeline/jobworker/CodePipelineJobPoller.java
+  blob_sha: 999528c1642fe5ab5fa888417a640e9a4441225d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/codepipeline/jobworker/CodePipelineJobProcessor.java
+  blob_sha: e95ebbed83a7b5be510a71bc977a89e57079c98f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/codepipeline/jobworker/configuration/CustomActionJobWorkerConfiguration.java
+  blob_sha: 18f0d03dbb293b2d6f34f1b487784e1a3cabee99
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/codepipeline/jobworker/configuration/DefaultJobWorkerConfiguration.java
+  blob_sha: 2479a1e297c1593f3ef12ea16bc5fa98d2922f3b
+  retrieved: true

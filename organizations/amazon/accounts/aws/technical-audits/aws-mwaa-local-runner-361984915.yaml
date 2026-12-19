@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:24:21+00:00'
+evidence_fingerprint: 809a770b4d731b9203a2b9895dedff7eda74553206434fd07786a0dbe212cbf2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-mwaa-local-runner
+  repository_id: 361984915
+  url: https://github.com/aws/aws-mwaa-local-runner
+  description: This repository provides a command line interface (CLI) utility that replicates an Amazon Managed
+    Workflows for Apache Airflow (MWAA) environment locally.
+  default_branch: v2.10.3
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-03T07:26:23Z'
+  stars: 810
+  readme_url: https://github.com/aws/aws-mwaa-local-runner/blob/v2.10.3/README.md
+  readme_path: README.md
+  readme_sha: 4cd70084e4d2b26de3a761e9d3767013ef8f7ea9
+  manifest_paths:
+  - docker/Dockerfile
+  - requirements/requirements.txt
+  source_files_inspected:
+  - dags/example_dag_with_taskflow_api.py
+  - docker/config/webserver_config.py
+  - docker/script/bootstrap.sh
+  - docker/script/entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: b653af3b3f7428eef51a677100a64aa11b043cc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Starting from Airflow version 2.9, MWAA has open-sourced the original Docker image used in production
+    deployments. You can refer to MWAA open-source image repository at https://github.com/aws/amazon-mwaa-docker-images
+    to create a local environment identical to that of MWAA.**'
+  why_used: This repository provides a command line interface (CLI) utility that replicates an Amazon Managed Workflows
+    for Apache Airflow (MWAA) environment locally.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-airflow-providers-mysql
+    - apache-airflow-providers-snowflake
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dags/example_dag_with_taskflow_api.py,
+    docker/config/webserver_config.py, docker/script/bootstrap.sh, docker/script/entrypoint.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-mwaa-local-runner/blob/v2.10.3/README.md
+  path: README.md
+  blob_sha: 4cd70084e4d2b26de3a761e9d3767013ef8f7ea9
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 8c14d4bbf50673759862fe13d2c1cb3e0cafa050
+  retrieved: true
+- type: manifest
+  path: requirements/requirements.txt
+  blob_sha: 8e18ecb00983247616ee8fb8fb3bc232a3fe2d00
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 17030
+    Python: 3523
+    Dockerfile: 1913
+- type: Git tree
+  status: captured
+  sha: b653af3b3f7428eef51a677100a64aa11b043cc1
+  truncated: false
+- type: source_file
+  path: dags/example_dag_with_taskflow_api.py
+  blob_sha: 0bd1ba5c0f91ec71b6d38a78f47e960f65d2d464
+  retrieved: true
+- type: source_file
+  path: docker/config/webserver_config.py
+  blob_sha: 0ce6cc4881c18a3503b67c7ea417a8480f24ac70
+  retrieved: true
+- type: source_file
+  path: docker/script/bootstrap.sh
+  blob_sha: 006e49a73944b371420d1f4ef98197fb00b99392
+  retrieved: true
+- type: source_file
+  path: docker/script/entrypoint.sh
+  blob_sha: 24c40870be527129b8e00035f5f6d594b53aa581
+  retrieved: true

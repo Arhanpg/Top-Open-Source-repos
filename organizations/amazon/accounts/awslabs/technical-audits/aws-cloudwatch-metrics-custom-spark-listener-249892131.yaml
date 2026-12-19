@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:20:53+00:00'
+evidence_fingerprint: 295d6bc6173c6b47600df0e9fe4b02b6dfc4deccfcac1914dd2268cf2a5d23bb
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudwatch-metrics-custom-spark-listener
+  repository_id: 249892131
+  url: https://github.com/awslabs/aws-cloudwatch-metrics-custom-spark-listener
+  description: Example Spark streaming sample codes with Custom Listeners to push streaming metrics into Amazon
+    CloudWatch metrics
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-02T05:17:15Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-cloudwatch-metrics-custom-spark-listener/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 31e5176b997203fac26da6b7fcfb43671a50b0d5
+  manifest_paths: []
+  source_files_inspected:
+  - src/main/scala/com/amazonaws/awslabs/kinesis-producer/ExampleKinesisProducer.scala
+  - src/main/scala/com/amazonaws/awslabs/sparkstreaming/listener/CloudWatchQueryListener.scala
+  - src/main/scala/com/amazonaws/awslabs/sparkstreaming/listener/CloudWatchSparkListener.scala
+  - src/main/scala/com/amazonaws/awslabs/sparkstreaming/SparkKafkaExample.scala
+  repository_tree:
+    status: captured
+    sha: 2b7f1d96108d3be1b94937d3e27ef1792bfd30b8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a Custom Spark Listener to push spark streaming metrics to AWS CloudWatch.
+  why_used: Example Spark streaming sample codes with Custom Listeners to push streaming metrics into Amazon CloudWatch
+    metrics
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/scala/com/amazonaws/awslabs/kinesis-producer/ExampleKinesisProducer.scala,
+    src/main/scala/com/amazonaws/awslabs/sparkstreaming/listener/CloudWatchQueryListener.scala, src/main/scala/com/amazonaws/awslabs/sparkstreaming/listener/CloudWatchSparkListener.scala,
+    src/main/scala/com/amazonaws/awslabs/sparkstreaming/SparkKafkaExample.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudwatch-metrics-custom-spark-listener/blob/master/README.md
+  path: README.md
+  blob_sha: 31e5176b997203fac26da6b7fcfb43671a50b0d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 30519
+    Shell: 1607
+- type: Git tree
+  status: captured
+  sha: 2b7f1d96108d3be1b94937d3e27ef1792bfd30b8
+  truncated: false
+- type: source_file
+  path: src/main/scala/com/amazonaws/awslabs/kinesis-producer/ExampleKinesisProducer.scala
+  blob_sha: 2326ef83d990bfe92eaf8bc95f3448299de01f06
+  retrieved: true
+- type: source_file
+  path: src/main/scala/com/amazonaws/awslabs/sparkstreaming/listener/CloudWatchQueryListener.scala
+  blob_sha: 2c14523f70b92b299855ad4e45ff1a8ac9294f20
+  retrieved: true
+- type: source_file
+  path: src/main/scala/com/amazonaws/awslabs/sparkstreaming/listener/CloudWatchSparkListener.scala
+  blob_sha: d8ec31fafd149e6379b46ca3f2054bde4552d484
+  retrieved: true
+- type: source_file
+  path: src/main/scala/com/amazonaws/awslabs/sparkstreaming/SparkKafkaExample.scala
+  blob_sha: 714b306a0a831fbeb1b402574d2d8c8282d26153
+  retrieved: true

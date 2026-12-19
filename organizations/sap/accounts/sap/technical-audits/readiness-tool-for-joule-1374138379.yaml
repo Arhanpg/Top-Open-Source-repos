@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:32:49+00:00'
+evidence_fingerprint: 587af53293bc06f2c351ebdcb69d16514d7a9b5344ebe36a8937ddb3da552170
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/readiness-tool-for-joule
+  repository_id: 1374138379
+  url: https://github.com/SAP/readiness-tool-for-joule
+  description: Analyzes SAP Joule scenario prerequisites and helps identify configuration, activation, and authorization
+    issues in SAP S/4HANA landscapes.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T18:36:55Z'
+  stars: 0
+  readme_url: https://github.com/SAP/readiness-tool-for-joule/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e3178f30345540a58943c8a292ebb6beac2a2552
+  manifest_paths: []
+  source_files_inspected:
+  - src/zdr_ui/zdrjoule.wapa.control_-ratingindicatordrjoule.js
+  - src/zdr_ui/zdrjoule.wapa.controller_-app.controller.js
+  - src/zdr_ui/zdrjoule.wapa.controller_-drjoulemain.controller.js
+  - src/zdr_ui/zdrjoule.wapa.controller_-main.controller.js
+  repository_tree:
+    status: captured
+    sha: e0d30c9b32b6710797fc8db941764763505f0d5a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Verify Joule readiness. Investigate and quickly resolve authorization and activation issues.**'
+  why_used: Analyzes SAP Joule scenario prerequisites and helps identify configuration, activation, and authorization
+    issues in SAP S/4HANA landscapes.
+  core_features:
+  - name: '**Capability and scenario overviews:** health statistics, search, filters and detailed drill-downs.'
+    description: '**Capability and scenario overviews:** health statistics, search, filters and detailed drill-downs.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Scenario inspection:** activation and authorisation statuses for OData V2/V4 services and SAP Fiori
+      IBN targets.'
+    description: '**Scenario inspection:** activation and authorisation statuses for OData V2/V4 services and SAP
+      Fiori IBN targets.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Context-user simulation:** examine a different user''s access without changing their system settings.'
+    description: '**Context-user simulation:** examine a different user''s access without changing their system
+      settings.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Target Mapping Role Analyser (TMA):** trace navigation intents through catalogs to business and composite
+      roles.'
+    description: '**Target Mapping Role Analyser (TMA):** trace navigation intents through catalogs to business
+      and composite roles.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**API Authorisation Analyser (APIA):** find business roles covering OData services, including the authorisation
+      match type.'
+    description: '**API Authorisation Analyser (APIA):** find business roles covering OData services, including
+      the authorisation match type.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Resolve Errors:** turn detected issues and saved role selections into guided remediation steps.'
+    description: '**Resolve Errors:** turn detected issues and saved role selections into guided remediation steps.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Custom Role Analyser (CRA):** analyse the basic scenario coverage offered by selected roles.'
+    description: '**Custom Role Analyser (CRA):** analyse the basic scenario coverage offered by selected roles.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Reference-data integration:** import Joule capability mappings and Admin Center scenario visibility
+      data as distinct data sets.'
+    description: '**Reference-data integration:** import Joule capability mappings and Admin Center scenario visibility
+      data as distinct data sets.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  - name: '**Prompt Library:** browse and send documented Joule use-case prompts, subject to licensing and consumption
+      considerations.'
+    description: '**Prompt Library:** browse and send documented Joule use-case prompts, subject to licensing and
+      consumption considerations.'
+    evidence:
+    - README.md#✨ Key Tool capabilities
+  technology_stack:
+    languages:
+    - ABAP
+    - ABAP CDS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/zdr_ui/zdrjoule.wapa.control_-ratingindicatordrjoule.js,
+    src/zdr_ui/zdrjoule.wapa.controller_-app.controller.js, src/zdr_ui/zdrjoule.wapa.controller_-drjoulemain.controller.js,
+    src/zdr_ui/zdrjoule.wapa.controller_-main.controller.js'
+  setup_and_usage: []
+  limitations:
+  - '🔒 Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions
+    at in our security policy on how to report it. Please do not create GitHub issues for security-related doubts
+    or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/readiness-tool-for-joule/blob/main/README.md
+  path: README.md
+  blob_sha: e3178f30345540a58943c8a292ebb6beac2a2552
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ABAP: 594781
+    ABAP CDS: 36005
+    HTML: 8959
+- type: Git tree
+  status: captured
+  sha: e0d30c9b32b6710797fc8db941764763505f0d5a
+  truncated: false
+- type: source_file
+  path: src/zdr_ui/zdrjoule.wapa.control_-ratingindicatordrjoule.js
+  blob_sha: 465102ac98ba8db82c66e249943ab318bb9e4ab8
+  retrieved: true
+- type: source_file
+  path: src/zdr_ui/zdrjoule.wapa.controller_-app.controller.js
+  blob_sha: 3676ee78b449bcb00adff996e7465bd774ca8afa
+  retrieved: true
+- type: source_file
+  path: src/zdr_ui/zdrjoule.wapa.controller_-drjoulemain.controller.js
+  blob_sha: 8297b1d75fdf92075a093211614b11cca5e44d2b
+  retrieved: true
+- type: source_file
+  path: src/zdr_ui/zdrjoule.wapa.controller_-main.controller.js
+  blob_sha: 2cf9aa3743395c462634bd8cceb9a4aa1f5afe29
+  retrieved: true

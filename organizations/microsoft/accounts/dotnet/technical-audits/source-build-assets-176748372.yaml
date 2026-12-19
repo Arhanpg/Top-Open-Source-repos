@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:28:37+00:00'
+evidence_fingerprint: 947e82f2aead0445cb78949dd2e1cb5930a040c1bd3a5723370f37a10765489d
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/source-build-assets
+  repository_id: 176748372
+  url: https://github.com/dotnet/source-build-assets
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T19:08:55Z'
+  stars: 54
+  readme_url: https://github.com/dotnet/source-build-assets/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c4be77e4b01077c49be45ceaf614bdcc734c280
+  manifest_paths: []
+  source_files_inspected:
+  - src/externalPackages/patches/extract-patches.sh
+  - src/packageSourceGenerator/PackageSourceGeneratorTask/AddSbrpAttribute.cs
+  - src/packageSourceGenerator/PackageSourceGeneratorTask/GenerateProject.cs
+  - src/packageSourceGenerator/PackageSourceGeneratorTask/GetPackageItems.cs
+  repository_tree:
+    status: captured
+    sha: b862f69283552241e0ab12c09c74b44f6aa4980c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source, tools, and infrastructure for auxilary packages required to build .NET
+    from source. This repository is often referred to as SBRP.
+  why_used: This repository contains source, tools, and infrastructure for auxilary packages required to build .NET
+    from source. This repository is often referred to as SBRP.
+  core_features: []
+  technology_stack:
+    languages:
+    - IL Assembly
+    - C#
+    - HTML
+    - Shell
+    - PowerShell
+    - CSS
+    - JavaScript
+    - Python
+    - CMake
+    - F#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/externalPackages/patches/extract-patches.sh,
+    src/packageSourceGenerator/PackageSourceGeneratorTask/AddSbrpAttribute.cs, src/packageSourceGenerator/PackageSourceGeneratorTask/GenerateProject.cs,
+    src/packageSourceGenerator/PackageSourceGeneratorTask/GetPackageItems.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: .NET source build currently only supports Linux but generating reference and text-only
+    packages'
+  - 'Supported Platforms: is supported on both Windows and Unix based operating systems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/source-build-assets/blob/main/README.md
+  path: README.md
+  blob_sha: 3c4be77e4b01077c49be45ceaf614bdcc734c280
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    IL Assembly: 319011296
+    C#: 17386321
+    HTML: 167965
+    Shell: 164819
+    PowerShell: 157175
+    CSS: 26674
+    JavaScript: 22287
+    Python: 17130
+    CMake: 14295
+    F#: 5689
+    Batchfile: 1045
+- type: Git tree
+  status: captured
+  sha: b862f69283552241e0ab12c09c74b44f6aa4980c
+  truncated: false
+- type: source_file
+  path: src/externalPackages/patches/extract-patches.sh
+  blob_sha: 63b1cf17ad742e19664ba02398b5a1171927a592
+  retrieved: true
+- type: source_file
+  path: src/packageSourceGenerator/PackageSourceGeneratorTask/AddSbrpAttribute.cs
+  blob_sha: e7ebbbe66eb980a2df8225c57363ca78774ea168
+  retrieved: true
+- type: source_file
+  path: src/packageSourceGenerator/PackageSourceGeneratorTask/GenerateProject.cs
+  blob_sha: b8daf18b081728f5e69f664d9c4096aa0172b098
+  retrieved: true
+- type: source_file
+  path: src/packageSourceGenerator/PackageSourceGeneratorTask/GetPackageItems.cs
+  blob_sha: a10711128e25cef3af8f90eddb2931089258d9c8
+  retrieved: true

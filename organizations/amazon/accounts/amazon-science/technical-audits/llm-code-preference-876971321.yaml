@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:22:21+00:00'
+evidence_fingerprint: eba3774e6f701618c2075e08ee85de708c25ebf1a3bf05e67df10138f7a8c6c8
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-code-preference
+  repository_id: 876971321
+  url: https://github.com/amazon-science/llm-code-preference
+  description: Training and Benchmarking LLMs for Code Preference.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-15T21:00:10Z'
+  stars: 38
+  readme_url: https://github.com/amazon-science/llm-code-preference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4216522101f1cc818d5276aae1a65876ede3a7d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - codefavor/__init__.py
+  - codefavor/data/__init__.py
+  - codefavor/data/commitpackft.py
+  - codefavor/data/editpackft.py
+  repository_tree:
+    status: captured
+    sha: 8b62df8581253afd3da16feef9484b4e15a683e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: How to *effectively* and *efficiently* obtain code preferences and judgements is an important yet under-studied
+    topic!
+  why_used: Training and Benchmarking LLMs for Code Preference.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - astor
+    - black
+    - boto3
+    - datasets
+    - editdistance
+    - evalplus
+    - fire
+    - google-generativeai
+    - ipython
+    - openai
+    - pre-commit
+    - python-dotenv
+    - rich
+    - stop_sequencer
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codefavor/__init__.py,
+    codefavor/data/__init__.py, codefavor/data/commitpackft.py, codefavor/data/editpackft.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-code-preference/blob/main/README.md
+  path: README.md
+  blob_sha: c4216522101f1cc818d5276aae1a65876ede3a7d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b5128008b35d8a65a4b11e9155b8ce7cceb7c829
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 92069
+- type: Git tree
+  status: captured
+  sha: 8b62df8581253afd3da16feef9484b4e15a683e3
+  truncated: false
+- type: source_file
+  path: codefavor/__init__.py
+  blob_sha: 1e5de9b545cd67e8f0e3abe1e23d8251543cc34c
+  retrieved: true
+- type: source_file
+  path: codefavor/data/__init__.py
+  blob_sha: 74d99b49f4f63fd29d500e94e0a79aa5457be88f
+  retrieved: true
+- type: source_file
+  path: codefavor/data/commitpackft.py
+  blob_sha: f7a00583b407bbd6eba17554af7ac71eff49d183
+  retrieved: true
+- type: source_file
+  path: codefavor/data/editpackft.py
+  blob_sha: f5cfd0258bc7c1ea9ca616e6b407854e5468c3c0
+  retrieved: true

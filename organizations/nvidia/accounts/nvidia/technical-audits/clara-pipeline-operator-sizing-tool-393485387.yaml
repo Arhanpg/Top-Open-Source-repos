@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:38:09+00:00'
+evidence_fingerprint: 3b5145f7b6a91dbc3fb9be65b7de93e1aac649f9cc3617bd4b5fe4f713b7d228
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-pipeline-operator-sizing-tool
+  repository_id: 393485387
+  url: https://github.com/NVIDIA/clara-pipeline-operator-sizing-tool
+  description: CPOST is a CLI tool to assist with the proper sizing of Clara Deploy pipelines
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-23T01:27:34Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/clara-pipeline-operator-sizing-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91bd4ad67f35b825d012791d42dde9e19afa5b94
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/cli.py
+  - src/main.py
+  - src/__init__.py
+  - src/clarac_utils.py
+  repository_tree:
+    status: captured
+    sha: 3b02613b3648ff6aa4a0d2abd11fc32e69d59c96
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cpost is a tool that will help you run your pipeline locally and provides you with the CPU and memory
+    usage of each operators ran for the given input payload. Opeartors are ran one at a time and CPU and memory
+    usage are sampled. The CPU and memory usage metrics are provided in a .csv format which allows further data
+    analytics as needed.
+  why_used: CPOST is a CLI tool to assist with the proper sizing of Clara Deploy pipelines
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - psutil
+    - pytest
+    - requests
+    - tabulate
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cli.py, src/main.py,
+    src/__init__.py, src/clarac_utils.py'
+  setup_and_usage:
+  - 'Tool to measure resource usage of Clara Platform pipeline operators: Cpost is a tool that will help you run
+    your pipeline locally and provides you with the CPU and memory usage of each operators ran for the given input
+    payload. Opeartors are ran one at a time and CPU and memory usage are sampled. The CPU and memory usage metrics
+    are provided in a .csv format which allows further data analytics as needed.'
+  - 'Usage: The following is the help message of cpost:'
+  - 'Usage: usage: cpost [-h] [--metrics_dir METRICS_DIR] [--models_dir MODELS_DIR] [-v] [--force [{none,cont,stop}]]'
+  - 'Usage: Clara Pipeline Sizing Tool CLI'
+  - 'Usage: positional arguments:'
+  - 'Usage: pipeline definition file path'
+  - 'Usage: input payload directory'
+  - 'Usage: -h, --help show this help message and exit'
+  limitations:
+  - 'Tool to measure resource usage of Clara Platform pipeline operators: Cpost is a tool that will help you run
+    your pipeline locally and provides you with the CPU and memory usage of each operators ran for the given input
+    payload. Opeartors are ran one at a time and CPU and memory usage are sampled. The CPU and memory usage metrics
+    are provided in a .csv format which allows further data analytics as needed.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-pipeline-operator-sizing-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 91bd4ad67f35b825d012791d42dde9e19afa5b94
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 643b76a6cdbc248b52a05b6109518bb2cfd04e33
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 28c93ff656e3cd741368b8c4adb7da87cfd9c236
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 113523
+- type: Git tree
+  status: captured
+  sha: 3b02613b3648ff6aa4a0d2abd11fc32e69d59c96
+  truncated: false
+- type: source_file
+  path: src/cli.py
+  blob_sha: 7e9623821491f1ccd225ab38c0722f1e8fae88cb
+  retrieved: true
+- type: source_file
+  path: src/main.py
+  blob_sha: c637893f79f5861b2fdfc6c74c19019d67a3c0f8
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 12c66a9e4de17ae9b269f35c91a803fdc07bb84b
+  retrieved: true
+- type: source_file
+  path: src/clarac_utils.py
+  blob_sha: 1de8e884df39c05bb2d70cc3b3004a79a96fb32d
+  retrieved: true

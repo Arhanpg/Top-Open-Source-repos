@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:35:57+00:00'
+evidence_fingerprint: 14ed32ba87ea745a47743863d61490a6b23a16f76139eae296f196d06188494f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/spa-templates
+  repository_id: 360322631
+  url: https://github.com/dotnet/spa-templates
+  description: This repo contains the SPA project templates which are part of the ASP.NET Core 6 & 7.
+  default_branch: release/6.0
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-13T21:59:53Z'
+  stars: 99
+  readme_url: https://github.com/dotnet/spa-templates/blob/release/6.0/README.md
+  readme_path: README.md
+  readme_sha: 6e24dfa8df8018c77a0f3fdb5cb9483c746570cb
+  manifest_paths:
+  - src/content/Angular-CSharp/ClientApp/package.json
+  - src/content/React-CSharp/ClientApp/package.json
+  source_files_inspected:
+  - src/content/React-CSharp/ClientApp/src/App.js
+  - src/content/React-CSharp/ClientApp/src/index.js
+  - src/content/Angular-CSharp/ClientApp/aspnetcore-https.js
+  - src/content/Angular-CSharp/ClientApp/karma.conf.js
+  repository_tree:
+    status: captured
+    sha: 3e6d5ba24db2f2fa4a93b21068da1e0e48bc93d5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is home for the ASP.NET Core Single Page App (SPA) project templates for Angular and React
+    that ship as part of the .NET SDK, as well as a listing of community provided templates for using ASP.NET Core
+    with other frontend JavaScript frameworks.
+  why_used: This repo contains the SPA project templates which are part of the ASP.NET Core 6 & 7.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/content/React-CSharp/ClientApp/src/App.js,
+    src/content/React-CSharp/ClientApp/src/index.js, src/content/Angular-CSharp/ClientApp/aspnetcore-https.js, src/content/Angular-CSharp/ClientApp/karma.conf.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/spa-templates/blob/release/6.0/README.md
+  path: README.md
+  blob_sha: 6e24dfa8df8018c77a0f3fdb5cb9483c746570cb
+  retrieved: true
+- type: manifest
+  path: src/content/Angular-CSharp/ClientApp/package.json
+  blob_sha: f7d573a7e7237a1a1096b6f1137246a44127c0cc
+  retrieved: true
+- type: manifest
+  path: src/content/React-CSharp/ClientApp/package.json
+  blob_sha: 8ad4225d59617dfcadbd3d8f1db8b69669f372fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 136153
+    JavaScript: 47239
+    TypeScript: 39471
+    HTML: 11286
+    CSS: 978
+- type: Git tree
+  status: captured
+  sha: 3e6d5ba24db2f2fa4a93b21068da1e0e48bc93d5
+  truncated: false
+- type: source_file
+  path: src/content/React-CSharp/ClientApp/src/App.js
+  blob_sha: 4a772c4975c14ca798cae715349ef648dd050870
+  retrieved: true
+- type: source_file
+  path: src/content/React-CSharp/ClientApp/src/index.js
+  blob_sha: 05f470e4d7a11adcfd0cddec4d6c7f0dfd1bc9ae
+  retrieved: true
+- type: source_file
+  path: src/content/Angular-CSharp/ClientApp/aspnetcore-https.js
+  blob_sha: 2bde92869b22e12163a3c8dc45a7df2443133b41
+  retrieved: true
+- type: source_file
+  path: src/content/Angular-CSharp/ClientApp/karma.conf.js
+  blob_sha: 95d59d9caa3b3db6bfd9ade468c55e7d89c952a0
+  retrieved: true

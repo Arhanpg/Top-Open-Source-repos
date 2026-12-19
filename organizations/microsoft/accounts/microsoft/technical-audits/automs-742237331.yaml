@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:25:01+00:00'
+evidence_fingerprint: 29a6bb7fad1ef607447eba7d00e86c1616ebdef42bdaef56a53d5ea7f7249acb
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AutoMS
+  repository_id: 742237331
+  url: https://github.com/microsoft/AutoMS
+  description: Automated Optimization of mmWave Coverage using Low-cost Metasurfaces
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-21T01:41:34Z'
+  stars: 28
+  readme_url: https://github.com/microsoft/AutoMS/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c336737a0e0b8ee63b590d851e4d36f2cc482204
+  manifest_paths:
+  - CMakeLists.txt
+  - optix/SDK/CMakeLists.txt
+  - optix/SDK/support/CMakeLists.txt
+  - optix/SDK/sutil/CMakeLists.txt
+  - optix/SDK/lib/DemandLoading/CMakeLists.txt
+  - optix/SDK/support/imgui/CMakeLists.txt
+  source_files_inspected:
+  - optix/SDK/lib/DemandLoading/DemandLoaderImpl.cpp
+  - optix/SDK/lib/DemandLoading/DemandLoaderImpl.h
+  - optix/SDK/lib/DemandLoading/DeviceContextImpl.cpp
+  - optix/SDK/lib/DemandLoading/DeviceContextImpl.h
+  repository_tree:
+    status: captured
+    sha: 8b7a09f91cb5e2837cb87964b335c2bf1045f3cd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[UPDATE] We share the HFSS design file of our metasurface element design in hardware/mmwave_rings_open_souce.aedt
+    (HFSS version: 2022R2)'
+  why_used: Automated Optimization of mmWave Coverage using Low-cost Metasurfaces
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - CMake
+    - Python
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: optix/SDK/lib/DemandLoading/DemandLoaderImpl.cpp,
+    optix/SDK/lib/DemandLoading/DemandLoaderImpl.h, optix/SDK/lib/DemandLoading/DeviceContextImpl.cpp, optix/SDK/lib/DemandLoading/DeviceContextImpl.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AutoMS/blob/main/README.md
+  path: README.md
+  blob_sha: c336737a0e0b8ee63b590d851e4d36f2cc482204
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9cdb9077fe7a75874e1c8edacee8f01baae84e59
+  retrieved: true
+- type: manifest
+  path: optix/SDK/CMakeLists.txt
+  blob_sha: c433a9c1a59f17432bfab3c165972afb260e63a7
+  retrieved: true
+- type: manifest
+  path: optix/SDK/support/CMakeLists.txt
+  blob_sha: be039d98809145eef4ae04f261590b1f066dac5c
+  retrieved: true
+- type: manifest
+  path: optix/SDK/sutil/CMakeLists.txt
+  blob_sha: 896e70a77fff908e2197f8608b0b2433e6388159
+  retrieved: true
+- type: manifest
+  path: optix/SDK/lib/DemandLoading/CMakeLists.txt
+  blob_sha: f907ed71dd1974d413fffd5444710f6a62b33679
+  retrieved: true
+- type: manifest
+  path: optix/SDK/support/imgui/CMakeLists.txt
+  blob_sha: 46d8d07c09b4c3d18ca39d59578be659fb6352de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3665792
+    C: 1139852
+    CMake: 246713
+    Python: 52893
+    Cuda: 41027
+- type: Git tree
+  status: captured
+  sha: 8b7a09f91cb5e2837cb87964b335c2bf1045f3cd
+  truncated: false
+- type: source_file
+  path: optix/SDK/lib/DemandLoading/DemandLoaderImpl.cpp
+  blob_sha: e60a6ee88dc7a17b882d78b317f7c980b4f0e735
+  retrieved: true
+- type: source_file
+  path: optix/SDK/lib/DemandLoading/DemandLoaderImpl.h
+  blob_sha: 209908e8709c605c551be6e1a6553c81da7b4107
+  retrieved: true
+- type: source_file
+  path: optix/SDK/lib/DemandLoading/DeviceContextImpl.cpp
+  blob_sha: 285b83c9ab773015d0c9759413aba3fd80d0e008
+  retrieved: true
+- type: source_file
+  path: optix/SDK/lib/DemandLoading/DeviceContextImpl.h
+  blob_sha: 08aa157dfd26e4a0b5d8b9dfeb84bbf2c4b84570
+  retrieved: true

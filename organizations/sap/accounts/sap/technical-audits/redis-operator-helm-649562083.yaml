@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:38:16+00:00'
+evidence_fingerprint: d85856e09c917ace576d1c6dd7339705ce69e181e857392dab99d3e27109a4ec
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/redis-operator-helm
+  repository_id: 649562083
+  url: https://github.com/SAP/redis-operator-helm
+  description: Helm chart for https://github.com/sap/redis-operator
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T07:30:37Z'
+  stars: 5
+  readme_url: https://github.com/SAP/redis-operator-helm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 481543ef146234addf2411f47f140071e0baa485
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 35dd8080a2c8ff5499ff3a9bd00dbb4d1291995b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: Redis is a registered trademark of Redis Ltd. Any rights therein are reserved to Redis Ltd.
+    Any use by SAP is for referential purposes only and does not indicate any sponsorship, endorsement, or affiliation
+    between Redis Ltd. and SAP.'
+  why_used: Helm chart for https://github.com/sap/redis-operator
+  core_features: []
+  technology_stack:
+    languages:
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/redis-operator-helm/blob/main/README.md
+  path: README.md
+  blob_sha: 481543ef146234addf2411f47f140071e0baa485
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go Template: 1536
+- type: Git tree
+  status: captured
+  sha: 35dd8080a2c8ff5499ff3a9bd00dbb4d1291995b
+  truncated: false

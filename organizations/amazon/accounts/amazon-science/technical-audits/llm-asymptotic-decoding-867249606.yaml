@@ -1,0 +1,260 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:20:29+00:00'
+evidence_fingerprint: f05167a7e2b2af05ceaf706db3b58dc8d70264145c04cfedbf6a560a3decb2b4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-asymptotic-decoding
+  repository_id: 867249606
+  url: https://github.com/amazon-science/llm-asymptotic-decoding
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T18:27:41Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/llm-asymptotic-decoding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87fd57a3eedb6311dd297a2e29c18f03ac0f0f99
+  manifest_paths:
+  - AP_sampling/requirements.txt
+  - FactualityPrompt/Dockerfile
+  - REAL_sampling/requirements.txt
+  - FactualityPrompt/fever_athene/Dockerfile
+  - FactualityPrompt/fever_athene/requirements.txt
+  source_files_inspected:
+  - AP_sampling/src/collect_top_prob.py
+  - AP_sampling/src/data_utils.py
+  - AP_sampling/src/example_APD_REAL.py
+  - AP_sampling/src/factual_gen/gen_fp.py
+  repository_tree:
+    status: captured
+    sha: 5c38660cb5af13fa77b9365c68b40ff57701bc6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Assuming you have a series of LLMs with different sizes that are trained on the same data and you want
+    to increase the factuality and diversity of the text sampled from your largest LLM. Then, consider to use our
+    proposed REAL sampling and/or APD sampling. In FactualityPrompt, we show that APD + REAL sampling outperforms
+    13 state-of-the-art sampling methods. Our baselines include typical (Meister et al., 2022), eta (Hewitt et al.,
+    2022), EDT (Zhang et al., 2024), adaptive (Zhu et al., 2024), microstat (Basu et al., 2021), EAD w/o ELI (Arora
+    et al., 2023) factual (Lee et al., 2022) top-p (Holtzman et al., 2020), top-k (Fan et al., 2018), and temperature
+    sampling; contrastive search (Su and Collier, 2022) , contrastive decoding (CD) (Li et al., 2022), and DoLa
+    (Chuang et al., 2023). We show that APD + REAL sampling makes Pythia 6.9B simultaneously achieve the factuality
+    of greedy sampling '
+  why_used: 'Assuming you have a series of LLMs with different sizes that are trained on the same data and you want
+    to increase the factuality and diversity of the text sampled from your largest LLM. Then, consider to use our
+    proposed REAL sampling and/or APD sampling. In FactualityPrompt, we show that APD + REAL sampling outperforms
+    13 state-of-the-art sampling methods. Our baselines include typical (Meister et al., 2022), eta (Hewitt et al.,
+    2022), EDT (Zhang et al., 2024), adaptive (Zhu et al., 2024), microstat (Basu et al., 2021), EAD w/o ELI (Arora
+    et al., 2023) factual (Lee et al., 2022) top-p (Holtzman et al., 2020), top-k (Fan et al., 2018), and temperature
+    sampling; contrastive search (Su and Collier, 2022) , contrastive decoding (CD) (Li et al., 2022), and DoLa
+    (Chuang et al., 2023). We show that APD + REAL sampling makes Pythia 6.9B simultaneously achieve the factuality
+    of greedy sampling '
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Babel
+    - Cython
+    - Jinja2
+    - MarkupSafe
+    - Pillow
+    - PyYAML
+    - Pygments
+    - QtPy
+    - Send2Trash
+    - _libgcc_mutex
+    - _openmp_mutex
+    - absl-py
+    - accelerate
+    - aiohttp
+    - aiosignal
+    - allennlp
+    - antlr4-python3-runtime
+    - anyio
+    - argon2-cffi
+    - argon2-cffi-bindings
+    - arrow
+    - asttokens
+    - async-lru
+    - async-timeout
+    - attrs
+    - babel
+    - backcall
+    - beautifulsoup4
+    - bitarray
+    - bleach
+    - blis
+    - bs4
+    - bzip2
+    - ca-certificates
+    - catalogue
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - cmake
+    - colorama
+    - comm
+    - confection
+    - contourpy
+    - cycler
+    - cymem
+    - cysignals
+    - cython
+    - data
+    - datasets
+    - debugpy
+    - decorator
+    - deepspeed
+    - defusedxml
+    - dill
+    - distro
+    - docopt
+    - en-core-web-sm
+    - evaluate
+    - exceptiongroup
+    - executing
+    - fairseq
+    - faiss-cpu
+    - fastjsonschema
+    - fever-drqa
+    - fever-scorer
+    - filelock
+    - fonttools
+    - fqdn
+    - frozenlist
+    - fsspec
+    - funcsigs
+    - future
+    - gensim
+    - h11
+    - hjson
+    - httpcore
+    - httpx
+    - huggingface-hub
+    - hydra-core
+    - idna
+    - importlib-metadata
+    - importlib-resources
+    - ipykernel
+    - ipython
+    - ipywidgets
+    - isoduration
+    - jedi
+    - jinja2
+    - joblib
+    - json5
+    - jsonpointer
+    - jsonschema
+    - jsonschema-specifications
+    - jupyter
+    - jupyter-client
+    - jupyter-console
+    - jupyter-core
+    - jupyter-events
+    - jupyter-lsp
+    - jupyter-server
+    - jupyter-server-terminals
+    - jupyter_client
+    - jupyter_core
+    - jupyter_server
+    - jupyter_server_terminals
+    - jupyterlab
+    - jupyterlab-pygments
+    - jupyterlab-server
+    - jupyterlab-widgets
+    - jupyterlab_pygments
+    - jupyterlab_server
+    - kiwisolver
+    - langcodes
+    - latex
+    - ld_impl_linux-64
+    - libffi
+    - pyfasttext
+    - spacy
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AP_sampling/src/collect_top_prob.py,
+    AP_sampling/src/data_utils.py, AP_sampling/src/example_APD_REAL.py, AP_sampling/src/factual_gen/gen_fp.py'
+  setup_and_usage:
+  - 'Usage: To run our code, please follow the instructions in the README.md of each folder.'
+  - 'Usage: We first write the REAL sampling code in the REAL_sampling folder and revise the code for APD sampling
+    in the AP_sampling folder. As a result, AP_sampling also includes the inference code of REAL sampling. We also
+    slightly modify the code of FactualityPrompt (https://github.com/nayeon7lee/FactualityPrompt) to make it easier
+    to run.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-asymptotic-decoding/blob/main/README.md
+  path: README.md
+  blob_sha: 87fd57a3eedb6311dd297a2e29c18f03ac0f0f99
+  retrieved: true
+- type: manifest
+  path: AP_sampling/requirements.txt
+  blob_sha: 8ec496a0ddea369804612e96141c79600587d600
+  retrieved: true
+- type: manifest
+  path: FactualityPrompt/Dockerfile
+  blob_sha: 8132f45bc30e36e01e6bfa1467dc023bb1cfa9e3
+  retrieved: true
+- type: manifest
+  path: REAL_sampling/requirements.txt
+  blob_sha: b3540a934b12d844d4d5d3677ef9989a7724dfce
+  retrieved: true
+- type: manifest
+  path: FactualityPrompt/fever_athene/Dockerfile
+  blob_sha: cd9c213a0f29546f964da226c5133dec673acc04
+  retrieved: true
+- type: manifest
+  path: FactualityPrompt/fever_athene/requirements.txt
+  blob_sha: f0b0006884b7a27a56b6702efd27b5e4b136b4ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 7571039
+    Python: 1220852
+    Shell: 92593
+    Dockerfile: 3751
+    HTML: 827
+- type: Git tree
+  status: captured
+  sha: 5c38660cb5af13fa77b9365c68b40ff57701bc6c
+  truncated: false
+- type: source_file
+  path: AP_sampling/src/collect_top_prob.py
+  blob_sha: d0d58f593abe9ae2274a4d40c765968abc8434a8
+  retrieved: true
+- type: source_file
+  path: AP_sampling/src/data_utils.py
+  blob_sha: da0fa41aa9d2f46b01e70f50798d505b3a398bdd
+  retrieved: true
+- type: source_file
+  path: AP_sampling/src/example_APD_REAL.py
+  blob_sha: 0e0b9bfbe71ec6ad052736b623724d4937f264b3
+  retrieved: true
+- type: source_file
+  path: AP_sampling/src/factual_gen/gen_fp.py
+  blob_sha: 0eb3d840a9427aa23fb4558a876640382dacbee9
+  retrieved: true

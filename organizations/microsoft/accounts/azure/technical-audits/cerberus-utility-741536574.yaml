@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:34:01+00:00'
+evidence_fingerprint: e0ec4c47582f228f959e9ed22661992a5f7a578310ecb55f3c12995bde593411
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Cerberus-Utility
+  repository_id: 741536574
+  url: https://github.com/Azure/Cerberus-Utility
+  description: The Cerberus Utility is an implementation of the Cerberus protocol to communicate with devices that
+    implement it.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-13T04:12:44Z'
+  stars: 3
+  readme_url: https://github.com/Azure/Cerberus-Utility/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8896b6879b59c424f9ea38512aa91c86559f9b24
+  manifest_paths: []
+  source_files_inspected:
+  - aardvark_app/aardvark/aardvark.c
+  - aardvark_app/aardvark/aardvark.h
+  - aardvark_app/aardvark/aardvark_com.c
+  - aardvark_app/aardvark/aardvark_com.h
+  repository_tree:
+    status: captured
+    sha: b2cb19a61c43e5a2213fe2228fada5bcf64ce3d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Cerberus utility is designed to support communication with PA-RoT and AC-RoT Cerberus devices. Cerberus
+    utility CLI tools are supported on multiple platforms and an API is also available for tool development purposes.
+  why_used: The Cerberus Utility is an implementation of the Cerberus protocol to communicate with devices that
+    implement it.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aardvark_app/aardvark/aardvark.c,
+    aardvark_app/aardvark/aardvark.h, aardvark_app/aardvark/aardvark_com.c, aardvark_app/aardvark/aardvark_com.h'
+  setup_and_usage:
+  - 'Note on API Usage: A call to **cerberus_remote_device_connect** is required before making any other API calls
+    to send commands to the device.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Cerberus-Utility/blob/main/README.md
+  path: README.md
+  blob_sha: 8896b6879b59c424f9ea38512aa91c86559f9b24
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 769870
+    Makefile: 13550
+    Batchfile: 4791
+    Shell: 3601
+- type: Git tree
+  status: captured
+  sha: b2cb19a61c43e5a2213fe2228fada5bcf64ce3d6
+  truncated: false
+- type: source_file
+  path: aardvark_app/aardvark/aardvark.c
+  blob_sha: 67a62e35bd79f076ae9333d8b249a508d40ff118
+  retrieved: true
+- type: source_file
+  path: aardvark_app/aardvark/aardvark.h
+  blob_sha: ad64af42097654749e7ca05a640016035a7dec80
+  retrieved: true
+- type: source_file
+  path: aardvark_app/aardvark/aardvark_com.c
+  blob_sha: 6d728524736dfccad0ba1604edcf726be1fa5eeb
+  retrieved: true
+- type: source_file
+  path: aardvark_app/aardvark/aardvark_com.h
+  blob_sha: 8217745587136847442a9c7651569f529ad8dfd7
+  retrieved: true

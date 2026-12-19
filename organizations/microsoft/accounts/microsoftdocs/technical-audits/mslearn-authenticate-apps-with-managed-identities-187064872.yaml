@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:28:52+00:00'
+evidence_fingerprint: 9a1c58343b91042200ed8f33d3f3487a802c280d0cd3827c94c9cb0341afd85b
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-authenticate-apps-with-managed-identities
+  repository_id: 187064872
+  url: https://github.com/MicrosoftDocs/mslearn-authenticate-apps-with-managed-identities
+  description: Sample code for the "Authenticate apps to Azure services with service principals and managed identities
+    for Azure resources" Learn module
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T20:58:52Z'
+  stars: 3
+  readme_url: https://github.com/MicrosoftDocs/mslearn-authenticate-apps-with-managed-identities/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - identityapp/Program.cs
+  - secretapp/Program.cs
+  repository_tree:
+    status: captured
+    sha: a24496340b58b13beb3f43e2580a1d9e9b0fff63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for the "Authenticate apps to Azure services with service principals and managed identities
+    for Azure resources" Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: identityapp/Program.cs,
+    secretapp/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-authenticate-apps-with-managed-identities/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2832
+- type: Git tree
+  status: captured
+  sha: a24496340b58b13beb3f43e2580a1d9e9b0fff63
+  truncated: false
+- type: source_file
+  path: identityapp/Program.cs
+  blob_sha: 726d94ee721a469e01d5da009b9b5ee843c97a89
+  retrieved: true
+- type: source_file
+  path: secretapp/Program.cs
+  blob_sha: 7deebb37b3b262768e48bd9f6440afe22ef03d10
+  retrieved: true

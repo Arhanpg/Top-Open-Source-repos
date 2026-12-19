@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-19T19:08:54+00:00
+Updated: 2026-12-19T23:41:00+00:00
 
 ## Status counts
 
-- evidence_only: 270
+- evidence_only: 285
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -260,6 +260,21 @@ Updated: 2026-12-19T19:08:54+00:00
 | ci-for-data-in-bigquery-490781091 | evidence_only | [ci-for-data-in-bigquery-490781091.md](ci-for-data-in-bigquery-490781091.md) | [ci-for-data-in-bigquery-490781091.yaml](ci-for-data-in-bigquery-490781091.yaml) |
 | cicd-foundation-694226068 | evidence_only | [cicd-foundation-694226068.md](cicd-foundation-694226068.md) | [cicd-foundation-694226068.yaml](cicd-foundation-694226068.yaml) |
 | citrix-on-gcp-133066695 | evidence_only | [citrix-on-gcp-133066695.md](citrix-on-gcp-133066695.md) | [citrix-on-gcp-133066695.yaml](citrix-on-gcp-133066695.yaml) |
+| clearbox-975357707 | evidence_only | [clearbox-975357707.md](clearbox-975357707.md) | [clearbox-975357707.yaml](clearbox-975357707.yaml) |
+| click-to-deploy-128265535 | evidence_only | [click-to-deploy-128265535.md](click-to-deploy-128265535.md) | [click-to-deploy-128265535.yaml](click-to-deploy-128265535.yaml) |
+| click-to-deploy-solutions-579128710 | evidence_only | [click-to-deploy-solutions-579128710.md](click-to-deploy-solutions-579128710.md) | [click-to-deploy-solutions-579128710.yaml](click-to-deploy-solutions-579128710.yaml) |
+| clickhouse-in-gce-542347615 | evidence_only | [clickhouse-in-gce-542347615.md](clickhouse-in-gce-542347615.md) | [clickhouse-in-gce-542347615.yaml](clickhouse-in-gce-542347615.yaml) |
+| client-side-encryption-311421603 | evidence_only | [client-side-encryption-311421603.md](client-side-encryption-311421603.md) | [client-side-encryption-311421603.yaml](client-side-encryption-311421603.yaml) |
+| cloud-alerting-notification-forwarding-421538517 | evidence_only | [cloud-alerting-notification-forwarding-421538517.md](cloud-alerting-notification-forwarding-421538517.md) | [cloud-alerting-notification-forwarding-421538517.yaml](cloud-alerting-notification-forwarding-421538517.yaml) |
+| cloud-bigtable-ecosystem-918466274 | evidence_only | [cloud-bigtable-ecosystem-918466274.md](cloud-bigtable-ecosystem-918466274.md) | [cloud-bigtable-ecosystem-918466274.yaml](cloud-bigtable-ecosystem-918466274.yaml) |
+| cloud-bigtable-examples-27591666 | evidence_only | [cloud-bigtable-examples-27591666.md](cloud-bigtable-examples-27591666.md) | [cloud-bigtable-examples-27591666.yaml](cloud-bigtable-examples-27591666.yaml) |
+| cloud-build-local-94238734 | evidence_only | [cloud-build-local-94238734.md](cloud-build-local-94238734.md) | [cloud-build-local-94238734.yaml](cloud-build-local-94238734.yaml) |
+| cloud-build-notifiers-251435088 | evidence_only | [cloud-build-notifiers-251435088.md](cloud-build-notifiers-251435088.md) | [cloud-build-notifiers-251435088.yaml](cloud-build-notifiers-251435088.yaml) |
+| cloud-build-samples-344613567 | evidence_only | [cloud-build-samples-344613567.md](cloud-build-samples-344613567.md) | [cloud-build-samples-344613567.yaml](cloud-build-samples-344613567.yaml) |
+| cloud-build-software-delivery-545773776 | evidence_only | [cloud-build-software-delivery-545773776.md](cloud-build-software-delivery-545773776.md) | [cloud-build-software-delivery-545773776.yaml](cloud-build-software-delivery-545773776.yaml) |
+| cloud-builders-61651709 | evidence_only | [cloud-builders-61651709.md](cloud-builders-61651709.md) | [cloud-builders-61651709.yaml](cloud-builders-61651709.yaml) |
+| cloud-builders-community-108133503 | evidence_only | [cloud-builders-community-108133503.md](cloud-builders-community-108133503.md) | [cloud-builders-community-108133503.yaml](cloud-builders-community-108133503.yaml) |
+| cloud-code-custom-samples-example-335105594 | evidence_only | [cloud-code-custom-samples-example-335105594.md](cloud-code-custom-samples-example-335105594.md) | [cloud-code-custom-samples-example-335105594.yaml](cloud-code-custom-samples-example-335105594.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

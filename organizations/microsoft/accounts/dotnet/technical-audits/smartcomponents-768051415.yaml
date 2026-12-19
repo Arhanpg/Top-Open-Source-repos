@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:24:53+00:00'
+evidence_fingerprint: d587f94f964eeb3b7f4ab65ef6ff07ff546cfb0635b637106bbc02e6e992fdbc
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/smartcomponents
+  repository_id: 768051415
+  url: https://github.com/dotnet/smartcomponents
+  description: Sample intelligent app features provided as reusable .NET components
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-28T17:50:37Z'
+  stars: 509
+  readme_url: https://github.com/dotnet/smartcomponents/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac526f30d079bb29a9784e9a11c790d4de22f60e
+  manifest_paths:
+  - src/SmartComponents.StaticAssets/package.json
+  source_files_inspected:
+  - samples/ExampleMvcRazorPagesApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - samples/ExampleMvcRazorPagesApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - src/shared/RepoSharedConfigUtil.cs
+  - src/SmartComponents.AspNetCore.Components/ConditionalAntiforgery.cs
+  repository_tree:
+    status: captured
+    sha: 4b15b0d786ab2f9bb00a96c6e3df964fabaa6373
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET Smart Components shows you **how to add genuinely useful AI-powered features to your .NET apps quickly,
+    easily, and without risking wasted effort.**
+  why_used: Sample intelligent app features provided as reusable .NET components
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - HTML
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-terser'
+    - '@rollup/plugin-typescript'
+    - caret-pos
+    - rollup
+    - tslib
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/ExampleMvcRazorPagesApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    samples/ExampleMvcRazorPagesApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,
+    src/shared/RepoSharedConfigUtil.cs, src/SmartComponents.AspNetCore.Components/ConditionalAntiforgery.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/smartcomponents/blob/main/README.md
+  path: README.md
+  blob_sha: ac526f30d079bb29a9784e9a11c790d4de22f60e
+  retrieved: true
+- type: manifest
+  path: src/SmartComponents.StaticAssets/package.json
+  blob_sha: e10995a1e4316086f1b94c8e6a6c68f457d2f819
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 220878
+    TypeScript: 42203
+    HTML: 32865
+    CSS: 7223
+    JavaScript: 506
+- type: Git tree
+  status: captured
+  sha: 4b15b0d786ab2f9bb00a96c6e3df964fabaa6373
+  truncated: false
+- type: source_file
+  path: samples/ExampleMvcRazorPagesApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 009306070a81c2db13112c4e7d5e5daa01b46f61
+  retrieved: true
+- type: source_file
+  path: samples/ExampleMvcRazorPagesApp/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: d8d803c65e634d47d44b59d113b78f5bc12d29ff
+  retrieved: true
+- type: source_file
+  path: src/shared/RepoSharedConfigUtil.cs
+  blob_sha: faf882f5367a8f77032aa06248f5811b85c1ebcb
+  retrieved: true
+- type: source_file
+  path: src/SmartComponents.AspNetCore.Components/ConditionalAntiforgery.cs
+  blob_sha: 682fa7f5d1af94eb3aad826a6e1ef7b74d1009fa
+  retrieved: true

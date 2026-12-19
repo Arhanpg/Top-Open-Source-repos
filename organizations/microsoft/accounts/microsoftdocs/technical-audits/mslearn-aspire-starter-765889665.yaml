@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:21:25+00:00'
+evidence_fingerprint: 0e0e5f8ac05fe9b5f27c1ddde55d6785f6709d3a0f7a5ac3b1e995a3cef68a17
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-aspire-starter
+  repository_id: 765889665
+  url: https://github.com/MicrosoftDocs/mslearn-aspire-starter
+  description: Starter app for .NET Aspire training modules
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-17T20:40:44Z'
+  stars: 6
+  readme_url: https://github.com/MicrosoftDocs/mslearn-aspire-starter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths: []
+  source_files_inspected:
+  - end/Basket.API/Extensions/GrpcExtensions.cs
+  - end/Basket.API/Extensions/HostingExtensions.cs
+  - end/Basket.API/Grpc/BasketService.cs
+  - end/Basket.API/Models/BasketItem.cs
+  repository_tree:
+    status: captured
+    sha: 0582ddf3939ad241c7fb6127869da50ce2dcd97e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Starter app for .NET Aspire training modules
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: end/Basket.API/Extensions/GrpcExtensions.cs,
+    end/Basket.API/Extensions/HostingExtensions.cs, end/Basket.API/Grpc/BasketService.cs, end/Basket.API/Models/BasketItem.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-aspire-starter/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 87279
+    CSS: 31417
+    HTML: 27606
+- type: Git tree
+  status: captured
+  sha: 0582ddf3939ad241c7fb6127869da50ce2dcd97e
+  truncated: false
+- type: source_file
+  path: end/Basket.API/Extensions/GrpcExtensions.cs
+  blob_sha: 2c3607d9c9a5872e1d8641ee840c61c2b14812f9
+  retrieved: true
+- type: source_file
+  path: end/Basket.API/Extensions/HostingExtensions.cs
+  blob_sha: 308a09e4a39e6f8305d60086b4b89adf3e6893a2
+  retrieved: true
+- type: source_file
+  path: end/Basket.API/Grpc/BasketService.cs
+  blob_sha: be884b2562fc3d5f61023c1e423ac2df74cb997b
+  retrieved: true
+- type: source_file
+  path: end/Basket.API/Models/BasketItem.cs
+  blob_sha: 76974029433441be379151191063ca1dc62849d4
+  retrieved: true

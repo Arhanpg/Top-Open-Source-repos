@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-19T19:08:50+00:00
+Updated: 2026-12-19T23:41:09+00:00
 
 ## Status counts
 
-- evidence_only: 284
+- evidence_only: 298
 - insufficient_evidence: 10
 
 ## Repository dossiers
@@ -214,6 +214,20 @@ Updated: 2026-12-19T19:08:50+00:00
 | mslearn-aks-workshop-ratings-api-230515378 | evidence_only | [mslearn-aks-workshop-ratings-api-230515378.md](mslearn-aks-workshop-ratings-api-230515378.md) | [mslearn-aks-workshop-ratings-api-230515378.yaml](mslearn-aks-workshop-ratings-api-230515378.yaml) |
 | mslearn-aks-workshop-ratings-web-230515586 | evidence_only | [mslearn-aks-workshop-ratings-web-230515586.md](mslearn-aks-workshop-ratings-web-230515586.md) | [mslearn-aks-workshop-ratings-web-230515586.yaml](mslearn-aks-workshop-ratings-web-230515586.yaml) |
 | mslearn-aml-labs-232398047 | evidence_only | [mslearn-aml-labs-232398047.md](mslearn-aml-labs-232398047.md) | [mslearn-aml-labs-232398047.yaml](mslearn-aml-labs-232398047.yaml) |
+| mslearn-ansible-control-machine-276293886 | evidence_only | [mslearn-ansible-control-machine-276293886.md](mslearn-ansible-control-machine-276293886.md) | [mslearn-ansible-control-machine-276293886.yaml](mslearn-ansible-control-machine-276293886.yaml) |
+| mslearn-app-service-migration-assistant-268378625 | evidence_only | [mslearn-app-service-migration-assistant-268378625.md](mslearn-app-service-migration-assistant-268378625.md) | [mslearn-app-service-migration-assistant-268378625.yaml](mslearn-app-service-migration-assistant-268378625.yaml) |
+| mslearn-apps-and-batch-181825073 | evidence_only | [mslearn-apps-and-batch-181825073.md](mslearn-apps-and-batch-181825073.md) | [mslearn-apps-and-batch-181825073.yaml](mslearn-apps-and-batch-181825073.yaml) |
+| mslearn-aspire-starter-765889665 | evidence_only | [mslearn-aspire-starter-765889665.md](mslearn-aspire-starter-765889665.md) | [mslearn-aspire-starter-765889665.yaml](mslearn-aspire-starter-765889665.yaml) |
+| mslearn-aspnet-core-174186721 | evidence_only | [mslearn-aspnet-core-174186721.md](mslearn-aspnet-core-174186721.md) | [mslearn-aspnet-core-174186721.yaml](mslearn-aspnet-core-174186721.yaml) |
+| mslearn-assess-convert-sql-server-databases-using-dma-275832253 | evidence_only | [mslearn-assess-convert-sql-server-databases-using-dma-275832253.md](mslearn-assess-convert-sql-server-databases-using-dma-275832253.md) | [mslearn-assess-convert-sql-server-databases-using-dma-275832253.yaml](mslearn-assess-convert-sql-server-databases-using-dma-275832253.yaml) |
+| mslearn-assess-convert-sql-server-databases-using-dma-samples-302579565 | evidence_only | [mslearn-assess-convert-sql-server-databases-using-dma-samples-302579565.md](mslearn-assess-convert-sql-server-databases-using-dma-samples-302579565.md) | [mslearn-assess-convert-sql-server-databases-using-dma-samples-302579565.yaml](mslearn-assess-convert-sql-server-databases-using-dma-samples-302579565.yaml) |
+| mslearn-authenticate-apps-with-managed-identities-187064872 | evidence_only | [mslearn-authenticate-apps-with-managed-identities-187064872.md](mslearn-authenticate-apps-with-managed-identities-187064872.md) | [mslearn-authenticate-apps-with-managed-identities-187064872.yaml](mslearn-authenticate-apps-with-managed-identities-187064872.yaml) |
+| mslearn-automate-azure-infrastructure-change-reviews-using-bicep-github-470370398 | evidence_only | [mslearn-automate-azure-infrastructure-change-reviews-using-bicep-github-470370398.md](mslearn-automate-azure-infrastructure-change-reviews-using-bicep-github-470370398.md) | [mslearn-automate-azure-infrastructure-change-reviews-using-bicep-github-470370398.yaml](mslearn-automate-azure-infrastructure-change-reviews-using-bicep-github-470370398.yaml) |
+| mslearn-automatically-tune-sql-server-linux-246538145 | evidence_only | [mslearn-automatically-tune-sql-server-linux-246538145.md](mslearn-automatically-tune-sql-server-linux-246538145.md) | [mslearn-automatically-tune-sql-server-linux-246538145.yaml](mslearn-automatically-tune-sql-server-linux-246538145.yaml) |
+| mslearn-autoscale-java-424720928 | evidence_only | [mslearn-autoscale-java-424720928.md](mslearn-autoscale-java-424720928.md) | [mslearn-autoscale-java-424720928.yaml](mslearn-autoscale-java-424720928.yaml) |
+| mslearn-azure-databricks-notebooks-fundamentals-165750690 | evidence_only | [mslearn-azure-databricks-notebooks-fundamentals-165750690.md](mslearn-azure-databricks-notebooks-fundamentals-165750690.md) | [mslearn-azure-databricks-notebooks-fundamentals-165750690.yaml](mslearn-azure-databricks-notebooks-fundamentals-165750690.yaml) |
+| mslearn-azure-pipelines-build-agent-186953532 | evidence_only | [mslearn-azure-pipelines-build-agent-186953532.md](mslearn-azure-pipelines-build-agent-186953532.md) | [mslearn-azure-pipelines-build-agent-186953532.yaml](mslearn-azure-pipelines-build-agent-186953532.yaml) |
+| mslearn-azure-sql-fundamentals-263088688 | evidence_only | [mslearn-azure-sql-fundamentals-263088688.md](mslearn-azure-sql-fundamentals-263088688.md) | [mslearn-azure-sql-fundamentals-263088688.yaml](mslearn-azure-sql-fundamentals-263088688.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |

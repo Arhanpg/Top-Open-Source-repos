@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:30:28+00:00'
+evidence_fingerprint: b7e648e532e9dec49dbfd9a089813335c8085406155a35a78af81b6223f336ae
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/source-build-externals
+  repository_id: 455745498
+  url: https://github.com/dotnet/source-build-externals
+  description: This repo contains the source that resides outside of the dotnet organization required to build .NET
+    from source.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T05:02:17Z'
+  stars: 18
+  readme_url: https://github.com/dotnet/source-build-externals/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a59ed1c17e9804b495d8a853d2e759485b6f0178
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 15cac85e86fa7c8b9bd7679877b4d12a3bde9ff3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Going forward, the .NET team is using dotnet/source-build-reference-packages to develop the code that
+    was previously maintained in this repository. Pre-10.0 versions remain available in their respective release
+    branches.
+  why_used: This repo contains the source that resides outside of the dotnet organization required to build .NET
+    from source.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/source-build-externals/blob/main/README.md
+  path: README.md
+  blob_sha: a59ed1c17e9804b495d8a853d2e759485b6f0178
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 15cac85e86fa7c8b9bd7679877b4d12a3bde9ff3
+  truncated: false

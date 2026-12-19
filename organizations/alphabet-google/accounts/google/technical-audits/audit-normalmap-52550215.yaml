@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:20:13+00:00'
+evidence_fingerprint: c5b979864c3cbadb8d38cb81901ab56a47cc32d1963998cfc34a4063e27b6a1f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/audit-normalmap
+  repository_id: 52550215
+  url: https://github.com/google/audit-normalmap
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-03-20T12:52:53Z'
+  stars: 15
+  readme_url: https://github.com/google/audit-normalmap/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1feb57d6ae25934f85428a03b4900d975089f77d
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - audit-many/index.js
+  - audit-many/audit-many.sh
+  - audit-normalmap.c
+  repository_tree:
+    status: captured
+    sha: 1ff440ea7f46e7ba38ac279a3ff273544e2bd73a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: audit-normalmap is a tool to check internal consistency of normal map image files.
+  why_used: audit-normalmap is a tool to check internal consistency of normal map image files.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - JavaScript
+    - Shell
+    - HTML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: audit-many/index.js,
+    audit-many/audit-many.sh, audit-normalmap.c'
+  setup_and_usage:
+  - 'Usage: git submodule update --remote'
+  - 'Usage: ./audit-normalmap infile.tga'
+  - 'Usage: * -o output.hdr: additional to a text report, output an image file'
+  - 'Usage: highlighting the regions of the image that contain inconsistent normals.'
+  - 'Usage: * Red channel: inconsistencies with heightmap (if present).'
+  - 'Usage: * Green channel: denormal vectors.'
+  - 'Usage: * Blue channel: internal inconsistencies (M.C.Escher).'
+  - 'Usage: * -c: do not show global inconsistencies that can be fixed by scaling the'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/audit-normalmap/blob/master/README.md
+  path: README.md
+  blob_sha: 1feb57d6ae25934f85428a03b4900d975089f77d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 007642e7efd404675a4adb99eea4115046d15134
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 15110
+    JavaScript: 4478
+    Shell: 2032
+    HTML: 1140
+    Makefile: 260
+- type: Git tree
+  status: captured
+  sha: 1ff440ea7f46e7ba38ac279a3ff273544e2bd73a
+  truncated: false
+- type: source_file
+  path: audit-many/index.js
+  blob_sha: 16638732ed963b0d9be02c4892e42bb682170e52
+  retrieved: true
+- type: source_file
+  path: audit-many/audit-many.sh
+  blob_sha: ceb0e8027812f276b0025000ec6c12c15ff9130c
+  retrieved: true
+- type: source_file
+  path: audit-normalmap.c
+  blob_sha: a2ce1f0f1bdce9e62d3dc289d047a233deb14b00
+  retrieved: true

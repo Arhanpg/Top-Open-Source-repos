@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-19T19:08:44+00:00
+Updated: 2026-12-19T23:41:14+00:00
 
 ## Status counts
 
-- evidence_only: 262
+- evidence_only: 276
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -271,6 +271,20 @@ Updated: 2026-12-19T19:08:44+00:00
 | auto-formula-786668317 | evidence_only | [auto-formula-786668317.md](auto-formula-786668317.md) | [auto-formula-786668317.yaml](auto-formula-786668317.yaml) |
 | auto-retinoscopy-520831519 | evidence_only | [auto-retinoscopy-520831519.md](auto-retinoscopy-520831519.md) | [auto-retinoscopy-520831519.yaml](auto-retinoscopy-520831519.yaml) |
 | auto-validate-by-history-753256390 | evidence_only | [auto-validate-by-history-753256390.md](auto-validate-by-history-753256390.md) | [auto-validate-by-history-753256390.yaml](auto-validate-by-history-753256390.yaml) |
+| autoadapt-1159064274 | evidence_only | [autoadapt-1159064274.md](autoadapt-1159064274.md) | [autoadapt-1159064274.yaml](autoadapt-1159064274.yaml) |
+| autobaselininginttestgithub-901018784 | evidence_only | [autobaselininginttestgithub-901018784.md](autobaselininginttestgithub-901018784.md) | [autobaselininginttestgithub-901018784.yaml](autobaselininginttestgithub-901018784.yaml) |
+| autobrewml-387382578 | evidence_only | [autobrewml-387382578.md](autobrewml-387382578.md) | [autobrewml-387382578.yaml](autobrewml-387382578.yaml) |
+| autocrane-306161597 | evidence_only | [autocrane-306161597.md](autocrane-306161597.md) | [autocrane-306161597.yaml](autocrane-306161597.yaml) |
+| autogenesis-1172208685 | evidence_only | [autogenesis-1172208685.md](autogenesis-1172208685.md) | [autogenesis-1172208685.yaml](autogenesis-1172208685.yaml) |
+| automate-your-enterprise-workflows-with-mcp-tools-1235609581 | evidence_only | [automate-your-enterprise-workflows-with-mcp-tools-1235609581.md](automate-your-enterprise-workflows-with-mcp-tools-1235609581.md) | [automate-your-enterprise-workflows-with-mcp-tools-1235609581.yaml](automate-your-enterprise-workflows-with-mcp-tools-1235609581.yaml) |
+| automation-catalog-for-power-platform-920541718 | evidence_only | [automation-catalog-for-power-platform-920541718.md](automation-catalog-for-power-platform-920541718.md) | [automation-catalog-for-power-platform-920541718.yaml](automation-catalog-for-power-platform-920541718.yaml) |
+| automoe-550665545 | evidence_only | [automoe-550665545.md](automoe-550665545.md) | [automoe-550665545.yaml](automoe-550665545.yaml) |
+| automs-742237331 | evidence_only | [automs-742237331.md](automs-742237331.md) | [automs-742237331.yaml](automs-742237331.yaml) |
+| autonomous-identity-hardening-with-microsoft-entra-security-agents-1235609636 | evidence_only | [autonomous-identity-hardening-with-microsoft-entra-security-agents-1235609636.md](autonomous-identity-hardening-with-microsoft-entra-security-agents-1235609636.md) | [autonomous-identity-hardening-with-microsoft-entra-security-agents-1235609636.yaml](autonomous-identity-hardening-with-microsoft-entra-security-agents-1235609636.yaml) |
+| autonomousdrivingcookbook-112659144 | evidence_only | [autonomousdrivingcookbook-112659144.md](autonomousdrivingcookbook-112659144.md) | [autonomousdrivingcookbook-112659144.yaml](autonomousdrivingcookbook-112659144.yaml) |
+| autopodcaster-899614894 | evidence_only | [autopodcaster-899614894.md](autopodcaster-899614894.md) | [autopodcaster-899614894.yaml](autopodcaster-899614894.yaml) |
+| autorf-1188431127 | evidence_only | [autorf-1188431127.md](autorf-1188431127.md) | [autorf-1188431127.yaml](autorf-1188431127.yaml) |
+| autosaddler-1235183972 | evidence_only | [autosaddler-1235183972.md](autosaddler-1235183972.md) | [autosaddler-1235183972.yaml](autosaddler-1235183972.yaml) |
 | avgen-bench-1182515666 | evidence_only | [avgen-bench-1182515666.md](avgen-bench-1182515666.md) | [avgen-bench-1182515666.yaml](avgen-bench-1182515666.yaml) |
 | ax2012armtemplates-129165785 | evidence_only | [ax2012armtemplates-129165785.md](ax2012armtemplates-129165785.md) | [ax2012armtemplates-129165785.yaml](ax2012armtemplates-129165785.yaml) |
 | az302-eisenzimmer-2-14-smcsts-755233501 | evidence_only | [az302-eisenzimmer-2-14-smcsts-755233501.md](az302-eisenzimmer-2-14-smcsts-755233501.md) | [az302-eisenzimmer-2-14-smcsts-755233501.yaml](az302-eisenzimmer-2-14-smcsts-755233501.yaml) |

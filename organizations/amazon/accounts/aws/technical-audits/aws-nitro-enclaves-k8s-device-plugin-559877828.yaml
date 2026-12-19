@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:37:13+00:00'
+evidence_fingerprint: a401e0fe0803bfe6030b58ec9853da8a5cb95992917c75f25b755a1dd9b27b9e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-nitro-enclaves-k8s-device-plugin
+  repository_id: 559877828
+  url: https://github.com/aws/aws-nitro-enclaves-k8s-device-plugin
+  description: Nitro Enclaves Kubernetes Device Plugin
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T15:20:01Z'
+  stars: 31
+  readme_url: https://github.com/aws/aws-nitro-enclaves-k8s-device-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4b7976305205be0675c6da2ec404666b4916274f
+  manifest_paths:
+  - go.mod
+  - container/Dockerfile
+  source_files_inspected:
+  - cmd/k8s-device-plugin/k8s-device-plugin.go
+  - cmd/k8s-device-plugin/k8s-device-plugin_test.go
+  - pkg/config/config.go
+  - pkg/config/config_test.go
+  repository_tree:
+    status: captured
+    sha: edfb07290f2195f07012cfbba5a73aae26b78d12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Nitro Enclaves Device Plugin gives your pods and containers the ability to access the Nitro Enclaves
+    device driver.\ The device plugin works with both Amazon EKS and self-managed Kubernetes nodes.\ AWS Nitro Enclaves
+    is an Amazon EC2 capability that enables customers to create isolated compute environments to further protect
+    and securely process highly sensitive data within their EC2 instances.
+  why_used: Nitro Enclaves Kubernetes Device Plugin
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/fsnotify/fsnotify
+    - github.com/golang/glog
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - k8s.io/kubelet
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/k8s-device-plugin/k8s-device-plugin.go,
+    cmd/k8s-device-plugin/k8s-device-plugin_test.go, pkg/config/config.go, pkg/config/config_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-nitro-enclaves-k8s-device-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 4b7976305205be0675c6da2ec404666b4916274f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8943b92a1d815701428ec679e1d3dde28b8a5afa
+  retrieved: true
+- type: manifest
+  path: container/Dockerfile
+  blob_sha: 19c75981ce15d2aabef621a8ec2052df5895779d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 36747
+    Shell: 12122
+    Go Template: 2072
+    Dockerfile: 942
+- type: Git tree
+  status: captured
+  sha: edfb07290f2195f07012cfbba5a73aae26b78d12
+  truncated: false
+- type: source_file
+  path: cmd/k8s-device-plugin/k8s-device-plugin.go
+  blob_sha: 36b3b6ec265189ba4b22d451dc950c1382ba9c6f
+  retrieved: true
+- type: source_file
+  path: cmd/k8s-device-plugin/k8s-device-plugin_test.go
+  blob_sha: f6182ceeb7682ebd3822de0946582461eaaeb94a
+  retrieved: true
+- type: source_file
+  path: pkg/config/config.go
+  blob_sha: ef3a4fdc80c88836e7921199fac2eb3ac5168872
+  retrieved: true
+- type: source_file
+  path: pkg/config/config_test.go
+  blob_sha: ad6910e8a8b1608c95ac59e91b14d3d6b4324823
+  retrieved: true

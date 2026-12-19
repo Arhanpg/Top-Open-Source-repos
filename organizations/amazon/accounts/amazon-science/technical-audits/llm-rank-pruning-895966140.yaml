@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:33:29+00:00'
+evidence_fingerprint: d990ce936c520970c14d3d57d304f75c8384b5c29f5f910d9df63acbc3b0736f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-rank-pruning
+  repository_id: 895966140
+  url: https://github.com/amazon-science/llm-rank-pruning
+  description: 'LLM-Rank: A graph theoretical approach to structured pruning of large language models based on weighted
+    Page Rank centrality as introduced by the related paper.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-29T17:28:18Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/llm-rank-pruning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2148d5360f0907cf13bd4263c7f8f47a9e691971
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - experiments/__init__.py
+  - experiments/config.py
+  - experiments/evaluation.py
+  - experiments/experiments.py
+  repository_tree:
+    status: captured
+    sha: c8a155842ce47d8b0f44671d463be553aa9c0dbb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official PyTorch implementation for pruning Large Language models using the LLM-Rank pruning
+    method. It is based on the weighted PageRank centrality measure as introduced in our paper:'
+  why_used: 'LLM-Rank: A graph theoretical approach to structured pruning of large language models based on weighted
+    Page Rank centrality as introduced by the related paper.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experiments/__init__.py,
+    experiments/config.py, experiments/evaluation.py, experiments/experiments.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-rank-pruning/blob/main/README.md
+  path: README.md
+  blob_sha: 2148d5360f0907cf13bd4263c7f8f47a9e691971
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4efe96bf10d1ea452a0620260e07f1eae65d77ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 29891
+- type: Git tree
+  status: captured
+  sha: c8a155842ce47d8b0f44671d463be553aa9c0dbb
+  truncated: false
+- type: source_file
+  path: experiments/__init__.py
+  blob_sha: f735b3b56267accba5c85cf5e9198fc5e29efc36
+  retrieved: true
+- type: source_file
+  path: experiments/config.py
+  blob_sha: 55b0ee8a0fea81a2019530aba60fc68a3d43eaba
+  retrieved: true
+- type: source_file
+  path: experiments/evaluation.py
+  blob_sha: 4305f0cba249486642181c5c9b57ccb65e7cd393
+  retrieved: true
+- type: source_file
+  path: experiments/experiments.py
+  blob_sha: c9dda3f68f8826e38aa96ded6268d2fb6e2de7a9
+  retrieved: true

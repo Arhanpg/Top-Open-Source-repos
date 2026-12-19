@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:29:57+00:00'
+evidence_fingerprint: 9244ce45790078c0ccf3e7d077abb8847d1db9394bb00db3ef8f37e84adbc3f5
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-networking-best-practices
+  repository_id: 836934397
+  url: https://github.com/aws/aws-networking-best-practices
+  description: AWS Networking Best Practices Guide
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T08:31:44Z'
+  stars: 48
+  readme_url: https://github.com/aws/aws-networking-best-practices/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eaaeab9cb50067d0349289f7485c3caab54abd18
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - scripts/generate-changelog.sh
+  - scripts/setup.sh
+  - scripts/update_cspell_dictionary.py
+  - scripts/validate-pr.sh
+  repository_tree:
+    status: captured
+    sha: 2b3dfbbbfb8ba721e4910410e3c7771207ccab81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A best practices guide for AWS Networking, including operational excellence, security, reliability, performance
+    efficiency, and cost optimization.
+  why_used: AWS Networking Best Practices Guide
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - CSS
+    - Mermaid
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - mdx-spanner
+    - mkdocs-git-committers-plugin-2
+    - mkdocs-git-revision-date-localized-plugin
+    - mkdocs-material
+    - pymdown-extensions
+    - yamllint
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/generate-changelog.sh,
+    scripts/setup.sh, scripts/update_cspell_dictionary.py, scripts/validate-pr.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-networking-best-practices/blob/main/README.md
+  path: README.md
+  blob_sha: eaaeab9cb50067d0349289f7485c3caab54abd18
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 53099fa7cde9abc8b4007bd0ce4ecf7009ec1372
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 21197
+    Python: 6052
+    CSS: 2546
+    Mermaid: 1650
+    HTML: 53
+- type: Git tree
+  status: captured
+  sha: 2b3dfbbbfb8ba721e4910410e3c7771207ccab81
+  truncated: false
+- type: source_file
+  path: scripts/generate-changelog.sh
+  blob_sha: 348dfa383b93b56577e321da4ed1f87f9a02b35a
+  retrieved: true
+- type: source_file
+  path: scripts/setup.sh
+  blob_sha: 9b8b36e10cedeb346a498a510188b491d27d12e5
+  retrieved: true
+- type: source_file
+  path: scripts/update_cspell_dictionary.py
+  blob_sha: 4a5a7a63be0a3eb194cd4f9cc95872995daf6158
+  retrieved: true
+- type: source_file
+  path: scripts/validate-pr.sh
+  blob_sha: 754d4178c6b40e18cd09da1eeafa8fc01c00cde0
+  retrieved: true

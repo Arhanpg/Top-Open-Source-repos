@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:37:45+00:00'
+evidence_fingerprint: 98de62732764547804b78a1704d0523a4515ed950a8ff37c33d5cc820fd66e8f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/spark
+  repository_id: 182849051
+  url: https://github.com/dotnet/spark
+  description: .NET for Apache® Spark™ makes Apache Spark™ easily accessible to .NET developers.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-05T05:02:59Z'
+  stars: 2094
+  readme_url: https://github.com/dotnet/spark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abf17cc39963100acf9c0d89c3f0c6988c14f71d
+  manifest_paths:
+  - benchmark/scala/pom.xml
+  - src/scala/pom.xml
+  - src/scala/microsoft-spark-3-0/pom.xml
+  - src/scala/microsoft-spark-3-1/pom.xml
+  - src/scala/microsoft-spark-3-2/pom.xml
+  - src/scala/microsoft-spark-3-3/pom.xml
+  source_files_inspected:
+  - benchmark/scala/src/main/scala/com/microsoft/tpch/App.scala
+  - benchmark/scala/src/main/scala/com/microsoft/tpch/ConvertTpchCsvToParquetApp.scala
+  - benchmark/scala/src/main/scala/com/microsoft/tpch/TpchBase.scala
+  - benchmark/scala/src/main/scala/com/microsoft/tpch/TpchFunctionalQueries.scala
+  repository_tree:
+    status: captured
+    sha: bfa0f551c537c73b8a9cd00f2477c8c106322cc8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET for Apache Spark provides high-performance APIs for using Apache Spark from C# and F#. Use DataFrames
+    and Spark SQL to work with structured data, and Structured Streaming to process streaming data.
+  why_used: .NET for Apache® Spark™ makes Apache Spark™ easily accessible to .NET developers.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Scala
+    - PowerShell
+    - Shell
+    - Python
+    - JavaScript
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - junit
+    - maven-scala-plugin
+    - microsoft-spark
+    - microsoft-spark-3-0_2.12
+    - microsoft-spark-3-1_2.12
+    - microsoft-spark-3-2_2.12
+    - microsoft-spark-3-3_2.12
+    - microsoft-spark-benchmark
+    - scala-library
+    - spark-core_${scala.binary.version}
+    - spark-mllib_${scala.binary.version}
+    - spark-sql_${scala.binary.version}
+    - specs
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/scala/src/main/scala/com/microsoft/tpch/App.scala,
+    benchmark/scala/src/main/scala/com/microsoft/tpch/ConvertTpchCsvToParquetApp.scala, benchmark/scala/src/main/scala/com/microsoft/tpch/TpchBase.scala,
+    benchmark/scala/src/main/scala/com/microsoft/tpch/TpchFunctionalQueries.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/spark/blob/main/README.md
+  path: README.md
+  blob_sha: abf17cc39963100acf9c0d89c3f0c6988c14f71d
+  retrieved: true
+- type: manifest
+  path: benchmark/scala/pom.xml
+  blob_sha: f4613da403aa2e2fc4dbe37b45e038d684a4f7bb
+  retrieved: true
+- type: manifest
+  path: src/scala/pom.xml
+  blob_sha: 573762d342682a542af985190af01d634191211b
+  retrieved: true
+- type: manifest
+  path: src/scala/microsoft-spark-3-0/pom.xml
+  blob_sha: 5028764a01599e9b2390aa18681c3361dc2599a9
+  retrieved: true
+- type: manifest
+  path: src/scala/microsoft-spark-3-1/pom.xml
+  blob_sha: 23be8a150246cbf60dc2121f1d6c56d95afee500
+  retrieved: true
+- type: manifest
+  path: src/scala/microsoft-spark-3-2/pom.xml
+  blob_sha: d3dd318f4675888d35cec2c19fea8c9eb8b96ee5
+  retrieved: true
+- type: manifest
+  path: src/scala/microsoft-spark-3-3/pom.xml
+  blob_sha: ddfbab676bcc726898acbb971bc3c328e54bb16d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2296483
+    Scala: 643043
+    PowerShell: 242736
+    Shell: 127927
+    Python: 41625
+    JavaScript: 31546
+    CMake: 13870
+    Batchfile: 514
+- type: Git tree
+  status: captured
+  sha: bfa0f551c537c73b8a9cd00f2477c8c106322cc8
+  truncated: false
+- type: source_file
+  path: benchmark/scala/src/main/scala/com/microsoft/tpch/App.scala
+  blob_sha: 5e02b147b76d29c71109fc34cb368741df48a259
+  retrieved: true
+- type: source_file
+  path: benchmark/scala/src/main/scala/com/microsoft/tpch/ConvertTpchCsvToParquetApp.scala
+  blob_sha: ba3cfeddc1c691bc63d7717c60b1cea5bc1b3519
+  retrieved: true
+- type: source_file
+  path: benchmark/scala/src/main/scala/com/microsoft/tpch/TpchBase.scala
+  blob_sha: aa6a0bac6c8490882cf09a42c55f72b83302d976
+  retrieved: true
+- type: source_file
+  path: benchmark/scala/src/main/scala/com/microsoft/tpch/TpchFunctionalQueries.scala
+  blob_sha: c0ecab1791c7978e6af83054f208796696dcc3e4
+  retrieved: true

@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:35:33+00:00'
+evidence_fingerprint: 83811baac46611586fb999b85339c315d04bf55832f7719dc11138e4dbf4dbcb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-rag
+  repository_id: 760079230
+  url: https://github.com/aws-samples/amazon-bedrock-rag
+  description: Fully managed RAG solution implemented using Knowledge Bases for Amazon Bedrock
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-27T12:35:01Z'
+  stars: 213
+  readme_url: https://github.com/aws-samples/amazon-bedrock-rag/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a11a218c8af21b47abb6541abb8cf6916553d41
+  manifest_paths:
+  - backend/package.json
+  - frontend/package.json
+  - backend/lambda/dataSource/package.json
+  source_files_inspected:
+  - frontend/src/App.js
+  - frontend/src/index.js
+  - backend/lambda/crawl/index.js
+  - backend/lambda/dataSource/index.js
+  repository_tree:
+    status: captured
+    sha: 54ec93256612ddfcd3baf688c83fc7fdb5c6c66e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model,
+    so it references an authoritative knowledge base outside of its training data sources before generating a response.
+    Large Language Models (LLMs) are trained on vast volumes of data and use billions of parameters to generate
+    original output for tasks like answering questions, translating languages, and completing sentences. RAG extends
+    the already powerful capabilities of LLMs to specific domains or an organization's internal knowledge base,
+    all without the need to retrain the model. It is a cost-effective approach to improving LLM output so it remains
+    relevant, accurate, and useful in various contexts. Learn more about RAG here.
+  why_used: Fully managed RAG solution implemented using Knowledge Bases for Amazon Bedrock
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-bedrock-agent'
+    - '@babel/plugin-proposal-private-property-in-object'
+    - '@cdklabs/generative-ai-cdk-constructs'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@middy/core'
+    - '@middy/http-header-normalizer'
+    - '@middy/http-json-body-parser'
+    - '@middy/util'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/uuid'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk
+    - constructs
+    - jest
+    - react
+    - react-dom
+    - react-scripts
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/src/App.js,
+    frontend/src/index.js, backend/lambda/crawl/index.js, backend/lambda/dataSource/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security checks: - npm audit is used to confirm there are no vulnerabilities.'
+  - 'Security checks: - SonarQube is used in VS Code to confirm there are no problems detected in the codebase.'
+  - 'Security checks: - Amazon Q Developer project scan is run to confirm there are no vulnerabilities in the codebase.'
+  - 'Security checks: - S3 bucket created in this project is setup to enforce ssl requests only and encrypt data
+    at rest.'
+  - 'Security checks: - S3 bucket is setup to block public access.'
+  - 'Security checks: - API Gateway is setup with AWS Web Application Firewall to allow requests from a specific
+    IP address only.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-rag/blob/main/README.md
+  path: README.md
+  blob_sha: 9a11a218c8af21b47abb6541abb8cf6916553d41
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: b7353d971c8d7e1876a21f1b1343c3ffefb785aa
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: e32f82886f121f8139df9ed7978ed682c259e544
+  retrieved: true
+- type: manifest
+  path: backend/lambda/dataSource/package.json
+  blob_sha: 01b3887635c936ff498703ad3776570cb5078b29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 34608
+    TypeScript: 15160
+    HTML: 1649
+    CSS: 930
+- type: Git tree
+  status: captured
+  sha: 54ec93256612ddfcd3baf688c83fc7fdb5c6c66e
+  truncated: false
+- type: source_file
+  path: frontend/src/App.js
+  blob_sha: 5334d840436f1a7a355dc1813007c0d5abb3afa1
+  retrieved: true
+- type: source_file
+  path: frontend/src/index.js
+  blob_sha: d563c0fb10ba0e42724b21286eb546ee4e5734fc
+  retrieved: true
+- type: source_file
+  path: backend/lambda/crawl/index.js
+  blob_sha: 9ea488678ab1002d12b340d4d390f27d34d789ae
+  retrieved: true
+- type: source_file
+  path: backend/lambda/dataSource/index.js
+  blob_sha: 932fcf20fb65820537bf173abc5070b7cc6d8346
+  retrieved: true

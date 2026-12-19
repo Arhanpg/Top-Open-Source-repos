@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:22:45+00:00'
+evidence_fingerprint: 6f518c28cf18e071ee41a0a45f94dd605ad21ef7d6b579b8723e266fe7741c36
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-clustered-video-streams
+  repository_id: 204525601
+  url: https://github.com/awslabs/aws-clustered-video-streams
+  description: A clustered video stream is an AWS architecture that increases the quality and reliability of live
+    events by providing seamless regional failover capabilities for live video steams.  Operators can monitor the
+    status of the clustered stream from a single pane of glass and dynamically control from which region the stream
+    consumed by a player originates.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-15T20:14:53Z'
+  stars: 42
+  readme_url: https://github.com/awslabs/aws-clustered-video-streams/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 95b386593fcde4e367a0d5d2553518b6d9aa01d4
+  manifest_paths:
+  - source/cfn-add-edge-lambda/requirements.txt
+  - source/cfn-global-table/requirements.txt
+  - source/cfn-init-clustered-video-stream/requirements.txt
+  - source/cfn-s3copyobjects/requirements.txt
+  - source/stale-playlist-detector/Dockerfile
+  - source/virtualenv/requirements.txt
+  source_files_inspected:
+  - deployment/build-s3-dist.sh
+  - deployment/common.sh
+  - deployment/deploy-s3-dist.sh
+  - deployment/run-unit-tests.sh
+  repository_tree:
+    status: captured
+    sha: f6d0b915a769ce6c87802bffaf49a2a072b2e221
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A clustered video stream is an AWS architecture that increases the quality and reliability of live events
+    by providing seamless regional failover capabilities for live video steams.
+  why_used: A clustered video stream is an AWS architecture that increases the quality and reliability of live events
+    by providing seamless regional failover capabilities for live video steams.  Operators can monitor the status
+    of the clustered stream from a single pane of glass and dynamically control from which region the stream consumed
+    by a player originates.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Click
+    - Flask
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Werkzeug
+    - arrow
+    - astroid
+    - attrs
+    - aws-lambda-builders
+    - aws-sam-cli
+    - aws-sam-translator
+    - awscli
+    - awslogs
+    - binaryornot
+    - boto3
+    - botocore
+    - certifi
+    - chalice
+    - chardet
+    - chevron
+    - colorama
+    - cookiecutter
+    - crhelper
+    - dateparser
+    - docker
+    - docutils
+    - enum-compat
+    - future
+    - idna
+    - isort
+    - itsdangerous
+    - jinja2-time
+    - jmespath
+    - jsonschema
+    - lazy-object-proxy
+    - mccabe
+    - pathvalidate
+    - poyo
+    - pyasn1
+    - pylint
+    - python-dateutil
+    - pytz
+    - regex
+    - requests
+    - rsa
+    - s3transfer
+    - serverlessrepo
+    - six
+    - termcolor
+    - typed-ast
+    - typing
+    - tzlocal
+    - urllib3
+    - websocket-client
+    - whichcraft
+    - wrapt
+    - yapf
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-s3-dist.sh,
+    deployment/common.sh, deployment/deploy-s3-dist.sh, deployment/run-unit-tests.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-clustered-video-streams/blob/master/README.md
+  path: README.md
+  blob_sha: 95b386593fcde4e367a0d5d2553518b6d9aa01d4
+  retrieved: true
+- type: manifest
+  path: source/cfn-add-edge-lambda/requirements.txt
+  blob_sha: 9ad885b70fb2663a0ebee90d7ac2bfc408ec145d
+  retrieved: true
+- type: manifest
+  path: source/cfn-global-table/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: source/cfn-init-clustered-video-stream/requirements.txt
+  blob_sha: 9ad885b70fb2663a0ebee90d7ac2bfc408ec145d
+  retrieved: true
+- type: manifest
+  path: source/cfn-s3copyobjects/requirements.txt
+  blob_sha: 9ad885b70fb2663a0ebee90d7ac2bfc408ec145d
+  retrieved: true
+- type: manifest
+  path: source/stale-playlist-detector/Dockerfile
+  blob_sha: bcc5b2c72b08c6544286072a5fef7f6c38c93d3e
+  retrieved: true
+- type: manifest
+  path: source/virtualenv/requirements.txt
+  blob_sha: 6c032c3f08ded2ffd6b095984d67c290b70ebc71
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 32958
+    Python: 24588
+    Shell: 15072
+    HTML: 5335
+    Dockerfile: 516
+- type: Git tree
+  status: captured
+  sha: f6d0b915a769ce6c87802bffaf49a2a072b2e221
+  truncated: false
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 227940dfc49a15dbe6660b4eb45200efd4682232
+  retrieved: true
+- type: source_file
+  path: deployment/common.sh
+  blob_sha: a49c45a561259294043a920a278b3de9f12367d5
+  retrieved: true
+- type: source_file
+  path: deployment/deploy-s3-dist.sh
+  blob_sha: 0415cc836463030ee8b5974ed27696deab66e9b1
+  retrieved: true
+- type: source_file
+  path: deployment/run-unit-tests.sh
+  blob_sha: 49738dc0bb050d8e905bc6892c94962b7077febf
+  retrieved: true

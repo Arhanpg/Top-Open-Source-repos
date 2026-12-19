@@ -1,0 +1,221 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:30:37+00:00'
+evidence_fingerprint: 5e95c08ba2167e763e86670d1314978d780459f35f7dd105bc03e54981348538
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AutoRF
+  repository_id: 1188431127
+  url: https://github.com/microsoft/AutoRF
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-31T03:33:15Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/AutoRF/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4955177f585b3b3d85c1cb855315d09fcb702bd1
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - circuit_model/sim_lib_noPolar.py
+  - circuit_model/sim_lib_polar.py
+  - get_started.py
+  repository_tree:
+    status: captured
+    sha: f673ceb1b54973b707c3e6f74a8285d7310405f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**An agentic LLM framework for automated RF hardware design — starting with metasurfaces and antennas.**'
+  why_used: '**An agentic LLM framework for automated RF hardware design — starting with metasurfaces and antennas.**'
+  core_features:
+  - name: '**Operating frequency** from ~900 MHz to 160 GHz (and sub-THz)'
+    description: '**Operating frequency** from ~900 MHz to 160 GHz (and sub-THz)'
+    evidence:
+    - README.md#What it does
+  - name: '**Substrate materials** (e.g., FR4, paper, Rogers, air gap) — determining the'
+    description: '**Substrate materials** (e.g., FR4, paper, Rogers, air gap) — determining the'
+    evidence:
+    - README.md#What it does
+  - name: '**Single-** or **multi-layer** surfaces'
+    description: '**Single-** or **multi-layer** surfaces'
+    evidence:
+    - README.md#What it does
+  - name: '**Phase** and **amplitude** control'
+    description: '**Phase** and **amplitude** control'
+    evidence:
+    - README.md#What it does
+  - name: '**Reflective** and **transmissive** surfaces'
+    description: '**Reflective** and **transmissive** surfaces'
+    evidence:
+    - README.md#What it does
+  - name: '**Passive** and **programmable (active)** surfaces'
+    description: '**Passive** and **programmable (active)** surfaces'
+    evidence:
+    - README.md#What it does
+  - name: '**Antennas** (e.g., patch antennas), showing generalization beyond metasurfaces'
+    description: '**Antennas** (e.g., patch antennas), showing generalization beyond metasurfaces'
+    evidence:
+    - README.md#What it does
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PyJWT
+    - PyMuPDF
+    - PyYAML
+    - Pygments
+    - Rtree
+    - SRTM.py
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - aisuite
+    - annotated-types
+    - ansys-pythonnet
+    - ansys-tools-visualization-interface
+    - anthropic
+    - anyio
+    - attrs
+    - blosc2
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - click-plugins
+    - cligj
+    - clr-loader
+    - colorama
+    - contourpy
+    - cryptography
+    - cycler
+    - defusedxml
+    - distro
+    - et_xmlfile
+    - ezdxf
+    - fast_simplification
+    - filelock
+    - fiona
+    - fonttools
+    - fpdf
+    - fpdf2
+    - frozenlist
+    - fsspec
+    - geopandas
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - imageio
+    - jiter
+    - joblib
+    - jsonpatch
+    - jsonpointer
+    - jsonschema
+    - jsonschema-specifications
+    - kiwisolver
+    - langchain-core
+    - langchain-nvidia-ai-endpoints
+    - langsmith
+    - markdown-it-py
+    - matplotlib
+    - mdurl
+    - meshio
+    - more-itertools
+    - mpmath
+    - msal
+    - msal-extensions
+    - msgpack
+    - multidict
+    - ndindex
+    - networkx
+    - numexpr
+    - numpy
+    - openai
+    - opencv-python
+    - openpyxl
+    - orjson
+    - osmnx
+    - packaging
+    - pandas
+    - parse
+    - pillow
+    - platformdirs
+    - plumbum
+    - pooch
+    - portalocker
+    - propcache
+    - psutil
+    - py-cpuinfo
+    - pyaedt
+    - pycparser
+    - pydantic
+    - pydantic_core
+    - pyedb
+    - pymsalruntime
+    - pyparsing
+    - pyproj
+    - python-dateutil
+    - pytz
+    - pyvista
+    - pywin32
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, circuit_model/sim_lib_noPolar.py,
+    circuit_model/sim_lib_polar.py, get_started.py'
+  setup_and_usage: []
+  limitations:
+  - 'Notes & limitations: - HFSS/AEDT is commercial software; a valid Ansys license is required for the EM'
+  - 'Notes & limitations: - LLM outputs are stochastic; results may vary between runs and models. The'
+  - 'Notes & limitations: design reviewer and iteration loop mitigate but do not eliminate this.'
+  - 'Notes & limitations: - This is a research prototype. Always verify generated designs before'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AutoRF/blob/main/README.md
+  path: README.md
+  blob_sha: 4955177f585b3b3d85c1cb855315d09fcb702bd1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3ab6ce31afbc7b05f4d04dbee99fdd3a0764a413
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 266803
+- type: Git tree
+  status: captured
+  sha: f673ceb1b54973b707c3e6f74a8285d7310405f6
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: fbf0a9664d8d05e28e3bed33eae38783ae4a166c
+  retrieved: true
+- type: source_file
+  path: circuit_model/sim_lib_noPolar.py
+  blob_sha: e0d6b85aee153b189c29280cb641144b86253fb2
+  retrieved: true
+- type: source_file
+  path: circuit_model/sim_lib_polar.py
+  blob_sha: 639f20cfebd9a5593379034ad74c846801ea4235
+  retrieved: true
+- type: source_file
+  path: get_started.py
+  blob_sha: f84719a9f6b047ea99a2ce932fe0c03a86d7982d
+  retrieved: true

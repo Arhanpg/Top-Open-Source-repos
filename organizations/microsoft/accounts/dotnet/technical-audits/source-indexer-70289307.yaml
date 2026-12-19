@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:32:17+00:00'
+evidence_fingerprint: 86b852f78f8015e22f85af9cf51d802906820b11a12ab2675fbcdb942747db40
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/source-indexer
+  repository_id: 70289307
+  url: https://github.com/dotnet/source-indexer
+  description: This repo contains the code for building http://source.dot.net
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T11:15:57Z'
+  stars: 55
+  readme_url: https://github.com/dotnet/source-indexer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e64b2d743192baf11d85375f0e296d0a965825e8
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.SourceIndexer.Tasks/DownloadStage1Index.cs
+  - src/Microsoft.SourceIndexer.Tasks/Extensions.cs
+  - src/Microsoft.SourceIndexer.Tasks/GenerateVmrRepoTags.cs
+  - src/Microsoft.SourceIndexer.Tasks/SelectProjects.cs
+  repository_tree:
+    status: captured
+    sha: 78a8e3fd0822ad9b72d4d9d73a0747b43d7d28bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code for building http://source.dot.net
+  why_used: This repo contains the code for building http://source.dot.net
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - TypeScript
+    - CSS
+    - HTML
+    - PowerShell
+    - Batchfile
+    - Visual Basic .NET
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.SourceIndexer.Tasks/DownloadStage1Index.cs,
+    src/Microsoft.SourceIndexer.Tasks/Extensions.cs, src/Microsoft.SourceIndexer.Tasks/GenerateVmrRepoTags.cs, src/Microsoft.SourceIndexer.Tasks/SelectProjects.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/source-indexer/blob/main/README.md
+  path: README.md
+  blob_sha: e64b2d743192baf11d85375f0e296d0a965825e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1332455
+    JavaScript: 106110
+    TypeScript: 100007
+    CSS: 47581
+    HTML: 15237
+    PowerShell: 6838
+    Batchfile: 2326
+    Visual Basic .NET: 824
+    Go Template: 544
+- type: Git tree
+  status: captured
+  sha: 78a8e3fd0822ad9b72d4d9d73a0747b43d7d28bc
+  truncated: false
+- type: source_file
+  path: src/Microsoft.SourceIndexer.Tasks/DownloadStage1Index.cs
+  blob_sha: 81df9c6d84b7bbf95d8083ed06d41c000407f465
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.SourceIndexer.Tasks/Extensions.cs
+  blob_sha: ad6635e687d67ccb5f1cd27939e7f31b07568679
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.SourceIndexer.Tasks/GenerateVmrRepoTags.cs
+  blob_sha: 12e2349c74cad9747701f13cfc5ae9a53aaa24d4
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.SourceIndexer.Tasks/SelectProjects.cs
+  blob_sha: 145b9124c09bfd0e77b72c559d6937bd1008eca8
+  retrieved: true

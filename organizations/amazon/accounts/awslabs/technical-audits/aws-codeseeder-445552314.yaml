@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:39:21+00:00'
+evidence_fingerprint: d5003bdd70764f2df7e27d946e4323e5f16b7c691a4d8d0c9c59cd46f4af01c1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-codeseeder
+  repository_id: 445552314
+  url: https://github.com/awslabs/aws-codeseeder
+  description: 'The aws-codeseeder project enables builders to easily "seed" python code to AWS CodeBuild for remote
+    execution in their cloud environments. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-12T14:31:42Z'
+  stars: 42
+  readme_url: https://github.com/awslabs/aws-codeseeder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1efdacb536fea333030558cfe1382dc53f3ae769
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - example/requirements.txt
+  - example/setup.py
+  source_files_inspected:
+  - aws_codeseeder/__main__.py
+  - example/my_example/cli.py
+  - aws_codeseeder/__init__.py
+  - aws_codeseeder/__metadata__.py
+  repository_tree:
+    status: captured
+    sha: 234a40726fbf98e949d3d00a03e61cd5c3c75876
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The aws-codeseeder project enables builders to easily "seed" python code to AWS CodeBuild for execution
+    in their cloud environments.
+  why_used: The aws-codeseeder project enables builders to easily "seed" python code to AWS CodeBuild for remote
+    execution in their cloud environments.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-codeseeder
+    - boto3
+    - botocore
+    - certifi
+    - cfn-flip
+    - click
+    - jmespath
+    - mypy-extensions
+    - python-dateutil
+    - pyyaml
+    - s3transfer
+    - six
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_codeseeder/__main__.py,
+    example/my_example/cli.py, aws_codeseeder/__init__.py, aws_codeseeder/__metadata__.py'
+  setup_and_usage:
+  - 'Usage: See the Example project for basic usage info and the documentation for more advanced usage.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-codeseeder/blob/main/README.md
+  path: README.md
+  blob_sha: 1efdacb536fea333030558cfe1382dc53f3ae769
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0981b18d15a0811679c8885178d7f571084695c8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c79c34fde8812befac6c20a33d10ad1ecf167301
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: fb19cc69bafcb2a347a9985c5b7196255fd2af48
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: example/requirements.txt
+  blob_sha: 9dd7629dd5ba2afab4e5814ab5a33f4b81b0904a
+  retrieved: true
+- type: manifest
+  path: example/setup.py
+  blob_sha: ff4311e6dd5baa19d9dfd55f6a692ce95aa129e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 161289
+    Shell: 9296
+    Dockerfile: 2563
+- type: Git tree
+  status: captured
+  sha: 234a40726fbf98e949d3d00a03e61cd5c3c75876
+  truncated: false
+- type: source_file
+  path: aws_codeseeder/__main__.py
+  blob_sha: 38d4070f30b63744cdf0a4b9b3ce3be00bc29413
+  retrieved: true
+- type: source_file
+  path: example/my_example/cli.py
+  blob_sha: 3f3f78a64ee27ed983051f9f1b1799be136a7850
+  retrieved: true
+- type: source_file
+  path: aws_codeseeder/__init__.py
+  blob_sha: ab0129880c53531e02c2fb9be9b1d7cd525d1f96
+  retrieved: true
+- type: source_file
+  path: aws_codeseeder/__metadata__.py
+  blob_sha: 24eb5c7f29fab016f7a6c24751aa000a817b7b4d
+  retrieved: true

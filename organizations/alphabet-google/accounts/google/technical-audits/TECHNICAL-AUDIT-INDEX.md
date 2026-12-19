@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-19T19:08:42+00:00
+Updated: 2026-12-19T23:41:07+00:00
 
 ## Status counts
 
-- evidence_only: 281
-- insufficient_evidence: 3
+- evidence_only: 293
+- insufficient_evidence: 6
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -217,6 +217,21 @@ Updated: 2026-12-19T19:08:42+00:00
 | atheris-313445559 | evidence_only | [atheris-313445559.md](atheris-313445559.md) | [atheris-313445559.yaml](atheris-313445559.yaml) |
 | atlassian-addons-audit-sheet-148191684 | evidence_only | [atlassian-addons-audit-sheet-148191684.md](atlassian-addons-audit-sheet-148191684.md) | [atlassian-addons-audit-sheet-148191684.yaml](atlassian-addons-audit-sheet-148191684.yaml) |
 | attention-center-473591912 | evidence_only | [attention-center-473591912.md](attention-center-473591912.md) | [attention-center-473591912.yaml](attention-center-473591912.yaml) |
+| auction-insights-visualization-278581993 | evidence_only | [auction-insights-visualization-278581993.md](auction-insights-visualization-278581993.md) | [auction-insights-visualization-278581993.yaml](auction-insights-visualization-278581993.yaml) |
+| audio-sync-kit-133431655 | evidence_only | [audio-sync-kit-133431655.md](audio-sync-kit-133431655.md) | [audio-sync-kit-133431655.yaml](audio-sync-kit-133431655.yaml) |
+| audio-to-tactile-184677120 | evidence_only | [audio-to-tactile-184677120.md](audio-to-tactile-184677120.md) | [audio-to-tactile-184677120.yaml](audio-to-tactile-184677120.yaml) |
+| audit-normalmap-52550215 | evidence_only | [audit-normalmap-52550215.md](audit-normalmap-52550215.md) | [audit-normalmap-52550215.yaml](audit-normalmap-52550215.yaml) |
+| aukera-222746994 | evidence_only | [aukera-222746994.md](aukera-222746994.md) | [aukera-222746994.yaml](aukera-222746994.yaml) |
+| aura-inspector-1131308849 | evidence_only | [aura-inspector-1131308849.md](aura-inspector-1131308849.md) | [aura-inspector-1131308849.yaml](aura-inspector-1131308849.yaml) |
+| authenticode-rs-652820346 | evidence_only | [authenticode-rs-652820346.md](authenticode-rs-652820346.md) | [authenticode-rs-652820346.yaml](authenticode-rs-652820346.yaml) |
+| auto-10230369 | evidence_only | [auto-10230369.md](auto-10230369.md) | [auto-10230369.yaml](auto-10230369.yaml) |
+| auto-arborist-475080340 | evidence_only | [auto-arborist-475080340.md](auto-arborist-475080340.md) | [auto-arborist-475080340.yaml](auto-arborist-475080340.yaml) |
+| auto-common-67078850 | insufficient_evidence | [auto-common-67078850.md](auto-common-67078850.md) | [auto-common-67078850.yaml](auto-common-67078850.yaml) |
+| auto-disposable-558607796 | evidence_only | [auto-disposable-558607796.md](auto-disposable-558607796.md) | [auto-disposable-558607796.yaml](auto-disposable-558607796.yaml) |
+| auto-factory-67078809 | insufficient_evidence | [auto-factory-67078809.md](auto-factory-67078809.md) | [auto-factory-67078809.yaml](auto-factory-67078809.yaml) |
+| auto-service-67078830 | insufficient_evidence | [auto-service-67078830.md](auto-service-67078830.md) | [auto-service-67078830.yaml](auto-service-67078830.yaml) |
+| autobidding-readiness-monitor-345793796 | evidence_only | [autobidding-readiness-monitor-345793796.md](autobidding-readiness-monitor-345793796.md) | [autobidding-readiness-monitor-345793796.yaml](autobidding-readiness-monitor-345793796.yaml) |
+| autobound-569558428 | evidence_only | [autobound-569558428.md](autobound-569558428.md) | [autobound-569558428.yaml](autobound-569558428.yaml) |
 | begin-dataset-372906577 | manual_reviewed | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
 | big-bench-330044683 | manual_reviewed | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |

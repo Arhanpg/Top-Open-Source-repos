@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-19T19:08:49+00:00
+Updated: 2026-12-19T23:41:13+00:00
 
 ## Status counts
 
-- evidence_only: 256
+- evidence_only: 270
 
 ## Repository dossiers
 
@@ -184,6 +184,20 @@ Updated: 2026-12-19T19:08:49+00:00
 | amazon-bedrock-customization-workshop-771559239 | evidence_only | [amazon-bedrock-customization-workshop-771559239.md](amazon-bedrock-customization-workshop-771559239.md) | [amazon-bedrock-customization-workshop-771559239.yaml](amazon-bedrock-customization-workshop-771559239.yaml) |
 | amazon-bedrock-flows-samples-932431732 | evidence_only | [amazon-bedrock-flows-samples-932431732.md](amazon-bedrock-flows-samples-932431732.md) | [amazon-bedrock-flows-samples-932431732.yaml](amazon-bedrock-flows-samples-932431732.yaml) |
 | amazon-bedrock-high-availability-778323335 | evidence_only | [amazon-bedrock-high-availability-778323335.md](amazon-bedrock-high-availability-778323335.md) | [amazon-bedrock-high-availability-778323335.yaml](amazon-bedrock-high-availability-778323335.yaml) |
+| amazon-bedrock-ide-genai-demo-847903783 | evidence_only | [amazon-bedrock-ide-genai-demo-847903783.md](amazon-bedrock-ide-genai-demo-847903783.md) | [amazon-bedrock-ide-genai-demo-847903783.yaml](amazon-bedrock-ide-genai-demo-847903783.yaml) |
+| amazon-bedrock-industry-use-cases-774488230 | evidence_only | [amazon-bedrock-industry-use-cases-774488230.md](amazon-bedrock-industry-use-cases-774488230.md) | [amazon-bedrock-industry-use-cases-774488230.yaml](amazon-bedrock-industry-use-cases-774488230.yaml) |
+| amazon-bedrock-intro-demo-709060577 | evidence_only | [amazon-bedrock-intro-demo-709060577.md](amazon-bedrock-intro-demo-709060577.md) | [amazon-bedrock-intro-demo-709060577.yaml](amazon-bedrock-intro-demo-709060577.yaml) |
+| amazon-bedrock-kendra-lex-chatbot-706834646 | evidence_only | [amazon-bedrock-kendra-lex-chatbot-706834646.md](amazon-bedrock-kendra-lex-chatbot-706834646.md) | [amazon-bedrock-kendra-lex-chatbot-706834646.yaml](amazon-bedrock-kendra-lex-chatbot-706834646.yaml) |
+| amazon-bedrock-knowledge-base-easiest-guide-with-lambda-806382877 | evidence_only | [amazon-bedrock-knowledge-base-easiest-guide-with-lambda-806382877.md](amazon-bedrock-knowledge-base-easiest-guide-with-lambda-806382877.md) | [amazon-bedrock-knowledge-base-easiest-guide-with-lambda-806382877.yaml](amazon-bedrock-knowledge-base-easiest-guide-with-lambda-806382877.yaml) |
+| amazon-bedrock-knowledgebase-slackbot-856095212 | evidence_only | [amazon-bedrock-knowledgebase-slackbot-856095212.md](amazon-bedrock-knowledgebase-slackbot-856095212.md) | [amazon-bedrock-knowledgebase-slackbot-856095212.yaml](amazon-bedrock-knowledgebase-slackbot-856095212.yaml) |
+| amazon-bedrock-llm-fakenews-detector-714399834 | evidence_only | [amazon-bedrock-llm-fakenews-detector-714399834.md](amazon-bedrock-llm-fakenews-detector-714399834.md) | [amazon-bedrock-llm-fakenews-detector-714399834.yaml](amazon-bedrock-llm-fakenews-detector-714399834.yaml) |
+| amazon-bedrock-model-customization-793358314 | evidence_only | [amazon-bedrock-model-customization-793358314.md](amazon-bedrock-model-customization-793358314.md) | [amazon-bedrock-model-customization-793358314.yaml](amazon-bedrock-model-customization-793358314.yaml) |
+| amazon-bedrock-multiagent-orchestrator-terraform-987522742 | evidence_only | [amazon-bedrock-multiagent-orchestrator-terraform-987522742.md](amazon-bedrock-multiagent-orchestrator-terraform-987522742.md) | [amazon-bedrock-multiagent-orchestrator-terraform-987522742.yaml](amazon-bedrock-multiagent-orchestrator-terraform-987522742.yaml) |
+| amazon-bedrock-news-summarizer-803477916 | evidence_only | [amazon-bedrock-news-summarizer-803477916.md](amazon-bedrock-news-summarizer-803477916.md) | [amazon-bedrock-news-summarizer-803477916.yaml](amazon-bedrock-news-summarizer-803477916.yaml) |
+| amazon-bedrock-prompting-676517780 | evidence_only | [amazon-bedrock-prompting-676517780.md](amazon-bedrock-prompting-676517780.md) | [amazon-bedrock-prompting-676517780.yaml](amazon-bedrock-prompting-676517780.yaml) |
+| amazon-bedrock-rag-760079230 | evidence_only | [amazon-bedrock-rag-760079230.md](amazon-bedrock-rag-760079230.md) | [amazon-bedrock-rag-760079230.yaml](amazon-bedrock-rag-760079230.yaml) |
+| amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598 | evidence_only | [amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.md](amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.md) | [amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.yaml](amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.yaml) |
+| amazon-bedrock-rag-workshop-684417930 | evidence_only | [amazon-bedrock-rag-workshop-684417930.md](amazon-bedrock-rag-workshop-684417930.md) | [amazon-bedrock-rag-workshop-684417930.yaml](amazon-bedrock-rag-workshop-684417930.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

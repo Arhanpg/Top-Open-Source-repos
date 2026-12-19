@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-19T19:08:46+00:00
+Updated: 2026-12-19T23:41:15+00:00
 
 ## Status counts
 
-- evidence_only: 236
+- evidence_only: 251
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -250,6 +250,21 @@ Updated: 2026-12-19T19:08:46+00:00
 | aws-lc-rs-560635482 | evidence_only | [aws-lc-rs-560635482.md](aws-lc-rs-560635482.md) | [aws-lc-rs-560635482.yaml](aws-lc-rs-560635482.yaml) |
 | aws-logging-dotnet-73423545 | evidence_only | [aws-logging-dotnet-73423545.md](aws-logging-dotnet-73423545.md) | [aws-logging-dotnet-73423545.yaml](aws-logging-dotnet-73423545.yaml) |
 | aws-mobile-analytics-manager-net-218153333 | evidence_only | [aws-mobile-analytics-manager-net-218153333.md](aws-mobile-analytics-manager-net-218153333.md) | [aws-mobile-analytics-manager-net-218153333.yaml](aws-mobile-analytics-manager-net-218153333.yaml) |
+| aws-msk-iam-auth-292053394 | evidence_only | [aws-msk-iam-auth-292053394.md](aws-msk-iam-auth-292053394.md) | [aws-msk-iam-auth-292053394.yaml](aws-msk-iam-auth-292053394.yaml) |
+| aws-msk-iam-sasl-signer-go-651298755 | evidence_only | [aws-msk-iam-sasl-signer-go-651298755.md](aws-msk-iam-sasl-signer-go-651298755.md) | [aws-msk-iam-sasl-signer-go-651298755.yaml](aws-msk-iam-sasl-signer-go-651298755.yaml) |
+| aws-msk-iam-sasl-signer-js-651301219 | evidence_only | [aws-msk-iam-sasl-signer-js-651301219.md](aws-msk-iam-sasl-signer-js-651301219.md) | [aws-msk-iam-sasl-signer-js-651301219.yaml](aws-msk-iam-sasl-signer-js-651301219.yaml) |
+| aws-msk-iam-sasl-signer-net-651303553 | evidence_only | [aws-msk-iam-sasl-signer-net-651303553.md](aws-msk-iam-sasl-signer-net-651303553.md) | [aws-msk-iam-sasl-signer-net-651303553.yaml](aws-msk-iam-sasl-signer-net-651303553.yaml) |
+| aws-msk-iam-sasl-signer-python-651298113 | evidence_only | [aws-msk-iam-sasl-signer-python-651298113.md](aws-msk-iam-sasl-signer-python-651298113.md) | [aws-msk-iam-sasl-signer-python-651298113.yaml](aws-msk-iam-sasl-signer-python-651298113.yaml) |
+| aws-mwaa-local-runner-361984915 | evidence_only | [aws-mwaa-local-runner-361984915.md](aws-mwaa-local-runner-361984915.md) | [aws-mwaa-local-runner-361984915.yaml](aws-mwaa-local-runner-361984915.yaml) |
+| aws-mysql-odbc-480541370 | evidence_only | [aws-mysql-odbc-480541370.md](aws-mysql-odbc-480541370.md) | [aws-mysql-odbc-480541370.yaml](aws-mysql-odbc-480541370.yaml) |
+| aws-network-policy-agent-642985312 | evidence_only | [aws-network-policy-agent-642985312.md](aws-network-policy-agent-642985312.md) | [aws-network-policy-agent-642985312.yaml](aws-network-policy-agent-642985312.yaml) |
+| aws-networking-best-practices-836934397 | evidence_only | [aws-networking-best-practices-836934397.md](aws-networking-best-practices-836934397.md) | [aws-networking-best-practices-836934397.yaml](aws-networking-best-practices-836934397.yaml) |
+| aws-nitro-enclaves-acm-283116394 | evidence_only | [aws-nitro-enclaves-acm-283116394.md](aws-nitro-enclaves-acm-283116394.md) | [aws-nitro-enclaves-acm-283116394.yaml](aws-nitro-enclaves-acm-283116394.yaml) |
+| aws-nitro-enclaves-cli-209181845 | evidence_only | [aws-nitro-enclaves-cli-209181845.md](aws-nitro-enclaves-cli-209181845.md) | [aws-nitro-enclaves-cli-209181845.yaml](aws-nitro-enclaves-cli-209181845.yaml) |
+| aws-nitro-enclaves-image-format-310362617 | evidence_only | [aws-nitro-enclaves-image-format-310362617.md](aws-nitro-enclaves-image-format-310362617.md) | [aws-nitro-enclaves-image-format-310362617.yaml](aws-nitro-enclaves-image-format-310362617.yaml) |
+| aws-nitro-enclaves-k8s-device-plugin-559877828 | evidence_only | [aws-nitro-enclaves-k8s-device-plugin-559877828.md](aws-nitro-enclaves-k8s-device-plugin-559877828.md) | [aws-nitro-enclaves-k8s-device-plugin-559877828.yaml](aws-nitro-enclaves-k8s-device-plugin-559877828.yaml) |
+| aws-nitro-enclaves-nsm-api-288457755 | evidence_only | [aws-nitro-enclaves-nsm-api-288457755.md](aws-nitro-enclaves-nsm-api-288457755.md) | [aws-nitro-enclaves-nsm-api-288457755.yaml](aws-nitro-enclaves-nsm-api-288457755.yaml) |
+| aws-nitro-enclaves-samples-305778023 | evidence_only | [aws-nitro-enclaves-samples-305778023.md](aws-nitro-enclaves-samples-305778023.md) | [aws-nitro-enclaves-samples-305778023.yaml](aws-nitro-enclaves-samples-305778023.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

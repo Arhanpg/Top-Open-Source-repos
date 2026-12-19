@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:22:13+00:00'
+evidence_fingerprint: e2d3a74648df65f38ca9d394f21a96fb69936a51c563a776d2ccd702edc82b96
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/client-side-encryption
+  repository_id: 311421603
+  url: https://github.com/GoogleCloudPlatform/client-side-encryption
+  description: Client side encryption wrappers for gsutil and the GCS Python client library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-05T19:08:15Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/client-side-encryption/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1fa8a32865b07731d43f1eb4831aac438bbe3658
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - encryption_wrapper/__init__.py
+  - encryption_wrapper/common.py
+  - encryption_wrapper/encryption.py
+  - encryption_wrapper/storage.py
+  repository_tree:
+    status: captured
+    sha: de3d5164813b279bc7dd5adee6ea788095678619
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project wraps gsutil and the Python client library for Google Cloud Storage in order to perform
+    local encryption and decryption.
+  why_used: Client side encryption wrappers for gsutil and the GCS Python client library
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - absl-py
+    - cachetools
+    - certifi
+    - cffi
+    - chardet
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-cloud-assured-workloads
+    - google-cloud-core
+    - google-cloud-storage
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpcio
+    - httplib2
+    - idna
+    - libcst
+    - mypy-extensions
+    - numpy
+    - oauth2client
+    - pandas
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - python-dateutil
+    - pytz
+    - requests
+    - rsa
+    - scipy
+    - six
+    - tink
+    - typing-extensions
+    - typing-inspect
+    - uritemplate
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: encryption_wrapper/__init__.py,
+    encryption_wrapper/common.py, encryption_wrapper/encryption.py, encryption_wrapper/storage.py'
+  setup_and_usage:
+  - 'Installation: The process for installing this encryption wrapper is as follows:'
+  - 'Installation: 1. Install the latest release. For example:'
+  - 'Installation: wget https://github.com/GoogleCloudPlatform/client-side-encryption/releases/download/v0.9.2/client_side_encryption_0.9.2.deb'
+  - 'Installation: apt-get install -y ./client_side_encryption_0.9.2.deb'
+  - 'Installation: 2. Create a KMS key (note that this should be in the same region as the instances that will be
+    calling KMS)'
+  - 'Installation: 3. Create a service account'
+  - 'Installation: 4. Assign roles to the service account'
+  - 'Installation: 5. Download the service account''s credentials file'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/client-side-encryption/blob/main/README.md
+  path: README.md
+  blob_sha: 1fa8a32865b07731d43f1eb4831aac438bbe3658
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1e3a87e81f60272adf4ec94952bc4c025bae3ee5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 68583
+    Shell: 3462
+- type: Git tree
+  status: captured
+  sha: de3d5164813b279bc7dd5adee6ea788095678619
+  truncated: false
+- type: source_file
+  path: encryption_wrapper/__init__.py
+  blob_sha: 1503f95285ac692ef071c0217035d32e06f075b0
+  retrieved: true
+- type: source_file
+  path: encryption_wrapper/common.py
+  blob_sha: 95a3b87adc43d906a9f5c01988389a5d26d0a290
+  retrieved: true
+- type: source_file
+  path: encryption_wrapper/encryption.py
+  blob_sha: 5a5a6067c6d23004acb10583337da04597e27de3
+  retrieved: true
+- type: source_file
+  path: encryption_wrapper/storage.py
+  blob_sha: 63d8bf85b76e2c2a6d4745a1dbe6138783bff61f
+  retrieved: true

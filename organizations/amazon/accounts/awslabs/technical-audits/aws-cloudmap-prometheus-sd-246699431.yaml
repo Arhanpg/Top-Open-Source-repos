@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:17:09+00:00'
+evidence_fingerprint: 55ad45868908b14429b08e176d0531a8455ca8d7e4514c66e13fb34f32dc70d5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudmap-prometheus-sd
+  repository_id: 246699431
+  url: https://github.com/awslabs/aws-cloudmap-prometheus-sd
+  description: A custom service discovery adapter for Prometheus that integrates with AWS Cloud Map
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-26T20:49:12Z'
+  stars: 38
+  readme_url: https://github.com/awslabs/aws-cloudmap-prometheus-sd/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e148addc0b0a68d66a425e45f7b98b3f2088f0fa
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - pkg/adapter/adapter.go
+  - pkg/discovery/discovery.go
+  - pkg/discovery/discovery_test.go
+  repository_tree:
+    status: captured
+    sha: 3a3a846fc115a97223c8aa06df470d4a1847fe49
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A custom service discovery adapter for Prometheus that integrates with AWS Cloud Map. This leverages
+    custom sd to output a file that can be passed as file_sd in prometheus.yaml. This will allow you to pass your
+    targets registered under Cloud Map service to Prometheus for scraping without having to use a static config.
+  why_used: A custom service discovery adapter for Prometheus that integrates with AWS Cloud Map
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/alecthomas/template
+    - github.com/alecthomas/units
+    - github.com/aws/aws-sdk-go
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/go-kit/log
+    - github.com/go-logfmt/logfmt
+    - github.com/golang/protobuf
+    - github.com/jmespath/go-jmespath
+    - github.com/jpillora/backoff
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mwitkow/go-conntrack
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/prometheus/prometheus
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/appengine
+    - google.golang.org/protobuf
+    - gopkg.in/alecthomas/kingpin.v2
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/adapter/adapter.go,
+    pkg/discovery/discovery.go, pkg/discovery/discovery_test.go'
+  setup_and_usage:
+  - 'Usage: 1. Clone this repository'
+  - 'Usage: git clone https://github.com/awslabs/aws-cloudmap-prometheus-sd'
+  - 'Usage: >> awslabs/aws-cloudmap-prometheus-sd'
+  - 'Usage: docker run -v /tmp/output:/output awslabs/aws-cloudmap-prometheus-sd --help'
+  - 'Usage: usage: aws-cloudmap-prometheus-sd usage [ ]'
+  - 'Usage: Tool to generate file_sd target files for AWS Cloud Map services.'
+  - 'Usage: -h, --help Show context-sensitive help (also try --help-long'
+  - 'Usage: --output.file="cloudmap_sd.json"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudmap-prometheus-sd/blob/master/README.md
+  path: README.md
+  blob_sha: e148addc0b0a68d66a425e45f7b98b3f2088f0fa
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ae5560ac5840d89a529c6f20d2bfda2ecc72909b
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 41c4bb65ba99ef9d8d3e396a2205454eb93bb19a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 68ec94461b3b8e1b7da63d6177f792b9b82ab03e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 17725
+    Makefile: 1411
+    Dockerfile: 644
+- type: Git tree
+  status: captured
+  sha: 3a3a846fc115a97223c8aa06df470d4a1847fe49
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 135b6bb01b84ebe58096a5c999ae376aee1559f4
+  retrieved: true
+- type: source_file
+  path: pkg/adapter/adapter.go
+  blob_sha: 8b0dfe5802f4e0502629cc82a95fbcfcdb4ff859
+  retrieved: true
+- type: source_file
+  path: pkg/discovery/discovery.go
+  blob_sha: 6beeacc498b6bcee187ff6b6bf8da24237414909
+  retrieved: true
+- type: source_file
+  path: pkg/discovery/discovery_test.go
+  blob_sha: ef0e86128a09e6ad7df98db3b9afd41494e68eda
+  retrieved: true

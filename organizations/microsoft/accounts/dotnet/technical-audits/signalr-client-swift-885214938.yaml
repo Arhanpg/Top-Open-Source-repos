@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:19:17+00:00'
+evidence_fingerprint: ffcc9caad13fd03a334111e12b199fd3df9ee1398232cc9ab331736a4ae7a9a7
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/signalr-client-swift
+  repository_id: 885214938
+  url: https://github.com/dotnet/signalr-client-swift
+  description: The swift client library for SignalR and Azure Signalr Service
+  default_branch: dev
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T00:14:02Z'
+  stars: 43
+  readme_url: https://github.com/dotnet/signalr-client-swift/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: c13589559fd4d2e9f1d642819d04b5d85ff9ed53
+  manifest_paths: []
+  source_files_inspected:
+  - Sample/AIStream/Server/GroupAccessor.cs
+  - Sample/AIStream/Server/GroupHistoryStore.cs
+  - Sample/AIStream/Server/Hubs/GroupChatHub.cs
+  - Sample/AIStream/Server/OpenAIExtensions.cs
+  repository_tree:
+    status: captured
+    sha: 42bb8fa06dafb299773076667b67076e931b4791
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SignalR Swift is a client library for connecting to SignalR servers from Swift applications.
+  why_used: The swift client library for SignalR and Azure Signalr Service
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sample/AIStream/Server/GroupAccessor.cs,
+    Sample/AIStream/Server/GroupHistoryStore.cs, Sample/AIStream/Server/Hubs/GroupChatHub.cs, Sample/AIStream/Server/OpenAIExtensions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/signalr-client-swift/blob/dev/README.md
+  path: README.md
+  blob_sha: c13589559fd4d2e9f1d642819d04b5d85ff9ed53
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 512790
+    C#: 2298
+- type: Git tree
+  status: captured
+  sha: 42bb8fa06dafb299773076667b67076e931b4791
+  truncated: false
+- type: source_file
+  path: Sample/AIStream/Server/GroupAccessor.cs
+  blob_sha: ad94f9cc36594e1e7b8bb3a63476e08e9729bab9
+  retrieved: true
+- type: source_file
+  path: Sample/AIStream/Server/GroupHistoryStore.cs
+  blob_sha: 8b12688feebb613f81f68cd7820ba9c5a9f229a5
+  retrieved: true
+- type: source_file
+  path: Sample/AIStream/Server/Hubs/GroupChatHub.cs
+  blob_sha: 20c1dfc5b03cda84ba139e1373c3e89eed8fbc7c
+  retrieved: true
+- type: source_file
+  path: Sample/AIStream/Server/OpenAIExtensions.cs
+  blob_sha: e232a48c9c2ecb9d6e16f7b3c0a75dedd16fc2a9
+  retrieved: true

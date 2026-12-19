@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:36:20+00:00'
+evidence_fingerprint: b8beee6088f47fe93144b007238c7074001654efdfff3908ec153923d7416857
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-ia
+  repository_id: 484176208
+  url: https://github.com/NVIDIA/clara-ia
+  description: CUDA accelerated medical imaging algorithms
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-09T20:02:43Z'
+  stars: 17
+  readme_url: https://github.com/NVIDIA/clara-ia/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6346dfc85c8a02bcc6370386cf2b8ab7db050ee0
+  manifest_paths: []
+  source_files_inspected:
+  - setup.sh
+  repository_tree:
+    status: captured
+    sha: 97ff0138ffc874fbbdb12bc722a221df23adeb55
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Clara Imaging Algorithms (Clara IA) is a CUDA accelerated end-to-end medical imaging algorithms toolkit.
+    It offers python wrapper for rapid prototyping.
+  why_used: CUDA accelerated medical imaging algorithms
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.sh'
+  setup_and_usage:
+  - 'Installation: Clara Imaging Algorithms toolkit can be installed using pip'
+  - 'Installation: $ pip install clara-imaging-algos'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-ia/blob/main/README.md
+  path: README.md
+  blob_sha: 6346dfc85c8a02bcc6370386cf2b8ab7db050ee0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 31
+- type: Git tree
+  status: captured
+  sha: 97ff0138ffc874fbbdb12bc722a221df23adeb55
+  truncated: false
+- type: source_file
+  path: setup.sh
+  blob_sha: 8e0e1386292f1ce92aa4dc98844f89d4c5665f96
+  retrieved: true

@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:18:21+00:00'
+evidence_fingerprint: b72d45fa115b27e07f5f923b1ea0f954d9afaaecf8498fb2b6702a110e9bf39d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/audio-to-tactile
+  repository_id: 184677120
+  url: https://github.com/google/audio-to-tactile
+  description: Feeling sound with tactile interfaces.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-27T19:32:37Z'
+  stars: 111
+  readme_url: https://github.com/google/audio-to-tactile/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c4ebf5de175a9dde5be23740c523f1e6a9ef77e4
+  manifest_paths:
+  - Makefile
+  - extras/android/build.gradle
+  - extras/web/Makefile
+  - extras/android/app/build.gradle
+  - extras/android/cpp/CMakeLists.txt
+  source_files_inspected:
+  - extras/ses_apps/puck/analog_mic_app/main.cpp
+  - src/accelerometer_lis3dh.cpp
+  - src/accelerometer_lis3dh.h
+  - src/analog_external_mic.cpp
+  repository_tree:
+    status: captured
+    sha: 982891a04a43065055fe02e40c3219991d7fa6cf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: (This is not an official Google product.)
+  why_used: Feeling sound with tactile interfaces.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Python
+    - JavaScript
+    - Kotlin
+    - Jupyter Notebook
+    - HTML
+    - Starlark
+    - Makefile
+    - CSS
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: extras/ses_apps/puck/analog_mic_app/main.cpp,
+    src/accelerometer_lis3dh.cpp, src/accelerometer_lis3dh.h, src/analog_external_mic.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/audio-to-tactile/blob/main/README.md
+  path: README.md
+  blob_sha: c4ebf5de175a9dde5be23740c523f1e6a9ef77e4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: bb5c7a47597b96b7f258e907ad18fe787d618bc4
+  retrieved: true
+- type: manifest
+  path: extras/android/build.gradle
+  blob_sha: 1733bef87c07c87ad0cca096e20a8c7d075cf340
+  retrieved: true
+- type: manifest
+  path: extras/web/Makefile
+  blob_sha: 61c2376a2072cf508b0772c4596e77854fbc7c5a
+  retrieved: true
+- type: manifest
+  path: extras/android/app/build.gradle
+  blob_sha: f9e11940cc4a782a06a6547261b99f558f02bfa8
+  retrieved: true
+- type: manifest
+  path: extras/android/cpp/CMakeLists.txt
+  blob_sha: 83e20e72746557db5559ca2686b89b47cb511c8b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2048626
+    C++: 329412
+    Python: 297149
+    JavaScript: 202072
+    Kotlin: 173079
+    Jupyter Notebook: 110253
+    HTML: 108204
+    Starlark: 39836
+    Makefile: 18821
+    CSS: 5330
+    CMake: 992
+- type: Git tree
+  status: captured
+  sha: 982891a04a43065055fe02e40c3219991d7fa6cf
+  truncated: false
+- type: source_file
+  path: extras/ses_apps/puck/analog_mic_app/main.cpp
+  blob_sha: 532a2439c600553a633a6472c38153b082f06e86
+  retrieved: true
+- type: source_file
+  path: src/accelerometer_lis3dh.cpp
+  blob_sha: ce67810bcd99172266b3ed904a15285021e6907c
+  retrieved: true
+- type: source_file
+  path: src/accelerometer_lis3dh.h
+  blob_sha: b428360e1e2506280a208687f2e5d20cc7c7be48
+  retrieved: true
+- type: source_file
+  path: src/analog_external_mic.cpp
+  blob_sha: 5a2124ff1f6c5645af07845a85388ded30a17e97
+  retrieved: true

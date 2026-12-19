@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:26:20+00:00'
+evidence_fingerprint: 75854aefb0cebab2d60d3407fde9f7ef4d8bd0d386c633597e0e9e52cb7a933b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-llm-fakenews-detector
+  repository_id: 714399834
+  url: https://github.com/aws-samples/amazon-bedrock-llm-fakenews-detector
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-04T10:43:13Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-bedrock-llm-fakenews-detector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e023001bcde3d33bb1423110698cd0fe56e06d7c
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - fact-checker/fact_checker.py
+  - react/ReAct.py
+  repository_tree:
+    status: captured
+    sha: e14a1976a13853afbb3f5e3ec3736e597f2da36d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: by Anamaria Todor and Marcel Castro
+  why_used: by Anamaria Todor and Marcel Castro
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - jsonlines
+    - python-dotenv
+    - wikipedia
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fact-checker/fact_checker.py,
+    react/ReAct.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-llm-fakenews-detector/blob/main/README.md
+  path: README.md
+  blob_sha: e023001bcde3d33bb1423110698cd0fe56e06d7c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ba99b715d590cf93b74cb44d6f3d413716e9b1d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4671
+- type: Git tree
+  status: captured
+  sha: e14a1976a13853afbb3f5e3ec3736e597f2da36d
+  truncated: false
+- type: source_file
+  path: fact-checker/fact_checker.py
+  blob_sha: 85809c3ed9669e24c04488e08771b2e27130cd23
+  retrieved: true
+- type: source_file
+  path: react/ReAct.py
+  blob_sha: c9899bc9266578bc52a968d11f0efc9d3b61d115
+  retrieved: true

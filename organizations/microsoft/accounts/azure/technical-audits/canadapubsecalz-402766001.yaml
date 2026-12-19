@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:32:08+00:00'
+evidence_fingerprint: 1e61793d21954bfe4c1f7d6b85415a9ebfe4f346c58216336ec6ce99bc276296
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/CanadaPubSecALZ
+  repository_id: 402766001
+  url: https://github.com/Azure/CanadaPubSecALZ
+  description: This reference implementation is based on Cloud Adoption Framework for Azure and provides an opinionated
+    implementation that enables ITSG-33 regulatory compliance by using NIST SP 800-53 Rev. 4 and Canada Federal
+    PBMM Regulatory Compliance Policy Sets.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-14T22:26:08Z'
+  stars: 143
+  readme_url: https://github.com/Azure/CanadaPubSecALZ/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f55a6fe06c397340fa628335d3642e3ba4a7b4a7
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fd94896541a27b4b7780cc6d1035d4ca74bf7e1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> # ⚠️ Notice! **This repo is not currently maintained.** > For an up to date option that aligns very
+    closely with Canadian Public Sector requirements, the Azure Sovereign Landing Zone is an excellent option. >'
+  why_used: This reference implementation is based on Cloud Adoption Framework for Azure and provides an opinionated
+    implementation that enables ITSG-33 regulatory compliance by using NIST SP 800-53 Rev. 4 and Canada Federal
+    PBMM Regulatory Compliance Policy Sets.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    - Batchfile
+    - Python
+    - Shell
+    - TSQL
+    - Lua
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/CanadaPubSecALZ/blob/main/README.md
+  path: README.md
+  blob_sha: f55a6fe06c397340fa628335d3642e3ba4a7b4a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 680106
+    PowerShell: 122396
+    Batchfile: 45388
+    Python: 13080
+    Shell: 4949
+    TSQL: 878
+    Lua: 10
+- type: Git tree
+  status: captured
+  sha: fd94896541a27b4b7780cc6d1035d4ca74bf7e1f
+  truncated: false

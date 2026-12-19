@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:26:05+00:00'
+evidence_fingerprint: 0aede9f9a492cdb1b6b6a1e38b557f1d76097028c89ce753ea009618e3c9fed7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/llm-interpret
+  repository_id: 575149218
+  url: https://github.com/amazon-science/llm-interpret
+  description: 'Code for the ACL 2023 paper: "Rethinking the Role of Scale for In-Context Learning: An Interpretability-based
+    Case Study at 66 Billion Scale"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-16T04:20:19Z'
+  stars: 37
+  readme_url: https://github.com/amazon-science/llm-interpret/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59e7f01d443448f3d82da1d5de0a9ad898aeaebc
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - lm_eval/base.py
+  - lm_eval/evaluator.py
+  - lm_eval/models/__init__.py
+  repository_tree:
+    status: captured
+    sha: f26a3ed2cf69b9e6f746c0f84e7d154d4b6f5c7f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code to reproduce the experiments in the paper "Rethinking the Role of Scale
+    for In-Context Learning: An Interpretability-based Case Study at 66 Billion Scale", published in the main proceedings
+    of ACL 2023.'
+  why_used: 'Code for the ACL 2023 paper: "Rethinking the Role of Scale for In-Context Learning: An Interpretability-based
+    Case Study at 66 Billion Scale"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, lm_eval/base.py,
+    lm_eval/evaluator.py, lm_eval/models/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: Our code is based off 🤗Hugging Face''s transformers'
+  - 'Getting Started: and Eleuther AI''s lm-evaluation-harness'
+  - 'Getting Started: Run the following sequence of commands (in that order) to clone and set up both libraries
+    in your file'
+  - 'Getting Started: system. We point to particular hashes associated with our runs, but it may be possible that
+    our code is'
+  - 'Getting Started: forward-compatible with newer versions.'
+  - 'Getting Started: git clone https://github.com/EleutherAI/lm-evaluation-harness.git'
+  - 'Getting Started: cd lm-evaluation-harness'
+  - 'Getting Started: git checkout 11fa0bf4394998634e6c6e0c9fc2fc8211415042'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/llm-interpret/blob/main/README.md
+  path: README.md
+  blob_sha: 59e7f01d443448f3d82da1d5de0a9ad898aeaebc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 211282
+- type: Git tree
+  status: captured
+  sha: f26a3ed2cf69b9e6f746c0f84e7d154d4b6f5c7f
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: d19797a17f0ae106e38b4f146dc78c6acb71de94
+  retrieved: true
+- type: source_file
+  path: lm_eval/base.py
+  blob_sha: da07ef3afca90c5952007d8d3c5694cadb1a5f22
+  retrieved: true
+- type: source_file
+  path: lm_eval/evaluator.py
+  blob_sha: 698cd995ec6d3ba2c4cc32e497d42b9e42d5c3d7
+  retrieved: true
+- type: source_file
+  path: lm_eval/models/__init__.py
+  blob_sha: 4e618dc158bd236139a0d8b909583a73d897d0b3
+  retrieved: true

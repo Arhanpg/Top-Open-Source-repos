@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:17:25+00:00'
+evidence_fingerprint: 28bd2009b22dbf6cd58bdca0ad9840572865825843589197294e7198d9a9fbdd
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/sign
+  repository_id: 67908016
+  url: https://github.com/dotnet/sign
+  description: Code Signing CLI tool supporting Authenticode, NuGet, VSIX, and ClickOnce
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T15:31:35Z'
+  stars: 586
+  readme_url: https://github.com/dotnet/sign/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 41d4895ffd655ae07aedd8f146142ecd93d52805
+  manifest_paths: []
+  source_files_inspected:
+  - src/Sign.Cli/ArtifactSigningCommand.cs
+  - src/Sign.Cli/ArtifactSigningResources.Designer.cs
+  - src/Sign.Cli/AzureCredentialOptions.cs
+  - src/Sign.Cli/AzureCredentialType.cs
+  repository_tree:
+    status: captured
+    sha: ad487e2de8efb0f85f3931b260f812edf7710714
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project aims to make it easier to integrate secure code signing into a CI pipeline by using cloud-based
+    hardware security module(HSM)-protected keys. This project is part of the .NET Foundation and operates under
+    their code of conduct. It is licensed under MIT (an OSI approved license).
+  why_used: Code Signing CLI tool supporting Authenticode, NuGet, VSIX, and ClickOnce
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Sign.Cli/ArtifactSigningCommand.cs,
+    src/Sign.Cli/ArtifactSigningResources.Designer.cs, src/Sign.Cli/AzureCredentialOptions.cs, src/Sign.Cli/AzureCredentialType.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security assumptions: Sign CLI assumes that all inputs and outputs, including files within containers, are
+    trusted and under your control. The CLI, its inputs and outputs, and their directories must not be modifiable
+    by untrusted parties.'
+  - 'Security assumptions: Sign CLI is not designed to process untrusted inputs.'
+  - 'Security assumptions: See Security assumptions for user responsibilities and platform and service dependencies.'
+  - 'Certificate file compatibility: For certificate-store --certificate-file, Sign CLI supports X.509 certificates,
+    PKCS#12 (PFX), and PKCS#7 files.'
+  - 'Certificate file compatibility: Windows serialized certificates/stores and Authenticode files are no longer
+    supported as certificate-file inputs; re-export their certificates in one of the supported formats.'
+  - 'Certificate file compatibility: Sign CLI does not support RC4-encrypted PFX files supplied through certificate-store
+    --certificate-file.'
+  - 'Certificate file compatibility: Re-export the existing certificate and private key to an AES-encrypted PFX;
+    no new certificate or signing key is required.'
+  - 'Certificate file compatibility: Sign CLI also rejects raw base64-encoded PKCS#7 files with trailing NUL (\0)
+    characters, which earlier .NET 8 builds accepted.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/sign/blob/main/README.md
+  path: README.md
+  blob_sha: 41d4895ffd655ae07aedd8f146142ecd93d52805
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2147999
+    PowerShell: 199204
+    Shell: 146706
+    Python: 17004
+    CMake: 15442
+    Batchfile: 713
+- type: Git tree
+  status: captured
+  sha: ad487e2de8efb0f85f3931b260f812edf7710714
+  truncated: false
+- type: source_file
+  path: src/Sign.Cli/ArtifactSigningCommand.cs
+  blob_sha: c0c3f4808b5f172eb4071468b4bbecaa1f9848fb
+  retrieved: true
+- type: source_file
+  path: src/Sign.Cli/ArtifactSigningResources.Designer.cs
+  blob_sha: 77d6649bede88bea0cfa2a4777cc2b57740e0547
+  retrieved: true
+- type: source_file
+  path: src/Sign.Cli/AzureCredentialOptions.cs
+  blob_sha: 8cbb67c4fd68a5d9215c729e39424a4264858da5
+  retrieved: true
+- type: source_file
+  path: src/Sign.Cli/AzureCredentialType.cs
+  blob_sha: f1c97ded70c1f2d33da6266a46a96c2610a20096
+  retrieved: true

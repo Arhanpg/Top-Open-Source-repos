@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:23:33+00:00'
+evidence_fingerprint: eab01db86164d28b028d73bb093fc5c24d9d1f6709e33bf6425d55fc80d1d674
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/python-pyodata
+  repository_id: 158290900
+  url: https://github.com/SAP/python-pyodata
+  description: Enterprise-ready Python OData client
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-15T10:31:43Z'
+  stars: 270
+  readme_url: https://github.com/SAP/python-pyodata/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 008ebc6d835b8e9ea03c64d18b68764aa7ea2ecc
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - pyodata/__init__.py
+  - pyodata/client.py
+  - pyodata/exceptions.py
+  repository_tree:
+    status: captured
+    sha: 38ce08e7cf710a86e3c62a152b17a62a05f563dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Python OData client which provides comfortable Python agnostic way for communication with OData services.
+  why_used: Enterprise-ready Python OData client
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - lxml
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pyodata/__init__.py,
+    pyodata/client.py, pyodata/exceptions.py, pyodata/v2/__init__.py'
+  setup_and_usage:
+  - 'Download and Installation: Install and update using pip:'
+  - 'Download and Installation: pip install -U pyodata'
+  - 'Usage: The only thing you need to do is to import the _pyodata_ Python module and'
+  - 'Usage: provide an object implementing interface compatible with Session Object'
+  - 'Usage: for the library Requests.'
+  - 'Usage: SERVICE_URL = ''http://services.odata.org/V2/Northwind/Northwind.svc/'''
+  limitations:
+  - 'Limitations: There have been no limitations discovered yet.'
+  - 'Known Issues: There are no known issues at this time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/python-pyodata/blob/master/README.md
+  path: README.md
+  blob_sha: 008ebc6d835b8e9ea03c64d18b68764aa7ea2ecc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 46808d55ef56deb5a637523874fbdaea474f4a25
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6ff8d226d119394f90b7ae9b3882a7c3a22b51e8
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a693a5c2fec5ddc138ea6e8b2941a5f07eb0c3e8
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 00a3a4f63e56d4903f7b579deeebefa7ec2cad0e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 412170
+    Makefile: 1791
+- type: Git tree
+  status: captured
+  sha: 38ce08e7cf710a86e3c62a152b17a62a05f563dd
+  truncated: false
+- type: source_file
+  path: pyodata/__init__.py
+  blob_sha: 3e687fa8ddce3986e3b4bf5850089511bc29d7b5
+  retrieved: true
+- type: source_file
+  path: pyodata/client.py
+  blob_sha: 056ad24ba92a4527f941e9406619e5237891f44c
+  retrieved: true
+- type: source_file
+  path: pyodata/exceptions.py
+  blob_sha: 4f840949a47053dcead4a8806eee8caac1608081
+  retrieved: true
+- type: source_file
+  path: pyodata/v2/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:18:53+00:00'
+evidence_fingerprint: 0d7b96578ffa07d41f56c74e7e8f452981d91b20fba1888c5d82221a5be91695
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-intro-demo
+  repository_id: 709060577
+  url: https://github.com/aws-samples/amazon-bedrock-intro-demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-27T04:24:31Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-bedrock-intro-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d40cb2b8fa26aac929199c61b7f45cff320d9442
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - cg_utils.py
+  - scripts/chat_fm.py
+  - scripts/code_translation.py
+  repository_tree:
+    status: captured
+    sha: 9e5e78d65b73a9301a34795712c8062c6f2e26f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Bedrock is a **fully managed** service that offers **API access** to a choice of high-performing
+    **foundation models** (FMs) from leading AI companies including AI21 Labs, Anthropic, Cohere, Meta, Stability
+    AI, and Amazon, along with a broad set of capabilities that you need to build generative AI applications, **simplifying**
+    development while maintaining **privacy** and **security**.
+  why_used: Amazon Bedrock is a **fully managed** service that offers **API access** to a choice of high-performing
+    **foundation models** (FMs) from leading AI companies including AI21 Labs, Anthropic, Cohere, Meta, Stability
+    AI, and Amazon, along with a broad set of capabilities that you need to build generative AI applications, **simplifying**
+    development while maintaining **privacy** and **security**.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - duckduckgo-search
+    - faiss-cpu
+    - langchain
+    - pypdf
+    - st-pages
+    - streamlit
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, cg_utils.py,
+    scripts/chat_fm.py, scripts/code_translation.py'
+  setup_and_usage:
+  - 'Getting started: Implement the following steps to start using the demo application:'
+  - 'Getting started: **STEP 1:** Create a Python virtual environment. This is *optional* depending on your environment.'
+  - 'Getting started: **STEP 2:** Clone the git repository'
+  - 'Getting started: git clone https://github.com/aws-samples/amazon-bedrock-intro-demo.git'
+  - 'Getting started: Alternatively, download the code and extract the amazon-bedrock-intro-demo directory.'
+  - 'Getting started: **STEP 3:** Install the required python modules'
+  - 'Getting started: cd amazon-bedrock-intro-demo'
+  - 'Getting started: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-intro-demo/blob/main/README.md
+  path: README.md
+  blob_sha: d40cb2b8fa26aac929199c61b7f45cff320d9442
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 236ded7204b993a97ac6d1c6cfa367db497dec53
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 45263
+- type: Git tree
+  status: captured
+  sha: 9e5e78d65b73a9301a34795712c8062c6f2e26f4
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 951701dd321c32781976babce55269f97fbbc545
+  retrieved: true
+- type: source_file
+  path: cg_utils.py
+  blob_sha: e591e1ecf73ebcf4f93920700c2b2b7c756c87d6
+  retrieved: true
+- type: source_file
+  path: scripts/chat_fm.py
+  blob_sha: 5ff0f8249085a3af6230a6c3e7dfe21152acb08e
+  retrieved: true
+- type: source_file
+  path: scripts/code_translation.py
+  blob_sha: ce1defab1bd72af149ea06d1c3fae21b461ecf60
+  retrieved: true

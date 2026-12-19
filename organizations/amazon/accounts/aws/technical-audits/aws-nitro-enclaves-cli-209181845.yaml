@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T23:33:37+00:00'
+evidence_fingerprint: f8fcc9bd875b54ea94f401f582c5c75485da6296fb5e37a7f0595fd209d66f22
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-nitro-enclaves-cli
+  repository_id: 209181845
+  url: https://github.com/aws/aws-nitro-enclaves-cli
+  description: Tooling for Nitro Enclave Management
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T13:55:57Z'
+  stars: 159
+  readme_url: https://github.com/aws/aws-nitro-enclaves-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2ad74a72e1f96efd62bdb11e7612e3c337060f81
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - driver-bindings/Cargo.toml
+  - eif_loader/Cargo.toml
+  - enclave_build/Cargo.toml
+  - tools/Dockerfile
+  source_files_inspected:
+  - driver-bindings/src/lib.rs
+  - eif_loader/src/lib.rs
+  - enclave_build/src/lib.rs
+  - enclave_build/src/main.rs
+  repository_tree:
+    status: captured
+    sha: f5140d81c3692bc5a9eb5037a42b028da0556e1a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[msrv]: https://img.shields.io/badge/MSRV-1.94.1-blue'
+  why_used: Tooling for Nitro Enclave Management
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C
+    - Shell
+    - Python
+    - Makefile
+    - Dockerfile
+    - Handlebars
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-nitro-enclaves-image-format
+    - base64
+    - bollard
+    - chrono
+    - ciborium
+    - clap
+    - driver-bindings
+    - eif_loader
+    - enclave_build
+    - flate2
+    - flexi_logger
+    - futures
+    - hex
+    - inotify
+    - lazy_static
+    - libc
+    - log
+    - nix
+    - openssl
+    - page_size
+    - serde
+    - serde_json
+    - sha2
+    - signal-hook
+    - tar
+    - tempfile
+    - tokio
+    - url
+    - vmm-sys-util
+    - vsock
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: driver-bindings/src/lib.rs,
+    eif_loader/src/lib.rs, enclave_build/src/lib.rs, enclave_build/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security issue notifications: If you discover a potential security issue in nitro-cli, we ask that you notify
+    AWS'
+  - 'Security issue notifications: vulnerability reporting page.'
+  - 'Security issue notifications: Please do **not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-nitro-enclaves-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 2ad74a72e1f96efd62bdb11e7612e3c337060f81
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: df29f4efeb15f9a4f63b68e8f488cc30264f1efa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: edc36ab523e1acece198a4cbe08b47dbc82b853d
+  retrieved: true
+- type: manifest
+  path: driver-bindings/Cargo.toml
+  blob_sha: c5be1657d0948aa64a2334a570b793c38a96b53b
+  retrieved: true
+- type: manifest
+  path: eif_loader/Cargo.toml
+  blob_sha: c387e138b2c567f9ef11666c6547c2535c4ebfa7
+  retrieved: true
+- type: manifest
+  path: enclave_build/Cargo.toml
+  blob_sha: 5191e73e878510f389611974e23cbae192e08e15
+  retrieved: true
+- type: manifest
+  path: tools/Dockerfile
+  blob_sha: 8540126ed0a2a699578e3b8ac278dddf0cf149de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 527762
+    C: 97338
+    Shell: 79118
+    Python: 16852
+    Makefile: 14153
+    Dockerfile: 3476
+    Handlebars: 1855
+- type: Git tree
+  status: captured
+  sha: f5140d81c3692bc5a9eb5037a42b028da0556e1a
+  truncated: false
+- type: source_file
+  path: driver-bindings/src/lib.rs
+  blob_sha: ee1a33d758eed7e5503fca9410b2eccc73655e37
+  retrieved: true
+- type: source_file
+  path: eif_loader/src/lib.rs
+  blob_sha: f2a2a8934699ebd0cbf7fa5cf7794984617d5ab2
+  retrieved: true
+- type: source_file
+  path: enclave_build/src/lib.rs
+  blob_sha: 3a190ab3885fa18b525f754960605588f0b7f1c0
+  retrieved: true
+- type: source_file
+  path: enclave_build/src/main.rs
+  blob_sha: 706b72758b3cc83d08985cd09d5714276f9a5fe7
+  retrieved: true
