@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:41+00:00'
+evidence_fingerprint: d74ac39af8ef3953f22f30ab9597f01403c73a02b22c7815d75ed63b243cfdbe
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-athena-queries-via-aws-lambda-cdk
+  repository_id: 598787705
+  url: https://github.com/aws-samples/amazon-athena-queries-via-aws-lambda-cdk
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-01T01:46:44Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-athena-queries-via-aws-lambda-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53d77a0b5fa8b2cfbfb2a1e4e9b248fdfe87142a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/athena-queries-via-lambda-stack.ts
+  - bin/athena-queries-via-lambda.ts
+  - resources/lambda/queryAthena.py
+  repository_tree:
+    status: captured
+    sha: 50b2ab90e45883953a7e490c3519357299ec7adc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This architecture showcases how Amazon Athena SQL queries can be executed via AWS Lambda using the Boto3
+    API. Additionally, this architecture can be fully deployed using AWS CDK and is designed to fit into a larger
+    serverless architecture. The CDK stack configures and deploys a Lambda function with the appropriate IAM permissions
+    to make Athena SQL queries on an S3 bucket. The query results can then be found in an S3 output bucket specified
+    by the user. This architecture can be used if Athena queries need to be run on a regular, scheduled basis.
+  why_used: This architecture showcases how Amazon Athena SQL queries can be executed via AWS Lambda using the Boto3
+    API. Additionally, this architecture can be fully deployed using AWS CDK and is designed to fit into a larger
+    serverless architecture. The CDK stack configures and deploys a Lambda function with the appropriate IAM permissions
+    to make Athena SQL queries on an S3 bucket. The query results can then be found in an S3 output bucket specified
+    by the user. This architecture can be used if Athena queries need to be run on a regular, scheduled basis.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/athena-queries-via-lambda-stack.ts,
+    bin/athena-queries-via-lambda.ts, resources/lambda/queryAthena.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-athena-queries-via-aws-lambda-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 53d77a0b5fa8b2cfbfb2a1e4e9b248fdfe87142a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a8b2012299348ee2e12106e9a2abbe64200f1939
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2973
+    Python: 724
+    JavaScript: 276
+- type: Git tree
+  status: captured
+  sha: 50b2ab90e45883953a7e490c3519357299ec7adc
+  truncated: false
+- type: source_file
+  path: lib/athena-queries-via-lambda-stack.ts
+  blob_sha: 8ef084d53b09f59c8aab9cfae47e869b141a3300
+  retrieved: true
+- type: source_file
+  path: bin/athena-queries-via-lambda.ts
+  blob_sha: 07710111da89551e3ca8dc673ea8c8b7cb460501
+  retrieved: true
+- type: source_file
+  path: resources/lambda/queryAthena.py
+  blob_sha: 7778027f0f10d33ae639a163596886e77a548b9b
+  retrieved: true

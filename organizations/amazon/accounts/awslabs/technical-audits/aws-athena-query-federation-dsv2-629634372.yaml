@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:29:02+00:00'
+evidence_fingerprint: 1b37a6d6473005529efb723b9baaacc33464f2380f4f6210757baad5820a12d9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-athena-query-federation-dsv2
+  repository_id: 629634372
+  url: https://github.com/awslabs/aws-athena-query-federation-dsv2
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-16T08:55:57Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-athena-query-federation-dsv2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b94ff7939269a89255d2e85b72cd7929fc59e6ab
+  manifest_paths:
+  - pom.xml
+  - athena-aws-cmdb-dsv2/pom.xml
+  - athena-cloudwatch-dsv2/pom.xml
+  - athena-cloudwatch-metrics-dsv2/pom.xml
+  - athena-dynamodb-dsv2/pom.xml
+  - athena-federation-sdk-dsv2/pom.xml
+  source_files_inspected:
+  - athena-aws-cmdb-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/aws/cmdb/AwsCmdbAdapterDefinition.java
+  - athena-aws-cmdb-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/aws/cmdb/AwsCmdbTableProvider.java
+  - athena-cloudwatch-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/cloudwatch/CloudwatchAdapterDefinition.java
+  - athena-cloudwatch-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/cloudwatch/CloudwatchTableProvider.java
+  repository_tree:
+    status: captured
+    sha: 2ae320b1c87c3fac50e8ebc0ac3ae73bbc8367fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains an adapter library and adapted connectors to make Athena Query Federation work
+    on Spark.
+  why_used: This repository contains an adapter library and adapted connectors to make Athena Query Federation work
+    on Spark.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - arrow-memory-core
+    - arrow-memory-netty
+    - arrow-vector
+    - athena-aws-cmdb
+    - athena-aws-cmdb-dsv2
+    - athena-cloudwatch
+    - athena-cloudwatch-dsv2
+    - athena-cloudwatch-metrics
+    - athena-cloudwatch-metrics-dsv2
+    - athena-dynamodb
+    - athena-dynamodb-dsv2
+    - athena-federation-sdk-dsv2
+    - aws-athena-federation-sdk
+    - aws-athena-query-federation-dsv2
+    - aws-java-sdk-sts
+    - dependency-check-maven
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jackson-datatype-jsr310
+    - jacoco-maven-plugin
+    - jcl-over-slf4j
+    - junit
+    - junit-bom
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-vintage-engine
+    - license-maven-plugin
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - log4j-slf4j2-impl
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - nexus-staging-maven-plugin
+    - slf4j-api
+    - spark-sql_2.12
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: athena-aws-cmdb-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/aws/cmdb/AwsCmdbAdapterDefinition.java,
+    athena-aws-cmdb-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/aws/cmdb/AwsCmdbTableProvider.java,
+    athena-cloudwatch-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/cloudwatch/CloudwatchAdapterDefinition.java,
+    athena-cloudwatch-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/cloudwatch/CloudwatchTableProvider.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-athena-query-federation-dsv2/blob/main/README.md
+  path: README.md
+  blob_sha: b94ff7939269a89255d2e85b72cd7929fc59e6ab
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 9e4671749020c49aef81328e9a3fe106a92d4190
+  retrieved: true
+- type: manifest
+  path: athena-aws-cmdb-dsv2/pom.xml
+  blob_sha: 12974d786305c491d474f7d2e47d768ff2b38d52
+  retrieved: true
+- type: manifest
+  path: athena-cloudwatch-dsv2/pom.xml
+  blob_sha: cd11f9563c2e26256cc3d4a262654a1e7ca2b91c
+  retrieved: true
+- type: manifest
+  path: athena-cloudwatch-metrics-dsv2/pom.xml
+  blob_sha: b12ee376966ae9fc448c8e98271ad2744742b1c9
+  retrieved: true
+- type: manifest
+  path: athena-dynamodb-dsv2/pom.xml
+  blob_sha: eb5435e71cf1f2e74e68af12c6b213af0653894d
+  retrieved: true
+- type: manifest
+  path: athena-federation-sdk-dsv2/pom.xml
+  blob_sha: 60c94ba9c9f0a8586916cd89a9c549e8011da985
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 99185
+    Python: 4652
+- type: Git tree
+  status: captured
+  sha: 2ae320b1c87c3fac50e8ebc0ac3ae73bbc8367fb
+  truncated: false
+- type: source_file
+  path: athena-aws-cmdb-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/aws/cmdb/AwsCmdbAdapterDefinition.java
+  blob_sha: de85b1b6d6feb35fb0082083b5f7211e49efb047
+  retrieved: true
+- type: source_file
+  path: athena-aws-cmdb-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/aws/cmdb/AwsCmdbTableProvider.java
+  blob_sha: 273fefe329c77e9c7ed26ff743490100c78c3a5e
+  retrieved: true
+- type: source_file
+  path: athena-cloudwatch-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/cloudwatch/CloudwatchAdapterDefinition.java
+  blob_sha: 382d02a4e53541b265bc1f2b6c6530e0e962c92d
+  retrieved: true
+- type: source_file
+  path: athena-cloudwatch-dsv2/src/main/java/com/amazonaws/athena/connectors/dsv2/cloudwatch/CloudwatchTableProvider.java
+  blob_sha: d15e995e10817cafdee41418f2aa89191ce014bb
+  retrieved: true

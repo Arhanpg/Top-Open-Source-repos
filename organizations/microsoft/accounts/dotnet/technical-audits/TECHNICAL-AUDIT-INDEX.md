@@ -1,11 +1,11 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-19T00:14:42+00:00
+Updated: 2026-12-19T08:38:13+00:00
 
 ## Status counts
 
-- evidence_only: 182
-- insufficient_evidence: 1
+- evidence_only: 195
+- insufficient_evidence: 2
 
 ## Repository dossiers
 
@@ -176,12 +176,26 @@ Updated: 2026-12-19T00:14:42+00:00
 | microsoft-maui-graphics-controls-322394142 | evidence_only | [microsoft-maui-graphics-controls-322394142.md](microsoft-maui-graphics-controls-322394142.md) | [microsoft-maui-graphics-controls-322394142.yaml](microsoft-maui-graphics-controls-322394142.yaml) |
 | ml-api-docs-127821139 | evidence_only | [ml-api-docs-127821139.md](ml-api-docs-127821139.md) | [ml-api-docs-127821139.yaml](ml-api-docs-127821139.yaml) |
 | mobileblazorbindings-201976298 | evidence_only | [mobileblazorbindings-201976298.md](mobileblazorbindings-201976298.md) | [mobileblazorbindings-201976298.yaml](mobileblazorbindings-201976298.yaml) |
+| modernize-dotnet-332061101 | evidence_only | [modernize-dotnet-332061101.md](modernize-dotnet-332061101.md) | [modernize-dotnet-332061101.yaml](modernize-dotnet-332061101.yaml) |
+| modernize-dotnet-actions-1184666939 | evidence_only | [modernize-dotnet-actions-1184666939.md](modernize-dotnet-actions-1184666939.md) | [modernize-dotnet-actions-1184666939.yaml](modernize-dotnet-actions-1184666939.yaml) |
+| mono-posix-329374688 | evidence_only | [mono-posix-329374688.md](mono-posix-329374688.md) | [mono-posix-329374688.yaml](mono-posix-329374688.yaml) |
 | mqttnet-85242321 | evidence_only | [mqttnet-85242321.md](mqttnet-85242321.md) | [mqttnet-85242321.yaml](mqttnet-85242321.yaml) |
+| msbuild-32051890 | evidence_only | [msbuild-32051890.md](msbuild-32051890.md) | [msbuild-32051890.yaml](msbuild-32051890.yaml) |
+| msbuild-api-docs-474103852 | insufficient_evidence | [msbuild-api-docs-474103852.md](msbuild-api-docs-474103852.md) | [msbuild-api-docs-474103852.yaml](msbuild-api-docs-474103852.yaml) |
+| msbuild-language-service-173822846 | evidence_only | [msbuild-language-service-173822846.md](msbuild-language-service-173822846.md) | [msbuild-language-service-173822846.yaml](msbuild-language-service-173822846.yaml) |
+| msquic-377301333 | evidence_only | [msquic-377301333.md](msquic-377301333.md) | [msquic-377301333.yaml](msquic-377301333.yaml) |
 | mvpsummithackathon2016-72705864 | evidence_only | [mvpsummithackathon2016-72705864.md](mvpsummithackathon2016-72705864.md) | [mvpsummithackathon2016-72705864.yaml](mvpsummithackathon2016-72705864.yaml) |
+| nbgv-202912697 | evidence_only | [nbgv-202912697.md](nbgv-202912697.md) | [nbgv-202912697.yaml](nbgv-202912697.yaml) |
 | nerdbank-gitversioning-35752188 | evidence_only | [nerdbank-gitversioning-35752188.md](nerdbank-gitversioning-35752188.md) | [nerdbank-gitversioning-35752188.yaml](nerdbank-gitversioning-35752188.yaml) |
 | nerdbank-streams-43795655 | evidence_only | [nerdbank-streams-43795655.md](nerdbank-streams-43795655.md) | [nerdbank-streams-43795655.yaml](nerdbank-streams-43795655.yaml) |
+| netcorecli-fsc-54409672 | evidence_only | [netcorecli-fsc-54409672.md](netcorecli-fsc-54409672.md) | [netcorecli-fsc-54409672.yaml](netcorecli-fsc-54409672.yaml) |
+| new-repo-84021659 | evidence_only | [new-repo-84021659.md](new-repo-84021659.md) | [new-repo-84021659.yaml](new-repo-84021659.yaml) |
+| node-620010519 | evidence_only | [node-620010519.md](node-620010519.md) | [node-620010519.yaml](node-620010519.yaml) |
 | nuget-buildtasks-47655011 | evidence_only | [nuget-buildtasks-47655011.md](nuget-buildtasks-47655011.md) | [nuget-buildtasks-47655011.yaml](nuget-buildtasks-47655011.yaml) |
+| nuget-trends-144406906 | evidence_only | [nuget-trends-144406906.md](nuget-trends-144406906.md) | [nuget-trends-144406906.yaml](nuget-trends-144406906.yaml) |
 | open-xml-sdk-20532052 | evidence_only | [open-xml-sdk-20532052.md](open-xml-sdk-20532052.md) | [open-xml-sdk-20532052.yaml](open-xml-sdk-20532052.yaml) |
+| org-policy-217226471 | evidence_only | [org-policy-217226471.md](org-policy-217226471.md) | [org-policy-217226471.yaml](org-policy-217226471.yaml) |
+| orleans-28232663 | evidence_only | [orleans-28232663.md](orleans-28232663.md) | [orleans-28232663.yaml](orleans-28232663.yaml) |
 | projfiletools-83486209 | evidence_only | [projfiletools-83486209.md](projfiletools-83486209.md) | [projfiletools-83486209.yaml](projfiletools-83486209.yaml) |
 | resxresourcemanager-60344691 | evidence_only | [resxresourcemanager-60344691.md](resxresourcemanager-60344691.md) | [resxresourcemanager-60344691.yaml](resxresourcemanager-60344691.yaml) |
 | scaffolding-21291278 | evidence_only | [scaffolding-21291278.md](scaffolding-21291278.md) | [scaffolding-21291278.yaml](scaffolding-21291278.yaml) |

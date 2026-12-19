@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:21:41+00:00'
+evidence_fingerprint: 64fd6ab5f7db002a62d8c3953d2029203f98c7d9cb2a9480763e7338dfd3ae96
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureRMR
+  repository_id: 187547779
+  url: https://github.com/Azure/AzureRMR
+  description: R package for interacting with Azure Resource Manager
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-02T21:30:19Z'
+  stars: 21
+  readme_url: https://github.com/Azure/AzureRMR/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 47d9e9b92e3f8587ed91c23349dc16be04099483
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2dff8f7da02acc31b2981f0ed1d73b05cdb49ad0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AzureRMR is a package for interacting with Azure Resource Manager: list subscriptions, manage resource
+    groups, deploy and delete templates and resources. It calls the Resource Manager REST API directly, so you don''t
+    need to have PowerShell or Python installed. Azure Active Directory OAuth tokens are obtained using the AzureAuth
+    package.'
+  why_used: R package for interacting with Azure Resource Manager
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureRMR/blob/master/README.md
+  path: README.md
+  blob_sha: 47d9e9b92e3f8587ed91c23349dc16be04099483
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 150462
+- type: Git tree
+  status: captured
+  sha: 2dff8f7da02acc31b2981f0ed1d73b05cdb49ad0
+  truncated: false

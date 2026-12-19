@@ -1,0 +1,357 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:22:15+00:00'
+evidence_fingerprint: 24bd9ae97e19cfd54c187d067859cb91ad4ce15cee9709baeff3f16f250b5e7b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aistore
+  repository_id: 114185437
+  url: https://github.com/NVIDIA/aistore
+  description: 'AIStore: scalable storage for AI applications'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T02:40:19Z'
+  stars: 1983
+  readme_url: https://github.com/NVIDIA/aistore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cdb57fee15854f54951e42b6d560ec600ae737e6
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - docs/Gemfile
+  - python/Makefile
+  - python/pyproject.toml
+  - cmd/cli/go.mod
+  source_files_inspected:
+  - cmd/aisinit/main.go
+  - cmd/aisloader/main.go
+  - cmd/aisnode/main.go
+  - cmd/aisnodeprofile/main.go
+  repository_tree:
+    status: captured
+    sha: be7cc17a4011c2f4286db6b73ffe150fd20efbcb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**AIStore: High-Performance, Scalable Storage for AI Workloads**'
+  why_used: 'AIStore: scalable storage for AI applications'
+  core_features:
+  - name: ✅ **Multi-Cloud Access:** Seamlessly access and manage content across multiple cloud backends (including
+      AWS S3, GCS, Azure, and OCI), with fast-tier performanc
+    description: ✅ **Multi-Cloud Access:** Seamlessly access and manage content across multiple cloud backends (including
+      AWS S3, GCS, Azure, and OCI), with fast-tier performance, configurable redundancy, and namespace-aware bucket
+      identity (same-name buckets can coexist across accounts, endpoints, and providers).
+    evidence:
+    - README.md#Features
+  - name: ✅ **Deploy Anywhere:** AIS runs on Linux, on physical or virtual machines, with or without Kubernetes.
+      See deployment options.
+    description: ✅ **Deploy Anywhere:** AIS runs on Linux, on physical or virtual machines, with or without Kubernetes.
+      See deployment options.
+    evidence:
+    - README.md#Features
+  - name: ✅ **High Availability:** Redundant control and data planes. Self-healing, end-to-end protection, n-way
+      mirroring, and erasure coding. Arbitrary number of lightw
+    description: ✅ **High Availability:** Redundant control and data planes. Self-healing, end-to-end protection,
+      n-way mirroring, and erasure coding. Arbitrary number of lightweight access points (AIS proxies).
+    evidence:
+    - README.md#Features
+  - name: ✅ **HTTP-based API:** A feature-rich, native API (with user-friendly SDKs for Go and Python), and an S3-compatible
+      API for existing S3 tools and SDKs.
+    description: ✅ **HTTP-based API:** A feature-rich, native API (with user-friendly SDKs for Go and Python), and
+      an S3-compatible API for existing S3 tools and SDKs.
+    evidence:
+    - README.md#Features
+  - name: '✅ **kTLS Transmit Offload:** Offload HTTPS record encryption to the Linux kernel or capable NICs, allowing
+      eligible object GETs to use sendfile(2) and skip the '
+    description: ✅ **kTLS Transmit Offload:** Offload HTTPS record encryption to the Linux kernel or capable NICs,
+      allowing eligible object GETs to use sendfile(2) and skip the copy through user space. Enabled by default
+      for HTTPS targets in v5.2, with automatic fallback to user-space TLS. See kTLS transmit offload.
+    evidence:
+    - README.md#Features
+  - name: ✅ **Monitoring:** Comprehensive observability with integrated Prometheus metrics, Grafana dashboards,
+      detailed logs with configurable verbosity, and CLI-based p
+    description: ✅ **Monitoring:** Comprehensive observability with integrated Prometheus metrics, Grafana dashboards,
+      detailed logs with configurable verbosity, and CLI-based performance tracking for complete cluster visibility
+      and troubleshooting. See AIStore Observability for details.
+    evidence:
+    - README.md#Features
+  - name: ✅ **Chunked Objects:** High-performance chunked object representation, with independently retrievable
+      chunks and checksum-protected manifests. Supports rechunki
+    description: ✅ **Chunked Objects:** High-performance chunked object representation, with independently retrievable
+      chunks and checksum-protected manifests. Supports rechunking, parallel reads, and seamless integration with
+      Get-Batch, blob-downloader, and multipart uploads to supported cloud backends.
+    evidence:
+    - README.md#Features
+  - name: '✅ **JWT Authentication and Authorization:** Validates request JWTs to provide cluster- and bucket-level
+      access control using static keys or dynamic OIDC issuer '
+    description: ✅ **JWT Authentication and Authorization:** Validates request JWTs to provide cluster- and bucket-level
+      access control using static keys or dynamic OIDC issuer JWKS lookup.
+    evidence:
+    - README.md#Features
+  - name: ✅ **Intra-Cluster Request Signing:** Per-node Ed25519 identities sign and verify intra-cluster requests,
+      signed redirects, and transport streams, with verifying
+    description: ✅ **Intra-Cluster Request Signing:** Per-node Ed25519 identities sign and verify intra-cluster
+      requests, signed redirects, and transport streams, with verifying keys distributed through the cluster map
+      (v5.1+, when auth.intra_cluster.request_auth is enabled; see authentication boundaries).
+    evidence:
+    - README.md#Features
+  - name: ✅ **Load-Aware Throttling:** Dynamic request throttling based on a multi-dimensional load vector (CPU,
+      memory, disk, file descriptors, goroutines) to protect AI
+    description: ✅ **Load-Aware Throttling:** Dynamic request throttling based on a multi-dimensional load vector
+      (CPU, memory, disk, file descriptors, goroutines) to protect AIS clusters under stress.
+    evidence:
+    - README.md#Features
+  - name: ✅ **Unified Namespace:** Attach AIS clusters together to provide unified access to datasets across independent
+      clusters, allowing users to reference shared buck
+    description: ✅ **Unified Namespace:** Attach AIS clusters together to provide unified access to datasets across
+      independent clusters, allowing users to reference shared buckets with cluster-specific identifiers.
+    evidence:
+    - README.md#Features
+  - name: ✅ **Turn-key Cache:** Per-bucket configurable LRU-based cache with eviction thresholds and storage capacity
+      watermarks.
+    description: ✅ **Turn-key Cache:** Per-bucket configurable LRU-based cache with eviction thresholds and storage
+      capacity watermarks.
+    evidence:
+    - README.md#Features
+  - name: ✅ **ETL Offload:** Execute I/O intensive data transformations close to the data, either inline (on-the-fly
+      as part of each read request) or offline (batch proce
+    description: ✅ **ETL Offload:** Execute I/O intensive data transformations close to the data, either inline
+      (on-the-fly as part of each read request) or offline (batch processing, with the destination bucket populated
+      with transformed results). Requires an ETL-enabled build (etl build tag or -etl images).
+    evidence:
+    - README.md#Features
+  - name: ✅ **Get-Batch:** Retrieve multiple objects and/or archived files with a single call. Designed for ML/AI
+      pipelines, Get-Batch fetches an entire training batch in
+    description: ✅ **Get-Batch:** Retrieve multiple objects and/or archived files with a single call. Designed for
+      ML/AI pipelines, Get-Batch fetches an entire training batch in one operation, assembling a TAR (or other supported
+      serialization formats) that contains all requested items in the exact user-specified order (paper).
+    evidence:
+    - README.md#Features
+  - name: ✅ **Data Consistency:** Guaranteed consistency across all gateways, with write-through semantics in presence
+      of remote backends.
+    description: ✅ **Data Consistency:** Guaranteed consistency across all gateways, with write-through semantics
+      in presence of remote backends.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Jupyter Notebook
+    - Makefile
+    - Dockerfile
+    - Mustache
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - braceexpand
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/storage
+    - cloudpickle
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azblob
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/internal
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/Masterminds/semver/v3
+    - github.com/NVIDIA/aistore
+    - github.com/NVIDIA/go-tfdata
+    - github.com/OneOfOne/xxhash
+    - github.com/VividCortex/ewma
+    - github.com/acarl005/stripansi
+    - github.com/andybalholm/brotli
+    - github.com/apache/arrow-go/v18
+    - github.com/apache/thrift
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/feature/s3/manager
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/decred/dcrd/dcrec/secp256k1/v4
+    - github.com/dgryski/go-metro
+    - github.com/emicklei/go-restful/v3
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/goccy/go-json
+    - github.com/gofrs/flock
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/protobuf
+    - github.com/google/flatbuffers
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/json-iterator/go
+    - github.com/karrick/godirwalk
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/klauspost/reedsolomon
+    - github.com/lestrrat-go/blackmagic
+    - github.com/lestrrat-go/httpcc
+    - github.com/lestrrat-go/httprc
+    - github.com/lestrrat-go/iter
+    - github.com/lestrrat-go/jwx/v2
+    - github.com/lestrrat-go/option
+    - github.com/lufia/iostat
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/molecule-man/go-brrr
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/philhofer/fwd
+    - github.com/pierrec/lz4/v4
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/russross/blackfriday/v2
+    - github.com/seiflotfy/cuckoofilter
+    - github.com/spf13/pflag
+    build_and_package_tools:
+    - Bundler manifest
+    - Go module manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aisinit/main.go,
+    cmd/aisloader/main.go, cmd/aisnode/main.go, cmd/aisnodeprofile/main.go'
+  setup_and_usage:
+  - 'Quick Start: Choose a deployment path:'
+  - 'Quick Start: * **Production:** ais-k8s - AIS K8s Operator, Helm charts, Ansible host playbooks, and deployment
+    guides. Start with prerequisites and the production deployment guide.'
+  - 'Quick Start: * Local playground: Non-containerized, source-based development and evaluation on a workstation,
+    laptop, or VM.'
+  - 'Quick Start: * Local Kubernetes: KinD or Minikube development and testing, without the operator; not for production.'
+  - 'Quick Start: * Minimal Compose: One-proxy, one-target container smoke test without TLS or AuthN; not for production.'
+  - 'Quick Start: * Multi-node development and testing: Ansible, Slurm, Docker.'
+  - 'Quick Start: See the development deployment summary for the setups in this repository.'
+  - 'Quick Start: After starting your cluster, create your first object with Python.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aistore/blob/main/README.md
+  path: README.md
+  blob_sha: cdb57fee15854f54951e42b6d560ec600ae737e6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 6121ca2488da4cc881e527a29851ddb6097b3674
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e04d07728e2d400bbfc2f5dbe2b9597d55dbc8c0
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 676129faec7ed4eda149d688d74a337d2482b351
+  retrieved: true
+- type: manifest
+  path: python/Makefile
+  blob_sha: 964b959bc9d49419e16c67b983da17017912a6cc
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 3e0c631514cb46101682544c5205388c53c68cf8
+  retrieved: true
+- type: manifest
+  path: cmd/cli/go.mod
+  blob_sha: bdb70a43133efbbe3154c0e56fe74d66e3b13ca1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 9734572
+    Python: 2111821
+    Shell: 437649
+    Jupyter Notebook: 384085
+    Makefile: 33575
+    Dockerfile: 11418
+    Mustache: 3526
+    Jinja: 227
+- type: Git tree
+  status: captured
+  sha: be7cc17a4011c2f4286db6b73ffe150fd20efbcb
+  truncated: false
+- type: source_file
+  path: cmd/aisinit/main.go
+  blob_sha: 26ea3f40709fbc6a344dcdeda1ecdb96d347bcbf
+  retrieved: true
+- type: source_file
+  path: cmd/aisloader/main.go
+  blob_sha: 5b6f1fd233f7dc07b10fc36b1bef7c9341170d4d
+  retrieved: true
+- type: source_file
+  path: cmd/aisnode/main.go
+  blob_sha: 5a51942bee3b1633fe26a6ad9b8f40fc026011a0
+  retrieved: true
+- type: source_file
+  path: cmd/aisnodeprofile/main.go
+  blob_sha: bb384dd19da0b0e38d2b56804a3cd01ea16bd1c3
+  retrieved: true

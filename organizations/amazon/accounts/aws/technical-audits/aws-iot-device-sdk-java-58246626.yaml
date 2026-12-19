@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:26:54+00:00'
+evidence_fingerprint: c6adbe8f04edc0446e54e690ebbd691a860f0cc6d49a281286ca37aec74e32a6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-sdk-java
+  repository_id: 58246626
+  url: https://github.com/aws/aws-iot-device-sdk-java
+  description: 'Java SDK for connecting to AWS IoT from a device. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T01:33:14Z'
+  stars: 216
+  readme_url: https://github.com/aws/aws-iot-device-sdk-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fcfb055fdaa167b950daaa37d93a253852a6bd63
+  manifest_paths:
+  - pom.xml
+  - aws-iot-device-sdk-java-samples/pom.xml
+  - aws-iot-device-sdk-java/pom.xml
+  source_files_inspected:
+  - aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/NonBlockingPublishListener.java
+  - aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/PublishSubscribeSample.java
+  - aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/TestTopicListener.java
+  - aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/sampleUtil/CommandArguments.java
+  repository_tree:
+    status: captured
+    sha: 163529e1c9980a9c3cc167e56b95349bacdff7a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A new AWS IoT Device SDK is now available. It is a complete rework, built to improve reliability, performance,
+    and security. We invite your feedback!
+  why_used: Java SDK for connecting to AWS IoT from a device.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-iot-device-sdk-java
+    - aws-iot-device-sdk-java-pom
+    - aws-iot-device-sdk-java-samples
+    - aws-java-sdk-secretsmanager
+    - central-publishing-maven-plugin
+    - commons-codec
+    - findbugs-maven-plugin
+    - jackson-core
+    - jackson-databind
+    - junit
+    - lombok
+    - lombok-maven-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - org.eclipse.paho.client.mqttv3
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/NonBlockingPublishListener.java,
+    aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/PublishSubscribeSample.java,
+    aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/TestTopicListener.java,
+    aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/sampleUtil/CommandArguments.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-sdk-java/blob/master/README.md
+  path: README.md
+  blob_sha: fcfb055fdaa167b950daaa37d93a253852a6bd63
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: bf2dcfdf2f5dc9b78da436e92214f046756b2b09
+  retrieved: true
+- type: manifest
+  path: aws-iot-device-sdk-java-samples/pom.xml
+  blob_sha: 8c98b77ab6b46141b081aac7ce92012d6409f40d
+  retrieved: true
+- type: manifest
+  path: aws-iot-device-sdk-java/pom.xml
+  blob_sha: 888ea1ca8ff9cbe0480d6ea4194789f90e99b314
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 419501
+    Shell: 979
+- type: Git tree
+  status: captured
+  sha: 163529e1c9980a9c3cc167e56b95349bacdff7a0
+  truncated: false
+- type: source_file
+  path: aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/NonBlockingPublishListener.java
+  blob_sha: 772dd8d92ce395732ce10214ff4bc0a744b1f577
+  retrieved: true
+- type: source_file
+  path: aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/PublishSubscribeSample.java
+  blob_sha: 4ee4e1623aba6f5834b273542738d1965f4b0034
+  retrieved: true
+- type: source_file
+  path: aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/pubSub/TestTopicListener.java
+  blob_sha: d3069ad9cf98899f8f9ddabfde5d1d007e1c030f
+  retrieved: true
+- type: source_file
+  path: aws-iot-device-sdk-java-samples/src/main/java/com/amazonaws/services/iot/client/sample/sampleUtil/CommandArguments.java
+  blob_sha: 04f8fb98dd4592d39bda664ea6924e4a2052fce9
+  retrieved: true

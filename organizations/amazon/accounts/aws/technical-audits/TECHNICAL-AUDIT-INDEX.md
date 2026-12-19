@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-19T00:14:49+00:00
+Updated: 2026-12-19T08:38:04+00:00
 
 ## Status counts
 
-- evidence_only: 192
+- evidence_only: 206
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -206,6 +206,20 @@ Updated: 2026-12-19T00:14:49+00:00
 | aws-greengrass-core-sdk-java-192816480 | evidence_only | [aws-greengrass-core-sdk-java-192816480.md](aws-greengrass-core-sdk-java-192816480.md) | [aws-greengrass-core-sdk-java-192816480.yaml](aws-greengrass-core-sdk-java-192816480.yaml) |
 | aws-greengrass-core-sdk-js-191425391 | evidence_only | [aws-greengrass-core-sdk-js-191425391.md](aws-greengrass-core-sdk-js-191425391.md) | [aws-greengrass-core-sdk-js-191425391.yaml](aws-greengrass-core-sdk-js-191425391.yaml) |
 | aws-greengrass-core-sdk-python-97050658 | evidence_only | [aws-greengrass-core-sdk-python-97050658.md](aws-greengrass-core-sdk-python-97050658.md) | [aws-greengrass-core-sdk-python-97050658.yaml](aws-greengrass-core-sdk-python-97050658.yaml) |
+| aws-health-tools-80045074 | evidence_only | [aws-health-tools-80045074.md](aws-health-tools-80045074.md) | [aws-health-tools-80045074.yaml](aws-health-tools-80045074.yaml) |
+| aws-imds-packet-analyzer-613558036 | evidence_only | [aws-imds-packet-analyzer-613558036.md](aws-imds-packet-analyzer-613558036.md) | [aws-imds-packet-analyzer-613558036.yaml](aws-imds-packet-analyzer-613558036.yaml) |
+| aws-iot-core-mqtt-file-streams-embedded-c-659949137 | evidence_only | [aws-iot-core-mqtt-file-streams-embedded-c-659949137.md](aws-iot-core-mqtt-file-streams-embedded-c-659949137.md) | [aws-iot-core-mqtt-file-streams-embedded-c-659949137.yaml](aws-iot-core-mqtt-file-streams-embedded-c-659949137.yaml) |
+| aws-iot-device-embedded-c-sdk-for-zephyr-390550499 | evidence_only | [aws-iot-device-embedded-c-sdk-for-zephyr-390550499.md](aws-iot-device-embedded-c-sdk-for-zephyr-390550499.md) | [aws-iot-device-embedded-c-sdk-for-zephyr-390550499.yaml](aws-iot-device-embedded-c-sdk-for-zephyr-390550499.yaml) |
+| aws-iot-device-sdk-arduino-yun-43451986 | evidence_only | [aws-iot-device-sdk-arduino-yun-43451986.md](aws-iot-device-sdk-arduino-yun-43451986.md) | [aws-iot-device-sdk-arduino-yun-43451986.yaml](aws-iot-device-sdk-arduino-yun-43451986.yaml) |
+| aws-iot-device-sdk-cpp-71277451 | evidence_only | [aws-iot-device-sdk-cpp-71277451.md](aws-iot-device-sdk-cpp-71277451.md) | [aws-iot-device-sdk-cpp-71277451.yaml](aws-iot-device-sdk-cpp-71277451.yaml) |
+| aws-iot-device-sdk-cpp-v2-157451948 | evidence_only | [aws-iot-device-sdk-cpp-v2-157451948.md](aws-iot-device-sdk-cpp-v2-157451948.md) | [aws-iot-device-sdk-cpp-v2-157451948.yaml](aws-iot-device-sdk-cpp-v2-157451948.yaml) |
+| aws-iot-device-sdk-embedded-c-43013346 | evidence_only | [aws-iot-device-sdk-embedded-c-43013346.md](aws-iot-device-sdk-embedded-c-43013346.md) | [aws-iot-device-sdk-embedded-c-43013346.yaml](aws-iot-device-sdk-embedded-c-43013346.yaml) |
+| aws-iot-device-sdk-java-58246626 | evidence_only | [aws-iot-device-sdk-java-58246626.md](aws-iot-device-sdk-java-58246626.md) | [aws-iot-device-sdk-java-58246626.yaml](aws-iot-device-sdk-java-58246626.yaml) |
+| aws-iot-device-sdk-java-v2-157451858 | evidence_only | [aws-iot-device-sdk-java-v2-157451858.md](aws-iot-device-sdk-java-v2-157451858.md) | [aws-iot-device-sdk-java-v2-157451858.yaml](aws-iot-device-sdk-java-v2-157451858.yaml) |
+| aws-iot-device-sdk-js-43452375 | evidence_only | [aws-iot-device-sdk-js-43452375.md](aws-iot-device-sdk-js-43452375.md) | [aws-iot-device-sdk-js-43452375.yaml](aws-iot-device-sdk-js-43452375.yaml) |
+| aws-iot-device-sdk-js-v2-157452019 | evidence_only | [aws-iot-device-sdk-js-v2-157452019.md](aws-iot-device-sdk-js-v2-157452019.md) | [aws-iot-device-sdk-js-v2-157452019.yaml](aws-iot-device-sdk-js-v2-157452019.yaml) |
+| aws-iot-device-sdk-python-60723336 | evidence_only | [aws-iot-device-sdk-python-60723336.md](aws-iot-device-sdk-python-60723336.md) | [aws-iot-device-sdk-python-60723336.yaml](aws-iot-device-sdk-python-60723336.yaml) |
+| aws-iot-device-sdk-python-v2-157452080 | evidence_only | [aws-iot-device-sdk-python-v2-157452080.md](aws-iot-device-sdk-python-v2-157452080.md) | [aws-iot-device-sdk-python-v2-157452080.yaml](aws-iot-device-sdk-python-v2-157452080.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

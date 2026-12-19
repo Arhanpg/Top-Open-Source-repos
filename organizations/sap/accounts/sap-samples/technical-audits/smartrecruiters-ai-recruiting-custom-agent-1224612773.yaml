@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:16:54+00:00'
+evidence_fingerprint: 3cffbc321c8ca413da5358fe37db20a1037974d62a85d1ed30b96e91fa712afd
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/smartrecruiters-ai-recruiting-custom-agent
+  repository_id: 1224612773
+  url: https://github.com/SAP-samples/smartrecruiters-ai-recruiting-custom-agent
+  description: This repo provides a working example of creating a Recruiting agent connected to SmartRecruiters
+    APIs to analyze candidates, bench pipeline and show an art of the possible.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-21T13:14:44Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/smartrecruiters-ai-recruiting-custom-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17bc424f322f4503ac1725ecfdd3156af39b7924
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - agent.py
+  - analysis.py
+  - autonomous_agent.py
+  repository_tree:
+    status: captured
+    sha: 765af1d90d8131198807fa730834268ea6b0b39c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Extending SmartRecruiters with predictive intelligence — helping recruiters act before candidates disengage.*'
+  why_used: This repo provides a working example of creating a Recruiting agent connected to SmartRecruiters APIs
+    to analyze candidates, bench pipeline and show an art of the possible.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - apscheduler
+    - fastapi
+    - generative-ai-hub-sdk
+    - httpx
+    - jinja2
+    - langchain-core
+    - langchain-openai
+    - langfuse
+    - langgraph
+    - pydantic
+    - python-dateutil
+    - python-dotenv
+    - requests-oauthlib
+    - slowapi
+    - tenacity
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, agent.py,
+    analysis.py, autonomous_agent.py'
+  setup_and_usage:
+  - '⚡ Quick Start: Everything''s open source:'
+  - '⚡ Quick Start: **GitHub:** github.com/SAP-samples/smartrecruiters-ai-recruiting-custom-agent'
+  - '⚡ Quick Start: git clone https://github.com/SAP-samples/smartrecruiters-ai-recruiting-custom-agent.git'
+  - '⚡ Quick Start: cd smartrecruiters-ai-recruiting-custom-agent'
+  - '⚡ Quick Start: pip install -r requirements.txt'
+  - '⚡ Quick Start: Works out of the box with mock data. Add your SAP AI Core and SmartRecruiters credentials for
+    the full experience.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/smartrecruiters-ai-recruiting-custom-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 17bc424f322f4503ac1725ecfdd3156af39b7924
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c2d890ed41e14b7e1c3d0b163c700637c51fbef3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 425212
+    HTML: 81864
+    JavaScript: 13256
+- type: Git tree
+  status: captured
+  sha: 765af1d90d8131198807fa730834268ea6b0b39c
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 3f173f6e45c65490568a1f0d55d63022e6f40bd0
+  retrieved: true
+- type: source_file
+  path: agent.py
+  blob_sha: cb5a7a5ce5508bdcc18537cc76de8e8691890689
+  retrieved: true
+- type: source_file
+  path: analysis.py
+  blob_sha: bb18dfe66eed7ab9fe417332d1f69980fd0b710b
+  retrieved: true
+- type: source_file
+  path: autonomous_agent.py
+  blob_sha: 338c7f5af705235642f370bbf99f88652eb9c4c8
+  retrieved: true

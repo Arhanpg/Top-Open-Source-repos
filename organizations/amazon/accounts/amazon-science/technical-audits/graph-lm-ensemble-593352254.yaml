@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:08+00:00'
+evidence_fingerprint: b9c3d63b84a392b9ff85fb4f8188ab05efd561a0c305b66c37e0de7c9bd2537e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/graph-lm-ensemble
+  repository_id: 593352254
+  url: https://github.com/amazon-science/graph-lm-ensemble
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-02T17:59:33Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/graph-lm-ensemble/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9809f2f47cc0ae20637c7c50247ceec43162b350
+  manifest_paths: []
+  source_files_inspected:
+  - src/clean.py
+  - src/cocolm/cocolm_tokenizer.py
+  - src/cocolm/configuration_cocolm.py
+  - src/cocolm/convert_state_dict.py
+  repository_tree:
+    status: captured
+    sha: e141a6dca86e0cef53d6796d7915e91c2d12fdf2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: E-commerce search relevance is a challenging task as it involves understanding it with the appropriate
+    products in the catalog. The problem has traditionally been addressed using language models (LMs) and graph
+    neural networks (GNNs) to capture semantic and inter-product behavior signals, respectively. However, the rapid
+    development of new architectures has created a gap between research and practical adoption of these techniques.
+    Evaluating the generalizability of these models for deployment requires extensive experimentation on complex,
+    real-world datasets, which can be non-trivial and expensive. Furthermore, such models often operate on a latent
+    space representations that are incomprehensible to humans, making it difficult to evaluate and compare the effectiveness
+    of different models. This lack of interpretability hinders the development and adoption of new techniques in
+    the field. To
+  why_used: E-commerce search relevance is a challenging task as it involves understanding it with the appropriate
+    products in the catalog. The problem has traditionally been addressed using language models (LMs) and graph
+    neural networks (GNNs) to capture semantic and inter-product behavior signals, respectively. However, the rapid
+    development of new architectures has created a gap between research and practical adoption of these techniques.
+    Evaluating the generalizability of these models for deployment requires extensive experimentation on complex,
+    real-world datasets, which can be non-trivial and expensive. Furthermore, such models often operate on a latent
+    space representations that are incomprehensible to humans, making it difficult to evaluate and compare the effectiveness
+    of different models. This lack of interpretability hinders the development and adoption of new techniques in
+    the field. To
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/clean.py, src/cocolm/cocolm_tokenizer.py,
+    src/cocolm/configuration_cocolm.py, src/cocolm/convert_state_dict.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/graph-lm-ensemble/blob/main/README.md
+  path: README.md
+  blob_sha: 9809f2f47cc0ae20637c7c50247ceec43162b350
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 147600
+- type: Git tree
+  status: captured
+  sha: e141a6dca86e0cef53d6796d7915e91c2d12fdf2
+  truncated: false
+- type: source_file
+  path: src/clean.py
+  blob_sha: 1811dba1c6f20abf18dfdf963a4af32882ac661c
+  retrieved: true
+- type: source_file
+  path: src/cocolm/cocolm_tokenizer.py
+  blob_sha: 499831a84788c525e13bd7ae0b60181e980ec507
+  retrieved: true
+- type: source_file
+  path: src/cocolm/configuration_cocolm.py
+  blob_sha: bd9a7f93faa530103d8d0bde66748681c6939124
+  retrieved: true
+- type: source_file
+  path: src/cocolm/convert_state_dict.py
+  blob_sha: 64c8d04a5e49d3996a9a73f01f6cc05a81530fe6
+  retrieved: true

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:14:29+00:00'
+evidence_fingerprint: e9f753450fcdece5bd5aca7fbddfe7d7e3ac7766c3a9d138530006523cef2720
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-SAP-Fiori-Plugin
+  repository_id: 580774140
+  url: https://github.com/microsoft/ApplicationInsights-SAP-Fiori-Plugin
+  description: SAP Fiori Launchpad Plugin to gain insights into Fiori metrics with Azure Application Insights
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-19T07:41:31Z'
+  stars: 14
+  readme_url: https://github.com/microsoft/ApplicationInsights-SAP-Fiori-Plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 93c10941f3a99c9438808da17fb24835e8957b4d
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.js
+  - webapp/controller/App.controller.js
+  - webapp/model/models.js
+  - webapp/utils/locate-reuse-libs.js
+  repository_tree:
+    status: captured
+    sha: 65ba788cf68f40060a70ee98c4ff571551678fb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repos describes how to utilize a SAP Fiori Launchpad Plugin to gain **client-side insights** into
+    Fiori metrics with Azure Application Insights. It leverages the standard views for Azure Application Insights
+    and a dedicated Azure Monitor Workbook for SAP.
+  why_used: SAP Fiori Launchpad Plugin to gain insights into Fiori metrics with Azure Application Insights
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    - rimraf
+    - ui5-task-flatten-library
+    - ui5-task-zipper
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.js,
+    webapp/controller/App.controller.js, webapp/model/models.js, webapp/utils/locate-reuse-libs.js'
+  setup_and_usage:
+  - 'Azure App Insights SAP-Fiori plugin Quickstart (PREVIEW): This repos describes how to utilize a SAP Fiori Launchpad
+    Plugin to gain **client-side insights** into Fiori metrics with Azure Application Insights. It leverages the
+    standard views for Azure Application Insights and a dedicated Azure Monitor Workbook for SAP.'
+  - 'Azure App Insights SAP-Fiori plugin Quickstart (PREVIEW): > Find official API documentation for the Azure Application
+    Insights JS snippet here.'
+  - 'Azure App Insights SAP-Fiori plugin Quickstart (PREVIEW): A typical single instance setup would look like below.
+    The plugin concept applies to native SAP on Azure deployments, SAP RISE, on-premises and SAP BTP Build WorkZone,
+    Standard edition.'
+  - 'Azure App Insights SAP-Fiori plugin Quickstart (PREVIEW): > Connection from BTP to the SAP workload on Azure
+    can be done with the cloud-native SAP Private Link Service for Azure or the SAP Cloud Connector (SCC). For any-premises
+    choose Azure VNet integration via ExpressRoute/VPN or the SCC.'
+  - 'Azure App Insights SAP-Fiori plugin Quickstart (PREVIEW): > The reverse proxy is required in case of strict
+    CORS policies. Proxy choices range from managed services like Azure Front Door or Azure Application Gateway
+    to self-hosted solutions like Apache.'
+  - 'Azure App Insights SAP-Fiori plugin Quickstart (PREVIEW): 🧪Tested with Business Suite NW 7.51 and S/4HANA 2022
+    using Edge Browser.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-SAP-Fiori-Plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 93c10941f3a99c9438808da17fb24835e8957b4d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 23e19b2630e1a0f89653e6d3f2d30181ff78d536
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 32172
+    HTML: 6637
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: 65ba788cf68f40060a70ee98c4ff571551678fb3
+  truncated: false
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: 94671560f574602f74a9a0875f0cddaa7b516886
+  retrieved: true
+- type: source_file
+  path: webapp/controller/App.controller.js
+  blob_sha: 1d16e37b1e4867f97b925752af3c15a5562fff22
+  retrieved: true
+- type: source_file
+  path: webapp/model/models.js
+  blob_sha: 799519584c02240f5da88037ba4343ccfe18e5ef
+  retrieved: true
+- type: source_file
+  path: webapp/utils/locate-reuse-libs.js
+  blob_sha: 20110837d025afe9d1b473ca91084aa5112be41e
+  retrieved: true

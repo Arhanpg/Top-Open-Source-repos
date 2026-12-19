@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:26:22+00:00'
+evidence_fingerprint: c7c2ee80d1facf921246adeaef1e5db39a5314bc40d89372c67b8d75ac6a0074
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/loli_profiler
+  repository_id: 344332325
+  url: https://github.com/Tencent/loli_profiler
+  description: Memory instrumentation tool with CI and AI support for android app&game developers.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-30T07:09:29Z'
+  stars: 700
+  readme_url: https://github.com/Tencent/loli_profiler/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c983904d8aa688b6eac1f78f5ec2cc1afbe0f92c
+  manifest_paths:
+  - CMakeLists.txt
+  - Dockerfile
+  - pyproject.toml
+  source_files_inspected:
+  - agentcli/cli.py
+  - src/adbtools.cpp
+  - src/appsettings.cpp
+  - src/captureconfig.cpp
+  repository_tree:
+    status: captured
+    sha: 7ba46548e27c1e8d4f37337e89d5781ac047319e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LoliProfiler captures native allocations in Android applications and displays call stacks, a treemap,
+    memory timeline, screenshots, and smaps data. The desktop GUI and headless capture CLI use the same Qt-free
+    C++ core.
+  why_used: Memory instrumentation tool with CI and AI support for android app&game developers.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - CMake
+    - QMake
+    - Makefile
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agentcli/cli.py, src/adbtools.cpp,
+    src/appsettings.cpp, src/captureconfig.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/loli_profiler/blob/master/README.md
+  path: README.md
+  blob_sha: c983904d8aa688b6eac1f78f5ec2cc1afbe0f92c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ab045a544fcac87890a05c41047cda0826db022f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 704050d7ffa4c00d925831ee2010502fcb054c97
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1b9be6a6011036f960c0b4ecb6d8b31389918000
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 829205
+    C: 357745
+    Python: 208976
+    CMake: 17624
+    QMake: 3101
+    Makefile: 1646
+    PowerShell: 1497
+    Dockerfile: 845
+- type: Git tree
+  status: captured
+  sha: 7ba46548e27c1e8d4f37337e89d5781ac047319e
+  truncated: false
+- type: source_file
+  path: agentcli/cli.py
+  blob_sha: 20bf3d1b1574cf1cde4d4d30c2b5ad5542469998
+  retrieved: true
+- type: source_file
+  path: src/adbtools.cpp
+  blob_sha: eb08e1510a0ca633d5c1f73164ceaec59578fc91
+  retrieved: true
+- type: source_file
+  path: src/appsettings.cpp
+  blob_sha: b90d8698286ddc31d7355adb134966c4c193c75a
+  retrieved: true
+- type: source_file
+  path: src/captureconfig.cpp
+  blob_sha: 3297194bf723f3a56a3796072d1cb3f0021ad308
+  retrieved: true

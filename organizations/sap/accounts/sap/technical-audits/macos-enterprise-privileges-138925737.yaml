@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:22:21+00:00'
+evidence_fingerprint: c368119ef1473783de2019b91f2c63d4875a1aa90d20f188e0de11a724efc905
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/macOS-enterprise-privileges
+  repository_id: 138925737
+  url: https://github.com/SAP/macOS-enterprise-privileges
+  description: This application gives Mac users in enterprise environments control over the administration of their
+    machines by elevating their access level to administrator privileges on macOS. Users can set a timeframe in
+    the application's settings to perform specific tasks, such as installing or uninstalling applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T14:50:25Z'
+  stars: 2128
+  readme_url: https://github.com/SAP/macOS-enterprise-privileges/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0ffd9d4afc1fcedac6e466357f33b30872ca4717
+  manifest_paths: []
+  source_files_inspected:
+  - application_management/Privileges2_Uninstall.sh
+  - source/Icon Dummy/main.m
+  - source/Privileges/AppDelegate.h
+  - source/Privileges/AppDelegate.m
+  repository_tree:
+    status: captured
+    sha: f6ace6dfedf3dfd237c5a884b5dc2b217706cc46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _Privileges_ is a free macOS application designed for modern enterprise environments. It gives users
+    temporary administrator privileges when needed without granting permanent admin rights. The application is built
+    with simplicity, security, and transparency in mind. Users can set a timeframe in the application's settings
+    to perform specific tasks, such as installing or removing an application.
+  why_used: This application gives Mac users in enterprise environments control over the administration of their
+    machines by elevating their access level to administrator privileges on macOS. Users can set a timeframe in
+    the application's settings to perform specific tasks, such as installing or uninstalling applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - C
+    - Shell
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application_management/Privileges2_Uninstall.sh,
+    source/Icon Dummy/main.m, source/Privileges/AppDelegate.h, source/Privileges/AppDelegate.m'
+  setup_and_usage: []
+  limitations:
+  - 'Security: >Local administrators on macOS have extensive capabilities to make changes to a Mac. This can include
+    completely removing the _Privileges_ application. Therefore, _Privileges_ cannot guarantee that elevated permissions
+    will be removed from the user account at all or on any specific schedule. _Privileges_ cannot undo other changes
+    made by a user - o'
+  - 'Security: Found a security-related issue or vulnerability and want to notify us? Please see here for how to
+    report it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/macOS-enterprise-privileges/blob/main/README.md
+  path: README.md
+  blob_sha: 0ffd9d4afc1fcedac6e466357f33b30872ca4717
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 584726
+    C: 12059
+    Shell: 4753
+    Rich Text Format: 869
+- type: Git tree
+  status: captured
+  sha: f6ace6dfedf3dfd237c5a884b5dc2b217706cc46
+  truncated: false
+- type: source_file
+  path: application_management/Privileges2_Uninstall.sh
+  blob_sha: 11636d1fcb4733e255a8084cacac05735980f1df
+  retrieved: true
+- type: source_file
+  path: source/Icon Dummy/main.m
+  blob_sha: fff5d1e3f3408e21c5aa04d6edb435818933c0f7
+  retrieved: true
+- type: source_file
+  path: source/Privileges/AppDelegate.h
+  blob_sha: fae89fe5cc91b90f65a8c0cf0cc53095d09b4746
+  retrieved: true
+- type: source_file
+  path: source/Privileges/AppDelegate.m
+  blob_sha: bca0bf5476dd1976f8abd7f43a4e30c873454093
+  retrieved: true

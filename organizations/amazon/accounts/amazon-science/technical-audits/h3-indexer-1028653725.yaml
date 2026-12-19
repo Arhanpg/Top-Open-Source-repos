@@ -1,0 +1,231 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:38:00+00:00'
+evidence_fingerprint: a9a9c1d9f37b999851bb57fbb08d8e949279597a4e0af8982992876e83d8d3c2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/h3-indexer
+  repository_id: 1028653725
+  url: https://github.com/amazon-science/h3-indexer
+  description: The h3-indexer is an open source package for indexing geospatial data using PySpark, Apache Sedona
+    and the H3 hierarchical spatial indexing system. The h3-indexer maps any number of vector-type geospatial data
+    sets to H3 grids for efficient spatial analysis and querying.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-19T01:43:12Z'
+  stars: 17
+  readme_url: https://github.com/amazon-science/h3-indexer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6c7f139ab511fea2e2fbced1350587163a8af43
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/h3_indexer/__init__.py
+  - src/h3_indexer/constants.py
+  repository_tree:
+    status: captured
+    sha: 7240c39179d8ed5d3ba0080503dcb8fefb15dcce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **h3-indexer** is an open source package for indexing geospatial data using PySpark, Apache Sedona
+    and Uber's open source H3 hierarchical spatial indexing system. The h3-indexer maps any number of vector-type
+    geospatial data sets to H3 grids for efficient spatial analysis and querying.
+  why_used: The h3-indexer is an open source package for indexing geospatial data using PySpark, Apache Sedona and
+    the H3 hierarchical spatial indexing system. The h3-indexer maps any number of vector-type geospatial data sets
+    to H3 grids for efficient spatial analysis and querying.
+  core_features:
+  - name: Supports vector point, line & polygon data types
+    description: Supports vector point, line & polygon data types
+    evidence:
+    - README.md#Features
+  - name: 'Supports the following inputs:'
+    description: 'Supports the following inputs:'
+    evidence:
+    - README.md#Features
+  - name: Parquet files & shapefiles in AWS S3
+    description: Parquet files & shapefiles in AWS S3
+    evidence:
+    - README.md#Features
+  - name: AWS Glue catalog tables
+    description: AWS Glue catalog tables
+    evidence:
+    - README.md#Features
+  - name: Outputs are written to AWS S3 in parquet format
+    description: Outputs are written to AWS S3 in parquet format
+    evidence:
+    - README.md#Features
+  - name: Configurable H3 resolution (3-10)
+    description: Configurable H3 resolution (3-10)
+    evidence:
+    - README.md#Features
+  - name: PySpark for H3 indexing operations using Apache Sedona
+    description: PySpark for H3 indexing operations using Apache Sedona
+    evidence:
+    - README.md#Features
+  - name: YAML & JSON-based configuration supported
+    description: YAML & JSON-based configuration supported
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - _libgcc_mutex
+    - _openmp_mutex
+    - affine
+    - annotated-types
+    - apache-sedona
+    - arrow-cpp
+    - attrs
+    - aws-c-auth
+    - aws-c-cal
+    - aws-c-common
+    - aws-c-compression
+    - aws-c-event-stream
+    - aws-c-http
+    - aws-c-io
+    - aws-c-mqtt
+    - aws-c-s3
+    - aws-c-sdkutils
+    - aws-checksums
+    - aws-crt-cpp
+    - aws-sdk-cpp
+    - blas
+    - blas-devel
+    - blosc
+    - boost-cpp
+    - boto3
+    - botocore
+    - bottleneck
+    - brotli-python
+    - bzip2
+    - c-ares
+    - ca-certificates
+    - cairo
+    - certifi
+    - cffi
+    - cfitsio
+    - click
+    - click-plugins
+    - cligj
+    - cyrus-sasl
+    - expat
+    - folium
+    - fontconfig
+    - freetype
+    - freexl
+    - geos
+    - geotiff
+    - gflags
+    - giflib
+    - glog
+    - h2
+    - h3-py
+    - h3-pyspark
+    - hdf4
+    - hdf5
+    - hpack
+    - hyperframe
+    - icu
+    - jmespath
+    - jpeg
+    - json-c
+    - kealib
+    - krb5
+    - lcms2
+    - ld_impl_linux-aarch64
+    - lerc
+    - libabseil
+    - libblas
+    - libboost
+    - libbrotlicommon
+    - libbrotlidec
+    - libbrotlienc
+    - libcblas
+    - libcurl
+    - libdeflate
+    - libedit
+    - libev
+    - libevent
+    - libexpat
+    - libffi
+    - libgcc
+    - libgcc-ng
+    - libgdal
+    - libgfortran-ng
+    - libgfortran5
+    - libglib
+    - libgomp
+    - libgrpc
+    - libiconv
+    - libkml
+    - liblapack
+    - liblapacke
+    - libnetcdf
+    - libnghttp2
+    - libntlm
+    - libopenblas
+    - libpng
+    - libpq
+    - libprotobuf
+    - libre2-11
+    - libspatialite
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/h3_indexer/__init__.py,
+    src/h3_indexer/constants.py, src/h3_indexer/data_model/__init__.py'
+  setup_and_usage:
+  - 'Usage: Run the H3 Indexer with a YAML configuration file:'
+  - 'Usage: python main.py --yaml-path configs/sample_job.yaml --run-all'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/h3-indexer/blob/main/README.md
+  path: README.md
+  blob_sha: d6c7f139ab511fea2e2fbced1350587163a8af43
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 46aab31f478caf532e7e71167271ca6d0424a361
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 61517
+    Shell: 1819
+- type: Git tree
+  status: captured
+  sha: 7240c39179d8ed5d3ba0080503dcb8fefb15dcce
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: cdd5d72dc66afaaf7b14da013013b945068dfbb4
+  retrieved: true
+- type: source_file
+  path: src/h3_indexer/__init__.py
+  blob_sha: 08073c1e811f7f5859b79631658b9b4826443daa
+  retrieved: true
+- type: source_file
+  path: src/h3_indexer/constants.py
+  blob_sha: e94085b9d0fb5442f9fa025573abb73f0070dd63
+  retrieved: true
+- type: source_file
+  path: src/h3_indexer/data_model/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

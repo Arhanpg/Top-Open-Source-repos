@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:56+00:00'
+evidence_fingerprint: 041e6d3336f5c673b9dafa7ec563fcfa4ce733b491cea38dcced511a0e425099
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-node.js-native-metrics
+  repository_id: 180878863
+  url: https://github.com/microsoft/ApplicationInsights-node.js-native-metrics
+  description: Native Metrics Agent for the Application Insights Node.js SDK
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T21:24:32Z'
+  stars: 12
+  readme_url: https://github.com/microsoft/ApplicationInsights-node.js-native-metrics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 63c057fc221298b7799260307ae979380ec31f65
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/main.ts
+  - src/GcProfiler.cc
+  - src/LoopProfiler.cc
+  - src/native_metrics.cc
+  repository_tree:
+    status: captured
+    sha: 3dbff3ef5f9e877c6076d93b18a23f359177d075
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Retirement notice:** This repository is being prepared for archival and is no longer accepting new
+    contributions or feature requests. For Node.js runtime metrics, use upstream OpenTelemetry''s @opentelemetry/instrumentation-runtime-node.
+    For Azure Monitor Application Insights integration, use the Microsoft OpenTelemetry Distro for Node.js (@microsoft/opentelemetry).'
+  why_used: Native Metrics Agent for the Application Insights Node.js SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - TypeScript
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@mapbox/node-pre-gyp'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - copyfiles
+    - eslint
+    - eslint-plugin-node
+    - mocha
+    - nan
+    - rename-files
+    - rimraf
+    - sinon
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/main.ts, src/GcProfiler.cc,
+    src/LoopProfiler.cc, src/native_metrics.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-node.js-native-metrics/blob/master/README.md
+  path: README.md
+  blob_sha: 63c057fc221298b7799260307ae979380ec31f65
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a3cf654cd3b2c80ef2ad21369d270008e2bea4d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 12884
+    TypeScript: 3345
+    JavaScript: 1437
+    Python: 1256
+- type: Git tree
+  status: captured
+  sha: 3dbff3ef5f9e877c6076d93b18a23f359177d075
+  truncated: false
+- type: source_file
+  path: lib/main.ts
+  blob_sha: 4c82876b0daa1567feee0293b9858c4706530c77
+  retrieved: true
+- type: source_file
+  path: src/GcProfiler.cc
+  blob_sha: 2ec5480b521c5bf4602e21a79345ce9fb93bc2cc
+  retrieved: true
+- type: source_file
+  path: src/LoopProfiler.cc
+  blob_sha: cf30d8ac475cded85acbb1ac53b56aff1f4def7d
+  retrieved: true
+- type: source_file
+  path: src/native_metrics.cc
+  blob_sha: b8e367c319fae07995d338558281b33e4605e068
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-19T00:14:39+00:00
+Updated: 2026-12-19T08:38:07+00:00
 
 ## Status counts
 
-- evidence_only: 213
+- evidence_only: 214
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -229,3 +229,4 @@ Updated: 2026-12-19T00:14:39+00:00
 | wfx-639902873 | evidence_only | [wfx-639902873.md](wfx-639902873.md) | [wfx-639902873.yaml](wfx-639902873.yaml) |
 | xenomai-16726314 | evidence_only | [xenomai-16726314.md](xenomai-16726314.md) | [xenomai-16726314.yaml](xenomai-16726314.yaml) |
 | zapsmtp-360866919 | evidence_only | [zapsmtp-360866919.md](zapsmtp-360866919.md) | [zapsmtp-360866919.yaml](zapsmtp-360866919.yaml) |
+| zephyr-109381267 | evidence_only | [zephyr-109381267.md](zephyr-109381267.md) | [zephyr-109381267.yaml](zephyr-109381267.yaml) |

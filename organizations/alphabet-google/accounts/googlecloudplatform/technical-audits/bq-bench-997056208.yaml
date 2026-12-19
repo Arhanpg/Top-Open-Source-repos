@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:19:09+00:00'
+evidence_fingerprint: 7c3c211c4ba30c59230f6bfdf25e6115bd350303ea38a3e18986cecf61b4288d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bq-bench
+  repository_id: 997056208
+  url: https://github.com/GoogleCloudPlatform/bq-bench
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-23T22:15:38Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/bq-bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50db58b7dfbb84db8d352d5dddf893d0a9e1f025
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/bq_bench.py
+  repository_tree:
+    status: captured
+    sha: 51b0db57444af67cde3942469efc3b276ac3dd76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool allows you to do timed SQL query runs against Google BigQuery. It is bundled with a set of
+    TPC-DS power run queries.
+  why_used: This tool allows you to do timed SQL query runs against Google BigQuery. It is bundled with a set of
+    TPC-DS power run queries.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - gspread
+    - pyarrow
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bq_bench.py'
+  setup_and_usage:
+  - 'Installation: * Check-out the bq-bench code:'
+  - 'Installation: git clone https://github.com/GoogleCloudPlatform/bq-bench'
+  - 'Installation: * Optional: create an isolated Python virtual environment (https://docs.python.org/3/library/venv.html):'
+  - 'Installation: source venv/bin/activate'
+  - 'Installation: * Build the code and install bqbench:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bq-bench/blob/main/README.md
+  path: README.md
+  blob_sha: 50db58b7dfbb84db8d352d5dddf893d0a9e1f025
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 77fa942dc6ee798891436893065b4fa3cfd70464
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23240
+- type: Git tree
+  status: captured
+  sha: 51b0db57444af67cde3942469efc3b276ac3dd76
+  truncated: false
+- type: source_file
+  path: src/bq_bench.py
+  blob_sha: 693bf38e98f40d3256c548931f226ede60760f76
+  retrieved: true

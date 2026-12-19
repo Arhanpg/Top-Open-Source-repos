@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:37:36+00:00'
+evidence_fingerprint: 867bc8945dd8fe515714257430334854816e40f17aea21f6591fa74da0f00378
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/nohost
+  repository_id: 223688419
+  url: https://github.com/Tencent/nohost
+  description: 基于 Whistle 实现的多账号多环境远程配置及抓包调试平台
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-09T03:12:56Z'
+  stars: 1471
+  readme_url: https://github.com/Tencent/nohost/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a74c89f6cfc42c53c4a6c8696ec1c0209c22b716
+  manifest_paths:
+  - package.json
+  - packages/admin/package.json
+  - packages/gateway/package.json
+  - packages/server/package.json
+  - lib/plugins/whistle.nohost/package.json
+  - packages/tools/router/package.json
+  source_files_inspected:
+  - lib/index.js
+  - lib/main/index.js
+  - lib/plugins/account/whistle.storage/index.js
+  - lib/plugins/whistle.nohost/index.js
+  repository_tree:
+    status: captured
+    sha: ac56361c3f48930a5aa616f229911b29944c5404
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nohost 是基于 Whistle 实现的多用户多环境配置及抓包调试系统，不仅具备 Whistle 的所有功能，并在 Whistle 基础上扩展了一些功能，且支持多人多环境同时使用，主要用于部署在公共服务器上供整个部门（公司）的同事共同使用，具有以下功能：
+    1. 环境共享：前端无需配后台环境，后台无需配前端环境，其他人无需配任何环境 2. 抓包调试：远程实时抓包调试，支持各种 Whistle 规则，以及通过链接分享抓包数据 3. 历史记录：可以把环境配置及抓包数据沉淀下来，供后续随时切换查看
+    4. 插件扩展：可以通过插件扩展实现诸如 inspect，vase，autosave 等功能 5. 对外接口：提供对外接口，可供发布系统、CI等工具操作，实现自动化增删查改环境配置
+  why_used: 基于 Whistle 实现的多账号多环境远程配置及抓包调试平台
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    - Less
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@nohost/router'
+    - antd
+    - async-limiter
+    - babel-core
+    - babel-eslint
+    - babel-loader
+    - babel-plugin-import
+    - babel-plugin-transform-class-properties
+    - babel-plugin-transform-object-assign
+    - babel-preset-env
+    - babel-preset-es2015
+    - babel-preset-react
+    - babel-preset-stage-0
+    - basic-auth
+    - clipboard
+    - colors
+    - cookie
+    - copy-webpack-plugin
+    - crc32
+    - css-loader
+    - eslint
+    - eslint-config-imweb
+    - file-loader
+    - fs-extra
+    - hparser
+    - html-webpack-plugin
+    - husky
+    - jest
+    - jquery
+    - kill-port
+    - koa
+    - koa-bodyparser
+    - koa-compress
+    - koa-onerror
+    - koa-router
+    - koa-static
+    - less
+    - less-loader
+    - lint-staged
+    - lodash.get
+    - lru-cache
+    - nodemon
+    - parseurl
+    - pfork
+    - prop-types
+    - qrcode
+    - query-string
+    - rc-tween-one
+    - react
+    - react-dom
+    - rimraf
+    - simpleproto
+    - socketx
+    - starting
+    - style-loader
+    - terser-webpack-plugin
+    - vuepress
+    - webpack
+    - webpack-cli
+    - webpack-merge
+    - whistle
+    - whistle-editor
+    - whistle.inspect
+    - whistle.script
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.js, lib/main/index.js,
+    lib/plugins/account/whistle.storage/index.js, lib/plugins/whistle.nohost/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/nohost/blob/master/README.md
+  path: README.md
+  blob_sha: a74c89f6cfc42c53c4a6c8696ec1c0209c22b716
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a0532cf7db55e3ec8969c02eba1abaef0166e86f
+  retrieved: true
+- type: manifest
+  path: packages/admin/package.json
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: packages/gateway/package.json
+  blob_sha: 48299aba871e453b9547709a0dcc9aa87a5f7b75
+  retrieved: true
+- type: manifest
+  path: packages/server/package.json
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: lib/plugins/whistle.nohost/package.json
+  blob_sha: c6d84a82678f92c1787f2c7aac544eaa921bafa1
+  retrieved: true
+- type: manifest
+  path: packages/tools/router/package.json
+  blob_sha: 81100d3eeebef52c600572306cac8facbe0ca136
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 309432
+    CSS: 22980
+    HTML: 7773
+    Less: 1387
+- type: Git tree
+  status: captured
+  sha: ac56361c3f48930a5aa616f229911b29944c5404
+  truncated: false
+- type: source_file
+  path: lib/index.js
+  blob_sha: b0db813ab5e3079011cd300b1c8c212fe73a6d5c
+  retrieved: true
+- type: source_file
+  path: lib/main/index.js
+  blob_sha: f45ee5e072d13991b06601bb1a53e5c72ad1e6b4
+  retrieved: true
+- type: source_file
+  path: lib/plugins/account/whistle.storage/index.js
+  blob_sha: 39406918845710abd908adc3f086199fa51b74f6
+  retrieved: true
+- type: source_file
+  path: lib/plugins/whistle.nohost/index.js
+  blob_sha: 5b22961e9c1a67cb85cfbd947ed647d5949c1541
+  retrieved: true

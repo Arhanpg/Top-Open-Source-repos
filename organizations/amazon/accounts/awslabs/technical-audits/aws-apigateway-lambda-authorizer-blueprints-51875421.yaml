@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:19:41+00:00'
+evidence_fingerprint: cec9ec45a8bdfff7587c9b7046a04a286179a489c7f11583f8d596829e80f228
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-apigateway-lambda-authorizer-blueprints
+  repository_id: 51875421
+  url: https://github.com/awslabs/aws-apigateway-lambda-authorizer-blueprints
+  description: Blueprints and examples for Lambda-based custom Authorizers for use in API Gateway.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-03T22:01:10Z'
+  stars: 727
+  readme_url: https://github.com/awslabs/aws-apigateway-lambda-authorizer-blueprints/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1b6ee25076469f21d94c89d1e6eca5c8c139246d
+  manifest_paths: []
+  source_files_inspected:
+  - blueprints/go/main.go
+  - blueprints/nodejs/index.js
+  - blueprints/rust/main.rs
+  - blueprints/dotnet/src/APIGatewayAuthorizerHandler.Tests/IntegrationTests.cs
+  repository_tree:
+    status: captured
+    sha: 4fc41bab6f9121dea6de0d7c3a90a4f9b8ec36b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We've added blueprints and examples in 3 languages for Lambda-based custom Authorizers for use in API
+    Gateway.
+  why_used: Blueprints and examples for Lambda-based custom Authorizers for use in API Gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Java
+    - JavaScript
+    - Python
+    - Go
+    - Rust
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blueprints/go/main.go,
+    blueprints/nodejs/index.js, blueprints/rust/main.rs, blueprints/dotnet/src/APIGatewayAuthorizerHandler.Tests/IntegrationTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-apigateway-lambda-authorizer-blueprints/blob/master/README.md
+  path: README.md
+  blob_sha: 1b6ee25076469f21d94c89d1e6eca5c8c139246d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 22280
+    Java: 16197
+    JavaScript: 15264
+    Python: 10645
+    Go: 6367
+    Rust: 6162
+- type: Git tree
+  status: captured
+  sha: 4fc41bab6f9121dea6de0d7c3a90a4f9b8ec36b3
+  truncated: false
+- type: source_file
+  path: blueprints/go/main.go
+  blob_sha: 4ccae5b482163732c21b81428aec1cdae5f60b73
+  retrieved: true
+- type: source_file
+  path: blueprints/nodejs/index.js
+  blob_sha: bfc12542b1e908388e2de9d31ef0b04885f92340
+  retrieved: true
+- type: source_file
+  path: blueprints/rust/main.rs
+  blob_sha: ae1ac104133cbc03f299809eb9124205818bde01
+  retrieved: true
+- type: source_file
+  path: blueprints/dotnet/src/APIGatewayAuthorizerHandler.Tests/IntegrationTests.cs
+  blob_sha: 46192ea7d2dcabfa7bd11e3c28ba085146a025de
+  retrieved: true

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:14:14+00:00'
+evidence_fingerprint: bf0329413d42bd4ea40e3af748edbc8a27a38b54856dac7c8bc68958432717ea
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzurePublicDataset
+  repository_id: 100736092
+  url: https://github.com/Azure/AzurePublicDataset
+  description: Microsoft Azure Traces
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T18:44:45Z'
+  stars: 1247
+  readme_url: https://github.com/Azure/AzurePublicDataset/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d81eb59b81fa60a4ecd4cf38fa5e33e46c97ffdf
+  manifest_paths:
+  - analysis/requirements.txt
+  - tests/requirements.txt
+  - analysis/AzurePods2026/requirements.txt
+  - analysis/GitHubCopilotCodingAgents/requirements.txt
+  - analysis/GreenSKU-Framework/requirements.txt
+  source_files_inspected:
+  - analysis/GreenSKU-Framework/src/__init__.py
+  - analysis/GreenSKU-Framework/src/carbon_model.py
+  - analysis/GreenSKU-Framework/src/derate_curve.py
+  - analysis/GreenSKU-Framework/src/helpers.py
+  repository_tree:
+    status: captured
+    sha: 68fc733046d4494cafc03b61a87b0df405937358
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains public releases of Microsoft Azure traces for the benefit of the research and
+    academic community.
+  why_used: Microsoft Azure Traces
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - TeX
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - chardet
+    - ipykernel
+    - ipython
+    - jupyter
+    - jupyterlab
+    - matplotlib
+    - notebook
+    - numpy
+    - pandas
+    - pathlib
+    - ruamel.yaml
+    - scipy
+    - seaborn
+    - tabulate
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: analysis/GreenSKU-Framework/src/__init__.py,
+    analysis/GreenSKU-Framework/src/carbon_model.py, analysis/GreenSKU-Framework/src/derate_curve.py, analysis/GreenSKU-Framework/src/helpers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzurePublicDataset/blob/master/README.md
+  path: README.md
+  blob_sha: d81eb59b81fa60a4ecd4cf38fa5e33e46c97ffdf
+  retrieved: true
+- type: manifest
+  path: analysis/requirements.txt
+  blob_sha: 46c38e1fd816bad43d7c8aa9cfd030ce0a419009
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: f62ce0c56db2b5d134cff98f7fb1625023cd2874
+  retrieved: true
+- type: manifest
+  path: analysis/AzurePods2026/requirements.txt
+  blob_sha: 74a2519a80889844836ba01db456bd888504114d
+  retrieved: true
+- type: manifest
+  path: analysis/GitHubCopilotCodingAgents/requirements.txt
+  blob_sha: 7fbb66351c599187b850922f483425cd1d6fd505
+  retrieved: true
+- type: manifest
+  path: analysis/GreenSKU-Framework/requirements.txt
+  blob_sha: b861bb0a43e1fc0346dbf5aae6893cdf0485081a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 4492350
+    Python: 249291
+    TeX: 760
+- type: Git tree
+  status: captured
+  sha: 68fc733046d4494cafc03b61a87b0df405937358
+  truncated: false
+- type: source_file
+  path: analysis/GreenSKU-Framework/src/__init__.py
+  blob_sha: 4b2727598f58d5c8984f096d78a7af353f35ee7c
+  retrieved: true
+- type: source_file
+  path: analysis/GreenSKU-Framework/src/carbon_model.py
+  blob_sha: eddb04beb462e0529c7b10c0f6bbfaf9a23e9cbe
+  retrieved: true
+- type: source_file
+  path: analysis/GreenSKU-Framework/src/derate_curve.py
+  blob_sha: fac33db573de831bd41328d7f9ffea42a31c3064
+  retrieved: true
+- type: source_file
+  path: analysis/GreenSKU-Framework/src/helpers.py
+  blob_sha: 68f7d4d48f3847eaf68f174f2b860fe002da7d80
+  retrieved: true

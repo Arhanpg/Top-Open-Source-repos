@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:33:04+00:00'
+evidence_fingerprint: 388a160fd132ef9baede130b62cb8f48e5428aa346e87671d183687efec59a16
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/nuget-trends
+  repository_id: 144406906
+  url: https://github.com/dotnet/nuget-trends
+  description: Check out NuGet packages adoption and what's trending on NuGet.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T15:27:15Z'
+  stars: 194
+  readme_url: https://github.com/dotnet/nuget-trends/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1b8f753ee886d09c2e4c049b2fa8eb838314c4e
+  manifest_paths: []
+  source_files_inspected:
+  - src/NuGet.Protocol.Catalog/CatalogClient.cs
+  - src/NuGet.Protocol.Catalog/CatalogProcessor.cs
+  - src/NuGet.Protocol.Catalog/CatalogProcessorSettings.cs
+  - src/NuGet.Protocol.Catalog/ICatalogClient.cs
+  repository_tree:
+    status: captured
+    sha: 8bd93756d94a74710a4bc714f994ebeb1290d154
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NuGet Trends holds historical data of NuGet packages download numbers. It's a useful tool for package
+    maintainers to see the download rate of their packages and also for people interested in packages popularity
+    over time. The database has the complete nuget.org catalog which include target framework information. That
+    means that there's a lot more features we can add, like TFM adoption overtime, dependency graphs etc.
+  why_used: Check out NuGet packages adoption and what's trending on NuGet.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/NuGet.Protocol.Catalog/CatalogClient.cs,
+    src/NuGet.Protocol.Catalog/CatalogProcessor.cs, src/NuGet.Protocol.Catalog/CatalogProcessorSettings.cs, src/NuGet.Protocol.Catalog/ICatalogClient.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/nuget-trends/blob/main/README.md
+  path: README.md
+  blob_sha: a1b8f753ee886d09c2e4c049b2fa8eb838314c4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 848190
+    HTML: 82135
+    CSS: 24545
+    JavaScript: 1946
+- type: Git tree
+  status: captured
+  sha: 8bd93756d94a74710a4bc714f994ebeb1290d154
+  truncated: false
+- type: source_file
+  path: src/NuGet.Protocol.Catalog/CatalogClient.cs
+  blob_sha: ab32c45c946cac664c8edafa47c0576d3ec98e80
+  retrieved: true
+- type: source_file
+  path: src/NuGet.Protocol.Catalog/CatalogProcessor.cs
+  blob_sha: 1604de27fb47f92c9e89c8d9c68541531c61090b
+  retrieved: true
+- type: source_file
+  path: src/NuGet.Protocol.Catalog/CatalogProcessorSettings.cs
+  blob_sha: 82ac476fbc893fb7f7b2d08948385c3ef17ffa5a
+  retrieved: true
+- type: source_file
+  path: src/NuGet.Protocol.Catalog/ICatalogClient.cs
+  blob_sha: 712fa7af4b4dbe5576d04b12131741767cbd60c2
+  retrieved: true

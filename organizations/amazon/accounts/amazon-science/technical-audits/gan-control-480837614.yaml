@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:15:34+00:00'
+evidence_fingerprint: 9ddc5101e2c4e24df77fd282498f6553c6c8805688ae989a8aa17874248a0fc4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/gan-control
+  repository_id: 480837614
+  url: https://github.com/amazon-science/gan-control
+  description: 'This package provides a pythorch implementation of "GAN-Control: Explicitly Controllable GANs",
+    ICCV 2021.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-07T15:38:49Z'
+  stars: 138
+  readme_url: https://github.com/amazon-science/gan-control/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 13eb51b60c33bf463ee0d2fd15529dd92c14ccd7
+  manifest_paths:
+  - face-alignment/requirements.txt
+  - face-alignment/setup.py
+  source_files_inspected:
+  - src/gan_control/datasets/afhq_dataset.py
+  repository_tree:
+    status: captured
+    sha: c9b170252ebba20dcd2e7a50c16fafe7b4fba849
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a PyTorch implementation of the following paper:'
+  why_used: 'This package provides a pythorch implementation of "GAN-Control: Explicitly Controllable GANs", ICCV
+    2021.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - opencv-python
+    - scikit-image
+    - scipy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/gan_control/__init__.py,
+    src/gan_control/datasets/__init__.py, src/gan_control/datasets/afhq_dataset.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/gan-control/blob/main/README.md
+  path: README.md
+  blob_sha: 13eb51b60c33bf463ee0d2fd15529dd92c14ccd7
+  retrieved: true
+- type: manifest
+  path: face-alignment/requirements.txt
+  blob_sha: 57b513781784fbbf4c1c5452be5e8afd5b9a0ce0
+  retrieved: true
+- type: manifest
+  path: face-alignment/setup.py
+  blob_sha: aa1a0be9bbdbc3d8e8a07e07ab11b88b5b865a30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 38276149
+    Python: 647679
+    Shell: 267
+- type: Git tree
+  status: captured
+  sha: c9b170252ebba20dcd2e7a50c16fafe7b4fba849
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/gan_control/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/gan_control/datasets/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/gan_control/datasets/afhq_dataset.py
+  blob_sha: 6bdfdf8880ce84f1da355b70deb6f6537323ffb7
+  retrieved: true

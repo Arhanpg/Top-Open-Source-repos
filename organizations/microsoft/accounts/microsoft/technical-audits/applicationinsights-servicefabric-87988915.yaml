@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:18:13+00:00'
+evidence_fingerprint: 1695a93c246e17d4254874aa40f4b296cc5b823a450d86e3507cf5726c359aaa
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-ServiceFabric
+  repository_id: 87988915
+  url: https://github.com/microsoft/ApplicationInsights-ServiceFabric
+  description: ApplicationInsights SDK for ServiceFabric projects
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-30T16:08:38Z'
+  stars: 66
+  readme_url: https://github.com/microsoft/ApplicationInsights-ServiceFabric/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cdaba137ee5f89c7aab0f433055977516450e156
+  manifest_paths: []
+  source_files_inspected:
+  - src/ApplicationInsights.ServiceFabric.Native.Shared/CacheBasedOperationHolder.cs
+  - src/ApplicationInsights.ServiceFabric.Native.Shared/CodePackageVersionTelemetryInitializer.cs
+  - src/ApplicationInsights.ServiceFabric.Native.Shared/DependencyTrackingModule/CorrelationIdLookupHelper.cs
+  - src/ApplicationInsights.ServiceFabric.Native.Shared/DependencyTrackingModule/ExceptionUtilities.cs
+  repository_tree:
+    status: captured
+    sha: 9c438d0a15ea100a09d99f7dc1538cfbafe42095
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[context-screenshot-for-containers]: ./media/readme/context-for-containers.png [context-screenshot-for-native-services]:
+    ./media/readme/context-for-native-services.png'
+  why_used: ApplicationInsights SDK for ServiceFabric projects
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ApplicationInsights.ServiceFabric.Native.Shared/CacheBasedOperationHolder.cs,
+    src/ApplicationInsights.ServiceFabric.Native.Shared/CodePackageVersionTelemetryInitializer.cs, src/ApplicationInsights.ServiceFabric.Native.Shared/DependencyTrackingModule/CorrelationIdLookupHelper.cs,
+    src/ApplicationInsights.ServiceFabric.Native.Shared/DependencyTrackingModule/ExceptionUtilities.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-ServiceFabric/blob/master/README.md
+  path: README.md
+  blob_sha: cdaba137ee5f89c7aab0f433055977516450e156
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 151526
+    PowerShell: 5529
+    Batchfile: 2167
+- type: Git tree
+  status: captured
+  sha: 9c438d0a15ea100a09d99f7dc1538cfbafe42095
+  truncated: false
+- type: source_file
+  path: src/ApplicationInsights.ServiceFabric.Native.Shared/CacheBasedOperationHolder.cs
+  blob_sha: c3ba9f29a0bc83f255e0039de6ab3945d8db1121
+  retrieved: true
+- type: source_file
+  path: src/ApplicationInsights.ServiceFabric.Native.Shared/CodePackageVersionTelemetryInitializer.cs
+  blob_sha: 5c9e6b18fd5e8bd674610009e7b37796b2b9b79c
+  retrieved: true
+- type: source_file
+  path: src/ApplicationInsights.ServiceFabric.Native.Shared/DependencyTrackingModule/CorrelationIdLookupHelper.cs
+  blob_sha: f3235676063f30238b63c2c515c7181285e10285
+  retrieved: true
+- type: source_file
+  path: src/ApplicationInsights.ServiceFabric.Native.Shared/DependencyTrackingModule/ExceptionUtilities.cs
+  blob_sha: d2108bbbfcd1dad100dbb09688c9e236285f6507
+  retrieved: true

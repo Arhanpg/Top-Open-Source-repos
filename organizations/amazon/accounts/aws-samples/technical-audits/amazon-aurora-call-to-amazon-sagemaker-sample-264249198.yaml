@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:25:11+00:00'
+evidence_fingerprint: 4f4186609e540b962ba33f99c708ef45e4781f0a15f86f8312b4c8511b02324b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-call-to-amazon-sagemaker-sample
+  repository_id: 264249198
+  url: https://github.com/aws-samples/amazon-aurora-call-to-amazon-sagemaker-sample
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T16:23:04Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-aurora-call-to-amazon-sagemaker-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 015a751d408a5227907f271326560c314d3e99a0
+  manifest_paths:
+  - data-ingestion-from-k8s-and-train/ec2/requirements.txt
+  - data-ingestion-from-k8s-and-train/ec2/setup.py
+  - data-ingestion-from-k8s-and-train/msk-producer/Dockerfile
+  - data-ingestion-from-k8s-and-train/redshift/Dockerfile
+  - data-ingestion-from-k8s-and-train/redshift/requirements.txt
+  - multiplayer-matchmaker/aurora-pg-cdk/requirements.txt
+  source_files_inspected:
+  - mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/__main__.py
+  - mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_internal/cli/main.py
+  - mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_internal/main.py
+  - mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_vendor/certifi/__main__.py
+  repository_tree:
+    status: captured
+    sha: 8d7bc9f80af24a55874678c7ab776f2dc988402a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is sample demonstrates a tool that helps organizations to easily access ML services deployed on
+    Amazon SageMaker or Amazon Comprehend. In this sample we use multiple sources such as customer care, order system,
+    financial systems to train, deploy a model and use it to predict business outcomes. Each source may need a different
+    algorithm, e.g. linear regression for classified data, anomaly detection for unclassified data and we’d want
+    to reconcile them.
+  why_used: This is sample demonstrates a tool that helps organizations to easily access ML services deployed on
+    Amazon SageMaker or Amazon Comprehend. In this sample we use multiple sources such as customer care, order system,
+    financial systems to train, deploy a model and use it to predict business outcomes. Each source may need a different
+    algorithm, e.g. linear regression for classified data, anomaly detection for unclassified data and we’d want
+    to reconcile them.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - JavaScript
+    - Shell
+    - TypeScript
+    - PowerShell
+    - Dockerfile
+    - PLpgSQL
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - aws-cdk.aws-autoscaling-common
+    - aws-cdk.aws_autoscaling
+    - aws-cdk.aws_ec2
+    - aws-cdk.core
+    - boto3
+    - constructs
+    - pytest
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/__main__.py,
+    mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_internal/cli/main.py, mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_internal/main.py,
+    mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_vendor/certifi/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-call-to-amazon-sagemaker-sample/blob/master/README.md
+  path: README.md
+  blob_sha: 015a751d408a5227907f271326560c314d3e99a0
+  retrieved: true
+- type: manifest
+  path: data-ingestion-from-k8s-and-train/ec2/requirements.txt
+  blob_sha: 9b002c52e6e1f81f0925cbcd3692abdafd807b96
+  retrieved: true
+- type: manifest
+  path: data-ingestion-from-k8s-and-train/ec2/setup.py
+  blob_sha: a88dc8186196c453eafb8b437396d5e07c3a5b04
+  retrieved: true
+- type: manifest
+  path: data-ingestion-from-k8s-and-train/msk-producer/Dockerfile
+  blob_sha: ea471a01e0eed8b3a4a5d099199195c915ae73ba
+  retrieved: true
+- type: manifest
+  path: data-ingestion-from-k8s-and-train/redshift/Dockerfile
+  blob_sha: b518d74ad28fbf005e10894d954522301b9601e7
+  retrieved: true
+- type: manifest
+  path: data-ingestion-from-k8s-and-train/redshift/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: multiplayer-matchmaker/aurora-pg-cdk/requirements.txt
+  blob_sha: ae5e2215557f142a72c1009e9c11ec49809029eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 73985905
+    Jupyter Notebook: 633419
+    JavaScript: 632130
+    Shell: 44106
+    TypeScript: 13002
+    PowerShell: 8834
+    Dockerfile: 6203
+    PLpgSQL: 1888
+    Batchfile: 434
+- type: Git tree
+  status: captured
+  sha: 8d7bc9f80af24a55874678c7ab776f2dc988402a
+  truncated: false
+- type: source_file
+  path: mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/__main__.py
+  blob_sha: fe34a7b7772cef55f5b5cb3455a2850489620ca7
+  retrieved: true
+- type: source_file
+  path: mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_internal/cli/main.py
+  blob_sha: 0e31221543adcd5cbec489985bbf473dcf7503f6
+  retrieved: true
+- type: source_file
+  path: mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_internal/main.py
+  blob_sha: 33c6d24cd85b55a9fb1b1e6ab784f471e2b135f0
+  retrieved: true
+- type: source_file
+  path: mlops-customer-churn/cdk/aurora-pg/.venv/lib/python3.9/site-packages/pip/_vendor/certifi/__main__.py
+  blob_sha: 00376349e69ad8b9dbf401cddc34055951e4b02e
+  retrieved: true

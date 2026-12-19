@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-19T00:14:40+00:00
+Updated: 2026-12-19T08:38:09+00:00
 
 ## Status counts
 
-- evidence_only: 151
+- evidence_only: 165
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -169,6 +169,20 @@ Updated: 2026-12-19T00:14:40+00:00
 | langchain-integration-for-sap-hana-cloud-914959378 | evidence_only | [langchain-integration-for-sap-hana-cloud-914959378.md](langchain-integration-for-sap-hana-cloud-914959378.md) | [langchain-integration-for-sap-hana-cloud-914959378.yaml](langchain-integration-for-sap-hana-cloud-914959378.yaml) |
 | langchainjs-integration-for-sap-hana-cloud-1075392597 | evidence_only | [langchainjs-integration-for-sap-hana-cloud-1075392597.md](langchainjs-integration-for-sap-hana-cloud-1075392597.md) | [langchainjs-integration-for-sap-hana-cloud-1075392597.yaml](langchainjs-integration-for-sap-hana-cloud-1075392597.yaml) |
 | langgraph-checkpoint-sap-agent-memory-service-1425773633 | evidence_only | [langgraph-checkpoint-sap-agent-memory-service-1425773633.md](langgraph-checkpoint-sap-agent-memory-service-1425773633.md) | [langgraph-checkpoint-sap-agent-memory-service-1425773633.yaml](langgraph-checkpoint-sap-agent-memory-service-1425773633.yaml) |
+| leanix-ai-plugins-1218992958 | evidence_only | [leanix-ai-plugins-1218992958.md](leanix-ai-plugins-1218992958.md) | [leanix-ai-plugins-1218992958.yaml](leanix-ai-plugins-1218992958.yaml) |
+| leanix-custom-report-tools-1144239713 | evidence_only | [leanix-custom-report-tools-1144239713.md](leanix-custom-report-tools-1144239713.md) | [leanix-custom-report-tools-1144239713.yaml](leanix-custom-report-tools-1144239713.yaml) |
+| leanix-self-built-software-agent-1145181889 | evidence_only | [leanix-self-built-software-agent-1145181889.md](leanix-self-built-software-agent-1145181889.md) | [leanix-self-built-software-agent-1145181889.yaml](leanix-self-built-software-agent-1145181889.yaml) |
+| less-openui5-24945426 | evidence_only | [less-openui5-24945426.md](less-openui5-24945426.md) | [less-openui5-24945426.yaml](less-openui5-24945426.yaml) |
+| lifecycle-operation-actions-for-joule-studio-1250317389 | evidence_only | [lifecycle-operation-actions-for-joule-studio-1250317389.md](lifecycle-operation-actions-for-joule-studio-1250317389.md) | [lifecycle-operation-actions-for-joule-studio-1250317389.yaml](lifecycle-operation-actions-for-joule-studio-1250317389.yaml) |
+| macos-app-patcher-1318503043 | evidence_only | [macos-app-patcher-1318503043.md](macos-app-patcher-1318503043.md) | [macos-app-patcher-1318503043.yaml](macos-app-patcher-1318503043.yaml) |
+| macos-enterprise-privileges-138925737 | evidence_only | [macos-enterprise-privileges-138925737.md](macos-enterprise-privileges-138925737.md) | [macos-enterprise-privileges-138925737.yaml](macos-enterprise-privileges-138925737.yaml) |
+| macos-icon-generator-96461291 | evidence_only | [macos-icon-generator-96461291.md](macos-icon-generator-96461291.md) | [macos-icon-generator-96461291.yaml](macos-icon-generator-96461291.yaml) |
+| mdk-mcp-server-1061705154 | evidence_only | [mdk-mcp-server-1061705154.md](mdk-mcp-server-1061705154.md) | [mdk-mcp-server-1061705154.yaml](mdk-mcp-server-1061705154.yaml) |
+| migration-tool-for-cloud-integration-410888051 | evidence_only | [migration-tool-for-cloud-integration-410888051.md](migration-tool-for-cloud-integration-410888051.md) | [migration-tool-for-cloud-integration-410888051.yaml](migration-tool-for-cloud-integration-410888051.yaml) |
+| mirrorbench-1115025893 | evidence_only | [mirrorbench-1115025893.md](mirrorbench-1115025893.md) | [mirrorbench-1115025893.yaml](mirrorbench-1115025893.yaml) |
+| neonbee-337756498 | evidence_only | [neonbee-337756498.md](neonbee-337756498.md) | [neonbee-337756498.yaml](neonbee-337756498.yaml) |
+| nginx-ingress-controller-cop-653123093 | evidence_only | [nginx-ingress-controller-cop-653123093.md](nginx-ingress-controller-cop-653123093.md) | [nginx-ingress-controller-cop-653123093.yaml](nginx-ingress-controller-cop-653123093.yaml) |
+| node-hdb-13872852 | evidence_only | [node-hdb-13872852.md](node-hdb-13872852.md) | [node-hdb-13872852.yaml](node-hdb-13872852.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

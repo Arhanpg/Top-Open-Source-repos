@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:25:18+00:00'
+evidence_fingerprint: 256a0e5622836c583e9de5d788aaf233e176bad32ef84641afdc60f0d7a9e7f5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-appflow-custom-connector-python
+  repository_id: 452109165
+  url: https://github.com/awslabs/aws-appflow-custom-connector-python
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T02:15:22Z'
+  stars: 51
+  readme_url: https://github.com/awslabs/aws-appflow-custom-connector-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c0d8a2d2fab29f86826ee5a4b1c629827bd7037
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - custom_connector_example/constants.py
+  - custom_connector_example/handlers/client.py
+  repository_tree:
+    status: captured
+    sha: 7c3d78a7d58e70c9d9dc83620e602466a0f23784
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon AppFlow is a fully managed integration service that enables you to securely transfer data between
+    Software-as-a-Service (SaaS) applications like Salesforce, SAP, Zendesk, Slack, and ServiceNow, and AWS services
+    like Amazon S3 and Amazon Redshift, in just a few clicks. With AppFlow, you can run data flows at enterprise
+    scale at the frequency you choose - on a schedule, in response to a business event, or on demand. You can configure
+    data transformation capabilities like filtering and validation to generate rich, ready-to-use data as part of
+    the flow itself, without additional steps. AppFlow automatically encrypts data in motion, and it allows users
+    to restrict data from flowing over the public internet for SaaS applications that are integrated with AWS PrivateLink,
+    reducing exposure to security threats. For more details about AppFlow, see https://aws.amazon.com/appflow/.
+  why_used: Amazon AppFlow is a fully managed integration service that enables you to securely transfer data between
+    Software-as-a-Service (SaaS) applications like Salesforce, SAP, Zendesk, Slack, and ServiceNow, and AWS services
+    like Amazon S3 and Amazon Redshift, in just a few clicks. With AppFlow, you can run data flows at enterprise
+    scale at the frequency you choose - on a schedule, in response to a business event, or on demand. You can configure
+    data transformation capabilities like filtering and validation to generate rich, ready-to-use data as part of
+    the flow itself, without additional steps. AppFlow automatically encrypts data in motion, and it allows users
+    to restrict data from flowing over the public internet for SaaS applications that are integrated with AWS PrivateLink,
+    reducing exposure to security threats. For more details about AppFlow, see https://aws.amazon.com/appflow/.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - ANTLR
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - antlr4-python3-runtime
+    - awslambdaric
+    - boto3
+    - jsonschema
+    - python-dateutil
+    - setuptools
+    - six
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom_connector_example/__init__.py,
+    custom_connector_example/constants.py, custom_connector_example/handlers/__init__.py, custom_connector_example/handlers/client.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-appflow-custom-connector-python/blob/main/README.md
+  path: README.md
+  blob_sha: 6c0d8a2d2fab29f86826ee5a4b1c629827bd7037
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 13469f7155193c7184c872f0ef9c659e64ecc843
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 09bbb917bb39175859184268eddec2246a9f38b3
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8225233120ff9e30019530555963fde28f6a7211
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 370023
+    ANTLR: 5202
+    Shell: 3918
+    Dockerfile: 587
+- type: Git tree
+  status: captured
+  sha: 7c3d78a7d58e70c9d9dc83620e602466a0f23784
+  truncated: false
+- type: source_file
+  path: custom_connector_example/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: custom_connector_example/constants.py
+  blob_sha: 7bc92c18ba3019691c7dc085ce4246f2ae13ded9
+  retrieved: true
+- type: source_file
+  path: custom_connector_example/handlers/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: custom_connector_example/handlers/client.py
+  blob_sha: 9971d3c8d48492e53ddcbd38f84c3b43ed1f6b93
+  retrieved: true

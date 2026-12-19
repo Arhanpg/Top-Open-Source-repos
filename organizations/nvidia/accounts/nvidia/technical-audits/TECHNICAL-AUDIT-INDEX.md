@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-19T00:14:41+00:00
+Updated: 2026-12-19T08:38:02+00:00
 
 ## Status counts
 
-- evidence_only: 146
+- evidence_only: 160
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -29,7 +29,21 @@ Updated: 2026-12-19T00:14:41+00:00
 | agent-policy-fabric-1409483917 | evidence_only | [agent-policy-fabric-1409483917.md](agent-policy-fabric-1409483917.md) | [agent-policy-fabric-1409483917.yaml](agent-policy-fabric-1409483917.yaml) |
 | ai-assisted-annotation-client-167228756 | evidence_only | [ai-assisted-annotation-client-167228756.md](ai-assisted-annotation-client-167228756.md) | [ai-assisted-annotation-client-167228756.yaml](ai-assisted-annotation-client-167228756.yaml) |
 | ai-factory-operations-agent-1266698124 | evidence_only | [ai-factory-operations-agent-1266698124.md](ai-factory-operations-agent-1266698124.md) | [ai-factory-operations-agent-1266698124.yaml](ai-factory-operations-agent-1266698124.yaml) |
+| aicr-1146205509 | evidence_only | [aicr-1146205509.md](aicr-1146205509.md) | [aicr-1146205509.yaml](aicr-1146205509.yaml) |
+| air-agent-520616053 | evidence_only | [air-agent-520616053.md](air-agent-520616053.md) | [air-agent-520616053.yaml](air-agent-520616053.yaml) |
+| air-sdk-516436526 | evidence_only | [air-sdk-516436526.md](air-sdk-516436526.md) | [air-sdk-516436526.yaml](air-sdk-516436526.yaml) |
+| ais-etl-261856396 | evidence_only | [ais-etl-261856396.md](ais-etl-261856396.md) | [ais-etl-261856396.yaml](ais-etl-261856396.yaml) |
+| ais-k8s-261856515 | evidence_only | [ais-k8s-261856515.md](ais-k8s-261856515.md) | [ais-k8s-261856515.yaml](ais-k8s-261856515.yaml) |
+| aistore-114185437 | evidence_only | [aistore-114185437.md](aistore-114185437.md) | [aistore-114185437.yaml](aistore-114185437.yaml) |
 | amgx-105789598 | manual_reviewed | [amgx-105789598.md](amgx-105789598.md) | [amgx-105789598.yaml](amgx-105789598.yaml) |
+| anchor-bench-1231368919 | evidence_only | [anchor-bench-1231368919.md](anchor-bench-1231368919.md) | [anchor-bench-1231368919.yaml](anchor-bench-1231368919.yaml) |
+| ansible-collection-dpu-ops-483710543 | evidence_only | [ansible-collection-dpu-ops-483710543.md](ansible-collection-dpu-ops-483710543.md) | [ansible-collection-dpu-ops-483710543.yaml](ansible-collection-dpu-ops-483710543.yaml) |
+| ansible-role-enroot-203456720 | evidence_only | [ansible-role-enroot-203456720.md](ansible-role-enroot-203456720.md) | [ansible-role-enroot-203456720.yaml](ansible-role-enroot-203456720.yaml) |
+| ansible-role-nvidia-docker-184292578 | evidence_only | [ansible-role-nvidia-docker-184292578.md](ansible-role-nvidia-docker-184292578.md) | [ansible-role-nvidia-docker-184292578.yaml](ansible-role-nvidia-docker-184292578.yaml) |
+| ansible-role-nvidia-driver-184292101 | evidence_only | [ansible-role-nvidia-driver-184292101.md](ansible-role-nvidia-driver-184292101.md) | [ansible-role-nvidia-driver-184292101.yaml](ansible-role-nvidia-driver-184292101.yaml) |
+| apex-130725814 | evidence_only | [apex-130725814.md](apex-130725814.md) | [apex-130725814.yaml](apex-130725814.yaml) |
+| apt-packaging-cuda-keyring-509501959 | evidence_only | [apt-packaging-cuda-keyring-509501959.md](apt-packaging-cuda-keyring-509501959.md) | [apt-packaging-cuda-keyring-509501959.yaml](apt-packaging-cuda-keyring-509501959.yaml) |
+| apt-packaging-fabric-manager-346418257 | evidence_only | [apt-packaging-fabric-manager-346418257.md](apt-packaging-fabric-manager-346418257.md) | [apt-packaging-fabric-manager-346418257.yaml](apt-packaging-fabric-manager-346418257.yaml) |
 | audio2face-3d-1058223147 | evidence_only | [audio2face-3d-1058223147.md](audio2face-3d-1058223147.md) | [audio2face-3d-1058223147.yaml](audio2face-3d-1058223147.yaml) |
 | audio2face-3d-samples-897654836 | evidence_only | [audio2face-3d-samples-897654836.md](audio2face-3d-samples-897654836.md) | [audio2face-3d-samples-897654836.yaml](audio2face-3d-samples-897654836.yaml) |
 | audio2face-3d-sdk-1034647520 | manual_reviewed | [audio2face-3d-sdk-1034647520.md](audio2face-3d-sdk-1034647520.md) | [audio2face-3d-sdk-1034647520.yaml](audio2face-3d-sdk-1034647520.yaml) |

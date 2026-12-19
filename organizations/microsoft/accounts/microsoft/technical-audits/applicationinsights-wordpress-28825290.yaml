@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:21:57+00:00'
+evidence_fingerprint: caed189f5c742bc76dd652b8794d612b77d1218d8e1ea4f775ce87058fcc8c45
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-WordPress
+  repository_id: 28825290
+  url: https://github.com/microsoft/ApplicationInsights-WordPress
+  description: Main development repository for Application Insights WordPress plugin.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-18T01:22:57Z'
+  stars: 46
+  readme_url: https://github.com/microsoft/ApplicationInsights-WordPress/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 63cf01a338400432a114bc23c0ae6866efda5108
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - src/Client_Instrumentation.php
+  - src/Common.php
+  - src/Server_Instrumentation.php
+  - src/Settings.php
+  repository_tree:
+    status: captured
+    sha: a2d1f386ba3c8bd77bcb5634f55cef1b964e2ced
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Integrates a WordPress site with Azure Application Insights.
+  why_used: Main development repository for Application Insights WordPress plugin.
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - microsoft/application-insights
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Client_Instrumentation.php,
+    src/Common.php, src/Server_Instrumentation.php, src/Settings.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-WordPress/blob/master/README.md
+  path: README.md
+  blob_sha: 63cf01a338400432a114bc23c0ae6866efda5108
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: 504025c8d4fa42545f41e407c601f30a22f50fdc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 12601
+- type: Git tree
+  status: captured
+  sha: a2d1f386ba3c8bd77bcb5634f55cef1b964e2ced
+  truncated: false
+- type: source_file
+  path: src/Client_Instrumentation.php
+  blob_sha: 129e401520d5759fb5e574b1af204f330611a3ae
+  retrieved: true
+- type: source_file
+  path: src/Common.php
+  blob_sha: d13278b542f54e5bc73b5e5f1381f59da13992e7
+  retrieved: true
+- type: source_file
+  path: src/Server_Instrumentation.php
+  blob_sha: ae1646112df1cfcefbb899eddc796d185982bc15
+  retrieved: true
+- type: source_file
+  path: src/Settings.php
+  blob_sha: 1d86284ad98ee5cabf50decbaa46aed8f182d662
+  retrieved: true

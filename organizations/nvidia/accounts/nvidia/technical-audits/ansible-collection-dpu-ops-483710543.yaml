@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:25:57+00:00'
+evidence_fingerprint: b7a8b30d3d25ce17fcbca006dba94667086e53411e27b847623d3b6961b5b63e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ansible-collection-dpu-ops
+  repository_id: 483710543
+  url: https://github.com/NVIDIA/ansible-collection-dpu-ops
+  description: NVIDIA DPU OPs collection
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-06T13:40:02Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/ansible-collection-dpu-ops/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f913b73014cea455f2bcf55eeefe6915f37a2a40
+  manifest_paths: []
+  source_files_inspected:
+  - plugins/action/raw_reboot.py
+  - plugins/action/raw_upgrade.py
+  - plugins/filter/rshim_filter.py
+  - plugins/modules/bf2_facts.py
+  repository_tree:
+    status: captured
+    sha: 398d51e619419305175640cd652977919fd73d4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The following is a collection of roles that can be used to administer NVIDIA DPU cards. It contains
+    the following functions:'
+  why_used: NVIDIA DPU OPs collection
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/action/raw_reboot.py,
+    plugins/action/raw_upgrade.py, plugins/filter/rshim_filter.py, plugins/modules/bf2_facts.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ansible-collection-dpu-ops/blob/main/README.md
+  path: README.md
+  blob_sha: f913b73014cea455f2bcf55eeefe6915f37a2a40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 36002
+    Jinja: 3702
+- type: Git tree
+  status: captured
+  sha: 398d51e619419305175640cd652977919fd73d4e
+  truncated: false
+- type: source_file
+  path: plugins/action/raw_reboot.py
+  blob_sha: f2e3d3cff7d1cfbaec0941d30636eb19bd4c97f5
+  retrieved: true
+- type: source_file
+  path: plugins/action/raw_upgrade.py
+  blob_sha: b569720e33825c21fe8bde6a819d7b91e7f05ea2
+  retrieved: true
+- type: source_file
+  path: plugins/filter/rshim_filter.py
+  blob_sha: bc97d53740a48423c9c7396d302ef523f2134a8d
+  retrieved: true
+- type: source_file
+  path: plugins/modules/bf2_facts.py
+  blob_sha: e587d6f91437b94cd020e113face68fb47e6ec6c
+  retrieved: true

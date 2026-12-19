@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:11:59+00:00'
+evidence_fingerprint: 0e81bde6b8952de0332a91cdfe2814b3ab54d32ba88b0449c76279f20cd1ed33
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-amplify-identity-broker
+  repository_id: 288847915
+  url: https://github.com/awslabs/aws-amplify-identity-broker
+  description: A centralized login and SSO application to authenticate several websites and mobile apps.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-03T05:40:02Z'
+  stars: 218
+  readme_url: https://github.com/awslabs/aws-amplify-identity-broker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8879b12482ff290fb25c9c3b35ec3b659b076dda
+  manifest_paths:
+  - package.json
+  - amplify/backend/function/amplifyIdentityBrokerAccountConfirmation/src/package.json
+  - amplify/backend/function/amplifyIdentityBrokerAuthorize/src/package.json
+  - amplify/backend/function/amplifyIdentityBrokerClients/src/package.json
+  - amplify/backend/function/amplifyIdentityBrokerCreateAuthChallenge/src/package.json
+  - amplify/backend/function/amplifyIdentityBrokerCustomMessage/src/package.json
+  source_files_inspected:
+  - amplify/backend/function/amplifyIdentityBrokerAccountConfirmation/src/index.js
+  - amplify/backend/function/amplifyIdentityBrokerAuthorize/src/index.js
+  - amplify/backend/function/amplifyIdentityBrokerClients/src/index.js
+  - amplify/backend/function/amplifyIdentityBrokerCreateAuthChallenge/src/index.js
+  repository_tree:
+    status: captured
+    sha: c33a364bad5f0725e9048a9df2075bb077438ffd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: __DISCLAIMER:__ _This project is a code sample provided as an illustration of how to achieve and identity
+    broker and SSO on top of Amazon Cognito. Doing this provides extra flexibility at the price of more responsibility
+    on customer side (see section "Comparison with the Amazon Cognito Hosted UI" for a visual comparison of the
+    responsibility shift). Most customers should use the Amazon Cognito hosted UI as a production ready solution.
+    If you decide to use this project in production make sure you have engineering resources to maintain it as well
+    as expertise to keep it secure._
+  why_used: A centralized login and SSO application to authenticate several websites and mobile apps.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - amazon-cognito-identity-js
+    - aws-amplify
+    - axios
+    - cypress
+    - jwt-decode
+    - mocha
+    - mochawesome
+    - nth-check
+    - qrcode.react
+    - react
+    - react-app-rewired
+    - react-dom
+    - react-redux
+    - react-responsive
+    - react-router-dom
+    - react-scripts
+    - redux
+    - start-server-and-test
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amplify/backend/function/amplifyIdentityBrokerAccountConfirmation/src/index.js,
+    amplify/backend/function/amplifyIdentityBrokerAuthorize/src/index.js, amplify/backend/function/amplifyIdentityBrokerClients/src/index.js,
+    amplify/backend/function/amplifyIdentityBrokerCreateAuthChallenge/src/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See Security Issue Notifications for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-amplify-identity-broker/blob/master/README.md
+  path: README.md
+  blob_sha: 8879b12482ff290fb25c9c3b35ec3b659b076dda
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 08516ef6ccb2bdc705015d327e2ca889308cd6ab
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/amplifyIdentityBrokerAccountConfirmation/src/package.json
+  blob_sha: ca4bedc4a560225a030f72fbb2742caad15c2d36
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/amplifyIdentityBrokerAuthorize/src/package.json
+  blob_sha: 76b26207cc4befb0a0a43a72c521b7feba18b5c7
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/amplifyIdentityBrokerClients/src/package.json
+  blob_sha: 49dc5b6843b31bca389b4a470dbf40528b0c581a
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/amplifyIdentityBrokerCreateAuthChallenge/src/package.json
+  blob_sha: 81af85a280d511d4cb5d5a66316dd9f52e13ce27
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/amplifyIdentityBrokerCustomMessage/src/package.json
+  blob_sha: 156a61d984a6a4683027f170ed737facc99c22b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 255484
+    CSS: 2053
+    HTML: 1731
+- type: Git tree
+  status: captured
+  sha: c33a364bad5f0725e9048a9df2075bb077438ffd
+  truncated: false
+- type: source_file
+  path: amplify/backend/function/amplifyIdentityBrokerAccountConfirmation/src/index.js
+  blob_sha: e71e082769ad10440053903d8788b75e805045aa
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/amplifyIdentityBrokerAuthorize/src/index.js
+  blob_sha: 8c533e34c961039c35ebd8aad6d35cd8eab590aa
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/amplifyIdentityBrokerClients/src/index.js
+  blob_sha: 6f2b9b30d2a974130acbc6475a94c964e95b9df2
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/amplifyIdentityBrokerCreateAuthChallenge/src/index.js
+  blob_sha: 45a4c944dc0dd9b5dc723300d478db1ae7fadb1a
+  retrieved: true

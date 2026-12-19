@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:24:22+00:00'
+evidence_fingerprint: a3ce0966322d48ed1ea343701d8c74eab3390c6402b8f7de3985516507a60d19
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/tailspendmanagement
+  repository_id: 787942574
+  url: https://github.com/SAP-samples/tailspendmanagement
+  description: This SAP BTP CAP Application addresses Tail Spend Management that provides key aspects to address
+    tail spend management like Preferred Supplier Management, Mapping Regions and Commodity Codes to Supplier, Auto
+    RFP Event Rule Management ERP Demands.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T18:14:03Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/tailspendmanagement/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 95025f2b4f002e2d646971e8335a28295268e372
+  manifest_paths:
+  - package.json
+  - app/package.json
+  source_files_inspected:
+  - srv/server.js
+  - app/webapp/Component.js
+  - app/webapp/control/D3Chart.js
+  - app/webapp/control/D3ColumnChart.js
+  repository_tree:
+    status: captured
+    sha: 86715944a61147a3eaf59537060b08261e406d8a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the sample use case of the Tailspend Management application. This open source application
+    developed using the Cloud Application Programming Model (CAP) will help as reference for customers developing
+    applications internally as a possible alternative to current quote automation process using SAP Ariba to manage
+    tailspend. Tail Spend is often overlooked or not managed efficiently, as it tends to be more difficult to control
+    and less visible than core procurement activities. Some key aspects provided by Tailspend application to address
+    tail spend are Preferred Supplier Management Mapping Regions and Commodity Codes to Supplier Auto RFP Event
+    Rule Management SAP ERP Demand
+  why_used: This SAP BTP CAP Application addresses Tail Spend Management that provides key aspects to address tail
+    spend management like Preferred Supplier Management, Mapping Regions and Commodity Codes to Supplier, Auto RFP
+    Event Rule Management ERP Demands.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/postgres'
+    - '@sap-cloud-sdk/core'
+    - '@sap/approuter'
+    - '@sap/audit-logging'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/cds-odata-v2-adapter-proxy'
+    - '@sap/grunt-sapui5-bestpractice-build'
+    - '@sap/grunt-sapui5-bestpractice-test'
+    - '@sap/xssec'
+    - '@ui5/cli'
+    - concurrently
+    - express
+    - passport
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: srv/server.js, app/webapp/Component.js,
+    app/webapp/control/D3Chart.js, app/webapp/control/D3ColumnChart.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/tailspendmanagement/blob/main/README.md
+  path: README.md
+  blob_sha: 95025f2b4f002e2d646971e8335a28295268e372
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 34d370f8cc99ad37e8004a02caeaf8eed935744c
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: e963fa3aada98fb4844f6c32c11ed3e021cb87bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 204319
+    CAP CDS: 11233
+    HTML: 776
+    Shell: 190
+- type: Git tree
+  status: captured
+  sha: 86715944a61147a3eaf59537060b08261e406d8a
+  truncated: false
+- type: source_file
+  path: srv/server.js
+  blob_sha: 559110d247fb5216bdad40259209ab1d549d7eba
+  retrieved: true
+- type: source_file
+  path: app/webapp/Component.js
+  blob_sha: 4084e8b7f2dc6ee85a713880864cb03cc6da4a70
+  retrieved: true
+- type: source_file
+  path: app/webapp/control/D3Chart.js
+  blob_sha: 241ffce210713ab0ce15ee8066576ed765418179
+  retrieved: true
+- type: source_file
+  path: app/webapp/control/D3ColumnChart.js
+  blob_sha: 710d2ff13acc1e04ba0e2b5a77b22b24a12fe1fc
+  retrieved: true

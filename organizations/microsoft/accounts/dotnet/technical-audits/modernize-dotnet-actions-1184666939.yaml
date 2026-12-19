@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:14:21+00:00'
+evidence_fingerprint: f5d020e43242741da8cb443ca49d65a792a6c7da5b8e17e679a5ae8e47ac7da0
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/modernize-dotnet-actions
+  repository_id: 1184666939
+  url: https://github.com/dotnet/modernize-dotnet-actions
+  description: Github Action to help prepare the GitHub Copilot Coding Agent development environment for using the
+    modernize-dotnet agent.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-16T21:42:59Z'
+  stars: 1
+  readme_url: https://github.com/dotnet/modernize-dotnet-actions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6119787d260ec0315acb029589ccaa2b86db2a27
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 630e62a8c3c65a6f9ad28c282bb75ef2bd8549b9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A GitHub Action that prepares the GitHub Copilot Coding Agent development environment with the tools
+    and SDKs it needs to build, test, and modernize .NET projects.
+  why_used: Github Action to help prepare the GitHub Copilot Coding Agent development environment for using the
+    modernize-dotnet agent.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Add this action as a step inside your repository''s copilot-setup-steps.yml workflow:'
+  - 'Usage: name: "Copilot Setup Steps"'
+  - 'Usage: - .github/workflows/copilot-setup-steps.yml'
+  - 'Usage: runs-on: ubuntu-latest'
+  - 'Usage: - uses: dotnet/modernize-dotnet-actions@main'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/modernize-dotnet-actions/blob/main/README.md
+  path: README.md
+  blob_sha: 6119787d260ec0315acb029589ccaa2b86db2a27
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 630e62a8c3c65a6f9ad28c282bb75ef2bd8549b9
+  truncated: false

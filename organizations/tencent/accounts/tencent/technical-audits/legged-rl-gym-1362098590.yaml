@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:15:10+00:00'
+evidence_fingerprint: 15670f8b487d0291fd9c1cf2fadd9cab19a9f3cce6d0866950f828f524d87a04
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/legged_rl_gym
+  repository_id: 1362098590
+  url: https://github.com/Tencent/legged_rl_gym
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T03:21:57Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/legged_rl_gym/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2cb33033268f5f7ebf366f1adfc2ab432e23fd06
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - deploy/deploy_mujoco/common/command_helper.py
+  - deploy/deploy_mujoco/common/remote_controller.py
+  - deploy/deploy_mujoco/common/rotation_helper.py
+  - deploy/deploy_mujoco/config.py
+  repository_tree:
+    status: captured
+    sha: 6bd07877ace7bf404d3bf31a43f94cb373bb4e17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy/deploy_mujoco/common/command_helper.py,
+    deploy/deploy_mujoco/common/remote_controller.py, deploy/deploy_mujoco/common/rotation_helper.py, deploy/deploy_mujoco/config.py'
+  setup_and_usage:
+  - '📦 Installation and Configuration: Please refer to setup.md for installation and configuration steps.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/legged_rl_gym/blob/main/README.md
+  path: README.md
+  blob_sha: 2cb33033268f5f7ebf366f1adfc2ab432e23fd06
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: cd12ef3902dd4638d1ac2baa13fbc4c57d46c237
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 155649
+- type: Git tree
+  status: captured
+  sha: 6bd07877ace7bf404d3bf31a43f94cb373bb4e17
+  truncated: false
+- type: source_file
+  path: deploy/deploy_mujoco/common/command_helper.py
+  blob_sha: b49ec7f8edfb5773a1b3a38136da977a06c41131
+  retrieved: true
+- type: source_file
+  path: deploy/deploy_mujoco/common/remote_controller.py
+  blob_sha: ff50308c3ad7e4cd55939e263d878ef7dc325cbb
+  retrieved: true
+- type: source_file
+  path: deploy/deploy_mujoco/common/rotation_helper.py
+  blob_sha: bcf131c0d3184c5c3c3f47661ee16518a0f0d29a
+  retrieved: true
+- type: source_file
+  path: deploy/deploy_mujoco/config.py
+  blob_sha: d316152974a172db8aa229267eb01b8126a016ee
+  retrieved: true

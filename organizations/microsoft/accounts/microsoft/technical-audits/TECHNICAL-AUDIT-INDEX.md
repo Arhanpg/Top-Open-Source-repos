@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-19T00:14:43+00:00
+Updated: 2026-12-19T08:38:11+00:00
 
 ## Status counts
 
-- evidence_only: 220
+- evidence_only: 234
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -198,20 +198,34 @@ Updated: 2026-12-19T00:14:43+00:00
 | application-insights-workbooks-103588966 | evidence_only | [application-insights-workbooks-103588966.md](application-insights-workbooks-103588966.md) | [application-insights-workbooks-103588966.yaml](application-insights-workbooks-103588966.yaml) |
 | applicationinsights-android-27732793 | evidence_only | [applicationinsights-android-27732793.md](applicationinsights-android-27732793.md) | [applicationinsights-android-27732793.yaml](applicationinsights-android-27732793.yaml) |
 | applicationinsights-announcements-45222218 | evidence_only | [applicationinsights-announcements-45222218.md](applicationinsights-announcements-45222218.md) | [applicationinsights-announcements-45222218.yaml](applicationinsights-announcements-45222218.yaml) |
+| applicationinsights-aspnetcore-32415843 | evidence_only | [applicationinsights-aspnetcore-32415843.md](applicationinsights-aspnetcore-32415843.md) | [applicationinsights-aspnetcore-32415843.yaml](applicationinsights-aspnetcore-32415843.yaml) |
 | applicationinsights-cpp-30884548 | evidence_only | [applicationinsights-cpp-30884548.md](applicationinsights-cpp-30884548.md) | [applicationinsights-cpp-30884548.yaml](applicationinsights-cpp-30884548.yaml) |
 | applicationinsights-docker-38676946 | evidence_only | [applicationinsights-docker-38676946.md](applicationinsights-docker-38676946.md) | [applicationinsights-docker-38676946.yaml](applicationinsights-docker-38676946.yaml) |
 | applicationinsights-docker-dockerfile-46649936 | evidence_only | [applicationinsights-docker-dockerfile-46649936.md](applicationinsights-docker-dockerfile-46649936.md) | [applicationinsights-docker-dockerfile-46649936.yaml](applicationinsights-docker-dockerfile-46649936.yaml) |
+| applicationinsights-dotnet-37284654 | evidence_only | [applicationinsights-dotnet-37284654.md](applicationinsights-dotnet-37284654.md) | [applicationinsights-dotnet-37284654.yaml](applicationinsights-dotnet-37284654.yaml) |
+| applicationinsights-dotnet-logging-46078405 | evidence_only | [applicationinsights-dotnet-logging-46078405.md](applicationinsights-dotnet-logging-46078405.md) | [applicationinsights-dotnet-logging-46078405.yaml](applicationinsights-dotnet-logging-46078405.yaml) |
+| applicationinsights-dotnet-server-44223665 | evidence_only | [applicationinsights-dotnet-server-44223665.md](applicationinsights-dotnet-server-44223665.md) | [applicationinsights-dotnet-server-44223665.yaml](applicationinsights-dotnet-server-44223665.yaml) |
 | applicationinsights-go-37827367 | evidence_only | [applicationinsights-go-37827367.md](applicationinsights-go-37827367.md) | [applicationinsights-go-37827367.yaml](applicationinsights-go-37827367.yaml) |
+| applicationinsights-ios-28977471 | evidence_only | [applicationinsights-ios-28977471.md](applicationinsights-ios-28977471.md) | [applicationinsights-ios-28977471.yaml](applicationinsights-ios-28977471.yaml) |
 | applicationinsights-java-27460436 | evidence_only | [applicationinsights-java-27460436.md](applicationinsights-java-27460436.md) | [applicationinsights-java-27460436.yaml](applicationinsights-java-27460436.yaml) |
 | applicationinsights-java-repros-610966065 | evidence_only | [applicationinsights-java-repros-610966065.md](applicationinsights-java-repros-610966065.md) | [applicationinsights-java-repros-610966065.yaml](applicationinsights-java-repros-610966065.yaml) |
 | applicationinsights-js-33373292 | evidence_only | [applicationinsights-js-33373292.md](applicationinsights-js-33373292.md) | [applicationinsights-js-33373292.yaml](applicationinsights-js-33373292.yaml) |
 | applicationinsights-js-mezzurite-154222624 | evidence_only | [applicationinsights-js-mezzurite-154222624.md](applicationinsights-js-mezzurite-154222624.md) | [applicationinsights-js-mezzurite-154222624.yaml](applicationinsights-js-mezzurite-154222624.yaml) |
 | applicationinsights-kubernetes-87480880 | evidence_only | [applicationinsights-kubernetes-87480880.md](applicationinsights-kubernetes-87480880.md) | [applicationinsights-kubernetes-87480880.yaml](applicationinsights-kubernetes-87480880.yaml) |
 | applicationinsights-localforwarder-144903531 | evidence_only | [applicationinsights-localforwarder-144903531.md](applicationinsights-localforwarder-144903531.md) | [applicationinsights-localforwarder-144903531.yaml](applicationinsights-localforwarder-144903531.yaml) |
+| applicationinsights-node-js-22624502 | evidence_only | [applicationinsights-node-js-22624502.md](applicationinsights-node-js-22624502.md) | [applicationinsights-node-js-22624502.yaml](applicationinsights-node-js-22624502.yaml) |
+| applicationinsights-node-js-native-metrics-180878863 | evidence_only | [applicationinsights-node-js-native-metrics-180878863.md](applicationinsights-node-js-native-metrics-180878863.md) | [applicationinsights-node-js-native-metrics-180878863.yaml](applicationinsights-node-js-native-metrics-180878863.yaml) |
 | applicationinsights-osx-34414596 | evidence_only | [applicationinsights-osx-34414596.md](applicationinsights-osx-34414596.md) | [applicationinsights-osx-34414596.yaml](applicationinsights-osx-34414596.yaml) |
 | applicationinsights-php-27404803 | evidence_only | [applicationinsights-php-27404803.md](applicationinsights-php-27404803.md) | [applicationinsights-php-27404803.yaml](applicationinsights-php-27404803.yaml) |
 | applicationinsights-profiler-aspnetcore-124134867 | evidence_only | [applicationinsights-profiler-aspnetcore-124134867.md](applicationinsights-profiler-aspnetcore-124134867.md) | [applicationinsights-profiler-aspnetcore-124134867.yaml](applicationinsights-profiler-aspnetcore-124134867.yaml) |
 | applicationinsights-python-26877260 | evidence_only | [applicationinsights-python-26877260.md](applicationinsights-python-26877260.md) | [applicationinsights-python-26877260.yaml](applicationinsights-python-26877260.yaml) |
+| applicationinsights-ruby-27526052 | evidence_only | [applicationinsights-ruby-27526052.md](applicationinsights-ruby-27526052.md) | [applicationinsights-ruby-27526052.yaml](applicationinsights-ruby-27526052.yaml) |
+| applicationinsights-sap-fiori-plugin-580774140 | evidence_only | [applicationinsights-sap-fiori-plugin-580774140.md](applicationinsights-sap-fiori-plugin-580774140.md) | [applicationinsights-sap-fiori-plugin-580774140.yaml](applicationinsights-sap-fiori-plugin-580774140.yaml) |
+| applicationinsights-sdk-labs-34921357 | evidence_only | [applicationinsights-sdk-labs-34921357.md](applicationinsights-sdk-labs-34921357.md) | [applicationinsights-sdk-labs-34921357.yaml](applicationinsights-sdk-labs-34921357.yaml) |
+| applicationinsights-servicefabric-87988915 | evidence_only | [applicationinsights-servicefabric-87988915.md](applicationinsights-servicefabric-87988915.md) | [applicationinsights-servicefabric-87988915.yaml](applicationinsights-servicefabric-87988915.yaml) |
+| applicationinsights-snapshotcollector-312369710 | evidence_only | [applicationinsights-snapshotcollector-312369710.md](applicationinsights-snapshotcollector-312369710.md) | [applicationinsights-snapshotcollector-312369710.yaml](applicationinsights-snapshotcollector-312369710.yaml) |
+| applicationinsights-wordpress-28825290 | evidence_only | [applicationinsights-wordpress-28825290.md](applicationinsights-wordpress-28825290.md) | [applicationinsights-wordpress-28825290.yaml](applicationinsights-wordpress-28825290.yaml) |
+| applicationinsights-xamarin-37292039 | evidence_only | [applicationinsights-xamarin-37292039.md](applicationinsights-xamarin-37292039.md) | [applicationinsights-xamarin-37292039.yaml](applicationinsights-xamarin-37292039.yaml) |
 | appmodelsamples-98571202 | evidence_only | [appmodelsamples-98571202.md](appmodelsamples-98571202.md) | [appmodelsamples-98571202.yaml](appmodelsamples-98571202.yaml) |
 | appsource-94234851 | evidence_only | [appsource-94234851.md](appsource-94234851.md) | [appsource-94234851.yaml](appsource-94234851.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |

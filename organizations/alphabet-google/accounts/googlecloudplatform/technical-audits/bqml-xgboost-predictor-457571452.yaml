@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:26:37+00:00'
+evidence_fingerprint: 61693a5b82865ef2802f7d9dae956829e76a92acef7e5a2f4d16cb73583de28c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bqml-xgboost-predictor
+  repository_id: 457571452
+  url: https://github.com/GoogleCloudPlatform/bqml-xgboost-predictor
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-20T21:48:15Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/bqml-xgboost-predictor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f00c50f05933591f036f33ac482fce30c0b1e5ec
+  manifest_paths:
+  - setup.py
+  - bqml_xgboost_predictor/export_files/setup.py
+  source_files_inspected:
+  - bqml_xgboost_predictor/main.py
+  - bqml_xgboost_predictor/__init__.py
+  - bqml_xgboost_predictor/export_files/setup.py
+  - bqml_xgboost_predictor/predictor.py
+  repository_tree:
+    status: captured
+    sha: 8e247162ad2b7766311de96d9ec75a134d04fec9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a library to serve XGBoost model trained in BQML.
+  why_used: This repository contains a library to serve XGBoost model trained in BQML.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bqml_xgboost_predictor/main.py,
+    bqml_xgboost_predictor/__init__.py, bqml_xgboost_predictor/export_files/setup.py, bqml_xgboost_predictor/predictor.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bqml-xgboost-predictor/blob/master/README.md
+  path: README.md
+  blob_sha: f00c50f05933591f036f33ac482fce30c0b1e5ec
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ef9f2d63c6fb8c1c5fe7c4003cc30b3ba3541dac
+  retrieved: true
+- type: manifest
+  path: bqml_xgboost_predictor/export_files/setup.py
+  blob_sha: 9354dba799f4127c64bba6076b0e0f9419872c0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30152
+- type: Git tree
+  status: captured
+  sha: 8e247162ad2b7766311de96d9ec75a134d04fec9
+  truncated: false
+- type: source_file
+  path: bqml_xgboost_predictor/main.py
+  blob_sha: ba36ced3bda8fc71a2479ee9462a1f6a9a8c9b6a
+  retrieved: true
+- type: source_file
+  path: bqml_xgboost_predictor/__init__.py
+  blob_sha: df6b39d6c6138291b845579876fb11a182f12ab5
+  retrieved: true
+- type: source_file
+  path: bqml_xgboost_predictor/export_files/setup.py
+  blob_sha: 9354dba799f4127c64bba6076b0e0f9419872c0d
+  retrieved: true
+- type: source_file
+  path: bqml_xgboost_predictor/predictor.py
+  blob_sha: 340125140489ee639f11655ca98d1f3ba2207396
+  retrieved: true

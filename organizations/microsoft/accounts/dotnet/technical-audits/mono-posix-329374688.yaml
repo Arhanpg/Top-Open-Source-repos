@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:16:14+00:00'
+evidence_fingerprint: d4b67bb02c9cb4ad6d90d5dc01b8b7836052996693e667305f5c79693749d297
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/mono.posix
+  repository_id: 329374688
+  url: https://github.com/dotnet/mono.posix
+  description: POSIX/Unix interface for Mono, .NET and .NET Core. Provides functionality for managed code to access
+    POSIX/Unix features not accessible via the BCL. This repository supersedes the older code in https://github.com/mono/mono
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T19:59:47Z'
+  stars: 60
+  readme_url: https://github.com/dotnet/mono.posix/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64ddf830e4984f9623e8a5e41229459c194cb72b
+  manifest_paths:
+  - src/native/CMakeLists.txt
+  source_files_inspected:
+  - src/Mono.Posix/Forwards.cs
+  - src/Mono.Posix/Obsolete/AccessMode.cs
+  - src/Mono.Posix/Obsolete/Catalog.cs
+  - src/Mono.Posix/Obsolete/FileMode.cs
+  repository_tree:
+    status: captured
+    sha: b046008b682454396d688284954545e6f5827e7a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Table of Contents**'
+  why_used: POSIX/Unix interface for Mono, .NET and .NET Core. Provides functionality for managed code to access
+    POSIX/Unix features not accessible via the BCL. This repository supersedes the older code in https://github.com/mono/mono
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - Shell
+    - PowerShell
+    - CMake
+    - Python
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Mono.Posix/Forwards.cs,
+    src/Mono.Posix/Obsolete/AccessMode.cs, src/Mono.Posix/Obsolete/Catalog.cs, src/Mono.Posix/Obsolete/FileMode.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/mono.posix/blob/main/README.md
+  path: README.md
+  blob_sha: 64ddf830e4984f9623e8a5e41229459c194cb72b
+  retrieved: true
+- type: manifest
+  path: src/native/CMakeLists.txt
+  blob_sha: 449ebce8bf95ae71bee079f411c71b4887fa65cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 722235
+    C++: 608139
+    Shell: 170773
+    PowerShell: 150192
+    CMake: 41578
+    Python: 21828
+    C: 14969
+    Batchfile: 713
+- type: Git tree
+  status: captured
+  sha: b046008b682454396d688284954545e6f5827e7a
+  truncated: false
+- type: source_file
+  path: src/Mono.Posix/Forwards.cs
+  blob_sha: 61956881b7f5909e07d95bc777dd6b5162657f78
+  retrieved: true
+- type: source_file
+  path: src/Mono.Posix/Obsolete/AccessMode.cs
+  blob_sha: 5bb865c524d493eb1f111d415fbad9d8465d73e8
+  retrieved: true
+- type: source_file
+  path: src/Mono.Posix/Obsolete/Catalog.cs
+  blob_sha: d49cd52e0230bfa10dedc440bcf352f655982575
+  retrieved: true
+- type: source_file
+  path: src/Mono.Posix/Obsolete/FileMode.cs
+  blob_sha: ee843aae9e7a95eadd73ec8967efb94a47121b87
+  retrieved: true

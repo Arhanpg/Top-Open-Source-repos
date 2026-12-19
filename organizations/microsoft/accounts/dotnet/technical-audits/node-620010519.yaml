@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:31:14+00:00'
+evidence_fingerprint: faf70391ee7dec90e532782a1c96d5d1d4730c340c7846d41a5905c2f8b4bb6b
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/node
+  repository_id: 620010519
+  url: https://github.com/dotnet/node
+  description: 'Node.js JavaScript runtime :sparkles::turtle::rocket::sparkles:'
+  default_branch: dotnet/main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-10T13:25:26Z'
+  stars: 8
+  readme_url: https://github.com/dotnet/node/blob/dotnet/main/README.md
+  readme_path: README.md
+  readme_sha: d90887e0f5d8ba106b48c77d2374acb8a363b0be
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - deps/amaro/package.json
+  - deps/cares/CMakeLists.txt
+  - deps/corepack/package.json
+  - deps/llhttp/CMakeLists.txt
+  source_files_inspected:
+  - deps/npm/lib/commands/stage/index.js
+  - deps/npm/lib/commands/trust/index.js
+  - deps/undici/src/index.js
+  - deps/undici/src/lib/api/index.js
+  repository_tree:
+    status: captured
+    sha: 95dcbf9f90bc5a60b30a1089e97543837e2537f0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Node.js is an open-source, cross-platform JavaScript runtime environment.
+  why_used: 'Node.js JavaScript runtime :sparkles::turtle::rocket::sparkles:'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C++
+    - Python
+    - C
+    - Shell
+    - HTML
+    - PowerShell
+    - Makefile
+    - Batchfile
+    - Perl
+    - Emacs Lisp
+    - CMake
+    - R
+    - Go Template
+    - TypeScript
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies:
+    - '@biomejs/biome'
+    - '@types/debug'
+    - '@types/node'
+    - '@types/proxy-from-env'
+    - '@types/semver'
+    - '@types/which'
+    - '@yarnpkg/eslint-config'
+    - '@yarnpkg/fslib'
+    - '@zkochan/cmd-shim'
+    - clipanion
+    - debug
+    - esbuild
+    - esbuild-plugin-copy
+    - eslint
+    - rimraf
+    - semver
+    - supports-color
+    - tar
+    - typescript
+    - v8-compile-cache
+    - vitest
+    - which
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deps/npm/lib/commands/stage/index.js,
+    deps/npm/lib/commands/trust/index.js, deps/undici/src/index.js, deps/undici/src/lib/api/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: For information on reporting security vulnerabilities in Node.js, see'
+  - 'Security release stewards: When possible, the commitment to take slots in the'
+  - 'Security release stewards: security release steward rotation is made by companies in order'
+  - 'Security release stewards: to ensure individuals who act as security stewards have the'
+  - 'Security release stewards: support and recognition from their employer to be able to'
+  - 'Security release stewards: prioritize security releases. Security release stewards manage security'
+  - 'Security release stewards: releases on a rotation basis as outlined in the'
+  - 'Security release stewards: security release process.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/node/blob/dotnet/main/README.md
+  path: README.md
+  blob_sha: d90887e0f5d8ba106b48c77d2374acb8a363b0be
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e21a0d5bf2f87578d51349b168e4107da2968af8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 196e9dca7e1c05b8e441e0268fe418678b34821f
+  retrieved: true
+- type: manifest
+  path: deps/amaro/package.json
+  blob_sha: 4bf579a0f0ccb8a8256d576cfeb61304c765ec5e
+  retrieved: true
+- type: manifest
+  path: deps/cares/CMakeLists.txt
+  blob_sha: 01e68ef76ce75177b9a7b25cc00c893403db2bf7
+  retrieved: true
+- type: manifest
+  path: deps/corepack/package.json
+  blob_sha: 170b48449fc71c2d68c0b3576289a5623ec1b6ea
+  retrieved: true
+- type: manifest
+  path: deps/llhttp/CMakeLists.txt
+  blob_sha: e4629bf1cd2a4143e935ef47edd33ed31bde740e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 19953021
+    C++: 6887796
+    Python: 2648577
+    C: 644596
+    Shell: 288286
+    HTML: 163390
+    PowerShell: 163027
+    Makefile: 80148
+    Batchfile: 50933
+    Perl: 16641
+    Emacs Lisp: 14363
+    CMake: 14295
+    R: 8037
+    Go Template: 2021
+    TypeScript: 1968
+    Assembly: 575
+- type: Git tree
+  status: captured
+  sha: 95dcbf9f90bc5a60b30a1089e97543837e2537f0
+  truncated: false
+- type: source_file
+  path: deps/npm/lib/commands/stage/index.js
+  blob_sha: 51b41b4f0249d90bda5a15d342f162ba45586308
+  retrieved: true
+- type: source_file
+  path: deps/npm/lib/commands/trust/index.js
+  blob_sha: 9b866a2cd5e61adf71088800dbec38fde9c7d142
+  retrieved: true
+- type: source_file
+  path: deps/undici/src/index.js
+  blob_sha: 708a8ee80c58d691506c7b555050aec411bceb3c
+  retrieved: true
+- type: source_file
+  path: deps/undici/src/lib/api/index.js
+  blob_sha: 8983a5e746f5dbd57acac8330e65299b57a9f3ad
+  retrieved: true

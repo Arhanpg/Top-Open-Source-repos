@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:15:58+00:00'
+evidence_fingerprint: 94f8fdf73d6a3ce1d1c45436c71d99b164321719f1ff68a07a88f1908871b4d4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-amplify-unicorntrivia-workshop
+  repository_id: 157463229
+  url: https://github.com/awslabs/aws-amplify-unicorntrivia-workshop
+  description: This is repository contains a self-paced workshop that uses AWS AppSync, AWS Amplify and AWS Elemental
+    Media Services to implement a live streaming trivia system.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-21T09:01:43Z'
+  stars: 162
+  readme_url: https://github.com/awslabs/aws-amplify-unicorntrivia-workshop/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 864b637b8b8272df93565f8248c0d038daa1c14a
+  manifest_paths:
+  - package.json
+  - AdminPanel/package.json
+  - AdminPanel/leaderboard/package.json
+  source_files_inspected:
+  - AdminPanel/src/App.js
+  - AdminPanel/src/index.js
+  - AdminPanel/leaderboard/index.js
+  - AdminPanel/src/App.test.js
+  repository_tree:
+    status: captured
+    sha: 465b57a7402462b849e6b88c015e6ec85ac4cf48
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to UnicornTrivia, a self-paced workshop that uses AWS AppSync, AWS Amplify, and AWS Elemental
+    Media Services to implement a live trivia app as a native mobile app and for web. This workshop is designed
+    for intermediate developers who are familiar with Amazon Web Services, mobile application development, and comfortable
+    command-line tools.
+  why_used: This is repository contains a self-paced workshop that uses AWS AppSync, AWS Amplify and AWS Elemental
+    Media Services to implement a live streaming trivia system.
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-amplify
+    - aws-amplify-react
+    - aws-sdk
+    - react
+    - react-dom
+    - react-json-table
+    - react-popup
+    - react-scripts
+    - ts-react-json-table
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AdminPanel/src/App.js,
+    AdminPanel/src/index.js, AdminPanel/leaderboard/index.js, AdminPanel/src/App.test.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-amplify-unicorntrivia-workshop/blob/master/README.md
+  path: README.md
+  blob_sha: 864b637b8b8272df93565f8248c0d038daa1c14a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0967ef424bce6791893e9a57bb952f80fd536e93
+  retrieved: true
+- type: manifest
+  path: AdminPanel/package.json
+  blob_sha: 4a4e4cae562e45a97c3463b9f4a4925490f9be98
+  retrieved: true
+- type: manifest
+  path: AdminPanel/leaderboard/package.json
+  blob_sha: 4fce8e3347e23123121c00df83e276a897694816
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 9734
+    JavaScript: 7944
+    HTML: 1590
+- type: Git tree
+  status: captured
+  sha: 465b57a7402462b849e6b88c015e6ec85ac4cf48
+  truncated: false
+- type: source_file
+  path: AdminPanel/src/App.js
+  blob_sha: 607e10774ed48a57e06bf80ac09f290d45a90308
+  retrieved: true
+- type: source_file
+  path: AdminPanel/src/index.js
+  blob_sha: 0f21917c4a8e5d3c63cb1a0f0c8bb72d7b82dfc8
+  retrieved: true
+- type: source_file
+  path: AdminPanel/leaderboard/index.js
+  blob_sha: 249f20da8e14c50c6d384f880d6adb97de1d30f4
+  retrieved: true
+- type: source_file
+  path: AdminPanel/src/App.test.js
+  blob_sha: a754b201bf9c6caf5271293588189fb4210f99d1
+  retrieved: true

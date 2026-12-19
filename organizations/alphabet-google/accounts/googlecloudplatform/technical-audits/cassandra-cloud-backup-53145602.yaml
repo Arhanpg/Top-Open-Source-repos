@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:37:51+00:00'
+evidence_fingerprint: 80a7606ee0929bdfd4fb793e74fc029cab20bbb5f263b75e427012e2e1bf33a7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cassandra-cloud-backup
+  repository_id: 53145602
+  url: https://github.com/GoogleCloudPlatform/cassandra-cloud-backup
+  description: Cassandra backups to Google Cloud Storage
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-19T16:44:05Z'
+  stars: 63
+  readme_url: https://github.com/GoogleCloudPlatform/cassandra-cloud-backup/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 239278a92037be187e1608db5e31d9cc43d3add5
+  manifest_paths: []
+  source_files_inspected:
+  - cassandra-cloud-backup.sh
+  repository_tree:
+    status: captured
+    sha: 8e0f96918705bfee5489a59addd6159e9f804093
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cassandra Backup and Restore with Google Cloud Storage ==================== Shell script for creating
+    and managing Cassandra Backups using Google Cloud Storage.
+  why_used: Cassandra backups to Google Cloud Storage
+  core_features:
+  - name: Take snapshot backups
+    description: Take snapshot backups
+    evidence:
+    - README.md#Features
+  - name: Copy Incremental backup files
+    description: Copy Incremental backup files
+    evidence:
+    - README.md#Features
+  - name: Compress with gzip or bzip2 to save space
+    description: Compress with gzip or bzip2 to save space
+    evidence:
+    - README.md#Features
+  - name: Prune old incremental and snapshot files
+    description: Prune old incremental and snapshot files
+    evidence:
+    - README.md#Features
+  - name: Execute Dry Run mode to identify target files
+    description: Execute Dry Run mode to identify target files
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cassandra-cloud-backup.sh'
+  setup_and_usage:
+  - 'Usage: ./cassandra-cloud-backup.sh [ options ]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cassandra-cloud-backup/blob/master/README.md
+  path: README.md
+  blob_sha: 239278a92037be187e1608db5e31d9cc43d3add5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 45683
+- type: Git tree
+  status: captured
+  sha: 8e0f96918705bfee5489a59addd6159e9f804093
+  truncated: false
+- type: source_file
+  path: cassandra-cloud-backup.sh
+  blob_sha: 52520c2100efd2449a57ab281c554247104eb210
+  retrieved: true

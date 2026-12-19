@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-19T00:14:40+00:00
+Updated: 2026-12-19T08:38:03+00:00
 
 ## Status counts
 
-- evidence_only: 243
+- evidence_only: 257
 - insufficient_evidence: 9
 
 ## Repository dossiers
@@ -165,8 +165,22 @@ Updated: 2026-12-19T00:14:40+00:00
 | kaizala-docs-82671691 | evidence_only | [kaizala-docs-82671691.md](kaizala-docs-82671691.md) | [kaizala-docs-82671691.yaml](kaizala-docs-82671691.yaml) |
 | km-280283187 | evidence_only | [km-280283187.md](km-280283187.md) | [km-280283187.yaml](km-280283187.yaml) |
 | labs-129130865 | evidence_only | [labs-129130865.md](labs-129130865.md) | [labs-129130865.yaml](labs-129130865.yaml) |
+| learn-643017195 | evidence_only | [learn-643017195.md](learn-643017195.md) | [learn-643017195.yaml](learn-643017195.yaml) |
+| learn-cert-ppe-test-311629516 | evidence_only | [learn-cert-ppe-test-311629516.md](learn-cert-ppe-test-311629516.md) | [learn-cert-ppe-test-311629516.yaml](learn-cert-ppe-test-311629516.yaml) |
+| learn-scaffolding-303835501 | evidence_only | [learn-scaffolding-303835501.md](learn-scaffolding-303835501.md) | [learn-scaffolding-303835501.yaml](learn-scaffolding-303835501.yaml) |
+| learn-template-167324150 | evidence_only | [learn-template-167324150.md](learn-template-167324150.md) | [learn-template-167324150.yaml](learn-template-167324150.yaml) |
+| licensed-hardware-150776004 | evidence_only | [licensed-hardware-150776004.md](licensed-hardware-150776004.md) | [licensed-hardware-150776004.yaml](licensed-hardware-150776004.yaml) |
 | linux-compliance-private-preview-439057669 | evidence_only | [linux-compliance-private-preview-439057669.md](linux-compliance-private-preview-439057669.md) | [linux-compliance-private-preview-439057669.yaml](linux-compliance-private-preview-439057669.yaml) |
 | loganalyticsexamples-99692528 | evidence_only | [loganalyticsexamples-99692528.md](loganalyticsexamples-99692528.md) | [loganalyticsexamples-99692528.yaml](loganalyticsexamples-99692528.yaml) |
+| m365copilot-docs-715629363 | evidence_only | [m365copilot-docs-715629363.md](m365copilot-docs-715629363.md) | [m365copilot-docs-715629363.yaml](m365copilot-docs-715629363.yaml) |
+| mcp-998658053 | evidence_only | [mcp-998658053.md](mcp-998658053.md) | [mcp-998658053.yaml](mcp-998658053.yaml) |
+| mdep-docs-763697057 | evidence_only | [mdep-docs-763697057.md](mdep-docs-763697057.md) | [mdep-docs-763697057.yaml](mdep-docs-763697057.yaml) |
+| mesh-docs-349172539 | evidence_only | [mesh-docs-349172539.md](mesh-docs-349172539.md) | [mesh-docs-349172539.yaml](mesh-docs-349172539.yaml) |
+| message-analyzer-docs-pr-111279690 | evidence_only | [message-analyzer-docs-pr-111279690.md](message-analyzer-docs-pr-111279690.md) | [message-analyzer-docs-pr-111279690.yaml](message-analyzer-docs-pr-111279690.yaml) |
+| microsoft-365-community-184586431 | evidence_only | [microsoft-365-community-184586431.md](microsoft-365-community-184586431.md) | [microsoft-365-community-184586431.yaml](microsoft-365-community-184586431.yaml) |
+| microsoft-365-docs-ja-jp-376164596 | evidence_only | [microsoft-365-docs-ja-jp-376164596.md](microsoft-365-docs-ja-jp-376164596.md) | [microsoft-365-docs-ja-jp-376164596.yaml](microsoft-365-docs-ja-jp-376164596.yaml) |
+| microsoft-academic-services-152815386 | evidence_only | [microsoft-academic-services-152815386.md](microsoft-academic-services-152815386.md) | [microsoft-academic-services-152815386.yaml](microsoft-academic-services-152815386.yaml) |
+| microsoft-community-training-375456283 | evidence_only | [microsoft-community-training-375456283.md](microsoft-community-training-375456283.md) | [microsoft-community-training-375456283.yaml](microsoft-community-training-375456283.yaml) |
 | microsoft-mpi-146494052 | evidence_only | [microsoft-mpi-146494052.md](microsoft-mpi-146494052.md) | [microsoft-mpi-146494052.yaml](microsoft-mpi-146494052.yaml) |
 | microsoft-teams-docs-97030049 | evidence_only | [microsoft-teams-docs-97030049.md](microsoft-teams-docs-97030049.md) | [microsoft-teams-docs-97030049.yaml](microsoft-teams-docs-97030049.yaml) |
 | microsoftcollaborateportal-102034637 | evidence_only | [microsoftcollaborateportal-102034637.md](microsoftcollaborateportal-102034637.md) | [microsoftcollaborateportal-102034637.yaml](microsoftcollaborateportal-102034637.yaml) |

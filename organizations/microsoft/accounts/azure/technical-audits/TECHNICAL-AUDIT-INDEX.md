@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-19T00:14:46+00:00
+Updated: 2026-12-19T08:38:15+00:00
 
 ## Status counts
 
-- evidence_only: 217
+- evidence_only: 231
 
 ## Repository dossiers
 
@@ -224,6 +224,20 @@ Updated: 2026-12-19T00:14:46+00:00
 | azurenamingtool-657701319 | evidence_only | [azurenamingtool-657701319.md](azurenamingtool-657701319.md) | [azurenamingtool-657701319.yaml](azurenamingtool-657701319.yaml) |
 | azurenotificationhubs-260327018 | evidence_only | [azurenotificationhubs-260327018.md](azurenotificationhubs-260327018.md) | [azurenotificationhubs-260327018.yaml](azurenotificationhubs-260327018.yaml) |
 | azurepolicyagents-1009586133 | evidence_only | [azurepolicyagents-1009586133.md](azurepolicyagents-1009586133.md) | [azurepolicyagents-1009586133.yaml](azurepolicyagents-1009586133.yaml) |
+| azureprivatepodspecs-355635749 | evidence_only | [azureprivatepodspecs-355635749.md](azureprivatepodspecs-355635749.md) | [azureprivatepodspecs-355635749.yaml](azureprivatepodspecs-355635749.yaml) |
+| azurepublicdataset-100736092 | evidence_only | [azurepublicdataset-100736092.md](azurepublicdataset-100736092.md) | [azurepublicdataset-100736092.yaml](azurepublicdataset-100736092.yaml) |
+| azureqstor-227573499 | evidence_only | [azureqstor-227573499.md](azureqstor-227573499.md) | [azureqstor-227573499.yaml](azureqstor-227573499.yaml) |
+| azurequickstartsprojects-23278645 | evidence_only | [azurequickstartsprojects-23278645.md](azurequickstartsprojects-23278645.md) | [azurequickstartsprojects-23278645.yaml](azurequickstartsprojects-23278645.yaml) |
+| azurer-187152241 | evidence_only | [azurer-187152241.md](azurer-187152241.md) | [azurer-187152241.yaml](azurer-187152241.yaml) |
+| azurermr-187547779 | evidence_only | [azurermr-187547779.md](azurermr-187547779.md) | [azurermr-187547779.yaml](azurermr-187547779.yaml) |
+| azureselectedzone-934160399 | evidence_only | [azureselectedzone-934160399.md](azureselectedzone-934160399.md) | [azureselectedzone-934160399.yaml](azureselectedzone-934160399.yaml) |
+| azuresqlbulkfailover-675777216 | evidence_only | [azuresqlbulkfailover-675777216.md](azuresqlbulkfailover-675777216.md) | [azuresqlbulkfailover-675777216.yaml](azuresqlbulkfailover-675777216.yaml) |
+| azurestack-quickstart-templates-44776068 | evidence_only | [azurestack-quickstart-templates-44776068.md](azurestack-quickstart-templates-44776068.md) | [azurestack-quickstart-templates-44776068.yaml](azurestack-quickstart-templates-44776068.yaml) |
+| azurestack-tools-66668555 | evidence_only | [azurestack-tools-66668555.md](azurestack-tools-66668555.md) | [azurestack-tools-66668555.yaml](azurestack-tools-66668555.yaml) |
+| azurestackhci-evalguide-279709579 | evidence_only | [azurestackhci-evalguide-279709579.md](azurestackhci-evalguide-279709579.md) | [azurestackhci-evalguide-279709579.yaml](azurestackhci-evalguide-279709579.yaml) |
+| azurestackhci-quickstart-templates-774269142 | evidence_only | [azurestackhci-quickstart-templates-774269142.md](azurestackhci-quickstart-templates-774269142.md) | [azurestackhci-quickstart-templates-774269142.yaml](azurestackhci-quickstart-templates-774269142.yaml) |
+| azurestor-187547897 | evidence_only | [azurestor-187547897.md](azurestor-187547897.md) | [azurestor-187547897.yaml](azurestor-187547897.yaml) |
+| azuretablestor-306039002 | evidence_only | [azuretablestor-306039002.md](azuretablestor-306039002.md) | [azuretablestor-306039002.yaml](azuretablestor-306039002.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

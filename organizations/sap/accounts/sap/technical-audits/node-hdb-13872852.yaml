@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:37:20+00:00'
+evidence_fingerprint: 91ae4339b526bb3f64b27af31905b8a37544ef353143e2f79daefb1a5669cc73
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/node-hdb
+  repository_id: 13872852
+  url: https://github.com/SAP/node-hdb
+  description: SAP HANA Database Client for Node
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-18T17:22:45Z'
+  stars: 324
+  readme_url: https://github.com/SAP/node-hdb/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f08e0568867b36a5eb3fe3d9876ebea3527132f0
+  manifest_paths:
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - lib/index.js
+  - lib/protocol/auth/index.js
+  - lib/protocol/common/index.js
+  - lib/protocol/data/index.js
+  repository_tree:
+    status: captured
+    sha: b7d6e1dabbba2e1179ccd19f2cd6f695735ea269
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: hdb - Pure JavaScript SAP HANA Database Client ==============================================
+  why_used: SAP HANA Database Client for Node
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - async
+    - c8
+    - chrome-net
+    - concat-stream
+    - generic-pool
+    - iconv-lite
+    - lz4-wasm-nodejs
+    - mocha
+    - should
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.js, lib/protocol/auth/index.js,
+    lib/protocol/common/index.js, lib/protocol/data/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/node-hdb/blob/master/README.md
+  path: README.md
+  blob_sha: f08e0568867b36a5eb3fe3d9876ebea3527132f0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1393103438f92ce855c17a0d4e55bf979caa3d18
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 747804be9486c3a80cb0fb79420e2ebeef20604c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1082640
+    Makefile: 971
+- type: Git tree
+  status: captured
+  sha: b7d6e1dabbba2e1179ccd19f2cd6f695735ea269
+  truncated: false
+- type: source_file
+  path: lib/index.js
+  blob_sha: 5a712ca5bf9ae35206ac9fa538f3f5687fa6e0f4
+  retrieved: true
+- type: source_file
+  path: lib/protocol/auth/index.js
+  blob_sha: 7506d96a970132c04c75f6d6f78440e7326782d6
+  retrieved: true
+- type: source_file
+  path: lib/protocol/common/index.js
+  blob_sha: f23df0c0778eb40b930a5bc2b3d826922ed1fe64
+  retrieved: true
+- type: source_file
+  path: lib/protocol/data/index.js
+  blob_sha: f356b1d1055c8672c98a7a0ede6c2717be931004
+  retrieved: true

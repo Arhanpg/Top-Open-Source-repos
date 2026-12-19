@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:32:32+00:00'
+evidence_fingerprint: fa198b664475d383eb6c46836c5cb32eaa7eb101e2f525d3ccb32c577dacf7aa
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-sdk-js-v2
+  repository_id: 157452019
+  url: https://github.com/aws/aws-iot-device-sdk-js-v2
+  description: Next generation AWS IoT Client SDK for Node.js using the AWS Common Runtime
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T20:04:01Z'
+  stars: 240
+  readme_url: https://github.com/aws/aws-iot-device-sdk-js-v2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e34750da24a781ee09e327bba67e45dc1327a24e
+  manifest_paths:
+  - package.json
+  - samples/browser/pub_sub_mqtt5/package.json
+  - samples/browser/react_sample/package.json
+  - samples/node/pub_sub_electron_node/package.json
+  - servicetests/tests/fleet_provisioning/package.json
+  - servicetests/tests/jobs_execution/package.json
+  source_files_inspected:
+  - lib/index.ts
+  - samples/browser/pub_sub_mqtt5/index.ts
+  - samples/node/greengrass/basic_discovery/index.ts
+  - samples/node/greengrass/gg_ipc/artifacts/com.amazon.RpcTest/1.0.0/index.ts
+  repository_tree:
+    status: captured
+    sha: b454e0cf6407e052b5d1a914799ae8830b427224
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS IoT Device SDK for JavaScript v2 connects your JavaScript applications and devices to the AWS
+    IoT platform. It handles the complexities of secure communication, authentication, and device management so
+    you can focus on your IoT solution. The SDK makes it easy to use AWS IoT services like Device Shadows, Jobs,
+    and Fleet Provisioning.
+  why_used: Next generation AWS IoT Client SDK for Node.js using the AWS Common Runtime
+  core_features:
+  - name: Integrated service clients for AWS IoT Core services
+    description: Integrated service clients for AWS IoT Core services
+    evidence:
+    - README.md#Features
+  - name: Secure device connections to AWS IoT Core using MQTT protocol including MQTT 5.0
+    description: Secure device connections to AWS IoT Core using MQTT protocol including MQTT 5.0
+    evidence:
+    - README.md#Features
+  - name: Support for multiple authentication methods and connection types
+    description: Support for multiple authentication methods and connection types
+    evidence:
+    - README.md#Features
+  - name: Support for manual publish acknowledgement for control over QoS 1 PUBACK delivery
+    description: Support for manual publish acknowledgement for control over QoS 1 PUBACK delivery
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-iot'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/util-utf8-browser'
+    - '@types/jest'
+    - '@types/jquery'
+    - '@types/node'
+    - '@types/puppeteer'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/uuid'
+    - '@types/ws'
+    - aws-crt
+    - aws-iot-device-sdk-v2
+    - aws-sdk
+    - babel-loader
+    - cmake-js
+    - css-loader
+    - electron
+    - events
+    - html-webpack-plugin
+    - jest
+    - jest-puppeteer
+    - jest-runtime
+    - jquery
+    - mini-css-extract-plugin
+    - node-polyfill-webpack-plugin
+    - puppeteer
+    - react
+    - react-dom
+    - source-map-loader
+    - style-loader
+    - ts-jest
+    - ts-loader
+    - typedoc
+    - typedoc-plugin-merge-modules
+    - typescript
+    - url
+    - util
+    - uuid
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, samples/browser/pub_sub_mqtt5/index.ts,
+    samples/node/greengrass/basic_discovery/index.ts, samples/node/greengrass/gg_ipc/artifacts/com.amazon.RpcTest/1.0.0/index.ts'
+  setup_and_usage:
+  - 'Installation: The recommended way to use the AWS IoT Device SDK for JavaScript v2 in your project is to install
+    it from npm.'
+  - 'Getting Started: To get started with the AWS IoT Device SDK for JavaScript v2:'
+  - 'Getting Started: 1. **Install the SDK** - See the Installation section for installation details'
+  - 'Getting Started: 2. **Choose your connection method** - The SDK supports multiple authentication methods including
+    X.509 certificates, AWS credentials, and custom authentication. MQTT5 User Guide connection section provides
+    more guidance'
+  - 'Getting Started: 3. **Follow a complete example** - Check out the samples directory'
+  - 'Getting Started: 4. **Learn MQTT5 features** - For advanced usage and configuration options, see the MQTT5
+    User Guide'
+  - 'Getting Started: The samples provide ready-to-run code with detailed setup instructions for each authentication
+    method and use case.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-sdk-js-v2/blob/main/README.md
+  path: README.md
+  blob_sha: e34750da24a781ee09e327bba67e45dc1327a24e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9ef280b794773c772234469b29eb507208ee5090
+  retrieved: true
+- type: manifest
+  path: samples/browser/pub_sub_mqtt5/package.json
+  blob_sha: 81b94bacf877465ea781344396801c44c6fdc146
+  retrieved: true
+- type: manifest
+  path: samples/browser/react_sample/package.json
+  blob_sha: db660399afce1ec79e273c3fd6da523b840dbeee
+  retrieved: true
+- type: manifest
+  path: samples/node/pub_sub_electron_node/package.json
+  blob_sha: 3ca3dd87162737ef4dd402dbfdf3d3f1c20da04c
+  retrieved: true
+- type: manifest
+  path: servicetests/tests/fleet_provisioning/package.json
+  blob_sha: f8d44150e26c775e699869e11756d84c6a7754ec
+  retrieved: true
+- type: manifest
+  path: servicetests/tests/jobs_execution/package.json
+  blob_sha: 6b50cce3eb33fcddef20b2e398cca0617f917b69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 700877
+    Python: 42802
+    Shell: 9087
+    JavaScript: 729
+    HTML: 541
+- type: Git tree
+  status: captured
+  sha: b454e0cf6407e052b5d1a914799ae8830b427224
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 36ef4c5701e4f5c91910592f8f0d6f83679f0809
+  retrieved: true
+- type: source_file
+  path: samples/browser/pub_sub_mqtt5/index.ts
+  blob_sha: a599b477d51aaef2e06827bc701a4a9065f09a25
+  retrieved: true
+- type: source_file
+  path: samples/node/greengrass/basic_discovery/index.ts
+  blob_sha: e896c21d159469d55aecfce16a6b7c04eaee0870
+  retrieved: true
+- type: source_file
+  path: samples/node/greengrass/gg_ipc/artifacts/com.amazon.RpcTest/1.0.0/index.ts
+  blob_sha: 5237fc7799cc2bd5c0c6ac2d01577777cd46d716
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-19T00:14:45+00:00
+Updated: 2026-12-19T08:38:01+00:00
 
 ## Status counts
 
-- evidence_only: 225
+- evidence_only: 240
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -214,7 +214,22 @@ Updated: 2026-12-19T00:14:45+00:00
 | bigquery-udf-test-tool-41179854 | evidence_only | [bigquery-udf-test-tool-41179854.md](bigquery-udf-test-tool-41179854.md) | [bigquery-udf-test-tool-41179854.yaml](bigquery-udf-test-tool-41179854.yaml) |
 | bigquery-utils-201975309 | evidence_only | [bigquery-utils-201975309.md](bigquery-utils-201975309.md) | [bigquery-utils-201975309.yaml](bigquery-utils-201975309.yaml) |
 | bigquery-workflows-load-346600612 | evidence_only | [bigquery-workflows-load-346600612.md](bigquery-workflows-load-346600612.md) | [bigquery-workflows-load-346600612.yaml](bigquery-workflows-load-346600612.yaml) |
+| bigtable-janusgraph-helm-428860745 | evidence_only | [bigtable-janusgraph-helm-428860745.md](bigtable-janusgraph-helm-428860745.md) | [bigtable-janusgraph-helm-428860745.yaml](bigtable-janusgraph-helm-428860745.yaml) |
+| blueprints-322410427 | evidence_only | [blueprints-322410427.md](blueprints-322410427.md) | [blueprints-322410427.yaml](blueprints-322410427.yaml) |
+| bootkon-1255849603 | evidence_only | [bootkon-1255849603.md](bootkon-1255849603.md) | [bootkon-1255849603.yaml](bootkon-1255849603.yaml) |
+| bq-backup-manager-650289190 | evidence_only | [bq-backup-manager-650289190.md](bq-backup-manager-650289190.md) | [bq-backup-manager-650289190.yaml](bq-backup-manager-650289190.yaml) |
+| bq-bench-997056208 | evidence_only | [bq-bench-997056208.md](bq-bench-997056208.md) | [bq-bench-997056208.yaml](bq-bench-997056208.yaml) |
+| bq-mirroring-cdc-303451803 | evidence_only | [bq-mirroring-cdc-303451803.md](bq-mirroring-cdc-303451803.md) | [bq-mirroring-cdc-303451803.yaml](bq-mirroring-cdc-303451803.yaml) |
 | bq-otel-exporter-1438789232 | evidence_only | [bq-otel-exporter-1438789232.md](bq-otel-exporter-1438789232.md) | [bq-otel-exporter-1438789232.yaml](bq-otel-exporter-1438789232.yaml) |
+| bq-pii-classifier-460838100 | evidence_only | [bq-pii-classifier-460838100.md](bq-pii-classifier-460838100.md) | [bq-pii-classifier-460838100.yaml](bq-pii-classifier-460838100.yaml) |
+| bq-utilization-alerts-444712478 | evidence_only | [bq-utilization-alerts-444712478.md](bq-utilization-alerts-444712478.md) | [bq-utilization-alerts-444712478.yaml](bq-utilization-alerts-444712478.yaml) |
+| bqml-xgboost-predictor-457571452 | evidence_only | [bqml-xgboost-predictor-457571452.md](bqml-xgboost-predictor-457571452.md) | [bqml-xgboost-predictor-457571452.yaml](bqml-xgboost-predictor-457571452.yaml) |
+| buildpack-samples-222538295 | evidence_only | [buildpack-samples-222538295.md](buildpack-samples-222538295.md) | [buildpack-samples-222538295.yaml](buildpack-samples-222538295.yaml) |
+| buildpacks-257313499 | evidence_only | [buildpacks-257313499.md](buildpacks-257313499.md) | [buildpacks-257313499.yaml](buildpacks-257313499.yaml) |
+| bundler-for-fhir-profile-validation-resources-719292016 | evidence_only | [bundler-for-fhir-profile-validation-resources-719292016.md](bundler-for-fhir-profile-validation-resources-719292016.md) | [bundler-for-fhir-profile-validation-resources-719292016.yaml](bundler-for-fhir-profile-validation-resources-719292016.yaml) |
+| buzzwordbingo-286576241 | evidence_only | [buzzwordbingo-286576241.md](buzzwordbingo-286576241.md) | [buzzwordbingo-286576241.yaml](buzzwordbingo-286576241.yaml) |
+| cas-gclb-rotation-307827718 | evidence_only | [cas-gclb-rotation-307827718.md](cas-gclb-rotation-307827718.md) | [cas-gclb-rotation-307827718.yaml](cas-gclb-rotation-307827718.yaml) |
+| cassandra-cloud-backup-53145602 | evidence_only | [cassandra-cloud-backup-53145602.md](cassandra-cloud-backup-53145602.md) | [cassandra-cloud-backup-53145602.yaml](cassandra-cloud-backup-53145602.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

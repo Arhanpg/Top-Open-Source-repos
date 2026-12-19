@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:25+00:00'
+evidence_fingerprint: d59c45d5e83e4914cde5520536ffafca8cf7a842f006da7f72dc2dfe5568b932
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/gcp-with-gnns-example
+  repository_id: 525548542
+  url: https://github.com/amazon-science/gcp-with-gnns-example
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-16T21:58:15Z'
+  stars: 14
+  readme_url: https://github.com/amazon-science/gcp-with-gnns-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25a7cf00718ee5c6944b871749a6bfb1268bcbc3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - minimal_utils.py
+  repository_tree:
+    status: captured
+    sha: 9bc4a1f7d3d9099c66a70b7892a50c6157070cf0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this repo we show how to solve graph coloring problems with physics-inspired graph neural networks,
+    as outlined in Martin J. A. Schuetz, J. Kyle Brubaker, Zhihuai Zhu, Helmut G. Katzgraber, _Graph Coloring with
+    Physics-Inspired Graph Neural Networks_, arXiv:2202.01606. In gc_example.ipynb we solve one example COLOR graph
+    problem, but our approach can easily be extended to other problems, for instance the citations graphs. For the
+    implementation of the graph neural network layers (GCNConv, SAGEConv, etc) we use the open-source dgl library.
+  why_used: In this repo we show how to solve graph coloring problems with physics-inspired graph neural networks,
+    as outlined in Martin J. A. Schuetz, J. Kyle Brubaker, Zhihuai Zhu, Helmut G. Katzgraber, _Graph Coloring with
+    Physics-Inspired Graph Neural Networks_, arXiv:2202.01606. In gc_example.ipynb we solve one example COLOR graph
+    problem, but our approach can easily be extended to other problems, for instance the citations graphs. For the
+    implementation of the graph neural network layers (GCNConv, SAGEConv, etc) we use the open-source dgl library.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - dgl
+    - jupyter
+    - nb_conda_kernels
+    - networkx
+    - pandas
+    - pytorch
+    - requests
+    - scipy
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: minimal_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/gcp-with-gnns-example/blob/main/README.md
+  path: README.md
+  blob_sha: 25a7cf00718ee5c6944b871749a6bfb1268bcbc3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 42fba18506cb8b9967d7521664d7e1f6c2b3d9b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 395735
+    Python: 15167
+- type: Git tree
+  status: captured
+  sha: 9bc4a1f7d3d9099c66a70b7892a50c6157070cf0
+  truncated: false
+- type: source_file
+  path: minimal_utils.py
+  blob_sha: 54a50ba8bd4de8e65395e50adabe679544ddc0b2
+  retrieved: true

@@ -1,0 +1,198 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:49+00:00'
+evidence_fingerprint: d7e5509e62577c296371fd494f132997988e5a82d7d71564164eafb95b939da4
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/orleans
+  repository_id: 28232663
+  url: https://github.com/dotnet/orleans
+  description: Cloud Native application framework for .NET
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T16:03:29Z'
+  stars: 10937
+  readme_url: https://github.com/dotnet/orleans/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1127ec23b592786e15f806053275cf21eb6732fc
+  manifest_paths:
+  - docs/site/package.json
+  - samples/Voting/Dockerfile
+  - samples/ShoppingCart/Silo/Dockerfile
+  - src/Dashboard/Orleans.Dashboard.App/package.json
+  - samples/Deployment/AzureContainerApps/Clients.MinimalApi/Dockerfile
+  - samples/Deployment/AzureContainerApps/Clients.WorkerService/Dockerfile
+  source_files_inspected:
+  - samples/TicTacToe/wwwroot/app.js
+  - samples/Presence/src/Grains.Interfaces/IGameGrain.cs
+  - samples/Presence/src/Grains.Interfaces/IGameObserver.cs
+  - samples/Presence/src/Grains.Interfaces/IPlayerGrain.cs
+  repository_tree:
+    status: captured
+    sha: 6af3191bc18f62687727c3fa8e901db1c3e0affe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Orleans builds on the developer productivity of .NET and brings it to the world of distributed applications,
+    such as cloud services. Orleans scales from a single on-premises server to globally distributed, highly-available
+    applications in the cloud.
+  why_used: Cloud Native application framework for .NET
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - PLpgSQL
+    - TSQL
+    - HTML
+    - PLSQL
+    - JavaScript
+    - F#
+    - CSS
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@astrojs/check'
+    - '@astrojs/markdown-remark'
+    - '@astrojs/starlight'
+    - '@eslint/js'
+    - '@fortawesome/fontawesome-free'
+    - '@playwright/test'
+    - '@rollup/plugin-commonjs'
+    - '@types/humanize-duration'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - admin-lte
+    - astro
+    - bootstrap
+    - chart.js
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - eventthing
+    - globals
+    - hast-util-from-html
+    - humanize-duration
+    - mdast-util-from-markdown
+    - mdast-util-gfm-table
+    - mermaid
+    - micromark-extension-gfm-table
+    - pagefind
+    - parse5
+    - react
+    - react-chartjs-2
+    - react-dom
+    - remark-directive
+    - remark-parse
+    - sharp
+    - starlight-dot-md
+    - starlight-links-validator
+    - starlight-llms-txt
+    - tidymd
+    - typescript
+    - typescript-eslint
+    - unified
+    - unist-util-visit
+    - vite
+    - vite-plugin-commonjs
+    - vitest
+    - yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/TicTacToe/wwwroot/app.js,
+    samples/Presence/src/Grains.Interfaces/IGameGrain.cs, samples/Presence/src/Grains.Interfaces/IGameObserver.cs,
+    samples/Presence/src/Grains.Interfaces/IPlayerGrain.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Orleans is a cross-platform framework for building robust, scalable distributed applications: Orleans builds
+    on the developer productivity of .NET and brings it to the world of distributed applications, such as cloud
+    services. Orleans scales from a single on-premises server to globally distributed, highly-available applications
+    in the cloud.'
+  - 'Orleans is a cross-platform framework for building robust, scalable distributed applications: Orleans takes
+    familiar concepts like objects, interfaces, async/await, and try/catch and extends them to multi-server environments.
+    As such, it helps developers experienced with single-server applications transition to building resilient, scalable
+    cloud services and other distributed applications. For this reason, Orleans has often been referred to'
+  - 'Orleans is a cross-platform framework for building robust, scalable distributed applications: It was created
+    by Microsoft Research and introduced the Virtual Actor Model as a novel approach to building a new generation
+    of distributed systems for the Cloud era. The core contribution of Orleans is its programming model which tames
+    the complexity inherent to highly-parallel distributed systems without restricting capabilities or imposing
+    onero'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/orleans/blob/main/README.md
+  path: README.md
+  blob_sha: 1127ec23b592786e15f806053275cf21eb6732fc
+  retrieved: true
+- type: manifest
+  path: docs/site/package.json
+  blob_sha: 0e2092cc33d96c8eb8c9e51cdc894f375f489929
+  retrieved: true
+- type: manifest
+  path: samples/Voting/Dockerfile
+  blob_sha: 722f908b6b801e270883d37ca60e3a0c6e9b5cc1
+  retrieved: true
+- type: manifest
+  path: samples/ShoppingCart/Silo/Dockerfile
+  blob_sha: 84b7d064486f62e4acb2b2fbfffa06373db78d2f
+  retrieved: true
+- type: manifest
+  path: src/Dashboard/Orleans.Dashboard.App/package.json
+  blob_sha: 4e73a8443ec4e8b384809f3ac3016083ebe2badd
+  retrieved: true
+- type: manifest
+  path: samples/Deployment/AzureContainerApps/Clients.MinimalApi/Dockerfile
+  blob_sha: e0813658d863ddb2ebaa945e92f7bf6d38c91bce
+  retrieved: true
+- type: manifest
+  path: samples/Deployment/AzureContainerApps/Clients.WorkerService/Dockerfile
+  blob_sha: 6e5ce307c0d490bdca08592b1cca9131c904b1b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 36425811
+    TypeScript: 132623
+    PLpgSQL: 64581
+    TSQL: 61263
+    HTML: 55963
+    PLSQL: 24573
+    JavaScript: 23856
+    F#: 21578
+    CSS: 19168
+    PowerShell: 14928
+    Batchfile: 2609
+- type: Git tree
+  status: captured
+  sha: 6af3191bc18f62687727c3fa8e901db1c3e0affe
+  truncated: false
+- type: source_file
+  path: samples/TicTacToe/wwwroot/app.js
+  blob_sha: 238a71626aac0a1c6513306959902bf235c8ffd1
+  retrieved: true
+- type: source_file
+  path: samples/Presence/src/Grains.Interfaces/IGameGrain.cs
+  blob_sha: 67e0cbee81bd69cda4bb172ff7cc996fb00be20c
+  retrieved: true
+- type: source_file
+  path: samples/Presence/src/Grains.Interfaces/IGameObserver.cs
+  blob_sha: d68a56510c240982f10cf4b258dceb7dfba2d919
+  retrieved: true
+- type: source_file
+  path: samples/Presence/src/Grains.Interfaces/IPlayerGrain.cs
+  blob_sha: 7dcb81362f8e14261df7e25c5f9e5b42a1bd2934
+  retrieved: true

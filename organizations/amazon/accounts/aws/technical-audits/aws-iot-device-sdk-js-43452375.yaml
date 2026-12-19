@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:30:40+00:00'
+evidence_fingerprint: 6cadebef3e09e4b594aba567adc76cd966e0f5d348175e743f261bdf30a073ee
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-sdk-js
+  repository_id: 43452375
+  url: https://github.com/aws/aws-iot-device-sdk-js
+  description: SDK for connecting to AWS IoT from a device using JavaScript/Node.js
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T20:04:19Z'
+  stars: 965
+  readme_url: https://github.com/aws/aws-iot-device-sdk-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 29d2ff7af384d1aa6d7a3fc663128a1a737a5a0c
+  manifest_paths:
+  - package.json
+  - browser/package.json
+  - examples/temperature-control/package.json
+  - examples/browser/mqtt-webpack/package.json
+  source_files_inspected:
+  - browser/index.js
+  - device/index.js
+  - index.js
+  - jobs/index.js
+  repository_tree:
+    status: captured
+    sha: af03803c8b4825402ee1dd9ed49b02d966e4e731
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A new AWS IoT Device SDK is now available. It is a complete rework, built to improve reliability, performance,
+    and security. We invite your feedback!
+  why_used: SDK for connecting to AWS IoT from a device using JavaScript/Node.js
+  core_features:
+  - name: The AWS SDK for JavaScript allows you to install only the features you use in your application. In order
+      to use this feature when preparing a browser bundle, fi
+    description: 'The AWS SDK for JavaScript allows you to install only the features you use in your application.
+      In order to use this feature when preparing a browser bundle, first you''ll need to remove any existing bundle
+      that you''ve already created:'
+    evidence:
+    - README.md#Eliminate unused features from the AWS SDK
+  - name: Define the AWS features your application uses as a comma-separated list in the AWS_SERVICES environment
+      variable. For example, the MQTT Explorer example uses on
+    description: 'Define the AWS features your application uses as a comma-separated list in the AWS_SERVICES environment
+      variable. For example, the MQTT Explorer example uses only AWS Cognito Identity, so to create a bundle containing
+      only this feature, do:'
+    evidence:
+    - README.md#Eliminate unused features from the AWS SDK
+  - name: 'Create the browser app and bundle, e.g. for the MQTT Explorer example, do:'
+    description: 'Create the browser app and bundle, e.g. for the MQTT Explorer example, do:'
+    evidence:
+    - README.md#Eliminate unused features from the AWS SDK
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@httptoolkit/websocket-stream'
+    - aws-iot-device-sdk
+    - aws-sdk
+    - blessed
+    - blessed-contrib
+    - crypto-js
+    - gulp
+    - gulp-beautify
+    - gulp-concat
+    - gulp-coverage
+    - gulp-jscs
+    - gulp-jshint
+    - gulp-mocha
+    - jshint
+    - jshint-stylish
+    - minimist
+    - mqtt
+    - rewire
+    - sinon
+    - webpack
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: browser/index.js,
+    device/index.js, index.js, jobs/index.js'
+  setup_and_usage:
+  - 'Installation: **NOTE:** AWS IoT Node.js SDK will only support Node version 8.17 or above.'
+  - 'Installation: You can check your node version by'
+  - 'Installation: npm install aws-iot-device-sdk'
+  - 'Installation: Installing from github:'
+  - 'Installation: git clone https://github.com/aws/aws-iot-device-sdk-js.git'
+  - 'Installation: cd aws-iot-device-sdk-js'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-sdk-js/blob/master/README.md
+  path: README.md
+  blob_sha: 29d2ff7af384d1aa6d7a3fc663128a1a737a5a0c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0f494a421929ed75ce2632aa396eee6c6725a085
+  retrieved: true
+- type: manifest
+  path: browser/package.json
+  blob_sha: 591bd8c650814fa61ee774c8c2cc173f1894f8f7
+  retrieved: true
+- type: manifest
+  path: examples/temperature-control/package.json
+  blob_sha: 141ae4e7bb4fe46fd822183b6abba4bd4a5edae5
+  retrieved: true
+- type: manifest
+  path: examples/browser/mqtt-webpack/package.json
+  blob_sha: 13b224e2ded0255d552e8efca33145be99864430
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 308964
+    Shell: 34885
+    Batchfile: 2745
+- type: Git tree
+  status: captured
+  sha: af03803c8b4825402ee1dd9ed49b02d966e4e731
+  truncated: false
+- type: source_file
+  path: browser/index.js
+  blob_sha: 3b1453cdb10823dbf19d3f52ac6e51d9959ae700
+  retrieved: true
+- type: source_file
+  path: device/index.js
+  blob_sha: 4f846448761ed98dc6d1bfe01bbdb3ecddeacb3e
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: c0b5a90dc0a5761224fd360bcf33f79e8db3456c
+  retrieved: true
+- type: source_file
+  path: jobs/index.js
+  blob_sha: 0ea1a6f06a669af91ed9928ecd6f880b4df9e7eb
+  retrieved: true

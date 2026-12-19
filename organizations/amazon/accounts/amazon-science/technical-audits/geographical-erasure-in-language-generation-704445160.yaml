@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:23:02+00:00'
+evidence_fingerprint: 2580ae9bd64e99854a230a7cd77ff09cb15235450fada3874944becd260bfbb4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/geographical-erasure-in-language-generation
+  repository_id: 704445160
+  url: https://github.com/amazon-science/geographical-erasure-in-language-generation
+  description: Code accompanying 'Geographical Erasure in Language Generation', EMNLP '23 Findings.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T21:28:15Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/geographical-erasure-in-language-generation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 41d330ea8ccfea44a8a6ecda522b7a9d024ae6ee
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - geographical_erasure/__init__.py
+  - geographical_erasure/data_utils.py
+  - geographical_erasure/distribution_model.py
+  - geographical_erasure/experiment_utils.py
+  repository_tree:
+    status: captured
+    sha: aa2ea4f863d1941237fe0c594e266a1145bb6bbf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code to reproduce the results from Geographical Erasure in Language Generation
+    by Schwöbel et al., from EMNLP 2023 Findings. The goal of this work is to study and operationalise a form of
+    geographical erasure, wherein language models underpredict certain countries.
+  why_used: Code accompanying 'Geographical Erasure in Language Generation', EMNLP '23 Findings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - pandas
+    - pickle5
+    - pytest
+    - scipy
+    - torch-scatter
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: geographical_erasure/__init__.py,
+    geographical_erasure/data_utils.py, geographical_erasure/distribution_model.py, geographical_erasure/experiment_utils.py'
+  setup_and_usage:
+  - 'Installation: The package is developed under python 3.9 using torch 1.13.1.'
+  - 'Installation: To install the package you can create a conda environment via conda create -n geographical_erasure_env
+    python=3.9. Activate the environment and pip install torch==1.13.1.'
+  - 'Installation: Then clone this repository and install the requirements as pip install -r requirements.txt. Lastly,
+    install the package itself by running pip install -e . from within the folder.'
+  - '2. Library usage: The core functionalities to probe language models live in geographical_erasure.probe_lm.py.
+    The code in this file is optimised for interpretability, not speed. For example, compute_population_probs computes
+    $p$(country |prompt) for each candidate country using a for-loop.'
+  - '2. Library usage: A batched, GPU-optimsed implementation of the same functions can be found in distribution_model.py
+    and prompt_dataset.py.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/geographical-erasure-in-language-generation/blob/main/README.md
+  path: README.md
+  blob_sha: 41d330ea8ccfea44a8a6ecda522b7a9d024ae6ee
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2e3e77c04f6b437827b03024287aca2872e2ee20
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d72085f915b0771c563fbe0b79183509f6f97051
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1802981
+    Python: 71306
+    Shell: 896
+- type: Git tree
+  status: captured
+  sha: aa2ea4f863d1941237fe0c594e266a1145bb6bbf
+  truncated: false
+- type: source_file
+  path: geographical_erasure/__init__.py
+  blob_sha: cc25b143e623c74e53c23cc4a9e498c4afdde918
+  retrieved: true
+- type: source_file
+  path: geographical_erasure/data_utils.py
+  blob_sha: 52cd063744d8ebaed9a109b2c9d0814605343eab
+  retrieved: true
+- type: source_file
+  path: geographical_erasure/distribution_model.py
+  blob_sha: c09676dc58ec8d568f56270d1e14a4fbe7d1160a
+  retrieved: true
+- type: source_file
+  path: geographical_erasure/experiment_utils.py
+  blob_sha: c6a9be75a2057066e2410842592edd73df0b20ad
+  retrieved: true

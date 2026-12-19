@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:19:25+00:00'
+evidence_fingerprint: e8adf9fcc987076cc7911af9cc0f1becd90a7305a0e24a33cf97dc3803f41069
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-sdk-arduino-yun
+  repository_id: 43451986
+  url: https://github.com/aws/aws-iot-device-sdk-arduino-yun
+  description: 'SDK for connecting to AWS IoT from an Arduino Yún. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-22T19:38:48Z'
+  stars: 163
+  readme_url: https://github.com/aws/aws-iot-device-sdk-arduino-yun/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 84abbdcf7985399504b0b2e607571a92a17a2cd0
+  manifest_paths: []
+  source_files_inspected:
+  - AWS-IoT-Python-Runtime/lib/comm/communicationServer.py
+  - AWS-IoT-Python-Runtime/lib/comm/serialCommunicationServer.py
+  repository_tree:
+    status: captured
+    sha: 1776536a436c2ed22b8e7cf058de2fda31f4f7c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repository is archived and no longer maintained. The AWS IoT Arduino Yún SDK reached end of support
+    on June 19, 2026. It no longer receives updates, including security updates, and the Arduino Yún hardware it
+    was built for has been discontinued. > > The source remains available, read-only, for historical reference.
+    We do not recommend it for new or existing projects. > > For current, supported ways to connect devices to AWS
+    IoT, see the AWS IoT Device SDKs.'
+  why_used: SDK for connecting to AWS IoT from an Arduino Yún.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AWS-IoT-Python-Runtime/lib/comm/__init__.py,
+    AWS-IoT-Python-Runtime/lib/comm/communicationServer.py, AWS-IoT-Python-Runtime/lib/comm/serialCommunicationServer.py,
+    AWS-IoT-Python-Runtime/lib/command/__init__.py'
+  setup_and_usage:
+  - 'Installation on Mac OS/Linux: Before proceeding to the following steps, please make sure that you have expect
+    installed on your computer and correctly installed the Arduino IDE.'
+  - 'Installation on Mac OS/Linux: For Ubuntu, simply run sudo apt-get install expect.'
+  - 'Installation on Mac OS/Linux: For Mac, expect is installed as default.'
+  - 'Installation on Mac OS/Linux: For Arduino IDE installation on Linux, please visit here.'
+  - 'Installation on Mac OS/Linux: 1. Setup the Arduino Yún board and connect it to WiFi. Obtain its IP address
+    and password.'
+  - 'Installation on Mac OS/Linux: 2. Make sure your computer is connected to the same network (local IP address
+    range).'
+  - 'Installation on Mac OS/Linux: 3. Download the AWS IoT CA file from here.'
+  - 'Installation on Mac OS/Linux: 4. Put your AWS IoT CA file, private key and certificate into AWS-IoT-Arduino-Yun-SDK/AWS-IoT-Python-Runtime/certs.
+    If you are using MQTT over Websocket, you can put only your AWS IoT CA file into the directory. You should have
+    a correctly configured AWS Identity and Access Management (IAM) role with a proper policy, and a pair of AWS
+    Access Key an'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-sdk-arduino-yun/blob/master/README.md
+  path: README.md
+  blob_sha: 84abbdcf7985399504b0b2e607571a92a17a2cd0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 92756
+    C++: 45664
+    C: 8920
+    Shell: 6287
+- type: Git tree
+  status: captured
+  sha: 1776536a436c2ed22b8e7cf058de2fda31f4f7c5
+  truncated: false
+- type: source_file
+  path: AWS-IoT-Python-Runtime/lib/comm/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: AWS-IoT-Python-Runtime/lib/comm/communicationServer.py
+  blob_sha: 19df41067037e8ba2f52bf38c30f93d96261c38f
+  retrieved: true
+- type: source_file
+  path: AWS-IoT-Python-Runtime/lib/comm/serialCommunicationServer.py
+  blob_sha: 5db7d8931618aa67f6f95c2a1856bd930f93166d
+  retrieved: true
+- type: source_file
+  path: AWS-IoT-Python-Runtime/lib/command/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

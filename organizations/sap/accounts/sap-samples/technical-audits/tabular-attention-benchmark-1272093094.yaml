@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:22:30+00:00'
+evidence_fingerprint: 474d4baf6c1a54c0769e6c5d543bf4a34249ebbcf56f8073129cbebf282b14da
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/tabular-attention-benchmark
+  repository_id: 1272093094
+  url: https://github.com/SAP-samples/tabular-attention-benchmark
+  description: Benchmarking attention for tabular data.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T12:54:25Z'
+  stars: 5
+  readme_url: https://github.com/SAP-samples/tabular-attention-benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d36961739665d32c254d455ef78972e383a4acf
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - build/Makefile
+  source_files_inspected:
+  - ablation/layout/analyze_strides.py
+  - ablation/layout/microbench_contiguous.py
+  - ablation/layout/run_copy_benchmark.py
+  - e2e/run_e2e_benchmark.py
+  repository_tree:
+    status: captured
+    sha: 3e1cedd8bc0ef488c74c7d2f888c981aa977329d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Benchmarking different attention implementations for tabular data.
+  why_used: Benchmarking attention for tabular data.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - einops
+    - matplotlib
+    - numpy
+    - pandas
+    - seaborn
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ablation/layout/analyze_strides.py,
+    ablation/layout/microbench_contiguous.py, ablation/layout/run_copy_benchmark.py, e2e/run_e2e_benchmark.py'
+  setup_and_usage:
+  - 'Installation: Depending on your system, it might be necessary to update your Nvidia drivers to support evaluation
+    of all CUDA 13-linked compiled kernels.'
+  - 'Installation: For Ubuntu systems, please follow the below instructions, for other Linux distributions, please
+    consult the corresponding official guidelines.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/tabular-attention-benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: 8d36961739665d32c254d455ef78972e383a4acf
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f9ed89da27cf8669ac5b9132f0195cbc125292d5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 605d5bfbae1fe5ccabb79f9263e6d3ab65301e4b
+  retrieved: true
+- type: manifest
+  path: build/Makefile
+  blob_sha: 1e504d0635b63af68f8bd245e20c49eec7c790b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1427843
+    Makefile: 11736
+    Shell: 2624
+- type: Git tree
+  status: captured
+  sha: 3e1cedd8bc0ef488c74c7d2f888c981aa977329d
+  truncated: false
+- type: source_file
+  path: ablation/layout/analyze_strides.py
+  blob_sha: fd75ff82d31190a91cc3e4f9e0ba2a3ba66ef778
+  retrieved: true
+- type: source_file
+  path: ablation/layout/microbench_contiguous.py
+  blob_sha: 27661149ac6d746d0763738abf709cd99c016c57
+  retrieved: true
+- type: source_file
+  path: ablation/layout/run_copy_benchmark.py
+  blob_sha: 0dcdc9b707919fccafee32f8363035b081587ed3
+  retrieved: true
+- type: source_file
+  path: e2e/run_e2e_benchmark.py
+  blob_sha: bcc6822dd1f76c5410d14bff8fba0c0c6fb6ce29
+  retrieved: true

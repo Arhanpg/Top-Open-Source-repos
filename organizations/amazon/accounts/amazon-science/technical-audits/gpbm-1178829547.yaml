@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:34:16+00:00'
+evidence_fingerprint: 9325407a6b073e0578e3aab7a41b990ec6c2534c08489cf56ac71cb528de6478
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/gpbm
+  repository_id: 1178829547
+  url: https://github.com/amazon-science/gpbm
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-08T09:08:33Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/gpbm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dee9726c6a1513de01b6d4e801f09b16154c48e9
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - ope/__init__.py
+  - ope/data.py
+  - ope/ensemble.py
+  - ope/evaluate.py
+  repository_tree:
+    status: captured
+    sha: 30574c7c50f6efa9560dc0fb84a1d78307f2fbac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains the code for the experiments in our paper "Generalized Position-Based Model: Rethinking
+    Position Weights in Ranking Off-Policy Evaluation" published in RecSys 2026.'
+  why_used: 'This repo contains the code for the experiments in our paper "Generalized Position-Based Model: Rethinking
+    Position Weights in Ranking Off-Policy Evaluation" published in RecSys 2026.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cvxpy
+    - jupyterlab
+    - numpy
+    - tensorflow
+    - tfds-nightly
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ope/__init__.py, ope/data.py,
+    ope/ensemble.py, ope/evaluate.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/gpbm/blob/main/README.md
+  path: README.md
+  blob_sha: dee9726c6a1513de01b6d4e801f09b16154c48e9
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7e006b05c9e76c69c38a0d1ec42686b4fb3fa74a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 151731
+    Jupyter Notebook: 34038
+    Shell: 6091
+- type: Git tree
+  status: captured
+  sha: 30574c7c50f6efa9560dc0fb84a1d78307f2fbac
+  truncated: false
+- type: source_file
+  path: ope/__init__.py
+  blob_sha: 1f728f9c46da9336c27abec0efd0e22b4b49c5a7
+  retrieved: true
+- type: source_file
+  path: ope/data.py
+  blob_sha: 35335ca964845abffe6fdcacf6d0a7ffb917ebcc
+  retrieved: true
+- type: source_file
+  path: ope/ensemble.py
+  blob_sha: 48ff3e1aa290c8b2af4b182e14f5a6c96cf5aba1
+  retrieved: true
+- type: source_file
+  path: ope/evaluate.py
+  blob_sha: d43aa8f14fd39c9b270d818867d6801e61b0d0cf
+  retrieved: true

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:14:45+00:00'
+evidence_fingerprint: 615cd50f2e4359dec7a7f0ac29b17ac4f63a91e0a30ca87783162bc40b7bdd63
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/air_agent
+  repository_id: 520616053
+  url: https://github.com/NVIDIA/air_agent
+  description: A Python agent for receiving instructions from the NVIDIA Air platform
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-22T19:31:51Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/air_agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 04d8c99b5eca763b5cbb26582ab458f5655f9b50
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - agent.py
+  - config.py
+  - executors.py
+  repository_tree:
+    status: captured
+    sha: c6240e682d4be91ac3171187cd155e4f0fb9c23e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA Air Agent is a systemd service that detects if a VM has been cloned. When a clone operation
+    has been detected, it calls out to the Air API to see if there are any post-clone instructions available to
+    execute.
+  why_used: A Python agent for receiving instructions from the NVIDIA Air platform
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - certifi
+    - cryptography
+    - gitpython
+    - requests
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, agent.py,
+    config.py, executors.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/air_agent/blob/main/README.md
+  path: README.md
+  blob_sha: 04d8c99b5eca763b5cbb26582ab458f5655f9b50
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e65bf6bf7b16dd2f1b619b226d718965df154943
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 96867
+    Shell: 1903
+- type: Git tree
+  status: captured
+  sha: c6240e682d4be91ac3171187cd155e4f0fb9c23e
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: agent.py
+  blob_sha: b54dfb99cae67a0c5d2394fee4beacce49c2ee5e
+  retrieved: true
+- type: source_file
+  path: config.py
+  blob_sha: 8b009b3d0614b8f2852fa11d3363e143c39bb767
+  retrieved: true
+- type: source_file
+  path: executors.py
+  blob_sha: 1ceaf590f8dce32d3c58b0bcad81670803ed8ed3
+  retrieved: true

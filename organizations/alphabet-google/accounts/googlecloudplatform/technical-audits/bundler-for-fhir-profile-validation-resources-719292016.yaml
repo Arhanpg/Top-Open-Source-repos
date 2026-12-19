@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:32:15+00:00'
+evidence_fingerprint: 37efafdde827894374c2387f07c8bd1300f556b2d73d8f089d391e2436ebcc14
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bundler_for_fhir_profile_validation_resources
+  repository_id: 719292016
+  url: https://github.com/GoogleCloudPlatform/bundler_for_fhir_profile_validation_resources
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-03T04:06:20Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/bundler_for_fhir_profile_validation_resources/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 657b614a0ba54d90d8c1d742df6c633f10db7ada
+  manifest_paths: []
+  source_files_inspected:
+  - bundler/__init__.py
+  - bundler/profile_validation_resources_bundler.py
+  - bundler/test_profile_validation_resources_bundler.py
+  repository_tree:
+    status: captured
+    sha: 530c75d513e810adbcf1ee3ad9d657c694e7980a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a utility that helps create a FHIR transaction Bundle of a set of profile validation resources,
+    such that execution of the bundle can load the resources atomically into a FHIR store.
+  why_used: This is a utility that helps create a FHIR transaction Bundle of a set of profile validation resources,
+    such that execution of the bundle can load the resources atomically into a FHIR store.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bundler/__init__.py,
+    bundler/profile_validation_resources_bundler.py, bundler/test_profile_validation_resources_bundler.py'
+  setup_and_usage:
+  - 'Getting Started: Being a Python-based utility, you will have to have Python installed.'
+  - 'Getting Started: Otherwise, the utility uses libraries that are part of the Python standard library - argparse,
+    hashlib, json, os and uuid.'
+  - 'Usage notes: - The implementation guide feature in Google Cloud Healthcare FHIR stores are'
+  - 'Usage notes: used for *profile validation*. If you try to create a bundle from a guide'
+  - 'Usage notes: package that contains a purely descriptive ImplementationGuide (i.e. one'
+  - 'Usage notes: that solely provides textual information without any associated validation'
+  - 'Usage notes: resources like StructureDefinitions, ValueSets, etc.), it will not have'
+  - 'Usage notes: much effect after upload into a FHIR store.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bundler_for_fhir_profile_validation_resources/blob/main/README.md
+  path: README.md
+  blob_sha: 657b614a0ba54d90d8c1d742df6c633f10db7ada
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24374
+- type: Git tree
+  status: captured
+  sha: 530c75d513e810adbcf1ee3ad9d657c694e7980a
+  truncated: false
+- type: source_file
+  path: bundler/__init__.py
+  blob_sha: 5e2efaa573e143fe94f477cc66d3a999fa346234
+  retrieved: true
+- type: source_file
+  path: bundler/profile_validation_resources_bundler.py
+  blob_sha: a051870208bd8211d8549d2a4a5247c84a431404
+  retrieved: true
+- type: source_file
+  path: bundler/test_profile_validation_resources_bundler.py
+  blob_sha: 6d2960bad621578caeea473d465e26b93e65438e
+  retrieved: true

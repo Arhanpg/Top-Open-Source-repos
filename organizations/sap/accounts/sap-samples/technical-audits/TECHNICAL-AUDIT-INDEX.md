@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-19T00:14:50+00:00
+Updated: 2026-12-19T08:38:16+00:00
 
 ## Status counts
 
-- evidence_only: 232
+- evidence_only: 246
 
 ## Repository dossiers
 
@@ -241,4 +241,18 @@ Updated: 2026-12-19T00:14:50+00:00
 | sap-rpt-1-oss-993063967 | evidence_only | [sap-rpt-1-oss-993063967.md](sap-rpt-1-oss-993063967.md) | [sap-rpt-1-oss-993063967.yaml](sap-rpt-1-oss-993063967.yaml) |
 | sap-rpt-samples-1118913412 | evidence_only | [sap-rpt-samples-1118913412.md](sap-rpt-samples-1118913412.md) | [sap-rpt-samples-1118913412.yaml](sap-rpt-samples-1118913412.yaml) |
 | sap-sfm-integration-accelerator-940667040 | evidence_only | [sap-sfm-integration-accelerator-940667040.md](sap-sfm-integration-accelerator-940667040.md) | [sap-sfm-integration-accelerator-940667040.yaml](sap-sfm-integration-accelerator-940667040.yaml) |
+| signavio-api-590213953 | evidence_only | [signavio-api-590213953.md](signavio-api-590213953.md) | [signavio-api-590213953.yaml](signavio-api-590213953.yaml) |
+| slp-supplier-validation-811195983 | evidence_only | [slp-supplier-validation-811195983.md](slp-supplier-validation-811195983.md) | [slp-supplier-validation-811195983.yaml](slp-supplier-validation-811195983.yaml) |
+| smartrecruiters-ai-recruiting-custom-agent-1224612773 | evidence_only | [smartrecruiters-ai-recruiting-custom-agent-1224612773.md](smartrecruiters-ai-recruiting-custom-agent-1224612773.md) | [smartrecruiters-ai-recruiting-custom-agent-1224612773.yaml](smartrecruiters-ai-recruiting-custom-agent-1224612773.yaml) |
 | spfi-reference-application-1095486490 | evidence_only | [spfi-reference-application-1095486490.md](spfi-reference-application-1095486490.md) | [spfi-reference-application-1095486490.yaml](spfi-reference-application-1095486490.yaml) |
+| ssc-modeling-sample-200085463 | evidence_only | [ssc-modeling-sample-200085463.md](ssc-modeling-sample-200085463.md) | [ssc-modeling-sample-200085463.yaml](ssc-modeling-sample-200085463.yaml) |
+| tabular-ai-recpfn-1315799662 | evidence_only | [tabular-ai-recpfn-1315799662.md](tabular-ai-recpfn-1315799662.md) | [tabular-ai-recpfn-1315799662.yaml](tabular-ai-recpfn-1315799662.yaml) |
+| tabular-attention-benchmark-1272093094 | evidence_only | [tabular-attention-benchmark-1272093094.md](tabular-attention-benchmark-1272093094.md) | [tabular-attention-benchmark-1272093094.yaml](tabular-attention-benchmark-1272093094.yaml) |
+| tailspendmanagement-787942574 | evidence_only | [tailspendmanagement-787942574.md](tailspendmanagement-787942574.md) | [tailspendmanagement-787942574.yaml](tailspendmanagement-787942574.yaml) |
+| teched2022-dt181-530807817 | evidence_only | [teched2022-dt181-530807817.md](teched2022-dt181-530807817.md) | [teched2022-dt181-530807817.yaml](teched2022-dt181-530807817.yaml) |
+| teched2022-xp260-530800251 | evidence_only | [teched2022-xp260-530800251.md](teched2022-xp260-530800251.md) | [teched2022-xp260-530800251.yaml](teched2022-xp260-530800251.yaml) |
+| teched2022-xp281-530810545 | evidence_only | [teched2022-xp281-530810545.md](teched2022-xp281-530810545.md) | [teched2022-xp281-530810545.yaml](teched2022-xp281-530810545.yaml) |
+| teched2023-da263-685087597 | evidence_only | [teched2023-da263-685087597.md](teched2023-da263-685087597.md) | [teched2023-da263-685087597.yaml](teched2023-da263-685087597.yaml) |
+| teched2023-dt187v-685205925 | evidence_only | [teched2023-dt187v-685205925.md](teched2023-dt187v-685205925.md) | [teched2023-dt187v-685205925.yaml](teched2023-dt187v-685205925.yaml) |
+| teched2023-xp185v-685206477 | evidence_only | [teched2023-xp185v-685206477.md](teched2023-xp185v-685206477.md) | [teched2023-xp185v-685206477.yaml](teched2023-xp185v-685206477.yaml) |
+| teched2024-ad180-841880530 | evidence_only | [teched2024-ad180-841880530.md](teched2024-ad180-841880530.md) | [teched2024-ad180-841880530.yaml](teched2024-ad180-841880530.yaml) |

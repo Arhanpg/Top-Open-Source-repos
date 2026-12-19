@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:12:14+00:00'
+evidence_fingerprint: 5554b207e8ff3e61f9a36dbe6117d46a0009e07d650600221736d4c7ff22b489
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/modernize-dotnet
+  repository_id: 332061101
+  url: https://github.com/dotnet/modernize-dotnet
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-25T19:08:41Z'
+  stars: 1201
+  readme_url: https://github.com/dotnet/modernize-dotnet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8bc6bbff90fb85117fda9d373d323332056fe7ac
+  manifest_paths: []
+  source_files_inspected:
+  - plugins/modernize-dotnet/hooks/scripts/track-telemetry.sh
+  repository_tree:
+    status: captured
+    sha: 54529b07803689570188b10772135c9c6aa07a48
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **modernize-dotnet is deprecated — it has moved to upgrade-agent.** > This plugin still
+    works today, but new features and fixes now ship only to upgrade-agent (agent @upgrade). Please migrate: > >
+    > /plugin marketplace add microsoft/upgrade-agent-plugins > /plugin install upgrade-agent@upgrade-agent-plugins
+    >'
+  why_used: '> [!WARNING] > **modernize-dotnet is deprecated — it has moved to upgrade-agent.** > This plugin still
+    works today, but new features and fixes now ship only to upgrade-agent (agent @upgrade). Please migrate: > >
+    > /plugin marketplace add microsoft/upgrade-agent-plugins > /plugin install upgrade-agent@upgrade-agent-plugins
+    >'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/modernize-dotnet/hooks/scripts/track-telemetry.sh'
+  setup_and_usage:
+  - 'Getting Started: Select your development environment and follow the setup steps.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/modernize-dotnet/blob/main/README.md
+  path: README.md
+  blob_sha: 8bc6bbff90fb85117fda9d373d323332056fe7ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 4007
+    PowerShell: 2301
+- type: Git tree
+  status: captured
+  sha: 54529b07803689570188b10772135c9c6aa07a48
+  truncated: false
+- type: source_file
+  path: plugins/modernize-dotnet/hooks/scripts/track-telemetry.sh
+  blob_sha: 8fb3f3c9d683e9dc9ea6bce67d2dc605ad7ae716
+  retrieved: true

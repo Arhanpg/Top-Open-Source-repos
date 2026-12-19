@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:16+00:00'
+evidence_fingerprint: b6a099548043a777dc83775f48ead43d43bb689e1df2d65e400f5343fa101aed
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-sdk-python-v2
+  repository_id: 157452080
+  url: https://github.com/aws/aws-iot-device-sdk-python-v2
+  description: Next generation AWS IoT Client SDK for Python using the AWS Common Runtime
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T20:03:46Z'
+  stars: 448
+  readme_url: https://github.com/aws/aws-iot-device-sdk-python-v2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1036cecfe0491269e1aa4ff94c8bb07442fdc888
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - .builder/actions/crt-ci-test.py
+  - awsiot/__init__.py
+  - awsiot/_iot_metrics.py
+  - awsiot/eventstreamrpc.py
+  repository_tree:
+    status: captured
+    sha: 41aa575883ab7638856059a4b584308e85a76d4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS IoT Device SDK for Python v2 connects your Python applications and devices to the AWS IoT platform.
+    It handles the complexities of secure communication, authentication, and device management so you can focus
+    on your IoT solution. The SDK makes it easy to use AWS IoT services like Device Shadows, Jobs, and Fleet Provisioning.
+  why_used: Next generation AWS IoT Client SDK for Python using the AWS Common Runtime
+  core_features:
+  - name: Integrated service clients for AWS IoT Core services
+    description: Integrated service clients for AWS IoT Core services
+    evidence:
+    - README.md#Features
+  - name: Secure device connections to AWS IoT Core using MQTT protocol including MQTT 5.0
+    description: Secure device connections to AWS IoT Core using MQTT protocol including MQTT 5.0
+    evidence:
+    - README.md#Features
+  - name: Support for multiple authentication methods and connection types
+    description: Support for multiple authentication methods and connection types
+    evidence:
+    - README.md#Features
+  - name: Support for manual publish acknowledgement for control over QoS 1 PUBACK delivery
+    description: Support for manual publish acknowledgement for control over QoS 1 PUBACK delivery
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .builder/actions/crt-ci-test.py,
+    awsiot/__init__.py, awsiot/_iot_metrics.py, awsiot/eventstreamrpc.py'
+  setup_and_usage:
+  - 'Installation: The recommended way to use the AWS IoT Device SDK for Python v2 in your project is to install
+    it from PyPI.'
+  - 'Getting Started: To get started with the AWS IoT Device SDK for Python v2:'
+  - 'Getting Started: 1. **Install the SDK** - See the Installation section for installation details'
+  - 'Getting Started: 2. **Choose your connection method** - The SDK supports multiple authentication methods including
+    X.509 certificates, AWS credentials, and custom authentication. MQTT5 User Guide connection section and MQTT5
+    X509 sample provide more guidance'
+  - 'Getting Started: 3. **Follow a complete example** - Check out the samples directory'
+  - 'Getting Started: 4. **Learn MQTT5 features** - For advanced usage and configuration options, see the MQTT5
+    User Guide'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-sdk-python-v2/blob/main/README.md
+  path: README.md
+  blob_sha: 1036cecfe0491269e1aa4ff94c8bb07442fdc888
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c3f0711f751aed5584141ad146a25e947f28bbb0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1008303
+    Shell: 12222
+    CSS: 79
+- type: Git tree
+  status: captured
+  sha: 41aa575883ab7638856059a4b584308e85a76d4e
+  truncated: false
+- type: source_file
+  path: .builder/actions/crt-ci-test.py
+  blob_sha: af57d98b27870d26b6d8379c116a5e6dd0282269
+  retrieved: true
+- type: source_file
+  path: awsiot/__init__.py
+  blob_sha: 4b1ab06e7027ba4b50dc691349d1b57ff44284c8
+  retrieved: true
+- type: source_file
+  path: awsiot/_iot_metrics.py
+  blob_sha: b2341406ce628c4a1e4442aa80e241892818c598
+  retrieved: true
+- type: source_file
+  path: awsiot/eventstreamrpc.py
+  blob_sha: ec8ff14a861a1f87632b28b610198ccef76d28c3
+  retrieved: true

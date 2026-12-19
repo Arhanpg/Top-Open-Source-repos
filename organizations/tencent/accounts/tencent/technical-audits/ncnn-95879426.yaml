@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:33:53+00:00'
+evidence_fingerprint: 26a18f8121514b42781d28d1484dc7d95c4355a6bee7e3f06179e8ff9d4cfe9b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/ncnn
+  repository_id: 95879426
+  url: https://github.com/Tencent/ncnn
+  description: ncnn is a high-performance neural network inference framework optimized for the mobile platform
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T02:26:05Z'
+  stars: 24188
+  readme_url: https://github.com/Tencent/ncnn/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e01af6c459b8494524a8d9a22f739c00b0f6eaef
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - setup.py
+  - benchmark/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - python/CMakeLists.txt
+  source_files_inspected:
+  - python/src/main.cpp
+  - tools/pnnx/src/main.cpp
+  - benchmark/RankCards/main.cpp
+  - python/src/pybind11_allocator.h
+  repository_tree:
+    status: captured
+    sha: 1e15f48dc4e1b8ebdda23f452db4e46bba8ea0f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ncnn is a high-performance neural network inference framework optimized for mobile, embedded, and desktop
+    deployment. It has no third-party runtime dependencies, runs across CPU and Vulkan GPU backends, and provides
+    tools such as pnnx for converting PyTorch, ONNX and Caffe models to ncnn. Developers can deploy deep learning
+    models efficiently on phones, PCs, browsers, and edge devices. ncnn is currently being used in many Tencent
+    applications, such as QQ, Qzone, WeChat, Pitu, and so on.
+  why_used: ncnn is a high-performance neural network inference framework optimized for the mobile platform
+  core_features:
+  - name: No third-party runtime dependencies and no BLAS / NNPACK requirement.
+    description: No third-party runtime dependencies and no BLAS / NNPACK requirement.
+    evidence:
+    - README.md#Features
+  - name: Pure C++ implementation with C API and Python binding.
+    description: Pure C++ implementation with C API and Python binding.
+    evidence:
+    - README.md#Features
+  - name: Optimized CPU inference for mobile and embedded processors, including ARM NEON and multi-core scheduling.
+    description: Optimized CPU inference for mobile and embedded processors, including ARM NEON and multi-core scheduling.
+    evidence:
+    - README.md#Features
+  - name: Vulkan GPU acceleration for supported platforms.
+    description: Vulkan GPU acceleration for supported platforms.
+    evidence:
+    - README.md#Features
+  - name: Low memory footprint with explicit blob/workspace allocator design.
+    description: Low memory footprint with explicit blob/workspace allocator design.
+    evidence:
+    - README.md#Features
+  - name: Supports multi-input, multi-output, and multi-branch graphs.
+    description: Supports multi-input, multi-output, and multi-branch graphs.
+    evidence:
+    - README.md#Features
+  - name: PyTorch, ONNX and Caffe conversion through pnnx, plus legacy converter support for older model formats.
+    description: PyTorch, ONNX and Caffe conversion through pnnx, plus legacy converter support for older model
+      formats.
+    evidence:
+    - README.md#Features
+  - name: Supports fp16 storage/arithmetic paths, int8 quantized inference, model optimization, and custom layers.
+    description: Supports fp16 storage/arithmetic paths, int8 quantized inference, model optimization, and custom
+      layers.
+    evidence:
+    - README.md#Features
+  - name: Direct memory reference loading for .param and .bin models.
+    description: Direct memory reference loading for .param and .bin models.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - GLSL
+    - Python
+    - LLVM TableGen
+    - CMake
+    - Shell
+    - Batchfile
+    - SWIG
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/main.cpp,
+    tools/pnnx/src/main.cpp, benchmark/RankCards/main.cpp, python/src/pybind11_allocator.h'
+  setup_and_usage:
+  - 'Quick Start: The recommended beginner path is PyTorch -> pnnx -> ncnn.'
+  - 'Quick Start: **Install pnnx in a PyTorch environment**'
+  - 'Quick Start: **Export a PyTorch model to ncnn**'
+  - 'Quick Start: import torch.nn as nn'
+  - 'Quick Start: class Model(nn.Module):'
+  - 'Quick Start: self.conv = nn.Conv2d(3, 8, 1)'
+  - 'Quick Start: self.relu = nn.ReLU()'
+  - 'Quick Start: self.fc = nn.Linear(8, 4)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/ncnn/blob/master/README.md
+  path: README.md
+  blob_sha: e01af6c459b8494524a8d9a22f739c00b0f6eaef
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1e027a36d821716095225b2afc9e037af89a0599
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 63e23fa338a6c36c2c37fc1a4af7cd40a061e509
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: dc5eb11b7646d8a2f171f267f2c6957420fcb59e
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: 9ad8d86cdf4e222010f9e0105752a4bd91a6e863
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 68a4912f199a37b12ecbf0e7abf0bf84843180a5
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: 41ca9f1b1343f7f863ac81d16569489641886425
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 28609332
+    C: 16880062
+    GLSL: 2455807
+    Python: 2276646
+    LLVM TableGen: 765784
+    CMake: 341322
+    Shell: 12242
+    Batchfile: 2325
+    SWIG: 1920
+- type: Git tree
+  status: captured
+  sha: 1e15f48dc4e1b8ebdda23f452db4e46bba8ea0f9
+  truncated: false
+- type: source_file
+  path: python/src/main.cpp
+  blob_sha: 257b99920ef1492e68c36c2ac68ca139b1b3236c
+  retrieved: true
+- type: source_file
+  path: tools/pnnx/src/main.cpp
+  blob_sha: 77caae2c5460b68601698a7dd1f65d9b4a97e372
+  retrieved: true
+- type: source_file
+  path: benchmark/RankCards/main.cpp
+  blob_sha: b5e2a982331fa3e2977363d9afad29a8b05b463d
+  retrieved: true
+- type: source_file
+  path: python/src/pybind11_allocator.h
+  blob_sha: e7f06d658acbf53bc0de9400a934fdc19581af4e
+  retrieved: true

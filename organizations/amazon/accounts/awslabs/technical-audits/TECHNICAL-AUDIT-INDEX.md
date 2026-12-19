@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-19T00:14:38+00:00
+Updated: 2026-12-19T08:38:08+00:00
 
 ## Status counts
 
-- evidence_only: 218
+- evidence_only: 232
 
 ## Repository dossiers
 
@@ -196,6 +196,20 @@ Updated: 2026-12-19T00:14:38+00:00
 | aws-akka-firehose-51168832 | evidence_only | [aws-akka-firehose-51168832.md](aws-akka-firehose-51168832.md) | [aws-akka-firehose-51168832.yaml](aws-akka-firehose-51168832.yaml) |
 | aws-alb-identity-aspnetcore-218883284 | evidence_only | [aws-alb-identity-aspnetcore-218883284.md](aws-alb-identity-aspnetcore-218883284.md) | [aws-alb-identity-aspnetcore-218883284.yaml](aws-alb-identity-aspnetcore-218883284.yaml) |
 | aws-alb-route-directive-adapter-for-istio-284815972 | evidence_only | [aws-alb-route-directive-adapter-for-istio-284815972.md](aws-alb-route-directive-adapter-for-istio-284815972.md) | [aws-alb-route-directive-adapter-for-istio-284815972.yaml](aws-alb-route-directive-adapter-for-istio-284815972.yaml) |
+| aws-amplify-identity-broker-288847915 | evidence_only | [aws-amplify-identity-broker-288847915.md](aws-amplify-identity-broker-288847915.md) | [aws-amplify-identity-broker-288847915.yaml](aws-amplify-identity-broker-288847915.yaml) |
+| aws-amplify-identity-broker-client-288848101 | evidence_only | [aws-amplify-identity-broker-client-288848101.md](aws-amplify-identity-broker-client-288848101.md) | [aws-amplify-identity-broker-client-288848101.yaml](aws-amplify-identity-broker-client-288848101.yaml) |
+| aws-amplify-unicorntrivia-workshop-157463229 | evidence_only | [aws-amplify-unicorntrivia-workshop-157463229.md](aws-amplify-unicorntrivia-workshop-157463229.md) | [aws-amplify-unicorntrivia-workshop-157463229.yaml](aws-amplify-unicorntrivia-workshop-157463229.yaml) |
+| aws-api-gateway-developer-portal-74401379 | evidence_only | [aws-api-gateway-developer-portal-74401379.md](aws-api-gateway-developer-portal-74401379.md) | [aws-api-gateway-developer-portal-74401379.yaml](aws-api-gateway-developer-portal-74401379.yaml) |
+| aws-apigateway-lambda-authorizer-blueprints-51875421 | evidence_only | [aws-apigateway-lambda-authorizer-blueprints-51875421.md](aws-apigateway-lambda-authorizer-blueprints-51875421.md) | [aws-apigateway-lambda-authorizer-blueprints-51875421.yaml](aws-apigateway-lambda-authorizer-blueprints-51875421.yaml) |
+| aws-apigateway-sdk-java-38803545 | evidence_only | [aws-apigateway-sdk-java-38803545.md](aws-apigateway-sdk-java-38803545.md) | [aws-apigateway-sdk-java-38803545.yaml](aws-apigateway-sdk-java-38803545.yaml) |
+| aws-appflow-custom-connector-java-452002402 | evidence_only | [aws-appflow-custom-connector-java-452002402.md](aws-appflow-custom-connector-java-452002402.md) | [aws-appflow-custom-connector-java-452002402.yaml](aws-appflow-custom-connector-java-452002402.yaml) |
+| aws-appflow-custom-connector-python-452109165 | evidence_only | [aws-appflow-custom-connector-python-452109165.md](aws-appflow-custom-connector-python-452109165.md) | [aws-appflow-custom-connector-python-452109165.yaml](aws-appflow-custom-connector-python-452109165.yaml) |
+| aws-athena-query-federation-215394390 | evidence_only | [aws-athena-query-federation-215394390.md](aws-athena-query-federation-215394390.md) | [aws-athena-query-federation-215394390.yaml](aws-athena-query-federation-215394390.yaml) |
+| aws-athena-query-federation-dsv2-629634372 | evidence_only | [aws-athena-query-federation-dsv2-629634372.md](aws-athena-query-federation-dsv2-629634372.md) | [aws-athena-query-federation-dsv2-629634372.yaml](aws-athena-query-federation-dsv2-629634372.yaml) |
+| aws-aurora-rds-postgresql-excel-generator-465212064 | evidence_only | [aws-aurora-rds-postgresql-excel-generator-465212064.md](aws-aurora-rds-postgresql-excel-generator-465212064.md) | [aws-aurora-rds-postgresql-excel-generator-465212064.yaml](aws-aurora-rds-postgresql-excel-generator-465212064.yaml) |
+| aws-automated-incident-response-and-forensics-469647092 | evidence_only | [aws-automated-incident-response-and-forensics-469647092.md](aws-automated-incident-response-and-forensics-469647092.md) | [aws-automated-incident-response-and-forensics-469647092.yaml](aws-automated-incident-response-and-forensics-469647092.yaml) |
+| aws-automating-security-group-updates-102761962 | evidence_only | [aws-automating-security-group-updates-102761962.md](aws-automating-security-group-updates-102761962.md) | [aws-automating-security-group-updates-102761962.yaml](aws-automating-security-group-updates-102761962.yaml) |
+| aws-az-failure-chaostoolkit-408896786 | evidence_only | [aws-az-failure-chaostoolkit-408896786.md](aws-az-failure-chaostoolkit-408896786.md) | [aws-az-failure-chaostoolkit-408896786.yaml](aws-az-failure-chaostoolkit-408896786.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

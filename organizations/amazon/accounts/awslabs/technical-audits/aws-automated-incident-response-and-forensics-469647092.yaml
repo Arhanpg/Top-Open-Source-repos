@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:32:47+00:00'
+evidence_fingerprint: 56dbbd1928bcbae694c55bf2fbe8fb8a920922abdd57c8c50fe73899577c4201
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-automated-incident-response-and-forensics
+  repository_id: 469647092
+  url: https://github.com/awslabs/aws-automated-incident-response-and-forensics
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-25T07:06:37Z'
+  stars: 403
+  readme_url: https://github.com/awslabs/aws-automated-incident-response-and-forensics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 683c7a223aa52266b58b19c0ef062dd31e1afbf7
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d1780c77fe083bf043065cafa020348705ec71c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This use-case was developed for a customer in the automotive industry operating a large set of accounts.
+    Their problems were:'
+  why_used: 'This use-case was developed for a customer in the automotive industry operating a large set of accounts.
+    Their problems were:'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: Note that this framework does not intend to generate artifacts which can be considered as electronic
+    evidence, submissible in court.'
+  - 'SecurityHub Actions: If you want to create a custom action so that you can use the dropdown box from Security
+    Hub, you can deploy the CFN template found under “modules/Security Hub Custom Actions“. Subsequently you will
+    need to modify the ”IRAutomation“ role in each of the member accounts to allow the Lambda function that executes
+    the action to assume the ”IRAutomation'
+  - 'SecurityHub Actions: To do this, go to each member account, find the “IRAutiomation” IAM role:'
+  - 'SecurityHub Actions: [Image: image.png]And subsequently add “arn:aws:iam::9999999:role/SecurityHubCustomActionLambdaRole”
+    (replace 9999999 with your security account id) so that the policy looks like this:'
+  - 'SecurityHub Actions: "Version":"2012-10-17",'
+  - 'SecurityHub Actions: "arn:aws:iam::9999999:role/MemoryAutomationLambdaRole",'
+  - 'SecurityHub Actions: "arn:aws:iam::9999999:role/SnapshotAutomationLambdaRole",'
+  - 'SecurityHub Actions: "arn:aws:iam::9999999:role/SecurityHubCustomActionLambdaRole"'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-automated-incident-response-and-forensics/blob/main/README.md
+  path: README.md
+  blob_sha: 683c7a223aa52266b58b19c0ef062dd31e1afbf7
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d1780c77fe083bf043065cafa020348705ec71c7
+  truncated: false

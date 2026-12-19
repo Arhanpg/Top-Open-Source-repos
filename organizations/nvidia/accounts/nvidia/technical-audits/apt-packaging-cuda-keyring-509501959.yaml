@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:35:19+00:00'
+evidence_fingerprint: 1f4d8002c9dc66649183446f77405cc305eedabedcf951e44a38f1fb810113bd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/apt-packaging-cuda-keyring
+  repository_id: 509501959
+  url: https://github.com/NVIDIA/apt-packaging-cuda-keyring
+  description: CUDA keyring packaging for Debian
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T20:08:33Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/apt-packaging-cuda-keyring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6783e4869c0a536db4129baa25554ea420984316
+  manifest_paths: []
+  source_files_inspected:
+  - build.sh
+  repository_tree:
+    status: captured
+    sha: 808d995da3af6d78e609b26cfd66b3f5e8775200
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Packaging for cuda-keyring
+  why_used: CUDA keyring packaging for Debian
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh'
+  setup_and_usage:
+  - 'Usage: usage: build.sh [priority.pin]'
+  - 'Usage: DISTRO=[ubuntu2204|ubuntu2004] ARCH=[x86_64|sbsa|arm64] build.sh'
+  - 'Usage: DISTRO=[ubuntu2204|ubuntu2004] ARCH=[cross-linux-sbsa|cross-linux-aarch64] build.sh'
+  - 'Usage: DISTRO=[ubuntu1804|ubuntu1604] ARCH=[x86_64|ppc64el|sbsa] build.sh'
+  - 'Usage: DISTRO=[debian11|debian10|wsl-ubuntu] ARCH=x86_64 build.sh'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/apt-packaging-cuda-keyring/blob/main/README.md
+  path: README.md
+  blob_sha: 6783e4869c0a536db4129baa25554ea420984316
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 886
+- type: Git tree
+  status: captured
+  sha: 808d995da3af6d78e609b26cfd66b3f5e8775200
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 3056a4067576f40480595a43fc29d3dde6ef1ff6
+  retrieved: true

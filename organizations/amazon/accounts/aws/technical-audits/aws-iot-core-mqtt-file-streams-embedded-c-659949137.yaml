@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:15:42+00:00'
+evidence_fingerprint: 0f621ea5e854b7c2f723155f6f188e151749257b79ab4aad4e3f3b62a4ccdc62
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-core-mqtt-file-streams-embedded-c
+  repository_id: 659949137
+  url: https://github.com/aws/aws-iot-core-mqtt-file-streams-embedded-c
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T22:59:00Z'
+  stars: 3
+  readme_url: https://github.com/aws/aws-iot-core-mqtt-file-streams-embedded-c/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f928cd37413689c35d25dbe330f5ba4e8c8a04aa
+  manifest_paths:
+  - CMakeLists.txt
+  - test/CMakeLists.txt
+  - test/unit-test/CMakeLists.txt
+  source_files_inspected:
+  - source/include/MQTTFileDownloader.h
+  - source/include/MQTTFileDownloader_base64.h
+  - source/include/MQTTFileDownloader_cbor.h
+  - source/include/MQTTFileDownloader_defaults.h
+  repository_tree:
+    status: captured
+    sha: 9020ae3c6365c1571606b80f3dbf83ddb849442d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In AWS IoT, a **stream** is a publicly addressable resource that is an abstraction for a list of files
+    that can be transferred to an IoT device. Using MQTT file streams library, files from a stream can be transfer
+    to an IoT device. The file is transferred using MQTT protocol. It supports both JSON and CBOR format to send
+    requests and receive data.
+  why_used: In AWS IoT, a **stream** is a publicly addressable resource that is an abstraction for a list of files
+    that can be transferred to an IoT device. Using MQTT file streams library, files from a stream can be transfer
+    to an IoT device. The file is transferred using MQTT protocol. It supports both JSON and CBOR format to send
+    requests and receive data.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/include/MQTTFileDownloader.h,
+    source/include/MQTTFileDownloader_base64.h, source/include/MQTTFileDownloader_cbor.h, source/include/MQTTFileDownloader_defaults.h'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests'
+  - 'Platform Prerequisites: - C90 compiler like gcc'
+  - 'Platform Prerequisites: - CMake 3.13.0 or later'
+  - 'Platform Prerequisites: - Ruby 2.0.0 or later is additionally required for the Unity test framework'
+  - 'Platform Prerequisites: - For running the coverage target, gcov is additionally required.'
+  - 'Security: See SECURITY for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-core-mqtt-file-streams-embedded-c/blob/main/README.md
+  path: README.md
+  blob_sha: f928cd37413689c35d25dbe330f5ba4e8c8a04aa
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c7a7743512fc8385d803ae5f183efb3da53999a1
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: d140ff3d5547ce1684f1fadae01eb47509ca6c53
+  retrieved: true
+- type: manifest
+  path: test/unit-test/CMakeLists.txt
+  blob_sha: 88dba2087ee2e7654b93c5fb60364d8fecaa2e32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 171628
+    CMake: 19267
+    Python: 4874
+    Shell: 1191
+- type: Git tree
+  status: captured
+  sha: 9020ae3c6365c1571606b80f3dbf83ddb849442d
+  truncated: false
+- type: source_file
+  path: source/include/MQTTFileDownloader.h
+  blob_sha: 861bd58a80cc44ecf87429fea8590ce29b03ab05
+  retrieved: true
+- type: source_file
+  path: source/include/MQTTFileDownloader_base64.h
+  blob_sha: c77215639b9f691fdc6d1c29ee1dfd120627d26d
+  retrieved: true
+- type: source_file
+  path: source/include/MQTTFileDownloader_cbor.h
+  blob_sha: cbc5446c6278acf926d0bc0ef2b18893382c54e8
+  retrieved: true
+- type: source_file
+  path: source/include/MQTTFileDownloader_defaults.h
+  blob_sha: 3a515e9b5ff69533873e4f6d4d7648b9316fc5c9
+  retrieved: true

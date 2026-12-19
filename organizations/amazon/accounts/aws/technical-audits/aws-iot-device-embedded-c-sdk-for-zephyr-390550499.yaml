@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:34+00:00'
+evidence_fingerprint: b7ec30e0d58670e6076b8baf0aba519cf2b18f9cd5efb98ec9e8258d5ea8716a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-embedded-c-sdk-for-zephyr
+  repository_id: 390550499
+  url: https://github.com/aws/aws-iot-device-embedded-c-sdk-for-zephyr
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-22T05:05:16Z'
+  stars: 16
+  readme_url: https://github.com/aws/aws-iot-device-embedded-c-sdk-for-zephyr/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0b4cb28e24b42bdd14e6b8d7e941778135b6e306
+  manifest_paths:
+  - demos/http/http_mutual_auth/CMakeLists.txt
+  - demos/http/http_plaintext/CMakeLists.txt
+  - demos/mqtt/mqtt_basic_tls/CMakeLists.txt
+  - demos/mqtt/mqtt_mutual_auth/CMakeLists.txt
+  - demos/mqtt/mqtt_plaintext/CMakeLists.txt
+  - demos/mqtt_agent/mqtt_agent_demo/CMakeLists.txt
+  source_files_inspected:
+  - demos/http/http_mutual_auth/src/main.c
+  - demos/http/http_plaintext/src/main.c
+  - demos/mqtt/mqtt_basic_tls/src/main.c
+  - demos/mqtt/mqtt_mutual_auth/src/main.c
+  repository_tree:
+    status: captured
+    sha: 7fa34f86750d51cd3b774b726bfe5709c2159c1d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a port of AWS IoT Device SDK for Embedded C (C-SDK) for Zephyr RTOS. The AWS IoT Device
+    SDK for Embedded C (C-SDK) is a collection of C source files under the MIT open source license that can be used
+    in embedded applications to securely connect IoT devices to AWS IoT Core. It contains MQTT client, HTTP client,
+    JSON Parser, and AWS IoT Device Shadow libraries. See https://github.com/aws/aws-iot-device-sdk-embedded-C for
+    main documentation.
+  why_used: This repository is a port of AWS IoT Device SDK for Embedded C (C-SDK) for Zephyr RTOS. The AWS IoT
+    Device SDK for Embedded C (C-SDK) is a collection of C source files under the MIT open source license that can
+    be used in embedded applications to securely connect IoT devices to AWS IoT Core. It contains MQTT client, HTTP
+    client, JSON Parser, and AWS IoT Device Shadow libraries. See https://github.com/aws/aws-iot-device-sdk-embedded-C
+    for main documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/http/http_mutual_auth/src/main.c,
+    demos/http/http_plaintext/src/main.c, demos/mqtt/mqtt_basic_tls/src/main.c, demos/mqtt/mqtt_mutual_auth/src/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-embedded-c-sdk-for-zephyr/blob/main/README.md
+  path: README.md
+  blob_sha: 0b4cb28e24b42bdd14e6b8d7e941778135b6e306
+  retrieved: true
+- type: manifest
+  path: demos/http/http_mutual_auth/CMakeLists.txt
+  blob_sha: 5d9a1f9800f98f9bbb98bdbc344dac77cb7aa971
+  retrieved: true
+- type: manifest
+  path: demos/http/http_plaintext/CMakeLists.txt
+  blob_sha: 38f15bb31932ab91d3c2e84a2aff5ff32ef698e8
+  retrieved: true
+- type: manifest
+  path: demos/mqtt/mqtt_basic_tls/CMakeLists.txt
+  blob_sha: d91528c58e69f8a5a44e7854935b9aca6950bff4
+  retrieved: true
+- type: manifest
+  path: demos/mqtt/mqtt_mutual_auth/CMakeLists.txt
+  blob_sha: f5f7181c28e90ea47e0d708529d8f1d9baf674a4
+  retrieved: true
+- type: manifest
+  path: demos/mqtt/mqtt_plaintext/CMakeLists.txt
+  blob_sha: c7ffdc45103db4e1e89cd4436730dbbecea48886
+  retrieved: true
+- type: manifest
+  path: demos/mqtt_agent/mqtt_agent_demo/CMakeLists.txt
+  blob_sha: ded919bc374bf989931893e118d2c2e2c1a00aa1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 107948
+    CMake: 2140
+- type: Git tree
+  status: captured
+  sha: 7fa34f86750d51cd3b774b726bfe5709c2159c1d
+  truncated: false
+- type: source_file
+  path: demos/http/http_mutual_auth/src/main.c
+  blob_sha: b37309f6eae9d5ed2898c5e1cc000cdade27ee2d
+  retrieved: true
+- type: source_file
+  path: demos/http/http_plaintext/src/main.c
+  blob_sha: 7adf0ca972eee65f2d9f2692402a1804742bbe55
+  retrieved: true
+- type: source_file
+  path: demos/mqtt/mqtt_basic_tls/src/main.c
+  blob_sha: 21298e89763594a2d2e8a5f621d22ab634534bbf
+  retrieved: true
+- type: source_file
+  path: demos/mqtt/mqtt_mutual_auth/src/main.c
+  blob_sha: b4674c291c5db20cac5531a07f83a1cd0ebc3060
+  retrieved: true

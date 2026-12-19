@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:32:01+00:00'
+evidence_fingerprint: 0c515aacb5d7a9a24b8605f9274e296f82d61ee36d5a91f4287df9ff20c4aa68
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/mxflutter
+  repository_id: 350322516
+  url: https://github.com/Tencent/mxflutter
+  description: 使用 TypeScript/JavaScript 来开发 Flutter 应用的框架。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-29T12:14:45Z'
+  stars: 910
+  readme_url: https://github.com/Tencent/mxflutter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1eeca85a7ec2c37ed17aeb96e5c27ef75decad99
+  manifest_paths:
+  - android/build.gradle
+  - android/CMakeLists.txt
+  - example/android/build.gradle
+  - example/android/app/build.gradle
+  - example/mxflutter-ts-proj/mxflutter-homepage/package.json
+  - android/src/main/cpp/sdk/CMakeLists.txt
+  source_files_inspected:
+  - example/mxflutter-ts-proj/mxflutter-homepage/src/index.ts
+  - android/src/main/cpp/include/jni_helper.h
+  - android/src/main/cpp/include/MXFFICallbackManager.h
+  - android/src/main/cpp/include/mxflutter_app.h
+  repository_tree:
+    status: captured
+    sha: 9d87b5242713988efa87f35f33731798c78c992f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '----'
+  why_used: 使用 TypeScript/JavaScript 来开发 Flutter 应用的框架。
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - Java
+    - Objective-C
+    - Kotlin
+    - C++
+    - Objective-C++
+    - C
+    - Ruby
+    - TypeScript
+    - CMake
+    - HTML
+    - Swift
+    frameworks_and_libraries: []
+    dependencies:
+    - '@mxflutter/mxflutter'
+    - '@mxflutter/mxflutter-toolchain'
+    - '@mxflutter/mxflutter-widgets'
+    - '@types/node'
+    - prettier
+    - typescript
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/mxflutter-ts-proj/mxflutter-homepage/src/index.ts,
+    android/src/main/cpp/include/jni_helper.h, android/src/main/cpp/include/MXFFICallbackManager.h, android/src/main/cpp/include/mxflutter_app.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/mxflutter/blob/master/README.md
+  path: README.md
+  blob_sha: 1eeca85a7ec2c37ed17aeb96e5c27ef75decad99
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: ea58d9b561d37d2f11f3e70a40ac4f12eb5aa3d0
+  retrieved: true
+- type: manifest
+  path: android/CMakeLists.txt
+  blob_sha: df768cfe7009908714501a810bf0846a827e8679
+  retrieved: true
+- type: manifest
+  path: example/android/build.gradle
+  blob_sha: e0d7ae2c11afd3a84786ddfa342017f8b59656fe
+  retrieved: true
+- type: manifest
+  path: example/android/app/build.gradle
+  blob_sha: 98dbbd9c73001e88af99d80bc0d2b92d83a4ddaf
+  retrieved: true
+- type: manifest
+  path: example/mxflutter-ts-proj/mxflutter-homepage/package.json
+  blob_sha: 8adfcd0bc38df658a8daa420227765665907be06
+  retrieved: true
+- type: manifest
+  path: android/src/main/cpp/sdk/CMakeLists.txt
+  blob_sha: 1b83e4593bf30c579b1d22c009a8e5c23ae53b0e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 3109999
+    Java: 497266
+    Objective-C: 109141
+    Kotlin: 29966
+    C++: 9480
+    Objective-C++: 5722
+    C: 4298
+    Ruby: 2644
+    TypeScript: 1945
+    CMake: 1330
+    HTML: 1120
+    Swift: 404
+- type: Git tree
+  status: captured
+  sha: 9d87b5242713988efa87f35f33731798c78c992f
+  truncated: false
+- type: source_file
+  path: example/mxflutter-ts-proj/mxflutter-homepage/src/index.ts
+  blob_sha: 84d1f5f41be5bba3c616bd21d761b0eff300f110
+  retrieved: true
+- type: source_file
+  path: android/src/main/cpp/include/jni_helper.h
+  blob_sha: 356dab12768a6a815bb3b0a8169fbaadd73f80fe
+  retrieved: true
+- type: source_file
+  path: android/src/main/cpp/include/MXFFICallbackManager.h
+  blob_sha: ada847cc4592388cf28cf823acf13c3a1843531b
+  retrieved: true
+- type: source_file
+  path: android/src/main/cpp/include/mxflutter_app.h
+  blob_sha: 2fc54840a269d4ecd2884d3938733f91c4d52b18
+  retrieved: true

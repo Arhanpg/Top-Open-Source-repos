@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:58+00:00'
+evidence_fingerprint: 73398d2f911dbbab0e856823620afceb538c9d55d10f15abde96eaaf9612e6e5
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureQuickStartsProjects
+  repository_id: 23278645
+  url: https://github.com/Azure/AzureQuickStartsProjects
+  description: A collection of quickstart projects demonstrating core Microsoft Azure services and their APIs.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:48:33Z'
+  stars: 62
+  readme_url: https://github.com/Azure/AzureQuickStartsProjects/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 04ee7002332a426b3c7316e19953de5b9fb37338
+  manifest_paths: []
+  source_files_inspected:
+  - App Services/AppServicesMediaTranscode/Program.cs
+  - App Services/AppServicesMediaTranscode/Properties/AssemblyInfo.cs
+  - App Services/AppServicesSvcBusQ/program.cs
+  - App Services/AppServicesSvcBusTopic/program.cs
+  repository_tree:
+    status: captured
+    sha: bfb4b281408fce355eef34ab138bcdd2731eccc9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure QuickStarts Projects ==========================
+  why_used: A collection of quickstart projects demonstrating core Microsoft Azure services and their APIs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Roff
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: App Services/AppServicesMediaTranscode/Program.cs,
+    App Services/AppServicesMediaTranscode/Properties/AssemblyInfo.cs, App Services/AppServicesSvcBusQ/program.cs,
+    App Services/AppServicesSvcBusTopic/program.cs'
+  setup_and_usage:
+  - 'Getting Started: I''m glad that you''re interested in providing a sample for the Azure QuickStarts, here are
+    some quick notes to help you along your way.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureQuickStartsProjects/blob/master/README.md
+  path: README.md
+  blob_sha: 04ee7002332a426b3c7316e19953de5b9fb37338
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 336757
+    Roff: 98574
+- type: Git tree
+  status: captured
+  sha: bfb4b281408fce355eef34ab138bcdd2731eccc9
+  truncated: false
+- type: source_file
+  path: App Services/AppServicesMediaTranscode/Program.cs
+  blob_sha: e1ff27d08052daca24461e74e5c1f7750db50188
+  retrieved: true
+- type: source_file
+  path: App Services/AppServicesMediaTranscode/Properties/AssemblyInfo.cs
+  blob_sha: c8b3013f0e2c7326b5bce80995bf4e45b58c258a
+  retrieved: true
+- type: source_file
+  path: App Services/AppServicesSvcBusQ/program.cs
+  blob_sha: dcf199f6fb7adba21f080aacc52f4c5633a208c0
+  retrieved: true
+- type: source_file
+  path: App Services/AppServicesSvcBusTopic/program.cs
+  blob_sha: 1c76dda710fea02e9d0b5b4140e4315a9adc2a1f
+  retrieved: true

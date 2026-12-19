@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:33:59+00:00'
+evidence_fingerprint: 6daf5b766b77133af41c5bc46074b51647f714cf044cac63fe2fc023e551de51
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/arc-jazzy-linter
+  repository_id: 55567623
+  url: https://github.com/google/arc-jazzy-linter
+  description: A jazzy linter for use with Phabricator's arc command line tool.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-07-19T15:48:39Z'
+  stars: 17
+  readme_url: https://github.com/google/arc-jazzy-linter/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 39ad46890f90e0cd1765439f788edb7ab08014b2
+  manifest_paths: []
+  source_files_inspected:
+  - __phutil_library_init__.php
+  - __phutil_library_map__.php
+  - lint/linter/JazzyLinter.php
+  repository_tree:
+    status: captured
+    sha: ba3d821e701b90574b1a2516fd022aa2c3c45a23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Use jazzy to lint your Objective-C and Swift documentation with Phabricator's arc command line tool.
+  why_used: A jazzy linter for use with Phabricator's arc command line tool.
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __phutil_library_init__.php,
+    __phutil_library_map__.php, lint/linter/JazzyLinter.php'
+  setup_and_usage:
+  - 'Installation: Jazzy 0.6.0 or higher is required.'
+  - 'Installation: Verify your version by running:'
+  - 'Project-specific installation: You can add this repository as a git submodule. Add a path to the submodule
+    in your .arcconfig'
+  - 'Project-specific installation: "load": ["path/to/jazzy-linter"]'
+  - 'Global installation: arcanist can load modules from an absolute path. But it also searches for modules in a
+    directory'
+  - 'Global installation: up one level from itself.'
+  - 'Global installation: You can clone this repository to the same directory where arcanist and libphutil are located.'
+  - 'Global installation: In the end it will look like this:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/arc-jazzy-linter/blob/develop/README.md
+  path: README.md
+  blob_sha: 39ad46890f90e0cd1765439f788edb7ab08014b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 7178
+- type: Git tree
+  status: captured
+  sha: ba3d821e701b90574b1a2516fd022aa2c3c45a23
+  truncated: false
+- type: source_file
+  path: __phutil_library_init__.php
+  blob_sha: 91bb3d13ee70e42394b32b32c8359a145f469c17
+  retrieved: true
+- type: source_file
+  path: __phutil_library_map__.php
+  blob_sha: 5fc2fb3fe1e723c32ce0f47f16a8693d3b4789ea
+  retrieved: true
+- type: source_file
+  path: lint/linter/JazzyLinter.php
+  blob_sha: 4664fd2331a0f12417e5dd49d94b7aee8eceb07f
+  retrieved: true

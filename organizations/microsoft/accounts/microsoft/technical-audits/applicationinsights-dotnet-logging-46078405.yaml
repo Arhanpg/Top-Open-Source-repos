@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:29:25+00:00'
+evidence_fingerprint: ddbd42e1806938a1526b85dd1495d463676f62760abfa961699eaa98ae6c0aca
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-dotnet-logging
+  repository_id: 46078405
+  url: https://github.com/microsoft/ApplicationInsights-dotnet-logging
+  description: .NET Logging adaptors
+  default_branch: develop
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-12T02:43:40Z'
+  stars: 108
+  readme_url: https://github.com/microsoft/ApplicationInsights-dotnet-logging/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 66a65de3c42d31c9b413d94bbc2643ac8c10e25d
+  manifest_paths: []
+  source_files_inspected:
+  - LOGGING/src/CommonShared/SdkVersionUtils.cs
+  - LOGGING/src/DiagnosticSourceListener/DeclaredPropertiesCache.cs
+  - LOGGING/src/DiagnosticSourceListener/DiagnosticSourceListenerSubscription.cs
+  - LOGGING/src/DiagnosticSourceListener/DiagnosticSourceListeningRequest.cs
+  repository_tree:
+    status: captured
+    sha: dd9d0238d45474b6687b7a80c18a55fe18e1dc68
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Please pardon our progress... We are currently in the process of consolidating our github repos. See
+    https://github.com/microsoft/ApplicationInsights-dotnet/issues/1214
+  why_used: .NET Logging adaptors
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: LOGGING/src/CommonShared/SdkVersionUtils.cs,
+    LOGGING/src/DiagnosticSourceListener/DeclaredPropertiesCache.cs, LOGGING/src/DiagnosticSourceListener/DiagnosticSourceListenerSubscription.cs,
+    LOGGING/src/DiagnosticSourceListener/DiagnosticSourceListeningRequest.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-dotnet-logging/blob/develop/README.md
+  path: README.md
+  blob_sha: 66a65de3c42d31c9b413d94bbc2643ac8c10e25d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 329833
+    PowerShell: 25206
+    Batchfile: 2344
+- type: Git tree
+  status: captured
+  sha: dd9d0238d45474b6687b7a80c18a55fe18e1dc68
+  truncated: false
+- type: source_file
+  path: LOGGING/src/CommonShared/SdkVersionUtils.cs
+  blob_sha: ad799500ff21a490023113bfd3f2120f199e430f
+  retrieved: true
+- type: source_file
+  path: LOGGING/src/DiagnosticSourceListener/DeclaredPropertiesCache.cs
+  blob_sha: 13391960d7e0c966fc3a2d337357301204976bd7
+  retrieved: true
+- type: source_file
+  path: LOGGING/src/DiagnosticSourceListener/DiagnosticSourceListenerSubscription.cs
+  blob_sha: 4559633e63d8ff27b9982bc5b6314ab6c963e014
+  retrieved: true
+- type: source_file
+  path: LOGGING/src/DiagnosticSourceListener/DiagnosticSourceListeningRequest.cs
+  blob_sha: 21715ce7673e5a0e27f0c31e5bd16aee33bf99ae
+  retrieved: true

@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:14:54+00:00'
+evidence_fingerprint: 98d491e799a35b66674287928f0921ad02f9202d8830bcd5d4f7c42c6ae55a99
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/leanix-custom-report-tools
+  repository_id: 1144239713
+  url: https://github.com/SAP/leanix-custom-report-tools
+  description: SAP LeanIX custom report tools
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T11:45:55Z'
+  stars: 3
+  readme_url: https://github.com/SAP/leanix-custom-report-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff6d3e6399e98282337520af4311315ef69abdf6
+  manifest_paths:
+  - package.json
+  - packages/core/package.json
+  - packages/create-custom-report/package.json
+  - packages/vite-plugin/package.json
+  - packages/create-custom-report/templates/react-ts/package.json
+  source_files_inspected:
+  - packages/core/src/index.ts
+  - packages/create-custom-report/src/index.ts
+  - packages/vite-plugin/src/index.ts
+  - packages/core/src/auth.ts
+  repository_tree:
+    status: captured
+    sha: f819e5cadd2e494f6ebd5bb6d1eee9febdc879ce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SAP LeanIX custom report tools: command line interface to initialize, develop and upload custom reports
+    for SAP LeanIX Enterprise Architecture Management.'
+  why_used: SAP LeanIX custom report tools
+  core_features:
+  - name: 🚀 Fast development with Vite's hot module replacement
+    description: 🚀 Fast development with Vite's hot module replacement
+    evidence:
+    - README.md#Features
+  - name: 📦 Automatic bundling and optimization for SAP LeanIX reports
+    description: 📦 Automatic bundling and optimization for SAP LeanIX reports
+    evidence:
+    - README.md#Features
+  - name: 🔧 Built-in TypeScript support
+    description: 🔧 Built-in TypeScript support
+    evidence:
+    - README.md#Features
+  - name: 📤 One-command deployment to SAP LeanIX workspace
+    description: 📤 One-command deployment to SAP LeanIX workspace
+    evidence:
+    - README.md#Features
+  - name: 🎯 Framework agnostic (works with vanilla JS, React, Vue, etc.) but provides react / react-ts template
+      out of the box
+    description: 🎯 Framework agnostic (works with vanilla JS, React, Vue, etc.) but provides react / react-ts template
+      out of the box
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@leanix/reporting'
+    - '@sap/vite-plugin-leanix-custom-report'
+    - '@types/fs-extra'
+    - '@types/minimist'
+    - '@types/node'
+    - '@types/prompts'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/semver'
+    - '@vitejs/plugin-react'
+    - app-root-path
+    - chart.js
+    - cli-table3
+    - eslint
+    - eslint-plugin-react-hooks
+    - fs-extra
+    - https-proxy-agent
+    - httpxy
+    - jwt-decode
+    - kolorist
+    - lefthook
+    - minimist
+    - oauth4webapi
+    - open
+    - openapi-fetch
+    - openapi-typescript
+    - prettier
+    - prompts
+    - react
+    - react-dom
+    - rimraf
+    - semver
+    - short-uuid
+    - tar
+    - transparent-proxy
+    - tsup
+    - typescript
+    - typescript-eslint
+    - undici
+    - vite
+    - vitest
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/core/src/index.ts,
+    packages/create-custom-report/src/index.ts, packages/vite-plugin/src/index.ts, packages/core/src/auth.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: Always ensure to add lxr.json to your .gitignore. This file stores sensitive credentials
+    (OAuth tokens, client secrets, and/or API tokens) and must never be committed to version control. It can exist
+    at two levels — project-level (./lxr.json, takes precedence) and user-level (~/.leanix/lxr.json on macOS/Linux,
+    %APPDATA%\leanix\lxr.json on Windows).'
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/leanix-custom-report-tools/blob/main/README.md
+  path: README.md
+  blob_sha: ff6d3e6399e98282337520af4311315ef69abdf6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 47334eea622c4bd508298503cacbea3ddc3224cb
+  retrieved: true
+- type: manifest
+  path: packages/core/package.json
+  blob_sha: 5b40808549ee99d04ba6d81ab29704fe46a24d80
+  retrieved: true
+- type: manifest
+  path: packages/create-custom-report/package.json
+  blob_sha: 7930e80daf409417b9a447b2a7cbb54acece5c84
+  retrieved: true
+- type: manifest
+  path: packages/vite-plugin/package.json
+  blob_sha: baa32bd37384a710702e29527c4bb61b96107a56
+  retrieved: true
+- type: manifest
+  path: packages/create-custom-report/templates/react-ts/package.json
+  blob_sha: e74233308119445dac0bd4d3808c99f3fbec96ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 143387
+    JavaScript: 5214
+    HTML: 296
+    CSS: 279
+- type: Git tree
+  status: captured
+  sha: f819e5cadd2e494f6ebd5bb6d1eee9febdc879ce
+  truncated: false
+- type: source_file
+  path: packages/core/src/index.ts
+  blob_sha: 05709389f9facd2895337a9c1bbcf4d26b242699
+  retrieved: true
+- type: source_file
+  path: packages/create-custom-report/src/index.ts
+  blob_sha: ae6be8f2708af7834c0aaecfc0a6a91bb60efa93
+  retrieved: true
+- type: source_file
+  path: packages/vite-plugin/src/index.ts
+  blob_sha: 284ea5bf12579ed50a24d84e32f5c485c78fe018
+  retrieved: true
+- type: source_file
+  path: packages/core/src/auth.ts
+  blob_sha: ffd7f72686a101d2b2ff5cd5ebf4309c5c732b18
+  retrieved: true

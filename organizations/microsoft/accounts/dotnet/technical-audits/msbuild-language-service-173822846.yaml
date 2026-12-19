@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:21:49+00:00'
+evidence_fingerprint: 816b63b07002dc31e9e9ce04eb10d266eb04b36fc80245a1911761967dfe6f8b
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/msbuild-language-service
+  repository_id: 173822846
+  url: https://github.com/dotnet/msbuild-language-service
+  description: A language service for MSBuild files
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-18T22:10:51Z'
+  stars: 25
+  readme_url: https://github.com/dotnet/msbuild-language-service/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f3cd0fff1d8a4d6a900894f4539e9af8ab34e4c5
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.Build.Tools/Package.cs
+  - build.sh
+  - eng/common/build.sh
+  - eng/common/cibuild.sh
+  repository_tree:
+    status: captured
+    sha: 4cbea675fedce453da808f34254f10e6608bae6d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A language service for MSBuild files
+  why_used: A language service for MSBuild files
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    - CMake
+    - Batchfile
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.Build.Tools/Package.cs,
+    build.sh, eng/common/build.sh, eng/common/cibuild.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/msbuild-language-service/blob/main/README.md
+  path: README.md
+  blob_sha: f3cd0fff1d8a4d6a900894f4539e9af8ab34e4c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 128949
+    Shell: 65789
+    CMake: 9153
+    Batchfile: 514
+    C#: 371
+- type: Git tree
+  status: captured
+  sha: 4cbea675fedce453da808f34254f10e6608bae6d
+  truncated: false
+- type: source_file
+  path: src/Microsoft.Build.Tools/Package.cs
+  blob_sha: 07886cb8f325f6cd32ddb364ebf7da285bd4485a
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 8477d5af8817d6515dec9f5ef12d755130dc0eac
+  retrieved: true
+- type: source_file
+  path: eng/common/build.sh
+  blob_sha: 6236fc4d38cd380531f73d1b993c75f544a85ac8
+  retrieved: true
+- type: source_file
+  path: eng/common/cibuild.sh
+  blob_sha: 1a02c0dec8fd7b1abf9143e183c5415ba4b15a8b
+  retrieved: true

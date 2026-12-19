@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:02+00:00'
+evidence_fingerprint: b8b84476fbf5ef9981ae59c7d0dbea41d9f02a3c836597044423e1b5709c3a4d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/lemon-cleaner
+  repository_id: 513077635
+  url: https://github.com/Tencent/lemon-cleaner
+  description: 腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T02:40:21Z'
+  stars: 6390
+  readme_url: https://github.com/Tencent/lemon-cleaner/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 83a9b4c9b5743401a6fb132c1e57b0ccfba3c9ae
+  manifest_paths: []
+  source_files_inspected:
+  - localPod/LemonStat/LemonStat/Classes/src/CmcDisk.h
+  - localPod/LemonStat/LemonStat/Classes/src/CmcDisk.m
+  - localPod/LemonStat/LemonStat/Classes/src/CmcMemory.h
+  - localPod/LemonStat/LemonStat/Classes/src/CmcMemory.m
+  repository_tree:
+    status: captured
+    sha: e61d5ee0c67905756d56b68c59b92fd7e12a6daa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 针对中国用户习惯性清理的特点，打造了腾讯柠檬清理，系统性解决macOS设备空间问题。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式的清理。另外还提供相似照片清理、大文件清理、隐私清理、应用卸载和开机启动项保护等功能，帮助用户多维度的管理自己的电脑。整体设计上清新简洁，状态栏小巧好用，是一款Mac设备必备的实用工具。
+  why_used: 腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - C
+    - Objective-C++
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: localPod/LemonStat/LemonStat/Classes/src/CmcDisk.h,
+    localPod/LemonStat/LemonStat/Classes/src/CmcDisk.m, localPod/LemonStat/LemonStat/Classes/src/CmcMemory.h, localPod/LemonStat/LemonStat/Classes/src/CmcMemory.m'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/lemon-cleaner/blob/master/README.md
+  path: README.md
+  blob_sha: 83a9b4c9b5743401a6fb132c1e57b0ccfba3c9ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 5768462
+    C: 81025
+    Objective-C++: 68622
+    Ruby: 30149
+    Shell: 2435
+- type: Git tree
+  status: captured
+  sha: e61d5ee0c67905756d56b68c59b92fd7e12a6daa
+  truncated: false
+- type: source_file
+  path: localPod/LemonStat/LemonStat/Classes/src/CmcDisk.h
+  blob_sha: ca60ed58079a62f983c9f5cdf8373f271484abb7
+  retrieved: true
+- type: source_file
+  path: localPod/LemonStat/LemonStat/Classes/src/CmcDisk.m
+  blob_sha: e3cad0f3225b2b5df39e5b06fab91ba92162aca4
+  retrieved: true
+- type: source_file
+  path: localPod/LemonStat/LemonStat/Classes/src/CmcMemory.h
+  blob_sha: a5bd7d8be7aa21290a7fc176cd57d0ecc1a76be9
+  retrieved: true
+- type: source_file
+  path: localPod/LemonStat/LemonStat/Classes/src/CmcMemory.m
+  blob_sha: bef288d915d7553acc3fdb7b57b637b98b34d4b8
+  retrieved: true

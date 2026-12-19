@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:18:06+00:00'
+evidence_fingerprint: c1042078305df60c7277ae049b3b09b0d622e6d61c307060f6e82c509f37c0bd
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/msbuild
+  repository_id: 32051890
+  url: https://github.com/dotnet/msbuild
+  description: The Microsoft Build Engine (MSBuild) is the build platform for .NET and Visual Studio.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T19:50:45Z'
+  stars: 5563
+  readme_url: https://github.com/dotnet/msbuild/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae89b4b5b2a9eab72ebe7a927b227dc8e0fff9d0
+  manifest_paths: []
+  source_files_inspected:
+  - src/aot-validation/AssemblyInfo.cs
+  - src/aot-validation/DotnetTemplateAotTests.cs
+  - src/aot-validation/HarnessEnvironment.cs
+  - src/aot-validation/InProcBuild.cs
+  repository_tree:
+    status: captured
+    sha: 187317b547c2acd9685ec439f119a9cbcca725cd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Microsoft Build Engine is a platform for building applications. This engine, also known as MSBuild,
+    provides an XML schema for a project file that controls how the build platform processes and builds software.
+    Visual Studio uses MSBuild, but MSBuild can run without Visual Studio. By invoking msbuild.exe on your project
+    or solution file, you can orchestrate and build products in environments where Visual Studio isn't installed.
+  why_used: The Microsoft Build Engine (MSBuild) is the build platform for .NET and Visual Studio.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - XML
+    - XSLT
+    - PowerShell
+    - Shell
+    - Batchfile
+    - C
+    - Scilab
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aot-validation/AssemblyInfo.cs,
+    src/aot-validation/DotnetTemplateAotTests.cs, src/aot-validation/HarnessEnvironment.cs, src/aot-validation/InProcBuild.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/msbuild/blob/main/README.md
+  path: README.md
+  blob_sha: ae89b4b5b2a9eab72ebe7a927b227dc8e0fff9d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 31356632
+    XML: 513198
+    XSLT: 119349
+    PowerShell: 67457
+    Shell: 9482
+    Batchfile: 1295
+    C: 21
+    Scilab: 8
+    C++: 6
+- type: Git tree
+  status: captured
+  sha: 187317b547c2acd9685ec439f119a9cbcca725cd
+  truncated: false
+- type: source_file
+  path: src/aot-validation/AssemblyInfo.cs
+  blob_sha: b6c7b53aa8a8f97dfaf0fe5bff55cf69a664294d
+  retrieved: true
+- type: source_file
+  path: src/aot-validation/DotnetTemplateAotTests.cs
+  blob_sha: be3180e8369dca01a16b47e53fa79c7b9c4c02a0
+  retrieved: true
+- type: source_file
+  path: src/aot-validation/HarnessEnvironment.cs
+  blob_sha: 3a0bd8daa6b1d58c1b83cc16e50f166526e74760
+  retrieved: true
+- type: source_file
+  path: src/aot-validation/InProcBuild.cs
+  blob_sha: 422f7bb2d8a2beb622830e4e92b82a8727733101
+  retrieved: true

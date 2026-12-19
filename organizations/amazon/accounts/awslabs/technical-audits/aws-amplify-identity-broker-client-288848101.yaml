@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:14:05+00:00'
+evidence_fingerprint: cd7303b21889c11fb43bf987dac8959d02ac109f5c979f20a65042e0acda3b79
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-amplify-identity-broker-client
+  repository_id: 288848101
+  url: https://github.com/awslabs/aws-amplify-identity-broker-client
+  description: Client demo code sample for the project "AWS Amplify identity broker" https://github.com/awslabs/aws-amplify-identity-broker
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T19:20:16Z'
+  stars: 27
+  readme_url: https://github.com/awslabs/aws-amplify-identity-broker-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 913c7ed1ccb06c21aa12612912ea86d798baab5f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/App.test.tsx
+  - src/App.tsx
+  - src/AuthState.tsx
+  - src/HomePage/index.tsx
+  repository_tree:
+    status: captured
+    sha: ca9de86a0807e394f50ec498e8de51bd5b01ce0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is an example of client website of the AWS Amplify Identity Broker.
+  why_used: Client demo code sample for the project "AWS Amplify identity broker" https://github.com/awslabs/aws-amplify-identity-broker
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-helmet'
+    - '@types/react-router-dom'
+    - aws-amplify
+    - nth-check
+    - react
+    - react-app-rewired
+    - react-dom
+    - react-helmet
+    - react-router-dom
+    - react-scripts
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.test.tsx,
+    src/App.tsx, src/AuthState.tsx, src/HomePage/index.tsx'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-amplify-identity-broker-client/blob/main/README.md
+  path: README.md
+  blob_sha: 913c7ed1ccb06c21aa12612912ea86d798baab5f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 781179db419baf4e1f78632d57119ee369f68e38
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 14899
+    JavaScript: 3767
+    HTML: 1788
+    CSS: 880
+- type: Git tree
+  status: captured
+  sha: ca9de86a0807e394f50ec498e8de51bd5b01ce0e
+  truncated: false
+- type: source_file
+  path: src/App.test.tsx
+  blob_sha: 378c236617ec50fbd60e6133753aa46a6cf3c541
+  retrieved: true
+- type: source_file
+  path: src/App.tsx
+  blob_sha: 9076f23955348c15e72e9856f3ca0fb3b702dad5
+  retrieved: true
+- type: source_file
+  path: src/AuthState.tsx
+  blob_sha: d60a392bbc94198d22417521966808a4b620d2a9
+  retrieved: true
+- type: source_file
+  path: src/HomePage/index.tsx
+  blob_sha: 27c56f602e82f9b2ddb9e1d397b7ca9f2ebe3a31
+  retrieved: true

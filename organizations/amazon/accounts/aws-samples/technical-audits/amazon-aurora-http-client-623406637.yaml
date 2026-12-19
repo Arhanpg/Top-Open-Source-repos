@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:32:40+00:00'
+evidence_fingerprint: 6dd92b8a713ecb89cd165323d621683210744008cc99942dfefb8d14c9e6fb09
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-http-client
+  repository_id: 623406637
+  url: https://github.com/aws-samples/amazon-aurora-http-client
+  description: Amazon Aurora HTTP Client in AWS Lambda
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T10:36:38Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-aurora-http-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 198f37e4a2a3e48fe897432f689ba96031da9ec8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - httpclient.js
+  - httpclient.test.js
+  repository_tree:
+    status: captured
+    sha: dbc56aba11b9ca5c81e1fbed37dc9c2bb6ac7c53
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Aurora HTTP Client is a solution that adds an HTTP Client for Amazon Aurora MySQL-Compatible Edition
+    and Amazon Aurora PostgreSQL-Compatible Edition. The solution uses the integration of Amazon Aurora and AWS
+    Lambda. For the HTTP Client function, this solution uses the Node.js platform.
+  why_used: Amazon Aurora HTTP Client in AWS Lambda
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-xray-sdk-core
+    - jest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, httpclient.js,
+    httpclient.test.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-http-client/blob/main/README.md
+  path: README.md
+  blob_sha: 198f37e4a2a3e48fe897432f689ba96031da9ec8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 22a4271e50012cd911543eaa03c29752a775fa52
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 7722
+- type: Git tree
+  status: captured
+  sha: dbc56aba11b9ca5c81e1fbed37dc9c2bb6ac7c53
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 656ddd1a0aca35442da684672414b8a5777e1b86
+  retrieved: true
+- type: source_file
+  path: httpclient.js
+  blob_sha: d8b79e0504a2a2fb331f8c4daca47e70dea2cd28
+  retrieved: true
+- type: source_file
+  path: httpclient.test.js
+  blob_sha: ed94ee9771ec786a7e2aaf000583aeac928ccceb
+  retrieved: true

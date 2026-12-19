@@ -1,0 +1,230 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:20:22+00:00'
+evidence_fingerprint: 0dc94daa13f697479a464aa8421c59b096c50680a04d3b23ad714fdb7d4eb9c3
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ais-k8s
+  repository_id: 261856515
+  url: https://github.com/NVIDIA/ais-k8s
+  description: Kubernetes Operator, Helm Charts, Ansible Playbooks, and utility scripts for large-scale AIStore
+    deployments on Kubernetes.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:08:12Z'
+  stars: 139
+  readme_url: https://github.com/NVIDIA/ais-k8s/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ec95b72d37308bfd1eefe377a3d9b015b2c544a
+  manifest_paths:
+  - ais-operator-helper/Dockerfile
+  - ais-operator-helper/Makefile
+  - log-sidecar/Dockerfile
+  - log-sidecar/Makefile
+  - operator/Dockerfile
+  - operator/go.mod
+  source_files_inspected:
+  - operator/cmd/main.go
+  - ais-operator-helper/src/cleanup-helper.go
+  - auth/keycloak/delete-cluster.sh
+  - auth/keycloak/docker/docker-keycloak.sh
+  repository_tree:
+    status: captured
+    sha: 170d5e702ad65db432539d67653e361ede4daa91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AIStore is a lightweight, scalable object storage solution designed for AI applications. This repository
+    serves as a complete toolkit for setting up AIStore in a Kubernetes (K8s) environment.
+  why_used: Kubernetes Operator, Helm Charts, Ansible Playbooks, and utility scripts for large-scale AIStore deployments
+    on Kubernetes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Go Template
+    - Makefile
+    - Python
+    - Dockerfile
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - github.com/Masterminds/semver/v3
+    - github.com/NVIDIA/aistore
+    - github.com/OneOfOne/xxhash
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v5
+    - github.com/cert-manager/cert-manager
+    - github.com/cert-manager/csi-driver
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/go-test/deep
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/k8snetworkplumbingwg/network-attachment-definition-client
+    - github.com/karrick/godirwalk
+    - github.com/klauspost/compress
+    - github.com/lufia/iostat
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/molecule-man/go-brrr
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pandatix/go-abnf
+    - github.com/philhofer/fwd
+    - github.com/pierrec/lz4/v4
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/tidwall/btree
+    - github.com/tidwall/buntdb
+    - github.com/tidwall/gjson
+    - github.com/tidwall/grect
+    - github.com/tidwall/match
+    - github.com/tidwall/pretty
+    - github.com/tidwall/rtred
+    - github.com/tidwall/tinyqueue
+    - github.com/tinylib/msgp
+    - github.com/valyala/bytebufferpool
+    - github.com/valyala/fasthttp
+    - github.com/x448/float16
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/mock
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: operator/cmd/main.go,
+    ais-operator-helper/src/cleanup-helper.go, auth/keycloak/delete-cluster.sh, auth/keycloak/docker/docker-keycloak.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ais-k8s/blob/main/README.md
+  path: README.md
+  blob_sha: 4ec95b72d37308bfd1eefe377a3d9b015b2c544a
+  retrieved: true
+- type: manifest
+  path: ais-operator-helper/Dockerfile
+  blob_sha: 4bbe44e3f88626998f2b4c10364d6054a819925b
+  retrieved: true
+- type: manifest
+  path: ais-operator-helper/Makefile
+  blob_sha: 1c048d8a0a7e20e89257911d09fd4c1c40ba865b
+  retrieved: true
+- type: manifest
+  path: log-sidecar/Dockerfile
+  blob_sha: 9e213dbc6bef011a7939edf249fb37b54bbe7869
+  retrieved: true
+- type: manifest
+  path: log-sidecar/Makefile
+  blob_sha: 11eec1e24c30e1334f71a8f385beb7baaa5c9396
+  retrieved: true
+- type: manifest
+  path: operator/Dockerfile
+  blob_sha: 338e95360c1429ca042486253319544d1aa9f21e
+  retrieved: true
+- type: manifest
+  path: operator/go.mod
+  blob_sha: 2fbc19fc920e4dd385ea57e76b5f0b5d63414f8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1272526
+    Shell: 138405
+    Go Template: 58745
+    Makefile: 17940
+    Python: 8526
+    Dockerfile: 2513
+    Jinja: 747
+- type: Git tree
+  status: captured
+  sha: 170d5e702ad65db432539d67653e361ede4daa91
+  truncated: false
+- type: source_file
+  path: operator/cmd/main.go
+  blob_sha: 9be11b635c905ef8b98fb75c1e1ab4863308950b
+  retrieved: true
+- type: source_file
+  path: ais-operator-helper/src/cleanup-helper.go
+  blob_sha: e6174dc6748c8efb64f5bc2e5474fd88b63742e3
+  retrieved: true
+- type: source_file
+  path: auth/keycloak/delete-cluster.sh
+  blob_sha: d83804d5acfc1294ad34ab599728518fa8c84dd0
+  retrieved: true
+- type: source_file
+  path: auth/keycloak/docker/docker-keycloak.sh
+  blob_sha: 6052df4efa2c5d3c57e80db50ff646bfa50493f4
+  retrieved: true

@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:34:39+00:00'
+evidence_fingerprint: bcc85220a14fd86a3fbac36e122f92e45deba008b2376ae02ee867a11dd348e3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-automating-security-group-updates
+  repository_id: 102761962
+  url: https://github.com/awslabs/aws-automating-security-group-updates
+  description: 'This post will explore the idea of using an AWS Lambda function, in combination with AutoScaling
+    Lifecycle Hooks and a DynamoDB table, to automatically update security groups for a dynamic environment on your
+    behalf, leaving you with automatically scoped down security groups. '
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-06T21:37:25Z'
+  stars: 52
+  readme_url: https://github.com/awslabs/aws-automating-security-group-updates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d169dd63707e88fb90cb82a2706d5098a938a306
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/auto_sg_updater.py
+  repository_tree:
+    status: captured
+    sha: e714b143033ba2d00bbaba93cef80d95e875d557
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the artifacts that will be part of a blog post that explores the idea of using
+    an AWS Lambda function, in combination with AutoScaling Lifecycle Hooks and a DynamoDB table, to automatically
+    update security groups for a dynamic environment on your behalf, leaving you with automatically scoped down
+    security groups.
+  why_used: This post will explore the idea of using an AWS Lambda function, in combination with AutoScaling Lifecycle
+    Hooks and a DynamoDB table, to automatically update security groups for a dynamic environment on your behalf,
+    leaving you with automatically scoped down security groups.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/auto_sg_updater.py'
+  setup_and_usage: []
+  limitations:
+  - 'aws-automating-security-group-updates: This repository contains the artifacts that will be part of a blog post
+    that explores the idea of using an AWS Lambda function, in combination with AutoScaling Lifecycle Hooks and
+    a DynamoDB table, to automatically update security groups for a dynamic environment on your behalf, leaving
+    you with automatically scoped down security groups.'
+  - 'aws-automating-security-group-updates: For more information on how this process works, check out the blog post
+    on the AWS Compute Blog!## ${PRODUCT_NAME}'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-automating-security-group-updates/blob/master/README.md
+  path: README.md
+  blob_sha: d169dd63707e88fb90cb82a2706d5098a938a306
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9874
+- type: Git tree
+  status: captured
+  sha: e714b143033ba2d00bbaba93cef80d95e875d557
+  truncated: false
+- type: source_file
+  path: lambda/auto_sg_updater.py
+  blob_sha: 2dc414f2f16bdc6e26e9946ab60bf9c1fb0ca24b
+  retrieved: true

@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:13:12+00:00'
+evidence_fingerprint: b40a30e014dbc693ff6b04f75b70293ab7fb0af510461da0f581593d9abe6bb8
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/zephyr
+  repository_id: 109381267
+  url: https://github.com/siemens/zephyr
+  description: Pathes for the Zephyr Project
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-11-20T16:21:45Z'
+  stars: 1
+  readme_url: https://github.com/siemens/zephyr/blob/main/README.rst
+  readme_path: README.rst
+  readme_sha: a82f73b6fb0a1beaf00387d24211a7dd98a240ed
+  manifest_paths:
+  - CMakeLists.txt
+  - arch/CMakeLists.txt
+  - boards/CMakeLists.txt
+  - doc/CMakeLists.txt
+  - doc/Makefile
+  - doc/package.json
+  source_files_inspected:
+  - boards/arm/mps2/empty_cpu0/src/main.c
+  - samples/application_development/code_relocation_nocopy/src/main.c
+  - samples/application_development/external_lib/src/main.c
+  - samples/arch/mpu/mpu_test/src/main.c
+  repository_tree:
+    status: captured
+    sha: 5c19410f52372100c0e14d9f74d0c54f692f410e
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '.. raw:: html'
+  why_used: Pathes for the Zephyr Project
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - CMake
+    - Linker Script
+    - Shell
+    - Assembly
+    - C++
+    - Perl
+    - ECL
+    - SmPL
+    - JavaScript
+    - HTML
+    - PureBasic
+    - Pascal
+    - Prolog
+    - CSS
+    - Makefile
+    - Tcl
+    - JetBrains MPS
+    - BitBake
+    - RobotFramework
+    - Forth
+    - Pawn
+    - NASL
+    - PowerShell
+    - COBOL
+    - Cadence
+    - GDB
+    - Witcher Script
+    - FreeMarker
+    - FreeBASIC
+    - EmberScript
+    - Batchfile
+    - Haskell
+    - Vim Script
+    - Raku
+    - PostScript
+    - TypeScript
+    - PLSQL
+    - Roff
+    frameworks_and_libraries: []
+    dependencies:
+    - d3
+    - mermaid
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: boards/arm/mps2/empty_cpu0/src/main.c,
+    samples/application_development/code_relocation_nocopy/src/main.c, samples/application_development/external_lib/src/main.c,
+    samples/arch/mpu/mpu_test/src/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/zephyr/blob/main/README.rst
+  path: README.rst
+  blob_sha: a82f73b6fb0a1beaf00387d24211a7dd98a240ed
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 7727254ce10ae244b5838a5f30412b43faab689d
+  retrieved: true
+- type: manifest
+  path: arch/CMakeLists.txt
+  blob_sha: e93b810fb05be9b085f3518d3011a50d23784bd1
+  retrieved: true
+- type: manifest
+  path: boards/CMakeLists.txt
+  blob_sha: 0fe9af4fa88144f738df1b809ba67f199cf29cc0
+  retrieved: true
+- type: manifest
+  path: doc/CMakeLists.txt
+  blob_sha: 5c40952a04d305a6a89458cfca0199e0fc6c6d29
+  retrieved: true
+- type: manifest
+  path: doc/Makefile
+  blob_sha: dc185a53aca91c6a7cce9c1160fefff4a8537d6d
+  retrieved: true
+- type: manifest
+  path: doc/package.json
+  blob_sha: 720aa389be1c2a0b21dfd4f90e1618957e830378
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 117784809
+    Python: 6030084
+    CMake: 3627747
+    Linker Script: 1124158
+    Shell: 675568
+    Assembly: 668239
+    C++: 228102
+    Perl: 223554
+    ECL: 46632
+    SmPL: 40563
+    JavaScript: 32853
+    HTML: 22788
+    PureBasic: 13414
+    Pascal: 11279
+    Prolog: 10927
+    CSS: 9659
+    Makefile: 6467
+    Tcl: 5859
+    JetBrains MPS: 3059
+    BitBake: 2446
+    RobotFramework: 2430
+    Forth: 2404
+    Pawn: 2342
+    NASL: 2210
+    PowerShell: 2180
+    COBOL: 2165
+    Cadence: 1701
+    GDB: 1683
+    Witcher Script: 1066
+    FreeMarker: 982
+    FreeBASIC: 888
+    EmberScript: 848
+    Batchfile: 760
+    Haskell: 603
+    Vim Script: 423
+    Raku: 321
+    PostScript: 308
+    TypeScript: 258
+    PLSQL: 164
+    Roff: 149
+- type: Git tree
+  status: captured
+  sha: 5c19410f52372100c0e14d9f74d0c54f692f410e
+  truncated: true
+- type: source_file
+  path: boards/arm/mps2/empty_cpu0/src/main.c
+  blob_sha: 83dbaf4c320edecd105a3cfcb7d7f863c27d40c4
+  retrieved: true
+- type: source_file
+  path: samples/application_development/code_relocation_nocopy/src/main.c
+  blob_sha: 025fec384c8bb52d6ff83b733298acfdcdaccaea
+  retrieved: true
+- type: source_file
+  path: samples/application_development/external_lib/src/main.c
+  blob_sha: cdcf1c3f732ebcd724763b8b0d4d21504eb325b5
+  retrieved: true
+- type: source_file
+  path: samples/arch/mpu/mpu_test/src/main.c
+  blob_sha: e5cb626dbaeee54d7c6a1f007bcea1191ca242d3
+  retrieved: true

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:27:33+00:00'
+evidence_fingerprint: 36b9d7b75ed0227dbb0d49f1fea94c34669de4ff4145401c8d724f40da7922a4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-dotnet
+  repository_id: 37284654
+  url: https://github.com/microsoft/ApplicationInsights-dotnet
+  description: ApplicationInsights-dotnet
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T01:04:26Z'
+  stars: 614
+  readme_url: https://github.com/microsoft/ApplicationInsights-dotnet/blob/main/Readme.md
+  readme_path: Readme.md
+  readme_sha: d9c253f346e22e8c263518bcdbeb7b6809e822e5
+  manifest_paths: []
+  source_files_inspected:
+  - BASE/src/Microsoft.ApplicationInsights/Channel/ITelemetry.cs
+  - BASE/src/Microsoft.ApplicationInsights/DataContracts/AvailabilityTelemetry.cs
+  - BASE/src/Microsoft.ApplicationInsights/DataContracts/DependencyTelemetry.cs
+  - BASE/src/Microsoft.ApplicationInsights/DataContracts/EventTelemetry.cs
+  repository_tree:
+    status: captured
+    sha: 2c0a73e3eb03f033b3f5f4ec42d55066c59617f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the .NET SDK for sending data to Azure Monitor & Application Insights.
+  why_used: ApplicationInsights-dotnet
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BASE/src/Microsoft.ApplicationInsights/Channel/ITelemetry.cs,
+    BASE/src/Microsoft.ApplicationInsights/DataContracts/AvailabilityTelemetry.cs, BASE/src/Microsoft.ApplicationInsights/DataContracts/DependencyTelemetry.cs,
+    BASE/src/Microsoft.ApplicationInsights/DataContracts/EventTelemetry.cs'
+  setup_and_usage:
+  - 'Quick Start: Choose Your Path: Select the option that best describes your situation:'
+  - 'Quick Start: Choose Your Path: - **Building an ASP.NET Core web application?** → Use the ASP.NET Core SDK for
+    automatic instrumentation'
+  - 'Quick Start: Choose Your Path: - **Building a Worker Service, console app, or background service?** → Use the
+    Worker Service SDK for simplified configuration'
+  - 'Quick Start: Choose Your Path: - **Need the core TelemetryClient API for custom scenarios?** → Use the base
+    SDK'
+  - 'Quick Start: Choose Your Path: - **Need compatibility with NLog?** -> Use the Logging SDK'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-dotnet/blob/main/Readme.md
+  path: Readme.md
+  blob_sha: d9c253f346e22e8c263518bcdbeb7b6809e822e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1204549
+    PowerShell: 58585
+    Batchfile: 817
+- type: Git tree
+  status: captured
+  sha: 2c0a73e3eb03f033b3f5f4ec42d55066c59617f8
+  truncated: false
+- type: source_file
+  path: BASE/src/Microsoft.ApplicationInsights/Channel/ITelemetry.cs
+  blob_sha: 209d8bef598ccbc7cd487be79536287ef02e1175
+  retrieved: true
+- type: source_file
+  path: BASE/src/Microsoft.ApplicationInsights/DataContracts/AvailabilityTelemetry.cs
+  blob_sha: 19d3fdfa6c2e7d8fdb7f99810ad98ce160255fd2
+  retrieved: true
+- type: source_file
+  path: BASE/src/Microsoft.ApplicationInsights/DataContracts/DependencyTelemetry.cs
+  blob_sha: 3e3a5055bfc5d1a948ed20ab95f0771c766c936b
+  retrieved: true
+- type: source_file
+  path: BASE/src/Microsoft.ApplicationInsights/DataContracts/EventTelemetry.cs
+  blob_sha: 088018e4605f9b600da21a4d6874195c7c886361
+  retrieved: true

@@ -1,0 +1,198 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:13:34+00:00'
+evidence_fingerprint: c6441655d9f22b871085557a17ef79f37397d1c5dd0487e0777600c0b3a458b2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/blueprints
+  repository_id: 322410427
+  url: https://github.com/GoogleCloudPlatform/blueprints
+  description: Sample blueprints for Google Cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T01:27:46Z'
+  stars: 100
+  readme_url: https://github.com/GoogleCloudPlatform/blueprints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1460c2684a908b83215f4a5b957f315b33336505
+  manifest_paths:
+  - Makefile
+  - test/integration/go.mod
+  source_files_inspected:
+  - utils/add-attribution.sh
+  - utils/check_lint.sh
+  - utils/component-versions.sh
+  - utils/fix-attribution.sh
+  repository_tree:
+    status: captured
+    sha: e3d54bac77c3d5904b058031227da21d07576816
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample blueprints for Google Cloud.
+  why_used: Sample blueprints for Google Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - filippo.io/edwards25519
+    - github.com/GoogleCloudPlatform/cloud-foundation-toolkit/infra/blueprint-test
+    - github.com/GoogleContainerTools/kpt-functions-sdk/go/api
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/feature/s3/manager
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/acm
+    - github.com/aws/aws-sdk-go-v2/service/autoscaling
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs
+    - github.com/aws/aws-sdk-go-v2/service/dynamodb
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/ecs
+    - github.com/aws/aws-sdk-go-v2/service/iam
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/kms
+    - github.com/aws/aws-sdk-go-v2/service/lambda
+    - github.com/aws/aws-sdk-go-v2/service/rds
+    - github.com/aws/aws-sdk-go-v2/service/route53
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/secretsmanager
+    - github.com/aws/aws-sdk-go-v2/service/sns
+    - github.com/aws/aws-sdk-go-v2/service/sqs
+    - github.com/aws/aws-sdk-go-v2/service/ssm
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/boombuler/barcode
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-sql-driver/mysql
+    - github.com/gogo/protobuf
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/gruntwork-io/go-commons
+    - github.com/gruntwork-io/terratest
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/jmespath/go-jmespath
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-shellwords
+    - github.com/mattn/go-zglob
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-testing-interface
+    - github.com/moby/spdystream
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/mxk/go-flowrate
+    - github.com/otiai10/copy
+    - github.com/otiai10/mint
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/pquerna/otp
+    - github.com/russross/blackfriday/v2
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/tidwall/gjson
+    - github.com/tidwall/match
+    - github.com/tidwall/pretty
+    - github.com/tidwall/sjson
+    - github.com/urfave/cli/v2
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - github.com/xrash/smetrics
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: utils/add-attribution.sh,
+    utils/check_lint.sh, utils/component-versions.sh, utils/fix-attribution.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/blueprints/blob/main/README.md
+  path: README.md
+  blob_sha: 1460c2684a908b83215f4a5b957f315b33336505
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 600d9c107f2dce6aeca2b5d812a3938eac639566
+  retrieved: true
+- type: manifest
+  path: test/integration/go.mod
+  blob_sha: 51f4d06710c851023fc07b57f129f0746b451dc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 21238
+    Go: 7461
+    Makefile: 3043
+- type: Git tree
+  status: captured
+  sha: e3d54bac77c3d5904b058031227da21d07576816
+  truncated: false
+- type: source_file
+  path: utils/add-attribution.sh
+  blob_sha: a39faea66af13af26aed5affa1c42db8032e1c1b
+  retrieved: true
+- type: source_file
+  path: utils/check_lint.sh
+  blob_sha: 1ea1233515c5f913ba3a0bccc8c69b58bd8d3a32
+  retrieved: true
+- type: source_file
+  path: utils/component-versions.sh
+  blob_sha: bdc7ae6f50500d3a14c0ce046c1568477fbfb8b2
+  retrieved: true
+- type: source_file
+  path: utils/fix-attribution.sh
+  blob_sha: 1b13ef36d22ec3584c16cc2fd871918b6c204829
+  retrieved: true

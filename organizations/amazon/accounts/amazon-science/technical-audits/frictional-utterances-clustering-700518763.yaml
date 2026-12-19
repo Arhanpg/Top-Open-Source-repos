@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:11:35+00:00'
+evidence_fingerprint: 1535e90143f6ab98dd413fac3b8cc206773fee47a58aaaac7eeadb402f6b743b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/frictional-utterances-clustering
+  repository_id: 700518763
+  url: https://github.com/amazon-science/frictional-utterances-clustering
+  description: This is a package to apply clustering algorithms to utterances, embedded with a fine-tuned version
+    of SupervisedIntentClustering package.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-17T09:57:58Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/frictional-utterances-clustering/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eac3d4a7bce6f5269431d543c0c840262db6e256
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/frictional_utterances_clustering/__init__.py
+  - src/frictional_utterances_clustering/code_bin.py
+  - src/frictional_utterances_clustering/dataset_handling/__init__.py
+  - src/frictional_utterances_clustering/dataset_handling/BANKING77_CLINC150_HWU64_import_and_analysis.py
+  repository_tree:
+    status: captured
+    sha: 8f8620199bbda2bfb8c08af9c34304c26b936b91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a package to apply clustering algorithms to utterances, embedded with a fine-tuned version out
+    of the Supervised Intent Clustering package.
+  why_used: This is a package to apply clustering algorithms to utterances, embedded with a fine-tuned version of
+    SupervisedIntentClustering package.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - matplotlib
+    - pandas
+    - sentence-transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/frictional_utterances_clustering/__init__.py,
+    src/frictional_utterances_clustering/code_bin.py, src/frictional_utterances_clustering/dataset_handling/__init__.py,
+    src/frictional_utterances_clustering/dataset_handling/BANKING77_CLINC150_HWU64_import_and_analysis.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/frictional-utterances-clustering/blob/main/README.md
+  path: README.md
+  blob_sha: eac3d4a7bce6f5269431d543c0c840262db6e256
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 569f750b9cc8bde7fe383ba6b4c90dd167d0f927
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9ea60a1882acc427314c80e3f543580eb1b55b7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 92592
+- type: Git tree
+  status: captured
+  sha: 8f8620199bbda2bfb8c08af9c34304c26b936b91
+  truncated: false
+- type: source_file
+  path: src/frictional_utterances_clustering/__init__.py
+  blob_sha: b74b772c2bec392a4bab442d84c7da096d43fe66
+  retrieved: true
+- type: source_file
+  path: src/frictional_utterances_clustering/code_bin.py
+  blob_sha: 4e715430709ce2c94f7c12ca671b1722dc3e0a7e
+  retrieved: true
+- type: source_file
+  path: src/frictional_utterances_clustering/dataset_handling/__init__.py
+  blob_sha: b74b772c2bec392a4bab442d84c7da096d43fe66
+  retrieved: true
+- type: source_file
+  path: src/frictional_utterances_clustering/dataset_handling/BANKING77_CLINC150_HWU64_import_and_analysis.py
+  blob_sha: b1116d9524839be4e44cda588f1acb5a0fd77651
+  retrieved: true

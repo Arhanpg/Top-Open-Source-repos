@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:23+00:00'
+evidence_fingerprint: 711d6e682b66f0c364fcfbef8eb82aa7ff510afea94bac92138b39475857d1ae
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-managing-inactive-pg-users-blog
+  repository_id: 217171676
+  url: https://github.com/aws-samples/amazon-aurora-managing-inactive-pg-users-blog
+  description: This repository provides CFT and Lambda code that can help you manage inactive Aurora PostgreSQL
+    users. Check out the blog post for the details and configuration steps.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-11T14:47:48Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-aurora-managing-inactive-pg-users-blog/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 388fd69ddc3be176b769add34d26e9580d9d99fc
+  manifest_paths: []
+  source_files_inspected:
+  - code/LockNDeleteUser.py
+  repository_tree:
+    status: captured
+    sha: a6a481e74f0fbcf751f9eacdd5c9804d686c4644
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository is associated with the AWS Databases blog post titled "Managing Inactive Aurora PostgreSQL
+    Users". This blog post provides Aurora PostgreSQL users a mechanism to identify inactive database users and
+    lock or delete them as per the requirement. For example it can help you implement the following database security
+    policy:'
+  why_used: This repository provides CFT and Lambda code that can help you manage inactive Aurora PostgreSQL users.
+    Check out the blog post for the details and configuration steps.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/LockNDeleteUser.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-managing-inactive-pg-users-blog/blob/master/README.md
+  path: README.md
+  blob_sha: 388fd69ddc3be176b769add34d26e9580d9d99fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23723
+- type: Git tree
+  status: captured
+  sha: a6a481e74f0fbcf751f9eacdd5c9804d686c4644
+  truncated: false
+- type: source_file
+  path: code/LockNDeleteUser.py
+  blob_sha: 504abf1163121e88a58178f084bd9b7dc17239bb
+  retrieved: true

@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:28:30+00:00'
+evidence_fingerprint: 856c1a5ab4a10b1630b9ab748080a7280e7901dfcde0fc56d304007eef7ef610
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/buildpack-samples
+  repository_id: 222538295
+  url: https://github.com/GoogleCloudPlatform/buildpack-samples
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T23:00:10Z'
+  stars: 101
+  readme_url: https://github.com/GoogleCloudPlatform/buildpack-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9df3859e82e300f6e32443f894471380d0ae26a6
+  manifest_paths:
+  - sample-functions-framework-cpp/CMakeLists.txt
+  - sample-functions-framework-go/go.mod
+  - sample-functions-framework-java-mvn/pom.xml
+  - sample-functions-framework-node/package.json
+  - sample-functions-framework-python/requirements.txt
+  - sample-functions-framework-ruby/Gemfile
+  source_files_inspected:
+  - sample-functions-framework-go/cmd/main.go
+  - sample-functions-framework-node/index.js
+  - sample-functions-framework-python/main.py
+  - sample-node-pnpm/index.js
+  repository_tree:
+    status: captured
+    sha: 7b80c39cdb70b4c1b2bf9fcd4f815b5be2aa09a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Buildpack Samples -----------------
+  why_used: Buildpack Samples -----------------
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C#
+    - C++
+    - PHP
+    - Go
+    - CMake
+    - JavaScript
+    - Ruby
+    - Python
+    - Procfile
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/functions-framework'
+    - cloud.google.com/go/functions
+    - function-maven-plugin
+    - functions-framework
+    - functions-framework-api
+    - github.com/cloudevents/sdk-go/v2
+    - github.com/google/uuid
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - go.uber.org/atomic
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - maven-compiler-plugin
+    - sample-functions-java-mvn
+    build_and_package_tools:
+    - CMake configuration
+    - Bundler manifest
+    - Go module manifest
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-functions-framework-go/cmd/main.go,
+    sample-functions-framework-node/index.js, sample-functions-framework-python/main.py, sample-node-pnpm/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/buildpack-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 9df3859e82e300f6e32443f894471380d0ae26a6
+  retrieved: true
+- type: manifest
+  path: sample-functions-framework-cpp/CMakeLists.txt
+  blob_sha: 98644515da5228d86ded450f7748ee790c8009ad
+  retrieved: true
+- type: manifest
+  path: sample-functions-framework-go/go.mod
+  blob_sha: 38f270ea6e5df5ec014e26705a002e32dc3fad8c
+  retrieved: true
+- type: manifest
+  path: sample-functions-framework-java-mvn/pom.xml
+  blob_sha: 01cd2b02f8c39e8cbcacd5e657c7f999bdf7df2d
+  retrieved: true
+- type: manifest
+  path: sample-functions-framework-node/package.json
+  blob_sha: d1f37d9e5336ce463a6bf5eb18219e94c05d7768
+  retrieved: true
+- type: manifest
+  path: sample-functions-framework-python/requirements.txt
+  blob_sha: ddcee07f14a2e30e1f8b4175aad4c000d0746eb4
+  retrieved: true
+- type: manifest
+  path: sample-functions-framework-ruby/Gemfile
+  blob_sha: f8d328497b89b0375b560f7381bacdd79090d6c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 3229
+    C#: 2611
+    C++: 1876
+    PHP: 1848
+    Go: 1537
+    CMake: 1033
+    JavaScript: 626
+    Ruby: 443
+    Python: 298
+    Procfile: 168
+    TypeScript: 156
+- type: Git tree
+  status: captured
+  sha: 7b80c39cdb70b4c1b2bf9fcd4f815b5be2aa09a8
+  truncated: false
+- type: source_file
+  path: sample-functions-framework-go/cmd/main.go
+  blob_sha: 3c6993a3d7be439400e399ac68e7faaad81652fd
+  retrieved: true
+- type: source_file
+  path: sample-functions-framework-node/index.js
+  blob_sha: b02a89d409605677f10286096eff705d247ce9e9
+  retrieved: true
+- type: source_file
+  path: sample-functions-framework-python/main.py
+  blob_sha: 30aa1d51e393200d0d22c2c33924d9361db3e5e9
+  retrieved: true
+- type: source_file
+  path: sample-node-pnpm/index.js
+  blob_sha: a70854e46c66ee6776ee6b3a82036226b6d07113
+  retrieved: true

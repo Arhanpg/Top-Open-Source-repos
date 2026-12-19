@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:13:26+00:00'
+evidence_fingerprint: cb56b2100ad4dd100c342d081dc05ce90ba9d5974aa4cba6df8192ef129eb9a7
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/appengine-java-migration-samples
+  repository_id: 476762017
+  url: https://github.com/google/appengine-java-migration-samples
+  description: This repository houses the Java samples for a series of codelabs designed to help users on first-generation
+    App Engine apps modernize to newer Cloud products and/or other serverless compute platforms.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-25T17:36:53Z'
+  stars: 1
+  readme_url: https://github.com/google/appengine-java-migration-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e39ee3776099a601948c68f1e73c580c3550275
+  manifest_paths:
+  - baseline/pom.xml
+  - bundled-blobstore-to-cloud-storage/finish/pom.xml
+  - bundled-blobstore-to-cloud-storage/start/pom.xml
+  - bundled-datastore-to-standalone/finish/pom.xml
+  - bundled-datastore-to-standalone/start/pom.xml
+  - java17-and-cloud-run/finish/pom.xml
+  source_files_inspected:
+  - baseline/src/main/java/com/example/appengine/DatastoreServlet.java
+  - bundled-blobstore-to-cloud-storage/finish/src/main/java/com/example/appengine/DatastoreServlet.java
+  - bundled-blobstore-to-cloud-storage/finish/src/main/java/com/example/appengine/MigratedServletApplication.java
+  - bundled-blobstore-to-cloud-storage/start/src/main/java/com/example/appengine/DatastoreServlet.java
+  repository_tree:
+    status: captured
+    sha: 921629bf31a88637e72965985d8d959493c6cc3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository houses the Java samples for a series of codelabs designed to help users on first-generation
+    App Engine apps modernize to newer Cloud products and/or other serverless compute platforms.
+  why_used: This repository houses the Java samples for a series of codelabs designed to help users on first-generation
+    App Engine apps modernize to newer Cloud products and/or other serverless compute platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-api-stubs
+    - appengine-maven-plugin
+    - appengine-testing
+    - appengine-tools-sdk
+    - google-cloud-datastore
+    - javax.servlet-api
+    - junit
+    - libraries-bom
+    - mockito-core
+    - mockito-inline
+    - shared-configuration
+    - spring-boot-autoconfigure
+    - spring-boot-maven-plugin
+    - spring-boot-starter-jetty
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-tomcat
+    - spring-boot-starter-web
+    - truth
+    - visitors
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: baseline/src/main/java/com/example/appengine/DatastoreServlet.java,
+    bundled-blobstore-to-cloud-storage/finish/src/main/java/com/example/appengine/DatastoreServlet.java, bundled-blobstore-to-cloud-storage/finish/src/main/java/com/example/appengine/MigratedServletApplication.java,
+    bundled-blobstore-to-cloud-storage/start/src/main/java/com/example/appengine/DatastoreServlet.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/appengine-java-migration-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 1e39ee3776099a601948c68f1e73c580c3550275
+  retrieved: true
+- type: manifest
+  path: baseline/pom.xml
+  blob_sha: f93e74b59befbb6d1b94367f7708e4374dc3f0e4
+  retrieved: true
+- type: manifest
+  path: bundled-blobstore-to-cloud-storage/finish/pom.xml
+  blob_sha: 7a2ccc4bedc2a04e80346d8c95cdcdd2a71e91a3
+  retrieved: true
+- type: manifest
+  path: bundled-blobstore-to-cloud-storage/start/pom.xml
+  blob_sha: 23400d8467b49f5afb0691cc73301b1de7c298fe
+  retrieved: true
+- type: manifest
+  path: bundled-datastore-to-standalone/finish/pom.xml
+  blob_sha: 7a2ccc4bedc2a04e80346d8c95cdcdd2a71e91a3
+  retrieved: true
+- type: manifest
+  path: bundled-datastore-to-standalone/start/pom.xml
+  blob_sha: c49e70a244324919b131e37b53e30c7fa00754f5
+  retrieved: true
+- type: manifest
+  path: java17-and-cloud-run/finish/pom.xml
+  blob_sha: 9cba8a0fd9b5ebb7134ae76b437f760e9f9dd80b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 47481
+- type: Git tree
+  status: captured
+  sha: 921629bf31a88637e72965985d8d959493c6cc3c
+  truncated: false
+- type: source_file
+  path: baseline/src/main/java/com/example/appengine/DatastoreServlet.java
+  blob_sha: 1d127fbbb36242d295276b0b6d7b326b4ee508bb
+  retrieved: true
+- type: source_file
+  path: bundled-blobstore-to-cloud-storage/finish/src/main/java/com/example/appengine/DatastoreServlet.java
+  blob_sha: be2119de0c02127cd4c4b606b3b9a80632a69741
+  retrieved: true
+- type: source_file
+  path: bundled-blobstore-to-cloud-storage/finish/src/main/java/com/example/appengine/MigratedServletApplication.java
+  blob_sha: aab36533e01ea120fc2c483f2116e86db3bc0ab2
+  retrieved: true
+- type: source_file
+  path: bundled-blobstore-to-cloud-storage/start/src/main/java/com/example/appengine/DatastoreServlet.java
+  blob_sha: a2dfa14bbd9f0cff64d5ec3f5f23252402c1c4af
+  retrieved: true

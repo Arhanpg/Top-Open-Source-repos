@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-19T00:14:48+00:00
+Updated: 2026-12-19T08:38:05+00:00
 
 ## Status counts
 
-- evidence_only: 296
+- evidence_only: 311
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -215,13 +215,28 @@ Updated: 2026-12-19T00:14:48+00:00
 | frameselect-1438002956 | evidence_only | [frameselect-1438002956.md](frameselect-1438002956.md) | [frameselect-1438002956.yaml](frameselect-1438002956.yaml) |
 | fraud-dataset-benchmark-507952196 | evidence_only | [fraud-dataset-benchmark-507952196.md](fraud-dataset-benchmark-507952196.md) | [fraud-dataset-benchmark-507952196.yaml](fraud-dataset-benchmark-507952196.yaml) |
 | freeevolve-1443504588 | evidence_only | [freeevolve-1443504588.md](freeevolve-1443504588.md) | [freeevolve-1443504588.yaml](freeevolve-1443504588.yaml) |
+| frictional-utterances-clustering-700518763 | evidence_only | [frictional-utterances-clustering-700518763.md](frictional-utterances-clustering-700518763.md) | [frictional-utterances-clustering-700518763.yaml](frictional-utterances-clustering-700518763.yaml) |
+| function-call-argument-completion-681792446 | evidence_only | [function-call-argument-completion-681792446.md](function-call-argument-completion-681792446.md) | [function-call-argument-completion-681792446.yaml](function-call-argument-completion-681792446.yaml) |
+| gan-control-480837614 | evidence_only | [gan-control-480837614.md](gan-control-480837614.md) | [gan-control-480837614.yaml](gan-control-480837614.yaml) |
 | garage-996002768 | evidence_only | [garage-996002768.md](garage-996002768.md) | [garage-996002768.yaml](garage-996002768.yaml) |
+| gcp-with-gnns-example-525548542 | evidence_only | [gcp-with-gnns-example-525548542.md](gcp-with-gnns-example-525548542.md) | [gcp-with-gnns-example-525548542.yaml](gcp-with-gnns-example-525548542.yaml) |
+| gendered-profession-translations-408888310 | evidence_only | [gendered-profession-translations-408888310.md](gendered-profession-translations-408888310.md) | [gendered-profession-translations-408888310.yaml](gendered-profession-translations-408888310.yaml) |
+| generalized-fairness-metrics-379606788 | evidence_only | [generalized-fairness-metrics-379606788.md](generalized-fairness-metrics-379606788.md) | [generalized-fairness-metrics-379606788.yaml](generalized-fairness-metrics-379606788.yaml) |
 | generative-vs-discriminative-classifiers-1060515788 | evidence_only | [generative-vs-discriminative-classifiers-1060515788.md](generative-vs-discriminative-classifiers-1060515788.md) | [generative-vs-discriminative-classifiers-1060515788.yaml](generative-vs-discriminative-classifiers-1060515788.yaml) |
+| geographical-erasure-in-language-generation-704445160 | evidence_only | [geographical-erasure-in-language-generation-704445160.md](geographical-erasure-in-language-generation-704445160.md) | [geographical-erasure-in-language-generation-704445160.yaml](geographical-erasure-in-language-generation-704445160.yaml) |
+| gfst-nmt-405066126 | evidence_only | [gfst-nmt-405066126.md](gfst-nmt-405066126.md) | [gfst-nmt-405066126.yaml](gfst-nmt-405066126.yaml) |
 | gift-1080939393 | evidence_only | [gift-1080939393.md](gift-1080939393.md) | [gift-1080939393.yaml](gift-1080939393.yaml) |
 | github-291827029 | insufficient_evidence | [github-291827029.md](github-291827029.md) | [github-291827029.yaml](github-291827029.yaml) |
+| glass-text-spotting-512396433 | evidence_only | [glass-text-spotting-512396433.md](glass-text-spotting-512396433.md) | [glass-text-spotting-512396433.yaml](glass-text-spotting-512396433.yaml) |
 | glean-871401683 | evidence_only | [glean-871401683.md](glean-871401683.md) | [glean-871401683.yaml](glean-871401683.yaml) |
+| gluonmm-399260382 | evidence_only | [gluonmm-399260382.md](gluonmm-399260382.md) | [gluonmm-399260382.yaml](gluonmm-399260382.yaml) |
+| gnn-tail-generalization-424370645 | evidence_only | [gnn-tail-generalization-424370645.md](gnn-tail-generalization-424370645.md) | [gnn-tail-generalization-424370645.yaml](gnn-tail-generalization-424370645.yaml) |
 | gnp-927406277 | evidence_only | [gnp-927406277.md](gnp-927406277.md) | [gnp-927406277.yaml](gnp-927406277.yaml) |
+| goal-gps-ordered-activity-labels-549145475 | evidence_only | [goal-gps-ordered-activity-labels-549145475.md](goal-gps-ordered-activity-labels-549145475.md) | [goal-gps-ordered-activity-labels-549145475.yaml](goal-gps-ordered-activity-labels-549145475.yaml) |
+| gpbm-1178829547 | evidence_only | [gpbm-1178829547.md](gpbm-1178829547.md) | [gpbm-1178829547.yaml](gpbm-1178829547.yaml) |
+| graph-lm-ensemble-593352254 | evidence_only | [graph-lm-ensemble-593352254.md](graph-lm-ensemble-593352254.md) | [graph-lm-ensemble-593352254.yaml](graph-lm-ensemble-593352254.yaml) |
 | guess2graphpapercode-1105278519 | evidence_only | [guess2graphpapercode-1105278519.md](guess2graphpapercode-1105278519.md) | [guess2graphpapercode-1105278519.yaml](guess2graphpapercode-1105278519.yaml) |
+| h3-indexer-1028653725 | evidence_only | [h3-indexer-1028653725.md](h3-indexer-1028653725.md) | [h3-indexer-1028653725.yaml](h3-indexer-1028653725.yaml) |
 | hypagent-1422723003 | evidence_only | [hypagent-1422723003.md](hypagent-1422723003.md) | [hypagent-1422723003.yaml](hypagent-1422723003.yaml) |
 | insert-optimized-data-sketches-951286448 | evidence_only | [insert-optimized-data-sketches-951286448.md](insert-optimized-data-sketches-951286448.md) | [insert-optimized-data-sketches-951286448.yaml](insert-optimized-data-sketches-951286448.yaml) |
 | iterativelistwisereranking-1135738863 | evidence_only | [iterativelistwisereranking-1135738863.md](iterativelistwisereranking-1135738863.md) | [iterativelistwisereranking-1135738863.yaml](iterativelistwisereranking-1135738863.yaml) |

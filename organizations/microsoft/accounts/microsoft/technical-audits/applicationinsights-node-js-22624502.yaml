@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:35:04+00:00'
+evidence_fingerprint: 2e63be36b9746bf6aa0055ccd3dcd59a3914448eb3765a46344109cec302a46c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-node.js
+  repository_id: 22624502
+  url: https://github.com/microsoft/ApplicationInsights-node.js
+  description: Microsoft Application Insights SDK for Node.js
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T19:43:48Z'
+  stars: 336
+  readme_url: https://github.com/microsoft/ApplicationInsights-node.js/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 413d1375918b02ec64440072d54c2ac0784cf619
+  manifest_paths:
+  - package.json
+  - test/performanceTests/package.json
+  - test/backCompatibility/node10Types/package.json
+  - test/backCompatibility/oldTSC/package.json
+  - test/functionalTests/runner/package.json
+  - test/functionalTests/testApp/package.json
+  source_files_inspected:
+  - src/declarations/contracts/index.ts
+  - src/declarations/contracts/telemetryTypes/index.ts
+  - src/index.ts
+  - src/shared/util/index.ts
+  repository_tree:
+    status: captured
+    sha: ce7ec939fc16e40369bd5477e20f3b31fa9f4cd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Application Insights SDK monitors your backend services and components after you deploy them to help
+    you discover and rapidly diagnose performance and other issues. Add this SDK to your Node.js services to include
+    deep info about Node.js processes and their external dependencies such as database and cache services. You can
+    use this SDK for your Node.js services hosted anywhere: your datacenter, Azure VMs and Web Apps, and even other
+    public clouds. This solution is based on OpenTelemetry, to learn more about OpenTelemetry concepts, see the
+    OpenTelemetry overview or OpenTelemetry FAQ.'
+  why_used: Microsoft Application Insights SDK for Node.js
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure-tools/test-perf'
+    - '@azure/core-auth'
+    - '@azure/event-hubs'
+    - '@azure/functions'
+    - '@azure/identity'
+    - '@azure/monitor-opentelemetry'
+    - '@azure/monitor-opentelemetry-exporter'
+    - '@azure/opentelemetry-instrumentation-azure-sdk'
+    - '@azure/storage-blob'
+    - '@opentelemetry/api'
+    - '@opentelemetry/api-logs'
+    - '@opentelemetry/core'
+    - '@opentelemetry/exporter-logs-otlp-http'
+    - '@opentelemetry/exporter-metrics-otlp-http'
+    - '@opentelemetry/exporter-metrics-otlp-proto'
+    - '@opentelemetry/exporter-trace-otlp-http'
+    - '@opentelemetry/otlp-exporter-base'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-logs'
+    - '@opentelemetry/sdk-metrics'
+    - '@opentelemetry/sdk-trace-base'
+    - '@opentelemetry/sdk-trace-node'
+    - '@opentelemetry/semantic-conventions'
+    - '@types/long'
+    - '@types/microsoft__typescript-etw'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - applicationinsights
+    - body-parser
+    - bunyan
+    - dotenv
+    - eslint
+    - eslint-plugin-node
+    - express
+    - mocha
+    - mongodb
+    - mysql
+    - nock
+    - nyc
+    - pg
+    - prettier
+    - redis
+    - rimraf
+    - sinon
+    - tslib
+    - typescript
+    - url
+    - winston
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/declarations/contracts/index.ts,
+    src/declarations/contracts/telemetryTypes/index.ts, src/index.ts, src/shared/util/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations of Application Insights 3.X SDK: In order to support importing version 3.X SDK as an ESM module,
+    please follow the OpenTelemetry project''s documentation on using the instrumentation hook.'
+  - 'Limitations of Application Insights 3.X SDK: Consider whether this version is right for you. It *enables distributed
+    tracing, metrics, logs* and _excludes_:'
+  - 'Limitations of Application Insights 3.X SDK: - Autopopulation of User ID and Authenticated User ID when you
+    use the Application Insights JavaScript SDK'
+  - 'Limitations of Application Insights 3.X SDK: - Autopopulation of User IP (to determine location attributes)'
+  - 'Limitations of Application Insights 3.X SDK: - Ability to override Operation Name'
+  - 'Limitations of Application Insights 3.X SDK: - Ability to manually set User ID or Authenticated User ID'
+  - 'Limitations of Application Insights 3.X SDK: - Propagating Operation Name to Dependency Telemetry'
+  - 'Limitations of Application Insights 3.X SDK: > *Warning:* This SDK only works for Node.js environments. Use
+    the Application Insights JavaScript SDK for web and browser scenarios.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-node.js/blob/main/README.md
+  path: README.md
+  blob_sha: 413d1375918b02ec64440072d54c2ac0784cf619
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a839fd2517fe39d085fa25cdaa32f558e7199c10
+  retrieved: true
+- type: manifest
+  path: test/performanceTests/package.json
+  blob_sha: d3d2723da97649b15103dc2975602de34c426b7d
+  retrieved: true
+- type: manifest
+  path: test/backCompatibility/node10Types/package.json
+  blob_sha: 2bdcd6895fdafef9d63c290de0cafa33febb0753
+  retrieved: true
+- type: manifest
+  path: test/backCompatibility/oldTSC/package.json
+  blob_sha: fb8c1c389f167ab8c18bde581427355cfabccc7b
+  retrieved: true
+- type: manifest
+  path: test/functionalTests/runner/package.json
+  blob_sha: e90267b51a54a050ff2e986576ae59c1a41cc0e1
+  retrieved: true
+- type: manifest
+  path: test/functionalTests/testApp/package.json
+  blob_sha: b8b7454a9e4da3efd8e8df9296256342b4b1404d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 516293
+    JavaScript: 82512
+    Shell: 222
+- type: Git tree
+  status: captured
+  sha: ce7ec939fc16e40369bd5477e20f3b31fa9f4cd8
+  truncated: false
+- type: source_file
+  path: src/declarations/contracts/index.ts
+  blob_sha: 2ff45f1a9dc8c382b4eaf379ef128ab309c41a2b
+  retrieved: true
+- type: source_file
+  path: src/declarations/contracts/telemetryTypes/index.ts
+  blob_sha: 92ed744b946231deb1335a60791b0a626140ebab
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: bae17de5508ee1fe01199db890cef69a1756ce0f
+  retrieved: true
+- type: source_file
+  path: src/shared/util/index.ts
+  blob_sha: 454e417323b1939600dcf969b4a748070230133e
+  retrieved: true

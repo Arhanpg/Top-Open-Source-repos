@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:33:36+00:00'
+evidence_fingerprint: 94c414307731406f68b3bb58a3f598ef246610e14c409f8b6406527b52b2124e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/neonbee
+  repository_id: 337756498
+  url: https://github.com/SAP/neonbee
+  description: A reactive dataflow engine, a data stream processing framework using Vert.x
+  default_branch: main
+  license_spdx: EPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T14:42:05Z'
+  stars: 44
+  readme_url: https://github.com/SAP/neonbee/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cd7110a56f33468fff381f8b36b42c71d2747590
+  manifest_paths:
+  - build.gradle
+  - Dockerfile
+  source_files_inspected:
+  - src/main/java/io/neonbee/cache/BufferingDataVerticle.java
+  - src/main/java/io/neonbee/cache/CachingDataVerticle.java
+  - src/main/java/io/neonbee/cluster/ClusterManagerFactory.java
+  - src/main/java/io/neonbee/cluster/spi/ClusterManagerProvider.java
+  repository_tree:
+    status: captured
+    sha: 7801b8c4b62e2bffb6c8c30684eb815c699376e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NeonBee is an open source reactive dataflow engine, a data stream processing framework using Vert.x.
+  why_used: A reactive dataflow engine, a data stream processing framework using Vert.x
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - CAP CDS
+    - Shell
+    - Dockerfile
+    - Batchfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/io/neonbee/cache/BufferingDataVerticle.java,
+    src/main/java/io/neonbee/cache/CachingDataVerticle.java, src/main/java/io/neonbee/cluster/ClusterManagerFactory.java,
+    src/main/java/io/neonbee/cluster/spi/ClusterManagerProvider.java'
+  setup_and_usage:
+  - 'Getting Started: This Kickstart Guide is'
+  - 'Getting Started: recommended for a first start with NeonBee.'
+  - 'Getting Started: Further NeonBee examples can be found in this repository.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/neonbee/blob/main/README.md
+  path: README.md
+  blob_sha: cd7110a56f33468fff381f8b36b42c71d2747590
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 4936f3c960f08c052f984caf7a6ddaf775c79fde
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 383c22a9fca4ab8531ad20bb9979d3f818c20eef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2386405
+    CAP CDS: 19472
+    Shell: 1517
+    Dockerfile: 1379
+    Batchfile: 778
+    HTML: 641
+- type: Git tree
+  status: captured
+  sha: 7801b8c4b62e2bffb6c8c30684eb815c699376e6
+  truncated: false
+- type: source_file
+  path: src/main/java/io/neonbee/cache/BufferingDataVerticle.java
+  blob_sha: 02cc6eb9858780242d933bcfd5545610b9c6f24d
+  retrieved: true
+- type: source_file
+  path: src/main/java/io/neonbee/cache/CachingDataVerticle.java
+  blob_sha: 111c263ed3bbe5c7e880b4bc505cf0b14d5ee209
+  retrieved: true
+- type: source_file
+  path: src/main/java/io/neonbee/cluster/ClusterManagerFactory.java
+  blob_sha: a592a26f793f3f87b155695e918f5bf0e13f240f
+  retrieved: true
+- type: source_file
+  path: src/main/java/io/neonbee/cluster/spi/ClusterManagerProvider.java
+  blob_sha: 199241615ca2eab25151f47b984683a6c0273e72
+  retrieved: true

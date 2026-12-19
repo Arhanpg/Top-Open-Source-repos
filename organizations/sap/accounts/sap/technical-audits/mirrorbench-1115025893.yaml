@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:31:44+00:00'
+evidence_fingerprint: 64a376a0b1bcf69447b2b160ed685bac85d73ed00a8a3c4a9df19ffe8cdb1d36
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/mirrorbench
+  repository_id: 1115025893
+  url: https://github.com/SAP/mirrorbench
+  description: '[KDD 2026] An automatic, extensible Framework to Evaluate User-Proxy Agents for Human-Likeness.
+    🌟 Star if you like it!'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-18T17:02:30Z'
+  stars: 24
+  readme_url: https://github.com/SAP/mirrorbench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f43f5f8de41055e00c040b8a9f58f8b3a14d0fbb
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - mirrorbench/cli.py
+  - mirrorbench/core/config.py
+  - mirrorbench/core/constants.py
+  - mirrorbench/core/env.py
+  repository_tree:
+    status: captured
+    sha: 7b0e43ce3e7dde3e02b401e62a0269d197711cec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MirrorBench is an automatic, extensible Framework to Evaluate User-Proxy Agents for Human-Likeness. It
+    provides a modular architecture to benchmark different User-Proxy Agents against a variety of realism metrics.
+    MirrorBench is designed to be extensible, allowing researchers and developers to bring their own agents and
+    metrics into the framework.
+  why_used: '[KDD 2026] An automatic, extensible Framework to Evaluate User-Proxy Agents for Human-Likeness. 🌟 Star
+    if you like it!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - langchain-openai
+    - nltk
+    - openai
+    - platformdirs
+    - pydantic
+    - python-dotenv
+    - pyyaml
+    - rich
+    - structlog
+    - tenacity
+    - tiktoken
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mirrorbench/cli.py,
+    mirrorbench/core/config.py, mirrorbench/core/constants.py, mirrorbench/core/env.py'
+  setup_and_usage:
+  - 'Quick Start: To get started with benchmarking your User-Proxy Agents, you can either use the code or CLI.'
+  - 'Quick Start: In order to run a benchmark, you need to define a job configuration in a YAML file. Below is an
+    example of a simple job configuration:'
+  - 'LLM Usage: To use LLMs or any external API services, you will most likely need to set up and use API keys or
+    authentication tokens. The package by default accesses environment variables addedn in .env file in your working
+    directory. Alternatively, you can set the environment variables directly in your system using the following
+    code snippet:'
+  - 'LLM Usage: os.environ["OPENAI_API_KEY"] = "your_openai_api_key"'
+  - 'LLM Usage: The package has built-in support for Langchain based LLM clients. In case you would like to support
+    other LLM clients, you can implement and register a custom LLM wrapper as shown for LangChainChatClient.'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/mirrorbench/blob/main/README.md
+  path: README.md
+  blob_sha: f43f5f8de41055e00c040b8a9f58f8b3a14d0fbb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a8d702baa94a67a83cfba28af6d7e5f4e5b89e55
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 499460b6654b3c8847c779ae33e4c2cf95ed6e9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1245971
+    Python: 787567
+    Makefile: 548
+    Shell: 431
+- type: Git tree
+  status: captured
+  sha: 7b0e43ce3e7dde3e02b401e62a0269d197711cec
+  truncated: false
+- type: source_file
+  path: mirrorbench/cli.py
+  blob_sha: 35dde950fbd055f412cebcd981397de08081de85
+  retrieved: true
+- type: source_file
+  path: mirrorbench/core/config.py
+  blob_sha: fdf50ce0cf4c46983a471dd82c8022d2a47a9943
+  retrieved: true
+- type: source_file
+  path: mirrorbench/core/constants.py
+  blob_sha: d644c4055c75fcd1c0ec7de426cd5c1e3e4fed46
+  retrieved: true
+- type: source_file
+  path: mirrorbench/core/env.py
+  blob_sha: 3073fff232f138587653165d3b80dc46f4112fc2
+  retrieved: true

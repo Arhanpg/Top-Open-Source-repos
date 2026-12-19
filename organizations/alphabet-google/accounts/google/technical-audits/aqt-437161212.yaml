@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:30:16+00:00'
+evidence_fingerprint: e70a07863f2b2301c88221281cad1e2c46ab90d4f0cfb26b47a6724f36da20ae
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/aqt
+  repository_id: 437161212
+  url: https://github.com/google/aqt
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T20:45:49Z'
+  stars: 368
+  readme_url: https://github.com/google/aqt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d8c569357aebe7c2e130d9fdf2d1cb8d57cb067c
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - aqt/jax_legacy/requirements.txt
+  - aqt/jax_legacy/jax/imagenet/requirements.txt
+  - aqt/jax_legacy/jax/wmt_mlperf/requirements.txt
+  source_files_inspected:
+  - aqt/__init__.py
+  - aqt/common/__init__.py
+  - aqt/common/aqt_common.py
+  - aqt/common/aqt_config.py
+  repository_tree:
+    status: captured
+    sha: afdb3f505f3fd8b36f588b8e16a3e362e7487168
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*AQT is reaching end-of-life. github.com/google/qwix is replacing AQT.*'
+  why_used: '*AQT is reaching end-of-life. github.com/google/qwix is replacing AQT.*'
+  core_features:
+  - name: Excellent quantized int8 model quality with no hand-tuning at all.
+    description: Excellent quantized int8 model quality with no hand-tuning at all.
+    evidence:
+    - README.md#Features
+  - name: Excellent training speedup in production using contemporary ML accelerators.
+    description: Excellent training speedup in production using contemporary ML accelerators.
+    evidence:
+    - README.md#Features
+  - name: Simple and flexible APIs suitable for both production and research.
+    description: Simple and flexible APIs suitable for both production and research.
+    evidence:
+    - README.md#Features
+  - name: AQT is a tensor op (matmul, einsum, conv, ...) quantization library.
+    description: AQT is a tensor op (matmul, einsum, conv, ...) quantization library.
+    evidence:
+    - README.md#Features
+  - name: AQT can be injected into any Jax computation.
+    description: AQT can be injected into any Jax computation.
+    evidence:
+    - README.md#Features
+  - name: and other frameworks at Google.
+    description: and other frameworks at Google.
+    evidence:
+    - README.md#Features
+  - name: AQT is designed for production workloads.
+    description: AQT is designed for production workloads.
+    evidence:
+    - README.md#Features
+  - name: Cloud ML AQT introduction
+    description: Cloud ML AQT introduction
+    evidence:
+    - README.md#Features
+  - name: 50000+ TPU Cloud Ml training with AQT
+    description: 50000+ TPU Cloud Ml training with AQT
+    evidence:
+    - README.md#Features
+  - name: AQT is designed for research.
+    description: AQT is designed for research.
+    evidence:
+    - README.md#Features
+  - name: Pareto-Optimal Quantized ResNet Is Mostly 4-bit
+    description: Pareto-Optimal Quantized ResNet Is Mostly 4-bit
+    evidence:
+    - README.md#Features
+  - name: 'PokeBNN: A Binary Pursuit of Lightweight Accuracy'
+    description: 'PokeBNN: A Binary Pursuit of Lightweight Accuracy'
+    evidence:
+    - README.md#Features
+  - name: 4-bit Conformer with Native Quantization Aware Training for Speech Recognition
+    description: 4-bit Conformer with Native Quantization Aware Training for Speech Recognition
+    evidence:
+    - README.md#Features
+  - name: Binarized Neural Machine Translation
+    description: Binarized Neural Machine Translation
+    evidence:
+    - README.md#Features
+  - name: WYTIWYS (What you train is what you serve).
+    description: WYTIWYS (What you train is what you serve).
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - TeX
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - dacite
+    - flax
+    - jax
+    - jaxlib
+    - ml-collections
+    - ml_collections
+    - numpy
+    - sacrebleu
+    - sentencepiece
+    - tensorflow
+    - tensorflow-datasets
+    - tensorflow_text
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aqt/__init__.py, aqt/common/__init__.py,
+    aqt/common/aqt_common.py, aqt/common/aqt_config.py'
+  setup_and_usage:
+  - 'Usage: Tensor contraction operations in JAX-based neural network libraries, i.e., any form of (high-order)
+    matrix multiplications, including but not limited to jax.numpy.einsum and flax.linen.DenseGeneral, call lax.dot_general
+    as its core computation. Quantizing a neural network in JAX simply requires substituting lax.dot_general with
+    a quantized variant '
+  - 'Usage: In this section, we show how AQT produces a quantized dot_general and inject it into a neural network
+    defined in JAX. The toy example below can be found in the example colab.'
+  - 'Usage: First, install the AQT package named as aqtp in PyPI.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/aqt/blob/main/README.md
+  path: README.md
+  blob_sha: d8c569357aebe7c2e130d9fdf2d1cb8d57cb067c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d97b20141263612db80c2d4909c47da1300b316d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a0ad9b0d7aecd089fa527e7a981364cb37eac4f5
+  retrieved: true
+- type: manifest
+  path: aqt/jax_legacy/requirements.txt
+  blob_sha: d514146fc319715b1b33f84ae748000be10782bf
+  retrieved: true
+- type: manifest
+  path: aqt/jax_legacy/jax/imagenet/requirements.txt
+  blob_sha: 321bfee7a99cb37e330b952c1e2243847fd176b4
+  retrieved: true
+- type: manifest
+  path: aqt/jax_legacy/jax/wmt_mlperf/requirements.txt
+  blob_sha: a6c371abdd6fe0edf5de4042d759afefc799475a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2017082
+    Jupyter Notebook: 137494
+    Shell: 2915
+    TeX: 1303
+- type: Git tree
+  status: captured
+  sha: afdb3f505f3fd8b36f588b8e16a3e362e7487168
+  truncated: false
+- type: source_file
+  path: aqt/__init__.py
+  blob_sha: d6b402d3e66375086025d7a3de30679f112c9a57
+  retrieved: true
+- type: source_file
+  path: aqt/common/__init__.py
+  blob_sha: bb488a813893e887ed2d43e1055caf4fb0be7f1d
+  retrieved: true
+- type: source_file
+  path: aqt/common/aqt_common.py
+  blob_sha: 334088770480a081145936f564346069980afdda
+  retrieved: true
+- type: source_file
+  path: aqt/common/aqt_config.py
+  blob_sha: 46507829906541ad95e15f45137e8204a8824f39
+  retrieved: true

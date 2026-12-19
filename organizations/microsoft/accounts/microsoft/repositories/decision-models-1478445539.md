@@ -10,7 +10,7 @@
 - README bytes captured: 0
 - README truncated at capture limit: False
 - Repository ID: 1478445539
-- Evidence state: evidence capture incomplete
+- Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
 
 ## Upstream description
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-12-18T23:46:13+00:00
+- Captured: 2026-12-19T08:09:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,7 +45,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Unknown | Not captured |
+| TypeScript | 526,620 |
+| Python | 350,125 |
+| CSS | 185,715 |
+| HTML | 18,354 |
+| JavaScript | 723 |
+| Makefile | 493 |
 
 ## Build and dependency manifest paths
 
@@ -79,6 +84,6 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 - [Issues](https://github.com/microsoft/decision-models/issues)
 - [Releases](https://github.com/microsoft/decision-models/releases)
 
-Capture errors: languages: GitHub API HTTP 404: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/repos/repos#list-repository-languages","status":"404"}
+Capture errors: None
 
 *Generated evidence capture only. This page is not labelled README reviewed until a human has interpreted and checked the upstream material.*

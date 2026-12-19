@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:13:41+00:00'
+evidence_fingerprint: 93d90a84fbc83cef4213ce1953fe374d6a2cc8df0218f0ba3b9c07e667f6fc79
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/function-call-argument-completion
+  repository_id: 681792446
+  url: https://github.com/amazon-science/function-call-argument-completion
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-07T01:32:31Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/function-call-argument-completion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a401daf826c8246c9dd72f465a5176034e5a083
+  manifest_paths: []
+  source_files_inspected:
+  - generate/main.py
+  - generate/server.py
+  - generate/constant.py
+  repository_tree:
+    status: captured
+    sha: 54848b853d94301b2755fa3e72865390afde0bf5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the experiment code for our AAAI 2023 paper "Better Context Makes Better Code Language Models:
+    A Case Study on Function Call Argument Completion".'
+  why_used: 'This is the experiment code for our AAAI 2023 paper "Better Context Makes Better Code Language Models:
+    A Case Study on Function Call Argument Completion".'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generate/main.py,
+    generate/server.py, generate/__init__.py, generate/constant.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/function-call-argument-completion/blob/main/README.md
+  path: README.md
+  blob_sha: 6a401daf826c8246c9dd72f465a5176034e5a083
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 309871
+    Jupyter Notebook: 101707
+    Shell: 9252
+- type: Git tree
+  status: captured
+  sha: 54848b853d94301b2755fa3e72865390afde0bf5
+  truncated: false
+- type: source_file
+  path: generate/main.py
+  blob_sha: 1f815a4601b81624f4b4035e2b63b8bfbc7509a2
+  retrieved: true
+- type: source_file
+  path: generate/server.py
+  blob_sha: 2a4ecbd6f43800542afd4f28d88f72cd5947f712
+  retrieved: true
+- type: source_file
+  path: generate/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: generate/constant.py
+  blob_sha: 9787f2e092478dc7c1496289cded131ffb497581
+  retrieved: true

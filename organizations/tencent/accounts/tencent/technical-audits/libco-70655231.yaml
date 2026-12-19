@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:18:53+00:00'
+evidence_fingerprint: 72912921e0372e3feabde4de5b2e765d2f207ca0d03791a335bb3fba51664cb5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/libco
+  repository_id: 70655231
+  url: https://github.com/Tencent/libco
+  description: libco is a coroutine library which is widely used in wechat  back-end service. It has been running
+    on tens of thousands of machines since 2013.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-07T09:08:03Z'
+  stars: 8707
+  readme_url: https://github.com/Tencent/libco/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 897b0e29a49cde06684342e4eef5fa3262cb7a49
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  source_files_inspected:
+  - co_closure.h
+  - co_comm.cpp
+  - co_comm.h
+  - co_epoll.cpp
+  repository_tree:
+    status: captured
+    sha: f8d11ee2d7c665d43bdf8509aee7e46cee34dcac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Libco =========== Libco is a c/c++ coroutine library that is widely used in WeChat services. It has been
+    running on tens of thousands of machines since 2013.
+  why_used: libco is a coroutine library which is widely used in wechat  back-end service. It has been running on
+    tens of thousands of machines since 2013.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Makefile
+    - Assembly
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: co_closure.h, co_comm.cpp,
+    co_comm.h, co_epoll.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/libco/blob/master/README.md
+  path: README.md
+  blob_sha: 897b0e29a49cde06684342e4eef5fa3262cb7a49
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 04399a55a3a7b14f1f44cb43d49c20662371dcce
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 80efa603f6eb326e846e880fa65ebff22c7c0ba4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 92175
+    C: 5917
+    Makefile: 4633
+    Assembly: 1998
+    CMake: 1706
+- type: Git tree
+  status: captured
+  sha: f8d11ee2d7c665d43bdf8509aee7e46cee34dcac
+  truncated: false
+- type: source_file
+  path: co_closure.h
+  blob_sha: dd39841f2f960c82f2b6637640263f3887a7b14a
+  retrieved: true
+- type: source_file
+  path: co_comm.cpp
+  blob_sha: 4054ea6f19efede14cbdb5c7c419a0c9f613e80b
+  retrieved: true
+- type: source_file
+  path: co_comm.h
+  blob_sha: 53e2d6e4ea5fb4719c01281ce1f036703d6b3056
+  retrieved: true
+- type: source_file
+  path: co_epoll.cpp
+  blob_sha: 12726218dd5deb8968fbb76cfb0cfdeb0b3e4860
+  retrieved: true

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:10+00:00'
+evidence_fingerprint: 6bbd0ad3adcd2d09863f973841fb7bc058fd30cea3912d1ffc89feb35c3587ed
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/appengine-phabricator
+  repository_id: 41178353
+  url: https://github.com/google/appengine-phabricator
+  description: Image for running Phabricator on App Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-20T02:47:41Z'
+  stars: 19
+  readme_url: https://github.com/google/appengine-phabricator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0cc648656455cc896dcb9057c0cd241cce6d0701
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - config/Dockerfile
+  source_files_inspected:
+  - backup.sh
+  - compile_time_config.sh
+  - create_bot.php
+  - git-credential-gerrit.sh
+  repository_tree:
+    status: captured
+    sha: 448cea5e2ca093eed40d28bfa484c1f8a7bd0427
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo defines a Docker Image that can be used to run Phabricator on App Engine Managed VMs.
+  why_used: Image for running Phabricator on App Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PHP
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backup.sh, compile_time_config.sh,
+    create_bot.php, git-credential-gerrit.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/appengine-phabricator/blob/master/README.md
+  path: README.md
+  blob_sha: 0cc648656455cc896dcb9057c0cd241cce6d0701
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a89b6db6f694aa52beb75b7d95f0d02f1ed42afb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d0112be0d61b8cf89c2fcad4f48adb2d11c8777b
+  retrieved: true
+- type: manifest
+  path: config/Dockerfile
+  blob_sha: 50f829875a260a5da68afa3abe3f992aaae13c53
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 15705
+    PHP: 5208
+    Python: 1858
+    Makefile: 1174
+- type: Git tree
+  status: captured
+  sha: 448cea5e2ca093eed40d28bfa484c1f8a7bd0427
+  truncated: false
+- type: source_file
+  path: backup.sh
+  blob_sha: a3a7c92235bb437890844ab18a91d99455a0172c
+  retrieved: true
+- type: source_file
+  path: compile_time_config.sh
+  blob_sha: d26843faf598f1f576cb74acb3390028f7585a89
+  retrieved: true
+- type: source_file
+  path: create_bot.php
+  blob_sha: 098d53414753dd36e02c2e5b01d01ad0a7b36147
+  retrieved: true
+- type: source_file
+  path: git-credential-gerrit.sh
+  blob_sha: 0cd1a3f7d050ab2bcdaef254c4e42ea8f98a06aa
+  retrieved: true

@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:15:49+00:00'
+evidence_fingerprint: 281088c6791c335fe23ce695ae4103bcc6db5dff733612866743969f03473a85
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-athena-prepared-statement-blog
+  repository_id: 429904715
+  url: https://github.com/aws-samples/amazon-athena-prepared-statement-blog
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-03T12:13:26Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-athena-prepared-statement-blog/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2726e9fc8036561aab537fba7f359838eca501cf
+  manifest_paths: []
+  source_files_inspected:
+  - list-prepared-statements.py
+  repository_tree:
+    status: captured
+    sha: f07c14004de27aa00a4e75fb0afa766b6b4df422
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a repository for Improve reusability and security using Amazon Athena parameterized queries blog.
+    It contains a CloudFormation template for provisioning accompanying resources and a Python command line script
+    to list all available Athena prepared statements across AWS Regions using AWS SDK.
+  why_used: This is a repository for Improve reusability and security using Amazon Athena parameterized queries
+    blog. It contains a CloudFormation template for provisioning accompanying resources and a Python command line
+    script to list all available Athena prepared statements across AWS Regions using AWS SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: list-prepared-statements.py'
+  setup_and_usage: []
+  limitations:
+  - 'Improve reusability and security using Amazon Athena parameterized queries: This is a repository for Improve
+    reusability and security using Amazon Athena parameterized queries blog. It contains a CloudFormation template
+    for provisioning accompanying resources and a Python command line script to list all available Athena prepared
+    statements across AWS Regions using AWS SDK.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-athena-prepared-statement-blog/blob/main/README.md
+  path: README.md
+  blob_sha: 2726e9fc8036561aab537fba7f359838eca501cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1833
+- type: Git tree
+  status: captured
+  sha: f07c14004de27aa00a4e75fb0afa766b6b4df422
+  truncated: false
+- type: source_file
+  path: list-prepared-statements.py
+  blob_sha: a11a16a648bb44957e35d3849711e17c2af8243e
+  retrieved: true

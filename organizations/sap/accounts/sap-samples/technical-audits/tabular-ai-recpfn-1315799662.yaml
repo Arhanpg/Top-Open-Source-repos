@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:20:37+00:00'
+evidence_fingerprint: d592bbf4dc0944a2579eef9690126142d4e65a2ba2572def790dba614e64bb1e
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/tabular-ai-recpfn
+  repository_id: 1315799662
+  url: https://github.com/SAP-samples/tabular-ai-recpfn
+  description: 'Experimental codebase for RecPFN: Prior-Fitted Networks for In-Context-Based Recommendations'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T02:18:14Z'
+  stars: 4
+  readme_url: https://github.com/SAP-samples/tabular-ai-recpfn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a28a16d441fd509a72a2993d4d8cca390bb4709
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/architecture/__init__.py
+  - src/architecture/base.py
+  repository_tree:
+    status: captured
+    sha: 8d5ecdcdb7e00d4d8dbdeead5d0e9ace60525a36
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: RecPFN is a lightweight in-context learning (ICL) recommender system that performs single-pass next-item
+    prediction using a small support set. It adapts to new domains at inference time without per-domain fine-tuning,
+    using a transformer architecture trained on synthetic sequential interaction data.
+  why_used: 'Experimental codebase for RecPFN: Prior-Fitted Networks for In-Context-Based Recommendations'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - GitPython
+    - Jinja2
+    - Mako
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - Werkzeug
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - alembic
+    - annotated-doc
+    - annotated-types
+    - antlr4-python3-runtime
+    - anyio
+    - asttokens
+    - attrs
+    - blinker
+    - blobfile
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - comm
+    - contourpy
+    - cupy-cuda12x
+    - cuvs-cu12
+    - cycler
+    - databricks-sdk
+    - datasets
+    - debugpy
+    - decorator
+    - dill
+    - docker
+    - executing
+    - fastapi
+    - fastrlock
+    - filelock
+    - fonttools
+    - frozenlist
+    - fsspec
+    - gitdb
+    - google-auth
+    - graphene
+    - graphql-core
+    - graphql-relay
+    - greenlet
+    - gunicorn
+    - h11
+    - hf-xet
+    - hf_transfer
+    - huggingface-hub
+    - idna
+    - importlib_metadata
+    - ipykernel
+    - ipython
+    - ipython_pygments_lexers
+    - itsdangerous
+    - jedi
+    - joblib
+    - jupyter_client
+    - jupyter_core
+    - kagglehub
+    - kiwisolver
+    - lxml
+    - matplotlib
+    - matplotlib-inline
+    - mlflow
+    - mlflow-skinny
+    - mlflow-tracing
+    - mpmath
+    - multidict
+    - multiprocess
+    - nest-asyncio
+    - networkx
+    - nltk
+    - numpy
+    - omegaconf
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - packaging
+    - pandas
+    - parso
+    - pexpect
+    - pillow
+    - platformdirs
+    - prompt_toolkit
+    - propcache
+    - protobuf
+    - psutil
+    - ptyprocess
+    - pure_eval
+    - pyarrow
+    - pyarrow-hotfix
+    - pyasn1
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/__init__.py,
+    src/architecture/__init__.py, src/architecture/base.py'
+  setup_and_usage:
+  - 'Download and Installation: git clone https://github.com/SAP-samples/tabular-ai-recpfn.git'
+  - 'Download and Installation: pip install -r requirements.txt'
+  - 'Quickstart: Edit src/main.py to set your dataset paths and llm name, then run:'
+  - 'Quickstart: Training is controlled by the if False: block in main.py — set to True to enable. Two training
+    stages are supported: Stage 1 uses random_graph priors only; Stage 2 adds latent_factor priors. Evaluation runs
+    automatically after training.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/tabular-ai-recpfn/blob/main/README.md
+  path: README.md
+  blob_sha: 1a28a16d441fd509a72a2993d4d8cca390bb4709
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bfe44a41ac5e7d0acb9a6895a9eac5d0a7a46886
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 112483
+- type: Git tree
+  status: captured
+  sha: 8d5ecdcdb7e00d4d8dbdeead5d0e9ace60525a36
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: b4494acfb1b080ef12f096fa8a1729a38875a3e8
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/architecture/__init__.py
+  blob_sha: d995ee441d6426b326d430f5af3ceff63162766c
+  retrieved: true
+- type: source_file
+  path: src/architecture/base.py
+  blob_sha: acb91608ba0ae4327ac338c4a6025adba8aa5bbd
+  retrieved: true

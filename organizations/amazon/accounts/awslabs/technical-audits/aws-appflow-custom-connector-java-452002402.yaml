@@ -1,0 +1,188 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:23:26+00:00'
+evidence_fingerprint: 1eb94aeed0a3b9053c36f7c075df2d81b9c6599437bb8645e5366a4604158333
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-appflow-custom-connector-java
+  repository_id: 452002402
+  url: https://github.com/awslabs/aws-appflow-custom-connector-java
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-01T23:21:30Z'
+  stars: 21
+  readme_url: https://github.com/awslabs/aws-appflow-custom-connector-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 413310f55cdc24392210fd7af0de636cbb4b7551
+  manifest_paths:
+  - pom.xml
+  - custom-connector-example/Dockerfile
+  - custom-connector-example/pom.xml
+  - custom-connector-integ-test/pom.xml
+  - custom-connector-queryfilter/pom.xml
+  - custom-connector-sdk/pom.xml
+  source_files_inspected:
+  - custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/client/HttpClient.java
+  - custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/ConnectorSettingKey.java
+  - custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/SalesforceConnectorConfiguration.java
+  - custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/SupportedSalesforceVersion.java
+  repository_tree:
+    status: captured
+    sha: 9921b82caa424ba5213479f1e01ebe18bd9434e4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon AppFlow is a fully managed integration service that enables you to securely transfer data between
+    Software-as-a-Service (SaaS) applications like Salesforce, SAP, Zendesk, Slack, and ServiceNow, and AWS services
+    like Amazon S3 and Amazon Redshift, in just a few clicks. With AppFlow, you can run data flows at enterprise
+    scale at the frequency you choose - on a schedule, in response to a business event, or on demand. You can configure
+    data transformation capabilities like filtering and validation to generate rich, ready-to-use data as part of
+    the flow itself, without additional steps. AppFlow automatically encrypts data in motion, and it allows users
+    to restrict data from flowing over the public internet for SaaS applications that are integrated with AWS PrivateLink,
+    reducing exposure to security threats. For more details about AppFlow, see https://aws.amazon.com/appflow/.
+  why_used: Amazon AppFlow is a fully managed integration service that enables you to securely transfer data between
+    Software-as-a-Service (SaaS) applications like Salesforce, SAP, Zendesk, Slack, and ServiceNow, and AWS services
+    like Amazon S3 and Amazon Redshift, in just a few clicks. With AppFlow, you can run data flows at enterprise
+    scale at the frequency you choose - on a schedule, in response to a business event, or on demand. You can configure
+    data transformation capabilities like filtering and validation to generate rich, ready-to-use data as part of
+    the flow itself, without additional steps. AppFlow automatically encrypts data in motion, and it allows users
+    to restrict data from flowing over the public internet for SaaS applications that are integrated with AWS PrivateLink,
+    reducing exposure to security threats. For more details about AppFlow, see https://aws.amazon.com/appflow/.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - ANTLR
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - antlr4-maven-plugin
+    - antlr4-runtime
+    - aws-appflow-custom-connector
+    - aws-custom-connector-integ-test
+    - aws-custom-connector-queryfilter
+    - aws-custom-connector-sdk
+    - aws-java-sdk-appflow
+    - aws-java-sdk-lambda
+    - aws-java-sdk-licensemanager
+    - aws-java-sdk-s3
+    - aws-java-sdk-secretsmanager
+    - aws-lambda-java-core
+    - aws-lambda-java-log4j2
+    - aws-lambda-java-runtime-interface-client
+    - aws-secretsmanager-caching-java
+    - commons-collections4
+    - commons-lang3
+    - custom-connector-example
+    - gson
+    - guava
+    - httpclient
+    - httpcore
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jackson-datatype-guava
+    - jackson-datatype-jdk8
+    - jackson-datatype-jsr310
+    - json
+    - jsr305
+    - junit-jupiter
+    - junit-platform-surefire-provider
+    - license-maven-plugin
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j18-impl
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    - mockito-junit-jupiter
+    - nexus-staging-maven-plugin
+    - testng
+    - value
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/client/HttpClient.java,
+    custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/ConnectorSettingKey.java,
+    custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/SalesforceConnectorConfiguration.java,
+    custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/SupportedSalesforceVersion.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-appflow-custom-connector-java/blob/main/README.md
+  path: README.md
+  blob_sha: 413310f55cdc24392210fd7af0de636cbb4b7551
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 76a703eab375c0a4f51ae2b0c6372b03924797dc
+  retrieved: true
+- type: manifest
+  path: custom-connector-example/Dockerfile
+  blob_sha: a173bc6fbdc68fada64140fac8f639e4c2637101
+  retrieved: true
+- type: manifest
+  path: custom-connector-example/pom.xml
+  blob_sha: 74598673c36f40737188f00fd6a00bb0eb1d6adc
+  retrieved: true
+- type: manifest
+  path: custom-connector-integ-test/pom.xml
+  blob_sha: 46373361058d2557c2ed737a30e61a9a88d25827
+  retrieved: true
+- type: manifest
+  path: custom-connector-queryfilter/pom.xml
+  blob_sha: 8876837924bb19dd49a82f1b3d93cb273af37892
+  retrieved: true
+- type: manifest
+  path: custom-connector-sdk/pom.xml
+  blob_sha: 9e56a50a97755427732a3f8eddd074fa7bbe0804
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 534203
+    ANTLR: 5342
+    Shell: 3645
+    Dockerfile: 324
+- type: Git tree
+  status: captured
+  sha: 9921b82caa424ba5213479f1e01ebe18bd9434e4
+  truncated: false
+- type: source_file
+  path: custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/client/HttpClient.java
+  blob_sha: aad9bd06a84329d25f53018e9926dccf336ee45a
+  retrieved: true
+- type: source_file
+  path: custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/ConnectorSettingKey.java
+  blob_sha: 767b66b3f2d9c600594fb8c97a2728ca9369760e
+  retrieved: true
+- type: source_file
+  path: custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/SalesforceConnectorConfiguration.java
+  blob_sha: 1617370460c03f2796f702dc6ef3eef60d8e3dd3
+  retrieved: true
+- type: source_file
+  path: custom-connector-example/src/main/java/com/amazonaws/appflow/custom/connector/example/configuration/SupportedSalesforceVersion.java
+  blob_sha: 4c76a1f9dca63c237254c62d34ba3c1e954b25f2
+  retrieved: true

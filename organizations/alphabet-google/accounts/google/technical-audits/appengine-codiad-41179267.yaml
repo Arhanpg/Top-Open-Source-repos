@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:11:19+00:00'
+evidence_fingerprint: b19aae551272ee05ed0c602c90d8156dc116585c7553bf105e93085c44c814c6
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/appengine-codiad
+  repository_id: 41179267
+  url: https://github.com/google/appengine-codiad
+  description: Codiad(Cloud IDE) on Google App Engine
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-01-04T18:58:49Z'
+  stars: 39
+  readme_url: https://github.com/google/appengine-codiad/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a10652b3a80c0ca3aba099faa4d1722caeaa1f71
+  manifest_paths:
+  - codiad/Dockerfile
+  - codiad/Makefile
+  - dev-common/Dockerfile
+  - dev-common/Makefile
+  - dind/Dockerfile
+  - dind/Makefile
+  source_files_inspected:
+  - ide-proxy/server.js
+  - codiad/git-credential-gerrit.sh
+  - codiad/start.sh
+  - dev-common/gcloud_docker_auth.sh
+  repository_tree:
+    status: captured
+    sha: b28b62efb363c5ae4aff3231b055453ed449cc54
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo defines a Docker Image that can be used to run Codiad on App Engine Managed VMs.
+  why_used: Codiad(Cloud IDE) on Google App Engine
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Makefile
+    - HTML
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ide-proxy/server.js,
+    codiad/git-credential-gerrit.sh, codiad/start.sh, dev-common/gcloud_docker_auth.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: As can be seen in the above diagram, the authentication for each user is done by MVM. Users are'
+  - 'Security: authenticated with their cloud credential for the cloud project. The IDE is accessed by all users'
+  - 'Security: using the same secure URL, e.g. https://codiad-YOUR_CLOUD_PROJECT.appspot.com.'
+  - 'Security: The Codiad containers are run by project''s service account and not by user''s credential. No user''s'
+  - 'Security: credential is stored anywhere in the container by the system.'
+  - 'Security: Codiad containers for all users are run in the same machine and there is no security boundary'
+  - 'Security: established for them. Hence a user A''s container could potentially access user B''s container.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/appengine-codiad/blob/master/README.md
+  path: README.md
+  blob_sha: a10652b3a80c0ca3aba099faa4d1722caeaa1f71
+  retrieved: true
+- type: manifest
+  path: codiad/Dockerfile
+  blob_sha: f0aa1f13ef9973592bf7853e1fdc290a31acbac4
+  retrieved: true
+- type: manifest
+  path: codiad/Makefile
+  blob_sha: aa359b5a333c37675035285da543e8865a2ce576
+  retrieved: true
+- type: manifest
+  path: dev-common/Dockerfile
+  blob_sha: c140666e2bc7fdc465c2b30b0eddafb28a61685c
+  retrieved: true
+- type: manifest
+  path: dev-common/Makefile
+  blob_sha: 91857f93ded1b7dc151b8e68bfa3ae2d3a1d3e12
+  retrieved: true
+- type: manifest
+  path: dind/Dockerfile
+  blob_sha: 5fe9367ad193018de527e6ee28b3bdb94aed422b
+  retrieved: true
+- type: manifest
+  path: dind/Makefile
+  blob_sha: 03f702040509f1c2d164a96451d3f4fecfe115d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 14007
+    Shell: 9606
+    Makefile: 4341
+    HTML: 4269
+    PHP: 1700
+- type: Git tree
+  status: captured
+  sha: b28b62efb363c5ae4aff3231b055453ed449cc54
+  truncated: false
+- type: source_file
+  path: ide-proxy/server.js
+  blob_sha: 56ec4dfad3841a6aec058dc32683d70712313b8e
+  retrieved: true
+- type: source_file
+  path: codiad/git-credential-gerrit.sh
+  blob_sha: 3d1f04caa1e307e42408019eef61dffbfa9b5643
+  retrieved: true
+- type: source_file
+  path: codiad/start.sh
+  blob_sha: 0495068b25e05110ae0ed3e28b6aee8e80adb23c
+  retrieved: true
+- type: source_file
+  path: dev-common/gcloud_docker_auth.sh
+  blob_sha: 2fe8a64d77270857bc94676a8d7865a001f78dc5
+  retrieved: true

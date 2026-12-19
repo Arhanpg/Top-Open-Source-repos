@@ -1,0 +1,246 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:30:24+00:00'
+evidence_fingerprint: 1421c14581be6a23f841aadea50929038c317816b40b5b0848e0f78356e4d3b9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/buildpacks
+  repository_id: 257313499
+  url: https://github.com/GoogleCloudPlatform/buildpacks
+  description: Builders and buildpacks designed to run on Google Cloud's container platforms
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T18:27:48Z'
+  stars: 1176
+  readme_url: https://github.com/GoogleCloudPlatform/buildpacks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7472ef3e981d67af72cd94a5edd1a496e3543420
+  manifest_paths:
+  - go.mod
+  - tools/cloudbuild/Dockerfile
+  - cmd/cpp/functions_framework/converter/CMakeLists.txt
+  - cmd/php/functions_framework/converter/composer.json
+  - cmd/python/functions_framework/converter/requirements.txt
+  - cmd/python/functions_framework_compat/converter/requirements.txt
+  source_files_inspected:
+  - builders/testdata/go/generic/entrypoints/cmd/first/main.go
+  - builders/testdata/go/generic/entrypoints/cmd/second/main.go
+  - builders/testdata/go/generic/gomod_package/cmd/main.go
+  - builders/testdata/java/appengine/gradle_micronaut/src/main/java/example/Application.java
+  repository_tree:
+    status: captured
+    sha: 9c2b368acfd7cec37e99eb4785b0af42136bc285
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains a set of builders and buildpacks designed to run on Google Cloud''s container
+    platforms: Cloud Run, GKE, Anthos, and Compute Engine running Container-Optimized OS. They are also used as
+    the build system for App Engine and Cloud Functions. They are 100% compatible with Cloud Native Buildpacks.'
+  why_used: Builders and buildpacks designed to run on Google Cloud's container platforms
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Starlark
+    - JavaScript
+    - Dockerfile
+    - Shell
+    - Go Template
+    - CMake
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Werkzeug
+    - aiohttp
+    - aiosignal
+    - anyio
+    - async-timeout
+    - attrs
+    - blinker
+    - cachetools
+    - certifi
+    - chardet
+    - charset-normalizer
+    - click
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/secretmanager
+    - cloudevents
+    - deprecation
+    - exceptiongroup
+    - frozenlist
+    - functions-framework
+    - github.com/BurntSushi/toml
+    - github.com/Masterminds/semver
+    - github.com/Masterminds/semver/v3
+    - github.com/buildpacks/libcnb/v2
+    - github.com/containerd/stargz-snapshotter/estargz
+    - github.com/docker/cli
+    - github.com/docker/distribution
+    - github.com/docker/docker
+    - github.com/docker/docker-credential-helpers
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/s2a-go
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/klauspost/compress
+    - github.com/klauspost/pgzip
+    - github.com/kr/pretty
+    - github.com/mitchellh/go-homedir
+    - github.com/onsi/gomega
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/pkg/errors
+    - github.com/rs/xid
+    - github.com/sirupsen/logrus
+    - github.com/vbatts/tar-split
+    - go.opencensus.io
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-cloud-core
+    - google-cloud-trace
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - google/cloud-functions-framework
+    - googleapis-common-protos
+    - gopkg.in/yaml.v2
+    - grpcio
+    - grpcio-status
+    - gunicorn
+    - h11
+    - httplib2
+    - idna
+    - importlib_metadata
+    - itsdangerous
+    - multidict
+    - opencensus
+    - opencensus-context
+    - packaging
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pyparsing
+    - pytz
+    - requests
+    - rsa
+    - setuptools
+    - six
+    - sniffio
+    - starlette
+    - typing_extensions
+    - uritemplate
+    - urllib3
+    - uvicorn
+    - uvicorn-worker
+    - watchdog
+    - wrapt
+    - yarl
+    - zipp
+    build_and_package_tools:
+    - CMake configuration
+    - Composer manifest
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: builders/testdata/go/generic/entrypoints/cmd/first/main.go,
+    builders/testdata/go/generic/entrypoints/cmd/second/main.go, builders/testdata/go/generic/gomod_package/cmd/main.go,
+    builders/testdata/java/appengine/gradle_micronaut/src/main/java/example/Application.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: For information on reporting security vulnerabilities, see SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/buildpacks/blob/main/README.md
+  path: README.md
+  blob_sha: 7472ef3e981d67af72cd94a5edd1a496e3543420
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: cc9940ef7736d781ed1ab69560cfbfb1ee0d42e8
+  retrieved: true
+- type: manifest
+  path: tools/cloudbuild/Dockerfile
+  blob_sha: 55cf6fe6a7cd8ce214677673e293928930565733
+  retrieved: true
+- type: manifest
+  path: cmd/cpp/functions_framework/converter/CMakeLists.txt
+  blob_sha: 8af093fd971b37aed81d1f5a7e189a7aac1c4299
+  retrieved: true
+- type: manifest
+  path: cmd/php/functions_framework/converter/composer.json
+  blob_sha: 7a6724363e05697d5c673d63f458bbb86641d7df
+  retrieved: true
+- type: manifest
+  path: cmd/python/functions_framework/converter/requirements.txt
+  blob_sha: 1063077f45576ab0527e7636af7cc31982882a8e
+  retrieved: true
+- type: manifest
+  path: cmd/python/functions_framework_compat/converter/requirements.txt
+  blob_sha: 9b45471d1be6953f7652454ea1ea74ffdbede72f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2961251
+    Starlark: 377776
+    JavaScript: 47525
+    Dockerfile: 45844
+    Shell: 33280
+    Go Template: 13949
+    CMake: 3256
+    Ruby: 2009
+- type: Git tree
+  status: captured
+  sha: 9c2b368acfd7cec37e99eb4785b0af42136bc285
+  truncated: false
+- type: source_file
+  path: builders/testdata/go/generic/entrypoints/cmd/first/main.go
+  blob_sha: 6719d79930b5472be7634fbfe151efa6b367d987
+  retrieved: true
+- type: source_file
+  path: builders/testdata/go/generic/entrypoints/cmd/second/main.go
+  blob_sha: 6719d79930b5472be7634fbfe151efa6b367d987
+  retrieved: true
+- type: source_file
+  path: builders/testdata/go/generic/gomod_package/cmd/main.go
+  blob_sha: 6719d79930b5472be7634fbfe151efa6b367d987
+  retrieved: true
+- type: source_file
+  path: builders/testdata/java/appengine/gradle_micronaut/src/main/java/example/Application.java
+  blob_sha: 023f00639fa79387b71946e75df58f11b8d58724
+  retrieved: true

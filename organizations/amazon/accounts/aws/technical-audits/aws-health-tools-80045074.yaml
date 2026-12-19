@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:11:43+00:00'
+evidence_fingerprint: 12f4835b4eda77e35d92f7c8de2b36695aa0075fe33735a48020d97838a49e96
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-health-tools
+  repository_id: 80045074
+  url: https://github.com/aws/aws-health-tools
+  description: The samples provided in AWS Health Tools can help users to build automation and customized alerting
+    in response to AWS Health events.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T16:19:59Z'
+  stars: 958
+  readme_url: https://github.com/aws/aws-health-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3758d6a1a4914eb9f759cacfa6e1a96ae50d5647
+  manifest_paths:
+  - automated-actions/ECS_TASK_PATCHING_AUTOMATION/requirements.txt
+  - high-availability-endpoint/java/build.gradle
+  - high-availability-endpoint/python/requirements.txt
+  - misc/s3-cross-region-copy-using-batch-operations/requirements.txt
+  - misc/S3-inventory-to-batch-job/pyproject.toml
+  - misc/S3-inventory-to-batch-job/requirements.txt
+  source_files_inspected:
+  - automated-actions/ECS_TASK_PATCHING_AUTOMATION/app.py
+  - high-availability-endpoint/python/main.py
+  - misc/S3-inventory-to-batch-job/s3_batch_replication/__main__.py
+  - misc/S3-inventory-to-batch-job/s3_batch_replication/cli.py
+  repository_tree:
+    status: captured
+    sha: 909b2ace8b0a9772fba5218438ce08f8ebbe2e86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The samples provided in AWS Health Tools can help you build automation and customized alerts in response
+    to AWS Health events.
+  why_used: The samples provided in AWS Health Tools can help users to build automation and customized alerting
+    in response to AWS Health events.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - argcomplete
+    - aws-cdk-lib
+    - boto3
+    - boto3-stubs
+    - botocore
+    - botocore-stubs
+    - charset-normalizer
+    - click
+    - colorama
+    - commitizen
+    - constructs
+    - decli
+    - deprecated
+    - dnspython
+    - jinja2
+    - jmespath
+    - markupsafe
+    - moto
+    - mypy-boto3-iam
+    - mypy-boto3-s3
+    - mypy-boto3-s3control
+    - mypy-boto3-sts
+    - packaging
+    - prompt-toolkit
+    - pytest
+    - pytest-mock
+    - python-dateutil
+    - pyyaml
+    - questionary
+    - ruff
+    - s3transfer
+    - six
+    - termcolor
+    - tomlkit
+    - types-awscrt
+    - types-s3transfer
+    - urllib3
+    - wcwidth
+    - wrapt
+    build_and_package_tools:
+    - Gradle build file
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: automated-actions/ECS_TASK_PATCHING_AUTOMATION/app.py,
+    high-availability-endpoint/python/main.py, misc/S3-inventory-to-batch-job/s3_batch_replication/__main__.py,
+    misc/S3-inventory-to-batch-job/s3_batch_replication/cli.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-health-tools/blob/master/README.md
+  path: README.md
+  blob_sha: 3758d6a1a4914eb9f759cacfa6e1a96ae50d5647
+  retrieved: true
+- type: manifest
+  path: automated-actions/ECS_TASK_PATCHING_AUTOMATION/requirements.txt
+  blob_sha: c12d2974ca54cdadfea832744819d5c80e3be7b7
+  retrieved: true
+- type: manifest
+  path: high-availability-endpoint/java/build.gradle
+  blob_sha: 59c2055a56cb1c08bd65ede68eb4d69fabe1147b
+  retrieved: true
+- type: manifest
+  path: high-availability-endpoint/python/requirements.txt
+  blob_sha: 3cff97b0651968e0927570cf49070880f5ff8fea
+  retrieved: true
+- type: manifest
+  path: misc/s3-cross-region-copy-using-batch-operations/requirements.txt
+  blob_sha: 3048b59b033e1491e70a98313b1ab8c4b3027931
+  retrieved: true
+- type: manifest
+  path: misc/S3-inventory-to-batch-job/pyproject.toml
+  blob_sha: 879a3e2f4a39f68440c33d93b8a25f5e23fc50eb
+  retrieved: true
+- type: manifest
+  path: misc/S3-inventory-to-batch-job/requirements.txt
+  blob_sha: 24830b80d0ccbc60f0cfba039e45f518adab8ec4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 323636
+    JavaScript: 11560
+    Java: 10282
+    Shell: 1212
+- type: Git tree
+  status: captured
+  sha: 909b2ace8b0a9772fba5218438ce08f8ebbe2e86
+  truncated: false
+- type: source_file
+  path: automated-actions/ECS_TASK_PATCHING_AUTOMATION/app.py
+  blob_sha: cd42635a517252178f2a58db089278d82317e5dc
+  retrieved: true
+- type: source_file
+  path: high-availability-endpoint/python/main.py
+  blob_sha: 63446432b58ae88d81e5aab6aafef147116951c3
+  retrieved: true
+- type: source_file
+  path: misc/S3-inventory-to-batch-job/s3_batch_replication/__main__.py
+  blob_sha: 514697a626d13964e3e7e64d97cdff9ed61a819b
+  retrieved: true
+- type: source_file
+  path: misc/S3-inventory-to-batch-job/s3_batch_replication/cli.py
+  blob_sha: ebc8822d8015e147441c8b2caa29f6c479109c4d
+  retrieved: true

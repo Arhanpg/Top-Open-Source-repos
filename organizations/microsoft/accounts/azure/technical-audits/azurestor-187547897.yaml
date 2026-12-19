@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:34:47+00:00'
+evidence_fingerprint: 8da5872d2175722941d613af68f6490ad546d402012d19b99c19a3b37c4a284b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureStor
+  repository_id: 187547897
+  url: https://github.com/Azure/AzureStor
+  description: R interface to Azure storage accounts
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T13:28:59Z'
+  stars: 69
+  readme_url: https://github.com/Azure/AzureStor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fdce28593bf0aa6f1d0b01f895d0869ba02f7f3f
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7134c40f7aa2b703e1dee9594858d9bc9659a086
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package implements both an admin- and client-side interface to Azure Storage Services. The admin
+    interface uses R6 classes and extends the framework provided by AzureRMR. The client interface provides several
+    S3 methods for efficiently managing storage and performing file transfers.
+  why_used: R interface to Azure storage accounts
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureStor/blob/master/README.md
+  path: README.md
+  blob_sha: fdce28593bf0aa6f1d0b01f895d0869ba02f7f3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 341737
+- type: Git tree
+  status: captured
+  sha: 7134c40f7aa2b703e1dee9594858d9bc9659a086
+  truncated: false

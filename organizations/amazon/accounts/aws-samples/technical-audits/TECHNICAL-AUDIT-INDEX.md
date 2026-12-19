@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-19T00:14:43+00:00
+Updated: 2026-12-19T08:38:10+00:00
 
 ## Status counts
 
-- evidence_only: 214
+- evidence_only: 228
 
 ## Repository dossiers
 
@@ -141,6 +141,20 @@ Updated: 2026-12-19T00:14:43+00:00
 | amazon-appflow-292131056 | evidence_only | [amazon-appflow-292131056.md](amazon-appflow-292131056.md) | [amazon-appflow-292131056.yaml](amazon-appflow-292131056.yaml) |
 | amazon-appflow-custom-jdbc-connector-458378801 | evidence_only | [amazon-appflow-custom-jdbc-connector-458378801.md](amazon-appflow-custom-jdbc-connector-458378801.md) | [amazon-appflow-custom-jdbc-connector-458378801.yaml](amazon-appflow-custom-jdbc-connector-458378801.yaml) |
 | amazon-appflow-petstore-custom-connector-example-730639957 | evidence_only | [amazon-appflow-petstore-custom-connector-example-730639957.md](amazon-appflow-petstore-custom-connector-example-730639957.md) | [amazon-appflow-petstore-custom-connector-example-730639957.yaml](amazon-appflow-petstore-custom-connector-example-730639957.yaml) |
+| amazon-athena-connector-for-microsoft-powerbi-246162062 | evidence_only | [amazon-athena-connector-for-microsoft-powerbi-246162062.md](amazon-athena-connector-for-microsoft-powerbi-246162062.md) | [amazon-athena-connector-for-microsoft-powerbi-246162062.yaml](amazon-athena-connector-for-microsoft-powerbi-246162062.yaml) |
+| amazon-athena-execution-parameters-blog-508754157 | evidence_only | [amazon-athena-execution-parameters-blog-508754157.md](amazon-athena-execution-parameters-blog-508754157.md) | [amazon-athena-execution-parameters-blog-508754157.yaml](amazon-athena-execution-parameters-blog-508754157.yaml) |
+| amazon-athena-prepared-statement-blog-429904715 | evidence_only | [amazon-athena-prepared-statement-blog-429904715.md](amazon-athena-prepared-statement-blog-429904715.md) | [amazon-athena-prepared-statement-blog-429904715.yaml](amazon-athena-prepared-statement-blog-429904715.yaml) |
+| amazon-athena-queries-via-aws-lambda-cdk-598787705 | evidence_only | [amazon-athena-queries-via-aws-lambda-cdk-598787705.md](amazon-athena-queries-via-aws-lambda-cdk-598787705.md) | [amazon-athena-queries-via-aws-lambda-cdk-598787705.yaml](amazon-athena-queries-via-aws-lambda-cdk-598787705.yaml) |
+| amazon-athena-serverless-ehms-connector-302750147 | evidence_only | [amazon-athena-serverless-ehms-connector-302750147.md](amazon-athena-serverless-ehms-connector-302750147.md) | [amazon-athena-serverless-ehms-connector-302750147.yaml](amazon-athena-serverless-ehms-connector-302750147.yaml) |
+| amazon-athena-tableau-integration-283286179 | evidence_only | [amazon-athena-tableau-integration-283286179.md](amazon-athena-tableau-integration-283286179.md) | [amazon-athena-tableau-integration-283286179.yaml](amazon-athena-tableau-integration-283286179.yaml) |
+| amazon-athena-train-amazon-sagemaker-236564483 | evidence_only | [amazon-athena-train-amazon-sagemaker-236564483.md](amazon-athena-train-amazon-sagemaker-236564483.md) | [amazon-athena-train-amazon-sagemaker-236564483.yaml](amazon-athena-train-amazon-sagemaker-236564483.yaml) |
+| amazon-aurora-call-to-amazon-sagemaker-sample-264249198 | evidence_only | [amazon-aurora-call-to-amazon-sagemaker-sample-264249198.md](amazon-aurora-call-to-amazon-sagemaker-sample-264249198.md) | [amazon-aurora-call-to-amazon-sagemaker-sample-264249198.yaml](amazon-aurora-call-to-amazon-sagemaker-sample-264249198.yaml) |
+| amazon-aurora-database-migration-workshop-reinvent2019-222554008 | evidence_only | [amazon-aurora-database-migration-workshop-reinvent2019-222554008.md](amazon-aurora-database-migration-workshop-reinvent2019-222554008.md) | [amazon-aurora-database-migration-workshop-reinvent2019-222554008.yaml](amazon-aurora-database-migration-workshop-reinvent2019-222554008.yaml) |
+| amazon-aurora-eventbridge-webhooks-394932674 | evidence_only | [amazon-aurora-eventbridge-webhooks-394932674.md](amazon-aurora-eventbridge-webhooks-394932674.md) | [amazon-aurora-eventbridge-webhooks-394932674.yaml](amazon-aurora-eventbridge-webhooks-394932674.yaml) |
+| amazon-aurora-global-database-endpoint-automation-395021644 | evidence_only | [amazon-aurora-global-database-endpoint-automation-395021644.md](amazon-aurora-global-database-endpoint-automation-395021644.md) | [amazon-aurora-global-database-endpoint-automation-395021644.yaml](amazon-aurora-global-database-endpoint-automation-395021644.yaml) |
+| amazon-aurora-http-client-623406637 | evidence_only | [amazon-aurora-http-client-623406637.md](amazon-aurora-http-client-623406637.md) | [amazon-aurora-http-client-623406637.yaml](amazon-aurora-http-client-623406637.yaml) |
+| amazon-aurora-labs-for-mysql-181721592 | evidence_only | [amazon-aurora-labs-for-mysql-181721592.md](amazon-aurora-labs-for-mysql-181721592.md) | [amazon-aurora-labs-for-mysql-181721592.yaml](amazon-aurora-labs-for-mysql-181721592.yaml) |
+| amazon-aurora-managing-inactive-pg-users-blog-217171676 | evidence_only | [amazon-aurora-managing-inactive-pg-users-blog-217171676.md](amazon-aurora-managing-inactive-pg-users-blog-217171676.md) | [amazon-aurora-managing-inactive-pg-users-blog-217171676.yaml](amazon-aurora-managing-inactive-pg-users-blog-217171676.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |

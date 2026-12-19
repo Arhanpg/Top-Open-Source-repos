@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:00+00:00'
+evidence_fingerprint: 3384eab7fbb8c3cfcaf40aad27e2ba3b29e94ba12040d99581f999d1839888a0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cas-gclb-rotation
+  repository_id: 307827718
+  url: https://github.com/GoogleCloudPlatform/cas-gclb-rotation
+  description: A sample solution that periodically checks the status of SSL proxy load balancers and rotates their
+    certificates from a configured Private CA when they reach a given threshold.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-29T21:16:21Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/cas-gclb-rotation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6da4ee299ae1529554f4cbb8e3e6ce81d0d60efc
+  manifest_paths:
+  - app/Dockerfile
+  - app/requirements.txt
+  source_files_inspected:
+  - app/app.py
+  - app/cert_rotator.py
+  - app/config.py
+  - app/crypto_utils.py
+  repository_tree:
+    status: captured
+    sha: 5a03d448d175402a8364339acc6f9d9f70313bd6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a sample solution that periodically checks the status of Google Cloud internal or external HTTP(S)
+    load balancers and rotates their certificates (using a configured CA on Certificate Authority Service) when
+    they reach a given percentage of their lifetime.
+  why_used: A sample solution that periodically checks the status of SSL proxy load balancers and rotates their
+    certificates from a configured Private CA when they reach a given threshold.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyYAML
+    - cryptography
+    - google-api-python-client
+    - ptvsd
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/app.py, app/cert_rotator.py,
+    app/config.py, app/crypto_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The following features are currently not supported:'
+  - 'Limitations: - Multiple certificates for a single load balancer. Currently, this tool only looks at the first
+    certificate and replaces that.'
+  - 'Limitations: - Publicly-trusted certificates. To automate rotation of publicly-trusted certificates, see Using
+    Google-managed SSL certificates.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cas-gclb-rotation/blob/main/README.md
+  path: README.md
+  blob_sha: 6da4ee299ae1529554f4cbb8e3e6ce81d0d60efc
+  retrieved: true
+- type: manifest
+  path: app/Dockerfile
+  blob_sha: 37aa3564ef187f447406415fcb61930d356893c0
+  retrieved: true
+- type: manifest
+  path: app/requirements.txt
+  blob_sha: fb383394973a2fa3ce27bc0c34b5a74645a84921
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21587
+    Shell: 2858
+    Dockerfile: 1035
+- type: Git tree
+  status: captured
+  sha: 5a03d448d175402a8364339acc6f9d9f70313bd6
+  truncated: false
+- type: source_file
+  path: app/app.py
+  blob_sha: 011553be27ab9d18872ade404dfaf83d58b18d5a
+  retrieved: true
+- type: source_file
+  path: app/cert_rotator.py
+  blob_sha: f183ec8adfa3590c0204cb879d82a1a80761de33
+  retrieved: true
+- type: source_file
+  path: app/config.py
+  blob_sha: 218ac49a55c385b2ecf541b36f892ff2037386f6
+  retrieved: true
+- type: source_file
+  path: app/crypto_utils.py
+  blob_sha: c92a213d0f891362f5c1a3ded330a6e1ca960e26
+  retrieved: true

@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:17:50+00:00'
+evidence_fingerprint: 70cffdf847d05f8da2668e23b6028cf98f6a46bf39133c14b7cc803f28de6ca7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-api-gateway-developer-portal
+  repository_id: 74401379
+  url: https://github.com/awslabs/aws-api-gateway-developer-portal
+  description: A Serverless Developer Portal for easily publishing and cataloging APIs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-10T04:18:10Z'
+  stars: 943
+  readme_url: https://github.com/awslabs/aws-api-gateway-developer-portal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6dfc3b1d388c3bfb37a7b92718bfa8627642820d
+  manifest_paths:
+  - package.json
+  - dev-portal/package.json
+  - lambdas/backend/package.json
+  - lambdas/catalog-updater/package.json
+  - lambdas/cloudfront-security/package.json
+  - lambdas/static-asset-uploader/package.json
+  source_files_inspected:
+  - dev-portal/src/index.js
+  - dev-portal/src/pages/Admin/index.js
+  - lambdas/backend/index.js
+  - lambdas/catalog-updater/index.js
+  repository_tree:
+    status: captured
+    sha: 462d09b52fbcc8b9aed8dea2427c0aba64c97265
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon API Gateway Serverless Developer Portal is an application that you use for developer engagement
+    by making your API Gateway APIs available to your customers through self-service discovery of those APIs. Your
+    customers can use the developer portal to browse API documentation, register for – and immediately receive –
+    their own API key that can be used to build applications, test published APIs, monitor their own API usage,
+    generate SDKs, and submit feedback on your APIs design.
+  why_used: A Serverless Developer Portal for easily publishing and cataloging APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - archiver
+    - aws-sdk
+    - aws-serverless-express
+    - babel-eslint
+    - body-parser
+    - chart.js
+    - cors
+    - datauri
+    - dompurify
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-flowtype
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - eslint-plugin-standard
+    - express
+    - front-matter
+    - fs-extra
+    - jest
+    - js-yaml
+    - jwt-decode
+    - klaw
+    - lodash
+    - marked
+    - memorystream
+    - mobx
+    - mobx-react
+    - node-fetch
+    - object-hash
+    - query-string
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - request-promise
+    - semantic-ui-css
+    - semantic-ui-react
+    - semver
+    - swagger-ui
+    - util
+    - xml-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev-portal/src/index.js,
+    dev-portal/src/pages/Admin/index.js, lambdas/backend/index.js, lambdas/catalog-updater/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-api-gateway-developer-portal/blob/main/README.md
+  path: README.md
+  blob_sha: 6dfc3b1d388c3bfb37a7b92718bfa8627642820d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2e62f90ca3bc0e0dcad9ae2e4e4e84c3a58c78ce
+  retrieved: true
+- type: manifest
+  path: dev-portal/package.json
+  blob_sha: a2659cc2dd2267cbc89217f7ab01c924b1074ecd
+  retrieved: true
+- type: manifest
+  path: lambdas/backend/package.json
+  blob_sha: c4eced9ae5df082480b9fe2c5ce18c8b092c6ce7
+  retrieved: true
+- type: manifest
+  path: lambdas/catalog-updater/package.json
+  blob_sha: 4e9288270f39e00aa5f73dfbf14dcc8a61c5da66
+  retrieved: true
+- type: manifest
+  path: lambdas/cloudfront-security/package.json
+  blob_sha: 385069c6f5d1827f08eb4c852547088609af6b31
+  retrieved: true
+- type: manifest
+  path: lambdas/static-asset-uploader/package.json
+  blob_sha: 77db791896b978d7bcf10d514a9cd453e33c9faa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 576618
+    HTML: 4887
+    CSS: 1625
+- type: Git tree
+  status: captured
+  sha: 462d09b52fbcc8b9aed8dea2427c0aba64c97265
+  truncated: false
+- type: source_file
+  path: dev-portal/src/index.js
+  blob_sha: 331de25d3be0dde5ea98b17e2c4d5bdaaba54437
+  retrieved: true
+- type: source_file
+  path: dev-portal/src/pages/Admin/index.js
+  blob_sha: bd44bc99f4b971348cf3f4ffe3640461e8234f44
+  retrieved: true
+- type: source_file
+  path: lambdas/backend/index.js
+  blob_sha: 76ed370fa14f5544e4c9b1d14506254ba48d03eb
+  retrieved: true
+- type: source_file
+  path: lambdas/catalog-updater/index.js
+  blob_sha: cbba0a7b5170460e25782b9f7f1602529c5c23f9
+  retrieved: true

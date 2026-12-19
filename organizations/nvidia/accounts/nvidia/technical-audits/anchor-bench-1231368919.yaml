@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:24:06+00:00'
+evidence_fingerprint: 5804c71b417b8bec6ad9f32806196181ab3ad400802df80c83914c94915b17be
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/anchor-bench
+  repository_id: 1231368919
+  url: https://github.com/NVIDIA/anchor-bench
+  description: 'DevTech - Physical AI: system identification and neural actuator model tuning library for Newton '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T10:50:51Z'
+  stars: 13
+  readme_url: https://github.com/NVIDIA/anchor-bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 85cc2ec31af926d06a8a56dc36cc19feba50f3d6
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - anchor_bench/__main__.py
+  - anchor_bench/cli.py
+  - anchor_bench/core/__init__.py
+  - anchor_bench/core/artifacts.py
+  repository_tree:
+    status: captured
+    sha: 0e3817b2d70b9ec6175853f0f2094c612f0a60d1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Anchor Bench is an early-stage, configuration-driven toolkit for robot actuator workflows. It validates
+    a YAML task, runs the corresponding implementation, and writes reproducible artifacts to a dedicated output
+    directory.
+  why_used: 'DevTech - Physical AI: system identification and neural actuator model tuning library for Newton'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - PyYAML
+    - cmaes
+    - filelock
+    - huggingface-hub
+    - mlflow
+    - newton
+    - numpy
+    - optuna
+    - pandas
+    - protobuf
+    - pyarrow
+    - pydantic
+    - sqlparse
+    - torch
+    - typing-extensions
+    - usd-core
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: anchor_bench/__main__.py,
+    anchor_bench/cli.py, anchor_bench/core/__init__.py, anchor_bench/core/artifacts.py'
+  setup_and_usage:
+  - 'Quick start: Anchor Bench requires Python 3.10 or newer and uses'
+  - 'Quick start: uv for its environment and dependencies:'
+  - 'Quick start: Run the included trajectory example:'
+  - 'Quick start: uv run anchor-bench \'
+  - 'Quick start: --config examples/trajectory/so101_motion_pack.yaml \'
+  - 'Quick start: --output outputs/so101_motion_pack'
+  - 'Quick start: The command validates the configuration and writes config.yaml,'
+  - 'Quick start: trajectories.parquet, and a .completed marker under the selected output'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/anchor-bench/blob/main/README.md
+  path: README.md
+  blob_sha: 85cc2ec31af926d06a8a56dc36cc19feba50f3d6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a326be8f627f723f143b89314e3e4e8e74b0eb27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 649655
+- type: Git tree
+  status: captured
+  sha: 0e3817b2d70b9ec6175853f0f2094c612f0a60d1
+  truncated: false
+- type: source_file
+  path: anchor_bench/__main__.py
+  blob_sha: 2df3bcfc1180416029779c9cf53f13a7388e1550
+  retrieved: true
+- type: source_file
+  path: anchor_bench/cli.py
+  blob_sha: 6e00e2ac125bb5d4f9ff2670439357003f86180d
+  retrieved: true
+- type: source_file
+  path: anchor_bench/core/__init__.py
+  blob_sha: f7f729c210b06c94267e3d734e3eda9789e5345e
+  retrieved: true
+- type: source_file
+  path: anchor_bench/core/artifacts.py
+  blob_sha: 521ca179bd4868f4fe0ac6ef5ce4cff5a2b4211a
+  retrieved: true

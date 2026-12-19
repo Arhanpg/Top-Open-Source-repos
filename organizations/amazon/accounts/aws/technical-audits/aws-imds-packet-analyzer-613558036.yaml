@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:13:49+00:00'
+evidence_fingerprint: b81fb0e6d2917293908c5eed75fd8a21014cf18b944dd20907772ea1c4c39ac0
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-imds-packet-analyzer
+  repository_id: 613558036
+  url: https://github.com/aws/aws-imds-packet-analyzer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-24T16:32:46Z'
+  stars: 149
+  readme_url: https://github.com/aws/aws-imds-packet-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 81d3e96f33992342c37975e6c171f359b50e7c0a
+  manifest_paths: []
+  source_files_inspected:
+  - src/bpf.c
+  - src/imds_snoop.py
+  - activate-tracer-service.sh
+  - deactivate-tracer-service.sh
+  repository_tree:
+    status: captured
+    sha: 01147a082b0e431ce961962a3db8c3fa6a64e726
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS ImdsPacketAnalyzer is a tool that traces TCP interactions with the EC2 Instance Metadata Service
+    (IMDS). This can assist in identifying the processes making IMDSv1 calls on a host. Traces contain the pid,
+    the argv used to launch the process, and the parent pids up to four levels deep. This information allows you
+    to identify a Process making IMDSv1 calls for further investigation.
+  why_used: The AWS ImdsPacketAnalyzer is a tool that traces TCP interactions with the EC2 Instance Metadata Service
+    (IMDS). This can assist in identifying the processes making IMDSv1 calls on a host. Traces contain the pid,
+    the argv used to launch the process, and the parent pids up to four levels deep. This information allows you
+    to identify a Process making IMDSv1 calls for further investigation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bpf.c, src/imds_snoop.py,
+    activate-tracer-service.sh, deactivate-tracer-service.sh'
+  setup_and_usage:
+  - 'Usage: BCC requires that the analyzer is run with root permissions. Typically, you can execute the following
+    script and IMDS calls will be logged to the console and to a log file by default (see logging.conf).'
+  - 'Usage: sudo python3 src/imds_snoop.py'
+  limitations:
+  - 'Limitations: We are aware of some limitations with the current version of the ImdsPacketAnalyzer. Contributions
+    are welcomed.'
+  - 'Limitations: - The install-deps.sh script assumes AL2 and internet connectivity'
+  - 'Limitations: - Althought the ImdsPacketAnalyzer have been run on multiple distributions, it is only tested
+    on AL2 before new commits are pushed.'
+  - 'Limitations: - ImdsPacketAnalyzer only supports IPv4'
+  - 'Limitations: - ImdsPacketAnalyzer is intended to be used to identify processes making IMDSv1 calls. There is
+    no guarantee that IMDS calls will be detected. Also be aware that a network can be configured to route other
+    (non-IMDS) traffic to the IMDS ip address. The analyzer is not reliable enough to be used to alarm or audit
+    IMDSv1 calls.'
+  - 'Limitations: - ImdsPacketAnalyzer has not been tested with production traffic in mind, it is intended to be
+    run as a analysis tool to be removed once the source of IMDSv1 calls have been identified.'
+  - 'Limitations: - AL2 kernel 4.14 on Graviton (ARM) lack the eBPF features required to determine if a call is
+    IMDSv1 or V2. This is reported as {MISSING PAYLOAD} error. We do not have a workaround for this and do not have
+    a planned fix.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-imds-packet-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 81d3e96f33992342c37975e6c171f359b50e7c0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16207
+    Shell: 6061
+    C: 4030
+- type: Git tree
+  status: captured
+  sha: 01147a082b0e431ce961962a3db8c3fa6a64e726
+  truncated: false
+- type: source_file
+  path: src/bpf.c
+  blob_sha: e238cbb415ebd053518bb81d37d8d02867022190
+  retrieved: true
+- type: source_file
+  path: src/imds_snoop.py
+  blob_sha: e4f04690f8befe33d847a9528699e46f5334f489
+  retrieved: true
+- type: source_file
+  path: activate-tracer-service.sh
+  blob_sha: 6ca77a2b9d1e67034a5b85ecda274a08ff344e01
+  retrieved: true
+- type: source_file
+  path: deactivate-tracer-service.sh
+  blob_sha: 9a0fa68cc4965a31d77a4fb7cbfefb831d13eb92
+  retrieved: true

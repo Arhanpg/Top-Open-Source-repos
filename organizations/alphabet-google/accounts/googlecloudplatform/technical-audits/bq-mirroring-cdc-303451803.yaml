@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:21:01+00:00'
+evidence_fingerprint: c2bd89fd859497296514989094ff427f93e64108e0c68e9e202ab1e8b3ef1b7b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/bq-mirroring-cdc
+  repository_id: 303451803
+  url: https://github.com/GoogleCloudPlatform/bq-mirroring-cdc
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-12T16:51:54Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/bq-mirroring-cdc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c7fe7f3494b36af3e1b288210c76c9767db3202
+  manifest_paths:
+  - data-generator/pom.xml
+  source_files_inspected:
+  - data-generator/src/main/java/com/google/demo/bigquery/ConversionUtil.java
+  - data-generator/src/main/java/com/google/demo/bigquery/Struct.java
+  - data-generator/src/main/java/com/google/demo/BigQueryService.java
+  - data-generator/src/main/java/com/google/demo/BigtableService.java
+  repository_tree:
+    status: captured
+    sha: 964017e92c930b54ab10ef1c1a49d48d0bb5e640
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a demo of how Change Data Capture can be used to replicate data to Google's BigQuery.
+  why_used: This project is a demo of how Change Data Capture can be used to replicate data to Google's BigQuery.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - commons-cli
+    - data-generator
+    - google-cloud-bigquery
+    - google-cloud-bigtable
+    - junit-jupiter
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data-generator/src/main/java/com/google/demo/bigquery/ConversionUtil.java,
+    data-generator/src/main/java/com/google/demo/bigquery/Struct.java, data-generator/src/main/java/com/google/demo/BigQueryService.java,
+    data-generator/src/main/java/com/google/demo/BigtableService.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/bq-mirroring-cdc/blob/main/README.md
+  path: README.md
+  blob_sha: 1c7fe7f3494b36af3e1b288210c76c9767db3202
+  retrieved: true
+- type: manifest
+  path: data-generator/pom.xml
+  blob_sha: 66585481641b86b71798cab082090d942931c987
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 27138
+    Shell: 6995
+    HCL: 6866
+    Python: 1144
+- type: Git tree
+  status: captured
+  sha: 964017e92c930b54ab10ef1c1a49d48d0bb5e640
+  truncated: false
+- type: source_file
+  path: data-generator/src/main/java/com/google/demo/bigquery/ConversionUtil.java
+  blob_sha: 7ce6170d97a36ee99908ece12cadce2f50f02625
+  retrieved: true
+- type: source_file
+  path: data-generator/src/main/java/com/google/demo/bigquery/Struct.java
+  blob_sha: 85f58a738e5c781bb5e5f186eca636becbc2dd6a
+  retrieved: true
+- type: source_file
+  path: data-generator/src/main/java/com/google/demo/BigQueryService.java
+  blob_sha: e1ce78580e707d6508df656a34e743fe1c1f3150
+  retrieved: true
+- type: source_file
+  path: data-generator/src/main/java/com/google/demo/BigtableService.java
+  blob_sha: c8e1c8a7ff51c0d42fc76fdbed18fa7371ab1dc3
+  retrieved: true

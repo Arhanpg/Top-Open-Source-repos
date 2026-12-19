@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:16:21+00:00'
+evidence_fingerprint: d142edea353e9babebfd22124f3b6d1a05dafe51760c0241dcc1eedfb37fe450
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-SDK-Labs
+  repository_id: 34921357
+  url: https://github.com/microsoft/ApplicationInsights-SDK-Labs
+  description: Application Insights experimental projects repository
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-19T19:44:48Z'
+  stars: 64
+  readme_url: https://github.com/microsoft/ApplicationInsights-SDK-Labs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 971cdf34e87084fdb4b097ba04fad98db82b080e
+  manifest_paths: []
+  source_files_inspected:
+  - DependencyCallstacks/Net40/Properties/AssemblyInfo.cs
+  - DependencyCallstacks/Net45/Properties/AssemblyInfo.cs
+  - DependencyCallstacks/Shared/DependencyCallstacksTelemetryInitializer.cs
+  - DependencyCallstacks/SharedTests/DependencyCallstacksTelemetryInitializerTests.cs
+  repository_tree:
+    status: captured
+    sha: 36676c3430cbad00b11c1b945909bf1fe6c13fa2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Application Insights experimental projects repository. Note that Azure Monitor only provides support
+    when using the supported SDKs. We’re constantly assessing opportunities to expand our support for other languages,
+    so follow our GitHub Announcements page to receive the latest SDK news.
+  why_used: Application Insights experimental projects repository
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DependencyCallstacks/Net40/Properties/AssemblyInfo.cs,
+    DependencyCallstacks/Net45/Properties/AssemblyInfo.cs, DependencyCallstacks/Shared/DependencyCallstacksTelemetryInitializer.cs,
+    DependencyCallstacks/SharedTests/DependencyCallstacksTelemetryInitializerTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-SDK-Labs/blob/master/README.md
+  path: README.md
+  blob_sha: 971cdf34e87084fdb4b097ba04fad98db82b080e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1394650
+    Batchfile: 548
+- type: Git tree
+  status: captured
+  sha: 36676c3430cbad00b11c1b945909bf1fe6c13fa2
+  truncated: false
+- type: source_file
+  path: DependencyCallstacks/Net40/Properties/AssemblyInfo.cs
+  blob_sha: 5636ac538dedf8b81da8970d5f84bccd845b078c
+  retrieved: true
+- type: source_file
+  path: DependencyCallstacks/Net45/Properties/AssemblyInfo.cs
+  blob_sha: 5636ac538dedf8b81da8970d5f84bccd845b078c
+  retrieved: true
+- type: source_file
+  path: DependencyCallstacks/Shared/DependencyCallstacksTelemetryInitializer.cs
+  blob_sha: 9fd83e12fe7e87e60b40f6425c6e09ab35881fff
+  retrieved: true
+- type: source_file
+  path: DependencyCallstacks/SharedTests/DependencyCallstacksTelemetryInitializerTests.cs
+  blob_sha: 7093dc6b62f19b62c4d60c7d2acac24313bc3afb
+  retrieved: true

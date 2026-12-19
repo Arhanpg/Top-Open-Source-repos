@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:36:32+00:00'
+evidence_fingerprint: 1eba41373477176a4c3f58dc2fbdabc5572b4270ab756c5088817b23acc47f54
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-az-failure-chaostoolkit
+  repository_id: 408896786
+  url: https://github.com/awslabs/aws-az-failure-chaostoolkit
+  description: Custom Chaos Toolkit extension to simulate AZ failure/failover on supported AWS resources
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T07:12:31Z'
+  stars: 26
+  readme_url: https://github.com/awslabs/aws-az-failure-chaostoolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3540e78c5daf3ef9bfaf8d807507413461ef396a
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - setup.py
+  - integration/ec2/cdk/package.json
+  source_files_inspected:
+  - integration/ec2/cdk/app.ts
+  - azchaosaws/__init__.py
+  - azchaosaws/asg/actions.py
+  repository_tree:
+    status: captured
+    sha: c7467fd81194d2a501dbd2a4e7c6f846081aa3bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Warning: You are strongly advised to only utilize this extension in environments with non-production
+    workloads, as the actions may cause unwanted downtime to your users. Be sure to check if there are any production
+    workloads running in the target AWS account before running Chaos Toolkit experiments with this extension.'
+  why_used: Custom Chaos Toolkit extension to simulate AZ failure/failover on supported AWS resources
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - chaostoolkit-lib
+    - constructs
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integration/ec2/cdk/app.ts,
+    azchaosaws/__init__.py, azchaosaws/asg/__init__.py, azchaosaws/asg/actions.py'
+  setup_and_usage:
+  - 'Usage: To use the actions from this package, add the blocks of code below to your Chaos Toolkit experiment
+    file. Replace TagKey1 and TagValue1 with the appropriate key-value pair you tagged your resources with. Replace
+    the value of az argument with an availability zone of your choice.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-az-failure-chaostoolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 3540e78c5daf3ef9bfaf8d807507413461ef396a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7846af694645103b9ac973befbc886cb71c5f9a6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8a37888e4760c2060a17ceeaecdf6997b285b031
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ddefa9e0d0d5c7812f4c5849290840a37de2492a
+  retrieved: true
+- type: manifest
+  path: integration/ec2/cdk/package.json
+  blob_sha: 830cfc18afca20fc7017601c68e67f9a40d8bc30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 256598
+    TypeScript: 1797
+    Makefile: 750
+- type: Git tree
+  status: captured
+  sha: c7467fd81194d2a501dbd2a4e7c6f846081aa3bf
+  truncated: false
+- type: source_file
+  path: integration/ec2/cdk/app.ts
+  blob_sha: ce9d94fc01e321aecb1ca11f662cc3e8f9efa42c
+  retrieved: true
+- type: source_file
+  path: azchaosaws/__init__.py
+  blob_sha: bc39412bcdaad6433969461ed06bfede5c322844
+  retrieved: true
+- type: source_file
+  path: azchaosaws/asg/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: azchaosaws/asg/actions.py
+  blob_sha: 1f48522c7fde64ffe75f98d3a654849c4d187760
+  retrieved: true

@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:27:58+00:00'
+evidence_fingerprint: aa0247fbd5d8944ea6652025c67c545a774585f64636ccffcd4b0da5dbde1eae
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/mdk-mcp-server
+  repository_id: 1061705154
+  url: https://github.com/SAP/mdk-mcp-server
+  description: Model Context Protocol (MCP) server for AI-assisted development ("vibe coding") of MDK applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T02:58:16Z'
+  stars: 38
+  readme_url: https://github.com/SAP/mdk-mcp-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a50863df27bcca339e21ec03db54e8964ef6980e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/telemetry/index.ts
+  - src/artifact-management-wrapper.ts
+  - src/cap-utils.ts
+  repository_tree:
+    status: captured
+    sha: ba6c96af5e32d407afd460a60ddf75d206ab465f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This open-source server provides AI agents with comprehensive MDK knowledge and tools. By combining best
+    practice guidelines, project-aware context information, templates for creating new projects, and access to the
+    MDK CLI tools, the MDK MCP server transforms AI agents into MDK development experts.
+  why_used: Model Context Protocol (MCP) server for AI-assisted development ("vibe coding") of MDK applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@huggingface/transformers'
+    - '@modelcontextprotocol/sdk'
+    - '@octokit/rest'
+    - '@sap-devx/app-studio-toolkit-types'
+    - '@sap-ux/btp-utils'
+    - '@sap-ux/feature-toggle'
+    - '@sap-ux/telemetry'
+    - '@sap/artifact-management'
+    - '@sap/artifact-management-base'
+    - '@sap/mdk-tools'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/xml2js'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - dotenv
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - external-editor
+    - i18next
+    - os-name
+    - prettier
+    - tmp
+    - ts-jest
+    - typescript
+    - xml2js
+    - yo
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/telemetry/index.ts,
+    src/artifact-management-wrapper.ts, src/cap-utils.ts'
+  setup_and_usage:
+  - 'Installation Steps: 1. Install node.js 24.11.1.'
+  - 'Installation Steps: 2. To install the MDK MCP server, you have two options:'
+  - 'Installation Steps: a. Use npm to install it from the public npmjs registry at @sap/mdk-mcp-server.'
+  - 'Installation Steps: npm install -g @sap/mdk-mcp-server'
+  - 'Installation Steps: b. Clone the open-source code repository at https://github.com/SAP/mdk-mcp-server, and
+    use npm to install.'
+  - 'Installation Steps: git clone https://github.com/SAP/mdk-mcp-server.git'
+  - 'Installation Steps: npm i -g @sap/mdk-mcp-server@.'
+  - 'Installation Steps: 3. Configure your MCP client (AI agent) to connect to the server. Note that configuration
+    will vary depending on the AI agent used.'
+  limitations:
+  - 'Platform Support: The MDK MCP server supports the following platforms:'
+  - 'Platform Support: - **macOS**: Apple Silicon (ARM64) only'
+  - 'Platform Support: - ⚠️ **Note**: Intel Mac (x64) is **not supported** in v0.4.0+ due to onnxruntime-node ≥1.24
+    dropping darwin/x64 binaries'
+  - 'Platform Support: - **Linux**: x64, ARM64, and other architectures'
+  - 'Platform Support: - **Windows**: x64, ARM64'
+  - 'Platform Support: If you''re on an Intel Mac, you may need to:'
+  - 'Platform Support: - Use Rosetta 2 to run the ARM64 version (performance may vary)'
+  - 'Platform Support: - Or stay on an earlier version that uses onnxruntime-node <1.24'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/mdk-mcp-server/blob/main/README.md
+  path: README.md
+  blob_sha: a50863df27bcca339e21ec03db54e8964ef6980e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bd658fd32c0a8f592f21e4b2d11a5ef2f2d11fd8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 595442
+    TypeScript: 204721
+- type: Git tree
+  status: captured
+  sha: ba6c96af5e32d407afd460a60ddf75d206ab465f
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 490e726ea971acd60b3b4bffced9f64bf80f55be
+  retrieved: true
+- type: source_file
+  path: src/telemetry/index.ts
+  blob_sha: 05aa64bb9bcf9012b003174fbb4473b48ff02ac8
+  retrieved: true
+- type: source_file
+  path: src/artifact-management-wrapper.ts
+  blob_sha: f11dc0c9793eacaf8a616bb292d14fcd29d8423f
+  retrieved: true
+- type: source_file
+  path: src/cap-utils.ts
+  blob_sha: bc8ff7b8b9822857bc838f227ca1fd988b0ec1c1
+  retrieved: true

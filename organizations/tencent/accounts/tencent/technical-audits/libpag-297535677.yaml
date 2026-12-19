@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:20:46+00:00'
+evidence_fingerprint: 8201bec0d64f1187a037557fe02d27a5b145f6e003c543979c7bf93c2e3052d7
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/libpag
+  repository_id: 297535677
+  url: https://github.com/Tencent/libpag
+  description: The official rendering library for PAG (Portable Animated Graphics) files that renders After Effects
+    animations natively across multiple platforms.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T10:33:51Z'
+  stars: 5833
+  readme_url: https://github.com/Tencent/libpag/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef2651b0542883c1c5ae9091323c76779d2793a6
+  manifest_paths:
+  - CMakeLists.txt
+  - android/build.gradle
+  - exporter/CMakeLists.txt
+  - linux/CMakeLists.txt
+  - test/package.json
+  - viewer/CMakeLists.txt
+  source_files_inspected:
+  - exporter/src/main.cpp
+  - linux/src/main.cpp
+  - playground/pagx-player/src/editor/index.ts
+  - playground/pagx-player/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 83fc73436ced8b8a5b7e85ce46506c8f86cdb175
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文 | Homepage
+  why_used: The official rendering library for PAG (Portable Animated Graphics) files that renders After Effects
+    animations natively across multiple platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - HTML
+    - TypeScript
+    - JavaScript
+    - QML
+    - Objective-C++
+    - Java
+    - Objective-C
+    - CMake
+    - Shell
+    - ArkTS
+    - C
+    - Python
+    - Batchfile
+    - CSS
+    - PowerShell
+    - Inno Setup
+    - Dockerfile
+    - Rez
+    - AppleScript
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - puppeteer
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exporter/src/main.cpp,
+    linux/src/main.cpp, playground/pagx-player/src/editor/index.ts, playground/pagx-player/src/index.ts'
+  setup_and_usage:
+  - 'Getting Started: We currently only publish precompiled libraries for iOS, Android, macOS, Web, and OpenHarmony.
+    You'
+  - 'Getting Started: can build libraries of other platforms from the source code. The latest releases can be downloaded'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/libpag/blob/main/README.md
+  path: README.md
+  blob_sha: ef2651b0542883c1c5ae9091323c76779d2793a6
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: beb6ebd33fd6b607917efdb4b3cc4d5e59f23eb7
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: c5623f6e4ce658568640ad7b9c4ab02a088df3d2
+  retrieved: true
+- type: manifest
+  path: exporter/CMakeLists.txt
+  blob_sha: 950781b805a12ba0d167077cd4d2b4073bb724cf
+  retrieved: true
+- type: manifest
+  path: linux/CMakeLists.txt
+  blob_sha: 5aea3d93f4825d258a4ea7073a21d91c88d71159
+  retrieved: true
+- type: manifest
+  path: test/package.json
+  blob_sha: 805ba124e2d07b8a676d8f1de51e8fa98e38de7d
+  retrieved: true
+- type: manifest
+  path: viewer/CMakeLists.txt
+  blob_sha: 82fb6414bc634113a33ee158a014925f88e711d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 14130772
+    HTML: 12844903
+    TypeScript: 1770778
+    JavaScript: 1336943
+    QML: 438577
+    Objective-C++: 294516
+    Java: 211624
+    Objective-C: 206185
+    CMake: 137197
+    Shell: 130332
+    ArkTS: 122790
+    C: 111124
+    Python: 109416
+    Batchfile: 38819
+    CSS: 20659
+    PowerShell: 17649
+    Inno Setup: 17049
+    Dockerfile: 10788
+    Rez: 629
+    AppleScript: 287
+    Linker Script: 50
+- type: Git tree
+  status: captured
+  sha: 83fc73436ced8b8a5b7e85ce46506c8f86cdb175
+  truncated: false
+- type: source_file
+  path: exporter/src/main.cpp
+  blob_sha: 9e76a1121262a61c573144383cd4c6eee5256b06
+  retrieved: true
+- type: source_file
+  path: linux/src/main.cpp
+  blob_sha: ca063682b542d40eb0765d977eb62ca248129f84
+  retrieved: true
+- type: source_file
+  path: playground/pagx-player/src/editor/index.ts
+  blob_sha: 118e941c98d22666508756745abc470d72563a83
+  retrieved: true
+- type: source_file
+  path: playground/pagx-player/src/index.ts
+  blob_sha: 6dbea24645dc23baea199172bb644c95fb80c5bc
+  retrieved: true

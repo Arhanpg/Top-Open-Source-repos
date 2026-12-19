@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:23:49+00:00'
+evidence_fingerprint: d99ca1f558e676b5cd4b144173b152ac55ee7305383f536b634b9014316577cb
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-Xamarin
+  repository_id: 37292039
+  url: https://github.com/microsoft/ApplicationInsights-Xamarin
+  description: Microsoft Application Insights SDK for Xamarin
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-01-26T23:18:17Z'
+  stars: 52
+  readme_url: https://github.com/microsoft/ApplicationInsights-Xamarin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6c3d170065c353e3d1dcb73eccbb5cf1b1799ce4
+  manifest_paths: []
+  source_files_inspected:
+  - ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/ApplicationInsights.cs
+  - ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/IApplicationInsights.cs
+  - ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/ITelemetryManager.cs
+  - ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/Properties/AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: 80234631be863ee1e46296262e1c44830d10fd51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This SDK is officially deprecated. Please switch to HockeyApp or consider MobileCenter.
+  why_used: Microsoft Application Insights SDK for Xamarin
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Smalltalk
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/ApplicationInsights.cs,
+    ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/IApplicationInsights.cs,
+    ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/ITelemetryManager.cs, ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/Properties/AssemblyInfo.cs'
+  setup_and_usage:
+  - '6. Basic Usage: The TelemetryManager provides various class methods to track events, traces, metrics, and page
+    views. The class should only be used after *ApplicationInsights* has been set up & started.'
+  - '6. Basic Usage: TelemetryManager.TrackEvent ("My custom event");'
+  - '6. Basic Usage: TelemetryManager.TrackPageView ("My custom page view");'
+  - '6. Basic Usage: TelemetryManager.TrackTrace ("My custom message");'
+  - '6. Basic Usage: TelemetryManager.TrackMetric ("My custom metric", 2.2);'
+  - '6. Basic Usage: Some data types allow for custom properties.'
+  - '6. Basic Usage: //Setup a custom property'
+  - '6. Basic Usage: Dictionary properties = new Dictionary ();'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-Xamarin/blob/master/README.md
+  path: README.md
+  blob_sha: 6c3d170065c353e3d1dcb73eccbb5cf1b1799ce4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 41874
+    Smalltalk: 311
+- type: Git tree
+  status: captured
+  sha: 80234631be863ee1e46296262e1c44830d10fd51
+  truncated: false
+- type: source_file
+  path: ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/ApplicationInsights.cs
+  blob_sha: 7488a7d634817432e845a0a3a66cf0c42d3622e6
+  retrieved: true
+- type: source_file
+  path: ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/IApplicationInsights.cs
+  blob_sha: fe27ab757ff8e87fc9925e9fd2a45236873f5349
+  retrieved: true
+- type: source_file
+  path: ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/ITelemetryManager.cs
+  blob_sha: cc0644940bce1570e97e9e91be02e0ecbecac078
+  retrieved: true
+- type: source_file
+  path: ApplicationInsightsXamarinSDK/ApplicationInsightsXamarin/AI.XamarinSDK.Abstractions/Properties/AssemblyInfo.cs
+  blob_sha: 2602085272f796a8bf0fb6d424ef7b0fe789224b
+  retrieved: true

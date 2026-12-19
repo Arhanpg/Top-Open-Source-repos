@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:35:44+00:00'
+evidence_fingerprint: 5be88df215bb07f3d5114f188f9460d8688df9bcc9fcb3110c54f0ec9d22a558
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/nf-tencentcloud
+  repository_id: 844434629
+  url: https://github.com/Tencent/nf-tencentcloud
+  description: nf-tencentcloud is a nextflow plugin designed to add Tencent Cloud Object storage and Tencent Healthcare
+    Omics Platform executor adaptation support to the nextflow workflow engine.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-23T02:06:59Z'
+  stars: 19
+  readme_url: https://github.com/Tencent/nf-tencentcloud/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4f076c4e950171f7e0fefbc9ad6728b44b116a76
+  manifest_paths:
+  - build.gradle
+  - Makefile
+  source_files_inspected:
+  - src/main/groovy/tencent/plugin/nio/CosClient.java
+  - src/main/groovy/tencent/plugin/nio/CosFileAttributes.java
+  - src/main/groovy/tencent/plugin/nio/CosFileAttributesView.java
+  - src/main/groovy/tencent/plugin/nio/CosFileSystem.java
+  repository_tree:
+    status: captured
+    sha: 86870cece3ad5b4d21a59253bbd9bd128b123bfb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: nf-tencentcloud is a nextflow plugin designed to add Tencent Cloud Object storage and Tencent Healthcare
+    Omics Platform executor adaptation support to the nextflow workflow engine.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/groovy/tencent/plugin/nio/CosClient.java,
+    src/main/groovy/tencent/plugin/nio/CosFileAttributes.java, src/main/groovy/tencent/plugin/nio/CosFileAttributesView.java,
+    src/main/groovy/tencent/plugin/nio/CosFileSystem.java'
+  setup_and_usage: []
+  limitations:
+  - 'Tencent Healthcare Omics Platform: Obtain the TES endpoint and any required bearer token from your platform
+    administrator. An ordinary COS account alone does not provide access to the platform executor. See Tencent Healthcare
+    Omics Platform for platform information.'
+  - 'Tencent Healthcare Omics Platform: Add the following to the COS configuration when using the platform:'
+  - 'Tencent Healthcare Omics Platform: endpoint = System.getenv(''OMICS_TES_ENDPOINT'')'
+  - 'Tencent Healthcare Omics Platform: accessToken = System.getenv(''OMICS_TES_ACCESS_TOKEN'')'
+  - 'Tencent Healthcare Omics Platform: process.executor = ''tencentcloud-omics'''
+  - 'Tencent Healthcare Omics Platform: Use the endpoint provided for your environment; the executor appends /v1
+    when needed. tencentcloud.omics.accessToken authenticates TES requests and is separate from the COS sessionToken.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/nf-tencentcloud/blob/master/README.md
+  path: README.md
+  blob_sha: 4f076c4e950171f7e0fefbc9ad6728b44b116a76
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 6e739e896e2109e235f99472f5bec0dba90a1223
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5664ca756260b6c55bebe4daa966754fd23b08c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 417724
+    Groovy: 285532
+    Python: 18221
+    Makefile: 567
+- type: Git tree
+  status: captured
+  sha: 86870cece3ad5b4d21a59253bbd9bd128b123bfb
+  truncated: false
+- type: source_file
+  path: src/main/groovy/tencent/plugin/nio/CosClient.java
+  blob_sha: 94233ce59b154bbb3da5622789c8a08b861e9b99
+  retrieved: true
+- type: source_file
+  path: src/main/groovy/tencent/plugin/nio/CosFileAttributes.java
+  blob_sha: 323390ab44b3f15d8cf038ef11911a372cc75b25
+  retrieved: true
+- type: source_file
+  path: src/main/groovy/tencent/plugin/nio/CosFileAttributesView.java
+  blob_sha: 3061634a57a67a8266b4d5d8fa321d084c4afd7c
+  retrieved: true
+- type: source_file
+  path: src/main/groovy/tencent/plugin/nio/CosFileSystem.java
+  blob_sha: dfd05992785e437585f6eb417f58ac3c6caefab5
+  retrieved: true

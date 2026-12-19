@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:18:30+00:00'
+evidence_fingerprint: de96cbef2e2a418134dc7f72e3101ef8185dd1de25f10fa79ea9f91f35143413
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ais-etl
+  repository_id: 261856396
+  url: https://github.com/NVIDIA/ais-etl
+  description: Provides for deploying custom ETL containers on AIStore, with subsequent user-defined extraction-transformation-loading
+    in parallel, on the fly and/or offline, locally to user data.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T08:44:53Z'
+  stars: 24
+  readme_url: https://github.com/NVIDIA/ais-etl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11dc2317ee93890e8b380f55ceda8e01a1b949bc
+  manifest_paths:
+  - Makefile
+  - runtime/Makefile
+  - transformers/Makefile
+  - bench/go-http-server/go.mod
+  - runtime/python/Dockerfile
+  - runtime/python/Makefile
+  source_files_inspected:
+  - transformers/go_echo/src/main.go
+  - transformers/go_FFmpeg/src/main.go
+  - transformers/go_hello_world/src/main.go
+  - transformers/parquet-parser/src/main.go
+  repository_tree:
+    status: captured
+    sha: 307046feda781b9a6398dc066a531725ab73a6a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the components and examples used to run **Extract-Transform-Load (ETL)** operations
+    on an AIStore cluster.
+  why_used: Provides for deploying custom ETL containers on AIStore, with subsequent user-defined extraction-transformation-loading
+    in parallel, on the fly and/or offline, locally to user data.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Go
+    - Dockerfile
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: transformers/go_echo/src/main.go,
+    transformers/go_FFmpeg/src/main.go, transformers/go_hello_world/src/main.go, transformers/parquet-parser/src/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ais-etl/blob/main/README.md
+  path: README.md
+  blob_sha: 11dc2317ee93890e8b380f55ceda8e01a1b949bc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2404739d22765fb62297a5f0a1adeb5b26d944de
+  retrieved: true
+- type: manifest
+  path: runtime/Makefile
+  blob_sha: fa5ed111884c2714213ed67824f7fe5447d9c41c
+  retrieved: true
+- type: manifest
+  path: transformers/Makefile
+  blob_sha: 8d96acec4b021c4fc5a3af766acac990156b6758
+  retrieved: true
+- type: manifest
+  path: bench/go-http-server/go.mod
+  blob_sha: 5e8ea5d64b00e772b36e5ec82b2dc33575ae2679
+  retrieved: true
+- type: manifest
+  path: runtime/python/Dockerfile
+  blob_sha: 18ddfd6d5502a9f5c9b0ac7dc3025fe4a52cbdfc
+  retrieved: true
+- type: manifest
+  path: runtime/python/Makefile
+  blob_sha: 3547ea400cd420729b0dbc93c6ee6801b824c6ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 204218
+    Go: 53835
+    Dockerfile: 13847
+    Makefile: 9790
+    Shell: 2598
+- type: Git tree
+  status: captured
+  sha: 307046feda781b9a6398dc066a531725ab73a6a6
+  truncated: false
+- type: source_file
+  path: transformers/go_echo/src/main.go
+  blob_sha: 491d67552eb06b9849641f0d6e15bfe65181f5cf
+  retrieved: true
+- type: source_file
+  path: transformers/go_FFmpeg/src/main.go
+  blob_sha: 9014e606ec7b5748eb85cfd68d1c475416164c2e
+  retrieved: true
+- type: source_file
+  path: transformers/go_hello_world/src/main.go
+  blob_sha: dc9a5c7a66e912f04562bfccada235a5a2ab8a8f
+  retrieved: true
+- type: source_file
+  path: transformers/parquet-parser/src/main.go
+  blob_sha: c48f3943444f0c4d0f9edaeb36eac8442d95670b
+  retrieved: true

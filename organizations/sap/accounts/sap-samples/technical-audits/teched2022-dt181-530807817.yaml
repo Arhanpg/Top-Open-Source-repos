@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:26:14+00:00'
+evidence_fingerprint: 1320d26aa7f4f90e45ce9ac3ac5e50f1356639df63aa220b36baaf4cfb8564f3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2022-DT181
+  repository_id: 530807817
+  url: https://github.com/SAP-samples/teched2022-DT181
+  description: Boost Your Productivity in Developing SAP Fiori Apps
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-11T12:46:14Z'
+  stars: 36
+  readme_url: https://github.com/SAP-samples/teched2022-DT181/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3a87206b650b011f5c378d760b759fd532afdba7
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app/test-resources/ext/controller/Main.controller.js
+  - app/test-resources/ext/controller/ObjectPageExtension.controller.js
+  - app/test-resources/ext/fragment/CustomSection.js
+  - app/test-resources/ext/view/Main.controller.js
+  repository_tree:
+    status: captured
+    sha: faaae839977d4f14bb0df57d34a66c03748a28fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the SAP TechEd 2022 session called\ **DT181 - Boost Your Productivity
+    in Developing SAP Fiori Apps**.
+  why_used: Boost Your Productivity in Developing SAP Fiori Apps
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/cds'
+    - '@sap/xssec'
+    - axios
+    - chai
+    - chai-as-promised
+    - chai-subset
+    - express
+    - hdb
+    - jest
+    - passport
+    - qunit
+    - sqlite3
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/test-resources/ext/controller/Main.controller.js,
+    app/test-resources/ext/controller/ObjectPageExtension.controller.js, app/test-resources/ext/fragment/CustomSection.js,
+    app/test-resources/ext/view/Main.controller.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2022-DT181/blob/main/README.md
+  path: README.md
+  blob_sha: 3a87206b650b011f5c378d760b759fd532afdba7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 23cf9e8129266e93805df4d6d1da8a9fba71c968
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 28939
+    JavaScript: 25638
+- type: Git tree
+  status: captured
+  sha: faaae839977d4f14bb0df57d34a66c03748a28fe
+  truncated: false
+- type: source_file
+  path: app/test-resources/ext/controller/Main.controller.js
+  blob_sha: 292317d1f21e240f4b8658955b34683b2ef4d865
+  retrieved: true
+- type: source_file
+  path: app/test-resources/ext/controller/ObjectPageExtension.controller.js
+  blob_sha: 68ced916a3acbab68858e4f6cbea7cca547e6497
+  retrieved: true
+- type: source_file
+  path: app/test-resources/ext/fragment/CustomSection.js
+  blob_sha: 66167036acf37f1515fa3a4c49623a562b97c3d6
+  retrieved: true
+- type: source_file
+  path: app/test-resources/ext/view/Main.controller.js
+  blob_sha: 14e3c2242373b929902b32fb26f95f35dcfc93cb
+  retrieved: true

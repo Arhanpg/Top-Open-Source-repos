@@ -1,10 +1,11 @@
 # Technical audits — tencent
 
-Updated: 2026-12-19T00:14:47+00:00
+Updated: 2026-12-19T08:38:12+00:00
 
 ## Status counts
 
-- evidence_only: 234
+- evidence_only: 247
+- insufficient_evidence: 1
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -114,15 +115,25 @@ Updated: 2026-12-19T00:14:47+00:00
 | ksanadit-1151060455 | evidence_only | [ksanadit-1151060455.md](ksanadit-1151060455.md) | [ksanadit-1151060455.yaml](ksanadit-1151060455.yaml) |
 | ksanallm-804132831 | evidence_only | [ksanallm-804132831.md](ksanallm-804132831.md) | [ksanallm-804132831.yaml](ksanallm-804132831.yaml) |
 | kuberay-1166218847 | evidence_only | [kuberay-1166218847.md](kuberay-1166218847.md) | [kuberay-1166218847.yaml](kuberay-1166218847.yaml) |
+| legged-model-export-1362098682 | insufficient_evidence | [legged-model-export-1362098682.md](legged-model-export-1362098682.md) | [legged-model-export-1362098682.yaml](legged-model-export-1362098682.yaml) |
+| legged-rl-gym-1362098590 | evidence_only | [legged-rl-gym-1362098590.md](legged-rl-gym-1362098590.md) | [legged-rl-gym-1362098590.yaml](legged-rl-gym-1362098590.yaml) |
+| lemon-cleaner-513077635 | evidence_only | [lemon-cleaner-513077635.md](lemon-cleaner-513077635.md) | [lemon-cleaner-513077635.yaml](lemon-cleaner-513077635.yaml) |
+| libco-70655231 | evidence_only | [libco-70655231.md](libco-70655231.md) | [libco-70655231.yaml](libco-70655231.yaml) |
+| libpag-297535677 | evidence_only | [libpag-297535677.md](libpag-297535677.md) | [libpag-297535677.yaml](libpag-297535677.yaml) |
+| libwxfreq-108090931 | evidence_only | [libwxfreq-108090931.md](libwxfreq-108090931.md) | [libwxfreq-108090931.yaml](libwxfreq-108090931.yaml) |
 | lichee-418327577 | evidence_only | [lichee-418327577.md](lichee-418327577.md) | [lichee-418327577.yaml](lichee-418327577.yaml) |
 | light-sq-1293256827 | evidence_only | [light-sq-1293256827.md](light-sq-1293256827.md) | [light-sq-1293256827.yaml](light-sq-1293256827.yaml) |
 | lightdiffusionflow-693072929 | evidence_only | [lightdiffusionflow-693072929.md](lightdiffusionflow-693072929.md) | [lightdiffusionflow-693072929.yaml](lightdiffusionflow-693072929.yaml) |
 | lightningmoba-1448262441 | evidence_only | [lightningmoba-1448262441.md](lightningmoba-1448262441.md) | [lightningmoba-1448262441.yaml](lightningmoba-1448262441.yaml) |
 | lkimagekit-116080655 | evidence_only | [lkimagekit-116080655.md](lkimagekit-116080655.md) | [lkimagekit-116080655.yaml](lkimagekit-116080655.yaml) |
+| llm-hunyuan-t1-951663217 | evidence_only | [llm-hunyuan-t1-951663217.md](llm-hunyuan-t1-951663217.md) | [llm-hunyuan-t1-951663217.yaml](llm-hunyuan-t1-951663217.yaml) |
+| loli-profiler-344332325 | evidence_only | [loli-profiler-344332325.md](loli-profiler-344332325.md) | [loli-profiler-344332325.yaml](loli-profiler-344332325.yaml) |
 | loopforge-1314510108 | evidence_only | [loopforge-1314510108.md](loopforge-1314510108.md) | [loopforge-1314510108.yaml](loopforge-1314510108.yaml) |
 | luahelper-266700293 | evidence_only | [luahelper-266700293.md](luahelper-266700293.md) | [luahelper-266700293.yaml](luahelper-266700293.yaml) |
 | luapanda-167513093 | evidence_only | [luapanda-167513093.md](luapanda-167513093.md) | [luapanda-167513093.yaml](luapanda-167513093.yaml) |
 | lucy-918091928 | evidence_only | [lucy-918091928.md](lucy-918091928.md) | [lucy-918091928.yaml](lucy-918091928.yaml) |
+| mars-76222419 | evidence_only | [mars-76222419.md](mars-76222419.md) | [mars-76222419.yaml](mars-76222419.yaml) |
+| matrix-161292091 | evidence_only | [matrix-161292091.md](matrix-161292091.md) | [matrix-161292091.yaml](matrix-161292091.yaml) |
 | medicalnet-197362533 | evidence_only | [medicalnet-197362533.md](medicalnet-197362533.md) | [medicalnet-197362533.yaml](medicalnet-197362533.yaml) |
 | megastyle-1215568411 | evidence_only | [megastyle-1215568411.md](megastyle-1215568411.md) | [megastyle-1215568411.yaml](megastyle-1215568411.yaml) |
 | memoryforge-1264845901 | evidence_only | [memoryforge-1264845901.md](memoryforge-1264845901.md) | [memoryforge-1264845901.yaml](memoryforge-1264845901.yaml) |
@@ -133,8 +144,12 @@ Updated: 2026-12-19T00:14:47+00:00
 | mobilena-iossdk-415824766 | evidence_only | [mobilena-iossdk-415824766.md](mobilena-iossdk-415824766.md) | [mobilena-iossdk-415824766.yaml](mobilena-iossdk-415824766.yaml) |
 | modernflux-384355482 | evidence_only | [modernflux-384355482.md](modernflux-384355482.md) | [modernflux-384355482.yaml](modernflux-384355482.yaml) |
 | msec-74927215 | evidence_only | [msec-74927215.md](msec-74927215.md) | [msec-74927215.yaml](msec-74927215.yaml) |
+| mxflutter-350322516 | evidence_only | [mxflutter-350322516.md](mxflutter-350322516.md) | [mxflutter-350322516.yaml](mxflutter-350322516.yaml) |
 | narrativesteward-1397060118 | evidence_only | [narrativesteward-1397060118.md](narrativesteward-1397060118.md) | [narrativesteward-1397060118.yaml](narrativesteward-1397060118.yaml) |
+| ncnn-95879426 | evidence_only | [ncnn-95879426.md](ncnn-95879426.md) | [ncnn-95879426.yaml](ncnn-95879426.yaml) |
 | neuralnlp-neuralclassifier-195198896 | evidence_only | [neuralnlp-neuralclassifier-195198896.md](neuralnlp-neuralclassifier-195198896.md) | [neuralnlp-neuralclassifier-195198896.yaml](neuralnlp-neuralclassifier-195198896.yaml) |
+| nf-tencentcloud-844434629 | evidence_only | [nf-tencentcloud-844434629.md](nf-tencentcloud-844434629.md) | [nf-tencentcloud-844434629.yaml](nf-tencentcloud-844434629.yaml) |
+| nohost-223688419 | evidence_only | [nohost-223688419.md](nohost-223688419.md) | [nohost-223688419.yaml](nohost-223688419.yaml) |
 | objectdetection-onestagedet-162380695 | evidence_only | [objectdetection-onestagedet-162380695.md](objectdetection-onestagedet-162380695.md) | [objectdetection-onestagedet-162380695.yaml](objectdetection-onestagedet-162380695.yaml) |
 | omnievie-1469586867 | evidence_only | [omnievie-1469586867.md](omnievie-1469586867.md) | [omnievie-1469586867.yaml](omnievie-1469586867.yaml) |
 | oomdetector-115068418 | evidence_only | [oomdetector-115068418.md](oomdetector-115068418.md) | [oomdetector-115068418.yaml](oomdetector-115068418.yaml) |

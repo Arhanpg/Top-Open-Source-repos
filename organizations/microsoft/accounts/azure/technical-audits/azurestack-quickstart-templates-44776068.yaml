@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T08:27:18+00:00'
+evidence_fingerprint: 26605b81c21e2b670833173e14bee1afe4453e42522d0f2735db83eb602c13e5
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureStack-QuickStart-Templates
+  repository_id: 44776068
+  url: https://github.com/Azure/AzureStack-QuickStart-Templates
+  description: Quick start ARM templates that deploy on Microsoft Azure Stack
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-16T15:58:23Z'
+  stars: 584
+  readme_url: https://github.com/Azure/AzureStack-QuickStart-Templates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c5886390b635b4d2c0666325f312c30c5b98b5b2
+  manifest_paths: []
+  source_files_inspected:
+  - sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - 101-vm-linux-docker-registry/script.sh
+  - 101-vm-linux-minikube/script.sh
+  repository_tree:
+    status: captured
+    sha: cc52f48186fd10b489ba3dcd21aa518cd30e7eca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Azure Resource Manager deployment templates that have been tested with Microsoft
+    Azure Stack Development Kit.
+  why_used: Quick start ARM templates that deploy on Microsoft Azure Stack
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - CSS
+    - JavaScript
+    - Shell
+    - HTML
+    - C#
+    - Bicep
+    - TSQL
+    - Handlebars
+    - Solidity
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,
+    101-vm-linux-docker-registry/script.sh, 101-vm-linux-minikube/script.sh'
+  setup_and_usage:
+  - 'Microsoft Azure Stack Quickstart Templates: This repository contains Azure Resource Manager deployment templates
+    that have been tested with Microsoft Azure Stack Development Kit.'
+  limitations:
+  - 'Azure Resource Manager limitations in Microsoft Azure Stack Development Kit: You can use all kind of template
+    functions within your deployment template. You can find a description of these template functions here: https://azure.microsoft.com/en-us/documentation/articles/resource-group-template-functions/'
+  - 'Azure Resource Manager limitations in Microsoft Azure Stack Development Kit: To ensure that the templates that
+    you create will deploy to both Microsoft Azure and Microsoft Azure Stack Development Kit, you must be aware
+    of a couple of limitations related to Azure Resource Manager in the Microsoft Azure Stack Development Kit. Some
+    functions of Azure Resource Manager are not yet available in this release of Microsoft Azure Sta'
+  - 'Azure Resource Manager limitations in Microsoft Azure Stack Development Kit: The following template functions
+    are not available in Microsoft Azure Stack Development Kit yet.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureStack-QuickStart-Templates/blob/master/README.md
+  path: README.md
+  blob_sha: c5886390b635b4d2c0666325f312c30c5b98b5b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 452452
+    CSS: 248225
+    JavaScript: 189278
+    Shell: 153824
+    HTML: 57350
+    C#: 39286
+    Bicep: 33259
+    TSQL: 3437
+    Handlebars: 2405
+    Solidity: 944
+- type: Git tree
+  status: captured
+  sha: cc52f48186fd10b489ba3dcd21aa518cd30e7eca
+  truncated: false
+- type: source_file
+  path: sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 1b0de12496131b2f845ea06a3b5adc0f8f050c99
+  retrieved: true
+- type: source_file
+  path: sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: be9a38a4cfce80e5889936027710102e3773cf1e
+  retrieved: true
+- type: source_file
+  path: 101-vm-linux-docker-registry/script.sh
+  blob_sha: 840a5d2a934bb84a51c5913e0201b31729d81ad9
+  retrieved: true
+- type: source_file
+  path: 101-vm-linux-minikube/script.sh
+  blob_sha: 3cba95c8a5c2dddfb7b7447887eae9b0138e9454
+  retrieved: true
