@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:52:04+00:00'
+evidence_fingerprint: 749beb5f72c1ba62d3054e5ffc50f6ab64a504a4abe1bd0ab8b120a268586fad
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-dotnet
+  repository_id: 73510119
+  url: https://github.com/aws/aws-lambda-dotnet
+  description: Libraries, samples and tools to help .NET Core developers develop AWS Lambda functions.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T02:46:56Z'
+  stars: 1666
+  readme_url: https://github.com/aws/aws-lambda-dotnet/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f95d5bef0621802949f22c87d981e63b4a75711b
+  manifest_paths:
+  - LambdaRuntimeDockerfiles/sample/Sample/Dockerfile
+  - Libraries/test/TestExecutableServerlessApp/Dockerfile
+  - Libraries/test/TestServerlessApp/Dockerfile
+  - LambdaRuntimeDockerfiles/Images/net10/amd64/Dockerfile
+  - LambdaRuntimeDockerfiles/Images/net10/arm64/Dockerfile
+  - LambdaRuntimeDockerfiles/Images/net11/amd64/Dockerfile
+  source_files_inspected:
+  - Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/CalculatorService.cs
+  - Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/ICalculatorService.cs
+  - Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Functions.cs
+  - Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Startup.cs
+  repository_tree:
+    status: captured
+    sha: 3f658cf17293a6a5f674276d416742e74b318a69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Repository for the AWS NuGet packages and Blueprints to support writing AWS Lambda functions using .NET
+    Core.
+  why_used: Libraries, samples and tools to help .NET Core developers develop AWS Lambda functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - HTML
+    - F#
+    - Dockerfile
+    - Shell
+    - CSS
+    - Python
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/CalculatorService.cs,
+    Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/ICalculatorService.cs,
+    Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Functions.cs, Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Startup.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-dotnet/blob/master/README.md
+  path: README.md
+  blob_sha: f95d5bef0621802949f22c87d981e63b4a75711b
+  retrieved: true
+- type: manifest
+  path: LambdaRuntimeDockerfiles/sample/Sample/Dockerfile
+  blob_sha: 653983f672c1285010e06ed3f21caf9a9f76493a
+  retrieved: true
+- type: manifest
+  path: Libraries/test/TestExecutableServerlessApp/Dockerfile
+  blob_sha: 3f1c870e64ca2423358859f0e850bc5b3f83b1ea
+  retrieved: true
+- type: manifest
+  path: Libraries/test/TestServerlessApp/Dockerfile
+  blob_sha: 775bedb521f432b9b28a90aa7131410da6c0e5d9
+  retrieved: true
+- type: manifest
+  path: LambdaRuntimeDockerfiles/Images/net10/amd64/Dockerfile
+  blob_sha: 86b3ff3b8689ac35801be29d9ffb54164ddabfe1
+  retrieved: true
+- type: manifest
+  path: LambdaRuntimeDockerfiles/Images/net10/arm64/Dockerfile
+  blob_sha: 59702f4dc9fa33f142e8a91c75080f53029814a5
+  retrieved: true
+- type: manifest
+  path: LambdaRuntimeDockerfiles/Images/net11/amd64/Dockerfile
+  blob_sha: 013b577d5eb814fb0b66f446a647276f8e68f340
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 7518204
+    PowerShell: 940949
+    HTML: 114609
+    F#: 114405
+    Dockerfile: 39973
+    Shell: 17087
+    CSS: 12772
+    Python: 5721
+    JavaScript: 2339
+    Batchfile: 630
+- type: Git tree
+  status: captured
+  sha: 3f658cf17293a6a5f674276d416742e74b318a69
+  truncated: false
+- type: source_file
+  path: Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/CalculatorService.cs
+  blob_sha: 9082acb5f12803de39f559a72dfce6e5b8728de3
+  retrieved: true
+- type: source_file
+  path: Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/ICalculatorService.cs
+  blob_sha: 1a5ff7a73c073ac16623b56939b7d014266372c7
+  retrieved: true
+- type: source_file
+  path: Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Functions.cs
+  blob_sha: 61ffa82ee65317e765e4c90e7d522866f97b4083
+  retrieved: true
+- type: source_file
+  path: Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Startup.cs
+  blob_sha: f4e26279b5e23ae50a47f1be5187e3bf29b8ec35
+  retrieved: true

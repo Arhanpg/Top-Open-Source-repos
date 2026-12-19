@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:45:31+00:00'
+evidence_fingerprint: d416c269c2744c6f8eab607f07ab65ad39dfa6a221f38524454bce9244800ae1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aws-kube-ci
+  repository_id: 588276454
+  url: https://github.com/NVIDIA/aws-kube-ci
+  description: This CI tool aims to create a virtual machine on AWS with a GPU enabled Kubernetes master/node.
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-11T13:12:49Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/aws-kube-ci/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6e52e06c94cae5d36375b4e84df8aa4ab9963a4c
+  manifest_paths: []
+  source_files_inspected:
+  - cleanup/run.sh
+  - config/common.sh
+  - config/install_container_runtime.sh
+  - config/install_containerd.sh
+  repository_tree:
+    status: captured
+    sha: 192bcab617891d169cc311436478c79326377b9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This CI tool aims to create a virtual machine on AWS with a GPU enabled Kubernetes master/node. It uses
+    Terraform, Docker, Kubeadm, the driver container and the device plugin to setup the VM.
+  why_used: This CI tool aims to create a virtual machine on AWS with a GPU enabled Kubernetes master/node.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cleanup/run.sh, config/common.sh,
+    config/install_container_runtime.sh, config/install_containerd.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aws-kube-ci/blob/main/README.md
+  path: README.md
+  blob_sha: 6e52e06c94cae5d36375b4e84df8aa4ab9963a4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 10061
+    Shell: 9204
+- type: Git tree
+  status: captured
+  sha: 192bcab617891d169cc311436478c79326377b9a
+  truncated: false
+- type: source_file
+  path: cleanup/run.sh
+  blob_sha: 7d5e5dea987719a744d22d17363aed6c10aa8a20
+  retrieved: true
+- type: source_file
+  path: config/common.sh
+  blob_sha: 1808b5ff2b84d464b34f389f01729c2097894d9c
+  retrieved: true
+- type: source_file
+  path: config/install_container_runtime.sh
+  blob_sha: b2661b73a0755e87aab75c2289cf5ab593329ffd
+  retrieved: true
+- type: source_file
+  path: config/install_containerd.sh
+  blob_sha: 9b6c060260e9491df559da61ccb6bd8b7afdf8f2
+  retrieved: true

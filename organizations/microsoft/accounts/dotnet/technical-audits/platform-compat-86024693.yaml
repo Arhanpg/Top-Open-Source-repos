@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:37:39+00:00'
+evidence_fingerprint: 1cb37805eb34a836638a2fdfcdc359102961b9e86d4560f17ec8f0431da2b509
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/platform-compat
+  repository_id: 86024693
+  url: https://github.com/dotnet/platform-compat
+  description: Roslyn analyzer that finds usages of APIs that will throw PlatformNotSupportedException on certain
+    platforms.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-27T17:26:43Z'
+  stars: 280
+  readme_url: https://github.com/dotnet/platform-compat/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5fead52a02301bc8d981a5b0250a2803ade282ba
+  manifest_paths: []
+  source_files_inspected:
+  - src/dep-helper/DeprecationHelperScanner.cs
+  - src/dep-helper/DeprecationReporter.cs
+  - src/dep-helper/Program.cs
+  - src/dep-index/Program.cs
+  repository_tree:
+    status: captured
+    sha: 56130b931a9ab27de510c2c2b4403cf54c776cd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project has been replaced by analzyers that are built into the .NET SDK:'
+  why_used: Roslyn analyzer that finds usages of APIs that will throw PlatformNotSupportedException on certain platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dep-helper/DeprecationHelperScanner.cs,
+    src/dep-helper/DeprecationReporter.cs, src/dep-helper/Program.cs, src/dep-index/Program.cs'
+  setup_and_usage:
+  - 'Usage: In order to use it, install the NuGet package Microsoft.DotNet.Analyzers.Compatibility.'
+  - 'Usage of .NET Core and .NET Standard APIs that throw PlatformNotSupportedException: See PC001 for more details.'
+  - 'Usage of .NET Standard 2.0 APIs missing from .NET Framework 4.6.1: See PC002 for more details.'
+  - 'Usage of deprecated APIs: See DEXXX files in the docs folder for more details.'
+  limitations:
+  - 'Platform Compatibility Analyzer: This project has been replaced by analzyers that are built into the .NET SDK:'
+  - 'Platform Compatibility Analyzer: * Spec: Platform compatibility analzyer'
+  - 'Platform Compatibility Analyzer: * Spec: Better obsoletion'
+  - 'Platform Compatibility Analyzer: * Announcement: Platform compatibility analzyer'
+  - 'Platform Compatibility Analyzer: As such, it''s archived.'
+  - 'Platform Compatibility Analyzer: [](https://dev.azure.com/dnceng/public/_build/latest?definitionId=449&branchName=master&view=logs)
+    [](https://dev.azure.com/dnceng/public/_build/latest?definitionId=449&branchName=master&view=logs)'
+  - 'Platform Compatibility Analyzer: This tool provides Roslyn analyzers that'
+  - 'Platform Compatibility Analyzer: find usages of .NET Core & .NET Standard APIs that are problematic on specific'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/platform-compat/blob/master/README.md
+  path: README.md
+  blob_sha: 5fead52a02301bc8d981a5b0250a2803ade282ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 177133
+    PowerShell: 125488
+    Shell: 65270
+    CMake: 9153
+    Batchfile: 718
+- type: Git tree
+  status: captured
+  sha: 56130b931a9ab27de510c2c2b4403cf54c776cd7
+  truncated: false
+- type: source_file
+  path: src/dep-helper/DeprecationHelperScanner.cs
+  blob_sha: c60fb992355caaa64545364973515fe8cd32da8d
+  retrieved: true
+- type: source_file
+  path: src/dep-helper/DeprecationReporter.cs
+  blob_sha: de38448e856ba1494b5e3757b223782ee8c3dade
+  retrieved: true
+- type: source_file
+  path: src/dep-helper/Program.cs
+  blob_sha: e95847a6450d69b4b26ddc1efe964ccc795b2adc
+  retrieved: true
+- type: source_file
+  path: src/dep-index/Program.cs
+  blob_sha: e99484f022e15a90d6170104b3ccbe32fbfdfbf7
+  retrieved: true

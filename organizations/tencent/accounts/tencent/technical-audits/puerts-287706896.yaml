@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:47:48+00:00'
+evidence_fingerprint: f2fe6585068c717866aac4b7f4ace27399aa41b8466c76136fa9c2340c8bb7fc
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/puerts
+  repository_id: 287706896
+  url: https://github.com/Tencent/puerts
+  description: PUER(普洱) Typescript. Let's write your game in UE or Unity with TypeScript.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T06:01:12Z'
+  stars: 6278
+  readme_url: https://github.com/Tencent/puerts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e8144d6f5760bd82aca14a05471013a66285b6d2
+  manifest_paths:
+  - unity/package.json
+  - unity/agent_proj/package.json
+  - unity/mcp_proj/package.json
+  - unity/v8cc/CMakeLists.txt
+  - unreal/papi_test/CMakeLists.txt
+  - unity/native/papi-lua/CMakeLists.txt
+  source_files_inspected:
+  - unity/cli/index.js
+  - unity/upms/webgl/Cli/Javascripts~/index.js
+  - unity/upms/webgl/Javascripts~/PuertsDLLMock/index.ts
+  - unreal/papi_test/host/main.cpp
+  repository_tree:
+    status: captured
+    sha: 7429e9f4f4a83b8ddeb5153f4dfcbfc1468438a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 跳转中文
+  why_used: PUER(普洱) Typescript. Let's write your game in UE or Unity with TypeScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - JavaScript
+    - C#
+    - HTML
+    - TypeScript
+    - CMake
+    - Python
+    - Lua
+    - Shell
+    - Objective-C
+    - PowerShell
+    - Makefile
+    - Roff
+    - CSS
+    - Objective-C++
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ai-sdk/openai-compatible'
+    - '@modelcontextprotocol/sdk'
+    - '@puerts/shell-util'
+    - '@types/node'
+    - ai
+    - axios
+    - commander
+    - esbuild
+    - glob
+    - progress
+    - tar
+    - typescript
+    - web-streams-polyfill
+    - zod
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: unity/cli/index.js,
+    unity/upms/webgl/Cli/Javascripts~/index.js, unity/upms/webgl/Javascripts~/PuertsDLLMock/index.ts, unreal/papi_test/host/main.cpp'
+  setup_and_usage:
+  - 'Quick Start (Unity): All three languages share the same ScriptEnv API — just swap the Backend:'
+  - 'Quick Start (Unity): **JavaScript / TypeScript**'
+  - 'Quick Start (Unity): var env = new ScriptEnv(new BackendV8());'
+  - 'Quick Start (Unity): const Vector3 = CS.UnityEngine.Vector3;'
+  - 'Quick Start (Unity): const Debug = CS.UnityEngine.Debug;'
+  - 'Quick Start (Unity): let pos = new Vector3(1, 2, 3);'
+  - 'Quick Start (Unity): Debug.Log(''Hello from JS! pos = '' + pos);'
+  - 'Quick Start (Unity): var env = new ScriptEnv(new BackendLua());'
+  limitations:
+  - 'Available on these Platform: PuerTS''s core code supports all platforms supported by the game engines, but
+    each script backend has its own platform requirements:'
+  - 'Available on these Platform: | | Windows | Mac | Linux | Android | iOS | H5/Mini Games |'
+  - 'Available on these Platform: | --- | --- | --- | --- | --- | --- | --- |'
+  - 'Available on these Platform: | V8 | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |'
+  - 'Available on these Platform: | Nodejs | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ |'
+  - 'Available on these Platform: | Quickjs | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |'
+  - 'Available on these Platform: | Webgl | ❌ | ❌ | ❌ | ❌ | ❌ | ✔️ |'
+  - 'Available on these Platform: | Lua | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/puerts/blob/master/README.md
+  path: README.md
+  blob_sha: e8144d6f5760bd82aca14a05471013a66285b6d2
+  retrieved: true
+- type: manifest
+  path: unity/package.json
+  blob_sha: 0fe4c99c410c3487f91802cfc70493a1f04a19bc
+  retrieved: true
+- type: manifest
+  path: unity/agent_proj/package.json
+  blob_sha: ac0264e36a994c2af09e0becafe1061773efe9e0
+  retrieved: true
+- type: manifest
+  path: unity/mcp_proj/package.json
+  blob_sha: 253736d71b750db51a36ca0d81227840447b20ae
+  retrieved: true
+- type: manifest
+  path: unity/v8cc/CMakeLists.txt
+  blob_sha: 0a9a9f7139bcee695609af8d221d1db0d2b75741
+  retrieved: true
+- type: manifest
+  path: unreal/papi_test/CMakeLists.txt
+  blob_sha: 938518ec99a3f05bd3705a7c27957d590b51a8e9
+  retrieved: true
+- type: manifest
+  path: unity/native/papi-lua/CMakeLists.txt
+  blob_sha: 4281155a06f821f6ecf605b913607818fd1283ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 7695947
+    C++: 5767945
+    JavaScript: 3036266
+    C#: 1427189
+    HTML: 394858
+    TypeScript: 221732
+    CMake: 206929
+    Python: 50533
+    Lua: 50157
+    Shell: 49132
+    Objective-C: 41776
+    PowerShell: 16797
+    Makefile: 10835
+    Roff: 6171
+    CSS: 2743
+    Objective-C++: 1229
+    Batchfile: 952
+- type: Git tree
+  status: captured
+  sha: 7429e9f4f4a83b8ddeb5153f4dfcbfc1468438a8
+  truncated: false
+- type: source_file
+  path: unity/cli/index.js
+  blob_sha: ae620d2ada92566cd6296e5389087239798cbd7a
+  retrieved: true
+- type: source_file
+  path: unity/upms/webgl/Cli/Javascripts~/index.js
+  blob_sha: bf0c7cef008f23474f912fde55aa890b7eb00282
+  retrieved: true
+- type: source_file
+  path: unity/upms/webgl/Javascripts~/PuertsDLLMock/index.ts
+  blob_sha: 998f0859cfb344b5e719beaceffeeca72d528c03
+  retrieved: true
+- type: source_file
+  path: unreal/papi_test/host/main.cpp
+  blob_sha: 8ba33e411d69432135809920d558c795bdb44223
+  retrieved: true

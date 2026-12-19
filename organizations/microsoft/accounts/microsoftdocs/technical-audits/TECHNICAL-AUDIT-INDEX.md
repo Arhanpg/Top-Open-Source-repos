@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-19T08:38:03+00:00
+Updated: 2026-12-19T14:52:19+00:00
 
 ## Status counts
 
-- evidence_only: 257
-- insufficient_evidence: 9
+- evidence_only: 270
+- insufficient_evidence: 10
 
 ## Repository dossiers
 
@@ -181,11 +181,25 @@ Updated: 2026-12-19T08:38:03+00:00
 | microsoft-365-docs-ja-jp-376164596 | evidence_only | [microsoft-365-docs-ja-jp-376164596.md](microsoft-365-docs-ja-jp-376164596.md) | [microsoft-365-docs-ja-jp-376164596.yaml](microsoft-365-docs-ja-jp-376164596.yaml) |
 | microsoft-academic-services-152815386 | evidence_only | [microsoft-academic-services-152815386.md](microsoft-academic-services-152815386.md) | [microsoft-academic-services-152815386.yaml](microsoft-academic-services-152815386.yaml) |
 | microsoft-community-training-375456283 | evidence_only | [microsoft-community-training-375456283.md](microsoft-community-training-375456283.md) | [microsoft-community-training-375456283.yaml](microsoft-community-training-375456283.yaml) |
+| microsoft-graph-training-154175916 | evidence_only | [microsoft-graph-training-154175916.md](microsoft-graph-training-154175916.md) | [microsoft-graph-training-154175916.yaml](microsoft-graph-training-154175916.yaml) |
 | microsoft-mpi-146494052 | evidence_only | [microsoft-mpi-146494052.md](microsoft-mpi-146494052.md) | [microsoft-mpi-146494052.yaml](microsoft-mpi-146494052.yaml) |
+| microsoft-salescopilot-docs-715189574 | insufficient_evidence | [microsoft-salescopilot-docs-715189574.md](microsoft-salescopilot-docs-715189574.md) | [microsoft-salescopilot-docs-715189574.yaml](microsoft-salescopilot-docs-715189574.yaml) |
+| microsoft-style-guide-140489266 | evidence_only | [microsoft-style-guide-140489266.md](microsoft-style-guide-140489266.md) | [microsoft-style-guide-140489266.yaml](microsoft-style-guide-140489266.yaml) |
 | microsoft-teams-docs-97030049 | evidence_only | [microsoft-teams-docs-97030049.md](microsoft-teams-docs-97030049.md) | [microsoft-teams-docs-97030049.yaml](microsoft-teams-docs-97030049.yaml) |
 | microsoftcollaborateportal-102034637 | evidence_only | [microsoftcollaborateportal-102034637.md](microsoftcollaborateportal-102034637.md) | [microsoftcollaborateportal-102034637.yaml](microsoftcollaborateportal-102034637.yaml) |
+| microsoftgraph-docs-powershell-302711824 | evidence_only | [microsoftgraph-docs-powershell-302711824.md](microsoftgraph-docs-powershell-302711824.md) | [microsoftgraph-docs-powershell-302711824.yaml](microsoftgraph-docs-powershell-302711824.yaml) |
 | migrationplaybookcontent-82099139 | evidence_only | [migrationplaybookcontent-82099139.md](migrationplaybookcontent-82099139.md) | [migrationplaybookcontent-82099139.yaml](migrationplaybookcontent-82099139.yaml) |
+| minecraft-creator-367136260 | evidence_only | [minecraft-creator-367136260.md](minecraft-creator-367136260.md) | [minecraft-creator-367136260.yaml](minecraft-creator-367136260.yaml) |
+| minimal-api-work-with-databases-422316964 | evidence_only | [minimal-api-work-with-databases-422316964.md](minimal-api-work-with-databases-422316964.md) | [minimal-api-work-with-databases-422316964.yaml](minimal-api-work-with-databases-422316964.yaml) |
+| mip-sdk-docs-876988245 | evidence_only | [mip-sdk-docs-876988245.md](mip-sdk-docs-876988245.md) | [mip-sdk-docs-876988245.yaml](mip-sdk-docs-876988245.yaml) |
+| mipsdk-dotnet-168066501 | evidence_only | [mipsdk-dotnet-168066501.md](mipsdk-dotnet-168066501.md) | [mipsdk-dotnet-168066501.yaml](mipsdk-dotnet-168066501.yaml) |
+| ml-basics-271928198 | evidence_only | [ml-basics-271928198.md](ml-basics-271928198.md) | [ml-basics-271928198.yaml](ml-basics-271928198.yaml) |
+| mobile-blazor-bindings-225907164 | evidence_only | [mobile-blazor-bindings-225907164.md](mobile-blazor-bindings-225907164.md) | [mobile-blazor-bindings-225907164.yaml](mobile-blazor-bindings-225907164.yaml) |
 | ms-appcontrol-appmanifests-729258668 | evidence_only | [ms-appcontrol-appmanifests-729258668.md](ms-appcontrol-appmanifests-729258668.md) | [ms-appcontrol-appmanifests-729258668.yaml](ms-appcontrol-appmanifests-729258668.yaml) |
+| ms-learn-azure-monitor-workbooks-424307685 | evidence_only | [ms-learn-azure-monitor-workbooks-424307685.md](ms-learn-azure-monitor-workbooks-424307685.md) | [ms-learn-azure-monitor-workbooks-424307685.yaml](ms-learn-azure-monitor-workbooks-424307685.yaml) |
+| ms-learn-django-generic-views-344239828 | evidence_only | [ms-learn-django-generic-views-344239828.md](ms-learn-django-generic-views-344239828.md) | [ms-learn-django-generic-views-344239828.yaml](ms-learn-django-generic-views-344239828.yaml) |
+| ms-learn-ml-crash-course-python-216902134 | evidence_only | [ms-learn-ml-crash-course-python-216902134.md](ms-learn-ml-crash-course-python-216902134.md) | [ms-learn-ml-crash-course-python-216902134.yaml](ms-learn-ml-crash-course-python-216902134.yaml) |
+| ms-learn-ml-crash-course-r-216906881 | evidence_only | [ms-learn-ml-crash-course-r-216906881.md](ms-learn-ml-crash-course-r-216906881.md) | [ms-learn-ml-crash-course-r-216906881.yaml](ms-learn-ml-crash-course-r-216906881.yaml) |
 | msgraph-reference-es-es-173086761 | insufficient_evidence | [msgraph-reference-es-es-173086761.md](msgraph-reference-es-es-173086761.md) | [msgraph-reference-es-es-173086761.yaml](msgraph-reference-es-es-173086761.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |

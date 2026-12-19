@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:29:30+00:00'
+evidence_fingerprint: e1c359cdc71bb30f77ef59b74185c64bcae39a74e678f63da415703b76402f90
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/heterograph-preprocessing
+  repository_id: 543319884
+  url: https://github.com/amazon-science/heterograph-preprocessing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-29T22:37:30Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/heterograph-preprocessing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0afac3f11114d3e3ab8f7b1b43909134b47b00fb
+  manifest_paths: []
+  source_files_inspected:
+  - datasets/__init__.py
+  - datasets/dataset.py
+  - evaluators/__init__.py
+  - evaluators/link_evaluator.py
+  repository_tree:
+    status: captured
+    sha: bc9fe84c30dc8ce5105bcaf560d2a2c3c770cdbc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Abstract ---- In recent times, the size of graphs used for training GNNs has exploded in size. A few
+    years ago we were using datasets like Cora/Citeseer which have ~2000 nodes while the more recent OGB datasets
+    have graphs ranging from a ~200k nodes to 100 million nodes. Training GNNs over such graphs requires a lot of
+    development time, resources and memory. In this package, we take an input graph and sample nodes from this graph,
+    such that we retain performance while training on the smaller graph, as compared to training over the entire
+    graph. This allows developers to iterate over multiple models without wasting a lot of resources.
+  why_used: Abstract ---- In recent times, the size of graphs used for training GNNs has exploded in size. A few
+    years ago we were using datasets like Cora/Citeseer which have ~2000 nodes while the more recent OGB datasets
+    have graphs ranging from a ~200k nodes to 100 million nodes. Training GNNs over such graphs requires a lot of
+    development time, resources and memory. In this package, we take an input graph and sample nodes from this graph,
+    such that we retain performance while training on the smaller graph, as compared to training over the entire
+    graph. This allows developers to iterate over multiple models without wasting a lot of resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets/__init__.py,
+    datasets/dataset.py, evaluators/__init__.py, evaluators/link_evaluator.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/heterograph-preprocessing/blob/main/README.md
+  path: README.md
+  blob_sha: 0afac3f11114d3e3ab8f7b1b43909134b47b00fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 279048
+- type: Git tree
+  status: captured
+  sha: bc9fe84c30dc8ce5105bcaf560d2a2c3c770cdbc
+  truncated: false
+- type: source_file
+  path: datasets/__init__.py
+  blob_sha: c7b28ee49cd7969c9293c6bb726a733d5c9d6974
+  retrieved: true
+- type: source_file
+  path: datasets/dataset.py
+  blob_sha: 01fbf3b6a36a1f744d8f9811f80cd9ea17202b19
+  retrieved: true
+- type: source_file
+  path: evaluators/__init__.py
+  blob_sha: 2ba89e3e67c41dd49e188a38d2111f202ad93438
+  retrieved: true
+- type: source_file
+  path: evaluators/link_evaluator.py
+  blob_sha: bd56d27d797e399360a3f485ce325af5be33bca1
+  retrieved: true

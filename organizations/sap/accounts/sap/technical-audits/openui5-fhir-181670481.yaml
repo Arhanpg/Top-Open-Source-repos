@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:47:31+00:00'
+evidence_fingerprint: ecba4fc8a7785e105dadf740766c89792f45fbe288152b9bf045705bc468a123
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/openui5-fhir
+  repository_id: 181670481
+  url: https://github.com/SAP/openui5-fhir
+  description: 'The openui5-fhir project connects the worlds of UI5 and FHIR®. Build beautiful and enterprise-ready
+    web applications based on the FHIR® specification. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-04T10:03:29Z'
+  stars: 35
+  readme_url: https://github.com/SAP/openui5-fhir/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c4e40f487f736543fdbf32021dfb841b422b4466
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/jsdoc/create-api-documentation.js
+  - lib/jsdoc/plugin/patternReplacer.js
+  - lib/jsdoc/plugin/publish.js
+  - lib/jsdoc/plugin/static/scripts/favicon.js
+  repository_tree:
+    status: captured
+    sha: 426eca4f17fc06a119d0d86e13acfd91c2a21e8c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The OpenUI5-FHIR project connects the worlds of UI5 and FHIR®. Build beautiful and enterprise-ready
+    web applications based on the FHIR® specification.**'
+  why_used: The openui5-fhir project connects the worlds of UI5 and FHIR®. Build beautiful and enterprise-ready
+    web applications based on the FHIR® specification.
+  core_features:
+  - name: '**UI5 FHIR Model**: The FHIR® specific UI5 model implementation to bind UI5 controls to content which
+      is provided by a FHIR® server. The model takes care of req'
+    description: '**UI5 FHIR Model**: The FHIR® specific UI5 model implementation to bind UI5 controls to content
+      which is provided by a FHIR® server. The model takes care of requesting, creating, updating and removing FHIR®
+      resources. The application developer doesn''t have to care about which requests have to be sent to the FHIR®
+      server at which point in time. The *UI5 FHIR Model* does the job!'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - Go Template
+    - CSS
+    - HTML
+    - PowerShell
+    - Shell
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@jsdoc/salty'
+    - '@semantic-release/changelog'
+    - '@semantic-release/git'
+    - '@ui5/cli'
+    - coveralls
+    - eslint
+    - eslint-watch
+    - js-beautify
+    - js-yaml
+    - jsdoc
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-junit-reporter
+    - karma-ui5
+    - replace-in-file
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/jsdoc/create-api-documentation.js,
+    lib/jsdoc/plugin/patternReplacer.js, lib/jsdoc/plugin/publish.js, lib/jsdoc/plugin/static/scripts/favicon.js'
+  setup_and_usage:
+  - 'Download and Installation: The *OpenUI5-FHIR* project is published at npm on package openui5-fhir, which includes
+    all necessary files. Add following snippet to your project package.json and update the version of openui5-fhir
+    to the desired version.'
+  - 'Download and Installation: "openui5-fhir": "X.Y.Z"'
+  limitations:
+  - 'Known Issues: The list of current issues is available here'
+  - 'Compatibility: The following table displays the versions of *OpenUI5-FHIR* and the corresponding compatible
+    *OpenUI5* versions:'
+  - 'Compatibility: | *OpenUI5-FHIR* | *OpenUI5* |'
+  - 'Compatibility: | ----------------- | --------- |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/openui5-fhir/blob/master/README.md
+  path: README.md
+  blob_sha: c4e40f487f736543fdbf32021dfb841b422b4466
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c32b194327e957900cc7857a7b787f64cce0c47a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 633157
+    Go Template: 25330
+    CSS: 17732
+    HTML: 3226
+    PowerShell: 2916
+    Shell: 2412
+    TypeScript: 541
+- type: Git tree
+  status: captured
+  sha: 426eca4f17fc06a119d0d86e13acfd91c2a21e8c
+  truncated: false
+- type: source_file
+  path: lib/jsdoc/create-api-documentation.js
+  blob_sha: 036587e49116636221715a32c113e53459e18122
+  retrieved: true
+- type: source_file
+  path: lib/jsdoc/plugin/patternReplacer.js
+  blob_sha: 3cd20dfac8753db81104c443a4db16fac4b0e6d1
+  retrieved: true
+- type: source_file
+  path: lib/jsdoc/plugin/publish.js
+  blob_sha: 572b67a2be3ec5287d359a4c4369a630dacba8a5
+  retrieved: true
+- type: source_file
+  path: lib/jsdoc/plugin/static/scripts/favicon.js
+  blob_sha: 51fe74ec7304749965c7e11a76d65889c9fe55bd
+  retrieved: true

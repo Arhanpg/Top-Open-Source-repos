@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-19T08:38:15+00:00
+Updated: 2026-12-19T14:52:25+00:00
 
 ## Status counts
 
-- evidence_only: 231
+- evidence_only: 245
 
 ## Repository dossiers
 
@@ -176,6 +176,7 @@ Updated: 2026-12-19T08:38:15+00:00
 | azure-siterecovery-934084530 | evidence_only | [azure-siterecovery-934084530.md](azure-siterecovery-934084530.md) | [azure-siterecovery-934084530.yaml](azure-siterecovery-934084530.yaml) |
 | azure-spring-apps-207249235 | evidence_only | [azure-spring-apps-207249235.md](azure-spring-apps-207249235.md) | [azure-spring-apps-207249235.yaml](azure-spring-apps-207249235.yaml) |
 | azure-standardization-guideline-502819533 | evidence_only | [azure-standardization-guideline-502819533.md](azure-standardization-guideline-502819533.md) | [azure-standardization-guideline-502819533.yaml](azure-standardization-guideline-502819533.yaml) |
+| azure-synapse-realtimesync-using-atlastrigger-and-azurefunction-712896863 | evidence_only | [azure-synapse-realtimesync-using-atlastrigger-and-azurefunction-712896863.md](azure-synapse-realtimesync-using-atlastrigger-and-azurefunction-712896863.md) | [azure-synapse-realtimesync-using-atlastrigger-and-azurefunction-712896863.yaml](azure-synapse-realtimesync-using-atlastrigger-and-azurefunction-712896863.yaml) |
 | azure-tdsp-projecttemplate-67831444 | evidence_only | [azure-tdsp-projecttemplate-67831444.md](azure-tdsp-projecttemplate-67831444.md) | [azure-tdsp-projecttemplate-67831444.yaml](azure-tdsp-projecttemplate-67831444.yaml) |
 | azure-tdsp-utilities-67831414 | evidence_only | [azure-tdsp-utilities-67831414.md](azure-tdsp-utilities-67831414.md) | [azure-tdsp-utilities-67831414.yaml](azure-tdsp-utilities-67831414.yaml) |
 | azure-verified-modules-660211576 | evidence_only | [azure-verified-modules-660211576.md](azure-verified-modules-660211576.md) | [azure-verified-modules-660211576.yaml](azure-verified-modules-660211576.yaml) |
@@ -217,6 +218,8 @@ Updated: 2026-12-19T08:38:15+00:00
 | azureml-fastai-288829020 | evidence_only | [azureml-fastai-288829020.md](azureml-fastai-288829020.md) | [azureml-fastai-288829020.yaml](azureml-fastai-288829020.yaml) |
 | azureml-modules-263559005 | evidence_only | [azureml-modules-263559005.md](azureml-modules-263559005.md) | [azureml-modules-263559005.yaml](azureml-modules-263559005.yaml) |
 | azureml-recommendation-rrs-122760932 | evidence_only | [azureml-recommendation-rrs-122760932.md](azureml-recommendation-rrs-122760932.md) | [azureml-recommendation-rrs-122760932.yaml](azureml-recommendation-rrs-122760932.yaml) |
+| azureml-responsibleai-preview-413590147 | evidence_only | [azureml-responsibleai-preview-413590147.md](azureml-responsibleai-preview-413590147.md) | [azureml-responsibleai-preview-413590147.yaml](azureml-responsibleai-preview-413590147.yaml) |
+| azureml-snapshot-tests-public-repo-409815489 | evidence_only | [azureml-snapshot-tests-public-repo-409815489.md](azureml-snapshot-tests-public-repo-409815489.md) | [azureml-snapshot-tests-public-repo-409815489.yaml](azureml-snapshot-tests-public-repo-409815489.yaml) |
 | azuremlgallery-299238568 | evidence_only | [azuremlgallery-299238568.md](azuremlgallery-299238568.md) | [azuremlgallery-299238568.yaml](azuremlgallery-299238568.yaml) |
 | azuremonitor-864288430 | evidence_only | [azuremonitor-864288430.md](azuremonitor-864288430.md) | [azuremonitor-864288430.yaml](azuremonitor-864288430.yaml) |
 | azuremonitorforvms-armtemplates-215594239 | evidence_only | [azuremonitorforvms-armtemplates-215594239.md](azuremonitorforvms-armtemplates-215594239.md) | [azuremonitorforvms-armtemplates-215594239.yaml](azuremonitorforvms-armtemplates-215594239.yaml) |
@@ -238,6 +241,17 @@ Updated: 2026-12-19T08:38:15+00:00
 | azurestackhci-quickstart-templates-774269142 | evidence_only | [azurestackhci-quickstart-templates-774269142.md](azurestackhci-quickstart-templates-774269142.md) | [azurestackhci-quickstart-templates-774269142.yaml](azurestackhci-quickstart-templates-774269142.yaml) |
 | azurestor-187547897 | evidence_only | [azurestor-187547897.md](azurestor-187547897.md) | [azurestor-187547897.yaml](azurestor-187547897.yaml) |
 | azuretablestor-306039002 | evidence_only | [azuretablestor-306039002.md](azuretablestor-306039002.md) | [azuretablestor-306039002.yaml](azuretablestor-306039002.yaml) |
+| azuretestdrive-70650402 | evidence_only | [azuretestdrive-70650402.md](azuretestdrive-70650402.md) | [azuretestdrive-70650402.yaml](azuretestdrive-70650402.yaml) |
+| azureupdatemanager-856771450 | evidence_only | [azureupdatemanager-856771450.md](azureupdatemanager-856771450.md) | [azureupdatemanager-856771450.yaml](azureupdatemanager-856771450.yaml) |
+| azurevision-209221385 | evidence_only | [azurevision-209221385.md](azurevision-209221385.md) | [azurevision-209221385.yaml](azurevision-209221385.yaml) |
+| azurevm-187983348 | evidence_only | [azurevm-187983348.md](azurevm-187983348.md) | [azurevm-187983348.yaml](azurevm-187983348.yaml) |
+| azurevmmetadata-200335224 | evidence_only | [azurevmmetadata-200335224.md](azurevmmetadata-200335224.md) | [azurevmmetadata-200335224.yaml](azurevmmetadata-200335224.yaml) |
+| azurite-122269892 | evidence_only | [azurite-122269892.md](azurite-122269892.md) | [azurite-122269892.yaml](azurite-122269892.yaml) |
 | azverify-1198321564 | evidence_only | [azverify-1198321564.md](azverify-1198321564.md) | [azverify-1198321564.yaml](azverify-1198321564.yaml) |
+| basic-vm-protection-1300149141 | evidence_only | [basic-vm-protection-1300149141.md](basic-vm-protection-1300149141.md) | [basic-vm-protection-1300149141.yaml](basic-vm-protection-1300149141.yaml) |
+| batch-135506555 | evidence_only | [batch-135506555.md](batch-135506555.md) | [batch-135506555.yaml](batch-135506555.yaml) |
+| batch-scoring-deep-learning-models-with-aks-155286803 | evidence_only | [batch-scoring-deep-learning-models-with-aks-155286803.md](batch-scoring-deep-learning-models-with-aks-155286803.md) | [batch-scoring-deep-learning-models-with-aks-155286803.yaml](batch-scoring-deep-learning-models-with-aks-155286803.yaml) |
+| batchaianomalydetection-146611853 | evidence_only | [batchaianomalydetection-146611853.md](batchaianomalydetection-146611853.md) | [batchaianomalydetection-146611853.yaml](batchaianomalydetection-146611853.yaml) |
+| batchexplorer-75422296 | evidence_only | [batchexplorer-75422296.md](batchexplorer-75422296.md) | [batchexplorer-75422296.yaml](batchexplorer-75422296.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

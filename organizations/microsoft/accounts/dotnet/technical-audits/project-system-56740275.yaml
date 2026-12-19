@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:43:15+00:00'
+evidence_fingerprint: 9747c83c5bf12f1a0d323a614d97f870ffc9496195749097638ee40baaecc2e3
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/project-system
+  repository_id: 56740275
+  url: https://github.com/dotnet/project-system
+  description: The .NET Project System for Visual Studio
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-22T16:55:14Z'
+  stars: 1023
+  readme_url: https://github.com/dotnet/project-system/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0798b778de851723d36868ec6aa8a7f9a76ad72e
+  manifest_paths:
+  - src/Microsoft.VisualStudio.ProjectSystem.Managed/package.json
+  source_files_inspected:
+  - src/Common/GlobalAssemblyInfo.cs
+  - src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/CodeMarkerTimerId.cs
+  - src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/ExternalContracts.cs
+  - src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/GlobalSuppressions.cs
+  repository_tree:
+    status: captured
+    sha: a877492a801e6bcfd779dee4df9c575c21f24713
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the .NET Project System for Visual Studio that is written on top of the Common
+    Project System (CPS) framework. This project system is used for SDK-style .NET (C#, F# and Visual Basic) and
+    Shared Projects (C# and Visual Basic) project types. For a list of feature differences between the project systems,
+    see Feature Comparison.
+  why_used: The .NET Project System for Visual Studio
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    - Smalltalk
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/GlobalAssemblyInfo.cs,
+    src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/CodeMarkerTimerId.cs, src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/ExternalContracts.cs,
+    src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/GlobalSuppressions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/project-system/blob/main/README.md
+  path: README.md
+  blob_sha: 0798b778de851723d36868ec6aa8a7f9a76ad72e
+  retrieved: true
+- type: manifest
+  path: src/Microsoft.VisualStudio.ProjectSystem.Managed/package.json
+  blob_sha: c09ba026a6aadab23ee8a3a5ee2753bb61b12da4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 5112359
+    PowerShell: 20736
+    Batchfile: 3790
+    Smalltalk: 738
+- type: Git tree
+  status: captured
+  sha: a877492a801e6bcfd779dee4df9c575c21f24713
+  truncated: false
+- type: source_file
+  path: src/Common/GlobalAssemblyInfo.cs
+  blob_sha: ef67761ba3b061dc4b0fe3c706eeebf91c622ec6
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/CodeMarkerTimerId.cs
+  blob_sha: 8e2d4d9a688bd0d26d47f81acda9e90f4b1a39d7
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/ExternalContracts.cs
+  blob_sha: 0c8bab6dad77c1a9ac64ecc9842ec082cc719d54
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.VisualStudio.ProjectSystem.Managed.VS/GlobalSuppressions.cs
+  blob_sha: e60b2ee4a38db7736c54cffb70323a233e4f7a4d
+  retrieved: true

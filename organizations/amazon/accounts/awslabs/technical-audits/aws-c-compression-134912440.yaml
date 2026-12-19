@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:46:43+00:00'
+evidence_fingerprint: 51a33a0b7f6e89e0bc1ade321a67db807d16a4fa5b096801d9cd1dc418e5a33f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-compression
+  repository_id: 134912440
+  url: https://github.com/awslabs/aws-c-compression
+  description: C99 implementation of huffman encoding/decoding
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:27:03Z'
+  stars: 43
+  readme_url: https://github.com/awslabs/aws-c-compression/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb284fb76121c553ebe372cf47ff051b12079907
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  - source/huffman_generator/CMakeLists.txt
+  source_files_inspected:
+  - codebuild/common-posix.sh
+  - format-check.py
+  - include/aws/compression/compression.h
+  - include/aws/compression/exports.h
+  repository_tree:
+    status: captured
+    sha: fd58f621a5542eefc15e439ac54f5061fd456772
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a cross-platform C99 implementation of compression algorithms such as gzip, and huffman encoding/decoding.
+    Currently only huffman is implemented.
+  why_used: C99 implementation of huffman encoding/decoding
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Python
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codebuild/common-posix.sh,
+    format-check.py, include/aws/compression/compression.h, include/aws/compression/exports.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-compression/blob/main/README.md
+  path: README.md
+  blob_sha: fb284fb76121c553ebe372cf47ff051b12079907
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 21176c7726e8657ddc315845909f4b41fd5dc9f7
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 982c516db2d5390148326f5194b8ed6d23b5a5e6
+  retrieved: true
+- type: manifest
+  path: source/huffman_generator/CMakeLists.txt
+  blob_sha: 81e9988225cfc75a163d3437c57432b955f0841d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 107440
+    CMake: 5972
+    Python: 1476
+    Batchfile: 922
+    Shell: 758
+- type: Git tree
+  status: captured
+  sha: fd58f621a5542eefc15e439ac54f5061fd456772
+  truncated: false
+- type: source_file
+  path: codebuild/common-posix.sh
+  blob_sha: a7875d4d08f1fe07eb6e275ba7dd5224014308bd
+  retrieved: true
+- type: source_file
+  path: format-check.py
+  blob_sha: b9e3520cc4e2a9ac5e6bc9e09000a7e5d91ed92b
+  retrieved: true
+- type: source_file
+  path: include/aws/compression/compression.h
+  blob_sha: f9be6df0bd8da3297a6904b4e66e76374558a553
+  retrieved: true
+- type: source_file
+  path: include/aws/compression/exports.h
+  blob_sha: b46f3fdeb3f018754e63d739ef9b2639586e198d
+  retrieved: true

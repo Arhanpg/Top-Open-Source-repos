@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:38:51+00:00'
+evidence_fingerprint: 140242483a037706e9a8b9c14e295eeeada2fa145721be1decc986ea7b04046c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/icbs
+  repository_id: 899206711
+  url: https://github.com/amazon-science/icbs
+  description: Iterative Combinatorial Brain Surgeon (iCBS)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T16:17:28Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/icbs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a71d0a79f33006b1b3cae8291b68b003a61be090
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - src/sa-card/CMakeLists.txt
+  - src/sa-card/include/CMakeLists.txt
+  - src/sa-card/src/CMakeLists.txt
+  source_files_inspected:
+  - src/icbs/derivatives.py
+  - src/icbs/evaluation.py
+  - src/icbs/loops.py
+  repository_tree:
+    status: captured
+    sha: 9167e65302041c8eedd0c18b79d68b778e383c06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: CC-BY-NC-4.0'
+  why_used: Iterative Combinatorial Brain Surgeon (iCBS)
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bitarray
+    - datasets
+    - huggingface_hub
+    - jupyter
+    - matplotlib
+    - numpy
+    - pytest
+    - sentencepiece
+    - timm
+    - torch
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/icbs/__init__.py,
+    src/icbs/derivatives.py, src/icbs/evaluation.py, src/icbs/loops.py'
+  setup_and_usage:
+  - 'Getting started: For a simple example of pruning a classifier, check out the Jupyter notebook at'
+  - 'Getting started: notebooks/simple_example.ipynb. For a simple example of pruning an LLM see'
+  - 'Getting started: notebooks/simple_example_llm.ipynb.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/icbs/blob/main/README.md
+  path: README.md
+  blob_sha: a71d0a79f33006b1b3cae8291b68b003a61be090
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 36a896341423cc24f28d09441a19012463ed52a2
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 00fda2544343f16db25606124b252208f3da3f44
+  retrieved: true
+- type: manifest
+  path: src/sa-card/CMakeLists.txt
+  blob_sha: 4aa6c45a865116d18464823c2806c319d2535058
+  retrieved: true
+- type: manifest
+  path: src/sa-card/include/CMakeLists.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: src/sa-card/src/CMakeLists.txt
+  blob_sha: b07cd4d8f6610dbaef4fca1ca77117d923572995
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 174964
+    Python: 142209
+    C++: 24030
+    CMake: 1113
+- type: Git tree
+  status: captured
+  sha: 9167e65302041c8eedd0c18b79d68b778e383c06
+  truncated: false
+- type: source_file
+  path: src/icbs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/icbs/derivatives.py
+  blob_sha: 38bdc07fff49d43dc514ef756a9908b4e6823af1
+  retrieved: true
+- type: source_file
+  path: src/icbs/evaluation.py
+  blob_sha: ff3e2cb5c677f2681187c9b14c21b840f2dba6fe
+  retrieved: true
+- type: source_file
+  path: src/icbs/loops.py
+  blob_sha: 62a08e1723455da5b943e58493ec660597399a2f
+  retrieved: true

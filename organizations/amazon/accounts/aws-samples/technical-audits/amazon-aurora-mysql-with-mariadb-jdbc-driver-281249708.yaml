@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:31:38+00:00'
+evidence_fingerprint: 378a826d721025db9d31828dc8fdbc98295934d330b6a003fec228c54ab60164
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-mysql-with-mariadb-jdbc-driver
+  repository_id: 281249708
+  url: https://github.com/aws-samples/amazon-aurora-mysql-with-mariadb-jdbc-driver
+  description: Using the MariaDB JDBC driver with Amazon Aurora with MySQL compatibility
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-16T03:16:20Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-aurora-mysql-with-mariadb-jdbc-driver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 86fdbd1b4438af32e8d5d9df40675d2e9ab8519c
+  manifest_paths:
+  - code/pom.xml
+  source_files_inspected:
+  - code/src/main/java/com/amazonaws/mariadbblog/DbClient.java
+  - code/src/main/java/com/amazonaws/mariadbblog/DbClient_InsertRecord.java
+  - code/src/main/java/com/amazonaws/mariadbblog/DbClient_QueryClusterNodes.java
+  - code/.mvn/wrapper/MavenWrapperDownloader.java
+  repository_tree:
+    status: captured
+    sha: 44c9890fa9b969ced5271db0f1d9fe2d1fb229e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this lab, we demonstrate how to use the MariaDB JDBC driver also known as MariaDB Connector/J, to
+    connect to an Amazon Aurora cluster. We use a combination of a small custom Java client program, AWS CLI and
+    a terminal to showcase how the automatic failover capability of the connector allows switching rapidly and seamlessly
+    between primary and replica in a failover situation. You can have a quick read through of the following blog
+    post if you do not wish to complete the lab.
+  why_used: Using the MariaDB JDBC driver with Amazon Aurora with MySQL compatibility
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-secretsmanager
+    - jackson-databind
+    - mariadb-java-client
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - secrets-manager-lambda
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/src/main/java/com/amazonaws/mariadbblog/DbClient.java,
+    code/src/main/java/com/amazonaws/mariadbblog/DbClient_InsertRecord.java, code/src/main/java/com/amazonaws/mariadbblog/DbClient_QueryClusterNodes.java,
+    code/.mvn/wrapper/MavenWrapperDownloader.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-mysql-with-mariadb-jdbc-driver/blob/master/README.md
+  path: README.md
+  blob_sha: 86fdbd1b4438af32e8d5d9df40675d2e9ab8519c
+  retrieved: true
+- type: manifest
+  path: code/pom.xml
+  blob_sha: 2a4c5434a394b48e9248ab9f1e2cbcc8da3cc67f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 20920
+- type: Git tree
+  status: captured
+  sha: 44c9890fa9b969ced5271db0f1d9fe2d1fb229e7
+  truncated: false
+- type: source_file
+  path: code/src/main/java/com/amazonaws/mariadbblog/DbClient.java
+  blob_sha: a1750efd5eb1123fdae695d902c661856ebc58b7
+  retrieved: true
+- type: source_file
+  path: code/src/main/java/com/amazonaws/mariadbblog/DbClient_InsertRecord.java
+  blob_sha: 063512f0270433c266817130684bbddb29ec80f7
+  retrieved: true
+- type: source_file
+  path: code/src/main/java/com/amazonaws/mariadbblog/DbClient_QueryClusterNodes.java
+  blob_sha: fc902ddc1a09c636d67559d4ba70ea36f8cf0995
+  retrieved: true
+- type: source_file
+  path: code/.mvn/wrapper/MavenWrapperDownloader.java
+  blob_sha: b901097f2db6e50097dc0b222204a88f8cea1609
+  retrieved: true

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:31:30+00:00'
+evidence_fingerprint: 07ba09b6c2dbb5b7ee93fd2360df2703b88cd0e20b41fb1fb54bcc464e5feb4c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-jupyter-proxy
+  repository_id: 202811177
+  url: https://github.com/aws/aws-jupyter-proxy
+  description: A Jupyter server extension to proxy requests with AWS SigV4 authentication
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-12T19:31:09Z'
+  stars: 22
+  readme_url: https://github.com/aws/aws-jupyter-proxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 461bc92accad423762d9cf3db2e834b513197b4d
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - aws_jupyter_proxy/__init__.py
+  - aws_jupyter_proxy/awsconfig.py
+  - aws_jupyter_proxy/awsproxy.py
+  - aws_jupyter_proxy/handlers.py
+  repository_tree:
+    status: captured
+    sha: 930031e0eac7ee501ac7326a38620133c3c0791b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Jupyter server extension to proxy requests with AWS SigV4 authentication.
+  why_used: A Jupyter server extension to proxy requests with AWS SigV4 authentication
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_jupyter_proxy/__init__.py,
+    aws_jupyter_proxy/awsconfig.py, aws_jupyter_proxy/awsproxy.py, aws_jupyter_proxy/handlers.py'
+  setup_and_usage:
+  - 'Usage: Using this requries no additional dependencies in the client-side code. Just use the regular AWS JavaScript/TypeScript
+    SDK methods and add any dummy credentials and change the endpoint to the /awsproxy endpoint.'
+  - 'Usage: import * as AWS from ''aws-sdk'';'
+  - 'Usage: import SageMaker from ''aws-sdk/clients/sagemaker'';'
+  - 'Usage: // Reusable function to add the XSRF token header to a request'
+  - 'Usage: function addXsrfToken (request: AWS.Request ) {'
+  - 'Usage: const cookie = document.cookie.match(''\\b'' + ''_xsrf'' + ''=([^;]*)\\b'');'
+  - 'Usage: const xsrfToken = cookie ? cookie[1] : undefined;'
+  - 'Usage: if (xsrfToken !== undefined) {'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-jupyter-proxy/blob/master/README.md
+  path: README.md
+  blob_sha: 461bc92accad423762d9cf3db2e834b513197b4d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a5e1d8d3a638530dcede63266237b1232442a922
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66932
+- type: Git tree
+  status: captured
+  sha: 930031e0eac7ee501ac7326a38620133c3c0791b
+  truncated: false
+- type: source_file
+  path: aws_jupyter_proxy/__init__.py
+  blob_sha: 371d21eb185406d8346f7f174a79a2a0a585e0d6
+  retrieved: true
+- type: source_file
+  path: aws_jupyter_proxy/awsconfig.py
+  blob_sha: f0d679fbf2c8967f3b3211b8e508a4a4cf793f64
+  retrieved: true
+- type: source_file
+  path: aws_jupyter_proxy/awsproxy.py
+  blob_sha: 403a15667fe5cde77f933c6ae92d68d88d5fe92b
+  retrieved: true
+- type: source_file
+  path: aws_jupyter_proxy/handlers.py
+  blob_sha: 43d3ac3c51c0fbdd7792345c02e20e44c24e2538
+  retrieved: true

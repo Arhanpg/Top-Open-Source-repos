@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:40:51+00:00'
+evidence_fingerprint: 0afa4883fc3430011680859acbc6504744f9ec6f792ae3ab5c28860239b32ee1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-kotlin-repo-tools
+  repository_id: 605780571
+  url: https://github.com/aws/aws-kotlin-repo-tools
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T23:57:23Z'
+  stars: 5
+  readme_url: https://github.com/aws/aws-kotlin-repo-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a3abea229d706a8bdb2c0177503d3d153189ad1f
+  manifest_paths:
+  - build.gradle.kts
+  - build-plugins/build-support/build.gradle.kts
+  - build-plugins/dokka-lazy-load/build.gradle.kts
+  - build-plugins/dokka-markdown/build.gradle.kts
+  - build-plugins/kmp-conventions/build.gradle.kts
+  - build-plugins/smithy-build/build.gradle.kts
+  source_files_inspected:
+  - build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/CodeStyle.kt
+  - build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/MinorVersionStrategy.kt
+  - build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/hll/KspConfig.kt
+  - build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/publishing/JarReduction.kt
+  repository_tree:
+    status: captured
+    sha: ac0ab7a7a9f31d8d39320441a867bdff2e916acc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains shared tooling for AWS Kotlin repositories:'
+  why_used: 'This repository contains shared tooling for AWS Kotlin repositories:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - JavaScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/CodeStyle.kt,
+    build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/MinorVersionStrategy.kt, build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/hll/KspConfig.kt,
+    build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/publishing/JarReduction.kt'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-kotlin-repo-tools/blob/main/README.md
+  path: README.md
+  blob_sha: a3abea229d706a8bdb2c0177503d3d153189ad1f
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: a8c4a6644526d9a04410bf71e89744f34bb7780a
+  retrieved: true
+- type: manifest
+  path: build-plugins/build-support/build.gradle.kts
+  blob_sha: addb306662288817d4febc05408afb9e806db74a
+  retrieved: true
+- type: manifest
+  path: build-plugins/dokka-lazy-load/build.gradle.kts
+  blob_sha: bb58c5fb2062e8984de5c78463dbc4f9222d0501
+  retrieved: true
+- type: manifest
+  path: build-plugins/dokka-markdown/build.gradle.kts
+  blob_sha: cb49a09918b103a9c1ed1a85fb010d96733eb3da
+  retrieved: true
+- type: manifest
+  path: build-plugins/kmp-conventions/build.gradle.kts
+  blob_sha: b2544e2529c2b030364bba577da3217d8f5e8f5b
+  retrieved: true
+- type: manifest
+  path: build-plugins/smithy-build/build.gradle.kts
+  blob_sha: 32b9b7fefc5e826b459b02bbc6d08e8067792c87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 197183
+    JavaScript: 22364
+    Python: 5576
+    Shell: 1358
+- type: Git tree
+  status: captured
+  sha: ac0ab7a7a9f31d8d39320441a867bdff2e916acc
+  truncated: false
+- type: source_file
+  path: build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/CodeStyle.kt
+  blob_sha: 732f2655dff9903d94ec731569de86a806f88fb0
+  retrieved: true
+- type: source_file
+  path: build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/MinorVersionStrategy.kt
+  blob_sha: 0ac8026997ad2a10dbf65aa218182228a0703e6c
+  retrieved: true
+- type: source_file
+  path: build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/hll/KspConfig.kt
+  blob_sha: ce8aea2ee13f9b5c1b1949b04130228fb4b88a78
+  retrieved: true
+- type: source_file
+  path: build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/publishing/JarReduction.kt
+  blob_sha: 284d6dcfc9ed45bde607d46fc4b5f8d4e878fbf0
+  retrieved: true

@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:40:19+00:00'
+evidence_fingerprint: 0b4e78f4502f712fff228c9f158676cab41da85c04bab693e8bd1e3fa35dc6e5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/phxqueue
+  repository_id: 103081720
+  url: https://github.com/Tencent/phxqueue
+  description: A high-availability, high-throughput and highly reliable distributed queue based on the Paxos algorithm.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:44:38Z'
+  stars: 1894
+  readme_url: https://github.com/Tencent/phxqueue/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a0adf3240e59ac242c6d2136e3fc7d17e09347b0
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - phxqueue_phxrpc/app/lock/Makefile
+  - phxqueue_phxrpc/app/scheduler/Makefile
+  - phxqueue_phxrpc/app/store/Makefile
+  source_files_inspected:
+  - phxqueue_phxrpc/app/lock/lock_client.cpp
+  - phxqueue_phxrpc/app/lock/lock_client.h
+  - phxqueue_phxrpc/app/lock/lock_client_uthread.cpp
+  - phxqueue_phxrpc/app/lock/lock_client_uthread.h
+  repository_tree:
+    status: captured
+    sha: ba2f2a56962846e617bf732d5d586aabce910fbe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文README
+  why_used: A high-availability, high-throughput and highly reliable distributed queue based on the Paxos algorithm.
+  core_features:
+  - name: Guaranteed delivery with strict real-time reconciliation
+    description: Guaranteed delivery with strict real-time reconciliation
+    evidence:
+    - README.md#Features
+  - name: Server-side batch enqueue
+    description: Server-side batch enqueue
+    evidence:
+    - README.md#Features
+  - name: Strictly ordered dequeue
+    description: Strictly ordered dequeue
+    evidence:
+    - README.md#Features
+  - name: Multiple consumer groups
+    description: Multiple consumer groups
+    evidence:
+    - README.md#Features
+  - name: Dequeue speed limits
+    description: Dequeue speed limits
+    evidence:
+    - README.md#Features
+  - name: Dequeue replays
+    description: Dequeue replays
+    evidence:
+    - README.md#Features
+  - name: Consumer load balancing
+    description: Consumer load balancing
+    evidence:
+    - README.md#Features
+  - name: All modules are scalable
+    description: All modules are scalable
+    evidence:
+    - README.md#Features
+  - name: Multi-region deployment for Store or Lock nodes
+    description: Multi-region deployment for Store or Lock nodes
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - C
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: phxqueue_phxrpc/app/lock/lock_client.cpp,
+    phxqueue_phxrpc/app/lock/lock_client.h, phxqueue_phxrpc/app/lock/lock_client_uthread.cpp, phxqueue_phxrpc/app/lock/lock_client_uthread.h'
+  setup_and_usage:
+  - 'Quickstart: The built PhxQueue is ready to run simple demos.'
+  - 'Quickstart with Docker: Quickstart with Docker'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/phxqueue/blob/master/README.md
+  path: README.md
+  blob_sha: a0adf3240e59ac242c6d2136e3fc7d17e09347b0
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 26e034b49de69223b226234731ff2f8f3b490ea8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ecc36c30ef690c80106a5e12f2550a4c52cafed3
+  retrieved: true
+- type: manifest
+  path: phxqueue_phxrpc/app/lock/Makefile
+  blob_sha: 80595053e53ce59a0475f2b0d46a6057df79ecfc
+  retrieved: true
+- type: manifest
+  path: phxqueue_phxrpc/app/scheduler/Makefile
+  blob_sha: b5c1944258a2d526be0a312b417bdf2bca873a51
+  retrieved: true
+- type: manifest
+  path: phxqueue_phxrpc/app/store/Makefile
+  blob_sha: a8fecbe422f73959ca9f470b95b5ec11de4ac34d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1069006
+    Makefile: 15792
+    C: 12876
+    Shell: 1693
+    Dockerfile: 480
+- type: Git tree
+  status: captured
+  sha: ba2f2a56962846e617bf732d5d586aabce910fbe
+  truncated: false
+- type: source_file
+  path: phxqueue_phxrpc/app/lock/lock_client.cpp
+  blob_sha: 84c4045475ba2e1fa00f4de3eafcace8bae16297
+  retrieved: true
+- type: source_file
+  path: phxqueue_phxrpc/app/lock/lock_client.h
+  blob_sha: 19e7d0fe71523a60ed07d52a0581434d1cab5723
+  retrieved: true
+- type: source_file
+  path: phxqueue_phxrpc/app/lock/lock_client_uthread.cpp
+  blob_sha: 1f9f63a6550c7b51ea870bc730a4e93c9263282a
+  retrieved: true
+- type: source_file
+  path: phxqueue_phxrpc/app/lock/lock_client_uthread.h
+  blob_sha: d4fe210dd6644a5e3572b9ea28d6e0b9b2f3450f
+  retrieved: true

@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:37:47+00:00'
+evidence_fingerprint: 1f5da0b3883a909fa33322fddc0fb85b9909b63cbe0b10a647bd469923e3a828
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ArchScale
+  repository_id: 1009405275
+  url: https://github.com/microsoft/ArchScale
+  description: Simple & Scalable Pretraining for Neural Architecture Research
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-31T04:26:25Z'
+  stars: 349
+  readme_url: https://github.com/microsoft/ArchScale/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a5fc010e266c7535e03016d496d40e2bb22e2ac
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - emerging_optimizers/__init__.py
+  - emerging_optimizers/mixin.py
+  - emerging_optimizers/orthogonalized_optimizers/__init__.py
+  - emerging_optimizers/orthogonalized_optimizers/muon.py
+  repository_tree:
+    status: captured
+    sha: b943412f79c2fd962cd9080161983b0e1f432324
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ArchScale
+  why_used: Simple & Scalable Pretraining for Neural Architecture Research
+  core_features:
+  - name: '**Architectures**: Transformers (MHA/GQA), various SSM/attention modules, Gated Memory Unit, YOCO, Differential
+      Attention and flexible hybrid stacks (SambaY, Ph'
+    description: '**Architectures**: Transformers (MHA/GQA), various SSM/attention modules, Gated Memory Unit, YOCO,
+      Differential Attention and flexible hybrid stacks (SambaY, Phi-4-mini-Flash, etc.).'
+    evidence:
+    - README.md#Features
+  - name: '**Mixture-of-Experts**: Fine-grained token-choice routing with SonicMoE acceleration, shared experts,
+      SqrtGate and global auxiliary load-balancing loss.'
+    description: '**Mixture-of-Experts**: Fine-grained token-choice routing with SonicMoE acceleration, shared experts,
+      SqrtGate and global auxiliary load-balancing loss.'
+    evidence:
+    - README.md#Features
+  - name: '**Scaling Laws**: HyperP, μP++, μP, Chinchilla FLOPs scaling, data scaling, and scaling laws for batch
+      size, weight decay, and MoE granularity.'
+    description: '**Scaling Laws**: HyperP, μP++, μP, Chinchilla FLOPs scaling, data scaling, and scaling laws for
+      batch size, weight decay, and MoE granularity.'
+    evidence:
+    - README.md#Features
+  - name: '**Optimizers**: MuonH, Muon, AdamW, and hybrid optimizer support.'
+    description: '**Optimizers**: MuonH, Muon, AdamW, and hybrid optimizer support.'
+    evidence:
+    - README.md#Features
+  - name: '**Research-Friendly**: Easy adding/modifying architectures/scaling-laws/optimizers/scheduling/initialization,
+      WYSIWYG philosophy for experiments logging.'
+    description: '**Research-Friendly**: Easy adding/modifying architectures/scaling-laws/optimizers/scheduling/initialization,
+      WYSIWYG philosophy for experiments logging.'
+    evidence:
+    - README.md#Features
+  - name: '**Performance**: 🚀 Flash-Attention 4 + SonicMoE + FSDP2 distributed training, mixed precision, FP8/MXFP8
+      via TransformerEngine, activation checkpointing, and CP'
+    description: '**Performance**: 🚀 Flash-Attention 4 + SonicMoE + FSDP2 distributed training, mixed precision,
+      FP8/MXFP8 via TransformerEngine, activation checkpointing, and CPU offloading.'
+    evidence:
+    - README.md#Features
+  - name: '**Training**: Data mixture support (JSON config), packed dataset with pre-tokenization, variable-length
+      training for long-context, fused cross-entropy for large'
+    description: '**Training**: Data mixture support (JSON config), packed dataset with pre-tokenization, variable-length
+      training for long-context, fused cross-entropy for large vocabulary stability, batch size ramp-up scheduling,
+      and orthogonal/diagonal weight initialization.'
+    evidence:
+    - README.md#Features
+  - name: '**Evaluation**: lm-eval integration for standard NLP benchmarks, long-context evaluation on RULER and
+      Phonebook, Proof-Pile perplexity evaluation, LightEval-bas'
+    description: '**Evaluation**: lm-eval integration for standard NLP benchmarks, long-context evaluation on RULER
+      and Phonebook, Proof-Pile perplexity evaluation, LightEval-based reasoning evaluation (AIME, MATH-500, GPQA),
+      and scaling curve fitting via plotting scripts.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: emerging_optimizers/__init__.py,
+    emerging_optimizers/mixin.py, emerging_optimizers/orthogonalized_optimizers/__init__.py, emerging_optimizers/orthogonalized_optimizers/muon.py'
+  setup_and_usage:
+  - 'Installation: We provide install.sh for bootstrapping the training environment. The script auto-detects GPU
+    type (GB200/B100 vs H100/H200) and installs the appropriate PyTorch wheel along with all dependencies:'
+  - 'Installation: source .venv/bin/activate'
+  - 'Installation: This installs PyTorch, Lightning, Flash Attention (v2/v3/v4), TransformerEngine, Mamba, causal-conv1d,
+    flash-linear-attention, SonicMoE, and other required packages.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ArchScale/blob/main/README.md
+  path: README.md
+  blob_sha: 1a5fc010e266c7535e03016d496d40e2bb22e2ac
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ab491ae8785c04f1a46b7e623a8f8cead53629d1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1344896
+    Shell: 69129
+    Dockerfile: 1081
+- type: Git tree
+  status: captured
+  sha: b943412f79c2fd962cd9080161983b0e1f432324
+  truncated: false
+- type: source_file
+  path: emerging_optimizers/__init__.py
+  blob_sha: 2a2be971af2c7f18ef90dafeb5629ae9c886d7fb
+  retrieved: true
+- type: source_file
+  path: emerging_optimizers/mixin.py
+  blob_sha: 508166e1839a7b860dba516e054a29589fdb3813
+  retrieved: true
+- type: source_file
+  path: emerging_optimizers/orthogonalized_optimizers/__init__.py
+  blob_sha: 47e09649239a4b68f13c4dc63d504600460fb142
+  retrieved: true
+- type: source_file
+  path: emerging_optimizers/orthogonalized_optimizers/muon.py
+  blob_sha: 70f6d6870c8066753432bfa4d3fa9b5802811c94
+  retrieved: true

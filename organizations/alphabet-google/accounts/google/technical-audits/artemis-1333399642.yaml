@@ -1,0 +1,264 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:44:11+00:00'
+evidence_fingerprint: 44abfde6a15921fcb699ebc61d35270faebd243a6d9cef0deb2e6b477166a3b7
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/artemis
+  repository_id: 1333399642
+  url: https://github.com/google/artemis
+  description: ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end
+    workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and
+    Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T21:37:15Z'
+  stars: 19025
+  readme_url: https://github.com/google/artemis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8683bcce336c1cc53889ea49cbbc453f4a988076
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  - apps/showcase_ui/package.json
+  - packages/artemis-accessibility-helper/build.gradle.kts
+  source_files_inspected:
+  - playground/backend_manager/app/main.py
+  - playground/backend_manager/app/static/app.js
+  - apps/admin_console/server.py
+  - artemis/__main__.py
+  repository_tree:
+    status: captured
+    sha: 43fb8598cf9ce6c56c72b7492c0594a2e7a3896b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Antigravity** uses **ARTEMIS** through MCP to turn a test request into a plan, device execution, and
+    a diagnostic report:'
+  why_used: ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end
+    workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and
+    Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.
+  core_features:
+  - name: '**Cross-App Automation**: Executes testing workflows and everyday tasks on Android from natural language
+      instructions.'
+    description: '**Cross-App Automation**: Executes testing workflows and everyday tasks on Android from natural
+      language instructions.'
+    evidence:
+    - README.md#Key Highlights
+  - name: '**Multimodal Targeting**: Uses element indices when available, with coordinate and visual locating fallbacks
+      for custom interfaces.'
+    description: '**Multimodal Targeting**: Uses element indices when available, with coordinate and visual locating
+      fallbacks for custom interfaces.'
+    evidence:
+    - README.md#Key Highlights
+  - name: '**IDE Diagnostics**: **Model Context Protocol (MCP)** integration lets **Antigravity, Claude Code, and
+      Windsurf** drive test devices and collect **Logcat** outp'
+    description: '**IDE Diagnostics**: **Model Context Protocol (MCP)** integration lets **Antigravity, Claude Code,
+      and Windsurf** drive test devices and collect **Logcat** output and screenshots.'
+    evidence:
+    - README.md#Key Highlights
+  - name: '**Flash Execution**: A reactive observe-and-act loop with asynchronous history summaries, typically **3–5s
+      per step**.'
+    description: '**Flash Execution**: A reactive observe-and-act loop with asynchronous history summaries, typically
+      **3–5s per step**.'
+    evidence:
+    - README.md#Key Highlights
+  - name: '**Pro Exploration**: Checks targets before individual actions and returns blocked actions to the Operator
+      for recovery. Supports long-running exploratory and st'
+    description: '**Pro Exploration**: Checks targets before individual actions and returns blocked actions to the
+      Operator for recovery. Supports long-running exploratory and stability tests.'
+    evidence:
+    - README.md#Key Highlights
+  - name: '**AndroidWorld Results**: **99%+ task completion** on Google Research''s **AndroidWorld** benchmark (100+
+      multi-step tasks).'
+    description: '**AndroidWorld Results**: **99%+ task completion** on Google Research''s **AndroidWorld** benchmark
+      (100+ multi-step tasks).'
+    evidence:
+    - README.md#Key Highlights
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HTML
+    - SCSS
+    - Java
+    - Shell
+    - PowerShell
+    - JavaScript
+    - Dockerfile
+    - CSS
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular/build'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/jasmine'
+    - adbutils
+    - artemis-client
+    - colorama
+    - fastapi
+    - google-genai
+    - httpx
+    - imageio-ffmpeg
+    - inquirer
+    - ipykernel
+    - istanbul-lib-instrument
+    - jasmine-core
+    - jinja2
+    - jupyter-client
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - langchain
+    - langchain-anthropic
+    - langchain-community
+    - langchain-core
+    - langchain-google-genai
+    - langchain-google-vertexai
+    - langchain-mcp-adapters
+    - langchain-openai
+    - langgraph
+    - matplotlib
+    - mcp
+    - numpy
+    - opencv-python
+    - pillow
+    - posthog
+    - psutil
+    - pydantic
+    - pydantic-settings
+    - python-dotenv
+    - requests
+    - retry
+    - rich
+    - rxjs
+    - scipy
+    - sseclient-py
+    - tslib
+    - typer
+    - typescript
+    - typing-extensions
+    - uiautomator2
+    - uuid-utils
+    - uvicorn
+    - websockets
+    - zone.js
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: playground/backend_manager/app/main.py,
+    playground/backend_manager/app/static/app.js, apps/admin_console/server.py, artemis/__main__.py'
+  setup_and_usage:
+  - 'Quick Start: Ensure an Android device (with **USB Debugging** enabled) or emulator is connected. The one-click
+    startup script will automatically:'
+  - 'Quick Start: - **Install System Toolchains**: Detect and auto-install ADB, scrcpy, FFmpeg, and Python (uv)
+    dependencies.'
+  - 'Quick Start: - **Mount Global MCP Server & AI Agent Rules**: Prompt to automatically install global MCP configurations
+    and the **Artemis Mobile Testing Mindset (rules.md)** into your AI IDEs (**Antigravity**, **Cursor**, **Claude
+    Code**, **Codex**, **Windsurf**, **VS Code**, **Cline/Roo**, **OpenClaw**).'
+  - 'Usage Modes: Console Overview : ① View Switcher (Home / Workspace) · ② Model & Replay (Flash/Pro status & video
+    replay) · ③ Live Agent Stream (Action perception, target coordinates & structured results) · ④ Prompt Dock (Natural
+    language dispatch) · ⑤ Task Queue & Dashboard (Lifecycle & history)'
+  - 'Usage Modes: * **Web Visual Test Console (uv run artemis ui)**: Real-time screen projection and interactive
+    panel, supporting natural language test dispatch, live reasoning telemetry, action trajectories, and execution
+    replay; manage server lifecycle anytime from any terminal using uv run artemis restart, uv run artemis stop,
+    and uv run artemis status;'
+  - 'Usage Modes: * **MCP Server**: Connects **Antigravity, Claude Code, Windsurf**, and other MCP clients to real
+    devices for bug reproduction and test execution;'
+  - 'Usage Modes: * **Developer CLI (uv run artemis run)**: Direct terminal execution for automated test cases,
+    exploratory stability inspection, or AndroidWorld benchmarks with high-fidelity structured terminal output;'
+  - 'Usage Modes: * **Python SDK**: Integrates as a standard Python library into existing automated testing frameworks
+    (e.g., pytest) or CI/CD pipelines with strongly typed Pydantic structured outputs and assertion support.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/artemis/blob/main/README.md
+  path: README.md
+  blob_sha: 8683bcce336c1cc53889ea49cbbc453f4a988076
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 61a8c1b4339f9edfaebc36fc1e675f86c5181cd8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c3fca4a9a41422b672caadd785b0af6a5743f3d0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e5cd095febdcaefb3fd1e48af4abc15fac63bc74
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 054260cbc89967d421ef64ce0d045f02624942a4
+  retrieved: true
+- type: manifest
+  path: apps/showcase_ui/package.json
+  blob_sha: 5969a2da0b3c01f94a636a67bfed0545a4092f47
+  retrieved: true
+- type: manifest
+  path: packages/artemis-accessibility-helper/build.gradle.kts
+  blob_sha: c153e67997dac7a7b13d0427606124a454269b1a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5823502
+    TypeScript: 578747
+    HTML: 540165
+    SCSS: 343485
+    Java: 93143
+    Shell: 59747
+    PowerShell: 45129
+    JavaScript: 9567
+    Dockerfile: 7289
+    CSS: 5518
+    Makefile: 4473
+    Batchfile: 1124
+- type: Git tree
+  status: captured
+  sha: 43fb8598cf9ce6c56c72b7492c0594a2e7a3896b
+  truncated: false
+- type: source_file
+  path: playground/backend_manager/app/main.py
+  blob_sha: 1b08dee3ebb2d3c364327f5fe8ce0c267f9dfb00
+  retrieved: true
+- type: source_file
+  path: playground/backend_manager/app/static/app.js
+  blob_sha: 3947d43b27799f44028a3cf62ba6b2a69bd28953
+  retrieved: true
+- type: source_file
+  path: apps/admin_console/server.py
+  blob_sha: 151bb827b0ccd29a31b62e2ae2e939c47da8d7be
+  retrieved: true
+- type: source_file
+  path: artemis/__main__.py
+  blob_sha: 3199a3770a37a52699b29fb6a3b477d0c7c2779f
+  retrieved: true

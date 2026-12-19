@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:50:51+00:00'
+evidence_fingerprint: 01a247b4c8b1980a8da574a6d675deb3f1ece865ed512ba22c4dea4d8392c3b7
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AspNetCoreInjection.TypedFactories
+  repository_id: 138594748
+  url: https://github.com/microsoft/AspNetCoreInjection.TypedFactories
+  description: This project provides automatic Automatic Factory functionality similar to Castle.Windsor Typed Factories,
+    for the DI abstractions in ASP.NET Core (IServiceCollection)
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-27T13:02:11Z'
+  stars: 25
+  readme_url: https://github.com/microsoft/AspNetCoreInjection.TypedFactories/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9d692ac288b31028851ca28da1af88300fee283a
+  manifest_paths: []
+  source_files_inspected:
+  - AspNetCoreInjection.TypedFactories.Test/Properties/AssemblyInfo.cs
+  - AspNetCoreInjection.TypedFactories.Test/TestTypes.cs
+  - AspNetCoreInjection.TypedFactories.Test/TypedFactoryTest.cs
+  - AspNetCoreInjection.TypedFactories/AspNetCoreInjectionTypedFactoryExtensions.cs
+  repository_tree:
+    status: captured
+    sha: 6e6683b6610fe7acc37b8beadd40c214fb98b4c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Based on https://github.com/PombeirP/Unity.TypedFactories
+  why_used: This project provides automatic Automatic Factory functionality similar to Castle.Windsor Typed Factories,
+    for the DI abstractions in ASP.NET Core (IServiceCollection)
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AspNetCoreInjection.TypedFactories.Test/Properties/AssemblyInfo.cs,
+    AspNetCoreInjection.TypedFactories.Test/TestTypes.cs, AspNetCoreInjection.TypedFactories.Test/TypedFactoryTest.cs,
+    AspNetCoreInjection.TypedFactories/AspNetCoreInjectionTypedFactoryExtensions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AspNetCoreInjection.TypedFactories/blob/master/README.md
+  path: README.md
+  blob_sha: 9d692ac288b31028851ca28da1af88300fee283a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 29951
+- type: Git tree
+  status: captured
+  sha: 6e6683b6610fe7acc37b8beadd40c214fb98b4c0
+  truncated: false
+- type: source_file
+  path: AspNetCoreInjection.TypedFactories.Test/Properties/AssemblyInfo.cs
+  blob_sha: 2423b639770fab822958bf9bb94443e5131db8e4
+  retrieved: true
+- type: source_file
+  path: AspNetCoreInjection.TypedFactories.Test/TestTypes.cs
+  blob_sha: 127e3927f33192c24cc9fe5c44e557d5b89f7797
+  retrieved: true
+- type: source_file
+  path: AspNetCoreInjection.TypedFactories.Test/TypedFactoryTest.cs
+  blob_sha: 6df4679116b5f7d6db226863454c8e040789e6b0
+  retrieved: true
+- type: source_file
+  path: AspNetCoreInjection.TypedFactories/AspNetCoreInjectionTypedFactoryExtensions.cs
+  blob_sha: b5d86789e3479de13acce760f3976bb802f3cd08
+  retrieved: true

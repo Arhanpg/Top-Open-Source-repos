@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:34:19+00:00'
+evidence_fingerprint: 4ebeac4c007adbda1f17ea3f8e26627e8374e9f161fe219e3fa37bef70b43a75
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/atom-game
+  repository_id: 1429957135
+  url: https://github.com/NVIDIA/atom-game
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T23:39:00Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/atom-game/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d09e2b19e00a0d99839ddcacce112e50c724c1de
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - bin/ablate.py
+  - bin/benchmark_heuristic.py
+  - bin/benchmark_search.py
+  - bin/evaluate.py
+  repository_tree:
+    status: captured
+    sha: 5124a24fe76f0253ef093056adc80e7dfe4bf30f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The goal of this project is to show how to perform atom reconfiguration (AR) with reinforcement learning
+    on a neutral atom quantum computer. AR aims to reduce the implementation depth of a circuit and improve its
+    fidelity.
+  why_used: The goal of this project is to show how to perform atom reconfiguration (AR) with reinforcement learning
+    on a neutral atom quantum computer. AR aims to reduce the implementation depth of a circuit and improve its
+    fidelity.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - bloqade
+    - color-generation
+    - dvc
+    - dvc-gdrive
+    - einops
+    - fsspec
+    - gymnasium
+    - h5py
+    - hydra-core
+    - imageio
+    - lightning
+    - loguru
+    - matplotlib
+    - ml-collections
+    - networkx
+    - numpy
+    - openfermion
+    - pennylane
+    - pytorch-lightning
+    - qiskit
+    - stable-baselines3
+    - tensordict
+    - torch
+    - torch-ema
+    - torch-geometric
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/ablate.py, bin/benchmark_heuristic.py,
+    bin/benchmark_search.py, bin/evaluate.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/atom-game/blob/main/README.md
+  path: README.md
+  blob_sha: d09e2b19e00a0d99839ddcacce112e50c724c1de
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7d19c13873f781fd15b6bd53e4d81d2d3daf1f99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 395825
+    Shell: 30030
+- type: Git tree
+  status: captured
+  sha: 5124a24fe76f0253ef093056adc80e7dfe4bf30f
+  truncated: false
+- type: source_file
+  path: bin/ablate.py
+  blob_sha: 38e879ecee439d9806a55710c5844fc83bf89cf1
+  retrieved: true
+- type: source_file
+  path: bin/benchmark_heuristic.py
+  blob_sha: 77475756e650bbc81d87db78ea0095703f0c223d
+  retrieved: true
+- type: source_file
+  path: bin/benchmark_search.py
+  blob_sha: 73e436e557efca13a0eb16131fcbf4737781cbb4
+  retrieved: true
+- type: source_file
+  path: bin/evaluate.py
+  blob_sha: 7b87a6a6647ea7e7ec580699abd247c2de60fcea
+  retrieved: true

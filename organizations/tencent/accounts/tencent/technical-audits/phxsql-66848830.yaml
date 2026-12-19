@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:44:03+00:00'
+evidence_fingerprint: b116140195370e0136d09bf8f2235f046fca9f33199a61889d7bd2733df824db
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/phxsql
+  repository_id: 66848830
+  url: https://github.com/Tencent/phxsql
+  description: A high availability MySQL cluster that guarantees data consistency between a master and slaves.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-25T10:38:56Z'
+  stars: 2445
+  readme_url: https://github.com/Tencent/phxsql/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3e0305a1c8d9b51752f21abfebb2c7f06a72f714
+  manifest_paths:
+  - Dockerfile
+  - phx_percona/percona/plugin/phxsync_phxrpc/CMakeLists.txt
+  source_files_inspected:
+  - include/phxbinlogsvr/core/gtid_handler.h
+  - phxbinlogsvr/core/agent/agent.cpp
+  - phxbinlogsvr/core/agent/agent.h
+  - phxbinlogsvr/core/agent/agent_manager.cpp
+  repository_tree:
+    status: captured
+    sha: 67d90ac7dc4b3a65cb1f72179223b9e8a3edee95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文README
+  why_used: A high availability MySQL cluster that guarantees data consistency between a master and slaves.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - Perl
+    - Python
+    - C
+    - Makefile
+    - CMake
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: include/phxbinlogsvr/core/gtid_handler.h,
+    phxbinlogsvr/core/agent/agent.cpp, phxbinlogsvr/core/agent/agent.h, phxbinlogsvr/core/agent/agent_manager.cpp'
+  setup_and_usage:
+  - 'Installation of third party libs: PhxSQL needs 6 third party libs(glog, leveldb, protobuf, phxpaxos, colib,
+    phxrpc). Please install them in phxsql/third_party directory or just link to third_party.'
+  - 'Installation of third party libs: **NOTE: Please make sure -fPIC is added while executing configure in GLOG
+    and Protobuf as well as specifying --prefix=/the/current/absolute/path.**'
+  - 'Installation of third party libs: For example: ./configure CXXFLAGS=-fPIC --prefix=/home/root/phxsql/third_party/glog.'
+  - 'Installation of third party libs: **Then download** percona-server-5.6.31-77.0.tar.gz'
+  - 'Installation of third party libs: Move percona-server-5.6\_5.6.31-77.0 to PhxSQL directory, rename or link
+    as ''percona'''
+  - 'Installation of third party libs: **(NOTE: Only percona-server-5.6\_5.6.31-77.0 is available)**'
+  - 'Preparation of installation enviroment: 1. Execute ./autoinstall.sh && make && make install'
+  - 'Preparation of installation enviroment: 2. Execute ''make package'' to generate a tar.gz package so you can
+    transfer to your target hosts.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/phxsql/blob/master/README.md
+  path: README.md
+  blob_sha: 3e0305a1c8d9b51752f21abfebb2c7f06a72f714
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 23eba67e9582f24086738a37f62b1398a3754f7f
+  retrieved: true
+- type: manifest
+  path: phx_percona/percona/plugin/phxsync_phxrpc/CMakeLists.txt
+  blob_sha: 6ad4609fad8cfbfb45aa0239debdd07f6c53d55d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1798062
+    Shell: 35525
+    Perl: 35394
+    Python: 31968
+    C: 28303
+    Makefile: 3787
+    CMake: 1862
+    Dockerfile: 513
+    Batchfile: 364
+- type: Git tree
+  status: captured
+  sha: 67d90ac7dc4b3a65cb1f72179223b9e8a3edee95
+  truncated: false
+- type: source_file
+  path: include/phxbinlogsvr/core/gtid_handler.h
+  blob_sha: f6f8c9ada30282bd91579a4f9a82df4221006cd5
+  retrieved: true
+- type: source_file
+  path: phxbinlogsvr/core/agent/agent.cpp
+  blob_sha: b80303c3879fa5cfac02d712a7d7f9ed30be8b35
+  retrieved: true
+- type: source_file
+  path: phxbinlogsvr/core/agent/agent.h
+  blob_sha: f324cdb9b97a1783aec192431e2a4517d2bbd896
+  retrieved: true
+- type: source_file
+  path: phxbinlogsvr/core/agent/agent_manager.cpp
+  blob_sha: 005e648f1f23a1f8bb8ab7aefe2a3f06afe7f3d4
+  retrieved: true

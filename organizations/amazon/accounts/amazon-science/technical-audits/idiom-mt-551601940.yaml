@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:44:27+00:00'
+evidence_fingerprint: 1d285f88461744088c3c19d2726ea7236c1bcc54d53f7ac3e9a6718055a9f106
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/idiom-mt
+  repository_id: 551601940
+  url: https://github.com/amazon-science/idiom-mt
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T22:40:36Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/idiom-mt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25927a8ab8e042e113a0fabd5bf4525a9179ffdf
+  manifest_paths:
+  - requirements.txt
+  - metrics/requirements.txt
+  source_files_inspected:
+  - __init__.py
+  - analysis/literal_translatability/analysis.py
+  repository_tree:
+    status: captured
+    sha: 550fc77b7c3f6ede24432aae19222a77d532ecc8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'If you use this repository for your research, please cite:'
+  why_used: 'If you use this repository for your research, please cite:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - apex
+    - boto3
+    - botocore
+    - editdistance
+    - fairseq
+    - filelock
+    - fuzzywuzzy
+    - gdown
+    - googletrans
+    - matplotlib
+    - more_itertools
+    - nltk
+    - numpy
+    - pandas
+    - rdflib
+    - requests
+    - sacrebleu
+    - sacremoses
+    - scikit_learn
+    - scipy
+    - seaborn
+    - sentencepiece
+    - spacy
+    - tokenizers
+    - tqdm
+    - transformers
+    - word2word
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, analysis/__init__.py,
+    analysis/literal_translatability/__init__.py, analysis/literal_translatability/analysis.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/idiom-mt/blob/main/README.md
+  path: README.md
+  blob_sha: 25927a8ab8e042e113a0fabd5bf4525a9179ffdf
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5d89243862c224d6594b7c987323a7b7c56b0b8c
+  retrieved: true
+- type: manifest
+  path: metrics/requirements.txt
+  blob_sha: 1a7ce36148ca8f9c6085a3367fc45603f2bc0e3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 11317345
+    HTML: 3115088
+    Python: 265164
+    Shell: 101285
+- type: Git tree
+  status: captured
+  sha: 550fc77b7c3f6ede24432aae19222a77d532ecc8
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 4d27cc87e490f22f507cb1ddef2d19a3a011e988
+  retrieved: true
+- type: source_file
+  path: analysis/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: analysis/literal_translatability/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: analysis/literal_translatability/analysis.py
+  blob_sha: 72a666fcf01d54fc21477d13471ea6009d923835
+  retrieved: true

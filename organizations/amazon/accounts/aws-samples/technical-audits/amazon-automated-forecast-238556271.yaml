@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:46:35+00:00'
+evidence_fingerprint: 37072b2b591ecaf05d3fd722d494cc258bfadd0f1f4a66f0b1bdd18610945ee7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-automated-forecast
+  repository_id: 238556271
+  url: https://github.com/aws-samples/amazon-automated-forecast
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-16T03:27:28Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-automated-forecast/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a9a48dedebf5afa97747af3a6ec2e4694ab4446d
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/amazonaws/dagger/AWSClientModule.java
+  - src/main/java/com/amazonaws/dagger/LambdaFunctionsComponent.java
+  - src/main/java/com/amazonaws/lambda/demandpublishing/DemandRecord.java
+  - src/main/java/com/amazonaws/lambda/demandpublishing/PublishDemandHandler.java
+  repository_tree:
+    status: captured
+    sha: b8442a9361fdde620c6ce4a401e44422a7e63450
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a sample application to demonstrate how to build a system around the time-series forecasting
+    service Amazon Forecast, which can automatically:'
+  why_used: 'This is a sample application to demonstrate how to build a system around the time-series forecasting
+    service Amazon Forecast, which can automatically:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/dagger/AWSClientModule.java,
+    src/main/java/com/amazonaws/dagger/LambdaFunctionsComponent.java, src/main/java/com/amazonaws/lambda/demandpublishing/DemandRecord.java,
+    src/main/java/com/amazonaws/lambda/demandpublishing/PublishDemandHandler.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-automated-forecast/blob/master/README.md
+  path: README.md
+  blob_sha: a9a48dedebf5afa97747af3a6ec2e4694ab4446d
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: b847f9e61bdb0159de0235c3e4f26af73575bf33
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 184664
+- type: Git tree
+  status: captured
+  sha: b8442a9361fdde620c6ce4a401e44422a7e63450
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/dagger/AWSClientModule.java
+  blob_sha: 1e62fdc76b49daa784f5773ae4b6097d4932df1d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/dagger/LambdaFunctionsComponent.java
+  blob_sha: d77fd07008a52febe00372b4ca88864493cc5e11
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/lambda/demandpublishing/DemandRecord.java
+  blob_sha: 27798b5c443730b609a1a0ab26026173f4e3e5e4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/lambda/demandpublishing/PublishDemandHandler.java
+  blob_sha: 5d61b07c36c8f23dc5d1c96532c799e253d6e8b1
+  retrieved: true

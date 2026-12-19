@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:48:35+00:00'
+evidence_fingerprint: b31bafc964a58facc8b9edd685b44c8293490d28e069f316444202db69625626
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-event-stream
+  repository_id: 122117292
+  url: https://github.com/awslabs/aws-c-event-stream
+  description: C99 implementation of the vnd.amazon.eventstream content-type.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:27:29Z'
+  stars: 39
+  readme_url: https://github.com/awslabs/aws-c-event-stream/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54ffa04cc3f15f1b50d5206b8904af32ccebe35a
+  manifest_paths:
+  - CMakeLists.txt
+  - bin/CMakeLists.txt
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - bin/event_stream_pipe.c
+  - bin/event_stream_write_test_case.c
+  - clang-tidy/run-clang-tidy.sh
+  - format-check.py
+  repository_tree:
+    status: captured
+    sha: 251a49f3ef9a49ad0015fc79106db11b8f4a5cf0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'C99 implementation of the vnd.amazon.event-stream content-type. Spec of event-stream: https://smithy.io/2.0/aws/amazon-eventstream.html#amazon-event-stream-specification.'
+  why_used: C99 implementation of the vnd.amazon.eventstream content-type.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/event_stream_pipe.c,
+    bin/event_stream_write_test_case.c, clang-tidy/run-clang-tidy.sh, format-check.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-event-stream/blob/main/README.md
+  path: README.md
+  blob_sha: 54ffa04cc3f15f1b50d5206b8904af32ccebe35a
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 16003c877a1443fdb8cdf602d65ccb4ccd7b8f9c
+  retrieved: true
+- type: manifest
+  path: bin/CMakeLists.txt
+  blob_sha: 20b35eb0a428cdaaaeb200921f50dec9355e01b1
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 9b44190855362bb21882cad71f05d9833bf7b76a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 488618
+    CMake: 8876
+    Python: 1476
+    Shell: 273
+- type: Git tree
+  status: captured
+  sha: 251a49f3ef9a49ad0015fc79106db11b8f4a5cf0
+  truncated: false
+- type: source_file
+  path: bin/event_stream_pipe.c
+  blob_sha: 585efaf4c1cb24743e253b6b4c4af17c5983d0c5
+  retrieved: true
+- type: source_file
+  path: bin/event_stream_write_test_case.c
+  blob_sha: 8c7b7a1acdf2e476874993c4031472d754ee6d80
+  retrieved: true
+- type: source_file
+  path: clang-tidy/run-clang-tidy.sh
+  blob_sha: ed5a8b36f0f104f1a29e393aeb8a3c9c289d969b
+  retrieved: true
+- type: source_file
+  path: format-check.py
+  blob_sha: b9e3520cc4e2a9ac5e6bc9e09000a7e5d91ed92b
+  retrieved: true

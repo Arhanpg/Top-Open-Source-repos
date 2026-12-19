@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:42:11+00:00'
+evidence_fingerprint: b43d63e546257fa39901e36a9f7080d1a7e547e7c0eb68efb9372881998dd56f
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/phxrpc
+  repository_id: 66533477
+  url: https://github.com/Tencent/phxrpc
+  description: A simple C++ based RPC framework.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-07T11:39:11Z'
+  stars: 2031
+  readme_url: https://github.com/Tencent/phxrpc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a0619f8464970a058290f0a44387c00eed037709
+  manifest_paths:
+  - Makefile
+  - codegen/Makefile
+  - phxrpc/Makefile
+  - plugin_boost/Makefile
+  - plugin_darwin/Makefile
+  - phxrpc/http/Makefile
+  source_files_inspected:
+  - build.sh
+  - codegen/client_code_render.cpp
+  - codegen/client_code_render.h
+  - codegen/client_template.cpp
+  repository_tree:
+    status: captured
+    sha: e44ab9a9f8d631c48d13675cd318347021498c4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**PhxRPC是微信后台团队推出的一个非常简洁小巧的RPC框架，编译生成的库只有450K。**'
+  why_used: A simple C++ based RPC framework.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, codegen/client_code_render.cpp,
+    codegen/client_code_render.h, codegen/client_template.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/phxrpc/blob/master/README.md
+  path: README.md
+  blob_sha: a0619f8464970a058290f0a44387c00eed037709
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3a8118f2101ca140d12da09f37b0c3f0e29861af
+  retrieved: true
+- type: manifest
+  path: codegen/Makefile
+  blob_sha: de7fa37b93aaf6379051d1ca252fff417bf2f319
+  retrieved: true
+- type: manifest
+  path: phxrpc/Makefile
+  blob_sha: a4184cf591d172bac24e5e18159335f160f43e0c
+  retrieved: true
+- type: manifest
+  path: plugin_boost/Makefile
+  blob_sha: 716c6ae1af78c48d500c04d629856d62f18cf5c9
+  retrieved: true
+- type: manifest
+  path: plugin_darwin/Makefile
+  blob_sha: 43092c94e15cd306e990d558c86bdc9311bd90d9
+  retrieved: true
+- type: manifest
+  path: phxrpc/http/Makefile
+  blob_sha: b892ce287c0cc5286b94c5ed49cef1e12bb8689a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 396789
+    C: 9512
+    Makefile: 6668
+    Shell: 688
+- type: Git tree
+  status: captured
+  sha: e44ab9a9f8d631c48d13675cd318347021498c4d
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 23bf7891ad5770277b78dd43b3dd4d17fc76fd12
+  retrieved: true
+- type: source_file
+  path: codegen/client_code_render.cpp
+  blob_sha: cbaf17b696eeaf783c4d967924edce65c3dfc936
+  retrieved: true
+- type: source_file
+  path: codegen/client_code_render.h
+  blob_sha: 1a31fd92d9d137971e69ae993eae3e75dc1ce60a
+  retrieved: true
+- type: source_file
+  path: codegen/client_template.cpp
+  blob_sha: cfb7feecc964182db9b8d49590ae3c224aa87d1f
+  retrieved: true

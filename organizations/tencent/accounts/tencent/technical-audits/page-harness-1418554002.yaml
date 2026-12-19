@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:34:43+00:00'
+evidence_fingerprint: 3f331f54ae93217f4f87557e0ea4a0839c3d2ba0d1f1dfe668df06917fbd9a06
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/page-harness
+  repository_id: 1418554002
+  url: https://github.com/Tencent/page-harness
+  description: Co-design review for any live web page. One-click deploy.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-06T08:19:39Z'
+  stars: 55
+  readme_url: https://github.com/Tencent/page-harness/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9903ecea6f112c49744f18d6048109d1ebd005c6
+  manifest_paths:
+  - package.json
+  - dsh-plugin/package.json
+  source_files_inspected:
+  - src/agents/index.ts
+  - src/cli/index.ts
+  - src/server/app.ts
+  - client/live-overlay/index.ts
+  repository_tree:
+    status: captured
+    sha: bfabc566d7613df0c4aab657dc0515fc9705b7c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: https://github.com/user-attachments/assets/113f12e7-c287-45d2-9f27-cb9158c539b2
+  why_used: Co-design review for any live web page. One-click deploy.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Vue
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@deepseek-ai/cordis'
+    - '@deepseek-ai/dsh-tools'
+    - '@deepseek-ai/schemastery'
+    - '@eslint/js'
+    - '@fontsource-variable/inter'
+    - '@fontsource-variable/jetbrains-mono'
+    - '@modelcontextprotocol/sdk'
+    - '@page-agent/page-controller'
+    - '@playwright/test'
+    - '@types/node'
+    - '@types/ws'
+    - '@vitejs/plugin-vue'
+    - dompurify
+    - eslint
+    - eslint-plugin-vue
+    - happy-dom
+    - html2canvas
+    - jspdf
+    - marked
+    - page-harness
+    - react
+    - shiki
+    - tsup
+    - typescript
+    - typescript-eslint
+    - vite
+    - vitest
+    - vue
+    - vue-eslint-parser
+    - vue-tsc
+    - ws
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agents/index.ts,
+    src/cli/index.ts, src/server/app.ts, client/live-overlay/index.ts'
+  setup_and_usage:
+  - 'Quick start: One line. Point it at your dev server:'
+  - 'Quick start: npx page-harness http://localhost:5173 --project ./my-app'
+  - 'Quick start: npx page-harness http://localhost:5173 --share # team review: invite link for teammates'
+  - 'Quick start: npx page-harness --no-agent http://localhost:5173 # review only: Pick and Notes, no agent CLI'
+  - 'Quick start: npx page-harness # no URL: home page with a bookmarklet'
+  - 'Quick start: Open **http://127.0.0.1:17990**. That is your app as usual, plus a dock in the bottom-right corner.'
+  - 'Quick start: - Needs **Node.js 20.11+** and at least one signed-in agent CLI on PATH (see below).'
+  - 'Quick start: - The target can be a bare port (3000), host:port or a full URL. HMR (Vite, webpack, Next.js…)
+    keeps working through the proxy.'
+  limitations:
+  - 'Security model: There is no login: it is a local developer tool and binds to 127.0.0.1 by default. Internally
+    every surface is locked down:'
+  - 'Security model: - **Two origins.** Your app (and any script on it) runs on the app port; the panel, API and
+    agent endpoints are on the control port, so page scripts cannot read them.'
+  - 'Security model: - **Owner and reviewers.** Without --share only this machine can connect and everything behaves
+    as one user. With --share, the owner session is only issued to loopback requests; other machines need the invite
+    link, which sets signed (HMAC) reviewer cookies for the panel and the app port; without them both ports answer
+    403. Reviewers are limited to '
+  - 'Security model: - **Session cookie.** The panel gets an HttpOnly, SameSite=Strict cookie scoped to /__ph; the
+    cookie is stripped before requests are forwarded to your dev server.'
+  - 'Security model: - **API.** Reads require a same-origin Sec-Fetch-Site; writes require a matching Origin plus
+    a custom X-PH header. The WebSocket checks the cookie and Origin. The bookmarklet is the exception: cross-origin
+    review reads and writes need the per-run X-PH-Token, and the response reflects that page''s Origin (never *).
+    GET /__ph/api/review stays callable'
+  - 'Security model: - **MCP.** Every agent turn gets its own bearer token (passed through an environment variable
+    or a private temp file, never on the command line) that is revoked when the turn ends. Browser requests to the
+    MCP endpoint are rejected.'
+  - 'Security model: - **Host allow-list.** Requests with unexpected Host headers get 421 (DNS rebinding). Add names
+    with --allow-host if you expose it on a LAN.'
+  - 'Security model: - **Framing.** The panel may only be framed by the app origin; the history page cannot be framed
+    at all.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/page-harness/blob/main/README.md
+  path: README.md
+  blob_sha: 9903ecea6f112c49744f18d6048109d1ebd005c6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 418dce51ea555f988c57fe7fd42361ff5b0562ff
+  retrieved: true
+- type: manifest
+  path: dsh-plugin/package.json
+  blob_sha: 5c7cef76a516d7a4557fd4b6fdc093c495b9baad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 927173
+    JavaScript: 178384
+    Vue: 133619
+    CSS: 8300
+    HTML: 2259
+- type: Git tree
+  status: captured
+  sha: bfabc566d7613df0c4aab657dc0515fc9705b7c3
+  truncated: false
+- type: source_file
+  path: src/agents/index.ts
+  blob_sha: 2b97b88f14200b03cdac28332c96634e8afcaa5e
+  retrieved: true
+- type: source_file
+  path: src/cli/index.ts
+  blob_sha: 8236f0c9ff88b9d84ac9104d28d6dcdb340cb1ae
+  retrieved: true
+- type: source_file
+  path: src/server/app.ts
+  blob_sha: 2826adc01921c955a6243216b17886a93b722411
+  retrieved: true
+- type: source_file
+  path: client/live-overlay/index.ts
+  blob_sha: eb04d1e1aef391310b6fab241c74dd6e1504c22d
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:37:07+00:00'
+evidence_fingerprint: 427b0be4d866854ff2419453e9630e75c3f642cf17753d9a7a93c65dfd01dbd7
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-kinesisanalytics-runtime
+  repository_id: 155920360
+  url: https://github.com/aws/aws-kinesisanalytics-runtime
+  description: 'This library contains the Kinesis Analytics stream processing runtime configuration classes. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-26T21:43:00Z'
+  stars: 11
+  readme_url: https://github.com/aws/aws-kinesisanalytics-runtime/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ae6c7038d2991883bcdc7f7910d747cd2e4e2403
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/kinesisanalytics/flink/serialization/POJODeserializationSchema.java
+  - src/main/java/com/amazonaws/services/kinesisanalytics/runtime/ConfigConstants.java
+  - src/main/java/com/amazonaws/services/kinesisanalytics/runtime/KinesisAnalyticsRuntime.java
+  - src/main/java/com/amazonaws/services/kinesisanalytics/runtime/models/PropertyGroup.java
+  repository_tree:
+    status: captured
+    sha: ef15c1180c152b100c9ec2eae5806c39ce025b59
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library can be used to access externalised KDA Flink application properties at runtime. See the
+    [documentation][aws-documentation] for a guide on how to configure properties in your KDA application.
+  why_used: This library contains the Kinesis Analytics stream processing runtime configuration classes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-kinesisanalytics-runtime
+    - flink-core
+    - flink-shaded-jackson
+    - junit-jupiter
+    - maven-compiler-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/kinesisanalytics/flink/serialization/POJODeserializationSchema.java,
+    src/main/java/com/amazonaws/services/kinesisanalytics/runtime/ConfigConstants.java, src/main/java/com/amazonaws/services/kinesisanalytics/runtime/KinesisAnalyticsRuntime.java,
+    src/main/java/com/amazonaws/services/kinesisanalytics/runtime/models/PropertyGroup.java'
+  setup_and_usage:
+  - 'Quickstart: Access properties configured via the AWS Console/SDK using:'
+  - 'Quickstart: Properties properties = KinesisAnalyticsRuntime.getApplicationProperties().get("app-group");'
+  - 'Quickstart: String inputStreamName = properties.getProperty("inputStreamName");'
+  - 'Quickstart: String outputStreamName = properties.getProperty("outputStreamName");'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-kinesisanalytics-runtime/blob/master/README.md
+  path: README.md
+  blob_sha: ae6c7038d2991883bcdc7f7910d747cd2e4e2403
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 44f01bd16e46cdb96bf102667281881ec579604c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 9886
+- type: Git tree
+  status: captured
+  sha: ef15c1180c152b100c9ec2eae5806c39ce025b59
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/flink/serialization/POJODeserializationSchema.java
+  blob_sha: c2d616c8cad445e891324ec6a66dd1ef0c8e9be8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/runtime/ConfigConstants.java
+  blob_sha: bd309e8cad2a931337fc7a300316b182df2f5d35
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/runtime/KinesisAnalyticsRuntime.java
+  blob_sha: 0544f89ee4101342cf8efbedea256d03d91a70f7
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/runtime/models/PropertyGroup.java
+  blob_sha: daa7f480d0265dc1f7dcf589c4707b07da89d666
+  retrieved: true

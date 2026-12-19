@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:34:11+00:00'
+evidence_fingerprint: 4efef16f43f627912c7e0e57c3782ca187e180a4fc79a41295520e3c325c933e
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/minecraft-creator
+  repository_id: 367136260
+  url: https://github.com/MicrosoftDocs/minecraft-creator
+  description: This is the repository for Minecraft Bedrock documentation.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T20:45:30Z'
+  stars: 267
+  readme_url: https://github.com/MicrosoftDocs/minecraft-creator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc1f9a0eea6fc93cc00b07c4c0552bba35a04a2e
+  manifest_paths:
+  - package.json
+  - tools/package.json
+  source_files_inspected:
+  - tools/buildscripts/gulp-downloadResources/index.js
+  - tools/buildscripts/gulp-downloadResources/DownloadResources.js
+  - tools/gulpfile.js
+  - tools/lint-forms.js
+  repository_tree:
+    status: captured
+    sha: a93fab7f54afe3f170f0eca2858b00e66c71676f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Welcome to Minecraft Bedrock documentation. Learn how to customize Minecraft: Bedrock Edition through
+    Add-Ons.'
+  why_used: This is the repository for Minecraft Bedrock documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@minecraft/bedrock-schemas'
+    - '@minecraft/creator-tools'
+    - ajv
+    - ajv-formats
+    - del
+    - gulp
+    - mctools-int
+    - shx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/buildscripts/gulp-downloadResources/index.js,
+    tools/buildscripts/gulp-downloadResources/DownloadResources.js, tools/gulpfile.js, tools/lint-forms.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/minecraft-creator/blob/main/README.md
+  path: README.md
+  blob_sha: cc1f9a0eea6fc93cc00b07c4c0552bba35a04a2e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5a233d10db3a2a25e92f8cf7a568ced0aa4a7a88
+  retrieved: true
+- type: manifest
+  path: tools/package.json
+  blob_sha: ea102dcd8344673fd7de602ded1a7461bb4743c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 25159
+- type: Git tree
+  status: captured
+  sha: a93fab7f54afe3f170f0eca2858b00e66c71676f
+  truncated: false
+- type: source_file
+  path: tools/buildscripts/gulp-downloadResources/index.js
+  blob_sha: b833587b56472208d62391e153a7afb810b8f560
+  retrieved: true
+- type: source_file
+  path: tools/buildscripts/gulp-downloadResources/DownloadResources.js
+  blob_sha: 5a60a5532b45d0a1131c6f2d0f5f153cfd5034f3
+  retrieved: true
+- type: source_file
+  path: tools/gulpfile.js
+  blob_sha: 3e8c454e9ec6a839a8f6e4ee21d06a32ab509668
+  retrieved: true
+- type: source_file
+  path: tools/lint-forms.js
+  blob_sha: 92066ec00cddc06461e563aa92583caee22804e8
+  retrieved: true

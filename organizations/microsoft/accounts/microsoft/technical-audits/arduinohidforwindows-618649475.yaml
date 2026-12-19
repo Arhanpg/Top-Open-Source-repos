@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:39:39+00:00'
+evidence_fingerprint: 20e0bd4a32aadf9981564c3bfd1710a79896c68298e690afb3040be236404e5e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ArduinoHidForWindows
+  repository_id: 618649475
+  url: https://github.com/microsoft/ArduinoHidForWindows
+  description: A public Arduino library with implementations for various Windows-compatible Human-Interface-Devices
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-24T02:37:03Z'
+  stars: 164
+  readme_url: https://github.com/microsoft/ArduinoHidForWindows/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 79d370d2d5050c2da49cc8ec22dec07ce2b78ae0
+  manifest_paths: []
+  source_files_inspected:
+  - src/ConsumerControlReportDescriptor.h
+  - src/ConsumerControlReports.h
+  - src/HidSpec.h
+  - src/LampArrayReportDescriptor.h
+  repository_tree:
+    status: captured
+    sha: 9710a79d23ce358eccfd5f6732a3f89f6b04985b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Windows natively utilizes many HID controls, exposing hardware integration-points to enhance user-experience.
+    While HID is a well-understood industry standard, the great flexibility of HID Report descriptors introduces
+    complexity for the consumer (e.g. Applications, Hosts) to parse and support, so only a subset of what HIDs can
+    describe may be supported (with great variance amongst consumers). The inevitability of errors/deviations in
+    shipped device/consumer implementations from the HID-spec and the need to maintain backwards compatibility,
+    further reduce what can be usefully described.
+  why_used: A public Arduino library with implementations for various Windows-compatible Human-Interface-Devices
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ConsumerControlReportDescriptor.h,
+    src/ConsumerControlReports.h, src/HidSpec.h, src/LampArrayReportDescriptor.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ArduinoHidForWindows/blob/main/README.md
+  path: README.md
+  blob_sha: 79d370d2d5050c2da49cc8ec22dec07ce2b78ae0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 65062
+    C: 42566
+- type: Git tree
+  status: captured
+  sha: 9710a79d23ce358eccfd5f6732a3f89f6b04985b
+  truncated: false
+- type: source_file
+  path: src/ConsumerControlReportDescriptor.h
+  blob_sha: e7f3ddbc8f398c865818efd3fda55d740ef2a37d
+  retrieved: true
+- type: source_file
+  path: src/ConsumerControlReports.h
+  blob_sha: cbb6d2dbca85798d707063dc6190d8f813a84135
+  retrieved: true
+- type: source_file
+  path: src/HidSpec.h
+  blob_sha: e327f89571a17e7d0e5dfc7f069082d5e611333f
+  retrieved: true
+- type: source_file
+  path: src/LampArrayReportDescriptor.h
+  blob_sha: d01cabcac2f1070c27c6b2cb2dccc828ee976585
+  retrieved: true

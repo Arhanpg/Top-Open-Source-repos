@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:35:55+00:00'
+evidence_fingerprint: cb6f15db83f88d1da82500d1406387588a9af6687dc5faa393ebddd82f00c02e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ArchProbe
+  repository_id: 445000196
+  url: https://github.com/microsoft/ArchProbe
+  description: A profiler to disclose and quantify hardware features on GPUs.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-15T12:15:10Z'
+  stars: 175
+  readme_url: https://github.com/microsoft/ArchProbe/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7cce3a6672cd8de220e0a5e1306158d54ee8b91d
+  manifest_paths:
+  - CMakeLists.txt
+  - apps/CMakeLists.txt
+  - apps/archprobe/CMakeLists.txt
+  source_files_inspected:
+  - src/args.cpp
+  - src/assert.cpp
+  - src/cl.cpp
+  - src/json.cpp
+  repository_tree:
+    status: captured
+    sha: 4f19450b966158c0b26ea92296c2eb4afdae076f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'ArchProbe is a profiling tool to demythify and quantify mobile GPU architectures with great details.
+    The mechanism of ArchProbe is introduced in our MobiCom''22 paper "Romou: Rapidly Generate High-Performance
+    Tensor Kernels for Mobile GPUs". We appreciate you cite the paper for using this tool.'
+  why_used: A profiler to disclose and quantify hardware features on GPUs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/args.cpp, src/assert.cpp,
+    src/cl.cpp, src/json.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ArchProbe/blob/main/README.md
+  path: README.md
+  blob_sha: 7cce3a6672cd8de220e0a5e1306158d54ee8b91d
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: caa5dd2bbefd794687564dc8dbedbcbe56d60a9b
+  retrieved: true
+- type: manifest
+  path: apps/CMakeLists.txt
+  blob_sha: ac2eb662e4e8da3eab7f14cd63e790d26a7a6bba
+  retrieved: true
+- type: manifest
+  path: apps/archprobe/CMakeLists.txt
+  blob_sha: a0b586fe503840da3f9169fc7adaf0baaadf073c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 137605
+    CMake: 1767
+    PowerShell: 1412
+- type: Git tree
+  status: captured
+  sha: 4f19450b966158c0b26ea92296c2eb4afdae076f
+  truncated: false
+- type: source_file
+  path: src/args.cpp
+  blob_sha: a5f0753730173d00a0e1406da25c2cc41a856f28
+  retrieved: true
+- type: source_file
+  path: src/assert.cpp
+  blob_sha: c13210c2dc9e36d98e054eba3688b36681010e15
+  retrieved: true
+- type: source_file
+  path: src/cl.cpp
+  blob_sha: f40bf235fee473ffc36dc910b5ceeb5af89fc2d4
+  retrieved: true
+- type: source_file
+  path: src/json.cpp
+  blob_sha: 79bf12185f90af9f1fc3d86689900b0ff2553f14
+  retrieved: true

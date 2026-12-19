@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:37:31+00:00'
+evidence_fingerprint: 2ce2dc779bf37de225f3b2fb57bafc24fde967ded359d12ab304ad222bb85c78
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azureml-ResponsibleAI-Preview
+  repository_id: 413590147
+  url: https://github.com/Azure/Azureml-ResponsibleAI-Preview
+  description: 'Private Preview: Responsible AI Tooling in Azure Machine Learning'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-28T16:01:34Z'
+  stars: 18
+  readme_url: https://github.com/Azure/Azureml-ResponsibleAI-Preview/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f63d3042971243cab64ffe402e5c033d70b54c7
+  manifest_paths: []
+  source_files_inspected:
+  - notebooks/model-analysis/classification/train.py
+  - notebooks/model-analysis/classification/utilities.py
+  - notebooks/model-analysis/regression/train.py
+  repository_tree:
+    status: captured
+    sha: 5e6c7a780edd8852d49da144d07659c58ff5ab20
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '❗ **DO NOT USE THESE DOCS:* This repo has been deprecated, for the updated private preview docs please
+    see here: https://github.com/Azure/RAI-vNext-Preview'
+  why_used: 'Private Preview: Responsible AI Tooling in Azure Machine Learning'
+  core_features:
+  - name: 'Error Analysis (new): view and understand the error distributions of your model over your dataset via
+      a decision tree map or heat map visualization.'
+    description: 'Error Analysis (new): view and understand the error distributions of your model over your dataset
+      via a decision tree map or heat map visualization.'
+    evidence:
+    - README.md#What is this new feature?
+  - name: 'Data Explorer: explore your dataset by feature sets and other metrics such as predicted Y or true Y'
+    description: 'Data Explorer: explore your dataset by feature sets and other metrics such as predicted Y or true
+      Y'
+    evidence:
+    - README.md#What is this new feature?
+  - name: 'Model Statistics: explore the distribution of your model outcomes and performance metrics'
+    description: 'Model Statistics: explore the distribution of your model outcomes and performance metrics'
+    evidence:
+    - README.md#What is this new feature?
+  - name: 'Interpretability: view the aggregate and individual feature importances across your model and dataset'
+    description: 'Interpretability: view the aggregate and individual feature importances across your model and
+      dataset'
+    evidence:
+    - README.md#What is this new feature?
+  - name: 'Counterfactual Example What-If''s (new): create automatically generated diverse sets of counterfactual
+      examples for each datapoint that is minimally perturbed in'
+    description: 'Counterfactual Example What-If''s (new): create automatically generated diverse sets of counterfactual
+      examples for each datapoint that is minimally perturbed in order to switch its predicted class or output.
+      Also create your own counterfactual datapoint by perturbing feature values manually to observe the new outcome
+      of your model prediction.'
+    evidence:
+    - README.md#What is this new feature?
+  - name: 'Causal Analysis (new): view the aggregate and individual causal effects of *treatment features* (features
+      which you are interested in controlling to affect the '
+    description: 'Causal Analysis (new): view the aggregate and individual causal effects of *treatment features*
+      (features which you are interested in controlling to affect the outcome) on the outcome in order to make informed
+      real-life business decisions. See recommended treatment policies for segmentations of your population for
+      features in your dataset to see its effect on your real-life outcome.'
+    evidence:
+    - README.md#What is this new feature?
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: notebooks/model-analysis/classification/train.py,
+    notebooks/model-analysis/classification/utilities.py, notebooks/model-analysis/regression/train.py'
+  setup_and_usage: []
+  limitations:
+  - 'Known limitations of viewing dashboard in AzureML studio: Due to current lack of active compute and backend
+    storing and recomputing your Responsible AI toolbox insights in real time, the dashboard in AzureML studio is
+    much less robust than the dashboard generated with the open source package. To generate the full dashboard in
+    a Jupyter python notebook, please download and use our open source Responsible A'
+  - 'Known limitations of viewing dashboard in AzureML studio: Some limitations in AzureML studio include:'
+  - 'Known limitations of viewing dashboard in AzureML studio: - Retraining of the Error analysis tree on different
+    features is disabled'
+  - 'Known limitations of viewing dashboard in AzureML studio: - Switching the Error analysis heat map to different
+    features is disabled'
+  - 'Known limitations of viewing dashboard in AzureML studio: - Viewing the Error analysis tree or heatmap on a
+    smaller subset of your full dataset passed into the dashboard (requires retraining of the tree) is disabled'
+  - 'Known limitations of viewing dashboard in AzureML studio: - ICE (Individual Conditional Expectation) plots
+    in the feature importance tab for explanations is disabled'
+  - 'Known limitations of viewing dashboard in AzureML studio: - Manually creating a What-If datapoint is disabled;
+    you can only view the counterfactual examples already pre-generated by the SDK'
+  - 'Known limitations of viewing dashboard in AzureML studio: - Causal analysis individual what-if is disabled;
+    you can only view the individual causal effects of each individual datapoint'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azureml-ResponsibleAI-Preview/blob/main/README.md
+  path: README.md
+  blob_sha: 4f63d3042971243cab64ffe402e5c033d70b54c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 54230
+    Python: 7135
+- type: Git tree
+  status: captured
+  sha: 5e6c7a780edd8852d49da144d07659c58ff5ab20
+  truncated: false
+- type: source_file
+  path: notebooks/model-analysis/classification/train.py
+  blob_sha: 754c2bc39a2945f84d7f369ecc05c0534528c11a
+  retrieved: true
+- type: source_file
+  path: notebooks/model-analysis/classification/utilities.py
+  blob_sha: 67f903d7ea6f554b5db63239e07e053bc8446aec
+  retrieved: true
+- type: source_file
+  path: notebooks/model-analysis/regression/train.py
+  blob_sha: 78b671f914e5abf9b57c235ddbbd0c02afbae099
+  retrieved: true

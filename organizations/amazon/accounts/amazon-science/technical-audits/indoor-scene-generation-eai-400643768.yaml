@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:51:55+00:00'
+evidence_fingerprint: a748fd26de489a40b43983ffb583449dc244d1149a57703c55d4ad675d7003de
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/indoor-scene-generation-eai
+  repository_id: 400643768
+  url: https://github.com/amazon-science/indoor-scene-generation-eai
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-25T21:40:01Z'
+  stars: 61
+  readme_url: https://github.com/amazon-science/indoor-scene-generation-eai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef4675471555c92f5803e3b95ea25ed116b5b9d0
+  manifest_paths: []
+  source_files_inspected:
+  - EAIEvaluation/ET/et_train/add_lan_desc.py
+  - EAIEvaluation/ET/et_train/alfred_et_lumi_train.py
+  - EAIEvaluation/ET/et_train/batch_mix_with_pretrained.py
+  repository_tree:
+    status: captured
+    sha: e131a44950cc97627bd00225e235dc4b248e39db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Add our code to parse 3D_Front dataset into Autodesk Maya
+  why_used: Add our code to parse 3D_Front dataset into Autodesk Maya
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C#
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: EAIEvaluation/ET/et_train/__init__.py,
+    EAIEvaluation/ET/et_train/add_lan_desc.py, EAIEvaluation/ET/et_train/alfred_et_lumi_train.py, EAIEvaluation/ET/et_train/batch_mix_with_pretrained.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/indoor-scene-generation-eai/blob/main/README.md
+  path: README.md
+  blob_sha: ef4675471555c92f5803e3b95ea25ed116b5b9d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 5978586
+    C#: 439397
+    Python: 411064
+    Shell: 1332
+- type: Git tree
+  status: captured
+  sha: e131a44950cc97627bd00225e235dc4b248e39db
+  truncated: false
+- type: source_file
+  path: EAIEvaluation/ET/et_train/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: EAIEvaluation/ET/et_train/add_lan_desc.py
+  blob_sha: 6c98da78d22f4085ec2117db13ca93ccbb8cd4aa
+  retrieved: true
+- type: source_file
+  path: EAIEvaluation/ET/et_train/alfred_et_lumi_train.py
+  blob_sha: b12b00e026c3b783ac48a0de6f9332730b9f69e4
+  retrieved: true
+- type: source_file
+  path: EAIEvaluation/ET/et_train/batch_mix_with_pretrained.py
+  blob_sha: 25860596df0952401276c42c782363877879afad
+  retrieved: true

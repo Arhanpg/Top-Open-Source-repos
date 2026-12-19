@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-19T08:38:13+00:00
+Updated: 2026-12-19T14:52:20+00:00
 
 ## Status counts
 
-- evidence_only: 195
+- evidence_only: 209
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -196,7 +196,21 @@ Updated: 2026-12-19T08:38:13+00:00
 | open-xml-sdk-20532052 | evidence_only | [open-xml-sdk-20532052.md](open-xml-sdk-20532052.md) | [open-xml-sdk-20532052.yaml](open-xml-sdk-20532052.yaml) |
 | org-policy-217226471 | evidence_only | [org-policy-217226471.md](org-policy-217226471.md) | [org-policy-217226471.yaml](org-policy-217226471.yaml) |
 | orleans-28232663 | evidence_only | [orleans-28232663.md](orleans-28232663.md) | [orleans-28232663.yaml](orleans-28232663.yaml) |
+| orleans-docs-145008764 | evidence_only | [orleans-docs-145008764.md](orleans-docs-145008764.md) | [orleans-docs-145008764.yaml](orleans-docs-145008764.yaml) |
+| orleans-templates-107807326 | evidence_only | [orleans-templates-107807326.md](orleans-templates-107807326.md) | [orleans-templates-107807326.yaml](orleans-templates-107807326.yaml) |
+| perf-autofiling-issues-387620298 | evidence_only | [perf-autofiling-issues-387620298.md](perf-autofiling-issues-387620298.md) | [perf-autofiling-issues-387620298.yaml](perf-autofiling-issues-387620298.yaml) |
+| perf-infra-81380178 | evidence_only | [perf-infra-81380178.md](perf-infra-81380178.md) | [perf-infra-81380178.yaml](perf-infra-81380178.yaml) |
+| performance-124948838 | evidence_only | [performance-124948838.md](performance-124948838.md) | [performance-124948838.yaml](performance-124948838.yaml) |
+| pinvoke-44758360 | evidence_only | [pinvoke-44758360.md](pinvoke-44758360.md) | [pinvoke-44758360.yaml](pinvoke-44758360.yaml) |
+| platform-compat-86024693 | evidence_only | [platform-compat-86024693.md](platform-compat-86024693.md) | [platform-compat-86024693.yaml](platform-compat-86024693.yaml) |
+| port-to-core-35059780 | evidence_only | [port-to-core-35059780.md](port-to-core-35059780.md) | [port-to-core-35059780.yaml](port-to-core-35059780.yaml) |
+| portable-class-libraries-74373757 | evidence_only | [portable-class-libraries-74373757.md](portable-class-libraries-74373757.md) | [portable-class-libraries-74373757.yaml](portable-class-libraries-74373757.yaml) |
+| project-system-56740275 | evidence_only | [project-system-56740275.md](project-system-56740275.md) | [project-system-56740275.yaml](project-system-56740275.yaml) |
+| project-system-tools-102827407 | evidence_only | [project-system-tools-102827407.md](project-system-tools-102827407.md) | [project-system-tools-102827407.yaml](project-system-tools-102827407.yaml) |
 | projfiletools-83486209 | evidence_only | [projfiletools-83486209.md](projfiletools-83486209.md) | [projfiletools-83486209.yaml](projfiletools-83486209.yaml) |
+| razor-159564733 | evidence_only | [razor-159564733.md](razor-159564733.md) | [razor-159564733.yaml](razor-159564733.yaml) |
+| razor-compiler-425041359 | evidence_only | [razor-compiler-425041359.md](razor-compiler-425041359.md) | [razor-compiler-425041359.yaml](razor-compiler-425041359.yaml) |
+| reactive-12576526 | evidence_only | [reactive-12576526.md](reactive-12576526.md) | [reactive-12576526.yaml](reactive-12576526.yaml) |
 | resxresourcemanager-60344691 | evidence_only | [resxresourcemanager-60344691.md](resxresourcemanager-60344691.md) | [resxresourcemanager-60344691.yaml](resxresourcemanager-60344691.yaml) |
 | scaffolding-21291278 | evidence_only | [scaffolding-21291278.md](scaffolding-21291278.md) | [scaffolding-21291278.yaml](scaffolding-21291278.yaml) |
 | silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |

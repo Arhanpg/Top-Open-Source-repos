@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:41:39+00:00'
+evidence_fingerprint: d55f69a3803bd08375c235c47be878980724d1d39bd18b5c4b102f28b51f1a6f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/ml-basics
+  repository_id: 271928198
+  url: https://github.com/MicrosoftDocs/ml-basics
+  description: Exercise notebooks for Machine Learning modules on Microsoft Learn
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-12T15:39:23Z'
+  stars: 1950
+  readme_url: https://github.com/MicrosoftDocs/ml-basics/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a703158d3815525cdc206412675e61cefa1f39da
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 8401f6750aa0674aae943d6fd22e3d0145e46792
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the exercise files for the Create machine learning models learning path on Microsoft
+    Learn.
+  why_used: Exercise notebooks for Machine Learning modules on Microsoft Learn
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/ml-basics/blob/master/README.md
+  path: README.md
+  blob_sha: a703158d3815525cdc206412675e61cefa1f39da
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 896cd2e3125b88416f1fdba6d803b0cff097ae9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1534264
+    Dockerfile: 3055
+- type: Git tree
+  status: captured
+  sha: 8401f6750aa0674aae943d6fd22e3d0145e46792
+  truncated: false

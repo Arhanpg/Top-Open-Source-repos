@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-19T08:38:02+00:00
+Updated: 2026-12-19T14:52:22+00:00
 
 ## Status counts
 
-- evidence_only: 160
+- evidence_only: 174
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -44,13 +44,27 @@ Updated: 2026-12-19T08:38:02+00:00
 | apex-130725814 | evidence_only | [apex-130725814.md](apex-130725814.md) | [apex-130725814.yaml](apex-130725814.yaml) |
 | apt-packaging-cuda-keyring-509501959 | evidence_only | [apt-packaging-cuda-keyring-509501959.md](apt-packaging-cuda-keyring-509501959.md) | [apt-packaging-cuda-keyring-509501959.yaml](apt-packaging-cuda-keyring-509501959.yaml) |
 | apt-packaging-fabric-manager-346418257 | evidence_only | [apt-packaging-fabric-manager-346418257.md](apt-packaging-fabric-manager-346418257.md) | [apt-packaging-fabric-manager-346418257.yaml](apt-packaging-fabric-manager-346418257.yaml) |
+| apt-packaging-libnvidia-nscq-346418455 | evidence_only | [apt-packaging-libnvidia-nscq-346418455.md](apt-packaging-libnvidia-nscq-346418455.md) | [apt-packaging-libnvidia-nscq-346418455.yaml](apt-packaging-libnvidia-nscq-346418455.yaml) |
+| arm-kernels-685708170 | evidence_only | [arm-kernels-685708170.md](arm-kernels-685708170.md) | [arm-kernels-685708170.yaml](arm-kernels-685708170.yaml) |
+| asset-harvester-1182809281 | evidence_only | [asset-harvester-1182809281.md](asset-harvester-1182809281.md) | [asset-harvester-1182809281.yaml](asset-harvester-1182809281.yaml) |
+| atex-518996662 | evidence_only | [atex-518996662.md](atex-518996662.md) | [atex-518996662.yaml](atex-518996662.yaml) |
+| atom-game-1429957135 | evidence_only | [atom-game-1429957135.md](atom-game-1429957135.md) | [atom-game-1429957135.yaml](atom-game-1429957135.yaml) |
+| attestation-sdk-1045245117 | evidence_only | [attestation-sdk-1045245117.md](attestation-sdk-1045245117.md) | [attestation-sdk-1045245117.yaml](attestation-sdk-1045245117.yaml) |
+| audio-flamingo-803302515 | evidence_only | [audio-flamingo-803302515.md](audio-flamingo-803302515.md) | [audio-flamingo-803302515.yaml](audio-flamingo-803302515.yaml) |
+| audio-intelligence-987936914 | evidence_only | [audio-intelligence-987936914.md](audio-intelligence-987936914.md) | [audio-intelligence-987936914.yaml](audio-intelligence-987936914.yaml) |
 | audio2face-3d-1058223147 | evidence_only | [audio2face-3d-1058223147.md](audio2face-3d-1058223147.md) | [audio2face-3d-1058223147.yaml](audio2face-3d-1058223147.yaml) |
 | audio2face-3d-samples-897654836 | evidence_only | [audio2face-3d-samples-897654836.md](audio2face-3d-samples-897654836.md) | [audio2face-3d-samples-897654836.yaml](audio2face-3d-samples-897654836.yaml) |
 | audio2face-3d-sdk-1034647520 | manual_reviewed | [audio2face-3d-sdk-1034647520.md](audio2face-3d-sdk-1034647520.md) | [audio2face-3d-sdk-1034647520.yaml](audio2face-3d-sdk-1034647520.yaml) |
 | audio2face-3d-training-framework-1034347645 | evidence_only | [audio2face-3d-training-framework-1034347645.md](audio2face-3d-training-framework-1034347645.md) | [audio2face-3d-training-framework-1034347645.yaml](audio2face-3d-training-framework-1034347645.yaml) |
+| auto-ontology-1222953295 | evidence_only | [auto-ontology-1222953295.md](auto-ontology-1222953295.md) | [auto-ontology-1222953295.yaml](auto-ontology-1222953295.yaml) |
+| auto-ontology-eval-1287342429 | evidence_only | [auto-ontology-eval-1287342429.md](auto-ontology-eval-1287342429.md) | [auto-ontology-eval-1287342429.yaml](auto-ontology-eval-1287342429.yaml) |
 | autofa-1461338888 | evidence_only | [autofa-1461338888.md](autofa-1461338888.md) | [autofa-1461338888.yaml](autofa-1461338888.yaml) |
+| aws-kube-ci-588276454 | evidence_only | [aws-kube-ci-588276454.md](aws-kube-ci-588276454.md) | [aws-kube-ci-588276454.yaml](aws-kube-ci-588276454.yaml) |
+| barney-1076528530 | evidence_only | [barney-1076528530.md](barney-1076528530.md) | [barney-1076528530.yaml](barney-1076528530.yaml) |
+| bcm-slurm-builder-1226343091 | evidence_only | [bcm-slurm-builder-1226343091.md](bcm-slurm-builder-1226343091.md) | [bcm-slurm-builder-1226343091.yaml](bcm-slurm-builder-1226343091.yaml) |
 | bigvgan-500933346 | manual_reviewed | [bigvgan-500933346.md](bigvgan-500933346.md) | [bigvgan-500933346.yaml](bigvgan-500933346.yaml) |
 | bionemo-1072429218 | evidence_only | [bionemo-1072429218.md](bionemo-1072429218.md) | [bionemo-1072429218.yaml](bionemo-1072429218.yaml) |
+| bios-settings-mgr-796778882 | evidence_only | [bios-settings-mgr-796778882.md](bios-settings-mgr-796778882.md) | [bios-settings-mgr-796778882.yaml](bios-settings-mgr-796778882.yaml) |
 | bobber-336076085 | evidence_only | [bobber-336076085.md](bobber-336076085.md) | [bobber-336076085.yaml](bobber-336076085.yaml) |
 | broadcast-skills-1355631811 | evidence_only | [broadcast-skills-1355631811.md](broadcast-skills-1355631811.md) | [broadcast-skills-1355631811.yaml](broadcast-skills-1355631811.yaml) |
 | chatrtx-706696555 | evidence_only | [chatrtx-706696555.md](chatrtx-706696555.md) | [chatrtx-706696555.yaml](chatrtx-706696555.yaml) |

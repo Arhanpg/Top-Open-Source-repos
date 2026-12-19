@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:30:18+00:00'
+evidence_fingerprint: 9aff396166480b58b0806f63559ad8bc4d9bb47c414a2847a270304caa8963e6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInspector-Action
+  repository_id: 279907323
+  url: https://github.com/microsoft/ApplicationInspector-Action
+  description: The GitHub Action for Microsoft Application Inspector
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-10T15:44:07Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/ApplicationInspector-Action/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b74542e6b98449fccc20c9e7c06dcdbde7a85b93
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: fb45c6c4d111aaaf4e6145a67de709c4ee2d2976
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft Application Inspector is a software source code characterization tool that helps **identify
+    coding features of first or third party software components** based on well-known library/API calls and is helpful
+    in security and non-security use cases. It uses hundreds of rules and regex patterns to surface interesting
+    characteristics of source code to aid in determining **what the software is** or **what it does** and received
+    industry attention as a new and valuable contribution to OSS on [ZDNet](https://www.zdnet.com/article/microsoft-application-inspector-is-now-open-source-so-use-it-to-test-code-security/
+    ), SecurityWeek, CSOOnline, Linux.com/news, [HelpNetSecurity](https://www.helpnetsecurity.com/2020/01/17/microsoft-application-inspector/
+    ), Twitter and more and was first featured on Microsoft.com.
+  why_used: The GitHub Action for Microsoft Application Inspector
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: entrypoint.sh'
+  setup_and_usage:
+  - 'Usage: Add ApplicationInspector to your GitHub Actions pipeline like below to scan the repository root and
+    output to AppInspectorResults.json in the repository root.'
+  - 'Usage: - uses: actions/checkout@v2'
+  - 'Usage: - uses: microsoft/ApplicationInspector-Action@v1'
+  - 'Usage: - uses: actions/upload-artifact@v2'
+  - 'Usage: name: AppInspectorResults'
+  - 'Usage: path: AppInspectorResults.json'
+  - 'Usage: A common use case is to run Application Inspector in tags only mode'
+  - 'Usage: - uses: microsoft/ApplicationInspector-Action@v1'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInspector-Action/blob/main/README.md
+  path: README.md
+  blob_sha: b74542e6b98449fccc20c9e7c06dcdbde7a85b93
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c82bbd46e85a54a08911b8aecb27d16d611311ef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1045
+    Dockerfile: 436
+- type: Git tree
+  status: captured
+  sha: fb45c6c4d111aaaf4e6145a67de709c4ee2d2976
+  truncated: false
+- type: source_file
+  path: entrypoint.sh
+  blob_sha: 01097bd3bcabfd1fc1f87a851e66be8d9e123ab0
+  retrieved: true

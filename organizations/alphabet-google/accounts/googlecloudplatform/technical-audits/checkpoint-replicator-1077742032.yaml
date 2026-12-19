@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:51:47+00:00'
+evidence_fingerprint: 8931aa98f4b9356a5f3424060f35b75234740cc9bc27a565c982ed106939c359
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/checkpoint-replicator
+  repository_id: 1077742032
+  url: https://github.com/GoogleCloudPlatform/checkpoint-replicator
+  description: High Scale Checkpointing Replicator
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T00:26:07Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/checkpoint-replicator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 12e9385dfb2753c130cf7306f1ef7866e4c4a049
+  manifest_paths:
+  - src/replicator/requirements.txt
+  source_files_inspected:
+  - src/replicator/build-proto.sh
+  - src/replicator/common_main.py
+  - src/replicator/coordinator.py
+  - src/replicator/docker-entrypoint.sh
+  repository_tree:
+    status: captured
+    sha: 441b450d186511a8f96059eaf3af84c973f98439
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code for High Scale Checkpointing Replicator for ML training jobs.
+  why_used: High Scale Checkpointing Replicator
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - blake3
+    - grpcio
+    - humanize
+    - prometheus_client
+    - protobuf
+    - pyzmq
+    - tensorstore
+    - voluptuous
+    - watchdog
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/replicator/build-proto.sh,
+    src/replicator/common_main.py, src/replicator/coordinator.py, src/replicator/docker-entrypoint.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/checkpoint-replicator/blob/master/README.md
+  path: README.md
+  blob_sha: 12e9385dfb2753c130cf7306f1ef7866e4c4a049
+  retrieved: true
+- type: manifest
+  path: src/replicator/requirements.txt
+  blob_sha: 36ab7475ab907e8526ba3a8a1fd5c28f2b77fbcf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 164224
+    Shell: 4640
+    Dockerfile: 1403
+- type: Git tree
+  status: captured
+  sha: 441b450d186511a8f96059eaf3af84c973f98439
+  truncated: false
+- type: source_file
+  path: src/replicator/build-proto.sh
+  blob_sha: 07840a23eff072eac7aa1932e7fbc47b73dcaee3
+  retrieved: true
+- type: source_file
+  path: src/replicator/common_main.py
+  blob_sha: f3da64ec5822562d17cc641551ea887dd6b9ad5e
+  retrieved: true
+- type: source_file
+  path: src/replicator/coordinator.py
+  blob_sha: 7fef53a3fec984e14a95066816e6c868d02631cd
+  retrieved: true
+- type: source_file
+  path: src/replicator/docker-entrypoint.sh
+  blob_sha: d18e0d653b8903f0cff95f31f6d6cc8c99363e37
+  retrieved: true

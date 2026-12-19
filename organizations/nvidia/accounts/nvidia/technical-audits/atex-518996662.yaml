@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:32:27+00:00'
+evidence_fingerprint: 00d4ecddf14adda5307068a7a17b0bf6c6498936ea91337c455a060c1ce655e1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/atex
+  repository_id: 518996662
+  url: https://github.com/NVIDIA/atex
+  description: 'A TensorFlow Extension: GPU performance tools for TensorFlow.'
+  default_branch: release
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-27T20:40:16Z'
+  stars: 26
+  readme_url: https://github.com/NVIDIA/atex/blob/release/README.md
+  readme_path: README.md
+  readme_sha: 5f3ed27e8b913f24d9986a664859181894552daa
+  manifest_paths:
+  - setup.py
+  - atex/nv_norms/CMakeLists.txt
+  - atex/structured_sparsity/CMakeLists.txt
+  source_files_inspected:
+  - atex/structured_sparsity/main.py
+  - atex/__init__.py
+  - atex/nv_norms/__init__.py
+  - atex/nv_norms/benchmarks/benchmark_instance_norm.py
+  repository_tree:
+    status: captured
+    sha: 44fc64267e1657e0db45dedb5ad2b573992791a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds NVIDIA-maintained utilities to improve GPU performance and usability for Tensorflow
+    training and inference. The intent of Atex is to make up-to-date utilities available to users as quickly as
+    possible. As such, these utilities are experimental. Some we will upstream and support permanently in projects
+    such as TensorFlow or Keras. Others will eventually be discontinued.
+  why_used: 'A TensorFlow Extension: GPU performance tools for TensorFlow.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: atex/structured_sparsity/main.py,
+    atex/__init__.py, atex/nv_norms/__init__.py, atex/nv_norms/benchmarks/benchmark_instance_norm.py'
+  setup_and_usage:
+  - 'Installation from source: To build this package from source, run the following command in the root directory
+    of this package.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/atex/blob/release/README.md
+  path: README.md
+  blob_sha: 5f3ed27e8b913f24d9986a664859181894552daa
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5ff4730c2d958eb37226128580b004a2ce07f952
+  retrieved: true
+- type: manifest
+  path: atex/nv_norms/CMakeLists.txt
+  blob_sha: a525cb5e5464fc17a6a586000cc5d0586cbae64a
+  retrieved: true
+- type: manifest
+  path: atex/structured_sparsity/CMakeLists.txt
+  blob_sha: f09e4862050b3f00a44404ddfbf73dae31564c27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 182382
+    Cuda: 132480
+    C++: 73728
+    CMake: 3057
+- type: Git tree
+  status: captured
+  sha: 44fc64267e1657e0db45dedb5ad2b573992791a4
+  truncated: false
+- type: source_file
+  path: atex/structured_sparsity/main.py
+  blob_sha: ef0f84940636b5de6cfecd004776596c3dd753be
+  retrieved: true
+- type: source_file
+  path: atex/__init__.py
+  blob_sha: 693001fc305adc3de67a48cfc366e882a94de0b0
+  retrieved: true
+- type: source_file
+  path: atex/nv_norms/__init__.py
+  blob_sha: 23a61693820bfd9dd4956fe5da8a825a1f7094bc
+  retrieved: true
+- type: source_file
+  path: atex/nv_norms/benchmarks/benchmark_instance_norm.py
+  blob_sha: 966903acb989dad58ae351aa8ea7589ddaf6e5fb
+  retrieved: true

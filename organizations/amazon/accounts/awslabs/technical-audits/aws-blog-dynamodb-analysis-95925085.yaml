@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:29:54+00:00'
+evidence_fingerprint: b795215ed0393c0a99c53736a3fbb482ef4c73c83c031446c0beb0dffabdefd7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-blog-dynamodb-analysis
+  repository_id: 95925085
+  url: https://github.com/awslabs/aws-blog-dynamodb-analysis
+  description: This package can pull random public tweets from Twitter (tweets-streaming.py) or generates simulated
+    tweets (tweets-simulated.py). The result will be stored into a DynamoDB table.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-30T22:06:23Z'
+  stars: 23
+  readme_url: https://github.com/awslabs/aws-blog-dynamodb-analysis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 839fe1b5fa8d0fe9fcebeb213b31f588f906ec7a
+  manifest_paths: []
+  source_files_inspected:
+  - tweets-simulated.py
+  - tweets-streaming.py
+  repository_tree:
+    status: captured
+    sha: 41b5770c50b9bbf26c61081020541d2430ee9514
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package can pull random public tweets from Twitter (tweets-streaming.py) or generates simulated
+    tweets (tweets-simulated.py). The result will be stored into a DynamoDB table.
+  why_used: This package can pull random public tweets from Twitter (tweets-streaming.py) or generates simulated
+    tweets (tweets-simulated.py). The result will be stored into a DynamoDB table.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tweets-simulated.py,
+    tweets-streaming.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-blog-dynamodb-analysis/blob/master/README.md
+  path: README.md
+  blob_sha: 839fe1b5fa8d0fe9fcebeb213b31f588f906ec7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4829
+- type: Git tree
+  status: captured
+  sha: 41b5770c50b9bbf26c61081020541d2430ee9514
+  truncated: false
+- type: source_file
+  path: tweets-simulated.py
+  blob_sha: 54923ab1af101046ca86c63f2efbb07a7bc14e3f
+  retrieved: true
+- type: source_file
+  path: tweets-streaming.py
+  blob_sha: 8e89bdbefb592bce16c151322bdb770adf7bafd8
+  retrieved: true

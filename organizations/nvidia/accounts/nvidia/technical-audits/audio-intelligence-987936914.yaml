@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:39:55+00:00'
+evidence_fingerprint: d0d26ebfa08e64fe9fac81f33f5ad11c5874f990a87bdaabddfa9e309a03f4ef
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/audio-intelligence
+  repository_id: 987936914
+  url: https://github.com/NVIDIA/audio-intelligence
+  description: Elucidated Text-To-Audio (ETTA) is a SOTA text-to-audio model with a holistic understanding of the
+    design space and trained with synthetic captions.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-03T03:15:37Z'
+  stars: 140
+  readme_url: https://github.com/NVIDIA/audio-intelligence/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 93fdc4b46d20d3ff1a9819df66e0fa99a2565bcc
+  manifest_paths:
+  - A2SB/DockerFile
+  - ETTA/Dockerfile
+  - ETTA/pyproject.toml
+  - ETTA/setup.py
+  - UALM/Dockerfile
+  source_files_inspected:
+  - A2SB/main.py
+  - A2SB/A2SB_lightning_module.py
+  - A2SB/A2SB_lightning_module_api.py
+  - A2SB/audio_transforms/__init__.py
+  repository_tree:
+    status: captured
+    sha: 37f06f590ed6e7fed1d82e363a12902ab6679d73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains implementation of several state-of-the-art audio intelligence research projects
+    from NVIDIA.
+  why_used: Elucidated Text-To-Audio (ETTA) is a SOTA text-to-audio model with a holistic understanding of the design
+    space and trained with synthetic captions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: A2SB/main.py, A2SB/A2SB_lightning_module.py,
+    A2SB/A2SB_lightning_module_api.py, A2SB/audio_transforms/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/audio-intelligence/blob/main/README.md
+  path: README.md
+  blob_sha: 93fdc4b46d20d3ff1a9819df66e0fa99a2565bcc
+  retrieved: true
+- type: manifest
+  path: A2SB/DockerFile
+  blob_sha: 5c5de51c587d61eb31522fe5845d0822c2bddf5d
+  retrieved: true
+- type: manifest
+  path: ETTA/Dockerfile
+  blob_sha: b789238458bce790fa996f88fa583d4b69455876
+  retrieved: true
+- type: manifest
+  path: ETTA/pyproject.toml
+  blob_sha: 7fd26b970b848120ad4f6ab398e1864ab0111e60
+  retrieved: true
+- type: manifest
+  path: ETTA/setup.py
+  blob_sha: 5d07350e6ac4984472266db4a377bfab79e6086c
+  retrieved: true
+- type: manifest
+  path: UALM/Dockerfile
+  blob_sha: d18519c41383dbe873ae856732826e796f665721
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1442241
+    Shell: 13304
+    Dockerfile: 3399
+- type: Git tree
+  status: captured
+  sha: 37f06f590ed6e7fed1d82e363a12902ab6679d73
+  truncated: false
+- type: source_file
+  path: A2SB/main.py
+  blob_sha: 380fd0a173b4d56d17b91e1ffac9c0cb7bb5add3
+  retrieved: true
+- type: source_file
+  path: A2SB/A2SB_lightning_module.py
+  blob_sha: bc0f7a207a9c349ba409e2b3de33e33f35be846a
+  retrieved: true
+- type: source_file
+  path: A2SB/A2SB_lightning_module_api.py
+  blob_sha: 6d78d28e3aef05e79b11f0f511de0a7092a6e802
+  retrieved: true
+- type: source_file
+  path: A2SB/audio_transforms/__init__.py
+  blob_sha: c9ab56286b4603d7a64cf481c3c3122bc9caba8c
+  retrieved: true

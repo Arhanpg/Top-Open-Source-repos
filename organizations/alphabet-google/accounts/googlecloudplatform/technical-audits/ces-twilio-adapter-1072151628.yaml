@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:48:03+00:00'
+evidence_fingerprint: 52d0134dd47c3ccd60561a76dfe72479d582311f70b31f0765a5e3d017162e7d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ces-twilio-adapter
+  repository_id: 1072151628
+  url: https://github.com/GoogleCloudPlatform/ces-twilio-adapter
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T15:06:29Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/ces-twilio-adapter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e5070565669a09426c67a2ada41bdc3584a3eff5
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - log_utils.py
+  - message_handler.py
+  - phone_number_mapping.py
+  repository_tree:
+    status: captured
+    sha: 31badfac5f9ed9cc147014bc47a6e28ee0a6aa09
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a telephony adapter to connect Twilio with Google Cloud's conversational AI
+    agents. It acts as a bridge for both voice and messaging, supporting voice calls, SMS, and Rich Communication
+    Services (RCS). The adapter receives incoming requests from Twilio, dynamically routes them to the correct AI
+    agent based on the phone number or sender ID, and facilitates the conversation between the user and the agent.
+  why_used: This repository contains a telephony adapter to connect Twilio with Google Cloud's conversational AI
+    agents. It acts as a bridge for both voice and messaging, supporting voice calls, SMS, and Rich Communication
+    Services (RCS). The adapter receives incoming requests from Twilio, dynamically routes them to the correct AI
+    agent based on the phone number or sender ID, and facilitates the conversation between the user and the agent.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - fastapi
+    - google-auth
+    - google-cloud-firestore
+    - google-cloud-secret-manager
+    - gunicorn
+    - python-dotenv
+    - python-multipart
+    - twilio
+    - uvicorn
+    - websockets
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, log_utils.py,
+    message_handler.py, phone_number_mapping.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ces-twilio-adapter/blob/main/README.md
+  path: README.md
+  blob_sha: e5070565669a09426c67a2ada41bdc3584a3eff5
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fd6a788272563e7fbbe2b9e3e9143e99623edf1f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 43dd3832b0f75e79cfae66547ab564a27deba0c2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ad3b07bc8ad569c262f4c1d76efe9bb08f065717
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 92834
+    Shell: 6183
+    Dockerfile: 1416
+- type: Git tree
+  status: captured
+  sha: 31badfac5f9ed9cc147014bc47a6e28ee0a6aa09
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 5b8a1199ebc92c461a554393a26baad783c4ef31
+  retrieved: true
+- type: source_file
+  path: log_utils.py
+  blob_sha: ba3b1e2d6a98eddc58b6052867fd513b3b159c1f
+  retrieved: true
+- type: source_file
+  path: message_handler.py
+  blob_sha: 2cc4ce2a985e64158b24f72be278b993cf43767d
+  retrieved: true
+- type: source_file
+  path: phone_number_mapping.py
+  blob_sha: d888d5047d08b5934d2980ac98c381ccfd3297ae
+  retrieved: true

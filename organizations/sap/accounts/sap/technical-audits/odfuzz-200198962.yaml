@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:32:35+00:00'
+evidence_fingerprint: f70eea0eb17f1cf38c6bf66583a973ecfd00bbbd139f4d7bf977312d80d28869
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/odfuzz
+  repository_id: 200198962
+  url: https://github.com/SAP/odfuzz
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T13:36:41Z'
+  stars: 23
+  readme_url: https://github.com/SAP/odfuzz/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 07a450c3ebf10a57996503a7b3946c7c4bc401e0
+  manifest_paths:
+  - setup.py
+  - tools/scatter/requirements.txt
+  source_files_inspected:
+  - odfuzz/__init__.py
+  - odfuzz/config.py
+  repository_tree:
+    status: captured
+    sha: 8250bbd6e0817d66ffe995da5aec03b66859a878
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python library that generates random, valid OData V2 URLs and request bodies from a service metadata
+    document. Useful for fuzz-testing OData services and for generating realistic test fixtures.
+  why_used: A Python library that generates random, valid OData V2 URLs and request bodies from a service metadata
+    document. Useful for fuzz-testing OData services and for generating realistic test fixtures.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - bs4
+    - pandas
+    - plotly
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config/__init__.py,
+    config/logging/__init__.py, odfuzz/__init__.py, odfuzz/config.py'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/SAP/odfuzz && cd odfuzz'
+  - 'Quick start: from odfuzz.entities import DirectBuilder'
+  limitations:
+  - 'Limitations: - SAP-specific annotations (sap:filterable, sap:sortable, etc.) are respected when sap_vendor_enabled=True.
+    Standard CSDL Filterable/Sortable attributes are respected when sap_vendor_enabled=False.'
+  - 'Limitations: - random.seed() is process-global; do not call generate_n with different seeds concurrently in
+    the same process.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/odfuzz/blob/master/README.md
+  path: README.md
+  blob_sha: 07a450c3ebf10a57996503a7b3946c7c4bc401e0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d95f7777137c1ea0bbef70632e417c38fdd22962
+  retrieved: true
+- type: manifest
+  path: tools/scatter/requirements.txt
+  blob_sha: 01ea768df879e9567697f99ffc46084ad41ee6d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 201330
+    JavaScript: 1170
+    HTML: 800
+- type: Git tree
+  status: captured
+  sha: 8250bbd6e0817d66ffe995da5aec03b66859a878
+  truncated: false
+- type: source_file
+  path: config/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: config/logging/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: odfuzz/__init__.py
+  blob_sha: 10a321a8c742ae206b82596ce2bf9294f322a0b9
+  retrieved: true
+- type: source_file
+  path: odfuzz/config.py
+  blob_sha: aa90f1ade53b30c66b2984bf9e2a3b69fa6cb461
+  retrieved: true

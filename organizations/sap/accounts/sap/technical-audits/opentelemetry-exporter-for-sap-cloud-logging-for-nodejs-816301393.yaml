@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:45:39+00:00'
+evidence_fingerprint: 65d596f315c8d009ed4187a5d103aea8ffd1b121972cee175d7e9f8efaa83bcd
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/opentelemetry-exporter-for-sap-cloud-logging-for-nodejs
+  repository_id: 816301393
+  url: https://github.com/SAP/opentelemetry-exporter-for-sap-cloud-logging-for-nodejs
+  description: OpenTelemetry exporter for SAP Cloud Logging is a Node.js package providing a set of auto-configured
+    OpenTelemetry exporters for shipping logs, metrics and traces to SAP Cloud Logging.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T14:41:06Z'
+  stars: 7
+  readme_url: https://github.com/SAP/opentelemetry-exporter-for-sap-cloud-logging-for-nodejs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0740f33f207b4b9a7030c0f575363744ea317e88
+  manifest_paths:
+  - package.json
+  - sample/package.json
+  source_files_inspected:
+  - src/index.ts
+  - sample/app.ts
+  - src/cf/application.ts
+  - src/cf/applicationProvider.ts
+  repository_tree:
+    status: captured
+    sha: 4467ba857f398895ac57a5cb22563a13e69521bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':warning: **Beta Version**: This package is should not be used in production yet. APIs and functionality
+    may be subject to breaking changes.'
+  why_used: OpenTelemetry exporter for SAP Cloud Logging is a Node.js package providing a set of auto-configured
+    OpenTelemetry exporters for shipping logs, metrics and traces to SAP Cloud Logging.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@grpc/grpc-js'
+    - '@opentelemetry/api'
+    - '@opentelemetry/exporter-logs-otlp-grpc'
+    - '@opentelemetry/exporter-metrics-otlp-grpc'
+    - '@opentelemetry/exporter-trace-otlp-grpc'
+    - '@opentelemetry/instrumentation-express'
+    - '@opentelemetry/instrumentation-http'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-logs'
+    - '@opentelemetry/sdk-metrics'
+    - '@opentelemetry/sdk-node'
+    - '@opentelemetry/sdk-trace'
+    - '@sap/opentelemetry-exporter-for-sap-cloud-logging'
+    - '@types/express'
+    - '@types/node'
+    - cf-nodejs-logging-support
+    - express
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, sample/app.ts,
+    src/cf/application.ts, src/cf/applicationProvider.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/opentelemetry-exporter-for-sap-cloud-logging-for-nodejs/blob/main/README.md
+  path: README.md
+  blob_sha: 0740f33f207b4b9a7030c0f575363744ea317e88
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b650585d0f2e4efa3cca34d1abfee69bfcf78801
+  retrieved: true
+- type: manifest
+  path: sample/package.json
+  blob_sha: a2cd80d7a3eab20ca4a2a3303e1363462430bfb2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 25664
+    JavaScript: 24340
+- type: Git tree
+  status: captured
+  sha: 4467ba857f398895ac57a5cb22563a13e69521bf
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: c917057ec2221584a58f1097d47106273982fb62
+  retrieved: true
+- type: source_file
+  path: sample/app.ts
+  blob_sha: a9bf501fa9bc14686fdd034274446280f8107ed2
+  retrieved: true
+- type: source_file
+  path: src/cf/application.ts
+  blob_sha: 413099c773683318fbb39c589aa617f0e5dc51e3
+  retrieved: true
+- type: source_file
+  path: src/cf/applicationProvider.ts
+  blob_sha: 098353d86755dfcabf92a59d578dd0f9c87c5115
+  retrieved: true

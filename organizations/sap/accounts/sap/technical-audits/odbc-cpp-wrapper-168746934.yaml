@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:30:43+00:00'
+evidence_fingerprint: dab2b4dc34a83122fe6198274be253b0273b78383a0ab41d36095b6923b51e9e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/odbc-cpp-wrapper
+  repository_id: 168746934
+  url: https://github.com/SAP/odbc-cpp-wrapper
+  description: An object-oriented C++-wrapper of the ODBC API
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-06T13:30:21Z'
+  stars: 53
+  readme_url: https://github.com/SAP/odbc-cpp-wrapper/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 32c9268b6949d4a190b6c6a2ba0819c287aed770
+  manifest_paths:
+  - CMakeLists.txt
+  - doc/CMakeLists.txt
+  - src/CMakeLists.txt
+  - test/CMakeLists.txt
+  - src/odbc/CMakeLists.txt
+  source_files_inspected:
+  - src/odbc/Config.h
+  - src/odbc/Connection.cpp
+  - src/odbc/Connection.h
+  - src/odbc/DatabaseMetaData.cpp
+  repository_tree:
+    status: captured
+    sha: 31a82c15dc5fae8d1e690e3f3bca4509791b8490
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: odbc-cpp-wrapper is an object-oriented C++-wrapper of the ODBC API. It takes care of
+  why_used: An object-oriented C++-wrapper of the ODBC API
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/odbc/Config.h,
+    src/odbc/Connection.cpp, src/odbc/Connection.h, src/odbc/DatabaseMetaData.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/odbc-cpp-wrapper/blob/master/README.md
+  path: README.md
+  blob_sha: 32c9268b6949d4a190b6c6a2ba0819c287aed770
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 14a2f912e4f2374241c7cefa42c4857bb3a4c906
+  retrieved: true
+- type: manifest
+  path: doc/CMakeLists.txt
+  blob_sha: 03d14a33762440fabf919641a5b5c04b262b28db
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 324af71ad7edf7bf22720b253470986abaac3f0d
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 17667a946d123f8f19fd1aea2aee373de09b0740
+  retrieved: true
+- type: manifest
+  path: src/odbc/CMakeLists.txt
+  blob_sha: e0130770a41db31168a83eac566296e60fe58188
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 338715
+    CMake: 3356
+    C: 2330
+- type: Git tree
+  status: captured
+  sha: 31a82c15dc5fae8d1e690e3f3bca4509791b8490
+  truncated: false
+- type: source_file
+  path: src/odbc/Config.h
+  blob_sha: 994e5c49a0ee50dbcf1390f4355c19705a28cec7
+  retrieved: true
+- type: source_file
+  path: src/odbc/Connection.cpp
+  blob_sha: 29950ac44d8f4dc714be5aa03dfc78f38091fb5c
+  retrieved: true
+- type: source_file
+  path: src/odbc/Connection.h
+  blob_sha: 076aa45da705c45efbfb59f441207db21028bfbf
+  retrieved: true
+- type: source_file
+  path: src/odbc/DatabaseMetaData.cpp
+  blob_sha: 152db618b03929f941b99e43dde86a3cb2b45a3e
+  retrieved: true

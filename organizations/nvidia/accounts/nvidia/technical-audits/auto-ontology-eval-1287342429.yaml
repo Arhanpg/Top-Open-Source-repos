@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:43:39+00:00'
+evidence_fingerprint: 20220f0f97ca548c597a7fbd8739998ffd82a1703c4f716a7933abd400a6ef53
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/auto-ontology-eval
+  repository_id: 1287342429
+  url: https://github.com/NVIDIA/auto-ontology-eval
+  description: 'LLM-powered Text-to-SQL evaluation toolkit: schema ingestion, retrieval eval, and standalone SQL
+    judge/re-scorer.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T13:43:58Z'
+  stars: 237
+  readme_url: https://github.com/NVIDIA/auto-ontology-eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6973391e77a38e65f1fb986312341b97e8a3bee9
+  manifest_paths:
+  - pyproject.toml
+  - docker/auto_ontology_agent/Dockerfile
+  - resources_servers/auto_ontology_sql/requirements.txt
+  - resources_servers/schema_only_sql/requirements.txt
+  - responses_api_agents/auto_ontology_agent/requirements.txt
+  source_files_inspected:
+  - auto_ontology_eval/bird_interact/server.py
+  - main.py
+  - resources_servers/auto_ontology_sql/app.py
+  - resources_servers/schema_only_sql/app.py
+  repository_tree:
+    status: captured
+    sha: e4897b8ade280c98a95065f02f63bff1d3214e70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Measures how much an Auto-Ontology ontology improves text-to-SQL accuracy, on public benchmarks and on
+    your own data.
+  why_used: 'LLM-powered Text-to-SQL evaluation toolkit: schema ingestion, retrieval eval, and standalone SQL judge/re-scorer.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - auto-ontology-server
+    - datasets
+    - huggingface-hub
+    - matplotlib
+    - mysql-connector-python
+    - nemo-gym
+    - psycopg
+    - sqlglot
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auto_ontology_eval/bird_interact/server.py,
+    main.py, resources_servers/auto_ontology_sql/app.py, resources_servers/schema_only_sql/app.py'
+  setup_and_usage:
+  - 'Quickstart: This runs the full comparison on Wide World Importers, Microsoft''s sample sales'
+  - 'Quickstart: database, which ships with this repository.'
+  - 'Quickstart: - uv, which installs the required Python 3.13'
+  - 'Quickstart: - A Postgres server with pgvector for Auto-Ontology''s catalog. Auto-Ontology''s'
+  - 'Quickstart: Docker Compose provides one: in an'
+  - 'Quickstart: auto-ontology checkout, run'
+  - 'Quickstart: cp .env.example .env && docker compose up -d postgres.'
+  - 'Quickstart: - A model API key (see Models)'
+  limitations:
+  - 'License and security: This project is licensed under the Apache License 2.0. Third-party'
+  - 'License and security: dependency licenses are listed in'
+  - 'License and security: THIRD_PARTY_NOTICES.md.'
+  - 'License and security: Third-party content included in this repository is MIT licensed and documented'
+  - 'License and security: in THIRD_PARTY_NOTICES.md:'
+  - 'License and security: - datasets/wideworldimporters/: a Postgres'
+  - 'License and security: port of Microsoft''s WideWorldImporters sample database'
+  - 'License and security: (microsoft/sql-server-samples,'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/auto-ontology-eval/blob/main/README.md
+  path: README.md
+  blob_sha: 6973391e77a38e65f1fb986312341b97e8a3bee9
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 56615f96e7270e2c6006be87bf6e0e6039d51a0f
+  retrieved: true
+- type: manifest
+  path: docker/auto_ontology_agent/Dockerfile
+  blob_sha: ca9e981d4aaeb9f2fd7d8e0690cfe72473ee295c
+  retrieved: true
+- type: manifest
+  path: resources_servers/auto_ontology_sql/requirements.txt
+  blob_sha: cb16a5f5a3c4b69c101643ced85340ed2dec7df3
+  retrieved: true
+- type: manifest
+  path: resources_servers/schema_only_sql/requirements.txt
+  blob_sha: a5db781af51af6b7ec3f9372ed6aeea6d90d194b
+  retrieved: true
+- type: manifest
+  path: responses_api_agents/auto_ontology_agent/requirements.txt
+  blob_sha: eac93008190df730d28d00240c11565f9c6fc258
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1056212
+    Shell: 18418
+    Dockerfile: 1969
+- type: Git tree
+  status: captured
+  sha: e4897b8ade280c98a95065f02f63bff1d3214e70
+  truncated: false
+- type: source_file
+  path: auto_ontology_eval/bird_interact/server.py
+  blob_sha: 91b8df5d82ae71a92a52830af207fbf6c5392587
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: 549ef514b862762f575e5dd8d39f24e47a80c57a
+  retrieved: true
+- type: source_file
+  path: resources_servers/auto_ontology_sql/app.py
+  blob_sha: d38d7e36a13b407df0adfad3b9d589c2e57b4054
+  retrieved: true
+- type: source_file
+  path: resources_servers/schema_only_sql/app.py
+  blob_sha: a8779df638052310c6d91dce033b94533426bbad
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:27:26+00:00'
+evidence_fingerprint: 0d71f182f0b60ab8f1026f66010fca6d1a1f87ae2e13107af89be39d5a4425e6
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/archat
+  repository_id: 616691030
+  url: https://github.com/google/archat
+  description: ARChat Chrome Extension for CHI 2023 Papers (Visual Captions, Text Stability)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-06T23:57:12Z'
+  stars: 97
+  readme_url: https://github.com/google/archat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ca949a297fa805b14bfd4f9a2b6e4f16576140e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - api_keys.ts
+  - background/background.ts
+  - background/renderer.ts
+  - content/client.ts
+  repository_tree:
+    status: captured
+    sha: 101de5a1be176eb8d0b6767471ca1d247aee7d2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2023 Google LLC
+  why_used: ARChat Chrome Extension for CHI 2023 Papers (Visual Captions, Text Stability)
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google/generative-ai'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-typescript'
+    - '@types/chrome'
+    - lit
+    - prettier
+    - rollup-plugin-copy
+    - tslib
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_keys.ts, background/background.ts,
+    background/renderer.ts, content/client.ts'
+  setup_and_usage:
+  - 'Getting Started: Install node.js if you haven''t done so. Here is'
+  - 'Getting Started: For the first time, run'
+  - 'Getting Started: Next, run the following command to build the Chrome plugin:'
+  limitations:
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: Copyright 2023 Google LLC'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: [](https://research.google/pubs/pub52074)'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: **ARChat** is a research project as a Chrome
+    plugin that renders live captions'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: and relevant images directly onto the camera
+    stream for online video conferences.'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: It helps developers and researchers to prototype
+    novel AR experiences with'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: real-time and real-world conversations.'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: The project is no longer under active maintenance
+    and we encourage new'
+  - 'ARChat: A Rapid Prototyping Platform for Augmented Communication: contributors to add this feature to XR Blocks'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/archat/blob/main/README.md
+  path: README.md
+  blob_sha: 5ca949a297fa805b14bfd4f9a2b6e4f16576140e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 701691c0a1c6c9d425b14dc9314d51adb004ccb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 273177
+    HTML: 20357
+    JavaScript: 4197
+- type: Git tree
+  status: captured
+  sha: 101de5a1be176eb8d0b6767471ca1d247aee7d2c
+  truncated: false
+- type: source_file
+  path: api_keys.ts
+  blob_sha: 7971388cd1e4885069ffa40b29b1d199fd9041a1
+  retrieved: true
+- type: source_file
+  path: background/background.ts
+  blob_sha: d84a08cfb32acd8ce73c7836c8d0b99188d8b8f4
+  retrieved: true
+- type: source_file
+  path: background/renderer.ts
+  blob_sha: a481320d6b9541bdbc4a08c71659d8480364d63c
+  retrieved: true
+- type: source_file
+  path: content/client.ts
+  blob_sha: 9a9db9818237cefff6df3340106f2193dea6f0b7
+  retrieved: true

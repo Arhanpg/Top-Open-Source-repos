@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:41:08+00:00'
+evidence_fingerprint: 253f80168664650cd6ade94fbe5ec69b8b956b6633b513398355034cedab1df3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-auth
+  repository_id: 176365316
+  url: https://github.com/awslabs/aws-c-auth
+  description: 'C99 library implementation of AWS client-side authentication: standard credentials providers and
+    signing.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:28:03Z'
+  stars: 65
+  readme_url: https://github.com/awslabs/aws-c-auth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53931eec1e3e102011aa80db2ce03cd97cf79cb9
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - .builder/action/auth-ci-prep.py
+  - format-check.py
+  - include/aws/auth/auth.h
+  - include/aws/auth/aws_imds_client.h
+  repository_tree:
+    status: captured
+    sha: 62aa25c464d740cf35a32b859ad250477172cd4b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'C99 library implementation of AWS client-side authentication: standard credentials providers and signing.'
+  why_used: 'C99 library implementation of AWS client-side authentication: standard credentials providers and signing.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .builder/action/auth-ci-prep.py,
+    format-check.py, include/aws/auth/auth.h, include/aws/auth/aws_imds_client.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-auth/blob/main/README.md
+  path: README.md
+  blob_sha: 53931eec1e3e102011aa80db2ce03cd97cf79cb9
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 16d560b344a8872ed6f42442107cede9ae8fdacc
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 5c9456c754f027fd8dc699c30900095acc360944
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 1657609
+    CMake: 24096
+    Python: 6454
+- type: Git tree
+  status: captured
+  sha: 62aa25c464d740cf35a32b859ad250477172cd4b
+  truncated: false
+- type: source_file
+  path: .builder/action/auth-ci-prep.py
+  blob_sha: f2981cc276ae43ae1be06891ff531748988ffac7
+  retrieved: true
+- type: source_file
+  path: format-check.py
+  blob_sha: b9e3520cc4e2a9ac5e6bc9e09000a7e5d91ed92b
+  retrieved: true
+- type: source_file
+  path: include/aws/auth/auth.h
+  blob_sha: ec27d1079800be0534d47a504b0a20f83866cefd
+  retrieved: true
+- type: source_file
+  path: include/aws/auth/aws_imds_client.h
+  blob_sha: 356895839c86eb521b44386cc8d844076924a767
+  retrieved: true

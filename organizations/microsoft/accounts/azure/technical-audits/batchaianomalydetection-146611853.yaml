@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:48:43+00:00'
+evidence_fingerprint: 39c5fc7016c1c8719bd6f95f2e55f9e3a9ca893322f3a7db3b4710a9f0fda278
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/BatchAIAnomalyDetection
+  repository_id: 146611853
+  url: https://github.com/Azure/BatchAIAnomalyDetection
+  description: Batch AI for anomaly detection
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-01-28T21:29:11Z'
+  stars: 3
+  readme_url: https://github.com/Azure/BatchAIAnomalyDetection/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3ccc9030e11be0318221bcf18859c7ca07263d36
+  manifest_paths:
+  - batchai/Dockerfile
+  - batchai/requirements.txt
+  - sched/Dockerfile
+  - sched/requirements.txt
+  source_files_inspected:
+  - batchai/predict.py
+  - sched/submit_jobs.py
+  repository_tree:
+    status: captured
+    sha: e30533d90fe447d3230010b5b90eed2629b828d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This architecture uses Batch AI. The Azure Batch AI service is retiring March 2019, and its at-scale
+    training and scoring capabilities are now available in Azure Machine Learning Service. The reference architecture
+    will be updated soon to use Machine Learning, which offers a managed compute target called Azure Machine Learning
+    Compute for training, deploying, and scoring machine learning models. The repo for the version using Azure Machine
+    Learning can be accessed here.'
+  why_used: Batch AI for anomaly detection
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - azure
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: batchai/predict.py,
+    sched/submit_jobs.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/BatchAIAnomalyDetection/blob/master/README.md
+  path: README.md
+  blob_sha: 3ccc9030e11be0318221bcf18859c7ca07263d36
+  retrieved: true
+- type: manifest
+  path: batchai/Dockerfile
+  blob_sha: 5ab12d73b0d9ceca6a1cbf86d1c25cfc8b8420c8
+  retrieved: true
+- type: manifest
+  path: batchai/requirements.txt
+  blob_sha: c491403a5b75ea9433f84d8973521cf250511518
+  retrieved: true
+- type: manifest
+  path: sched/Dockerfile
+  blob_sha: 82f629c1775aae1429f2728e759270dfda681075
+  retrieved: true
+- type: manifest
+  path: sched/requirements.txt
+  blob_sha: 511662e4cd63f482fb4bbf6366bfaf36f1be98ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 15442
+    Python: 4801
+    Dockerfile: 519
+- type: Git tree
+  status: captured
+  sha: e30533d90fe447d3230010b5b90eed2629b828d0
+  truncated: false
+- type: source_file
+  path: batchai/predict.py
+  blob_sha: e146f4a75ea92419d4b9839cfcd11a48abe8495d
+  retrieved: true
+- type: source_file
+  path: sched/submit_jobs.py
+  blob_sha: ad8b69fa453d448ec9be1ba3d1ef4a88dd1f7c2b
+  retrieved: true

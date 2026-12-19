@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-19T08:38:12+00:00
+Updated: 2026-12-19T14:52:16+00:00
 
 ## Status counts
 
-- evidence_only: 247
+- evidence_only: 261
 - insufficient_evidence: 1
 - manual_reviewed: 7
 
@@ -151,12 +151,23 @@ Updated: 2026-12-19T08:38:12+00:00
 | nf-tencentcloud-844434629 | evidence_only | [nf-tencentcloud-844434629.md](nf-tencentcloud-844434629.md) | [nf-tencentcloud-844434629.yaml](nf-tencentcloud-844434629.yaml) |
 | nohost-223688419 | evidence_only | [nohost-223688419.md](nohost-223688419.md) | [nohost-223688419.yaml](nohost-223688419.yaml) |
 | objectdetection-onestagedet-162380695 | evidence_only | [objectdetection-onestagedet-162380695.md](objectdetection-onestagedet-162380695.md) | [objectdetection-onestagedet-162380695.yaml](objectdetection-onestagedet-162380695.yaml) |
+| omi-36606437 | evidence_only | [omi-36606437.md](omi-36606437.md) | [omi-36606437.yaml](omi-36606437.yaml) |
 | omnievie-1469586867 | evidence_only | [omnievie-1469586867.md](omnievie-1469586867.md) | [omnievie-1469586867.yaml](omnievie-1469586867.yaml) |
 | oomdetector-115068418 | evidence_only | [oomdetector-115068418.md](oomdetector-115068418.md) | [oomdetector-115068418.yaml](oomdetector-115068418.yaml) |
+| openclaw-1216527735 | evidence_only | [openclaw-1216527735.md](openclaw-1216527735.md) | [openclaw-1216527735.yaml](openclaw-1216527735.yaml) |
+| openclaw-tencent-provider-1309606475 | evidence_only | [openclaw-tencent-provider-1309606475.md](openclaw-tencent-provider-1309606475.md) | [openclaw-tencent-provider-1309606475.yaml](openclaw-tencent-provider-1309606475.yaml) |
+| openclaw-weixin-1193527047 | evidence_only | [openclaw-weixin-1193527047.md](openclaw-weixin-1193527047.md) | [openclaw-weixin-1193527047.yaml](openclaw-weixin-1193527047.yaml) |
 | opensourcetalent-366635554 | evidence_only | [opensourcetalent-366635554.md](opensourcetalent-366635554.md) | [opensourcetalent-366635554.yaml](opensourcetalent-366635554.yaml) |
+| page-harness-1418554002 | evidence_only | [page-harness-1418554002.md](page-harness-1418554002.md) | [page-harness-1418554002.yaml](page-harness-1418554002.yaml) |
 | patrickstar-353968278 | evidence_only | [patrickstar-353968278.md](patrickstar-353968278.md) | [patrickstar-353968278.yaml](patrickstar-353968278.yaml) |
+| paxosstore-101386165 | evidence_only | [paxosstore-101386165.md](paxosstore-101386165.md) | [paxosstore-101386165.yaml](paxosstore-101386165.yaml) |
 | pebble-58355714 | evidence_only | [pebble-58355714.md](pebble-58355714.md) | [pebble-58355714.yaml](pebble-58355714.yaml) |
 | phoenixgo-132723022 | evidence_only | [phoenixgo-132723022.md](phoenixgo-132723022.md) | [phoenixgo-132723022.yaml](phoenixgo-132723022.yaml) |
+| phxpaxos-58727800 | evidence_only | [phxpaxos-58727800.md](phxpaxos-58727800.md) | [phxpaxos-58727800.yaml](phxpaxos-58727800.yaml) |
+| phxqueue-103081720 | evidence_only | [phxqueue-103081720.md](phxqueue-103081720.md) | [phxqueue-103081720.yaml](phxqueue-103081720.yaml) |
+| phxrpc-66533477 | evidence_only | [phxrpc-66533477.md](phxrpc-66533477.md) | [phxrpc-66533477.yaml](phxrpc-66533477.yaml) |
+| phxsql-66848830 | evidence_only | [phxsql-66848830.md](phxsql-66848830.md) | [phxsql-66848830.yaml](phxsql-66848830.yaml) |
+| plato-220415098 | evidence_only | [plato-220415098.md](plato-220415098.md) | [plato-220415098.yaml](plato-220415098.yaml) |
 | playcoder-1213102235 | evidence_only | [playcoder-1213102235.md](playcoder-1213102235.md) | [playcoder-1213102235.yaml](playcoder-1213102235.yaml) |
 | pmoi-bench-1483179550 | evidence_only | [pmoi-bench-1483179550.md](pmoi-bench-1483179550.md) | [pmoi-bench-1483179550.yaml](pmoi-bench-1483179550.yaml) |
 | pocketflow-155518202 | evidence_only | [pocketflow-155518202.md](pocketflow-155518202.md) | [pocketflow-155518202.yaml](pocketflow-155518202.yaml) |
@@ -165,6 +176,7 @@ Updated: 2026-12-19T08:38:12+00:00
 | points-seeker-1190172285 | evidence_only | [points-seeker-1190172285.md](points-seeker-1190172285.md) | [points-seeker-1190172285.yaml](points-seeker-1190172285.yaml) |
 | powerfl-anongbdt-1080877160 | evidence_only | [powerfl-anongbdt-1080877160.md](powerfl-anongbdt-1080877160.md) | [powerfl-anongbdt-1080877160.yaml](powerfl-anongbdt-1080877160.yaml) |
 | prd-generator-1473825059 | evidence_only | [prd-generator-1473825059.md](prd-generator-1473825059.md) | [prd-generator-1473825059.yaml](prd-generator-1473825059.yaml) |
+| puerts-287706896 | evidence_only | [puerts-287706896.md](puerts-287706896.md) | [puerts-287706896.yaml](puerts-287706896.yaml) |
 | pysc2tencentextension-162408212 | evidence_only | [pysc2tencentextension-162408212.md](pysc2tencentextension-162408212.md) | [pysc2tencentextension-162408212.yaml](pysc2tencentextension-162408212.yaml) |
 | qmui-android-88970564 | evidence_only | [qmui-android-88970564.md](qmui-android-88970564.md) | [qmui-android-88970564.yaml](qmui-android-88970564.yaml) |
 | qmui-ios-76934279 | evidence_only | [qmui-ios-76934279.md](qmui-ios-76934279.md) | [qmui-ios-76934279.yaml](qmui-ios-76934279.yaml) |
@@ -179,11 +191,13 @@ Updated: 2026-12-19T08:38:12+00:00
 | raif-1021345950 | evidence_only | [raif-1021345950.md](raif-1021345950.md) | [raif-1021345950.yaml](raif-1021345950.yaml) |
 | rapidjson-17391973 | manual_reviewed | [rapidjson-17391973.md](rapidjson-17391973.md) | [rapidjson-17391973.yaml](rapidjson-17391973.yaml) |
 | rapidview-107961570 | evidence_only | [rapidview-107961570.md](rapidview-107961570.md) | [rapidview-107961570.yaml](rapidview-107961570.yaml) |
+| ray-1166198753 | evidence_only | [ray-1166198753.md](ray-1166198753.md) | [ray-1166198753.yaml](ray-1166198753.yaml) |
 | real-sr-290983604 | evidence_only | [real-sr-290983604.md](real-sr-290983604.md) | [real-sr-290983604.yaml](real-sr-290983604.yaml) |
 | rlsta-1203431212 | evidence_only | [rlsta-1203431212.md](rlsta-1203431212.md) | [rlsta-1203431212.yaml](rlsta-1203431212.yaml) |
 | romem-1215739103 | evidence_only | [romem-1215739103.md](romem-1215739103.md) | [romem-1215739103.yaml](romem-1215739103.yaml) |
 | rvms-bench-1180395093 | evidence_only | [rvms-bench-1180395093.md](rvms-bench-1180395093.md) | [rvms-bench-1180395093.yaml](rvms-bench-1180395093.yaml) |
 | scriptx-349344200 | evidence_only | [scriptx-349344200.md](scriptx-349344200.md) | [scriptx-349344200.yaml](scriptx-349344200.yaml) |
+| secguide-368525749 | evidence_only | [secguide-368525749.md](secguide-368525749.md) | [secguide-368525749.yaml](secguide-368525749.yaml) |
 | selfevolvingagent-1000667790 | evidence_only | [selfevolvingagent-1000667790.md](selfevolvingagent-1000667790.md) | [selfevolvingagent-1000667790.yaml](selfevolvingagent-1000667790.yaml) |
 | sequential-hidden-decoding-1177654943 | evidence_only | [sequential-hidden-decoding-1177654943.md](sequential-hidden-decoding-1177654943.md) | [sequential-hidden-decoding-1177654943.yaml](sequential-hidden-decoding-1177654943.yaml) |
 | sessionanalytics-615140867 | evidence_only | [sessionanalytics-615140867.md](sessionanalytics-615140867.md) | [sessionanalytics-615140867.yaml](sessionanalytics-615140867.yaml) |

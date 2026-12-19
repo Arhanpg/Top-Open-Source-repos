@@ -1,0 +1,62 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:31:54+00:00'
+evidence_fingerprint: 6745a34b036095ed95beb11f936cdc20cd61bf09caa2e5d63b0d71ef4c5f68fe
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureVMmetadata
+  repository_id: 200335224
+  url: https://github.com/Azure/AzureVMmetadata
+  description: R interface to VM instance metadata
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T17:01:07Z'
+  stars: 2
+  readme_url: https://github.com/Azure/AzureVMmetadata/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 796b2ad35b34f6ef1f8dd5c3960642429826a296
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 4d9332cbf2fd4f8f02c064afa8136b8ec6ca6f94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A simple package to access the instance metadata service in an Azure virtual machine.
+  why_used: R interface to VM instance metadata
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureVMmetadata/blob/master/README.md
+  path: README.md
+  blob_sha: 796b2ad35b34f6ef1f8dd5c3960642429826a296
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 4875
+- type: Git tree
+  status: captured
+  sha: 4d9332cbf2fd4f8f02c064afa8136b8ec6ca6f94
+  truncated: false

@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:41:32+00:00'
+evidence_fingerprint: e6651d54da73d1d1e4fe235cfe781550f77aea9d0f63bd3c2099dc5071abb581
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ArgusAgent
+  repository_id: 1323545303
+  url: https://github.com/microsoft/ArgusAgent
+  description: A persistent, reviewed multi-agent runtime for long-horizon research and engineering.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T22:51:29Z'
+  stars: 157
+  readme_url: https://github.com/microsoft/ArgusAgent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89523b036ac53bde04ee2f2528a1b4b2aade0591
+  manifest_paths:
+  - package.json
+  - desktop-tauri/package.json
+  - technical_report/Makefile
+  - desktop-tauri/src-tauri/Cargo.toml
+  - frontend/core/package.json
+  - frontend/web/package.json
+  source_files_inspected:
+  - desktop-tauri/src-tauri/src/lib.rs
+  - desktop-tauri/src-tauri/src/main.rs
+  - frontend/core/src/eventRender/index.ts
+  - packages/contracts/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 4b8ea6a9c8453b16815da11836668eb8d7443912
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Long-running agent work that can plan, execute, verify, pause, and continue beyond a single model turn.
+  why_used: A persistent, reviewed multi-agent runtime for long-horizon research and engineering.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - TeX
+    - Rust
+    - CSS
+    - HTML
+    - NSIS
+    - PowerShell
+    - Dockerfile
+    - Shell
+    - Lean
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@fontsource-variable/geist'
+    - '@fontsource-variable/geist-mono'
+    - '@playwright/test'
+    - '@tanstack/react-query'
+    - '@tauri-apps/api'
+    - '@tauri-apps/cli'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-test-renderer'
+    - '@types/three'
+    - '@vitejs/plugin-react'
+    - '@xyflow/react'
+    - anyhow
+    - autoprefixer
+    - base64
+    - chrono
+    - esbuild
+    - katex
+    - lucide-react
+    - micromark-core-commonmark
+    - micromark-util-character
+    - micromark-util-types
+    - pdfjs-dist
+    - postcss
+    - qrcode.react
+    - rand
+    - react
+    - react-dom
+    - react-markdown
+    - react-test-renderer
+    - rehype-katex
+    - remark-gfm
+    - remark-math-extended
+    - reqwest
+    - rfd
+    - semver
+    - serde
+    - serde_json
+    - tailwindcss
+    - tauri
+    - tauri-build
+    - tauri-plugin-notification
+    - tauri-plugin-single-instance
+    - tauri-plugin-updater
+    - tempfile
+    - three
+    - tokio
+    - tsx
+    - typescript
+    - urdf-loader
+    - url
+    - vite
+    - vitest
+    - zip
+    build_and_package_tools:
+    - Cargo manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: desktop-tauri/src-tauri/src/lib.rs,
+    desktop-tauri/src-tauri/src/main.rs, frontend/core/src/eventRender/index.ts, packages/contracts/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ArgusAgent/blob/main/README.md
+  path: README.md
+  blob_sha: 89523b036ac53bde04ee2f2528a1b4b2aade0591
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9c231a61f7878d36babd6cd9d44c41225a6094c9
+  retrieved: true
+- type: manifest
+  path: desktop-tauri/package.json
+  blob_sha: 3ae0049b3b96b2126a2870b2f8c50c8a3b5e1975
+  retrieved: true
+- type: manifest
+  path: technical_report/Makefile
+  blob_sha: 2e28fd4b65ed858186c8b4270541e3b91b695023
+  retrieved: true
+- type: manifest
+  path: desktop-tauri/src-tauri/Cargo.toml
+  blob_sha: 1179fc9df920eb6b571a80cee7bcba52fc0ac84e
+  retrieved: true
+- type: manifest
+  path: frontend/core/package.json
+  blob_sha: adfc4ba372374b05d9d5485c878d8cfd7090ecbe
+  retrieved: true
+- type: manifest
+  path: frontend/web/package.json
+  blob_sha: 2922dec09e480f368ee9ea84e0e94a456df56a3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 20578228
+    TypeScript: 4341298
+    JavaScript: 1002853
+    TeX: 301471
+    Rust: 255110
+    CSS: 249109
+    HTML: 70782
+    NSIS: 27729
+    PowerShell: 21917
+    Dockerfile: 5363
+    Shell: 2167
+    Lean: 1266
+    Makefile: 833
+    Batchfile: 64
+- type: Git tree
+  status: captured
+  sha: 4b8ea6a9c8453b16815da11836668eb8d7443912
+  truncated: false
+- type: source_file
+  path: desktop-tauri/src-tauri/src/lib.rs
+  blob_sha: add794b1a1ed2c0ca3a94d88862cca180fae08c8
+  retrieved: true
+- type: source_file
+  path: desktop-tauri/src-tauri/src/main.rs
+  blob_sha: 1bd0b3cab9856c87d9d5d5af87e22cc3abf2b44e
+  retrieved: true
+- type: source_file
+  path: frontend/core/src/eventRender/index.ts
+  blob_sha: d60af8b4d296b5687bc44cc07cd514cafff536bb
+  retrieved: true
+- type: source_file
+  path: packages/contracts/src/index.ts
+  blob_sha: 181362e16f90629423b02a95a40a97575eb6eac0
+  retrieved: true

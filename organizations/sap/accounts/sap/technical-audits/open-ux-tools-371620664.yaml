@@ -1,0 +1,229 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:40:04+00:00'
+evidence_fingerprint: 647e31d5c6b6e2642cee9ae20adf48a9584ac884c5e83fb76613e34137c9a34e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/open-ux-tools
+  repository_id: 371620664
+  url: https://github.com/SAP/open-ux-tools
+  description: Enable community collaboration to jointly promote and facilitate best in class tooling capabilities
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T15:49:15Z'
+  stars: 163
+  readme_url: https://github.com/SAP/open-ux-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17faaf225a3d5cc59e479a102c79205ea3fa9843
+  manifest_paths:
+  - package.json
+  - types/package.json
+  - examples/fe-fpm-cli/package.json
+  - examples/odata-cli/package.json
+  - examples/simple-generator/package.json
+  - examples/ui-prompting-examples/package.json
+  source_files_inspected:
+  - packages/abap-deploy-config-inquirer/src/index.ts
+  - packages/abap-deploy-config-inquirer/src/prompts/index.ts
+  - packages/abap-deploy-config-inquirer/src/prompts/questions/config/app.ts
+  - packages/abap-deploy-config-inquirer/src/prompts/questions/config/index.ts
+  repository_tree:
+    status: captured
+    sha: 0c1b5ae4810f1d4a1eb701be9db7356863c6e424
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Open UX tools project aims to provide open source modules that make the development of SAP Fiori
+    applications more efficient. The project is maintained by the same team that is responsible for SAP Fiori tools
+    and driven by the SAP community. The main goal of this project is to collaborate with the community to create
+    transparency and therefore increase the adoption of our tools.
+  why_used: Enable community collaboration to jointly promote and facilitate best in class tooling capabilities
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    - CAP CDS
+    - SCSS
+    - EJS
+    - Less
+    - Go Template
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/helper-define-map'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@changesets/cli'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@playwright/test'
+    - '@sap-ux/axios-extension'
+    - '@sap-ux/btp-utils'
+    - '@sap-ux/fe-fpm-writer'
+    - '@sap-ux/fiori-elements-writer'
+    - '@sap-ux/fiori-freestyle-writer'
+    - '@sap-ux/i18n'
+    - '@sap-ux/inquirer-common'
+    - '@sap-ux/logger'
+    - '@sap-ux/odata-service-writer'
+    - '@sap-ux/project-access'
+    - '@sap-ux/store'
+    - '@sap-ux/system-access'
+    - '@sap-ux/ui-components'
+    - '@sap-ux/ui-prompting'
+    - '@sap-ux/ui5-application-writer'
+    - '@storybook/react'
+    - '@storybook/react-webpack5'
+    - '@types/jest'
+    - '@types/mem-fs'
+    - '@types/mem-fs-editor'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/sanitize-html'
+    - '@types/vinyl'
+    - '@types/ws'
+    - '@types/yeoman-environment'
+    - '@types/yeoman-generator'
+    - autoprefixer
+    - axios
+    - babel-loader
+    - check-dependency-version-consistency
+    - copyfiles
+    - cross-env
+    - css-loader
+    - dotenv
+    - esbuild
+    - esbuild-sass-plugin
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-sonarjs
+    - eslint-plugin-storybook
+    - fast-xml-parser
+    - globals
+    - husky
+    - inquirer
+    - jest
+    - jest-sonar
+    - mem-fs
+    - mem-fs-editor
+    - npm-run-all2
+    - nx
+    - postcss
+    - prebuild-install
+    - prettier
+    - pretty-quick
+    - react
+    - react-dom
+    - react-markdown
+    - react-select
+    - react-virtualized
+    - rimraf
+    - sanitize-html
+    - sass
+    - sass-loader
+    - storybook
+    - storybook-addon-turbo-build
+    - style-loader
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - typescript-eslint
+    - update-ts-references
+    - ws
+    - yaml
+    - yargs-parser
+    - yeoman-generator
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/abap-deploy-config-inquirer/src/index.ts,
+    packages/abap-deploy-config-inquirer/src/prompts/index.ts, packages/abap-deploy-config-inquirer/src/prompts/questions/config/app.ts,
+    packages/abap-deploy-config-inquirer/src/prompts/questions/config/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/open-ux-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 17faaf225a3d5cc59e479a102c79205ea3fa9843
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7843fafcf73f13c86278be30e4e198b81de54856
+  retrieved: true
+- type: manifest
+  path: types/package.json
+  blob_sha: fee076e2cb4ec95c78425228f555ef893b1e3ab6
+  retrieved: true
+- type: manifest
+  path: examples/fe-fpm-cli/package.json
+  blob_sha: 6893da70e76335f578326ff816b2581e39f0c489
+  retrieved: true
+- type: manifest
+  path: examples/odata-cli/package.json
+  blob_sha: 89c78be3e61356517ef3df2cbe8ab69fef95f6f8
+  retrieved: true
+- type: manifest
+  path: examples/simple-generator/package.json
+  blob_sha: d05cc5e84561a0db88fcec80f5ecd11d0d8e4f49
+  retrieved: true
+- type: manifest
+  path: examples/ui-prompting-examples/package.json
+  blob_sha: 83c4e00e3f8e5cb91ff97258a7202be8bd13973b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 24701339
+    JavaScript: 7197610
+    HTML: 287225
+    CSS: 259634
+    CAP CDS: 150807
+    SCSS: 107383
+    EJS: 17849
+    Less: 4004
+    Go Template: 3012
+    Java: 305
+- type: Git tree
+  status: captured
+  sha: 0c1b5ae4810f1d4a1eb701be9db7356863c6e424
+  truncated: false
+- type: source_file
+  path: packages/abap-deploy-config-inquirer/src/index.ts
+  blob_sha: 406a9522dd7e3ccdd92f7dc49117ca181a3f43df
+  retrieved: true
+- type: source_file
+  path: packages/abap-deploy-config-inquirer/src/prompts/index.ts
+  blob_sha: 3c80154561689d831456874778209dbc8b1a46d4
+  retrieved: true
+- type: source_file
+  path: packages/abap-deploy-config-inquirer/src/prompts/questions/config/app.ts
+  blob_sha: 11f0c4d25b8b2e0a88e73d1ee2fd4a58eb2f6997
+  retrieved: true
+- type: source_file
+  path: packages/abap-deploy-config-inquirer/src/prompts/questions/config/index.ts
+  blob_sha: 6d0f42409a6e66a50e51f39ed43f85c84cebd56e
+  retrieved: true

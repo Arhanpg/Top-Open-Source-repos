@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:34:59+00:00'
+evidence_fingerprint: 9b5227009336db63033e86e3dc54d5554b27ca4a427fc1e8a600bdbec7221007
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ccaas-observability
+  repository_id: 1134954242
+  url: https://github.com/GoogleCloudPlatform/ccaas-observability
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T16:07:36Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/ccaas-observability/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d0c8f79b095ea728a73b4af2fc7e1a5aca99213e
+  manifest_paths:
+  - ces_tracing/src/Dockerfile
+  - ces_tracing/src/requirements.txt
+  - metadata_logging/src/Dockerfile
+  - metadata_logging/src/requirements.txt
+  source_files_inspected:
+  - ces_tracing/src/main.py
+  - metadata_logging/src/main.py
+  - ces_tracing/src/transform.py
+  - metadata_logging/src/transform.py
+  repository_tree:
+    status: captured
+    sha: d6df04208730b858e5df92e7eb2b0281dfa86a0e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides an observability toolkit for **Gemini for CX** (formerly Gemini Enterprise for
+    Customer Experience, or GECX), including Cloud Monitoring dashboards and logs-based metrics for Google CCaaS
+    (calls, chats, errors, platform updates, and metadata milestones) and Dialogflow (Flow, Playbooks & Sentiment),
+    an automated CCaaS Metadata Logging service, interaction tracing utilities, and agent skills for environment
+    discovery and log analysis.
+  why_used: This repository provides an observability toolkit for **Gemini for CX** (formerly Gemini Enterprise
+    for Customer Experience, or GECX), including Cloud Monitoring dashboards and logs-based metrics for Google CCaaS
+    (calls, chats, errors, platform updates, and metadata milestones) and Dialogflow (Flow, Playbooks & Sentiment),
+    an automated CCaaS Metadata Logging service, interaction tracing utilities, and agent skills for environment
+    discovery and log analysis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-auth
+    - google-cloud-logging
+    - google-cloud-storage
+    - gunicorn
+    - opentelemetry-proto
+    - protobuf
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ces_tracing/src/main.py,
+    metadata_logging/src/main.py, ces_tracing/src/transform.py, metadata_logging/src/transform.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ccaas-observability/blob/main/README.md
+  path: README.md
+  blob_sha: d0c8f79b095ea728a73b4af2fc7e1a5aca99213e
+  retrieved: true
+- type: manifest
+  path: ces_tracing/src/Dockerfile
+  blob_sha: cbfb25e73394c58d81bc5fe760800632695b02d9
+  retrieved: true
+- type: manifest
+  path: ces_tracing/src/requirements.txt
+  blob_sha: b15dfc5058be33465b47c72fb4e3f0bb1dfe5911
+  retrieved: true
+- type: manifest
+  path: metadata_logging/src/Dockerfile
+  blob_sha: 1a85a9b1e8fdd6c13201a1318ddd5414f480da42
+  retrieved: true
+- type: manifest
+  path: metadata_logging/src/requirements.txt
+  blob_sha: d5a80dd1f1577249291a76e0c3723e27cef4b751
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 420631
+    HCL: 252319
+    Shell: 5002
+    Dockerfile: 2963
+- type: Git tree
+  status: captured
+  sha: d6df04208730b858e5df92e7eb2b0281dfa86a0e
+  truncated: false
+- type: source_file
+  path: ces_tracing/src/main.py
+  blob_sha: a1a35ef4c67b72292b7322f27c565549fa07c8c6
+  retrieved: true
+- type: source_file
+  path: metadata_logging/src/main.py
+  blob_sha: fc275099b4e75f6717fed1f149f9fa2993c9b5be
+  retrieved: true
+- type: source_file
+  path: ces_tracing/src/transform.py
+  blob_sha: 3d1fbfc775539f33b35b51686966779ec28840f3
+  retrieved: true
+- type: source_file
+  path: metadata_logging/src/transform.py
+  blob_sha: 0c42695ad5d91dcb3ddf5c9c104940f13777ca46
+  retrieved: true

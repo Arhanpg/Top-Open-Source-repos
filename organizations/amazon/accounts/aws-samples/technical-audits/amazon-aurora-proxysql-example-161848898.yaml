@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:42:51+00:00'
+evidence_fingerprint: f23d9e499c01d4d419ce6dc798063c2a66a763539ea53d36d0eac1c4c8509f31
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-proxysql-example
+  repository_id: 161848898
+  url: https://github.com/aws-samples/amazon-aurora-proxysql-example
+  description: Amazon Aurora MySQL Compatible with ProxySQL
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-25T17:36:51Z'
+  stars: 23
+  readme_url: https://github.com/aws-samples/amazon-aurora-proxysql-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d79a309495024e387222d0ace05c8ca9e52d55b0
+  manifest_paths: []
+  source_files_inspected:
+  - create.sh
+  - update.sh
+  repository_tree:
+    status: captured
+    sha: bff2d6e26029952f813aedc7b569c46305f3cec0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A set of CloudFormation templates that demonstrates using ProxySQL middleware to provide a single endpoint
+    for both the primary and read replica instances of an Amazon Aurora MySql-compatible cluster.
+  why_used: Amazon Aurora MySQL Compatible with ProxySQL
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: create.sh, update.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-proxysql-example/blob/master/README.md
+  path: README.md
+  blob_sha: d79a309495024e387222d0ace05c8ca9e52d55b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6243
+- type: Git tree
+  status: captured
+  sha: bff2d6e26029952f813aedc7b569c46305f3cec0
+  truncated: false
+- type: source_file
+  path: create.sh
+  blob_sha: 159766ce698cd5ed2489e942d22950893625514b
+  retrieved: true
+- type: source_file
+  path: update.sh
+  blob_sha: b867f5f4c7f65f4527bfcd3029f40b1652065dc6
+  retrieved: true

@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:34:03+00:00'
+evidence_fingerprint: 2f64c423b708201ea1f625c53484d133f85663dd476e6a08c4702f9c0bb53ca7
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Appsample-Photosharing
+  repository_id: 49688988
+  url: https://github.com/microsoft/Appsample-Photosharing
+  description: Sample code for a UWP photo sharing app.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-10T02:05:42Z'
+  stars: 284
+  readme_url: https://github.com/microsoft/Appsample-Photosharing/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 519d5241ad43ca43daea8626372e5fac4a5a0ae0
+  manifest_paths: []
+  source_files_inspected:
+  - PhotoSharingApp/PhotoSharingApp.AppService.Shared/Caching/ICacheService.cs
+  - PhotoSharingApp/PhotoSharingApp.AppService.Shared/Caching/MemoryCacheService.cs
+  - PhotoSharingApp/PhotoSharingApp.AppService.Shared/Context/DocumentDbStorage.cs
+  - PhotoSharingApp/PhotoSharingApp.AppService.Shared/Context/EnvironmentDefinition.cs
+  repository_tree:
+    status: captured
+    sha: 7ffd0de34e0899e77fe859bf345aaf0ce58c577a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- topic: sample languages: products: ---'
+  why_used: Sample code for a UWP photo sharing app.
+  core_features:
+  - name: Browse photo categories and navigate into photo collections and photo details.
+    description: Browse photo categories and navigate into photo collections and photo details.
+    evidence:
+    - README.md#App features
+  - name: Take and upload photos directly in the app or upload an existing photo.
+    description: Take and upload photos directly in the app or upload an existing photo.
+    evidence:
+    - README.md#App features
+  - name: Give gold and add comments to photos uploaded by other users.
+    description: Give gold and add comments to photos uploaded by other users.
+    evidence:
+    - README.md#App features
+  - name: Receive push notifications when users are given gold for uploaded photos.
+    description: Receive push notifications when users are given gold for uploaded photos.
+    evidence:
+    - README.md#App features
+  - name: Explore a leaderboard of users with the most gold, users that have given the most gold to other photos,
+      and the photos that have received the most gold.
+    description: Explore a leaderboard of users with the most gold, users that have given the most gold to other
+      photos, and the photos that have received the most gold.
+    evidence:
+    - README.md#App features
+  - name: Sign in with a Microsoft, Facebook, Google, or Twitter account.
+    description: Sign in with a Microsoft, Facebook, Google, or Twitter account.
+    evidence:
+    - README.md#App features
+  - name: Report content as abusive, inappropriate, or spam.
+    description: Report content as abusive, inappropriate, or spam.
+    evidence:
+    - README.md#App features
+  - name: Buy virtual gold using in-app purchase.
+    description: Buy virtual gold using in-app purchase.
+    evidence:
+    - README.md#App features
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PhotoSharingApp/PhotoSharingApp.AppService.Shared/Caching/ICacheService.cs,
+    PhotoSharingApp/PhotoSharingApp.AppService.Shared/Caching/MemoryCacheService.cs, PhotoSharingApp/PhotoSharingApp.AppService.Shared/Context/DocumentDbStorage.cs,
+    PhotoSharingApp/PhotoSharingApp.AppService.Shared/Context/EnvironmentDefinition.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Appsample-Photosharing/blob/master/README.md
+  path: README.md
+  blob_sha: 519d5241ad43ca43daea8626372e5fac4a5a0ae0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1288371
+    JavaScript: 9581
+- type: Git tree
+  status: captured
+  sha: 7ffd0de34e0899e77fe859bf345aaf0ce58c577a
+  truncated: false
+- type: source_file
+  path: PhotoSharingApp/PhotoSharingApp.AppService.Shared/Caching/ICacheService.cs
+  blob_sha: a5000bc361cab8b16dd99edf0e2a059d067d37ba
+  retrieved: true
+- type: source_file
+  path: PhotoSharingApp/PhotoSharingApp.AppService.Shared/Caching/MemoryCacheService.cs
+  blob_sha: f86120114f032489e9a31a15da460addd361d76d
+  retrieved: true
+- type: source_file
+  path: PhotoSharingApp/PhotoSharingApp.AppService.Shared/Context/DocumentDbStorage.cs
+  blob_sha: 3f4ab1f0a493e6d2cdb56f82547265a7ea1ea170
+  retrieved: true
+- type: source_file
+  path: PhotoSharingApp/PhotoSharingApp.AppService.Shared/Context/EnvironmentDefinition.cs
+  blob_sha: 330bf044508103111f366499b30a5af63218bfbe
+  retrieved: true

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:43:23+00:00'
+evidence_fingerprint: 902bd3bdf090686cae34aac7a6e5defb817f18932218eca832b30923dbead0bc
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Armada
+  repository_id: 247806054
+  url: https://github.com/microsoft/Armada
+  description: Armada is a tool for writing, and proving correct, high-performance concurrent programs.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T22:15:16Z'
+  stars: 156
+  readme_url: https://github.com/microsoft/Armada/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ef39f39feb803601c14dc87cd62131b832e1607e
+  manifest_paths:
+  - experimental/docker/Dockerfile
+  - experimental/lib/Makefile
+  - Test/clight/Makefile
+  - Test/qbss_benchmark/Makefile
+  - experimental/Tests/libcuckoo/Makefile
+  - Test/qbss_benchmark/liblfds711/build/gcc_gnumake/Makefile
+  source_files_inspected:
+  - Binaries/DafnyRuntime.h
+  - experimental/output.c
+  - experimental/Source/Armada/AST/Base.cs
+  - experimental/Source/Armada/AST/Printer.cs
+  repository_tree:
+    status: captured
+    sha: ba4c297aaeb0e73f0ea781a0b1eb67669b700a42
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Safely writing high-performance concurrent programs is notoriously difficult. To aid developers, we
+    introduce Armada, a language and tool designed to formally verify such programs with relatively little effort.
+    Via a C-like language that compiles to the C subset ClightTSO and a small-step, state-machine-based semantics,
+    Armada gives developers the flexibility to choose arbitrary memory layout and synchronization primitives so
+    they are never constrained in their pursuit of performance. To reduce developer effort, Armada leverages SMT-powered
+    automation and a library of powerful reasoning techniques, including rely-guarantee, TSO elimination, reduction,
+    and alias analysis. All these techniques are proven sound, and Armada can be soundly extended with additional
+    strategies over time. Using Armada, we verify four concurrent case studies and show that we can achieve performance
+    equivalent to '
+  why_used: Armada is a tool for writing, and proving correct, high-performance concurrent programs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - F*
+    - Dafny
+    - C
+    - C++
+    - Boogie
+    - Makefile
+    - Python
+    - LLVM
+    - Batchfile
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Binaries/DafnyRuntime.h,
+    experimental/output.c, experimental/Source/Armada/AST/Base.cs, experimental/Source/Armada/AST/Printer.cs'
+  setup_and_usage:
+  - 'Getting started: To build Armada, please follow the detailed instructions documented in BUILD.md.'
+  - 'Getting started: To use Armada, you''ll need the following tools:'
+  - 'Getting started: * .NET 5.0 (runtime for both Armada and Dafny)'
+  - 'Getting started: * pip (needed for installing scons)'
+  - 'Getting started: * scons (installable by running pip install scons)'
+  - 'Getting started: * Dafny v3.2.0 (available at https://github.com/dafny-lang/dafny)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Armada/blob/main/README.md
+  path: README.md
+  blob_sha: ef39f39feb803601c14dc87cd62131b832e1607e
+  retrieved: true
+- type: manifest
+  path: experimental/docker/Dockerfile
+  blob_sha: d0a8cacf8f4f740d31683a3dd9e19249ff78f007
+  retrieved: true
+- type: manifest
+  path: experimental/lib/Makefile
+  blob_sha: 005d66bec071f12108c59c60018828a2de654697
+  retrieved: true
+- type: manifest
+  path: Test/clight/Makefile
+  blob_sha: 2e653dee143c1f24ad1b23ba2264491712b43fe2
+  retrieved: true
+- type: manifest
+  path: Test/qbss_benchmark/Makefile
+  blob_sha: 610d96620d15af7fb787cccc3e07d2b6b62b5705
+  retrieved: true
+- type: manifest
+  path: experimental/Tests/libcuckoo/Makefile
+  blob_sha: 50302c1488a39fb9e9b7bab1e3eff68ade75effd
+  retrieved: true
+- type: manifest
+  path: Test/qbss_benchmark/liblfds711/build/gcc_gnumake/Makefile
+  blob_sha: d5e76957a662c68d76fce16e87a274ab506d9532
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4635377
+    F*: 2047549
+    Dafny: 1140820
+    C: 560433
+    C++: 104778
+    Boogie: 62258
+    Makefile: 43496
+    Python: 31705
+    LLVM: 24812
+    Batchfile: 9220
+    Dockerfile: 2767
+    Shell: 433
+- type: Git tree
+  status: captured
+  sha: ba4c297aaeb0e73f0ea781a0b1eb67669b700a42
+  truncated: false
+- type: source_file
+  path: Binaries/DafnyRuntime.h
+  blob_sha: c3b09dc60b5091542386c664c08f875f1c81ec98
+  retrieved: true
+- type: source_file
+  path: experimental/output.c
+  blob_sha: a52b5b5614be061ad28f42f2e0170c612574cbed
+  retrieved: true
+- type: source_file
+  path: experimental/Source/Armada/AST/Base.cs
+  blob_sha: 8826ec8fb3168aa6637850ff72d3c202b0de26a3
+  retrieved: true
+- type: source_file
+  path: experimental/Source/Armada/AST/Printer.cs
+  blob_sha: fee407b15d2e50a6f9251c48332459190aa0cc54
+  retrieved: true

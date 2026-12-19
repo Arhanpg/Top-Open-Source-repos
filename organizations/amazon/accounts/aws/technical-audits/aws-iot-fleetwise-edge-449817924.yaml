@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:27:51+00:00'
+evidence_fingerprint: 7b487bbb6f42da43514d1b09b849b17ec304408c1dca7c897089f8fda0f4fe03
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-fleetwise-edge
+  repository_id: 449817924
+  url: https://github.com/aws/aws-iot-fleetwise-edge
+  description: Reference Implementation for AWS IoT FleetWise
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T02:08:36Z'
+  stars: 76
+  readme_url: https://github.com/aws/aws-iot-fleetwise-edge/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b5057b78a0868ced6edd96d8d4def641a19c75f7
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - examples/CMakeLists.txt
+  - examples/custom_function/CMakeLists.txt
+  - examples/mqtt_pub_sub/CMakeLists.txt
+  - examples/network_agnostic_actuator_commands/CMakeLists.txt
+  source_files_inspected:
+  - src/main.cpp
+  - tools/can-to-someip/main.cpp
+  - src/AaosVhalSource.cpp
+  - src/ActuatorCommandManager.cpp
+  repository_tree:
+    status: captured
+    sha: 3e2670baf0fe27ff81f6e8d2138030a83c51b7ba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > AWS IoT FleetWise is no longer open to new customers. > Explore the > Guidance for Connected
+    Mobility on AWS > on how to build a solution with capabilities similar to AWS IoT FleetWise alongside the Reference
+    > Implementation for AWS IoT FleetWise ("FWE"),'
+  why_used: Reference Implementation for AWS IoT FleetWise
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - CMake
+    - Java
+    - Inno Setup
+    - Dockerfile
+    - BitBake
+    - C
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.cpp, tools/can-to-someip/main.cpp,
+    src/AaosVhalSource.cpp, src/ActuatorCommandManager.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'FWE Deployment & Supported Platforms: The functional flexibility of FWE and its use of dynamic memory allocation
+    means that it cannot'
+  - 'FWE Deployment & Supported Platforms: reside in the real-time safety vehicle ECUs. FWE must also be connected
+    to the internet and'
+  - 'FWE Deployment & Supported Platforms: preferably has access to a "good" portion of vehicle ECU data. OEMs have
+    the flexibility to decide'
+  - 'FWE Deployment & Supported Platforms: where they can deploy their Edge Agent binary. Possible options include
+    (if present):'
+  - 'FWE Deployment & Supported Platforms: 1. Vehicle Gateway such as the'
+  - 'FWE Deployment & Supported Platforms: 3. Vehicle''s High Performance Computer'
+  - 'FWE Deployment & Supported Platforms: 4. Telecommunication Control Unit'
+  - 'FWE Deployment & Supported Platforms: FWE was built and tested on 64-bit architectures. It has been tested
+    on both ARM and X86 multicore'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-fleetwise-edge/blob/main/README.md
+  path: README.md
+  blob_sha: b5057b78a0868ced6edd96d8d4def641a19c75f7
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2caec142ea0249729d2b3a3c15060e4c4a6af2f1
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3a18ef9481914af555eab883eb7f718b37ddd86e
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: f3b5223022662a6e445998f3c928840fa942222e
+  retrieved: true
+- type: manifest
+  path: examples/custom_function/CMakeLists.txt
+  blob_sha: 3f2d7db7fcb90238ed33a053503ba2284e528fb0
+  retrieved: true
+- type: manifest
+  path: examples/mqtt_pub_sub/CMakeLists.txt
+  blob_sha: 12d13ac2b49f04dbf9adcb393fbbcb833ef95035
+  retrieved: true
+- type: manifest
+  path: examples/network_agnostic_actuator_commands/CMakeLists.txt
+  blob_sha: 8cbae88a86387cd89604e1cc5d59d6124f19ca58
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3477225
+    Python: 725966
+    Shell: 212377
+    CMake: 48843
+    Java: 46010
+    Inno Setup: 2766
+    Dockerfile: 1424
+    BitBake: 658
+    C: 471
+    Linker Script: 109
+- type: Git tree
+  status: captured
+  sha: 3e2670baf0fe27ff81f6e8d2138030a83c51b7ba
+  truncated: false
+- type: source_file
+  path: src/main.cpp
+  blob_sha: 0b3673dc2e7e78e3b3f1ff2292d23fe8faa908e8
+  retrieved: true
+- type: source_file
+  path: tools/can-to-someip/main.cpp
+  blob_sha: b1d76d32c054e57527424ca6fceaec9c171dcd15
+  retrieved: true
+- type: source_file
+  path: src/AaosVhalSource.cpp
+  blob_sha: 2859e29e62472cafbd766c0e9d233ca85f8c51e4
+  retrieved: true
+- type: source_file
+  path: src/ActuatorCommandManager.cpp
+  blob_sha: 923cde80024bf12436d371d9d3cc09d5652e51af
+  retrieved: true

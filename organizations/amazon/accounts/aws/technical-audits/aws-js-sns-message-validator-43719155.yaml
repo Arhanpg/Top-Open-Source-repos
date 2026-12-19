@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:29:38+00:00'
+evidence_fingerprint: ce3c787be738bf53401d8acff00cd9f1b8d9afe7877598a5678ce558146f3bcd
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-js-sns-message-validator
+  repository_id: 43719155
+  url: https://github.com/aws/aws-js-sns-message-validator
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T20:33:33Z'
+  stars: 75
+  readme_url: https://github.com/aws/aws-js-sns-message-validator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8ed89f2c597d5ac383b90c0137d611e986ac7100
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  repository_tree:
+    status: captured
+    sha: 0c5e6d0343cf4fc1de9d9e99afc46a402a5f4437
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Amazon SNS Message Validator for Node.js** library allows you to validate that incoming HTTP(S)
+    POST messages are valid Amazon SNS notifications. This library is standalone and does not depend on the AWS
+    SDK for JavaScript.
+  why_used: The **Amazon SNS Message Validator for Node.js** library allows you to validate that incoming HTTP(S)
+    POST messages are valid Amazon SNS notifications. This library is standalone and does not depend on the AWS
+    SDK for JavaScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - chai
+    - mocha
+    - pem
+    - rewire
+    - sinon
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js'
+  setup_and_usage:
+  - 'Installation: The npm module''s name is sns-validator. Install with npm or yarn:'
+  - 'Installation: yarn add sns-validator'
+  - 'Basic Usage: To validate a message, you can instantiate a MessageValidator object and pass'
+  - 'Basic Usage: an SNS message and a callback to its validate method. The message should be'
+  - 'Basic Usage: the result of calling JSON.parse on the body of the HTTP(S) message sent by'
+  - 'Basic Usage: SNS to your endpoint. The callback should take two arguments, the first being'
+  - 'Basic Usage: an error and the second being the successfully validated SNS message.'
+  - 'Basic Usage: The message validator checks the SigningCertURL, SignatureVersion, and'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-js-sns-message-validator/blob/master/README.md
+  path: README.md
+  blob_sha: 8ed89f2c597d5ac383b90c0137d611e986ac7100
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 166d2e3d7dab5eca3d861c08b29c8107572f2918
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 37530
+- type: Git tree
+  status: captured
+  sha: 0c5e6d0343cf4fc1de9d9e99afc46a402a5f4437
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 60cb88a0369de8164119fb6dd37a0a81f2c24ebc
+  retrieved: true

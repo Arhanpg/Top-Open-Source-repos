@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-19T08:38:01+00:00
+Updated: 2026-12-19T14:52:12+00:00
 
 ## Status counts
 
-- evidence_only: 240
+- evidence_only: 255
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -230,6 +230,21 @@ Updated: 2026-12-19T08:38:01+00:00
 | buzzwordbingo-286576241 | evidence_only | [buzzwordbingo-286576241.md](buzzwordbingo-286576241.md) | [buzzwordbingo-286576241.yaml](buzzwordbingo-286576241.yaml) |
 | cas-gclb-rotation-307827718 | evidence_only | [cas-gclb-rotation-307827718.md](cas-gclb-rotation-307827718.md) | [cas-gclb-rotation-307827718.yaml](cas-gclb-rotation-307827718.yaml) |
 | cassandra-cloud-backup-53145602 | evidence_only | [cassandra-cloud-backup-53145602.md](cassandra-cloud-backup-53145602.md) | [cassandra-cloud-backup-53145602.yaml](cassandra-cloud-backup-53145602.yaml) |
+| cassandra-docker-89735622 | evidence_only | [cassandra-docker-89735622.md](cassandra-docker-89735622.md) | [cassandra-docker-89735622.yaml](cassandra-docker-89735622.yaml) |
+| ccaas-audio-redaction-1161966983 | evidence_only | [ccaas-audio-redaction-1161966983.md](ccaas-audio-redaction-1161966983.md) | [ccaas-audio-redaction-1161966983.yaml](ccaas-audio-redaction-1161966983.yaml) |
+| ccaas-bulk-sync-1090126957 | evidence_only | [ccaas-bulk-sync-1090126957.md](ccaas-bulk-sync-1090126957.md) | [ccaas-bulk-sync-1090126957.yaml](ccaas-bulk-sync-1090126957.yaml) |
+| ccaas-dap-api-1041527923 | evidence_only | [ccaas-dap-api-1041527923.md](ccaas-dap-api-1041527923.md) | [ccaas-dap-api-1041527923.yaml](ccaas-dap-api-1041527923.yaml) |
+| ccaas-ip-info-1443424564 | evidence_only | [ccaas-ip-info-1443424564.md](ccaas-ip-info-1443424564.md) | [ccaas-ip-info-1443424564.yaml](ccaas-ip-info-1443424564.yaml) |
+| ccaas-observability-1134954242 | evidence_only | [ccaas-observability-1134954242.md](ccaas-observability-1134954242.md) | [ccaas-observability-1134954242.yaml](ccaas-observability-1134954242.yaml) |
+| ccaas-web-sdk-v3-examples-1023694790 | evidence_only | [ccaas-web-sdk-v3-examples-1023694790.md](ccaas-web-sdk-v3-examples-1023694790.md) | [ccaas-web-sdk-v3-examples-1023694790.yaml](ccaas-web-sdk-v3-examples-1023694790.yaml) |
+| cdmc-641093688 | evidence_only | [cdmc-641093688.md](cdmc-641093688.md) | [cdmc-641093688.yaml](cdmc-641093688.yaml) |
+| cdn-auth-proxy-346511805 | evidence_only | [cdn-auth-proxy-346511805.md](cdn-auth-proxy-346511805.md) | [cdn-auth-proxy-346511805.yaml](cdn-auth-proxy-346511805.yaml) |
+| ces-genesys-adapter-1121882424 | evidence_only | [ces-genesys-adapter-1121882424.md](ces-genesys-adapter-1121882424.md) | [ces-genesys-adapter-1121882424.yaml](ces-genesys-adapter-1121882424.yaml) |
+| ces-genesys-chat-1236750397 | evidence_only | [ces-genesys-chat-1236750397.md](ces-genesys-chat-1236750397.md) | [ces-genesys-chat-1236750397.yaml](ces-genesys-chat-1236750397.yaml) |
+| ces-messenger-1072116316 | evidence_only | [ces-messenger-1072116316.md](ces-messenger-1072116316.md) | [ces-messenger-1072116316.yaml](ces-messenger-1072116316.yaml) |
+| ces-twilio-adapter-1072151628 | evidence_only | [ces-twilio-adapter-1072151628.md](ces-twilio-adapter-1072151628.md) | [ces-twilio-adapter-1072151628.yaml](ces-twilio-adapter-1072151628.yaml) |
+| chaos-engineering-797972301 | evidence_only | [chaos-engineering-797972301.md](chaos-engineering-797972301.md) | [chaos-engineering-797972301.yaml](chaos-engineering-797972301.yaml) |
+| checkpoint-replicator-1077742032 | evidence_only | [checkpoint-replicator-1077742032.md](checkpoint-replicator-1077742032.md) | [checkpoint-replicator-1077742032.yaml](checkpoint-replicator-1077742032.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

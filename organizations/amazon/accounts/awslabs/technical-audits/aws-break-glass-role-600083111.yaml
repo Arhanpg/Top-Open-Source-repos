@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:37:23+00:00'
+evidence_fingerprint: cd892791be50eb527b110edeb77afb6315fdd0d6d4c602be70605d94386d0e0d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-break-glass-role
+  repository_id: 600083111
+  url: https://github.com/awslabs/aws-break-glass-role
+  description: Create a break glass role for emergency use in order to limit AWS production account access. Configure
+    automatic alerts and logging of activities in the role to secure its use in production environments.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-13T22:10:23Z'
+  stars: 182
+  readme_url: https://github.com/awslabs/aws-break-glass-role/blob/main/.github/README.md
+  readme_path: .github/README.md
+  readme_sha: 8a9c5d0c893f6f78baf16c563162549126b15fb8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/events/bus/index.ts
+  - src/index.ts
+  - scripts/index.js
+  - src/constructs/deploy.ts
+  repository_tree:
+    status: captured
+    sha: 98eab38587a2bf72bcffdb52809eb9b5eac9c7c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***Create a break glass role for emergency use in order to limit AWS production account access. Configure
+    automatic alerts and logging of activities in the role to secure its use in production environments.***'
+  why_used: Create a break glass role for emergency use in order to limit AWS production account access. Configure
+    automatic alerts and logging of activities in the role to secure its use in production environments.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/integ-runner'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@aws-sdk/client-cloudwatch-logs'
+    - '@ryansonshine/commitizen'
+    - '@ryansonshine/cz-conventional-changelog'
+    - '@semantic-release/exec'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk-lib
+    - constructs
+    - conventional-changelog-conventionalcommits
+    - husky
+    - jest
+    - semantic-release
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/events/bus/index.ts,
+    src/index.ts, scripts/index.js, src/constructs/deploy.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-break-glass-role/blob/main/.github/README.md
+  path: .github/README.md
+  blob_sha: 8a9c5d0c893f6f78baf16c563162549126b15fb8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bce07ffa3fb7b79625d8f3f614b0eba76f8b0e3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 78323
+    JavaScript: 3390
+    Shell: 96
+- type: Git tree
+  status: captured
+  sha: 98eab38587a2bf72bcffdb52809eb9b5eac9c7c7
+  truncated: false
+- type: source_file
+  path: src/events/bus/index.ts
+  blob_sha: 4b7f88a996ff5e63413dd8d5292e66ffe8d762d4
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 4d3a6b5ac0203c88aaa73ca0217f6b469010ff7a
+  retrieved: true
+- type: source_file
+  path: scripts/index.js
+  blob_sha: 60867aae79b376fba70cd521eed59e55f5da95c9
+  retrieved: true
+- type: source_file
+  path: src/constructs/deploy.ts
+  blob_sha: f6afe96df21b74796749ce9a27ae380e7273c2fe
+  retrieved: true

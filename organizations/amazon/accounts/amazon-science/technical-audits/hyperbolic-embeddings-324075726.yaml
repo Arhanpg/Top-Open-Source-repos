@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:36:59+00:00'
+evidence_fingerprint: 6b0349e8b3ba416cf3e7face269de6138e922108aa867e3ed4cad653fe2b7775
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/hyperbolic-embeddings
+  repository_id: 324075726
+  url: https://github.com/amazon-science/hyperbolic-embeddings
+  description: Code for hyperboloid embeddings for knowledge graph entities
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-02T17:54:05Z'
+  stars: 38
+  readme_url: https://github.com/amazon-science/hyperbolic-embeddings/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8b8dba664aef9a4b5e0e126c288d79fcdf3d48cd
+  manifest_paths: []
+  source_files_inspected:
+  - hype_kg/codes/dataloader.py
+  - hype_kg/codes/manifolds/__init__.py
+  - hype_kg/codes/manifolds/base.py
+  - hype_kg/codes/manifolds/euclidean.py
+  repository_tree:
+    status: captured
+    sha: d0e0b31543c62e35ee197a16f4d2867e7baf02d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Self-Supervised Hyperboloid Representations from Logical Queries over Knowledge Graphs**, Nurendra
+    Choudhary, Nikhil Rao, Sumeet Katariya, Karthik Subbian and Chandan Reddy, WWW 2021.'
+  why_used: Code for hyperboloid embeddings for knowledge graph entities
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hype_kg/codes/dataloader.py,
+    hype_kg/codes/manifolds/__init__.py, hype_kg/codes/manifolds/base.py, hype_kg/codes/manifolds/euclidean.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/hyperbolic-embeddings/blob/main/README.md
+  path: README.md
+  blob_sha: 8b8dba664aef9a4b5e0e126c288d79fcdf3d48cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 179208
+    Shell: 2921
+- type: Git tree
+  status: captured
+  sha: d0e0b31543c62e35ee197a16f4d2867e7baf02d2
+  truncated: false
+- type: source_file
+  path: hype_kg/codes/dataloader.py
+  blob_sha: a4df459a1e6b05c737c7db26b7c143131cfd9674
+  retrieved: true
+- type: source_file
+  path: hype_kg/codes/manifolds/__init__.py
+  blob_sha: 7852c201037d2e04a034e6532aee5b52f6a7e71b
+  retrieved: true
+- type: source_file
+  path: hype_kg/codes/manifolds/base.py
+  blob_sha: 76b8f6724222188cba222828332cadfdb2a84a23
+  retrieved: true
+- type: source_file
+  path: hype_kg/codes/manifolds/euclidean.py
+  blob_sha: a726191c99d3be50f9f17d8c8c949facc6473957
+  retrieved: true

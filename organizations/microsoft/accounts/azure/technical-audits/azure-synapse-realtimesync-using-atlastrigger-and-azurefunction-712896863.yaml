@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:35:39+00:00'
+evidence_fingerprint: e0c8fbf46cf316985f7e5a20d9e2c8aa95885cd6f1393bd94fd7d728aa1fb09c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Azure_Synapse_RealTimeSync_Using_AtlasTrigger_and_AzureFunction
+  repository_id: 712896863
+  url: https://github.com/Azure/Azure_Synapse_RealTimeSync_Using_AtlasTrigger_and_AzureFunction
+  description: Integration of MongoDB Atlas with Azure Synapse for Real-time Sync using the Atlas Trigger and Azure
+    function
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-20T06:14:05Z'
+  stars: 1
+  readme_url: https://github.com/Azure/Azure_Synapse_RealTimeSync_Using_AtlasTrigger_and_AzureFunction/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f1899c1452652e7b154cc808a708055e1758c59f
+  manifest_paths:
+  - LabSynapseRTS/requirements.txt
+  source_files_inspected:
+  - LabSynapseRTS/LabSynapseHttpFxn/__init__.py
+  repository_tree:
+    status: captured
+    sha: 271ba2c3be26e571d5c4edc2cbf9d65c5d9201ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Synapse is used by multiple customers as a one stop solution for their analytical needs. Data is
+    ingested from disparate sources into Synapse Dedicated SQL Pools (EDW) and SQL, AI/ ML, Batch, Spark based analytics
+    can be performed and data is further visualized using tools like Power BI.
+  why_used: Integration of MongoDB Atlas with Azure Synapse for Real-time Sync using the Atlas Trigger and Azure
+    function
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-functions
+    - azure-identity
+    - azure-storage-file-datalake
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: LabSynapseRTS/LabSynapseHttpFxn/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Azure_Synapse_RealTimeSync_Using_AtlasTrigger_and_AzureFunction/blob/main/README.md
+  path: README.md
+  blob_sha: f1899c1452652e7b154cc808a708055e1758c59f
+  retrieved: true
+- type: manifest
+  path: LabSynapseRTS/requirements.txt
+  blob_sha: b848306b2d0a8dbf41bb8031fdbcf3374cde1745
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2024
+- type: Git tree
+  status: captured
+  sha: 271ba2c3be26e571d5c4edc2cbf9d65c5d9201ac
+  truncated: false
+- type: source_file
+  path: LabSynapseRTS/LabSynapseHttpFxn/__init__.py
+  blob_sha: 28ae64f4aad330ee763f67ac8c7cf38ed735ca03
+  retrieved: true

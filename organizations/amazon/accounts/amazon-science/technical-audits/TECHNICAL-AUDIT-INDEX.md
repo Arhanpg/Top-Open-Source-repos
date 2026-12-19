@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-19T08:38:05+00:00
+Updated: 2026-12-19T14:52:24+00:00
 
 ## Status counts
 
-- evidence_only: 311
+- evidence_only: 326
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -237,7 +237,22 @@ Updated: 2026-12-19T08:38:05+00:00
 | graph-lm-ensemble-593352254 | evidence_only | [graph-lm-ensemble-593352254.md](graph-lm-ensemble-593352254.md) | [graph-lm-ensemble-593352254.yaml](graph-lm-ensemble-593352254.yaml) |
 | guess2graphpapercode-1105278519 | evidence_only | [guess2graphpapercode-1105278519.md](guess2graphpapercode-1105278519.md) | [guess2graphpapercode-1105278519.yaml](guess2graphpapercode-1105278519.yaml) |
 | h3-indexer-1028653725 | evidence_only | [h3-indexer-1028653725.md](h3-indexer-1028653725.md) | [h3-indexer-1028653725.yaml](h3-indexer-1028653725.yaml) |
+| hallucination-benchmark-trivialplus-1236016708 | evidence_only | [hallucination-benchmark-trivialplus-1236016708.md](hallucination-benchmark-trivialplus-1236016708.md) | [hallucination-benchmark-trivialplus-1236016708.yaml](hallucination-benchmark-trivialplus-1236016708.yaml) |
+| handling-ontology-gaps-in-semantic-parsing-580085637 | evidence_only | [handling-ontology-gaps-in-semantic-parsing-580085637.md](handling-ontology-gaps-in-semantic-parsing-580085637.md) | [handling-ontology-gaps-in-semantic-parsing-580085637.yaml](handling-ontology-gaps-in-semantic-parsing-580085637.yaml) |
+| heterograph-preprocessing-543319884 | evidence_only | [heterograph-preprocessing-543319884.md](heterograph-preprocessing-543319884.md) | [heterograph-preprocessing-543319884.yaml](heterograph-preprocessing-543319884.yaml) |
+| hierarchical-bayesian-analysis-with-bang-460665335 | evidence_only | [hierarchical-bayesian-analysis-with-bang-460665335.md](hierarchical-bayesian-analysis-with-bang-460665335.md) | [hierarchical-bayesian-analysis-with-bang-460665335.yaml](hierarchical-bayesian-analysis-with-bang-460665335.yaml) |
+| hotel-quest-benchmark-1134275914 | evidence_only | [hotel-quest-benchmark-1134275914.md](hotel-quest-benchmark-1134275914.md) | [hotel-quest-benchmark-1134275914.yaml](hotel-quest-benchmark-1134275914.yaml) |
+| hr-multiwoz-tod-llm-agent-771527974 | evidence_only | [hr-multiwoz-tod-llm-agent-771527974.md](hr-multiwoz-tod-llm-agent-771527974.md) | [hr-multiwoz-tod-llm-agent-771527974.yaml](hr-multiwoz-tod-llm-agent-771527974.yaml) |
 | hypagent-1422723003 | evidence_only | [hypagent-1422723003.md](hypagent-1422723003.md) | [hypagent-1422723003.yaml](hypagent-1422723003.yaml) |
+| hyperbolic-embeddings-324075726 | evidence_only | [hyperbolic-embeddings-324075726.md](hyperbolic-embeddings-324075726.md) | [hyperbolic-embeddings-324075726.yaml](hyperbolic-embeddings-324075726.yaml) |
+| icbs-899206711 | evidence_only | [icbs-899206711.md](icbs-899206711.md) | [icbs-899206711.yaml](icbs-899206711.yaml) |
+| icecream-944403961 | evidence_only | [icecream-944403961.md](icecream-944403961.md) | [icecream-944403961.yaml](icecream-944403961.yaml) |
+| icr-kv-caching-long-context-llms-1155271606 | evidence_only | [icr-kv-caching-long-context-llms-1155271606.md](icr-kv-caching-long-context-llms-1155271606.md) | [icr-kv-caching-long-context-llms-1155271606.yaml](icr-kv-caching-long-context-llms-1155271606.yaml) |
+| idiom-mt-551601940 | evidence_only | [idiom-mt-551601940.md](idiom-mt-551601940.md) | [idiom-mt-551601940.yaml](idiom-mt-551601940.yaml) |
+| idioms-incontext-mt-838688284 | evidence_only | [idioms-incontext-mt-838688284.md](idioms-incontext-mt-838688284.md) | [idioms-incontext-mt-838688284.yaml](idioms-incontext-mt-838688284.yaml) |
+| iesum-644127653 | evidence_only | [iesum-644127653.md](iesum-644127653.md) | [iesum-644127653.yaml](iesum-644127653.yaml) |
+| incremental-parsing-699395448 | evidence_only | [incremental-parsing-699395448.md](incremental-parsing-699395448.md) | [incremental-parsing-699395448.yaml](incremental-parsing-699395448.yaml) |
+| indoor-scene-generation-eai-400643768 | evidence_only | [indoor-scene-generation-eai-400643768.md](indoor-scene-generation-eai-400643768.md) | [indoor-scene-generation-eai-400643768.yaml](indoor-scene-generation-eai-400643768.yaml) |
 | insert-optimized-data-sketches-951286448 | evidence_only | [insert-optimized-data-sketches-951286448.md](insert-optimized-data-sketches-951286448.md) | [insert-optimized-data-sketches-951286448.yaml](insert-optimized-data-sketches-951286448.yaml) |
 | iterativelistwisereranking-1135738863 | evidence_only | [iterativelistwisereranking-1135738863.md](iterativelistwisereranking-1135738863.md) | [iterativelistwisereranking-1135738863.yaml](iterativelistwisereranking-1135738863.yaml) |
 | javamigration-976315812 | evidence_only | [javamigration-976315812.md](javamigration-976315812.md) | [javamigration-976315812.yaml](javamigration-976315812.yaml) |

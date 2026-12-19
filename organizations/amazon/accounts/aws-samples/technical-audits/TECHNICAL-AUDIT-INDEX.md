@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-19T08:38:10+00:00
+Updated: 2026-12-19T14:52:05+00:00
 
 ## Status counts
 
-- evidence_only: 228
+- evidence_only: 242
 
 ## Repository dossiers
 
@@ -155,6 +155,20 @@ Updated: 2026-12-19T08:38:10+00:00
 | amazon-aurora-http-client-623406637 | evidence_only | [amazon-aurora-http-client-623406637.md](amazon-aurora-http-client-623406637.md) | [amazon-aurora-http-client-623406637.yaml](amazon-aurora-http-client-623406637.yaml) |
 | amazon-aurora-labs-for-mysql-181721592 | evidence_only | [amazon-aurora-labs-for-mysql-181721592.md](amazon-aurora-labs-for-mysql-181721592.md) | [amazon-aurora-labs-for-mysql-181721592.yaml](amazon-aurora-labs-for-mysql-181721592.yaml) |
 | amazon-aurora-managing-inactive-pg-users-blog-217171676 | evidence_only | [amazon-aurora-managing-inactive-pg-users-blog-217171676.md](amazon-aurora-managing-inactive-pg-users-blog-217171676.md) | [amazon-aurora-managing-inactive-pg-users-blog-217171676.yaml](amazon-aurora-managing-inactive-pg-users-blog-217171676.yaml) |
+| amazon-aurora-migration-azure-sqldb-to-aurora-mysql-113903887 | evidence_only | [amazon-aurora-migration-azure-sqldb-to-aurora-mysql-113903887.md](amazon-aurora-migration-azure-sqldb-to-aurora-mysql-113903887.md) | [amazon-aurora-migration-azure-sqldb-to-aurora-mysql-113903887.yaml](amazon-aurora-migration-azure-sqldb-to-aurora-mysql-113903887.yaml) |
+| amazon-aurora-migration-from-azuresqldb-sqlsync-366341554 | evidence_only | [amazon-aurora-migration-from-azuresqldb-sqlsync-366341554.md](amazon-aurora-migration-from-azuresqldb-sqlsync-366341554.md) | [amazon-aurora-migration-from-azuresqldb-sqlsync-366341554.yaml](amazon-aurora-migration-from-azuresqldb-sqlsync-366341554.yaml) |
+| amazon-aurora-mysql-sample-hr-schema-268880430 | evidence_only | [amazon-aurora-mysql-sample-hr-schema-268880430.md](amazon-aurora-mysql-sample-hr-schema-268880430.md) | [amazon-aurora-mysql-sample-hr-schema-268880430.yaml](amazon-aurora-mysql-sample-hr-schema-268880430.yaml) |
+| amazon-aurora-mysql-with-mariadb-jdbc-driver-281249708 | evidence_only | [amazon-aurora-mysql-with-mariadb-jdbc-driver-281249708.md](amazon-aurora-mysql-with-mariadb-jdbc-driver-281249708.md) | [amazon-aurora-mysql-with-mariadb-jdbc-driver-281249708.yaml](amazon-aurora-mysql-with-mariadb-jdbc-driver-281249708.yaml) |
+| amazon-aurora-parallel-execution-python-utility-442786416 | evidence_only | [amazon-aurora-parallel-execution-python-utility-442786416.md](amazon-aurora-parallel-execution-python-utility-442786416.md) | [amazon-aurora-parallel-execution-python-utility-442786416.yaml](amazon-aurora-parallel-execution-python-utility-442786416.yaml) |
+| amazon-aurora-pgpool-example-133392656 | evidence_only | [amazon-aurora-pgpool-example-133392656.md](amazon-aurora-pgpool-example-133392656.md) | [amazon-aurora-pgpool-example-133392656.yaml](amazon-aurora-pgpool-example-133392656.yaml) |
+| amazon-aurora-postgresql-fast-failover-demo-558977965 | evidence_only | [amazon-aurora-postgresql-fast-failover-demo-558977965.md](amazon-aurora-postgresql-fast-failover-demo-558977965.md) | [amazon-aurora-postgresql-fast-failover-demo-558977965.yaml](amazon-aurora-postgresql-fast-failover-demo-558977965.yaml) |
+| amazon-aurora-postgresql-stored-proc-pgcron-487296860 | evidence_only | [amazon-aurora-postgresql-stored-proc-pgcron-487296860.md](amazon-aurora-postgresql-stored-proc-pgcron-487296860.md) | [amazon-aurora-postgresql-stored-proc-pgcron-487296860.yaml](amazon-aurora-postgresql-stored-proc-pgcron-487296860.yaml) |
+| amazon-aurora-postgresql-upgrade-238312653 | evidence_only | [amazon-aurora-postgresql-upgrade-238312653.md](amazon-aurora-postgresql-upgrade-238312653.md) | [amazon-aurora-postgresql-upgrade-238312653.yaml](amazon-aurora-postgresql-upgrade-238312653.yaml) |
+| amazon-aurora-proxysql-example-161848898 | evidence_only | [amazon-aurora-proxysql-example-161848898.md](amazon-aurora-proxysql-example-161848898.md) | [amazon-aurora-proxysql-example-161848898.yaml](amazon-aurora-proxysql-example-161848898.yaml) |
+| amazon-aurora-s3-redshift-serverless-dwh-800261843 | evidence_only | [amazon-aurora-s3-redshift-serverless-dwh-800261843.md](amazon-aurora-s3-redshift-serverless-dwh-800261843.md) | [amazon-aurora-s3-redshift-serverless-dwh-800261843.yaml](amazon-aurora-s3-redshift-serverless-dwh-800261843.yaml) |
+| amazon-automated-forecast-238556271 | evidence_only | [amazon-automated-forecast-238556271.md](amazon-automated-forecast-238556271.md) | [amazon-automated-forecast-238556271.yaml](amazon-automated-forecast-238556271.yaml) |
+| amazon-autoscaling-mac1metal-ec2-with-terraform-421113914 | evidence_only | [amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.md](amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.md) | [amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.yaml](amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.yaml) |
+| amazon-batch-monitoring-solution-427326636 | evidence_only | [amazon-batch-monitoring-solution-427326636.md](amazon-batch-monitoring-solution-427326636.md) | [amazon-batch-monitoring-solution-427326636.yaml](amazon-batch-monitoring-solution-427326636.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |

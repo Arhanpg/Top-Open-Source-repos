@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:38:44+00:00'
+evidence_fingerprint: 4e38f31bd7f59c950abe592d8a00a3aed15610797a0817bb99a04e58817d0e5b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cdmc
+  repository_id: 641093688
+  url: https://github.com/GoogleCloudPlatform/cdmc
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T11:52:31Z'
+  stars: 23
+  readme_url: https://github.com/GoogleCloudPlatform/cdmc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46cf6f18b9d5f5380f26f328363d43a85d1cb592
+  manifest_paths:
+  - data-ingestion/requirements.txt
+  - data-quality/Dockerfile
+  - data-scanning/requirements.txt
+  - report-engine/Dockerfile
+  - report-engine/requirements.txt
+  - tagging/policy_tags/requirements.txt
+  source_files_inspected:
+  - report-engine/main.py
+  - tagging/remote_functions/bytes_transferred/function/main.py
+  - tagging/remote_functions/location_policy/function/main.py
+  - tagging/remote_functions/masking_rule/function/main.py
+  repository_tree:
+    status: captured
+    sha: addace69553e206d439fcbc84cbf652f8abfd7a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the CDMC reference architecture for Google Cloud. This guide provides the detailed
+    instructions and technical artefacts required to stand up a Google Cloud architecture compliant with the 14
+    Controls of the EDMCouncil [Cloud Data Management Capabilities (CDMC)](https://edmcouncil.org/frameworks/cdmc/).
+  why_used: This repository contains the CDMC reference architecture for Google Cloud. This guide provides the detailed
+    instructions and technical artefacts required to stand up a Google Cloud architecture compliant with the 14
+    Controls of the EDMCouncil [Cloud Data Management Capabilities (CDMC)](https://edmcouncil.org/frameworks/cdmc/).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - avro-python3
+    - google-api-python-client
+    - google-auth
+    - google-cloud
+    - google-cloud-bigquery
+    - google-cloud-bigquery-datapolicies
+    - google-cloud-datacatalog
+    - google-cloud-dlp
+    - google-cloud-pubsub
+    - google-cloud-storage
+    - gunicorn
+    - protobuf
+    - pyyaml
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: report-engine/main.py,
+    tagging/remote_functions/bytes_transferred/function/main.py, tagging/remote_functions/location_policy/function/main.py,
+    tagging/remote_functions/masking_rule/function/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cdmc/blob/main/README.md
+  path: README.md
+  blob_sha: 46cf6f18b9d5f5380f26f328363d43a85d1cb592
+  retrieved: true
+- type: manifest
+  path: data-ingestion/requirements.txt
+  blob_sha: ea831eb04080bf7709583a1c576f73a52905cfca
+  retrieved: true
+- type: manifest
+  path: data-quality/Dockerfile
+  blob_sha: f3b5280a7b3d700a9da840863208a67964231477
+  retrieved: true
+- type: manifest
+  path: data-scanning/requirements.txt
+  blob_sha: ab7db7ef33bd5c479c3875c0dee63f61854b5313
+  retrieved: true
+- type: manifest
+  path: report-engine/Dockerfile
+  blob_sha: 1439faa7ac9dafe550bdb62714969c7a925dd7a5
+  retrieved: true
+- type: manifest
+  path: report-engine/requirements.txt
+  blob_sha: e14ae677d788869f0f519f0b6af43649b7a317e2
+  retrieved: true
+- type: manifest
+  path: tagging/policy_tags/requirements.txt
+  blob_sha: cb18d44097bd36043a95ed5ad2841fa8da95bacb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 202507
+    Shell: 57517
+    HCL: 8853
+    Dockerfile: 2300
+- type: Git tree
+  status: captured
+  sha: addace69553e206d439fcbc84cbf652f8abfd7a3
+  truncated: false
+- type: source_file
+  path: report-engine/main.py
+  blob_sha: 599235e03c9ff5c167b94d95e9b7ffe83771f00c
+  retrieved: true
+- type: source_file
+  path: tagging/remote_functions/bytes_transferred/function/main.py
+  blob_sha: e42d50f7eca65b6afe4e7e03c228b441e16292f6
+  retrieved: true
+- type: source_file
+  path: tagging/remote_functions/location_policy/function/main.py
+  blob_sha: 46b2d1065fbd69a099f370749243de136c359690
+  retrieved: true
+- type: source_file
+  path: tagging/remote_functions/masking_rule/function/main.py
+  blob_sha: 83f1a7067f5de494df86c38421472ecf1022b588
+  retrieved: true

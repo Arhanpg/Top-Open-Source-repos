@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:49:56+00:00'
+evidence_fingerprint: 6fe9bb59f0bc222a2658f694d08c17c9cdb75368f7837914646ded6260776dc3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chaos-engineering
+  repository_id: 797972301
+  url: https://github.com/GoogleCloudPlatform/chaos-engineering
+  description: Chaos Engineering recipes on the Google Cloud Platform
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T15:01:10Z'
+  stars: 30
+  readme_url: https://github.com/GoogleCloudPlatform/chaos-engineering/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8b2e21c996ca175730b40bdde99d03dbcacb6575
+  manifest_paths:
+  - chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/Dockerfile
+  - chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/requirements.txt
+  - chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/Dockerfile
+  - chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/requirements.txt
+  - chaostoolkit-examples/l7ilb-urlmap-fault-injection-gke/chaos-experiment/docker/Dockerfile
+  source_files_inspected:
+  - chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/main.py
+  - chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/main.py
+  - chaostoolkit-examples/apphub-l7ilb-urlmap-fault-injection/app/scripts/server_startup.sh
+  - chaostoolkit-examples/apphub-l7ilb-urlmap-fault-injection/app/scripts/setupApp.sh
+  repository_tree:
+    status: captured
+    sha: c93e88e5d4bc9976689b97f8a31ae8bda0dafa44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'What is Chaos Engineering? Chaos engineering is a methodology that emerged in response to the need to
+    build more resilient and reliable systems in the face of increasing complexity. The core idea is simple: intentionally
+    introduce controlled chaos into a system to uncover vulnerabilities, assess its robustness, and improve its
+    overall reliability. The core principles of Chaos Engineering include:'
+  why_used: Chaos Engineering recipes on the Google Cloud Platform
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - SQLAlchemy
+    - Werkzeug
+    - aiohttp
+    - cloud-sql-python-connector
+    - frozenlist
+    - functions-framework
+    - google-cloud-secret-manager
+    - gunicorn
+    - pg8000
+    - pymysql
+    - yarl
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/main.py,
+    chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/main.py, chaostoolkit-examples/apphub-l7ilb-urlmap-fault-injection/app/scripts/server_startup.sh,
+    chaostoolkit-examples/apphub-l7ilb-urlmap-fault-injection/app/scripts/setupApp.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chaos-engineering/blob/main/README.md
+  path: README.md
+  blob_sha: 8b2e21c996ca175730b40bdde99d03dbcacb6575
+  retrieved: true
+- type: manifest
+  path: chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/Dockerfile
+  blob_sha: d918ca91851d7cc4d75104ee5158a8be0194b5d7
+  retrieved: true
+- type: manifest
+  path: chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/requirements.txt
+  blob_sha: 9ecbddfdbb4f469c15adc952f4f8ce50beed807e
+  retrieved: true
+- type: manifest
+  path: chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/Dockerfile
+  blob_sha: d918ca91851d7cc4d75104ee5158a8be0194b5d7
+  retrieved: true
+- type: manifest
+  path: chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/requirements.txt
+  blob_sha: 36ac63a354ca583b2dc99f00d6d6cb0a8c826753
+  retrieved: true
+- type: manifest
+  path: chaostoolkit-examples/l7ilb-urlmap-fault-injection-gke/chaos-experiment/docker/Dockerfile
+  blob_sha: 27aba2195ddacdc1eba62d27f6143bad8c06f212
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 248749
+    Shell: 119950
+    Python: 7826
+    Dockerfile: 2364
+- type: Git tree
+  status: captured
+  sha: c93e88e5d4bc9976689b97f8a31ae8bda0dafa44
+  truncated: false
+- type: source_file
+  path: chaostoolkit-examples/cloudsql-cloudrun-dns-fault-injection/app/cloudruncode/main.py
+  blob_sha: d38d9ac3b41a79e5c941837c5888cc479c567a04
+  retrieved: true
+- type: source_file
+  path: chaostoolkit-examples/cloudsql-cloudrun-pbr-fault-injection/app/cloudruncode/main.py
+  blob_sha: e269a6dbe12675f6ee68fecf1493ec90ec2828a6
+  retrieved: true
+- type: source_file
+  path: chaostoolkit-examples/apphub-l7ilb-urlmap-fault-injection/app/scripts/server_startup.sh
+  blob_sha: e0435bed1f33b9ae9abb82a657ef99d6b991c67e
+  retrieved: true
+- type: source_file
+  path: chaostoolkit-examples/apphub-l7ilb-urlmap-fault-injection/app/scripts/setupApp.sh
+  blob_sha: 13d617411084bd35aac75c5ed68904f628cba6e1
+  retrieved: true

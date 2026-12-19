@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:28:14+00:00'
+evidence_fingerprint: c5386f85448b5aef7275fa2089844be818506fad9e692a49d149099b69e67fa5
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/AzureUpdateManager
+  repository_id: 856771450
+  url: https://github.com/Azure/AzureUpdateManager
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-09T06:57:08Z'
+  stars: 2
+  readme_url: https://github.com/Azure/AzureUpdateManager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 34b62338d591bf63f59746e33d3864eed4f4fcc4
+  manifest_paths: []
+  source_files_inspected:
+  - Troubleshooter/Arc/LinuxTroubleshooter.sh
+  - Troubleshooter/Azure/LinuxTroubleshooter.sh
+  repository_tree:
+    status: captured
+    sha: 22b3cc3378708b6a54bb9611b9e0c30c6b21e37e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Contains troubleshooting scripts of Azure Update Manager.
+  why_used: Contains troubleshooting scripts of Azure Update Manager.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Troubleshooter/Arc/LinuxTroubleshooter.sh,
+    Troubleshooter/Azure/LinuxTroubleshooter.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/AzureUpdateManager/blob/main/README.md
+  path: README.md
+  blob_sha: 34b62338d591bf63f59746e33d3864eed4f4fcc4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 101471
+    PowerShell: 45797
+- type: Git tree
+  status: captured
+  sha: 22b3cc3378708b6a54bb9611b9e0c30c6b21e37e
+  truncated: false
+- type: source_file
+  path: Troubleshooter/Arc/LinuxTroubleshooter.sh
+  blob_sha: 4d9eeca5acd8b03846396a77c0af93d72716837e
+  retrieved: true
+- type: source_file
+  path: Troubleshooter/Azure/LinuxTroubleshooter.sh
+  blob_sha: e58e429888b7ccbe132a96ad83e75287c5019a03
+  retrieved: true

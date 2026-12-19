@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:35:47+00:00'
+evidence_fingerprint: 604ff1af0d5e380ee9cf67295da73b1f5e23016abe78fb15226081a9a2227811
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/pinvoke
+  repository_id: 44758360
+  url: https://github.com/dotnet/pinvoke
+  description: A library containing all P/Invoke code so you don't have to import it every time. Maintained and
+    updated to support the latest Windows OS.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-26T11:36:20Z'
+  stars: 2170
+  readme_url: https://github.com/dotnet/pinvoke/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3bdaaa40f99a4a27c13f7e1c6e446c8f4651d7e9
+  manifest_paths: []
+  source_files_inspected:
+  - src/AdvApi32/AdvApi32+ALG_ID.cs
+  - src/AdvApi32/AdvApi32+CryptAcquireContextFlags.cs
+  - src/AdvApi32/AdvApi32+CryptCreateHashFlags.cs
+  - src/AdvApi32/AdvApi32+CryptGetHashParamFlags.cs
+  repository_tree:
+    status: captured
+    sha: 4843704e1010794cb6f0e310ec34978d3b591769
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**⚠ NOTICE: Check out CsWin32: A new, preferred approach for Win32 p/invokes now exists for C# developers.**'
+  why_used: A library containing all P/Invoke code so you don't have to import it every time. Maintained and updated
+    to support the latest Windows OS.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AdvApi32/AdvApi32+ALG_ID.cs,
+    src/AdvApi32/AdvApi32+CryptAcquireContextFlags.cs, src/AdvApi32/AdvApi32+CryptCreateHashFlags.cs, src/AdvApi32/AdvApi32+CryptGetHashParamFlags.cs'
+  setup_and_usage:
+  - 'Usage: Install the NuGet package(s) for the DLLs you want to P/Invoke into.'
+  - 'Usage: For example, if you want to P/Invoke into Win32''s BCrypt.dll, install this package:'
+  - 'Usage: Install-Package PInvoke.BCrypt'
+  - 'Usage: Then import the following namespaces, as demonstrated below (if using C# 6):'
+  - 'Usage: using static PInvoke.BCrypt; // Supported in C# 6 (VS2015) and later.'
+  - 'Usage: This will allow you to conveniently call these methods directly by method name:'
+  - 'Usage: var error = BCryptOpenAlgorithm(AlgorithmIdentifiers.BCRYPT_SHA256_ALGORITHM); // C# 6 syntax'
+  - 'Usage: var error = BCrypt.BCryptOpenAlgorithm(BCrypt.AlgorithmIdentifiers.BCRYPT_SHA256_ALGORITHM); // C# 5
+    syntax'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/pinvoke/blob/main/README.md
+  path: README.md
+  blob_sha: 3bdaaa40f99a4a27c13f7e1c6e446c8f4651d7e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4002207
+    PowerShell: 70931
+    Batchfile: 1292
+- type: Git tree
+  status: captured
+  sha: 4843704e1010794cb6f0e310ec34978d3b591769
+  truncated: false
+- type: source_file
+  path: src/AdvApi32/AdvApi32+ALG_ID.cs
+  blob_sha: f5048f5005595fa1191a0c6583e562da7cfea767
+  retrieved: true
+- type: source_file
+  path: src/AdvApi32/AdvApi32+CryptAcquireContextFlags.cs
+  blob_sha: 9b24213adcbbc3919fae452d6596791ff8637dba
+  retrieved: true
+- type: source_file
+  path: src/AdvApi32/AdvApi32+CryptCreateHashFlags.cs
+  blob_sha: 68cdf22c7ae2c1f6491fcc67193aff87385193f6
+  retrieved: true
+- type: source_file
+  path: src/AdvApi32/AdvApi32+CryptGetHashParamFlags.cs
+  blob_sha: 6de09c880a74c0ddeb773b9e0cc2931e43525252
+  retrieved: true

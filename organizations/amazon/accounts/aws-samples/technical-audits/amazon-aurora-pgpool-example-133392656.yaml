@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:35:23+00:00'
+evidence_fingerprint: b49e3c88667c442fec769df4e4b18887aeaf848c6b206c97b556d0256d2a1605
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-pgpool-example
+  repository_id: 133392656
+  url: https://github.com/aws-samples/amazon-aurora-pgpool-example
+  description: A set of CloudFormation templates that demonstrates using pgool middleware to provide a single endpoint
+    for both the primary and read replica instances of an Amazon Aurora PostgreSQL-compatible cluster.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-21T16:49:52Z'
+  stars: 20
+  readme_url: https://github.com/aws-samples/amazon-aurora-pgpool-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1830374b91a5ae0744b24e89af33f812527b5e41
+  manifest_paths: []
+  source_files_inspected:
+  - create.sh
+  - update.sh
+  repository_tree:
+    status: captured
+    sha: 775ea32565d8e681e9a6c441b7751044e03c3cfd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A set of CloudFormation templates that demonstrates using pgool middleware to provide a single endpoint
+    for both the primary and read replica instances of an Amazon Aurora PostgreSQL-compatible cluster.
+  why_used: A set of CloudFormation templates that demonstrates using pgool middleware to provide a single endpoint
+    for both the primary and read replica instances of an Amazon Aurora PostgreSQL-compatible cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: create.sh, update.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-pgpool-example/blob/master/README.md
+  path: README.md
+  blob_sha: 1830374b91a5ae0744b24e89af33f812527b5e41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6841
+- type: Git tree
+  status: captured
+  sha: 775ea32565d8e681e9a6c441b7751044e03c3cfd
+  truncated: false
+- type: source_file
+  path: create.sh
+  blob_sha: 058504234d858f0192c7bcd59d49851701d115f6
+  retrieved: true
+- type: source_file
+  path: update.sh
+  blob_sha: 091c827b84bae570b5950d5608aab996b922df3b
+  retrieved: true

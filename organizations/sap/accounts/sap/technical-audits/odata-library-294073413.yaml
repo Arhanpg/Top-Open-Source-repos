@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:27:02+00:00'
+evidence_fingerprint: 1260442e36b68d04d1f80fe35c2a44ac5ea040cfa3f2d8afac3bebf6a5f4c571
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/odata-library
+  repository_id: 294073413
+  url: https://github.com/SAP/odata-library
+  description: Javascript library for processing OData protocol and developing OData clients.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T21:12:22Z'
+  stars: 53
+  readme_url: https://github.com/SAP/odata-library/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9f2a749f6aa9dd1a0aa3a089ed39a3bcc3aa2ebe
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - '@types/lib/agent/Agent.d.ts'
+  - '@types/lib/agent/authentication.d.ts'
+  - '@types/lib/agent/authentication/basic.d.ts'
+  repository_tree:
+    status: captured
+    sha: f01606bef82eca873e7295c2dd4e6b53d1ace449
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A NodeJS library to access OData services provided by the Netweaver server.
+  why_used: Javascript library for processing OData protocol and developing OData clients.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - eslint
+    - http-parser-js
+    - husky
+    - jsdom
+    - lodash
+    - mocha
+    - nodemon
+    - nyc
+    - prettier
+    - proxyquire
+    - simple-git
+    - sinon
+    - tough-cookie
+    - typescript
+    - xml2js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, @types/lib/agent/Agent.d.ts,
+    @types/lib/agent/authentication.d.ts, @types/lib/agent/authentication/basic.d.ts'
+  setup_and_usage:
+  - 'Installation: $ npm install @sap_oss/odata-library'
+  - 'Getting Started: const Service = require("@sap_oss/odata-library").Service;'
+  - 'Getting Started: let service = new Service('
+  - 'Getting Started: "https://username:password@localhost/path/to/service/"'
+  - 'Getting Started: return service.Entity_Set_Name.get(1);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/odata-library/blob/master/README.md
+  path: README.md
+  blob_sha: 9f2a749f6aa9dd1a0aa3a089ed39a3bcc3aa2ebe
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fbc157652bd61522ffbeb42c9c69d3519d2057d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 824158
+- type: Git tree
+  status: captured
+  sha: f01606bef82eca873e7295c2dd4e6b53d1ace449
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: af1d47f5cbf7d54f90978060040377636ba06ea7
+  retrieved: true
+- type: source_file
+  path: '@types/lib/agent/Agent.d.ts'
+  blob_sha: 72e0270998976dd2a390f2248ff0e74cab085706
+  retrieved: true
+- type: source_file
+  path: '@types/lib/agent/authentication.d.ts'
+  blob_sha: cf968528922b2e6cdfc52f5880c7a81eb6d761c5
+  retrieved: true
+- type: source_file
+  path: '@types/lib/agent/authentication/basic.d.ts'
+  blob_sha: d6ae5a8ce1167e9d8370b63abb3f7441c5fd943a
+  retrieved: true

@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:38:12+00:00'
+evidence_fingerprint: dfa7993cf2d3b891a30b86b2ab879f348efa1ab2c258403997d7951b165faeb7
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/open-ux-odata
+  repository_id: 468297674
+  url: https://github.com/SAP/open-ux-odata
+  description: Enable community collaboration to jointly promote and facilitate best in class framework and tooling
+    capabilities when working with OData services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T02:38:03Z'
+  stars: 66
+  readme_url: https://github.com/SAP/open-ux-odata/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a33792d92f18ec73622ab02d3092f46e968e5e3b
+  manifest_paths:
+  - package.json
+  - packages/annotation-converter/package.json
+  - packages/edmx-parser/package.json
+  - packages/fe-mockserver-admin/package.json
+  - packages/fe-mockserver-core/package.json
+  - packages/fe-mockserver-plugin-cds/package.json
+  source_files_inspected:
+  - packages/annotation-converter/src/index.ts
+  - packages/edmx-parser/src/index.ts
+  - packages/fe-mockserver-admin/src/index.ts
+  - packages/fe-mockserver-core/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 2aab752b6a8e2f2455f4aa14fa634b040f2fb562
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a collection of utilities around the OData protocol that can be used in your
+    application.
+  why_used: Enable community collaboration to jointly promote and facilitate best in class framework and tooling
+    capabilities when working with OData services.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CAP CDS
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/preset-env'
+    - '@changesets/cli'
+    - '@sap-ux/annotation-converter'
+    - '@sap-ux/edmx-parser'
+    - '@sap-ux/fe-mockserver-core'
+    - '@sap-ux/fe-mockserver-plugin-cds'
+    - '@sap-ux/vocabularies-types'
+    - '@sap/cds-compiler'
+    - '@types/balanced-match'
+    - '@types/body-parser'
+    - '@types/connect'
+    - '@types/etag'
+    - '@types/express'
+    - '@types/finalhandler'
+    - '@types/graceful-fs'
+    - '@types/jest'
+    - '@types/lodash.clonedeep'
+    - '@types/lodash.merge'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@ui5/logger'
+    - balanced-match
+    - body-parser
+    - braces
+    - chevrotain
+    - chokidar
+    - commander
+    - copyfiles
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-jsdoc
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - etag
+    - finalhandler
+    - graceful-fs
+    - husky
+    - jest
+    - jest-sonar
+    - lodash.clonedeep
+    - lodash.merge
+    - prettier
+    - prettier-plugin-organize-imports
+    - pretty-quick
+    - query-string
+    - rimraf
+    - router
+    - ts-jest
+    - typescript
+    - xml-js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/annotation-converter/src/index.ts,
+    packages/edmx-parser/src/index.ts, packages/fe-mockserver-admin/src/index.ts, packages/fe-mockserver-core/src/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/open-ux-odata/blob/main/README.md
+  path: README.md
+  blob_sha: a33792d92f18ec73622ab02d3092f46e968e5e3b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 301c3da88e7840f7e5d66a117b234d99caff434c
+  retrieved: true
+- type: manifest
+  path: packages/annotation-converter/package.json
+  blob_sha: 5e3358c9f0e351970eec5045dfa38e91033ff21b
+  retrieved: true
+- type: manifest
+  path: packages/edmx-parser/package.json
+  blob_sha: f0f3770039627b9f82df41e54b0e319638505971
+  retrieved: true
+- type: manifest
+  path: packages/fe-mockserver-admin/package.json
+  blob_sha: 9c519368843b957d11a337566f72e8acc982d9b0
+  retrieved: true
+- type: manifest
+  path: packages/fe-mockserver-core/package.json
+  blob_sha: 4a19bfc56ce3e71fb7bbff492c930a6520c7b67d
+  retrieved: true
+- type: manifest
+  path: packages/fe-mockserver-plugin-cds/package.json
+  blob_sha: 9ae9bf737498a35f3d1ce25d26a0e95373528627
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1324973
+    CAP CDS: 62525
+    JavaScript: 34289
+    Shell: 81
+- type: Git tree
+  status: captured
+  sha: 2aab752b6a8e2f2455f4aa14fa634b040f2fb562
+  truncated: false
+- type: source_file
+  path: packages/annotation-converter/src/index.ts
+  blob_sha: 917a3e7c3335c7a617aef338ea838b38516bc734
+  retrieved: true
+- type: source_file
+  path: packages/edmx-parser/src/index.ts
+  blob_sha: 68033e2187d25d75d903fc59fba1fa7fdc1532b4
+  retrieved: true
+- type: source_file
+  path: packages/fe-mockserver-admin/src/index.ts
+  blob_sha: f341ac673508ced1b91d913b05aca2482093b8a3
+  retrieved: true
+- type: source_file
+  path: packages/fe-mockserver-core/src/index.ts
+  blob_sha: 9836d079477d3d710654e43eaa058b3bae094a3c
+  retrieved: true

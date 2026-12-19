@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-19T08:38:09+00:00
+Updated: 2026-12-19T14:52:10+00:00
 
 ## Status counts
 
-- evidence_only: 165
+- evidence_only: 179
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -183,6 +183,20 @@ Updated: 2026-12-19T08:38:09+00:00
 | neonbee-337756498 | evidence_only | [neonbee-337756498.md](neonbee-337756498.md) | [neonbee-337756498.yaml](neonbee-337756498.yaml) |
 | nginx-ingress-controller-cop-653123093 | evidence_only | [nginx-ingress-controller-cop-653123093.md](nginx-ingress-controller-cop-653123093.md) | [nginx-ingress-controller-cop-653123093.yaml](nginx-ingress-controller-cop-653123093.yaml) |
 | node-hdb-13872852 | evidence_only | [node-hdb-13872852.md](node-hdb-13872852.md) | [node-hdb-13872852.yaml](node-hdb-13872852.yaml) |
+| odata-library-294073413 | evidence_only | [odata-library-294073413.md](odata-library-294073413.md) | [odata-library-294073413.yaml](odata-library-294073413.yaml) |
+| odata-vocabularies-223921099 | evidence_only | [odata-vocabularies-223921099.md](odata-vocabularies-223921099.md) | [odata-vocabularies-223921099.yaml](odata-vocabularies-223921099.yaml) |
+| odbc-cpp-wrapper-168746934 | evidence_only | [odbc-cpp-wrapper-168746934.md](odbc-cpp-wrapper-168746934.md) | [odbc-cpp-wrapper-168746934.yaml](odbc-cpp-wrapper-168746934.yaml) |
+| odfuzz-200198962 | evidence_only | [odfuzz-200198962.md](odfuzz-200198962.md) | [odfuzz-200198962.yaml](odfuzz-200198962.yaml) |
+| olingo-jpa-processor-v4-77145569 | evidence_only | [olingo-jpa-processor-v4-77145569.md](olingo-jpa-processor-v4-77145569.md) | [olingo-jpa-processor-v4-77145569.yaml](olingo-jpa-processor-v4-77145569.yaml) |
+| open-source-manifesto-790630173 | evidence_only | [open-source-manifesto-790630173.md](open-source-manifesto-790630173.md) | [open-source-manifesto-790630173.yaml](open-source-manifesto-790630173.yaml) |
+| open-ux-odata-468297674 | evidence_only | [open-ux-odata-468297674.md](open-ux-odata-468297674.md) | [open-ux-odata-468297674.yaml](open-ux-odata-468297674.yaml) |
+| open-ux-tools-371620664 | evidence_only | [open-ux-tools-371620664.md](open-ux-tools-371620664.md) | [open-ux-tools-371620664.yaml](open-ux-tools-371620664.yaml) |
+| openapi-extensions-572105191 | evidence_only | [openapi-extensions-572105191.md](openapi-extensions-572105191.md) | [openapi-extensions-572105191.yaml](openapi-extensions-572105191.yaml) |
+| opensearch-otlp-receiver-1244384263 | evidence_only | [opensearch-otlp-receiver-1244384263.md](opensearch-otlp-receiver-1244384263.md) | [opensearch-otlp-receiver-1244384263.yaml](opensearch-otlp-receiver-1244384263.yaml) |
+| opentelemetry-exporter-for-sap-cloud-logging-for-nodejs-816301393 | evidence_only | [opentelemetry-exporter-for-sap-cloud-logging-for-nodejs-816301393.md](opentelemetry-exporter-for-sap-cloud-logging-for-nodejs-816301393.md) | [opentelemetry-exporter-for-sap-cloud-logging-for-nodejs-816301393.yaml](opentelemetry-exporter-for-sap-cloud-logging-for-nodejs-816301393.yaml) |
+| openui5-fhir-181670481 | evidence_only | [openui5-fhir-181670481.md](openui5-fhir-181670481.md) | [openui5-fhir-181670481.yaml](openui5-fhir-181670481.yaml) |
+| packerl-v2-1428330790 | evidence_only | [packerl-v2-1428330790.md](packerl-v2-1428330790.md) | [packerl-v2-1428330790.yaml](packerl-v2-1428330790.yaml) |
+| performance-regression-data-set-429520689 | evidence_only | [performance-regression-data-set-429520689.md](performance-regression-data-set-429520689.md) | [performance-regression-data-set-429520689.yaml](performance-regression-data-set-429520689.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:48:11+00:00'
+evidence_fingerprint: 939531c32a95cc2f21eeb1e04e2fb00ed9d664186ffa48e8e6377888aff8cda4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/iesum
+  repository_id: 644127653
+  url: https://github.com/amazon-science/iesum
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T16:09:55Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/iesum/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2c6c7b95b2bebcdd05ce31610eab05d2e4277f93
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/dataloader.py
+  - src/evaluate.py
+  - src/gnn.py
+  repository_tree:
+    status: captured
+    sha: b143c1263e30c0c8f1aadcb0e93242b13c99dc53
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code used for the paper: **Enhancing Multi-Document Summarization with
+    Cross-Document Graph-based Information Extraction (EACL 2023)**'
+  why_used: 'This repository contains the code used for the paper: **Enhancing Multi-Document Summarization with
+    Cross-Document Graph-based Information Extraction (EACL 2023)**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - pytorch-lightning
+    - rouge-score
+    - scikit-learn
+    - scipy
+    - tensorboard
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/dataloader.py,
+    src/evaluate.py, src/gnn.py'
+  setup_and_usage:
+  - 'Code Installation: Our code is tested on Python 3.9.0 and PyTorch 1.12.1 with CUDA 11.3. To install the environment,
+    please first create your own Python virtual environment and then run'
+  - 'Code Installation: pip install -r requirements.txt'
+  - 'Code Installation: Deep Graph Library (DGL) for the graph neural networks used in our model, will then need
+    to be installed.'
+  - 'Code Installation: To install the latest version of DGL, please run:'
+  - 'Code Installation: pip install dgl-cu113 dglgo -f https://data.dgl.ai/wheels/repo.html'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/iesum/blob/main/README.md
+  path: README.md
+  blob_sha: 2c6c7b95b2bebcdd05ce31610eab05d2e4277f93
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 41b814d9e618b9f8d158c8d7d0f48c0f632d6258
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 64081
+    Shell: 5038
+- type: Git tree
+  status: captured
+  sha: b143c1263e30c0c8f1aadcb0e93242b13c99dc53
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: b6ce47b46fd2975e9e8b47503f65ab7ef394d5eb
+  retrieved: true
+- type: source_file
+  path: src/dataloader.py
+  blob_sha: e4cd99ee6358533a425dea42ffe1b85bebe12a89
+  retrieved: true
+- type: source_file
+  path: src/evaluate.py
+  blob_sha: a481b3f243b11d2925580dbd445688ab531e1aef
+  retrieved: true
+- type: source_file
+  path: src/gnn.py
+  blob_sha: ed4b3b9da6c6170f78b6a7a3e0618f58f4444826
+  retrieved: true

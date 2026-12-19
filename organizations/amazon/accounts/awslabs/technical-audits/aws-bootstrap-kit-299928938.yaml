@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:35:31+00:00'
+evidence_fingerprint: e59a2c4f571715030c0f95403557b82b7878ff442b966f98cfea77ac9d368916
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-bootstrap-kit
+  repository_id: 299928938
+  url: https://github.com/awslabs/aws-bootstrap-kit
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-24T06:06:36Z'
+  stars: 104
+  readme_url: https://github.com/awslabs/aws-bootstrap-kit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db8a2e03bec4379dd73a7f2873cbef1e777eb509
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/account-handler/index.ts
+  - src/dns/delegation-record-handler/index.ts
+  - src/index.ts
+  - src/organization-handler/index.ts
+  repository_tree:
+    status: captured
+    sha: a2a699466ad679449ea975c0bf95a5cb69bd7908
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Current package is deprecated and will not be maintained anymore. The implementation has been moved to
+    leverage the new AWS Landing Zone Accelerator solution (github).
+  why_used: Current package is deprecated and will not be maintained anymore. The implementation has been moved
+    to leverage the new AWS Landing Zone Accelerator solution (github).
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/cx-api'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/sinon'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-sdk-mock
+    - cdk-assets
+    - constructs
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - jest-runner-groups
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - json-schema
+    - npm-check-updates
+    - projen
+    - promptly
+    - sinon
+    - standard-version
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/account-handler/index.ts,
+    src/dns/delegation-record-handler/index.ts, src/index.ts, src/organization-handler/index.ts'
+  setup_and_usage:
+  - 'Getting started: Check our examples repo'
+  - 'Usage: npm install aws-bootstrap-kit'
+  - 'Usage: 1. Check the Examples and API Doc for more details'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-bootstrap-kit/blob/main/README.md
+  path: README.md
+  blob_sha: db8a2e03bec4379dd73a7f2873cbef1e777eb509
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a5d8ff0718a4429c79d728110f19be52ccbfccc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 137974
+    JavaScript: 1101
+- type: Git tree
+  status: captured
+  sha: a2a699466ad679449ea975c0bf95a5cb69bd7908
+  truncated: false
+- type: source_file
+  path: src/account-handler/index.ts
+  blob_sha: c6842a33a3cfcc80162e6ea966d7ce69ce8f2173
+  retrieved: true
+- type: source_file
+  path: src/dns/delegation-record-handler/index.ts
+  blob_sha: 9c75e6d4f6cd53402ceb0d9a7fc3564d69bdfb95
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 7089514f0ef1a9ce98a0da17d0c2c5319f7fd8f6
+  retrieved: true
+- type: source_file
+  path: src/organization-handler/index.ts
+  blob_sha: 006ca48a3dae27c5a494bdac833b37d92f339815
+  retrieved: true

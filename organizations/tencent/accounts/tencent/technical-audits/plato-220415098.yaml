@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:45:55+00:00'
+evidence_fingerprint: 5e41537d69225c201b327f6f2923ef68be4b5833c85ae6623414009271a23c5f
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/plato
+  repository_id: 220415098
+  url: https://github.com/Tencent/plato
+  description: 腾讯高性能分布式图计算框架Plato
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-14T05:54:28Z'
+  stars: 1909
+  readme_url: https://github.com/Tencent/plato/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b6d92c57e8cbe3666e65cdc1ae7b3fd70e6218a2
+  manifest_paths: []
+  source_files_inspected:
+  - 3rd/hadoop2.7.4/include/hdfs.h
+  - 3rd/jni6.0/include/jni.h
+  - 3rd/jni6.0/include/linux/jawt_md.h
+  - 3rd/jni6.0/include/linux/jni_md.h
+  repository_tree:
+    status: captured
+    sha: c9d837d17f1b87abdc09657ea66662ebd4364324
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**A framework for distributed graph computation and machine learning at wechat scale, for more details,
+    see 柏拉图简介 | Plato Introduction.**'
+  why_used: 腾讯高性能分布式图计算框架Plato
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - C
+    - Shell
+    - Python
+    - Roff
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 3rd/hadoop2.7.4/include/hdfs.h,
+    3rd/jni6.0/include/jni.h, 3rd/jni6.0/include/linux/jawt_md.h, 3rd/jni6.0/include/linux/jni_md.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/plato/blob/master/README.md
+  path: README.md
+  blob_sha: b6d92c57e8cbe3666e65cdc1ae7b3fd70e6218a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2282243
+    Starlark: 64905
+    C: 41307
+    Shell: 16476
+    Python: 1335
+    Roff: 1152
+    CMake: 190
+- type: Git tree
+  status: captured
+  sha: c9d837d17f1b87abdc09657ea66662ebd4364324
+  truncated: false
+- type: source_file
+  path: 3rd/hadoop2.7.4/include/hdfs.h
+  blob_sha: 1d8688cf3fab3ea5e9ec41de8d4feab448117394
+  retrieved: true
+- type: source_file
+  path: 3rd/jni6.0/include/jni.h
+  blob_sha: 0ffe244b6a2996a131cfe71ed82e15f3d5a570b0
+  retrieved: true
+- type: source_file
+  path: 3rd/jni6.0/include/linux/jawt_md.h
+  blob_sha: 825142ca8e3a0425f2d817cf5cfd7809e2a0e9c3
+  retrieved: true
+- type: source_file
+  path: 3rd/jni6.0/include/linux/jni_md.h
+  blob_sha: ff30a32c338d2620ba5893291bb9196111e82576
+  retrieved: true

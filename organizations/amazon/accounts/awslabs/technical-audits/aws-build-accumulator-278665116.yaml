@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:39:15+00:00'
+evidence_fingerprint: 9c8efdd576ada070d1527d2134ff44152cee9983f892fba8c5b4ff8702bc4f41
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-build-accumulator
+  repository_id: 278665116
+  url: https://github.com/awslabs/aws-build-accumulator
+  description: Litani metabuild system
+  default_branch: release
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T19:31:55Z'
+  stars: 20
+  readme_url: https://github.com/awslabs/aws-build-accumulator/blob/release/README.md
+  readme_path: README.md
+  readme_sha: 17b1b634197320b00ba8543c82f02379d10161e4
+  manifest_paths: []
+  source_files_inspected:
+  - lib/capabilities.py
+  - lib/exec.py
+  - lib/graph.py
+  repository_tree:
+    status: captured
+    sha: fabb5cab6ed40f589252a657e890ce96220d551b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Litani =
+  why_used: Litani metabuild system
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Makefile
+    - Gnuplot
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/__init__.py, lib/capabilities.py,
+    lib/exec.py, lib/graph.py'
+  setup_and_usage:
+  - 'Installation: To install with Homebrew:'
+  - 'Installation: On Ubuntu, Install Litani by downloading the *.deb package built by each release,'
+  - 'Installation: apt install -y litani-x.xx.x.deb # where x.xx.x is the release version.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-build-accumulator/blob/release/README.md
+  path: README.md
+  blob_sha: 17b1b634197320b00ba8543c82f02379d10161e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 220595
+    HTML: 44808
+    Makefile: 7068
+    Gnuplot: 4789
+- type: Git tree
+  status: captured
+  sha: fabb5cab6ed40f589252a657e890ce96220d551b
+  truncated: false
+- type: source_file
+  path: lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: lib/capabilities.py
+  blob_sha: bf30f41c2e7fb9aa882f302e406ca7f8e9fb6861
+  retrieved: true
+- type: source_file
+  path: lib/exec.py
+  blob_sha: 97e833fd9d59c4c26cda7204dc57745623020fcc
+  retrieved: true
+- type: source_file
+  path: lib/graph.py
+  blob_sha: f4998fb94824b886fa1baa773b1d05a55c86cae5
+  retrieved: true

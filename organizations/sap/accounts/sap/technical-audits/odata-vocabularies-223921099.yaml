@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:28:50+00:00'
+evidence_fingerprint: b87e0ef8f4b6aa445d203b47273e66fd5220041f5262985cebd46261b748e595
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/odata-vocabularies
+  repository_id: 223921099
+  url: https://github.com/SAP/odata-vocabularies
+  description: SAP Vocabularies for semantic markup of structured data published via OData (www.odata.org) services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T12:46:42Z'
+  stars: 203
+  readme_url: https://github.com/SAP/odata-vocabularies/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 95690c049184754a816482a1decf07732519da40
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/transform.js
+  repository_tree:
+    status: captured
+    sha: 74702addc8d1f8d975f9a435b3c761f964ff35c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SAP Vocabularies for semantic markup of structured data published via OData services.
+  why_used: SAP Vocabularies for semantic markup of structured data published via OData (www.odata.org) services.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - colors
+    - odata-csdl
+    - odata-vocabularies
+    - prettier
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/transform.js'
+  setup_and_usage:
+  - 'Download and Installation: The tools in this repository are only needed by contributors to refresh the *.json
+    and *.md files after changing the *.xml source files. These tools require Node.js to be installed.'
+  - 'Download and Installation: To run the tools, you will need to install Pandoc.'
+  - 'Installation: Clone or download this repository, go to its root folder, and type'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/odata-vocabularies/blob/main/README.md
+  path: README.md
+  blob_sha: 95690c049184754a816482a1decf07732519da40
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 719c43ecaf657536aa74c4d9c62295f1fc2a073c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2687
+    HTML: 2489
+- type: Git tree
+  status: captured
+  sha: 74702addc8d1f8d975f9a435b3c761f964ff35c1
+  truncated: false
+- type: source_file
+  path: lib/transform.js
+  blob_sha: 3c1c00fd4057a0ead8fed83c25cd7f4858b6b99c
+  retrieved: true

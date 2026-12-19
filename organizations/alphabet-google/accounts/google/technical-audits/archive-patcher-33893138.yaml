@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:29:15+00:00'
+evidence_fingerprint: a88c60f50367afc80273eee7624b54b436de1d988fec0d6ff7d9b6f3012f655e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/archive-patcher
+  repository_id: 33893138
+  url: https://github.com/google/archive-patcher
+  description: Automatically exported from code.google.com/p/archive-patcher
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-20T18:49:32Z'
+  stars: 540
+  readme_url: https://github.com/google/archive-patcher/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9dd0b844f79f69952e49b967f0a288b1711cd864
+  manifest_paths:
+  - build.gradle
+  - applier/build.gradle
+  - explainer/build.gradle
+  - generator/build.gradle
+  - integrationtest/build.gradle
+  - shared/build.gradle
+  source_files_inspected:
+  - applier/src/main/java/com/google/archivepatcher/applier/bsdiff/BsDiffDeltaApplier.java
+  - applier/src/main/java/com/google/archivepatcher/applier/bsdiff/BsPatch.java
+  - applier/src/main/java/com/google/archivepatcher/applier/DeltaApplier.java
+  - applier/src/main/java/com/google/archivepatcher/applier/DeltaDescriptor.java
+  repository_tree:
+    status: captured
+    sha: 357481f914f96ef1d65eae532cb8932493fa3d3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2016 Google Inc. All rights reserved.
+  why_used: Automatically exported from code.google.com/p/archive-patcher
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: applier/src/main/java/com/google/archivepatcher/applier/bsdiff/BsDiffDeltaApplier.java,
+    applier/src/main/java/com/google/archivepatcher/applier/bsdiff/BsPatch.java, applier/src/main/java/com/google/archivepatcher/applier/DeltaApplier.java,
+    applier/src/main/java/com/google/archivepatcher/applier/DeltaDescriptor.java'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility Window: A compatibility window specifies a compression algorithm along with a range of versions
+    and platforms upon which it is known to produce predictable and consistent output. That is, all implementations
+    within a given compatibility window must produce *identical output* for any *identical inputs* consisting of
+    bytes to be compressed along with the com'
+  - 'Compatibility Window: In File-by-File v1, there is only one compatibility window defined. It is **the default
+    deflate compatibility window**, having **ID=0** (all other values reserved for future expansion), and it specifies
+    the following configuration:'
+  - 'Compatibility Window: * Algorithm: deflate (zlib)'
+  - 'Compatibility Window: * Window length: 32,768 bytes (hardcoded and implied, not explicitly set)'
+  - 'Compatibility Window: * Valid compression levels: 1 through 9 (0 means store, and is unused)'
+  - 'Compatibility Window: * Valid strategies: 0, 1, or 2 (java.util.zip does not support any later strategies)'
+  - 'Compatibility Window: * Valid wrapping modes: wrap, nowrap'
+  - 'Compatibility Window: The default compatibility window is compatible with the following runtime environments
+    based on empirical testing. Other environments may be compatible, but the ones in this table are known to be.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/archive-patcher/blob/master/README.md
+  path: README.md
+  blob_sha: 9dd0b844f79f69952e49b967f0a288b1711cd864
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 0bedeec7bfd5bfec8b85e355801f69ee82c7e85c
+  retrieved: true
+- type: manifest
+  path: applier/build.gradle
+  blob_sha: a055da4a547b1ec66e585e777cf580cc4f365f2b
+  retrieved: true
+- type: manifest
+  path: explainer/build.gradle
+  blob_sha: d2746f9c0b5bfb1e1dcdaa8424ff6822d28f6607
+  retrieved: true
+- type: manifest
+  path: generator/build.gradle
+  blob_sha: 3f8c8af8aeac353132cbd7969481403b0d5ab8bd
+  retrieved: true
+- type: manifest
+  path: integrationtest/build.gradle
+  blob_sha: bbe778f648fb5e6d8035820dda48ce2c3898fede
+  retrieved: true
+- type: manifest
+  path: shared/build.gradle
+  blob_sha: b6c7973405d79d413e09f724800185a79c56381e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 806012
+- type: Git tree
+  status: captured
+  sha: 357481f914f96ef1d65eae532cb8932493fa3d3d
+  truncated: false
+- type: source_file
+  path: applier/src/main/java/com/google/archivepatcher/applier/bsdiff/BsDiffDeltaApplier.java
+  blob_sha: 9e9ab04caf0364b90c3cf3153cd761d80d50b24e
+  retrieved: true
+- type: source_file
+  path: applier/src/main/java/com/google/archivepatcher/applier/bsdiff/BsPatch.java
+  blob_sha: cfa8dedb6cd60d92630af753b1dfe1633abcb0af
+  retrieved: true
+- type: source_file
+  path: applier/src/main/java/com/google/archivepatcher/applier/DeltaApplier.java
+  blob_sha: 84f0392cd483f7c97bea69c1fc8cab743ddddc88
+  retrieved: true
+- type: source_file
+  path: applier/src/main/java/com/google/archivepatcher/applier/DeltaDescriptor.java
+  blob_sha: 3d1fd881d1b56871d034942427c09d2f515f7da8
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-19T08:38:08+00:00
+Updated: 2026-12-19T14:52:07+00:00
 
 ## Status counts
 
-- evidence_only: 232
+- evidence_only: 246
 
 ## Repository dossiers
 
@@ -210,6 +210,20 @@ Updated: 2026-12-19T08:38:08+00:00
 | aws-automated-incident-response-and-forensics-469647092 | evidence_only | [aws-automated-incident-response-and-forensics-469647092.md](aws-automated-incident-response-and-forensics-469647092.md) | [aws-automated-incident-response-and-forensics-469647092.yaml](aws-automated-incident-response-and-forensics-469647092.yaml) |
 | aws-automating-security-group-updates-102761962 | evidence_only | [aws-automating-security-group-updates-102761962.md](aws-automating-security-group-updates-102761962.md) | [aws-automating-security-group-updates-102761962.yaml](aws-automating-security-group-updates-102761962.yaml) |
 | aws-az-failure-chaostoolkit-408896786 | evidence_only | [aws-az-failure-chaostoolkit-408896786.md](aws-az-failure-chaostoolkit-408896786.md) | [aws-az-failure-chaostoolkit-408896786.yaml](aws-az-failure-chaostoolkit-408896786.yaml) |
+| aws-backup-dynamodb-rotator-212499823 | evidence_only | [aws-backup-dynamodb-rotator-212499823.md](aws-backup-dynamodb-rotator-212499823.md) | [aws-backup-dynamodb-rotator-212499823.yaml](aws-backup-dynamodb-rotator-212499823.yaml) |
+| aws-batch-helpers-81389699 | evidence_only | [aws-batch-helpers-81389699.md](aws-batch-helpers-81389699.md) | [aws-batch-helpers-81389699.yaml](aws-batch-helpers-81389699.yaml) |
+| aws-blog-dynamodb-analysis-95925085 | evidence_only | [aws-blog-dynamodb-analysis-95925085.md](aws-blog-dynamodb-analysis-95925085.md) | [aws-blog-dynamodb-analysis-95925085.yaml](aws-blog-dynamodb-analysis-95925085.yaml) |
+| aws-blog-net-exploring-aspnet-core-52635135 | evidence_only | [aws-blog-net-exploring-aspnet-core-52635135.md](aws-blog-net-exploring-aspnet-core-52635135.md) | [aws-blog-net-exploring-aspnet-core-52635135.yaml](aws-blog-net-exploring-aspnet-core-52635135.yaml) |
+| aws-blueprints-342062592 | evidence_only | [aws-blueprints-342062592.md](aws-blueprints-342062592.md) | [aws-blueprints-342062592.yaml](aws-blueprints-342062592.yaml) |
+| aws-bootstrap-kit-299928938 | evidence_only | [aws-bootstrap-kit-299928938.md](aws-bootstrap-kit-299928938.md) | [aws-bootstrap-kit-299928938.yaml](aws-bootstrap-kit-299928938.yaml) |
+| aws-break-glass-role-600083111 | evidence_only | [aws-break-glass-role-600083111.md](aws-break-glass-role-600083111.md) | [aws-break-glass-role-600083111.yaml](aws-break-glass-role-600083111.yaml) |
+| aws-build-accumulator-278665116 | evidence_only | [aws-build-accumulator-278665116.md](aws-build-accumulator-278665116.md) | [aws-build-accumulator-278665116.yaml](aws-build-accumulator-278665116.yaml) |
+| aws-c-auth-176365316 | evidence_only | [aws-c-auth-176365316.md](aws-c-auth-176365316.md) | [aws-c-auth-176365316.yaml](aws-c-auth-176365316.yaml) |
+| aws-c-cal-169459589 | evidence_only | [aws-c-cal-169459589.md](aws-c-cal-169459589.md) | [aws-c-cal-169459589.yaml](aws-c-cal-169459589.yaml) |
+| aws-c-common-117142517 | evidence_only | [aws-c-common-117142517.md](aws-c-common-117142517.md) | [aws-c-common-117142517.yaml](aws-c-common-117142517.yaml) |
+| aws-c-compression-134912440 | evidence_only | [aws-c-compression-134912440.md](aws-c-compression-134912440.md) | [aws-c-compression-134912440.yaml](aws-c-compression-134912440.yaml) |
+| aws-c-event-stream-122117292 | evidence_only | [aws-c-event-stream-122117292.md](aws-c-event-stream-122117292.md) | [aws-c-event-stream-122117292.yaml](aws-c-event-stream-122117292.yaml) |
+| aws-c-http-142940518 | evidence_only | [aws-c-http-142940518.md](aws-c-http-142940518.md) | [aws-c-http-142940518.yaml](aws-c-http-142940518.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

@@ -1,0 +1,234 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:33:23+00:00'
+evidence_fingerprint: 46b4872d50cb33bb37b03fee3d6b3681daa9ef2bd94dbcdf9b6c9ae40f821373
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-k8s-tester
+  repository_id: 152326454
+  url: https://github.com/aws/aws-k8s-tester
+  description: Tools for testing Kubernetes on AWS
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T00:26:28Z'
+  stars: 186
+  readme_url: https://github.com/aws/aws-k8s-tester/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b8f0babf130df6ffc2e619319c61ca9ce49c5b76
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - test/images/efa/Dockerfile
+  - test/images/neuron-inference/Dockerfile
+  - test/images/neuron-training/Dockerfile
+  source_files_inspected:
+  - cmd/kubetest2-eksapi-janitor/main.go
+  - cmd/kubetest2-eksapi/main.go
+  - cmd/kubetest2-eksctl/main.go
+  - cmd/kubetest2-tester-ginkgo-v1/main.go
+  repository_tree:
+    status: captured
+    sha: 0fae79266cef577dcef69e9059cc47401998a6d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project will use rolling releases going forward; we recommend fetching the latest commit: go install
+    github.com/aws/aws-k8s-tester/...@HEAD'
+  why_used: Tools for testing Kubernetes on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Dockerfile
+    - Shell
+    - Go Template
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/storage
+    - cuelabs.dev/go/oci/ociregistry
+    - cuelang.org/go
+    - dario.cat/mergo
+    - github.com/AliyunContainerService/ack-ram-tool/pkg/credentials/provider
+    - github.com/Azure/azure-sdk-for-go
+    - github.com/Azure/go-ansiterm
+    - github.com/Azure/go-autorest
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/Azure/go-autorest/autorest/azure/cli
+    - github.com/Azure/go-autorest/autorest/date
+    - github.com/Azure/go-autorest/logger
+    - github.com/Azure/go-autorest/tracing
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/MakeNowJust/heredoc/v2
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/ThalesIgnite/crypto11
+    - github.com/agnivade/levenshtein
+    - github.com/alibabacloud-go/alibabacloud-gateway-spi
+    - github.com/alibabacloud-go/cr-20160607
+    - github.com/alibabacloud-go/cr-20181201
+    - github.com/alibabacloud-go/darabonba-openapi
+    - github.com/alibabacloud-go/debug
+    - github.com/alibabacloud-go/endpoint-util
+    - github.com/alibabacloud-go/openapi-util
+    - github.com/alibabacloud-go/tea
+    - github.com/alibabacloud-go/tea-utils
+    - github.com/alibabacloud-go/tea-utils/v2
+    - github.com/alibabacloud-go/tea-xml
+    - github.com/aliyun/credentials-go
+    - github.com/asaskevich/govalidator
+    - github.com/avast/retry-go/v4
+    - github.com/aws/aws-sdk-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/autoscaling
+    - github.com/aws/aws-sdk-go-v2/service/cloudformation
+    - github.com/aws/aws-sdk-go-v2/service/cloudtrail
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatch
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/ecrpublic
+    - github.com/aws/aws-sdk-go-v2/service/efs
+    - github.com/aws/aws-sdk-go-v2/service/eks
+    - github.com/aws/aws-sdk-go-v2/service/elasticloadbalancing
+    - github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2
+    - github.com/aws/aws-sdk-go-v2/service/iam
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/kms
+    - github.com/aws/aws-sdk-go-v2/service/outposts
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/s3files
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/ssm
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/awslabs/amazon-ecr-credential-helper/ecr-login
+    - github.com/awslabs/operatorpkg
+    - github.com/beorn7/perks
+    - github.com/blang/semver
+    - github.com/blang/semver/v4
+    - github.com/buildkite/agent/v3
+    - github.com/buildkite/go-pipeline
+    - github.com/buildkite/interpolate
+    - github.com/buildkite/roko
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/chrismellard/docker-credential-acr-env
+    - github.com/clbanning/mxj/v2
+    - github.com/clipperhouse/displaywidth
+    - github.com/clipperhouse/uax29/v2
+    - github.com/cloudflare/circl
+    - github.com/cncf/xds/go
+    - github.com/cockroachdb/apd/v3
+    - github.com/common-nighthawk/go-figure
+    - github.com/containerd/stargz-snapshotter/estargz
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/kubetest2-eksapi-janitor/main.go,
+    cmd/kubetest2-eksapi/main.go, cmd/kubetest2-eksctl/main.go, cmd/kubetest2-tester-ginkgo-v1/main.go'
+  setup_and_usage:
+  - 'Installation: This project will use rolling releases going forward; we recommend fetching the latest commit:'
+  - 'Installation: go install github.com/aws/aws-k8s-tester/...@HEAD'
+  - 'Installation: You''ll need the standard kubetest tools as well:'
+  - 'Installation: go install sigs.k8s.io/kubetest2/...@latest'
+  - 'Usage: **Auto-detect cluster version**'
+  - 'Usage: The deployers will search for a file called kubernetes-version.txt on your PATH.'
+  - 'Usage: This file should contain a valid tag for a Kubernetes release.'
+  - 'Usage: The --kubernetes-version flag can be omitted if this file exists.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-k8s-tester/blob/main/README.md
+  path: README.md
+  blob_sha: b8f0babf130df6ffc2e619319c61ca9ce49c5b76
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 7a0442926769795f933f7d2cad9b73b892e154ed
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: dceff0c8d1bc013e20f3b4fb36b645afaafe4d45
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 39dff1fb546de52a6f0a7e25e5a62f33b65e0db2
+  retrieved: true
+- type: manifest
+  path: test/images/efa/Dockerfile
+  blob_sha: 3bb1e4b48878be2b2b662fa2427a39a925dd145c
+  retrieved: true
+- type: manifest
+  path: test/images/neuron-inference/Dockerfile
+  blob_sha: f0da5653be25c5e79ff447c7f857ea45115b781c
+  retrieved: true
+- type: manifest
+  path: test/images/neuron-training/Dockerfile
+  blob_sha: 5f659687f6e17e33d375059fc40cabd808bd8bee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 594278
+    Python: 36840
+    Dockerfile: 35250
+    Shell: 34867
+    Go Template: 5346
+    Makefile: 323
+- type: Git tree
+  status: captured
+  sha: 0fae79266cef577dcef69e9059cc47401998a6d2
+  truncated: false
+- type: source_file
+  path: cmd/kubetest2-eksapi-janitor/main.go
+  blob_sha: daf25abde648ab8d96ecc0989521fe418be98a79
+  retrieved: true
+- type: source_file
+  path: cmd/kubetest2-eksapi/main.go
+  blob_sha: 7de0a929528a6bd4a3a2d35716db6aecdaffe464
+  retrieved: true
+- type: source_file
+  path: cmd/kubetest2-eksctl/main.go
+  blob_sha: 227d00957a31fccf31d8c9d8594058be3b9d267c
+  retrieved: true
+- type: source_file
+  path: cmd/kubetest2-tester-ginkgo-v1/main.go
+  blob_sha: b17f4ad7f3101f6da809d84ccbe4220f2d1a9826
+  retrieved: true

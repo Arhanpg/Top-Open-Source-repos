@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:38:35+00:00'
+evidence_fingerprint: d41f457cd625aed9195c17fc032f4c1ef1ba50d1f4529ebb92bb4d9a60afa425
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/arolla
+  repository_id: 693152067
+  url: https://github.com/google/arolla
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T14:00:33Z'
+  stars: 27
+  readme_url: https://github.com/google/arolla/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fa32d0f5aea7d15cfca1731c18a1d7be9207a49f
+  manifest_paths:
+  - build_pypi_package/Dockerfile
+  source_files_inspected:
+  - arolla/qexpr/operators/core/cast_operator.h
+  - arolla/qexpr/operators/core/cast_operator_test.cc
+  - arolla/qexpr/operators/core/edge_ops.h
+  - arolla/qexpr/operators/core/logic_operators.h
+  repository_tree:
+    status: captured
+    sha: 498e29f6902be4060f2f2d1bc405be205f941cc9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Arolla is a library that allows users to create and manipulate custom expressions, such as computational
+    graphs, symbolic expressions, or Abstract Syntax Trees (ASTs). These expressions can be composed, explored and
+    modified in an interactive Python-powered environment, such as Google Colab, and then easily loaded in C++.
+  why_used: Arolla is a library that allows users to create and manipulate custom expressions, such as computational
+    graphs, symbolic expressions, or Abstract Syntax Trees (ASTs). These expressions can be composed, explored and
+    modified in an interactive Python-powered environment, such as Google Colab, and then easily loaded in C++.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Starlark
+    - Jinja
+    - Shell
+    - C
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arolla/qexpr/operators/core/cast_operator.h,
+    arolla/qexpr/operators/core/cast_operator_test.cc, arolla/qexpr/operators/core/edge_ops.h, arolla/qexpr/operators/core/logic_operators.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/arolla/blob/main/README.md
+  path: README.md
+  blob_sha: fa32d0f5aea7d15cfca1731c18a1d7be9207a49f
+  retrieved: true
+- type: manifest
+  path: build_pypi_package/Dockerfile
+  blob_sha: 73555185c9dd25d23c1b631dc78e61d5502c029f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 7239441
+    Python: 3178679
+    Starlark: 984191
+    Jinja: 110351
+    Shell: 8080
+    C: 5046
+    Dockerfile: 2092
+- type: Git tree
+  status: captured
+  sha: 498e29f6902be4060f2f2d1bc405be205f941cc9
+  truncated: false
+- type: source_file
+  path: arolla/qexpr/operators/core/cast_operator.h
+  blob_sha: 6a4fec0e347f711ae94231f9ba3f548059fd065d
+  retrieved: true
+- type: source_file
+  path: arolla/qexpr/operators/core/cast_operator_test.cc
+  blob_sha: 2ca2ed7b60d3574c8055edb72edaadf243e28887
+  retrieved: true
+- type: source_file
+  path: arolla/qexpr/operators/core/edge_ops.h
+  blob_sha: cd2e5b92a0d6fa10e4d245ea8b0d9a8ac909738c
+  retrieved: true
+- type: source_file
+  path: arolla/qexpr/operators/core/logic_operators.h
+  blob_sha: 36e162b94854508941fcba23a7a28b0fbaf5fd49
+  retrieved: true

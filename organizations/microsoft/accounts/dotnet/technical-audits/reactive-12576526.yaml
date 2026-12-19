@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:50:43+00:00'
+evidence_fingerprint: 78c48674f6ee03162761a807ebb5872de7ef034de9cd750abc9c3c4cc835c9c1
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/reactive
+  repository_id: 12576526
+  url: https://github.com/dotnet/reactive
+  description: The Reactive Extensions for .NET
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T08:50:43Z'
+  stars: 7192
+  readme_url: https://github.com/dotnet/reactive/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a717f70a13a3ae87e6f3c6f5764da5ad267411a4
+  manifest_paths: []
+  source_files_inspected:
+  - Rx.NET/Source/src/AssemblyInfo.cs
+  - Rx.NET/Source/src/Microsoft.Reactive.Testing/ColdObservable.cs
+  - Rx.NET/Source/src/Microsoft.Reactive.Testing/GlobalSuppressions.cs
+  - Rx.NET/Source/src/Microsoft.Reactive.Testing/HotObservable.cs
+  repository_tree:
+    status: captured
+    sha: 348f3d8bd048cb7057ded8bd0f0c10608caa829a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFFReactive Extensions ======================"
+  why_used: The Reactive Extensions for .NET
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Gherkin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Rx.NET/Source/src/AssemblyInfo.cs,
+    Rx.NET/Source/src/Microsoft.Reactive.Testing/ColdObservable.cs, Rx.NET/Source/src/Microsoft.Reactive.Testing/GlobalSuppressions.cs,
+    Rx.NET/Source/src/Microsoft.Reactive.Testing/HotObservable.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/reactive/blob/main/README.md
+  path: README.md
+  blob_sha: a717f70a13a3ae87e6f3c6f5764da5ad267411a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 21120639
+    Gherkin: 19568
+- type: Git tree
+  status: captured
+  sha: 348f3d8bd048cb7057ded8bd0f0c10608caa829a
+  truncated: false
+- type: source_file
+  path: Rx.NET/Source/src/AssemblyInfo.cs
+  blob_sha: 43710c76964e3938a1a82b0bc099587d2278edf2
+  retrieved: true
+- type: source_file
+  path: Rx.NET/Source/src/Microsoft.Reactive.Testing/ColdObservable.cs
+  blob_sha: 1721d315540ce61990104c6ed767ea5af02b79ab
+  retrieved: true
+- type: source_file
+  path: Rx.NET/Source/src/Microsoft.Reactive.Testing/GlobalSuppressions.cs
+  blob_sha: 11d269bffde50dfcaf173c7065c5e7cd2b556351
+  retrieved: true
+- type: source_file
+  path: Rx.NET/Source/src/Microsoft.Reactive.Testing/HotObservable.cs
+  blob_sha: 2e9c9190b6723c30e97b9dad10e4c6cf9e21000d
+  retrieved: true

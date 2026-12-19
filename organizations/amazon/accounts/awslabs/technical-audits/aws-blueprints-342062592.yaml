@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:33:39+00:00'
+evidence_fingerprint: 91c86a5dab705d5bc8e1116c04df05539e2ce01a73287c8f58d3f436c350718f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-blueprints
+  repository_id: 342062592
+  url: https://github.com/awslabs/aws-blueprints
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-25T14:52:27Z'
+  stars: 17
+  readme_url: https://github.com/awslabs/aws-blueprints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50b93e71e8b0d9d7066fb7e3ba57765b05a88fdf
+  manifest_paths: []
+  source_files_inspected:
+  - deployment/build-open-source-dist.sh
+  - deployment/build-s3-dist.sh
+  - deployment/run-unit-tests.sh
+  repository_tree:
+    status: captured
+    sha: aa64417742f4404e177c7ae30f2adc80e3194a2a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Blueprints consists of portfolios of tested and validated AWS services and third-party applications
+    that AWS Distributors (which include managed service providers (MSPs) and value-added resellers (VARs)) and
+    AWS Solution Providers can use to deploy, manage, and monitor solutions for their small and medium business
+    (SMB) customers in the AWS Cloud. As shown in Figure 1, this solution deploys repeatable, scalable portfolios
+    using AWS Service Catalog, which includes a mix of AWS services and third-party applications. Additionally,
+    AWS Distributors and AWS Solution Providers can extend this solution by integrating their own value-added capabilities.
+  why_used: AWS Blueprints consists of portfolios of tested and validated AWS services and third-party applications
+    that AWS Distributors (which include managed service providers (MSPs) and value-added resellers (VARs)) and
+    AWS Solution Providers can use to deploy, manage, and monitor solutions for their small and medium business
+    (SMB) customers in the AWS Cloud. As shown in Figure 1, this solution deploys repeatable, scalable portfolios
+    using AWS Service Catalog, which includes a mix of AWS services and third-party applications. Additionally,
+    AWS Distributors and AWS Solution Providers can extend this solution by integrating their own value-added capabilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-open-source-dist.sh,
+    deployment/build-s3-dist.sh, deployment/run-unit-tests.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-blueprints/blob/main/README.md
+  path: README.md
+  blob_sha: 50b93e71e8b0d9d7066fb7e3ba57765b05a88fdf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 10598
+- type: Git tree
+  status: captured
+  sha: aa64417742f4404e177c7ae30f2adc80e3194a2a
+  truncated: false
+- type: source_file
+  path: deployment/build-open-source-dist.sh
+  blob_sha: 72b53c22351f43b83767324d8bf7a32b100ad2da
+  retrieved: true
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 7ef88a7ebc6bff38a51c937d744c037faf2a4657
+  retrieved: true
+- type: source_file
+  path: deployment/run-unit-tests.sh
+  blob_sha: 49738dc0bb050d8e905bc6892c94962b7077febf
+  retrieved: true

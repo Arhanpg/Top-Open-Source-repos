@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:25:58+00:00'
+evidence_fingerprint: c669ae7ce6338f1adc0190da05ccb06e3800b2e14f1b834fd05e027cc4436df4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-iot-device-sdk-swift
+  repository_id: 889170092
+  url: https://github.com/aws/aws-iot-device-sdk-swift
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T01:33:41Z'
+  stars: 22
+  readme_url: https://github.com/aws/aws-iot-device-sdk-swift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32ee6d51b3e431c3f03f86084f957d448ab6c487
+  manifest_paths:
+  - Scripts/DeviceFarmScripts/requirements.txt
+  source_files_inspected:
+  - .builder/actions/crt-ci-prep-xcodebuild.py
+  - .builder/actions/crt-ci-prep.py
+  - .builder/actions/xcode-tests.py
+  - Package.swift
+  repository_tree:
+    status: captured
+    sha: fff34e7e1f60900b51eae0a8cf183dea838d6fb0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS IoT Device SDK for Swift connects your Swift applications and devices to the AWS IoT platform.
+    It handles the complexities of secure communication, authentication, and device management so you can focus
+    on your IoT solution. The SDK makes it easy to use AWS IoT services like Device Shadows, Jobs, and Fleet Provisioning.
+  why_used: The AWS IoT Device SDK for Swift connects your Swift applications and devices to the AWS IoT platform.
+    It handles the complexities of secure communication, authentication, and device management so you can focus
+    on your IoT solution. The SDK makes it easy to use AWS IoT services like Device Shadows, Jobs, and Fleet Provisioning.
+  core_features:
+  - name: Integrated service clients for AWS IoT Core services
+    description: Integrated service clients for AWS IoT Core services
+    evidence:
+    - README.md#Features
+  - name: Secure device connections to AWS IoT Core using MQTT protocol including MQTT 5.0
+    description: Secure device connections to AWS IoT Core using MQTT protocol including MQTT 5.0
+    evidence:
+    - README.md#Features
+  - name: Support for multiple authentication methods and connection types
+    description: Support for multiple authentication methods and connection types
+    evidence:
+    - README.md#Features
+  - name: Support for manual publish acknowledgement for control over QoS 1 PUBACK delivery
+    description: Support for manual publish acknowledgement for control over QoS 1 PUBACK delivery
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .builder/actions/crt-ci-prep-xcodebuild.py,
+    .builder/actions/crt-ci-prep.py, .builder/actions/xcode-tests.py, Package.swift'
+  setup_and_usage:
+  - 'Installation: Add the AWS IoT Device SDK for Swift package as a dependency to your application.'
+  - 'Getting Started: To get started with the AWS IoT Device SDK for Swift:'
+  - 'Getting Started: 1. **Add the SDK to your project** - See the Installation section for dependency details'
+  - 'Getting Started: 2. **Choose your connection method** - The SDK supports multiple authentication methods including
+    X.509 certificates, AWS credentials, and custom authentication. MQTT5 User Guide provides more guidance'
+  - 'Getting Started: 3. **Follow a complete example** - Check out the Samples directory'
+  - 'Getting Started: 4. **Learn MQTT5 features** - For advanced usage and configuration options, see the MQTT5
+    User Guide'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-iot-device-sdk-swift/blob/main/README.md
+  path: README.md
+  blob_sha: 32ee6d51b3e431c3f03f86084f957d448ab6c487
+  retrieved: true
+- type: manifest
+  path: Scripts/DeviceFarmScripts/requirements.txt
+  blob_sha: b036ad1bbe1941bf35df4afac8ca65756f3e180a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 249774
+    Python: 28791
+- type: Git tree
+  status: captured
+  sha: fff34e7e1f60900b51eae0a8cf183dea838d6fb0
+  truncated: false
+- type: source_file
+  path: .builder/actions/crt-ci-prep-xcodebuild.py
+  blob_sha: 2129216b3896d767eeeb2023dfd8beb85ab883f4
+  retrieved: true
+- type: source_file
+  path: .builder/actions/crt-ci-prep.py
+  blob_sha: 52ac98a88df3a44ad7d24972c421c38c83f4721c
+  retrieved: true
+- type: source_file
+  path: .builder/actions/xcode-tests.py
+  blob_sha: 9098a5bb0b4f38751ed2bf7bfe1ccb301842250f
+  retrieved: true
+- type: source_file
+  path: Package.swift
+  blob_sha: 20fbc8c275ab6041168371a6f7824be2d99b5e4b
+  retrieved: true

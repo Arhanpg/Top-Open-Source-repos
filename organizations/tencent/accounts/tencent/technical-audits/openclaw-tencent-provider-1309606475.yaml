@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:30:58+00:00'
+evidence_fingerprint: 703b8f912c30c366b9cfd6c0cfccd6f8babe676ff4352808417423d47f9f021d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/openclaw-tencent-provider
+  repository_id: 1309606475
+  url: https://github.com/Tencent/openclaw-tencent-provider
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-31T09:55:58Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/openclaw-tencent-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a807d268e9405d6dd547131f43c1ca28bd921046
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.ts
+  - api.ts
+  - config-compat.ts
+  - models.ts
+  repository_tree:
+    status: captured
+    sha: cba4fd763218aa3f50ae2e55412bdf05c27749cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Official OpenClaw provider plugin for Tencent Cloud. It registers the tencent-tokenhub and tencent-tokenplan
+    providers and their models (e.g. tencent-tokenhub/hy3, tencent-tokenplan/hy3) through the public OpenClaw plugin
+    SDK, using plugin runtime id tencent.
+  why_used: Official OpenClaw provider plugin for Tencent Cloud. It registers the tencent-tokenhub and tencent-tokenplan
+    providers and their models (e.g. tencent-tokenhub/hy3, tencent-tokenplan/hy3) through the public OpenClaw plugin
+    SDK, using plugin runtime id tencent.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - openclaw
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.ts, api.ts,
+    config-compat.ts, models.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/openclaw-tencent-provider/blob/main/README.md
+  path: README.md
+  blob_sha: a807d268e9405d6dd547131f43c1ca28bd921046
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cacde416e0f39a7c81299a183002e913849a61de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 16306
+    Shell: 10734
+- type: Git tree
+  status: captured
+  sha: cba4fd763218aa3f50ae2e55412bdf05c27749cb
+  truncated: false
+- type: source_file
+  path: index.ts
+  blob_sha: 0d1d42b7f42f5e900b8df696aa92f01ea2aa5873
+  retrieved: true
+- type: source_file
+  path: api.ts
+  blob_sha: 8bad2d998bb44ca8e51923399ff3409a6b01be1d
+  retrieved: true
+- type: source_file
+  path: config-compat.ts
+  blob_sha: 71f3c1e397566986b2bf29049b315e1bb93eff71
+  retrieved: true
+- type: source_file
+  path: models.ts
+  blob_sha: 0e737d0bc02c6aa4753d538608e9d7d6974618bf
+  retrieved: true

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:33:15+00:00'
+evidence_fingerprint: 1685f37f81dffa728fbb773b3e50169e20f799a0055ac8ffa971b7e6ddbedb73
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/hotel-quest-benchmark
+  repository_id: 1134275914
+  url: https://github.com/amazon-science/hotel-quest-benchmark
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-17T15:47:03Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/hotel-quest-benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76dd05916e81470f4f62ae521e9584374bcb00c0
+  manifest_paths: []
+  source_files_inspected:
+  - prepare_description_index.py
+  - prepare_reviews_index.py
+  - run_agent.py
+  - streamlit_app.py
+  repository_tree:
+    status: captured
+    sha: c2cab625c5ffe358098c47de452d477cc0ae437d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[//]: # (## 📢 Latest Updates)'
+  why_used: '[//]: # (## 📢 Latest Updates)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prepare_description_index.py,
+    prepare_reviews_index.py, run_agent.py, streamlit_app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/hotel-quest-benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: 76dd05916e81470f4f62ae521e9584374bcb00c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 106705
+    Python: 59423
+- type: Git tree
+  status: captured
+  sha: c2cab625c5ffe358098c47de452d477cc0ae437d
+  truncated: false
+- type: source_file
+  path: prepare_description_index.py
+  blob_sha: b2feccda7f7fe7025d61928876dc637e5a4a8fde
+  retrieved: true
+- type: source_file
+  path: prepare_reviews_index.py
+  blob_sha: 2a27577b733b95a984af376c43f7438258e29fb2
+  retrieved: true
+- type: source_file
+  path: run_agent.py
+  blob_sha: e61423ddf1d11666fc316824c2354d57959a7dc4
+  retrieved: true
+- type: source_file
+  path: streamlit_app.py
+  blob_sha: 6d0047fa1b562289a29b334fa7910442f8301fed
+  retrieved: true

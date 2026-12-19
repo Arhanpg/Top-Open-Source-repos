@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:51:07+00:00'
+evidence_fingerprint: 6d2c50e21b89f08135007d8cbd8af22f251b47d68ef8951964a4e47cb0451c8b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/bios-settings-mgr
+  repository_id: 796778882
+  url: https://github.com/NVIDIA/bios-settings-mgr
+  description: null
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-09T12:54:04Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/bios-settings-mgr/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: b1e53bfafdf3be738d6ae8312f2d1efc4ef1bc73
+  manifest_paths: []
+  source_files_inspected:
+  - src/main.cpp
+  - src/boot_option.cpp
+  - src/bootvalidflag.cpp
+  - src/host_interface.cpp
+  repository_tree:
+    status: captured
+    sha: a4f30968616477afdab138663c6144ad987882c4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **biosconfig_manager** service enables users to view and modify the BIOS setup configuration parameters
+    remotely through the Baseboard Management Controller (BMC) at any host state. Changes to these parameters will
+    take effect upon the next system reboot or immediately, depending on the host firmware.
+  why_used: The **biosconfig_manager** service enables users to view and modify the BIOS setup configuration parameters
+    remotely through the Baseboard Management Controller (BMC) at any host state. Changes to these parameters will
+    take effect upon the next system reboot or immediately, depending on the host firmware.
+  core_features:
+  - name: '**Remote management** of BIOS settings.'
+    description: '**Remote management** of BIOS settings.'
+    evidence:
+    - README.md#Features
+  - name: '**Immediate updates** or scheduled changes upon reboot.'
+    description: '**Immediate updates** or scheduled changes upon reboot.'
+    evidence:
+    - README.md#Features
+  - name: '**Reset BIOS Settings** support through the dbus.'
+    description: '**Reset BIOS Settings** support through the dbus.'
+    evidence:
+    - README.md#Features
+  - name: '**ChangePassword** support to change the BIOS setup password.'
+    description: '**ChangePassword** support to change the BIOS setup password.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.cpp, src/boot_option.cpp,
+    src/bootvalidflag.cpp, src/host_interface.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/bios-settings-mgr/blob/develop/README.md
+  path: README.md
+  blob_sha: b1e53bfafdf3be738d6ae8312f2d1efc4ef1bc73
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 392342
+    Meson: 8955
+- type: Git tree
+  status: captured
+  sha: a4f30968616477afdab138663c6144ad987882c4
+  truncated: false
+- type: source_file
+  path: src/main.cpp
+  blob_sha: f575b9211a91ef95bf83d2e46a1e3f61aee31e1e
+  retrieved: true
+- type: source_file
+  path: src/boot_option.cpp
+  blob_sha: 7a62bb932ccebd7cb1d354590c54c3f1b6ab27fc
+  retrieved: true
+- type: source_file
+  path: src/bootvalidflag.cpp
+  blob_sha: a7c96c2aea24def5f694e7769c18f1428693fc13
+  retrieved: true
+- type: source_file
+  path: src/host_interface.cpp
+  blob_sha: 9fc7ae9c7c6619c7304f1a616c1290a53b354bf7
+  retrieved: true

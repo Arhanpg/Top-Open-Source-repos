@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:42:43+00:00'
+evidence_fingerprint: 2ab53c08d174eda9c5a8c1bb12cbf606b83dad1e0be2631d88c87246ffe0df18
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lakeformation-accessgrants-plugin-java-v2
+  repository_id: 1128611384
+  url: https://github.com/aws/aws-lakeformation-accessgrants-plugin-java-v2
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-14T23:34:51Z'
+  stars: 2
+  readme_url: https://github.com/aws/aws-lakeformation-accessgrants-plugin-java-v2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8159fbd4b7b9a0359d71a14f28bb8417fbb6bb55
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/AccessDeniedCache.java
+  - src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/AccessGrantsCache.java
+  - src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/CacheKey.java
+  - src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/ExceptionCache.java
+  repository_tree:
+    status: captured
+    sha: 1841923faea679bbaa9926549075dbeec7cac216
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Java implementation of the Lake Formation Access Grants Plugin for AWS S3 Access Grants integration
+    with Lake Formation.
+  why_used: A Java implementation of the Lake Formation Access Grants Plugin for AWS S3 Access Grants integration
+    with Lake Formation.
+  core_features:
+  - name: '**Access Grants Resolution**: Automatically resolves Lake Formation temporary credentials for S3 operations'
+    description: '**Access Grants Resolution**: Automatically resolves Lake Formation temporary credentials for
+      S3 operations'
+    evidence:
+    - README.md#Features
+  - name: '**Intelligent Caching**: Implements multi-level caching for both successful credentials and access denied
+      responses using Caffeine cache'
+    description: '**Intelligent Caching**: Implements multi-level caching for both successful credentials and access
+      denied responses using Caffeine cache'
+    evidence:
+    - README.md#Features
+  - name: '**Fallback Support**: Falls back to S3 Access Grants when Lake Formation access is denied'
+    description: '**Fallback Support**: Falls back to S3 Access Grants when Lake Formation access is denied'
+    evidence:
+    - README.md#Features
+  - name: '**Operation Mapping**: Maps S3 operations to appropriate permissions (READ, WRITE, READWRITE) using S3AccessGrantsStaticOperationToPermissionMapper'
+    description: '**Operation Mapping**: Maps S3 operations to appropriate permissions (READ, WRITE, READWRITE)
+      using S3AccessGrantsStaticOperationToPermissionMapper'
+    evidence:
+    - README.md#Features
+  - name: '**SdkPlugin Integration**: Integrates with AWS SDK v2 using SdkPlugin interface for seamless client configuration'
+    description: '**SdkPlugin Integration**: Integrates with AWS SDK v2 using SdkPlugin interface for seamless client
+      configuration'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - auth
+    - aws-lakeformation-accessgrants-java-plugin
+    - aws-s3-accessgrants-java-plugin
+    - caffeine
+    - central-publishing-maven-plugin
+    - jqwik
+    - junit-jupiter
+    - lakeformation
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - s3
+    - s3control
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/AccessDeniedCache.java,
+    src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/AccessGrantsCache.java, src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/CacheKey.java,
+    src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/ExceptionCache.java'
+  setup_and_usage:
+  - 'Usage: import software.amazon.lakeformation.plugin.accessgrants.plugin.LakeFormationAccessGrantsPlugin;'
+  - 'Usage: import software.amazon.awssdk.services.s3.S3Client;'
+  - 'Usage: // Initialize S3 client with plugin'
+  - 'Usage: // Note: The plugin is DISABLED by default - you must explicitly enable it'
+  - 'Usage: S3Client s3Client = S3Client.builder()'
+  - 'Usage: .region(Region.US_WEST_2)'
+  - 'Usage: .addPlugin(LakeFormationAccessGrantsPlugin.builder()'
+  - 'Usage: .enabled(true) // Required: plugin is disabled by default'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lakeformation-accessgrants-plugin-java-v2/blob/main/README.md
+  path: README.md
+  blob_sha: 8159fbd4b7b9a0359d71a14f28bb8417fbb6bb55
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7a26773f5bc82c4e93825b220496f8e1a8ffa4f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 58000
+- type: Git tree
+  status: captured
+  sha: 1841923faea679bbaa9926549075dbeec7cac216
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/AccessDeniedCache.java
+  blob_sha: 56ed5809828cad4b6f3b408f8b607ab5bc7a6e6a
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/AccessGrantsCache.java
+  blob_sha: 7fc505965d4219b735815abf62fbcb3bcdbb80df
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/CacheKey.java
+  blob_sha: 9cb9b4acb5576d8dcdf67a039dbb2bae4694279f
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/lakeformation/plugin/accessgrants/cache/ExceptionCache.java
+  blob_sha: 98385e556f8c8ae0cc793ceb69ab9cb9da1de303
+  retrieved: true

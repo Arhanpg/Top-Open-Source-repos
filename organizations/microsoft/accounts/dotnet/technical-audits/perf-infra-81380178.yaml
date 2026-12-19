@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:32:02+00:00'
+evidence_fingerprint: 53dfc957b9b3773a01305e7c8eb115626e0d5d776b9c221f3f72bb567f7376f2
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/perf-infra
+  repository_id: 81380178
+  url: https://github.com/dotnet/perf-infra
+  description: Utilities for performance infrastructure
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-02T18:08:13Z'
+  stars: 3
+  readme_url: https://github.com/dotnet/perf-infra/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 88b86cb87b8a0805da39251fe73555016a88a5ca
+  manifest_paths: []
+  source_files_inspected:
+  - JitBench_Timing/startup.py
+  - stability/stability/linux_native-stability-test.py
+  - stability/stability/native-stability-test.py
+  - stability/stability/windows_native-stability-test.py
+  repository_tree:
+    status: captured
+    sha: 68d46e7c9e820dcbaa74a9f71eca9e867a3b13ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Utilities for performance infrastructure
+  why_used: Utilities for performance infrastructure
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Groovy
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: JitBench_Timing/startup.py,
+    stability/stability/linux_native-stability-test.py, stability/stability/native-stability-test.py, stability/stability/windows_native-stability-test.py'
+  setup_and_usage: []
+  limitations:
+  - 'Supported platform matrix: | Platform | ISA | Status | Notes |'
+  - 'Supported platform matrix: | ------------- |:-------------:|:-----:|:-----|'
+  - 'Supported platform matrix: | Windows | x64 | :white_check_mark: | n/a |'
+  - 'Supported platform matrix: | Windows | x86 | :large_orange_diamond: | ready to try: need Windows x86 machines
+    in the lab |'
+  - 'Supported platform matrix: | Windows | ARM64 | :red_circle: | not planned |'
+  - 'Supported platform matrix: | Windows | ARM32 | :red_circle: | not planned |'
+  - 'Supported platform matrix: | Linux (Ubuntu 16.04) | x64 | :large_orange_diamond: | ready to try: needs dedicated
+    Linux x64 machines in the lab |'
+  - 'Supported platform matrix: | Linux (Ubuntu 16.04) | x86 | :red_circle: | not supported |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/perf-infra/blob/master/README.md
+  path: README.md
+  blob_sha: 88b86cb87b8a0805da39251fe73555016a88a5ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 37703
+    Groovy: 10886
+    Batchfile: 1841
+- type: Git tree
+  status: captured
+  sha: 68d46e7c9e820dcbaa74a9f71eca9e867a3b13ec
+  truncated: false
+- type: source_file
+  path: JitBench_Timing/startup.py
+  blob_sha: 2b741fbed6999e722f9027620dd78f1c6ead6d5b
+  retrieved: true
+- type: source_file
+  path: stability/stability/linux_native-stability-test.py
+  blob_sha: 06b87b2f66fd1b1fa8ee75cf32bfe724a052280c
+  retrieved: true
+- type: source_file
+  path: stability/stability/native-stability-test.py
+  blob_sha: 254f372ae834ae876e667d52533d0fd72fbca355
+  retrieved: true
+- type: source_file
+  path: stability/stability/windows_native-stability-test.py
+  blob_sha: 99eebcc973bae167c8f11c9f7d04a8072f68fc08
+  retrieved: true

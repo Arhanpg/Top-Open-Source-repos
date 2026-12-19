@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:45:07+00:00'
+evidence_fingerprint: 9b2a249cc27a9a44a938815e130958cedd862957c013acf03284ed59e5fe9abb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/project-system-tools
+  repository_id: 102827407
+  url: https://github.com/dotnet/project-system-tools
+  description: Tools for working with the C#/VB/F# project system.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-05T21:55:41Z'
+  stars: 284
+  readme_url: https://github.com/dotnet/project-system-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 165f7abecf09f12c64f6847b632ce7e150c3f570
+  manifest_paths: []
+  source_files_inspected:
+  - src/ProjectSystemTools/BinaryLogEditor/BinaryLogDocumentData.cs
+  - src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorFactory.cs
+  - src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorPane.cs
+  - src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorResources.Designer.cs
+  repository_tree:
+    status: captured
+    sha: a4e0f227a9aae4e70be5022dd06b64e9e98dfc57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **This extension has been discontinued.** For various reasons, the build logs it captures
+    cannot contain as much detail as you generally need. To capture high quality build logs, follow these instructions
+    instead.'
+  why_used: Tools for working with the C#/VB/F# project system.
+  core_features:
+  - name: _Save Logs_ which prompts for a folder to save the .binlog file into
+    description: _Save Logs_ which prompts for a folder to save the .binlog file into
+    evidence:
+    - README.md#Features
+  - name: _Open Logs_ which opens the log file inside Visual Studio
+    description: _Open Logs_ which opens the log file inside Visual Studio
+    evidence:
+    - README.md#Features
+  - name: _Open Logs External_ which opens the .binlog file outside of Visual Studio (we recommend https://msbuildlog.com)
+    description: _Open Logs External_ which opens the .binlog file outside of Visual Studio (we recommend https://msbuildlog.com)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - CMake
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ProjectSystemTools/BinaryLogEditor/BinaryLogDocumentData.cs,
+    src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorFactory.cs, src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorPane.cs,
+    src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorResources.Designer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/project-system-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 165f7abecf09f12c64f6847b632ce7e150c3f570
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 315980
+    PowerShell: 171504
+    Shell: 134011
+    CMake: 14853
+    Python: 13176
+    Batchfile: 2891
+- type: Git tree
+  status: captured
+  sha: a4e0f227a9aae4e70be5022dd06b64e9e98dfc57
+  truncated: false
+- type: source_file
+  path: src/ProjectSystemTools/BinaryLogEditor/BinaryLogDocumentData.cs
+  blob_sha: 07fe1b469e92cd025bc80e7d2ce4b0abb91c4b84
+  retrieved: true
+- type: source_file
+  path: src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorFactory.cs
+  blob_sha: 3427b873e49c75dfdcf5deace99abc45bc246c25
+  retrieved: true
+- type: source_file
+  path: src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorPane.cs
+  blob_sha: 43e6787d6d0ce9884b447d9c905aa5ec35705eb8
+  retrieved: true
+- type: source_file
+  path: src/ProjectSystemTools/BinaryLogEditor/BinaryLogEditorResources.Designer.cs
+  blob_sha: c9c0875c0092673b4c9644099dc06cc78f7a3a23
+  retrieved: true

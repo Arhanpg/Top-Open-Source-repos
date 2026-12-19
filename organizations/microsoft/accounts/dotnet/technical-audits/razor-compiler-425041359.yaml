@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:48:51+00:00'
+evidence_fingerprint: f805e256854f050db5d51bf981af6c8e45d1ff968617087dfe919fe8f30667eb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/razor-compiler
+  repository_id: 425041359
+  url: https://github.com/dotnet/razor-compiler
+  description: This repo houses the Razor Compiler, which is part of the .NET SDK
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-16T12:34:42Z'
+  stars: 57
+  readme_url: https://github.com/dotnet/razor-compiler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b6acfe0c482d3080ae5f2f4811560fbff7472cf4
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/Assets/TestPackages/PackageLibraryDirectDependency/PackageLibraryDirectDependency/wwwroot/js/pkg-direct-dep.js
+  - src/Assets/TestPackages/PackageLibraryDirectDependency/PackageLibraryTransitiveDependency/wwwroot/js/pkg-transitive-dep.js
+  - src/Assets/TestPackages/PackageLibraryTransitiveDependency/wwwroot/js/pkg-transitive-dep.js
+  - src/Assets/TestProjects/BlazorHosted/blazorhosted/Program.cs
+  repository_tree:
+    status: captured
+    sha: fdca9a99f7f6ea34c0f28db4f1c8ed7452a53f77
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠ Razor-Compiler is archived ⚠ =====
+  why_used: This repo houses the Razor Compiler, which is part of the .NET SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - PowerShell
+    - Shell
+    - CMake
+    - CSS
+    - JavaScript
+    - Batchfile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Assets/TestPackages/PackageLibraryDirectDependency/PackageLibraryDirectDependency/wwwroot/js/pkg-direct-dep.js,
+    src/Assets/TestPackages/PackageLibraryDirectDependency/PackageLibraryTransitiveDependency/wwwroot/js/pkg-transitive-dep.js,
+    src/Assets/TestPackages/PackageLibraryTransitiveDependency/wwwroot/js/pkg-transitive-dep.js, src/Assets/TestProjects/BlazorHosted/blazorhosted/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/razor-compiler/blob/main/README.md
+  path: README.md
+  blob_sha: b6acfe0c482d3080ae5f2f4811560fbff7472cf4
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: c2e188da452f712acd9c9a9e028cefe2c48e570c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 8131629
+    HTML: 452739
+    PowerShell: 161214
+    Shell: 113245
+    CMake: 11076
+    CSS: 3284
+    JavaScript: 1293
+    Batchfile: 740
+    Dockerfile: 258
+- type: Git tree
+  status: captured
+  sha: fdca9a99f7f6ea34c0f28db4f1c8ed7452a53f77
+  truncated: false
+- type: source_file
+  path: src/Assets/TestPackages/PackageLibraryDirectDependency/PackageLibraryDirectDependency/wwwroot/js/pkg-direct-dep.js
+  blob_sha: 0e3ece9c937bfbc17e894db6b057a303500136bc
+  retrieved: true
+- type: source_file
+  path: src/Assets/TestPackages/PackageLibraryDirectDependency/PackageLibraryTransitiveDependency/wwwroot/js/pkg-transitive-dep.js
+  blob_sha: 93e15b6ce176f3240806e0af254659662dfb9bb7
+  retrieved: true
+- type: source_file
+  path: src/Assets/TestPackages/PackageLibraryTransitiveDependency/wwwroot/js/pkg-transitive-dep.js
+  blob_sha: 93e15b6ce176f3240806e0af254659662dfb9bb7
+  retrieved: true
+- type: source_file
+  path: src/Assets/TestProjects/BlazorHosted/blazorhosted/Program.cs
+  blob_sha: a90f4db291e14e05117b442b0ccf2e7602268bcb
+  retrieved: true

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:42:35+00:00'
+evidence_fingerprint: 0e269c0428d031b14d9db17968a14bfcdddbaf3fa85da7a0d48fc72f76555324
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/icr-kv-caching-long-context-llms
+  repository_id: 1155271606
+  url: https://github.com/amazon-science/icr-kv-caching-long-context-llms
+  description: Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language
+    Models
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-06T20:02:48Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/icr-kv-caching-long-context-llms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c456ca809fa4c3454f8654813e20a002c86a02dd
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/amzn_long_context_rag/__init__.py
+  - src/amzn_long_context_rag/analysis/__init__.py
+  - src/amzn_long_context_rag/analysis/chunk_attn_analysis.py
+  - src/amzn_long_context_rag/analysis/helmet_cumulative_step_attn_analysis.py
+  repository_tree:
+    status: captured
+    sha: 4051bdc455ce5fde0b0055a91041be403622bdf5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Official repository for the paper "Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching
+    in Long-Context Language Models".
+  why_used: Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language Models
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - evaluate
+    - faiss-gpu-cu12
+    - jsonlines
+    - loguru
+    - omegaconf
+    - rouge-score
+    - sentence-transformers
+    - torch
+    - torchaudio
+    - torchvision
+    - transformers
+    - vllm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/amzn_long_context_rag/__init__.py,
+    src/amzn_long_context_rag/analysis/__init__.py, src/amzn_long_context_rag/analysis/chunk_attn_analysis.py, src/amzn_long_context_rag/analysis/helmet_cumulative_step_attn_analysis.py'
+  setup_and_usage:
+  - 'Verify Installation: python -c "import src.amzn_long_context_rag; print(''Installation successful!'')"'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/icr-kv-caching-long-context-llms/blob/main/README.md
+  path: README.md
+  blob_sha: c456ca809fa4c3454f8654813e20a002c86a02dd
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 67c09ca3bc79114bcb61ac632048b699268ae9fd
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d3450639dbdca0508e9fbae04173b544fc147ad6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 498731
+    Shell: 377617
+- type: Git tree
+  status: captured
+  sha: 4051bdc455ce5fde0b0055a91041be403622bdf5
+  truncated: false
+- type: source_file
+  path: src/amzn_long_context_rag/__init__.py
+  blob_sha: 10da69b7d30a4ddae8214f97b47a148c106d9417
+  retrieved: true
+- type: source_file
+  path: src/amzn_long_context_rag/analysis/__init__.py
+  blob_sha: 10da69b7d30a4ddae8214f97b47a148c106d9417
+  retrieved: true
+- type: source_file
+  path: src/amzn_long_context_rag/analysis/chunk_attn_analysis.py
+  blob_sha: 818d06981ea55c763769c09791d890791d537029
+  retrieved: true
+- type: source_file
+  path: src/amzn_long_context_rag/analysis/helmet_cumulative_step_attn_analysis.py
+  blob_sha: 82737adc47500e76322b46f8f5b7f9b3a459ef3f
+  retrieved: true

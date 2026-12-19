@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:26:38+00:00'
+evidence_fingerprint: cdb529771829e9cdadb54cc152b9a8bd0bf4a63f6e68240e3e9a2786532023df
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/ApplicationInsights-statsd
+  repository_id: 58998012
+  url: https://github.com/microsoft/ApplicationInsights-statsd
+  description: StatsD backend for Application Insights Node.js
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-22T00:24:57Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/ApplicationInsights-statsd/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9921fe4ce9d73145c88698db89c3ff214bf5b413
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/appinsights.ts
+  - gulpfile.js
+  repository_tree:
+    status: captured
+    sha: 53e49b1aab14d0fde1d9f7d51d5f3bfee69ea678
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This SDK is NOT currently maintained or supported by Microsoft. Azure Monitor only provides support when
+    using the supported SDKs. We’re constantly assessing opportunities to expand our support for other languages,
+    so follow our GitHub Announcements page to receive the latest SDK news.
+  why_used: StatsD backend for Application Insights Node.js
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - applicationinsights
+    - assert
+    - gulp
+    - gulp-istanbul
+    - gulp-mocha
+    - gulp-sloc
+    - gulp-sourcemaps
+    - gulp-tslint
+    - gulp-typescript
+    - run-sequence
+    - sinon
+    - tslint
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/appinsights.ts,
+    gulpfile.js'
+  setup_and_usage:
+  - 'Installation and Configuration: You can add the appinsights backend into your existing StatsD project or into
+    a new clone of the official StatsD repo.'
+  - 'Usage: The backend supports counters, timers and gauges with the standard statsd format.'
+  - 'Usage: In additional, custom properties can be attached to each metric using a double-underscore delimiter
+    in this format:'
+  - 'Usage: E.g. to send a counter with a custom property you could use code like this:'
+  - 'Usage: const customProperties = { "title": "engineer" };'
+  - 'Usage: const customPropertiesEncoded = new Buffer(JSON.stringify(customProperties)).toString("base64");'
+  - 'Usage: const name = "jobs-open__" + customPropertiesEncoded;'
+  - 'Usage: statsDClient.increment(name);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/ApplicationInsights-statsd/blob/master/README.md
+  path: README.md
+  blob_sha: 9921fe4ce9d73145c88698db89c3ff214bf5b413
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bf1cfceb29a48456791894a8b06dc644e8ae8299
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 17241
+    JavaScript: 1575
+- type: Git tree
+  status: captured
+  sha: 53e49b1aab14d0fde1d9f7d51d5f3bfee69ea678
+  truncated: false
+- type: source_file
+  path: lib/appinsights.ts
+  blob_sha: e4a33a99932436d10930ac05f106b7362ec93818
+  retrieved: true
+- type: source_file
+  path: gulpfile.js
+  blob_sha: 6cd9361213527766e87afcb1578f082513d63b24
+  retrieved: true

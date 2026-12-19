@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-19T08:38:11+00:00
+Updated: 2026-12-19T14:52:09+00:00
 
 ## Status counts
 
-- evidence_only: 234
+- evidence_only: 248
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -224,21 +224,35 @@ Updated: 2026-12-19T08:38:11+00:00
 | applicationinsights-sdk-labs-34921357 | evidence_only | [applicationinsights-sdk-labs-34921357.md](applicationinsights-sdk-labs-34921357.md) | [applicationinsights-sdk-labs-34921357.yaml](applicationinsights-sdk-labs-34921357.yaml) |
 | applicationinsights-servicefabric-87988915 | evidence_only | [applicationinsights-servicefabric-87988915.md](applicationinsights-servicefabric-87988915.md) | [applicationinsights-servicefabric-87988915.yaml](applicationinsights-servicefabric-87988915.yaml) |
 | applicationinsights-snapshotcollector-312369710 | evidence_only | [applicationinsights-snapshotcollector-312369710.md](applicationinsights-snapshotcollector-312369710.md) | [applicationinsights-snapshotcollector-312369710.yaml](applicationinsights-snapshotcollector-312369710.yaml) |
+| applicationinsights-statsd-58998012 | evidence_only | [applicationinsights-statsd-58998012.md](applicationinsights-statsd-58998012.md) | [applicationinsights-statsd-58998012.yaml](applicationinsights-statsd-58998012.yaml) |
 | applicationinsights-wordpress-28825290 | evidence_only | [applicationinsights-wordpress-28825290.md](applicationinsights-wordpress-28825290.md) | [applicationinsights-wordpress-28825290.yaml](applicationinsights-wordpress-28825290.yaml) |
 | applicationinsights-xamarin-37292039 | evidence_only | [applicationinsights-xamarin-37292039.md](applicationinsights-xamarin-37292039.md) | [applicationinsights-xamarin-37292039.yaml](applicationinsights-xamarin-37292039.yaml) |
+| applicationinspector-213480514 | evidence_only | [applicationinspector-213480514.md](applicationinspector-213480514.md) | [applicationinspector-213480514.yaml](applicationinspector-213480514.yaml) |
+| applicationinspector-action-279907323 | evidence_only | [applicationinspector-action-279907323.md](applicationinspector-action-279907323.md) | [applicationinspector-action-279907323.yaml](applicationinspector-action-279907323.yaml) |
+| appliedroboticsresearchlibrary-332981772 | evidence_only | [appliedroboticsresearchlibrary-332981772.md](appliedroboticsresearchlibrary-332981772.md) | [appliedroboticsresearchlibrary-332981772.yaml](appliedroboticsresearchlibrary-332981772.yaml) |
 | appmodelsamples-98571202 | evidence_only | [appmodelsamples-98571202.md](appmodelsamples-98571202.md) | [appmodelsamples-98571202.yaml](appmodelsamples-98571202.yaml) |
+| appsample-photosharing-49688988 | evidence_only | [appsample-photosharing-49688988.md](appsample-photosharing-49688988.md) | [appsample-photosharing-49688988.yaml](appsample-photosharing-49688988.yaml) |
 | appsource-94234851 | evidence_only | [appsource-94234851.md](appsource-94234851.md) | [appsource-94234851.yaml](appsource-94234851.yaml) |
 | apron-635973409 | evidence_only | [apron-635973409.md](apron-635973409.md) | [apron-635973409.yaml](apron-635973409.yaml) |
 | aps-query-toolbox-151137664 | evidence_only | [aps-query-toolbox-151137664.md](aps-query-toolbox-151137664.md) | [aps-query-toolbox-151137664.yaml](aps-query-toolbox-151137664.yaml) |
 | apsi-352732012 | evidence_only | [apsi-352732012.md](apsi-352732012.md) | [apsi-352732012.yaml](apsi-352732012.yaml) |
 | apsinet-462506218 | evidence_only | [apsinet-462506218.md](apsinet-462506218.md) | [apsinet-462506218.yaml](apsinet-462506218.yaml) |
 | ar2-434450317 | evidence_only | [ar2-434450317.md](ar2-434450317.md) | [ar2-434450317.yaml](ar2-434450317.yaml) |
+| archprobe-445000196 | evidence_only | [archprobe-445000196.md](archprobe-445000196.md) | [archprobe-445000196.yaml](archprobe-445000196.yaml) |
+| archscale-1009405275 | evidence_only | [archscale-1009405275.md](archscale-1009405275.md) | [archscale-1009405275.yaml](archscale-1009405275.yaml) |
+| arduinohidforwindows-618649475 | evidence_only | [arduinohidforwindows-618649475.md](arduinohidforwindows-618649475.md) | [arduinohidforwindows-618649475.yaml](arduinohidforwindows-618649475.yaml) |
 | argus-842837083 | evidence_only | [argus-842837083.md](argus-842837083.md) | [argus-842837083.yaml](argus-842837083.yaml) |
+| argusagent-1323545303 | evidence_only | [argusagent-1323545303.md](argusagent-1323545303.md) | [argusagent-1323545303.yaml](argusagent-1323545303.yaml) |
 | ari-318340455 | evidence_only | [ari-318340455.md](ari-318340455.md) | [ari-318340455.yaml](ari-318340455.yaml) |
+| armada-247806054 | evidence_only | [armada-247806054.md](armada-247806054.md) | [armada-247806054.yaml](armada-247806054.yaml) |
 | arxgen-140766940 | evidence_only | [arxgen-140766940.md](arxgen-140766940.md) | [arxgen-140766940.yaml](arxgen-140766940.yaml) |
+| arxivformula-701663825 | evidence_only | [arxivformula-701663825.md](arxivformula-701663825.md) | [arxivformula-701663825.yaml](arxivformula-701663825.yaml) |
 | asdet-376996861 | evidence_only | [asdet-376996861.md](asdet-376996861.md) | [asdet-376996861.yaml](asdet-376996861.yaml) |
+| asgardbench-1144648745 | evidence_only | [asgardbench-1144648745.md](asgardbench-1144648745.md) | [asgardbench-1144648745.yaml](asgardbench-1144648745.yaml) |
+| askease-1035909799 | evidence_only | [askease-1035909799.md](askease-1035909799.md) | [askease-1035909799.yaml](askease-1035909799.yaml) |
 | asl-citizen-code-623129782 | evidence_only | [asl-citizen-code-623129782.md](asl-citizen-code-623129782.md) | [asl-citizen-code-623129782.yaml](asl-citizen-code-623129782.yaml) |
 | asl-stem-wiki-863164866 | evidence_only | [asl-stem-wiki-863164866.md](asl-stem-wiki-863164866.md) | [asl-stem-wiki-863164866.yaml](asl-stem-wiki-863164866.yaml) |
+| aspnetcoreinjection-typedfactories-138594748 | evidence_only | [aspnetcoreinjection-typedfactories-138594748.md](aspnetcoreinjection-typedfactories-138594748.md) | [aspnetcoreinjection-typedfactories-138594748.yaml](aspnetcoreinjection-typedfactories-138594748.yaml) |
 | asrdfd-578903321 | evidence_only | [asrdfd-578903321.md](asrdfd-578903321.md) | [asrdfd-578903321.yaml](asrdfd-578903321.yaml) |
 | astra-357023796 | evidence_only | [astra-357023796.md](astra-357023796.md) | [astra-357023796.yaml](astra-357023796.yaml) |
 | ata-auditing-100734057 | evidence_only | [ata-auditing-100734057.md](ata-auditing-100734057.md) | [ata-auditing-100734057.yaml](ata-auditing-100734057.yaml) |

@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:42:59+00:00'
+evidence_fingerprint: 523b4df3105a87d518d7a7d987696d8cff9b9bedbb363a4c958cdd8356f67275
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-cal
+  repository_id: 169459589
+  url: https://github.com/awslabs/aws-c-cal
+  description: 'Aws Crypto Abstraction Layer: Cross-Platform, C99 wrapper for cryptography primitives.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:26:57Z'
+  stars: 45
+  readme_url: https://github.com/awslabs/aws-c-cal/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e135ea2f1db03379c823c31c518b5806efcdfbc2
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  - bin/produce_x_platform_fuzz_corpus/CMakeLists.txt
+  - bin/run_x_platform_fuzz_corpus/CMakeLists.txt
+  - bin/sha256_profile/CMakeLists.txt
+  source_files_inspected:
+  - bin/produce_x_platform_fuzz_corpus/main.c
+  - bin/run_x_platform_fuzz_corpus/main.c
+  - bin/sha256_profile/main.c
+  - format-check.py
+  repository_tree:
+    status: captured
+    sha: 2c130f55a7ab546dd7d0575f20dfee60091b871a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'AWS Crypto Abstraction Layer: Cross-Platform, C99 wrapper for cryptography primitives.'
+  why_used: 'Aws Crypto Abstraction Layer: Cross-Platform, C99 wrapper for cryptography primitives.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/produce_x_platform_fuzz_corpus/main.c,
+    bin/run_x_platform_fuzz_corpus/main.c, bin/sha256_profile/main.c, format-check.py'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: * Windows (Vista and Later)'
+  - 'Supported Platforms: * Apple (MacOS 10.15+, IOS 11+)'
+  - 'Supported Platforms: * Unix (via OpenSSL compatible libcrypto)'
+  - 'I found a security vulnerability in this package. What do I do?: Due to the fact that this package is specifically
+    performing cryptographic operations, please don''t file a public issue. Instead, email aws-sdk-common-runtime@amazon.com,
+    and we''ll work with you directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-cal/blob/main/README.md
+  path: README.md
+  blob_sha: e135ea2f1db03379c823c31c518b5806efcdfbc2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 7368d12b6796b9a7f38f204bc545f6c56b51bd41
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: abb721033c99afbbbdaf860fc52c809293d6c9f3
+  retrieved: true
+- type: manifest
+  path: bin/produce_x_platform_fuzz_corpus/CMakeLists.txt
+  blob_sha: ff239840ea47a7f942444137858c514ff439085f
+  retrieved: true
+- type: manifest
+  path: bin/run_x_platform_fuzz_corpus/CMakeLists.txt
+  blob_sha: acfff523b6cf963dc6117441ffd8d4c0b05a9d78
+  retrieved: true
+- type: manifest
+  path: bin/sha256_profile/CMakeLists.txt
+  blob_sha: 839748f501a23c854ac56084556b2c56e1fc06e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 837770
+    CMake: 26872
+    Python: 1476
+- type: Git tree
+  status: captured
+  sha: 2c130f55a7ab546dd7d0575f20dfee60091b871a
+  truncated: false
+- type: source_file
+  path: bin/produce_x_platform_fuzz_corpus/main.c
+  blob_sha: af8c4c7b45bf629d396c5ecc61dd366a7e7ac677
+  retrieved: true
+- type: source_file
+  path: bin/run_x_platform_fuzz_corpus/main.c
+  blob_sha: c32b48bbf94d41d79676d0835eb7ccd9765fc47e
+  retrieved: true
+- type: source_file
+  path: bin/sha256_profile/main.c
+  blob_sha: b9773775597bb9c3cf6ea9325abae5c967867165
+  retrieved: true
+- type: source_file
+  path: format-check.py
+  blob_sha: b9e3520cc4e2a9ac5e6bc9e09000a7e5d91ed92b
+  retrieved: true

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:44:51+00:00'
+evidence_fingerprint: ff32fdb2164963101a09eee6016346bcba02fe35428878f65a2a95c13cdb8efe
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-common
+  repository_id: 117142517
+  url: https://github.com/awslabs/aws-c-common
+  description: Core c99 package for AWS SDK for C. Includes cross-platform primitives, configuration, data structures,
+    and error handling.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:26:46Z'
+  stars: 306
+  readme_url: https://github.com/awslabs/aws-c-common/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ff7e15a38027524b01eaf097883bd7b44503999
+  manifest_paths:
+  - CMakeLists.txt
+  - AWSCRTAndroidTestRunner/build.gradle
+  - tests/CMakeLists.txt
+  - AWSCRTAndroidTestRunner/app/build.gradle
+  - bin/system_info/CMakeLists.txt
+  - verification/cbmc/proofs/aws_add_size_checked/Makefile
+  source_files_inspected:
+  - AWSCRTAndroidTestRunner/app/src/androidTest/java/software/amazon/awssdk/crt/awscrtandroidtestrunner/NativeTestFixture.kt
+  - AWSCRTAndroidTestRunner/app/src/main/cpp/native-lib.cpp
+  - verification/cbmc/proofs/lib/print_tool_versions.py
+  repository_tree:
+    status: captured
+    sha: b960d42efad35e2e00bece96c4709646c1381193
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Core c99 package for AWS SDK for C. Includes cross-platform primitives, configuration, data structures,
+    and error handling.
+  why_used: Core c99 package for AWS SDK for C. Includes cross-platform primitives, configuration, data structures,
+    and error handling.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - C++
+    - CMake
+    - Python
+    - Kotlin
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AWSCRTAndroidTestRunner/app/src/androidTest/java/software/amazon/awssdk/crt/awscrtandroidtestrunner/NativeTestFixture.kt,
+    AWSCRTAndroidTestRunner/app/src/main/cpp/native-lib.cpp, verification/cbmc/proofs/lib/__init__.py, verification/cbmc/proofs/lib/print_tool_versions.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-common/blob/main/README.md
+  path: README.md
+  blob_sha: 4ff7e15a38027524b01eaf097883bd7b44503999
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: af0487ffc9539abdb0609afe6232c4be8acf72a3
+  retrieved: true
+- type: manifest
+  path: AWSCRTAndroidTestRunner/build.gradle
+  blob_sha: 7621e367f899200b5733f6cdb5b523235c22430d
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 7596017b73d9156c830528e9258d68292b94f44a
+  retrieved: true
+- type: manifest
+  path: AWSCRTAndroidTestRunner/app/build.gradle
+  blob_sha: 873f3ed857ab6563c3165d2d19d7c17f55e38161
+  retrieved: true
+- type: manifest
+  path: bin/system_info/CMakeLists.txt
+  blob_sha: 79f0c0acd87a3adaa6637bedce2d2a0a372e7041
+  retrieved: true
+- type: manifest
+  path: verification/cbmc/proofs/aws_add_size_checked/Makefile
+  blob_sha: 5670280175e5f2b6fe5feec6024a688bd59cafd3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2336404
+    Makefile: 179725
+    C++: 168211
+    CMake: 103067
+    Python: 80344
+    Kotlin: 310
+    Shell: 59
+- type: Git tree
+  status: captured
+  sha: b960d42efad35e2e00bece96c4709646c1381193
+  truncated: false
+- type: source_file
+  path: AWSCRTAndroidTestRunner/app/src/androidTest/java/software/amazon/awssdk/crt/awscrtandroidtestrunner/NativeTestFixture.kt
+  blob_sha: a75de2a5d4918c0bc7d5f1281a416460da300adc
+  retrieved: true
+- type: source_file
+  path: AWSCRTAndroidTestRunner/app/src/main/cpp/native-lib.cpp
+  blob_sha: 5b8ad50aa8ee71655f5e71f1ec9af25722f20dc4
+  retrieved: true
+- type: source_file
+  path: verification/cbmc/proofs/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: verification/cbmc/proofs/lib/print_tool_versions.py
+  blob_sha: bdeb429e3dd31b31be2b37504e64612df2e5a7d1
+  retrieved: true

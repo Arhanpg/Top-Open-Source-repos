@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:36:51+00:00'
+evidence_fingerprint: 8e3d4a489112d55df356286e6a3fb40cfe184b9337355345d0f2852f00110981
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ccaas-web-sdk-v3-examples
+  repository_id: 1023694790
+  url: https://github.com/GoogleCloudPlatform/ccaas-web-sdk-v3-examples
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-31T11:12:05Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/ccaas-web-sdk-v3-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 661f79b8a5e3e76e1ca265caa888aeaa183c8f47
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app.js
+  - app.test.js
+  repository_tree:
+    status: captured
+    sha: 4d35ac593411318719967a3d1b65a7ea7f84be2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository includes a selection of example implementations of the Google CCaaS Web SDK v3. Full
+    documentation for the web SDK can be found in the Google CCaaS documentation.
+  why_used: This repository includes a selection of example implementations of the Google CCaaS Web SDK v3. Full
+    documentation for the web SDK can be found in the Google CCaaS documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    - jsonwebtoken
+    - string-replace-middleware
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, app.test.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security notice: app.js is a local demo server only. Its /auth/token and /auth/custom_data'
+  - 'Security notice: routes sign JWTs with your COMPANY_SECRET for any caller that can reach them,'
+  - 'Security notice: so the server binds to 127.0.0.1 by default. The signing routes accept only'
+  - 'Security notice: the identity fields and the customData entries (label, value, and an'
+  - 'Security notice: optional type) that the demos send, and they always set iss, iat, and'
+  - 'Security notice: The server also rejects requests whose Host header isn''t localhost,'
+  - 'Security notice: 127.0.0.1, or the bind address. That check stops DNS-rebinding pages in a'
+  - 'Security notice: browser; it isn''t access control. If you set DEMO_BIND_HOST to an address'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ccaas-web-sdk-v3-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 661f79b8a5e3e76e1ca265caa888aeaa183c8f47
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 31d6dac744a81db4188b776f9ec5c31c82a9960f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2658
+- type: Git tree
+  status: captured
+  sha: 4d35ac593411318719967a3d1b65a7ea7f84be2c
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: 376bf75ec3d9a9fc565646de1641616a98efe923
+  retrieved: true
+- type: source_file
+  path: app.test.js
+  blob_sha: 63b39d404e372cafc547283616540d67dddb85f5
+  retrieved: true

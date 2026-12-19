@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:37:15+00:00'
+evidence_fingerprint: c21e43ff597d2c02d1d3c481664ce7ff4583ff9b4a6b341724af8c5f9920cc71
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-postgresql-fast-failover-demo
+  repository_id: 558977965
+  url: https://github.com/aws-samples/amazon-aurora-postgresql-fast-failover-demo
+  description: A simple demonstration of in-region (HA) and cross-region (DR) failover automation using Amazon RDS
+    Aurora PostgreSQL Global Database, RDS Proxy and Route53
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-01T00:10:45Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-aurora-postgresql-fast-failover-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 625f263a800e6c67a967f5e39de848aaf2f20a67
+  manifest_paths: []
+  source_files_inspected:
+  - cloudformation/custom-resources/CfnExportRetriever.py
+  - cloudformation/custom-resources/DashboardCodeDeployer.py
+  - cloudformation/custom-resources/DatabasePreparer.py
+  - cloudformation/custom-resources/DnsRecordDeleter.py
+  repository_tree:
+    status: captured
+    sha: 005674647775efd61b1cbc6d516cd82a653e3917
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CONTRIBUTING for more information.
+  why_used: A simple demonstration of in-region (HA) and cross-region (DR) failover automation using Amazon RDS
+    Aurora PostgreSQL Global Database, RDS Proxy and Route53
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudformation/custom-resources/CfnExportRetriever.py,
+    cloudformation/custom-resources/DashboardCodeDeployer.py, cloudformation/custom-resources/DatabasePreparer.py,
+    cloudformation/custom-resources/DnsRecordDeleter.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-postgresql-fast-failover-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 625f263a800e6c67a967f5e39de848aaf2f20a67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 550237
+    Python: 50029
+    HTML: 47202
+- type: Git tree
+  status: captured
+  sha: 005674647775efd61b1cbc6d516cd82a653e3917
+  truncated: false
+- type: source_file
+  path: cloudformation/custom-resources/CfnExportRetriever.py
+  blob_sha: 4c3267e941cac1117b3cab4804f9e8230ab18d7e
+  retrieved: true
+- type: source_file
+  path: cloudformation/custom-resources/DashboardCodeDeployer.py
+  blob_sha: 7b9858f4050b963c3a29b10d2db844f1bda0d4b9
+  retrieved: true
+- type: source_file
+  path: cloudformation/custom-resources/DatabasePreparer.py
+  blob_sha: 35dbd1ffcbd15b508336db9414be5671f899cbde
+  retrieved: true
+- type: source_file
+  path: cloudformation/custom-resources/DnsRecordDeleter.py
+  blob_sha: b8b15e489cd060bc3b14f8fc777aac53c8b9e671
+  retrieved: true

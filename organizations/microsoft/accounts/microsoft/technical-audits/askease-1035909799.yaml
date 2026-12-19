@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:48:59+00:00'
+evidence_fingerprint: 8ca02115438f5b99a3ab1f806f3b5c2bf09e8a387702a8de0fb0510523d4e11c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AskEase
+  repository_id: 1035909799
+  url: https://github.com/microsoft/AskEase
+  description: NVDA Learning Assistant
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-21T09:51:57Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/AskEase/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 004c5ba7cc08ff21688f24002d1bd0990ac5451d
+  manifest_paths:
+  - server/requirements.txt
+  source_files_inspected:
+  - server/server.py
+  - server/api.py
+  - server/azure_openai.py
+  - server/config.py
+  repository_tree:
+    status: captured
+    sha: 9b7bad7d94cdb7ab8abdcc34347fd9bfdd4c6d06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AskEase is a powerful NVDA add-on that integrates AI-driven screen reading assistance. It can capture
+    screen content and analyze it through AI, providing detailed screen descriptions, operation guidance, and intelligent
+    Q&A functionality for visually impaired users.
+  why_used: NVDA Learning Assistant
+  core_features:
+  - name: '**Intelligent Screen Analysis**: Automatically captures screen content and provides detailed descriptions'
+    description: '**Intelligent Screen Analysis**: Automatically captures screen content and provides detailed descriptions'
+    evidence:
+    - README.md#Features
+  - name: '**AI Chat Assistant**: Ask questions about screen content and get intelligent responses'
+    description: '**AI Chat Assistant**: Ask questions about screen content and get intelligent responses'
+    evidence:
+    - README.md#Features
+  - name: '**Action Recording & Playback**: Records user operation history and provides context-aware help'
+    description: '**Action Recording & Playback**: Records user operation history and provides context-aware help'
+    evidence:
+    - README.md#Features
+  - name: '**Multi-language Support**: Supports both Chinese and English interfaces'
+    description: '**Multi-language Support**: Supports both Chinese and English interfaces'
+    evidence:
+    - README.md#Features
+  - name: '**Keyboard Shortcuts**: Convenient keyboard shortcuts for various operations'
+    description: '**Keyboard Shortcuts**: Convenient keyboard shortcuts for various operations'
+    evidence:
+    - README.md#Features
+  - name: '**Customizable Settings**: Configurable dialog behavior and search options'
+    description: '**Customizable Settings**: Configurable dialog behavior and search options'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - faiss-cpu
+    - fastapi
+    - numpy
+    - openai
+    - pydantic
+    - pydantic-settings
+    - python-dotenv
+    - python-multipart
+    - requests
+    - starlette
+    - ujson
+    - uvicorn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server/server.py,
+    server/api.py, server/azure_openai.py, server/config.py'
+  setup_and_usage:
+  - 'Installation: 1. Download the AskEase-0.1.nvda-addon file'
+  - 'Installation: 2. Run the file, and NVDA will automatically install the add-on'
+  - 'Installation: 3. Restart NVDA to activate the add-on'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AskEase/blob/main/README.md
+  path: README.md
+  blob_sha: 004c5ba7cc08ff21688f24002d1bd0990ac5451d
+  retrieved: true
+- type: manifest
+  path: server/requirements.txt
+  blob_sha: a70a8c4b9d7dd18c104bd1674aebcf816559a1a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 127602
+    Jupyter Notebook: 17434
+    Smarty: 400
+- type: Git tree
+  status: captured
+  sha: 9b7bad7d94cdb7ab8abdcc34347fd9bfdd4c6d06
+  truncated: false
+- type: source_file
+  path: server/server.py
+  blob_sha: 046e9d24dfa7d11a25d289b8fd0cd2de929f2f27
+  retrieved: true
+- type: source_file
+  path: server/api.py
+  blob_sha: 94e613ab32063df2d1f58804f8d61237abdef0c7
+  retrieved: true
+- type: source_file
+  path: server/azure_openai.py
+  blob_sha: 3cb30ebc95d621f68a6881a725d306fd7cbd397a
+  retrieved: true
+- type: source_file
+  path: server/config.py
+  blob_sha: 3c3424e2c6c928bf3f0002312ffca0f9f18522e9
+  retrieved: true

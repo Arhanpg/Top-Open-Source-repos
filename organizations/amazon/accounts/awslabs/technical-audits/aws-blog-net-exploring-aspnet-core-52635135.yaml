@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:31:46+00:00'
+evidence_fingerprint: dba89949c7f558446cf543f07836fd5a6a7a7e16503f5caf74a98aa4e403d00d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-blog-net-exploring-aspnet-core
+  repository_id: 52635135
+  url: https://github.com/awslabs/aws-blog-net-exploring-aspnet-core
+  description: This repository is for exploring the new ASP.NET Core platform with AWS. On the AWS .NET blog site
+    there are a series of posts talking about the code in this repository. For any questions or ideas about ASP.NET
+    Core on AWS feel free to open a GitHub issue. That will help us in determining future blog content.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-29T20:40:08Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/aws-blog-net-exploring-aspnet-core/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 90f574811af6702ee57df20a0f571bb1d3d0b347
+  manifest_paths: []
+  source_files_inspected:
+  - SampleApp/src/SampleApp/Program.cs
+  - SampleApp/src/SampleApp/Startup.cs
+  - SampleApp/src/SmokeTests/Properties/AssemblyInfo.cs
+  - SampleApp/src/SmokeTests/WebsiteTests.cs
+  repository_tree:
+    status: captured
+    sha: 0b203b02c3fab0bc9a763f114ee453cca385835a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository goes along with a series of blogs discussing how to deploy ASP.NET Core applications
+    to AWS. Each will have its code in its own branch. with master including the the latest post's code.
+  why_used: This repository is for exploring the new ASP.NET Core platform with AWS. On the AWS .NET blog site there
+    are a series of posts talking about the code in this repository. For any questions or ideas about ASP.NET Core
+    on AWS feel free to open a GitHub issue. That will help us in determining future blog content.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SampleApp/src/SampleApp/Program.cs,
+    SampleApp/src/SampleApp/Startup.cs, SampleApp/src/SmokeTests/Properties/AssemblyInfo.cs, SampleApp/src/SmokeTests/WebsiteTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-blog-net-exploring-aspnet-core/blob/master/README.md
+  path: README.md
+  blob_sha: 90f574811af6702ee57df20a0f571bb1d3d0b347
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 7654
+    C#: 2851
+- type: Git tree
+  status: captured
+  sha: 0b203b02c3fab0bc9a763f114ee453cca385835a
+  truncated: false
+- type: source_file
+  path: SampleApp/src/SampleApp/Program.cs
+  blob_sha: 0288a5b0c67fd7f888994f7a886f99f6f21f63eb
+  retrieved: true
+- type: source_file
+  path: SampleApp/src/SampleApp/Startup.cs
+  blob_sha: 1aa8be9375a85ef1ad4002fcce91e06d7056853f
+  retrieved: true
+- type: source_file
+  path: SampleApp/src/SmokeTests/Properties/AssemblyInfo.cs
+  blob_sha: c6254250cc2fca8c14f6ddf81fa94a9b73b36ca4
+  retrieved: true
+- type: source_file
+  path: SampleApp/src/SmokeTests/WebsiteTests.cs
+  blob_sha: 201ba96b9c4e93c8b4fd61820f9b6447c183fd85
+  retrieved: true

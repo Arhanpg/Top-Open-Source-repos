@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:43:47+00:00'
+evidence_fingerprint: d502a45446044ecec1c6465cc1da8270f0e179572777a7e79e6bb3f386215d8d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/opensearch-otlp-receiver
+  repository_id: 1244384263
+  url: https://github.com/SAP/opensearch-otlp-receiver
+  description: A Plugin that embeds OTLP ingestion directly into OpenSearch, letting OpenTelemetry SDKs and Collectors
+    send traces, metrics, and logs without an intermediary like Data Prepper.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T15:11:02Z'
+  stars: 1
+  readme_url: https://github.com/SAP/opensearch-otlp-receiver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98a8dfaf781dcad93a5053269407b034215a86bd
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/org/opensearch/plugin/otlp/common/Cancellable.java
+  - src/main/java/org/opensearch/plugin/otlp/document/ExponentialHistogramDataPointDocument.java
+  - src/main/java/org/opensearch/plugin/otlp/document/GaugeDataPointDocument.java
+  - src/main/java/org/opensearch/plugin/otlp/document/HistogramDataPointDocument.java
+  repository_tree:
+    status: captured
+    sha: d002e6906dafe01083b671b90d388b2a756fde4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Status: Proof of Concept.** This project is not production-ready. APIs, index mappings, and configuration
+    settings may change without notice.'
+  why_used: A Plugin that embeds OTLP ingestion directly into OpenSearch, letting OpenTelemetry SDKs and Collectors
+    send traces, metrics, and logs without an intermediary like Data Prepper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/opensearch/plugin/otlp/common/Cancellable.java,
+    src/main/java/org/opensearch/plugin/otlp/document/ExponentialHistogramDataPointDocument.java, src/main/java/org/opensearch/plugin/otlp/document/GaugeDataPointDocument.java,
+    src/main/java/org/opensearch/plugin/otlp/document/HistogramDataPointDocument.java'
+  setup_and_usage:
+  - 'Quick start with Docker: A ready-to-use Docker Compose setup is provided in the samples/ directory:'
+  - 'Quick start with Docker: docker compose -f samples/docker-compose.yml up'
+  - 'Quick start with Docker: This starts OpenSearch (with the plugin installed), OpenSearch Dashboards, and an
+    OpenTelemetry Collector preconfigured to forward to the plugin.'
+  limitations:
+  - 'Limitations: - This project is a proof of concept and is not production-ready.'
+  - 'Limitations: - Only tested with OpenSearch 3.9.0.'
+  - 'Limitations: - Service-map v2 currently covers instrumented service-to-service edges and leaf'
+  - 'Limitations: services. Synthesized database, messaging, and external dependency nodes are'
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/opensearch-otlp-receiver/blob/main/README.md
+  path: README.md
+  blob_sha: 98a8dfaf781dcad93a5053269407b034215a86bd
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 64144cc561698b8dcdd5d3bcad13e9a4bc3e3239
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 406422
+    Shell: 15177
+    Python: 14809
+- type: Git tree
+  status: captured
+  sha: d002e6906dafe01083b671b90d388b2a756fde4e
+  truncated: false
+- type: source_file
+  path: src/main/java/org/opensearch/plugin/otlp/common/Cancellable.java
+  blob_sha: 39c7e7e3ec9eb114067c7baf95e0412e9b01b495
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/opensearch/plugin/otlp/document/ExponentialHistogramDataPointDocument.java
+  blob_sha: c8136012a64428192c87873c0ad58f1e953a6d36
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/opensearch/plugin/otlp/document/GaugeDataPointDocument.java
+  blob_sha: c8a326725cd117ea54d5b5971f8979aeaca221f2
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/opensearch/plugin/otlp/document/HistogramDataPointDocument.java
+  blob_sha: 15aa28e130b1a085fe5f8bd71ba04835739921bc
+  retrieved: true

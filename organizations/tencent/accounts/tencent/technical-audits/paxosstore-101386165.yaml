@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:36:36+00:00'
+evidence_fingerprint: 8af183a61bac04a75442dabf0c208b20517077ed94da0ab90c10728c12dc23d5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/paxosstore
+  repository_id: 101386165
+  url: https://github.com/Tencent/paxosstore
+  description: PaxosStore has been deployed in WeChat production for more than two years, providing storage services
+    for the core businesses of WeChat backend. Now PaxosStore is running on thousands of machines, and is able to
+    afford billions of peak TPS.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-17T04:56:11Z'
+  stars: 1720
+  readme_url: https://github.com/Tencent/paxosstore/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 911218851b9d783677ffa4ec28184934696f05f8
+  manifest_paths:
+  - certain/Makefile
+  - paxoskv/CMakeLists.txt
+  - paxoskv/comm/CMakeLists.txt
+  - paxoskv/core/CMakeLists.txt
+  - paxoskv/core/Makefile
+  - paxoskv/dbcomm/CMakeLists.txt
+  source_files_inspected:
+  - certain/src/async_queue_mng.cc
+  - certain/src/async_queue_mng.h
+  - certain/src/async_queue_mng_test.cc
+  - certain/src/catchup_worker.cc
+  repository_tree:
+    status: captured
+    sha: 36a7d851c9e629e18c567d0a893b87a7c52954af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PaxosStore ===========
+  why_used: PaxosStore has been deployed in WeChat production for more than two years, providing storage services
+    for the core businesses of WeChat backend. Now PaxosStore is running on thousands of machines, and is able to
+    afford billions of peak TPS.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - Starlark
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: certain/src/async_queue_mng.cc,
+    certain/src/async_queue_mng.h, certain/src/async_queue_mng_test.cc, certain/src/catchup_worker.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/paxosstore/blob/master/README.md
+  path: README.md
+  blob_sha: 911218851b9d783677ffa4ec28184934696f05f8
+  retrieved: true
+- type: manifest
+  path: certain/Makefile
+  blob_sha: 076b09a10238c7dbf3ca08549317bd576d236296
+  retrieved: true
+- type: manifest
+  path: paxoskv/CMakeLists.txt
+  blob_sha: 69254a942ab665835a3488f97157d807b98d96a7
+  retrieved: true
+- type: manifest
+  path: paxoskv/comm/CMakeLists.txt
+  blob_sha: 848bb6b9c4dd94e6d0aa509612b71073b35e730a
+  retrieved: true
+- type: manifest
+  path: paxoskv/core/CMakeLists.txt
+  blob_sha: b2145d865cfb83ee523bd85c75b2050ad43f73b1
+  retrieved: true
+- type: manifest
+  path: paxoskv/core/Makefile
+  blob_sha: 6fb3418986b1b65235e8526fa6313224685ffd88
+  retrieved: true
+- type: manifest
+  path: paxoskv/dbcomm/CMakeLists.txt
+  blob_sha: f6b51e2a0e6104438a93876a18779a44d7740127
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 3258845
+    Makefile: 17338
+    Starlark: 15781
+    CMake: 10644
+    C: 9385
+    Shell: 3722
+- type: Git tree
+  status: captured
+  sha: 36a7d851c9e629e18c567d0a893b87a7c52954af
+  truncated: false
+- type: source_file
+  path: certain/src/async_queue_mng.cc
+  blob_sha: cf52f6ceb1c0d697959c81e9b973128d192f8620
+  retrieved: true
+- type: source_file
+  path: certain/src/async_queue_mng.h
+  blob_sha: 0d58ba2fb5da71a304dfb9a1ce53ed298594758f
+  retrieved: true
+- type: source_file
+  path: certain/src/async_queue_mng_test.cc
+  blob_sha: d66d53de803d998c2200280cc20d975e569099bf
+  retrieved: true
+- type: source_file
+  path: certain/src/catchup_worker.cc
+  blob_sha: fc2972e3d6705124be0f7469aaa114d24d9a66cd
+  retrieved: true

@@ -1,0 +1,216 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:29:07+00:00'
+evidence_fingerprint: b16a7d4d6edb6f084378fabded21e8364889fc703db99ad67ae01b4811d81810
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/openclaw
+  repository_id: 1216527735
+  url: https://github.com/Tencent/openclaw
+  description: 'Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 '
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-05-02T12:52:06Z'
+  stars: 3
+  readme_url: https://github.com/Tencent/openclaw/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3bee5fbba4d81c1f9fddf6b1ba93e1acd3367ece
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - package.json
+  - pyproject.toml
+  - ui/package.json
+  - apps/android/build.gradle.kts
+  source_files_inspected:
+  - extensions/browser/src/browser/routes/index.ts
+  - extensions/browser/src/server.ts
+  - extensions/codex/src/app-server/protocol-generated/typescript/index.ts
+  - extensions/codex/src/app-server/protocol-generated/typescript/v2/index.ts
+  repository_tree:
+    status: captured
+    sha: 792a97a75eb3b54baca30a995334d9670b3cc43b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**OpenClaw** is a _personal AI assistant_ you run on your own devices. It answers you on the channels
+    you already use. It can speak and listen on macOS/iOS/Android, and can render a live Canvas you control. The
+    Gateway is just the control plane — the product is the assistant.'
+  why_used: Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞
+  core_features:
+  - name: '**Local-first Gateway** — single control plane for sessions, channels, tools, and events.'
+    description: '**Local-first Gateway** — single control plane for sessions, channels, tools, and events.'
+    evidence:
+    - README.md#Highlights
+  - name: '**Multi-channel inbox** — WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, BlueBubbles (iMessage),
+      iMessage (legacy), IRC, Microsoft Teams, Matrix, Feis'
+    description: '**Multi-channel inbox** — WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, BlueBubbles
+      (iMessage), iMessage (legacy), IRC, Microsoft Teams, Matrix, Feishu, LINE, Mattermost, Nextcloud Talk, Nostr,
+      Synology Chat, Tlon, Twitch, Zalo, Zalo Personal, WeChat, QQ, WebChat, macOS, iOS/Android.'
+    evidence:
+    - README.md#Highlights
+  - name: '**Multi-agent routing** — route inbound channels/accounts/peers to isolated agents (workspaces + per-agent
+      sessions).'
+    description: '**Multi-agent routing** — route inbound channels/accounts/peers to isolated agents (workspaces
+      + per-agent sessions).'
+    evidence:
+    - README.md#Highlights
+  - name: '**Voice Wake + Talk Mode** — wake words on macOS/iOS and continuous voice on Android (ElevenLabs + system
+      TTS fallback).'
+    description: '**Voice Wake + Talk Mode** — wake words on macOS/iOS and continuous voice on Android (ElevenLabs
+      + system TTS fallback).'
+    evidence:
+    - README.md#Highlights
+  - name: '**Live Canvas** — agent-driven visual workspace with A2UI.'
+    description: '**Live Canvas** — agent-driven visual workspace with A2UI.'
+    evidence:
+    - README.md#Highlights
+  - name: '**First-class tools** — browser, canvas, nodes, cron, sessions, and Discord/Slack actions.'
+    description: '**First-class tools** — browser, canvas, nodes, cron, sessions, and Discord/Slack actions.'
+    evidence:
+    - README.md#Highlights
+  - name: '**Companion apps** — macOS menu bar app + iOS/Android nodes.'
+    description: '**Companion apps** — macOS menu bar app + iOS/Android nodes.'
+    evidence:
+    - README.md#Highlights
+  - name: '**Onboarding + skills** — onboarding-driven setup with bundled/managed/workspace skills.'
+    description: '**Onboarding + skills** — onboarding-driven setup with bundled/managed/workspace skills.'
+    evidence:
+    - README.md#Highlights
+  technology_stack:
+    languages:
+    - TypeScript
+    - Swift
+    - JavaScript
+    - Kotlin
+    - Shell
+    - CSS
+    - Go
+    - Python
+    - HTML
+    - Dockerfile
+    - PowerShell
+    - Ruby
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@create-markdown/preview'
+    - '@noble/ed25519'
+    - '@types/markdown-it'
+    - '@vitest/browser-playwright'
+    - dompurify
+    - jsdom
+    - json5
+    - lit
+    - markdown-it
+    - markdown-it-task-lists
+    - marked
+    - playwright
+    - vite
+    - vitest
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: extensions/browser/src/browser/routes/index.ts,
+    extensions/browser/src/server.ts, extensions/codex/src/app-server/protocol-generated/typescript/index.ts, extensions/codex/src/app-server/protocol-generated/typescript/v2/index.ts'
+  setup_and_usage:
+  - 'Quick start (TL;DR): Runtime: **Node 24 (recommended) or Node 22.14+**.'
+  - 'Quick start (TL;DR): Full beginner guide (auth, pairing, channels): Getting started'
+  - 'Quick start (TL;DR): openclaw onboard --install-daemon'
+  - 'Quick start (TL;DR): openclaw gateway --port 18789 --verbose'
+  limitations:
+  - 'Security defaults (DM access): OpenClaw connects to real messaging surfaces. Treat inbound DMs as **untrusted
+    input**.'
+  - 'Security defaults (DM access): Full security guide: Security'
+  - 'Security defaults (DM access): Default behavior on Telegram/WhatsApp/Signal/iMessage/Microsoft Teams/Discord/Google
+    Chat/Slack:'
+  - 'Security defaults (DM access): - **DM pairing** (dmPolicy="pairing" / channels.discord.dmPolicy="pairing" /
+    channels.slack.dmPolicy="pairing"; legacy: channels.discord.dm.policy, channels.slack.dm.policy): unknown senders
+    receive a short pairing code and the bot does not process their message.'
+  - 'Security defaults (DM access): - Approve with: openclaw pairing approve (then the sender is added to a local
+    allowlist store).'
+  - 'Security defaults (DM access): - Public inbound DMs require an explicit opt-in: set dmPolicy="open" and include
+    "*" in the channel allowlist (allowFrom / channels.discord.allowFrom / channels.slack.allowFrom; legacy: channels.discord.dm.allowFrom,
+    channels.slack.dm.allowFrom).'
+  - 'Security defaults (DM access): Run openclaw doctor to surface risky/misconfigured DM policies.'
+  - 'Security model (important): - Default: tools run on the host for the main session, so the agent has full access
+    when it is just you.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/openclaw/blob/main/README.md
+  path: README.md
+  blob_sha: 3bee5fbba4d81c1f9fddf6b1ba93e1acd3367ece
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 37971e6439e4efaf4e45b4ba085d9c49ab3f5620
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0728d70d24cb729e4dec96846e4f012ebe4ce0d5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 695d4ec8ec0f9391aa1337c151438d656a16a5a0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b69da03be53b96b14799e0df97cf1238bb82db0b
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: 95cffd21ef7af0736340799d71ed3cefe43b9707
+  retrieved: true
+- type: manifest
+  path: apps/android/build.gradle.kts
+  blob_sha: 07feb467e64f322b2d2d9826fdb5d388c6b0aecd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 94126060
+    Swift: 4216732
+    JavaScript: 2369974
+    Kotlin: 1016275
+    Shell: 784482
+    CSS: 434646
+    Go: 166501
+    Python: 45687
+    HTML: 36225
+    Dockerfile: 22958
+    PowerShell: 16087
+    Ruby: 10385
+    Makefile: 34
+- type: Git tree
+  status: captured
+  sha: 792a97a75eb3b54baca30a995334d9670b3cc43b
+  truncated: false
+- type: source_file
+  path: extensions/browser/src/browser/routes/index.ts
+  blob_sha: c3b6cdaf7dbd2e03aa9d2fcf2e09351ef42f8b74
+  retrieved: true
+- type: source_file
+  path: extensions/browser/src/server.ts
+  blob_sha: 6bc02d2abd64fce627893fe54e52d58ce85aaea8
+  retrieved: true
+- type: source_file
+  path: extensions/codex/src/app-server/protocol-generated/typescript/index.ts
+  blob_sha: c66e5e8045cff24c692cda9b88ac8b99040ea1cb
+  retrieved: true
+- type: source_file
+  path: extensions/codex/src/app-server/protocol-generated/typescript/v2/index.ts
+  blob_sha: 6d0b8d1343e24ef662148fa22c96b5e360b2677a
+  retrieved: true

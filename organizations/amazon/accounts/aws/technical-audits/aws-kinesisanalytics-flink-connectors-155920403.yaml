@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:35:15+00:00'
+evidence_fingerprint: 54245df5a924f01a804f33a39445511299db5469fd1657eef07210178f7a9f64
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-kinesisanalytics-flink-connectors
+  repository_id: 155920403
+  url: https://github.com/aws/aws-kinesisanalytics-flink-connectors
+  description: 'This library contains various Apache Flink connectors to connect to AWS data sources and sinks. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-05T22:29:14Z'
+  stars: 16
+  readme_url: https://github.com/aws/aws-kinesisanalytics-flink-connectors/blob/master/README.md
+  readme_path: README.md
+  readme_sha: da7379d68309b7a6b1ae093f2d49a899a1e18ddd
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/config/AWSConfigConstants.java
+  - src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/config/ProducerConfigConstants.java
+  - src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/exception/FlinkKinesisFirehoseException.java
+  - src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/exception/RecordCouldNotBeBuffered.java
+  repository_tree:
+    status: captured
+    sha: 47657940784ebbcfa3afc2567960879598edb3ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains various Apache Flink connectors to connect to [AWS Kinesis][kinesis] data sources
+    and sinks.
+  why_used: This library contains various Apache Flink connectors to connect to AWS data sources and sinks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - aws-java-sdk-iam
+    - aws-java-sdk-kinesis
+    - aws-java-sdk-sts
+    - aws-kinesisanalytics-flink
+    - flink-streaming-java_${scala.binary.version}
+    - jacoco-maven-plugin
+    - logback-classic
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - mockito-core
+    - testng
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/config/AWSConfigConstants.java,
+    src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/config/ProducerConfigConstants.java,
+    src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/exception/FlinkKinesisFirehoseException.java,
+    src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/exception/RecordCouldNotBeBuffered.java'
+  setup_and_usage:
+  - 'Quickstart: Configure and instantiate a FlinkKinesisFirehoseProducer:'
+  - 'Quickstart: Properties config = new Properties();'
+  - 'Quickstart: outputProperties.setProperty(ConsumerConfigConstants.AWS_REGION, region);'
+  - 'Quickstart: FlinkKinesisFirehoseProducer sink = new FlinkKinesisFirehoseProducer<>(streamName, new SimpleStringSchema(),
+    config);'
+  - 'Getting Started: Follow the [example instructions][example] to create an end to end application:'
+  - 'Getting Started: - Write data into a [Kinesis Data Stream][kds]'
+  - 'Getting Started: - Process the streaming data using [Kinesis Data Analytics][kda]'
+  - 'Getting Started: - Write the results to a [Kinesis Firehose][firehose] using the FlinkKinesisFirehoseProducer'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-kinesisanalytics-flink-connectors/blob/master/README.md
+  path: README.md
+  blob_sha: da7379d68309b7a6b1ae093f2d49a899a1e18ddd
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: a1940fff8f8907a8c8a785806ff4c39c5a4e956e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 197021
+    Shell: 111
+- type: Git tree
+  status: captured
+  sha: 47657940784ebbcfa3afc2567960879598edb3ef
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/config/AWSConfigConstants.java
+  blob_sha: 2b9ac2acc3b61396962a88809febd5730ecdbe16
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/config/ProducerConfigConstants.java
+  blob_sha: 315fc6942d7c13d33a1d2cfdcdb8d98df8db08f2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/exception/FlinkKinesisFirehoseException.java
+  blob_sha: 90fcc62dd8af1273f3b71e0f5d345a2d88d8ff20
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesisanalytics/flink/connectors/exception/RecordCouldNotBeBuffered.java
+  blob_sha: 2a2b053554622d2d5a30fb27ca75b529462e9a95
+  retrieved: true

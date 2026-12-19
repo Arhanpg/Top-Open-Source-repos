@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:39:07+00:00'
+evidence_fingerprint: 6a45ec205cfa8043f69d05624adcf6c02c73ec1768e97d9e671c4d31c79a5fde
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-aurora-postgresql-stored-proc-pgcron
+  repository_id: 487296860
+  url: https://github.com/aws-samples/amazon-aurora-postgresql-stored-proc-pgcron
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-20T20:00:22Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-aurora-postgresql-stored-proc-pgcron/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae283ffc84f33c20f10c9753c84a776b66f196e8
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/connect-reporting-db.sh
+  - scripts/connect-source-db.sh
+  - scripts/execute_sp.sh
+  - scripts/execute_sp_using_duplicates.sh
+  repository_tree:
+    status: captured
+    sha: 9ab96e3f7f2c24405f83bca738d9bdac4e50fb2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code sample on how to build a framework using SQL and stored procedures, with
+    the support of Amazon Aurora PostgreSQL-Compatible Edition’s extensions postgres_fdw, pg_cron, and aws_lambda.
+    This is part of a blog and the detailed instructions to execute this code are available in the blog.
+  why_used: This repository contains code sample on how to build a framework using SQL and stored procedures, with
+    the support of Amazon Aurora PostgreSQL-Compatible Edition’s extensions postgres_fdw, pg_cron, and aws_lambda.
+    This is part of a blog and the detailed instructions to execute this code are available in the blog.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PLpgSQL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/connect-reporting-db.sh,
+    scripts/connect-source-db.sh, scripts/execute_sp.sh, scripts/execute_sp_using_duplicates.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-aurora-postgresql-stored-proc-pgcron/blob/main/README.md
+  path: README.md
+  blob_sha: ae283ffc84f33c20f10c9753c84a776b66f196e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 4634
+    PLpgSQL: 3890
+    Python: 817
+- type: Git tree
+  status: captured
+  sha: 9ab96e3f7f2c24405f83bca738d9bdac4e50fb2f
+  truncated: false
+- type: source_file
+  path: scripts/connect-reporting-db.sh
+  blob_sha: f9885a30a205d9ca05f9870c983eac121000530b
+  retrieved: true
+- type: source_file
+  path: scripts/connect-source-db.sh
+  blob_sha: 5a02691788c67e764bf16349247fb73af382834d
+  retrieved: true
+- type: source_file
+  path: scripts/execute_sp.sh
+  blob_sha: b59588633a4ab50c8e1932c142f709ecf00237f8
+  retrieved: true
+- type: source_file
+  path: scripts/execute_sp_using_duplicates.sh
+  blob_sha: dd5577f667ccd2e2685673608bdd9d01a535144e
+  retrieved: true

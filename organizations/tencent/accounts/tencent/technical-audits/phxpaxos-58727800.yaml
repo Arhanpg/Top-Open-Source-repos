@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T14:38:27+00:00'
+evidence_fingerprint: 0dc2820dd838d4e92d4a226b8a7d2b3fc3ad809f04e53ee55eb7fb52dacdd5a3
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/phxpaxos
+  repository_id: 58727800
+  url: https://github.com/Tencent/phxpaxos
+  description: The Paxos library implemented in C++ that has been used in the WeChat production environment.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-04T07:53:14Z'
+  stars: 3377
+  readme_url: https://github.com/Tencent/phxpaxos/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 041c452a02b2da4d5dc92e54f03a03c065915681
+  manifest_paths: []
+  source_files_inspected:
+  - sample/phxecho/main.cpp
+  - src/algorithm/acceptor.cpp
+  - src/algorithm/acceptor.h
+  - src/algorithm/base.cpp
+  repository_tree:
+    status: captured
+    sha: 112b7a416b9850371001e4f9cb86ee8d4a27375d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文README
+  why_used: The Paxos library implemented in C++ that has been used in the WeChat production environment.
+  core_features:
+  - name: Purely based on Paxos Made Simple by Lamport.
+    description: Purely based on Paxos Made Simple by Lamport.
+    evidence:
+    - README.md#Features
+  - name: Transfering message in a async mechanism architecture.
+    description: Transfering message in a async mechanism architecture.
+    evidence:
+    - README.md#Features
+  - name: Using fsync to guarantee the correctness in every IO write operations.
+    description: Using fsync to guarantee the correctness in every IO write operations.
+    evidence:
+    - README.md#Features
+  - name: Latency of a successful Propose is one RTT and one IO write.
+    description: Latency of a successful Propose is one RTT and one IO write.
+    evidence:
+    - README.md#Features
+  - name: Using P2P stream protocol to learn paxos log.
+    description: Using P2P stream protocol to learn paxos log.
+    evidence:
+    - README.md#Features
+  - name: Cleaning Checkpoint and PaxosLog automatically.
+    description: Cleaning Checkpoint and PaxosLog automatically.
+    evidence:
+    - README.md#Features
+  - name: Pulling Checkpoint across nodes automatically.
+    description: Pulling Checkpoint across nodes automatically.
+    evidence:
+    - README.md#Features
+  - name: Supporting more than one state-machines in a single PhxPaxos Instance.
+    description: Supporting more than one state-machines in a single PhxPaxos Instance.
+    evidence:
+    - README.md#Features
+  - name: Supporting recover checkpoint by snapshot+paxoslog automatically.
+    description: Supporting recover checkpoint by snapshot+paxoslog automatically.
+    evidence:
+    - README.md#Features
+  - name: Implementing Master election as a state-machine embedded in PhxPaxos
+    description: Implementing Master election as a state-machine embedded in PhxPaxos
+    evidence:
+    - README.md#Features
+  - name: Implementing reconfiguration as a state-machine embedded in PhxPaxos
+    description: Implementing reconfiguration as a state-machine embedded in PhxPaxos
+    evidence:
+    - README.md#Features
+  - name: Using signature algorithm embedded in PhxPaxos to recognise invalid hosts.
+    description: Using signature algorithm embedded in PhxPaxos to recognise invalid hosts.
+    evidence:
+    - README.md#Features
+  - name: Using checksum to verifying the data consistency of increment data in realtime.
+    description: Using checksum to verifying the data consistency of increment data in realtime.
+    evidence:
+    - README.md#Features
+  - name: Implementing Network, Stroage, Monitor, Logging module as a plugin, they can be implemented customly
+    description: Implementing Network, Stroage, Monitor, Logging module as a plugin, they can be implemented customly
+    evidence:
+    - README.md#Features
+  - name: Supporting overload protection in a self-adaption way.
+    description: Supporting overload protection in a self-adaption way.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Makefile
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample/phxecho/main.cpp,
+    src/algorithm/acceptor.cpp, src/algorithm/acceptor.h, src/algorithm/base.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * Only a single process (possibly multi-threaded) can run a PhxPaxos instance at a time.'
+  - 'Limitations: * There is no client-server support builtin to the library. An application that needs such support
+    will have to wrap their own server around the library.'
+  - 'Limitations: * PhxPaxos was only tested on Linux 64bit platform so far.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/phxpaxos/blob/master/README.md
+  path: README.md
+  blob_sha: 041c452a02b2da4d5dc92e54f03a03c065915681
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 661045
+    Python: 12278
+    Makefile: 4093
+    C: 3562
+    Shell: 1733
+- type: Git tree
+  status: captured
+  sha: 112b7a416b9850371001e4f9cb86ee8d4a27375d
+  truncated: false
+- type: source_file
+  path: sample/phxecho/main.cpp
+  blob_sha: f0fc209e95b1ec09e0f65418306ef32126b634b3
+  retrieved: true
+- type: source_file
+  path: src/algorithm/acceptor.cpp
+  blob_sha: 707493401e6204c54b6180e2ab20396d171c054d
+  retrieved: true
+- type: source_file
+  path: src/algorithm/acceptor.h
+  blob_sha: efc9b41ac4e13b5623e98e4cbfa3ea69e1a34711
+  retrieved: true
+- type: source_file
+  path: src/algorithm/base.cpp
+  blob_sha: 7b6c807fbb960b6cae25d4e3d98fed7f0b8ae253
+  retrieved: true

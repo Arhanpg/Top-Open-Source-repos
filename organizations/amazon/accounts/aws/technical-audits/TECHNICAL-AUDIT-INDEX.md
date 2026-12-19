@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-19T08:38:04+00:00
+Updated: 2026-12-19T14:52:14+00:00
 
 ## Status counts
 
-- evidence_only: 206
+- evidence_only: 221
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -220,6 +220,21 @@ Updated: 2026-12-19T08:38:04+00:00
 | aws-iot-device-sdk-js-v2-157452019 | evidence_only | [aws-iot-device-sdk-js-v2-157452019.md](aws-iot-device-sdk-js-v2-157452019.md) | [aws-iot-device-sdk-js-v2-157452019.yaml](aws-iot-device-sdk-js-v2-157452019.yaml) |
 | aws-iot-device-sdk-python-60723336 | evidence_only | [aws-iot-device-sdk-python-60723336.md](aws-iot-device-sdk-python-60723336.md) | [aws-iot-device-sdk-python-60723336.yaml](aws-iot-device-sdk-python-60723336.yaml) |
 | aws-iot-device-sdk-python-v2-157452080 | evidence_only | [aws-iot-device-sdk-python-v2-157452080.md](aws-iot-device-sdk-python-v2-157452080.md) | [aws-iot-device-sdk-python-v2-157452080.yaml](aws-iot-device-sdk-python-v2-157452080.yaml) |
+| aws-iot-device-sdk-swift-889170092 | evidence_only | [aws-iot-device-sdk-swift-889170092.md](aws-iot-device-sdk-swift-889170092.md) | [aws-iot-device-sdk-swift-889170092.yaml](aws-iot-device-sdk-swift-889170092.yaml) |
+| aws-iot-fleetwise-edge-449817924 | evidence_only | [aws-iot-fleetwise-edge-449817924.md](aws-iot-fleetwise-edge-449817924.md) | [aws-iot-fleetwise-edge-449817924.yaml](aws-iot-fleetwise-edge-449817924.yaml) |
+| aws-js-sns-message-validator-43719155 | evidence_only | [aws-js-sns-message-validator-43719155.md](aws-js-sns-message-validator-43719155.md) | [aws-js-sns-message-validator-43719155.yaml](aws-js-sns-message-validator-43719155.yaml) |
+| aws-jupyter-proxy-202811177 | evidence_only | [aws-jupyter-proxy-202811177.md](aws-jupyter-proxy-202811177.md) | [aws-jupyter-proxy-202811177.yaml](aws-jupyter-proxy-202811177.yaml) |
+| aws-k8s-tester-152326454 | evidence_only | [aws-k8s-tester-152326454.md](aws-k8s-tester-152326454.md) | [aws-k8s-tester-152326454.yaml](aws-k8s-tester-152326454.yaml) |
+| aws-kinesisanalytics-flink-connectors-155920403 | evidence_only | [aws-kinesisanalytics-flink-connectors-155920403.md](aws-kinesisanalytics-flink-connectors-155920403.md) | [aws-kinesisanalytics-flink-connectors-155920403.yaml](aws-kinesisanalytics-flink-connectors-155920403.yaml) |
+| aws-kinesisanalytics-runtime-155920360 | evidence_only | [aws-kinesisanalytics-runtime-155920360.md](aws-kinesisanalytics-runtime-155920360.md) | [aws-kinesisanalytics-runtime-155920360.yaml](aws-kinesisanalytics-runtime-155920360.yaml) |
+| aws-kms-xksproxy-api-spec-535959155 | evidence_only | [aws-kms-xksproxy-api-spec-535959155.md](aws-kms-xksproxy-api-spec-535959155.md) | [aws-kms-xksproxy-api-spec-535959155.yaml](aws-kms-xksproxy-api-spec-535959155.yaml) |
+| aws-kotlin-repo-tools-605780571 | evidence_only | [aws-kotlin-repo-tools-605780571.md](aws-kotlin-repo-tools-605780571.md) | [aws-kotlin-repo-tools-605780571.yaml](aws-kotlin-repo-tools-605780571.yaml) |
+| aws-lakeformation-accessgrants-plugin-java-v2-1128611384 | evidence_only | [aws-lakeformation-accessgrants-plugin-java-v2-1128611384.md](aws-lakeformation-accessgrants-plugin-java-v2-1128611384.md) | [aws-lakeformation-accessgrants-plugin-java-v2-1128611384.yaml](aws-lakeformation-accessgrants-plugin-java-v2-1128611384.yaml) |
+| aws-lakeformation-best-practices-533986416 | evidence_only | [aws-lakeformation-best-practices-533986416.md](aws-lakeformation-best-practices-533986416.md) | [aws-lakeformation-best-practices-533986416.yaml](aws-lakeformation-best-practices-533986416.yaml) |
+| aws-lambda-base-images-314782324 | evidence_only | [aws-lambda-base-images-314782324.md](aws-lambda-base-images-314782324.md) | [aws-lambda-base-images-314782324.yaml](aws-lambda-base-images-314782324.yaml) |
+| aws-lambda-builders-156287142 | evidence_only | [aws-lambda-builders-156287142.md](aws-lambda-builders-156287142.md) | [aws-lambda-builders-156287142.yaml](aws-lambda-builders-156287142.yaml) |
+| aws-lambda-console-code-editor-835886009 | evidence_only | [aws-lambda-console-code-editor-835886009.md](aws-lambda-console-code-editor-835886009.md) | [aws-lambda-console-code-editor-835886009.yaml](aws-lambda-console-code-editor-835886009.yaml) |
+| aws-lambda-dotnet-73510119 | evidence_only | [aws-lambda-dotnet-73510119.md](aws-lambda-dotnet-73510119.md) | [aws-lambda-dotnet-73510119.yaml](aws-lambda-dotnet-73510119.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |
