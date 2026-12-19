@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:59:44+00:00'
+evidence_fingerprint: cb609ec6ba8d9facdea179288c9d430bc14df92c9e05891113936324eaea5aae
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/runtime-assets
+  repository_id: 33149243
+  url: https://github.com/dotnet/runtime-assets
+  description: Assets that are required by the runtime repository, and referenced as nuget packages.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T14:05:37Z'
+  stars: 35
+  readme_url: https://github.com/dotnet/runtime-assets/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 501777d719255569310ce9e6b35704870033dcee
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.NET.HostModel.TestData/MachO/src/main.c
+  - src/System.Formats.Tar.TestData/GenerateTarFiles.sh
+  - src/System.IO.Compression.TestData/DeflateTestData/fields.c
+  - src/System.IO.Compression.TestData/DeflateTestData/WebFiles/angular.min.js
+  repository_tree:
+    status: captured
+    sha: ff036789ac70cdbf89a78fb966e7811441833d6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains assets that are binary files or too large to be checked in directly. Packages
+    are uploaded to the default transport channel's feed.
+  why_used: Assets that are required by the runtime repository, and referenced as nuget packages.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - HTML
+    - Python
+    - CMake
+    - JavaScript
+    - C
+    - Roff
+    - Common Lisp
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.NET.HostModel.TestData/MachO/src/main.c,
+    src/System.Formats.Tar.TestData/GenerateTarFiles.sh, src/System.IO.Compression.TestData/DeflateTestData/fields.c,
+    src/System.IO.Compression.TestData/DeflateTestData/WebFiles/angular.min.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/runtime-assets/blob/main/README.md
+  path: README.md
+  blob_sha: 501777d719255569310ce9e6b35704870033dcee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 183578
+    PowerShell: 155243
+    HTML: 24603
+    Python: 21828
+    CMake: 14295
+    JavaScript: 13818
+    C: 11382
+    Roff: 8465
+    Common Lisp: 3721
+    Batchfile: 1869
+- type: Git tree
+  status: captured
+  sha: ff036789ac70cdbf89a78fb966e7811441833d6e
+  truncated: false
+- type: source_file
+  path: src/Microsoft.NET.HostModel.TestData/MachO/src/main.c
+  blob_sha: 04b83fa5e701507f52fb5a469b26a40a4cba0649
+  retrieved: true
+- type: source_file
+  path: src/System.Formats.Tar.TestData/GenerateTarFiles.sh
+  blob_sha: 7d568031ca8a37fda0dbc379bfd2db352276430e
+  retrieved: true
+- type: source_file
+  path: src/System.IO.Compression.TestData/DeflateTestData/fields.c
+  blob_sha: 6cd5724b368507748c089b37e1a3c3a3dcd39eb2
+  retrieved: true
+- type: source_file
+  path: src/System.IO.Compression.TestData/DeflateTestData/WebFiles/angular.min.js
+  blob_sha: fd72ee47e81ace07e794d5129fb26daa7bf46fc2
+  retrieved: true

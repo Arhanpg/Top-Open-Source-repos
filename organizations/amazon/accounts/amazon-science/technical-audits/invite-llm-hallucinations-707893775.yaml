@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:49:41+00:00'
+evidence_fingerprint: fa4821efd8da459736bb55dc4d2ab10edc820fff3f343d7620bf6165dd6b2d1f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/invite-llm-hallucinations
+  repository_id: 707893775
+  url: https://github.com/amazon-science/invite-llm-hallucinations
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-02T15:59:09Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/invite-llm-hallucinations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec53eb421211ea4ea1e100154e548135631d541f
+  manifest_paths: []
+  source_files_inspected:
+  - 0_download_data.sh
+  - 1_extract_predicate_specific_records.sh
+  - 2_create_invalid_questions_dbpedia.py
+  - 2a_parallel_create_invalid_data_dbpedia.sh
+  repository_tree:
+    status: captured
+    sha: 00b59328e0f84130cba1638231f5bcf9c0235851
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for the INVITE framework, presented in Ramakrishna et al., EMNLP 2023.
+  why_used: This repository contains code for the INVITE framework, presented in Ramakrishna et al., EMNLP 2023.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 0_download_data.sh,
+    1_extract_predicate_specific_records.sh, 2_create_invalid_questions_dbpedia.py, 2a_parallel_create_invalid_data_dbpedia.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/invite-llm-hallucinations/blob/main/README.md
+  path: README.md
+  blob_sha: ec53eb421211ea4ea1e100154e548135631d541f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 26064
+    Shell: 3779
+- type: Git tree
+  status: captured
+  sha: 00b59328e0f84130cba1638231f5bcf9c0235851
+  truncated: false
+- type: source_file
+  path: 0_download_data.sh
+  blob_sha: 86249d930c3d05766f94f7ece6f6830f83ca3d8b
+  retrieved: true
+- type: source_file
+  path: 1_extract_predicate_specific_records.sh
+  blob_sha: e0743a36283f7ea585769119b5ba34e9452e00ff
+  retrieved: true
+- type: source_file
+  path: 2_create_invalid_questions_dbpedia.py
+  blob_sha: cbf9284e7f5c688fd0eb38bcebabfff14e5f591e
+  retrieved: true
+- type: source_file
+  path: 2a_parallel_create_invalid_data_dbpedia.sh
+  blob_sha: cc1692a1dcb8c9d046037cfea25099a7239a5154
+  retrieved: true

@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:43:57+00:00'
+evidence_fingerprint: 53b96d9330c8057972bf618793fb21c1f7fe24dc91eee7f79f435e2bb1ad46a1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chef-google-auth
+  repository_id: 95150949
+  url: https://github.com/GoogleCloudPlatform/chef-google-auth
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-13T20:14:23Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/chef-google-auth/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e47aa88d2b57881f0e49cb11c4e0c25adf9a33d0
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - libraries/__init__.rb
+  - libraries/google/functions/gauth_credential_serviceaccount_for_function.rb
+  - metadata.rb
+  - recipes/default.rb
+  repository_tree:
+    status: captured
+    sha: d5ee5e5901c38764d486e6f25488f2b1a7b95fa0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This cookbook provides the resources to authenticate with Google Cloud Platform.
+  why_used: This cookbook provides the resources to authenticate with Google Cloud Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/__init__.rb,
+    libraries/google/functions/gauth_credential_serviceaccount_for_function.rb, metadata.rb, recipes/default.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chef-google-auth/blob/master/README.md
+  path: README.md
+  blob_sha: e47aa88d2b57881f0e49cb11c4e0c25adf9a33d0
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 0148de2f5ba0abfe2cc679f2051a25c27d3eaeec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 15185
+- type: Git tree
+  status: captured
+  sha: d5ee5e5901c38764d486e6f25488f2b1a7b95fa0
+  truncated: false
+- type: source_file
+  path: libraries/__init__.rb
+  blob_sha: 1e19384a661e7e52e100d53975b76fba4936571e
+  retrieved: true
+- type: source_file
+  path: libraries/google/functions/gauth_credential_serviceaccount_for_function.rb
+  blob_sha: 2e11936edc17d09656ca4f920c96abcd61c69122
+  retrieved: true
+- type: source_file
+  path: metadata.rb
+  blob_sha: 81d317af99543791bd44ecaac71ddb798c5ea807
+  retrieved: true
+- type: source_file
+  path: recipes/default.rb
+  blob_sha: 6b7eafecd065e966f43fd39d3cdd49c94ee73250
+  retrieved: true

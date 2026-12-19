@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-19T14:52:05+00:00
+Updated: 2026-12-19T19:08:49+00:00
 
 ## Status counts
 
-- evidence_only: 242
+- evidence_only: 256
 
 ## Repository dossiers
 
@@ -170,6 +170,20 @@ Updated: 2026-12-19T14:52:05+00:00
 | amazon-autoscaling-mac1metal-ec2-with-terraform-421113914 | evidence_only | [amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.md](amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.md) | [amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.yaml](amazon-autoscaling-mac1metal-ec2-with-terraform-421113914.yaml) |
 | amazon-batch-monitoring-solution-427326636 | evidence_only | [amazon-batch-monitoring-solution-427326636.md](amazon-batch-monitoring-solution-427326636.md) | [amazon-batch-monitoring-solution-427326636.yaml](amazon-batch-monitoring-solution-427326636.yaml) |
 | amazon-bedrock-agents-for-email-tasks-automation-854733447 | evidence_only | [amazon-bedrock-agents-for-email-tasks-automation-854733447.md](amazon-bedrock-agents-for-email-tasks-automation-854733447.md) | [amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml](amazon-bedrock-agents-for-email-tasks-automation-854733447.yaml) |
+| amazon-bedrock-agents-healthcare-lifesciences-855370819 | evidence_only | [amazon-bedrock-agents-healthcare-lifesciences-855370819.md](amazon-bedrock-agents-healthcare-lifesciences-855370819.md) | [amazon-bedrock-agents-healthcare-lifesciences-855370819.yaml](amazon-bedrock-agents-healthcare-lifesciences-855370819.yaml) |
+| amazon-bedrock-ai-karaoke-699807691 | evidence_only | [amazon-bedrock-ai-karaoke-699807691.md](amazon-bedrock-ai-karaoke-699807691.md) | [amazon-bedrock-ai-karaoke-699807691.yaml](amazon-bedrock-ai-karaoke-699807691.yaml) |
+| amazon-bedrock-aistylist-lab-715355118 | evidence_only | [amazon-bedrock-aistylist-lab-715355118.md](amazon-bedrock-aistylist-lab-715355118.md) | [amazon-bedrock-aistylist-lab-715355118.yaml](amazon-bedrock-aistylist-lab-715355118.yaml) |
+| amazon-bedrock-and-aurora-mysql-integration-775788349 | evidence_only | [amazon-bedrock-and-aurora-mysql-integration-775788349.md](amazon-bedrock-and-aurora-mysql-integration-775788349.md) | [amazon-bedrock-and-aurora-mysql-integration-775788349.yaml](amazon-bedrock-and-aurora-mysql-integration-775788349.yaml) |
+| amazon-bedrock-architectures-704248642 | evidence_only | [amazon-bedrock-architectures-704248642.md](amazon-bedrock-architectures-704248642.md) | [amazon-bedrock-architectures-704248642.yaml](amazon-bedrock-architectures-704248642.yaml) |
+| amazon-bedrock-audio-summarizer-790463307 | evidence_only | [amazon-bedrock-audio-summarizer-790463307.md](amazon-bedrock-audio-summarizer-790463307.md) | [amazon-bedrock-audio-summarizer-790463307.yaml](amazon-bedrock-audio-summarizer-790463307.yaml) |
+| amazon-bedrock-automation-for-ad-880400340 | evidence_only | [amazon-bedrock-automation-for-ad-880400340.md](amazon-bedrock-automation-for-ad-880400340.md) | [amazon-bedrock-automation-for-ad-880400340.yaml](amazon-bedrock-automation-for-ad-880400340.yaml) |
+| amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases-707037433 | evidence_only | [amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases-707037433.md](amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases-707037433.md) | [amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases-707037433.yaml](amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases-707037433.yaml) |
+| amazon-bedrock-claudev3-sonnet-blog-generation-785192370 | evidence_only | [amazon-bedrock-claudev3-sonnet-blog-generation-785192370.md](amazon-bedrock-claudev3-sonnet-blog-generation-785192370.md) | [amazon-bedrock-claudev3-sonnet-blog-generation-785192370.yaml](amazon-bedrock-claudev3-sonnet-blog-generation-785192370.yaml) |
+| amazon-bedrock-client-for-mac-705941587 | evidence_only | [amazon-bedrock-client-for-mac-705941587.md](amazon-bedrock-client-for-mac-705941587.md) | [amazon-bedrock-client-for-mac-705941587.yaml](amazon-bedrock-client-for-mac-705941587.yaml) |
+| amazon-bedrock-connect-helper-848212636 | evidence_only | [amazon-bedrock-connect-helper-848212636.md](amazon-bedrock-connect-helper-848212636.md) | [amazon-bedrock-connect-helper-848212636.yaml](amazon-bedrock-connect-helper-848212636.yaml) |
+| amazon-bedrock-customization-workshop-771559239 | evidence_only | [amazon-bedrock-customization-workshop-771559239.md](amazon-bedrock-customization-workshop-771559239.md) | [amazon-bedrock-customization-workshop-771559239.yaml](amazon-bedrock-customization-workshop-771559239.yaml) |
+| amazon-bedrock-flows-samples-932431732 | evidence_only | [amazon-bedrock-flows-samples-932431732.md](amazon-bedrock-flows-samples-932431732.md) | [amazon-bedrock-flows-samples-932431732.yaml](amazon-bedrock-flows-samples-932431732.yaml) |
+| amazon-bedrock-high-availability-778323335 | evidence_only | [amazon-bedrock-high-availability-778323335.md](amazon-bedrock-high-availability-778323335.md) | [amazon-bedrock-high-availability-778323335.yaml](amazon-bedrock-high-availability-778323335.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

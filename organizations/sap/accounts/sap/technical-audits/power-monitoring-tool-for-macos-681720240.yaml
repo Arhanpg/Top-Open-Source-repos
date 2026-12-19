@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:50:53+00:00'
+evidence_fingerprint: 0f404d62a070614d32b8bfe715a6ea7f723d334d0862f68ab048c773e31dbf0f
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/power-monitoring-tool-for-macos
+  repository_id: 681720240
+  url: https://github.com/SAP/power-monitoring-tool-for-macos
+  description: Power Monitor is an application that measures and reports the power consumption of a Mac.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T11:03:34Z'
+  stars: 281
+  readme_url: https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 275cb4f8c157dc30fca11509c0bc106c34ebcb09
+  manifest_paths: []
+  source_files_inspected:
+  - example_jamf_pro_extension_attribute/example_jamf_pro_extension_attribute.sh
+  - source/Power Monitor/AppDelegate.h
+  - source/Power Monitor/AppDelegate.m
+  - source/Power Monitor/Classes/MTCarbonAPIKey.h
+  repository_tree:
+    status: captured
+    sha: ef34ecec5c5c2357902b2dcd18cbacc4cacd8833
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '_Power Monitor_ is a powerful open-source tool that provides real-time insights into your device''s
+    energy consumption and carbon footprint, linked to your location. Here''s how it can help you:'
+  why_used: Power Monitor is an application that measures and reports the power consumption of a Mac.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - C
+    - Shell
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example_jamf_pro_extension_attribute/example_jamf_pro_extension_attribute.sh,
+    source/Power Monitor/AppDelegate.h, source/Power Monitor/AppDelegate.m, source/Power Monitor/Classes/MTCarbonAPIKey.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/power-monitoring-tool-for-macos/blob/main/README.md
+  path: README.md
+  blob_sha: 275cb4f8c157dc30fca11509c0bc106c34ebcb09
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 494143
+    C: 172788
+    Shell: 2079
+    Rich Text Format: 1731
+- type: Git tree
+  status: captured
+  sha: ef34ecec5c5c2357902b2dcd18cbacc4cacd8833
+  truncated: false
+- type: source_file
+  path: example_jamf_pro_extension_attribute/example_jamf_pro_extension_attribute.sh
+  blob_sha: e06c1bb8deeae31110ffd5881796efd8fda50254
+  retrieved: true
+- type: source_file
+  path: source/Power Monitor/AppDelegate.h
+  blob_sha: ca0691df78e586b994815361fcdd2a2381d03596
+  retrieved: true
+- type: source_file
+  path: source/Power Monitor/AppDelegate.m
+  blob_sha: f2e9d76f4e9bdfd1c21d8088e1edc511d0d8d1a8
+  retrieved: true
+- type: source_file
+  path: source/Power Monitor/Classes/MTCarbonAPIKey.h
+  blob_sha: 694de115689f5f7cbb3ad16bdae4c86ec8b07631
+  retrieved: true

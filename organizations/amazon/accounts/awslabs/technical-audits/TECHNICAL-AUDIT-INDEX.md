@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-19T14:52:07+00:00
+Updated: 2026-12-19T19:08:34+00:00
 
 ## Status counts
 
-- evidence_only: 246
+- evidence_only: 260
 
 ## Repository dossiers
 
@@ -224,6 +224,20 @@ Updated: 2026-12-19T14:52:07+00:00
 | aws-c-compression-134912440 | evidence_only | [aws-c-compression-134912440.md](aws-c-compression-134912440.md) | [aws-c-compression-134912440.yaml](aws-c-compression-134912440.yaml) |
 | aws-c-event-stream-122117292 | evidence_only | [aws-c-event-stream-122117292.md](aws-c-event-stream-122117292.md) | [aws-c-event-stream-122117292.yaml](aws-c-event-stream-122117292.yaml) |
 | aws-c-http-142940518 | evidence_only | [aws-c-http-142940518.md](aws-c-http-142940518.md) | [aws-c-http-142940518.yaml](aws-c-http-142940518.yaml) |
+| aws-c-io-123649788 | evidence_only | [aws-c-io-123649788.md](aws-c-io-123649788.md) | [aws-c-io-123649788.yaml](aws-c-io-123649788.yaml) |
+| aws-c-iot-261893310 | evidence_only | [aws-c-iot-261893310.md](aws-c-iot-261893310.md) | [aws-c-iot-261893310.yaml](aws-c-iot-261893310.yaml) |
+| aws-c-mqtt-142616481 | evidence_only | [aws-c-mqtt-142616481.md](aws-c-mqtt-142616481.md) | [aws-c-mqtt-142616481.yaml](aws-c-mqtt-142616481.yaml) |
+| aws-c-s3-277903433 | evidence_only | [aws-c-s3-277903433.md](aws-c-s3-277903433.md) | [aws-c-s3-277903433.yaml](aws-c-s3-277903433.yaml) |
+| aws-c-sdkutils-413901038 | evidence_only | [aws-c-sdkutils-413901038.md](aws-c-sdkutils-413901038.md) | [aws-c-sdkutils-413901038.yaml](aws-c-sdkutils-413901038.yaml) |
+| aws-central-log-aggregator-383919314 | evidence_only | [aws-central-log-aggregator-383919314.md](aws-central-log-aggregator-383919314.md) | [aws-central-log-aggregator-383919314.yaml](aws-central-log-aggregator-383919314.yaml) |
+| aws-cfn-control-123326763 | evidence_only | [aws-cfn-control-123326763.md](aws-cfn-control-123326763.md) | [aws-cfn-control-123326763.yaml](aws-cfn-control-123326763.yaml) |
+| aws-cfn-template-flip-75023443 | evidence_only | [aws-cfn-template-flip-75023443.md](aws-cfn-template-flip-75023443.md) | [aws-cfn-template-flip-75023443.yaml](aws-cfn-template-flip-75023443.yaml) |
+| aws-checksums-93201193 | evidence_only | [aws-checksums-93201193.md](aws-checksums-93201193.md) | [aws-checksums-93201193.yaml](aws-checksums-93201193.yaml) |
+| aws-cicd-workshop-cpt-344060455 | evidence_only | [aws-cicd-workshop-cpt-344060455.md](aws-cicd-workshop-cpt-344060455.md) | [aws-cicd-workshop-cpt-344060455.yaml](aws-cicd-workshop-cpt-344060455.yaml) |
+| aws-cloudformation-controller-for-flux-609281443 | evidence_only | [aws-cloudformation-controller-for-flux-609281443.md](aws-cloudformation-controller-for-flux-609281443.md) | [aws-cloudformation-controller-for-flux-609281443.yaml](aws-cloudformation-controller-for-flux-609281443.yaml) |
+| aws-cloudformation-iam-policy-validator-390451289 | evidence_only | [aws-cloudformation-iam-policy-validator-390451289.md](aws-cloudformation-iam-policy-validator-390451289.md) | [aws-cloudformation-iam-policy-validator-390451289.yaml](aws-cloudformation-iam-policy-validator-390451289.yaml) |
+| aws-cloudformation-stacks-graph-401781946 | evidence_only | [aws-cloudformation-stacks-graph-401781946.md](aws-cloudformation-stacks-graph-401781946.md) | [aws-cloudformation-stacks-graph-401781946.yaml](aws-cloudformation-stacks-graph-401781946.yaml) |
+| aws-cloudformation-template-builder-173165381 | evidence_only | [aws-cloudformation-template-builder-173165381.md](aws-cloudformation-template-builder-173165381.md) | [aws-cloudformation-template-builder-173165381.yaml](aws-cloudformation-template-builder-173165381.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

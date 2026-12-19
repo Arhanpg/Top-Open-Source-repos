@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:05:36+00:00'
+evidence_fingerprint: c94acf88013f85b3a008e1a1713e4c874df951e712188daadc6461aea002318f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-aks-workshop-ratings-web
+  repository_id: 230515586
+  url: https://github.com/MicrosoftDocs/mslearn-aks-workshop-ratings-web
+  description: Sample ratings web code for the AKS workshop on Microsoft Learn
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-03T23:37:57Z'
+  stars: 39
+  readme_url: https://github.com/MicrosoftDocs/mslearn-aks-workshop-ratings-web/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a7a53c3eca3c0adf4f4f7c00ecdd2960a940e832
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  source_files_inspected:
+  - src/router/index.js
+  - src/main.js
+  - postcss.config.js
+  - webpack.config.js
+  repository_tree:
+    status: captured
+    sha: 427b2e4932274cf00c91bf52368156aac71dc15f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: description: "This code is part of the Microsoft Learn module
+    of the AKS workshop. It provides the frontend for the ratings application." urlFragment: "aksworkshop-ratings-web"
+    ---'
+  why_used: Sample ratings web code for the AKS workshop on Microsoft Learn
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - JavaScript
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - at-ui
+    - at-ui-style
+    - autoprefixer
+    - axios
+    - babel-core
+    - babel-loader
+    - babel-preset-env
+    - babel-preset-stage-2
+    - compression-webpack-plugin
+    - cross-env
+    - css-loader
+    - file-loader
+    - html-webpack-plugin
+    - node-sass
+    - numeral
+    - postcss-loader
+    - rimraf
+    - sass-loader
+    - style-loader
+    - url-loader
+    - vue
+    - vue-loader
+    - vue-style-loader
+    - vue-template-compiler
+    - webpack
+    - webpack-dev-server
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/router/index.js,
+    src/main.js, postcss.config.js, webpack.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-aks-workshop-ratings-web/blob/master/README.md
+  path: README.md
+  blob_sha: a7a53c3eca3c0adf4f4f7c00ecdd2960a940e832
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 913e3309be361cf8dc9bd7c6de37f97acf8a2ae5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 35267c39a3dcd4d0768c3a14da36161d261d6ce3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 13641
+    JavaScript: 3612
+    Dockerfile: 456
+    HTML: 357
+- type: Git tree
+  status: captured
+  sha: 427b2e4932274cf00c91bf52368156aac71dc15f
+  truncated: false
+- type: source_file
+  path: src/router/index.js
+  blob_sha: e095bf0339bbae2b655f1ac4b27b3218bc8d022d
+  retrieved: true
+- type: source_file
+  path: src/main.js
+  blob_sha: 8c3341866fb86c05c1605ae726979923dcb2cc5a
+  retrieved: true
+- type: source_file
+  path: postcss.config.js
+  blob_sha: c2a49bb235e355ca5c0585c72b701b8530a9bffc
+  retrieved: true
+- type: source_file
+  path: webpack.config.js
+  blob_sha: 53d3297877b6442fb8ed5f9c828f9a2493faed77
+  retrieved: true

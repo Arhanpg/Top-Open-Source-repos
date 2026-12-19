@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-19T14:52:14+00:00
+Updated: 2026-12-19T19:08:46+00:00
 
 ## Status counts
 
-- evidence_only: 221
+- evidence_only: 236
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -235,6 +235,21 @@ Updated: 2026-12-19T14:52:14+00:00
 | aws-lambda-builders-156287142 | evidence_only | [aws-lambda-builders-156287142.md](aws-lambda-builders-156287142.md) | [aws-lambda-builders-156287142.yaml](aws-lambda-builders-156287142.yaml) |
 | aws-lambda-console-code-editor-835886009 | evidence_only | [aws-lambda-console-code-editor-835886009.md](aws-lambda-console-code-editor-835886009.md) | [aws-lambda-console-code-editor-835886009.yaml](aws-lambda-console-code-editor-835886009.yaml) |
 | aws-lambda-dotnet-73510119 | evidence_only | [aws-lambda-dotnet-73510119.md](aws-lambda-dotnet-73510119.md) | [aws-lambda-dotnet-73510119.yaml](aws-lambda-dotnet-73510119.yaml) |
+| aws-lambda-go-107600830 | evidence_only | [aws-lambda-go-107600830.md](aws-lambda-go-107600830.md) | [aws-lambda-go-107600830.yaml](aws-lambda-go-107600830.yaml) |
+| aws-lambda-java-libs-35844242 | evidence_only | [aws-lambda-java-libs-35844242.md](aws-lambda-java-libs-35844242.md) | [aws-lambda-java-libs-35844242.yaml](aws-lambda-java-libs-35844242.yaml) |
+| aws-lambda-nodejs-runtime-1395790852 | evidence_only | [aws-lambda-nodejs-runtime-1395790852.md](aws-lambda-nodejs-runtime-1395790852.md) | [aws-lambda-nodejs-runtime-1395790852.yaml](aws-lambda-nodejs-runtime-1395790852.yaml) |
+| aws-lambda-nodejs-runtime-interface-client-291796346 | evidence_only | [aws-lambda-nodejs-runtime-interface-client-291796346.md](aws-lambda-nodejs-runtime-interface-client-291796346.md) | [aws-lambda-nodejs-runtime-interface-client-291796346.yaml](aws-lambda-nodejs-runtime-interface-client-291796346.yaml) |
+| aws-lambda-python-runtime-interface-client-292411453 | evidence_only | [aws-lambda-python-runtime-interface-client-292411453.md](aws-lambda-python-runtime-interface-client-292411453.md) | [aws-lambda-python-runtime-interface-client-292411453.yaml](aws-lambda-python-runtime-interface-client-292411453.yaml) |
+| aws-lambda-roadmap-952091446 | evidence_only | [aws-lambda-roadmap-952091446.md](aws-lambda-roadmap-952091446.md) | [aws-lambda-roadmap-952091446.yaml](aws-lambda-roadmap-952091446.yaml) |
+| aws-lambda-ruby-runtime-interface-client-292411848 | evidence_only | [aws-lambda-ruby-runtime-interface-client-292411848.md](aws-lambda-ruby-runtime-interface-client-292411848.md) | [aws-lambda-ruby-runtime-interface-client-292411848.yaml](aws-lambda-ruby-runtime-interface-client-292411848.yaml) |
+| aws-lambda-runtime-interface-emulator-315763280 | evidence_only | [aws-lambda-runtime-interface-emulator-315763280.md](aws-lambda-runtime-interface-emulator-315763280.md) | [aws-lambda-runtime-interface-emulator-315763280.yaml](aws-lambda-runtime-interface-emulator-315763280.yaml) |
+| aws-lambda-rust-runtime-156752158 | evidence_only | [aws-lambda-rust-runtime-156752158.md](aws-lambda-rust-runtime-156752158.md) | [aws-lambda-rust-runtime-156752158.yaml](aws-lambda-rust-runtime-156752158.yaml) |
+| aws-lambda-snapstart-java-rules-561865447 | evidence_only | [aws-lambda-snapstart-java-rules-561865447.md](aws-lambda-snapstart-java-rules-561865447.md) | [aws-lambda-snapstart-java-rules-561865447.yaml](aws-lambda-snapstart-java-rules-561865447.yaml) |
+| aws-lambda-web-adapter-397823396 | evidence_only | [aws-lambda-web-adapter-397823396.md](aws-lambda-web-adapter-397823396.md) | [aws-lambda-web-adapter-397823396.yaml](aws-lambda-web-adapter-397823396.yaml) |
+| aws-lc-263967166 | evidence_only | [aws-lc-263967166.md](aws-lc-263967166.md) | [aws-lc-263967166.yaml](aws-lc-263967166.yaml) |
+| aws-lc-rs-560635482 | evidence_only | [aws-lc-rs-560635482.md](aws-lc-rs-560635482.md) | [aws-lc-rs-560635482.yaml](aws-lc-rs-560635482.yaml) |
+| aws-logging-dotnet-73423545 | evidence_only | [aws-logging-dotnet-73423545.md](aws-logging-dotnet-73423545.md) | [aws-logging-dotnet-73423545.yaml](aws-logging-dotnet-73423545.yaml) |
+| aws-mobile-analytics-manager-net-218153333 | evidence_only | [aws-mobile-analytics-manager-net-218153333.md](aws-mobile-analytics-manager-net-218153333.md) | [aws-mobile-analytics-manager-net-218153333.yaml](aws-mobile-analytics-manager-net-218153333.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

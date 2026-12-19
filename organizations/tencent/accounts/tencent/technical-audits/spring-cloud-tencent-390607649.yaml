@@ -1,0 +1,168 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:51:09+00:00'
+evidence_fingerprint: 36b4ec88436c404b6718ea0167e67cb7e0e80e27fca78dd1f13fc1dd44a08be9
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/spring-cloud-tencent
+  repository_id: 390607649
+  url: https://github.com/Tencent/spring-cloud-tencent
+  description: Spring Cloud Tencent is a Spring Cloud based Service Governance Framework provided by Tencent.
+  default_branch: '2025.1'
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T06:55:11Z'
+  stars: 3297
+  readme_url: https://github.com/Tencent/spring-cloud-tencent/blob/2025.1/README.md
+  readme_path: README.md
+  readme_sha: f15cefa2b254957d7dd2447e79da88f0d56d3646
+  manifest_paths:
+  - pom.xml
+  - spring-cloud-starter-tencent-all/pom.xml
+  - spring-cloud-starter-tencent-metadata-transfer/pom.xml
+  - spring-cloud-starter-tencent-polaris-auth/pom.xml
+  - spring-cloud-starter-tencent-polaris-circuitbreaker/pom.xml
+  - spring-cloud-starter-tencent-polaris-config/pom.xml
+  source_files_inspected:
+  - spring-cloud-starter-tencent-all/src/main/java/com/tencent/cloud/package-info.java
+  - spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/config/MetadataTransferAutoConfiguration.java
+  - spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/CustomTransitiveMetadataResolver.java
+  - spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/DecodeTransferMetadataReactiveFilter.java
+  repository_tree:
+    status: captured
+    sha: 795722b26ef70f1ed14efbea16ce6989d961ff8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: Spring Cloud Tencent is a Spring Cloud based Service Governance Framework provided by Tencent.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - central-publishing-maven-plugin
+    - flatten-maven-plugin
+    - jacoco-maven-plugin
+    - maven-checkstyle-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-surefire-plugin
+    - reactor-test
+    - slf4j-api
+    - spring-boot-actuator
+    - spring-boot-actuator-autoconfigure
+    - spring-boot-dependencies
+    - spring-boot-starter-actuator
+    - spring-boot-starter-logging
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - spring-boot-starter-webflux
+    - spring-cloud-build
+    - spring-cloud-dependencies
+    - spring-cloud-starter-gateway-server-webflux
+    - spring-cloud-starter-loadbalancer
+    - spring-cloud-starter-openfeign
+    - spring-cloud-starter-tencent-all
+    - spring-cloud-starter-tencent-fault-injection-plugin
+    - spring-cloud-starter-tencent-fault-tolerance
+    - spring-cloud-starter-tencent-gateway-plugin
+    - spring-cloud-starter-tencent-metadata-transfer
+    - spring-cloud-starter-tencent-multi-discovery-plugin
+    - spring-cloud-starter-tencent-polaris-auth
+    - spring-cloud-starter-tencent-polaris-circuitbreaker
+    - spring-cloud-starter-tencent-polaris-config
+    - spring-cloud-starter-tencent-polaris-contract
+    - spring-cloud-starter-tencent-polaris-discovery
+    - spring-cloud-starter-tencent-polaris-ratelimit
+    - spring-cloud-starter-tencent-polaris-router
+    - spring-cloud-starter-tencent-trace-plugin
+    - spring-cloud-starter-tencent-traffic-mirroring-plugin
+    - spring-cloud-starter-tencent-tsf-tls-plugin
+    - spring-cloud-tencent
+    - spring-cloud-tencent-dependencies
+    - spring-cloud-tencent-polaris-context
+    - spring-cloud-tencent-rpc-enhancement
+    - spring-cloud-tencent-unit-plugin
+    - spring-framework-bom
+    - spring-web
+    - system-stubs-jupiter
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: spring-cloud-starter-tencent-all/src/main/java/com/tencent/cloud/package-info.java,
+    spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/config/MetadataTransferAutoConfiguration.java,
+    spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/CustomTransitiveMetadataResolver.java,
+    spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/DecodeTransferMetadataReactiveFilter.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/spring-cloud-tencent/blob/2025.1/README.md
+  path: README.md
+  blob_sha: f15cefa2b254957d7dd2447e79da88f0d56d3646
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: ff3ad5e518c750ae011fedd49a7e364c7a005e9e
+  retrieved: true
+- type: manifest
+  path: spring-cloud-starter-tencent-all/pom.xml
+  blob_sha: e917a0a6f55d8b1f7009948d19f37426217622b6
+  retrieved: true
+- type: manifest
+  path: spring-cloud-starter-tencent-metadata-transfer/pom.xml
+  blob_sha: a5b7aa9196c228ef1dca389b3ad12f4030f18ae1
+  retrieved: true
+- type: manifest
+  path: spring-cloud-starter-tencent-polaris-auth/pom.xml
+  blob_sha: cd5f604fc4a70c7654b7d67b5b896448fa20eb72
+  retrieved: true
+- type: manifest
+  path: spring-cloud-starter-tencent-polaris-circuitbreaker/pom.xml
+  blob_sha: 9173e522393fe94ca0f4d7e8b05074d1dc48ac64
+  retrieved: true
+- type: manifest
+  path: spring-cloud-starter-tencent-polaris-config/pom.xml
+  blob_sha: 99d4f6609add2fdeecec91f11e1cc927f69a7259
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 3509489
+    Dockerfile: 2256
+    HTML: 77
+- type: Git tree
+  status: captured
+  sha: 795722b26ef70f1ed14efbea16ce6989d961ff8b
+  truncated: false
+- type: source_file
+  path: spring-cloud-starter-tencent-all/src/main/java/com/tencent/cloud/package-info.java
+  blob_sha: 669f1a1bb85d39ec7cbb14a41380b19c4f16897b
+  retrieved: true
+- type: source_file
+  path: spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/config/MetadataTransferAutoConfiguration.java
+  blob_sha: 08e1d0dc61ce9f63ffdcd91dc59fb5053ff65b1c
+  retrieved: true
+- type: source_file
+  path: spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/CustomTransitiveMetadataResolver.java
+  blob_sha: 0b3041eaed35b97b0df589f28bf5afc26462b519
+  retrieved: true
+- type: source_file
+  path: spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/DecodeTransferMetadataReactiveFilter.java
+  blob_sha: a22bd0043ccba15a4c60f3351d8f203121ed01b4
+  retrieved: true

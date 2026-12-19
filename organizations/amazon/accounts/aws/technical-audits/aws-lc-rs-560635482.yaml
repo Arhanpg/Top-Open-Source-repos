@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:04:49+00:00'
+evidence_fingerprint: 815fb357bf48b2ef0431c8df23ca62c143db980b85779a0a6beec01a2ae17a81
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lc-rs
+  repository_id: 560635482
+  url: https://github.com/aws/aws-lc-rs
+  description: aws-lc-rs is a cryptographic library using AWS-LC for its cryptographic operations. The library strives
+    to be API-compatible with the popular Rust library named ring.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T00:11:37Z'
+  stars: 702
+  readme_url: https://github.com/aws/aws-lc-rs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: afbe60e343c1b3f1c7600146e68f1c2f849b69df
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - aws-lc-fips-sys/Cargo.toml
+  - aws-lc-fips-sys/CMakeLists.txt
+  - aws-lc-fips-sys/Makefile
+  - aws-lc-rs-testing/Cargo.toml
+  source_files_inspected:
+  - aws-lc-fips-sys/src/lib.rs
+  - aws-lc-rs/src/lib.rs
+  - aws-lc-sys/src/lib.rs
+  - links-testing/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 2bceab4486c8fe09847190a28f418960105a7c57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*aws-lc-rs* is a cryptographic library using AWS-LC for its cryptographic operations. This library strives
+    to be API-compatible with the popular Rust library named ring (v0.16). It uses either the auto-generated *aws-lc-sys*
+    or *aws-lc-fips-sys* Foreign Function Interface (FFI) crates found in this repository for invoking *AWS-LC*.'
+  why_used: aws-lc-rs is a cryptographic library using AWS-LC for its cryptographic operations. The library strives
+    to be API-compatible with the popular Rust library named ring.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C
+    - Pawn
+    - Assembly
+    - Shell
+    - Python
+    - Makefile
+    - Dockerfile
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-lc-rs
+    - bindgen
+    - cc
+    - cmake
+    - criterion
+    - dunce
+    - openssl
+    - paste
+    - regex
+    - ring
+    - untrusted
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-lc-fips-sys/src/lib.rs,
+    aws-lc-rs/src/lib.rs, aws-lc-sys/src/lib.rs, links-testing/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security Notification Process: If you discover a potential security issue in *AWS-LC* or *aws-lc-rs*, we ask
+    that you notify AWS'
+  - 'Security Notification Process: vulnerability reporting page.'
+  - 'Security Notification Process: Please do **not** create a public GitHub issue.'
+  - 'Security Notification Process: If you package or distribute *aws-lc-rs*, or use *aws-lc-rs* as part of a large
+    multi-user service,'
+  - 'Security Notification Process: you may be eligible for pre-notification of future *aws-lc-rs* releases.'
+  - 'Security Notification Process: Please contact aws-lc-pre-notifications@amazon.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lc-rs/blob/main/README.md
+  path: README.md
+  blob_sha: afbe60e343c1b3f1c7600146e68f1c2f849b69df
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 6d1edd56fc63e286026e40fa5d422fe50d293153
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d979b7466803429d4c55f626b2a4b4ae23c9d087
+  retrieved: true
+- type: manifest
+  path: aws-lc-fips-sys/Cargo.toml
+  blob_sha: e2e8ecc814b298c54c7704d47be339a31db47516
+  retrieved: true
+- type: manifest
+  path: aws-lc-fips-sys/CMakeLists.txt
+  blob_sha: 69246f2571fb9d2300842eb81275aa396be9122f
+  retrieved: true
+- type: manifest
+  path: aws-lc-fips-sys/Makefile
+  blob_sha: ec8730c3e0e1440c6680d4566a3d03e6c8192496
+  retrieved: true
+- type: manifest
+  path: aws-lc-rs-testing/Cargo.toml
+  blob_sha: 275774ec98701b6aeaecc88b2ce6f416a9d96941
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 20969041
+    C: 1567798
+    Pawn: 616504
+    Assembly: 615742
+    Shell: 158120
+    Python: 20929
+    Makefile: 9107
+    Dockerfile: 6988
+    CMake: 6491
+    Batchfile: 3814
+- type: Git tree
+  status: captured
+  sha: 2bceab4486c8fe09847190a28f418960105a7c57
+  truncated: false
+- type: source_file
+  path: aws-lc-fips-sys/src/lib.rs
+  blob_sha: 12b34de952f3639829125c92076a477045d23b15
+  retrieved: true
+- type: source_file
+  path: aws-lc-rs/src/lib.rs
+  blob_sha: 38606f077b4ef89cbf236e010d52f1a87b740192
+  retrieved: true
+- type: source_file
+  path: aws-lc-sys/src/lib.rs
+  blob_sha: 3e7f8ac57cd35bb029532c9a0d44e97915ab8de7
+  retrieved: true
+- type: source_file
+  path: links-testing/src/main.rs
+  blob_sha: f4ee8e8d25d2100bd0a0546a18d1127730ca8016
+  retrieved: true

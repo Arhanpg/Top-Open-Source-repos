@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:58:56+00:00'
+evidence_fingerprint: 965c525b146c7e789d487c22e853796865cf47129341ef1fc196f96eb177e7c4
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chef-google-storage
+  repository_id: 95151115
+  url: https://github.com/GoogleCloudPlatform/chef-google-storage
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-17T22:43:02Z'
+  stars: 0
+  readme_url: https://github.com/GoogleCloudPlatform/chef-google-storage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 823ef6e228bd7c705bf4052647936980f1e1ba68
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - libraries/__init__.rb
+  - libraries/google/hash_utils.rb
+  - libraries/google/storage/network/base.rb
+  - libraries/google/storage/network/delete.rb
+  repository_tree:
+    status: captured
+    sha: 8be6caec79462c43face887c5be79d0a71a7e0ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This cookbook provides the built-in types and services for Chef to manage Google Cloud Storage resources,
+    as native Chef types.
+  why_used: This cookbook provides the built-in types and services for Chef to manage Google Cloud Storage resources,
+    as native Chef types.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/__init__.rb,
+    libraries/google/hash_utils.rb, libraries/google/storage/network/base.rb, libraries/google/storage/network/delete.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chef-google-storage/blob/master/README.md
+  path: README.md
+  blob_sha: 823ef6e228bd7c705bf4052647936980f1e1ba68
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 0148de2f5ba0abfe2cc679f2051a25c27d3eaeec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 485863
+- type: Git tree
+  status: captured
+  sha: 8be6caec79462c43face887c5be79d0a71a7e0ea
+  truncated: false
+- type: source_file
+  path: libraries/__init__.rb
+  blob_sha: 1e19384a661e7e52e100d53975b76fba4936571e
+  retrieved: true
+- type: source_file
+  path: libraries/google/hash_utils.rb
+  blob_sha: 4c759e6d4f27823ac0ae265f83c9f71668bcf7f2
+  retrieved: true
+- type: source_file
+  path: libraries/google/storage/network/base.rb
+  blob_sha: 8fc57506ebf5ab4d95b1e43e197dc35c505aeaed
+  retrieved: true
+- type: source_file
+  path: libraries/google/storage/network/delete.rb
+  blob_sha: 7ae7faffa49bdda7e88696b877137e8173d04730
+  retrieved: true

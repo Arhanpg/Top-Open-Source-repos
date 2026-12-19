@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:59:20+00:00'
+evidence_fingerprint: fb6ec6674f79cb2e497239a34237847028f72ac62f658f1c3d286dd612ca8712
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-client-for-mac
+  repository_id: 705941587
+  url: https://github.com/aws-samples/amazon-bedrock-client-for-mac
+  description: A native Swift Amazon Bedrock app for conversations, documents, images, and local tools.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T23:52:33Z'
+  stars: 448
+  readme_url: https://github.com/aws-samples/amazon-bedrock-client-for-mac/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4989ba31fdab3e59fc874e85ce61a5e32494400a
+  manifest_paths: []
+  source_files_inspected:
+  - Sources/Bedrock/App/AppActions.swift
+  - Sources/Bedrock/App/AppCoordinator.swift
+  - Sources/Bedrock/App/AppDelegate.swift
+  - Sources/Bedrock/App/ApplicationTerminationCoordinator.swift
+  repository_tree:
+    status: captured
+    sha: 10943daf2e036e747bdfc73d3ea0d88a6f4fdd12
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A native Swift app for conversations, documents, images, and local tools. Connect directly to AWS. Keep
+    your conversations on your Mac.
+  why_used: A native Swift Amazon Bedrock app for conversations, documents, images, and local tools.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/Bedrock/App/AppActions.swift,
+    Sources/Bedrock/App/AppCoordinator.swift, Sources/Bedrock/App/AppDelegate.swift, Sources/Bedrock/App/ApplicationTerminationCoordinator.swift'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-client-for-mac/blob/main/README.md
+  path: README.md
+  blob_sha: 4989ba31fdab3e59fc874e85ce61a5e32494400a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 2572633
+    Python: 131753
+    Shell: 6637
+- type: Git tree
+  status: captured
+  sha: 10943daf2e036e747bdfc73d3ea0d88a6f4fdd12
+  truncated: false
+- type: source_file
+  path: Sources/Bedrock/App/AppActions.swift
+  blob_sha: 4f1b08268981b1f1a329a3c19116c0e94ad6515f
+  retrieved: true
+- type: source_file
+  path: Sources/Bedrock/App/AppCoordinator.swift
+  blob_sha: d8b063da60c798521a15c83c0b84602c602c742e
+  retrieved: true
+- type: source_file
+  path: Sources/Bedrock/App/AppDelegate.swift
+  blob_sha: 528f0fc23d4d14db52f3564a981d8b281cce8b8c
+  retrieved: true
+- type: source_file
+  path: Sources/Bedrock/App/ApplicationTerminationCoordinator.swift
+  blob_sha: 663bb289baabe3a014da09cacf26d9cb3be59546
+  retrieved: true

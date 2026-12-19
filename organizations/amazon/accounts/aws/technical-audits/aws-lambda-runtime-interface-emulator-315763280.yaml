@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:55:25+00:00'
+evidence_fingerprint: e255028eeffcdbba195291444732b864a7f3e25c5abe163ebd3f7654ff9eb5e1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-runtime-interface-emulator
+  repository_id: 315763280
+  url: https://github.com/aws/aws-lambda-runtime-interface-emulator
+  description: null
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T12:05:58Z'
+  stars: 1151
+  readme_url: https://github.com/aws/aws-lambda-runtime-interface-emulator/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: f39e227b1f46001b13432b8ac3e2842a0a05fcf4
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/aws-lambda-rie/main.go
+  - internal/lambda-managed-instances/core/agent_state_names.go
+  - internal/lambda-managed-instances/core/agentsmap.go
+  - internal/lambda-managed-instances/core/agentsmap_test.go
+  repository_tree:
+    status: captured
+    sha: d39cce99c554edb283d954a4afc8b62034e8ddc4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Lambda Runtime Interface Emulator is a proxy for Lambda’s Runtime and Extensions APIs, which allows
+    customers to locally test their Lambda function packaged as a container image. It is a lightweight web-server
+    that converts HTTP requests to JSON events and maintains functional parity with the Lambda Runtime API in the
+    cloud. It allows you to locally test your functions using familiar tools such as cURL and the Docker CLI (when
+    testing functions packaged as container images). It also simplifies running your application on additional computes.
+    You can include the Lambda Runtime Interface Emulator in your container image to have it accept HTTP requests
+    instead of the JSON events required for deployment to Lambda. This component does not emulate Lambda’s orchestrator,
+    or security and authentication configurations. You can get started by downloading and installing it on your
+    local machine
+  why_used: The Lambda Runtime Interface Emulator is a proxy for Lambda’s Runtime and Extensions APIs, which allows
+    customers to locally test their Lambda function packaged as a container image. It is a lightweight web-server
+    that converts HTTP requests to JSON events and maintains functional parity with the Lambda Runtime API in the
+    cloud. It allows you to locally test your functions using familiar tools such as cURL and the Docker CLI (when
+    testing functions packaged as container images). It also simplifies running your application on additional computes.
+    You can include the Lambda Runtime Interface Emulator in your container image to have it accept HTTP requests
+    instead of the JSON events required for deployment to Lambda. This component does not emulate Lambda’s orchestrator,
+    or security and authentication configurations. You can get started by downloading and installing it on your
+    local machine
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Makefile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-lambda-go
+    - github.com/davecgh/go-spew
+    - github.com/go-chi/chi
+    - github.com/go-chi/chi/v5
+    - github.com/google/uuid
+    - github.com/jessevdk/go-flags
+    - github.com/orcaman/concurrent-map
+    - github.com/pmezard/go-difflib
+    - github.com/santhosh-tekuri/jsonschema/v5
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/aws-lambda-rie/main.go,
+    internal/lambda-managed-instances/core/agent_state_names.go, internal/lambda-managed-instances/core/agentsmap.go,
+    internal/lambda-managed-instances/core/agentsmap_test.go'
+  setup_and_usage:
+  - 'Getting started: There are a few ways you use the Runtime Interface Emulator (RIE) to locally test your function
+    depending on the base image used.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-runtime-interface-emulator/blob/develop/README.md
+  path: README.md
+  blob_sha: f39e227b1f46001b13432b8ac3e2842a0a05fcf4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5f7fee521ee55533998338b6d1730de95b38c8be
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d560687dce40127ca6c278021ce35b582de76781
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1768625
+    Python: 11507
+    Makefile: 2388
+    Go Template: 164
+- type: Git tree
+  status: captured
+  sha: d39cce99c554edb283d954a4afc8b62034e8ddc4
+  truncated: false
+- type: source_file
+  path: cmd/aws-lambda-rie/main.go
+  blob_sha: f18b734d1c002205719bff6b00a7e0d5c4b7ab3a
+  retrieved: true
+- type: source_file
+  path: internal/lambda-managed-instances/core/agent_state_names.go
+  blob_sha: 9a4766be83cf7e4f718b146217bcdec3098cc1b0
+  retrieved: true
+- type: source_file
+  path: internal/lambda-managed-instances/core/agentsmap.go
+  blob_sha: 791905963a67a3f6f4b02db7e071707d570aea83
+  retrieved: true
+- type: source_file
+  path: internal/lambda-managed-instances/core/agentsmap_test.go
+  blob_sha: f95a19aa8fc155269d4e16a0d35044a2c5a6161a
+  retrieved: true

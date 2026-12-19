@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:57:54+00:00'
+evidence_fingerprint: 0fcbd0664fab06ea22f8d71f87b74ff91c776fe902fb73866840e16363cbf490
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/runtime
+  repository_id: 210716005
+  url: https://github.com/dotnet/runtime
+  description: .NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T14:39:32Z'
+  stars: 18497
+  readme_url: https://github.com/dotnet/runtime/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 286ef22a1813b5e4aa368e3f504ee5cf09942b13
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - .devcontainer/android/Dockerfile
+  - .devcontainer/wasm-multiThreaded/Dockerfile
+  - .devcontainer/wasm/Dockerfile
+  - src/coreclr/CMakeLists.txt
+  - src/native/package.json
+  source_files_inspected:
+  - src/coreclr/debug/createdump/main.cpp
+  - src/coreclr/nativeaot/Bootstrap/main.cpp
+  - src/mono/mono/mini/main.c
+  - src/mono/mono/unit-tests/main.c
+  repository_tree:
+    status: captured
+    sha: 15bc4878acb77efda9db6359cff68bdd7aa8269a
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code to build the .NET runtime, libraries and shared host (dotnet) installers
+    for all supported platforms, as well as the sources to .NET runtime and libraries.
+  why_used: .NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - IL Assembly
+    - C
+    - Visual Basic .NET
+    - Assembly
+    - Python
+    - Shell
+    - CMake
+    - Roff
+    - XSLT
+    - TypeScript
+    - PowerShell
+    - Swift
+    - Batchfile
+    - JavaScript
+    - Objective-C
+    - Gnuplot
+    - ANTLR
+    - F#
+    - HTML
+    - Perl
+    - Java
+    - Dockerfile
+    - Makefile
+    - DTrace
+    - PHP
+    - Pawn
+    - ASP.NET
+    - Objective-C++
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-terser'
+    - '@rollup/plugin-typescript'
+    - '@rollup/plugin-virtual'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - eslint
+    - fast-glob
+    - globals
+    - magic-string
+    - rollup
+    - rollup-plugin-dts
+    - terser
+    - tslib
+    - typescript
+    - wasm-feature-detect
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/coreclr/debug/createdump/main.cpp,
+    src/coreclr/nativeaot/Bootstrap/main.cpp, src/mono/mono/mini/main.c, src/mono/mono/unit-tests/main.c'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately to the Microsoft
+    Security Response Center (MSRC) via the MSRC Researcher Portal. You should receive a response within 24 hours.
+    Further information can be found in the Security TechCenter. You can also find these instructions in this repo''s
+    Security doc.'
+  - 'Reporting security issues and security bugs: Also see info about related Microsoft .NET Bounty Program.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/runtime/blob/main/README.md
+  path: README.md
+  blob_sha: 286ef22a1813b5e4aa368e3f504ee5cf09942b13
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: cacb210de9293aab2aa58dd97c3fff6b2164d969
+  retrieved: true
+- type: manifest
+  path: .devcontainer/android/Dockerfile
+  blob_sha: ee05a9b8f5d2e92c49cadb058bddbe45e51bca4b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/wasm-multiThreaded/Dockerfile
+  blob_sha: bf3c4dc11ac1dcc97bb4e1c05a8d7781c53d26b2
+  retrieved: true
+- type: manifest
+  path: .devcontainer/wasm/Dockerfile
+  blob_sha: e9b80403cee57e334c81a2c5f95e168d0961f51e
+  retrieved: true
+- type: manifest
+  path: src/coreclr/CMakeLists.txt
+  blob_sha: 2b475e85093be93d873003a301e9c3465094430d
+  retrieved: true
+- type: manifest
+  path: src/native/package.json
+  blob_sha: 20c29819f4b5b17d9660df1f922225cdcd9eb05f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 447747697
+    C++: 49804242
+    IL Assembly: 43829032
+    C: 38851173
+    Visual Basic .NET: 2206194
+    Assembly: 1565687
+    Python: 902402
+    Shell: 834024
+    CMake: 761194
+    Roff: 652653
+    XSLT: 496437
+    TypeScript: 465663
+    PowerShell: 263736
+    Swift: 240109
+    Batchfile: 157798
+    JavaScript: 147720
+    Objective-C: 137590
+    Gnuplot: 137573
+    ANTLR: 120945
+    F#: 99733
+    HTML: 62647
+    Perl: 31646
+    Java: 20109
+    Dockerfile: 19592
+    Makefile: 13047
+    DTrace: 2861
+    PHP: 1690
+    Pawn: 1140
+    ASP.NET: 739
+    Objective-C++: 733
+    CSS: 29
+- type: Git tree
+  status: captured
+  sha: 15bc4878acb77efda9db6359cff68bdd7aa8269a
+  truncated: true
+- type: source_file
+  path: src/coreclr/debug/createdump/main.cpp
+  blob_sha: 217b0db09f5621ed27471b58786ca7f5cde9b3fc
+  retrieved: true
+- type: source_file
+  path: src/coreclr/nativeaot/Bootstrap/main.cpp
+  blob_sha: 7c0ddc12af30a9b75c25c1353d250b5c77837b29
+  retrieved: true
+- type: source_file
+  path: src/mono/mono/mini/main.c
+  blob_sha: 73763f846957fb65aa4827c90f2ef27c9aebd054
+  retrieved: true
+- type: source_file
+  path: src/mono/mono/unit-tests/main.c
+  blob_sha: fb6dd804290b9444bfd101c287dbdf5ae90f41e4
+  retrieved: true

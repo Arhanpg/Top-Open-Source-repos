@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:51:01+00:00'
+evidence_fingerprint: f2e7fa8b0727768e4e4cfc653863f0ef9f3acebeae3588c43b973aa37e3c0533
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2025-XP264
+  repository_id: 1033842345
+  url: https://github.com/SAP-samples/teched2025-XP264
+  description: Explore how to run cloud-native applications on SAP BTP, Kyma runtime
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-09T12:21:56Z'
+  stars: 7
+  readme_url: https://github.com/SAP-samples/teched2025-XP264/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28f2165da9b97127b7ed0f4ba0f391e29d0b4aa6
+  manifest_paths: []
+  source_files_inspected:
+  - exercises/landscape/lorenz.py
+  repository_tree:
+    status: captured
+    sha: 351bb14df080083d437585cc5e081b81a9e77d34
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: mermaid graph TB subgraph GLOBAL_ACCOUNT["SAP BTP Global Account"]
+  why_used: Explore how to run cloud-native applications on SAP BTP, Kyma runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HCL
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exercises/landscape/lorenz.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2025-XP264/blob/main/README.md
+  path: README.md
+  blob_sha: 28f2165da9b97127b7ed0f4ba0f391e29d0b4aa6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 340850
+    HCL: 45512
+    Python: 1357
+- type: Git tree
+  status: captured
+  sha: 351bb14df080083d437585cc5e081b81a9e77d34
+  truncated: false
+- type: source_file
+  path: exercises/landscape/lorenz.py
+  blob_sha: c83aab238b482eacdc96fab00db1cb7e0560053b
+  retrieved: true

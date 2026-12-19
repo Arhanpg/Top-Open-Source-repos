@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:53:41+00:00'
+evidence_fingerprint: ec4d4b95ad2dec72d239bb2349239ef02c4ad6958b2f25c7406a726dbccc0b2d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-automation-for-ad
+  repository_id: 880400340
+  url: https://github.com/aws-samples/amazon-bedrock-automation-for-ad
+  description: Automate and troubleshoot AD using Amazon Bedrock Sample Code
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-01T02:00:04Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-bedrock-automation-for-ad/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 09f7f7bca156dcd613363ddbd32d76eb7b52888e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/bedrock-agent-stack.ts
+  - lib/managed-ad-stack.ts
+  - lib/vpc-stack.ts
+  - bin/automate-ad-bedrock.ts
+  repository_tree:
+    status: captured
+    sha: 4d296ac1795447e569271b10d79ce3984b0ec869
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains CDK sample code which deploys a fully working demo of Amazon Bedrock Agents
+    connecting to Microsoft Active Directory. You can use Bedrock Agents to ask questions about your users in Active
+    Directory, the groups they belong to and compare how different users are configured.
+  why_used: Automate and troubleshoot AD using Amazon Bedrock Sample Code
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-directory-service-data'
+    - '@aws-sdk/client-ssm'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - esbuild
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/bedrock-agent-stack.ts,
+    lib/managed-ad-stack.ts, lib/vpc-stack.ts, bin/automate-ad-bedrock.ts'
+  setup_and_usage:
+  - 'Usage: Before deploying the demo, you have to add access to the Anthropic Claude 3'
+  - 'Usage: Sonnet foundation model in Amazon Bedrock following'
+  - 'Usage: To deploy the demo, execute the following. It has been tested in the'
+  - 'Usage: **us-east-1** region and will take around 25 mins to deploy. A password for the'
+  - 'Usage: Admin user in the AWS Managed Microsoft AD directory will be generated and'
+  - 'Usage: stored in AWS Secrets Manager. IAM resources which grant permissions will be'
+  - 'Usage: created and we''re skipping the stack level approvals through the'
+  - 'Usage: --require-approval never parameter:'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-automation-for-ad/blob/main/README.md
+  path: README.md
+  blob_sha: 09f7f7bca156dcd613363ddbd32d76eb7b52888e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 191b0466409b282336cdf94a14741eb81060f720
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 20991
+    JavaScript: 939
+- type: Git tree
+  status: captured
+  sha: 4d296ac1795447e569271b10d79ce3984b0ec869
+  truncated: false
+- type: source_file
+  path: lib/bedrock-agent-stack.ts
+  blob_sha: 990c11204a0e459852d0186026665a3a26952688
+  retrieved: true
+- type: source_file
+  path: lib/managed-ad-stack.ts
+  blob_sha: d78d5eaf0f8b7ae1573eeb97a7fe894e9529fa34
+  retrieved: true
+- type: source_file
+  path: lib/vpc-stack.ts
+  blob_sha: 2ba1c213cb3c1d79229e5b639aca0ca97e168a6f
+  retrieved: true
+- type: source_file
+  path: bin/automate-ad-bedrock.ts
+  blob_sha: cf94584b064ffb7e05ff729344222236d1d77902
+  retrieved: true

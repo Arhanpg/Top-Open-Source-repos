@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:48:13+00:00'
+evidence_fingerprint: 9744e4fd221f4fff239702f327f2d7688b09d894f398176633819457a3e260d8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-s3
+  repository_id: 277903433
+  url: https://github.com/awslabs/aws-c-s3
+  description: C99 library implementation for communicating with the S3 service, designed for maximizing throughput
+    on high bandwidth EC2 instances.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T21:50:48Z'
+  stars: 183
+  readme_url: https://github.com/awslabs/aws-c-s3/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3db8c2291056dd4b0e63ff86fcc917278fe8a564
+  manifest_paths:
+  - CMakeLists.txt
+  - samples/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - samples/s3/CMakeLists.txt
+  source_files_inspected:
+  - samples/s3/main.c
+  - .builder/actions/mock_server_setup.py
+  - format-check.py
+  - include/aws/s3/exports.h
+  repository_tree:
+    status: captured
+    sha: 3cd66fdd1491a69852467f6f0f4c804ca334271f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS-C-S3 library is an asynchronous AWS S3 client focused on maximizing throughput and network utilization.
+  why_used: C99 library implementation for communicating with the S3 service, designed for maximizing throughput
+    on high bandwidth EC2 instances.
+  core_features:
+  - name: '**Automatic Request Splitting**: Improves throughput by automatically splitting the request into part-sized
+      chunks and performing parallel uploads/downloads of '
+    description: '**Automatic Request Splitting**: Improves throughput by automatically splitting the request into
+      part-sized chunks and performing parallel uploads/downloads of these chunks over multiple connections. There''s
+      a cap on the throughput of single S3 connection, the only way to go faster is multiple parallel connections.'
+    evidence:
+    - 'README.md#Key features:'
+  - name: '**Automatic Retries**: Increases resilience by retrying individual failed chunks of a file transfer,
+      eliminating the need to restart transfers from scratch afte'
+    description: '**Automatic Retries**: Increases resilience by retrying individual failed chunks of a file transfer,
+      eliminating the need to restart transfers from scratch after an intermittent error.'
+    evidence:
+    - 'README.md#Key features:'
+  - name: '**DNS Load Balancing**: DNS resolver continuously harvests Amazon S3 IP addresses. When load is spread
+      across the S3 fleet, overall throughput more reliable tha'
+    description: '**DNS Load Balancing**: DNS resolver continuously harvests Amazon S3 IP addresses. When load is
+      spread across the S3 fleet, overall throughput more reliable than if all connections are going to a single
+      IP.'
+    evidence:
+    - 'README.md#Key features:'
+  - name: '**Advanced Network Management**: The client incorporates automatic request parallelization, effective
+      timeouts and retries, and efficient connection reuse. This'
+    description: '**Advanced Network Management**: The client incorporates automatic request parallelization, effective
+      timeouts and retries, and efficient connection reuse. This approach helps to maximize throughput and network
+      utilization, and to avoid network overloads.'
+    evidence:
+    - 'README.md#Key features:'
+  - name: '**Thread Pools and Async I/O**: Avoids bottlenecks associated with single-thread processing.'
+    description: '**Thread Pools and Async I/O**: Avoids bottlenecks associated with single-thread processing.'
+    evidence:
+    - 'README.md#Key features:'
+  - name: '**Parallel Reads**: When uploading a large file from disk, reads from multiple parts of the file in parallel.
+      This is faster than reading the file sequentially '
+    description: '**Parallel Reads**: When uploading a large file from disk, reads from multiple parts of the file
+      in parallel. This is faster than reading the file sequentially from beginning to end.'
+    evidence:
+    - 'README.md#Key features:'
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/s3/main.c,
+    .builder/actions/mock_server_setup.py, format-check.py, include/aws/s3/exports.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-s3/blob/main/README.md
+  path: README.md
+  blob_sha: 3db8c2291056dd4b0e63ff86fcc917278fe8a564
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c57cfa9d8222aac80d30ed0e9f9537b200a95068
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: 19e4b46c511ab89fd3f820a32ada0b18957e0516
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 5b78449fe28cc714839b9f853f7c4d6226ac22f2
+  retrieved: true
+- type: manifest
+  path: samples/s3/CMakeLists.txt
+  blob_sha: 461d2084ee79cfb48f766f033d54b306c289cd32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 3590196
+    Python: 56765
+    CMake: 44719
+- type: Git tree
+  status: captured
+  sha: 3cd66fdd1491a69852467f6f0f4c804ca334271f
+  truncated: false
+- type: source_file
+  path: samples/s3/main.c
+  blob_sha: 2986bbb3efe8fd69a7f3fc5ed7088d2ffc5661d7
+  retrieved: true
+- type: source_file
+  path: .builder/actions/mock_server_setup.py
+  blob_sha: bccd4907abadd9fc3ed85e55e8e6ce8b4a36cb2e
+  retrieved: true
+- type: source_file
+  path: format-check.py
+  blob_sha: b9e3520cc4e2a9ac5e6bc9e09000a7e5d91ed92b
+  retrieved: true
+- type: source_file
+  path: include/aws/s3/exports.h
+  blob_sha: 5da4cdc09598a6499289000241bc33a092733eca
+  retrieved: true

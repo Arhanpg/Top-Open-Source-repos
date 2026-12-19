@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-19T14:52:09+00:00
+Updated: 2026-12-19T19:08:44+00:00
 
 ## Status counts
 
-- evidence_only: 248
+- evidence_only: 262
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -255,8 +255,22 @@ Updated: 2026-12-19T14:52:09+00:00
 | aspnetcoreinjection-typedfactories-138594748 | evidence_only | [aspnetcoreinjection-typedfactories-138594748.md](aspnetcoreinjection-typedfactories-138594748.md) | [aspnetcoreinjection-typedfactories-138594748.yaml](aspnetcoreinjection-typedfactories-138594748.yaml) |
 | asrdfd-578903321 | evidence_only | [asrdfd-578903321.md](asrdfd-578903321.md) | [asrdfd-578903321.yaml](asrdfd-578903321.yaml) |
 | astra-357023796 | evidence_only | [astra-357023796.md](astra-357023796.md) | [astra-357023796.yaml](astra-357023796.yaml) |
+| asynchronous-impulse-response-measurement-214721987 | evidence_only | [asynchronous-impulse-response-measurement-214721987.md](asynchronous-impulse-response-measurement-214721987.md) | [asynchronous-impulse-response-measurement-214721987.yaml](asynchronous-impulse-response-measurement-214721987.yaml) |
 | ata-auditing-100734057 | evidence_only | [ata-auditing-100734057.md](ata-auditing-100734057.md) | [ata-auditing-100734057.yaml](ata-auditing-100734057.yaml) |
 | atac-454947762 | evidence_only | [atac-454947762.md](atac-454947762.md) | [atac-454947762.yaml](atac-454947762.yaml) |
+| atlas-147579250 | evidence_only | [atlas-147579250.md](atlas-147579250.md) | [atlas-147579250.yaml](atlas-147579250.yaml) |
+| attacksurfaceanalyzer-170785395 | evidence_only | [attacksurfaceanalyzer-170785395.md](attacksurfaceanalyzer-170785395.md) | [attacksurfaceanalyzer-170785395.yaml](attacksurfaceanalyzer-170785395.yaml) |
+| attentionengine-876495427 | evidence_only | [attentionengine-876495427.md](attentionengine-876495427.md) | [attentionengine-876495427.yaml](attentionengine-876495427.yaml) |
+| attestation-client-samples-543757176 | evidence_only | [attestation-client-samples-543757176.md](attestation-client-samples-543757176.md) | [attestation-client-samples-543757176.yaml](attestation-client-samples-543757176.yaml) |
+| audio-manager-for-unity-288806372 | evidence_only | [audio-manager-for-unity-288806372.md](audio-manager-for-unity-288806372.md) | [audio-manager-for-unity-288806372.yaml](audio-manager-for-unity-288806372.yaml) |
+| audioentailment-832867170 | evidence_only | [audioentailment-832867170.md](audioentailment-832867170.md) | [audioentailment-832867170.yaml](audioentailment-832867170.yaml) |
+| auditbuddy-698370213 | evidence_only | [auditbuddy-698370213.md](auditbuddy-698370213.md) | [auditbuddy-698370213.yaml](auditbuddy-698370213.yaml) |
+| aura-457888892 | evidence_only | [aura-457888892.md](aura-457888892.md) | [aura-457888892.yaml](aura-457888892.yaml) |
+| australiabuildingfootprints-294141333 | evidence_only | [australiabuildingfootprints-294141333.md](australiabuildingfootprints-294141333.md) | [australiabuildingfootprints-294141333.yaml](australiabuildingfootprints-294141333.yaml) |
+| authjanitor-257406991 | evidence_only | [authjanitor-257406991.md](authjanitor-257406991.md) | [authjanitor-257406991.yaml](authjanitor-257406991.yaml) |
+| auto-formula-786668317 | evidence_only | [auto-formula-786668317.md](auto-formula-786668317.md) | [auto-formula-786668317.yaml](auto-formula-786668317.yaml) |
+| auto-retinoscopy-520831519 | evidence_only | [auto-retinoscopy-520831519.md](auto-retinoscopy-520831519.md) | [auto-retinoscopy-520831519.yaml](auto-retinoscopy-520831519.yaml) |
+| auto-validate-by-history-753256390 | evidence_only | [auto-validate-by-history-753256390.md](auto-validate-by-history-753256390.md) | [auto-validate-by-history-753256390.yaml](auto-validate-by-history-753256390.yaml) |
 | avgen-bench-1182515666 | evidence_only | [avgen-bench-1182515666.md](avgen-bench-1182515666.md) | [avgen-bench-1182515666.yaml](avgen-bench-1182515666.yaml) |
 | ax2012armtemplates-129165785 | evidence_only | [ax2012armtemplates-129165785.md](ax2012armtemplates-129165785.md) | [ax2012armtemplates-129165785.yaml](ax2012armtemplates-129165785.yaml) |
 | az302-eisenzimmer-2-14-smcsts-755233501 | evidence_only | [az302-eisenzimmer-2-14-smcsts-755233501.md](az302-eisenzimmer-2-14-smcsts-755233501.md) | [az302-eisenzimmer-2-14-smcsts-755233501.yaml](az302-eisenzimmer-2-14-smcsts-755233501.yaml) |

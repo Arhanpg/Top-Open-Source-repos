@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:57:12+00:00'
+evidence_fingerprint: 671fd2c478671e0da4467a7dd21fdc6455572b5379f8b8cf7b9afc50be26ddbb
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/iwslt-autodub-task
+  repository_id: 590144513
+  url: https://github.com/amazon-science/iwslt-autodub-task
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-04T22:36:43Z'
+  stars: 21
+  readme_url: https://github.com/amazon-science/iwslt-autodub-task/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 705dc516f902043e5903afb723824c99015d8c87
+  manifest_paths: []
+  source_files_inspected:
+  - build_datasets.py
+  - count_durations.py
+  - count_durations_for_test_subset.py
+  - get_durations_frequencies.py
+  repository_tree:
+    status: captured
+    sha: 87768f0e12899aed982aa6fa4567028b6af4475a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  why_used: Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_datasets.py,
+    count_durations.py, count_durations_for_test_subset.py, get_durations_frequencies.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/iwslt-autodub-task/blob/main/README.md
+  path: README.md
+  blob_sha: 705dc516f902043e5903afb723824c99015d8c87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 61462
+    Shell: 5842
+- type: Git tree
+  status: captured
+  sha: 87768f0e12899aed982aa6fa4567028b6af4475a
+  truncated: false
+- type: source_file
+  path: build_datasets.py
+  blob_sha: be7caf1c6ceb1bad7ee5af8f004cf0cdffb4db0d
+  retrieved: true
+- type: source_file
+  path: count_durations.py
+  blob_sha: ed9ea3bb1236d1fea1009c1fb251fd9ef180a031
+  retrieved: true
+- type: source_file
+  path: count_durations_for_test_subset.py
+  blob_sha: 23d5f4f392c39b0870356629434bdf1c21d5e3ba
+  retrieved: true
+- type: source_file
+  path: get_durations_frequencies.py
+  blob_sha: 067d736ca37bf69fc2888f39b230a9167a1eea39
+  retrieved: true

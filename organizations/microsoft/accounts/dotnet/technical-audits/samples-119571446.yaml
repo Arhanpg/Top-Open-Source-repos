@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:03:29+00:00'
+evidence_fingerprint: 51f5e687b55f1c62648a051f9df6a1918a1ebbf26e13289d66d77b583e76fdc9
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/samples
+  repository_id: 119571446
+  url: https://github.com/dotnet/samples
+  description: Sample code referenced by the .NET documentation
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T19:18:45Z'
+  stars: 3755
+  readme_url: https://github.com/dotnet/samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1656c3bc334e01e6e735725f4a114ef4d66671c3
+  manifest_paths:
+  - core/profiling/CMakeLists.txt
+  - github-actions/DotNet.GitHubAction/Dockerfile
+  - orleans/Voting/Dockerfile
+  - core/mono-samples/Android/CMakeLists.txt
+  - core/nativeaot/HelloWorld/Dockerfile
+  - core/profiling/eventpipe/CMakeLists.txt
+  source_files_inspected:
+  - orleans/TicTacToe/wwwroot/app.js
+  - azure/app-configuration-dynamic-reload/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - azure/app-configuration-dynamic-reload/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - azure/app-insights-aspnet-core-quickstart/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  repository_tree:
+    status: captured
+    sha: e0a5468ca2175f20c91644d38635c2953d2d0164
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains all the sample code that is part of any topic under the .NET documentation. There
+    are several different projects that are organized in sub-folders. These sub-folders are organized similarly
+    to the organization of the docs for .NET. Some of the articles will have more than one sample associated with
+    them.
+  why_used: Sample code referenced by the .NET documentation
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - Visual Basic .NET
+    - C
+    - Batchfile
+    - HTML
+    - ASP.NET
+    - TSQL
+    - VBScript
+    - JavaScript
+    - CSS
+    - Objective-C
+    - Shell
+    - PowerShell
+    - Java
+    - Dockerfile
+    - F#
+    - CMake
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: orleans/TicTacToe/wwwroot/app.js,
+    azure/app-configuration-dynamic-reload/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    azure/app-configuration-dynamic-reload/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,
+    azure/app-insights-aspnet-core-quickstart/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/samples/blob/main/README.md
+  path: README.md
+  blob_sha: 1656c3bc334e01e6e735725f4a114ef4d66671c3
+  retrieved: true
+- type: manifest
+  path: core/profiling/CMakeLists.txt
+  blob_sha: dacb75fb188ee5dc999c53089efcbfd9ff3e6b49
+  retrieved: true
+- type: manifest
+  path: github-actions/DotNet.GitHubAction/Dockerfile
+  blob_sha: 0982e8feebfe9e104fe157d7d3375823c1876775
+  retrieved: true
+- type: manifest
+  path: orleans/Voting/Dockerfile
+  blob_sha: 5bdc7f15fef1b56f9b2283d0090690629899265d
+  retrieved: true
+- type: manifest
+  path: core/mono-samples/Android/CMakeLists.txt
+  blob_sha: 97f3615ecb7436d12f57618a3952a465dcad1b03
+  retrieved: true
+- type: manifest
+  path: core/nativeaot/HelloWorld/Dockerfile
+  blob_sha: b56e9e157839c77293ede464984531c3fafe0f1f
+  retrieved: true
+- type: manifest
+  path: core/profiling/eventpipe/CMakeLists.txt
+  blob_sha: 371e7937a36b3dd2e2bf2e7607556d9f1cce8226
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 6816294
+    C++: 1128201
+    Visual Basic .NET: 963722
+    C: 257128
+    Batchfile: 211738
+    HTML: 150315
+    ASP.NET: 83494
+    TSQL: 52966
+    VBScript: 38911
+    JavaScript: 33350
+    CSS: 29179
+    Objective-C: 12002
+    Shell: 7168
+    PowerShell: 6553
+    Java: 4958
+    Dockerfile: 4672
+    F#: 3824
+    CMake: 1381
+    PHP: 276
+- type: Git tree
+  status: captured
+  sha: e0a5468ca2175f20c91644d38635c2953d2d0164
+  truncated: false
+- type: source_file
+  path: orleans/TicTacToe/wwwroot/app.js
+  blob_sha: 238a71626aac0a1c6513306959902bf235c8ffd1
+  retrieved: true
+- type: source_file
+  path: azure/app-configuration-dynamic-reload/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: azure/app-configuration-dynamic-reload/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 553d427471b0fcada5b8b675e32701fd9276b79b
+  retrieved: true
+- type: source_file
+  path: azure/app-insights-aspnet-core-quickstart/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true

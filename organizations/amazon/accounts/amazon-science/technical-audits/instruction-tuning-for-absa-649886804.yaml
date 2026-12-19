@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:45:57+00:00'
+evidence_fingerprint: 981ffb25eaebdff2e4f1fe94af6966bc252e0ce5a5fff8adb46cb06826f2923c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/instruction-tuning-for-absa
+  repository_id: 649886804
+  url: https://github.com/amazon-science/instruction-tuning-for-absa
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-22T22:23:14Z'
+  stars: 16
+  readme_url: https://github.com/amazon-science/instruction-tuning-for-absa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9cf817e2efd26d14d6f28da406b9a562d2ec5e66
+  manifest_paths: []
+  source_files_inspected:
+  - src/instruction_tuning_for_few_shot_absa/data/data_utils.py
+  - src/instruction_tuning_for_few_shot_absa/data/laptop_data_conversion.py
+  - src/instruction_tuning_for_few_shot_absa/data/prepare_kshot_data_cat.py
+  - src/instruction_tuning_for_few_shot_absa/data/prepare_kshot_data_sent.py
+  repository_tree:
+    status: captured
+    sha: 8a9b02d3ca305b6718394fe8f2a7a8325cef5584
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The package contains sources to construct the subsampled datasets for the few-shot experiments used in
+    the paper.
+  why_used: The package contains sources to construct the subsampled datasets for the few-shot experiments used
+    in the paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/instruction_tuning_for_few_shot_absa/data/data_utils.py,
+    src/instruction_tuning_for_few_shot_absa/data/laptop_data_conversion.py, src/instruction_tuning_for_few_shot_absa/data/prepare_kshot_data_cat.py,
+    src/instruction_tuning_for_few_shot_absa/data/prepare_kshot_data_sent.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/instruction-tuning-for-absa/blob/main/README.md
+  path: README.md
+  blob_sha: 9cf817e2efd26d14d6f28da406b9a562d2ec5e66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12653
+- type: Git tree
+  status: captured
+  sha: 8a9b02d3ca305b6718394fe8f2a7a8325cef5584
+  truncated: false
+- type: source_file
+  path: src/instruction_tuning_for_few_shot_absa/data/data_utils.py
+  blob_sha: 9b766ec2a9ab2397c1bbcf71be58a6d32e996d3b
+  retrieved: true
+- type: source_file
+  path: src/instruction_tuning_for_few_shot_absa/data/laptop_data_conversion.py
+  blob_sha: 20a6806c1454ab673455aaa9860c9e7c3ecacb5b
+  retrieved: true
+- type: source_file
+  path: src/instruction_tuning_for_few_shot_absa/data/prepare_kshot_data_cat.py
+  blob_sha: 5569e83b2aad6ae669e37f0ccb62a442c108b097
+  retrieved: true
+- type: source_file
+  path: src/instruction_tuning_for_few_shot_absa/data/prepare_kshot_data_sent.py
+  blob_sha: f3c029af5bd8d3997517ad5927d9baebbc64c0e4
+  retrieved: true

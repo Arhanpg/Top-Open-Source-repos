@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:45:33+00:00'
+evidence_fingerprint: e52c1aa2fa9254150cade2b356d95617891fd55795365c1fc6e99271deb53be2
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/skillhub
+  repository_id: 1344633346
+  url: https://github.com/Tencent/skillhub
+  description: SkillHub Open API documentation, examples, and DeepSeek Harness plugin
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T09:39:31Z'
+  stars: 56
+  readme_url: https://github.com/Tencent/skillhub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46c7877b6d833ee16e9fbeb5d9f9334dba213565
+  manifest_paths:
+  - dsh-plugin/package.json
+  source_files_inspected:
+  - dsh-plugin/src/api.ts
+  - dsh-plugin/src/categories.ts
+  - dsh-plugin/src/config-store.ts
+  - dsh-plugin/src/dsh-cli.ts
+  repository_tree:
+    status: captured
+    sha: 955fa63c6a194fb25bddceaccf72684f511cb0f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文 | English
+  why_used: SkillHub Open API documentation, examples, and DeepSeek Harness plugin
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@deepseek-ai/cordis'
+    - '@deepseek-ai/dsh-tools'
+    - '@deepseek-ai/schemastery'
+    - '@types/jsdom'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - jsdom
+    - react
+    - react-dom
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dsh-plugin/src/api.ts,
+    dsh-plugin/src/categories.ts, dsh-plugin/src/config-store.ts, dsh-plugin/src/dsh-cli.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/skillhub/blob/main/README.md
+  path: README.md
+  blob_sha: 46c7877b6d833ee16e9fbeb5d9f9334dba213565
+  retrieved: true
+- type: manifest
+  path: dsh-plugin/package.json
+  blob_sha: 5374d3e68bdaa268f70e4bfdb291adb9a0fbe125
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 306410
+    JavaScript: 134626
+    Python: 6552
+    Shell: 1460
+- type: Git tree
+  status: captured
+  sha: 955fa63c6a194fb25bddceaccf72684f511cb0f2
+  truncated: false
+- type: source_file
+  path: dsh-plugin/src/api.ts
+  blob_sha: 12f0f422436cc1c021ffe4f972f89ed4a02f4d2f
+  retrieved: true
+- type: source_file
+  path: dsh-plugin/src/categories.ts
+  blob_sha: ccba3e047cdeb73931656e1df35a53da98bfb8a3
+  retrieved: true
+- type: source_file
+  path: dsh-plugin/src/config-store.ts
+  blob_sha: 97af68ade568e00a32a081a28cc61efac173578b
+  retrieved: true
+- type: source_file
+  path: dsh-plugin/src/dsh-cli.ts
+  blob_sha: b1dee3a97b0a5073844ba669871d3f3c9057aa06
+  retrieved: true

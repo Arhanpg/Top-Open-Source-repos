@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:04:32+00:00'
+evidence_fingerprint: 031f46cee096a8b9c4bbdf9f9a8dbb93bdb1890d391f14e7f1f3049e7319f58d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ci-for-data-in-bigquery
+  repository_id: 490781091
+  url: https://github.com/GoogleCloudPlatform/ci-for-data-in-bigquery
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-16T13:34:51Z'
+  stars: 25
+  readme_url: https://github.com/GoogleCloudPlatform/ci-for-data-in-bigquery/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 664de1fd33700bbe456ddff31d1da7f64f907a6d
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - scripts/create_dev_env.py
+  - scripts/create_dev_env_interactive.py
+  - scripts/run_tests.py
+  repository_tree:
+    status: captured
+    sha: a41756da7ec45c202e98c4a1a23f2742f9e8472d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains 2 CLI utilities that will help to orchestrate CI/CD workflow for data in BigQuery.
+  why_used: This repo contains 2 CLI utilities that will help to orchestrate CI/CD workflow for data in BigQuery.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/__init__.py,
+    scripts/create_dev_env.py, scripts/create_dev_env_interactive.py, scripts/run_tests.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ci-for-data-in-bigquery/blob/main/README.md
+  path: README.md
+  blob_sha: 664de1fd33700bbe456ddff31d1da7f64f907a6d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5afea27761ce44483c7d838e1bec263701d148b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23716
+    Shell: 1992
+- type: Git tree
+  status: captured
+  sha: a41756da7ec45c202e98c4a1a23f2742f9e8472d
+  truncated: false
+- type: source_file
+  path: scripts/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: scripts/create_dev_env.py
+  blob_sha: d4cc2a26b14d573b6614526905d2b19fe3711085
+  retrieved: true
+- type: source_file
+  path: scripts/create_dev_env_interactive.py
+  blob_sha: fda49a24e9accf6481e5637c23fb1049ced53d39
+  retrieved: true
+- type: source_file
+  path: scripts/run_tests.py
+  blob_sha: 74b5af61ebd6955732a2a4818398bb41bdee5288
+  retrieved: true

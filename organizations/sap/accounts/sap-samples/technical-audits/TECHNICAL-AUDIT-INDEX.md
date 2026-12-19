@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-19T14:52:17+00:00
+Updated: 2026-12-19T19:08:40+00:00
 
 ## Status counts
 
-- evidence_only: 260
+- evidence_only: 274
 
 ## Repository dossiers
 
@@ -270,3 +270,17 @@ Updated: 2026-12-19T14:52:17+00:00
 | teched2025-dt260-1033819701 | evidence_only | [teched2025-dt260-1033819701.md](teched2025-dt260-1033819701.md) | [teched2025-dt260-1033819701.yaml](teched2025-dt260-1033819701.yaml) |
 | teched2025-dt261-1033820492 | evidence_only | [teched2025-dt261-1033820492.md](teched2025-dt261-1033820492.md) | [teched2025-dt261-1033820492.yaml](teched2025-dt261-1033820492.yaml) |
 | teched2025-dt266-1087031702 | evidence_only | [teched2025-dt266-1087031702.md](teched2025-dt266-1087031702.md) | [teched2025-dt266-1087031702.yaml](teched2025-dt266-1087031702.yaml) |
+| teched2025-in161-1033825313 | evidence_only | [teched2025-in161-1033825313.md](teched2025-in161-1033825313.md) | [teched2025-in161-1033825313.yaml](teched2025-in161-1033825313.yaml) |
+| teched2025-in163-1033827065 | evidence_only | [teched2025-in163-1033827065.md](teched2025-in163-1033827065.md) | [teched2025-in163-1033827065.yaml](teched2025-in163-1033827065.yaml) |
+| teched2025-xp260-1033833832 | evidence_only | [teched2025-xp260-1033833832.md](teched2025-xp260-1033833832.md) | [teched2025-xp260-1033833832.yaml](teched2025-xp260-1033833832.yaml) |
+| teched2025-xp261-1033834603 | evidence_only | [teched2025-xp261-1033834603.md](teched2025-xp261-1033834603.md) | [teched2025-xp261-1033834603.yaml](teched2025-xp261-1033834603.yaml) |
+| teched2025-xp264-1033842345 | evidence_only | [teched2025-xp264-1033842345.md](teched2025-xp264-1033842345.md) | [teched2025-xp264-1033842345.yaml](teched2025-xp264-1033842345.yaml) |
+| teched2025-xp265-1033843676 | evidence_only | [teched2025-xp265-1033843676.md](teched2025-xp265-1033843676.md) | [teched2025-xp265-1033843676.yaml](teched2025-xp265-1033843676.yaml) |
+| teched2026-ad160-1353205784 | evidence_only | [teched2026-ad160-1353205784.md](teched2026-ad160-1353205784.md) | [teched2026-ad160-1353205784.yaml](teched2026-ad160-1353205784.yaml) |
+| teched2026-ad161-1353206130 | evidence_only | [teched2026-ad161-1353206130.md](teched2026-ad161-1353206130.md) | [teched2026-ad161-1353206130.yaml](teched2026-ad161-1353206130.yaml) |
+| teched2026-ad162-1353206194 | evidence_only | [teched2026-ad162-1353206194.md](teched2026-ad162-1353206194.md) | [teched2026-ad162-1353206194.yaml](teched2026-ad162-1353206194.yaml) |
+| teched2026-ad163-1353206271 | evidence_only | [teched2026-ad163-1353206271.md](teched2026-ad163-1353206271.md) | [teched2026-ad163-1353206271.yaml](teched2026-ad163-1353206271.yaml) |
+| teched2026-ad164-1353206325 | evidence_only | [teched2026-ad164-1353206325.md](teched2026-ad164-1353206325.md) | [teched2026-ad164-1353206325.yaml](teched2026-ad164-1353206325.yaml) |
+| teched2026-ad165-1353206389 | evidence_only | [teched2026-ad165-1353206389.md](teched2026-ad165-1353206389.md) | [teched2026-ad165-1353206389.yaml](teched2026-ad165-1353206389.yaml) |
+| teched2026-ad166-1353206455 | evidence_only | [teched2026-ad166-1353206455.md](teched2026-ad166-1353206455.md) | [teched2026-ad166-1353206455.yaml](teched2026-ad166-1353206455.yaml) |
+| teched2026-ad260-1353206513 | evidence_only | [teched2026-ad260-1353206513.md](teched2026-ad260-1353206513.md) | [teched2026-ad260-1353206513.yaml](teched2026-ad260-1353206513.yaml) |

@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:02:32+00:00'
+evidence_fingerprint: b6417efa439f48713c3a51deeec02e60f172bc72a099276fe39174720b193864
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/async-request-dispatcher-rs
+  repository_id: 1057255897
+  url: https://github.com/google/async-request-dispatcher-rs
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-27T21:13:38Z'
+  stars: 5
+  readme_url: https://github.com/google/async-request-dispatcher-rs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 587c241ad5feccc0bbca1c34d4978864a7b3607e
+  manifest_paths:
+  - Cargo.toml
+  - Dockerfile
+  source_files_inspected:
+  - src/lib.rs
+  - src/constants.rs
+  - src/worker_pool.rs
+  repository_tree:
+    status: captured
+    sha: 35e9c8db3a7c62d608b247f93c8882a2887a4391
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features:
+  - name: '**Async request handling:** Uses tokio tasks and channels to process jobs concurrently.'
+    description: '**Async request handling:** Uses tokio tasks and channels to process jobs concurrently.'
+    evidence:
+    - README.md#Features
+  - name: '**Least-loaded worker selection:** Requests are routed to the worker with the lowest total load (active
+      + queued jobs).'
+    description: '**Least-loaded worker selection:** Requests are routed to the worker with the lowest total load
+      (active + queued jobs).'
+    evidence:
+    - README.md#Features
+  - name: '**Session affinity:** Optionally routes requests from the same session to the same worker within a configurable
+      TTL.'
+    description: '**Session affinity:** Optionally routes requests from the same session to the same worker within
+      a configurable TTL.'
+    evidence:
+    - README.md#Features
+  - name: '**Worker metrics:** Tracks in-flight jobs, queue length, capacity, and errors for observability.'
+    description: '**Worker metrics:** Tracks in-flight jobs, queue length, capacity, and errors for observability.'
+    evidence:
+    - README.md#Features
+  - name: '**Configurable concurrency:** Each worker has a semaphore-limited concurrency to prevent overload.'
+    description: '**Configurable concurrency:** Each worker has a semaphore-limited concurrency to prevent overload.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Rust
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - axum
+    - dashmap
+    - env_logger
+    - firestore
+    - google-cloud-aiplatform-v1
+    - google-cloud-auth
+    - google-cloud-gax
+    - http
+    - log
+    - serde
+    - serde_json
+    - thiserror
+    - tokio
+    - uuid
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/constants.rs,
+    src/worker_pool.rs'
+  setup_and_usage:
+  - 'Usage Example: use axum::{routing::post, Router};'
+  - 'Usage Example: let workers = spawn_workers(num_cpus::get(), move |req| {'
+  - 'Usage Example: // Handle request asynchronously'
+  - 'Usage Example: process_request(req).await'
+  - 'Usage Example: let wp = WorkerPool::new(workers, std::time::Duration::from_secs(30));'
+  - 'Usage Example: let app = Router::new().route("/submit", post({'
+  - 'Usage Example: move |req| async move {'
+  - 'Usage Example: lb.submit(Some("session-id"), req).await'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/async-request-dispatcher-rs/blob/main/README.md
+  path: README.md
+  blob_sha: 587c241ad5feccc0bbca1c34d4978864a7b3607e
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: a3d9e80a812d4be424b9730510eeaad57d843edf
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8e1f8091d4061e4ef146fdb53c4a3e584a031371
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 10454
+    Dockerfile: 957
+- type: Git tree
+  status: captured
+  sha: 35e9c8db3a7c62d608b247f93c8882a2887a4391
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: cc1683305576298314d8a2d6e0ef52b1c4bab5dc
+  retrieved: true
+- type: source_file
+  path: src/constants.rs
+  blob_sha: e4054e51a64df51c0b42eceab098fc56e137f013
+  retrieved: true
+- type: source_file
+  path: src/worker_pool.rs
+  blob_sha: ef11c14e69ef526412c1fb79b45e12f55adada0d
+  retrieved: true

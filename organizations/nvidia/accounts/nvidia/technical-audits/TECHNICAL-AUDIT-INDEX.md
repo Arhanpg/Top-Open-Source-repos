@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-19T14:52:22+00:00
+Updated: 2026-12-19T19:08:47+00:00
 
 ## Status counts
 
-- evidence_only: 174
+- evidence_only: 188
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -65,8 +65,22 @@ Updated: 2026-12-19T14:52:22+00:00
 | bigvgan-500933346 | manual_reviewed | [bigvgan-500933346.md](bigvgan-500933346.md) | [bigvgan-500933346.yaml](bigvgan-500933346.yaml) |
 | bionemo-1072429218 | evidence_only | [bionemo-1072429218.md](bionemo-1072429218.md) | [bionemo-1072429218.yaml](bionemo-1072429218.yaml) |
 | bios-settings-mgr-796778882 | evidence_only | [bios-settings-mgr-796778882.md](bios-settings-mgr-796778882.md) | [bios-settings-mgr-796778882.yaml](bios-settings-mgr-796778882.yaml) |
+| blhost-1045761495 | evidence_only | [blhost-1045761495.md](blhost-1045761495.md) | [blhost-1045761495.yaml](blhost-1045761495.yaml) |
+| blossom-action-360926506 | evidence_only | [blossom-action-360926506.md](blossom-action-360926506.md) | [blossom-action-360926506.yaml](blossom-action-360926506.yaml) |
+| bluebazel-642584893 | evidence_only | [bluebazel-642584893.md](bluebazel-642584893.md) | [bluebazel-642584893.yaml](bluebazel-642584893.yaml) |
+| bmcweb-796799082 | evidence_only | [bmcweb-796799082.md](bmcweb-796799082.md) | [bmcweb-796799082.yaml](bmcweb-796799082.yaml) |
 | bobber-336076085 | evidence_only | [bobber-336076085.md](bobber-336076085.md) | [bobber-336076085.yaml](bobber-336076085.yaml) |
+| boro-1278352642 | evidence_only | [boro-1278352642.md](boro-1278352642.md) | [boro-1278352642.yaml](boro-1278352642.yaml) |
 | broadcast-skills-1355631811 | evidence_only | [broadcast-skills-1355631811.md](broadcast-skills-1355631811.md) | [broadcast-skills-1355631811.yaml](broadcast-skills-1355631811.yaml) |
+| build-system-archive-import-examples-406451289 | evidence_only | [build-system-archive-import-examples-406451289.md](build-system-archive-import-examples-406451289.md) | [build-system-archive-import-examples-406451289.yaml](build-system-archive-import-examples-406451289.yaml) |
+| caffe-31136177 | evidence_only | [caffe-31136177.md](caffe-31136177.md) | [caffe-31136177.yaml](caffe-31136177.yaml) |
+| calibro-1299332098 | evidence_only | [calibro-1299332098.md](calibro-1299332098.md) | [calibro-1299332098.yaml](calibro-1299332098.yaml) |
+| cbootimage-12443652 | evidence_only | [cbootimage-12443652.md](cbootimage-12443652.md) | [cbootimage-12443652.yaml](cbootimage-12443652.yaml) |
+| cbootimage-configs-12443661 | evidence_only | [cbootimage-configs-12443661.md](cbootimage-configs-12443661.md) | [cbootimage-configs-12443661.yaml](cbootimage-configs-12443661.yaml) |
+| cccl-296416761 | evidence_only | [cccl-296416761.md](cccl-296416761.md) | [cccl-296416761.yaml](cccl-296416761.yaml) |
+| cccl-devcontainers-607281910 | evidence_only | [cccl-devcontainers-607281910.md](cccl-devcontainers-607281910.md) | [cccl-devcontainers-607281910.yaml](cccl-devcontainers-607281910.yaml) |
+| cccl-gha-831144275 | evidence_only | [cccl-gha-831144275.md](cccl-gha-831144275.md) | [cccl-gha-831144275.yaml](cccl-gha-831144275.yaml) |
+| ccluster-1300595549 | evidence_only | [ccluster-1300595549.md](ccluster-1300595549.md) | [ccluster-1300595549.yaml](ccluster-1300595549.yaml) |
 | chatrtx-706696555 | evidence_only | [chatrtx-706696555.md](chatrtx-706696555.md) | [chatrtx-706696555.yaml](chatrtx-706696555.yaml) |
 | cleanunet-510902455 | evidence_only | [cleanunet-510902455.md](cleanunet-510902455.md) | [cleanunet-510902455.yaml](cleanunet-510902455.yaml) |
 | cloud-trust-scripts-601713461 | evidence_only | [cloud-trust-scripts-601713461.md](cloud-trust-scripts-601713461.md) | [cloud-trust-scripts-601713461.yaml](cloud-trust-scripts-601713461.yaml) |

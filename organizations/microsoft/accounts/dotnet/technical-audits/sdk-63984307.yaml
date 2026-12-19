@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:07:13+00:00'
+evidence_fingerprint: 77e23ca5b33e3f9fa3ba39426091b01498aa9e2cf7eb65d090a7112c5664e0e6
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/sdk
+  repository_id: 63984307
+  url: https://github.com/dotnet/sdk
+  description: Core functionality needed to create .NET projects, that is shared between Visual Studio and CLI
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T14:59:40Z'
+  stars: 3257
+  readme_url: https://github.com/dotnet/sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ec97855cdb1645ca048483f9013cf41a6fffc54
+  manifest_paths:
+  - documentation/manpages/tool/Dockerfile
+  - test/TestAssets/TestProjects/ProjectWithEsProjReference/package.json
+  - test/TestAssets/TestPackages/dotnet-new/test_templates/TemplateWithConditions/Dockerfile
+  - test/TestAssets/TestPackages/TemplateEngine/test_templates/TemplateWithConditions/Dockerfile
+  source_files_inspected:
+  - src/BlazorWasmSdk/Tasks/AssetsManifestFile.cs
+  - src/BlazorWasmSdk/Tasks/BlazorReadSatelliteAssemblyFile.cs
+  - src/BlazorWasmSdk/Tasks/BlazorWriteSatelliteAssemblyFile.cs
+  - src/BlazorWasmSdk/Tasks/BootExtensionJsonData.cs
+  repository_tree:
+    status: captured
+    sha: e90f2619553a1ec034d23838addbc26032984e33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains core functionality needed to create .NET projects that are shared between Visual
+    Studio and the .NET CLI.
+  why_used: Core functionality needed to create .NET projects, that is shared between Visual Studio and CLI
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Visual Basic .NET
+    - HTML
+    - JavaScript
+    - CSS
+    - Python
+    - CMake
+    - F#
+    - Batchfile
+    - C++
+    - TypeScript
+    - XSLT
+    - Nushell
+    - Forth
+    - Smalltalk
+    - Haml
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/BlazorWasmSdk/Tasks/AssetsManifestFile.cs,
+    src/BlazorWasmSdk/Tasks/BlazorReadSatelliteAssemblyFile.cs, src/BlazorWasmSdk/Tasks/BlazorWriteSatelliteAssemblyFile.cs,
+    src/BlazorWasmSdk/Tasks/BootExtensionJsonData.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 5ec97855cdb1645ca048483f9013cf41a6fffc54
+  retrieved: true
+- type: manifest
+  path: documentation/manpages/tool/Dockerfile
+  blob_sha: b6f5dfe5c377c6bf91ca469beeca6e8d8473ba22
+  retrieved: true
+- type: manifest
+  path: test/TestAssets/TestProjects/ProjectWithEsProjReference/package.json
+  blob_sha: 2bb37a370104b9cdaf4c46693fec725770abc909
+  retrieved: true
+- type: manifest
+  path: test/TestAssets/TestPackages/dotnet-new/test_templates/TemplateWithConditions/Dockerfile
+  blob_sha: c1a1b6e50b8c277a82c3e1f0702f2dc1284e6394
+  retrieved: true
+- type: manifest
+  path: test/TestAssets/TestPackages/TemplateEngine/test_templates/TemplateWithConditions/Dockerfile
+  blob_sha: c1a1b6e50b8c277a82c3e1f0702f2dc1284e6394
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 46627833
+    Shell: 473690
+    PowerShell: 438472
+    Visual Basic .NET: 214831
+    HTML: 147503
+    JavaScript: 30263
+    CSS: 23783
+    Python: 17130
+    CMake: 14295
+    F#: 7685
+    Batchfile: 7654
+    C++: 4467
+    TypeScript: 946
+    XSLT: 745
+    Nushell: 622
+    Forth: 450
+    Smalltalk: 414
+    Haml: 362
+    Dockerfile: 152
+    C: 124
+- type: Git tree
+  status: captured
+  sha: e90f2619553a1ec034d23838addbc26032984e33
+  truncated: false
+- type: source_file
+  path: src/BlazorWasmSdk/Tasks/AssetsManifestFile.cs
+  blob_sha: 8c33fed40a5e4409ebf0e48ac58927a4570a3a2e
+  retrieved: true
+- type: source_file
+  path: src/BlazorWasmSdk/Tasks/BlazorReadSatelliteAssemblyFile.cs
+  blob_sha: 18b8399530c2c55c83aebc62eafe04041b4ec696
+  retrieved: true
+- type: source_file
+  path: src/BlazorWasmSdk/Tasks/BlazorWriteSatelliteAssemblyFile.cs
+  blob_sha: 1605c4efbf9d15074822ff3b864f74f48388710c
+  retrieved: true
+- type: source_file
+  path: src/BlazorWasmSdk/Tasks/BootExtensionJsonData.cs
+  blob_sha: 4a23c5c03b2a9c0cd45b70e583be08254c01f738
+  retrieved: true

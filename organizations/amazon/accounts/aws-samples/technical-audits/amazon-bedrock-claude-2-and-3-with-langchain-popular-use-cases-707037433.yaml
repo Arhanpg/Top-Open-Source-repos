@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:55:33+00:00'
+evidence_fingerprint: d6b3347fd23fa2ba6ee8d03d490c778d3705303017cf4ce69557354964435e88
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases
+  repository_id: 707037433
+  url: https://github.com/aws-samples/amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-05T18:08:48Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fd2dd001c4388c0e05118fe7259f6c72235ff6c8
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - knowledge-repo/investmate-ai/investmate_app.py
+  - knowledge-repo/investmate-ai/investmate_lib.py
+  repository_tree:
+    status: captured
+    sha: c7dd21b495694de176933d5f2fea56071e5c5514
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is inspired by Greg Kamradt's Github repo.
+  why_used: This repo is inspired by Greg Kamradt's Github repo.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - InstructorEmbedding
+    - anthropic
+    - faiss-cpu
+    - google-api-python-client
+    - langchain
+    - langchain-aws
+    - langchain_experimental
+    - pandas
+    - tiktoken
+    - transformers
+    - unstructured
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: knowledge-repo/investmate-ai/investmate_app.py,
+    knowledge-repo/investmate-ai/investmate_lib.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-claude-2-and-3-with-langchain-popular-use-cases/blob/main/README.md
+  path: README.md
+  blob_sha: fd2dd001c4388c0e05118fe7259f6c72235ff6c8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b3885267d99061ed5702dd9bf1a80fb485355e2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 108259
+    Python: 6492
+- type: Git tree
+  status: captured
+  sha: c7dd21b495694de176933d5f2fea56071e5c5514
+  truncated: false
+- type: source_file
+  path: knowledge-repo/investmate-ai/investmate_app.py
+  blob_sha: df3cbc0455c944ee46fe883011ef2f6d0e473015
+  retrieved: true
+- type: source_file
+  path: knowledge-repo/investmate-ai/investmate_lib.py
+  blob_sha: 9474ce6cd9d0fa95195f3cb6bd61e57c4ff499ac
+  retrieved: true

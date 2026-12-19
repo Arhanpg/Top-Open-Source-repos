@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:44:37+00:00'
+evidence_fingerprint: 7160cc25fbf570c63bfcc6742da2c63dacb1a95a3713a0ebbaf9a418381d8fea
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/BatchLabs-data
+  repository_id: 142067109
+  url: https://github.com/Azure/BatchLabs-data
+  description: Data for BatchLabs electron app (Read only - Use BatchExplorer-Data)
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-07-23T20:49:41Z'
+  stars: 3
+  readme_url: https://github.com/Azure/BatchLabs-data/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a2a7e722a01e7e00cc7ae2d346255bcb6aaab410
+  manifest_paths: []
+  source_files_inspected:
+  - ncj/blender/scripts/blender_cycles_use_gpu.py
+  - ncj/blender/scripts/python-frame-splitter.py
+  - ncj/blender/scripts/python-task-manager.py
+  - ncj/blender/scripts/setup-linux-pool.sh
+  repository_tree:
+    status: captured
+    sha: 23cc9f7b4ebc0229b00e1734a66f7ea10453c324
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains data used by Azure BatchLabs
+  why_used: Data for BatchLabs electron app (Read only - Use BatchExplorer-Data)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ncj/blender/scripts/blender_cycles_use_gpu.py,
+    ncj/blender/scripts/python-frame-splitter.py, ncj/blender/scripts/python-task-manager.py, ncj/blender/scripts/setup-linux-pool.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/BatchLabs-data/blob/master/README.md
+  path: README.md
+  blob_sha: a2a7e722a01e7e00cc7ae2d346255bcb6aaab410
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 26672
+    PowerShell: 6936
+    Shell: 2469
+    Batchfile: 1847
+- type: Git tree
+  status: captured
+  sha: 23cc9f7b4ebc0229b00e1734a66f7ea10453c324
+  truncated: false
+- type: source_file
+  path: ncj/blender/scripts/blender_cycles_use_gpu.py
+  blob_sha: 61d2a56e97c6e592f948f042b44381adf220c9b6
+  retrieved: true
+- type: source_file
+  path: ncj/blender/scripts/python-frame-splitter.py
+  blob_sha: 650d89a19d338353eabe80d696068f5c3fa1327f
+  retrieved: true
+- type: source_file
+  path: ncj/blender/scripts/python-task-manager.py
+  blob_sha: b37f8fdb18e15a2833fac1df4a3b8525a316449e
+  retrieved: true
+- type: source_file
+  path: ncj/blender/scripts/setup-linux-pool.sh
+  blob_sha: ac2025c473172b547cbd10ec6952f6bd6dbfa44c
+  retrieved: true

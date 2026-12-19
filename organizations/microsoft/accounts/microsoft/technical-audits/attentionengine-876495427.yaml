@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:48:37+00:00'
+evidence_fingerprint: 569da260c208c61b736ca7d5f4fabb48f4d6aea26d363f3fc8efdd400af98a1e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AttentionEngine
+  repository_id: 876495427
+  url: https://github.com/microsoft/AttentionEngine
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-19T12:08:22Z'
+  stars: 125
+  readme_url: https://github.com/microsoft/AttentionEngine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a90b94ac101d4d491b766446e34995c19cccffdc
+  manifest_paths: []
+  source_files_inspected:
+  - attention_engine/core/__init__.py
+  - attention_engine/core/codegen/common.py
+  - attention_engine/core/codegen/tl_gen.py
+  - attention_engine/core/lower/lower.py
+  repository_tree:
+    status: captured
+    sha: 0ebf8b2a5dfddc7048d23ae9de1044f6293b20a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AttentionEngine is a unified framework to customize attention, including transformer attention and linear
+    attention. AttentionEngine provides users with pythonic interface to define customized attention **flexibly**
+    and automatically generate device code with **high performance**. For example, user can define softmax attention
+    with only 80 lines of code and get the optimized fused kernel automatically.
+  why_used: AttentionEngine is a unified framework to customize attention, including transformer attention and linear
+    attention. AttentionEngine provides users with pythonic interface to define customized attention **flexibly**
+    and automatically generate device code with **high performance**. For example, user can define softmax attention
+    with only 80 lines of code and get the optimized fused kernel automatically.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: attention_engine/core/__init__.py,
+    attention_engine/core/codegen/common.py, attention_engine/core/codegen/tl_gen.py, attention_engine/core/lower/lower.py'
+  setup_and_usage:
+  - 'Installation: - install cuda==12.4 & pytorch, or use the docker image[Recommended]'
+  - 'Installation: pytorch/pytorch:2.6.0-cuda12.4-cudnn9-devel'
+  - 'Installation: - clone the repo and its submodule'
+  - 'Installation: git clone --recursive https://github.com/smallscientist1/AttentionEngine.git'
+  - 'Installation: - install **TileLang**: change directory cd 3rd_parties/tilelang and build TileLang from source
+    according to this link (https://github.com/tile-ai/tilelang/blob/main/docs/get_started/Installation.md#method-2-install-from-source-using-the-bundled-tvm-submodule)'
+  - 'Installation: > We are currently migrating to newer version of TileLang. Some examples may need to install
+    a later version of TileLang(https://github.com/smallscientist1/tilelang/tree/attnengine_upstream_new)'
+  - 'Installation: - export some environment variables'
+  - 'Installation: export PYTHONPATH="$(pwd)/attention_engine:$(pwd)/3rd_parties/tilelang:$PYTHONPATH"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AttentionEngine/blob/main/README.md
+  path: README.md
+  blob_sha: a90b94ac101d4d491b766446e34995c19cccffdc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 530793
+    C++: 408191
+    Cuda: 79131
+    C: 1835
+- type: Git tree
+  status: captured
+  sha: 0ebf8b2a5dfddc7048d23ae9de1044f6293b20a3
+  truncated: false
+- type: source_file
+  path: attention_engine/core/__init__.py
+  blob_sha: 21ed849c488ac91c4d281b92578f0e4d6ffac1fd
+  retrieved: true
+- type: source_file
+  path: attention_engine/core/codegen/common.py
+  blob_sha: 2ff2f905ddcb94a3582f97d651d6032ae4b8b2db
+  retrieved: true
+- type: source_file
+  path: attention_engine/core/codegen/tl_gen.py
+  blob_sha: 609c9afaf170324734944f846beba83c2f8bdb5a
+  retrieved: true
+- type: source_file
+  path: attention_engine/core/lower/lower.py
+  blob_sha: 51fdbac37a228e1565f3c1447c2ed37c41cab965
+  retrieved: true

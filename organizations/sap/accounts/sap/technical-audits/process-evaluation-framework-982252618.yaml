@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:52:45+00:00'
+evidence_fingerprint: 85a54fa9c64d0fa3ca445e23425c55985f2a73bee51a717d65be11ac2b2d62b2
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/process-evaluation-framework
+  repository_id: 982252618
+  url: https://github.com/SAP/process-evaluation-framework
+  description: 'This repository is a framework for pairwise comparsion of Business Process Model and Notations (BPMNs) '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-26T06:57:28Z'
+  stars: 2
+  readme_url: https://github.com/SAP/process-evaluation-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7e605f1dbfa59757323afd22c9fdb06c3ae4858
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - model_evaluation/__init__.py
+  - model_evaluation/_loaders.py
+  - model_evaluation/bpmn_conversion.py
+  - model_evaluation/bpmn_normalization.py
+  repository_tree:
+    status: captured
+    sha: 90f8bedfd34c19b5156fb57e3785cddd90a2e145
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a framework for evaluating and comparing BPMN process models using structural,
+    behavioral, and semantic similarity metrics. Alongside a structural similarity score it reports a trace-based
+    behavioral score and a hybrid score that combines the two.
+  why_used: This repository is a framework for pairwise comparsion of Business Process Model and Notations (BPMNs)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - ipykernel
+    - marimo
+    - matplotlib
+    - nbformat
+    - pandas
+    - plotly
+    - pydantic
+    - sentence-transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: model_evaluation/__init__.py,
+    model_evaluation/_loaders.py, model_evaluation/bpmn_conversion.py, model_evaluation/bpmn_normalization.py'
+  setup_and_usage:
+  - 'Installation: The evaluation logic is packaged as an importable Python library. Install it from the repository
+    root:'
+  - 'Installation: poetry install # installs the full library (structural + trace + hybrid + normalization)'
+  - 'Installation: poetry install --extras dashboard # adds the marimo dashboard + notebook deps'
+  - 'Installation: pip install -e ''.[dashboard]'''
+  - 'Quick start: from model_evaluation import ('
+  - 'Quick start: load_bpmn_xml, load_signavio_json,'
+  - 'Quick start: calculate_bpmn_similarity,'
+  - 'Quick start: calculate_trace_similarity, calculate_ngram_similarity,'
+  limitations:
+  - 'Known limitations: - **Attached (boundary) events** on BPMN activities are not currently handled by the Petri-net
+    trace extraction; models that rely on them may not fully reflect their behavioral variants.'
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow the instructions in
+    our security policy to report it. Please do not create GitHub issues for security-related doubts or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/process-evaluation-framework/blob/main/README.md
+  path: README.md
+  blob_sha: a7e605f1dbfa59757323afd22c9fdb06c3ae4858
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0d12cf12e2425ee285004ba117df85b74a7cd9d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 287848
+    Jupyter Notebook: 242357
+- type: Git tree
+  status: captured
+  sha: 90f8bedfd34c19b5156fb57e3785cddd90a2e145
+  truncated: false
+- type: source_file
+  path: model_evaluation/__init__.py
+  blob_sha: e8f4ecddef5a7ca0e9740d7c9729cd238082dde8
+  retrieved: true
+- type: source_file
+  path: model_evaluation/_loaders.py
+  blob_sha: 59f24769664aab013a321226b469cc48139f0503
+  retrieved: true
+- type: source_file
+  path: model_evaluation/bpmn_conversion.py
+  blob_sha: bcc0ac893fce78d5ce02b2414c1d4b98943297a0
+  retrieved: true
+- type: source_file
+  path: model_evaluation/bpmn_normalization.py
+  blob_sha: a7581e6ae2dcf84feeb076cd19e4ad31ea387db3
+  retrieved: true

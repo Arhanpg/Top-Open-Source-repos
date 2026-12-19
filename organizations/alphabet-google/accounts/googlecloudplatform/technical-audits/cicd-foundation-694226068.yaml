@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:06:25+00:00'
+evidence_fingerprint: 5c39a8183c5d287e2bc254f7361247470a9f690b1ce14690f4e5954e71bd2e84
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cicd-foundation
+  repository_id: 694226068
+  url: https://github.com/GoogleCloudPlatform/cicd-foundation
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T15:42:01Z'
+  stars: 17
+  readme_url: https://github.com/GoogleCloudPlatform/cicd-foundation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 90485a87f025577d4874f043a3311953dbb2063e
+  manifest_paths:
+  - go.mod
+  - pyproject.toml
+  - apps/build-runner/Dockerfile
+  - presentations/md2tty/package.json
+  - apps/devcontainers/node-demo/package.json
+  - apps/workstations/android-studio-for-platform/Dockerfile
+  source_files_inspected:
+  - apps/devcontainers/node-demo/src/index.ts
+  - apps/go-hello-world/src/go-hello-world/main.go
+  - apps/java-hello-world/src/java-hello-world/src/main/java/hello/Application.java
+  - apps/node-hello-world/src/node-hello-world/index.js
+  repository_tree:
+    status: captured
+    sha: 960d4f518c5856a0db8b0611b55943b502b0a76a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2026 Google LLC
+  why_used: Copyright 2026 Google LLC
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - HCL
+    - TypeScript
+    - Go
+    - JavaScript
+    - Python
+    - Dockerfile
+    - HTML
+    - CSS
+    - Go Template
+    - Java
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/dom'
+    - '@types/dompurify'
+    - '@types/express'
+    - '@types/marked'
+    - '@types/node'
+    - '@vitest/coverage-v8'
+    - dompurify
+    - express
+    - github.com/atotto/clipboard
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/catppuccin/go
+    - github.com/charmbracelet/bubbles
+    - github.com/charmbracelet/bubbletea
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/huh
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/exp/strings
+    - github.com/charmbracelet/x/term
+    - github.com/dustin/go-humanize
+    - github.com/erikgeiser/coninput
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-localereader
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/hashstructure/v2
+    - github.com/muesli/ansi
+    - github.com/muesli/cancelreader
+    - github.com/muesli/termenv
+    - github.com/nicksnyder/go-i18n/v2
+    - github.com/rivo/uniseg
+    - github.com/xo/terminfo
+    - github.com/yuin/goldmark
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google-antigravity
+    - gopkg.in/yaml.v3
+    - jsdom
+    - marked
+    - oxlint
+    - ts-node
+    - typescript
+    - vite
+    - vitest
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/devcontainers/node-demo/src/index.ts,
+    apps/go-hello-world/src/go-hello-world/main.go, apps/java-hello-world/src/java-hello-world/src/main/java/hello/Application.java,
+    apps/node-hello-world/src/node-hello-world/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cicd-foundation/blob/main/README.md
+  path: README.md
+  blob_sha: 90485a87f025577d4874f043a3311953dbb2063e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ff35dbdf61953fc8590bbc826bf4552f26aec08e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e4d4bf63edebfe3036508e8d8761c9bd2f2dfbac
+  retrieved: true
+- type: manifest
+  path: apps/build-runner/Dockerfile
+  blob_sha: 6bd6cd849907925ebe002596c5484e7bc5b64d7a
+  retrieved: true
+- type: manifest
+  path: presentations/md2tty/package.json
+  blob_sha: 1fb9d90305d68e0c74a1795537a4e896c854ff89
+  retrieved: true
+- type: manifest
+  path: apps/devcontainers/node-demo/package.json
+  blob_sha: 7e3267a7bbf08cdf6f94ba0d6f687b87e5573816
+  retrieved: true
+- type: manifest
+  path: apps/workstations/android-studio-for-platform/Dockerfile
+  blob_sha: d8059d2ff37262e8a87c26609c8e23ea23803843
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 346850
+    HCL: 278252
+    TypeScript: 200754
+    Go: 158287
+    JavaScript: 76792
+    Python: 51082
+    Dockerfile: 34442
+    HTML: 28976
+    CSS: 13742
+    Go Template: 5604
+    Java: 1875
+    Procfile: 131
+- type: Git tree
+  status: captured
+  sha: 960d4f518c5856a0db8b0611b55943b502b0a76a
+  truncated: false
+- type: source_file
+  path: apps/devcontainers/node-demo/src/index.ts
+  blob_sha: 88c39d1474f0d482f198e97e75b9c5e6921059eb
+  retrieved: true
+- type: source_file
+  path: apps/go-hello-world/src/go-hello-world/main.go
+  blob_sha: f2c93e18906535b7f7f3f99a0c38edb74b3e1cc1
+  retrieved: true
+- type: source_file
+  path: apps/java-hello-world/src/java-hello-world/src/main/java/hello/Application.java
+  blob_sha: 955903d079b863b415a48a57c1b68bde124172bf
+  retrieved: true
+- type: source_file
+  path: apps/node-hello-world/src/node-hello-world/index.js
+  blob_sha: b809293dae3d3d5532b5d5584eac05f8af4ecfc8
+  retrieved: true

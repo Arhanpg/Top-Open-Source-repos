@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:00:33+00:00'
+evidence_fingerprint: f9c691b1933cc4b2ec85ab9a09b150fa2daa942e8c7b5c20f8cc486a146d0366
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tdesign-common
+  repository_id: 425766132
+  url: https://github.com/Tencent/tdesign-common
+  description: TDesign style/utils shared by multiple frameworks repo.
+  default_branch: develop
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T15:58:39Z'
+  stars: 197
+  readme_url: https://github.com/Tencent/tdesign-common/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 80f9965963895e9528938d1bf83006e27495a2d6
+  manifest_paths:
+  - package.json
+  - docs/package.json
+  - js/package.json
+  - style/package.json
+  source_files_inspected:
+  - js/color-picker/index.ts
+  - js/log/index.ts
+  - js/message/index.ts
+  - style/mobile/index.js
+  repository_tree:
+    status: captured
+    sha: 0b14f30fc89f8bce1ada4bb07604df221b0bcb24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 公共库包含公共样式与工具函数，各框架以子仓库的形式引入此仓库。
+  why_used: TDesign style/utils shared by multiple frameworks repo.
+  core_features: []
+  technology_stack:
+    languages:
+    - Less
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@types/lodash-es'
+    - '@types/node'
+    - '@types/tinycolor2'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/experimental-utils'
+    - '@typescript-eslint/parser'
+    - '@typescript-eslint/typescript-estree'
+    - '@vitest/coverage-v8'
+    - commitizen
+    - commitlint
+    - conventional-changelog-cli
+    - cz-conventional-changelog
+    - dayjs
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - husky
+    - jsdom
+    - lint-staged
+    - lodash-es
+    - min-indent
+    - mitt
+    - postcss-less
+    - prettier
+    - stylelint
+    - stylelint-config-standard
+    - tinycolor2
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: js/color-picker/index.ts,
+    js/log/index.ts, js/message/index.ts, style/mobile/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tdesign-common/blob/develop/README.md
+  path: README.md
+  blob_sha: 80f9965963895e9528938d1bf83006e27495a2d6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fca926c6c36e1c6b4171b308f009c94b670a5b8e
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: 6989abdc09158c2221ad191cef647cb959e34e51
+  retrieved: true
+- type: manifest
+  path: js/package.json
+  blob_sha: 561fe85b671688d235379cf9f10f739561d10405
+  retrieved: true
+- type: manifest
+  path: style/package.json
+  blob_sha: 86b44e3571fb8b478721716e1cad8139bd897487
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Less: 934716
+    TypeScript: 609698
+    JavaScript: 250861
+    Shell: 137
+- type: Git tree
+  status: captured
+  sha: 0b14f30fc89f8bce1ada4bb07604df221b0bcb24
+  truncated: false
+- type: source_file
+  path: js/color-picker/index.ts
+  blob_sha: 7df636765b9904bdf5e78e18e2ce81ad13e33ee0
+  retrieved: true
+- type: source_file
+  path: js/log/index.ts
+  blob_sha: 32e158ef099b5bc13f35bf5a52efdfefed1017ed
+  retrieved: true
+- type: source_file
+  path: js/message/index.ts
+  blob_sha: 74aeeb14f12ede092c28aadd43bafaf03d7694da
+  retrieved: true
+- type: source_file
+  path: style/mobile/index.js
+  blob_sha: d74e52ee9f3614015e9c265c4d2244c2d73ffd92
+  retrieved: true

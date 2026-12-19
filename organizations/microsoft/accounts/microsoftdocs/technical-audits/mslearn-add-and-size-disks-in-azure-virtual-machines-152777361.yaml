@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:50:37+00:00'
+evidence_fingerprint: 443a06559d2a8acde220894c51fba7d85d8178e9223a455a86251df0369de6e0
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-add-and-size-disks-in-azure-virtual-machines
+  repository_id: 152777361
+  url: https://github.com/MicrosoftDocs/mslearn-add-and-size-disks-in-azure-virtual-machines
+  description: Code repo for "Add and size disks in Azure virtual machines" module
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-08T18:27:49Z'
+  stars: 10
+  readme_url: https://github.com/MicrosoftDocs/mslearn-add-and-size-disks-in-azure-virtual-machines/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths: []
+  source_files_inspected:
+  - add-data-disk.sh
+  - resize-data-disk.sh
+  repository_tree:
+    status: captured
+    sha: b7ccbffd427dc1c0866cbdc298b8ef82144b5f43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Code repo for "Add and size disks in Azure virtual machines" module
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: add-data-disk.sh,
+    resize-data-disk.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-add-and-size-disks-in-azure-virtual-machines/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 1900
+- type: Git tree
+  status: captured
+  sha: b7ccbffd427dc1c0866cbdc298b8ef82144b5f43
+  truncated: false
+- type: source_file
+  path: add-data-disk.sh
+  blob_sha: 8bd9395c6ae685c493f9e3b89a0fbc0ff2dafb18
+  retrieved: true
+- type: source_file
+  path: resize-data-disk.sh
+  blob_sha: 3bdd3ad25e5d644b91129f4b3ce1f56efe9ba83a
+  retrieved: true

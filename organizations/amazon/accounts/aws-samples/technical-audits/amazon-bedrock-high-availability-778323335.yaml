@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:06:48+00:00'
+evidence_fingerprint: 4d4e23fbbf9ef22f971e5d954b5d4f235c6c96ab633700ec55ff8a99b4eca4a1
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-high-availability
+  repository_id: 778323335
+  url: https://github.com/aws-samples/amazon-bedrock-high-availability
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-11T14:14:35Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-bedrock-high-availability/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44f0c5664fddfadf329fdc01443cb441a4a29c6c
+  manifest_paths: []
+  source_files_inspected:
+  - amazon_bedrock_ha.py
+  repository_tree:
+    status: captured
+    sha: 2eed40641768881610992644ad17a01cf3275a3b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Bedrock Provisioned Throughput enables you to provision a higher level of throughput for a model
+    at a fixed cost so your Generative AI applications have a guranteed number of input and output tokens it can
+    process. However, what happens if you have a usage spike you didn't plan for? You could increase your Provisioned
+    Throughput, but with that comes downtime of your application as resources are provisioned and additional hourly
+    or monthly costs. Instead, we recommend using Amazon Bedrock on-demand throughput either in the same or secondary
+    region during these usage spikes. This allows your Generative AI applications to continue handling requests
+    until the usage spike is over.
+  why_used: Amazon Bedrock Provisioned Throughput enables you to provision a higher level of throughput for a model
+    at a fixed cost so your Generative AI applications have a guranteed number of input and output tokens it can
+    process. However, what happens if you have a usage spike you didn't plan for? You could increase your Provisioned
+    Throughput, but with that comes downtime of your application as resources are provisioned and additional hourly
+    or monthly costs. Instead, we recommend using Amazon Bedrock on-demand throughput either in the same or secondary
+    region during these usage spikes. This allows your Generative AI applications to continue handling requests
+    until the usage spike is over.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amazon_bedrock_ha.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-high-availability/blob/main/README.md
+  path: README.md
+  blob_sha: 44f0c5664fddfadf329fdc01443cb441a4a29c6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5021
+- type: Git tree
+  status: captured
+  sha: 2eed40641768881610992644ad17a01cf3275a3b
+  truncated: false
+- type: source_file
+  path: amazon_bedrock_ha.py
+  blob_sha: e9a533b5289563a150274850150b44e3bc73003a
+  retrieved: true

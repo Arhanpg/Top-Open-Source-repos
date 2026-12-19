@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:08:00+00:00'
+evidence_fingerprint: 55981c39e712d1998855229fec9ba43a523bd8e27eef2a3307ad0ac3df0b3fbc
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tdesign-miniprogram-starter-retail
+  repository_id: 475860324
+  url: https://github.com/Tencent/tdesign-miniprogram-starter-retail
+  description: TDesign - 微信小程序 - 零售行业模板
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-01T02:53:25Z'
+  stars: 881
+  readme_url: https://github.com/Tencent/tdesign-miniprogram-starter-retail/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 04a5b4909473acf14808096501a71c5ee9ca825a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - app.js
+  - components/filter-popup/index.js
+  - components/filter/index.js
+  - components/goods-card/index.js
+  repository_tree:
+    status: captured
+    sha: 3a706e7ae3360e8b6b525a08a967e13fef9b37f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TDesign 零售模版示例小程序采用 TDesign 企业级设计体系小程序解决方案 进行搭建，依赖 TDesign 微信小程序组件库，涵盖完整的基本零售场景需求。
+  why_used: TDesign - 微信小程序 - 零售行业模板
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - commitizen
+    - conventional-changelog-cli
+    - cz-conventional-changelog
+    - dayjs
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - husky
+    - lint-staged
+    - prettier
+    - tdesign-miniprogram
+    - tslib
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, components/filter-popup/index.js,
+    components/filter/index.js, components/goods-card/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tdesign-miniprogram-starter-retail/blob/main/README.md
+  path: README.md
+  blob_sha: 04a5b4909473acf14808096501a71c5ee9ca825a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e590519f8fb0cc031ae20ff133844a55126e0143
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 940169
+    Shell: 235
+- type: Git tree
+  status: captured
+  sha: 3a706e7ae3360e8b6b525a08a967e13fef9b37f7
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: e4bc1398fc9563f531e79e427d417c8e274dbe8b
+  retrieved: true
+- type: source_file
+  path: components/filter-popup/index.js
+  blob_sha: 14c69fd9f6d0c54604c024df305ac27774f4dcc6
+  retrieved: true
+- type: source_file
+  path: components/filter/index.js
+  blob_sha: dc99b95bff9d9dc9e30cf0e0d7a0299aad659f74
+  retrieved: true
+- type: source_file
+  path: components/goods-card/index.js
+  blob_sha: eb75361b65ce53cabc9366bf3c4ea9b8a5deeefe
+  retrieved: true

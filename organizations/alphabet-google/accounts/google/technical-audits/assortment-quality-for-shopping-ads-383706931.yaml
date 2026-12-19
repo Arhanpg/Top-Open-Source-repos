@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:51:17+00:00'
+evidence_fingerprint: 7c424eba332515b74147cc9d747c110c4b6a9023cd8dab362c96983afdfca2c2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/assortment-quality-for-shopping-ads
+  repository_id: 383706931
+  url: https://github.com/google/assortment-quality-for-shopping-ads
+  description: Assortment Quality is an open-source solution that gives you an overview of the product and brand
+    coverage of your Google Merchant center account.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T02:02:30Z'
+  stars: 8
+  readme_url: https://github.com/google/assortment-quality-for-shopping-ads/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fed18df465d21b8fcf51cdcac07968710f81f8d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  repository_tree:
+    status: captured
+    sha: 8557198757547a078aaf4b9e625e232b52ee0d76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product.**'
+  why_used: Assortment Quality is an open-source solution that gives you an overview of the product and brand coverage
+    of your Google Merchant center account.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - cachetools
+    - certifi
+    - chardet
+    - colorama
+    - google-api-core
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-auth-oauthlib
+    - googleapis-common-protos
+    - httplib2
+    - idna
+    - oauth2client
+    - oauthlib
+    - packaging
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pyparsing
+    - pytz
+    - requests
+    - requests-oauthlib
+    - rsa
+    - six
+    - uritemplate
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py'
+  setup_and_usage:
+  - 'Installation: - Clone this repo locally or use our'
+  - 'Installation: - Run the following command (all parameters are mandatory):'
+  - 'Installation: -p project_id] -m [merchant_id] -r [region_name]'
+  - 'Installation: -d [dataset_name] -l [language] -c [country] -e [expiration_time]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/assortment-quality-for-shopping-ads/blob/main/README.md
+  path: README.md
+  blob_sha: 3fed18df465d21b8fcf51cdcac07968710f81f8d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3de5efae810d169533327872d446e2d4fc14db5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18270
+    Jupyter Notebook: 7015
+- type: Git tree
+  status: captured
+  sha: 8557198757547a078aaf4b9e625e232b52ee0d76
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: f38d8f637109c31bcd95dd22874bc0225e5b4b90
+  retrieved: true

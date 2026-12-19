@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:42:17+00:00'
+evidence_fingerprint: 1f8faac6020ba3e4f4f2ec30571ae0a2835107252cf5331c64626c098ab53976
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/information-preservation-in-prompt-compression
+  repository_id: 984897646
+  url: https://github.com/amazon-science/information-preservation-in-prompt-compression
+  description: Understanding and Improving the Information Preservation in Prompt Compression for LLMs
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-18T02:15:16Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/information-preservation-in-prompt-compression/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7cf868a486d182faf5f9be480c31763a1a653368
+  manifest_paths:
+  - prompt_compression/Dockerfile
+  - prompt_compression/requirements.txt
+  - prompt_compression/setup.py
+  source_files_inspected:
+  - prompt_compression/src/icl_demos/sample_independent_selection.py
+  - prompt_compression/src/llmlingua_compression.py
+  - prompt_compression/src/mistral_generation.py
+  - prompt_compression/src/pisco_generation.py
+  repository_tree:
+    status: captured
+    sha: 8ac1fae9dd72ced1863539954dd148ed811babe9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: CC-BY-NC-4.0
+    -->'
+  why_used: Understanding and Improving the Information Preservation in Prompt Compression for LLMs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - huggingface-hub
+    - llm2vec
+    - llmlingua
+    - nltk
+    - numpy
+    - packaging
+    - pandas
+    - peft
+    - requests
+    - rouge
+    - sentencepiece
+    - setuptools
+    - tiktoken
+    - tokenizers
+    - torch
+    - tqdm
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prompt_compression/src/icl_demos/sample_independent_selection.py,
+    prompt_compression/src/llmlingua_compression.py, prompt_compression/src/mistral_generation.py, prompt_compression/src/pisco_generation.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/information-preservation-in-prompt-compression/blob/main/README.md
+  path: README.md
+  blob_sha: 7cf868a486d182faf5f9be480c31763a1a653368
+  retrieved: true
+- type: manifest
+  path: prompt_compression/Dockerfile
+  blob_sha: 8de78e5052807339839e8367b66a581adb94b376
+  retrieved: true
+- type: manifest
+  path: prompt_compression/requirements.txt
+  blob_sha: 7d8736334dc98447785d451bc3a5d62395e280d6
+  retrieved: true
+- type: manifest
+  path: prompt_compression/setup.py
+  blob_sha: c81eb257be35fd4571307fd4be6e344360dd9bfb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 318955
+    Jupyter Notebook: 15161
+    Shell: 2808
+    Dockerfile: 975
+- type: Git tree
+  status: captured
+  sha: 8ac1fae9dd72ced1863539954dd148ed811babe9
+  truncated: false
+- type: source_file
+  path: prompt_compression/src/icl_demos/sample_independent_selection.py
+  blob_sha: a077bb32fae058280d6590d5d2d637de7fca30fe
+  retrieved: true
+- type: source_file
+  path: prompt_compression/src/llmlingua_compression.py
+  blob_sha: d860e67d314bcb6070f7374eed2dafef229c069f
+  retrieved: true
+- type: source_file
+  path: prompt_compression/src/mistral_generation.py
+  blob_sha: 2887db54f176754facbfeb2995f093dfdeddd056
+  retrieved: true
+- type: source_file
+  path: prompt_compression/src/pisco_generation.py
+  blob_sha: 1d1a0b4734c6172ae797812afff405b6293aa0f6
+  retrieved: true

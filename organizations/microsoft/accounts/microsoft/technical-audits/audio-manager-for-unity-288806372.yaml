@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:52:21+00:00'
+evidence_fingerprint: d7167fc1a90dc00a3a2094ca85c554834de0b6402b1e9025c81025910bc2847f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Audio-Manager-for-Unity
+  repository_id: 288806372
+  url: https://github.com/microsoft/Audio-Manager-for-Unity
+  description: A tool for defining and executing audio behaviors in Unity in a node based editor
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-30T22:53:21Z'
+  stars: 192
+  readme_url: https://github.com/microsoft/Audio-Manager-for-Unity/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8eeee9c7c4b89cd258674febf5b8ec5adcce9dc6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - Editor/AudioBankEditor.cs
+  - Editor/AudioGraph.cs
+  - Editor/AudioProfiler.cs
+  - Editor/ProfilerEvent.cs
+  repository_tree:
+    status: captured
+    sha: 1df6f378b2331a9db7d4de274562f0638c400a70
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: A tool for defining and executing audio behaviors in Unity in a node based editor
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Editor/AudioBankEditor.cs,
+    Editor/AudioGraph.cs, Editor/AudioProfiler.cs, Editor/ProfilerEvent.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Audio-Manager-for-Unity/blob/main/README.md
+  path: README.md
+  blob_sha: 8eeee9c7c4b89cd258674febf5b8ec5adcce9dc6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cdac30ffe32fb70be5e3ba9bc109e91c5fd9ef8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 175715
+- type: Git tree
+  status: captured
+  sha: 1df6f378b2331a9db7d4de274562f0638c400a70
+  truncated: false
+- type: source_file
+  path: Editor/AudioBankEditor.cs
+  blob_sha: 2de7e9dc42349b1b32bf131b5f472084bcb7be51
+  retrieved: true
+- type: source_file
+  path: Editor/AudioGraph.cs
+  blob_sha: 8314571449a495d1dcdc11903c9c9d4430bba4aa
+  retrieved: true
+- type: source_file
+  path: Editor/AudioProfiler.cs
+  blob_sha: ce85199d0439679f0bbaf477cf45a35e6f078de7
+  retrieved: true
+- type: source_file
+  path: Editor/ProfilerEvent.cs
+  blob_sha: dd6ae6c295d66f492ef37aa0acbf7159760bcca2
+  retrieved: true

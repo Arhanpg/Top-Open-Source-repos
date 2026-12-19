@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:00:00+00:00'
+evidence_fingerprint: 1db4982dea5fc9764abbd8f4b75af73f48e67b7761591a0b33436bce2c05808b
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-aks-deploy-container-app
+  repository_id: 267086232
+  url: https://github.com/MicrosoftDocs/mslearn-aks-deploy-container-app
+  description: Sample code for the Deploy a containerized application on Azure Kubernetes Service Microsoft Learn
+    module
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-23T17:41:14Z'
+  stars: 20
+  readme_url: https://github.com/MicrosoftDocs/mslearn-aks-deploy-container-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 734ea843892e147d8ddb786f41b7f19cb084d395
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 15ba1313a60145e3f5f11f1aa349f5bd3d4592e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: description: "Demo application for the ''Creating an AKS
+    application'' learn module" urlFragment: "deploy-container-app-aks-demo" ---'
+  why_used: Sample code for the Deploy a containerized application on Azure Kubernetes Service Microsoft Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-aks-deploy-container-app/blob/master/README.md
+  path: README.md
+  blob_sha: 734ea843892e147d8ddb786f41b7f19cb084d395
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: fbb4ae016e1c8760ad21819b420c0c1d9c34608d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 5604
+    Dockerfile: 560
+- type: Git tree
+  status: captured
+  sha: 15ba1313a60145e3f5f11f1aa349f5bd3d4592e3
+  truncated: false

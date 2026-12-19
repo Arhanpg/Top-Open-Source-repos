@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:06:56+00:00'
+evidence_fingerprint: 2780fe3e8fc18db7c689c54e94e3fb9d30c9acac6b7a80075f7a4a01eae810fd
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudformation-template-builder
+  repository_id: 173165381
+  url: https://github.com/awslabs/aws-cloudformation-template-builder
+  description: aws-cloudformation-template-builder contains cfn-skeleton is a command line tool and Go library that
+    consumes the published CloudFormation specification and generates skeleton CloudFormation templates with mandatory
+    and optional parameters of chosen resource types prefilled with placeholder values.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-02T12:55:51Z'
+  stars: 134
+  readme_url: https://github.com/awslabs/aws-cloudformation-template-builder/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 473e0b8db77cf1be39e92294433574a67b07e13c
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/cfn-skeleton/main.go
+  - cmd/cfn-skeleton/util.go
+  - build.sh
+  repository_tree:
+    status: captured
+    sha: c7bc4139bbfa72e7840561232d929b7f12d09795
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTICE:** AWS CloudFormation Template Builder is now *deprecated*.'
+  why_used: aws-cloudformation-template-builder contains cfn-skeleton is a command line tool and Go library that
+    consumes the published CloudFormation specification and generates skeleton CloudFormation templates with mandatory
+    and optional parameters of chosen resource types prefilled with placeholder values.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws-cloudformation/rain
+    - github.com/spf13/pflag
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cfn-skeleton/main.go,
+    cmd/cfn-skeleton/util.go, build.sh'
+  setup_and_usage:
+  - 'Installation: You can install cfn-skeleton in one of the following three ways:'
+  - 'Installation: * Use the snap package'
+  - 'Installation: * Download the latest release for your operating system.'
+  - 'Installation: * If you have go installed, run the following:'
+  - 'Installation: GO111MODULE=on go get github.com/awslabs/aws-cloudformation-template-builder/cmd/cfn-skeleton'
+  - 'Usage: cfn-skeleton [OPTIONS] [RESOURCE TYPES...]'
+  - 'Usage: cfn-skeleton is a tool that generates skeleton CloudFormation templates'
+  - 'Usage: containing definitions for the resource types that you specify.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudformation-template-builder/blob/master/README.md
+  path: README.md
+  blob_sha: 473e0b8db77cf1be39e92294433574a67b07e13c
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4a2eac92b253fb777fa3419dc471646700abc345
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2952
+    Shell: 1386
+- type: Git tree
+  status: captured
+  sha: c7bc4139bbfa72e7840561232d929b7f12d09795
+  truncated: false
+- type: source_file
+  path: cmd/cfn-skeleton/main.go
+  blob_sha: 1bb5a1d26ed87dfd1a470999aa178a76ae186832
+  retrieved: true
+- type: source_file
+  path: cmd/cfn-skeleton/util.go
+  blob_sha: fd4cd19a832def2bc53ae9a79ac84ff15f24e745
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: b6d6313b1e8dc388c16464337eaff263cf903a56
+  retrieved: true

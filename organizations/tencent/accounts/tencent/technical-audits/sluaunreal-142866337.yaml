@@ -1,0 +1,170 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:47:25+00:00'
+evidence_fingerprint: 799a5131d09e9b2c936aa542b8aaad8beecd10717cd964c38935908fc78d0761
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/sluaunreal
+  repository_id: 142866337
+  url: https://github.com/Tencent/sluaunreal
+  description: lua dev plugin for unreal engine 4 or 5
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-20T02:41:34Z'
+  stars: 1993
+  readme_url: https://github.com/Tencent/sluaunreal/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0954b2b2a16b7b3a07c5e7b7d6a1a052213f4d36
+  manifest_paths:
+  - Plugins/slua_unreal/CMakeLists.txt
+  source_files_inspected:
+  - Plugins/lua_wrapper/Source/lua_wrapper/lua_wrapper.Build.cs
+  - Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapper.cpp
+  - Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapperCommands.cpp
+  - Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapperStyle.cpp
+  repository_tree:
+    status: captured
+    sha: 57ff10d2988fec1d16db65c669bca5b65876bbd3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Slua-unreal is an unreal4 plugin, which allows you to use Lua language to develop game logic and hot
+    fix your code. It gives you 3 ways to wrap your C++ interface to Lua, including reflection by blueprint, C++
+    template and static code generation. It also enables a two-way communication between blueprint and Lua. The
+    advantage of Lua over C++ is that it requires no compilation for logic change, which significantly speeds up
+    game development process.
+  why_used: lua dev plugin for unreal engine 4 or 5
+  core_features:
+  - name: Automatic export of blueprint API to the Lua interface
+    description: Automatic export of blueprint API to the Lua interface
+    evidence:
+    - README.md#Features
+  - name: Supporting RPC (Remote Procedure Call) functions
+    description: Supporting RPC (Remote Procedure Call) functions
+    evidence:
+    - README.md#Features
+  - name: Overriding any blueprint function with a Lua function
+    description: Overriding any blueprint function with a Lua function
+    evidence:
+    - README.md#Features
+  - name: Calling Lua functions as callback functions for blueprint events
+    description: Calling Lua functions as callback functions for blueprint events
+    evidence:
+    - README.md#Features
+  - name: Normal C++ functions and classes exported by C++ template
+    description: Normal C++ functions and classes exported by C++ template
+    evidence:
+    - README.md#Features
+  - name: Auto code generation to wrap your normal C++ function for use in Lua
+    description: Auto code generation to wrap your normal C++ function for use in Lua
+    evidence:
+    - README.md#Features
+  - name: Supporting enum, FVector etc
+    description: Supporting enum, FVector etc
+    evidence:
+    - README.md#Features
+  - name: Operator overloading in FVector or other struct class
+    description: Operator overloading in FVector or other struct class
+    evidence:
+    - README.md#Features
+  - name: Allowing manual addition of a non-blueprint function to UObject
+    description: Allowing manual addition of a non-blueprint function to UObject
+    evidence:
+    - README.md#Features
+  - name: Calling Lua functions from blueprint, vice versa
+    description: Calling Lua functions from blueprint, vice versa
+    evidence:
+    - README.md#Features
+  - name: Dead loop detection and error reporting when a dead loop is detected
+    description: Dead loop detection and error reporting when a dead loop is detected
+    evidence:
+    - README.md#Features
+  - name: Multi-state for different runtime environments
+    description: Multi-state for different runtime environments
+    evidence:
+    - README.md#Features
+  - name: CPU profiling
+    description: CPU profiling
+    evidence:
+    - README.md#Features
+  - name: Multithread Lua GC (Garbage Collection)
+    description: Multithread Lua GC (Garbage Collection)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Lua
+    - C#
+    - C
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Plugins/lua_wrapper/Source/lua_wrapper/lua_wrapper.Build.cs,
+    Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapper.cpp, Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapperCommands.cpp,
+    Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapperStyle.cpp'
+  setup_and_usage:
+  - 'Usage at a glance: -- import blueprint class to use'
+  - 'Usage at a glance: local Button = import(''Button'');'
+  - 'Usage at a glance: local ButtonStyle = import(''ButtonStyle'');'
+  - 'Usage at a glance: local TextBlock = import(''TextBlock'');'
+  - 'Usage at a glance: local SluaTestCase=import(''SluaTestCase'');'
+  - 'Usage at a glance: -- call static function of uclass'
+  - 'Usage at a glance: SluaTestCase.StaticFunc()'
+  - 'Usage at a glance: local txt=TextBlock();'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/sluaunreal/blob/master/README.md
+  path: README.md
+  blob_sha: 0954b2b2a16b7b3a07c5e7b7d6a1a052213f4d36
+  retrieved: true
+- type: manifest
+  path: Plugins/slua_unreal/CMakeLists.txt
+  blob_sha: 5cfc50d5b4ccf6ea9911431e05c8638ad185f4a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4670521
+    CMake: 98495
+    Lua: 36114
+    C#: 9851
+    C: 2391
+    Shell: 1793
+    Batchfile: 559
+- type: Git tree
+  status: captured
+  sha: 57ff10d2988fec1d16db65c669bca5b65876bbd3
+  truncated: false
+- type: source_file
+  path: Plugins/lua_wrapper/Source/lua_wrapper/lua_wrapper.Build.cs
+  blob_sha: fbd3137fb4628dc905b1da00c3eb0118fae7f372
+  retrieved: true
+- type: source_file
+  path: Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapper.cpp
+  blob_sha: f104eb5a1cfbfb4154bafecd9049d8e69786783e
+  retrieved: true
+- type: source_file
+  path: Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapperCommands.cpp
+  blob_sha: 676ff701d00387484ce72f479f73b3c40ec98618
+  retrieved: true
+- type: source_file
+  path: Plugins/lua_wrapper/Source/lua_wrapper/Private/lua_wrapperStyle.cpp
+  blob_sha: 5831e529aa51454ea84343b22f4fcd62e66dbe1e
+  retrieved: true

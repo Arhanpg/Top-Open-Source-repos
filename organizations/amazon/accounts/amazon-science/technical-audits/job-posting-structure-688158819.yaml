@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:59:04+00:00'
+evidence_fingerprint: 0af1fb4e93fd7fb93b2175e2424b2bc8af99a692188a583144d4bf1b34dacde6
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/job-posting-structure
+  repository_id: 688158819
+  url: https://github.com/amazon-science/job-posting-structure
+  description: Extract structured information from job postings.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-25T19:17:33Z'
+  stars: 10
+  readme_url: https://github.com/amazon-science/job-posting-structure/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a55b559c2d1e66b6a5b69f58af48e30227489e08
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/jobstruct/__main__.py
+  - src/jobstruct/__init__.py
+  - src/jobstruct/data/onet_taxonomy_renamed.py
+  repository_tree:
+    status: captured
+    sha: 0e7e908af533111a78fdca688c2867e978682d2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository provides the jobstruct python package, which implements methods for extracting structured
+    informaton from job postings as described in:'
+  why_used: Extract structured information from job postings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - beautifulsoup4
+    - boto3
+    - boto3-stubs-lite
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/jobstruct/__main__.py,
+    src/jobstruct/__init__.py, src/jobstruct/data/__init__.py, src/jobstruct/data/onet_taxonomy_renamed.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/job-posting-structure/blob/main/README.md
+  path: README.md
+  blob_sha: a55b559c2d1e66b6a5b69f58af48e30227489e08
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fed528d4a7a148fd0bf0b0198a6461f8c91b87e9
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 28e1f068e7c8a92a6324afb613a550c5730777a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 42368
+    HTML: 18126
+- type: Git tree
+  status: captured
+  sha: 0e7e908af533111a78fdca688c2867e978682d2b
+  truncated: false
+- type: source_file
+  path: src/jobstruct/__main__.py
+  blob_sha: f7f816751eb06f9d10a77bae88762fe0cac34ce7
+  retrieved: true
+- type: source_file
+  path: src/jobstruct/__init__.py
+  blob_sha: 1ed19e3e6c08f8e3665d679067fd17afe71a07ba
+  retrieved: true
+- type: source_file
+  path: src/jobstruct/data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/jobstruct/data/onet_taxonomy_renamed.py
+  blob_sha: 5a839d90a88ce38547f824e33f71698080ad6a1f
+  retrieved: true

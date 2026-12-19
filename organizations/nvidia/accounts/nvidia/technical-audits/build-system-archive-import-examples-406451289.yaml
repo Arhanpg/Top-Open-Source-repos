@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:52:37+00:00'
+evidence_fingerprint: 11bd77e571bc9f608529e4c6a0c06d09ff737c192b36b283b5e0376e2ddc1a9e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/build-system-archive-import-examples
+  repository_id: 406451289
+  url: https://github.com/NVIDIA/build-system-archive-import-examples
+  description: Examples for importing precompiled binary tarball and zip archives into various build and packaging
+    systems
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-27T17:31:26Z'
+  stars: 23
+  readme_url: https://github.com/NVIDIA/build-system-archive-import-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 854ecd66f2174eb506e7f4b185f801d82d1be6e2
+  manifest_paths:
+  - pyproject.toml
+  - debian/Makefile
+  - rpm/Makefile
+  - cmake/1_FindCUDAToolkit/CMakeLists.txt
+  - cmake/2_ExternalProject/CMakeLists.txt
+  source_files_inspected:
+  - debian/meta/stubrepo-debian.sh
+  - parse_redist.py
+  - rpm/meta/stubrepo-rpm.sh
+  - shell-parse.sh
+  repository_tree:
+    status: captured
+    sha: 22b0f368596ef9a9b70f8b8eacf2e0c22afde8c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Examples for importing precompiled binary tarball and zip archives into various CI/CD build and packaging
+    systems
+  why_used: Examples for importing precompiled binary tarball and zip archives into various build and packaging
+    systems
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    - Starlark
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: debian/meta/stubrepo-debian.sh,
+    parse_redist.py, rpm/meta/stubrepo-rpm.sh, shell-parse.sh'
+  setup_and_usage:
+  - 'Python Usage: usage: parse_redist.py (-u URL | [-l LABEL] [-p PRODUCT] | --channel CHANNEL) [-o OUTPUT] [--list]'
+  - 'Python Usage: option filters: [--component COMPONENT] ([--os OS] [--arch ARCH])'
+  - 'Python Usage: option toggles: [--no-download] [--no-checksum] [--no-extract] [--no-flatten]'
+  - 'Python Usage: > note: for this reference script, Python 3.8 or later is required'
+  - 'BASH Usage: USAGE: ./shell-parse.sh (--url= | [--product=] [--label=]) [--input=] [--output=]'
+  - 'BASH Usage: [--component=] [--os=] [--arch=] [--variant=]'
+  - 'BASH Usage: [-W] [-S] [-X] [-F] [--list] [--latest] [--help]'
+  - 'BASH Usage: > note: for this reference script, jq, curl, wget, etc. are required'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/build-system-archive-import-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 854ecd66f2174eb506e7f4b185f801d82d1be6e2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7a0bc54ac41e2107a3cb163080b01036f4455134
+  retrieved: true
+- type: manifest
+  path: debian/Makefile
+  blob_sha: ced2500faeed938195d41af80a71f88ed75b6cc6
+  retrieved: true
+- type: manifest
+  path: rpm/Makefile
+  blob_sha: 8b85814204cc941be29bfe65a8410c61930526b2
+  retrieved: true
+- type: manifest
+  path: cmake/1_FindCUDAToolkit/CMakeLists.txt
+  blob_sha: dbbc3b22540256caf234e53673430870511b02d0
+  retrieved: true
+- type: manifest
+  path: cmake/2_ExternalProject/CMakeLists.txt
+  blob_sha: e32e236143d39938ade7304314efc0eda54c18b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19772
+    Shell: 15888
+    Makefile: 1356
+    Starlark: 964
+    CMake: 282
+- type: Git tree
+  status: captured
+  sha: 22b0f368596ef9a9b70f8b8eacf2e0c22afde8c5
+  truncated: false
+- type: source_file
+  path: debian/meta/stubrepo-debian.sh
+  blob_sha: 61aa8f8310d636d28d36bd5cd228e9fd9d7cccdc
+  retrieved: true
+- type: source_file
+  path: parse_redist.py
+  blob_sha: 512da0d96b3cc2dfe31a94dc6d627ff0cfe8ed0f
+  retrieved: true
+- type: source_file
+  path: rpm/meta/stubrepo-rpm.sh
+  blob_sha: 89504a704cf9b0165bc71436b8ddf527cd05d099
+  retrieved: true
+- type: source_file
+  path: shell-parse.sh
+  blob_sha: 5d7b684a6fcbc29dc856334e7c9db8b8edfd8865
+  retrieved: true

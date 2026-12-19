@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:43:25+00:00'
+evidence_fingerprint: 58a37f6c2577ea01232343a333674c2b4943dc965d0c593cb569316b81fb0e59
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/pie-chart-reporting-for-jamf-pro
+  repository_id: 605911471
+  url: https://github.com/SAP/pie-chart-reporting-for-jamf-pro
+  description: The pie chart reporting app is a user-friendly tool for viewing reports about internal Macs' properties.
+    These reports are obtained through data obtained from a Jamf Pro endpoint management system and displayed in
+    an easy-to-understand pie chart format.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T08:46:39Z'
+  stars: 10
+  readme_url: https://github.com/SAP/pie-chart-reporting-for-jamf-pro/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d22c1e58889151bca1fcfda6918c2b3d76d37090
+  manifest_paths: []
+  source_files_inspected:
+  - webapp/Component.js
+  - webapp/controller/Detail.controller.js
+  - webapp/controller/Master.controller.js
+  - webapp/model/models.js
+  repository_tree:
+    status: captured
+    sha: d729061284f7de3ee0fb5cc07e54552f1c1a4b47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Pie Chart Reporting Tool for Jamf Pro is a user-friendly app for viewing reports about internal Macs.
+    These reports are obtained by connecting to a Jamf Pro endpoint management system and displaying specified data
+    gathered from that system in an easy-to-understand pie chart format. The app has a main-view and detail-view
+    architecture, where the main view shows a selectable list of available reports, and the detail-view displays
+    the report's data in a pie chart. The legend for the chart includes the group name, the number of clients, and
+    the percentage of clients in that specific group.
+  why_used: The pie chart reporting app is a user-friendly tool for viewing reports about internal Macs' properties.
+    These reports are obtained through data obtained from a Jamf Pro endpoint management system and displayed in
+    an easy-to-understand pie chart format.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.js,
+    webapp/controller/Detail.controller.js, webapp/controller/Master.controller.js, webapp/model/models.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Found a security-related issue or vulnerability and want to notify us? Please see here for how to
+    report it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/pie-chart-reporting-for-jamf-pro/blob/main/README.md
+  path: README.md
+  blob_sha: d22c1e58889151bca1fcfda6918c2b3d76d37090
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 27047
+    HTML: 714
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: d729061284f7de3ee0fb5cc07e54552f1c1a4b47
+  truncated: false
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: cf5ea54f000eb1790c7048b1ad42877bdc0272bc
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Detail.controller.js
+  blob_sha: 66138b04417220cb8a107a1d6c097a0829069a63
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Master.controller.js
+  blob_sha: 36dd3f936b70966917b5eea4b3f4d8f4120bbb20
+  retrieved: true
+- type: source_file
+  path: webapp/model/models.js
+  blob_sha: db76c18fefd661b12b118ca677049ccd63a4f34a
+  retrieved: true

@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:42:08+00:00'
+evidence_fingerprint: f61f18e05466ab70e80df854a40a3f0135017d06c669f581c7ebafd88499ac4a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chef-google
+  repository_id: 96467146
+  url: https://github.com/GoogleCloudPlatform/chef-google
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-12T00:37:24Z'
+  stars: 9
+  readme_url: https://github.com/GoogleCloudPlatform/chef-google/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5f48773e4705ccbc2b4d2bb66831e48dd42b8d0b
+  manifest_paths: []
+  source_files_inspected:
+  - metadata.rb
+  repository_tree:
+    status: captured
+    sha: 22717bae9ebb52ddd63e876b6f4f391589a4eb94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Cloud Platform for Chef --------------------------------
+  why_used: Google Cloud Platform for Chef --------------------------------
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: metadata.rb'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Google Cloud Platform Products: The google/cloud cookbook installs the following cookbooks automatically:'
+  - 'Supported Google Cloud Platform Products: - Google Compute Engine'
+  - 'Supported Google Cloud Platform Products: - Google Container Engine'
+  - 'Supported Google Cloud Platform Products: - Google Cloud Pub/Sub'
+  - 'Supported Google Cloud Platform Products: - Google Cloud Resource Manager'
+  - 'Supported Google Cloud Platform Products: - Google Cloud Storage'
+  - 'Supported Google Cloud Platform Products: - Google Stackdriver Logging'
+  - 'Supported Google Cloud Platform Products: - Google Authentication'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chef-google/blob/master/README.md
+  path: README.md
+  blob_sha: 5f48773e4705ccbc2b4d2bb66831e48dd42b8d0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 3494
+- type: Git tree
+  status: captured
+  sha: 22717bae9ebb52ddd63e876b6f4f391589a4eb94
+  truncated: false
+- type: source_file
+  path: metadata.rb
+  blob_sha: ea9dc342f443fb164b49661b1b663cbf24d99be1
+  retrieved: true

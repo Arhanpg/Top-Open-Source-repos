@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:45:49+00:00'
+evidence_fingerprint: 2f1b8dec23b32fc8a87097668cd744678fa5de807835c2e4bfe43ef24a8baa52
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chef-google-bigquery
+  repository_id: 150654283
+  url: https://github.com/GoogleCloudPlatform/chef-google-bigquery
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-13T17:34:54Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/chef-google-bigquery/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9700f7156011901a4d77dfa43f94c81031196d2d
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - libraries/__init__.rb
+  - libraries/google/bigquery/network/base.rb
+  - libraries/google/bigquery/network/delete.rb
+  - libraries/google/bigquery/network/get.rb
+  repository_tree:
+    status: captured
+    sha: 26aaec6c214c82497d31122bdb9a270095b2e245
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This cookbook provides the built-in types and services for Chef to manage Google Cloud BigQuery resources,
+    as native Chef types.
+  why_used: This cookbook provides the built-in types and services for Chef to manage Google Cloud BigQuery resources,
+    as native Chef types.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/__init__.rb,
+    libraries/google/bigquery/network/base.rb, libraries/google/bigquery/network/delete.rb, libraries/google/bigquery/network/get.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chef-google-bigquery/blob/master/README.md
+  path: README.md
+  blob_sha: 9700f7156011901a4d77dfa43f94c81031196d2d
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 2b8b8473079a193dda8d9abe610b97a0d6a17719
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 426973
+- type: Git tree
+  status: captured
+  sha: 26aaec6c214c82497d31122bdb9a270095b2e245
+  truncated: false
+- type: source_file
+  path: libraries/__init__.rb
+  blob_sha: 1e19384a661e7e52e100d53975b76fba4936571e
+  retrieved: true
+- type: source_file
+  path: libraries/google/bigquery/network/base.rb
+  blob_sha: 38b9bf76432b0ee833bbc27e79f14982c7dbea26
+  retrieved: true
+- type: source_file
+  path: libraries/google/bigquery/network/delete.rb
+  blob_sha: e565c7a94fcb3dd48b3005e427443452c3a4e510
+  retrieved: true
+- type: source_file
+  path: libraries/google/bigquery/network/get.rb
+  blob_sha: 639d205de0c55d1841930653e3434038af4e9151
+  retrieved: true

@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:06:40+00:00'
+evidence_fingerprint: e49cfaaf81ba70ef0b178a26edbff90324a27251afcebc28e3cc9b30c5702f4a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-logging-dotnet
+  repository_id: 73423545
+  url: https://github.com/aws/aws-logging-dotnet
+  description: .NET Libraries for integrating Amazon CloudWatch Logs with popular .NET logging libraries
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T19:51:39Z'
+  stars: 307
+  readme_url: https://github.com/aws/aws-logging-dotnet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a556d0419c1125094e6114ac44ea36372e798ad0
+  manifest_paths: []
+  source_files_inspected:
+  - samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - src/AWS.Logger.AspNetCore/AWSLogger.cs
+  - src/AWS.Logger.AspNetCore/AWSLoggerBuilderExtensions.cs
+  repository_tree:
+    status: captured
+    sha: daca6a5c61ff193ff2f667726c0999b5c555e1c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains plugins for popular .NET logging frameworks that integrate with Amazon Web Services.
+    The plugins use the Amazon CloudWatch Logs service to write log data to a configured log group. The logs can
+    be viewed and searched using the AWS CloudWatch Console.
+  why_used: .NET Libraries for integrating Amazon CloudWatch Logs with popular .NET logging libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, src/AWS.Logger.AspNetCore/AWSLogger.cs,
+    src/AWS.Logger.AspNetCore/AWSLoggerBuilderExtensions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-logging-dotnet/blob/main/README.md
+  path: README.md
+  blob_sha: a556d0419c1125094e6114ac44ea36372e798ad0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 218878
+- type: Git tree
+  status: captured
+  sha: daca6a5c61ff193ff2f667726c0999b5c555e1c2
+  truncated: false
+- type: source_file
+  path: samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: samples/AspNetCore/WebSample/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 553d427471b0fcada5b8b675e32701fd9276b79b
+  retrieved: true
+- type: source_file
+  path: src/AWS.Logger.AspNetCore/AWSLogger.cs
+  blob_sha: 8d0b7c29f523db2fccf8fc140aed5f19e92c9aa5
+  retrieved: true
+- type: source_file
+  path: src/AWS.Logger.AspNetCore/AWSLoggerBuilderExtensions.cs
+  blob_sha: 1ca56b7ef80e72327fa4ddf576b4564c828dfd0a
+  retrieved: true

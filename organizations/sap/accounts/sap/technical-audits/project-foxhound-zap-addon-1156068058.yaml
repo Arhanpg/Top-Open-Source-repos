@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:58:24+00:00'
+evidence_fingerprint: df1cf18eb03e36bd925752206a8d40ca717ad5a0b138deabf100b927a181dd3a
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/project-foxhound-zap-addon
+  repository_id: 1156068058
+  url: https://github.com/SAP/project-foxhound-zap-addon
+  description: An addon to integrate Project Foxhound with the Zed Attack Proxy (ZAP), enabling precision detection
+    of client-side injection vulnerabilities during dynamic testing.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-01T22:27:37Z'
+  stars: 2
+  readme_url: https://github.com/SAP/project-foxhound-zap-addon/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 466d409b02813ed20985cfc672985196782d0a89
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundAlertHelper.java
+  - src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundBaseCheck.java
+  - src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundCsrfCheck.java
+  - src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundStoredXssCheck.java
+  repository_tree:
+    status: captured
+    sha: 48ed3161b09ee7ea1a29da0497efba8b3e054998
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An addon to integrate Project Foxhound with the Zed Attack Proxy (ZAP), enabling precision detection
+    of client-side injection vulnerabilities during dynamic testing.
+  why_used: An addon to integrate Project Foxhound with the Zed Attack Proxy (ZAP), enabling precision detection
+    of client-side injection vulnerabilities during dynamic testing.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundAlertHelper.java,
+    src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundBaseCheck.java, src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundCsrfCheck.java,
+    src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundStoredXssCheck.java'
+  setup_and_usage:
+  - 'Installation: The build stage will produce a zap addon file in the build/zapAddOn/bin directory.'
+  - 'Installation: This file can be installed by opening ZAP:'
+  - 'Installation: File -> Load Add-on File -> Choose ZAP file'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/project-foxhound-zap-addon/blob/main/README.md
+  path: README.md
+  blob_sha: 466d409b02813ed20985cfc672985196782d0a89
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 80711ded57934fe95d3b2bc9e951a69277ec9fa5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 145708
+- type: Git tree
+  status: captured
+  sha: 48ed3161b09ee7ea1a29da0497efba8b3e054998
+  truncated: false
+- type: source_file
+  path: src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundAlertHelper.java
+  blob_sha: 488a34a60435e8aec185e859c708330eb2b5cbd5
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundBaseCheck.java
+  blob_sha: a1a056ae29afb621586f365771490cca7595781f
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundCsrfCheck.java
+  blob_sha: 03c4113a040afb56eaf50bbb6c913fbec517996a
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundStoredXssCheck.java
+  blob_sha: 86b49bbfc06c12b2da1dac68b75f5834561c0f71
+  retrieved: true

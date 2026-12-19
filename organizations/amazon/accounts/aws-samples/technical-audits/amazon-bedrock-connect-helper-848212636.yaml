@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:01:12+00:00'
+evidence_fingerprint: a70d1b66f53434be5c9afcf8aa1ca808484c5db9cd8622e723a88dd43a4b317a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-connect-helper
+  repository_id: 848212636
+  url: https://github.com/aws-samples/amazon-bedrock-connect-helper
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-13T15:41:18Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-bedrock-connect-helper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2068ce886a3e9e263a3c38688e09a2c60243dc22
+  manifest_paths:
+  - src/bedrock_connect_helper/requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/advanced_feature_tests.py
+  - src/bedrock_connect_helper/__init__.py
+  - src/bedrock_connect_helper/bedrock_connect_helper.py
+  repository_tree:
+    status: captured
+    sha: 234ddce9ba9664ba11270b283b5eff6a990b2875
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples of the implementation of the Amazon Bedrock Dynamic Cross-Region Routing
+    Solution to improve generative AI applications' resilience using the AWS SDK for Python (boto3).
+  why_used: This repository contains samples of the implementation of the Amazon Bedrock Dynamic Cross-Region Routing
+    Solution to improve generative AI applications' resilience using the AWS SDK for Python (boto3).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/advanced_feature_tests.py,
+    src/bedrock_connect_helper/__init__.py, src/bedrock_connect_helper/bedrock_connect_helper.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-connect-helper/blob/main/README.md
+  path: README.md
+  blob_sha: 2068ce886a3e9e263a3c38688e09a2c60243dc22
+  retrieved: true
+- type: manifest
+  path: src/bedrock_connect_helper/requirements.txt
+  blob_sha: d0770579eba58e79d2bf686911439d953b0df33f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 38132
+- type: Git tree
+  status: captured
+  sha: 234ddce9ba9664ba11270b283b5eff6a990b2875
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 750d6f48ccb2b0a315eafcfc51f1a1564efa1323
+  retrieved: true
+- type: source_file
+  path: src/advanced_feature_tests.py
+  blob_sha: 8229a2cdd24b9a3c3faaaa30ccd024843ee72c5a
+  retrieved: true
+- type: source_file
+  path: src/bedrock_connect_helper/__init__.py
+  blob_sha: 5e19ff5df988eada4d2ad78541cf45a84dfcad9f
+  retrieved: true
+- type: source_file
+  path: src/bedrock_connect_helper/bedrock_connect_helper.py
+  blob_sha: c5e997fc6fa533a9fa58a6410a8a27578da2b112
+  retrieved: true

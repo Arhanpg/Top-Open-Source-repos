@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:46:45+00:00'
+evidence_fingerprint: 70233a56f4d4f55565608049d3b8c59cef52b18dc32d74e0b03405e3e858f842
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AttackSurfaceAnalyzer
+  repository_id: 170785395
+  url: https://github.com/microsoft/AttackSurfaceAnalyzer
+  description: Attack Surface Analyzer can help you analyze your operating system's security configuration for changes
+    during software installation.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T21:07:06Z'
+  stars: 2987
+  readme_url: https://github.com/microsoft/AttackSurfaceAnalyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8617680466b1971eada5892d987c272cc7529c5
+  manifest_paths:
+  - Tools/Docker/AsaDetonatorLinux/Dockerfile
+  - Tools/Docker/AsaDetonatorWindows/Dockerfile
+  source_files_inspected:
+  - Lib/Collectors/BaseCollector.cs
+  - Lib/Collectors/BaseCompare.cs
+  - Lib/Collectors/BaseMonitor.cs
+  - Lib/Collectors/CertificateCollector.cs
+  repository_tree:
+    status: captured
+    sha: c4c10496c06bd742ef2ccf115c644c935f6ca0ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Attack Surface Analyzer is a Microsoft developed open source security tool that analyzes the attack surface
+    of a target system and reports on potential security vulnerabilities introduced during the installation of software
+    or system misconfiguration.
+  why_used: Attack Surface Analyzer can help you analyze your operating system's security configuration for changes
+    during software installation.
+  core_features:
+  - name: New Blazor GUI with Rule Authoring and Testing Sandbox
+    description: New Blazor GUI with Rule Authoring and Testing Sandbox
+    evidence:
+    - README.md#New Features in 2.3
+  - name: New Collectors
+    description: New Collectors
+    evidence:
+    - README.md#New Features in 2.3
+  - name: Improved collection and analysis performance.
+    description: Improved collection and analysis performance.
+    evidence:
+    - README.md#New Features in 2.3
+  - name: Support for C# 10/.NET 6
+    description: Support for C# 10/.NET 6
+    evidence:
+    - README.md#New Features in 2.3
+  - name: File system (static snapshot and live monitoring available)
+    description: File system (static snapshot and live monitoring available)
+    evidence:
+    - README.md#Core Features
+  - name: User accounts
+    description: User accounts
+    evidence:
+    - README.md#Core Features
+  - name: Network Ports
+    description: Network Ports
+    evidence:
+    - README.md#Core Features
+  - name: Firewall Settings
+    description: Firewall Settings
+    evidence:
+    - README.md#Core Features
+  - name: Wifi Networks
+    description: Wifi Networks
+    evidence:
+    - README.md#Core Features
+  - name: Cryptographic Keys
+    description: Cryptographic Keys
+    evidence:
+    - README.md#Core Features
+  - name: TPM Information
+    description: TPM Information
+    evidence:
+    - README.md#Core Features
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - PowerShell
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Lib/Collectors/BaseCollector.cs,
+    Lib/Collectors/BaseCompare.cs, Lib/Collectors/BaseMonitor.cs, Lib/Collectors/CertificateCollector.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security'
+  - 'Reporting Security Issues: Response Center (MSRC) at secure@microsoft.com. You should'
+  - 'Reporting Security Issues: receive a response within 24 hours. If for some reason you do not, please follow
+    up via'
+  - 'Reporting Security Issues: email to ensure we received your original message. Further information, including
+    the'
+  - 'Reporting Security Issues: MSRC PGP key, can be found in'
+  - 'Reporting Security Issues: the Security TechCenter.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AttackSurfaceAnalyzer/blob/main/README.md
+  path: README.md
+  blob_sha: a8617680466b1971eada5892d987c272cc7529c5
+  retrieved: true
+- type: manifest
+  path: Tools/Docker/AsaDetonatorLinux/Dockerfile
+  blob_sha: 59552b7074fe798c10cfe1117f03f16c26709be2
+  retrieved: true
+- type: manifest
+  path: Tools/Docker/AsaDetonatorWindows/Dockerfile
+  blob_sha: 08399c6b8155bb545a6b779352f37dde2bd327b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 624894
+    HTML: 79455
+    CSS: 5833
+    PowerShell: 5112
+    Shell: 1917
+    Dockerfile: 697
+- type: Git tree
+  status: captured
+  sha: c4c10496c06bd742ef2ccf115c644c935f6ca0ee
+  truncated: false
+- type: source_file
+  path: Lib/Collectors/BaseCollector.cs
+  blob_sha: 4c67a0a25cb9892f8b20b56509d2b9cef9282ca1
+  retrieved: true
+- type: source_file
+  path: Lib/Collectors/BaseCompare.cs
+  blob_sha: 3e33656b9b7efe7dddb598de47ce9df9b905c4e0
+  retrieved: true
+- type: source_file
+  path: Lib/Collectors/BaseMonitor.cs
+  blob_sha: c6ab9ff9888238d637b0d41904647b131c9d62c9
+  retrieved: true
+- type: source_file
+  path: Lib/Collectors/CertificateCollector.cs
+  blob_sha: 872b1b5a04794a1f85524e8851973093eccf5a9a
+  retrieved: true

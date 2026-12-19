@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-19T14:52:10+00:00
+Updated: 2026-12-19T19:08:38+00:00
 
 ## Status counts
 
-- evidence_only: 179
+- evidence_only: 193
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -197,6 +197,20 @@ Updated: 2026-12-19T14:52:10+00:00
 | openui5-fhir-181670481 | evidence_only | [openui5-fhir-181670481.md](openui5-fhir-181670481.md) | [openui5-fhir-181670481.yaml](openui5-fhir-181670481.yaml) |
 | packerl-v2-1428330790 | evidence_only | [packerl-v2-1428330790.md](packerl-v2-1428330790.md) | [packerl-v2-1428330790.yaml](packerl-v2-1428330790.yaml) |
 | performance-regression-data-set-429520689 | evidence_only | [performance-regression-data-set-429520689.md](performance-regression-data-set-429520689.md) | [performance-regression-data-set-429520689.yaml](performance-regression-data-set-429520689.yaml) |
+| pie-chart-reporting-for-jamf-pro-605911471 | evidence_only | [pie-chart-reporting-for-jamf-pro-605911471.md](pie-chart-reporting-for-jamf-pro-605911471.md) | [pie-chart-reporting-for-jamf-pro-605911471.yaml](pie-chart-reporting-for-jamf-pro-605911471.yaml) |
+| pod-reloader-652954188 | evidence_only | [pod-reloader-652954188.md](pod-reloader-652954188.md) | [pod-reloader-652954188.yaml](pod-reloader-652954188.yaml) |
+| pod-reloader-cop-652954217 | evidence_only | [pod-reloader-cop-652954217.md](pod-reloader-cop-652954217.md) | [pod-reloader-cop-652954217.yaml](pod-reloader-cop-652954217.yaml) |
+| pod-reloader-helm-652954202 | evidence_only | [pod-reloader-helm-652954202.md](pod-reloader-helm-652954202.md) | [pod-reloader-helm-652954202.yaml](pod-reloader-helm-652954202.yaml) |
+| power-monitoring-tool-for-macos-681720240 | evidence_only | [power-monitoring-tool-for-macos-681720240.md](power-monitoring-tool-for-macos-681720240.md) | [power-monitoring-tool-for-macos-681720240.yaml](power-monitoring-tool-for-macos-681720240.yaml) |
+| process-evaluation-framework-982252618 | evidence_only | [process-evaluation-framework-982252618.md](process-evaluation-framework-982252618.md) | [process-evaluation-framework-982252618.yaml](process-evaluation-framework-982252618.yaml) |
+| project-aegis-1418533246 | evidence_only | [project-aegis-1418533246.md](project-aegis-1418533246.md) | [project-aegis-1418533246.yaml](project-aegis-1418533246.yaml) |
+| project-foxhound-373835704 | evidence_only | [project-foxhound-373835704.md](project-foxhound-373835704.md) | [project-foxhound-373835704.yaml](project-foxhound-373835704.yaml) |
+| project-foxhound-zap-addon-1156068058 | evidence_only | [project-foxhound-zap-addon-1156068058.md](project-foxhound-zap-addon-1156068058.md) | [project-foxhound-zap-addon-1156068058.yaml](project-foxhound-zap-addon-1156068058.yaml) |
+| project-kb-170539174 | evidence_only | [project-kb-170539174.md](project-kb-170539174.md) | [project-kb-170539174.yaml](project-kb-170539174.yaml) |
+| project-kernseife-939899486 | evidence_only | [project-kernseife-939899486.md](project-kernseife-939899486.md) | [project-kernseife-939899486.yaml](project-kernseife-939899486.yaml) |
+| project-operator-653122942 | evidence_only | [project-operator-653122942.md](project-operator-653122942.md) | [project-operator-653122942.yaml](project-operator-653122942.yaml) |
+| project-operator-cop-653122959 | evidence_only | [project-operator-cop-653122959.md](project-operator-cop-653122959.md) | [project-operator-cop-653122959.yaml](project-operator-cop-653122959.yaml) |
+| project-operator-helm-653122977 | evidence_only | [project-operator-helm-653122977.md](project-operator-helm-653122977.md) | [project-operator-helm-653122977.yaml](project-operator-helm-653122977.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

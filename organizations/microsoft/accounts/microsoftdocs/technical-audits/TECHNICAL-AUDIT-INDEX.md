@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-19T14:52:19+00:00
+Updated: 2026-12-19T19:08:50+00:00
 
 ## Status counts
 
-- evidence_only: 270
+- evidence_only: 284
 - insufficient_evidence: 10
 
 ## Repository dossiers
@@ -200,8 +200,22 @@ Updated: 2026-12-19T14:52:19+00:00
 | ms-learn-django-generic-views-344239828 | evidence_only | [ms-learn-django-generic-views-344239828.md](ms-learn-django-generic-views-344239828.md) | [ms-learn-django-generic-views-344239828.yaml](ms-learn-django-generic-views-344239828.yaml) |
 | ms-learn-ml-crash-course-python-216902134 | evidence_only | [ms-learn-ml-crash-course-python-216902134.md](ms-learn-ml-crash-course-python-216902134.md) | [ms-learn-ml-crash-course-python-216902134.yaml](ms-learn-ml-crash-course-python-216902134.yaml) |
 | ms-learn-ml-crash-course-r-216906881 | evidence_only | [ms-learn-ml-crash-course-r-216906881.md](ms-learn-ml-crash-course-r-216906881.md) | [ms-learn-ml-crash-course-r-216906881.yaml](ms-learn-ml-crash-course-r-216906881.yaml) |
+| msftdynamicsgpdocs-92035156 | evidence_only | [msftdynamicsgpdocs-92035156.md](msftdynamicsgpdocs-92035156.md) | [msftdynamicsgpdocs-92035156.yaml](msftdynamicsgpdocs-92035156.yaml) |
 | msgraph-reference-es-es-173086761 | insufficient_evidence | [msgraph-reference-es-es-173086761.md](msgraph-reference-es-es-173086761.md) | [msgraph-reference-es-es-173086761.yaml](msgraph-reference-es-es-173086761.yaml) |
+| msix-docs-157293078 | evidence_only | [msix-docs-157293078.md](msix-docs-157293078.md) | [msix-docs-157293078.yaml](msix-docs-157293078.yaml) |
+| mslearn-access-blob-storage-metrics-from-code-180805865 | evidence_only | [mslearn-access-blob-storage-metrics-from-code-180805865.md](mslearn-access-blob-storage-metrics-from-code-180805865.md) | [mslearn-access-blob-storage-metrics-from-code-180805865.yaml](mslearn-access-blob-storage-metrics-from-code-180805865.yaml) |
+| mslearn-add-and-size-disks-in-azure-virtual-machines-152777361 | evidence_only | [mslearn-add-and-size-disks-in-azure-virtual-machines-152777361.md](mslearn-add-and-size-disks-in-azure-virtual-machines-152777361.md) | [mslearn-add-and-size-disks-in-azure-virtual-machines-152777361.yaml](mslearn-add-and-size-disks-in-azure-virtual-machines-152777361.yaml) |
+| mslearn-add-arm64-windows-app-653844354 | evidence_only | [mslearn-add-arm64-windows-app-653844354.md](mslearn-add-arm64-windows-app-653844354.md) | [mslearn-add-arm64-windows-app-653844354.yaml](mslearn-add-arm64-windows-app-653844354.yaml) |
+| mslearn-advanced-copilot-775000764 | evidence_only | [mslearn-advanced-copilot-775000764.md](mslearn-advanced-copilot-775000764.md) | [mslearn-advanced-copilot-775000764.yaml](mslearn-advanced-copilot-775000764.yaml) |
+| mslearn-advanced-pybryt-438698121 | evidence_only | [mslearn-advanced-pybryt-438698121.md](mslearn-advanced-pybryt-438698121.md) | [mslearn-advanced-pybryt-438698121.yaml](mslearn-advanced-pybryt-438698121.yaml) |
+| mslearn-aks-291748538 | evidence_only | [mslearn-aks-291748538.md](mslearn-aks-291748538.md) | [mslearn-aks-291748538.yaml](mslearn-aks-291748538.yaml) |
+| mslearn-aks-deploy-container-app-267086232 | evidence_only | [mslearn-aks-deploy-container-app-267086232.md](mslearn-aks-deploy-container-app-267086232.md) | [mslearn-aks-deploy-container-app-267086232.yaml](mslearn-aks-deploy-container-app-267086232.yaml) |
+| mslearn-aks-deployment-pipeline-github-actions-285026146 | evidence_only | [mslearn-aks-deployment-pipeline-github-actions-285026146.md](mslearn-aks-deployment-pipeline-github-actions-285026146.md) | [mslearn-aks-deployment-pipeline-github-actions-285026146.yaml](mslearn-aks-deployment-pipeline-github-actions-285026146.yaml) |
+| mslearn-aks-workshop-ratings-api-230515378 | evidence_only | [mslearn-aks-workshop-ratings-api-230515378.md](mslearn-aks-workshop-ratings-api-230515378.md) | [mslearn-aks-workshop-ratings-api-230515378.yaml](mslearn-aks-workshop-ratings-api-230515378.yaml) |
+| mslearn-aks-workshop-ratings-web-230515586 | evidence_only | [mslearn-aks-workshop-ratings-web-230515586.md](mslearn-aks-workshop-ratings-web-230515586.md) | [mslearn-aks-workshop-ratings-web-230515586.yaml](mslearn-aks-workshop-ratings-web-230515586.yaml) |
+| mslearn-aml-labs-232398047 | evidence_only | [mslearn-aml-labs-232398047.md](mslearn-aml-labs-232398047.md) | [mslearn-aml-labs-232398047.yaml](mslearn-aml-labs-232398047.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
+| mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |

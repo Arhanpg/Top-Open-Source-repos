@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:47:01+00:00'
+evidence_fingerprint: e4396e6538ad32a7d8e58bb255824b2c9634c397141fd95d3f0bb86c7028b62a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/bluebazel
+  repository_id: 642584893
+  url: https://github.com/NVIDIA/bluebazel
+  description: 'Blue Bazel: A vscode extension for bazel building, running, and testing with UI'
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-24T15:28:50Z'
+  stars: 47
+  readme_url: https://github.com/NVIDIA/bluebazel/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c843deb6881f1964dc4f2c84b7257bea4afcca6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/controllers/bazel-controller.ts
+  - src/controllers/bazel-target-operations-controller.ts
+  - src/controllers/command-controller.ts
+  - src/controllers/commands/bazel-commands.ts
+  repository_tree:
+    status: captured
+    sha: 408636b033fee90ff7da65517ff5c61cb399e6e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This extension provides integration into Visual Studio Code for building, running, debugging, and testing
+    bazel or dazel projects.
+  why_used: 'Blue Bazel: A vscode extension for bazel building, running, and testing with UI'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/glob'
+    - '@types/mocha'
+    - '@types/mock-fs'
+    - '@types/node'
+    - '@types/oboe'
+    - '@types/sinon'
+    - '@types/tmp'
+    - '@types/uuid'
+    - '@types/vscode'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - JSONStream
+    - atob
+    - esbuild
+    - eslint
+    - executable
+    - fast-glob
+    - glob
+    - glob-parent
+    - istextorbinary
+    - mocha
+    - mock-fs
+    - oboe
+    - sinon
+    - tmp
+    - ts-node
+    - typescript
+    - uuid
+    - vscode-test
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/controllers/bazel-controller.ts,
+    src/controllers/bazel-target-operations-controller.ts, src/controllers/command-controller.ts, src/controllers/commands/bazel-commands.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/bluebazel/blob/main/README.md
+  path: README.md
+  blob_sha: 6c843deb6881f1964dc4f2c84b7257bea4afcca6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 411e6964a19ea3690f92237ebc9121a805c24c4d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 342104
+- type: Git tree
+  status: captured
+  sha: 408636b033fee90ff7da65517ff5c61cb399e6e3
+  truncated: false
+- type: source_file
+  path: src/controllers/bazel-controller.ts
+  blob_sha: 8d1c75e051bb0e5ce924ef7e80492d788d1134ad
+  retrieved: true
+- type: source_file
+  path: src/controllers/bazel-target-operations-controller.ts
+  blob_sha: 413dd047aad88998ddf034947cd1439ba5163ca6
+  retrieved: true
+- type: source_file
+  path: src/controllers/command-controller.ts
+  blob_sha: 48ccb66a43facb412425a82f4b1602576fcca880
+  retrieved: true
+- type: source_file
+  path: src/controllers/commands/bazel-commands.ts
+  blob_sha: 2b237d6c076162f93e1a9830ee0316516ac95580
+  retrieved: true

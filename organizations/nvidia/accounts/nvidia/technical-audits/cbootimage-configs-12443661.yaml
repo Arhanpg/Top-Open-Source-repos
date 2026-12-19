@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:00:08+00:00'
+evidence_fingerprint: 8180340ec2a3727d6e73f03ea1384fd33063ddcb1b40fa354f63650671c90503
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cbootimage-configs
+  repository_id: 12443661
+  url: https://github.com/NVIDIA/cbootimage-configs
+  description: Configuration files for use with cbootimage
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-19T15:27:48Z'
+  stars: 9
+  readme_url: https://github.com/NVIDIA/cbootimage-configs/blob/master/README.txt
+  readme_path: README.txt
+  readme_sha: 50a20a70aec14cc394b8147908feb99f3d0f2226
+  manifest_paths:
+  - tegra114/nvidia/dalmore/Makefile
+  - tegra124/nvidia/jetson-tk1/Makefile
+  - tegra124/nvidia/norrin/Makefile
+  - tegra124/nvidia/venice2/Makefile
+  - tegra20/avionic-design/medcom-wide/Makefile
+  - tegra20/avionic-design/plutux/Makefile
+  source_files_inspected:
+  - tegra114/nvidia/dalmore/build.sh
+  - tegra124/nvidia/jetson-tk1/build.sh
+  - tegra124/nvidia/norrin/build.sh
+  - tegra124/nvidia/venice2/build.sh
+  repository_tree:
+    status: captured
+    sha: f909c42d60065d1958813d36aa61fc8a0fa2794d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Introduction ============
+  why_used: Configuration files for use with cbootimage
+  core_features: []
+  technology_stack:
+    languages:
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tegra114/nvidia/dalmore/build.sh,
+    tegra124/nvidia/jetson-tk1/build.sh, tegra124/nvidia/norrin/build.sh, tegra124/nvidia/venice2/build.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cbootimage-configs/blob/master/README.txt
+  path: README.txt
+  blob_sha: 50a20a70aec14cc394b8147908feb99f3d0f2226
+  retrieved: true
+- type: manifest
+  path: tegra114/nvidia/dalmore/Makefile
+  blob_sha: 023511bd1d7227a386d3910e05c6bfa135fbece5
+  retrieved: true
+- type: manifest
+  path: tegra124/nvidia/jetson-tk1/Makefile
+  blob_sha: 8142ca5701a0762004962770b70127ec043763bf
+  retrieved: true
+- type: manifest
+  path: tegra124/nvidia/norrin/Makefile
+  blob_sha: dce9668fee29f7c86932e0c7a80791668f08130b
+  retrieved: true
+- type: manifest
+  path: tegra124/nvidia/venice2/Makefile
+  blob_sha: 97957250893e50136f5100915146c9b2863c3f89
+  retrieved: true
+- type: manifest
+  path: tegra20/avionic-design/medcom-wide/Makefile
+  blob_sha: 7d37aa7c07fae079b619744f2f2fbb22904e4f3f
+  retrieved: true
+- type: manifest
+  path: tegra20/avionic-design/plutux/Makefile
+  blob_sha: 72ed8115411ede2a3f87eea4afc69ae9067d4316
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Makefile: 20447
+    Shell: 16195
+- type: Git tree
+  status: captured
+  sha: f909c42d60065d1958813d36aa61fc8a0fa2794d
+  truncated: false
+- type: source_file
+  path: tegra114/nvidia/dalmore/build.sh
+  blob_sha: 7dc6a05f81d567eb3405daf2f619cbb3c716df3f
+  retrieved: true
+- type: source_file
+  path: tegra124/nvidia/jetson-tk1/build.sh
+  blob_sha: 7dc6a05f81d567eb3405daf2f619cbb3c716df3f
+  retrieved: true
+- type: source_file
+  path: tegra124/nvidia/norrin/build.sh
+  blob_sha: 94bcf6d5d230c15f528b83ca08099a6f6951a0da
+  retrieved: true
+- type: source_file
+  path: tegra124/nvidia/venice2/build.sh
+  blob_sha: 7dc6a05f81d567eb3405daf2f619cbb3c716df3f
+  retrieved: true

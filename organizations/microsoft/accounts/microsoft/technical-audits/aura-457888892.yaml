@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:58:01+00:00'
+evidence_fingerprint: 38d5b69626d6c266a86c3d2e3b9b8091a38e855408d12ec1e9d0e018b6a02beb
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Aura
+  repository_id: 457888892
+  url: https://github.com/microsoft/Aura
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-04T20:22:50Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/Aura/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4020b4ec5772e37dfc0eef104a23afffe1a1f315
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - source/clean_speech_filter/__init__.py
+  repository_tree:
+    status: captured
+    sha: f71ce179ed2705dc4e8f68e37d4b4fc71a2328af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Noise suppression models running in production environments are commonly trained on publicly available
+    datasets. However, this approach leads to regressions in production environments due to the lack of training/testing
+    on representative customer data. Moreover, due to privacy reasons, developers cannot listen to customer content.
+    This "ears-off" situation motivates augmenting existing datasets in a privacy-preserving manner. In this paper,
+    we present *Aura*, a solution to make existing noise suppression test sets more challenging and diverse while
+    limiting the sampling budget. *Aura* is "ears-off" because it relies on a feature extractor and a metric of
+    speech quality, DNSMOS P.835, both pre-trained on data obtained from public sources. As an application of *Aura*,
+    we augment a current benchmark test set in noise suppression by sampling audio files from a new batch of data
+    of 20K clean '
+  why_used: 'Noise suppression models running in production environments are commonly trained on publicly available
+    datasets. However, this approach leads to regressions in production environments due to the lack of training/testing
+    on representative customer data. Moreover, due to privacy reasons, developers cannot listen to customer content.
+    This "ears-off" situation motivates augmenting existing datasets in a privacy-preserving manner. In this paper,
+    we present *Aura*, a solution to make existing noise suppression test sets more challenging and diverse while
+    limiting the sampling budget. *Aura* is "ears-off" because it relies on a feature extractor and a metric of
+    speech quality, DNSMOS P.835, both pre-trained on data obtained from public sources. As an application of *Aura*,
+    we augment a current benchmark test set in noise suppression by sampling audio files from a new batch of data
+    of 20K clean '
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, __init__.py,
+    source/__init__.py, source/clean_speech_filter/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Aura/blob/main/README.md
+  path: README.md
+  blob_sha: 4020b4ec5772e37dfc0eef104a23afffe1a1f315
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 122348
+- type: Git tree
+  status: captured
+  sha: f71ce179ed2705dc4e8f68e37d4b4fc71a2328af
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 368ef195e3972822c2fac7bdcdd5c7ae19162fe7
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: source/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: source/clean_speech_filter/__init__.py
+  blob_sha: acb0f19757506d09d7d0d026964321357cda31d0
+  retrieved: true

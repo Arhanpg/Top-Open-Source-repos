@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-19T14:52:24+00:00
+Updated: 2026-12-19T19:08:57+00:00
 
 ## Status counts
 
-- evidence_only: 326
+- evidence_only: 341
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -253,14 +253,29 @@ Updated: 2026-12-19T14:52:24+00:00
 | iesum-644127653 | evidence_only | [iesum-644127653.md](iesum-644127653.md) | [iesum-644127653.yaml](iesum-644127653.yaml) |
 | incremental-parsing-699395448 | evidence_only | [incremental-parsing-699395448.md](incremental-parsing-699395448.md) | [incremental-parsing-699395448.yaml](incremental-parsing-699395448.yaml) |
 | indoor-scene-generation-eai-400643768 | evidence_only | [indoor-scene-generation-eai-400643768.md](indoor-scene-generation-eai-400643768.md) | [indoor-scene-generation-eai-400643768.yaml](indoor-scene-generation-eai-400643768.yaml) |
+| information-preservation-in-prompt-compression-984897646 | evidence_only | [information-preservation-in-prompt-compression-984897646.md](information-preservation-in-prompt-compression-984897646.md) | [information-preservation-in-prompt-compression-984897646.yaml](information-preservation-in-prompt-compression-984897646.yaml) |
 | insert-optimized-data-sketches-951286448 | evidence_only | [insert-optimized-data-sketches-951286448.md](insert-optimized-data-sketches-951286448.md) | [insert-optimized-data-sketches-951286448.yaml](insert-optimized-data-sketches-951286448.yaml) |
+| instruct-video-to-video-723270065 | evidence_only | [instruct-video-to-video-723270065.md](instruct-video-to-video-723270065.md) | [instruct-video-to-video-723270065.yaml](instruct-video-to-video-723270065.yaml) |
+| instruction-tuning-for-absa-649886804 | evidence_only | [instruction-tuning-for-absa-649886804.md](instruction-tuning-for-absa-649886804.md) | [instruction-tuning-for-absa-649886804.yaml](instruction-tuning-for-absa-649886804.yaml) |
+| intent-aware-encoder-639994032 | evidence_only | [intent-aware-encoder-639994032.md](intent-aware-encoder-639994032.md) | [intent-aware-encoder-639994032.yaml](intent-aware-encoder-639994032.yaml) |
+| invite-llm-hallucinations-707893775 | evidence_only | [invite-llm-hallucinations-707893775.md](invite-llm-hallucinations-707893775.md) | [invite-llm-hallucinations-707893775.yaml](invite-llm-hallucinations-707893775.yaml) |
+| ip-stability-for-clustering-499418337 | evidence_only | [ip-stability-for-clustering-499418337.md](ip-stability-for-clustering-499418337.md) | [ip-stability-for-clustering-499418337.yaml](ip-stability-for-clustering-499418337.yaml) |
+| irgr-503641994 | evidence_only | [irgr-503641994.md](irgr-503641994.md) | [irgr-503641994.yaml](irgr-503641994.yaml) |
+| isometric-slt-468134798 | evidence_only | [isometric-slt-468134798.md](isometric-slt-468134798.md) | [isometric-slt-468134798.yaml](isometric-slt-468134798.yaml) |
 | iterativelistwisereranking-1135738863 | evidence_only | [iterativelistwisereranking-1135738863.md](iterativelistwisereranking-1135738863.md) | [iterativelistwisereranking-1135738863.yaml](iterativelistwisereranking-1135738863.yaml) |
+| iwslt-autodub-task-590144513 | evidence_only | [iwslt-autodub-task-590144513.md](iwslt-autodub-task-590144513.md) | [iwslt-autodub-task-590144513.yaml](iwslt-autodub-task-590144513.yaml) |
 | javamigration-976315812 | evidence_only | [javamigration-976315812.md](javamigration-976315812.md) | [javamigration-976315812.yaml](javamigration-976315812.yaml) |
 | jaws-bench-1292871367 | evidence_only | [jaws-bench-1292871367.md](jaws-bench-1292871367.md) | [jaws-bench-1292871367.yaml](jaws-bench-1292871367.yaml) |
+| job-posting-structure-688158819 | evidence_only | [job-posting-structure-688158819.md](job-posting-structure-688158819.md) | [job-posting-structure-688158819.yaml](job-posting-structure-688158819.yaml) |
+| journey-before-destination-1157499060 | evidence_only | [journey-before-destination-1157499060.md](journey-before-destination-1157499060.md) | [journey-before-destination-1157499060.yaml](journey-before-destination-1157499060.yaml) |
 | juls-1045472444 | evidence_only | [juls-1045472444.md](juls-1045472444.md) | [juls-1045472444.yaml](juls-1045472444.yaml) |
+| krylov-cubic-regularized-newton-770568148 | evidence_only | [krylov-cubic-regularized-newton-770568148.md](krylov-cubic-regularized-newton-770568148.md) | [krylov-cubic-regularized-newton-770568148.yaml](krylov-cubic-regularized-newton-770568148.yaml) |
+| label-aware-pretrain-490847747 | evidence_only | [label-aware-pretrain-490847747.md](label-aware-pretrain-490847747.md) | [label-aware-pretrain-490847747.yaml](label-aware-pretrain-490847747.yaml) |
 | larcq-1036991056 | evidence_only | [larcq-1036991056.md](larcq-1036991056.md) | [larcq-1036991056.yaml](larcq-1036991056.yaml) |
 | latticealgorithms-jl-659866302 | evidence_only | [latticealgorithms-jl-659866302.md](latticealgorithms-jl-659866302.md) | [latticealgorithms-jl-659866302.yaml](latticealgorithms-jl-659866302.yaml) |
+| lc-loss-635158947 | evidence_only | [lc-loss-635158947.md](lc-loss-635158947.md) | [lc-loss-635158947.yaml](lc-loss-635158947.yaml) |
 | lc-plm-911354783 | evidence_only | [lc-plm-911354783.md](lc-plm-911354783.md) | [lc-plm-911354783.yaml](lc-plm-911354783.yaml) |
+| learning-to-generate-answers-with-citations-827581124 | evidence_only | [learning-to-generate-answers-with-citations-827581124.md](learning-to-generate-answers-with-citations-827581124.md) | [learning-to-generate-answers-with-citations-827581124.yaml](learning-to-generate-answers-with-citations-827581124.yaml) |
 | libevolutioneval-1117891286 | evidence_only | [libevolutioneval-1117891286.md](libevolutioneval-1117891286.md) | [libevolutioneval-1117891286.yaml](libevolutioneval-1117891286.yaml) |
 | listqa-eval-1416212186 | evidence_only | [listqa-eval-1416212186.md](listqa-eval-1416212186.md) | [listqa-eval-1416212186.yaml](listqa-eval-1416212186.yaml) |
 | llm-accuracy-stats-1151431147 | evidence_only | [llm-accuracy-stats-1151431147.md](llm-accuracy-stats-1151431147.md) | [llm-accuracy-stats-1151431147.yaml](llm-accuracy-stats-1151431147.yaml) |

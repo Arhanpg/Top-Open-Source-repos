@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-19T14:52:27+00:00
+Updated: 2026-12-19T19:08:42+00:00
 
 ## Status counts
 
-- evidence_only: 266
+- evidence_only: 281
 - insufficient_evidence: 3
 - manual_reviewed: 8
 
@@ -202,6 +202,21 @@ Updated: 2026-12-19T14:52:27+00:00
 | ashier-25052230 | evidence_only | [ashier-25052230.md](ashier-25052230.md) | [ashier-25052230.yaml](ashier-25052230.yaml) |
 | aside-616452371 | evidence_only | [aside-616452371.md](aside-616452371.md) | [aside-616452371.yaml](aside-616452371.yaml) |
 | asml-725126042 | evidence_only | [asml-725126042.md](asml-725126042.md) | [asml-725126042.yaml](asml-725126042.yaml) |
+| asr-recipes-138306630 | evidence_only | [asr-recipes-138306630.md](asr-recipes-138306630.md) | [asr-recipes-138306630.yaml](asr-recipes-138306630.yaml) |
+| assertor-403690160 | evidence_only | [assertor-403690160.md](assertor-403690160.md) | [assertor-403690160.yaml](assertor-403690160.yaml) |
+| asset-check-95046642 | evidence_only | [asset-check-95046642.md](asset-check-95046642.md) | [asset-check-95046642.yaml](asset-check-95046642.yaml) |
+| asset-inventory-worksheet-545700113 | evidence_only | [asset-inventory-worksheet-545700113.md](asset-inventory-worksheet-545700113.md) | [asset-inventory-worksheet-545700113.yaml](asset-inventory-worksheet-545700113.yaml) |
+| assetmg-272956940 | evidence_only | [assetmg-272956940.md](assetmg-272956940.md) | [assetmg-272956940.yaml](assetmg-272956940.yaml) |
+| assortment-quality-for-shopping-ads-383706931 | evidence_only | [assortment-quality-for-shopping-ads-383706931.md](assortment-quality-for-shopping-ads-383706931.md) | [assortment-quality-for-shopping-ads-383706931.yaml](assortment-quality-for-shopping-ads-383706931.yaml) |
+| astc-codec-140012386 | evidence_only | [astc-codec-140012386.md](astc-codec-140012386.md) | [astc-codec-140012386.yaml](astc-codec-140012386.yaml) |
+| asylo-131036436 | evidence_only | [asylo-131036436.md](asylo-131036436.md) | [asylo-131036436.yaml](asylo-131036436.yaml) |
+| asylo-examples-155620162 | evidence_only | [asylo-examples-155620162.md](asylo-examples-155620162.md) | [asylo-examples-155620162.yaml](asylo-examples-155620162.yaml) |
+| asylo-site-131043322 | evidence_only | [asylo-site-131043322.md](asylo-site-131043322.md) | [asylo-site-131043322.yaml](asylo-site-131043322.yaml) |
+| asymproj-edge-dnn-110918858 | evidence_only | [asymproj-edge-dnn-110918858.md](asymproj-edge-dnn-110918858.md) | [asymproj-edge-dnn-110918858.yaml](asymproj-edge-dnn-110918858.yaml) |
+| async-request-dispatcher-rs-1057255897 | evidence_only | [async-request-dispatcher-rs-1057255897.md](async-request-dispatcher-rs-1057255897.md) | [async-request-dispatcher-rs-1057255897.yaml](async-request-dispatcher-rs-1057255897.yaml) |
+| atheris-313445559 | evidence_only | [atheris-313445559.md](atheris-313445559.md) | [atheris-313445559.yaml](atheris-313445559.yaml) |
+| atlassian-addons-audit-sheet-148191684 | evidence_only | [atlassian-addons-audit-sheet-148191684.md](atlassian-addons-audit-sheet-148191684.md) | [atlassian-addons-audit-sheet-148191684.yaml](atlassian-addons-audit-sheet-148191684.yaml) |
+| attention-center-473591912 | evidence_only | [attention-center-473591912.md](attention-center-473591912.md) | [attention-center-473591912.yaml](attention-center-473591912.yaml) |
 | begin-dataset-372906577 | manual_reviewed | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
 | big-bench-330044683 | manual_reviewed | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |

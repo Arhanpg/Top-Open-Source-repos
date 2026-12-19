@@ -1,0 +1,229 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:01:04+00:00'
+evidence_fingerprint: 6c6f7bc183a0295e3ec45fcfd5a2d643fc0a7844f6089b2aab5777b9f4b887d5
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-web-adapter
+  repository_id: 397823396
+  url: https://github.com/aws/aws-lambda-web-adapter
+  description: Run web applications on AWS Lambda
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T01:58:54Z'
+  stars: 2762
+  readme_url: https://github.com/aws/aws-lambda-web-adapter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c1940fb204405942090a59a615ce356ad31cf598
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - examples/go-http-zip/go.mod
+  - examples/nextjs-response-streaming/Dockerfile
+  - examples/nextjs-response-streaming/package.json
+  - examples/nginx-zip/Makefile
+  source_files_inspected:
+  - src/main.rs
+  - benches/common/mod.rs
+  - src/readiness.rs
+  - src/snapstart.rs
+  repository_tree:
+    status: captured
+    sha: 093500fbaf7d30a907e5ea754c3a02f15d083aaf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tool to run web applications on AWS Lambda
+  why_used: Run web applications on AWS Lambda
+  core_features:
+  - name: Run web applications on AWS Lambda
+    description: Run web applications on AWS Lambda
+    evidence:
+    - README.md#Features
+  - name: Supports Amazon API Gateway Rest API and Http API endpoints, Lambda Function URLs, and Application Load
+      Balancer
+    description: Supports Amazon API Gateway Rest API and Http API endpoints, Lambda Function URLs, and Application
+      Load Balancer
+    evidence:
+    - README.md#Features
+  - name: Supports VPC Lattice Lambda event structure version V2 with target-group configuration; V1 events are
+      treated as non-HTTP events and passed through to AWS_LWA_P
+    description: Supports VPC Lattice Lambda event structure version V2 with target-group configuration; V1 events
+      are treated as non-HTTP events and passed through to AWS_LWA_PASS_THROUGH_PATH (default /events)
+    evidence:
+    - README.md#Features
+  - name: Supports Lambda managed runtimes, custom runtimes and docker OCI images
+    description: Supports Lambda managed runtimes, custom runtimes and docker OCI images
+    evidence:
+    - README.md#Features
+  - name: Supports Lambda Managed Instances for multi-concurrent request handling
+    description: Supports Lambda Managed Instances for multi-concurrent request handling
+    evidence:
+    - README.md#Features
+  - name: Supports Lambda SnapStart with before-checkpoint and after-restore hooks
+    description: Supports Lambda SnapStart with before-checkpoint and after-restore hooks
+    evidence:
+    - README.md#Features
+  - name: Supports any web frameworks and languages, no new code dependency to include
+    description: Supports any web frameworks and languages, no new code dependency to include
+    evidence:
+    - README.md#Features
+  - name: Automatic encode binary response
+    description: Automatic encode binary response
+    evidence:
+    - README.md#Features
+  - name: Enables graceful shutdown
+    description: Enables graceful shutdown
+    evidence:
+    - README.md#Features
+  - name: Supports response payload compression
+    description: Supports response payload compression
+    evidence:
+    - README.md#Features
+  - name: Supports response streaming
+    description: Supports response streaming
+    evidence:
+    - README.md#Features
+  - name: Supports multi-tenancy via tenant ID propagation
+    description: Supports multi-tenancy via tenant ID propagation
+    evidence:
+    - README.md#Features
+  - name: Supports non-http event triggers
+    description: Supports non-http event triggers
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Rust
+    - Makefile
+    - JavaScript
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@heroicons/react'
+    - '@tailwindcss/forms'
+    - '@tailwindcss/line-clamp'
+    - '@tailwindcss/typography'
+    - '@types/ms'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vercel/git-hooks'
+    - autoprefixer
+    - aws-credential-types
+    - aws-sigv4
+    - base64
+    - bytes
+    - clsx
+    - criterion
+    - date-fns
+    - dinero.js
+    - eslint
+    - eslint-config-next
+    - flate2
+    - http
+    - http-body
+    - http-body-util
+    - httpmock
+    - hyper
+    - hyper-rustls
+    - hyper-util
+    - lambda_http
+    - lint-staged
+    - ms
+    - next
+    - postcss
+    - prettier
+    - prettier-plugin-tailwindcss
+    - react
+    - react-dom
+    - serde_json
+    - sharp
+    - tailwindcss
+    - tokio
+    - tokio-retry
+    - tower
+    - tower-http
+    - tracing
+    - typescript
+    - url
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.rs, benches/common/mod.rs,
+    src/readiness.rs, src/snapstart.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY for vulnerability reporting and CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-web-adapter/blob/main/README.md
+  path: README.md
+  blob_sha: c1940fb204405942090a59a615ce356ad31cf598
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: c03c51262da7ef64b2b7df2ce50346a3da039cc7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3895547178d223fc013aca17dc8afaca064e1bae
+  retrieved: true
+- type: manifest
+  path: examples/go-http-zip/go.mod
+  blob_sha: a4bfc4ead2980ce7a1b2a0991f14673a572ce6e9
+  retrieved: true
+- type: manifest
+  path: examples/nextjs-response-streaming/Dockerfile
+  blob_sha: cc5f320c1b263065bdaa91c89c4768e226b86326
+  retrieved: true
+- type: manifest
+  path: examples/nextjs-response-streaming/package.json
+  blob_sha: 72bd6cfb7bd6c53b86778401e9360e2f297aa91d
+  retrieved: true
+- type: manifest
+  path: examples/nginx-zip/Makefile
+  blob_sha: 81dcbaac7d3c93d37b6fadf77647a7eeb7e4644f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 244865
+    Makefile: 1598
+    JavaScript: 479
+    Dockerfile: 199
+    Shell: 54
+- type: Git tree
+  status: captured
+  sha: 093500fbaf7d30a907e5ea754c3a02f15d083aaf
+  truncated: false
+- type: source_file
+  path: src/main.rs
+  blob_sha: 1a36c4c838dd4a90e862602d7c79f02e52c5466e
+  retrieved: true
+- type: source_file
+  path: benches/common/mod.rs
+  blob_sha: 5bded64de8f6416e8e594608255afed567a1ad44
+  retrieved: true
+- type: source_file
+  path: src/readiness.rs
+  blob_sha: 065dda0762a05be1620895a3fb0e451ef7af721d
+  retrieved: true
+- type: source_file
+  path: src/snapstart.rs
+  blob_sha: afed30ad768360d564c46ef89ac07ba5ab61a60c
+  retrieved: true

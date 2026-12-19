@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:54:05+00:00'
+evidence_fingerprint: d13c49df384a257d203246e85f6b1d96d1aef8664c9926ef1de548eee67727d9
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/roslyn-tools
+  repository_id: 65219019
+  url: https://github.com/dotnet/roslyn-tools
+  description: Tools used in Roslyn based repos
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T17:04:25Z'
+  stars: 110
+  readme_url: https://github.com/dotnet/roslyn-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 586b07aeefef4e8718c1c7a24b925ea4bc49c39e
+  manifest_paths: []
+  source_files_inspected:
+  - src/BuildTasks.Tests/GenerateResxSourceTests.cs
+  - src/BuildTasks.Tests/TestUtilities/MockEngine.cs
+  - src/BuildTasks/AssemblyResolution.cs
+  - src/BuildTasks/CheckRequiredDotNetVersion.cs
+  repository_tree:
+    status: captured
+    sha: 29777fe10e58169f948b79093b404c6df67c53f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A set of tools used by Roslyn.
+  why_used: Tools used in Roslyn based repos
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/BuildTasks.Tests/GenerateResxSourceTests.cs,
+    src/BuildTasks.Tests/TestUtilities/MockEngine.cs, src/BuildTasks/AssemblyResolution.cs, src/BuildTasks/CheckRequiredDotNetVersion.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/roslyn-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 586b07aeefef4e8718c1c7a24b925ea4bc49c39e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 998550
+    PowerShell: 185583
+    Shell: 128163
+    CMake: 15373
+    Batchfile: 1101
+- type: Git tree
+  status: captured
+  sha: 29777fe10e58169f948b79093b404c6df67c53f9
+  truncated: false
+- type: source_file
+  path: src/BuildTasks.Tests/GenerateResxSourceTests.cs
+  blob_sha: 9800d9602aa9729b8d7bf86e163221d26cb54f08
+  retrieved: true
+- type: source_file
+  path: src/BuildTasks.Tests/TestUtilities/MockEngine.cs
+  blob_sha: 8b0ad8fe80218e2e11f3bafb675d79828081843a
+  retrieved: true
+- type: source_file
+  path: src/BuildTasks/AssemblyResolution.cs
+  blob_sha: 801927589d2542236dedd641746d18002d5b31b3
+  retrieved: true
+- type: source_file
+  path: src/BuildTasks/CheckRequiredDotNetVersion.cs
+  blob_sha: a4c1a6196fa6b52947ba63ff6a01e97f9df53197
+  retrieved: true

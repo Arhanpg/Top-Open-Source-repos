@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:54:21+00:00'
+evidence_fingerprint: ac331b679044d9ee1673e66897190ac9c65dd2c219cb6e3f4eefb0eff1954ecf
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-advanced-copilot
+  repository_id: 775000764
+  url: https://github.com/MicrosoftDocs/mslearn-advanced-copilot
+  description: Learn how to apply advanced techniques to make the most out of GitHub Copilot
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-26T08:49:23Z'
+  stars: 18
+  readme_url: https://github.com/MicrosoftDocs/mslearn-advanced-copilot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a22f0754f236f429464fad8f2c550eaeceb19c38
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - main.py
+  - test_main.py
+  repository_tree:
+    status: captured
+    sha: bb4a119676ea90379034aa9e44f888cbe5d0775c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Discover new ways to leverage advanced GitHub Copilot techniques within a Python repository to implement
+    an interactive HTML form and an Application Programming Interface (API) endpoint. Gain more practical experience
+    by using this repository that contains a Python Web Application that hosts a Travel Weather API.
+  why_used: Learn how to apply advanced techniques to make the most out of GitHub Copilot
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - httpx
+    - pydantic
+    - pytest
+    - requests
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, test_main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-advanced-copilot/blob/main/README.md
+  path: README.md
+  blob_sha: a22f0754f236f429464fad8f2c550eaeceb19c38
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f4c5060de9ba124fef89278b4e9709c457e4ecb5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: requirements.txt
+  blob_sha: 23cad2d72685f15b509eca8a3553d470cdf35d34
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: f4c5060de9ba124fef89278b4e9709c457e4ecb5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 1662
+    Python: 1501
+- type: Git tree
+  status: captured
+  sha: bb4a119676ea90379034aa9e44f888cbe5d0775c
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 4640f2332f001ce1f2cd67376bb31e61247c11f3
+  retrieved: true
+- type: source_file
+  path: test_main.py
+  blob_sha: bba3ac034550f18174229cdbaa2fa2d7803dc964
+  retrieved: true

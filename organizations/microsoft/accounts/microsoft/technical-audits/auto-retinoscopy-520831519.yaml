@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:07:20+00:00'
+evidence_fingerprint: 65615b075495606031004ebe223caa4edde74069f11c5c3415672d4ff2dad1a2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Auto-retinoscopy
+  repository_id: 520831519
+  url: https://github.com/microsoft/Auto-retinoscopy
+  description: This is the official implementation for the Retinoscopy project.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-12T09:46:43Z'
+  stars: 17
+  readme_url: https://github.com/microsoft/Auto-retinoscopy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2593f9f7804c0e3192824311433dd0c8a385656b
+  manifest_paths: []
+  source_files_inspected:
+  - annotate_init_bbox.py
+  - beam.py
+  - calculate_power.py
+  - eyes.py
+  repository_tree:
+    status: captured
+    sha: cd2e0975c1fc56d7a45c70c76dba2d0cb009f59a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code for the video analysis pipeline for the paper *Towards Automating Retinoscopy
+    for Refractive Error Diagnosis* accepted at the IMWUT 2022. The input to the system is a *retinoscopic video*,
+    with the patient wearing a custom pair of paper frames, and the output is the net refractive power of the eye
+    along the scoped meridian.
+  why_used: This is the official implementation for the Retinoscopy project.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: annotate_init_bbox.py,
+    beam.py, calculate_power.py, eyes.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Auto-retinoscopy/blob/main/README.md
+  path: README.md
+  blob_sha: 2593f9f7804c0e3192824311433dd0c8a385656b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 75649
+- type: Git tree
+  status: captured
+  sha: cd2e0975c1fc56d7a45c70c76dba2d0cb009f59a
+  truncated: false
+- type: source_file
+  path: annotate_init_bbox.py
+  blob_sha: 48b82dddb351ac5f1a2abb3a0646df72bbda0ab3
+  retrieved: true
+- type: source_file
+  path: beam.py
+  blob_sha: 2349098a87253591e2e9f342736804aae69aac4a
+  retrieved: true
+- type: source_file
+  path: calculate_power.py
+  blob_sha: a6a10b194f5a0b16bfe5a6bd74ef9a75d598782c
+  retrieved: true
+- type: source_file
+  path: eyes.py
+  blob_sha: 487fd65218ae062f35a77760b7cd6ca00aedcdc5
+  retrieved: true

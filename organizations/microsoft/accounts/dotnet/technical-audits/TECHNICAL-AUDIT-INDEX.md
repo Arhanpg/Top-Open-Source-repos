@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-19T14:52:20+00:00
+Updated: 2026-12-19T19:08:37+00:00
 
 ## Status counts
 
-- evidence_only: 209
+- evidence_only: 223
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -211,8 +211,22 @@ Updated: 2026-12-19T14:52:20+00:00
 | razor-159564733 | evidence_only | [razor-159564733.md](razor-159564733.md) | [razor-159564733.yaml](razor-159564733.yaml) |
 | razor-compiler-425041359 | evidence_only | [razor-compiler-425041359.md](razor-compiler-425041359.md) | [razor-compiler-425041359.yaml](razor-compiler-425041359.yaml) |
 | reactive-12576526 | evidence_only | [reactive-12576526.md](reactive-12576526.md) | [reactive-12576526.yaml](reactive-12576526.yaml) |
+| reproducible-builds-362575136 | evidence_only | [reproducible-builds-362575136.md](reproducible-builds-362575136.md) | [reproducible-builds-362575136.yaml](reproducible-builds-362575136.yaml) |
 | resxresourcemanager-60344691 | evidence_only | [resxresourcemanager-60344691.md](resxresourcemanager-60344691.md) | [resxresourcemanager-60344691.yaml](resxresourcemanager-60344691.yaml) |
+| roslyn-29078997 | evidence_only | [roslyn-29078997.md](roslyn-29078997.md) | [roslyn-29078997.yaml](roslyn-29078997.yaml) |
+| roslyn-analyzers-36946704 | evidence_only | [roslyn-analyzers-36946704.md](roslyn-analyzers-36946704.md) | [roslyn-analyzers-36946704.yaml](roslyn-analyzers-36946704.yaml) |
+| roslyn-analyzers-contrib-45699276 | evidence_only | [roslyn-analyzers-contrib-45699276.md](roslyn-analyzers-contrib-45699276.md) | [roslyn-analyzers-contrib-45699276.yaml](roslyn-analyzers-contrib-45699276.yaml) |
+| roslyn-api-docs-92228284 | evidence_only | [roslyn-api-docs-92228284.md](roslyn-api-docs-92228284.md) | [roslyn-api-docs-92228284.yaml](roslyn-api-docs-92228284.yaml) |
+| roslyn-sdk-83729993 | evidence_only | [roslyn-sdk-83729993.md](roslyn-sdk-83729993.md) | [roslyn-sdk-83729993.yaml](roslyn-sdk-83729993.yaml) |
+| roslyn-tools-65219019 | evidence_only | [roslyn-tools-65219019.md](roslyn-tools-65219019.md) | [roslyn-tools-65219019.yaml](roslyn-tools-65219019.yaml) |
+| roslynator-57153744 | evidence_only | [roslynator-57153744.md](roslynator-57153744.md) | [roslynator-57153744.yaml](roslynator-57153744.yaml) |
+| runtime-210716005 | evidence_only | [runtime-210716005.md](runtime-210716005.md) | [runtime-210716005.yaml](runtime-210716005.yaml) |
+| runtime-assets-33149243 | evidence_only | [runtime-assets-33149243.md](runtime-assets-33149243.md) | [runtime-assets-33149243.yaml](runtime-assets-33149243.yaml) |
+| runtimelab-260496705 | evidence_only | [runtimelab-260496705.md](runtimelab-260496705.md) | [runtimelab-260496705.yaml](runtimelab-260496705.yaml) |
+| samples-119571446 | evidence_only | [samples-119571446.md](samples-119571446.md) | [samples-119571446.yaml](samples-119571446.yaml) |
 | scaffolding-21291278 | evidence_only | [scaffolding-21291278.md](scaffolding-21291278.md) | [scaffolding-21291278.yaml](scaffolding-21291278.yaml) |
+| scenario-tests-668033794 | evidence_only | [scenario-tests-668033794.md](scenario-tests-668033794.md) | [scenario-tests-668033794.yaml](scenario-tests-668033794.yaml) |
+| sdk-63984307 | evidence_only | [sdk-63984307.md](sdk-63984307.md) | [sdk-63984307.yaml](sdk-63984307.yaml) |
 | silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |
 | sourcebrowser-70542262 | evidence_only | [sourcebrowser-70542262.md](sourcebrowser-70542262.md) | [sourcebrowser-70542262.yaml](sourcebrowser-70542262.yaml) |
 | sqlclient-173170791 | evidence_only | [sqlclient-173170791.md](sqlclient-173170791.md) | [sqlclient-173170791.yaml](sqlclient-173170791.yaml) |

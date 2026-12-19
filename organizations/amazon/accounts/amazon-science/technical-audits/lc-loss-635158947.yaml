@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:06:32+00:00'
+evidence_fingerprint: 6258efc0a4306e022f7194c65f4248b9845099f70d3ee6ad5992fe2a7d6a1a64
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/lc-loss
+  repository_id: 635158947
+  url: https://github.com/amazon-science/lc-loss
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-02T05:29:33Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/lc-loss/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87b6d0b39c3142468b1bdccd8a3efac02dafbdf7
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  - group_mixup.py
+  - loss.py
+  - test_group_mixup.py
+  repository_tree:
+    status: captured
+    sha: 936a10dcd2821167686b6652c65980cd937a8d9e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository provides the official PyTorch implementation of the core algorithms (including logit
+    correction and groupMixUp) in the following paper: > Avoiding spurious correlations via logit correction > Sheng
+    Liu (NYU), Xu Zhang (Amazon), Nitesh Sekhar (Amazon), Yue Wu (Amazon), Prateek Singhal (Amazon), Carlos Fernandez-Granda
+    (NYU) > ICLR 2023'
+  why_used: 'This repository provides the official PyTorch implementation of the core algorithms (including logit
+    correction and groupMixUp) in the following paper: > Avoiding spurious correlations via logit correction > Sheng
+    Liu (NYU), Xu Zhang (Amazon), Nitesh Sekhar (Amazon), Yue Wu (Amazon), Prateek Singhal (Amazon), Carlos Fernandez-Granda
+    (NYU) > ICLR 2023'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, group_mixup.py,
+    loss.py, test_group_mixup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/lc-loss/blob/main/README.md
+  path: README.md
+  blob_sha: 87b6d0b39c3142468b1bdccd8a3efac02dafbdf7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10145
+- type: Git tree
+  status: captured
+  sha: 936a10dcd2821167686b6652c65980cd937a8d9e
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: group_mixup.py
+  blob_sha: a4e78434f2433b95cb0617bf8eff35abbb3dd989
+  retrieved: true
+- type: source_file
+  path: loss.py
+  blob_sha: 4126f07c2804467aa9eeb323d449897f29644638
+  retrieved: true
+- type: source_file
+  path: test_group_mixup.py
+  blob_sha: 72fa9d790c12d6867e5ecf2147c93dc4661d9a87
+  retrieved: true

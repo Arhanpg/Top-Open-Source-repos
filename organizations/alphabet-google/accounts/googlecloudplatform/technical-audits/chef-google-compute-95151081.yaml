@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:47:41+00:00'
+evidence_fingerprint: 7debead4d392dd9d04d52e71dc84f5def01399526ee949eb77998a599ccbac75
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chef-google-compute
+  repository_id: 95151081
+  url: https://github.com/GoogleCloudPlatform/chef-google-compute
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-13T20:14:28Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/chef-google-compute/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c0d98580a914f30b272fc851bbb645bf3f858aaf
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - libraries/__init__.rb
+  - libraries/google/compute/network/base.rb
+  - libraries/google/compute/network/delete.rb
+  - libraries/google/compute/network/get.rb
+  repository_tree:
+    status: captured
+    sha: 2007d5e97d53c602d22d02283aec961154f39449
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This cookbook provides the built-in types and services for Chef to manage Google Cloud Compute resources,
+    as native Chef types.
+  why_used: This cookbook provides the built-in types and services for Chef to manage Google Cloud Compute resources,
+    as native Chef types.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/__init__.rb,
+    libraries/google/compute/network/base.rb, libraries/google/compute/network/delete.rb, libraries/google/compute/network/get.rb'
+  setup_and_usage: []
+  limitations:
+  - 'scope instead: https://www.googleapis.com/auth/cloud-platform.: gcompute_backend_bucket ''be-bucket-connection''
+    do'
+  - 'scope instead: https://www.googleapis.com/auth/cloud-platform.: bucket_name ''backend-bucket-test'''
+  - 'scope instead: https://www.googleapis.com/auth/cloud-platform.: description ''A BackendBucket to connect LNB
+    w/ Storage Bucket'''
+  - 'scope instead: https://www.googleapis.com/auth/cloud-platform.: project ENV[''PROJECT''] # ex: ''my-test-project'''
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chef-google-compute/blob/master/README.md
+  path: README.md
+  blob_sha: c0d98580a914f30b272fc851bbb645bf3f858aaf
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 0148de2f5ba0abfe2cc679f2051a25c27d3eaeec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 3758065
+- type: Git tree
+  status: captured
+  sha: 2007d5e97d53c602d22d02283aec961154f39449
+  truncated: false
+- type: source_file
+  path: libraries/__init__.rb
+  blob_sha: 1e19384a661e7e52e100d53975b76fba4936571e
+  retrieved: true
+- type: source_file
+  path: libraries/google/compute/network/base.rb
+  blob_sha: a476c76211e452c3864c0256592557fd83019612
+  retrieved: true
+- type: source_file
+  path: libraries/google/compute/network/delete.rb
+  blob_sha: b8a74f80ea3a304155e8b666e635046aa2c87278
+  retrieved: true
+- type: source_file
+  path: libraries/google/compute/network/get.rb
+  blob_sha: c408676ceb095ef2cf59a4b39a898764127c42ce
+  retrieved: true

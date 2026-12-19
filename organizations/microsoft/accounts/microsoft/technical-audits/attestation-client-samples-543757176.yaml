@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:50:29+00:00'
+evidence_fingerprint: 5ea4f2ebb85b613ed65f94d4aad569b97444f3d40cf2056dbfdc2ba6bf17c711
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Attestation-Client-Samples
+  repository_id: 543757176
+  url: https://github.com/microsoft/Attestation-Client-Samples
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-18T21:32:19Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/Attestation-Client-Samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 651a1b7da97ea3d3ee8aa7741de688736db87d18
+  manifest_paths:
+  - CMakeLists.txt
+  - attestation/CMakeLists.txt
+  - enclave/CMakeLists.txt
+  source_files_inspected:
+  - attestation/attest.cpp
+  - attestation/attest.h
+  - attestation/sample_boot_att.cpp
+  - attestation/sample_enclave_att.cpp
+  repository_tree:
+    status: captured
+    sha: 6efef2bbc2b1776a2f70a84ee7fc9d9ad2910366
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These code samples show how attestation can be performed using the TPM. Additionally the sample takes
+    advantage of the https://www.nuget.org/packages/Microsoft.Attestation.Client
+  why_used: These code samples show how attestation can be performed using the TPM. Additionally the sample takes
+    advantage of the https://www.nuget.org/packages/Microsoft.Attestation.Client
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - PowerShell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: attestation/attest.cpp,
+    attestation/attest.h, attestation/sample_boot_att.cpp, attestation/sample_enclave_att.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Attestation-Client-Samples/blob/main/README.md
+  path: README.md
+  blob_sha: 651a1b7da97ea3d3ee8aa7741de688736db87d18
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 6b7988bb21a0d894da942006d59a033b5f6932c3
+  retrieved: true
+- type: manifest
+  path: attestation/CMakeLists.txt
+  blob_sha: aa071f4b662b8baeaf92654ff6e477ea1d836e84
+  retrieved: true
+- type: manifest
+  path: enclave/CMakeLists.txt
+  blob_sha: fe52c1af4851c636009310cf8d8d583bb0a430e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 22846
+    CMake: 12656
+    PowerShell: 5857
+    C: 1045
+- type: Git tree
+  status: captured
+  sha: 6efef2bbc2b1776a2f70a84ee7fc9d9ad2910366
+  truncated: false
+- type: source_file
+  path: attestation/attest.cpp
+  blob_sha: 68234e30f3afd7731e9979154f34eecc7d4e9144
+  retrieved: true
+- type: source_file
+  path: attestation/attest.h
+  blob_sha: 55f79af35f09452a3a05d853bfcd361dd50a76d8
+  retrieved: true
+- type: source_file
+  path: attestation/sample_boot_att.cpp
+  blob_sha: d3d511e2ab3544332b43dcd274c82a6aca102592
+  retrieved: true
+- type: source_file
+  path: attestation/sample_enclave_att.cpp
+  blob_sha: d26f7c926e2add9c52711964a6ca2c495d953d29
+  retrieved: true

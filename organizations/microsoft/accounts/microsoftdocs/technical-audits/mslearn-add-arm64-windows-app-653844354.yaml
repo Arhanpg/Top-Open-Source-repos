@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:52:28+00:00'
+evidence_fingerprint: 55a84aa826fccc4c660d092a36b6427c507a6e53444753ad828c314a5755caee
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-add-arm64-windows-app
+  repository_id: 653844354
+  url: https://github.com/MicrosoftDocs/mslearn-add-arm64-windows-app
+  description: 'Sample code for the Microsoft Learn training module: "Porting Windows applications to natively support
+    Arm-based processors" (https://learn.microsoft.com/training/modules/porting-windows-applications-to-natively-support-arm)'
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-15T16:20:39Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-add-arm64-windows-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aa6570b4d70bf2157888fcbeef623d193f5d533a
+  manifest_paths: []
+  source_files_inspected:
+  - HelloWorldArm/Program.cs
+  repository_tree:
+    status: captured
+    sha: 5eae096f0f2359423445aeb1da501f34d1e27fb8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains sample code for a Hello World Windows application that can be used with the
+    Microsoft Learn training module: "Porting Windows applications to natively support Arm-based processors". You
+    can find this training module at: https://learn.microsoft.com/training/modules/porting-windows-applications-to-natively-support-arm'
+  why_used: 'Sample code for the Microsoft Learn training module: "Porting Windows applications to natively support
+    Arm-based processors" (https://learn.microsoft.com/training/modules/porting-windows-applications-to-natively-support-arm)'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: HelloWorldArm/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-add-arm64-windows-app/blob/main/README.md
+  path: README.md
+  blob_sha: aa6570b4d70bf2157888fcbeef623d193f5d533a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 176
+- type: Git tree
+  status: captured
+  sha: 5eae096f0f2359423445aeb1da501f34d1e27fb8
+  truncated: false
+- type: source_file
+  path: HelloWorldArm/Program.cs
+  blob_sha: b9bf57e3d78c1097b8d93455513292b650791515
+  retrieved: true

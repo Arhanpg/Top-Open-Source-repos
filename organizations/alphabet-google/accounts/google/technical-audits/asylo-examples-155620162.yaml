@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:56:56+00:00'
+evidence_fingerprint: e54bdcf3e6211a85368f500b83c7db27b4810b4a6bfd3c1c94a3b542181d43cc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/asylo-examples
+  repository_id: 155620162
+  url: https://github.com/google/asylo-examples
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-09T23:17:50Z'
+  stars: 23
+  readme_url: https://github.com/google/asylo-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 70c88ddd0f95ae02c2ece4ad0fac5b1b6a1d40a4
+  manifest_paths: []
+  source_files_inspected:
+  - java/quickstart_client/src/main/java/com/example/DemoDriver.java
+  - grpc_server/grpc_server_driver.cc
+  - grpc_server/grpc_server_enclave.cc
+  - grpc_server/grpc_server_test.cc
+  repository_tree:
+    status: captured
+    sha: e4e64f4885b4436e1bf0682b0428c2ae0edd4ab1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Asylo is an open and flexible framework for developing enclave applications. Asylo lets you take advantage
+    of a range of emerging trusted execution environments (TEEs), including both software and hardware isolation
+    technologies.
+  why_used: Asylo is an open and flexible framework for developing enclave applications. Asylo lets you take advantage
+    of a range of emerging trusted execution environments (TEEs), including both software and hardware isolation
+    technologies.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - Shell
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java/quickstart_client/src/main/java/com/example/DemoDriver.java,
+    grpc_server/grpc_server_driver.cc, grpc_server/grpc_server_enclave.cc, grpc_server/grpc_server_test.cc'
+  setup_and_usage:
+  - 'Manual Installation: If you don''t want to use the Asylo Docker image, you can manually install Asylo'
+  - 'Manual Installation: and its dependencies instead. See INSTALL.md for detailed'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/asylo-examples/blob/master/README.md
+  path: README.md
+  blob_sha: 70c88ddd0f95ae02c2ece4ad0fac5b1b6a1d40a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 166933
+    Starlark: 44937
+    Shell: 6310
+    Java: 3807
+- type: Git tree
+  status: captured
+  sha: e4e64f4885b4436e1bf0682b0428c2ae0edd4ab1
+  truncated: false
+- type: source_file
+  path: java/quickstart_client/src/main/java/com/example/DemoDriver.java
+  blob_sha: 69bf07ca0acab7af493435eca5d06ce3f1caa294
+  retrieved: true
+- type: source_file
+  path: grpc_server/grpc_server_driver.cc
+  blob_sha: 615572220238fc74bce12fb6ae016fe8cd1aa795
+  retrieved: true
+- type: source_file
+  path: grpc_server/grpc_server_enclave.cc
+  blob_sha: ff1c67bd5896a504262d1f7e6a356caaf2778574
+  retrieved: true
+- type: source_file
+  path: grpc_server/grpc_server_test.cc
+  blob_sha: cfd64313e870df4ed05b155bb0a1d265aa43112b
+  retrieved: true

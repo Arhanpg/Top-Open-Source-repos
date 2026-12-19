@@ -1,0 +1,256 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:00:17+00:00'
+evidence_fingerprint: d11a7b3748bd4a47606ef18a09b3b62c1f538fc07b569afce02e53c84bfa769d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/project-kb
+  repository_id: 170539174
+  url: https://github.com/SAP/project-kb
+  description: Home page of project "KB"
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-22T16:08:01Z'
+  stars: 136
+  readme_url: https://github.com/SAP/project-kb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8003f63cf4b5e983eff3876bf35f0ac79bc8d411
+  manifest_paths:
+  - Makefile
+  - kaybee/go.mod
+  - kaybee/Makefile
+  - prospector/Makefile
+  - prospector/pyproject.toml
+  - prospector/requirements.txt
+  source_files_inspected:
+  - kaybee/main.go
+  - prospector/cli/main.py
+  - prospector/evaluation/main.py
+  - prospector/pipeline/main.py
+  repository_tree:
+    status: captured
+    sha: ac1e2f3ba03ee09c006698524efe29ecc30deb4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Kaybee 2. Prospector 3. Vulnerability data 4. Publications 5. Star history 6. Limitations and known
+    issues 7. Support 8. Contributing
+  why_used: Home page of project "KB"
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TeX
+    - Go
+    - Jupyter Notebook
+    - HTML
+    - JavaScript
+    - Dockerfile
+    - Makefile
+    - Shell
+    - CSS
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - aiofiles
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anthropic
+    - antlr4-python3-runtime
+    - anyio
+    - appdirs
+    - async-timeout
+    - attrs
+    - beautifulsoup4
+    - blis
+    - cachetools
+    - catalogue
+    - cattrs
+    - certifi
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - colorama
+    - confection
+    - cymem
+    - dataclasses-json
+    - datasketch
+    - defusedxml
+    - distro
+    - dnspython
+    - docstring-parser
+    - email-validator
+    - exceptiongroup
+    - fastapi
+    - fastapi-cli
+    - filelock
+    - frozenlist
+    - fsspec
+    - github.com/blang/semver
+    - github.com/gin-gonic/contrib
+    - github.com/gin-gonic/gin
+    - github.com/go-git/go-git/v5
+    - github.com/gookit/color
+    - github.com/magiconair/properties
+    - github.com/markbates/pkger
+    - github.com/mitchellh/go-homedir
+    - github.com/package-url/packageurl-go
+    - github.com/rhysd/go-github-selfupdate
+    - github.com/sap/project-kb
+    - github.com/schollz/progressbar/v2
+    - github.com/spf13/cobra
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - google-api-core
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-resource-manager
+    - google-cloud-storage
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - gopkg.in/yaml.v2
+    - greenlet
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - h11
+    - httpcore
+    - httptools
+    - httpx
+    - httpx-sse
+    - huggingface-hub
+    - idna
+    - iniconfig
+    - jinja2
+    - jiter
+    - jsonpatch
+    - jsonpointer
+    - langchain
+    - langchain-anthropic
+    - langchain-community
+    - langchain-core
+    - langchain-google-vertexai
+    - langchain-mistralai
+    - langchain-openai
+    - langchain-text-splitters
+    - langcodes
+    - langsmith
+    - language-data
+    - marisa-trie
+    - markdown-it-py
+    - markupsafe
+    - marshmallow
+    - mdurl
+    - multidict
+    - murmurhash
+    - mypy-extensions
+    - numpy
+    - omegaconf
+    - openai
+    - orjson
+    - packaging
+    - pandas
+    - plac
+    - pluggy
+    - preshed
+    - proto-plus
+    - protobuf
+    - psycopg2
+    - pyasn1
+    - pyasn1-modules
+    - pydantic
+    - pydantic-core
+    - pygments
+    - pytest
+    - python-dateutil
+    - python-dotenv
+    build_and_package_tools:
+    - Go module manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: kaybee/main.go, prospector/cli/main.py,
+    prospector/evaluation/main.py, prospector/pipeline/main.py'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations and Known Issues: This project is **work-in-progress**, you can find the list of known issues here.'
+  - 'Limitations and Known Issues: Currently the vulnerability knowledge base only contains information about vulnerabilities
+    in Java and Python open source components.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/project-kb/blob/main/README.md
+  path: README.md
+  blob_sha: 8003f63cf4b5e983eff3876bf35f0ac79bc8d411
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0a62442f0730dcfd0fe2de8ed71db7becb5e4093
+  retrieved: true
+- type: manifest
+  path: kaybee/go.mod
+  blob_sha: 036af376398065e75e100c14b73efcdbbb8a659f
+  retrieved: true
+- type: manifest
+  path: kaybee/Makefile
+  blob_sha: e70886e1c05d4a3f8499cb96b6cdb4e2757e8539
+  retrieved: true
+- type: manifest
+  path: prospector/Makefile
+  blob_sha: ae954b3ce03d31663452515ab06be9fb4e987f7f
+  retrieved: true
+- type: manifest
+  path: prospector/pyproject.toml
+  blob_sha: 87fd3e89bbcda7e22ff0361af443fe7647f9ab85
+  retrieved: true
+- type: manifest
+  path: prospector/requirements.txt
+  blob_sha: 9cd75b61733163e67212bf9aea52bd62b6e1f396
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 432449
+    TeX: 175369
+    Go: 123395
+    Jupyter Notebook: 27418
+    HTML: 24794
+    JavaScript: 6843
+    Dockerfile: 4803
+    Makefile: 4408
+    Shell: 3404
+    CSS: 2063
+    Jinja: 1008
+- type: Git tree
+  status: captured
+  sha: ac1e2f3ba03ee09c006698524efe29ecc30deb4d
+  truncated: false
+- type: source_file
+  path: kaybee/main.go
+  blob_sha: 43c0e803d2718cdc8740421c89b61c70454246a6
+  retrieved: true
+- type: source_file
+  path: prospector/cli/main.py
+  blob_sha: 41b5661c8adf2768ea2fbb156285b4d6f0747f95
+  retrieved: true
+- type: source_file
+  path: prospector/evaluation/main.py
+  blob_sha: 28ff8bc2f30ce0c23511524833abb5b695415add
+  retrieved: true
+- type: source_file
+  path: prospector/pipeline/main.py
+  blob_sha: 03a629ed3330baf13b3f742c6a7d0781b97e4934
+  retrieved: true

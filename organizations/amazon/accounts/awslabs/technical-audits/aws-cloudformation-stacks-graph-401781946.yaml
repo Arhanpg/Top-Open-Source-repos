@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:05:04+00:00'
+evidence_fingerprint: 72c1b88df6748f818b6623eeb32d59d2cb9611fcd9d9074530747bdbc854b869
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudformation-stacks-graph
+  repository_id: 401781946
+  url: https://github.com/awslabs/aws-cloudformation-stacks-graph
+  description: Generate a network diagram of the CloudFormation stacks using the import/export dependencies that
+    exist amongst them.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-19T04:00:11Z'
+  stars: 37
+  readme_url: https://github.com/awslabs/aws-cloudformation-stacks-graph/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 97d9d08240c75690a67a42ba35712c761bdfddf3
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/mermaid/index.ts
+  - src/CloudFormationGraph.ts
+  - src/mermaid/MermaidConfig.ts
+  - src/mermaid/MermaidConfigSettings.ts
+  repository_tree:
+    status: captured
+    sha: 2e9bf01ee8de63b20dedd2550b87805dd37ba1a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate a network diagram of the CloudFormation stacks using the import/export dependencies that exist
+    amongst them.
+  why_used: Generate a network diagram of the CloudFormation stacks using the import/export dependencies that exist
+    amongst them.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/credential-provider-node'
+    - '@mermaid-js/mermaid-cli'
+    - '@types/args'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - args
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-jasmine
+    - eslint-plugin-no-only-tests
+    - eslint-plugin-prettier
+    - husky
+    - import-sort-style-module
+    - lint-staged
+    - prettier
+    - prettier-plugin-import-sort
+    - sort-package-json
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/mermaid/index.ts,
+    src/CloudFormationGraph.ts, src/mermaid/MermaidConfig.ts, src/mermaid/MermaidConfigSettings.ts'
+  setup_and_usage:
+  - 'Usage: 1. Install the application'
+  - 'Usage: npm install --global aws-cloudformation-stacks-graph'
+  - 'Usage: 2. Run the application against all stacks in a given AWS account and region'
+  - 'Usage: cfn-stacks-graph --profile="profile" --region="your-region"'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudformation-stacks-graph/blob/main/README.md
+  path: README.md
+  blob_sha: 97d9d08240c75690a67a42ba35712c761bdfddf3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1794ac3ff1aea0a62e5e42919ac171d7fa4d7583
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 13384
+    JavaScript: 1555
+    Shell: 167
+- type: Git tree
+  status: captured
+  sha: 2e9bf01ee8de63b20dedd2550b87805dd37ba1a7
+  truncated: false
+- type: source_file
+  path: src/mermaid/index.ts
+  blob_sha: ff00453f1b5080d237b19cc7e0e83da3011a9d06
+  retrieved: true
+- type: source_file
+  path: src/CloudFormationGraph.ts
+  blob_sha: 1eb4b659429a33ea14a2ae00ccc567b221f63a9d
+  retrieved: true
+- type: source_file
+  path: src/mermaid/MermaidConfig.ts
+  blob_sha: 53cea947eec44cf25ef9362cf45d2f4fda7665a3
+  retrieved: true
+- type: source_file
+  path: src/mermaid/MermaidConfigSettings.ts
+  blob_sha: 7d853665353406f318a180c655073d19b8cf6139
+  retrieved: true

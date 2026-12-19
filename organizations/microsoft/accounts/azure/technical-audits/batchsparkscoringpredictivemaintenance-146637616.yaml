@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:46:28+00:00'
+evidence_fingerprint: 574bc2b056b8ba2bf6e4f20806dba2c25bc094e46081277cf50d1322452ca903
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/BatchSparkScoringPredictiveMaintenance
+  repository_id: 146637616
+  url: https://github.com/Azure/BatchSparkScoringPredictiveMaintenance
+  description: 'Batch scoring Spark models on Azure Databricks: A predictive maintenance use case'
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-24T13:44:03Z'
+  stars: 50
+  readme_url: https://github.com/Azure/BatchSparkScoringPredictiveMaintenance/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 635c1e0bb603a300a7d9dc9bd65172037388d872
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/config.py
+  repository_tree:
+    status: captured
+    sha: 61601bee6a1ff16f7e42f7c8c6101cce80406954
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This scenario demonstrates batch scoring of a Spark machine learning model on Azure Databricks. We use
+    a predictive maintenance scenario where we classify machine sensor readings to classify a set of four machine
+    components into _healthy_ or _unhealthy requiring maintenance_ states. The resulting supervised multi-class
+    classifier model scores batches of new observations through a regularly scheduled Azure Databricks notebook
+    job.
+  why_used: 'Batch scoring Spark models on Azure Databricks: A predictive maintenance use case'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/BatchSparkScoringPredictiveMaintenance/blob/master/README.md
+  path: README.md
+  blob_sha: 635c1e0bb603a300a7d9dc9bd65172037388d872
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 625872
+    Python: 2219
+- type: Git tree
+  status: captured
+  sha: 61601bee6a1ff16f7e42f7c8c6101cce80406954
+  truncated: false
+- type: source_file
+  path: scripts/config.py
+  blob_sha: 8ed8e8319a8539a6be63e066e984b594b0e0cfb8
+  retrieved: true

@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:44:13+00:00'
+evidence_fingerprint: 64eb8782d2e09312390c3c814d0e4e76167c672ecdac5edcd1f0d0b3c28a25ac
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-java-libs
+  repository_id: 35844242
+  url: https://github.com/aws/aws-lambda-java-libs
+  description: Official mirror for interface definitions and helper classes for Java code running on the AWS Lambda
+    platform.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T14:12:25Z'
+  stars: 548
+  readme_url: https://github.com/aws/aws-lambda-java-libs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 580e14e41c0603227b2553b165280c96d2fe2255
+  manifest_paths:
+  - aws-lambda-java-core/pom.xml
+  - aws-lambda-java-events-sdk-transformer/pom.xml
+  - aws-lambda-java-events/pom.xml
+  - aws-lambda-java-log4j2/pom.xml
+  - aws-lambda-java-runtime-interface-client/Makefile
+  - aws-lambda-java-runtime-interface-client/pom.xml
+  source_files_inspected:
+  - aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Client.java
+  - aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/ClientContext.java
+  - aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/CognitoIdentity.java
+  - aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Context.java
+  repository_tree:
+    status: captured
+    sha: 77d4dccba9010f97e85103e6a946e9b40881d9d2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Key libraries for running Java on the AWS Lambda platform.
+  why_used: Official mirror for interface definitions and helper classes for Java code running on the AWS Lambda
+    platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - C++
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-dynamodb
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-events-sdk-transformer
+    - aws-lambda-java-log4j2
+    - aws-lambda-java-runtime-interface-client
+    - aws-lambda-java-serialization
+    - build-helper-maven-plugin
+    - central-publishing-maven-plugin
+    - dynamodb
+    - jackson-databind
+    - jacoco-maven-plugin
+    - joda-time
+    - json-unit-assertj
+    - junit-jupiter
+    - junit-jupiter-engine
+    - junit-platform-launcher
+    - log4j-api
+    - log4j-core
+    - log4j-layout-template-json
+    - lombok
+    - maven-antrun-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-release-plugin
+    - maven-resources-plugin
+    - maven-s3-wagon
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - maven-toolchains-plugin
+    - mockito-core
+    - mockito-junit-jupiter
+    - mockwebserver
+    - utils-lite
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Client.java,
+    aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/ClientContext.java, aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/CognitoIdentity.java,
+    aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Context.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-java-libs/blob/main/README.md
+  path: README.md
+  blob_sha: 580e14e41c0603227b2553b165280c96d2fe2255
+  retrieved: true
+- type: manifest
+  path: aws-lambda-java-core/pom.xml
+  blob_sha: 36673c5bbe6f157446d5df604870efc1863d9ab3
+  retrieved: true
+- type: manifest
+  path: aws-lambda-java-events-sdk-transformer/pom.xml
+  blob_sha: 4776aabc4b951eef72acfa7e33cb19a4cf3f41a6
+  retrieved: true
+- type: manifest
+  path: aws-lambda-java-events/pom.xml
+  blob_sha: 3a8a7eda905e9b6cbcd60d992d910881c6f31a1f
+  retrieved: true
+- type: manifest
+  path: aws-lambda-java-log4j2/pom.xml
+  blob_sha: af39b2778636025116eb1028bd29550f932d44df
+  retrieved: true
+- type: manifest
+  path: aws-lambda-java-runtime-interface-client/Makefile
+  blob_sha: 362ab1e9c5ee7aed038d94037a20208e47bab4a5
+  retrieved: true
+- type: manifest
+  path: aws-lambda-java-runtime-interface-client/pom.xml
+  blob_sha: c18880deca630e85da507ee95a00abd546292fef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1234224
+    Shell: 37933
+    C++: 8146
+    Makefile: 2057
+    C: 1581
+- type: Git tree
+  status: captured
+  sha: 77d4dccba9010f97e85103e6a946e9b40881d9d2
+  truncated: false
+- type: source_file
+  path: aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Client.java
+  blob_sha: be885687175350d26587a1de0d86ab59ba66898b
+  retrieved: true
+- type: source_file
+  path: aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/ClientContext.java
+  blob_sha: 71f442e4987b50b1bac29d6c8dbcb95d14694e49
+  retrieved: true
+- type: source_file
+  path: aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/CognitoIdentity.java
+  blob_sha: a658876321e6ef25c15d073ce23c4a24312e548f
+  retrieved: true
+- type: source_file
+  path: aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Context.java
+  blob_sha: e9bea4ce720b9e2ab5d7020048c8ba62d9fff057
+  retrieved: true

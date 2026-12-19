@@ -1,11 +1,11 @@
 # Technical audits — tencent
 
-Updated: 2026-12-19T14:52:16+00:00
+Updated: 2026-12-19T19:08:52+00:00
 
 ## Status counts
 
-- evidence_only: 261
-- insufficient_evidence: 1
+- evidence_only: 274
+- insufficient_evidence: 2
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -201,19 +201,33 @@ Updated: 2026-12-19T14:52:16+00:00
 | selfevolvingagent-1000667790 | evidence_only | [selfevolvingagent-1000667790.md](selfevolvingagent-1000667790.md) | [selfevolvingagent-1000667790.yaml](selfevolvingagent-1000667790.yaml) |
 | sequential-hidden-decoding-1177654943 | evidence_only | [sequential-hidden-decoding-1177654943.md](sequential-hidden-decoding-1177654943.md) | [sequential-hidden-decoding-1177654943.yaml](sequential-hidden-decoding-1177654943.yaml) |
 | sessionanalytics-615140867 | evidence_only | [sessionanalytics-615140867.md](sessionanalytics-615140867.md) | [sessionanalytics-615140867.yaml](sessionanalytics-615140867.yaml) |
+| setup-tencent-kona-942488898 | evidence_only | [setup-tencent-kona-942488898.md](setup-tencent-kona-942488898.md) | [setup-tencent-kona-942488898.yaml](setup-tencent-kona-942488898.yaml) |
 | shadow-191744942 | evidence_only | [shadow-191744942.md](shadow-191744942.md) | [shadow-191744942.yaml](shadow-191744942.yaml) |
 | shugyo-1468365864 | evidence_only | [shugyo-1468365864.md](shugyo-1468365864.md) | [shugyo-1468365864.yaml](shugyo-1468365864.yaml) |
 | skillhone-1263731684 | evidence_only | [skillhone-1263731684.md](skillhone-1263731684.md) | [skillhone-1263731684.yaml](skillhone-1263731684.yaml) |
+| skillhub-1344633346 | evidence_only | [skillhub-1344633346.md](skillhub-1344633346.md) | [skillhub-1344633346.yaml](skillhub-1344633346.yaml) |
 | skills-know-their-neighbors-1317873812 | evidence_only | [skills-know-their-neighbors-1317873812.md](skills-know-their-neighbors-1317873812.md) | [skills-know-their-neighbors-1317873812.yaml](skills-know-their-neighbors-1317873812.yaml) |
+| sluaunreal-142866337 | evidence_only | [sluaunreal-142866337.md](sluaunreal-142866337.md) | [sluaunreal-142866337.yaml](sluaunreal-142866337.yaml) |
 | songbench-1210167233 | evidence_only | [songbench-1210167233.md](songbench-1210167233.md) | [songbench-1210167233.yaml](songbench-1210167233.yaml) |
+| soter-97563238 | evidence_only | [soter-97563238.md](soter-97563238.md) | [soter-97563238.yaml](soter-97563238.yaml) |
+| spring-cloud-tencent-390607649 | evidence_only | [spring-cloud-tencent-390607649.md](spring-cloud-tencent-390607649.md) | [spring-cloud-tencent-390607649.yaml](spring-cloud-tencent-390607649.yaml) |
+| sqlcipher-93623999 | evidence_only | [sqlcipher-93623999.md](sqlcipher-93623999.md) | [sqlcipher-93623999.yaml](sqlcipher-93623999.yaml) |
+| srpo-project-page-1053224340 | insufficient_evidence | [srpo-project-page-1053224340.md](srpo-project-page-1053224340.md) | [srpo-project-page-1053224340.yaml](srpo-project-page-1053224340.yaml) |
 | stabletoken-1156771432 | evidence_only | [stabletoken-1156771432.md](stabletoken-1156771432.md) | [stabletoken-1156771432.yaml](stabletoken-1156771432.yaml) |
 | t-block-operation-system-998735458 | evidence_only | [t-block-operation-system-998735458.md](t-block-operation-system-998735458.md) | [t-block-operation-system-998735458.yaml](t-block-operation-system-998735458.yaml) |
 | tad-sim-836582547 | evidence_only | [tad-sim-836582547.md](tad-sim-836582547.md) | [tad-sim-836582547.yaml](tad-sim-836582547.yaml) |
 | taihri-1195909712 | evidence_only | [taihri-1195909712.md](taihri-1195909712.md) | [taihri-1195909712.yaml](taihri-1195909712.yaml) |
 | taitank-357043015 | evidence_only | [taitank-357043015.md](taitank-357043015.md) | [taitank-357043015.yaml](taitank-357043015.yaml) |
+| tat-agent-431043570 | evidence_only | [tat-agent-431043570.md](tat-agent-431043570.md) | [tat-agent-431043570.yaml](tat-agent-431043570.yaml) |
 | tbase-220177733 | evidence_only | [tbase-220177733.md](tbase-220177733.md) | [tbase-220177733.yaml](tbase-220177733.yaml) |
 | tcandon-router-1129569614 | evidence_only | [tcandon-router-1129569614.md](tcandon-router-1129569614.md) | [tcandon-router-1129569614.yaml](tcandon-router-1129569614.yaml) |
 | tclainit-552887400 | evidence_only | [tclainit-552887400.md](tclainit-552887400.md) | [tclainit-552887400.yaml](tclainit-552887400.yaml) |
+| tdesign-437900920 | evidence_only | [tdesign-437900920.md](tdesign-437900920.md) | [tdesign-437900920.yaml](tdesign-437900920.yaml) |
+| tdesign-common-425766132 | evidence_only | [tdesign-common-425766132.md](tdesign-common-425766132.md) | [tdesign-common-425766132.yaml](tdesign-common-425766132.yaml) |
+| tdesign-flutter-724563665 | evidence_only | [tdesign-flutter-724563665.md](tdesign-flutter-724563665.md) | [tdesign-flutter-724563665.yaml](tdesign-flutter-724563665.yaml) |
+| tdesign-icons-425728625 | evidence_only | [tdesign-icons-425728625.md](tdesign-icons-425728625.md) | [tdesign-icons-425728625.yaml](tdesign-icons-425728625.yaml) |
+| tdesign-miniprogram-438903468 | evidence_only | [tdesign-miniprogram-438903468.md](tdesign-miniprogram-438903468.md) | [tdesign-miniprogram-438903468.yaml](tdesign-miniprogram-438903468.yaml) |
+| tdesign-miniprogram-starter-retail-475860324 | evidence_only | [tdesign-miniprogram-starter-retail-475860324.md](tdesign-miniprogram-starter-retail-475860324.md) | [tdesign-miniprogram-starter-retail-475860324.yaml](tdesign-miniprogram-starter-retail-475860324.yaml) |
 | tdsframework-962423805 | evidence_only | [tdsframework-962423805.md](tdsframework-962423805.md) | [tdsframework-962423805.yaml](tdsframework-962423805.yaml) |
 | teaf-58355277 | evidence_only | [teaf-58355277.md](teaf-58355277.md) | [teaf-58355277.yaml](teaf-58355277.yaml) |
 | tencent-xr-3dgen-933935464 | evidence_only | [tencent-xr-3dgen-933935464.md](tencent-xr-3dgen-933935464.md) | [tencent-xr-3dgen-933935464.yaml](tencent-xr-3dgen-933935464.yaml) |

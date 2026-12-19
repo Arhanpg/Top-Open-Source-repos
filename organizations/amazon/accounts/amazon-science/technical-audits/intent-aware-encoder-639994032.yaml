@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:47:49+00:00'
+evidence_fingerprint: a95e703893a0387d7dd084998c4875b29dac4e57bb70e3837c234f7320583a39
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/intent-aware-encoder
+  repository_id: 639994032
+  url: https://github.com/amazon-science/intent-aware-encoder
+  description: Pre-training Intent-Aware Encoders for Zero- and Few-Shot Intent Classification
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-08T22:05:19Z'
+  stars: 17
+  readme_url: https://github.com/amazon-science/intent-aware-encoder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2f28fbc19fa7f03f4d025d7b5ca22dc3197f67cd
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - data/anchor_spans.py
+  - data/convert_spans.py
+  - data/convert_to_allennlp.py
+  - data/run_process_data.sh
+  repository_tree:
+    status: captured
+    sha: 7b8adcf5096a1e40870713977473829c611288ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is used for **P**re-training **I**ntent-Aware **E**ncoders (PIE) and evaluating on four
+    intent classification datasets (BANKING77, HWU64, Liu54, and CLINC150).
+  why_used: Pre-training Intent-Aware Encoders for Zero- and Few-Shot Intent Classification
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - allennlp
+    - cached-path
+    - nltk
+    - numpy
+    - pytorch-metric-learning
+    - regex
+    - sacrebleu
+    - sentence-transformers
+    - sentencepiece
+    - tensorboardX
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/anchor_spans.py,
+    data/convert_spans.py, data/convert_to_allennlp.py, data/run_process_data.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/intent-aware-encoder/blob/main/README.md
+  path: README.md
+  blob_sha: 2f28fbc19fa7f03f4d025d7b5ca22dc3197f67cd
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f21371f99fa0578060ba427cb4dc8af0fe87b8ac
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8e512c6dc1ec70c0b8ec87964c9a95100be0d090
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 174681
+    Shell: 6804
+    Dockerfile: 2172
+- type: Git tree
+  status: captured
+  sha: 7b8adcf5096a1e40870713977473829c611288ac
+  truncated: false
+- type: source_file
+  path: data/anchor_spans.py
+  blob_sha: d12f1d8272b6e378eba661ca3610c4b184ee8d43
+  retrieved: true
+- type: source_file
+  path: data/convert_spans.py
+  blob_sha: be2d7eb7311a3cd35b8f630eb36b13732b8141f4
+  retrieved: true
+- type: source_file
+  path: data/convert_to_allennlp.py
+  blob_sha: 8742421b96a428620baef7c3295c31c4eb2dc1f2
+  retrieved: true
+- type: source_file
+  path: data/run_process_data.sh
+  blob_sha: 41ed1caf81f20aaa2b2f8fb1abb887ee93cb3b4d
+  retrieved: true

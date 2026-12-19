@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:02:57+00:00'
+evidence_fingerprint: 9502c73fe10097208f4922f1ea0c83b0083e5a4f591306fc0ac906f1b199d45b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lc
+  repository_id: 263967166
+  url: https://github.com/aws/aws-lc
+  description: AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS
+    and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T04:12:48Z'
+  stars: 896
+  readme_url: https://github.com/aws/aws-lc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1f3281601770c3ec1988ad75a96507613ffd7581
+  manifest_paths:
+  - CMakeLists.txt
+  - go.mod
+  - crypto/CMakeLists.txt
+  - fuzz/CMakeLists.txt
+  - provider/CMakeLists.txt
+  - ssl/CMakeLists.txt
+  source_files_inspected:
+  - util/asm_dev/armv8/p256/src/main.c
+  - util/backport/src/main.py
+  - util/benchmark/ec/p256_awslc_ossl/src/main.c
+  - util/fipstools/integrity_tool/main.go
+  repository_tree:
+    status: captured
+    sha: 6be4a689d8e12e4710a58805dbe07683205e1e17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and
+    their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.
+  why_used: AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and
+    their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.
+  core_features: []
+  technology_stack:
+    languages:
+    - Assembly
+    - C
+    - C++
+    - Perl
+    - Go
+    - Shell
+    - Python
+    - CMake
+    - Dockerfile
+    - Rust
+    - Raku
+    - Batchfile
+    - Pawn
+    - PowerShell
+    - Makefile
+    - Nix
+    - CSS
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies:
+    - golang.org/x/sys
+    - golang.org/x/term
+    build_and_package_tools:
+    - CMake configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: util/asm_dev/armv8/p256/src/main.c,
+    util/backport/src/main.py, util/benchmark/ec/p256_awslc_ossl/src/main.c, util/fipstools/integrity_tool/main.go'
+  setup_and_usage:
+  - 'Quickstart for Amazon Linux 2: AWS-LC’s libcrypto is a C library and needs a C compiler. AWS-LC''s libssl is
+    a'
+  - 'Quickstart for Amazon Linux 2: C++ library and needs a C++ compiler.'
+  - 'Quickstart for Amazon Linux 2: Fork AWS-LC on GitHub and run the following commands to build AWS-LC with optimizations'
+  - 'Quickstart for Amazon Linux 2: and debug info, run all tests, and install it:'
+  - 'Quickstart for Amazon Linux 2: sudo yum install cmake3 ninja-build clang perl golang'
+  - 'Quickstart for Amazon Linux 2: git clone https://github.com/${YOUR_GITHUB_ACCOUNT_NAME}/aws-lc.git'
+  - 'Quickstart for Amazon Linux 2: mkdir aws-lc-build && cd aws-lc-build'
+  - 'Quickstart for Amazon Linux 2: -DCMAKE_BUILD_TYPE=RelWithDebInfo \'
+  limitations:
+  - 'API Compatibility: AWS-LC is compatible with the majority of OpenSSL’s APIs to make it easy to use with'
+  - 'API Compatibility: existing applications. We’re open to discussing adding missing functionality and'
+  - 'API Compatibility: understanding your use case in an issue.'
+  - 'Platform Support: AWS-LC correctness is tested on a variety of *platforms* (i.e., OS/CPU combinations).'
+  - 'Platform Support: The following is an overview of the platforms we actively support or are'
+  - 'Platform Support: known to be of interest to our community.'
+  - 'Platform Support: If you use a platform not listed below and would like to request it be added to our CI,'
+  - 'Platform Support: please open an issue for discussion.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lc/blob/main/README.md
+  path: README.md
+  blob_sha: 1f3281601770c3ec1988ad75a96507613ffd7581
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4cd715d2a74cef10925521470e0eac90d8072fe4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: fb9f223837fb59a57a28a556f4e57826ff0aede5
+  retrieved: true
+- type: manifest
+  path: crypto/CMakeLists.txt
+  blob_sha: 31a021025fe2f90b3fd2787b38d32ad4594b57d3
+  retrieved: true
+- type: manifest
+  path: fuzz/CMakeLists.txt
+  blob_sha: fdf76e21b35abd1690014eb8dca9b09355281e0e
+  retrieved: true
+- type: manifest
+  path: provider/CMakeLists.txt
+  blob_sha: c5c48a71b7d63155902b92e1e96b9173e204d212
+  retrieved: true
+- type: manifest
+  path: ssl/CMakeLists.txt
+  blob_sha: 515d9dbf84f847ffb0092f7f76c7c15a26191fe8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Assembly: 15138474
+    C: 9583899
+    C++: 8593268
+    Perl: 2580516
+    Go: 2009276
+    Shell: 500130
+    Python: 417506
+    CMake: 254222
+    Dockerfile: 71697
+    Rust: 14320
+    Raku: 13635
+    Batchfile: 8905
+    Pawn: 4431
+    PowerShell: 2750
+    Makefile: 2207
+    Nix: 2072
+    CSS: 1079
+    Linker Script: 1068
+- type: Git tree
+  status: captured
+  sha: 6be4a689d8e12e4710a58805dbe07683205e1e17
+  truncated: false
+- type: source_file
+  path: util/asm_dev/armv8/p256/src/main.c
+  blob_sha: ca6d6fa014fd355b796c260bf88a402b9a9e4f20
+  retrieved: true
+- type: source_file
+  path: util/backport/src/main.py
+  blob_sha: 1df38b47835060383f672a65b01eb2cedf0f1385
+  retrieved: true
+- type: source_file
+  path: util/benchmark/ec/p256_awslc_ossl/src/main.c
+  blob_sha: da9a2694d14e6d240bbdba8a8003f38a75bc122b
+  retrieved: true
+- type: source_file
+  path: util/fipstools/integrity_tool/main.go
+  blob_sha: dc1ed72a58ad1927ffa425054d014ca5450bf0cc
+  retrieved: true

@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:49:57+00:00'
+evidence_fingerprint: 25ec33a85438b1e270bc0e95accaf238164fd2a5a8232e38ef0c8fa3727d2daa
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-architectures
+  repository_id: 704248642
+  url: https://github.com/aws-samples/amazon-bedrock-architectures
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-06T16:38:56Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-bedrock-architectures/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7219710eb27ab3aff3688224b589133ac2e8ed2
+  manifest_paths:
+  - Architectures/PII_Masking/PII_Masking_API/lambda/requirements.txt
+  - Architectures/PII_Masking/PII_Masking_Document_Upload/lambda/requirements.txt
+  - Architectures/Summarization/Summarization_API/lambda/requirements.txt
+  - Architectures/Summarization/Summarization_Document_Upload/lambda/requirements.txt
+  source_files_inspected:
+  - Architectures/PII_Masking/PII_Masking_API/lambda/lambda.py
+  - Architectures/PII_Masking/PII_Masking_Document_Upload/lambda/lambda.py
+  - Architectures/Summarization/Summarization_API/lambda/lambda.py
+  - Architectures/Summarization/Summarization_Document_Upload/lambda/lambda.py
+  repository_tree:
+    status: captured
+    sha: 954802127218438a51ae1340cbbad258e001a5a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generative AI applications are powered by large machine learning models called Foundation Models (FMs).
+    These models are capable of generating unique content such as text, images, videos, etc. While these models
+    are very powerful, they should be *part* of the solution, not the entire solution. These models serve as the
+    'engine' for generating content, but need to be used in conjuction with other tools such as databases, front-ends,
+    orchestration tools, storage services, etc in order to form a fully-featured application.
+  why_used: Generative AI applications are powered by large machine learning models called Foundation Models (FMs).
+    These models are capable of generating unique content such as text, images, videos, etc. While these models
+    are very powerful, they should be *part* of the solution, not the entire solution. These models serve as the
+    'engine' for generating content, but need to be used in conjuction with other tools such as databases, front-ends,
+    orchestration tools, storage services, etc in order to form a fully-featured application.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - anthropic
+    - boto3
+    - langchain
+    - tiktoken
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Architectures/PII_Masking/PII_Masking_API/lambda/lambda.py,
+    Architectures/PII_Masking/PII_Masking_Document_Upload/lambda/lambda.py, Architectures/Summarization/Summarization_API/lambda/lambda.py,
+    Architectures/Summarization/Summarization_Document_Upload/lambda/lambda.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-architectures/blob/main/README.md
+  path: README.md
+  blob_sha: a7219710eb27ab3aff3688224b589133ac2e8ed2
+  retrieved: true
+- type: manifest
+  path: Architectures/PII_Masking/PII_Masking_API/lambda/requirements.txt
+  blob_sha: 466967df86a0ecd518078627fd233a455a71b8ec
+  retrieved: true
+- type: manifest
+  path: Architectures/PII_Masking/PII_Masking_Document_Upload/lambda/requirements.txt
+  blob_sha: 466967df86a0ecd518078627fd233a455a71b8ec
+  retrieved: true
+- type: manifest
+  path: Architectures/Summarization/Summarization_API/lambda/requirements.txt
+  blob_sha: bd99076b32810bb33f6766630b7cf2f559057aaf
+  retrieved: true
+- type: manifest
+  path: Architectures/Summarization/Summarization_Document_Upload/lambda/requirements.txt
+  blob_sha: bd99076b32810bb33f6766630b7cf2f559057aaf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 38492
+- type: Git tree
+  status: captured
+  sha: 954802127218438a51ae1340cbbad258e001a5a6
+  truncated: false
+- type: source_file
+  path: Architectures/PII_Masking/PII_Masking_API/lambda/lambda.py
+  blob_sha: d7dbc443fd1ae70403c4584ae2b41c7cb87d8191
+  retrieved: true
+- type: source_file
+  path: Architectures/PII_Masking/PII_Masking_Document_Upload/lambda/lambda.py
+  blob_sha: 22999770ff3012f440fb1d44dae1b142d168972c
+  retrieved: true
+- type: source_file
+  path: Architectures/Summarization/Summarization_API/lambda/lambda.py
+  blob_sha: e7f9ef8291431c61b7a1b51e8953cd8b81f7c6a4
+  retrieved: true
+- type: source_file
+  path: Architectures/Summarization/Summarization_Document_Upload/lambda/lambda.py
+  blob_sha: 78591b2f5ebd04ea2ed51b715360aa44b91e08cb
+  retrieved: true

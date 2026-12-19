@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:08:32+00:00'
+evidence_fingerprint: a5e17f861c54e354c5e4e72924085abaffbba6a548881b3b2ea1dc5d3598f276
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-mobile-analytics-manager-net
+  repository_id: 218153333
+  url: https://github.com/aws/aws-mobile-analytics-manager-net
+  description: The AWS SDK for .NET Mobile Analytics Manager makes it easy to gather usage information about mobile
+    applications in the background and sync that data with AWS.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-07T05:17:36Z'
+  stars: 6
+  readme_url: https://github.com/aws/aws-mobile-analytics-manager-net/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1dfef6810e84d4d421edf3a89d3282c7ed77f0e1
+  manifest_paths: []
+  source_files_inspected:
+  - src/_bcl35/BackgroundRunner.bcl35.cs
+  - src/_bcl45/BackgroundRunner.bcl45.cs
+  - src/AWSConfigs.MobileAnalytics.cs
+  - src/BackgroundRunner.cs
+  repository_tree:
+    status: captured
+    sha: 52f9e0f7f0c92fad921d9015e666e748acb24c63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: __After April 30, 2018, Amazon Mobile Analytics features will be provided only by Amazon Pinpoint. If
+    you're new to Mobile Analytics, use Amazon Pinpoint instead. If you're currently using Mobile Analytics, see
+    Migrating from Amazon Mobile Analytics to Amazon Pinpoint. This repository is provided for existing customers.__
+  why_used: The AWS SDK for .NET Mobile Analytics Manager makes it easy to gather usage information about mobile
+    applications in the background and sync that data with AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/_bcl35/BackgroundRunner.bcl35.cs,
+    src/_bcl45/BackgroundRunner.bcl45.cs, src/AWSConfigs.MobileAnalytics.cs, src/BackgroundRunner.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-mobile-analytics-manager-net/blob/master/README.md
+  path: README.md
+  blob_sha: 1dfef6810e84d4d421edf3a89d3282c7ed77f0e1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 152987
+- type: Git tree
+  status: captured
+  sha: 52f9e0f7f0c92fad921d9015e666e748acb24c63
+  truncated: false
+- type: source_file
+  path: src/_bcl35/BackgroundRunner.bcl35.cs
+  blob_sha: 1511caa3c957b348399e495519261dbec46149f8
+  retrieved: true
+- type: source_file
+  path: src/_bcl45/BackgroundRunner.bcl45.cs
+  blob_sha: 4bb6f396ed800f2be65babcdef0f1a94622f760d
+  retrieved: true
+- type: source_file
+  path: src/AWSConfigs.MobileAnalytics.cs
+  blob_sha: bf86d9a73ca041aaa2c3b1d9a8c9d9cc0b79397d
+  retrieved: true
+- type: source_file
+  path: src/BackgroundRunner.cs
+  blob_sha: 5b833f4d41c9be610d5ca31ac40c692089be65e0
+  retrieved: true

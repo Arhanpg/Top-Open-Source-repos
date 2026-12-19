@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:46:21+00:00'
+evidence_fingerprint: 11ce61c82b0e32a63c2aff03f54622a420ea3793949e0589a623642d6958337e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-mqtt
+  repository_id: 142616481
+  url: https://github.com/awslabs/aws-c-mqtt
+  description: C99 implementation of the MQTT 3.1.1 specification.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:27:18Z'
+  stars: 116
+  readme_url: https://github.com/awslabs/aws-c-mqtt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bfb51abaead50d9c4722d73893ee74c131cf9dea
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  - bin/elastipubsub/CMakeLists.txt
+  - bin/elastipubsub5/CMakeLists.txt
+  - bin/elastishadow/CMakeLists.txt
+  - bin/mqtt5canary/CMakeLists.txt
+  source_files_inspected:
+  - bin/elastipubsub/main.c
+  - bin/elastipubsub5/main.c
+  - bin/elastishadow/main.c
+  - bin/mqtt5canary/main.c
+  repository_tree:
+    status: captured
+    sha: a46ff4d6eb7bdf8e6ff0ec2725980262bb0cda3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: C99 implementation of the MQTT 3.1.1 and MQTT 5 specifications.
+  why_used: C99 implementation of the MQTT 3.1.1 specification.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/elastipubsub/main.c,
+    bin/elastipubsub5/main.c, bin/elastishadow/main.c, bin/mqtt5canary/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-mqtt/blob/main/README.md
+  path: README.md
+  blob_sha: bfb51abaead50d9c4722d73893ee74c131cf9dea
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: b2a708c3180f08478a86255383750b4ab4494b1c
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: d3d0b132273586844318842ea3682977a237771e
+  retrieved: true
+- type: manifest
+  path: bin/elastipubsub/CMakeLists.txt
+  blob_sha: ac75095db850a1c85b46d34ed33269ec6a68fa16
+  retrieved: true
+- type: manifest
+  path: bin/elastipubsub5/CMakeLists.txt
+  blob_sha: ae22f1ed792d1404a7a76efba73a11855d7b7239
+  retrieved: true
+- type: manifest
+  path: bin/elastishadow/CMakeLists.txt
+  blob_sha: 9bc832577cecd5f35cd9220fafe846e92ea847c4
+  retrieved: true
+- type: manifest
+  path: bin/mqtt5canary/CMakeLists.txt
+  blob_sha: 026e510d57371299be1c78949e760bed534c2b96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 3376735
+    Python: 106790
+    CMake: 47257
+- type: Git tree
+  status: captured
+  sha: a46ff4d6eb7bdf8e6ff0ec2725980262bb0cda3d
+  truncated: false
+- type: source_file
+  path: bin/elastipubsub/main.c
+  blob_sha: 1745fe9aaa3f5bea1f29bdca0ced24a60966b11d
+  retrieved: true
+- type: source_file
+  path: bin/elastipubsub5/main.c
+  blob_sha: 2c84e7960255d3561c6dbf66ab20894db8245e2e
+  retrieved: true
+- type: source_file
+  path: bin/elastishadow/main.c
+  blob_sha: 5e3375dbef641f4941d51d533e1966fe07b0aa63
+  retrieved: true
+- type: source_file
+  path: bin/mqtt5canary/main.c
+  blob_sha: 4431d8f0f2033a254f8493069e9686ee0ba41dca
+  retrieved: true

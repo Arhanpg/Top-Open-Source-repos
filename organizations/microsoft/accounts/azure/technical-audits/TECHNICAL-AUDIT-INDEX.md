@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-19T14:52:25+00:00
+Updated: 2026-12-19T19:08:35+00:00
 
 ## Status counts
 
-- evidence_only: 245
+- evidence_only: 259
 
 ## Repository dossiers
 
@@ -253,5 +253,19 @@ Updated: 2026-12-19T14:52:25+00:00
 | batch-scoring-deep-learning-models-with-aks-155286803 | evidence_only | [batch-scoring-deep-learning-models-with-aks-155286803.md](batch-scoring-deep-learning-models-with-aks-155286803.md) | [batch-scoring-deep-learning-models-with-aks-155286803.yaml](batch-scoring-deep-learning-models-with-aks-155286803.yaml) |
 | batchaianomalydetection-146611853 | evidence_only | [batchaianomalydetection-146611853.md](batchaianomalydetection-146611853.md) | [batchaianomalydetection-146611853.yaml](batchaianomalydetection-146611853.yaml) |
 | batchexplorer-75422296 | evidence_only | [batchexplorer-75422296.md](batchexplorer-75422296.md) | [batchexplorer-75422296.yaml](batchexplorer-75422296.yaml) |
+| batchexplorer-data-84123126 | evidence_only | [batchexplorer-data-84123126.md](batchexplorer-data-84123126.md) | [batchexplorer-data-84123126.yaml](batchexplorer-data-84123126.yaml) |
+| batchlabs-data-142067109 | evidence_only | [batchlabs-data-142067109.md](batchlabs-data-142067109.md) | [batchlabs-data-142067109.yaml](batchlabs-data-142067109.yaml) |
+| batchsparkscoringpredictivemaintenance-146637616 | evidence_only | [batchsparkscoringpredictivemaintenance-146637616.md](batchsparkscoringpredictivemaintenance-146637616.md) | [batchsparkscoringpredictivemaintenance-146637616.yaml](batchsparkscoringpredictivemaintenance-146637616.yaml) |
+| billingcodesamples-37146680 | evidence_only | [billingcodesamples-37146680.md](billingcodesamples-37146680.md) | [billingcodesamples-37146680.yaml](billingcodesamples-37146680.yaml) |
+| bio-compliancy-440159777 | evidence_only | [bio-compliancy-440159777.md](bio-compliancy-440159777.md) | [bio-compliancy-440159777.yaml](bio-compliancy-440159777.yaml) |
+| blobnfs-wsl2-711775848 | evidence_only | [blobnfs-wsl2-711775848.md](blobnfs-wsl2-711775848.md) | [blobnfs-wsl2-711775848.yaml](blobnfs-wsl2-711775848.yaml) |
+| bridge-to-kubernetes-514334405 | evidence_only | [bridge-to-kubernetes-514334405.md](bridge-to-kubernetes-514334405.md) | [bridge-to-kubernetes-514334405.yaml](bridge-to-kubernetes-514334405.yaml) |
+| build-modern-ai-apps-684203534 | evidence_only | [build-modern-ai-apps-684203534.md](build-modern-ai-apps-684203534.md) | [build-modern-ai-apps-684203534.yaml](build-modern-ai-apps-684203534.yaml) |
+| build-modern-ai-apps-hackathon-687535339 | evidence_only | [build-modern-ai-apps-hackathon-687535339.md](build-modern-ai-apps-hackathon-687535339.md) | [build-modern-ai-apps-hackathon-687535339.yaml](build-modern-ai-apps-hackathon-687535339.yaml) |
+| build2021-powerplatform-364439557 | evidence_only | [build2021-powerplatform-364439557.md](build2021-powerplatform-364439557.md) | [build2021-powerplatform-364439557.yaml](build2021-powerplatform-364439557.yaml) |
+| buildyourowncopilot-726184778 | evidence_only | [buildyourowncopilot-726184778.md](buildyourowncopilot-726184778.md) | [buildyourowncopilot-726184778.yaml](buildyourowncopilot-726184778.yaml) |
+| businesscontinuityguide-681144546 | evidence_only | [businesscontinuityguide-681144546.md](businesscontinuityguide-681144546.md) | [businesscontinuityguide-681144546.yaml](businesscontinuityguide-681144546.yaml) |
+| cae-bits-543570268 | evidence_only | [cae-bits-543570268.md](cae-bits-543570268.md) | [cae-bits-543570268.yaml](cae-bits-543570268.yaml) |
+| caf-sql-solutionfactory-280503510 | evidence_only | [caf-sql-solutionfactory-280503510.md](caf-sql-solutionfactory-280503510.md) | [caf-sql-solutionfactory-280503510.yaml](caf-sql-solutionfactory-280503510.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

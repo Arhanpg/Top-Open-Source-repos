@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:42:56+00:00'
+evidence_fingerprint: 5840358cef1cd135aff4aac9171219681e4fd0a4fc211e99d2c16f37c60c622e
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/reproducible-builds
+  repository_id: 362575136
+  url: https://github.com/dotnet/reproducible-builds
+  description: Best practices for build reproducibility with MSBuild
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T21:02:35Z'
+  stars: 225
+  readme_url: https://github.com/dotnet/reproducible-builds/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 032f431c2601526f74cc4fcf733a212b31737146
+  manifest_paths: []
+  source_files_inspected:
+  - src/DotNet.ReproducibleBuilds.Isolated/HostFxrResolver.cs
+  - src/DotNet.ReproducibleBuilds.Isolated/ValidateGlobalJsonSdkVersion.cs
+  repository_tree:
+    status: captured
+    sha: 9b99920c311c6ec4566c880578c00101cd06cd1d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# DotNet.ReproducibleBuilds"
+  why_used: Best practices for build reproducibility with MSBuild
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/DotNet.ReproducibleBuilds.Isolated/HostFxrResolver.cs,
+    src/DotNet.ReproducibleBuilds.Isolated/ValidateGlobalJsonSdkVersion.cs'
+  setup_and_usage:
+  - 'Usage: Add the following to your Directory.Build.props file so all projects in your solution have the package
+    added -- use the latest package version.'
+  - 'Usage: MSBuild 17.8 is required to generate binaries that can be fully reproduced. You''ll need Visual Studio
+    2022 17.8 and/or .NET 8.0.100 SDK. You''ll get a warning'
+  - 'Usage: if you''re using a lower version.'
+  - 'Usage: Prerelease packages are available on the following NuGet feed:'
+  - 'Usage: https://pkgs.dev.azure.com/dotnet/Projects/_packaging/ReproducibleBuilds/nuget/v3/index.json'
+  - 'Usage: Add the following to the top of your projects or to Directory.Build.props:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/reproducible-builds/blob/main/README.md
+  path: README.md
+  blob_sha: 032f431c2601526f74cc4fcf733a212b31737146
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 53500
+- type: Git tree
+  status: captured
+  sha: 9b99920c311c6ec4566c880578c00101cd06cd1d
+  truncated: false
+- type: source_file
+  path: src/DotNet.ReproducibleBuilds.Isolated/HostFxrResolver.cs
+  blob_sha: 8a1262dd222734be029e56eafce23a42a9f26dc3
+  retrieved: true
+- type: source_file
+  path: src/DotNet.ReproducibleBuilds.Isolated/ValidateGlobalJsonSdkVersion.cs
+  blob_sha: c69ec166265891907b0d766b477eae07d4415e60
+  retrieved: true

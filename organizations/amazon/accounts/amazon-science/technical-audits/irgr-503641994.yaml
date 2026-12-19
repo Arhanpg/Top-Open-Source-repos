@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:53:25+00:00'
+evidence_fingerprint: c8854aa5c0932b52d6bdca72a9307f2c9e2f6a0cad793aac1b6b275e33e98331
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/irgr
+  repository_id: 503641994
+  url: https://github.com/amazon-science/irgr
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T22:52:53Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/irgr/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b4cacca01da2c62a9c05722bce7a9a5bd1cbff2
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/base_utils.py
+  repository_tree:
+    status: captured
+    sha: 10c0ecf9ced4d6db25062e621aefbde3ffd3055d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code and data for the paper:'
+  why_used: 'This repository contains the code and data for the paper:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - BLEURT
+    - datasets
+    - deepspeed
+    - huggingface-hub
+    - multiprocess
+    - sagemaker
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - sentencepiece
+    - tensorboardX
+    - tensorflow
+    - tensorflow-estimator
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/base_utils.py,
+    src/entailment_bank/__init__.py, src/entailment_bank/eval/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/irgr/blob/main/README.md
+  path: README.md
+  blob_sha: 2b4cacca01da2c62a9c05722bce7a9a5bd1cbff2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: eb2fb50b442158a341a4163e3ffd5505449ad05a
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 416c164e701c4ce307d8280ca34311fc2e5a2779
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 150705
+    Jupyter Notebook: 101731
+- type: Git tree
+  status: captured
+  sha: 10c0ecf9ced4d6db25062e621aefbde3ffd3055d
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/base_utils.py
+  blob_sha: 51d196ee93cb4aca266c4a25b8c44f5c59f02b89
+  retrieved: true
+- type: source_file
+  path: src/entailment_bank/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/entailment_bank/eval/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

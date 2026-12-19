@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:43:41+00:00'
+evidence_fingerprint: 7757ab57136a0caf73161fcb725bab701bb3255d962b1ae37ae866e508161b12
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/setup-tencent-kona
+  repository_id: 942488898
+  url: https://github.com/Tencent/setup-tencent-kona
+  description: An extended GitHub setup-java action for supporting Tencent Kona JDK
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-04T03:27:42Z'
+  stars: 5
+  readme_url: https://github.com/Tencent/setup-tencent-kona/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3dd117febf9209903d87ab37c9736c5b1f7388fd
+  manifest_paths:
+  - package.json
+  - __tests__/cache/gradle1/build.gradle
+  - __tests__/cache/gradle2/build.gradle
+  - __tests__/cache/maven/pom.xml
+  source_files_inspected:
+  - src/auth.ts
+  - src/cache.ts
+  - src/cleanup-java.ts
+  - src/constants.ts
+  repository_tree:
+    status: captured
+    sha: ad67439f5aabad98b221b44e83e1a0707e250913
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**setup-tencent-kona is an extended GitHub setup-java action for supporting Tencent Kona JDK.**'
+  why_used: An extended GitHub setup-java action for supporting Tencent Kona JDK
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/cache'
+    - '@actions/core'
+    - '@actions/exec'
+    - '@actions/glob'
+    - '@actions/http-client'
+    - '@actions/io'
+    - '@actions/tool-cache'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vercel/ncc'
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-jest
+    - eslint-plugin-node
+    - jest
+    - jest-circus
+    - junit-jupiter-api
+    - prettier
+    - semver
+    - setup-java-maven-example
+    - ts-jest
+    - typescript
+    - xmlbuilder2
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/auth.ts, src/cache.ts,
+    src/cleanup-java.ts, src/constants.ts'
+  setup_and_usage:
+  - 'Usage: - java-version: The Java version that is going to be set up. Takes a whole or semver Java version. If
+    not specified, the action will expect java-version-file input to be specified.'
+  - 'Usage: - java-version-file: The path to a file containing java version. Supported file types are .java-version
+    and .tool-versions. See more details in about .java-version-file.'
+  - 'Usage: - distribution: _(required)_ Java distribution.'
+  - 'Usage: - java-package: The packaging variant of the chosen distribution. Possible values: jdk, jre, jdk+fx,
+    jre+fx. Default value: jdk.'
+  - 'Usage: - architecture: The target architecture of the package. Possible values: x86, x64, armv7, aarch64, ppc64le.
+    Default value: Derived from the runner machine.'
+  - 'Usage: - jdkFile: If a use-case requires a custom distribution setup-java uses the compressed JDK from the
+    location pointed by this input and will take care of the installation and caching on the VM.'
+  - 'Usage: - check-latest: Setting this option makes the action to check for the latest available version for the
+    version spec.'
+  - 'Usage: - cache: Quick setup caching for the dependencies managed through one of the predefined package managers.
+    It can be one of "maven", "gradle" or "sbt".'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/setup-tencent-kona/blob/main/README.md
+  path: README.md
+  blob_sha: 3dd117febf9209903d87ab37c9736c5b1f7388fd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 69b6380d00dec6f114a23d106790c1506c0b2c1d
+  retrieved: true
+- type: manifest
+  path: __tests__/cache/gradle1/build.gradle
+  blob_sha: 6f3ef94b6d0318a93859ead195407a51310e0bc4
+  retrieved: true
+- type: manifest
+  path: __tests__/cache/gradle2/build.gradle
+  blob_sha: a65d41b5fed18ac2f6fed779eaf914f0438c198f
+  retrieved: true
+- type: manifest
+  path: __tests__/cache/maven/pom.xml
+  blob_sha: 419600daa043d944e55856d57398074c9e8973aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 315361
+    JavaScript: 2107
+    Shell: 1058
+- type: Git tree
+  status: captured
+  sha: ad67439f5aabad98b221b44e83e1a0707e250913
+  truncated: false
+- type: source_file
+  path: src/auth.ts
+  blob_sha: c8ea6291ccc5e873e2f74bc7bf8be9c2419f2a1f
+  retrieved: true
+- type: source_file
+  path: src/cache.ts
+  blob_sha: 7d13839eeef21940bd96df8a0149c162c3ca2e87
+  retrieved: true
+- type: source_file
+  path: src/cleanup-java.ts
+  blob_sha: e09e6a2d02b4c497ae7336d2761175a02c91799b
+  retrieved: true
+- type: source_file
+  path: src/constants.ts
+  blob_sha: 93af286f8ce50caa2f3192101ec6d97130106ee5
+  retrieved: true

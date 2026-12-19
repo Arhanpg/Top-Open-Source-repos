@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:04:56+00:00'
+evidence_fingerprint: 806961de336bff11c11905ad68c70e1a08fd2acd08e8f056f9abeb4e039520cc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-flows-samples
+  repository_id: 932431732
+  url: https://github.com/aws-samples/amazon-bedrock-flows-samples
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-02T10:29:27Z'
+  stars: 102
+  readme_url: https://github.com/aws-samples/amazon-bedrock-flows-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d35433fe2399d937a8ae0dc48100a5f9029e10e8
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/bedrock_flow_manager.py
+  repository_tree:
+    status: captured
+    sha: 9a675657859bcfa815e105624e6812e9d8a05f50
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 👋 Welcome to Amazon Bedrock Flows Templates 👋
+  why_used: 👋 Welcome to Amazon Bedrock Flows Templates 👋
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - rich
+    - termcolor
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bedrock_flow_manager.py'
+  setup_and_usage:
+  - 'Quick Start: There are two ways to execute (import a Flow) the samples:'
+  - 'Basic Usage: python src/bedrock_flow_manager.py [arguments]'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-flows-samples/blob/main/README.md
+  path: README.md
+  blob_sha: d35433fe2399d937a8ae0dc48100a5f9029e10e8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3d02f4a58a1f1370374287202d23e1d86cbb40ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 42494
+    Jupyter Notebook: 13187
+- type: Git tree
+  status: captured
+  sha: 9a675657859bcfa815e105624e6812e9d8a05f50
+  truncated: false
+- type: source_file
+  path: src/bedrock_flow_manager.py
+  blob_sha: 09cd5aa40bfbb3e9d8636a5a22c2d08f7fd2d790
+  retrieved: true

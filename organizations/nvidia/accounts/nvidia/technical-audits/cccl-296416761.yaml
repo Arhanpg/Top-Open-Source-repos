@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:02:01+00:00'
+evidence_fingerprint: 0fdc0f76a7c91e5b6e4352dff719869e655be0e32574d87cc991177826afc9e9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cccl
+  repository_id: 296416761
+  url: https://github.com/NVIDIA/cccl
+  description: CUDA Core Compute Libraries
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T13:43:01Z'
+  stars: 2604
+  readme_url: https://github.com/NVIDIA/cccl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ecaf4bbec1f64f60176bd40332b800775beb062c
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - c/CMakeLists.txt
+  - c2h/CMakeLists.txt
+  - ci/CMakeLists.txt
+  - cub/CMakeLists.txt
+  source_files_inspected:
+  - skills/cccl/evals/files/cccl-host-compiler-include/code/src/main.cpp
+  - c/parallel.v2/src/hostjit/codegen/bitcode.cpp
+  - c/parallel.v2/src/hostjit/codegen/cub_call.cpp
+  - c/parallel.v2/src/hostjit/codegen/iterators.cpp
+  repository_tree:
+    status: captured
+    sha: 43cbccaa4d0ef448677533282118cc15a16e0ea0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the CUDA Core Compute Libraries (CCCL) where our mission is to make CUDA more delightful.
+  why_used: CUDA Core Compute Libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Python
+    - C
+    - CMake
+    - Cython
+    - Shell
+    - PowerShell
+    - Jupyter Notebook
+    - Standard ML
+    - GDB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/cccl/evals/files/cccl-host-compiler-include/code/src/main.cpp,
+    c/parallel.v2/src/hostjit/codegen/bitcode.cpp, c/parallel.v2/src/hostjit/codegen/cub_call.cpp, c/parallel.v2/src/hostjit/codegen/iterators.cpp'
+  setup_and_usage:
+  - 'Installation: The default CMake options generate only installation rules, so the familiar'
+  - 'Installation: cmake . && make install workflow just works:'
+  - 'Installation: git clone https://github.com/NVIDIA/cccl.git'
+  - 'Installation: cmake . -DCMAKE_INSTALL_PREFIX=/usr/local'
+  - 'Installation: A convenience script is also provided:'
+  - 'Installation: ci/install_cccl.sh /usr/local'
+  - 'Advanced installation using presets: CMake presets are also available with options for including experimental'
+  - 'Advanced installation using presets: cmake --preset install -DCMAKE_INSTALL_PREFIX=/usr/local'
+  limitations:
+  - 'Platform Support: **Objective:** This section describes where users can expect CCCL to compile and run successfully.'
+  - 'Platform Support: In general, CCCL should work everywhere the CUDA Toolkit is supported, however, the devil
+    is in the details.'
+  - 'Platform Support: The sections below describe the details of support and testing for different versions of
+    the CUDA Toolkit, host compilers, and C++ dialects.'
+  - 'CUDA Toolkit (CTK) Compatibility: - The latest version of CCCL is backward compatible with the current and
+    preceding CTK major version series'
+  - 'CUDA Toolkit (CTK) Compatibility: - CCCL is never forward compatible with any version of the CTK. Always use
+    the same or newer than what is included with your CTK.'
+  - 'CUDA Toolkit (CTK) Compatibility: - Minor version CCCL upgrades won''t break existing code, but new features
+    may not support all CTK versions'
+  - 'CUDA Toolkit (CTK) Compatibility: CCCL users are encouraged to capitalize on the latest enhancements and "live
+    at head" by always using the newest version of CCCL.'
+  - 'CUDA Toolkit (CTK) Compatibility: For a seamless experience, you can upgrade CCCL independently of the entire
+    CUDA Toolkit.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cccl/blob/main/README.md
+  path: README.md
+  blob_sha: ecaf4bbec1f64f60176bd40332b800775beb062c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1253aa0dfc386d4f7b8fad383dc0de88045d5bdc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: cb69013d9914472b7052d06696289319840e4666
+  retrieved: true
+- type: manifest
+  path: c/CMakeLists.txt
+  blob_sha: fe2866dfc6f945abef854ae325cd7b9a2d890491
+  retrieved: true
+- type: manifest
+  path: c2h/CMakeLists.txt
+  blob_sha: 0f9a437a6fd620e936a8d104153434fa6b707e74
+  retrieved: true
+- type: manifest
+  path: ci/CMakeLists.txt
+  blob_sha: 0130ac18bfab1fce82e72a6ea4ed6d49da80e8e9
+  retrieved: true
+- type: manifest
+  path: cub/CMakeLists.txt
+  blob_sha: 1194ff1cbab712015300c4d8fc55c4571d4e9008
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 39153154
+    Cuda: 21943022
+    Python: 5819501
+    C: 871547
+    CMake: 690791
+    Cython: 446154
+    Shell: 343967
+    PowerShell: 85769
+    Jupyter Notebook: 11698
+    Standard ML: 8541
+    GDB: 51
+- type: Git tree
+  status: captured
+  sha: 43cbccaa4d0ef448677533282118cc15a16e0ea0
+  truncated: false
+- type: source_file
+  path: skills/cccl/evals/files/cccl-host-compiler-include/code/src/main.cpp
+  blob_sha: 82b276f17426cce82170109c89e794d8905c772e
+  retrieved: true
+- type: source_file
+  path: c/parallel.v2/src/hostjit/codegen/bitcode.cpp
+  blob_sha: ecb6fcb2c879cd53b6091d330ed0e0234db63dbb
+  retrieved: true
+- type: source_file
+  path: c/parallel.v2/src/hostjit/codegen/cub_call.cpp
+  blob_sha: 0f6b56fac4b245773d20195752a22f1b70e64c3e
+  retrieved: true
+- type: source_file
+  path: c/parallel.v2/src/hostjit/codegen/iterators.cpp
+  blob_sha: 3da2b4500c969d23f022cd9fcf300d891ca26da5
+  retrieved: true

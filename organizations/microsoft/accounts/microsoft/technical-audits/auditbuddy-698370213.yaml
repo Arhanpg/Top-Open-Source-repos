@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:56:05+00:00'
+evidence_fingerprint: 1d51fea94ae5553a23bf18d14393166ef67819b79a9226f3e6df1b4a76687827
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AuditBuddy
+  repository_id: 698370213
+  url: https://github.com/microsoft/AuditBuddy
+  description: A set of PowerShell cmdlets used to manage Audit settings on Windows
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-03T21:58:04Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/AuditBuddy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: caa39ae1e3723884ecff712424fe67e99525c608
+  manifest_paths: []
+  source_files_inspected:
+  - AuditBuddy.Library.Tests/describe_AdvancedAuditPolicyManager.cs
+  - AuditBuddy.Library.Tests/describe_AuditPolicyManager.cs
+  - AuditBuddy.Library/AdvancedAuditPolicyManager.cs
+  - AuditBuddy.Library/AuditPolicyManager.cs
+  repository_tree:
+    status: captured
+    sha: 722a0a086d795a0404dce1ec34bcc18b1cccd83e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**AudityBuddy** is a PowerShell Cmdlet used to manage Windows Audit settings.'
+  why_used: A set of PowerShell cmdlets used to manage Audit settings on Windows
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AuditBuddy.Library.Tests/describe_AdvancedAuditPolicyManager.cs,
+    AuditBuddy.Library.Tests/describe_AuditPolicyManager.cs, AuditBuddy.Library/AdvancedAuditPolicyManager.cs, AuditBuddy.Library/AuditPolicyManager.cs'
+  setup_and_usage:
+  - 'Installation: The module can directly be installed from the PSGallery using'
+  - 'Installation: Install-Module -Name AuditBuddy'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AuditBuddy/blob/main/README.md
+  path: README.md
+  blob_sha: caa39ae1e3723884ecff712424fe67e99525c608
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 84708
+    PowerShell: 2080
+- type: Git tree
+  status: captured
+  sha: 722a0a086d795a0404dce1ec34bcc18b1cccd83e
+  truncated: false
+- type: source_file
+  path: AuditBuddy.Library.Tests/describe_AdvancedAuditPolicyManager.cs
+  blob_sha: f5fe5d604213211df3516a1d1a6f655d5da28ab6
+  retrieved: true
+- type: source_file
+  path: AuditBuddy.Library.Tests/describe_AuditPolicyManager.cs
+  blob_sha: bf42faf0cdc15d164cfddfc6460ddd3de30cda99
+  retrieved: true
+- type: source_file
+  path: AuditBuddy.Library/AdvancedAuditPolicyManager.cs
+  blob_sha: 3fef6741675395b2fcd30e616c86c3aeabc9419c
+  retrieved: true
+- type: source_file
+  path: AuditBuddy.Library/AuditPolicyManager.cs
+  blob_sha: 7ec14f906a8d52b26537592871f2001996f8d37e
+  retrieved: true

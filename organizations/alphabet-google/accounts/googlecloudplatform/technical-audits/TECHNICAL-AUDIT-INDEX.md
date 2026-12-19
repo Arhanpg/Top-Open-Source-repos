@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-19T14:52:12+00:00
+Updated: 2026-12-19T19:08:54+00:00
 
 ## Status counts
 
-- evidence_only: 255
+- evidence_only: 270
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -245,6 +245,21 @@ Updated: 2026-12-19T14:52:12+00:00
 | ces-twilio-adapter-1072151628 | evidence_only | [ces-twilio-adapter-1072151628.md](ces-twilio-adapter-1072151628.md) | [ces-twilio-adapter-1072151628.yaml](ces-twilio-adapter-1072151628.yaml) |
 | chaos-engineering-797972301 | evidence_only | [chaos-engineering-797972301.md](chaos-engineering-797972301.md) | [chaos-engineering-797972301.yaml](chaos-engineering-797972301.yaml) |
 | checkpoint-replicator-1077742032 | evidence_only | [checkpoint-replicator-1077742032.md](checkpoint-replicator-1077742032.md) | [checkpoint-replicator-1077742032.yaml](checkpoint-replicator-1077742032.yaml) |
+| chef-google-96467146 | evidence_only | [chef-google-96467146.md](chef-google-96467146.md) | [chef-google-96467146.yaml](chef-google-96467146.yaml) |
+| chef-google-auth-95150949 | evidence_only | [chef-google-auth-95150949.md](chef-google-auth-95150949.md) | [chef-google-auth-95150949.yaml](chef-google-auth-95150949.yaml) |
+| chef-google-bigquery-150654283 | evidence_only | [chef-google-bigquery-150654283.md](chef-google-bigquery-150654283.md) | [chef-google-bigquery-150654283.yaml](chef-google-bigquery-150654283.yaml) |
+| chef-google-compute-95151081 | evidence_only | [chef-google-compute-95151081.md](chef-google-compute-95151081.md) | [chef-google-compute-95151081.yaml](chef-google-compute-95151081.yaml) |
+| chef-google-container-95151151 | evidence_only | [chef-google-container-95151151.md](chef-google-container-95151151.md) | [chef-google-container-95151151.yaml](chef-google-container-95151151.yaml) |
+| chef-google-dns-95151024 | evidence_only | [chef-google-dns-95151024.md](chef-google-dns-95151024.md) | [chef-google-dns-95151024.yaml](chef-google-dns-95151024.yaml) |
+| chef-google-iam-114302477 | evidence_only | [chef-google-iam-114302477.md](chef-google-iam-114302477.md) | [chef-google-iam-114302477.yaml](chef-google-iam-114302477.yaml) |
+| chef-google-spanner-114302467 | evidence_only | [chef-google-spanner-114302467.md](chef-google-spanner-114302467.md) | [chef-google-spanner-114302467.yaml](chef-google-spanner-114302467.yaml) |
+| chef-google-sql-95151238 | evidence_only | [chef-google-sql-95151238.md](chef-google-sql-95151238.md) | [chef-google-sql-95151238.yaml](chef-google-sql-95151238.yaml) |
+| chef-google-storage-95151115 | evidence_only | [chef-google-storage-95151115.md](chef-google-storage-95151115.md) | [chef-google-storage-95151115.yaml](chef-google-storage-95151115.yaml) |
+| chocolate-ai-862353043 | evidence_only | [chocolate-ai-862353043.md](chocolate-ai-862353043.md) | [chocolate-ai-862353043.yaml](chocolate-ai-862353043.yaml) |
+| ci-cd-for-data-processing-workflow-186057993 | evidence_only | [ci-cd-for-data-processing-workflow-186057993.md](ci-cd-for-data-processing-workflow-186057993.md) | [ci-cd-for-data-processing-workflow-186057993.yaml](ci-cd-for-data-processing-workflow-186057993.yaml) |
+| ci-for-data-in-bigquery-490781091 | evidence_only | [ci-for-data-in-bigquery-490781091.md](ci-for-data-in-bigquery-490781091.md) | [ci-for-data-in-bigquery-490781091.yaml](ci-for-data-in-bigquery-490781091.yaml) |
+| cicd-foundation-694226068 | evidence_only | [cicd-foundation-694226068.md](cicd-foundation-694226068.md) | [cicd-foundation-694226068.yaml](cicd-foundation-694226068.yaml) |
+| citrix-on-gcp-133066695 | evidence_only | [citrix-on-gcp-133066695.md](citrix-on-gcp-133066695.md) | [citrix-on-gcp-133066695.yaml](citrix-on-gcp-133066695.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

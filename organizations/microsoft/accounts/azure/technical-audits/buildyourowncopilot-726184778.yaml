@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:01:28+00:00'
+evidence_fingerprint: 3b6283235b5488496e66538edb0fc04bd4a419d4304eda50322722cae8a8dfc2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/BuildYourOwnCopilot
+  repository_id: 726184778
+  url: https://github.com/Azure/BuildYourOwnCopilot
+  description: 'Reference solution for how to build your own production-ready Copilot in Azure on .NET 8 using:
+    Azure Cosmos DB and its vector database capabilities, containerized and running on AKS or ACA using Managed
+    Identities and Semantic Kernel Agents and Plug-ins for Azure OpenAI Service.'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-08T16:01:41Z'
+  stars: 75
+  readme_url: https://github.com/Azure/BuildYourOwnCopilot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eb4efb608ef987370eb61d504c93c36621b59ea4
+  manifest_paths:
+  - src/ChatAPI/Dockerfile
+  - src/UserPortal/Dockerfile
+  - infra/aks/.devcontainer/Dockerfile
+  source_files_inspected:
+  - src/ChatAPI/ChatEndpoints.cs
+  - src/ChatAPI/Program.cs
+  - src/Common/Exceptions/ItemTransformerException.cs
+  - src/Common/Extensions/JsonExtensions.cs
+  repository_tree:
+    status: captured
+    sha: e96980ed5bd27089e1d0a758ac897519cce5097d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution demonstrates how to design and implement a Generative AI solution that incorporates Azure
+    Cosmos DB with Azure OpenAI Service along with other key Azure services, to build an AI assistant user interface.
+    The core Large Language Model (LLM) interaction pattern is Retrieval Augmented Generation (RAG) and the LLM
+    orchestrator used to implement the pattern is Semantic Kernel.
+  why_used: 'Reference solution for how to build your own production-ready Copilot in Azure on .NET 8 using: Azure
+    Cosmos DB and its vector database capabilities, containerized and running on AKS or ACA using Managed Identities
+    and Semantic Kernel Agents and Plug-ins for Azure OpenAI Service.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Bicep
+    - PowerShell
+    - HTML
+    - Dockerfile
+    - Mustache
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ChatAPI/ChatEndpoints.cs,
+    src/ChatAPI/Program.cs, src/Common/Exceptions/ItemTransformerException.cs, src/Common/Extensions/JsonExtensions.cs'
+  setup_and_usage:
+  - 'Getting Started: To deploy the solution follow the Deployment steps below. Once deployed, follow these links
+    to get familiar with and explore the solution.'
+  - 'Getting Started: - Key Concepts to Understand'
+  - 'Getting Started: - Solution QuickStart'
+  - 'Getting Started: - Run and Debug Locally'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/BuildYourOwnCopilot/blob/main/README.md
+  path: README.md
+  blob_sha: eb4efb608ef987370eb61d504c93c36621b59ea4
+  retrieved: true
+- type: manifest
+  path: src/ChatAPI/Dockerfile
+  blob_sha: 298cd68e22aab90fcc9646ce953238b651037d50
+  retrieved: true
+- type: manifest
+  path: src/UserPortal/Dockerfile
+  blob_sha: 31edb2530d5ff64205fc6e99aaa374718aa8e3e6
+  retrieved: true
+- type: manifest
+  path: infra/aks/.devcontainer/Dockerfile
+  blob_sha: a933f0ed4bfc860e52916d65f0676ea771704e65
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 305024
+    Bicep: 118853
+    PowerShell: 86186
+    HTML: 41286
+    Dockerfile: 5275
+    Mustache: 4616
+    JavaScript: 247
+- type: Git tree
+  status: captured
+  sha: e96980ed5bd27089e1d0a758ac897519cce5097d
+  truncated: false
+- type: source_file
+  path: src/ChatAPI/ChatEndpoints.cs
+  blob_sha: 214f9aa005a51bbba8ac5bf8d53a1f5e7e4a2eb7
+  retrieved: true
+- type: source_file
+  path: src/ChatAPI/Program.cs
+  blob_sha: 6ea3fc09a6e414e68c1a619a352f6b7649b6bf45
+  retrieved: true
+- type: source_file
+  path: src/Common/Exceptions/ItemTransformerException.cs
+  blob_sha: 4d3de2000d1db746339cba15bf0c665620c6eedd
+  retrieved: true
+- type: source_file
+  path: src/Common/Extensions/JsonExtensions.cs
+  blob_sha: b2ed6b28f4dc4533b954d29b7f010c786fcbb1db
+  retrieved: true

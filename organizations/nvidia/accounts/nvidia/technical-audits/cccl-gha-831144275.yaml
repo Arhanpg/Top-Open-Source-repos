@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:03:52+00:00'
+evidence_fingerprint: c8fdbc27d73feb97eb1f598ec4feaa0b193f423379ca5719d8ab9d560234bec5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cccl-gha
+  repository_id: 831144275
+  url: https://github.com/NVIDIA/cccl-gha
+  description: Github Action infrastructure for CCCL
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-23T20:31:54Z'
+  stars: 2
+  readme_url: null
+  readme_path: null
+  readme_sha: null
+  manifest_paths: []
+  source_files_inspected:
+  - .github/actions/workflow-build/build-workflow.py
+  - .github/actions/workflow-build/prepare-workflow-dispatch.py
+  - .github/actions/workflow-results/final-summary.py
+  - .github/actions/workflow-results/parse-job-times.py
+  repository_tree:
+    status: captured
+    sha: 7bb0fe5719b99490ee41d2da96a6433e05266649
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Github Action infrastructure for CCCL
+  why_used: Github Action infrastructure for CCCL
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/workflow-build/build-workflow.py,
+    .github/actions/workflow-build/prepare-workflow-dispatch.py, .github/actions/workflow-results/final-summary.py,
+    .github/actions/workflow-results/parse-job-times.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: null
+  path: null
+  blob_sha: null
+  retrieved: false
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 7bb0fe5719b99490ee41d2da96a6433e05266649
+  truncated: false
+- type: source_file
+  path: .github/actions/workflow-build/build-workflow.py
+  blob_sha: a3b216e3fd8262696dadc592cfd7f650f461d044
+  retrieved: true
+- type: source_file
+  path: .github/actions/workflow-build/prepare-workflow-dispatch.py
+  blob_sha: fbdde691019005e250f31a7951a437dfe5672afe
+  retrieved: true
+- type: source_file
+  path: .github/actions/workflow-results/final-summary.py
+  blob_sha: 62cfa63bf75d06e805d9f2fff62d6a4dc6fb4738
+  retrieved: true
+- type: source_file
+  path: .github/actions/workflow-results/parse-job-times.py
+  blob_sha: b30d585a0a6e9c46ae069200c184e89c365e34f0
+  retrieved: true

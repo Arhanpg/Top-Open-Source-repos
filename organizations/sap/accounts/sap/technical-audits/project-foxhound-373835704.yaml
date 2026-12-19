@@ -1,0 +1,334 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:56:35+00:00'
+evidence_fingerprint: 24199e08d527104c60079360f4d0ec0b50271204f712048f988dcd0addc83b7d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/project-foxhound
+  repository_id: 373835704
+  url: https://github.com/SAP/project-foxhound
+  description: A web browser with dynamic data-flow tracking enabled in the Javascript engine and DOM, based on
+    Mozilla Firefox (https://github.com/mozilla-firefox/firefox). It can be used to identify insecure data flows
+    or data privacy leaks in client-side web applications.
+  default_branch: main
+  license_spdx: GPL-3.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T07:12:03Z'
+  stars: 197
+  readme_url: https://github.com/SAP/project-foxhound/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2803b16291802de7109b01ec35a7b4e7bdc94c81
+  manifest_paths:
+  - build.gradle
+  - Cargo.toml
+  - dockerfiles/Dockerfile
+  - build/workspace-hack/Cargo.toml
+  - config/mozunit/setup.py
+  - browser/app/nmhproxy/Cargo.toml
+  source_files_inspected:
+  - browser/app/desktop-launcher/main.cpp
+  - browser/app/nmhproxy/src/main.rs
+  - browser/components/shell/rust/shell_windows/src/lib.rs
+  - devtools/client/aboutdebugging/src/actions/index.js
+  repository_tree:
+    status: captured
+    sha: 0d6e17b5bf0882ee624632059063e478817138b3
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the repository for project "Foxhound", a Firefox fork capable of tracking taint flows through
+    the browser.
+  why_used: A web browser with dynamic data-flow tracking enabled in the Javascript engine and DOM, based on Mozilla
+    Firefox (https://github.com/mozilla-firefox/firefox). It can be used to identify insecure data flows or data
+    privacy leaks in client-side web applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C++
+    - HTML
+    - C
+    - Kotlin
+    - Python
+    - Rust
+    - TypeScript
+    - Assembly
+    - Fluent
+    - CSS
+    - Java
+    - Makefile
+    - Objective-C++
+    - Shell
+    - WebIDL
+    - GLSL
+    - NSIS
+    - SCSS
+    - Objective-C
+    - Perl
+    - Roff
+    - Pawn
+    - M4
+    - CMake
+    - C#
+    - NASL
+    - Jinja
+    - Swift
+    - Dockerfile
+    - Starlark
+    - IL Assembly
+    - Meson
+    - PHP
+    - Ragel
+    - HLSL
+    - WGSL
+    - Batchfile
+    - XSLT
+    - Go
+    - AIDL
+    - Lex
+    - Go Template
+    - Pascal
+    - Befunge
+    - GDB
+    - PowerShell
+    - SWIG
+    - IDL
+    - Yacc
+    - RenderScript
+    - Awk
+    - Euphoria
+    - sed
+    - DTrace
+    - R
+    - Mako
+    - Ruby
+    - Gnuplot
+    - CoffeeScript
+    - WebAssembly
+    - Scilab
+    - Linker Script
+    - Stylus
+    frameworks_and_libraries: []
+    dependencies:
+    - allocator-api2
+    - arrayvec
+    - bindgen
+    - bitflags
+    - byteorder
+    - bytes
+    - cc
+    - chrono
+    - clap
+    - crossbeam-utils
+    - dirs
+    - dist-bin
+    - env_logger
+    - flate2
+    - fluent
+    - fluent-langneg
+    - fnv
+    - form_urlencoded
+    - futures
+    - futures-channel
+    - futures-core
+    - futures-executor
+    - futures-sink
+    - futures-util
+    - getrandom
+    - hashbrown
+    - hex
+    - hyper
+    - icu_locale_core
+    - icu_properties
+    - idna
+    - indexmap
+    - itertools
+    - libc
+    - log
+    - memchr
+    - mio
+    - mozbuild
+    - mozilla-central-workspace-hack
+    - nom
+    - num-integer
+    - num-traits
+    - object
+    - once_cell
+    - percent-encoding
+    - phf
+    - proc-macro2
+    - quote
+    - regex
+    - rkv
+    - scroll
+    - semver
+    - serde
+    - serde_json
+    - smallvec
+    - stable_deref_trait
+    - strsim
+    - syn
+    - tempfile
+    - time
+    - time-macros
+    - tinystr
+    - tokio
+    - tokio-util
+    - toml
+    - tracing
+    - unic-langid
+    - unic-langid-impl
+    - unicode-bidi
+    - uniffi
+    - url
+    - uuid
+    - xml-rs
+    - yoke
+    - zerocopy
+    - zerofrom
+    - zerovec
+    - zip
+    build_and_package_tools:
+    - Gradle build file
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: browser/app/desktop-launcher/main.cpp,
+    browser/app/nmhproxy/src/main.rs, browser/components/shell/rust/shell_windows/src/lib.rs, devtools/client/aboutdebugging/src/actions/index.js'
+  setup_and_usage:
+  - 'Usage: If an insecure data flow is discovered by the browser, it will output a warning message to the JavaScript
+    console and trigger the __taintreport event.'
+  - 'Usage: To get more information about the discovered data flow, you can add an event listener like this:'
+  - 'Usage: function handleTaintReport(report) {'
+  - 'Usage: console.log(report.detail);'
+  - 'Usage: window.addEventListener("__taintreport", handleTaintReport);'
+  - 'Usage: This functionality can be expanded in a web extension in order to alert the user or to export findings
+    for reporting.'
+  - 'Usage: More information on the sources and sinks which are instrumented as part of the code can be found here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/project-foxhound/blob/main/README.md
+  path: README.md
+  blob_sha: 2803b16291802de7109b01ec35a7b4e7bdc94c81
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: a601b6114b2a7cd7bcc1a4fb3151e9608a46142f
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 4d1b157b37703e4aa86452accbfc89b5dc322ab8
+  retrieved: true
+- type: manifest
+  path: dockerfiles/Dockerfile
+  blob_sha: d1e3aea9249069a6993dc467d3b7ea37fd0d9611
+  retrieved: true
+- type: manifest
+  path: build/workspace-hack/Cargo.toml
+  blob_sha: b3d5156490aabf274f4d7d5cdd7e2556b83ba820
+  retrieved: true
+- type: manifest
+  path: config/mozunit/setup.py
+  blob_sha: c2771b9053b90d2d2c66ac0c35c37f175a9331b8
+  retrieved: true
+- type: manifest
+  path: browser/app/nmhproxy/Cargo.toml
+  blob_sha: d4327732937c1605ba2ce2f4e4961be6a7d9b4b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 334287821
+    C++: 305413942
+    HTML: 249578965
+    C: 121814173
+    Kotlin: 35441192
+    Python: 30966166
+    Rust: 18328779
+    TypeScript: 11319877
+    Assembly: 7700456
+    Fluent: 6003319
+    CSS: 4779832
+    Java: 4091693
+    Makefile: 2368887
+    Objective-C++: 2365799
+    Shell: 2004276
+    WebIDL: 1925005
+    GLSL: 1337798
+    NSIS: 627496
+    SCSS: 594740
+    Objective-C: 526361
+    Perl: 516867
+    Roff: 479648
+    Pawn: 364266
+    M4: 154608
+    CMake: 151753
+    C#: 126138
+    NASL: 99338
+    Jinja: 90569
+    Swift: 68495
+    Dockerfile: 64764
+    Starlark: 58813
+    IL Assembly: 52395
+    Meson: 48416
+    PHP: 35367
+    Ragel: 34669
+    HLSL: 33257
+    WGSL: 29996
+    Batchfile: 29899
+    XSLT: 20707
+    Go: 14155
+    AIDL: 13656
+    Lex: 11658
+    Go Template: 9701
+    Pascal: 6780
+    Befunge: 6280
+    GDB: 5961
+    PowerShell: 5881
+    SWIG: 3312
+    IDL: 2752
+    Yacc: 2517
+    RenderScript: 2255
+    Awk: 2216
+    Euphoria: 1894
+    sed: 1562
+    DTrace: 1297
+    R: 1064
+    Mako: 1006
+    Ruby: 836
+    Gnuplot: 710
+    CoffeeScript: 623
+    WebAssembly: 450
+    Scilab: 99
+    Linker Script: 97
+    Stylus: 82
+- type: Git tree
+  status: captured
+  sha: 0d6e17b5bf0882ee624632059063e478817138b3
+  truncated: true
+- type: source_file
+  path: browser/app/desktop-launcher/main.cpp
+  blob_sha: 4baaff9bdc7ac39ff464e45047034545618ec244
+  retrieved: true
+- type: source_file
+  path: browser/app/nmhproxy/src/main.rs
+  blob_sha: 02351eb0f15672143e7a6f0bb4f9f50efc28e22b
+  retrieved: true
+- type: source_file
+  path: browser/components/shell/rust/shell_windows/src/lib.rs
+  blob_sha: 10b48f116836a37aefb244747e0ac97ac0701e9a
+  retrieved: true
+- type: source_file
+  path: devtools/client/aboutdebugging/src/actions/index.js
+  blob_sha: 797d2c5831cdd9d20ca1e73ae99a4748b538564b
+  retrieved: true

@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:44:46+00:00'
+evidence_fingerprint: 6650aefdbfce80c06e45a0402079796984834e36c61b8b6da244caf0b64e0781
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/roslyn
+  repository_id: 29078997
+  url: https://github.com/dotnet/roslyn
+  description: The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T06:41:37Z'
+  stars: 20808
+  readme_url: https://github.com/dotnet/roslyn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ca941c70381659d78656ebd819c7a82e4cd204c2
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/Analyzers/Core/Analyzers/AbstractBuiltInCodeStyleDiagnosticAnalyzer.cs
+  - src/Analyzers/Core/Analyzers/AbstractBuiltInCodeStyleDiagnosticAnalyzer_Core.cs
+  - src/Analyzers/Core/Analyzers/AbstractBuiltInUnnecessaryCodeStyleDiagnosticAnalyzer.cs
+  - src/Analyzers/Core/Analyzers/AbstractCodeQualityDiagnosticAnalyzer.cs
+  repository_tree:
+    status: captured
+    sha: 68f22413a5eb92fd73c6e4067195f1a29bbe6f27
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Roslyn is the open-source implementation of both the C# and Visual Basic compilers with an API surface
+    for building code analysis tools.
+  why_used: The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs.
+  core_features:
+  - name: dotnet/csharplang for C# specific issues
+    description: dotnet/csharplang for C# specific issues
+    evidence:
+    - README.md#C# and Visual Basic Language Feature Suggestions
+  - name: dotnet/vblang for VB-specific features
+    description: dotnet/vblang for VB-specific features
+    evidence:
+    - README.md#C# and Visual Basic Language Feature Suggestions
+  - name: dotnet/csharplang for features that affect both languages
+    description: dotnet/csharplang for features that affect both languages
+    evidence:
+    - README.md#C# and Visual Basic Language Feature Suggestions
+  technology_stack:
+    languages:
+    - C#
+    - Visual Basic .NET
+    - HTML
+    - PowerShell
+    - 1C Enterprise
+    - IL Assembly
+    - Shell
+    - Python
+    - CMake
+    - CSS
+    - Vim Snippet
+    - Batchfile
+    - ReScript
+    - Dockerfile
+    - F#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Analyzers/Core/Analyzers/AbstractBuiltInCodeStyleDiagnosticAnalyzer.cs,
+    src/Analyzers/Core/Analyzers/AbstractBuiltInCodeStyleDiagnosticAnalyzer_Core.cs, src/Analyzers/Core/Analyzers/AbstractBuiltInUnnecessaryCodeStyleDiagnosticAnalyzer.cs,
+    src/Analyzers/Core/Analyzers/AbstractCodeQualityDiagnosticAnalyzer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/roslyn/blob/main/README.md
+  path: README.md
+  blob_sha: ca941c70381659d78656ebd819c7a82e4cd204c2
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: dc4d9a1089fc3b0d8de3de2a8fbba4c6d61d014e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 250137389
+    Visual Basic .NET: 76131928
+    HTML: 590128
+    PowerShell: 300543
+    1C Enterprise: 257760
+    IL Assembly: 195213
+    Shell: 183530
+    Python: 17004
+    CMake: 15510
+    CSS: 12922
+    Vim Snippet: 12706
+    Batchfile: 8582
+    ReScript: 2804
+    Dockerfile: 951
+    F#: 554
+- type: Git tree
+  status: captured
+  sha: 68f22413a5eb92fd73c6e4067195f1a29bbe6f27
+  truncated: false
+- type: source_file
+  path: src/Analyzers/Core/Analyzers/AbstractBuiltInCodeStyleDiagnosticAnalyzer.cs
+  blob_sha: 9ff82c4829633938760dd5ab7a72e6dea9319625
+  retrieved: true
+- type: source_file
+  path: src/Analyzers/Core/Analyzers/AbstractBuiltInCodeStyleDiagnosticAnalyzer_Core.cs
+  blob_sha: b91fd230bf02f43fa8ab5e23b3948fec12cd13a6
+  retrieved: true
+- type: source_file
+  path: src/Analyzers/Core/Analyzers/AbstractBuiltInUnnecessaryCodeStyleDiagnosticAnalyzer.cs
+  blob_sha: e7e0f673a93de38cc8e1a4675d3a2d8e42587caf
+  retrieved: true
+- type: source_file
+  path: src/Analyzers/Core/Analyzers/AbstractCodeQualityDiagnosticAnalyzer.cs
+  blob_sha: bde862b9dffb4784f6a619d1ea10b4ca121c5c9b
+  retrieved: true

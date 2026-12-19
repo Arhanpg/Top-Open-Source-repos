@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:00:48+00:00'
+evidence_fingerprint: e52d87609b629189ba908c630d06393fc3f770bb412ee591f2a60fe95b2ff5eb
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chocolate-ai
+  repository_id: 862353043
+  url: https://github.com/GoogleCloudPlatform/chocolate-ai
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T00:09:48Z'
+  stars: 100
+  readme_url: https://github.com/GoogleCloudPlatform/chocolate-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 01fb773bcc7bbabf6cd0bc53ba0e6a843a8044be
+  manifest_paths: []
+  source_files_inspected:
+  - clean-up.sh
+  - deploy-use-existing-project-non-org-admin.sh
+  - deploy.sh
+  repository_tree:
+    status: captured
+    sha: f5d94e56793841fde4f17d2e7b26cb244e5aa46d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Chocolate AI, a cutting-edge demonstration of how Generative AI can revolutionize marketing
+    on Google Cloud. This project showcases the power of BigQuery, Gemini, Spanner and Vertex AI, transforming data
+    analytics into a creative powerhouse. Explore our interactive web frontend demo (contact your account team or
+    customer engineer for access) and dive into the backend code provided here.
+  why_used: Welcome to Chocolate AI, a cutting-edge demonstration of how Generative AI can revolutionize marketing
+    on Google Cloud. This project showcases the power of BigQuery, Gemini, Spanner and Vertex AI, transforming data
+    analytics into a creative powerhouse. Explore our interactive web frontend demo (contact your account team or
+    customer engineer for access) and dive into the backend code provided here.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clean-up.sh, deploy-use-existing-project-non-org-admin.sh,
+    deploy.sh'
+  setup_and_usage:
+  - 'Demo Cost and Usage: * **Idle Cost:** ~$1/day. Minimize by deleting the Colab Runtime and recreating when needed.'
+  - 'Demo Cost and Usage: * **Notebook Execution:** ~$1 per run for GenAI and BigQuery notebooks. Costs scale with
+    data volume.'
+  - 'Demo Cost and Usage: * **BigQuery Reservation:** Requires a temporary reservation for Continuous Queries (delete
+    after use).'
+  - 'Demo Cost and Usage: * **Kafka Cluster:** Requires a Kafka for BigQuery cluster (delete after use).'
+  - 'Demo Cost and Usage: * **Spanner Graph** Default Spanner configuration with 100 processing units costs ~$3/day
+    to leave running.'
+  - 'Demo Cost and Usage: * Notebooks use the latest Gemini models using JSON output. Output may vary with model
+    updates. For production, pin to specific versions.'
+  - 'Demo Cost and Usage: * Connect to the "colab-enterprise-runtime" within Colab.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chocolate-ai/blob/main/README.md
+  path: README.md
+  blob_sha: 01fb773bcc7bbabf6cd0bc53ba0e6a843a8044be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1747623
+    HCL: 84964
+    Shell: 12618
+- type: Git tree
+  status: captured
+  sha: f5d94e56793841fde4f17d2e7b26cb244e5aa46d
+  truncated: false
+- type: source_file
+  path: clean-up.sh
+  blob_sha: c08c913746abb8dd6f7f79951267e6e47c0ea8e9
+  retrieved: true
+- type: source_file
+  path: deploy-use-existing-project-non-org-admin.sh
+  blob_sha: ba9d5a9c14ff464a67fcfc0b47c90745b739375f
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: 4debbf7d5d546596dfba0ec901ed05ee552cb057
+  retrieved: true

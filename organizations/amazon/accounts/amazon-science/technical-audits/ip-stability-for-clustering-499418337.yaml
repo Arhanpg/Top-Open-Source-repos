@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:51:33+00:00'
+evidence_fingerprint: e4e1695a741ffd78e53eb513c09bb4734271e75efab72b16c52f069f80073364
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ip-stability-for-clustering
+  repository_id: 499418337
+  url: https://github.com/amazon-science/ip-stability-for-clustering
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-03T08:11:22Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/ip-stability-for-clustering/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 326547cb4774ba4b00272cf99cbb2bbc1f06fd82
+  manifest_paths: []
+  source_files_inspected:
+  - experiments_1D.py
+  - experiments_general.py
+  - functions.py
+  - run_experiment_general.py
+  repository_tree:
+    status: captured
+    sha: e4ece10caeaa29f82b7321b5c41cf560cfe45d4b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for our ICML 2022 paper Individual Preference Stability for Clustering.
+  why_used: This repository contains code for our ICML 2022 paper Individual Preference Stability for Clustering.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experiments_1D.py,
+    experiments_general.py, functions.py, run_experiment_general.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ip-stability-for-clustering/blob/main/README.md
+  path: README.md
+  blob_sha: 326547cb4774ba4b00272cf99cbb2bbc1f06fd82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 64155
+- type: Git tree
+  status: captured
+  sha: e4ece10caeaa29f82b7321b5c41cf560cfe45d4b
+  truncated: false
+- type: source_file
+  path: experiments_1D.py
+  blob_sha: c5bae057f7f218b403c4f9fa5446a58f480c1a2e
+  retrieved: true
+- type: source_file
+  path: experiments_general.py
+  blob_sha: 8c4dfc6b725a2f95407dc51b0045fe6e94148ba8
+  retrieved: true
+- type: source_file
+  path: functions.py
+  blob_sha: 321879b99829a108fb3c9e05c71f480a83a8ffd7
+  retrieved: true
+- type: source_file
+  path: run_experiment_general.py
+  blob_sha: bfd5e14e5a909702a2d8200c3c69a61a90b6bea3
+  retrieved: true

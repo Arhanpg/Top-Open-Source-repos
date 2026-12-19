@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:01:44+00:00'
+evidence_fingerprint: 64bbe5cb28de1ce87d76d999f189722aa4f5c24dbd9f6bf3c6bd3e7acaed8388
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AuthJanitor
+  repository_id: 257406991
+  url: https://github.com/microsoft/AuthJanitor
+  description: Manage the lifecycle of application tokens, keys, and secrets in Azure
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T20:56:59Z'
+  stars: 47
+  readme_url: https://github.com/microsoft/AuthJanitor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b8cd4e8d5ae431b34ae4c525ca14d8438309871e
+  manifest_paths:
+  - src/Dockerfile
+  - .docker/FunctionsHost/Dockerfile
+  - .docker/UI/Dockerfile
+  source_files_inspected:
+  - src/AuthJanitor.AspNet.AdminUi/Program.cs
+  - src/AuthJanitor.AspNet/AuthJanitorHttpClient.cs
+  - src/AuthJanitor.AspNet/DataStores/IAuthJanitorModel.cs
+  - src/AuthJanitor.AspNet/DataStores/IDataStore.cs
+  repository_tree:
+    status: captured
+    sha: 3d2c30f5a63b1febbdf2fa054daa8c4730c7b514
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Manage the lifecycle of your application secrets in Azure with ease. Migrate to more secure, auditable
+    operations standards on your own terms. AuthJanitor supports varying levels of application secret security,
+    based on your organization's security requirements.
+  why_used: Manage the lifecycle of application tokens, keys, and secrets in Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AuthJanitor.AspNet.AdminUi/Program.cs,
+    src/AuthJanitor.AspNet/AuthJanitorHttpClient.cs, src/AuthJanitor.AspNet/DataStores/IAuthJanitorModel.cs, src/AuthJanitor.AspNet/DataStores/IDataStore.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AuthJanitor/blob/master/README.md
+  path: README.md
+  blob_sha: b8cd4e8d5ae431b34ae4c525ca14d8438309871e
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: af67584ae22be7632b707d39420bfdac1e98f139
+  retrieved: true
+- type: manifest
+  path: .docker/FunctionsHost/Dockerfile
+  blob_sha: 07daf0b5312dfa866e6b676cb08720a6a7bfcf5d
+  retrieved: true
+- type: manifest
+  path: .docker/UI/Dockerfile
+  blob_sha: a1033401f35487b11b0b9552624f7a759be6873a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 584167
+    HTML: 130057
+    CSS: 7149
+    Dockerfile: 1190
+- type: Git tree
+  status: captured
+  sha: 3d2c30f5a63b1febbdf2fa054daa8c4730c7b514
+  truncated: false
+- type: source_file
+  path: src/AuthJanitor.AspNet.AdminUi/Program.cs
+  blob_sha: e33a9044fdf55567697a33431bd69bc2c9d14a1d
+  retrieved: true
+- type: source_file
+  path: src/AuthJanitor.AspNet/AuthJanitorHttpClient.cs
+  blob_sha: 74095aaec1ad960f9dfc2967e6e51b16d259d43b
+  retrieved: true
+- type: source_file
+  path: src/AuthJanitor.AspNet/DataStores/IAuthJanitorModel.cs
+  blob_sha: cbf15f823388413a52bc58fd1652f195b4965cab
+  retrieved: true
+- type: source_file
+  path: src/AuthJanitor.AspNet/DataStores/IDataStore.cs
+  blob_sha: cd254b65a76a2667f9037b0cb64d80fb42744f9a
+  retrieved: true

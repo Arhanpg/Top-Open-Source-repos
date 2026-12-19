@@ -1,0 +1,268 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:07:37+00:00'
+evidence_fingerprint: f2326c91282ec3751b6e97830a317d2f5ce6e0a9a606128f2e31a400c179cb53
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ccluster
+  repository_id: 1300595549
+  url: https://github.com/NVIDIA/ccluster
+  description: CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle
+    across distributed, multi-cloud GPU infrastructure
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T23:44:39Z'
+  stars: 15
+  readme_url: https://github.com/NVIDIA/ccluster/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a4efb01a95bcad8ae662ef3a0c4f6b01e410006d
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - python/pyproject.toml
+  - ui/go.mod
+  - ui/package.json
+  source_files_inspected:
+  - cmd/ccluster-cp-operator/main.go
+  - cmd/ccluster-ip-operator/main.go
+  - cmd/ccluster/main.go
+  - python/src/ccluster/cli.py
+  repository_tree:
+    status: captured
+    sha: 204c2bbb08fe7f5898cc44f93dee89d882e93bea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**An efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle across
+    distributed, multi-cloud GPU infrastructure.**'
+  why_used: CCluster is an efficiency-focused, Kubernetes-native platform for managing the end-to-end AI lifecycle
+    across distributed, multi-cloud GPU infrastructure
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Makefile
+    - TypeScript
+    - Go Template
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@fontsource/roboto'
+    - '@nvidia/foundations-react-core'
+    - '@tanstack/react-query'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - cel.dev/expr
+    - click
+    - eslint
+    - eslint-plugin-react-hooks
+    - github.com/KimMachineGun/automemlimit
+    - github.com/Masterminds/semver/v3
+    - github.com/anmitsu/go-shlex
+    - github.com/antlr4-go/antlr/v4
+    - github.com/bahlo/generic-list-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/buger/jsonparser
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/creack/pty
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/gliderlabs/ssh
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-task/slim-sprig/v3
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/invopop/jsonschema
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/kr/fs
+    - github.com/kylelemons/godebug
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pb33f/ordered-map/v2
+    - github.com/pbnjay/memory
+    - github.com/pkg/sftp
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - globals
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/goleak
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - go.yaml.in/yaml/v4
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - jsdom
+    - k8s.io/api
+    - kubernetes
+    - lucide-react
+    - pydantic
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/ccluster-cp-operator/main.go,
+    cmd/ccluster-ip-operator/main.go, cmd/ccluster/main.go, python/src/ccluster/cli.py'
+  setup_and_usage:
+  - 'Quickstart: serve an LLM: Serve Qwen2.5-0.5B-Instruct with'
+  - 'Quickstart: serve an LLM: llama.cpp on CPU, so no GPU is needed, using the'
+  - 'Quickstart: serve an LLM: Python SDK. The cluster needs DNS publishing and a load balancer for its shared Gateway'
+  - 'Quickstart: serve an LLM: reachable from the internet, so that it can get a TLS certificate from Let''s Encrypt,
+    and'
+  - 'Quickstart: serve an LLM: the resource metrics API; the quickstarts'' prerequisites say how to get'
+  - 'Quickstart: serve an LLM: **1. Install the infra-plane dependencies (auto-mode),** rolled out in the order
+    listed:'
+  - 'Quickstart: serve an LLM: from kubernetes.config import new_client_from_config'
+  - 'Quickstart: serve an LLM: from ccluster import catalogs'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ccluster/blob/main/README.md
+  path: README.md
+  blob_sha: a4efb01a95bcad8ae662ef3a0c4f6b01e410006d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 9c7f2973e4d75944ccc814466c9f2e9ac327c020
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 5b031f83ecd3dc6785c5c542787b172d77f4c8d9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 58db264cb4f37532fa9663679838795c9537f52f
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: 6d727cb5cbf68592b25478cd6cd37c450a105d62
+  retrieved: true
+- type: manifest
+  path: ui/go.mod
+  blob_sha: ce3450fc677486086cc5b98445de5a45f396502a
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: f753f1a8c3670375a4aead1199b6ed723439fc0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1445734
+    Python: 236962
+    Makefile: 63721
+    TypeScript: 43072
+    Go Template: 33019
+    JavaScript: 11304
+    Shell: 10441
+    Dockerfile: 6313
+    CSS: 5910
+    HTML: 556
+- type: Git tree
+  status: captured
+  sha: 204c2bbb08fe7f5898cc44f93dee89d882e93bea
+  truncated: false
+- type: source_file
+  path: cmd/ccluster-cp-operator/main.go
+  blob_sha: ae4dcc70c2c45f7b7f3403040cb67e8b1feb9c6e
+  retrieved: true
+- type: source_file
+  path: cmd/ccluster-ip-operator/main.go
+  blob_sha: 493e8278d418f23f048150da7cc2a2f942effbcb
+  retrieved: true
+- type: source_file
+  path: cmd/ccluster/main.go
+  blob_sha: 6d52343c103bbeff20b3c8177272c9e5c048fbac
+  retrieved: true
+- type: source_file
+  path: python/src/ccluster/cli.py
+  blob_sha: 04502a8ba2f5d9b4091d28b805a2a11d578b3ae4
+  retrieved: true

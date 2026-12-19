@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:53:57+00:00'
+evidence_fingerprint: 28f509c0479113df635d21188d838aeb836ac0af04709585e89b577f0051b8c2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Bridge-To-Kubernetes
+  repository_id: 514334405
+  url: https://github.com/Azure/Bridge-To-Kubernetes
+  description: Bridge To Kubernetes (B2K) is development tool to debug microservices, pods which redirects traffic
+    to your local development machine and vice versa.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-28T23:15:44Z'
+  stars: 218
+  readme_url: https://github.com/Azure/Bridge-To-Kubernetes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05538a5e206a81f11d9915ebd24eae6888f430fa
+  manifest_paths:
+  - src/devhostagent.restorationjob/Dockerfile
+  - src/devhostagent/Dockerfile
+  - src/LocalAgent/Dockerfile
+  - src/routingmanager/Dockerfile
+  source_files_inspected:
+  - src/common.tests/ClientConfigTests.cs
+  - src/common.tests/ConsoleOutputTests.cs
+  - src/common.tests/EnumExtensionsTest.cs
+  - src/common.tests/Extensions/DateTimeExtensionsTests.cs
+  repository_tree:
+    status: captured
+    sha: d5ecbda24c847b7189486e2898247f03443f96e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Bridge-To-Kubernetes! Bridge to Kubernetes extends the Kubernetes perimeter to your development
+    computer allowing you to write, test, and debug microservice code while connected to your Kubernetes cluster
+    with the rest of your application or services. You can simply run your code natively on your development workstation
+    while connected to the Kubernetes cluster, allowing you to test your code changes in the context of the larger
+    application.
+  why_used: Bridge To Kubernetes (B2K) is development tool to debug microservices, pods which redirects traffic
+    to your local development machine and vice versa.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common.tests/ClientConfigTests.cs,
+    src/common.tests/ConsoleOutputTests.cs, src/common.tests/EnumExtensionsTest.cs, src/common.tests/Extensions/DateTimeExtensionsTests.cs'
+  setup_and_usage:
+  - 'CLI tool installation: - curl -fsSL https://raw.githubusercontent.com/Azure/Bridge-To-Kubernetes/main/scripts/install.sh
+    | bash'
+  - 'CLI tool installation: - Supports Linux, Darwin, Windows - use WSL (installation link here) or Git Bash (installation
+    link here)'
+  limitations:
+  - 'Security Reporting Guidance: Checkout the SECURITY.md file in this repo for details.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Bridge-To-Kubernetes/blob/main/README.md
+  path: README.md
+  blob_sha: 05538a5e206a81f11d9915ebd24eae6888f430fa
+  retrieved: true
+- type: manifest
+  path: src/devhostagent.restorationjob/Dockerfile
+  blob_sha: a1f37d0e6de1023b26d650bf2b067cf2d5ca3069
+  retrieved: true
+- type: manifest
+  path: src/devhostagent/Dockerfile
+  blob_sha: 908a7178927cf3bde30739c30e0fed896ddfceef
+  retrieved: true
+- type: manifest
+  path: src/LocalAgent/Dockerfile
+  blob_sha: 8ea0fb09b6639e0f4bcfdbd589715b2f3d52d525
+  retrieved: true
+- type: manifest
+  path: src/routingmanager/Dockerfile
+  blob_sha: bd694523e0fd42ebb7080466753c1e80d76b8892
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2070765
+    Shell: 20255
+    PowerShell: 9036
+    Dockerfile: 4835
+- type: Git tree
+  status: captured
+  sha: d5ecbda24c847b7189486e2898247f03443f96e9
+  truncated: false
+- type: source_file
+  path: src/common.tests/ClientConfigTests.cs
+  blob_sha: 457e8387b56fef10e555e87cfd3887e2f928fc51
+  retrieved: true
+- type: source_file
+  path: src/common.tests/ConsoleOutputTests.cs
+  blob_sha: 7160eb93271ac51529750e27f3884a72210805b7
+  retrieved: true
+- type: source_file
+  path: src/common.tests/EnumExtensionsTest.cs
+  blob_sha: 771c891195bea9e375995e56091b920d382506ab
+  retrieved: true
+- type: source_file
+  path: src/common.tests/Extensions/DateTimeExtensionsTests.cs
+  blob_sha: 3dbc7ad75c23f7de5bf2d90d4e7d4e84922fd96c
+  retrieved: true

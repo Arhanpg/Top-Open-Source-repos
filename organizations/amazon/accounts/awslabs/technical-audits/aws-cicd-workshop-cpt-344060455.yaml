@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:59:28+00:00'
+evidence_fingerprint: bac8c84896218d32d8a94bcf34ef2b104b5038a2b78e638c05782f73b76cf6b3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cicd-workshop-cpt
+  repository_id: 344060455
+  url: https://github.com/awslabs/aws-cicd-workshop-cpt
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-08T18:39:45Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-cicd-workshop-cpt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dda25e64e83e16c5a1136e4b1d77a9a16e59ee99
+  manifest_paths: []
+  source_files_inspected:
+  - gameday/submission.sh
+  - scripts/bootstrap.sh
+  repository_tree:
+    status: captured
+    sha: b943b75420ead5b6da385bd560be095bc79265fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> A series of AWS Labs for CI/CD related services'
+  why_used: '> A series of AWS Labs for CI/CD related services'
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gameday/submission.sh,
+    scripts/bootstrap.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cicd-workshop-cpt/blob/main/README.md
+  path: README.md
+  blob_sha: dda25e64e83e16c5a1136e4b1d77a9a16e59ee99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 3340
+- type: Git tree
+  status: captured
+  sha: b943b75420ead5b6da385bd560be095bc79265fc
+  truncated: false
+- type: source_file
+  path: gameday/submission.sh
+  blob_sha: e87c78018c14e5ad5737752759dcb6873ec92ff1
+  retrieved: true
+- type: source_file
+  path: scripts/bootstrap.sh
+  blob_sha: cd232c4c00797aba3c64d5a046ffdfc436d3815c
+  retrieved: true

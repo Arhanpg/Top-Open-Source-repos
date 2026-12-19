@@ -1,0 +1,191 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:00:56+00:00'
+evidence_fingerprint: bf4d3964fcf8256477818060004faaa139d4faf410ef8efe2b257ed27328ff8d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/journey-before-destination
+  repository_id: 1157499060
+  url: https://github.com/amazon-science/journey-before-destination
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T23:53:03Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/journey-before-destination/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6676153ada3c77a496d55c74b7c8307bf34a3ed3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - how_to_intervene/self_reflection.py
+  - how_to_intervene/vanilla.py
+  - metrics/answer_accuracy.py
+  - metrics/judge_models/bedrock_judge.py
+  repository_tree:
+    status: captured
+    sha: 6b759ea164ab5d96d4abbc883db7de5dd49a43de
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository provides the implementation used in Journey Before Destination: On the importance of
+    Visual Faithfulness in Slow Thinking (EACL 2026 Oral Presentation).'
+  why_used: 'This repository provides the implementation used in Journey Before Destination: On the importance of
+    Visual Faithfulness in Slow Thinking (EACL 2026 Oral Presentation).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PySocks
+    - PyYAML
+    - Pygments
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - anyio
+    - asttokens
+    - async-timeout
+    - attrs
+    - av
+    - beautifulsoup4
+    - boto3
+    - botocore
+    - certifi
+    - charset-normalizer
+    - datasets
+    - decorator
+    - dill
+    - et_xmlfile
+    - exceptiongroup
+    - executing
+    - filelock
+    - frozenlist
+    - fsspec
+    - gdown
+    - h11
+    - hf-xet
+    - httpcore
+    - httpx
+    - huggingface_hub
+    - idna
+    - importlib_metadata
+    - ipdb
+    - ipython
+    - jedi
+    - jmespath
+    - matplotlib-inline
+    - mpmath
+    - multidict
+    - multiprocess
+    - networkx
+    - numpy
+    - nvidia-cublas-cu12
+    - nvidia-cuda-cupti-cu12
+    - nvidia-cuda-nvrtc-cu12
+    - nvidia-cuda-runtime-cu12
+    - nvidia-cudnn-cu12
+    - nvidia-cufft-cu12
+    - nvidia-cufile-cu12
+    - nvidia-curand-cu12
+    - nvidia-cusolver-cu12
+    - nvidia-cusparse-cu12
+    - nvidia-cusparselt-cu12
+    - nvidia-nccl-cu12
+    - nvidia-nvjitlink-cu12
+    - nvidia-nvtx-cu12
+    - openpyxl
+    - packaging
+    - pandas
+    - parso
+    - pexpect
+    - pillow
+    - prompt_toolkit
+    - propcache
+    - protobuf
+    - psutil
+    - ptyprocess
+    - pure_eval
+    - pyarrow
+    - python-dateutil
+    - pytz
+    - qwen-vl-utils
+    - regex
+    - requests
+    - s3transfer
+    - safetensors
+    - sentencepiece
+    - six
+    - soupsieve
+    - stack-data
+    - sympy
+    - tokenizers
+    - tomli
+    - torch
+    - torchvision
+    - tqdm
+    - traitlets
+    - transformers
+    - triton
+    - typing_extensions
+    - tzdata
+    - urllib3
+    - wcwidth
+    - xxhash
+    - yarl
+    - zipp
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: how_to_intervene/self_reflection.py,
+    how_to_intervene/vanilla.py, metrics/answer_accuracy.py, metrics/judge_models/bedrock_judge.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/journey-before-destination/blob/main/README.md
+  path: README.md
+  blob_sha: 6676153ada3c77a496d55c74b7c8307bf34a3ed3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 539a044869c2945891eddec3ce1349697e95ed99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 62119
+- type: Git tree
+  status: captured
+  sha: 6b759ea164ab5d96d4abbc883db7de5dd49a43de
+  truncated: false
+- type: source_file
+  path: how_to_intervene/self_reflection.py
+  blob_sha: 8bcbd9230cbfe927e18dc5d0a699085806551f87
+  retrieved: true
+- type: source_file
+  path: how_to_intervene/vanilla.py
+  blob_sha: 63b985f67f52c6d382d5e054bf4b7e4f0db98ef3
+  retrieved: true
+- type: source_file
+  path: metrics/answer_accuracy.py
+  blob_sha: f91efbba3add35b6be67fbcc09f5d24534222cf9
+  retrieved: true
+- type: source_file
+  path: metrics/judge_models/bedrock_judge.py
+  blob_sha: 4e7f9326e68548a96886e93509b359298b4f9924
+  retrieved: true

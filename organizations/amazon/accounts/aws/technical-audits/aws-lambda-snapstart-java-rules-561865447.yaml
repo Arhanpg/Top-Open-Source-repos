@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:59:12+00:00'
+evidence_fingerprint: a18a19ab2c94520bcc28250dd22a8eee1f83d52b12edfc6d9c71b088121d985a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-snapstart-java-rules
+  repository_id: 561865447
+  url: https://github.com/aws/aws-lambda-snapstart-java-rules
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-09T17:22:31Z'
+  stars: 53
+  readme_url: https://github.com/aws/aws-lambda-snapstart-java-rules/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d4dfc65a34f32e310d684f7079523589e78d4463
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/lambda/snapstart/BuildRandomReturningMethodsDatabase.java
+  - src/main/java/software/amazon/lambda/snapstart/ByteCodeIntrospector.java
+  - src/main/java/software/amazon/lambda/snapstart/CacheLambdaHandlerFields.java
+  - src/main/java/software/amazon/lambda/snapstart/CacheLambdaHandlerParentClasses.java
+  repository_tree:
+    status: captured
+    sha: 8f4273a118cc03e34c62f5de7cfd798c31a3f900
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SnapStart Bug Scanner is the SpotBugs plugin for helping AWS Lambda customers inspect their functions
+    against potential bugs unique to AWS Lambda SnapStart environment.
+  why_used: SnapStart Bug Scanner is the SpotBugs plugin for helping AWS Lambda customers inspect their functions
+    against potential bugs unique to AWS Lambda SnapStart environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-lambda-java-core
+    - aws-lambda-snapstart-java-rules
+    - hamcrest
+    - junit-bom
+    - junit-jupiter
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - org-crac
+    - spotbugs
+    - test-harness
+    - xml-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/lambda/snapstart/BuildRandomReturningMethodsDatabase.java,
+    src/main/java/software/amazon/lambda/snapstart/ByteCodeIntrospector.java, src/main/java/software/amazon/lambda/snapstart/CacheLambdaHandlerFields.java,
+    src/main/java/software/amazon/lambda/snapstart/CacheLambdaHandlerParentClasses.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-snapstart-java-rules/blob/main/README.md
+  path: README.md
+  blob_sha: d4dfc65a34f32e310d684f7079523589e78d4463
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 923c53dd7d39d3fe104c1568c54794b068064a4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 63534
+- type: Git tree
+  status: captured
+  sha: 8f4273a118cc03e34c62f5de7cfd798c31a3f900
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/lambda/snapstart/BuildRandomReturningMethodsDatabase.java
+  blob_sha: a34f8354da15de3c7ff0a717c0056f6ec989d105
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/lambda/snapstart/ByteCodeIntrospector.java
+  blob_sha: 3bda7f5575023d19e654fd377cd673207e4e0c23
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/lambda/snapstart/CacheLambdaHandlerFields.java
+  blob_sha: f1f64f16c3247a3ff9366d21f07077f56eaa6ec3
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/lambda/snapstart/CacheLambdaHandlerParentClasses.java
+  blob_sha: 36abf422569eff9726cb8313d02786547b6e328e
+  retrieved: true

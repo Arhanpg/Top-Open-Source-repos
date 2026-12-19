@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:44:53+00:00'
+evidence_fingerprint: 497c17ff34870bf5906172b680801893194edec379579e27ac65c0cee44585a5
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Atlas
+  repository_id: 147579250
+  url: https://github.com/microsoft/Atlas
+  description: Automating the deployment, configuration, and maintenance of DevOps engineering systems
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-03T20:47:39Z'
+  stars: 71
+  readme_url: https://github.com/microsoft/Atlas/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fcded0df4d64d83acd8cfde6b86deedea9ade48c
+  manifest_paths:
+  - src/Tasks/AtlasInstallerV0/package.json
+  - src/Tasks/AtlasV0/package.json
+  source_files_inspected:
+  - src/Tasks/AtlasInstallerV0/src/index.ts
+  - src/Tasks/AtlasV0/src/index.ts
+  - src/Microsoft.Atlas.CommandLine/Abstractions/FileSystem.cs
+  - src/Microsoft.Atlas.CommandLine/Abstractions/IFileSystem.cs
+  repository_tree:
+    status: captured
+    sha: 660bec53fe4dc56cc7cba379ce7bb8bb05a27721
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '----'
+  why_used: Automating the deployment, configuration, and maintenance of DevOps engineering systems
+  core_features:
+  - name: '[YAML] or [JSON] syntax to define workflows and input parameters'
+    description: '[YAML] or [JSON] syntax to define workflows and input parameters'
+    evidence:
+    - README.md#Features
+  - name: '[Handlebars] template engine enables workflows to be highly flexible'
+    description: '[Handlebars] template engine enables workflows to be highly flexible'
+    evidence:
+    - README.md#Features
+  - name: '[JMESPath] provides query language for inputs, outputs, and data transformations'
+    description: '[JMESPath] provides query language for inputs, outputs, and data transformations'
+    evidence:
+    - README.md#Features
+  - name: Works cross-platform as a .NET Core executable
+    description: Works cross-platform as a .NET Core executable
+    evidence:
+    - README.md#Features
+  - name: Invokes any [Azure RM][Azure RM REST API], [Azure AD][Azure AD REST API], or [Azure DevOps][Azure DevOps
+      REST API] REST API
+    description: Invokes any [Azure RM][Azure RM REST API], [Azure AD][Azure AD REST API], or [Azure DevOps][Azure
+      DevOps REST API] REST API
+    evidence:
+    - README.md#Features
+  - name: From the command line, REST API calls are secured via interactive Active Directory login, similar to az
+      login
+    description: From the command line, REST API calls are secured via interactive Active Directory login, similar
+      to az login
+    evidence:
+    - README.md#Features
+  - name: From an Azure DevOps build or release definition, REST API calls are secured via Azure DevOps service
+      connection to Azure
+    description: From an Azure DevOps build or release definition, REST API calls are secured via Azure DevOps service
+      connection to Azure
+    evidence:
+    - README.md#Features
+  - name: Renders output values and additional templated files to a target folder
+    description: Renders output values and additional templated files to a target folder
+    evidence:
+    - README.md#Features
+  - name: Operations support conditional executions, retries and looping, and can throwing detailed exceptions
+    description: Operations support conditional executions, retries and looping, and can throwing detailed exceptions
+    evidence:
+    - README.md#Features
+  - name: Extensively detailed log output and safe --dry-run support simplify troubleshooting
+    description: Extensively detailed log output and safe --dry-run support simplify troubleshooting
+    evidence:
+    - README.md#Features
+  - name: Values which are declared secret are redacted (replaced with xxxx) when written to console output and
+      log files
+    description: Values which are declared secret are redacted (replaced with xxxx) when written to console output
+      and log files
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/q'
+    - node-fetch
+    - path
+    - vsts-task-lib
+    - vsts-task-tool-lib
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Tasks/AtlasInstallerV0/src/index.ts,
+    src/Tasks/AtlasV0/src/index.ts, src/Microsoft.Atlas.CommandLine/Abstractions/FileSystem.cs, src/Microsoft.Atlas.CommandLine/Abstractions/IFileSystem.cs'
+  setup_and_usage:
+  - 'Getting Started: An existing workflow can be executed directly from a public web server. You'
+  - 'Getting Started: can run any of the [examples][Atlas Examples] in this repository with the atlas deploy command:'
+  - 'Getting Started: atlas deploy https://github.com/Microsoft/Atlas/tree/master/examples/101-messages'
+  limitations:
+  - 'Limitations: * Does not allow arbitrary code or command-line execution in order to limit what can be done to
+    the machine executing a workflow'
+  - 'Limitations: * Currently designed for Active Directory authentication for Azure and Azure DevOps resources'
+  - 'Limitations: * Not yet available as a class library package'
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security'
+  - 'Reporting Security Issues: Response Center (MSRC) at secure@microsoft.com. You should'
+  - 'Reporting Security Issues: receive a response within 24 hours. If for some reason you do not, please follow
+    up via'
+  - 'Reporting Security Issues: email to ensure we received your original message. Further information, including
+    the'
+  - 'Reporting Security Issues: MSRC PGP key, can be found in'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Atlas/blob/master/README.md
+  path: README.md
+  blob_sha: fcded0df4d64d83acd8cfde6b86deedea9ade48c
+  retrieved: true
+- type: manifest
+  path: src/Tasks/AtlasInstallerV0/package.json
+  blob_sha: 7447c00795433720416094e1631699b43baab152
+  retrieved: true
+- type: manifest
+  path: src/Tasks/AtlasV0/package.json
+  blob_sha: 9901a57b08f6257c84b244a8d38d50740efab11a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 383676
+    TypeScript: 8487
+    Batchfile: 2421
+    Shell: 1198
+- type: Git tree
+  status: captured
+  sha: 660bec53fe4dc56cc7cba379ce7bb8bb05a27721
+  truncated: false
+- type: source_file
+  path: src/Tasks/AtlasInstallerV0/src/index.ts
+  blob_sha: 3e1024e0e5b4600c0a6174b076c116cb537b5922
+  retrieved: true
+- type: source_file
+  path: src/Tasks/AtlasV0/src/index.ts
+  blob_sha: f8cb2dd7f0a500bca6b7d125fa3e0c0f80cb5df8
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Atlas.CommandLine/Abstractions/FileSystem.cs
+  blob_sha: 63c19e9db966194962cae8783ace9fc99c521d80
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.Atlas.CommandLine/Abstractions/IFileSystem.cs
+  blob_sha: a6bd8ed5399888d96d04f48826dacf8555aa7692
+  retrieved: true

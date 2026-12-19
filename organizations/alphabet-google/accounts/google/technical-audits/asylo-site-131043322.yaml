@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:58:48+00:00'
+evidence_fingerprint: cb9050b65fcb41776787680582d89e5d83da5275fb73fcdcf41ffdd3a71f2fdf
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/asylo-site
+  repository_id: 131043322
+  url: https://github.com/google/asylo-site
+  description: Asylo Website
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-09T23:17:57Z'
+  stars: 20
+  readme_url: https://github.com/google/asylo-site/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 86054f28948c87138b2ad05449416e527c6222d5
+  manifest_paths:
+  - scripts/Dockerfile
+  source_files_inspected:
+  - doxygen/dynsections.js
+  - doxygen/menu.js
+  - doxygen/menudata.js
+  - doxygen/search/all_0.js
+  repository_tree:
+    status: captured
+    sha: 4040a5b32e1098152b50a1816e1dc8f52bfef987
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code for the asylo.dev website.
+  why_used: Asylo Website
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - SCSS
+    - CSS
+    - Shell
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doxygen/dynsections.js,
+    doxygen/menu.js, doxygen/menudata.js, doxygen/search/all_0.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/asylo-site/blob/master/README.md
+  path: README.md
+  blob_sha: 86054f28948c87138b2ad05449416e527c6222d5
+  retrieved: true
+- type: manifest
+  path: scripts/Dockerfile
+  blob_sha: dc540ba1a5e157d6069a6062ec5ee2a65d6dcc7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 5079965
+    JavaScript: 108879
+    SCSS: 34617
+    CSS: 32420
+    Shell: 14367
+    Ruby: 1374
+    Dockerfile: 1197
+- type: Git tree
+  status: captured
+  sha: 4040a5b32e1098152b50a1816e1dc8f52bfef987
+  truncated: false
+- type: source_file
+  path: doxygen/dynsections.js
+  blob_sha: 85e183690954af49931335b87a063b2c078d4546
+  retrieved: true
+- type: source_file
+  path: doxygen/menu.js
+  blob_sha: 97db4c2392278bf9ddbdff3e8d05ac757cb06db9
+  retrieved: true
+- type: source_file
+  path: doxygen/menudata.js
+  blob_sha: 021c60d35f40f65125e0e2eb6f6cac59d2be32df
+  retrieved: true
+- type: source_file
+  path: doxygen/search/all_0.js
+  blob_sha: 5d23baed46ef7eb5e7e7763d280b0498f61d1ffd
+  retrieved: true

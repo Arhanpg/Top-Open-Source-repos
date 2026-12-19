@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:55:09+00:00'
+evidence_fingerprint: b1f7a1a39f86e627905cb1bf96d44d500d1f49012067d8d8a07443ae85e578ab
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/chef-google-spanner
+  repository_id: 114302467
+  url: https://github.com/GoogleCloudPlatform/chef-google-spanner
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-13T20:14:32Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/chef-google-spanner/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d0e96af56fbc410bf5d156d8960317263446ee8f
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - libraries/__init__.rb
+  - libraries/google/hash_utils.rb
+  - libraries/google/spanner/network/base.rb
+  - libraries/google/spanner/network/delete.rb
+  repository_tree:
+    status: captured
+    sha: 5a116ebdbf339b60eff8bb3c937658233d08af95
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This cookbook provides the built-in types and services for Chef to manage Google Cloud Spanner resources,
+    as native Chef types.
+  why_used: This cookbook provides the built-in types and services for Chef to manage Google Cloud Spanner resources,
+    as native Chef types.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libraries/__init__.rb,
+    libraries/google/hash_utils.rb, libraries/google/spanner/network/base.rb, libraries/google/spanner/network/delete.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/chef-google-spanner/blob/master/README.md
+  path: README.md
+  blob_sha: d0e96af56fbc410bf5d156d8960317263446ee8f
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 0148de2f5ba0abfe2cc679f2051a25c27d3eaeec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 218657
+- type: Git tree
+  status: captured
+  sha: 5a116ebdbf339b60eff8bb3c937658233d08af95
+  truncated: false
+- type: source_file
+  path: libraries/__init__.rb
+  blob_sha: 1e19384a661e7e52e100d53975b76fba4936571e
+  retrieved: true
+- type: source_file
+  path: libraries/google/hash_utils.rb
+  blob_sha: 4c759e6d4f27823ac0ae265f83c9f71668bcf7f2
+  retrieved: true
+- type: source_file
+  path: libraries/google/spanner/network/base.rb
+  blob_sha: cee769cf74f2fcd15b274a412f5fd948b5f0264b
+  retrieved: true
+- type: source_file
+  path: libraries/google/spanner/network/delete.rb
+  blob_sha: 64f16ea5b28911ac30e8229caa16b53530301512
+  retrieved: true

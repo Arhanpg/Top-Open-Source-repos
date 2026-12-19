@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:08:08+00:00'
+evidence_fingerprint: f13f82c0cfbc6f5f07adb05197136fd95b023da0c5075d4b4bca2b0582aa09de
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/attention-center
+  repository_id: 473591912
+  url: https://github.com/google/attention-center
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-01T19:24:36Z'
+  stars: 125
+  readme_url: https://github.com/google/attention-center/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b166dbdb73017bf5d81182a5a498ad175c9525a
+  manifest_paths:
+  - docs/Gemfile
+  source_files_inspected:
+  - encode_with_centers.py
+  repository_tree:
+    status: captured
+    sha: 4e5835b0cdfcdabe8f4b7147f76530442db222b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains
+  why_used: This repository contains
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: encode_with_centers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/attention-center/blob/main/README.md
+  path: README.md
+  blob_sha: 1b166dbdb73017bf5d81182a5a498ad175c9525a
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 1b2c1246ee71dfc185fec2b6e416d7675e0ceb7d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11473
+- type: Git tree
+  status: captured
+  sha: 4e5835b0cdfcdabe8f4b7147f76530442db222b6
+  truncated: false
+- type: source_file
+  path: encode_with_centers.py
+  blob_sha: 236552118adbf90058ba95e91f85299d8eb455ac
+  retrieved: true

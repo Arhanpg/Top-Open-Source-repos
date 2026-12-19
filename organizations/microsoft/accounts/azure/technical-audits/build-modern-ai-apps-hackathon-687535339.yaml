@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:57:44+00:00'
+evidence_fingerprint: 2035011a74622286a0d2bc1f27be0ff0f78b8546a507ecf4d73138cd528f3c91
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Build-Modern-AI-Apps-Hackathon
+  repository_id: 687535339
+  url: https://github.com/Azure/Build-Modern-AI-Apps-Hackathon
+  description: A 1-2 day hackathon to help users learn the concepts and technical skills to build AI-enabled applications
+    and services in Azure.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-22T15:13:06Z'
+  stars: 72
+  readme_url: https://github.com/Azure/Build-Modern-AI-Apps-Hackathon/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4bde57810e23231b47a296b2830c4305c854e5a0
+  manifest_paths:
+  - starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/Dockerfile
+  - starter-artifacts/code/VectorSearchAiAssistant/Search/Dockerfile
+  source_files_inspected:
+  - starter-artifacts/code/VectorSearchAiAssistant/VectorSearchAiAssistant.SemanticKernel/Plugins/Core/TextEmbeddingObjectMemoryPlugin.cs
+  - starter-artifacts/code/VectorSearchAiAssistant/VectorSearchAiAssistant.SemanticKernel/Plugins/Core/TextSummaryPlugin.cs
+  - starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/ChatEndpoints.cs
+  - starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/Program.cs
+  repository_tree:
+    status: captured
+    sha: 16551884e9664a78040b364184d8611fc902fda7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CosmicWorks has big plans for their retail site. They're eager to launch a POC of a simple chat interface
+    where users can interact with a virtual agent to find product and account information.
+  why_used: A 1-2 day hackathon to help users learn the concepts and technical skills to build AI-enabled applications
+    and services in Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - PowerShell
+    - Bicep
+    - Mustache
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: starter-artifacts/code/VectorSearchAiAssistant/VectorSearchAiAssistant.SemanticKernel/Plugins/Core/TextEmbeddingObjectMemoryPlugin.cs,
+    starter-artifacts/code/VectorSearchAiAssistant/VectorSearchAiAssistant.SemanticKernel/Plugins/Core/TextSummaryPlugin.cs,
+    starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/ChatEndpoints.cs, starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Build-Modern-AI-Apps-Hackathon/blob/main/README.md
+  path: README.md
+  blob_sha: 4bde57810e23231b47a296b2830c4305c854e5a0
+  retrieved: true
+- type: manifest
+  path: starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/Dockerfile
+  blob_sha: b75d3d45ee5114c2c6b39f11af96a737c907fa90
+  retrieved: true
+- type: manifest
+  path: starter-artifacts/code/VectorSearchAiAssistant/Search/Dockerfile
+  blob_sha: 4b6a9b8be758db543edeefe0e9cb9f632505ea90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 238876
+    HTML: 41188
+    PowerShell: 41118
+    Bicep: 10988
+    Mustache: 3574
+    Dockerfile: 1500
+    JavaScript: 247
+- type: Git tree
+  status: captured
+  sha: 16551884e9664a78040b364184d8611fc902fda7
+  truncated: false
+- type: source_file
+  path: starter-artifacts/code/VectorSearchAiAssistant/VectorSearchAiAssistant.SemanticKernel/Plugins/Core/TextEmbeddingObjectMemoryPlugin.cs
+  blob_sha: bbdb0aabcce57486e8b4cf27cd0d6ae1e9b9882f
+  retrieved: true
+- type: source_file
+  path: starter-artifacts/code/VectorSearchAiAssistant/VectorSearchAiAssistant.SemanticKernel/Plugins/Core/TextSummaryPlugin.cs
+  blob_sha: c3f502a107ce678279c45d546a5c839dcb28ebeb
+  retrieved: true
+- type: source_file
+  path: starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/ChatEndpoints.cs
+  blob_sha: 3b94d75371e552a247c4947087faa2b3a148b1d4
+  retrieved: true
+- type: source_file
+  path: starter-artifacts/code/VectorSearchAiAssistant/ChatServiceWebApi/Program.cs
+  blob_sha: 28330e05c6ff9666c6bb03fafcbe4f04c52eb894
+  retrieved: true

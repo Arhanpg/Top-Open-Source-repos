@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:50:45+00:00'
+evidence_fingerprint: 00ae6c7a947a59510b177b3a74d4f542dc3643a4e2fd368b35813afe84bae348
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/boro
+  repository_id: 1278352642
+  url: https://github.com/NVIDIA/boro
+  description: Linux patch review and testing CLI with a multi-stage agentic workflow
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-19T21:20:01Z'
+  stars: 71
+  readme_url: https://github.com/NVIDIA/boro/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 83024d31942a3d7b24a18146c6ad617ce978adcd
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/claude_cli.rs
+  - src/cluster.rs
+  - src/codex_cli.rs
+  - src/config.rs
+  repository_tree:
+    status: captured
+    sha: 445868eea7549371b6cb7eaa64146712d1d2f8cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Boro is an AI-assisted kernel development CLI for developers working inside their own git tree. It is
+    meant for the stages before a patch series is posted publicly, or for downstream work that may never follow
+    the normal mailing-list review path: backports, distro kernel maintenance, security-fix integration, and other
+    local patch-stack iteration.'
+  why_used: Linux patch review and testing CLI with a multi-stage agentic workflow
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - clap
+    - grep-regex
+    - grep-searcher
+    - ignore
+    - indicatif
+    - owo-colors
+    - regex
+    - reqwest
+    - rust-embed
+    - serde_json
+    - tempfile
+    - tokio
+    - tree-sitter
+    - tree-sitter-c
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/claude_cli.rs,
+    src/cluster.rs, src/codex_cli.rs, src/config.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/boro/blob/main/README.md
+  path: README.md
+  blob_sha: 83024d31942a3d7b24a18146c6ad617ce978adcd
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 418c3403900386d67cdefb56166449b498a2a029
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1162113
+    Python: 130047
+    Shell: 20506
+- type: Git tree
+  status: captured
+  sha: 445868eea7549371b6cb7eaa64146712d1d2f8cc
+  truncated: false
+- type: source_file
+  path: src/claude_cli.rs
+  blob_sha: df08c63ce1bbcefd93d8a217b39a90a68f46d273
+  retrieved: true
+- type: source_file
+  path: src/cluster.rs
+  blob_sha: 7d9b49879bfe189f8806d6ac600896f4f652f559
+  retrieved: true
+- type: source_file
+  path: src/codex_cli.rs
+  blob_sha: 3e9ecb0c1f7c29400274c226d8d677c0b5cd74a3
+  retrieved: true
+- type: source_file
+  path: src/config.rs
+  blob_sha: d81000d96ef740fdf0013a6b1442d39cc03a22d1
+  retrieved: true

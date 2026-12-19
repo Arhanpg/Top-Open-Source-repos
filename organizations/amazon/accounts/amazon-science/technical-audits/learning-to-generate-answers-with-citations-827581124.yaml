@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:08:24+00:00'
+evidence_fingerprint: e7f733841dbf07bf5f54299f343b5a4f7275d00d9478acb9d462c072a6449b86
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/learning-to-generate-answers-with-citations
+  repository_id: 827581124
+  url: https://github.com/amazon-science/learning-to-generate-answers-with-citations
+  description: 'Repository for CaLF: Learning to Generate Answers with Citations via Factual Consistency Models.
+    CaLF is a weakly-supervised fine-tuning method leveraging factual consistency models to improve the quality
+    of generated answers and their citations. [ACL 2024]'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T04:42:01Z'
+  stars: 10
+  readme_url: https://github.com/amazon-science/learning-to-generate-answers-with-citations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f945a7dae6585ad3a3a5fff3caa2931cd5f8b9c1
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/constants.py
+  - src/data/data_module.py
+  - src/data/data_processor.py
+  - src/data/template_formatter.py
+  repository_tree:
+    status: captured
+    sha: 429cd6ff0e8ca66f246c8e23c425df84f09e19be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository maintains the code for **CaLF**, with the associated ACL 2024 paper: Learning to Generate
+    Answers with Citations via Factual Consistency Models.'
+  why_used: 'Repository for CaLF: Learning to Generate Answers with Citations via Factual Consistency Models. CaLF
+    is a weakly-supervised fine-tuning method leveraging factual consistency models to improve the quality of generated
+    answers and their citations. [ACL 2024]'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - bert-score
+    - bitsandbytes
+    - black
+    - deepspeed
+    - en-core-web-sm
+    - gitpython
+    - ipython
+    - isort
+    - mauve-text
+    - nltk
+    - peft
+    - protobuf
+    - pytorch_lightning
+    - rouge-score
+    - sacrebleu
+    - sentence_transformers
+    - sentencepiece
+    - shap
+    - spacy
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/constants.py,
+    src/data/data_module.py, src/data/data_processor.py, src/data/template_formatter.py'
+  setup_and_usage:
+  - 'Installation: Install relevant packages within a new conda environment by calling the installation script from
+    the root directory:'
+  - 'Installation: ./bin/installation/install.sh'
+  - 'Installation: Download the AlignScore factual consistency model and place it into the expected folder by calling
+    the following script:'
+  - 'Installation: ./bin/installation/download_fcm.sh'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/learning-to-generate-answers-with-citations/blob/main/README.md
+  path: README.md
+  blob_sha: f945a7dae6585ad3a3a5fff3caa2931cd5f8b9c1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4c54351a3d31b217e2eec7a6c2c9d3b289e16f8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 213751
+    Shell: 7651
+- type: Git tree
+  status: captured
+  sha: 429cd6ff0e8ca66f246c8e23c425df84f09e19be
+  truncated: false
+- type: source_file
+  path: src/constants.py
+  blob_sha: a0d2b81bda862aa4b184d4f966da255736c901e5
+  retrieved: true
+- type: source_file
+  path: src/data/data_module.py
+  blob_sha: 914eecc6ac48c91cc6a736a6aedba1459febb4fc
+  retrieved: true
+- type: source_file
+  path: src/data/data_processor.py
+  blob_sha: 64776d78204620863ffedcf0b170e80e492bf85b
+  retrieved: true
+- type: source_file
+  path: src/data/template_formatter.py
+  blob_sha: 05e229307ba69eef9ccf1bc18c901df0e360aa2d
+  retrieved: true

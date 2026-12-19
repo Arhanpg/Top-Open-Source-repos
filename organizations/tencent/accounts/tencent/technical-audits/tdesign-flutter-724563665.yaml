@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:02:25+00:00'
+evidence_fingerprint: a3df5544c623468226637a8057fd92c6b70dd0149da6fcc9c67dfe9ce95bb8c4
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tdesign-flutter
+  repository_id: 724563665
+  url: https://github.com/Tencent/tdesign-flutter
+  description: A Flutter UI components lib for TDesign.
+  default_branch: develop
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T02:22:15Z'
+  stars: 1246
+  readme_url: https://github.com/Tencent/tdesign-flutter/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: d0c0ab0d40bfecce8cf7980a1541cfc30243425f
+  manifest_paths:
+  - tdesign-site/package.json
+  - tdesign-component/example/android/build.gradle
+  - tdesign-component/example/android/app/build.gradle
+  source_files_inspected:
+  - tdesign-site/site/plugin-tdoc/index.ts
+  - tdesign-component/example/android/app/src/main/kotlin/com/tdesign/tdesign_flutter_example/MainActivity.kt
+  - tdesign-component/example/ohos/entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ts
+  - scripts/run-tooling-checks.sh
+  repository_tree:
+    status: captured
+    sha: a852baff61940e9f5d5afde5abf6c2955738d8e6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: A Flutter UI components lib for TDesign.
+  core_features:
+  - name: Provides Flutter UI component library following TDesign design specifications
+    description: Provides Flutter UI component library following TDesign design specifications
+    evidence:
+    - README.md#🎉 Features
+  - name: Supports theme customization to match your App's design style
+    description: Supports theme customization to match your App's design style
+    evidence:
+    - README.md#🎉 Features
+  - name: Includes a comprehensive Icon library with custom replacement support
+    description: Includes a comprehensive Icon library with custom replacement support
+    evidence:
+    - README.md#🎉 Features
+  - name: Defines color groups according to TDesign specifications (viewable in TColors)
+    description: Defines color groups according to TDesign specifications (viewable in TColors)
+    evidence:
+    - README.md#🎉 Features
+  - name: Real-time preview of default color values through the color declaration class
+    description: Real-time preview of default color values through the color declaration class
+    evidence:
+    - README.md#🎉 Features
+  technology_stack:
+    languages:
+    - Dart
+    - JavaScript
+    - CSS
+    - TypeScript
+    - Vue
+    - ArkTS
+    - HTML
+    - Shell
+    - Ruby
+    - Python
+    - CMake
+    - Objective-C
+    - C++
+    - Swift
+    - C
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies:
+    - '@tdesign/site-components'
+    - '@tdesign/theme-generator'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-vue'
+    - eslint
+    - eslint-config-airbnb-base
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - gray-matter
+    - less
+    - prettier
+    - prismjs
+    - typescript
+    - vite
+    - vite-plugin-tdoc
+    - vue
+    - vue-router
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tdesign-site/site/plugin-tdoc/index.ts,
+    tdesign-component/example/android/app/src/main/kotlin/com/tdesign/tdesign_flutter_example/MainActivity.kt, tdesign-component/example/ohos/entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ts,
+    scripts/run-tooling-checks.sh'
+  setup_and_usage:
+  - '🚀 Quick Start: Upgrading from 0.2.7? Read the 1.0 migration guide (Chinese) before changing the dependency.
+    Version 1.0 contains breaking API and behavior changes.'
+  - '🚀 Quick Start: Requires Flutter ≥ 3.32.0 and Dart ≥ 3.8.0.'
+  - '🚀 Quick Start: Add tdesign_flutter: ^1.1.0 to pubspec.yaml and run flutter pub get. See Getting started for
+    the complete setup.'
+  - 'Minimal Usage: Add the button to the widget tree of an existing page:'
+  - 'Minimal Usage: const TButton(child: Text(''Button''))'
+  - 'Minimal Usage: No additional initialization or theme configuration is required. Omitting onPressed leaves the
+    button disabled.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tdesign-flutter/blob/develop/README.md
+  path: README.md
+  blob_sha: d0c0ab0d40bfecce8cf7980a1541cfc30243425f
+  retrieved: true
+- type: manifest
+  path: tdesign-site/package.json
+  blob_sha: 4816ad696387f09899c7095210730748277c0517
+  retrieved: true
+- type: manifest
+  path: tdesign-component/example/android/build.gradle
+  blob_sha: 669f3c632b2d5890abf2d5c57134c79f0ac377ab
+  retrieved: true
+- type: manifest
+  path: tdesign-component/example/android/app/build.gradle
+  blob_sha: 2990c4eca02ca079a2b3bf57afb044012921fd2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 7296911
+    JavaScript: 108960
+    CSS: 62103
+    TypeScript: 17641
+    Vue: 17132
+    ArkTS: 9980
+    HTML: 4845
+    Shell: 4407
+    Ruby: 2984
+    Python: 2032
+    CMake: 782
+    Objective-C: 751
+    C++: 713
+    Swift: 512
+    C: 303
+    Kotlin: 140
+- type: Git tree
+  status: captured
+  sha: a852baff61940e9f5d5afde5abf6c2955738d8e6
+  truncated: false
+- type: source_file
+  path: tdesign-site/site/plugin-tdoc/index.ts
+  blob_sha: 41c893d75d6e101c5c54a67f2db1a24108f3a470
+  retrieved: true
+- type: source_file
+  path: tdesign-component/example/android/app/src/main/kotlin/com/tdesign/tdesign_flutter_example/MainActivity.kt
+  blob_sha: fac1fb1a1ae774675a8a8b96354f66baa1dde423
+  retrieved: true
+- type: source_file
+  path: tdesign-component/example/ohos/entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ts
+  blob_sha: 1def08f2e9dcbfa3454a07b7a3b82b173bb90d02
+  retrieved: true
+- type: source_file
+  path: scripts/run-tooling-checks.sh
+  blob_sha: 57640347cb41bd6c33e5b0779e6554d98f80164e
+  retrieved: true

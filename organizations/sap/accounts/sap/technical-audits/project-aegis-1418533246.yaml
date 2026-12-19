@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:54:37+00:00'
+evidence_fingerprint: 15de87020d7cf9e7b60416d10b2943d1ccb9f87ede5281f6d133d2ce0038260d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/project-aegis
+  repository_id: 1418533246
+  url: https://github.com/SAP/project-aegis
+  description: Run pluggable guardrails that block, flag, or redact unsafe content and sensitive data in your AI
+    workflow.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T16:23:49Z'
+  stars: 11
+  readme_url: https://github.com/SAP/project-aegis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f82a629b06b619e43c3512afd57393e55aab6f2
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/aegis/__init__.py
+  - src/aegis/_matching/__init__.py
+  - src/aegis/_matching/_fuzzy.py
+  - src/aegis/_matching/_literal.py
+  repository_tree:
+    status: captured
+    sha: 1bcbf419bca8d29c7528034b3d3b337e7a535235
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Guardrails for AI Systems. Validate what goes in, sanitize what comes out.**'
+  why_used: Run pluggable guardrails that block, flag, or redact unsafe content and sensitive data in your AI workflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - a2a-sdk
+    - defusedxml
+    - httpx
+    - jsonschema
+    - nh3
+    - opentelemetry-api
+    - referencing
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aegis/__init__.py,
+    src/aegis/_matching/__init__.py, src/aegis/_matching/_fuzzy.py, src/aegis/_matching/_literal.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions in
+    our security policy on how to report it. Please do not create GitHub issues for security-related doubts or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/project-aegis/blob/main/README.md
+  path: README.md
+  blob_sha: 4f82a629b06b619e43c3512afd57393e55aab6f2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1be114e204f16d67d8d08849510001d28cd42b6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1021442
+    Shell: 953
+- type: Git tree
+  status: captured
+  sha: 1bcbf419bca8d29c7528034b3d3b337e7a535235
+  truncated: false
+- type: source_file
+  path: src/aegis/__init__.py
+  blob_sha: 0984b61bf7d69ed637ededeaec17bfd6cd6a6699
+  retrieved: true
+- type: source_file
+  path: src/aegis/_matching/__init__.py
+  blob_sha: e59bc2eae9c93d0db1e53688a3bb56ce20488f09
+  retrieved: true
+- type: source_file
+  path: src/aegis/_matching/_fuzzy.py
+  blob_sha: 379891977b3a1ba8355f074b93884086d2f43911
+  retrieved: true
+- type: source_file
+  path: src/aegis/_matching/_literal.py
+  blob_sha: 6da6dee6c138ffcce4eb77dc283bc2376819668c
+  retrieved: true

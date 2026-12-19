@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:50:05+00:00'
+evidence_fingerprint: 9ddbcfa3dbf8b05ec41f0b2cf0b3924d9d02bb053e4567a274715b212b60ae96
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-c-sdkutils
+  repository_id: 413901038
+  url: https://github.com/awslabs/aws-c-sdkutils
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T22:27:08Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-c-sdkutils/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 99db2756f83e955fdebd35d71fe083b43f0a2229
+  manifest_paths:
+  - CMakeLists.txt
+  - tests/CMakeLists.txt
+  source_files_inspected:
+  - compiler/bdd-bytecoder.py
+  - format-check.py
+  - include/aws/sdkutils/aws_chunked_decoder.h
+  - include/aws/sdkutils/aws_profile.h
+  repository_tree:
+    status: captured
+    sha: b257ac7ad537dd265aec9f58e71c00867d7d11be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: C99 library implementing AWS SDK specific utilities. Includes utilities for ARN parsing, reading AWS
+    profiles, etc...
+  why_used: C99 library implementing AWS SDK specific utilities. Includes utilities for ARN parsing, reading AWS
+    profiles, etc...
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Python
+    - C++
+    - CMake
+    - Pawn
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compiler/bdd-bytecoder.py,
+    format-check.py, include/aws/sdkutils/aws_chunked_decoder.h, include/aws/sdkutils/aws_profile.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-c-sdkutils/blob/main/README.md
+  path: README.md
+  blob_sha: 99db2756f83e955fdebd35d71fe083b43f0a2229
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d7cd1164632a4a3fc0877241b26e82a1aa339724
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: cf40e788448b0149011f1d8dfe8e023b2a253f33
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 475458
+    Python: 20951
+    C++: 11665
+    CMake: 10462
+    Pawn: 5915
+- type: Git tree
+  status: captured
+  sha: b257ac7ad537dd265aec9f58e71c00867d7d11be
+  truncated: false
+- type: source_file
+  path: compiler/bdd-bytecoder.py
+  blob_sha: f1e857718a72119c06560460b37edc4948def292
+  retrieved: true
+- type: source_file
+  path: format-check.py
+  blob_sha: b9e3520cc4e2a9ac5e6bc9e09000a7e5d91ed92b
+  retrieved: true
+- type: source_file
+  path: include/aws/sdkutils/aws_chunked_decoder.h
+  blob_sha: 74dcd49f023cb69a7876e405c28b1a276100d919
+  retrieved: true
+- type: source_file
+  path: include/aws/sdkutils/aws_profile.h
+  blob_sha: 801af07ec0f64cc44ca67083f2614593cac9c2fe
+  retrieved: true

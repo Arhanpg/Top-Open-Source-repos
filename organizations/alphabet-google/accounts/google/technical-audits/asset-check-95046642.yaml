@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:45:41+00:00'
+evidence_fingerprint: b65917e804afa702fe7219af23cd4dffe8c6f708656fa43914b8c9341effe263
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/asset-check
+  repository_id: 95046642
+  url: https://github.com/google/asset-check
+  description: Check your .well-known/assetlinks.json file on the cli
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-08-05T05:57:22Z'
+  stars: 23
+  readme_url: https://github.com/google/asset-check/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e2ed2ff6bfedddd9a93858ad1d6cae12d84077ea
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - run.js
+  - schema.js
+  repository_tree:
+    status: captured
+    sha: 3e1e0b9c8933714f565c658d9374a6f2f7f214c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Check your assetlinks.json file for associations, ensuring you're configured correctly.
+  why_used: Check your .well-known/assetlinks.json file on the cli
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - chai
+    - colors
+    - commander
+    - jsonschema
+    - mocha
+    - urlencode
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, run.js,
+    schema.js'
+  setup_and_usage:
+  - 'Usage: If you''ve linked the package you can use:'
+  - 'Usage: asset-check # check a file'
+  - 'Usage: asset-check # check a url'
+  - 'Usage: asset-check -u # check a url with a specific useragent'
+  - 'Usage: asset-check -d # (debug mode) check a url'
+  - 'Usage: Or in your install directory:'
+  - 'Usage: ./run.js # check a file'
+  - 'Usage: ./run.js # check a url'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/asset-check/blob/master/README.md
+  path: README.md
+  blob_sha: e2ed2ff6bfedddd9a93858ad1d6cae12d84077ea
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3292544e8d2176ac87cdaeedb9b53f93e84ca489
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 25569
+- type: Git tree
+  status: captured
+  sha: 3e1e0b9c8933714f565c658d9374a6f2f7f214c7
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 561cfc54fd1551dc780a6aaa094bfa8529fb8a58
+  retrieved: true
+- type: source_file
+  path: run.js
+  blob_sha: 7c5e96c1c7b5f37112309ef7ec89a3b3bc9982cb
+  retrieved: true
+- type: source_file
+  path: schema.js
+  blob_sha: 5936c74efad7521b03a5f68a03d0842642d83996
+  retrieved: true

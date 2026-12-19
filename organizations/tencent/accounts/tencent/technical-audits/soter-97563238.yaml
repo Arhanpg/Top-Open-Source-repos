@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:49:17+00:00'
+evidence_fingerprint: dbc80e18f55416cf4942c1b9c2417212866c74a150dd4f5531c0c9d318a0c467
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/soter
+  repository_id: 97563238
+  url: https://github.com/Tencent/soter
+  description: A secure and quick biometric authentication standard and platform in Android held by Tencent.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T07:27:36Z'
+  stars: 2041
+  readme_url: https://github.com/Tencent/soter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ee4f466b5d39f61b358a51ff4c47c46536026dff
+  manifest_paths:
+  - soter-client-sdk/build.gradle
+  - soter-client-sdk/soter-core/build.gradle
+  - soter-client-sdk/soter-wrapper/build.gradle
+  - soter-samples/client-sample/build.gradle
+  - soter-samples/client-sample/app/build.gradle
+  source_files_inspected:
+  - soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/BiometricManagerCompat.java
+  - soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FaceidManagerProxy.java
+  - soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FaceManager.java
+  - soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FingerprintManagerProxy.java
+  repository_tree:
+    status: captured
+    sha: b1c664755535831ebe6b5403e61a8c06987cdb4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For English version, please click here.
+  why_used: A secure and quick biometric authentication standard and platform in Android held by Tencent.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - AIDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/BiometricManagerCompat.java,
+    soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FaceidManagerProxy.java, soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FaceManager.java,
+    soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FingerprintManagerProxy.java'
+  setup_and_usage:
+  - 'Quick Start: You can get access to TENCENT SOTER in few lines of code to quick experience.'
+  - 'Quick Start: You should make sure your device for testing is in support list.'
+  - 'Compliance usage guide: SOTER Client SDK compliance usage guide'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/soter/blob/master/README.md
+  path: README.md
+  blob_sha: ee4f466b5d39f61b358a51ff4c47c46536026dff
+  retrieved: true
+- type: manifest
+  path: soter-client-sdk/build.gradle
+  blob_sha: f379b97a257b163133825a6b94f906d28e140980
+  retrieved: true
+- type: manifest
+  path: soter-client-sdk/soter-core/build.gradle
+  blob_sha: 291ff828572eaf3221e86c4de38e2558935e1998
+  retrieved: true
+- type: manifest
+  path: soter-client-sdk/soter-wrapper/build.gradle
+  blob_sha: 54dbf7a750115621e78302213ea99ea8199a379e
+  retrieved: true
+- type: manifest
+  path: soter-samples/client-sample/build.gradle
+  blob_sha: 4a69c9343d8be9bc87c40b5fc768165685950b9a
+  retrieved: true
+- type: manifest
+  path: soter-samples/client-sample/app/build.gradle
+  blob_sha: 3d247701d9098d15c6d9327b468258efbe7b8f67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 544805
+    AIDL: 1727
+- type: Git tree
+  status: captured
+  sha: b1c664755535831ebe6b5403e61a8c06987cdb4c
+  truncated: false
+- type: source_file
+  path: soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/BiometricManagerCompat.java
+  blob_sha: d0692e718aa5ce0d55e46c3134bcf984aa14da5a
+  retrieved: true
+- type: source_file
+  path: soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FaceidManagerProxy.java
+  blob_sha: a866e929015ef586e479fd02a1df45d748b93ab4
+  retrieved: true
+- type: source_file
+  path: soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FaceManager.java
+  blob_sha: e038f2e929c83287949a2a2ddb6ddb3ec9ae9553
+  retrieved: true
+- type: source_file
+  path: soter-client-sdk/soter-core/src/main/java/com/tencent/soter/core/biometric/FingerprintManagerProxy.java
+  blob_sha: 6788edebad71dee23cd2d6cc3a941d6735708636
+  retrieved: true

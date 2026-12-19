@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:47:57+00:00'
+evidence_fingerprint: bec08a3d2ffa3ddf5326540e409798e9c3d765888c93a088665dcad270a24c39
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-nodejs-runtime-interface-client
+  repository_id: 291796346
+  url: https://github.com/aws/aws-lambda-nodejs-runtime-interface-client
+  description: AWS Lambda Runtime Interface Client for Node.js
+  default_branch: nodejs24.x
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T12:28:20Z'
+  stars: 226
+  readme_url: https://github.com/aws/aws-lambda-nodejs-runtime-interface-client/blob/nodejs24.x/README.md
+  readme_path: README.md
+  readme_sha: 6e178c19f2fd5c2d43bcf6ab17b291642496db7d
+  manifest_paths:
+  - Makefile
+  - package.json
+  - integration-tests/test-files/dynamic-imports/package.json
+  - integration-tests/test-files/module-loader/package.json
+  - integration-tests/test-files/loading-intent/cjs-intent/package.json
+  - integration-tests/test-files/loading-intent/esm-intent/package.json
+  source_files_inspected:
+  - src/client/index.ts
+  - src/context/index.ts
+  - src/function/index.ts
+  - src/index.ts
+  repository_tree:
+    status: captured
+    sha: 3f86b602e5e1e7d67bc2618a50905ed8975177bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package implements the AWS Lambda Runtime Interface Client (RIC) for Node.js. It allows you to run
+    Lambda functions in custom container images or local testing environments.
+  why_used: AWS Lambda Runtime Interface Client for Node.js
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - C++
+    - Python
+    - M4
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws/lambda-invoke-store'
+    - '@tsconfig/node22'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitest/coverage-v8'
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - globals
+    - node-addon-api
+    - node-gyp
+    - npm-run-all
+    - prettier
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client/index.ts,
+    src/context/index.ts, src/function/index.ts, src/index.ts'
+  setup_and_usage:
+  - 'Installation: npm install aws-lambda-ric'
+  - 'Basic Usage: Create a handler file (e.g., index.js):'
+  - 'Basic Usage: exports.handler = async (event, context) => {'
+  - 'Basic Usage: console.log(''Event:'', JSON.stringify(event, null, 2));'
+  - 'Basic Usage: body: JSON.stringify({ message: ''Hello from Lambda!'' })'
+  limitations:
+  - 'Security: See CONTRIBUTING.md for information on reporting security issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-nodejs-runtime-interface-client/blob/nodejs24.x/README.md
+  path: README.md
+  blob_sha: 6e178c19f2fd5c2d43bcf6ab17b291642496db7d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f1b32b2418e3724f4f2988d5e4ddb352be01ce69
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 373bcc157c0458087f74dceaa14208562ee7dce2
+  retrieved: true
+- type: manifest
+  path: integration-tests/test-files/dynamic-imports/package.json
+  blob_sha: 302326048f12b53ca2c3f46dbb6d87c0a820ad5c
+  retrieved: true
+- type: manifest
+  path: integration-tests/test-files/module-loader/package.json
+  blob_sha: 302326048f12b53ca2c3f46dbb6d87c0a820ad5c
+  retrieved: true
+- type: manifest
+  path: integration-tests/test-files/loading-intent/cjs-intent/package.json
+  blob_sha: 6a30b8cb0156ea80ad04a5d6881661551f854f55
+  retrieved: true
+- type: manifest
+  path: integration-tests/test-files/loading-intent/esm-intent/package.json
+  blob_sha: 8c2af5597b218a7bd79728c18c679e781438ad71
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 339070
+    Shell: 13191
+    JavaScript: 9405
+    C++: 6293
+    Python: 1301
+    M4: 648
+    Makefile: 183
+- type: Git tree
+  status: captured
+  sha: 3f86b602e5e1e7d67bc2618a50905ed8975177bf
+  truncated: false
+- type: source_file
+  path: src/client/index.ts
+  blob_sha: 29c9a2b4ebf44d628babc9ac1cbbd98d884d2b4d
+  retrieved: true
+- type: source_file
+  path: src/context/index.ts
+  blob_sha: 61fc1084de764f6be4e7bd6a322cb6444ddbb759
+  retrieved: true
+- type: source_file
+  path: src/function/index.ts
+  blob_sha: 33df93bcc42c3c6072bfd51788f73a3c29ebf862
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: f45c656cbc079b8f08b9b485e516e961b4163696
+  retrieved: true

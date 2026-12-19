@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:46:05+00:00'
+evidence_fingerprint: 01ce0ce15f4d224ae7084cc7b02b4d492dad1bcf7b9eed7b779b0fef48dd85be
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-lambda-nodejs-runtime
+  repository_id: 1395790852
+  url: https://github.com/aws/aws-lambda-nodejs-runtime
+  description: Source and build definition of the AWS Lambda Node.js runtime image
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T11:20:56Z'
+  stars: 13
+  readme_url: https://github.com/aws/aws-lambda-nodejs-runtime/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2c388d152a8039a567b2691c43757c0318c0180d
+  manifest_paths:
+  - Dockerfile
+  - test/Dockerfile
+  - test/integration/Dockerfile
+  - test/integration/package.json
+  - runtimes/nodejs26.x/durable/package.json
+  - runtimes/nodejs26.x/ric/package.json
+  source_files_inspected:
+  - base/lambda-entrypoint.sh
+  - build.sh
+  - runtimes/nodejs26.x/resolve-tls-profile.sh
+  - runtimes/nodejs26.x/sdk/update.sh
+  repository_tree:
+    status: captured
+    sha: 6ea83f3710edf79abfc055e773de75327c50f3be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > This repository contains the source and build definition of an AWS Lambda Node.js runtime
+    image. Our intent is to provide transparency into how AWS builds its runtimes. Right now, the runtimes we actually
+    ship come from a separate build process, and may differ slightly from the ones produced by this repo. But our
+    direction of travel is to bring them into alignment, and for this repo to become the source of truth for Lambda-managed
+    Node.js runtimes. > > The output is a container image which holds everything a Node.js function needs to run
+    on Lambda.'
+  why_used: Source and build definition of the AWS Lambda Node.js runtime image
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-lambda'
+    - '@aws/durable-execution-sdk-js'
+    - aws-lambda-ric
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: base/lambda-entrypoint.sh,
+    build.sh, runtimes/nodejs26.x/resolve-tls-profile.sh, runtimes/nodejs26.x/sdk/update.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security tests: node test/run.mjs lambda-runtime/image:nodejs26.x-mainline-arm64 linux/arm64 test/security-cases.json'
+  - 'Security tests: The smoke tests run CommonJS and ES module handlers, use the bundled SDK through require and'
+  - 'Security tests: import, and import an ES module from a layer.'
+  - 'Security tests: The security tests check that:'
+  - 'Security tests: - the algorithms OpenSSL is configured without are unavailable, with and without the legacy'
+  - 'Security tests: provider, TLS 1.2 is the minimum version, and no weak TLS cipher is offered;'
+  - 'Security tests: - node is position-independent with full RELRO, a non-executable stack and stack protection,'
+  - 'Security tests: and no shipped library has an executable stack;'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-lambda-nodejs-runtime/blob/main/README.md
+  path: README.md
+  blob_sha: 2c388d152a8039a567b2691c43757c0318c0180d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 09315b9712891def1f114a380138eafe4f87e2e9
+  retrieved: true
+- type: manifest
+  path: test/Dockerfile
+  blob_sha: 8a1d750337941dd93033d2db7f7c380feb5dc1c8
+  retrieved: true
+- type: manifest
+  path: test/integration/Dockerfile
+  blob_sha: 69cc79637a769a601aad4440a0fcc98a69d8da7d
+  retrieved: true
+- type: manifest
+  path: test/integration/package.json
+  blob_sha: 7a26dffd84a812034dae165eacb5f0fa58cf5179
+  retrieved: true
+- type: manifest
+  path: runtimes/nodejs26.x/durable/package.json
+  blob_sha: 740591663a984f146850b68b20ae4602211b9fbf
+  retrieved: true
+- type: manifest
+  path: runtimes/nodejs26.x/ric/package.json
+  blob_sha: 800963d3793cc1fa5b2725ac180ff808de3099d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 19633
+    Dockerfile: 17048
+    JavaScript: 13079
+- type: Git tree
+  status: captured
+  sha: 6ea83f3710edf79abfc055e773de75327c50f3be
+  truncated: false
+- type: source_file
+  path: base/lambda-entrypoint.sh
+  blob_sha: 585e9c398eb57dcf092e3c6a99dfd2f399b22c11
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: f07fa3b66773c172424364de9520d430c21dede4
+  retrieved: true
+- type: source_file
+  path: runtimes/nodejs26.x/resolve-tls-profile.sh
+  blob_sha: ae59e21b83b992d019c1ad3c6653bd5febe1b7a8
+  retrieved: true
+- type: source_file
+  path: runtimes/nodejs26.x/sdk/update.sh
+  blob_sha: 1a21a2845ae1575422495f0ca8d0c5b822706d1f
+  retrieved: true

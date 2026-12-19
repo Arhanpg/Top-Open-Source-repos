@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T18:55:57+00:00'
+evidence_fingerprint: 62195226f0cf199530e5f58afa7f45f0fa96553e60db50e9ff606ed41cd8d37f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/roslynator
+  repository_id: 57153744
+  url: https://github.com/dotnet/roslynator
+  description: Roslynator is a set of code analysis tools for C#, powered by Roslyn.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T18:37:55Z'
+  stars: 3503
+  readme_url: https://github.com/dotnet/roslynator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76ea563312159b7de7b7726e9be79ad408b72336
+  manifest_paths:
+  - src/VisualStudioCode/package/package.json
+  source_files_inspected:
+  - src/Analyzers.CodeFixes/CodeFixes/WhitespaceTriviaCodeFixProvider.cs
+  - src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesCodeFixProvider.cs
+  - src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesToIfElseCodeFixProvider.cs
+  - src/Analyzers.CodeFixes/CSharp/CodeFixes/AddExceptionToDocumentationCommentCodeFixProvider.cs
+  repository_tree:
+    status: captured
+    sha: 39f4152a8b1154cc186210db85a44ad3b1293e93
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Roslynator is a set of code analysis tools for C#, powered by Roslyn.
+  why_used: Roslynator is a set of code analysis tools for C#, powered by Roslyn.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/fs-extra'
+    - '@types/glob'
+    - '@types/json5'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/vscode'
+    - fs-extra
+    - glob
+    - json5
+    - mocha
+    - tslint
+    - typescript
+    - vscode-test
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Analyzers.CodeFixes/CodeFixes/WhitespaceTriviaCodeFixProvider.cs,
+    src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesToIfElseCodeFixProvider.cs,
+    src/Analyzers.CodeFixes/CSharp/CodeFixes/AddExceptionToDocumentationCommentCodeFixProvider.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/roslynator/blob/main/README.md
+  path: README.md
+  blob_sha: 76ea563312159b7de7b7726e9be79ad408b72336
+  retrieved: true
+- type: manifest
+  path: src/VisualStudioCode/package/package.json
+  blob_sha: c723a07f28cdec078dc9d3027999250da1e27875
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 9040106
+    TypeScript: 68773
+    PowerShell: 26841
+    Batchfile: 725
+- type: Git tree
+  status: captured
+  sha: 39f4152a8b1154cc186210db85a44ad3b1293e93
+  truncated: false
+- type: source_file
+  path: src/Analyzers.CodeFixes/CodeFixes/WhitespaceTriviaCodeFixProvider.cs
+  blob_sha: beeb6f276b67c6e461829c31468caf0768b449ae
+  retrieved: true
+- type: source_file
+  path: src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesCodeFixProvider.cs
+  blob_sha: 2eb93d3a498f9ed25798c88b917f72a58047b114
+  retrieved: true
+- type: source_file
+  path: src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesToIfElseCodeFixProvider.cs
+  blob_sha: 7c774b76f6f1bd1cef3e3591a27cfbe2ebcc226e
+  retrieved: true
+- type: source_file
+  path: src/Analyzers.CodeFixes/CSharp/CodeFixes/AddExceptionToDocumentationCommentCodeFixProvider.cs
+  blob_sha: 8b7c0204f8b1d35ad94da6db13a13e99062c193e
+  retrieved: true

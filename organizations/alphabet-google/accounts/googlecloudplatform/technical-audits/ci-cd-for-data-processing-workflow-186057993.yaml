@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:02:40+00:00'
+evidence_fingerprint: 72d7823497a89e3b8e5691529c9a7b86d498308b8bf1a9f439bb76af3dbea2b7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/ci-cd-for-data-processing-workflow
+  repository_id: 186057993
+  url: https://github.com/GoogleCloudPlatform/ci-cd-for-data-processing-workflow
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T02:22:57Z'
+  stars: 47
+  readme_url: https://github.com/GoogleCloudPlatform/ci-cd-for-data-processing-workflow/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ceaff0bede3696d395d50b1230b15314c38becb7
+  manifest_paths:
+  - source-code/data-processing-code/pom.xml
+  source_files_inspected:
+  - env-setup/create_buckets.sh
+  - env-setup/set_composer_variables.sh
+  - env-setup/set_env.sh
+  - source-code/build-pipeline/wait_for_dag_deployed.sh
+  repository_tree:
+    status: captured
+    sha: e299f882fcea2e1a4046fcf76c939c5cea18dfca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source code for the guide on how to use Cloud Build and Cloud Composer to create
+    a CI/CD pipeline for building, deployment and testing of a data processing workflow.
+  why_used: This repository contains source code for the guide on how to use Cloud Build and Cloud Composer to create
+    a CI/CD pipeline for building, deployment and testing of a data processing workflow.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-core
+    - beam-sdks-java-io-google-cloud-platform
+    - exec-maven-plugin
+    - google-api-client
+    - google-http-client
+    - guava
+    - guava-jdk5
+    - hamcrest-core
+    - joda-time
+    - junit
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - slf4j-api
+    - slf4j-jdk14
+    - surefire-junit47
+    - word-count-beam
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: env-setup/create_buckets.sh,
+    env-setup/set_composer_variables.sh, env-setup/set_env.sh, source-code/build-pipeline/wait_for_dag_deployed.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/ci-cd-for-data-processing-workflow/blob/master/README.md
+  path: README.md
+  blob_sha: ceaff0bede3696d395d50b1230b15314c38becb7
+  retrieved: true
+- type: manifest
+  path: source-code/data-processing-code/pom.xml
+  blob_sha: a63c3444ea2bcdae52ca0f2b7043475d45c70c56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 16623
+    Python: 12801
+    Java: 10605
+    Shell: 6758
+- type: Git tree
+  status: captured
+  sha: e299f882fcea2e1a4046fcf76c939c5cea18dfca
+  truncated: false
+- type: source_file
+  path: env-setup/create_buckets.sh
+  blob_sha: 88ea048d4f8ea5d0e21b02d9f8e34de548c706c8
+  retrieved: true
+- type: source_file
+  path: env-setup/set_composer_variables.sh
+  blob_sha: 0dd8a60057ff60183472b2fbd0b7be1ee307f867
+  retrieved: true
+- type: source_file
+  path: env-setup/set_env.sh
+  blob_sha: afccef05b1462880d0d51801d5b2185309a6d255
+  retrieved: true
+- type: source_file
+  path: source-code/build-pipeline/wait_for_dag_deployed.sh
+  blob_sha: 05457a38f55c3fb3d1d9b19728b1706211d86ef4
+  retrieved: true

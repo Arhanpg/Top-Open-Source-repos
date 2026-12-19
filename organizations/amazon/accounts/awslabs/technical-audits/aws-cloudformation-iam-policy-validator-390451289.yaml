@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:03:12+00:00'
+evidence_fingerprint: aedbcc5754656f57fccfab135e30e2236abd8bfabf68ea4656ec848508a4f36e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cloudformation-iam-policy-validator
+  repository_id: 390451289
+  url: https://github.com/awslabs/aws-cloudformation-iam-policy-validator
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T14:18:25Z'
+  stars: 144
+  readme_url: https://github.com/awslabs/aws-cloudformation-iam-policy-validator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6340be80253fad22918bfe7ab76484c8158f349f
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - cfn_policy_validator/main.py
+  - cfn_policy_validator/__init__.py
+  - cfn_policy_validator/application_error.py
+  - cfn_policy_validator/argument_actions.py
+  repository_tree:
+    status: captured
+    sha: 0ef341b93a3188ee7b1632a7cd6fd6c761980efe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A command line tool that takes a CloudFormation template, parses the IAM policies attached to IAM roles,
+    users, groups, and resources then runs them through IAM Access Analyzer for basic policy validation checks and
+    for custom policy checks. Note that a charge is associated with each custom policy check. For more details about
+    pricing, see IAM Access Analyzer pricing.
+  why_used: A command line tool that takes a CloudFormation template, parses the IAM policies attached to IAM roles,
+    users, groups, and resources then runs them through IAM Access Analyzer for basic policy validation checks and
+    for custom policy checks. Note that a charge is associated with each custom policy check. For more details about
+    pricing, see IAM Access Analyzer pricing.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - .
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cfn_policy_validator/main.py,
+    cfn_policy_validator/__init__.py, cfn_policy_validator/application_error.py, cfn_policy_validator/argument_actions.py'
+  setup_and_usage:
+  - 'Getting Started: Python 3.9+ is supported.'
+  - 'Getting Started: pip install cfn-policy-validator'
+  - 'Getting Started: cfn-policy-validator validate --template-path ./my-template.json --region us-east-1'
+  - 'Getting Started: Interactive workshop that walks through use of the cfn-policy-validator tool in a CI/CD pipeline:'
+  - 'Getting Started: https://workshops.aws/card/Integrating%20IAM%20Access%20Analyzer'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cloudformation-iam-policy-validator/blob/main/README.md
+  path: README.md
+  blob_sha: 6340be80253fad22918bfe7ab76484c8158f349f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 945c9b46d684f08ec84cb316e1dc0061e361f794
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 13b8e50f7434bfd330d0e98fcf29daca0b83f4f4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 922565
+    Shell: 254
+- type: Git tree
+  status: captured
+  sha: 0ef341b93a3188ee7b1632a7cd6fd6c761980efe
+  truncated: false
+- type: source_file
+  path: cfn_policy_validator/main.py
+  blob_sha: e52cc62774857b2e508687c3c09cc01d18aee1f4
+  retrieved: true
+- type: source_file
+  path: cfn_policy_validator/__init__.py
+  blob_sha: c46ae4e3c4375b1fb6f6a1cd1084e3842f2625f2
+  retrieved: true
+- type: source_file
+  path: cfn_policy_validator/application_error.py
+  blob_sha: f964089638aa8756ae238544bbfdb4697b05d525
+  retrieved: true
+- type: source_file
+  path: cfn_policy_validator/argument_actions.py
+  blob_sha: 9daf850caf551e12272664704a01fa627cbbec10
+  retrieved: true

@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:04:24+00:00'
+evidence_fingerprint: 95a95c37b7371f8b4e74a754bcc5281a9ccdf6a3336dabdcddece80ee77208b1
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/atheris
+  repository_id: 313445559
+  url: https://github.com/google/atheris
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-17T17:35:18Z'
+  stars: 1713
+  readme_url: https://github.com/google/atheris/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1d0f2a7197e1561f42538bfbca6b7719fcc8dcbc
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - deployment/Dockerfile
+  - contrib/libprotobuf_mutator/pyproject.toml
+  - contrib/libprotobuf_mutator/setup.py
+  - example_fuzzers/idna_fuzzer/libidn2_wrapper/setup.py
+  source_files_inspected:
+  - src/__init__.py
+  - src/benchmark/executions.py
+  - src/custom_crossover_fuzz_test.py
+  - src/custom_mutator_and_crossover_fuzz_test.py
+  repository_tree:
+    status: captured
+    sha: f5e4bebd2c0b39746f6b39b556343ce41519c1da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Atheris is a coverage-guided Python fuzzing engine. It supports fuzzing of Python code, but also native
+    extensions written for CPython. Atheris is based off of libFuzzer. When fuzzing native code, Atheris can be
+    used in combination with Address Sanitizer or Undefined Behavior Sanitizer to catch extra bugs.
+  why_used: Atheris is a coverage-guided Python fuzzing engine. It supports fuzzing of Python code, but also native
+    extensions written for CPython. Atheris is based off of libFuzzer. When fuzzing native code, Atheris can be
+    used in combination with Address Sanitizer or Undefined Behavior Sanitizer to catch extra bugs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Starlark
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/benchmark/executions.py,
+    src/custom_crossover_fuzz_test.py, src/custom_mutator_and_crossover_fuzz_test.py'
+  setup_and_usage:
+  - 'Installation Instructions: Atheris supports Linux (32- and 64-bit) and Mac OS X, Python versions 3.11-3.14.'
+  - 'Installation Instructions: Versions 3.10 and below are not supported in the current source version, but'
+  - 'Installation Instructions: remain accessible in PyPI.'
+  - 'Installation Instructions: You can install prebuilt versions of Atheris with pip:'
+  - 'Installation Instructions: These wheels come with a built-in libFuzzer, which is fine for fuzzing Python'
+  - 'Installation Instructions: code. If you plan to fuzz native extensions, you may need to build from source'
+  - 'Installation Instructions: to ensure the libFuzzer version in Atheris matches your Clang version.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/atheris/blob/master/README.md
+  path: README.md
+  blob_sha: 1d0f2a7197e1561f42538bfbca6b7719fcc8dcbc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5f4f3fb3765d92d7485d1b048ef9f750f46f84e9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 47274e1736bf04d5f7dcf70746f0e3767fbfc4e5
+  retrieved: true
+- type: manifest
+  path: deployment/Dockerfile
+  blob_sha: cb9c0749cda4d42b240f8ebf79265ce3193e3f8b
+  retrieved: true
+- type: manifest
+  path: contrib/libprotobuf_mutator/pyproject.toml
+  blob_sha: 5658b2efcef26396f3b70a3b2bee7a89b73f0065
+  retrieved: true
+- type: manifest
+  path: contrib/libprotobuf_mutator/setup.py
+  blob_sha: fbac906505880583bccd1d218884958865bbc179
+  retrieved: true
+- type: manifest
+  path: example_fuzzers/idna_fuzzer/libidn2_wrapper/setup.py
+  blob_sha: 1d4200538116a1f7a60ad4055be738203c1ac235
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 253598
+    C++: 143448
+    Shell: 17999
+    Starlark: 4046
+    Dockerfile: 2095
+    C: 1214
+- type: Git tree
+  status: captured
+  sha: f5e4bebd2c0b39746f6b39b556343ce41519c1da
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: b5f463717a3ad90fac008979a21f4f3df5e95a2c
+  retrieved: true
+- type: source_file
+  path: src/benchmark/executions.py
+  blob_sha: 681e6c780613ab285dab6a436563793107d7005c
+  retrieved: true
+- type: source_file
+  path: src/custom_crossover_fuzz_test.py
+  blob_sha: 73b318e8f9f0ce3d8d411acfd0f83a40412f42be
+  retrieved: true
+- type: source_file
+  path: src/custom_mutator_and_crossover_fuzz_test.py
+  blob_sha: b9f5cacc8197c8accbeb267802af54106f0f2048
+  retrieved: true

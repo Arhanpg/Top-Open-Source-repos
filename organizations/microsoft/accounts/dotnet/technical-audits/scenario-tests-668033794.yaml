@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-19T19:05:20+00:00'
+evidence_fingerprint: 8dd764e3306821ac5f91b31159e9d8599bfc2bb4dbbb0a575eefc6c9d5bf41fe
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/scenario-tests
+  repository_id: 668033794
+  url: https://github.com/dotnet/scenario-tests
+  description: Scenario testing for installed .NET Core SDKs
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T10:05:01Z'
+  stars: 7
+  readme_url: https://github.com/dotnet/scenario-tests/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ac41571397654c397682d98a70f43155c4f1bd4
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.DotNet.ScenarioTests.Common/ExecuteHelper.cs
+  - src/Microsoft.DotNet.ScenarioTests.Common/OperatingSystemFinder.cs
+  - src/Microsoft.DotNet.ScenarioTests.Common/ProcessHangDiagnostics.cs
+  - src/Microsoft.DotNet.ScenarioTests.Common/Program.cs
+  repository_tree:
+    status: captured
+    sha: 8ea3a0def728860a2bb7bd63bd62b775debbdd47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a basic test harness and set of scenario tests designed to execute on an installed
+    .NET SDK. 'Installed' might mean an extracted .NET SDK archive, or a .NET SDK,installed from an msi, pkg, deb
+    package, etc. The goal is to provide a set of tests which are independent of development repository assumptions
+    or restrictions, and which exercise large swaths of product functionality.
+  why_used: Scenario testing for installed .NET Core SDKs
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - C#
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DotNet.ScenarioTests.Common/ExecuteHelper.cs,
+    src/Microsoft.DotNet.ScenarioTests.Common/OperatingSystemFinder.cs, src/Microsoft.DotNet.ScenarioTests.Common/ProcessHangDiagnostics.cs,
+    src/Microsoft.DotNet.ScenarioTests.Common/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/scenario-tests/blob/main/README.md
+  path: README.md
+  blob_sha: 9ac41571397654c397682d98a70f43155c4f1bd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 159061
+    PowerShell: 150192
+    C#: 105570
+    Python: 21828
+    CMake: 14295
+    Batchfile: 1117
+- type: Git tree
+  status: captured
+  sha: 8ea3a0def728860a2bb7bd63bd62b775debbdd47
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DotNet.ScenarioTests.Common/ExecuteHelper.cs
+  blob_sha: 5a110fc0215affdc48502bd3a0738cc78e51143a
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.ScenarioTests.Common/OperatingSystemFinder.cs
+  blob_sha: 6f48ef56a28661bc399ecb9498b45c12f0095d32
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.ScenarioTests.Common/ProcessHangDiagnostics.cs
+  blob_sha: 53efc85b3076c4d8287d02543527c71c933db202
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.ScenarioTests.Common/Program.cs
+  blob_sha: 83cb704a2b4e00c6f978a87f36197e305287306b
+  retrieved: true
