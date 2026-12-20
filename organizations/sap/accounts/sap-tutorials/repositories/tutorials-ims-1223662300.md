@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:35:55+00:00
+- Captured: 2026-12-20T10:55:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,16 +75,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 15,288,097 |
-| TypeScript | 5,278,080 |
-| Vue | 1,332,173 |
-| CAP CDS | 732,418 |
-| HTML | 638,142 |
-| CSS | 464,857 |
-| Shell | 40,849 |
+| JavaScript | 16,959,406 |
+| TypeScript | 6,753,756 |
+| Vue | 1,428,317 |
+| CAP CDS | 808,606 |
+| HTML | 651,834 |
+| CSS | 633,449 |
+| Shell | 41,244 |
 | PowerShell | 15,137 |
 | HCL | 14,498 |
-| EJS | 8,933 |
+| EJS | 9,084 |
 
 ## Build and dependency manifest paths
 
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-11-11T23:09:11Z
-- Last pushed: 2026-12-13T14:39:28Z
+- Last pushed: 2026-12-19T22:42:05Z
 - Topics: abap, ai, cap, fiori, integration, sap, sap-developers, sapui5, tutorials
 
 ## Required manual review

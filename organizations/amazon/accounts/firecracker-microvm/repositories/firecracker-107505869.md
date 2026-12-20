@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:25:03+00:00
+- Captured: 2026-12-20T08:41:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 5,435,643 |
-| Python | 1,363,454 |
-| Shell | 108,528 |
+| Rust | 5,487,490 |
+| Python | 1,367,414 |
+| Shell | 110,027 |
 | C | 43,039 |
 | Dockerfile | 14,679 |
 | Go | 3,759 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 38474
-- Forks at capture: 2818
-- Last updated: 2026-12-13T14:47:25Z
-- Last pushed: 2026-12-10T18:57:19Z
+- Stars at capture: 38622
+- Forks at capture: 2824
+- Last updated: 2026-12-20T06:01:21Z
+- Last pushed: 2026-12-18T01:14:25Z
 - Topics: containers, minimalist, open-source, oversubscription, rust, sandbox, serverless, virtual-machine, virtualization
 
 ## Required manual review

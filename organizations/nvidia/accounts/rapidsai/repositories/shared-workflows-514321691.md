@@ -6,8 +6,8 @@
 - Repository: [rapidsai/shared-workflows](https://github.com/rapidsai/shared-workflows)
 - Default branch: main
 - README: [Open upstream README](https://github.com/rapidsai/shared-workflows/blob/main/README.md)
-- README blob SHA: f71109f74243f49e4b198ba03d5608209a0354de
-- README bytes captured: 5709
+- README blob SHA: 35bd1704d2261def41c3327de50716d50d8e50a6
+- README bytes captured: 5776
 - README truncated at capture limit: False
 - Repository ID: 514321691
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:07:42+00:00
+- Captured: 2026-12-20T11:15:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
-- Forks at capture: 36
+- Forks at capture: 37
 - Last updated: 2026-12-02T21:44:04Z
-- Last pushed: 2026-12-12T00:55:24Z
+- Last pushed: 2026-12-20T06:28:43Z
 - Topics: Not supplied
 
 ## Required manual review

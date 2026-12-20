@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-FreeRTOS-Cellular-Demo](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Cellular-Demo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Cellular-Demo/blob/main/README.md)
-- README blob SHA: a51e9d085cf252c1c54d77dc3014d657e1b8675a
+- README blob SHA: b3e2088fb09c9aa4bbf1abded97c340fd7dc8095
+- README bytes captured: 15635
+- README truncated at capture limit: False
 - Repository ID: 313838657
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:16+00:00
+- Captured: 2026-12-20T08:51:31+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> FreeRTOS offers a suite of networking stacks designed for IoT applications. Applications can access communication protocols at different levels - MQTT, HTTP, Secure Sockets, etc. Common connectivity technologies such as Ethernet, Wi-Fi and BLE have been integrated with the networking stacks of FreeRTOS, with pre-integrated. FreeRTOS supported demos for FreeRTOS cellular interface can be found in the FreeRTOS repository. This repository contains community supported demos. The demos in this project demonstrate how to establish mutually authenticated MQTT connections to MQTT brokers, such as AWS IoT Core, by using cellular connectivity. The demos use the sub-moduled from an external project. The
+> FreeRTOS offers a suite This project makes use
 
 ### README headings
 
@@ -44,6 +46,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Demo Execution Step flow
 - Build and run the MQTT mutual authentication demos
 - Build and run the 1nce zero-touch-provisioning demo
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> FreeRTOS offers a suite
+
+### Architecture and design: Components and Interfaces
+
+> This project makes use
 
 ## GitHub language statistics
 
@@ -73,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 15
 - Last updated: 2026-08-08T01:21:20Z
-- Last pushed: 2026-06-26T23:07:37Z
+- Last pushed: 2026-12-17T21:58:01Z
 - Topics: Not supplied
 
 ## Required manual review

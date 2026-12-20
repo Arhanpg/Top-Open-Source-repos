@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazonlinux/amazon-ec2-net-utils/blob/main/README.md)
 - README blob SHA: 4e394f5e5f2f3a2598607e28e90c04a223494fc3
+- README bytes captured: 8160
+- README truncated at capture limit: False
 - Repository ID: 105076325
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:37:48+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T08:27:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The amazon-ec2-net-utils package provides functionality needed to configure a Linux instance for optimal performance in a VPC environment. It handles: * Per-interface policy routing rules to accommodate VPC source/dest restrictions * Configuration of secondary IPv4 addresses * Configuration of ENIs upon hotplug * Routing configuration for delegated prefixes Amazon Linux 2</b> and earlier releases. It has a long history and is tightly coupled to ISC dhclient and initscripts network configuration. Both of these components are deprecated and will not make up the primary network configuration framework in future releases of Amazon Linux or other distributions. <b>The 2.x branch (released from
+> amazon-ec2-net-utils is expected to
 
 ### README headings
 
@@ -38,6 +41,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Installation verification ###
 - Getting help ##
 - Contributing ##
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> amazon-ec2-net-utils is expected to
 
 ## GitHub language statistics
 
@@ -63,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 99
-- Forks at capture: 62
-- Last updated: 2026-10-27T15:50:56Z
-- Last pushed: 2026-11-19T19:25:55Z
+- Stars at capture: 100
+- Forks at capture: 64
+- Last updated: 2026-12-07T20:39:04Z
+- Last pushed: 2026-12-15T22:36:54Z
 - Topics: Not supplied
 
 ## Required manual review

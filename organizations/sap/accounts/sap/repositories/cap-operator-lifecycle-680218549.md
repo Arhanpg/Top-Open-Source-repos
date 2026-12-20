@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:17:52+00:00
+- Captured: 2026-12-20T10:30:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/drone/envsubst, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils
+- go.mod (capture: captured) — dependency clues: dario.cat/mergo, github.com/Masterminds/goutils, github.com/Masterminds/semver/v3, github.com/Masterminds/sprig/v3, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/drone/envsubst, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fsnotify/fsnotify, github.com/fxamacker/cbor/v2, github.com/go-errors/errors, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/core/json, github.com/go-openapi/go-yaml, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference
 - Makefile (capture: captured)
 - chart/Chart.yaml (capture: captured)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-10-30T07:16:12Z
-- Last pushed: 2026-12-10T08:06:27Z
+- Last pushed: 2026-12-15T14:20:06Z
 - Topics: cap-operator, k8s-operator, sap-cns
 
 ## Required manual review

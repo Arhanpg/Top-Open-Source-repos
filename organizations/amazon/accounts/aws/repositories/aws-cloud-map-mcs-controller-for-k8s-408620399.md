@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:59:34+00:00
+- Captured: 2026-12-20T12:07:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 260,284 |
-| Shell | 18,633 |
-| Makefile | 7,842 |
+| Shell | 20,264 |
+| Makefile | 8,311 |
 | Dockerfile | 965 |
 
 ## Build and dependency manifest paths
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 99
-- Forks at capture: 34
+- Forks at capture: 33
 - Last updated: 2026-12-12T05:58:56Z
-- Last pushed: 2026-12-12T02:07:03Z
+- Last pushed: 2026-12-15T00:07:17Z
 - Topics: aws, aws-cloudmap, eks, golang, k8s, k8s-controller, kubernetes, kubernetes-controller, multicluster
 
 ## Required manual review

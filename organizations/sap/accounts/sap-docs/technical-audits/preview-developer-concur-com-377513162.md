@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:09:17+00:00
+- Generated: 2026-12-20T12:33:47+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, HTML, CSS, SCSS, Ruby, Shell, PowerShell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @concur/concur-utils, awscli, commander, underscore, underscore.string
 - Build/package tools: Docker build configuration, Bundler manifest, npm-compatible manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Gemfile, awscli-image/Dockerfile, awscli-image/requirements.txt, build/swagger-converter/package.json
 - Sampled source files: src/assets/js/app.js, src/_plugins/jekyll-breadcrumbs/breadcrumbs.rb, src/_plugins/jekyll-breadcrumbs/drops/breadcrumb_item.rb, src/_plugins/sitemap_generator.rb
 - Git tree state: captured
-- Evidence fingerprint: 7cb8cfa3b83798d1e3679d0a49e20608733393a83bb6538543121d5e1eb822c2
+- Evidence fingerprint: 14a1622e2b73b159f370382700ad991b5a031cbdc9c38bdb4094f0a4d6a6dd5d
 
 ## Unverified / unknown
 

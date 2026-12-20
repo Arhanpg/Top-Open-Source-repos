@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T01:09:39+00:00
+- Captured: 2026-12-20T11:20:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,11 +47,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 91,320 |
+| C++ | 110,104 |
+| C | 101,406 |
 | Python | 72,882 |
-| C | 44,987 |
-| CMake | 25,816 |
-| Makefile | 2,880 |
+| Verilog | 37,875 |
+| CMake | 26,087 |
+| Makefile | 2,096 |
 | HTML | 746 |
 
 ## Build and dependency manifest paths
@@ -59,11 +60,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - mozc-nazoru/setup.py (capture: captured)
-- mozc-conveyorbelt/firmware/makefile (capture: captured)
 - mozc-doublesided/firmware/CMakeLists.txt (capture: captured)
 - third_party/mozc-flap/Makefile (capture: captured)
 - third_party/mozc-morse/Makefile (capture: captured)
-- mozc-dial/firmware/main/CMakeLists.txt (capture: captured)
+- mozc-conveyorbelt/firmware/ch559/makefile (capture: captured)
+- mozc-conveyorbelt/firmware/esp32c3/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3006
-- Forks at capture: 184
-- Last updated: 2026-11-27T07:30:51Z
-- Last pushed: 2026-10-01T00:55:06Z
+- Stars at capture: 3010
+- Forks at capture: 187
+- Last updated: 2026-12-18T08:04:03Z
+- Last pushed: 2026-12-17T13:14:44Z
 - Topics: Not supplied
 
 ## Required manual review

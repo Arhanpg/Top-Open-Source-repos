@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:27:58+00:00
+- Generated: 2026-12-20T12:52:32+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java, CAP CDS, HTML, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap/cds-dk, @sap/eslint-plugin-cds, assertj-core, build-helper-maven-plugin, cds-adapter-api, cds-feature-jdbc, cds-feature-notifications, cds-feature-notifications-coverage-report, cds-feature-notifications-root, cds-feature-remote-odata, cds-maven-plugin, cds-services-api, cds-services-bom, cds-services-impl, cds-services-utils, central-publishing-maven-plugin, cloudplatform-connectivity, cloudplatform-core, commons-io, commons-lang3, connectivity-destination-service, eslint, flatten-maven-plugin, integration-tests, integration-tests-parent, jacoco-maven-plugin, junit-bom, junit-jupiter, logback-classic, logback-core, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-resources-plugin, maven-source-plugin, maven-surefire-plugin, mockito-bom, mockito-core, sdk-bom, spotbugs-annotations, spotless-maven-plugin, spring-boot-dependencies, spring-boot-maven-plugin
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: int
 - Manifests: package.json, pom.xml, cds-feature-notifications/pom.xml, coverage-report/pom.xml, integration-tests/package.json, integration-tests/pom.xml
 - Sampled source files: integration-tests/srv/src/main/java/customer/sample_app/Application.java, sample-app/srv/src/main/java/customer/sample_app/Application.java, cds-feature-notifications/src/main/java/com/sap/cds/notifications/AlertNotificationOAuth2PropertySupplier.java, cds-feature-notifications/src/main/java/com/sap/cds/notifications/assemblers/NotificationAssembler.java
 - Git tree state: captured
-- Evidence fingerprint: dcb565124a2b5d02ecc18cc95f576481f85e38170c2d893f2b10dd2c049765c7
+- Evidence fingerprint: 98e6801ead9840c2d295b314d1294cdcbf21adb24547b07b9583bfc4dbd3d649
 
 ## Unverified / unknown
 

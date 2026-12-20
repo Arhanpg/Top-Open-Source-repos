@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:20:38+00:00'
-evidence_fingerprint: 5920807abd08d8dd1a7fd5870c925c296701ede2dd65fa3b8e526a82aa15da6a
+generated_at: '2026-12-20T12:45:12+00:00'
+evidence_fingerprint: fa34373a98179c328958b4bff6710bdc631f3c95f78f43886965f2d3241fd183
 repository_metadata:
   company: Baidu
   account: baidu
@@ -76,7 +76,14 @@ analysis:
     evidence:
     - README.md#Key features
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - CSS
+    - Python
+    - JavaScript
+    - Shell
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@assayer/shared'
@@ -153,7 +160,14 @@ evidence_sources:
   blob_sha: ebfdca496ca219620a107e10d8e5ebddf7ae0ec0
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 2743257
+    CSS: 91809
+    Python: 89924
+    JavaScript: 14215
+    Shell: 3667
+    HTML: 906
+    Dockerfile: 516
 - type: Git tree
   status: captured
   sha: 194fff2ca7dee3796dd89558151e4d7a66eee310

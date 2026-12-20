@@ -6,7 +6,7 @@
 - Repository: [SAP/cloud-security-services-integration-library](https://github.com/SAP/cloud-security-services-integration-library)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/cloud-security-services-integration-library/blob/main/README.md)
-- README blob SHA: 2192bee8ffe58abb64b3f3b722394378dfb3dd5f
+- README blob SHA: f985f9ee6156aa5e860fc8b39899c0bfa643f249
 - README bytes captured: 51570
 - README truncated at capture limit: False
 - Repository ID: 147522483
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:15:43+00:00
+- Captured: 2026-12-20T11:40:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,620,767 |
+| Java | 1,623,746 |
 | PowerShell | 4,705 |
 | Shell | 2,968 |
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 176
 - Forks at capture: 138
 - Last updated: 2026-11-06T12:49:49Z
-- Last pushed: 2026-12-12T00:09:57Z
+- Last pushed: 2026-12-19T00:08:12Z
 - Topics: open-source
 
 ## Required manual review

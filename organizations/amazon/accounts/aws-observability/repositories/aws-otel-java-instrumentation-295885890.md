@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:52:04+00:00
+- Captured: 2026-12-20T09:24:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,11 +68,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 3,662,234 |
+| Java | 3,664,723 |
 | Rust | 14,750 |
 | Python | 13,247 |
 | Shell | 10,105 |
-| HCL | 5,108 |
+| HCL | 6,356 |
 | Dockerfile | 3,414 |
 | Kotlin | 1,858 |
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 104
-- Forks at capture: 79
-- Last updated: 2026-11-10T22:43:14Z
-- Last pushed: 2026-12-11T23:43:14Z
+- Stars at capture: 105
+- Forks at capture: 77
+- Last updated: 2026-12-16T15:21:24Z
+- Last pushed: 2026-12-19T00:19:58Z
 - Topics: observability, opensource, opentelemetry, opentelemetry-api
 
 ## Required manual review

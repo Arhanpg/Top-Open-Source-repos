@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:00:17+00:00
+- Captured: 2026-12-20T10:43:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Groovy | 314,086 |
+| Groovy | 314,650 |
 
 ## Build and dependency manifest paths
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 1
 - Last updated: 2026-06-13T11:09:21Z
-- Last pushed: 2026-12-10T15:12:11Z
+- Last pushed: 2026-12-17T13:57:09Z
 - Topics: commerce, cx-boosters, easy, hybris, sample, sample-code, sap-commerce-cloud
 
 ## Required manual review

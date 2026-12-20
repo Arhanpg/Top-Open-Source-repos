@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:38:55+00:00
+- Captured: 2026-12-20T08:59:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 90
-- Forks at capture: 91
-- Last updated: 2026-11-25T10:22:01Z
-- Last pushed: 2026-12-02T17:13:45Z
+- Stars at capture: 92
+- Forks at capture: 93
+- Last updated: 2026-12-10T12:37:21Z
+- Last pushed: 2026-12-17T02:14:01Z
 - Topics: automation, aws, mgn, migration
 
 ## Required manual review

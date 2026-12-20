@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:06:28+00:00
+- Captured: 2026-12-20T10:09:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -119,9 +119,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 29
-- Forks at capture: 12
+- Forks at capture: 14
 - Last updated: 2026-12-03T13:13:03Z
-- Last pushed: 2026-12-11T12:45:18Z
+- Last pushed: 2026-12-15T13:26:01Z
 - Topics: a2a-protocol, agentcore, agentcore-agent, agentcore-gateway, agentcore-identity, agentcore-runtime, agentic-ai, agentic-ai-architecture, agentic-ai-platform, ai, amazon-bedrock-agentcore, claude, enterprise-ai, generative-ai, langgraph, mcp, multi-agent-systems, observability, security, strands-agents
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:27:06+00:00
+- Captured: 2026-12-20T09:56:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 307,402 |
+| JavaScript | 313,788 |
 | TypeScript | 296,194 |
-| CAP CDS | 219,974 |
+| CAP CDS | 219,967 |
 | HTML | 48,252 |
 | Vue | 44,684 |
 | Go Template | 26,465 |
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - .devcontainer/Dockerfile (capture: captured)
-- cap/package.json (capture: captured) — dependency clues: @cap-js-community/odata-v2-adapter, @cap-js/ai, @cap-js/cds-test, @cap-js/cds-typer, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/notifications, @cap-js/ord, @cap-js/postgres, @cap-js/sqlite, @cap-js/telemetry, @sap-cloud-sdk/resilience, @sap/cds, @sap/cds-common-content, @sap/cds-fiori, @sap/dev-cap-tools, @sap/eslint-plugin-cds
+- cap/package.json (capture: captured) — dependency clues: @cap-js-community/odata-v2-adapter, @cap-js/ai, @cap-js/cds-test, @cap-js/cds-typer, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/notifications, @cap-js/ord, @cap-js/postgres, @cap-js/sqlite, @cap-js/telemetry, @sap-cloud-sdk/resilience, @sap/cds, @sap/cds-common-content, @sap/cds-dk, @sap/cds-fiori, @sap/dev-cap-tools
 - site/package.json (capture: captured) — dependency clues: @tonejs/midi, mermaid, tone, vitepress, vitepress-plugin-mermaid, vue
 - cap/apis/package.json (capture: captured)
 - cap/chart/Chart.yaml (capture: captured)
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 89
 - Forks at capture: 45
 - Last updated: 2026-07-14T19:55:54Z
-- Last pushed: 2026-07-14T19:55:49Z
+- Last pushed: 2026-12-16T23:09:45Z
 - Topics: nodejs, owner-jung-thomas, sample, sample-code, sap-cap, sap-cloud-platform, sap-hana
 
 ## Required manual review

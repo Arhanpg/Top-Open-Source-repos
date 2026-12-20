@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:45:05+00:00
+- Captured: 2026-12-20T09:10:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,43 +50,43 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| LLVM | 844,628,092 |
-| C++ | 591,949,333 |
-| C | 244,290,177 |
-| Assembly | 222,778,680 |
-| LLVM TableGen | 46,783,200 |
-| MLIR | 35,610,435 |
-| Python | 18,966,329 |
-| Fortran | 15,999,793 |
-| FIRRTL | 6,680,668 |
-| CMake | 5,667,083 |
-| Objective-C | 4,839,300 |
-| HLSL | 4,413,940 |
+| LLVM | 848,647,413 |
+| C++ | 593,144,614 |
+| C | 244,998,498 |
+| Assembly | 223,565,184 |
+| LLVM TableGen | 47,057,855 |
+| MLIR | 36,012,342 |
+| Python | 19,107,726 |
+| Fortran | 16,178,864 |
+| FIRRTL | 6,894,060 |
+| CMake | 5,683,091 |
+| Objective-C | 4,865,561 |
+| HLSL | 4,458,190 |
 | HTML | 2,343,160 |
-| Starlark | 2,245,826 |
-| HIP | 1,807,815 |
-| Cuda | 1,781,191 |
-| Objective-C++ | 1,399,365 |
-| SWIG | 423,613 |
-| Swift | 401,383 |
-| OCaml | 340,429 |
-| JavaScript | 294,866 |
-| Makefile | 277,633 |
-| Shell | 266,354 |
+| Starlark | 2,265,782 |
+| HIP | 1,809,871 |
+| Cuda | 1,783,683 |
+| Objective-C++ | 1,400,585 |
+| SWIG | 425,229 |
+| Swift | 408,822 |
+| OCaml | 340,425 |
+| JavaScript | 299,548 |
+| Makefile | 280,636 |
+| Shell | 266,337 |
 | Perl | 183,797 |
 | Awk | 127,345 |
 | TypeScript | 125,265 |
 | Pawn | 85,606 |
 | Jupyter Notebook | 72,939 |
+| CSS | 72,734 |
 | Emacs Lisp | 68,535 |
-| CSS | 66,117 |
 | Roff | 61,242 |
-| Batchfile | 55,924 |
-| Mustache | 38,258 |
-| Groovy | 36,972 |
+| Batchfile | 56,114 |
+| Mustache | 46,771 |
+| Groovy | 37,370 |
 | NASL | 35,217 |
 | Vim Script | 29,360 |
-| Dockerfile | 21,896 |
+| Dockerfile | 21,888 |
 | Lua | 13,065 |
 | M | 9,523 |
 | GDB | 8,450 |
@@ -128,9 +128,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 1251
-- Forks at capture: 392
-- Last updated: 2026-12-11T17:55:38Z
-- Last pushed: 2026-12-13T14:50:36Z
+- Forks at capture: 395
+- Last updated: 2026-12-17T21:39:29Z
+- Last pushed: 2026-12-20T06:58:36Z
 - Topics: Not supplied
 
 ## Required manual review

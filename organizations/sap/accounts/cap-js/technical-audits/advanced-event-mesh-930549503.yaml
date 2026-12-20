@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:15:33+00:00'
-evidence_fingerprint: 309e573bd75d59c48b651c7a3e33b3b64c286c18d47583dc55fc91096f648c63
+generated_at: '2026-12-20T12:40:05+00:00'
+evidence_fingerprint: 65fa4ccc827236ef76fa6714e44954c40e5b7844d87ca067a3f79132afea6ad3
 repository_metadata:
   company: SAP
   account: cap-js
@@ -34,7 +34,9 @@ analysis:
   why_used: CDS plugin providing integration with SAP Integration Suite, advanced event mesh.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/advanced-event-mesh'
@@ -75,7 +77,9 @@ evidence_sources:
   blob_sha: 141d3875245ae9b1f575af8a411dc6cc4e7e9a22
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 31128
+    CAP CDS: 226
 - type: Git tree
   status: captured
   sha: 0ba33ff0e11d82b09221a3a4b9ac5d28e242e3d0

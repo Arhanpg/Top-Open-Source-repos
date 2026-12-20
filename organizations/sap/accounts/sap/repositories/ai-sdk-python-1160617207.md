@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:31:52+00:00
+- Captured: 2026-12-20T09:43:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,8 +88,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
 - Forks at capture: 4
-- Last updated: 2026-11-06T23:46:45Z
-- Last pushed: 2026-12-13T00:39:17Z
+- Last updated: 2026-12-14T18:01:19Z
+- Last pushed: 2026-12-20T05:05:54Z
 - Topics: ai, gen-ai, llm, orchestration, python
 
 ## Required manual review

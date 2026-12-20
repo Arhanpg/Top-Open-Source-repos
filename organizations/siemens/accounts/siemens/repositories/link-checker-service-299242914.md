@@ -6,8 +6,8 @@
 - Repository: [siemens/link-checker-service](https://github.com/siemens/link-checker-service)
 - Default branch: master
 - README: [Open upstream README](https://github.com/siemens/link-checker-service/blob/master/README.md)
-- README blob SHA: e410d9b33dc844cd0d6a02b4cd749482a1bf2dbd
-- README bytes captured: 12440
+- README blob SHA: 61f367d6bc48b3b63c6ec5946cc209e888d951f7
+- README bytes captured: 12568
 - README truncated at capture limit: False
 - Repository ID: 299242914
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:00:40+00:00
+- Captured: 2026-12-20T10:22:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 138,931 |
+| Go | 179,203 |
+| Shell | 22,768 |
 | HTML | 21,024 |
-| Shell | 17,551 |
-| Dockerfile | 1,551 |
+| Dockerfile | 1,682 |
 | Batchfile | 348 |
 
 ## Build and dependency manifest paths
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: github.com/MicahParks/keyfunc, github.com/appleboy/gin-jwt/v2, github.com/bytedance/gopkg, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cespare/xxhash/v2, github.com/cloudwego/base64x, github.com/darren/gpac, github.com/davecgh/go-spew, github.com/dgraph-io/ristretto/v2, github.com/dlclark/regexp2/v2, github.com/dn365/gin-zerolog, github.com/dop251/goja, github.com/dustin/go-humanize, github.com/fsnotify/fsnotify, github.com/gabriel-vasile/mimetype, github.com/gin-contrib/cors, github.com/gin-contrib/sse, github.com/gin-gonic/gin, github.com/go-playground/locales
+- go.mod (capture: captured) — dependency clues: github.com/MicahParks/jwkset, github.com/MicahParks/keyfunc/v3, github.com/appleboy/gin-jwt/v3, github.com/bytedance/gopkg, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cespare/xxhash/v2, github.com/cloudwego/base64x, github.com/darren/gpac, github.com/davecgh/go-spew, github.com/dgraph-io/ristretto/v2, github.com/dlclark/regexp2/v2, github.com/dn365/gin-zerolog, github.com/dop251/goja, github.com/dustin/go-humanize, github.com/fsnotify/fsnotify, github.com/gabriel-vasile/mimetype, github.com/gin-contrib/cors, github.com/gin-contrib/sse, github.com/gin-gonic/gin
 - test/jquery_example/Dockerfile (capture: captured)
 - test/jquery_example/go.mod (capture: captured)
 - test/large_list_check/go.mod (capture: captured) — dependency clues: github.com/ahmetb/go-linq, github.com/go-resty/resty/v2, golang.org/x/net, mvdan.cc/xurls/v2
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 3
 - Last updated: 2026-11-10T21:40:39Z
-- Last pushed: 2026-12-08T18:47:38Z
+- Last pushed: 2026-12-15T20:10:42Z
 - Topics: link-checker, links, links-management, self-hosted
 
 ## Required manual review

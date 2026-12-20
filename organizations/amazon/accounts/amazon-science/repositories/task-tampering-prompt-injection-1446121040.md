@@ -6,8 +6,8 @@
 - Repository: [amazon-science/task-tampering-prompt-injection](https://github.com/amazon-science/task-tampering-prompt-injection)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-science/task-tampering-prompt-injection/blob/main/README.md)
-- README blob SHA: 4d1265cf1912fb16cfee1e86d5958e112ad06dfc
-- README bytes captured: 12476
+- README blob SHA: 84557d5068fb3e20b842e4f6292395e63e9a8775
+- README bytes captured: 12928
 - README truncated at capture limit: False
 - Repository ID: 1446121040
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:24:45+00:00
+- Captured: 2026-12-20T09:06:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,7 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - what would run (environments, cases, variant counts)
 - one case
 - a whole environment, one variant per primitive per case (plus each case's original)
-- clean (no-injection) utility run, written to <env>_no_injection/
+- clean (no-injection) utility run
 - Defense evaluation
 - resume an interrupted run (skips completed samples)
 - Scoring
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,123,774 |
+| Python | 1,132,546 |
 | Shell | 3,917 |
 
 ## Build and dependency manifest paths
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 2
+- Stars at capture: 3
 - Forks at capture: 2
-- Last updated: 2026-11-23T08:52:45Z
-- Last pushed: 2026-12-03T00:40:10Z
+- Last updated: 2026-12-13T04:32:32Z
+- Last pushed: 2026-12-18T09:24:48Z
 - Topics: ai-agents, benchmark, dataset, indirect-prompt-injection, llm-security, prompt-injection
 
 ## Required manual review

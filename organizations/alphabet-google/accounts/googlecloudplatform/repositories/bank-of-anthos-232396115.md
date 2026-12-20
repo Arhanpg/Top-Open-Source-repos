@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:36:43+00:00
+- Captured: 2026-12-20T11:00:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,13 +54,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 169,301 |
-| Python | 126,703 |
+| Java | 171,149 |
+| Python | 127,353 |
 | HCL | 63,503 |
 | HTML | 54,082 |
 | Shell | 37,425 |
 | CSS | 14,789 |
-| Dockerfile | 7,977 |
+| Dockerfile | 7,981 |
 | JavaScript | 6,378 |
 | Makefile | 4,307 |
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1483
-- Forks at capture: 911
-- Last updated: 2026-12-13T11:46:46Z
-- Last pushed: 2026-12-11T22:03:24Z
+- Stars at capture: 1484
+- Forks at capture: 914
+- Last updated: 2026-12-17T10:44:20Z
+- Last pushed: 2026-12-18T18:59:18Z
 - Topics: fsi, gcp, google-cloud, kubernetes, reference-architecture, sample-app, samples
 
 ## Required manual review

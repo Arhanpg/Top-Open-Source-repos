@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:32:19+00:00
+- Captured: 2026-12-20T10:48:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,8 +58,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 28,565,052 |
-| Python | 178,323 |
+| Jupyter Notebook | 28,608,304 |
+| Python | 180,992 |
 | Shell | 19,400 |
 | Makefile | 3,517 |
 | Dockerfile | 2,087 |
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2624
-- Forks at capture: 1542
-- Last updated: 2026-12-13T14:29:29Z
-- Last pushed: 2026-12-11T21:49:45Z
+- Stars at capture: 2626
+- Forks at capture: 1546
+- Last updated: 2026-12-17T23:15:11Z
+- Last pushed: 2026-12-18T22:41:43Z
 - Topics: adk, adk-pyth, agents, generative-ai, google-cloud-platform, machine-learning, tensorflow
 
 ## Required manual review

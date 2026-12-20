@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:25:50+00:00
+- Generated: 2026-12-20T12:50:23+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: C, Assembly, Python, Shell, Jinja
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Jinja2
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tools/provision/requirements.txt
 - Sampled source files: mqtt_pub_sub/Board/AVH_MPS2_Cortex-M7/main.c, mqtt_pub_sub/Board/AVH_MPS3_Corstone-300/main.c, mqtt_pub_sub/Board/IMXRT1050-EVKB/main.c, build.sh
 - Git tree state: captured
-- Evidence fingerprint: bedb58bd64f3574b0f5856b249bae080e4144df9b7186d368b8123165cc34430
+- Evidence fingerprint: ea6e946f6d69849844c77079ee7335fcf66f9e7cad72785b86706be6e7417850
 
 ## Unverified / unknown
 

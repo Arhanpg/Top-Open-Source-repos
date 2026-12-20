@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:10:45+00:00'
-evidence_fingerprint: 47d9fd30d47867fa099c9860574f99028603fe2630861dad5d449400ca28d740
+generated_at: '2026-12-20T12:35:16+00:00'
+evidence_fingerprint: be3c4d8a989d9eb45f58b102ae2469b0a41db250dcc66b4c5b67b84ee57748a0
 repository_metadata:
   company: Amazon
   account: amazon-connect
@@ -39,7 +39,10 @@ analysis:
     resources including applications, flows, knowledge bases, guardrails, and more.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Smithy
+    - JavaScript
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - amazon-connect-acxd-sdk
@@ -82,7 +85,10 @@ evidence_sources:
   blob_sha: 7a1afb6361f07d5334b42a380a0829efc0224cfd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Smithy: 182183
+    JavaScript: 68055
+    TypeScript: 26410
 - type: Git tree
   status: captured
   sha: d0e06d7cafaa10f23004f494b15e5d2123597112

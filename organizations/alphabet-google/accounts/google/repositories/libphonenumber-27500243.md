@@ -6,7 +6,7 @@
 - Repository: [google/libphonenumber](https://github.com/google/libphonenumber)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/libphonenumber/blob/master/README.md)
-- README blob SHA: f609ab6484b5625838952da486973256a6fceece
+- README blob SHA: 1cb7d8ae92b97779668c3f17295063f962a38975
 - README bytes captured: 11812
 - README truncated at capture limit: False
 - Repository ID: 27500243
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:09:59+00:00
+- Captured: 2026-12-20T08:37:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,9 +69,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 3,981,196 |
-| Java | 2,256,221 |
-| JavaScript | 1,184,086 |
+| C++ | 4,001,057 |
+| Java | 2,258,647 |
+| JavaScript | 1,187,853 |
 | CMake | 28,581 |
 | C | 17,110 |
 | Closure Templates | 9,848 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18400
-- Forks at capture: 2199
-- Last updated: 2026-12-12T21:54:30Z
-- Last pushed: 2026-12-11T09:06:48Z
+- Stars at capture: 18418
+- Forks at capture: 2203
+- Last updated: 2026-12-20T05:12:15Z
+- Last pushed: 2026-12-17T10:01:57Z
 - Topics: Not supplied
 
 ## Required manual review

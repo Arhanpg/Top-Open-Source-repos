@@ -6,8 +6,8 @@
 - Repository: [corretto/corretto-docker](https://github.com/corretto/corretto-docker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/corretto/corretto-docker/blob/main/README.md)
-- README blob SHA: add77e1cc23ed5ea4e69404e22306b8feab87b5c
-- README bytes captured: 9494
+- README blob SHA: 3b7f3c3c743efaa5327b7a62b8fa9daf63bce794
+- README bytes captured: 9520
 - README truncated at capture limit: False
 - Repository ID: 264020510
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:16:15+00:00
+- Captured: 2026-12-20T09:40:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 202
 - Forks at capture: 72
 - Last updated: 2026-12-03T04:38:25Z
-- Last pushed: 2026-12-08T00:25:25Z
+- Last pushed: 2026-12-17T17:46:48Z
 - Topics: corretto, docker, docker-java, docker-jdk8, jdk11, jdk8
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ec2-spot-interrupter/blob/main/README.md)
 - README blob SHA: f8cef0b24cce0814d3b0609e327757878527a034
+- README bytes captured: 4879
+- README truncated at capture limit: False
 - Repository ID: 469878284
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:15+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:57:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The `ec2-spot-interrupter` is a simple CLI tool that triggers Amazon EC2 Spot Interruption Notifications and Rebalance Recommendations. brew tap aws/tap brew install ec2-spot-interrupter Spot instances are regular EC2 capacity that can be reclaimed by AWS with a 2-minute notification called the Interruption Notification. Applications that are able to gracefully handle this notification and respond by check pointing or draining work can leverage Spot for deeply discounted compute resources! In addition to Interruption Notifications, Rebalance Recommendation Events are sent to spot instances that are at higher risk of being interrupted. Handling Rebalance Recommendations can potentially give your application even more time
+> Spot instances are regular brew tap aws/tap brew
 
 ### README headings
 
@@ -35,6 +38,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Communication
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About
+
+> Spot instances are regular
+
+### Getting started and usage: Installation
+
+> brew tap aws/tap brew
 
 ## GitHub language statistics
 
@@ -61,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 108
+- Stars at capture: 107
 - Forks at capture: 15
-- Last updated: 2026-11-02T21:27:35Z
-- Last pushed: 2026-03-02T16:44:29Z
+- Last updated: 2026-12-05T01:55:48Z
+- Last pushed: 2026-12-19T00:00:38Z
 - Topics: chaos, ec2, fault-injection, spot
 
 ## Required manual review

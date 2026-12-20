@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:28:24+00:00
+- Captured: 2026-12-20T12:22:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,10 +50,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 3,057,889 |
+| Rust | 3,076,075 |
 | C++ | 256,354 |
-| Python | 89,105 |
-| Makefile | 28,821 |
+| Python | 107,128 |
+| Makefile | 32,640 |
 | Shell | 3,723 |
 | CMake | 3,403 |
 
@@ -64,9 +64,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - esdk/Cargo.toml (capture: captured) — dependency clues: aws-config, aws-crypto-mpl, aws-lc-rs, aws-mpl-primitives, aws-smithy-http-client, aws-smithy-runtime-api, aws-smithy-types, aws-types, pem, rand, tokio, zeroize
 - esdk/Makefile (capture: captured)
 - mpl/Cargo.toml (capture: captured) — dependency clues: async-trait, aws-config, aws-crypto-mpl, aws-lc-rs, aws-mpl-primitives, aws-sdk-dynamodb, aws-sdk-kms, aws-smithy-runtime-api, aws-smithy-types, aws-types, base64, lru, time, tokio, uuid, zeroize
+- mpl/Makefile (capture: captured)
 - prim/Cargo.toml (capture: captured) — dependency clues: aws-lc-rs
 - prim/Makefile (capture: captured)
-- xtask/Cargo.toml (capture: captured) — dependency clues: serde, toml
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-19T18:03:05Z
-- Last pushed: 2026-12-12T01:23:20Z
+- Last pushed: 2026-12-18T20:42:05Z
 - Topics: Not supplied
 
 ## Required manual review

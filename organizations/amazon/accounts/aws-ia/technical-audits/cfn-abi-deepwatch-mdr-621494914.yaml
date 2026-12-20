@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:24:46+00:00'
-evidence_fingerprint: 4a6a6c27af45b8cea7bb488b6d524332450dd734500d3d40827aaeb5ed1ed64d
+generated_at: '2026-12-20T12:49:18+00:00'
+evidence_fingerprint: b7f49309f553ddc3b2ea2a6497abcf61d18a2f635fb400bc12ff3b1732daf42a
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -31,7 +31,12 @@ analysis:
   why_used: This repository has been archived and is now read-only.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -53,7 +58,12 @@ evidence_sources:
   blob_sha: 68c3b305a2ad034f1b8b3a9a9f22fc5221d5d573
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 36964
+    CSS: 26909
+    Shell: 6843
+    HTML: 3812
+    Dockerfile: 1016
 - type: Git tree
   status: captured
   sha: 7c55d4227f86238a3d3e656784a78cdd7d71973b

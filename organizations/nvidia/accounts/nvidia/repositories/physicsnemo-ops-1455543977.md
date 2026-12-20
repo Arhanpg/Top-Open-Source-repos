@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:35:23+00:00
+- Captured: 2026-12-20T11:59:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,627,362 |
+| Python | 1,710,536 |
 | Shell | 3,718 |
 
 ## Build and dependency manifest paths
@@ -61,6 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured) — dependency clues: cupy-cuda13x, jax, jaxtyping, torch
+- docs/Makefile (capture: captured)
+- docs/requirements.txt (capture: captured) — dependency clues: griffelib, pyyaml
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-12-09T09:38:55Z
-- Last pushed: 2026-12-11T17:59:10Z
+- Last updated: 2026-12-15T11:57:29Z
+- Last pushed: 2026-12-17T02:19:32Z
 - Topics: Not supplied
 
 ## Required manual review

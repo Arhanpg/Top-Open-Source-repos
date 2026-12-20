@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:09:40+00:00
+- Captured: 2026-12-20T10:30:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 127,913 |
+| JavaScript | 129,225 |
 | Python | 17,633 |
 | Makefile | 13,138 |
 | CSS | 6,160 |
@@ -92,8 +92,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MPL-2.0
 - Stars at capture: 240
 - Forks at capture: 25
-- Last updated: 2026-12-12T06:49:44Z
-- Last pushed: 2026-12-11T09:14:46Z
+- Last updated: 2026-12-14T12:09:33Z
+- Last pushed: 2026-12-14T15:55:02Z
 - Topics: chrome-extension, entra-id, firefox-extension, linux, thunderbird-extension
 
 ## Required manual review

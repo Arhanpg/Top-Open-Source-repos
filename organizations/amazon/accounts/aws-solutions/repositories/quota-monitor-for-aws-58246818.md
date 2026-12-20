@@ -6,8 +6,8 @@
 - Repository: [aws-solutions/quota-monitor-for-aws](https://github.com/aws-solutions/quota-monitor-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/quota-monitor-for-aws/blob/main/README.md)
-- README blob SHA: 08f8adeaab60d1f0d3f3b8bd116fdadb3cc81e48
-- README bytes captured: 12490
+- README blob SHA: f74c73b34b04516c55d57b4bfeb73a98ab8c30c7
+- README bytes captured: 11560
 - README truncated at capture limit: False
 - Repository ID: 58246818
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:12:46+00:00
+- Captured: 2026-12-20T08:29:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,14 +92,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 495
 - Forks at capture: 123
-- Last updated: 2026-12-10T12:37:10Z
-- Last pushed: 2026-12-09T17:55:13Z
+- Last updated: 2026-12-17T18:32:53Z
+- Last pushed: 2026-12-16T18:24:05Z
 - Topics: Not supplied
 
 ## Required manual review

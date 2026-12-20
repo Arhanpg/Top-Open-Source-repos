@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:16:02+00:00
+- Generated: 2026-12-20T12:48:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, test/license-test/Dockerfile
 - Sampled source files: cmd/main.go, pkg/awsapi/selectorec2.go, pkg/bytequantity/bytequantity.go, pkg/bytequantity/bytequantity_test.go
 - Git tree state: captured
-- Evidence fingerprint: 8da2f4ab23e0610ab105700d45f0c04b582b82107e28b84ac7d9351d40ec10a4
+- Evidence fingerprint: 3d2d8d4782e55031e23c90d2b81c1b79a9cfe192d0296d2f3ef61e26e6aaf328
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:28:23+00:00'
-evidence_fingerprint: 4a60b2230426bb84272663906a0132a089439a1a7eb0f7f50938f7a0b40bd20b
+generated_at: '2026-12-20T12:52:56+00:00'
+evidence_fingerprint: 1b53d8457317993cc90c331f7408b5e68cc7387e71475f329161143de6d7eb57
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -44,7 +44,15 @@ analysis:
     privileges in your cluster.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - SCSS
+    - CSS
+    - Shell
+    - Dockerfile
+    - Makefile
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@cypress/code-coverage'
@@ -215,7 +223,15 @@ evidence_sources:
   blob_sha: 3c335460615577dfe3bffa959c6a16a77449c23a
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 2650085
+    JavaScript: 1018433
+    SCSS: 79949
+    CSS: 11892
+    Shell: 3039
+    Dockerfile: 2388
+    Makefile: 2284
+    HTML: 1991
 - type: Git tree
   status: captured
   sha: 40118a5913acdf180197c569dbd580ce6b710266

@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/hana-hdbext-promisfied-example](https://github.com/SAP-samples/hana-hdbext-promisfied-example)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md)
-- README blob SHA: 0acff939357c453dd47756e716ad3def4a57a961
-- README bytes captured: 10298
+- README blob SHA: 0dc706eea303996551c18daf99fa1b80d2ad2db2
+- README bytes captured: 11823
 - README truncated at capture limit: False
 - Repository ID: 256634841
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:22:28+00:00
+- Captured: 2026-12-20T10:55:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- SAP HANA Client Helpers — Node.js, Go & Python
+- SAP HANA Client Helpers — Node.js, Go, Python & Rust
 - Description
 - Motivation
 - Installation
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Continuous Integration
 - Releasing the Go module
 - Releasing the Python package
+- Releasing the Rust crate
 - Releasing the Node.js packages
 - Known Issues
 - How to obtain support
@@ -73,9 +74,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | JavaScript | 68,930 |
+| Rust | 66,649 |
 | Python | 23,378 |
 | Go | 21,945 |
-| Shell | 13,455 |
+| Shell | 15,887 |
 | TypeScript | 6,845 |
 
 ## Build and dependency manifest paths
@@ -85,6 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - hdb/package.json (capture: captured) — dependency clues: @sap/xsenv, @types/debug, @types/mocha, @types/node, @types/sap__xsenv, debug, dotenv, hdb, mocha, typescript
 - hdbext/package.json (capture: captured) — dependency clues: @sap/hdbext, @sap/xsenv, @types/debug, @types/mocha, @types/node, @types/sap__xsenv, debug, dotenv, mocha, typescript
 - hdbhelper-py/pyproject.toml (capture: captured) — dependency clues: hdbcli, pytest, pytest-asyncio
+- hdbhelper-rs/Cargo.toml (capture: captured) — dependency clues: hdbconnect, hdbconnect_async, log, rustls, serde, serde_json, tempfile, thiserror, tokio
 - hdbhelper/go.mod (capture: captured) — dependency clues: github.com/SAP/go-hdb, golang.org/x/text
 
 - Manifest scan truncated by GitHub: False
@@ -99,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 5
 - Last updated: 2026-07-13T13:09:07Z
-- Last pushed: 2026-12-09T08:27:12Z
+- Last pushed: 2026-12-18T19:25:55Z
 - Topics: hana-xs, hdbext, owner-jung-thomas, promise-wrapper, sample, sample-code, sap-hana
 
 ## Required manual review

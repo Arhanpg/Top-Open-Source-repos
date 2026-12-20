@@ -6,7 +6,7 @@
 - Repository: [aws-amplify/amplify-ui-android](https://github.com/aws-amplify/amplify-ui-android)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-ui-android/blob/main/README.md)
-- README blob SHA: 487e0ab1243fda24918745024916190028cc5558
+- README blob SHA: 419b986597e9821a2a9dcb71732307b3b79b7bc3
 - README bytes captured: 3161
 - README truncated at capture limit: False
 - Repository ID: 490439616
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:40:16+00:00
+- Captured: 2026-12-20T09:52:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 822,442 |
+| Kotlin | 822,533 |
 | Java | 42,054 |
 | C++ | 26,045 |
 | Ruby | 2,383 |
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 21
 - Last updated: 2026-11-28T19:51:34Z
-- Last pushed: 2026-12-10T15:24:46Z
+- Last pushed: 2026-12-17T18:22:56Z
 - Topics: amplify, android, aws, aws-amplify
 
 ## Required manual review

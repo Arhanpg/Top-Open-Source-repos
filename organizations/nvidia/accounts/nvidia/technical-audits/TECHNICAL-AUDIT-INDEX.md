@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-20T07:30:04+00:00
+Updated: 2026-12-20T12:54:27+00:00
 
 ## Status counts
 
-- evidence_only: 202
+- evidence_only: 203
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -178,6 +178,7 @@ Updated: 2026-12-20T07:30:04+00:00
 | nemo-text-processing-561932404 | manual_reviewed | [nemo-text-processing-561932404.md](nemo-text-processing-561932404.md) | [nemo-text-processing-561932404.yaml](nemo-text-processing-561932404.yaml) |
 | nemoclaw-1182547092 | evidence_only | [nemoclaw-1182547092.md](nemoclaw-1182547092.md) | [nemoclaw-1182547092.yaml](nemoclaw-1182547092.yaml) |
 | nemotron-cortexa-1025051196 | evidence_only | [nemotron-cortexa-1025051196.md](nemotron-cortexa-1025051196.md) | [nemotron-cortexa-1025051196.yaml](nemotron-cortexa-1025051196.yaml) |
+| noca-1308157901 | evidence_only | [noca-1308157901.md](noca-1308157901.md) | [noca-1308157901.yaml](noca-1308157901.yaml) |
 | nomos-1246889904 | evidence_only | [nomos-1246889904.md](nomos-1246889904.md) | [nomos-1246889904.yaml](nomos-1246889904.yaml) |
 | nppdx-1279262943 | evidence_only | [nppdx-1279262943.md](nppdx-1279262943.md) | [nppdx-1279262943.yaml](nppdx-1279262943.yaml) |
 | nsightsystemsplugins-1149770146 | evidence_only | [nsightsystemsplugins-1149770146.md](nsightsystemsplugins-1149770146.md) | [nsightsystemsplugins-1149770146.yaml](nsightsystemsplugins-1149770146.yaml) |

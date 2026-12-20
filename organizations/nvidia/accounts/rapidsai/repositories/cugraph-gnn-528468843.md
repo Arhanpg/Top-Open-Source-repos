@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:03:27+00:00
+- Captured: 2026-12-20T09:20:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,10 +51,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Cuda | 831,774 |
-| Python | 720,406 |
+| Python | 720,376 |
 | C++ | 647,369 |
 | Cython | 95,917 |
-| Shell | 71,515 |
+| Shell | 71,342 |
 | C | 59,753 |
 | CMake | 26,580 |
 | HTML | 2,352 |
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 82
 - Forks at capture: 44
 - Last updated: 2026-12-02T21:23:38Z
-- Last pushed: 2026-12-11T20:17:48Z
+- Last pushed: 2026-12-18T17:17:35Z
 - Topics: Not supplied
 
 ## Required manual review

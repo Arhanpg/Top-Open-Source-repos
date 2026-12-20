@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:09:35+00:00'
-evidence_fingerprint: cca31444280dca982fee51f68c362b58829d742ad7acbc83288ae868d639413e
+generated_at: '2026-12-20T12:34:07+00:00'
+evidence_fingerprint: 539957981b4826077f2e72dffcbceb482b172173c5e55824bd7f2b55213a3072
 repository_metadata:
   company: SAP
   account: sap-tutorials
@@ -42,7 +42,11 @@ analysis:
   why_used: Tutorials on sap.com
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Bru
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -104,7 +108,11 @@ evidence_sources:
   blob_sha: b749a1816d1bc33387226ff3b2d98d364ea2a623
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Jupyter Notebook: 1075639
+    Python: 37331
+    Bru: 11749
+    Dockerfile: 429
 - type: Git tree
   status: captured
   sha: 41cca6064cdce6d936a68b5c0ab29c37fc272887

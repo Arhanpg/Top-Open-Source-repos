@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket-bootstrap-container/blob/develop/README.md)
 - README blob SHA: e6aa559a099d2d5b9829dbf563f5b4bbea2defea
+- README bytes captured: 3560
+- README truncated at capture limit: False
 - Repository ID: 836889820
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:35:56+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:08:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the bootstrap container for the Bottlerocket operating system. This container image allows the user to provide their own script to run bootstrap commands to setup their own configuration during runtime. For more information on settings, please refer to the Bottlerocket Documentation in order to configure your files. The automatically updated bootstrap container source will be used by default, if source is not specified in the configuration. To use default container image, create a TOML file with the following configurations. mode="once" user-data="user-base64-encoded-bootstrap-script" Below is the configuration to use the custom source. source="<URI to ECR Repository for this Bootstrap Container>"
+> This is the bootstrap container for the Bottlerocket operating system. This container image allows the user to provide their own script to run bootstrap commands
 
 ### README headings
 
@@ -36,6 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Set API client configurations
 - Load kernel module
 - Checking logs
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Bottlerocket Bootstrap Container
+
+> This is the bootstrap container for the Bottlerocket operating system. This container image allows the user to provide their own script to run bootstrap commands
 
 ## GitHub language statistics
 
@@ -66,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 14
 - Last updated: 2026-10-19T20:27:53Z
-- Last pushed: 2026-11-13T18:57:34Z
+- Last pushed: 2026-12-14T23:15:35Z
 - Topics: Not supplied
 
 ## Required manual review

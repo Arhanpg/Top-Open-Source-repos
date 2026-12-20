@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:25:24+00:00
+- Captured: 2026-12-20T12:16:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 483,657 |
+| Python | 525,868 |
 | HCL | 439,751 |
 | Shell | 43,122 |
 | Go | 22,278 |
@@ -68,11 +68,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - codelabs/agw-multiproject/pyproject.toml (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform, google-cloud-storage, google-genai, opentelemetry-instrumentation-google-genai, opentelemetry-instrumentation-grpc, opentelemetry-instrumentation-httpx, pydantic, python-dotenv
-- codelabs/agw-common/agent/Dockerfile (capture: captured)
-- codelabs/agw-common/agent/pyproject.toml (capture: captured) — dependency clues: cloudpickle, google-adk, google-auth, google-cloud-agentplatform, google-genai, httpx, pydantic, pytest, pytest-asyncio, pyyaml, ruff, starlette, uvicorn
-- codelabs/agw-common/agent/requirements.txt (capture: captured) — dependency clues: google-adk, google-auth, google-genai, httpx, pydantic, starlette, uvicorn
-- codelabs/agw-common/mcp-toolbox/Dockerfile (capture: captured)
 - codelabs/agw-cuj-arun-egress-emcp/agent-datacommons/pyproject.toml (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform, google-genai, opentelemetry-instrumentation-google-genai, opentelemetry-instrumentation-grpc, opentelemetry-instrumentation-httpx, pydantic, python-dotenv
+- codelabs/agw-cuj-arun-egress-gmcp/agent-dj/pyproject.toml (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform, google-cloud-bigquery, google-genai, opentelemetry-instrumentation-google-genai, opentelemetry-instrumentation-grpc, opentelemetry-instrumentation-httpx, pydantic
+- codelabs/agw-cuj-arun-egress-vpc/agent-weather/pyproject.toml (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform, google-genai, opentelemetry-instrumentation-google-genai, opentelemetry-instrumentation-grpc, opentelemetry-instrumentation-httpx, pydantic, python-dotenv
+- codelabs/agw-cuj-arun-ingress-modar/agent-crm/pyproject.toml (capture: captured) — dependency clues: google-cloud-aiplatform, google-cloud-storage, opentelemetry-instrumentation-fastapi, opentelemetry-instrumentation-google-genai, opentelemetry-instrumentation-grpc, opentelemetry-instrumentation-httpx
+- codelabs/agw-multiproject/burger_a2a_service/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 19
-- Forks at capture: 26
-- Last updated: 2026-11-11T22:37:02Z
-- Last pushed: 2026-12-11T21:47:22Z
+- Stars at capture: 20
+- Forks at capture: 27
+- Last updated: 2026-12-19T09:02:53Z
+- Last pushed: 2026-12-19T03:29:51Z
 - Topics: Not supplied
 
 ## Required manual review

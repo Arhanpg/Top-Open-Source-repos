@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:50:46+00:00
+- Captured: 2026-12-20T09:12:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 212,227 |
-| Python | 161,140 |
+| C++ | 214,418 |
+| Python | 169,179 |
 | Shell | 68,861 |
 | CMake | 18,703 |
 | C | 4,180 |
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 148
 - Forks at capture: 40
 - Last updated: 2026-11-10T16:54:59Z
-- Last pushed: 2026-12-04T00:21:48Z
+- Last pushed: 2026-12-16T14:01:42Z
 - Topics: dali, data-preprocessing, deep-learning, fast-data-pipeline, gpu, image-processing, nvidia-dali, python
 
 ## Required manual review

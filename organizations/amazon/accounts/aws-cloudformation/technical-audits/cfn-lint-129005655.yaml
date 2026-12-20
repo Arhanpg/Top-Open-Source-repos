@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:04:29+00:00'
-evidence_fingerprint: 6a3fedcc224a2db8f2f3da0782d8899f072b3bd9148d17c5966e9d1b2243a0e2
+generated_at: '2026-12-20T12:28:59+00:00'
+evidence_fingerprint: f0d78ca0ea5d6d5da15ac2db0bec8a7171f20f70f7e6e3410a104dca59ae2736
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -38,7 +38,10 @@ analysis:
   why_used: CloudFormation Linter
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -79,7 +82,10 @@ evidence_sources:
   blob_sha: 73bf53fa11a9c6952ac2c69409526528323a0dfc
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 3917548
+    Shell: 7778
+    Dockerfile: 160
 - type: Git tree
   status: captured
   sha: 8a0622271517df85b7888dcf86669d30c9a9bdcf

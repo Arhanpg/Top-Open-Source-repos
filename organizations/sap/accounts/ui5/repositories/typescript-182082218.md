@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:44:28+00:00
+- Captured: 2026-12-20T10:08:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 567,857 |
-| JavaScript | 77,471 |
+| TypeScript | 541,842 |
+| JavaScript | 84,804 |
 | HTML | 682 |
 
 ## Build and dependency manifest paths
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @changesets/changelog-github, @changesets/cli, @commitlint/cli, @commitlint/config-conventional, chai, cz-conventional-changelog, husky, lint-staged, mocha, npm-run-all2, prettier, shx, typescript
-- packages/dts-generator/package.json (capture: captured) — dependency clues: @definitelytyped/dtslint, @definitelytyped/eslint-plugin, @microsoft/api-extractor, @types/lodash, @types/node, @types/sanitize-html, @types/urijs, @ui5/logger, argparse, copyfiles, del-cli, es-main, fs-extra, lodash, lodash.combinations, node-fetch, npm-run-all2, prettier, resolve, sanitize-html
-- packages/ts-interface-generator/package.json (capture: captured) — dependency clues: @eslint/eslintrc, @eslint/js, @types/hjson, @types/jest, @types/node, @types/openui5, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, hjson, jest, loglevel, npm-run-all2, ts-jest, typescript, yargs
+- packages/dts-generator/package.json (capture: captured) — dependency clues: @microsoft/api-extractor, @types/lodash, @types/node, @types/sanitize-html, @types/urijs, @ui5/logger, argparse, copyfiles, del-cli, es-main, fs-extra, lodash, lodash.combinations, node-fetch, npm-run-all2, prettier, sanitize-html, semver, strip-json-comments, typescript
+- packages/ts-interface-generator/package.json (capture: captured) — dependency clues: @eslint/eslintrc, @eslint/js, @openui5/types, @types/hjson, @types/jest, @types/node, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, hjson, jest, loglevel, npm-run-all2, ts-jest, typescript, yargs
 - scripts/generate-api-docs/package.json (capture: captured) — dependency clues: http-server, marked, typedoc, typedoc-plugin-markdown, typescript
 - test-packages/openui5-snapshot-test/package.json (capture: captured) — dependency clues: @types/jquery, @types/qunit, @ui5/dts-generator, fs-extra, lodash, typescript
 - test-packages/typed-json-model/package.json (capture: captured) — dependency clues: @eslint/js, @openui5/types, @ui5/cli, @ui5/linter, eslint, globals, typescript, typescript-eslint, ui5-middleware-livereload, ui5-middleware-simpleproxy, ui5-tooling-transpile
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 213
 - Forks at capture: 34
 - Last updated: 2026-11-10T14:22:52Z
-- Last pushed: 2026-12-13T12:49:04Z
+- Last pushed: 2026-12-19T01:31:38Z
 - Topics: open-source, openui5, sapui5, typescript
 
 ## Required manual review

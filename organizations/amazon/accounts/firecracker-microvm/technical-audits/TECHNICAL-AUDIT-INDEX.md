@@ -1,6 +1,6 @@
 # Technical audits — firecracker-microvm
 
-Updated: 2026-12-20T07:30:14+00:00
+Updated: 2026-12-20T12:54:49+00:00
 
 ## Status counts
 

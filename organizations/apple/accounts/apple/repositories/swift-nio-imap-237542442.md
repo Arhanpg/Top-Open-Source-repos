@@ -6,8 +6,8 @@
 - Repository: [apple/swift-nio-imap](https://github.com/apple/swift-nio-imap)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-imap/blob/main/README.md)
-- README blob SHA: 991c2dc0520e4d7af82f9d14ed2daed6acaee5de
-- README bytes captured: 8623
+- README blob SHA: e08d294740ce4b488a7ba48d9e2a29ec810c9b1a
+- README bytes captured: 8679
 - README truncated at capture limit: False
 - Repository ID: 237542442
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:48:50+00:00
+- Captured: 2026-12-20T12:07:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,230,600 |
+| Swift | 4,300,689 |
 | Shell | 2,086 |
 
 ## Build and dependency manifest paths
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 161
-- Forks at capture: 45
-- Last updated: 2026-12-06T17:44:43Z
-- Last pushed: 2026-12-11T13:55:43Z
+- Forks at capture: 47
+- Last updated: 2026-12-15T08:44:14Z
+- Last pushed: 2026-12-18T01:31:53Z
 - Topics: Not supplied
 
 ## Required manual review

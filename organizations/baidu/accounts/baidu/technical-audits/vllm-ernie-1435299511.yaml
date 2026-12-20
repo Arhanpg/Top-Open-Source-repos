@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:26:38+00:00'
-evidence_fingerprint: 0f6956bfde6f2c66328da325a23a3420c615428e4d96bf3ce45d20cffbe42bdb
+generated_at: '2026-12-20T12:51:11+00:00'
+evidence_fingerprint: 518d25f548c1b6d28f4f2bb1e943d99950117d81d192d492ba96c426e3f9c341
 repository_metadata:
   company: Baidu
   account: baidu
@@ -39,7 +39,8 @@ analysis:
   why_used: vLLM-based inference plugin for the open-source ERNIE models.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - vllm
@@ -68,7 +69,8 @@ evidence_sources:
   blob_sha: ef70dfa59636712d2a728c8fa2785f5ed4a15f9a
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 363861
 - type: Git tree
   status: captured
   sha: 52faf2e0071c955c2b071f17d2aa1578bab96756

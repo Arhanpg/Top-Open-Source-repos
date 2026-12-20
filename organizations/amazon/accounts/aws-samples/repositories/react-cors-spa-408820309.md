@@ -6,8 +6,8 @@
 - Repository: [aws-samples/react-cors-spa](https://github.com/aws-samples/react-cors-spa)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/react-cors-spa/blob/main/README.md)
-- README blob SHA: 81050f00b5c0233488e24809ba7f9beb7123e941
-- README bytes captured: 2896
+- README blob SHA: 7ea445b6aae26d2c867f8ac255c62b7f08099d91
+- README bytes captured: 3423
 - README truncated at capture limit: False
 - Repository ID: 408820309
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:21:53+00:00
+- Captured: 2026-12-20T08:29:35+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The static assets of In the project directory, The static assets of
+> The static assets of Prerequisites: Node.js 22 or The static assets of
 
 ### README headings
 
@@ -48,7 +48,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Getting started
 
-> In the project directory,
+> Prerequisites: Node.js 22 or
 
 ### Architecture and design: Architecture overview
 
@@ -60,15 +60,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| CSS | 4,445 |
-| TypeScript | 3,171 |
-| JavaScript | 176 |
+| CSS | 4,460 |
+| TypeScript | 3,275 |
+| JavaScript | 730 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/node, @types/react, @types/react-dom, eslint, eslint-config-next, next, react, react-dom, swr, typescript
+- package.json (capture: captured) — dependency clues: @eslint/eslintrc, @types/node, @types/react, @types/react-dom, eslint, eslint-config-next, next, react, react-dom, swr, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 100
 - Forks at capture: 76
 - Last updated: 2026-06-06T03:35:30Z
-- Last pushed: 2026-07-20T08:07:32Z
+- Last pushed: 2026-12-15T17:14:52Z
 - Topics: amazon-s3, api-gateway, cloudfront, nodejs, react, reactjs
 
 ## Required manual review

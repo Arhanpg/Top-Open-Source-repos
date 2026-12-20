@@ -6,7 +6,7 @@
 - Repository: [Tencent/tdesign-vue-starter](https://github.com/Tencent/tdesign-vue-starter)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/Tencent/tdesign-vue-starter/blob/develop/README.md)
-- README blob SHA: 4ead8fde141e8eff932e92b377af88f2ba194c5e
+- README blob SHA: d14f38ff22ea91957c4e223b913ed3d36709dd6f
 - README bytes captured: 5103
 - README truncated at capture limit: False
 - Repository ID: 438291803
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:57:18+00:00
+- Captured: 2026-12-20T11:30:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Vue | 183,640 |
-| TypeScript | 79,622 |
+| TypeScript | 79,619 |
 | Less | 20,509 |
-| JavaScript | 6,325 |
+| JavaScript | 6,324 |
 | HTML | 765 |
 | Dockerfile | 258 |
 | Shell | 227 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 479
+- Stars at capture: 477
 - Forks at capture: 113
-- Last updated: 2026-11-20T08:27:22Z
-- Last pushed: 2026-08-01T21:02:36Z
+- Last updated: 2026-12-16T01:20:43Z
+- Last pushed: 2026-12-16T10:54:32Z
 - Topics: starter-kit, tdesign, vue2
 
 ## Required manual review

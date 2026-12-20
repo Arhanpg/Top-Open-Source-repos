@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:14:59+00:00
+- Captured: 2026-12-20T11:41:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 6,582,515 |
-| Python | 1,576,859 |
-| TypeScript | 162,602 |
+| Python | 1,584,516 |
+| TypeScript | 164,791 |
 | Shell | 62,788 |
 | HCL | 35,264 |
 | Dockerfile | 13,826 |
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 268
 - Forks at capture: 97
 - Last updated: 2026-12-02T20:12:33Z
-- Last pushed: 2026-06-02T16:40:45Z
+- Last pushed: 2026-12-14T18:30:22Z
 - Topics: a2a-protocol, agentic-ai, arize-phoenix, crewai, langgraph, llamaindex, mem0, pipecat, strands-agents
 
 ## Required manual review

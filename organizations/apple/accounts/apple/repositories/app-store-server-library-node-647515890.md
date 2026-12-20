@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:14:58+00:00
+- Captured: 2026-12-20T08:42:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,058,546 |
+| TypeScript | 1,072,144 |
 | Lua | 241 |
 | JavaScript | 131 |
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/jest, @types/jsonwebtoken, @types/jsrsasign, @types/node, @types/node-fetch, base64url, jest, jsonwebtoken, jsrsasign, node-fetch, ts-jest, typedoc, typescript
+- package.json (capture: captured) — dependency clues: @types/jest, @types/jsonwebtoken, @types/jsrsasign, @types/node, base64url, jest, jsonwebtoken, jsrsasign, ts-jest, typedoc, typescript
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 390
 - Forks at capture: 89
 - Last updated: 2026-11-30T08:23:44Z
-- Last pushed: 2026-12-07T02:02:22Z
+- Last pushed: 2026-12-18T22:06:00Z
 - Topics: Not supplied
 
 ## Required manual review

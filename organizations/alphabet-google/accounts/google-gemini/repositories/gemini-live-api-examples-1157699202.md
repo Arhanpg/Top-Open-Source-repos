@@ -6,8 +6,8 @@
 - Repository: [google-gemini/gemini-live-api-examples](https://github.com/google-gemini/gemini-live-api-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md)
-- README blob SHA: 0c28f374535efee6db66c188563dd24d49fa7b86
-- README bytes captured: 7653
+- README blob SHA: ae7938cfb83aadde808b08a3808ac0b9bac890ad
+- README bytes captured: 11367
 - README truncated at capture limit: False
 - Repository ID: 1157699202
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:16:07+00:00
+- Captured: 2026-12-20T09:05:59+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Live API offers a The Live API enables
+> Live API offers a The Live API enables **Gen AI SDK Python
 
 ### README headings
 
 - Gemini Live API Examples
 - Example use cases
-- Models
+- Models & APIs
+- Live Interactions API (Recommended — WebRTC & WebSocket)
+- Legacy `BidiGenerateContent` WebSocket Models
 - Key features
 - Technical specifications
 - Examples
+- Live Interactions API (WebRTC — Recommended)
+- Legacy `BidiGenerateContent` WebSocket Examples (Backwards Compatibility)
 - Partner integrations
 
 ## README section evidence excerpts
@@ -51,6 +55,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > The Live API enables
 
+### Limitations and security: Legacy `BidiGenerateContent` WebSocket Examples (Backwards Compatibility)
+
+> **Gen AI SDK Python
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -58,16 +66,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | JavaScript | 77,351 |
-| HTML | 46,956 |
-| Python | 45,575 |
-| CSS | 6,047 |
-| TypeScript | 4,262 |
+| TypeScript | 75,322 |
+| HTML | 64,733 |
+| Python | 45,797 |
+| CSS | 26,960 |
 | Dockerfile | 833 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- gemini-live-ephemeral-tokens-webrtc/package.json (capture: captured) — dependency clues: @google/genai, @types/express, @types/node, dotenv, express, tsx, typescript, vite
 - gemini-live-ephemeral-tokens-websocket/pyproject.toml (capture: captured) — dependency clues: aiohttp, google-genai, python-dotenv
 - gemini-live-ephemeral-tokens-websocket/requirements.txt (capture: captured) — dependency clues: aiohttp, google-genai, python-dotenv
 - gemini-live-genai-python-sdk/Dockerfile (capture: captured)
@@ -83,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 599
-- Forks at capture: 213
-- Last updated: 2026-12-06T00:49:30Z
-- Last pushed: 2026-12-02T17:37:26Z
+- Stars at capture: 619
+- Forks at capture: 217
+- Last updated: 2026-12-18T23:31:55Z
+- Last pushed: 2026-12-16T20:28:33Z
 - Topics: Not supplied
 
 ## Required manual review

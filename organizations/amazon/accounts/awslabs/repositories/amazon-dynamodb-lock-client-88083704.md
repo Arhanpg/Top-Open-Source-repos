@@ -6,7 +6,9 @@
 - Repository: [awslabs/amazon-dynamodb-lock-client](https://github.com/awslabs/amazon-dynamodb-lock-client)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-dynamodb-lock-client/blob/master/README.md)
-- README blob SHA: 0083ea382a81de635fa144f47e8c622997a8e626
+- README blob SHA: 7e77c790c655a6d8e7e5d9e09ec4332947c14c00
+- README bytes captured: 9667
+- README truncated at capture limit: False
 - Repository ID: 88083704
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:42:59+00:00
+- Captured: 2026-12-20T10:04:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Amazon DynamoDB Lock Client is a general purpose distributed locking library built for DynamoDB. The DynamoDB Lock Client supports both fine-grained and coarse-grained locking as the lock keys can be any arbitrary string, up to a certain length. DynamoDB Lock Client is an open-source project that will be supported by the community. Please create issues in the GitHub repository with questions. A common use case for this lock client is: let's say you have a distributed system that needs to periodically do work on a given campaign (or a given customer, or any other object) and you want to
+> To use the Amazon
 
 ### README headings
 
@@ -42,13 +44,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Testing the DynamoDB Locking client
 - External release to Sonatype
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting Started
+
+> To use the Amazon
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Java | 441,203 |
+| Java | 441,387 |
 
 ## Build and dependency manifest paths
 
@@ -65,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 521
-- Forks at capture: 93
-- Last updated: 2026-11-19T20:25:23Z
-- Last pushed: 2026-06-29T10:44:02Z
+- Stars at capture: 525
+- Forks at capture: 95
+- Last updated: 2026-12-14T17:48:30Z
+- Last pushed: 2026-12-16T17:04:51Z
 - Topics: Not supplied
 
 ## Required manual review

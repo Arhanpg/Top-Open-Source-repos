@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:51:40+00:00
+- Captured: 2026-12-20T09:59:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,428,538 |
+| Python | 1,538,561 |
 | TypeScript | 74,023 |
 | CSS | 13,612 |
 | Shell | 4,905 |
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-08T21:32:21Z
-- Last pushed: 2026-12-08T21:36:52Z
+- Last pushed: 2026-12-18T00:49:28Z
 - Topics: ai-agents, amazon-bedrock, amazon-bedrock-agentcore, autonomous-agents, aws, aws-cdk, claude-code, codex, coding-agents, kiro
 
 ## Required manual review

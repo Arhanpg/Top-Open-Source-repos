@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:33:17+00:00
+- Captured: 2026-12-20T08:49:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v5, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v4, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Code-Hex/go-generics-cache, github.com/DataDog/agent-payload/v5, github.com/DataDog/datadog-agent/comp/api/api/def, github.com/DataDog/datadog-agent/comp/core/config, github.com/DataDog/datadog-agent/comp/core/delegatedauth, github.com/DataDog/datadog-agent/comp/core/flare/builder, github.com/DataDog/datadog-agent/comp/core/flare/types, github.com/DataDog/datadog-agent/comp/core/hostname/hostnameinterface, github.com/DataDog/datadog-agent/comp/core/log/def, github.com/DataDog/datadog-agent/comp/core/secrets/def
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v8, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v8, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Code-Hex/go-generics-cache, github.com/DataDog/agent-payload/v5, github.com/DataDog/datadog-agent/comp/api/api/def, github.com/DataDog/datadog-agent/comp/core/config, github.com/DataDog/datadog-agent/comp/core/configstreamconsumer/def, github.com/DataDog/datadog-agent/comp/core/delegatedauth, github.com/DataDog/datadog-agent/comp/core/flare/builder, github.com/DataDog/datadog-agent/comp/core/flare/types, github.com/DataDog/datadog-agent/comp/core/hostname/hostnameinterface/def, github.com/DataDog/datadog-agent/comp/core/log/def, github.com/DataDog/datadog-agent/comp/core/secrets/def
 - Makefile (capture: captured)
-- testbed/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v5, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v4, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Code-Hex/go-generics-cache, github.com/DataDog/agent-payload/v5, github.com/DataDog/datadog-agent/comp/api/api/def, github.com/DataDog/datadog-agent/comp/core/config, github.com/DataDog/datadog-agent/comp/core/delegatedauth, github.com/DataDog/datadog-agent/comp/core/flare/builder, github.com/DataDog/datadog-agent/comp/core/flare/types, github.com/DataDog/datadog-agent/comp/core/hostname/hostnameinterface, github.com/DataDog/datadog-agent/comp/core/log/def, github.com/DataDog/datadog-agent/comp/core/secrets/def
+- testbed/go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v8, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v8, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/Code-Hex/go-generics-cache, github.com/DataDog/agent-payload/v5, github.com/DataDog/datadog-agent/comp/api/api/def, github.com/DataDog/datadog-agent/comp/core/config, github.com/DataDog/datadog-agent/comp/core/configstreamconsumer/def, github.com/DataDog/datadog-agent/comp/core/delegatedauth, github.com/DataDog/datadog-agent/comp/core/flare/builder, github.com/DataDog/datadog-agent/comp/core/flare/types, github.com/DataDog/datadog-agent/comp/core/hostname/hostnameinterface/def, github.com/DataDog/datadog-agent/comp/core/log/def, github.com/DataDog/datadog-agent/comp/core/secrets/def
 - testbed/Makefile (capture: captured)
 - cmd/awscollector/Dockerfile (capture: captured)
 - tools/release/image-mirror/go.mod (capture: captured) — dependency clues: github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/ecrpublic, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/signin, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc, github.com/aws/aws-sdk-go-v2/service/sts, github.com/aws/smithy-go, github.com/cenkalti/backoff, github.com/containerd/stargz-snapshotter/estargz, github.com/docker/cli, github.com/docker/distribution, github.com/docker/docker-credential-helpers
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 760
-- Forks at capture: 275
+- Forks at capture: 277
 - Last updated: 2026-12-13T03:00:36Z
-- Last pushed: 2026-12-08T12:22:06Z
+- Last pushed: 2026-12-17T20:14:09Z
 - Topics: observability, opensource, opentelemetry, opentelemetry-collector
 
 ## Required manual review

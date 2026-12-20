@@ -6,8 +6,8 @@
 - Repository: [google-gemini/api-examples](https://github.com/google-gemini/api-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google-gemini/api-examples/blob/main/README.md)
-- README blob SHA: 4a7b5e9a6319c151e77a05cc698d468feb674d47
-- README bytes captured: 1142
+- README blob SHA: 2f4483a45b3827e9a516c7efd1e0df61d13cf59e
+- README bytes captured: 1143
 - README truncated at capture limit: False
 - Repository ID: 936817871
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:10:10+00:00
+- Captured: 2026-12-20T08:27:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,11 +48,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 162,911 |
-| Java | 121,195 |
-| Python | 102,847 |
-| JavaScript | 96,906 |
-| Shell | 80,879 |
-| TypeScript | 40,543 |
+| Java | 121,204 |
+| Python | 102,885 |
+| JavaScript | 96,931 |
+| Shell | 80,841 |
+| C# | 48,406 |
+| TypeScript | 40,558 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 146
-- Forks at capture: 68
-- Last updated: 2026-12-12T09:52:31Z
-- Last pushed: 2026-12-11T18:59:13Z
+- Stars at capture: 147
+- Forks at capture: 69
+- Last updated: 2026-12-16T22:37:40Z
+- Last pushed: 2026-12-16T23:47:32Z
 - Topics: Not supplied
 
 ## Required manual review

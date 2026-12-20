@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:28:47+00:00'
-evidence_fingerprint: a781be4cdf813fa825b3a58054ce3711f88079c52f1e513395110085150743b3
+generated_at: '2026-12-20T12:53:20+00:00'
+evidence_fingerprint: 914c6a61d8f1e881dfa8f2edc940f10c1c1fe55e68d3dc924a57b287bbc0a5b8
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -43,7 +43,10 @@ analysis:
     practices or business scenarios. Packages contain data models, visualisations and sample data (if applicable).
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - Python
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@babel/cli'
@@ -188,7 +191,10 @@ evidence_sources:
   blob_sha: ff870406c2498cc0dbef0ccdd561d00fc350d195
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 225803
+    Python: 4505
+    HTML: 488
 - type: Git tree
   status: captured
   sha: 0c7d6e97bd5f6ab21cc1987a1a887e888f37b9a0

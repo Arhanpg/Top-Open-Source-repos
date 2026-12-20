@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-governance-platform](https://github.com/aws-samples/sample-agentic-governance-platform)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-governance-platform/blob/main/README.md)
-- README blob SHA: 1a91fd3896f6f8a5ab8995151aa6d32d0025a8e3
-- README bytes captured: 32742
+- README blob SHA: 16f7a12effd2c2f724a4c064e0ec9263c6b256b4
+- README bytes captured: 32847
 - README truncated at capture limit: False
 - Repository ID: 1323891184
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:16:47+00:00
+- Captured: 2026-12-20T11:44:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
+- Stars at capture: 14
 - Forks at capture: 6
-- Last updated: 2026-11-12T09:38:00Z
-- Last pushed: 2026-12-01T08:39:37Z
+- Last updated: 2026-12-10T11:15:37Z
+- Last pushed: 2026-12-18T10:58:28Z
 - Topics: Not supplied
 
 ## Required manual review

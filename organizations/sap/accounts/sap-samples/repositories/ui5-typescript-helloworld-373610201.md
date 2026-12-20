@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:45:22+00:00
+- Captured: 2026-12-20T11:57:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 79
+- Stars at capture: 80
 - Forks at capture: 17
-- Last updated: 2026-09-14T07:03:23Z
-- Last pushed: 2026-09-14T04:18:51Z
+- Last updated: 2026-12-09T15:00:15Z
+- Last pushed: 2026-12-18T08:51:21Z
 - Topics: babel, openui5, sample, sample-code, sapui5, typescript, ui5
 
 ## Required manual review

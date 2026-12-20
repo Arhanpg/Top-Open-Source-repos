@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:05:56+00:00
+- Captured: 2026-12-20T09:04:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 125
+- Stars at capture: 127
 - Forks at capture: 50
-- Last updated: 2026-12-03T14:23:41Z
-- Last pushed: 2026-12-03T15:07:02Z
+- Last updated: 2026-12-11T15:36:03Z
+- Last pushed: 2026-12-17T11:24:19Z
 - Topics: analytics, content, data-warehouse, sample, sample-code, sap-analytics-cloud, sap-datasphere
 
 ## Required manual review

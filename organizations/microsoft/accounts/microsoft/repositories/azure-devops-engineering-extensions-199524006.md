@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-AzureDevOps marketplace extension that contains various engineering oriented Pipeline tasks
+Deprecated and no longer maintained. Source for Azure DevOps Marketplace extensions with engineering pipeline tasks.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:38:21+00:00
+- Captured: 2026-12-20T12:11:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,14 +68,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 25
 - Forks at capture: 28
-- Last updated: 2026-10-03T21:19:00Z
-- Last pushed: 2026-12-07T00:32:23Z
+- Last updated: 2026-12-15T09:29:59Z
+- Last pushed: 2026-12-15T09:26:10Z
 - Topics: azuredevops-extension
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ai-pds-web](https://github.com/aws-samples/sample-ai-pds-web)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ai-pds-web/blob/main/README.md)
-- README blob SHA: cbc86a8249d466c634f9f2dab2453b0da005265f
-- README bytes captured: 21782
+- README blob SHA: 9f2d76e6a68e327b7f6ac6cb4e496b89ab2d5907
+- README bytes captured: 22354
 - README truncated at capture limit: False
 - Repository ID: 1437215842
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:41:48+00:00
+- Captured: 2026-12-20T12:22:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,18 +59,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,804,794 |
-| TypeScript | 2,379,231 |
+| Python | 4,065,792 |
+| TypeScript | 2,502,116 |
+| HTML | 106,760 |
 | JavaScript | 92,000 |
-| HTML | 88,962 |
-| Shell | 39,044 |
+| Shell | 40,896 |
 | CSS | 7,007 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- backend/pyproject.toml (capture: captured) — dependency clues: PyJWT, bandit, beautifulsoup4, boto3, claude-agent-sdk, fastapi, httpx, lxml, markdownify, moto, openpyxl, pandas, pydantic, pypdf, pytest, pytest-asyncio, python-docx, python-dotenv, python-multipart, python-pptx
+- backend/pyproject.toml (capture: captured) — dependency clues: PyJWT, bandit, beautifulsoup4, boto3, claude-agent-sdk, cryptography, fastapi, httpx, lxml, markdownify, moto, openpyxl, pandas, pydantic, pypdf, pytest, pytest-asyncio, python-docx, python-dotenv, python-multipart
 - frontend/package.json (capture: captured) — dependency clues: @playwright/test, @tailwindcss/typography, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, autoprefixer, jsdom, msw, next, postcss, react, react-dom, react-markdown, remark-gfm, remark-parse, tailwindcss
 - infra/package.json (capture: captured) — dependency clues: aws-cdk, aws-cdk-lib, constructs, ts-node, typescript
 - proto-config/templates/skill-runtime/package.json (capture: captured) — dependency clues: @anthropic-ai/claude-agent-sdk, @modelcontextprotocol/sdk, tsx, zod
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T11:58:42Z
-- Last pushed: 2026-12-13T01:05:32Z
+- Last pushed: 2026-12-18T01:20:06Z
 - Topics: Not supplied
 
 ## Required manual review

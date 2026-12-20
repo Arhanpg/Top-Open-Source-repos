@@ -6,8 +6,8 @@
 - Repository: [aws-actions/application-observability-for-aws](https://github.com/aws-actions/application-observability-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/application-observability-for-aws/blob/main/README.md)
-- README blob SHA: da2d0424a5050e4a9139ab60be2c7b1324b3f555
-- README bytes captured: 14294
+- README blob SHA: c98ddbd1df48383bdbaf3c3c2a901f1cc6e0949c
+- README bytes captured: 14544
 - README truncated at capture limit: False
 - Repository ID: 1077809865
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:42:03+00:00
+- Captured: 2026-12-20T09:06:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 173,719 |
+| JavaScript | 200,534 |
 
 ## Build and dependency manifest paths
 
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 2
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-12-13T02:57:06Z
-- Last pushed: 2026-12-10T18:05:32Z
+- Last pushed: 2026-12-15T22:32:55Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:17:31+00:00
+- Captured: 2026-12-20T11:28:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 84,964 |
-| TypeScript | 32,934 |
+| TypeScript | 36,937 |
 | Makefile | 1,046 |
 | Shell | 1,041 |
 | Dockerfile | 416 |
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 189
-- Forks at capture: 40
-- Last updated: 2026-11-11T11:50:01Z
-- Last pushed: 2026-12-08T15:17:02Z
+- Stars at capture: 191
+- Forks at capture: 42
+- Last updated: 2026-12-19T08:54:38Z
+- Last pushed: 2026-12-18T12:38:57Z
 - Topics: aws, cdk, deployment, docker, ecr, transport
 
 ## Required manual review

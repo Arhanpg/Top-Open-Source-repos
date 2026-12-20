@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-CMSIS-Packs-Demos](https://github.com/FreeRTOS/Lab-Project-CMSIS-Packs-Demos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-CMSIS-Packs-Demos/blob/main/README.md)
-- README blob SHA: f2e7b4180eeac2b8ba3ad4959068158dad64c0c6
+- README blob SHA: fd9016133b17d72fcd8abe185354823e5c69e258
+- README bytes captured: 1967
+- README truncated at capture limit: False
 - Repository ID: 504617363
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:11+00:00
+- Captured: 2026-12-20T08:31:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Refrence example to showcase AWS IoT connectivity using ARM CMSIS packs for FreeRTOS modular libraries running on ARM Virtual Hardware. Virtual Hardware: AVH Corstone 300 Processor : ARM Cortex M55 1. Create an EC2 instance containing ARM Corestone 300 Virtual Hardware. Goto this page for more details on how to sign up for an EC2 instance contianing ARM AMI. 2. Login to the EC2 Instance and clone the repo: git clone git@github.com:FreeRTOS/lab-CMSIS-Packs-Demos.git 3. Setup Vscode Remote development if needed: https://code.visualstudio.com/docs/remote/ssh 4. Install CMSIS packs for all dependent libraries. Goto repository home folder and execute: ./install_cpacks.sh 6. Configure ThingName, Endpoint and
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -33,6 +35,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Hardware
 - Use Vscode and EC2 Instance with Virtual Hardware
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -64,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 4
 - Last updated: 2026-06-26T23:02:54Z
-- Last pushed: 2026-06-26T23:02:47Z
+- Last pushed: 2026-12-17T21:58:35Z
 - Topics: Not supplied
 
 ## Required manual review

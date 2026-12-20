@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:57:03+00:00
+- Captured: 2026-12-20T08:46:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 0
 - Last updated: 2026-11-26T15:58:14Z
-- Last pushed: 2026-12-13T02:53:28Z
+- Last pushed: 2026-12-20T02:51:44Z
 - Topics: documentation, opentofu, sap, sap-btp, terraform
 
 ## Required manual review

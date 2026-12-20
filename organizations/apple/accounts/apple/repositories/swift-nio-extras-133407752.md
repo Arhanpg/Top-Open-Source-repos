@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:11:52+00:00
+- Captured: 2026-12-20T12:01:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,161,056 |
+| Swift | 1,191,963 |
 | C | 1,032,084 |
 | Shell | 7,178 |
 
@@ -69,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 251
-- Forks at capture: 108
-- Last updated: 2026-11-29T06:31:05Z
-- Last pushed: 2026-12-02T16:36:45Z
+- Stars at capture: 252
+- Forks at capture: 111
+- Last updated: 2026-12-15T22:04:10Z
+- Last pushed: 2026-12-18T14:13:37Z
 - Topics: swift5, swiftnio
 
 ## Required manual review

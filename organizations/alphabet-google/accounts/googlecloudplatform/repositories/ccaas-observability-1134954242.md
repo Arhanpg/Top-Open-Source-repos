@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ccaas-observability](https://github.com/GoogleCloudPlatform/ccaas-observability)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ccaas-observability/blob/main/README.md)
-- README blob SHA: 1dcdd4cb584f9bdd7643dee4703fdcbb6f397a32
-- README bytes captured: 20285
+- README blob SHA: d0c8f79b095ea728a73b4af2fc7e1a5aca99213e
+- README bytes captured: 22038
 - README truncated at capture limit: False
 - Repository ID: 1134954242
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:31:01+00:00
+- Captured: 2026-12-20T11:41:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 420,631 |
-| HCL | 252,319 |
+| Python | 463,102 |
+| HCL | 253,723 |
 | Shell | 5,002 |
 | Dockerfile | 2,963 |
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7
+- Stars at capture: 9
 - Forks at capture: 3
-- Last updated: 2026-11-13T17:31:50Z
-- Last pushed: 2026-12-11T16:07:36Z
+- Last updated: 2026-12-17T15:27:28Z
+- Last pushed: 2026-12-18T08:16:01Z
 - Topics: Not supplied
 
 ## Required manual review

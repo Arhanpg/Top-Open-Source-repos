@@ -6,8 +6,8 @@
 - Repository: [google/okhttp-httpengine](https://github.com/google/okhttp-httpengine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/okhttp-httpengine/blob/main/README.md)
-- README blob SHA: 3da9cc78a808a6763ef1b25d13aafc1beea1ba0f
-- README bytes captured: 10834
+- README blob SHA: a6aded18c16bbd5de32c5e1e3422cd687b82feb9
+- README bytes captured: 36581
 - README truncated at capture limit: False
 - Repository ID: 1417250952
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-This package allows OkHttp and Retrofit users to use Cronet as their transport layer, benefiting from features like QUIC/HTTP3 support or connection migration.
+Lets Android apps using OkHttp send HTTP requests through Android's built-in HttpEngine networking stack.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,21 +23,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:53:35+00:00
+- Captured: 2026-12-20T12:00:41+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The easiest way to Eligibility for the is
+> **Custom SSLSocketFactory and X509TrustManager:** Add the library from Eligibility for the is
 
 ### README headings
 
-- HttpEngine (Cronet) Transport for OkHttp and Retrofit
-- First steps
+- HttpEngine Transport for OkHttp
+- Why use HttpEngine?
+- Device availability
+- Alpha preview status
+- Getting started
 - Installation
 - Setting up the library
 - Verifying that requests use HttpEngine
-- Configuration
-- Incompatibilities
+- Configuration and per-call control
+- When this library falls back to standard OkHttp
+- Behavioral differences in HttpEngine mode
+- OkHttp features that are silently bypassed
+- Detailed behavioral differences
+- Errors and exceptions
+- Timeouts and cancellation
+- Requests, headers, and protocols
+- Responses, redirects, retries, and authentication
+- `EventListener` callbacks
+- Standalone `HttpEngine` usage
+- Comparison with `cronet-transport-for-okhttp`
 - For contributors
 - License
 - Security
@@ -46,9 +59,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
+### Features and capabilities: OkHttp features that are silently bypassed
+
+> **Custom SSLSocketFactory and X509TrustManager:**
+
 ### Getting started and usage: Installation
 
-> The easiest way to
+> Add the library from
 
 ### Limitations and security: Security
 
@@ -60,8 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 152,217 |
-| Starlark | 13,858 |
+| Kotlin | 858,444 |
 
 ## Build and dependency manifest paths
 
@@ -82,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
-- Forks at capture: 0
-- Last updated: 2026-11-22T10:38:28Z
-- Last pushed: 2026-12-04T15:21:42Z
+- Stars at capture: 3
+- Forks at capture: 3
+- Last updated: 2026-12-18T09:35:09Z
+- Last pushed: 2026-12-18T11:49:30Z
 - Topics: Not supplied
 
 ## Required manual review

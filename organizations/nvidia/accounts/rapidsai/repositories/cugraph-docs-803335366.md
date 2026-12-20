@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:55:27+00:00
+- Captured: 2026-12-20T09:11:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,7 +45,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 11,334 |
+| Shell | 11,730 |
 
 ## Build and dependency manifest paths
 
@@ -66,7 +66,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 24
 - Last updated: 2026-12-02T21:22:50Z
-- Last pushed: 2026-12-10T16:49:55Z
+- Last pushed: 2026-12-15T20:17:39Z
 - Topics: cuda, cugraph, documentation, graph, rapids
 
 ## Required manual review

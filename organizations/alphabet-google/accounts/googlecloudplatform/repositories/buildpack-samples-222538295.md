@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/buildpack-samples](https://github.com/GoogleCloudPlatform/buildpack-samples)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/buildpack-samples/blob/master/README.md)
-- README blob SHA: fbe5f0a7411ca7600d3a6112dc70bef005e023dd
-- README bytes captured: 5387
+- README blob SHA: 9df3859e82e300f6e32443f894471380d0ae26a6
+- README bytes captured: 5623
 - README truncated at capture limit: False
 - Repository ID: 222538295
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T13:25:44+00:00
+- Captured: 2026-12-20T11:24:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,15 +48,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 3,229 |
-| C# | 2,611 |
+| PHP | 2,099 |
 | C++ | 1,876 |
-| PHP | 1,848 |
-| Go | 1,537 |
+| Go | 1,693 |
 | CMake | 1,033 |
+| C# | 824 |
 | JavaScript | 626 |
-| Ruby | 443 |
-| Python | 298 |
-| Procfile | 168 |
+| Python | 557 |
+| Ruby | 464 |
+| Procfile | 283 |
 | TypeScript | 156 |
 
 ## Build and dependency manifest paths
@@ -65,10 +65,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - sample-dotnet/helloworld.csproj (capture: captured)
 - sample-functions-framework-cpp/CMakeLists.txt (capture: captured)
-- sample-functions-framework-go/go.mod (capture: captured) — dependency clues: github.com/GoogleCloudPlatform/functions-framework-go
-- sample-functions-framework-java-mvn/pom.xml (capture: captured) — dependency clues: function-maven-plugin, functions-framework-api, sample-functions-java-mvn
+- sample-functions-framework-go/go.mod (capture: captured) — dependency clues: cloud.google.com/go/functions, github.com/GoogleCloudPlatform/functions-framework-go, github.com/cloudevents/sdk-go/v2, github.com/google/uuid, github.com/json-iterator/go, github.com/modern-go/concurrent, github.com/modern-go/reflect2, go.uber.org/atomic, go.uber.org/multierr, go.uber.org/zap
+- sample-functions-framework-java-mvn/pom.xml (capture: captured) — dependency clues: function-maven-plugin, functions-framework-api, maven-compiler-plugin, sample-functions-java-mvn
+- sample-functions-framework-node/package.json (capture: captured) — dependency clues: @google-cloud/functions-framework
 - sample-functions-framework-python/requirements.txt (capture: captured) — dependency clues: functions-framework
-- sample-functions-framework-ruby/Gemfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 101
-- Forks at capture: 71
+- Forks at capture: 72
 - Last updated: 2026-03-21T09:08:31Z
-- Last pushed: 2026-12-03T23:00:10Z
+- Last pushed: 2026-12-18T22:17:44Z
 - Topics: Not supplied
 
 ## Required manual review

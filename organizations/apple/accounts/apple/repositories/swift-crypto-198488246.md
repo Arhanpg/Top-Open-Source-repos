@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:06:19+00:00
+- Captured: 2026-12-20T11:35:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Assembly | 5,389,826 |
 | C++ | 3,881,681 |
 | C | 3,854,894 |
-| Swift | 2,014,550 |
+| Swift | 2,028,368 |
 | NASL | 313,221 |
 | Python | 67,340 |
 | Shell | 19,923 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1751
-- Forks at capture: 252
-- Last updated: 2026-12-13T05:06:52Z
-- Last pushed: 2026-12-11T17:33:45Z
+- Stars at capture: 1752
+- Forks at capture: 253
+- Last updated: 2026-12-16T22:09:18Z
+- Last pushed: 2026-12-18T15:32:40Z
 - Topics: boringssl, ciphers, cryptography, ecdh, ecdsa, eddsa, elliptic-curves, hash-functions, swift, swift-crypto
 
 ## Required manual review

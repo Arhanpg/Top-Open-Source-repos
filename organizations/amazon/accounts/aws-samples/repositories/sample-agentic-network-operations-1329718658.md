@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-network-operations](https://github.com/aws-samples/sample-agentic-network-operations)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-network-operations/blob/main/README.md)
-- README blob SHA: 84d1100325ab26619ce40217a73ed062b190d42b
-- README bytes captured: 22299
+- README blob SHA: 98b8ab4e3dc9f20ca6e8efb7dda1cb1c73e46166
+- README bytes captured: 30299
 - README truncated at capture limit: False
 - Repository ID: 1329718658
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:22:47+00:00
+- Captured: 2026-12-20T11:58:05+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This project models a "Show me all houses (cd agentcore/network_operations_agent && uv **Database**: Amazon Neptune Analytics See CONTRIBUTING for more
+> This project models a Everything is deployed with The numbers in the **Database**: Amazon Neptune Analytics See CONTRIBUTING for more
 
 ### README headings
 
@@ -46,21 +46,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Network Scale
 - Property Distribution
 - Quick Start
-- 1. Deploy Infrastructure
-- Deploy S3 bucket and IAM role
-- Note the outputs - you'll need the bucket name and role ARN
-- 2. Generate and Export Data
-- Activate Python environment
-- Generate mock network data
-- Export to Neptune Analytics CSV format
-- 3. Upload to S3
-- Use the command from SAM outputs, or:
-- 4. Create Neptune Analytics Graph
-- Create graph
-- Import data (use role ARN from SAM outputs)
-- 5. Query the Network
-- Set this to the graph identifier returned by create-graph-using-import-task.
-- Run a named, parameterized openCypher example.
+- Setup
+- 1. Deploy the Data Infrastructure
+- 2. Generate and Export Data (optional)
+- 3. Create the Neptune Analytics Graph
+- Create the graph and import the data in one step. This takes 5-10 minutes.
+- 4. Initialise the Workforce Database
+- 5. Package the AgentCore Runtimes
+- 6. Deploy the AgentCore Layer
+- 7. Ask the Agent a Question
+- 8. Query the Graph Directly (optional)
+- MCP Tools
+- 1. PSR Lookup Tool (`lambda_psr_lookup_tool`)
+- Handling Real PSR Data
+- 2. Postcode to Lat/Long Tool (`lambda-postcode-to-geo-info`)
+- 3. Weather Forecast Tool (`lambda-get-forecast-for-latlong`)
 
 ## README section evidence excerpts
 
@@ -70,13 +70,13 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > This project models a
 
-### Getting started and usage: Natural Language Query Examples
+### Getting started and usage: Quick Start
 
-> "Show me all houses
+> Everything is deployed with
 
-### Architecture and design: Run the AgentCore Gateway architecture regression test
+### Architecture and design: Architecture
 
-> (cd agentcore/network_operations_agent && uv
+> The numbers in the
 
 ### Technology and requirements: Technology Stack
 
@@ -92,22 +92,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 431,941 |
+| Python | 363,919 |
 | HTML | 15,087 |
 | Shell | 4,584 |
 | PLpgSQL | 1,639 |
-| Dockerfile | 1,532 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - requirements.txt (capture: captured) — dependency clues: boto3
-- agentcore/neptune_mcp_runtime/Dockerfile (capture: captured)
 - agentcore/neptune_mcp_runtime/requirements.txt (capture: captured) — dependency clues: awslabs.amazon-neptune-mcp-server
-- agentcore/network_operations_agent/Dockerfile (capture: captured)
-- agentcore/network_operations_agent/pyproject.toml (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, bedrock-agentcore-starter-toolkit, boto3, httpx, mcp, pytest, pytest-asyncio, python-dateutil, python-dotenv, requests, strands-agents, strands-agents-tools
+- agentcore/network_operations_agent/pyproject.toml (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, httpx, mcp, python-dateutil, python-dotenv, requests, strands-agents, strands-agents-tools
 - src/lambda-get-forecast-for-latlong/requirements.txt (capture: captured) — dependency clues: requests
+- src/lambda-postcode-to-geo-info/requirements.txt (capture: captured) — dependency clues: requests
+- src/lambda_neptune_stop/requirements.txt (capture: captured) — dependency clues: boto3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -121,7 +120,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-08-18T07:08:45Z
-- Last pushed: 2026-10-31T11:25:55Z
+- Last pushed: 2026-12-18T16:27:30Z
 - Topics: Not supplied
 
 ## Required manual review

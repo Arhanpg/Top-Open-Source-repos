@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:07:00+00:00
+- Generated: 2026-12-20T12:31:30+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: infer.py, utils/process_unlimitedOCR2.py
 - Git tree state: captured
-- Evidence fingerprint: 2eb5367e2a1d2e824875722ff707169b89440bf7504243de427a31b78c3e495f
+- Evidence fingerprint: 54d3645088d56d5812ad08d58dfa6c9986c194d9e88b18bd678820ab36a861bb
 
 ## Unverified / unknown
 

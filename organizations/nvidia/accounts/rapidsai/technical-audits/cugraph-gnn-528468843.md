@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:21:42+00:00
+- Generated: 2026-12-20T12:46:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Cuda, Python, C++, Cython, Shell, C, CMake, HTML, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cupy-cuda13x, numpy, pandas, pylibcugraph, pylibwholegraph
 - Build/package tools: CMake configuration, Docker build configuration, Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, .devcontainer/Dockerfile, cpp/CMakeLists.txt, cpp/bench/CMakeLists.txt, cpp/tests/CMakeLists.txt, python/cugraph-pyg/pyproject.toml
 - Sampled source files: cpp/src/cuda_macros.cpp, cpp/src/cuda_macros.hpp, cpp/src/error.hpp, cpp/src/graph_ops/append_unique.cpp
 - Git tree state: captured
-- Evidence fingerprint: 480d8be0615b0860b8b83c175f96a229ee0843bb524fd73b667be5d77804b36b
+- Evidence fingerprint: a182bffbb50f9577213be12fc4af4fad2be51166ee2681d0f016fbcf9e7a2150
 
 ## Unverified / unknown
 

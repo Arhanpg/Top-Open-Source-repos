@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:13:17+00:00'
-evidence_fingerprint: 56468d3d1163b1462aed6edfadb011dbecb552577202c738c435bd1ea049bfab
+generated_at: '2026-12-20T12:37:50+00:00'
+evidence_fingerprint: e83187e9507bea2ea7d6adc3dc53d4d53259d5c702734760e091e65a9a1ab680
 repository_metadata:
   company: Amazon
   account: freertos
@@ -46,7 +46,11 @@ analysis:
     and various other repos.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - CMake
+    - Python
+    - Makefile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -118,7 +122,11 @@ evidence_sources:
   blob_sha: f170af459e597e804b56de160fb93519eb6db7a5
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 11304424
+    CMake: 313928
+    Python: 98975
+    Makefile: 611
 - type: Git tree
   status: captured
   sha: 012600dd22de19c3fd88fd075aa4301c54314a5a

@@ -6,8 +6,8 @@
 - Repository: [SAP/crossplane-provider-hana](https://github.com/SAP/crossplane-provider-hana)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/crossplane-provider-hana/blob/main/README.md)
-- README blob SHA: a074c9dc889e82e03ae6830899b2a82ef367c594
-- README bytes captured: 3736
+- README blob SHA: 1c469d413e06461a9cc5630e99c378104ddb1bf0
+- README bytes captured: 4463
 - README truncated at capture limit: False
 - Repository ID: 1099201783
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:47:03+00:00
+- Captured: 2026-12-20T12:15:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 10
+- Forks at capture: 11
 - Last updated: 2026-11-10T10:37:47Z
-- Last pushed: 2026-12-13T02:58:21Z
+- Last pushed: 2026-12-18T10:49:56Z
 - Topics: control-plane, crossplane, iad, provider
 
 ## Required manual review

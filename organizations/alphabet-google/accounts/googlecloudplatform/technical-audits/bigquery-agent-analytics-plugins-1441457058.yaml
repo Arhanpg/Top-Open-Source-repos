@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:10:37+00:00'
-evidence_fingerprint: b1a8807b342bf64bac88f81cf33e4f55c06810c0cb26e59e41fa1bac35eb46bf
+generated_at: '2026-12-20T12:35:08+00:00'
+evidence_fingerprint: 035c15fffb89262c7513eb1fbe1c5b84a33dfde34c84af72c50e78b895785a0d
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -39,7 +39,11 @@ analysis:
     agent_events schema, so you can observe, analyze, and evaluate coding-agent activity alongside your ADK agents.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
     frameworks_and_libraries: []
     dependencies:
     - typescript
@@ -69,7 +73,11 @@ evidence_sources:
   blob_sha: d8eccef786267123512d390cc91c3f96895b61e9
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 8431509
+    TypeScript: 4226493
+    Shell: 172764
+    JavaScript: 102483
 - type: Git tree
   status: captured
   sha: 17a05c66f7b190469820a56250e440b8eb598b30

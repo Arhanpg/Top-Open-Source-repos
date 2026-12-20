@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-go-wrapper](https://github.com/aws/aws-advanced-go-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-go-wrapper/blob/main/README.md)
-- README blob SHA: 1a374b6059d08eb500a00bbfbb286a3fd0f68894
-- README bytes captured: 7123
+- README blob SHA: 1463a3cec7e3bf236820a1ef326357456992f72d
+- README bytes captured: 9102
 - README truncated at capture limit: False
 - Repository ID: 919551730
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:09:07+00:00
+- Captured: 2026-12-20T11:24:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,11 +37,13 @@ This is repository-owner metadata, not an independently verified technical summa
 - Benefits of the AWS Advanced Go Wrapper
 - Enhanced Failure Monitoring
 - Using the AWS Advanced Go Wrapper with plain RDS databases
+- Aurora DB cluster groups and Aurora data groups (preview)
 - Getting Started
 - Documentation
 - Using the AWS Advanced Go Wrapper
 - Known Limitations
 - Amazon RDS Blue/Green Deployments
+- Aurora Data Groups and DB Cluster Groups
 - Getting Help and Opening Issues
 - How to Contribute
 - Releases
@@ -65,8 +67,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,572,753 |
-| Java | 176,937 |
+| Go | 2,599,029 |
+| Java | 177,651 |
 | HTML | 37,644 |
 
 ## Build and dependency manifest paths
@@ -92,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 82
 - Forks at capture: 16
 - Last updated: 2026-12-08T04:42:28Z
-- Last pushed: 2026-12-13T01:48:52Z
+- Last pushed: 2026-12-16T00:42:35Z
 - Topics: Not supplied
 
 ## Required manual review

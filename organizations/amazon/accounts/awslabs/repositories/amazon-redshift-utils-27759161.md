@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-redshift-utils](https://github.com/awslabs/amazon-redshift-utils)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-redshift-utils/blob/master/README.md)
-- README blob SHA: d55bf0ace8de8e0d7b543647cd4ecd93d7bfce73
-- README bytes captured: 9667
+- README blob SHA: b1adff7e6868f764ee49d5346ab167d7131cc965
+- README bytes captured: 9527
 - README truncated at capture limit: False
 - Repository ID: 27759161
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:01:55+00:00
+- Captured: 2026-12-20T11:05:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2800
+- Stars at capture: 2801
 - Forks at capture: 1238
-- Last updated: 2026-12-11T07:57:19Z
-- Last pushed: 2026-12-10T19:52:50Z
+- Last updated: 2026-12-15T18:45:01Z
+- Last pushed: 2026-12-17T22:04:09Z
 - Topics: Not supplied
 
 ## Required manual review

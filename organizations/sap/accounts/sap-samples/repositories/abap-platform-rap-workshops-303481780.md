@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/abap-platform-rap-workshops/blob/main/README.md)
 - README blob SHA: b8c89163b5590a66c2b75c3cc5ec16ae4c27632a
+- README bytes captured: 2101
+- README truncated at capture limit: False
 - Repository ID: 303481780
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:42:16+00:00
+- Captured: 2026-12-20T08:46:19+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This page contains a collection of materials for hands-on sessions at customer, partner, and community events focused on the ABAP Cloud development model (ABAP Cloud for short). ABAP Cloud is the development model for building lifecycle-stable and cloud-ready apps, services, and extensions that follow clean core principles by default. ABAP Cloud is available on SAP BAIP ABAP environment, SAP S/4HANA Cloud Public Edition (3-system landscape required), and on SAP S/4HANA Cloud Private Edition and SAP S/4HANA as of Release 2022. The ABAP RESTful application programming model (RAP) is at the heart of ABAP Cloud for transactional scenarios. Agentic AI and
+> This page contains a
 
 ### README headings
 
@@ -33,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Description
 - Available Hands-On Workshops
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Description
+
+> This page contains a
 
 ## GitHub language statistics
 
@@ -58,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 348
-- Forks at capture: 123
-- Last updated: 2026-11-22T20:36:28Z
-- Last pushed: 2026-11-23T13:01:58Z
+- Stars at capture: 352
+- Forks at capture: 125
+- Last updated: 2026-12-07T19:32:09Z
+- Last pushed: 2026-12-14T12:24:48Z
 - Topics: abap, abap-restful, rap, rap-workshop, sample, sample-code, workshop
 
 ## Required manual review

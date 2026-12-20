@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:24:12+00:00
+- Captured: 2026-12-20T12:23:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 13,247,897 |
+| C# | 13,282,368 |
 | TypeScript | 521,952 |
 | PowerShell | 265,511 |
 | Shell | 154,864 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3290
-- Forks at capture: 932
-- Last updated: 2026-12-11T05:08:04Z
-- Last pushed: 2026-12-11T16:49:33Z
+- Stars at capture: 3291
+- Forks at capture: 934
+- Last updated: 2026-12-17T18:41:41Z
+- Last pushed: 2026-12-20T05:04:46Z
 - Topics: dotnet
 
 ## Required manual review

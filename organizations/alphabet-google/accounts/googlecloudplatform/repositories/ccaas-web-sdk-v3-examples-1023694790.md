@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ccaas-web-sdk-v3-examples](https://github.com/GoogleCloudPlatform/ccaas-web-sdk-v3-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ccaas-web-sdk-v3-examples/blob/main/README.md)
-- README blob SHA: b5477076470a8135f04ce9bf30aba21940ef130f
-- README bytes captured: 2965
+- README blob SHA: 661f79b8a5e3e76e1ca265caa888aeaa183c8f47
+- README bytes captured: 4178
 - README truncated at capture limit: False
 - Repository ID: 1023694790
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:09:43+00:00
+- Captured: 2026-12-20T11:44:29+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository includes a
+> This repository includes a app.js is a local
 
 ### README headings
 
 - Examples for Google CCaaS Web SDK (v3)
+- Security notice
 - Run dev server
 - Available demos
 - Basic demo
@@ -52,13 +53,17 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > This repository includes a
 
+### Limitations and security: Security notice
+
+> app.js is a local
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 2,658 |
+| JavaScript | 19,856 |
 
 ## Build and dependency manifest paths
 
@@ -78,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-11-16T18:51:17Z
-- Last pushed: 2025-07-31T11:12:05Z
+- Last pushed: 2026-12-19T00:02:20Z
 - Topics: Not supplied
 
 ## Required manual review

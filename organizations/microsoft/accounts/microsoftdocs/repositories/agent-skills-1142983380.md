@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/Agent-Skills/blob/main/README.md)
 - README blob SHA: ffbdb19d8ca095776752500f6c0eb8a058afd2d8
+- README bytes captured: 24556
+- README truncated at capture limit: False
 - Repository ID: 1142983380
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:21:49+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T11:07:04+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Azure Agent Skills is a curated collection of **high-quality agentic skills** specifically designed for Azure cloud development. These skills follow the Agent Skills open standard and work seamlessly with modern AI coding assistants to provide expert-level guidance on Azure services. - 🚀 New Here? Start Here! - ⚡ One-Click Plugin Install - 🔌 Compatibility & Invocation - 📦 Features & Categories - 🎁 Curated Collections (Bundles) - 📚 Browse All Skills - 🛠️ Installation - 🧠 How to Use - 📖 Agent Skills Documentation - 🤝 How to Contribute - ⚖️ License AI Agents (like GitHub Copilot, Claude Code, or
+> AI Agents (like GitHub The repository is organized A short path to Most skills require **network These skills follow the
 
 ### README headings
 
@@ -59,6 +62,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Example Skill Repositories
 - Skill Structure
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: 1. 🐣 What is this?
+
+> AI Agents (like GitHub
+
+### Features and capabilities: 📦 Features & Categories
+
+> The repository is organized
+
+### Getting started and usage: 3. ⚡️ Quick Start
+
+> A short path to
+
+### Technology and requirements: Prerequisites
+
+> Most skills require **network
+
+### Limitations and security: 🔌 Compatibility & Invocation
+
+> These skills follow the
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -82,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 819
-- Forks at capture: 134
-- Last updated: 2026-11-23T19:56:01Z
-- Last pushed: 2026-11-09T00:06:19Z
+- Stars at capture: 844
+- Forks at capture: 135
+- Last updated: 2026-12-19T14:21:34Z
+- Last pushed: 2026-12-20T02:41:13Z
 - Topics: agent, agent-skills, agentic-skills, agentskill, ai, ai-agents, ai-coding, azure, azure-functions, azure-kubernetes-service, azure-openai, azure-sql-database, azure-storage, azure-virtual-machine, claude-code, github-copilot, microsoft-learn, openai-codex, skills
 
 ## Required manual review

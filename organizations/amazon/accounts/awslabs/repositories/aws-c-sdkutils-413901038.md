@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:23:23+00:00
+- Captured: 2026-12-20T12:13:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 27
 - Last updated: 2026-11-02T23:18:19Z
-- Last pushed: 2026-12-11T22:27:08Z
+- Last pushed: 2026-12-17T17:49:49Z
 - Topics: aws-sdk, hacktoberfest
 
 ## Required manual review

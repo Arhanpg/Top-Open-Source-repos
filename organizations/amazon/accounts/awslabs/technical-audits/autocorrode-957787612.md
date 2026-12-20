@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:05:25+00:00
+- Generated: 2026-12-20T12:29:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Isabelle, Scala, Python, Standard ML, Makefile, Shell, TeX, OCaml
 - Frameworks/libraries: Unknown / not established
 - Dependency names: mcp, prompt_toolkit, rich, zstandard
 - Build/package tools: pip requirements file
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, Fine_Grained_Timing_Panel/Makefile, ic2/Makefile, ip/requirements.txt, iq/Makefile, ir/requirements.txt
 - Sampled source files: Fine_Grained_Timing_Panel/src/FineGrainedTiming.scala, Fine_Grained_Timing_Panel/src/FineGrainedTimingDockable.scala, Fine_Grained_Timing_Panel/src/FineGrainedTimingHierarchy.scala, Fine_Grained_Timing_Panel/src/FineGrainedTimingPlugin.scala
 - Git tree state: captured
-- Evidence fingerprint: bc5ae4a63c72b335897f42106d9f45445f314544835f8b667612421634bc3a71
+- Evidence fingerprint: a9eee38d59497cf0e042db45f326f73cd1cddb23c856adb88005998781a9b90b
 
 ## Unverified / unknown
 

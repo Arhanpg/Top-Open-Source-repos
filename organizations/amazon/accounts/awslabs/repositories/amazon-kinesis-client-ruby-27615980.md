@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-kinesis-client-ruby](https://github.com/awslabs/amazon-kinesis-client-ruby)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-kinesis-client-ruby/blob/master/README.md)
-- README blob SHA: 3a832a10ebc6af15511834df204dd525f659fa53
-- README bytes captured: 19574
+- README blob SHA: f88c0362f9a1fa4c884afe091ad7ca50801cadaa
+- README bytes captured: 19821
 - README truncated at capture limit: False
 - Repository ID: 27615980
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:48:53+00:00
+- Captured: 2026-12-20T10:36:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,6 +43,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Under the Hood - What You Should Know about Amazon KCL's [MultiLangDaemon][multi-lang-daemon]
 - See Also
 - Release Notes
+- Release (3.2.1 - December 17, 2026)
 - Release (3.2.0 - October 23, 2026)
 - Release 3.1.1 (October 29, 2025)
 - Release 3.1.0 (October 1, 2025)
@@ -83,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Gemfile (capture: captured)
-- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, animal-sniffer-annotations, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-java-sdk-sts, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4
+- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -95,9 +96,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 148
-- Forks at capture: 61
+- Forks at capture: 62
 - Last updated: 2026-11-03T21:10:48Z
-- Last pushed: 2026-10-23T22:14:03Z
+- Last pushed: 2026-12-18T19:39:18Z
 - Topics: Not supplied
 
 ## Required manual review

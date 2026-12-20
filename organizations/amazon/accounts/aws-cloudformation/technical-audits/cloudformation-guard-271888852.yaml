@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:24:30+00:00'
-evidence_fingerprint: 18ea678617df9e2b207e23b15bee56072f0560a1efd91521f93eee8f1f55c3d4
+generated_at: '2026-12-20T12:49:04+00:00'
+evidence_fingerprint: 133a56ad1c5d01ea61804624b91855620e820814313ab914670392ba3c12d691
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -85,7 +85,17 @@ analysis:
     evidence:
     - README.md#Features of Guard DSL
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Python
+    - PowerShell
+    - Dockerfile
+    - C
+    - Makefile
+    - Handlebars
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -177,7 +187,17 @@ evidence_sources:
   blob_sha: 9eb39b73fbde4f3d4e281af420baa0949e27f448
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 1872533
+    TypeScript: 53861
+    JavaScript: 22938
+    Shell: 11782
+    Python: 7841
+    PowerShell: 4127
+    Dockerfile: 1221
+    C: 966
+    Makefile: 810
+    Handlebars: 225
 - type: Git tree
   status: captured
   sha: 3a366c6bbef6a20a9ba55d3fddf467ea7dd94b3a

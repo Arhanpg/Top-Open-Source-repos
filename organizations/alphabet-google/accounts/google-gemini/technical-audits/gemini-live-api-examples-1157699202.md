@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:29:34+00:00
+- Generated: 2026-12-20T12:54:08+00:00
 
 ## Project purpose
 
@@ -35,7 +35,7 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, TypeScript, HTML, Python, CSS, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @google/genai, @types/express, @types/node, aiohttp, dotenv, express, fastapi, google-genai, mic, python-dotenv, python-multipart, speaker, tsx, twilio, typescript, uvicorn, vite, websockets
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
@@ -69,7 +69,7 @@ No setup information established.
 - Manifests: gemini-live-ephemeral-tokens-webrtc/package.json, gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, gemini-live-genai-python-sdk/Dockerfile, gemini-live-genai-python-sdk/requirements.txt, command-line/node/package.json
 - Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py
 - Git tree state: captured
-- Evidence fingerprint: 720c579f0a735d9eca99070bfcb3ee0866a828600d722094e18db259140606f6
+- Evidence fingerprint: 23586cd55a83586335b83352646171c77a5cda75da3c57e53afd1a2d989fab9b
 
 ## Unverified / unknown
 

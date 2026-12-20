@@ -6,8 +6,8 @@
 - Repository: [Tencent/TokenHub-Vendor-Verifier](https://github.com/Tencent/TokenHub-Vendor-Verifier)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md)
-- README blob SHA: 8ad69c30c9b48ffc21740530bd1a4379d75b37e8
-- README bytes captured: 10146
+- README blob SHA: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
+- README bytes captured: 11374
 - README truncated at capture limit: False
 - Repository ID: 1352129248
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:19:56+00:00
+- Captured: 2026-12-20T11:54:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,15 +60,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 441,795 |
-| Shell | 53,481 |
+| Python | 456,041 |
+| Shell | 54,573 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - thvv/eval/requirements.txt (capture: captured) — dependency clues: PyYAML, aiohttp, evalscope, jsonlines, jsonschema, litellm, loguru, modelscope, modelscope-hub, nltk, openai, pyarrow, pycocoevalcap, pycocotools, pydantic-settings, python-dotenv, requests, rich, sseclient, tabulate
-- thvv/perf/requirements.txt (capture: captured) — dependency clues: evalscope, modelscope, openpyxl, tiktoken, transformers
+- thvv/perf/requirements.txt (capture: captured) — dependency clues: evalscope, modelscope, openpyxl, protobuf, sentencepiece, tiktoken, transformers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 36
 - Forks at capture: 9
 - Last updated: 2026-12-12T03:21:34Z
-- Last pushed: 2026-12-11T07:36:24Z
+- Last pushed: 2026-12-19T19:18:24Z
 - Topics: Not supplied
 
 ## Required manual review

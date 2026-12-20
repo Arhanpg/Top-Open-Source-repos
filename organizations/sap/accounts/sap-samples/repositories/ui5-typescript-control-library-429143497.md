@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/ui5-typescript-control-library](https://github.com/SAP-samples/ui5-typescript-control-library)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/ui5-typescript-control-library/blob/main/README.md)
-- README blob SHA: dcd09a26bec62ebca332c6815f8bfe5f44c82e10
-- README bytes captured: 19288
+- README blob SHA: c3d0fdf080c4bbed27f409256223d457315cf967
+- README bytes captured: 19504
 - README truncated at capture limit: False
 - Repository ID: 429143497
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:43:10+00:00
+- Captured: 2026-12-20T11:53:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 7
 - Last updated: 2026-06-27T18:54:45Z
-- Last pushed: 2026-05-28T10:52:18Z
+- Last pushed: 2026-12-17T15:42:36Z
 - Topics: control-library, openui5, sample, sample-code, sapui5, typescript, ui5
 
 ## Required manual review

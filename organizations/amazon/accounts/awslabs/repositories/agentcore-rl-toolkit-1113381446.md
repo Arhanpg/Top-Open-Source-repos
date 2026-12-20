@@ -6,8 +6,8 @@
 - Repository: [awslabs/agentcore-rl-toolkit](https://github.com/awslabs/agentcore-rl-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md)
-- README blob SHA: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
-- README bytes captured: 13033
+- README blob SHA: 19869231fa1d7bde64ac488dc7b1b89fe1e1d6dc
+- README bytes captured: 13833
 - README truncated at capture limit: False
 - Repository ID: 1113381446
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:43:27+00:00
+- Captured: 2026-12-20T09:08:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,10 +67,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,335,216 |
+| Python | 1,526,680 |
+| Shell | 44,612 |
 | Go | 38,738 |
-| Shell | 36,102 |
-| Dockerfile | 256 |
+| Dockerfile | 4,697 |
 
 ## Build and dependency manifest paths
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 130
-- Forks at capture: 28
-- Last updated: 2026-12-10T06:34:35Z
-- Last pushed: 2026-12-11T06:17:04Z
+- Stars at capture: 132
+- Forks at capture: 29
+- Last updated: 2026-12-19T00:44:28Z
+- Last pushed: 2026-12-19T00:43:08Z
 - Topics: agentcore, agentic-ai, agentic-rl, microvm, rl, sandbox
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:16:04+00:00
+- Captured: 2026-12-20T10:45:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Swift | 1,580,221 |
 | C | 115,372 |
 | CMake | 49,837 |
-| Makefile | 22,181 |
+| Makefile | 22,198 |
 | Python | 16,407 |
 | Assembly | 10,333 |
 | Linker Script | 6,741 |
@@ -84,8 +84,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1049
 - Forks at capture: 92
-- Last updated: 2026-12-07T21:37:54Z
-- Last pushed: 2026-12-13T05:34:45Z
+- Last updated: 2026-12-15T22:05:34Z
+- Last pushed: 2026-12-15T01:47:13Z
 - Topics: embedded, esp32, example, nrf, raspberrypi, stm32, swift
 
 ## Required manual review

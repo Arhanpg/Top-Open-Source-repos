@@ -6,7 +6,9 @@
 - Repository: [aws-actions/aws-lambda-deploy](https://github.com/aws-actions/aws-lambda-deploy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/aws-lambda-deploy/blob/main/README.md)
-- README blob SHA: 6ee0ff0f14faea33bd856aa32faca18c7c5976ab
+- README blob SHA: fd6260b13d5df866e0840a3fa872b58b80f7ae4f
+- README bytes captured: 16587
+- README truncated at capture limit: False
 - Repository ID: 1025109135
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:14+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:38:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Updates the code and configuration of AWS Lambda functions as part of GitHub Actions workflow steps. Supports both .zip file archives and container images stored in Amazon ECR. **Table of Contents** - Usage * Update Function Configuration * Using S3 Deployment Method * Dry Run Mode * Container Image Deployment - Build from Source - Inputs - Outputs - Credentials and Region - Permissions - License Summary - Security Disclosures name: Deploy to AWS Lambda on: push: branches: [ "main" ] permissions: id-token: write # This is required for OIDC authentication contents: read # This is required to checkout the
+> This code is made name: Deploy to AWS npm ci If you would like
 
 ### README headings
 
@@ -37,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Build from Source
 - Node.js
 - Python
+- What Gets Packaged
 - Inputs
 - Outputs
 - Credentials and Region
@@ -45,13 +49,33 @@ This is repository-owner metadata, not an independently verified technical summa
 - License Summary
 - Security Disclosures
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: License Summary
+
+> This code is made
+
+### Getting started and usage: Usage
+
+> name: Deploy to AWS
+
+### Technology and requirements: Install dependencies
+
+> npm ci
+
+### Limitations and security: Security Disclosures
+
+> If you would like
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 259,941 |
+| JavaScript | 267,509 |
 
 ## Build and dependency manifest paths
 
@@ -68,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 271
+- Stars at capture: 270
 - Forks at capture: 21
-- Last updated: 2026-11-19T00:01:53Z
-- Last pushed: 2026-05-13T20:56:55Z
+- Last updated: 2026-12-13T17:03:55Z
+- Last pushed: 2026-12-17T20:38:29Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T10:00:39+00:00
+- Captured: 2026-12-20T09:37:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 749 |
+| Dockerfile | 762 |
 
 ## Build and dependency manifest paths
 
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 2
 - Last updated: 2026-10-28T12:06:28Z
-- Last pushed: 2026-09-28T10:42:32Z
+- Last pushed: 2026-12-16T14:40:28Z
 - Topics: Not supplied
 
 ## Required manual review

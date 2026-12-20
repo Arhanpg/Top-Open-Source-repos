@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:08:22+00:00
+- Generated: 2026-12-20T12:32:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, C++, Cuda, C, Groovy, CMake, Shell, Jinja, Makefile, JavaScript, Standard ML, Linker Script
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyNvVideoCodec, StrEnum, accelerate, aenum, anyio, apache-tvm-ffi, backoff, backports.zstd, blake3, blobfile, build, cache-dit, claude-agent-sdk, click, click_option_group, colored, cuda-core, cuda-python, cuda-tile, datasets, diffusers, einops, etcd-sdk-python, evaluate, fastapi, filelock, fla-core, flash-attn-4, flashinfer-python, ftfy, graphviz, grpcio, grpcio-health-checking, h5py, jinja2, jsonschema, lazy_loader, librosa, llguidance, matplotlib, mcp, meson, mistral-common, mooncake-transfer-engine-cuda13, mpi4py, mpmath, msgpack, msgspec, nccl4py, ninja, numexpr, numpy, nvidia-cuda-nvrtc, nvidia-cuda-tileiras, nvidia-cudnn-frontend, nvidia-cutlass-dsl, nvidia-matmul-heuristics, nvidia-ml-py, nvidia-nccl-cu13, nvtx, openai, openai-codex, openai-harmony, ordered-set, packaging, pandas, partial_json_parser, patchelf, peft, pillow, plotly, polygraphy, prometheus_client, prometheus_fastapi_instrumentator, protobuf, psutil, pydantic, python-multipart, pyyaml, pyzmq, quack-kernels, rich, safetensors, sentencepiece, setuptools, soundfile, starlette, tiktoken, torch, torch-c-dlpack-ext, torchao, torchvision, transformers, triton, uvicorn, uvloop, xgrammar
 - Build/package tools: CMake configuration, Python project manifest, pip requirements file
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, setup.py, 3rdparty/CMakeLists.txt, agent-flow/pyproject.toml, cpp/CMakeLists.txt
 - Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py, agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py, agent-flow/agent_flow/workflows/perf_analyze/cli.py
 - Git tree state: captured
-- Evidence fingerprint: c3c62430eb7d0442c2f4e0e45930725a8b1affdf702b4e4b5453297b53494070
+- Evidence fingerprint: 75f824bcfe903a131ce27519554ababe40f35a6696025826da5f29441241244b
 
 ## Unverified / unknown
 

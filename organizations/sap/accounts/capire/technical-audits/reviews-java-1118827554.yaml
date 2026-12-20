@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:28:14+00:00'
-evidence_fingerprint: 6bf3a5aaacd2e8cabad4dca1b1dc2ad6dab221cef0fa98cdf59b83f8b40928ef
+generated_at: '2026-12-20T12:52:47+00:00'
+evidence_fingerprint: 8f2fa6f64f5f19f848d4bdd17142cc7b20484711eed5f431932cbfdba2a85525
 repository_metadata:
   company: SAP
   account: capire
@@ -40,7 +40,10 @@ analysis:
     Vue UI. It is used in the bookstore sample.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - CAP CDS
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@sap/cds'
@@ -96,7 +99,10 @@ evidence_sources:
   blob_sha: 7f8dcaaee2c4039d0503044214593fd21b5b0156
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 4699
+    CAP CDS: 2638
+    HTML: 2613
 - type: Git tree
   status: captured
   sha: 6c1d6d3a40f7c53262c64df1232d898f1a61e0a7

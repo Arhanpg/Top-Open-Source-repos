@@ -6,8 +6,8 @@
 - Repository: [apple/containerization](https://github.com/apple/containerization)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/containerization/blob/main/README.md)
-- README blob SHA: f658b08ddadf787997ad24b6b6cd4b05ca476f8a
-- README bytes captured: 9289
+- README blob SHA: 30a3dff07e5c04e6f4662b2084c064703d905b7e
+- README bytes captured: 9284
 - README truncated at capture limit: False
 - Repository ID: 992765044
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:53:27+00:00
+- Captured: 2026-12-20T09:47:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,307,318 |
-| C | 123,215 |
-| Shell | 39,032 |
-| Makefile | 34,538 |
+| Swift | 4,418,507 |
+| C | 130,769 |
+| Shell | 42,768 |
+| Makefile | 40,224 |
 | Dockerfile | 7,473 |
 
 ## Build and dependency manifest paths
@@ -86,11 +86,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
+- ContainerizationCore/Makefile (capture: captured)
 - kernel/Makefile (capture: captured)
 - vminitd/Makefile (capture: captured)
 - images/linux-dev/Dockerfile (capture: captured)
 - kernel/image/Dockerfile (capture: captured)
-- vminitd/.devcontainer/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9055
-- Forks at capture: 426
-- Last updated: 2026-12-13T03:04:15Z
-- Last pushed: 2026-12-10T19:40:35Z
+- Stars at capture: 9065
+- Forks at capture: 428
+- Last updated: 2026-12-20T01:13:11Z
+- Last pushed: 2026-12-20T02:51:43Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T11:06:17+00:00
+- Captured: 2026-12-20T08:58:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 115
+- Stars at capture: 114
 - Forks at capture: 110
-- Last updated: 2026-09-04T20:32:10Z
-- Last pushed: 2026-11-24T17:16:27Z
+- Last updated: 2026-12-13T03:03:54Z
+- Last pushed: 2026-12-14T21:44:17Z
 - Topics: aws-xray, observability, opensource, opentelemetry, opentelemetry-api, opentelemetry-collector, opentelemetry-exporter, prometheus
 
 ## Required manual review

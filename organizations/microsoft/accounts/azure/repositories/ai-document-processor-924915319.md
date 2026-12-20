@@ -6,8 +6,8 @@
 - Repository: [Azure/ai-document-processor](https://github.com/Azure/ai-document-processor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/ai-document-processor/blob/main/README.md)
-- README blob SHA: 846a037f3131e1a267d26b352d4249d4627c44e8
-- README bytes captured: 10915
+- README blob SHA: cccca78c9e44934aad4f9dcdf76dd62a81e6f967
+- README bytes captured: 21808
 - README truncated at capture limit: False
 - Repository ID: 924915319
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:00:27+00:00
+- Captured: 2026-12-20T11:06:28+00:00
 
 ### Short excerpt (up to 300 words)
 
-> AI Document Processor Accelerator
+> AI Document Processor Accelerator azd env config set
 
 ### README headings
 
@@ -39,8 +39,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Main Components
 - Data Flow
 - ZTA Network Architecture
+- Documentation map
 - Pre-Requisites
 - Deployment Instructions
+- HUMAN_REVIEW_ENABLED: set true to enable human review; see docs/humanReview.md
+- The template requires this secure input even for public installs without a VM.
+- Its disposable value stays in the ignored, local environment configuration.
+- HUMAN_REVIEW_ENABLED: set true to enable human review; see docs/humanReview.md
+- The template requires this secure input even for public installs without a VM.
 - Deployment Options
 - Update the Pipeline for a customer's specific use case
 - Run the Pipeline
@@ -48,7 +54,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Network Isolated Deployment (ZTA)
 - Troubleshooting
 - Common Issues
-- MIT License
+- Validation and configuration
+- License
 
 ## README section evidence excerpts
 
@@ -58,23 +65,30 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > AI Document Processor Accelerator
 
+### Getting started and usage: The template requires this secure input even for public installs without a VM.
+
+> azd env config set
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 125,450 |
-| Shell | 57,910 |
-| PowerShell | 39,172 |
-| Python | 32,066 |
-| Jupyter Notebook | 4,949 |
+| Python | 533,078 |
+| Bicep | 146,845 |
+| Shell | 52,934 |
+| PowerShell | 39,810 |
+| JavaScript | 9,800 |
+| HTML | 8,193 |
+| Jupyter Notebook | 5,158 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pipeline/requirements.txt (capture: captured) — dependency clues: PyJWT, PyMuPDF, PyPDF2, PyYAML, Pygments, aiohappyeyeballs, aiohttp, aiosignal, annotated-types, anyio, asttokens, async-timeout, attrs, azure-ai-documentintelligence, azure-ai-textanalytics, azure-appconfiguration, azure-appconfiguration-provider, azure-common, azure-core, azure-cosmos
+- pyproject.toml (capture: captured)
+- pipeline/requirements.txt (capture: captured) — dependency clues: PyJWT, PyMuPDF, PyYAML, aiohappyeyeballs, aiohttp, aiosignal, annotated-types, anyio, async-timeout, attrs, azure-ai-documentintelligence, azure-ai-textanalytics, azure-appconfiguration, azure-appconfiguration-provider, azure-common, azure-core, azure-cosmos, azure-functions, azure-functions-durable, azure-identity
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -86,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 21
-- Forks at capture: 55
-- Last updated: 2026-08-05T17:44:36Z
-- Last pushed: 2026-04-13T22:41:31Z
+- Forks at capture: 56
+- Last updated: 2026-12-15T18:51:25Z
+- Last pushed: 2026-12-15T18:10:32Z
 - Topics: Not supplied
 
 ## Required manual review

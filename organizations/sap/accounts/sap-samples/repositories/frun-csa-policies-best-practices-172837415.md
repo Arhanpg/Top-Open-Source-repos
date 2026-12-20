@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:04:52+00:00
+- Captured: 2026-12-20T10:51:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 47
-- Forks at capture: 18
+- Forks at capture: 20
 - Last updated: 2026-11-26T15:45:09Z
-- Last pushed: 2026-12-10T16:26:59Z
+- Last pushed: 2026-12-17T14:57:24Z
 - Topics: best-practices, sample, sample-code, sap-focused-run, sap-solution-manager
 
 ## Required manual review

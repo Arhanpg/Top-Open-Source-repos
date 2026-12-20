@@ -6,8 +6,8 @@
 - Repository: [microsoft/ApplicationInsights-JS](https://github.com/microsoft/ApplicationInsights-JS)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/ApplicationInsights-JS/blob/main/README.md)
-- README blob SHA: c9e59c7679c68d85f306f8aac0d026b6cf03a4cf
-- README bytes captured: 104592
+- README blob SHA: b599055de0c49ac4004e939e343a6903ddbb12d7
+- README bytes captured: 104757
 - README truncated at capture limit: False
 - Repository ID: 33373292
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:19:09+00:00
+- Captured: 2026-12-20T10:33:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,106,115 |
-| JavaScript | 4,080,287 |
+| TypeScript | 7,171,603 |
+| JavaScript | 4,081,247 |
 | PowerShell | 173,029 |
-| HTML | 129,553 |
+| HTML | 129,783 |
 | CSS | 7,441 |
 | Shell | 1,544 |
 | Batchfile | 392 |
@@ -93,7 +93,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @microsoft/rush, @nevware21/grunt-eslint-ts, @nevware21/grunt-ts-plugin, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, acorn, archiver, connect, eslint, eslint-plugin-security, eventemitter2, grunt, grunt-cli, grunt-contrib-connect, grunt-contrib-copy, grunt-contrib-uglify
-- AISKU/package.json (capture: captured) — dependency clues: @microsoft/ai-test-framework, @microsoft/api-extractor, @microsoft/applicationinsights-analytics-js, @microsoft/applicationinsights-cfgsync-js, @microsoft/applicationinsights-channel-js, @microsoft/applicationinsights-core-js, @microsoft/applicationinsights-dependencies-js, @microsoft/applicationinsights-offlinechannel-js, @microsoft/applicationinsights-osplugin-js, @microsoft/applicationinsights-properties-js, @microsoft/applicationinsights-rollup-es5, @microsoft/applicationinsights-rollup-plugin-uglify3-js, @microsoft/applicationinsights-shims, @microsoft/dynamicproto-js, @nevware21/grunt-eslint-ts, @nevware21/grunt-ts-plugin, @nevware21/ts-async, @nevware21/ts-utils, @rollup/plugin-commonjs, @rollup/plugin-node-resolve
+- AISKU/package.json (capture: captured) — dependency clues: @microsoft/ai-test-framework, @microsoft/api-extractor, @microsoft/applicationinsights-analytics-js, @microsoft/applicationinsights-cfgsync-js, @microsoft/applicationinsights-channel-js, @microsoft/applicationinsights-core-js, @microsoft/applicationinsights-dependencies-js, @microsoft/applicationinsights-offlinechannel-js, @microsoft/applicationinsights-osplugin-js, @microsoft/applicationinsights-properties-js, @microsoft/applicationinsights-rollup-es5, @microsoft/applicationinsights-rollup-plugin-uglify3-js, @microsoft/applicationinsights-shims, @microsoft/dynamicproto-js, @microsoft/opentelemetry-browser, @nevware21/grunt-eslint-ts, @nevware21/grunt-ts-plugin, @nevware21/ts-async, @nevware21/ts-utils, @opentelemetry/api
 - AISKULight/package.json (capture: captured) — dependency clues: @microsoft/ai-test-framework, @microsoft/api-extractor, @microsoft/applicationinsights-channel-js, @microsoft/applicationinsights-core-js, @microsoft/applicationinsights-rollup-es5, @microsoft/applicationinsights-rollup-plugin-uglify3-js, @microsoft/applicationinsights-shims, @microsoft/dynamicproto-js, @nevware21/grunt-eslint-ts, @nevware21/grunt-ts-plugin, @nevware21/ts-async, @nevware21/ts-utils, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-security, eventemitter2
 - channels/1ds-post-js/package.json (capture: captured) — dependency clues: @microsoft/ai-test-framework, @microsoft/api-extractor, @microsoft/applicationinsights-core-js, @microsoft/applicationinsights-rollup-es5, @microsoft/applicationinsights-rollup-plugin-uglify3-js, @microsoft/applicationinsights-shims, @microsoft/dynamicproto-js, @nevware21/grunt-eslint-ts, @nevware21/grunt-ts-plugin, @nevware21/ts-async, @nevware21/ts-utils, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-security, eventemitter2, globby
 - channels/applicationinsights-channel-js/package.json (capture: captured) — dependency clues: @microsoft/ai-test-framework, @microsoft/api-extractor, @microsoft/applicationinsights-core-js, @microsoft/applicationinsights-rollup-es5, @microsoft/applicationinsights-rollup-plugin-uglify3-js, @microsoft/applicationinsights-shims, @microsoft/dynamicproto-js, @nevware21/grunt-eslint-ts, @nevware21/grunt-ts-plugin, @nevware21/ts-async, @nevware21/ts-utils, @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @types/sinon, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-security, eventemitter2
@@ -109,9 +109,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 689
-- Forks at capture: 268
-- Last updated: 2026-12-07T20:21:57Z
-- Last pushed: 2026-12-10T23:53:24Z
+- Forks at capture: 269
+- Last updated: 2026-12-16T23:25:23Z
+- Last pushed: 2026-12-18T22:39:53Z
 - Topics: analytics, application-insights, azure, javascript, monitoring, observability, pageviews, sdk, typescript, usage
 
 ## Required manual review

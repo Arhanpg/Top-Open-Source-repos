@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:31:40+00:00
+- Captured: 2026-12-20T08:57:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,10 +58,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 1,433,819 |
-| Python | 981,648 |
-| Shell | 951,205 |
-| Go | 56,146 |
+| HCL | 1,491,064 |
+| Python | 1,004,597 |
+| Shell | 955,037 |
+| Go | 103,609 |
 | Dockerfile | 55,946 |
 | JavaScript | 33,457 |
 | Go Template | 30,649 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 111
+- Stars at capture: 114
 - Forks at capture: 39
-- Last updated: 2026-12-10T11:51:35Z
-- Last pushed: 2026-12-13T14:53:27Z
+- Last updated: 2026-12-16T20:29:02Z
+- Last pushed: 2026-12-18T21:14:33Z
 - Topics: Not supplied
 
 ## Required manual review

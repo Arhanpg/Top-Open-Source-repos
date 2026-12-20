@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:23:58+00:00
+- Generated: 2026-12-20T12:48:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: accelerate, einops, mike, mkdocs-jupyter, mkdocs-material, mkdocstrings, numpy, packaging, pandas, ruff, torch, transformers
 - Build/package tools: Python project manifest, pip requirements file
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docs/requirements.txt
 - Sampled source files: src/chronos/__init__.py, src/chronos/base.py, src/chronos/boto_utils.py, src/chronos/chronos.py
 - Git tree state: captured
-- Evidence fingerprint: 8f92c728dcde58ce408ceccaa15e51d6c2fc3aec383db37fd9baf07d5b42b18f
+- Evidence fingerprint: 5ee80b05dc12a0132310fce0559383257603e09981c50c9d43dc92859fe02d47
 
 ## Unverified / unknown
 

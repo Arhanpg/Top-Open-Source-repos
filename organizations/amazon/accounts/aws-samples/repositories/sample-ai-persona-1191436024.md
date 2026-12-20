@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:44:16+00:00
+- Captured: 2026-12-20T12:25:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 8
 - Last updated: 2026-12-02T07:19:55Z
-- Last pushed: 2026-12-09T04:42:24Z
+- Last pushed: 2026-12-17T01:52:52Z
 - Topics: amazon-bedrock, aws
 
 ## Required manual review

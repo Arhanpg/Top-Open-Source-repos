@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:44:15+00:00
+- Captured: 2026-12-20T09:09:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,6 +59,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Gemfile (capture: captured)
+- examples/autoharness/Cargo.toml (capture: captured)
+- examples/c-ffi/Cargo.toml (capture: captured)
+- examples/concrete-playback/Cargo.toml (capture: captured)
+- examples/contracts/Cargo.toml (capture: captured)
+- examples/llbc-backend/Cargo.toml (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -72,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 19
 - Last updated: 2026-11-02T22:52:22Z
-- Last pushed: 2026-12-07T17:08:39Z
+- Last pushed: 2026-12-14T21:35:38Z
 - Topics: Not supplied
 
 ## Required manual review

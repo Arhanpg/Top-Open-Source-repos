@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-ai-platform-with-agentcore](https://github.com/aws-samples/sample-agentic-ai-platform-with-agentcore)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-ai-platform-with-agentcore/blob/main/README.md)
-- README blob SHA: 4620305b2bf15257c3d39207a40d3e0e0ffc7ea3
-- README bytes captured: 9722
+- README blob SHA: 123db2db4335f9615bb4293c6b888a8a28ad2c70
+- README bytes captured: 10753
 - README truncated at capture limit: False
 - Repository ID: 1171358479
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:46:22+00:00
+- Captured: 2026-12-20T11:09:17+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The Agentic AI Platform 1. **Clone the repository** Before you begin, ensure
+> The Agentic AI Platform 1. **Clone the repository** Before you begin, ensure **The backend has no
 
 ### README headings
 
@@ -50,6 +50,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Installation
 - Running the Development Server
 - Project-Specific Configuration
+- Security Notes
 - Deployment
 - Automated CI/CD Pipeline
 - Manual Deployment
@@ -74,16 +75,20 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Before you begin, ensure
 
+### Limitations and security: Security Notes
+
+> **The backend has no
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,056,198 |
+| Python | 1,085,776 |
 | TypeScript | 721,464 |
 | HCL | 179,988 |
-| Jinja | 23,962 |
+| Jinja | 23,773 |
 | Shell | 12,671 |
 | Dockerfile | 4,784 |
 | JavaScript | 3,424 |
@@ -113,7 +118,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 1
 - Last updated: 2026-08-24T22:23:29Z
-- Last pushed: 2026-05-08T12:20:31Z
+- Last pushed: 2026-12-17T09:08:12Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ec2-metadata-mock/blob/main/README.md)
 - README blob SHA: d3792b78c866f61c359c7b5fbc61df7b889d6c49
+- README bytes captured: 25091
+- README truncated at capture limit: False
 - Repository ID: 240406135
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:13+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:51:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Amazon EC2 Metadata Mock (AEMM)** is a tool to simulate Amazon EC2 instance metadata service for local testing. * Project Summary * Major Features * Supported Metadata Categories * Getting Started * Installation * Starting AEMM * Making a Request * Configuration * Defaults * Overrides * Usage * Spot Interruption * Scheduled Events * Auto Scaling Group Lifecycle Termination * Instance Metadata Service Versions * Static Metadata * Troubleshooting * Warnings and Expected Outcome * Integrations * Building * Communication * Contributing * License AWS EC2 Instance metadata is data about your instance that you can use to configure
+> AWS EC2 Instance metadata Simulate Spot Instance Interruption AEMM is simple to
 
 ### README headings
 
@@ -59,6 +62,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Instance Metadata Service Versions
 - Static Metadata
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Summary
+
+> AWS EC2 Instance metadata
+
+### Features and capabilities: Major Features
+
+> Simulate Spot Instance Interruption
+
+### Getting started and usage: Getting Started
+
+> AEMM is simple to
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -89,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 292
+- Stars at capture: 293
 - Forks at capture: 51
-- Last updated: 2026-06-25T21:14:23Z
-- Last pushed: 2026-11-09T15:03:16Z
+- Last updated: 2026-12-05T01:00:28Z
+- Last pushed: 2026-12-19T00:00:31Z
 - Topics: aws-ec2, ec2-instance-metadata, ec2-instance-metadata-mock, hacktoberfest, scheduled-events-mock, spot-interruption-mock
 
 ## Required manual review

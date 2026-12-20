@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:16:45+00:00
+- Captured: 2026-12-20T10:15:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JSON | 49,012,115 |
+| JSON | 49,012,776 |
 | JavaScript | 96,873 |
 | TypeScript | 42,057 |
 | PowerShell | 24,760 |
@@ -77,8 +77,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 649
 - Forks at capture: 512
-- Last updated: 2026-11-24T21:50:13Z
-- Last pushed: 2026-12-12T04:31:49Z
+- Last updated: 2026-12-14T13:23:58Z
+- Last pushed: 2026-12-19T04:31:55Z
 - Topics: analysis, application-insights-workbooks, azure, azure-monitor-workbooks, workbooks
 
 ## Required manual review

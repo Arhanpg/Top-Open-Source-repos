@@ -6,8 +6,8 @@
 - Repository: [google/ml-metadata](https://github.com/google/ml-metadata)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/ml-metadata/blob/master/README.md)
-- README blob SHA: 1ad942f61d1ebf00679c6ffdd5a9f5cd87db4054
-- README bytes captured: 6077
+- README blob SHA: 38a32dc0a2db1fbfec876dfccede26b9c87d910f
+- README bytes captured: 6084
 - README truncated at capture limit: False
 - Repository ID: 165923008
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:25:00+00:00
+- Captured: 2026-12-20T10:39:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 2,451,004 |
-| Python | 213,456 |
+| Python | 213,506 |
 | Go | 111,524 |
 | Starlark | 77,780 |
 | Shell | 5,560 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 688
-- Forks at capture: 188
-- Last updated: 2026-11-25T08:05:04Z
-- Last pushed: 2026-08-14T20:40:08Z
+- Stars at capture: 690
+- Forks at capture: 191
+- Last updated: 2026-12-14T09:36:19Z
+- Last pushed: 2026-12-18T19:19:29Z
 - Topics: Not supplied
 
 ## Required manual review

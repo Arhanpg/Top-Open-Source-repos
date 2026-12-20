@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:55:04+00:00
+- Captured: 2026-12-20T10:38:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-06T09:01:28Z
-- Last pushed: 2026-12-09T16:45:01Z
+- Last pushed: 2026-12-16T23:37:20Z
 - Topics: driver, e-mobility, emobility, mobile, pwa, sap-e-mobility
 
 ## Required manual review

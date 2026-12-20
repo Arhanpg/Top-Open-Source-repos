@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:49:16+00:00
+- Captured: 2026-12-20T10:02:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,9 +72,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 940,392 |
-| JavaScript | 329,025 |
-| CSS | 286,706 |
+| TypeScript | 1,014,999 |
+| JavaScript | 330,400 |
+| CSS | 297,706 |
 | MDX | 155,608 |
 | Shell | 41,647 |
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 203
-- Forks at capture: 326
-- Last updated: 2026-12-12T12:54:20Z
-- Last pushed: 2026-12-12T17:31:40Z
+- Stars at capture: 205
+- Forks at capture: 329
+- Last updated: 2026-12-18T22:17:09Z
+- Last pushed: 2026-12-18T16:26:57Z
 - Topics: architecture, reference, sap
 
 ## Required manual review

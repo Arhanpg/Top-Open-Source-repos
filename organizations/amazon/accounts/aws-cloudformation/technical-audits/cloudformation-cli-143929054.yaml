@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:18:22+00:00'
-evidence_fingerprint: 8ea088d655161e597eb21bdd9010676adf246469b9875238e64496556a143712
+generated_at: '2026-12-20T12:42:55+00:00'
+evidence_fingerprint: 6d311b8cf2db322e0892812b1f08a4c15bd82f59f018e12de10696cad4775a06
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -40,7 +40,8 @@ analysis:
     modules that can be used by CloudFormation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
     frameworks_and_libraries: []
     dependencies:
     - coverage
@@ -89,7 +90,8 @@ evidence_sources:
   blob_sha: 081c2fd64f5fc736a0d46f7ed97730f994d9fce2
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 919004
 - type: Git tree
   status: captured
   sha: f3c14587f194ba62fb1d48a0bab8eb199445bce4

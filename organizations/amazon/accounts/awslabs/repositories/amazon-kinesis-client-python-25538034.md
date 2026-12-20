@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-kinesis-client-python](https://github.com/awslabs/amazon-kinesis-client-python)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-kinesis-client-python/blob/master/README.md)
-- README blob SHA: 62a3880ce61327441c625c72f4bbe1c7c7dbb24c
-- README bytes captured: 18396
+- README blob SHA: e27138b8db505bcdae4dec42f80ce56226325114
+- README bytes captured: 18643
 - README truncated at capture limit: False
 - Repository ID: 25538034
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:48:43+00:00
+- Captured: 2026-12-20T10:32:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Under the Hood - What You Should Know about Amazon KCL's [MultiLangDaemon][multi-lang-daemon]
 - See Also
 - Release Notes
+- Release 3.2.1 (December 17, 2026)
 - Release 3.2.0 (October 15, 2026)
 - Release 3.1.3 (October 29, 2025)
 - Release 3.1.2 (October 1, 2025)
@@ -71,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, animal-sniffer-annotations, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-java-sdk-sts, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4
+- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3
 - requirements.txt (capture: captured) — dependency clues: argparse, boto3
 - setup.py (capture: captured)
 - docs/Makefile (capture: captured)
@@ -86,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 377
-- Forks at capture: 229
+- Forks at capture: 228
 - Last updated: 2026-11-19T19:22:33Z
-- Last pushed: 2026-10-15T20:31:17Z
+- Last pushed: 2026-12-18T19:21:15Z
 - Topics: Not supplied
 
 ## Required manual review

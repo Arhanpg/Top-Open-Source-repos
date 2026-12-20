@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:43:03+00:00
+- Captured: 2026-12-20T09:08:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 3
+- Stars at capture: 4
 - Forks at capture: 0
-- Last updated: 2026-11-05T18:17:44Z
-- Last pushed: 2026-12-11T19:30:11Z
+- Last updated: 2026-12-19T04:33:08Z
+- Last pushed: 2026-12-18T19:35:21Z
 - Topics: aws-transfer-family, cdk, cognito, multi-tenant, saml
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:23:16+00:00
+- Captured: 2026-12-20T10:10:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,17 +52,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,043,827 |
+| TypeScript | 1,049,248 |
 | Rust | 830,592 |
 | Svelte | 603,537 |
 | Python | 368,102 |
-| JavaScript | 167,636 |
+| JavaScript | 192,801 |
 | WGSL | 99,312 |
 | HTML | 35,411 |
+| Vue | 17,274 |
 | Jupyter Notebook | 5,698 |
 | CSS | 4,339 |
 | Shell | 2,923 |
-| Vue | 1,560 |
 
 ## Build and dependency manifest paths
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5075
-- Forks at capture: 355
-- Last updated: 2026-12-13T05:05:28Z
-- Last pushed: 2026-12-13T01:26:10Z
+- Stars at capture: 5082
+- Forks at capture: 360
+- Last updated: 2026-12-19T06:49:32Z
+- Last pushed: 2026-12-17T00:49:56Z
 - Topics: embedding, visualization
 
 ## Required manual review

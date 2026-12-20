@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:52:07+00:00
+- Captured: 2026-12-20T11:11:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 602,061 |
+| Go | 602,658 |
 | Shell | 5,772 |
 | Makefile | 4,039 |
 | JavaScript | 1,031 |
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 157
 - Forks at capture: 75
 - Last updated: 2026-11-12T15:23:45Z
-- Last pushed: 2026-12-13T14:04:17Z
+- Last pushed: 2026-12-16T09:01:33Z
 - Topics: cloud, cloudfoundry, cloudplatform, gnu-make, golang, makefile, mbt, mta, multi-target-application, open-source
 
 ## Required manual review

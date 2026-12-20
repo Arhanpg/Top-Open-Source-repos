@@ -322,25 +322,97 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/bookstore-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1217dcd7c89368f25d082591e14d01f2a73f9024",
+      "readme_excerpt": "A composite app of bookshop – a simple primer app reviews - a generic reuse service orders - a generic reuse service common - a",
+      "readme_headings": [
+        "@capire/bookstore",
+        "Get it",
+        "Run it",
+        "Together with Orders and Reviews",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "CAP CDS": 14319,
+        "Java": 8918,
+        "HTML": 905,
+        "JavaScript": 725
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "7676b0a5e87fc7ddeb6dd0b14bf1544af7682f60",
+          "size": 958,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@capire/bookshop",
+            "@capire/common",
+            "@capire/data-viewer",
+            "@capire/orders",
+            "@capire/reviews",
+            "@sap/cds",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": "pom.xml",
+          "sha": "cfeac54fb44ef25d640e67957695001145bc75da",
+          "size": 4102,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bookstore-parent",
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-surefire-plugin",
+            "sdk-bom",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin"
+          ]
+        },
+        {
+          "path": "srv/pom.xml",
+          "sha": "b0d2e5a9f7f90956c1fd38040b9eedbd672c36f9",
+          "size": 4556,
+          "content_status": "captured",
+          "dependency_hints": [
+            "bookstore",
+            "bookstore-parent",
+            "cds-adapter-odata-v4",
+            "cds-feature-enterprise-messaging",
+            "cds-feature-remote-odata",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-spring-boot",
+            "h2",
+            "scp-cf",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-test"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:36:42+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:45:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "@capire/bookstore",
+          "excerpt": "A composite app of bookshop – a simple primer app reviews - a generic reuse service orders - a generic reuse service common - a"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1864,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -487,23 +559,101 @@
         "documentation"
       ],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/docs/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "eef8ad858f914e473aadda7326cdcb07476b5bbb",
+      "readme_excerpt": "This repository contains the",
+      "readme_headings": [
+        "Documentation for <br> SAP Cloud Application Programming Model",
+        "About this project",
+        "Support, Feedback, Contributing",
+        "Running Locally",
+        "Code of Conduct",
+        "Licensing"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About this project",
+          "excerpt": "This repository contains the"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 2279,
+      "languages_bytes": {
+        "Vue": 54684,
+        "JavaScript": 46396,
+        "TypeScript": 44247,
+        "CAP CDS": 22908,
+        "SCSS": 18013
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "e40974b711cc965ab92926ae081f12bcc2328e78",
+          "size": 1279,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-typer",
+            "@cap-js/cds-types",
+            "@cap-js/sqlite",
+            "@mdit/plugin-dl",
+            "@sap/cds",
+            "@shikijs/monaco",
+            "@shikijs/vitepress-twoslash",
+            "@sqlite.org/sqlite-wasm",
+            "@types/adm-zip",
+            "@types/express",
+            "@typescript-eslint/parser",
+            "adm-zip",
+            "express",
+            "fflate",
+            "globals",
+            "htmlparser2",
+            "monaco-editor",
+            "patch-package",
+            "sass",
+            "vite-plugin-cds",
+            "vitepress"
+          ]
+        },
+        {
+          "path": ".github/cds-snippet-checker/package.json",
+          "sha": "1c2e06b4f3ce520853c8f06b7ac4560500098728",
+          "size": 442,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/cds-compiler"
+          ]
+        },
+        {
+          "path": ".github/java-snippet-checker/package.json",
+          "sha": "866035cbe830b6d96653e71a8830ee03abe4bcec",
+          "size": 440,
+          "content_status": "captured",
+          "dependency_hints": [
+            "java-parser"
+          ]
+        },
+        {
+          "path": "tools/cds-lint/rules/package.json",
+          "sha": "7ebb3171def1548d09c77f4864fc2cbdd9aeec7b",
+          "size": 218,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/cds",
+            "@sap/eslint-plugin-cds",
+            "eslint"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-14T05:29:03+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:54:59+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -876,25 +1026,88 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/orders-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "262f7e836c7d1e5b3831353e594966d19ffe0c40",
+      "readme_excerpt": "This is a sample app which provides a generic reuse service for managing orders, and a corresponding Fiori UI. It is used in the bookstore",
+      "readme_headings": [
+        "@capire/orders",
+        "Integrate",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "CAP CDS": 3792,
+        "Java": 2948,
+        "HTML": 1172,
+        "JavaScript": 200
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "c89d86b7dfeeb779da6528bac1697e27458d7e04",
+          "size": 530,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@capire/common",
+            "@sap/cds",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": "pom.xml",
+          "sha": "cc7624d477b9ae39724c5e760e9bf2bbfda5efec",
+          "size": 3798,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-surefire-plugin",
+            "orders-parent",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin"
+          ]
+        },
+        {
+          "path": "srv/pom.xml",
+          "sha": "c8d4aef7543a8635740cc8ea993701d9d883a45c",
+          "size": 3729,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-adapter-odata-v4",
+            "cds-feature-enterprise-messaging",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-spring-boot",
+            "h2",
+            "orders",
+            "orders-parent",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-test"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:48:36+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:03:59+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "@capire/orders",
+          "excerpt": "This is a sample app which provides a generic reuse service for managing orders, and a corresponding Fiori UI. It is used in the bookstore"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1048,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -981,25 +1194,85 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/reviews-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d6bb35bd08c1c596b56af345184336225ad01ba6",
+      "readme_excerpt": "This is a sample app which provides a generic reuse service for managing reviews, and a corresponding Vue UI. It is used in the bookstore",
+      "readme_headings": [
+        "@capire/reviews",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "Java": 4699,
+        "CAP CDS": 2638,
+        "HTML": 2613
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "f9ee8eb114b93f82cbf7d77bf31570e6f9b4442a",
+          "size": 537,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/cds",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": "pom.xml",
+          "sha": "868342e96a042752caf8bcac14fe25d5d043eb4e",
+          "size": 3800,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-surefire-plugin",
+            "reviews-parent",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin"
+          ]
+        },
+        {
+          "path": "srv/pom.xml",
+          "sha": "7f8dcaaee2c4039d0503044214593fd21b5b0156",
+          "size": 3732,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-adapter-odata-v4",
+            "cds-feature-enterprise-messaging",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-spring-boot",
+            "h2",
+            "reviews",
+            "reviews-parent",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-test"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:48:39+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:12:47+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "@capire/reviews",
+          "excerpt": "This is a sample app which provides a generic reuse service for managing reviews, and a corresponding Vue UI. It is used in the bookstore"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 912,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -1157,25 +1430,58 @@
         "samples"
       ],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/samples-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "8a32c6242ffc414237c5934e6526f3eea33ff233",
+      "readme_excerpt": "Find here a collection of samples for the SAP Cloud Application Programming Model organized in a simple monorepo setup.",
+      "readme_headings": [
+        "Welcome to cap/samples-java",
+        "Get Started",
+        "Grow as you go...",
+        "Get Help",
+        "Get Support",
+        "License"
+      ],
       "readme_unavailable_reason": null,
       "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "854b5df403f54ad4b1c2040096c606624cda27db",
+          "size": 732,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-test",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": ".deploy/app-router/package.json",
+          "sha": "beb69165785c905931d76a53a6fafecfafd7d92c",
+          "size": 160,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/approuter"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:48:44+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:20:59+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "Welcome to cap/samples-java",
+          "excerpt": "Find here a collection of samples for the SAP Cloud Application Programming Model organized in a simple monorepo setup."
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 2359,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -1578,23 +1884,113 @@
         "reuse"
       ],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/xflights-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "eb1fd10841b3c263cc9d807a0dab320a9f004145",
+      "readme_excerpt": "Then you can import",
+      "readme_headings": [
+        "capire/xflights-java",
+        "Run",
+        "Reuse",
+        "Usage",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Usage",
+          "excerpt": "Then you can import"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 1974,
+      "languages_bytes": {
+        "CAP CDS": 4453,
+        "JavaScript": 3063,
+        "Java": 303
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "8168426c24d36d93e690927311baf9ce35344673",
+          "size": 275,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/sqlite",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": "pom.xml",
+          "sha": "ea8690c2254fe1ff4f451995e02827923327a44f",
+          "size": 5412,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "java-bom",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-surefire-plugin",
+            "spotless-maven-plugin",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin",
+            "xflights-parent"
+          ]
+        },
+        {
+          "path": "db/package.json",
+          "sha": "c721ccce8037dc72070df8aecc51c9b113e8d3f0",
+          "size": 355,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/hdi-deploy",
+            "hdb"
+          ]
+        },
+        {
+          "path": "srv/pom.xml",
+          "sha": "4a5a8c8beb8f0d626187a0ce2966fcb31b2f3e16",
+          "size": 4433,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-adapter-hcql",
+            "cds-adapter-odata-v4",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-spring-boot",
+            "h2",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-actuator",
+            "spring-boot-starter-test",
+            "xflights",
+            "xflights-parent"
+          ]
+        },
+        {
+          "path": "apis/data-service/pom.xml",
+          "sha": "bd9e539947e74898ce8eba591813ee1e5662d86b",
+          "size": 2652,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-feature-remote-hcql",
+            "cds-maven-plugin",
+            "flatten-maven-plugin",
+            "maven-clean-plugin",
+            "xflights-data",
+            "xflights-parent"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:04:55+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:28:47+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1628,23 +2024,86 @@
         "reuse"
       ],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/xtravels/blob/main/readme.md",
+      "readme_path": "readme.md",
+      "readme_sha": "3d14cbd06344fb511406e042d29ddd299a61909e",
+      "readme_excerpt": "For more (extensive) examples,",
+      "readme_headings": [
+        "@capire/xtravels",
+        "Get it",
+        "Using GitHub Packages",
+        "Using Workspaces",
+        "Run it",
+        "Additional Examples",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Additional Examples",
+          "excerpt": "For more (extensive) examples,"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 3148,
+      "languages_bytes": {
+        "JavaScript": 54919,
+        "CAP CDS": 40439,
+        "HTML": 1206
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "1bc058e8ad8c54a0fdb511516647b3818a3cab27",
+          "size": 1112,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/cds-test",
+            "@cap-js/sqlite",
+            "@capire/common",
+            "@capire/s4",
+            "@capire/xflights-data",
+            "@sap/cds"
+          ]
+        },
+        {
+          "path": "app/travels/package.json",
+          "sha": "1a827f6c35274b80d7845de52f56b59894ee8077",
+          "size": 342,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@ui5/cli",
+            "ui5-task-zipper"
+          ]
+        },
+        {
+          "path": "srv/events/package.json",
+          "sha": "cb7de10e1aadfccbed0c9c228bedb9a8f682d107",
+          "size": 127,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/agents",
+            "@cap-js/mcp"
+          ]
+        },
+        {
+          "path": "srv/hotels/package.json",
+          "sha": "4980d0388e0f4803c7bc21cf963a6dd1afaffacd",
+          "size": 127,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@cap-js/agents",
+            "@cap-js/mcp"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-14T05:47:51+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:36:23+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1679,23 +2138,137 @@
         "reuse"
       ],
       "last_seen_scan_id": "2026-12-20T06:59:30+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/capire/xtravels-java/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5eb3df07df7a53fd6faca17aaed1d5d348ccd897",
+      "readme_excerpt": "For more (extensive) examples,",
+      "readme_headings": [
+        "@capire/xtravels-java",
+        "Get it",
+        "Using GitHub Packages",
+        "Authenticate for Maven",
+        "Authenticate for NPM",
+        "Using Workspaces",
+        "Run it",
+        "With xflights",
+        "Additional Examples",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Additional Examples",
+          "excerpt": "For more (extensive) examples,"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 4457,
+      "languages_bytes": {
+        "Java": 40189,
+        "CAP CDS": 28847,
+        "HTML": 1214,
+        "Clean": 863,
+        "JavaScript": 255
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "package.json",
+          "sha": "a799de10ea02099ed43949fa8ac7b05e24ad46ea",
+          "size": 340,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@capire/common",
+            "@sap/ams",
+            "@sap/cds",
+            "@sap/cds-dk"
+          ]
+        },
+        {
+          "path": "pom.xml",
+          "sha": "4367fd6dfe9e43d7fc8d5d5f234670ecb6f432cd",
+          "size": 6431,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-maven-plugin",
+            "cds-services-bom",
+            "flatten-maven-plugin",
+            "java-bom",
+            "langchain4j-bom",
+            "maven-compiler-plugin",
+            "maven-enforcer-plugin",
+            "maven-surefire-plugin",
+            "sdk-modules-bom",
+            "spotless-maven-plugin",
+            "spring-boot-dependencies",
+            "spring-boot-maven-plugin",
+            "xtravels-parent"
+          ]
+        },
+        {
+          "path": "app/package.json",
+          "sha": "beb69165785c905931d76a53a6fafecfafd7d92c",
+          "size": 160,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/approuter"
+          ]
+        },
+        {
+          "path": "db/package.json",
+          "sha": "c721ccce8037dc72070df8aecc51c9b113e8d3f0",
+          "size": 355,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/hdi-deploy",
+            "hdb"
+          ]
+        },
+        {
+          "path": "srv/pom.xml",
+          "sha": "6c490fc4828891eea971de967d3cde1af94869c5",
+          "size": 6355,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cds-adapter-agent",
+            "cds-adapter-odata-v4",
+            "cds-feature-flow",
+            "cds-maven-plugin",
+            "cds-starter-cloudfoundry",
+            "cds-starter-spring-boot",
+            "dcl-compiler-plugin",
+            "h2",
+            "langchain4j-ollama",
+            "spring-boot-devtools",
+            "spring-boot-maven-plugin",
+            "spring-boot-starter-actuator",
+            "spring-boot-starter-cap-ams",
+            "spring-boot-starter-cap-ams-test",
+            "spring-boot-starter-security",
+            "spring-boot-starter-security-test",
+            "spring-boot-starter-test",
+            "spring-boot-starter-webmvc-test",
+            "xflights-data",
+            "xtravels",
+            "xtravels-parent"
+          ]
+        },
+        {
+          "path": "app/travels/package.json",
+          "sha": "a1a7f25c1c2ef584c56ac909a2af2e52cc245ee3",
+          "size": 360,
+          "content_status": "captured",
+          "dependency_hints": [
+            "@sap/ux-ui5-tooling"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-14T05:18:46+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:35:03+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -1714,5 +2287,5 @@
   "repository_count": 26,
   "retrieved_at": "2026-12-20T06:59:34+00:00",
   "enrichment_cursor": "capire/xtravels",
-  "last_enrichment_run_at": "2026-12-14T05:47:51+00:00"
+  "last_enrichment_run_at": "2026-12-20T09:36:23+00:00"
 }

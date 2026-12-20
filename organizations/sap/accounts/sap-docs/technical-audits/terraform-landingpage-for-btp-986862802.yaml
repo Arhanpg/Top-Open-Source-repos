@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:16:13+00:00'
-evidence_fingerprint: 07f31f6a39e8976ce2f3a377fbb8c14952846646174c2e88c8e233c87d5c8e06
+generated_at: '2026-12-20T12:40:46+00:00'
+evidence_fingerprint: 2371022349c3f97aae72c786580f5484e1f15bce0b996f666aadc738c63f1459
 repository_metadata:
   company: SAP
   account: SAP-docs
@@ -38,7 +38,11 @@ analysis:
   why_used: A central landing page for all topics around Terraform for SAP BTP.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - MDX
     frameworks_and_libraries: []
     dependencies:
     - '@docusaurus/core'
@@ -90,7 +94,11 @@ evidence_sources:
   blob_sha: 7936ac05f93a526a8608f8fd3868023ea281a3c2
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 36726
+    JavaScript: 25109
+    CSS: 18025
+    MDX: 3874
 - type: Git tree
   status: captured
   sha: 91f48bd03ee34dffd239bf76ef62be7e11457a74

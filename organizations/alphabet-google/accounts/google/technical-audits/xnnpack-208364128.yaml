@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:22:43+00:00'
-evidence_fingerprint: 1bffcba71ff0b3d28a6fa9e49e3b73ed899170fd5e62cf201ca2a7cf5bf7d579
+generated_at: '2026-12-20T12:41:43+00:00'
+evidence_fingerprint: 393cf5eac792a19094a0a2c2d0d33faa9aa90d1e5899a3435abbf644c61a93e4
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T11:51:42Z'
-  stars: 2528
+  pushed_at: '2026-12-20T06:19:56Z'
+  stars: 2541
   readme_url: https://github.com/google/XNNPACK/blob/master/README.md
   readme_path: README.md
   readme_sha: fa85687cd249c4f315eeb7be306fcb8efedcf067
@@ -33,7 +33,7 @@ repository_metadata:
   - src/bf16-f32-dwconv/gen/bf16-f32-dwconv-25p16c-minmax-neonbf16-acc2.c
   repository_tree:
     status: captured
-    sha: 6665c821289b8e1dda3ba44627038964942885fb
+    sha: 45a8ec742ca1705b24161bf75f7c699c119e5d55
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,19 +44,7 @@ analysis:
   why_used: High-efficiency floating-point neural network inference operators for mobile, server, and Web
   core_features: []
   technology_stack:
-    languages:
-    - C
-    - C++
-    - Assembly
-    - Shell
-    - Starlark
-    - CMake
-    - Python
-    - Pawn
-    - SourcePawn
-    - NASL
-    - Batchfile
-    - Linker Script
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -85,15 +73,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: bench/CMakeLists.txt
-  blob_sha: db40175ea98353c37b238976fa18d86c0b3acfd2
+  blob_sha: d6613732ca2ebc21f9afedb63565fed1108c1d42
   retrieved: true
 - type: manifest
   path: test/CMakeLists.txt
-  blob_sha: ab4f0921baa135d1cffff3f5dfe68cabcf71ce73
+  blob_sha: 7cf3006bb23447ead416e94443df5c726ab3a2b0
   retrieved: true
 - type: manifest
   path: ynnpack/CMakeLists.txt
-  blob_sha: 387e8b66825179fae6297c1a573b222fb46ab5ff
+  blob_sha: 24bdf251af8166c18c82bd0b1264917af4a9331a
   retrieved: true
 - type: manifest
   path: bench/operators/CMakeLists.txt
@@ -104,22 +92,10 @@ evidence_sources:
   blob_sha: 3141a3242da62d38f8a47a1644296b9f89a2d267
   retrieved: true
 - type: GitHub Languages API
-  values:
-    C: 119936505
-    C++: 22568259
-    Assembly: 6237318
-    Shell: 1773630
-    Starlark: 1113971
-    CMake: 858667
-    Python: 791434
-    Pawn: 242306
-    SourcePawn: 230049
-    NASL: 61724
-    Batchfile: 3031
-    Linker Script: 630
+  values: {}
 - type: Git tree
   status: captured
-  sha: 6665c821289b8e1dda3ba44627038964942885fb
+  sha: 45a8ec742ca1705b24161bf75f7c699c119e5d55
   truncated: false
 - type: source_file
   path: src/allocator.c
@@ -131,9 +107,9 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/bf16-f32-dwconv/gen/bf16-f32-dwconv-25p16c-minmax-avx512skx-acc2.c
-  blob_sha: f2686a04ddbab0214e93a7e9a3b606cf59680871
+  blob_sha: d3c9bde32ebe3357bff1d864acf966bc1dbf2ab8
   retrieved: true
 - type: source_file
   path: src/bf16-f32-dwconv/gen/bf16-f32-dwconv-25p16c-minmax-neonbf16-acc2.c
-  blob_sha: 8c4a893405fdedb75db4029054f83cc0727d56cf
+  blob_sha: aa71d04eab5b18159eaa22320aef52fcd4a0982b
   retrieved: true

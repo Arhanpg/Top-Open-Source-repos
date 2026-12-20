@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:31:00+00:00
+- Captured: 2026-12-20T12:25:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,11 +54,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 11,351,893 |
-| Go | 5,742,912 |
-| C# | 4,176,494 |
-| Java | 2,730,663 |
-| Python | 2,637,440 |
+| Rust | 11,357,830 |
+| Go | 5,746,430 |
+| C# | 4,179,717 |
+| Java | 2,732,248 |
+| Python | 2,643,016 |
 | Dafny | 2,396,438 |
 | Smithy | 88,928 |
 | Makefile | 35,570 |
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 19
-- Forks at capture: 29
-- Last updated: 2026-11-25T17:02:22Z
-- Last pushed: 2026-12-10T22:27:03Z
+- Forks at capture: 28
+- Last updated: 2026-12-14T13:02:16Z
+- Last pushed: 2026-12-18T19:51:13Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:29:34+00:00'
-evidence_fingerprint: 720c579f0a735d9eca99070bfcb3ee0866a828600d722094e18db259140606f6
+generated_at: '2026-12-20T12:54:08+00:00'
+evidence_fingerprint: 23586cd55a83586335b83352646171c77a5cda75da3c57e53afd1a2d989fab9b
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -73,7 +73,13 @@ analysis:
     evidence:
     - README.md#Key features
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - TypeScript
+    - HTML
+    - Python
+    - CSS
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@google/genai'
@@ -160,7 +166,13 @@ evidence_sources:
   blob_sha: 1013448e7017001695a59e0cb644e0ab059b4e05
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 77351
+    TypeScript: 75322
+    HTML: 64733
+    Python: 45797
+    CSS: 26960
+    Dockerfile: 833
 - type: Git tree
   status: captured
   sha: a877b03dfa6c7c021bc3d9762d4c1cd9e4c15290

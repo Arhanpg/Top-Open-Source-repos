@@ -6,8 +6,8 @@
 - Repository: [aws-observability/aws-otel-lambda](https://github.com/aws-observability/aws-otel-lambda)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-observability/aws-otel-lambda/blob/main/README.md)
-- README blob SHA: bdeaadd10221ce8202712ddcfc42b5646d761160
-- README bytes captured: 3942
+- README blob SHA: b07f53bfa9c174f4deab2bde23de25488f17eeb4
+- README bytes captured: 5366
 - README truncated at capture limit: False
 - Repository ID: 315511216
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:07:51+00:00
+- Captured: 2026-12-20T09:40:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,8 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - AWS managed OpenTelemetry Lambda Layers
+- 🗄️ (Not Recommended) Legacy ADOT Lambda Layers with Embedded Collector
+- 📦 Collector layer `v0.166.0`
 - Sample Apps
 - ADOT Lambda Layer available components
 - Security
@@ -89,8 +91,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 177
 - Forks at capture: 70
-- Last updated: 2026-12-13T03:00:14Z
-- Last pushed: 2026-12-10T23:17:35Z
+- Last updated: 2026-12-13T17:19:45Z
+- Last pushed: 2026-12-15T17:47:03Z
 - Topics: awslambda, observability, opensource, opentelemetry, opentelemetry-api
 
 ## Required manual review

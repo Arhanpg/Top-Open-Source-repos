@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:36:42+00:00
+- Captured: 2026-12-20T10:07:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 6
 - Last updated: 2026-07-17T09:35:50Z
-- Last pushed: 2026-06-12T17:46:40Z
+- Last pushed: 2026-12-16T22:32:22Z
 - Topics: javascript, nodejs, sample, sample-code, sap-btp, sap-cap
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:51:16+00:00
+- Captured: 2026-12-20T11:08:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,8 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,536,122 |
-| HTML | 437,967 |
+| TypeScript | 1,574,754 |
+| HTML | 437,934 |
 | JavaScript | 55,923 |
 | CSS | 23,089 |
 | Shell | 18,112 |
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8375
-- Forks at capture: 969
-- Last updated: 2026-12-05T18:02:22Z
-- Last pushed: 2026-12-01T18:48:26Z
+- Stars at capture: 8437
+- Forks at capture: 985
+- Last updated: 2026-12-20T03:34:53Z
+- Last pushed: 2026-12-18T21:46:45Z
 - Topics: 3d, 3d-models, augmented-reality, glb, gltf, magic-leap, model-viewer, three-js, webcomponents, webxr
 
 ## Required manual review

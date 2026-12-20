@@ -6,8 +6,8 @@
 - Repository: [microsoft/azure-devops-extension-cascading-picklist](https://github.com/microsoft/azure-devops-extension-cascading-picklist)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/azure-devops-extension-cascading-picklist/blob/master/README.md)
-- README blob SHA: a985d9d0f2eea646ce6c0efa7e82cfefd51909d3
-- README bytes captured: 3134
+- README blob SHA: b3edcce3b6faebc0dc6b076c5b1b4ce622b78651
+- README bytes captured: 3652
 - README truncated at capture limit: False
 - Repository ID: 197049773
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:38:56+00:00
+- Captured: 2026-12-20T12:17:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,15 +69,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 24,875 |
-| JavaScript | 8,238 |
+| TypeScript | 32,120 |
+| JavaScript | 18,598 |
 | HTML | 144 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/lodash, @types/react, @types/react-dom, @types/styled-components, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, azure-devops-extension-api, azure-devops-extension-sdk, azure-devops-ui, css-loader, eslint, eslint-config-prettier, eslint-plugin-prettier, eslint-plugin-react, eslint-plugin-react-hooks, file-loader, html-webpack-plugin, lodash, lodash-webpack-plugin, monaco-editor-webpack-plugin
+- package.json (capture: captured) — dependency clues: @playwright/test, @types/lodash, @types/react, @types/react-dom, @types/styled-components, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, azure-devops-extension-api, azure-devops-extension-sdk, azure-devops-ui, css-loader, eslint, eslint-config-prettier, eslint-plugin-prettier, eslint-plugin-react, eslint-plugin-react-hooks, file-loader, html-webpack-plugin, lodash, lodash-webpack-plugin
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 38
 - Last updated: 2026-11-03T08:39:29Z
-- Last pushed: 2026-12-09T13:45:40Z
+- Last pushed: 2026-12-18T12:36:30Z
 - Topics: azure-boards, azure-devops, azure-devops-extension
 
 ## Required manual review

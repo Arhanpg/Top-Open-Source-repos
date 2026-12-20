@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:24:05+00:00
+- Captured: 2026-12-20T10:00:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,17 +56,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 62,468,620 |
-| HTML | 2,176,685 |
-| TypeScript | 1,549,983 |
-| C++ | 1,256,586 |
+| C# | 62,648,143 |
+| HTML | 2,184,824 |
+| TypeScript | 1,542,706 |
+| C++ | 1,257,754 |
 | Java | 585,505 |
-| PowerShell | 402,635 |
-| JavaScript | 333,165 |
-| Shell | 205,470 |
+| PowerShell | 411,299 |
+| Shell | 233,853 |
+| JavaScript | 218,993 |
 | CSS | 165,402 |
 | C | 124,711 |
-| Batchfile | 26,615 |
+| Batchfile | 26,609 |
 | Python | 25,280 |
 | CMake | 14,295 |
 | F# | 7,278 |
@@ -80,12 +80,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-terser, @rollup/plugin-typescript, karma-sauce-launcher, rimraf, rollup, ts-node, typescript
+- package.json (capture: captured) — dependency clues: @rollup/plugin-commonjs, @rollup/plugin-node-resolve, @rollup/plugin-replace, @rollup/plugin-terser, @rollup/plugin-typescript, rimraf, rollup, ts-node, typescript
 - .devcontainer/Dockerfile (capture: captured)
 - src/Assets/Microsoft.AspNetCore.App.Internal.Assets.csproj (capture: captured)
 - src/BuildAfterTargetingPack/BuildAfterTargetingPack.csproj (capture: captured)
 - eng/common/internal/Tools.csproj (capture: captured)
-- eng/skill-evals/evaluation-tools/package.json (capture: captured) — dependency clues: @github/copilot, @microsoft/vally-cli
+- eng/skill-evals/evaluation-tools/package.json (capture: captured) — dependency clues: @github/copilot-sdk, @microsoft/vally-cli
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38566
-- Forks at capture: 11299
-- Last updated: 2026-12-13T12:40:29Z
-- Last pushed: 2026-12-13T13:10:51Z
+- Stars at capture: 38582
+- Forks at capture: 10902
+- Last updated: 2026-12-19T19:48:58Z
+- Last pushed: 2026-12-19T23:02:13Z
 - Topics: aspnetcore, dotnet, hacktoberfest, help-wanted
 
 ## Required manual review

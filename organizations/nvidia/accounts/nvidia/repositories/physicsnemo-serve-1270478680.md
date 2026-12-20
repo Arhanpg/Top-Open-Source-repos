@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/physicsnemo-serve](https://github.com/NVIDIA/physicsnemo-serve)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/physicsnemo-serve/blob/main/README.md)
-- README blob SHA: 2563a402eb0ba095a859684e7fc8a45f7302b2c5
-- README bytes captured: 13730
+- README blob SHA: a4f11d4dea17d0113189438c92f5ca129a3c54fd
+- README bytes captured: 14116
 - README truncated at capture limit: False
 - Repository ID: 1270478680
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:38:00+00:00
+- Captured: 2026-12-20T12:03:05+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Write Python workflows with Build the service container: The third-party inventory contains
+> **Serve inference through REST Choose a cloud service The third-party inventory contains
 
 ### README headings
 
@@ -39,7 +39,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Cloud Output Publication
 - Docs
 - Upcoming Changes & Roadmap
-- In Progress
 - Planned Features
 - Contributors
 - License
@@ -51,11 +50,11 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Features and capabilities: Core Functionality
 
-> Write Python workflows with
+> **Serve inference through REST
 
 ### Getting started and usage: Quick Start
 
-> Build the service container:
+> Choose a cloud service
 
 ### Technology and requirements: ML and native dependencies
 
@@ -99,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8
+- Stars at capture: 9
 - Forks at capture: 4
-- Last updated: 2026-11-04T15:52:14Z
-- Last pushed: 2026-12-10T02:36:21Z
+- Last updated: 2026-12-18T07:25:21Z
+- Last pushed: 2026-12-17T14:56:36Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [aws/amazon-redshift-odbc-driver](https://github.com/aws/amazon-redshift-odbc-driver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-redshift-odbc-driver/blob/main/README.md)
-- README blob SHA: 613b55d7f0240aef33044f96eae03bbcab0d64d2
+- README blob SHA: f5265d4e82c86634c591fbaf30f8f8e20a173eff
 - README bytes captured: 4548
 - README truncated at capture limit: False
 - Repository ID: 486758506
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:26:45+00:00
+- Captured: 2026-12-20T10:40:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,12 +64,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 6,786,600 |
-| C++ | 3,943,808 |
+| C | 6,984,012 |
+| C++ | 4,795,578 |
 | HTML | 322,017 |
 | Makefile | 82,990 |
 | Shell | 76,968 |
-| CMake | 52,175 |
+| CMake | 54,923 |
 | Rich Text Format | 27,696 |
 | Batchfile | 17,390 |
 | Python | 10,061 |
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 26
-- Forks at capture: 17
+- Forks at capture: 18
 - Last updated: 2026-11-16T20:13:19Z
-- Last pushed: 2026-11-20T01:08:50Z
+- Last pushed: 2026-12-18T16:41:53Z
 - Topics: Not supplied
 
 ## Required manual review

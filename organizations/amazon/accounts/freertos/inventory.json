@@ -135,26 +135,105 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/CI-CD-Github-Actions/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "3b4ca5c4cda069923a45cdd7f6eb089c699bdd17",
+      "readme_excerpt": "This repository contains common GitHub Actions for use in CI/CD on FreeRTOS, and Repositories. This currently includes: FreeRTOS Repositories: and FreeRTOS-Cellular-Interface, FreeRTOS-Library Repositories: and coreSNTP,",
+      "readme_headings": [
+        "[CI-CD-Github-Actions](https://github.com/FreeRTOS/CI-CD-Github-Actions)"
+      ],
+      "languages_bytes": {
+        "C": 88825,
+        "Python": 84265,
+        "Rust": 8322,
+        "HTML": 1081,
+        "Makefile": 360
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "executable-monitor/requirements.txt",
+          "sha": "f83cdd5a99956da483a998faf0ceeb5194578f1a",
+          "size": 16,
+          "content_status": "captured",
+          "dependency_hints": [
+            "gitpython",
+            "pyyaml"
+          ]
+        },
+        {
+          "path": "link-verifier/requirements.txt",
+          "sha": "007c28b0b349bdd29d4388a979faefa419c095be",
+          "size": 143,
+          "content_status": "captured",
+          "dependency_hints": [
+            "beautifulsoup4",
+            "bs4",
+            "certifi",
+            "chardet",
+            "idna",
+            "requests",
+            "soupsieve",
+            "termcolor",
+            "urllib3"
+          ]
+        },
+        {
+          "path": "localhost-http-1.1-server/requirements.txt",
+          "sha": "2b8d1875054afb5c9ed417d92efdc154540ff4d5",
+          "size": 9,
+          "content_status": "captured",
+          "dependency_hints": [
+            "pyOpenSSL"
+          ]
+        },
+        {
+          "path": "localhost-mqtt-broker/requirements.txt",
+          "sha": "8011c19d6286a671ee70d1311152382ab384c0af",
+          "size": 16,
+          "content_status": "captured",
+          "dependency_hints": [
+            "amqtt",
+            "pyOpenSSL"
+          ]
+        },
+        {
+          "path": "manifest-verifier/requirements.txt",
+          "sha": "f83cdd5a99956da483a998faf0ceeb5194578f1a",
+          "size": 16,
+          "content_status": "captured",
+          "dependency_hints": [
+            "gitpython",
+            "pyyaml"
+          ]
+        },
+        {
+          "path": "memory_statistics/makefile",
+          "sha": "aaef96fd442c6c5e2808f72fb898cfc9dbb7225c",
+          "size": 360,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T19:36:39+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:47:40+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "[CI-CD-Github-Actions](https://github.com/FreeRTOS/CI-CD-Github-Actions)",
+          "excerpt": "This repository contains common GitHub Actions for use in CI/CD on FreeRTOS, and Repositories. This currently includes: FreeRTOS Repositories: and FreeRTOS-Cellular-Interface, FreeRTOS-Library Repositories: and coreSNTP,"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 3247,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "FreeRTOS/CMSIS-Packs": {
       "id": 413996525,
@@ -2092,26 +2171,103 @@
       "open_issues": 69,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1a669d14cb3141408049b6c93fcbb44664202407",
+      "readme_excerpt": "The easiest way to If you wish to",
+      "readme_headings": [
+        "FreeRTOS-Plus-TCP Library",
+        "Getting started",
+        "Getting help",
+        "Upgrading to V4.3.0 and above",
+        "Upgrading to V3.0.0 and V3.1.0",
+        "Generating pre V3.0.0 folder structure for backward compatibility:",
+        "To consume FreeRTOS+TCP",
+        "Consume with CMake",
+        "Select the native compile PORT",
+        "Or: select a cross-compile PORT",
+        "Consuming stand-alone",
+        "Porting",
+        "Repository structure",
+        "Note",
+        "Kernel sources",
+        "CBMC"
+      ],
+      "languages_bytes": {
+        "C": 11304424,
+        "CMake": 313928,
+        "Python": 98975,
+        "Makefile": 611
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "2e2266c0b81c43c49ccb8251d5d6ee7f1b4f7bb5",
+          "size": 8289,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "source/CMakeLists.txt",
+          "sha": "47170a75690f3618aaf4ec3350e18c1970cf9626",
+          "size": 3165,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/CMakeLists.txt",
+          "sha": "0a3de4a8a14f030def75ff2c030cfd69d1584d59",
+          "size": 190,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "tools/CMakeLists.txt",
+          "sha": "d9d827138b67011d64e9142fbbfcb2a371fcaa0a",
+          "size": 1235,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "source/portable/CMakeLists.txt",
+          "sha": "4afd6fca1dd8e606239f3221db8fdb453c814da5",
+          "size": 1533,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/build-combination/CMakeLists.txt",
+          "sha": "f170af459e597e804b56de160fb93519eb6db7a5",
+          "size": 9581,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:14:06+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:53:40+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "The easiest way to"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Generating pre V3.0.0 folder structure for backward compatibility:",
+          "excerpt": "If you wish to"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 9798,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "FreeRTOS/FreeRTOS-SESIP": {
       "id": 320092446,
@@ -2291,23 +2447,37 @@
         "freertos-kernel"
       ],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/FreeRTOS-Website-Content/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "5aed0a6b829bbfa191db614f67fa46e23d1538b1",
+      "readme_excerpt": "This content is licensed",
+      "readme_headings": [
+        "FreeRTOS-Website-Docs",
+        "Folder Structure",
+        "Git Branches",
+        "Content Update Workflow",
+        "License Summary"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "License Summary",
+          "excerpt": "This content is licensed"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
+      "readme_bytes": 1125,
+      "languages_bytes": {
+        "Python": 22684
+      },
+      "languages_status": "captured",
+      "manifest_status": "none_found",
       "manifest_paths": [],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-14T05:14:22+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:59:39+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -2715,25 +2885,46 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-CMSIS-Packs-Demos/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fd9016133b17d72fcd8abe185354823e5c69e258",
       "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_headings": [
+        "lab-CMSIS-Packs-Demos",
+        "Hardware",
+        "Use Vscode and EC2 Instance with Virtual Hardware",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 765799,
+        "Assembly": 43176,
+        "Python": 1568,
+        "Shell": 1467,
+        "Jinja": 1186
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "tools/provision/requirements.txt",
+          "sha": "f7c9608a79bd0f7f35f2649e73e1bff9658af05b",
+          "size": 14,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Jinja2"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:30:11+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:31:23+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "readme_sections": [],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1967,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -2758,25 +2949,88 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-Espressif-Demos/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "546a321c9e6c39aba34294d42d56d0a239366726",
+      "readme_excerpt": "Windows - To get See CONTRIBUTING for more",
+      "readme_headings": [
+        "Delta Over-the-Air Updates Demo",
+        "Getting Started",
+        "Getting help",
+        "Security",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 138063,
+        "CMake": 3163
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "components/crypto/CMakeLists.txt",
+          "sha": "a44f0d093559922cf33626d068cae5fb544fb3c1",
+          "size": 154,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "components/FreeRTOS-Wrapper/CMakeLists.txt",
+          "sha": "62cac60d575c8d87f2948d90f8ca11fb068374e3",
+          "size": 90,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "components/logging/CMakeLists.txt",
+          "sha": "0431f5352d3d17f1ccffa341933b4de90238a9aa",
+          "size": 99,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "components/mqtt-agent-interface/CMakeLists.txt",
+          "sha": "dfba11e14f545ebd7ddc1866a47790031a3aae61",
+          "size": 234,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "components/mqtt-subscription-manager/CMakeLists.txt",
+          "sha": "c5a2ee4ac0717d4f2197f308c38695b0f21d9fbd",
+          "size": 167,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "components/network_transport/CMakeLists.txt",
+          "sha": "835cde2511a2d9c4fa4a227ad914396e74d23b87",
+          "size": 185,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:30:14+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:41:51+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting Started",
+          "excerpt": "Windows - To get"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1450,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -2801,25 +3055,76 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Cellular-Demo/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "b3e2088fb09c9aa4bbf1abded97c340fd7dc8095",
+      "readme_excerpt": "FreeRTOS offers a suite This project makes use",
+      "readme_headings": [
+        "FreeRTOS Labs - FreeRTOS Cellular Interface Demo",
+        "Introduction",
+        "Hardware Setup",
+        "Components and Interfaces",
+        "Developer References and API Documents",
+        "Download the source code",
+        "Source Code Organization",
+        "Configure Application Settings",
+        "**Configure cellular network**",
+        "**Configure MQTT broker**",
+        "Configure COM port settings",
+        "**Configure other sub-modules**",
+        "Demo Execution Step flow",
+        "Build and run the MQTT mutual authentication demos",
+        "Build and run the 1nce zero-touch-provisioning demo"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 514164
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "projects/1nce_bg96_zero_touch_provisioning_demo/1nce_bg96_zero_touch_provisioning_demo.sln",
+          "sha": "52a4e07b1a2d459df934b45aaaf4e1c7a1528093",
+          "size": 1007,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "projects/1nce_qgsm_zero_touch_provisioning_demo/1nce_qgsm_zero_touch_provisioning_demo.sln",
+          "sha": "52a4e07b1a2d459df934b45aaaf4e1c7a1528093",
+          "size": 1007,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "projects/sim70x0_mqtt_mutual_auth_demo/mqtt_mutual_auth_demo.sln",
+          "sha": "52a4e07b1a2d459df934b45aaaf4e1c7a1528093",
+          "size": 1007,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:30:16+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:51:31+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "FreeRTOS offers a suite"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "Components and Interfaces",
+          "excerpt": "This project makes use"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 15635,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -2844,25 +3149,80 @@
       "open_issues": 8,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "f95467506b6a6c23c9108ab7a0d87530d6592f15",
+      "readme_excerpt": "FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already",
+      "readme_headings": [
+        "FreeRTOS+FAT: DOS Compatible Embedded FAT File System",
+        "To consume FreeRTOS+FAT",
+        "Consume with CMake",
+        "...",
+        "Select the native compile PORT",
+        "Select the cross-compile PORT",
+        "Consuming stand-alone",
+        "Running the unit tests",
+        "Notes"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 1850147,
+        "CMake": 29400
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "947ab644fc0a938a961f022492c1536f95ceb30b",
+          "size": 9077,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "portable/CMakeLists.txt",
+          "sha": "e98850020a7bb68e98a40d1b163eeb2904b8e8af",
+          "size": 3780,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/CMakeLists.txt",
+          "sha": "94162a6cba75f6af7cf0f92a1bd9a44d095facf5",
+          "size": 36,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/build-combination/CMakeLists.txt",
+          "sha": "0c13e5048066082ae0272c0f139163f27846b219",
+          "size": 1399,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "test/unit-test/CMakeLists.txt",
+          "sha": "46eb7e8f80fa6e354e8cd548df9a26c954894132",
+          "size": 4756,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:30:19+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:00:23+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "FreeRTOS+FAT: DOS Compatible Embedded FAT File System",
+          "excerpt": "FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 3820,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -2887,25 +3247,99 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-LoRaWAN/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "56c4579f8895d6dfa09216f5046dc2cfc7fedddb",
+      "readme_excerpt": "Reference implementation of LoRaWAN Vendor | MCU |",
+      "readme_headings": [
+        "Getting Statted",
+        "Class A demo",
+        "LoRaMAC task",
+        "LoRaWAN Class A task",
+        "Low Power Mode",
+        "Supported Platforms",
+        "Downloading the Code",
+        "Setting up IDE and Project",
+        "Nordic NRF52840",
+        "STMicroElectronics STM32L4 Discovery Kit IoT Node",
+        "Create a TTN account, TTN Appication, and register your device",
+        "Configure device credentials",
+        "Build and Run the Code",
+        "Nordic NRF52840-DK",
+        "STMicroelectronics STM32L4 Discovery Kit IoT Node",
+        "View your device traffic in TTN"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 9628054,
+        "HTML": 111751
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "demos/classA/Nordic_NRF52/nRF5_SDK_15.2.0/external/micro-ecc/nrf51_armgcc/armgcc/Makefile",
+          "sha": "0e19e4b585b43c0b2b6391fd3ed7a3bc3978ae72",
+          "size": 2555,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "demos/classA/Nordic_NRF52/nRF5_SDK_15.2.0/external/micro-ecc/nrf51_iar/armgcc/Makefile",
+          "sha": "f4233f5d2e0f26eb0fd6b277fc71d85b1b97247b",
+          "size": 2575,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "demos/classA/Nordic_NRF52/nRF5_SDK_15.2.0/external/micro-ecc/nrf51_keil/armgcc/Makefile",
+          "sha": "7b581079c4ca8df6df879af08ae719a3415737a2",
+          "size": 2567,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "demos/classA/Nordic_NRF52/nRF5_SDK_15.2.0/external/micro-ecc/nrf52hf_armgcc/armgcc/Makefile",
+          "sha": "5c5bf96e029d5de89d0c1fe5d46ed84f4f4c0de7",
+          "size": 2651,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "demos/classA/Nordic_NRF52/nRF5_SDK_15.2.0/external/micro-ecc/nrf52hf_iar/armgcc/Makefile",
+          "sha": "f1e34ee8c2af302be08344ea9776bc2f03f9020c",
+          "size": 2671,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "demos/classA/Nordic_NRF52/nRF5_SDK_15.2.0/external/micro-ecc/nrf52hf_keil/armgcc/Makefile",
+          "sha": "a80687a3e582daf7f9c3b56002e950468fd9c406",
+          "size": 2663,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:30:22+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:09:24+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Introduction",
+          "excerpt": "Reference implementation of LoRaWAN"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Supported Platforms",
+          "excerpt": "Vendor | MCU |"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 8362,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -2930,25 +3364,62 @@
       "open_issues": 1,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-MCUBoot/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "082e6278fa30cf8d17e01d3c173a69a8e61981b7",
+      "readme_excerpt": "The demo consists of",
+      "readme_headings": [
+        "Labs-FreeRTOS-Plus-MCUBoot",
+        "Demo Description",
+        "Patch Description",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 136234,
+        "Linker Script": 82039,
+        "CMake": 17379
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "proj/espressif/esp32/app/CMakeLists.txt",
+          "sha": "b2082414edbebfe3147a9b42bc3ec2d00580b2b6",
+          "size": 349,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "proj/espressif/esp32/bootloader/CMakeLists.txt",
+          "sha": "3037db1ee707abf5695e08bde449cec45d8ed5d1",
+          "size": 10259,
+          "content_status": "captured",
+          "dependency_hints": []
+        },
+        {
+          "path": "proj/espressif/esp32/app/main/CMakeLists.txt",
+          "sha": "f4dbcf3e143fe5c53dbc8447cb796e5399cf8023",
+          "size": 5734,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:45:12+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:18:11+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "Demo Description",
+          "excerpt": "The demo consists of"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 2750,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -2973,25 +3444,46 @@
       "open_issues": 4,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-POSIX/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "781edf08b95ac561f8140750759c313e5120e440",
+      "readme_excerpt": "The Portable Operating System Interface (POSIX) is a family of standards specified by the IEEE Computer Society for maintaining compatibility between operating systems. FreeRTOS+POSIX implements",
+      "readme_headings": [
+        "FreeRTOS+POSIX: Portable Operating System Interface (POSIX threading wrapper) for FreeRTOS",
+        "To consume FreeRTOS+POSIX",
+        "Notes"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 233867,
+        "CMake": 1587
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "test/posix_build_test/CMakeLists.txt",
+          "sha": "6f50e2b64a27b1018c382b9181727bff9a3e5cf3",
+          "size": 1587,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:45:13+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:25:59+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Introduction",
+          "heading": "FreeRTOS+POSIX: Portable Operating System Interface (POSIX threading wrapper) for FreeRTOS",
+          "excerpt": "The Portable Operating System Interface (POSIX) is a family of standards specified by the IEEE Computer Society for maintaining compatibility between operating systems. FreeRTOS+POSIX implements"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 1574,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -3016,25 +3508,56 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Tutorials/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "16589d5c755d7d856791c127d176e42bcf1b5af0",
+      "readme_excerpt": "GCC compiler. CMake 3.15.0",
+      "readme_headings": [
+        "Getting-Started-With-FreeRTOS",
+        "Prerequisites",
+        "Tutorials",
+        "Add FreeRTOS to a Bare Metal Project",
+        "Tasks and Scheduling",
+        "Queue",
+        "Software Timer",
+        "Semaphore and Mutex",
+        "Event Group",
+        "Task Notification",
+        "Stream Buffer",
+        "Message Buffer",
+        "Resource Management"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 190618,
+        "CMake": 1184
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "source/CMakeLists.txt",
+          "sha": "6b59bf4de165ba24942e747cfa25e9ebe814f60c",
+          "size": 1184,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:45:14+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:33:47+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Technology and requirements",
+          "heading": "Prerequisites",
+          "excerpt": "GCC compiler. CMake 3.15.0"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 2498,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     },
@@ -3059,25 +3582,75 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:53:38+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "4370fcc735310f2133a8d56c9a5391f1fc2479a9",
+      "readme_excerpt": "nix develop --extra-experimental-features \"nix-command A detailed breakdown of A personal computer running See CONTRIBUTING for more",
+      "readme_headings": [
+        "FreeRTOS Labs - OTA Example for AWS IoT Core",
+        "0. Concepts and Architecture",
+        "1. Demo Prerequisites",
+        "2. Demo Setup",
+        "2.1 Setup AWS IoT Core",
+        "2.2 Perform one-time setup of OTA cloud resources",
+        "2.3 Build the coreOTA_Demo Binary",
+        "optional command - skip if you do not have Nix installed",
+        "3. Run the OTA Demo",
+        "3.1 Create an OTA Update in AWS IoT Core",
+        "3.2 Run the simulator",
+        "3.3 Verify successful OTA in the AWS IoT Core Console",
+        "4. Run the Unit Tests",
+        "4.1 Running the OTA Parser Unit tests",
+        "Security",
+        "License"
+      ],
       "readme_unavailable_reason": null,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "languages_bytes": {
+        "C": 11246,
+        "CMake": 6630,
+        "Nix": 3679
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "CMakeLists.txt",
+          "sha": "9a8c6aa2a3a2076da3b41cab92f39078a160cb80",
+          "size": 6630,
+          "content_status": "captured",
+          "dependency_hints": []
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:45:16+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:40:59+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "optional command - skip if you do not have Nix installed",
+          "excerpt": "nix develop --extra-experimental-features \"nix-command"
+        },
+        {
+          "category": "Architecture and design",
+          "heading": "0. Concepts and Architecture",
+          "excerpt": "A detailed breakdown of"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "1. Demo Prerequisites",
+          "excerpt": "A personal computer running"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 7468,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
       "public_in_latest_scan": true
     }
@@ -3094,5 +3667,5 @@
   "repository_count": 44,
   "retrieved_at": "2026-12-20T06:53:42+00:00",
   "enrichment_cursor": "freertos/freertos-website-content",
-  "last_enrichment_run_at": "2026-12-14T05:14:22+00:00"
+  "last_enrichment_run_at": "2026-12-20T09:59:39+00:00"
 }

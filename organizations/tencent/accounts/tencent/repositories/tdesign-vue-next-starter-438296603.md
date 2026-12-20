@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:54:18+00:00
+- Captured: 2026-12-20T11:27:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Vue | 196,439 |
+| Vue | 196,438 |
 | TypeScript | 120,096 |
 | Less | 22,945 |
 | JavaScript | 6,258 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1040
-- Forks at capture: 245
-- Last updated: 2026-11-19T22:25:25Z
-- Last pushed: 2026-11-01T21:33:17Z
+- Stars at capture: 1042
+- Forks at capture: 243
+- Last updated: 2026-12-14T00:05:48Z
+- Last pushed: 2026-12-16T11:07:07Z
 - Topics: pinia, tdesign, typescript, vue3
 
 ## Required manual review

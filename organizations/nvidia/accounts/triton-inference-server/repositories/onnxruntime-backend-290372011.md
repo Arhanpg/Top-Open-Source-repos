@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:20:23+00:00
+- Captured: 2026-12-20T09:28:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 188
-- Forks at capture: 90
-- Last updated: 2026-11-05T20:56:24Z
-- Last pushed: 2026-12-04T23:06:52Z
+- Stars at capture: 189
+- Forks at capture: 91
+- Last updated: 2026-12-12T09:09:35Z
+- Last pushed: 2026-12-17T15:24:14Z
 - Topics: backend, inference, onnx-runtime, triton-inference-server
 
 ## Required manual review

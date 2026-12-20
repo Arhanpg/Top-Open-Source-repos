@@ -6,8 +6,8 @@
 - Repository: [SAP/crossplane-provider-docs](https://github.com/SAP/crossplane-provider-docs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/crossplane-provider-docs/blob/main/README.md)
-- README blob SHA: c234a6e7f5e34d5403adf7dfed347cfefa593d8c
-- README bytes captured: 6892
+- README blob SHA: 648e78699ad64143fd6017662b0565e5e7a790bd
+- README bytes captured: 7051
 - README truncated at capture limit: False
 - Repository ID: 1164654658
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:43:50+00:00
+- Captured: 2026-12-20T12:12:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,14 +75,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 32,494 |
-| CSS | 21,324 |
+| JavaScript | 33,189 |
+| CSS | 23,119 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/preset-classic, react, react-dom
+- package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/preset-classic, js-yaml, react, react-dom
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 2
-- Forks at capture: 4
+- Forks at capture: 6
 - Last updated: 2026-10-26T08:19:20Z
-- Last pushed: 2026-12-13T07:01:14Z
+- Last pushed: 2026-12-19T07:01:15Z
 - Topics: cloud-native, control-plane, crossplane, documentation, getting-started, infrastructure-as-code, infrastructure-as-data, open-source
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:16:13+00:00
+- Generated: 2026-12-20T12:40:46+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript, CSS, MDX
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @docusaurus/core, @docusaurus/module-type-aliases, @docusaurus/preset-classic, @docusaurus/tsconfig, @docusaurus/types, @easyops-cn/docusaurus-search-local, @mdx-js/react, @octokit/rest, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-react, @ui5/webcomponents-react-charts, clsx, parse5, prism-react-renderer, react, react-dom, tsx, typescript
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, content/package.json
 - Sampled source files: content/src/plugins/content-security-policy/index.js, content/src/plugins/init-ui5-theme/index.js, content/src/plugins/load-stats-data/index.js, content/src/components/HomepageFeatures/index.tsx
 - Git tree state: captured
-- Evidence fingerprint: 07f31f6a39e8976ce2f3a377fbb8c14952846646174c2e88c8e233c87d5c8e06
+- Evidence fingerprint: 2371022349c3f97aae72c786580f5484e1f15bce0b996f666aadc738c63f1459
 
 ## Unverified / unknown
 

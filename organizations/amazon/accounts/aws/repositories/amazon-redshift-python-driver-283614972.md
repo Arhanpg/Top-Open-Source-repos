@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:26:56+00:00
+- Captured: 2026-12-20T10:44:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,871,775 |
+| Python | 1,981,945 |
 | Jupyter Notebook | 51,544 |
 | HTML | 24,177 |
 | Shell | 35 |
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 219
 - Forks at capture: 92
 - Last updated: 2026-11-06T19:02:52Z
-- Last pushed: 2026-10-09T20:56:41Z
+- Last pushed: 2026-12-17T17:25:39Z
 - Topics: amazon-redshift, aws-redshift, data-analysis, data-science
 
 ## Required manual review

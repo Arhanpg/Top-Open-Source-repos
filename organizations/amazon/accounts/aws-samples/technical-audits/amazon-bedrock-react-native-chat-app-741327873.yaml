@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T12:29:30+00:00'
+evidence_fingerprint: 653ba73196a6462ea67608edd255456f0c3164e7dda0c3a948ed00677cde6333
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-react-native-chat-app
+  repository_id: 741327873
+  url: https://github.com/aws-samples/amazon-bedrock-react-native-chat-app
+  description: Create a React Native chat application using Amazon Bedrock to build AI-powered chat features.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-17T02:16:31Z'
+  stars: 9
+  readme_url: https://github.com/aws-samples/amazon-bedrock-react-native-chat-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8f02341d61d0e776d3c6de273c509b197c5920d5
+  manifest_paths:
+  - package.json
+  - amplify/package.json
+  source_files_inspected:
+  - src/components/Avatar.jsx
+  - src/components/Chat.jsx
+  - src/components/ChatInput.jsx
+  - src/components/Header.jsx
+  repository_tree:
+    status: captured
+    sha: b55059ef0521b84774fce351a615504a0189a3fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Add Amazon Bedrock Chat Capabilities to a React Native App blog post will guide you through creating
+    a simple mobile chat application. The application uses Amazon Bedrock to generate AI-powered chat features and
+    enhance user experiences.
+  why_used: Create a React Native chat application using Amazon Bedrock to build AI-powered chat features.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/backend'
+    - '@aws-amplify/backend-cli'
+    - '@aws-amplify/react-native'
+    - '@babel/core'
+    - '@react-native-async-storage/async-storage'
+    - '@react-native-community/netinfo'
+    - '@types/react'
+    - aws-amplify
+    - expo
+    - expo-status-bar
+    - react
+    - react-native
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/components/Avatar.jsx,
+    src/components/Chat.jsx, src/components/ChatInput.jsx, src/components/Header.jsx'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-react-native-chat-app/blob/main/README.md
+  path: README.md
+  blob_sha: 8f02341d61d0e776d3c6de273c509b197c5920d5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 301a60ea56b45106bd569500d412b9611e43f637
+  retrieved: true
+- type: manifest
+  path: amplify/package.json
+  blob_sha: aead43de364cd1cc107d5fc3a4ea6fea7d7bd01c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 7780
+    TypeScript: 5571
+- type: Git tree
+  status: captured
+  sha: b55059ef0521b84774fce351a615504a0189a3fc
+  truncated: false
+- type: source_file
+  path: src/components/Avatar.jsx
+  blob_sha: 3bc632c5aa30976ebdf13e09200e0bb90831bd6d
+  retrieved: true
+- type: source_file
+  path: src/components/Chat.jsx
+  blob_sha: 31ad74e317bd288bd7a8ad88776f6afda87770f1
+  retrieved: true
+- type: source_file
+  path: src/components/ChatInput.jsx
+  blob_sha: 9417588b8d864046428f1cc2ea62dcad2d7ced24
+  retrieved: true
+- type: source_file
+  path: src/components/Header.jsx
+  blob_sha: 45eeb8354ec78fdac224c25da89c8b9793bc2c9f
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:21:16+00:00
+- Captured: 2026-12-20T09:15:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 5,540,180 |
+| Go | 5,586,989 |
 | Shell | 226,659 |
 | Makefile | 26,223 |
 | PowerShell | 25,356 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go.mod (capture: captured) — dependency clues: cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute, cloud.google.com/go/compute/metadata, collectd.org, github.com/Azure/azure-sdk-for-go, github.com/Azure/azure-sdk-for-go/sdk/azcore, github.com/Azure/azure-sdk-for-go/sdk/azidentity, github.com/Azure/azure-sdk-for-go/sdk/internal, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v8, github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v8, github.com/Azure/go-autorest/autorest, github.com/Azure/go-autorest/autorest/adal, github.com/Azure/go-ntlmssp, github.com/AzureAD/microsoft-authentication-library-for-go, github.com/BurntSushi/toml, github.com/Code-Hex/go-generics-cache, github.com/DataDog/datadog-agent/pkg/obfuscate, github.com/DataDog/datadog-go/v5, github.com/DataDog/go-sqllexer
 - Makefile (capture: captured)
 - amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/Dockerfile (capture: captured)
-- tool/clean/go.mod (capture: captured) — dependency clues: github.com/aws/aws-sdk-go, github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/amp, github.com/aws/aws-sdk-go-v2/service/autoscaling, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/ec2, github.com/aws/aws-sdk-go-v2/service/ecs, github.com/aws/aws-sdk-go-v2/service/efs, github.com/aws/aws-sdk-go-v2/service/eks, github.com/aws/aws-sdk-go-v2/service/iam, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/sso
+- tool/clean/go.mod (capture: captured) — dependency clues: github.com/aws/aws-sdk-go-v2, github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream, github.com/aws/aws-sdk-go-v2/config, github.com/aws/aws-sdk-go-v2/credentials, github.com/aws/aws-sdk-go-v2/feature/ec2/imds, github.com/aws/aws-sdk-go-v2/internal/configsources, github.com/aws/aws-sdk-go-v2/internal/endpoints/v2, github.com/aws/aws-sdk-go-v2/internal/ini, github.com/aws/aws-sdk-go-v2/service/amp, github.com/aws/aws-sdk-go-v2/service/autoscaling, github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs, github.com/aws/aws-sdk-go-v2/service/ec2, github.com/aws/aws-sdk-go-v2/service/ecs, github.com/aws/aws-sdk-go-v2/service/efs, github.com/aws/aws-sdk-go-v2/service/eks, github.com/aws/aws-sdk-go-v2/service/iam, github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding, github.com/aws/aws-sdk-go-v2/service/internal/presigned-url, github.com/aws/aws-sdk-go-v2/service/sso, github.com/aws/aws-sdk-go-v2/service/ssooidc
 - amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/localal2/Dockerfile (capture: captured)
 - amazon-cloudwatch-container-insights/cloudwatch-agent-dockerfile/localbin/Dockerfile (capture: captured)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 557
-- Forks at capture: 286
-- Last updated: 2026-12-09T10:06:58Z
-- Last pushed: 2026-12-11T09:46:59Z
+- Stars at capture: 558
+- Forks at capture: 290
+- Last updated: 2026-12-17T10:16:06Z
+- Last pushed: 2026-12-18T18:24:05Z
 - Topics: Not supplied
 
 ## Required manual review

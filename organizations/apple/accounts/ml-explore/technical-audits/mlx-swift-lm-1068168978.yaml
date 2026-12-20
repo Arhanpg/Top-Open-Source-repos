@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:26:22+00:00'
-evidence_fingerprint: 2290660e9438e6941a21fc821e32b2b75673a3cd95b63c1d84fb617c50a205dd
+generated_at: '2026-12-20T12:50:55+00:00'
+evidence_fingerprint: 728abe1651a88993736cfed69c449e5dd7426bebb17b221fd2fa90d8460b5334
 repository_metadata:
   company: Apple
   account: ml-explore
@@ -36,7 +36,12 @@ analysis:
   why_used: LLMs and VLMs with MLX Swift
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - C++
+    - Python
+    - C
+    - Shell
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -70,7 +75,12 @@ evidence_sources:
   blob_sha: 6ca87f44cdf8f96979e7952e1b45dc775520d569
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 11840013
+    C++: 884548
+    Python: 139881
+    C: 18221
+    Shell: 5117
 - type: Git tree
   status: captured
   sha: ad3259caf8d3c0ada8e1504b7226ccf7807f969b

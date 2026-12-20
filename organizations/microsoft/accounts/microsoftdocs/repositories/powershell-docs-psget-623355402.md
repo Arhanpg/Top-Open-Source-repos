@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T20:00:51+00:00
+- Captured: 2026-12-20T09:19:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 56
-- Forks at capture: 58
-- Last updated: 2026-10-28T18:20:28Z
-- Last pushed: 2026-10-28T22:06:31Z
+- Stars at capture: 57
+- Forks at capture: 61
+- Last updated: 2026-12-14T00:29:06Z
+- Last pushed: 2026-12-18T22:02:20Z
 - Topics: powershellget, psgallery
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:06:37+00:00'
-evidence_fingerprint: 5de6edc128386511bc460f74d419ded31ec4dba53f410e515a35c0e8ffb4fe6a
+generated_at: '2026-12-20T12:31:06+00:00'
+evidence_fingerprint: 1522b9f6c76f5c1092567cbd5a06097e7acf7ba0e44e152b3f47c7544926848f
 repository_metadata:
   company: Apple
   account: apple
@@ -37,7 +37,9 @@ analysis:
   why_used: The Java server library for the App Store Server API and App Store Server Notifications.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Java
+    - Lua
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -74,7 +76,9 @@ evidence_sources:
   blob_sha: 95437cc93fb018ab076b65dd83942070db736907
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Java: 1750412
+    Lua: 241
 - type: Git tree
   status: captured
   sha: de3750a6fad5b26a3c91a95ff2ad3ca273464f1c

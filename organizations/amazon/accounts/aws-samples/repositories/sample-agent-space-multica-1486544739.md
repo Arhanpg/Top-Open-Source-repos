@@ -6,7 +6,7 @@
 - Repository: [aws-samples/sample-agent-space-multica](https://github.com/aws-samples/sample-agent-space-multica)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agent-space-multica/blob/main/README.md)
-- README blob SHA: 9b1d2de087a583c161ed93e96ed436756931bd33
+- README blob SHA: c50531794d5fe58002dbfcb47d9a907b4fd6c7ab
 - README bytes captured: 15699
 - README truncated at capture limit: False
 - Repository ID: 1486544739
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:46:16+00:00
+- Captured: 2026-12-20T09:53:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-12-07T07:30:05Z
-- Last pushed: 2026-12-09T02:53:24Z
+- Last pushed: 2026-12-16T04:27:58Z
 - Topics: Not supplied
 
 ## Required manual review

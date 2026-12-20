@@ -1,0 +1,213 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T12:46:08+00:00'
+evidence_fingerprint: e831c8a226154bd4074ddb9dfe3531b580e138d228128f1e43a8a1841af35504
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/NOCA
+  repository_id: 1308157901
+  url: https://github.com/NVIDIA/NOCA
+  description: 'NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal
+    workflows on isolated target machines.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T20:55:46Z'
+  stars: 1168
+  readme_url: https://github.com/NVIDIA/NOCA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a571cfaabd61d7652802002895b76a8eb83e9e7a
+  manifest_paths:
+  - go.mod
+  - .devcontainer/Dockerfile
+  - agent/Dockerfile
+  - agent/pyproject.toml
+  - controllers/requirements.txt
+  - hosted_docs/package.json
+  source_files_inspected:
+  - agent/src/noca_agent/__main__.py
+  - agent/src/noca_agent/cli.py
+  - controllers/browser_controller/main.py
+  - controllers/computer_controller/legacy/main.py
+  repository_tree:
+    status: captured
+    sha: d25a7065a1b6cfa0800b08579607a77bf63bc0d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across
+    desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models
+    used for planning and execution, and inspect tool approvals, recorded actions and outcomes.'
+  why_used: 'NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal
+    workflows on isolated target machines.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - PyYAML
+    - aiofiles
+    - beautifulsoup4
+    - browser-use
+    - charm.land/bubbles/v2
+    - charm.land/bubbletea/v2
+    - charm.land/lipgloss/v2
+    - clean-text
+    - cryptography
+    - fern-api
+    - github.com/NimbleMarkets/ntcharts/v2
+    - github.com/atotto/clipboard
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/charmbracelet/bubbles
+    - github.com/charmbracelet/bubbletea
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/harmonica
+    - github.com/charmbracelet/lipgloss
+    - github.com/charmbracelet/ultraviolet
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/cellbuf
+    - github.com/charmbracelet/x/term
+    - github.com/charmbracelet/x/termios
+    - github.com/charmbracelet/x/windows
+    - github.com/clipperhouse/displaywidth
+    - github.com/clipperhouse/uax29/v2
+    - github.com/dustin/go-humanize
+    - github.com/erikgeiser/coninput
+    - github.com/fsnotify/fsnotify
+    - github.com/go-viper/mapstructure/v2
+    - github.com/godbus/dbus/v5
+    - github.com/gofrs/flock
+    - github.com/google/jsonschema-go
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/inconshreveable/mousetrap
+    - github.com/kr/fs
+    - github.com/lrstanley/bubblezone/v2
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-localereader
+    - github.com/mattn/go-runewidth
+    - github.com/modelcontextprotocol/go-sdk
+    - github.com/muesli/ansi
+    - github.com/muesli/cancelreader
+    - github.com/muesli/termenv
+    - github.com/ncruces/go-strftime
+    - github.com/pelletier/go-toml/v2
+    - github.com/pkg/sftp
+    - github.com/remyoudompheng/bigfft
+    - github.com/rivo/uniseg
+    - github.com/sagikazarmark/locafero
+    - github.com/sahilm/fuzzy
+    - github.com/santhosh-tekuri/jsonschema/v6
+    - github.com/segmentio/asm
+    - github.com/segmentio/encoding
+    - github.com/sourcegraph/conc
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - github.com/xo/terminfo
+    - github.com/yosida95/uritemplate/v3
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - httpx
+    - httpx2
+    - jsonschema
+    - lxml
+    - markdown
+    - markdownify
+    - modernc.org/libc
+    - modernc.org/mathutil
+    - modernc.org/memory
+    - modernc.org/sqlite
+    - playwright
+    - pyautogui
+    - pydantic
+    - pydantic-ai-slim
+    - pyobjc
+    - python-xlib
+    - pywin32
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent/src/noca_agent/__main__.py,
+    agent/src/noca_agent/cli.py, controllers/browser_controller/main.py, controllers/computer_controller/legacy/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/NOCA/blob/main/README.md
+  path: README.md
+  blob_sha: a571cfaabd61d7652802002895b76a8eb83e9e7a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8db01a60fba2448ba956bb241fce123d07b11968
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 687e0dea94a479115c55edba9aafcdaf2c7e4bc8
+  retrieved: true
+- type: manifest
+  path: agent/Dockerfile
+  blob_sha: bc8e48c68d1bcbf29532fe65671b1bf4d4fe2d5f
+  retrieved: true
+- type: manifest
+  path: agent/pyproject.toml
+  blob_sha: 6c5a6ee011b39d1318ed7bd296ccb8f462f4a09b
+  retrieved: true
+- type: manifest
+  path: controllers/requirements.txt
+  blob_sha: 9a715fbace698537e6efe91b5a992eb0457cc3e1
+  retrieved: true
+- type: manifest
+  path: hosted_docs/package.json
+  blob_sha: 9187d2bf6638198c1ff2790acd2a3d4859f33572
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d25a7065a1b6cfa0800b08579607a77bf63bc0d7
+  truncated: false
+- type: source_file
+  path: agent/src/noca_agent/__main__.py
+  blob_sha: 892422e50f7ce53948222fde84595007163c93e3
+  retrieved: true
+- type: source_file
+  path: agent/src/noca_agent/cli.py
+  blob_sha: 7f71fe46c3ebd743bcf40cae566fbc53962759f3
+  retrieved: true
+- type: source_file
+  path: controllers/browser_controller/main.py
+  blob_sha: 207f1ac484dc97b7cc04b829544ee6210243e1ae
+  retrieved: true
+- type: source_file
+  path: controllers/computer_controller/legacy/main.py
+  blob_sha: abbf77456a3609aa39218e2a0585834101e862dc
+  retrieved: true

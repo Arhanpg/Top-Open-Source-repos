@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:18:30+00:00'
-evidence_fingerprint: 2dfc0043c5b25cec09276ba5632856371a8844c74b9e4b2f97185946186303da
+generated_at: '2026-12-20T12:43:02+00:00'
+evidence_fingerprint: 17dbad458dd1722087d3f1909526b8f0aef5a6b622bae39c8cc02830b427753d
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -37,7 +37,9 @@ analysis:
   why_used: Command-line tools for [AWS Controllers for Kubernetes][ack] (ACK).
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - github.com/aws/aws-sdk-go-v2
@@ -118,7 +120,9 @@ evidence_sources:
   blob_sha: 3c71e9fa2083ed7cd04e52b0731ee87c3fe2bd46
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 258839
+    Makefile: 3232
 - type: Git tree
   status: captured
   sha: 4fb27ccfddaef267428648819171ef6313fe0369

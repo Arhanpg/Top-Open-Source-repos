@@ -4,9 +4,11 @@
 - GitHub account: [https://github.com/aws-ia](https://github.com/aws-ia)
 - Mapping status: official-directory-listed
 - Repository: [aws-ia/cfn-abi-deepwatch-mdr](https://github.com/aws-ia/cfn-abi-deepwatch-mdr)
-- Default branch: main
-- README: [Open upstream README](https://github.com/aws-ia/cfn-abi-deepwatch-mdr/blob/main/README.md)
-- README blob SHA: 8b036deac7bc44415b2d5f4cad388710837f5c8e
+- Default branch: archive
+- README: [Open upstream README](https://github.com/aws-ia/cfn-abi-deepwatch-mdr/blob/archive/README.md)
+- README blob SHA: 68c3b305a2ad034f1b8b3a9a9f22fc5221d5d573
+- README bytes captured: 449
+- README truncated at capture limit: False
 - Repository ID: 621494914
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,16 +22,27 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:32:37+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:32:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> :x: This repository is subject to deprecation on November 16th 2026. For more details, please review this announcement.
+> This repository has been archived and is now read-only.
 
 ### README headings
 
-- Deprecation Notice
-- DeepWatch MDR - AWS Built-in
+- 📦 Repository Archived
+- What this means:
+- View Original Code
+- Need to make changes?
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: 📦 Repository Archived
+
+> This repository has been archived and is now read-only.
 
 ## GitHub language statistics
 
@@ -47,25 +60,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- guide/go.mod (capture: captured) — dependency clues: github.com/McShelby/hugo-theme-relearn
-- .project_automation/functional_tests/Dockerfile (capture: captured)
-- .project_automation/publication/Dockerfile (capture: captured)
-- .project_automation/static_tests/Dockerfile (capture: captured)
-- .project_automation/functional_tests/scoutsuite/lambda_functions/source/lambda_s3_presignedurl/requirements.txt (capture: captured) — dependency clues: boto3
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
-- Licence SPDX: Apache-2.0
+- Licence SPDX: Unknown
 - Stars at capture: 1
 - Forks at capture: 1
-- Last updated: 2026-07-15T18:11:21Z
-- Last pushed: 2026-07-15T18:12:55Z
+- Last updated: 2026-12-14T23:30:58Z
+- Last pushed: 2026-12-14T23:30:55Z
 - Topics: ia-automator
 
 ## Required manual review
@@ -75,7 +84,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/aws-ia/cfn-abi-deepwatch-mdr)
-- [README](https://github.com/aws-ia/cfn-abi-deepwatch-mdr/blob/main/README.md)
+- [README](https://github.com/aws-ia/cfn-abi-deepwatch-mdr/blob/archive/README.md)
 - [Issues](https://github.com/aws-ia/cfn-abi-deepwatch-mdr/issues)
 - [Releases](https://github.com/aws-ia/cfn-abi-deepwatch-mdr/releases)
 

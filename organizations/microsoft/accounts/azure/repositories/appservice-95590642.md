@@ -6,8 +6,8 @@
 - Repository: [Azure/AppService](https://github.com/Azure/AppService)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/AppService/blob/master/README.md)
-- README blob SHA: 1b2c5254a1e9e4fae9a001886f823736d5efa935
-- README bytes captured: 283
+- README blob SHA: b779ebda6ee6dc2cc62884bf15f035eb3b0f4cec
+- README bytes captured: 278
 - README truncated at capture limit: False
 - Repository ID: 95590642
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:54:34+00:00
+- Captured: 2026-12-20T12:23:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 115
-- Forks at capture: 63
+- Forks at capture: 65
 - Last updated: 2026-11-11T21:37:31Z
-- Last pushed: 2026-12-13T00:03:18Z
+- Last pushed: 2026-12-20T00:03:28Z
 - Topics: app-service, azure, azure-app-service, azure-functions
 
 ## Required manual review

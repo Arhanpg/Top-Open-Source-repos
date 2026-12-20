@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:43:40+00:00
+- Captured: 2026-12-20T08:50:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 555,771 |
+| Rust | 567,838 |
 | Shell | 46,945 |
 | JavaScript | 1,902 |
 
@@ -108,10 +108,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 9714
-- Forks at capture: 592
-- Last updated: 2026-12-11T21:08:50Z
-- Last pushed: 2026-12-12T01:30:29Z
+- Stars at capture: 9720
+- Forks at capture: 591
+- Last updated: 2026-12-20T06:44:30Z
+- Last pushed: 2026-12-19T18:53:46Z
 - Topics: containers, linux, operating-system, rust
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-actions/amazon-ecs-deploy-task-definition](https://github.com/aws-actions/amazon-ecs-deploy-task-definition)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecs-deploy-task-definition/blob/master/README.md)
-- README blob SHA: 5b45ca995f891b03bd72944ff4d607e13d9247a5
-- README bytes captured: 17917
+- README blob SHA: 74e3b167a4e490581ad5623c77622520f6bd4cbf
+- README bytes captured: 17632
 - README truncated at capture limit: False
 - Repository ID: 220386210
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:32:27+00:00
+- Captured: 2026-12-20T08:48:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 121,081 |
+| JavaScript | 122,649 |
 
 ## Build and dependency manifest paths
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 768
-- Forks at capture: 268
-- Last updated: 2026-12-06T20:45:59Z
-- Last pushed: 2026-12-11T12:53:36Z
+- Stars at capture: 769
+- Forks at capture: 270
+- Last updated: 2026-12-19T13:24:44Z
+- Last pushed: 2026-12-17T22:59:19Z
 - Topics: Not supplied
 
 ## Required manual review

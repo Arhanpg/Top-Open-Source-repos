@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:20:34+00:00
+- Captured: 2026-12-20T08:36:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 71
 - Forks at capture: 23
 - Last updated: 2026-09-18T22:27:46Z
-- Last pushed: 2026-12-10T12:54:27Z
+- Last pushed: 2026-12-15T23:08:47Z
 - Topics: industrial-iot, industrial-operations-x, insights-hub, insightshub, javascript, mindconnect, mindconnect-api, mindconnect-nodejs, mindsphere-cli, mindsphere-sdk, nodejs, nodejs-library, sdk, siemens, siemens-xcelerator, typescript, typescript-sdk
 
 ## Required manual review

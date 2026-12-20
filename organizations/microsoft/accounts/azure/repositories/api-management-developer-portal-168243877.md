@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:15:16+00:00
+- Captured: 2026-12-20T11:59:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,541,611 |
+| TypeScript | 2,545,013 |
 | HTML | 250,681 |
 | SCSS | 197,238 |
 | JavaScript | 73,410 |
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 546
-- Forks at capture: 357
+- Forks at capture: 356
 - Last updated: 2026-11-01T18:50:51Z
-- Last pushed: 2026-12-05T22:02:58Z
+- Last pushed: 2026-12-18T14:54:33Z
 - Topics: api-management, azure, developer-portal, microsoft
 
 ## Required manual review

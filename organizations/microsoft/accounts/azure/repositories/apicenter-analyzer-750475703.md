@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:46:32+00:00
+- Captured: 2026-12-20T12:02:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 25
-- Forks at capture: 28
+- Forks at capture: 29
 - Last updated: 2026-10-27T20:18:38Z
-- Last pushed: 2026-12-10T12:44:07Z
+- Last pushed: 2026-12-17T15:26:36Z
 - Topics: apicenter, azure, linting, spectral-analysis
 
 ## Required manual review

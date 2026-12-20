@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:04:16+00:00
+- Captured: 2026-12-20T10:16:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 43
 - Forks at capture: 15
 - Last updated: 2026-11-12T13:48:43Z
-- Last pushed: 2026-12-10T13:33:28Z
+- Last pushed: 2026-12-18T13:02:46Z
 - Topics: btp, cap, cds, change-tracking, nodejs, plugin, sap-btp, sap-cap
 
 ## Required manual review

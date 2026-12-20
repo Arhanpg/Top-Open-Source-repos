@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:12:11+00:00
+- Captured: 2026-12-20T09:58:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 631,267 |
+| Swift | 644,704 |
 | Ruby | 2,857 |
 
 ## Build and dependency manifest paths
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 20
-- Forks at capture: 56
+- Forks at capture: 57
 - Last updated: 2026-11-07T17:31:51Z
-- Last pushed: 2026-12-04T22:37:24Z
+- Last pushed: 2026-12-15T17:37:26Z
 - Topics: amazon-rekognition, aws-amplify, swift, swiftui
 
 ## Required manual review

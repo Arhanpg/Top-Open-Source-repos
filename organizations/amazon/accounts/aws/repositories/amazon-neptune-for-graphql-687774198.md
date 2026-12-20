@@ -6,8 +6,8 @@
 - Repository: [aws/amazon-neptune-for-graphql](https://github.com/aws/amazon-neptune-for-graphql)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-neptune-for-graphql/blob/main/README.md)
-- README blob SHA: dc3d941b73e0de019c410997987fa4d5075044fa
-- README bytes captured: 26181
+- README blob SHA: 26400e3b3e64fbe03c6fb554039de55c08ed0569
+- README bytes captured: 26172
 - README truncated at capture limit: False
 - Repository ID: 687774198
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:14:52+00:00
+- Captured: 2026-12-20T10:27:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- **Amazon Neptune utility for GraphQL&trade; schemas and resolvers - v2.2.1**
+- **Amazon Neptune utility for GraphQL&trade; schemas and resolvers**
 - Install and Setup
 - Node.js is required in any scenario
 - Install the Amazon Neptune utility for GraphQL
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 462,119 |
+| JavaScript | 474,688 |
 
 ## Build and dependency manifest paths
 
@@ -105,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 29
 - Forks at capture: 10
 - Last updated: 2026-11-10T01:14:57Z
-- Last pushed: 2026-12-12T01:02:13Z
+- Last pushed: 2026-12-18T22:36:46Z
 - Topics: aws, aws-neptune, graphql
 
 ## Required manual review

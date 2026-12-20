@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:44:29+00:00
+- Captured: 2026-12-20T11:51:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Ruby | 3,293,441 |
 | SCSS | 1,757,364 |
 | Shell | 1,219,383 |
-| Dockerfile | 550,970 |
+| Dockerfile | 551,458 |
 | CSS | 184,890 |
-| Makefile | 140,661 |
+| Makefile | 141,967 |
 | HTML | 137,097 |
 | Go | 54,429 |
 | Go Template | 29,878 |
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 774
+- Stars at capture: 775
 - Forks at capture: 464
-- Last updated: 2026-12-03T23:23:57Z
-- Last pushed: 2026-12-08T18:00:35Z
+- Last updated: 2026-12-17T02:22:28Z
+- Last pushed: 2026-12-17T18:24:23Z
 - Topics: cloud, gcp, gke, google-cloud-marketplace, k8s
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:31:21+00:00
+- Captured: 2026-12-20T10:53:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,100,252 |
+| Python | 2,148,931 |
 | PowerShell | 1,011,284 |
 | HCL | 598,577 |
 | Bicep | 483,719 |
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1203
-- Forks at capture: 338
+- Forks at capture: 340
 - Last updated: 2026-12-12T16:39:51Z
-- Last pushed: 2026-12-12T15:35:47Z
+- Last pushed: 2026-12-18T21:51:03Z
 - Topics: agent-framework, agent-landing-zone, agentic-rag, ai-agents, azd-templates, azure, azure-ai-search, azure-container-apps, bicep, enterprise, foundry-iq, generative-ai, gpt-4, landing-zone, microsoft-foundry, openai, rag, zero-trust
 
 ## Required manual review

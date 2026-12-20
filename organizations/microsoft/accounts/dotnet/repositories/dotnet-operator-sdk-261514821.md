@@ -6,8 +6,8 @@
 - Repository: [dotnet/dotnet-operator-sdk](https://github.com/dotnet/dotnet-operator-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md)
-- README blob SHA: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
-- README bytes captured: 12072
+- README blob SHA: 01d65c596ec7a77e9594377e8dd26a6844e8cdaa
+- README bytes captured: 12230
 - README truncated at capture limit: False
 - Repository ID: 261514821
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:49:27+00:00
+- Captured: 2026-12-20T11:56:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- KubeOps – Kubernetes Operators in .NET
+- <picture><source media="(prefers-color-scheme: dark)" srcset="res/logo-dark.svg"><img src="res/logo-light.svg" alt="" width="44" align="absmiddle"></picture> KubeOps – Kubernetes Operators in .NET
 - Key Features
 - Getting Started
 - Aspire Quickstart
@@ -66,15 +66,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C# | 2,014,071 |
-| JavaScript | 5,507 |
+| JavaScript | 5,549 |
 | Shell | 136 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- .release/package.json (capture: captured) — dependency clues: @semantic-release/commit-analyzer, @semantic-release/github, @semantic-release/release-notes-generator, conventional-changelog-conventionalcommits, conventional-commits-parser, patch-package, semantic-release, semantic-release-net
-- docs/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/types, @easyops-cn/docusaurus-search-local, @mdx-js/react, clsx, prism-react-renderer, react, react-dom
+- .release/package.json (capture: captured) — dependency clues: @semantic-release/commit-analyzer, @semantic-release/core, @semantic-release/github, @semantic-release/release-notes-generator, conventional-changelog-conventionalcommits, conventional-commits-parser, patch-package, semantic-release, semantic-release-net
+- docs/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/types, @easyops-cn/docusaurus-search-local, @fontsource/ibm-plex-mono, @fontsource/ibm-plex-sans, @mdx-js/react, clsx, react, react-dom
 - examples/AspireAppHost/AspireAppHost.csproj (capture: captured)
 - examples/AspireOperator/AspireOperator.csproj (capture: captured)
 - examples/ConversionWebhookOperator/ConversionWebhookOperator.csproj (capture: captured)
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 376
+- Stars at capture: 377
 - Forks at capture: 90
-- Last updated: 2026-12-12T11:36:40Z
-- Last pushed: 2026-12-12T05:58:20Z
+- Last updated: 2026-12-19T17:29:02Z
+- Last pushed: 2026-12-19T23:02:58Z
 - Topics: crds, dotnet, kubernetes, kubernetes-operator-sdk, operator, sdk
 
 ## Required manual review

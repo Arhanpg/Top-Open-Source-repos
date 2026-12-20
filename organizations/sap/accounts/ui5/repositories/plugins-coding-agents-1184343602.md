@@ -6,8 +6,8 @@
 - Repository: [UI5/plugins-coding-agents](https://github.com/UI5/plugins-coding-agents)
 - Default branch: main
 - README: [Open upstream README](https://github.com/UI5/plugins-coding-agents/blob/main/README.md)
-- README blob SHA: 1f358308c4e742b534a89a08ccda41abf81b391c
-- README bytes captured: 3925
+- README blob SHA: 729ecd4e868ddc4562c991b846e4e3826ad9bec2
+- README bytes captured: 4016
 - README truncated at capture limit: False
 - Repository ID: 1184343602
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:19:51+00:00
+- Captured: 2026-12-20T09:44:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,8 +77,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 49
 - Forks at capture: 12
-- Last updated: 2026-12-08T16:00:27Z
-- Last pushed: 2026-12-11T16:38:22Z
+- Last updated: 2026-12-19T21:37:19Z
+- Last pushed: 2026-12-18T13:05:23Z
 - Topics: claude, development, openui5, plugin, sapui5, ui5
 
 ## Required manual review

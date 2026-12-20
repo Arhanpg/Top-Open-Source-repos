@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:24:06+00:00
+- Generated: 2026-12-20T12:42:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Shell, JavaScript, HTML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-crypto/sha256-js, @changesets/changelog-github, @changesets/cli, @eslint/js, @playwright/test, @types/jest, @types/node, amazon-cognito-identity-js, aws-jwt-verify, buffer, esbuild, eslint, express, express-rate-limit, jest, next, react, react-dom, ts-jest, tsup, typescript, typescript-eslint, vite
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, apps/browser/package.json, apps/server/package.json, examples/browser/package.json, examples/express/package.json, examples/node/package.json
 - Sampled source files: src/browser/index.ts, src/index.ts, src/passkey/index.ts, src/server/index.ts
 - Git tree state: captured
-- Evidence fingerprint: d7751bc20ae2c065577b4d2c80c704d368ef0479dd13aa8d8eadf1f888092d67
+- Evidence fingerprint: e6a362ed58e0a1f610eeb0bd364576db9494aed719db125da32b6ef255b3e1f6
 
 ## Unverified / unknown
 

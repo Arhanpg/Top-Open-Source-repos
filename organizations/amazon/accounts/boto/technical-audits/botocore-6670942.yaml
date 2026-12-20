@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:12:37+00:00'
-evidence_fingerprint: 045ef55f87e986c5eac59e645b35e38706bf17b8702662301d5bb99ab7936f09
+generated_at: '2026-12-20T12:37:09+00:00'
+evidence_fingerprint: 008e27efdd39413fa3bde56f394d45fd54cef32de192f2c1ca2442caac132294
 repository_metadata:
   company: Amazon
   account: boto
@@ -39,7 +39,9 @@ analysis:
   why_used: The low-level, core functionality of boto3 and the AWS CLI.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Gherkin
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -80,7 +82,9 @@ evidence_sources:
   blob_sha: 4e31a4c39b8e318dbe01716e10b9b5db5d99d2a7
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4267332
+    Gherkin: 22556
 - type: Git tree
   status: captured
   sha: 33a648a64c97577b0bf865bceecc62aaa59d5d60

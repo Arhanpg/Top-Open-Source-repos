@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/artifact-registry-maven-tools](https://github.com/GoogleCloudPlatform/artifact-registry-maven-tools)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/artifact-registry-maven-tools/blob/master/README.md)
-- README blob SHA: a43170c7ae4ea1fcbc5eaf838752a427e4c93907
+- README blob SHA: abbfa7fda3fd7971424a68c06b638b00470a9570
 - README bytes captured: 4998
 - README truncated at capture limit: False
 - Repository ID: 197644571
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:27:52+00:00
+- Captured: 2026-12-20T10:44:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 31
 - Last updated: 2026-10-21T00:16:34Z
-- Last pushed: 2026-12-11T21:32:17Z
+- Last pushed: 2026-12-15T21:03:55Z
 - Topics: Not supplied
 
 ## Required manual review

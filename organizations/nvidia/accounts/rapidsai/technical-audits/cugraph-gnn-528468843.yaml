@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:21:42+00:00'
-evidence_fingerprint: 480d8be0615b0860b8b83c175f96a229ee0843bb524fd73b667be5d77804b36b
+generated_at: '2026-12-20T12:46:16+00:00'
+evidence_fingerprint: a182bffbb50f9577213be12fc4af4fad2be51166ee2681d0f016fbcf9e7a2150
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -45,7 +45,16 @@ analysis:
     algorithms.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Cuda
+    - Python
+    - C++
+    - Cython
+    - Shell
+    - C
+    - CMake
+    - HTML
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - cupy-cuda13x
@@ -100,7 +109,16 @@ evidence_sources:
   blob_sha: 1beb5b836c493432782bce7a0ceeb2febcb8a873
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Cuda: 831774
+    Python: 720376
+    C++: 647369
+    Cython: 95917
+    Shell: 71342
+    C: 59753
+    CMake: 26580
+    HTML: 2352
+    Dockerfile: 1636
 - type: Git tree
   status: captured
   sha: c1eb6b20e9a18f1d40325a41aa0f841a7e76ba2c

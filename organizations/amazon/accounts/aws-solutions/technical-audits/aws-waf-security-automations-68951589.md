@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:05:09+00:00
+- Generated: 2026-12-20T12:29:39+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, Shell, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @eslint/js, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, aws-lambda-powertools, aws-xray-sdk, backoff, constructs, cryptography, eslint, globals, jest, jest-sonar-reporter, jinja2, prettier, pyparsing, ts-jest, ts-node, typescript, urllib3
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: source/custom_resource/pyproject.toml, source/helper/pyproject.toml, source/infrastructure/package.json, source/ip_retention_handler/pyproject.toml, source/log_parser/pyproject.toml, source/metrics/pyproject.toml
 - Sampled source files: source/infrastructure/lib/aws-waf-security-automations-stack.ts, source/infrastructure/lib/components/athenaPartition/athena-partitions-role.ts, source/infrastructure/lib/components/athenaPartition/athena-partitions.ts, source/infrastructure/lib/components/badBot/bad-bot.ts
 - Git tree state: captured
-- Evidence fingerprint: 6ec982b9305d16e6de9b9fd96e933d2f010d61b77db5f50d34e95f98b2aac707
+- Evidence fingerprint: 3b594ba67b67f73eb2522093a62f4da047e9252898cd95bfcef63efc33060554
 
 ## Unverified / unknown
 

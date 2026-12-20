@@ -6,8 +6,8 @@
 - Repository: [awslabs/ai-on-eks-charts](https://github.com/awslabs/ai-on-eks-charts)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/ai-on-eks-charts/blob/main/README.md)
-- README blob SHA: 7264c47e7a9e29f2c9b0a014662269efbedadb7d
-- README bytes captured: 3949
+- README blob SHA: fcec8314736d755c0873fdbf334c10246710a7a8
+- README bytes captured: 4261
 - README truncated at capture limit: False
 - Repository ID: 1089726826
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:01:23+00:00
+- Captured: 2026-12-20T09:47:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Python | 26,965 |
 | Go Template | 12,931 |
-| Shell | 2,972 |
+| Shell | 4,958 |
 | Dockerfile | 2,010 |
 
 ## Build and dependency manifest paths
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 11
 - Last updated: 2026-11-10T22:58:27Z
-- Last pushed: 2026-12-03T01:15:40Z
+- Last pushed: 2026-12-17T18:52:52Z
 - Topics: Not supplied
 
 ## Required manual review

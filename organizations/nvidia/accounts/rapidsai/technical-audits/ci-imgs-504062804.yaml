@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:08:13+00:00'
-evidence_fingerprint: e4834567a123b442dbccfa093d8888caabf78313c1499a9ead240fe62142714f
+generated_at: '2026-12-20T12:32:42+00:00'
+evidence_fingerprint: 78816c7b1bd4afbaa8da14b6ab2cbb1dc67b5c9a3ca382e29170ce6afdacd75e
 repository_metadata:
   company: NVIDIA
   account: rapidsai
@@ -35,7 +35,12 @@ analysis:
   why_used: 'This repository includes the following CI images for RAPIDS:'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Dockerfile
+    - Shell
+    - jq
+    - Python
+    - Go Template
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -58,7 +63,12 @@ evidence_sources:
   blob_sha: cf09cd4e26c94406052406c40144043c98ea8731
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Dockerfile: 28559
+    Shell: 18253
+    jq: 3305
+    Python: 1569
+    Go Template: 635
 - type: Git tree
   status: captured
   sha: a61465f8347a6cf8f308b5eb764a300c43e1cfe3

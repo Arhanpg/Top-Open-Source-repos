@@ -6,8 +6,8 @@
 - Repository: [SAP-cloud-infrastructure/metal-onboarding-operator](https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-cloud-infrastructure/metal-onboarding-operator/blob/main/README.md)
-- README blob SHA: 9b05ea30fe1af40eaaa132374010b5e8dbb6a1e6
-- README bytes captured: 3447
+- README blob SHA: f586be7cbc24f94175542394a9a118595126e939
+- README bytes captured: 4656
 - README truncated at capture limit: False
 - Repository ID: 1394675856
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:04:39+00:00
+- Captured: 2026-12-20T09:04:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-11T12:47:23Z
-- Last pushed: 2026-12-13T03:09:57Z
+- Last pushed: 2026-12-20T02:15:14Z
 - Topics: Not supplied
 
 ## Required manual review

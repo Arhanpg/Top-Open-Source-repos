@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nvtrace-client](https://github.com/NVIDIA/nvtrace-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nvtrace-client/blob/main/README.md)
-- README blob SHA: f6e6311fb49561e5279df3fd9679bef363bf0494
-- README bytes captured: 6346
+- README blob SHA: de9e6c6ad1892a34a1ef714d000850f81655a0c6
+- README bytes captured: 6352
 - README truncated at capture limit: False
 - Repository ID: 1444558109
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:42:11+00:00
+- Captured: 2026-12-20T10:46:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 3,499,107 |
-| C | 186,523 |
+| C++ | 3,498,893 |
+| C | 186,244 |
 
 ## Build and dependency manifest paths
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 2
 - Last updated: 2026-11-05T16:30:17Z
-- Last pushed: 2026-11-17T21:10:47Z
+- Last pushed: 2026-12-17T17:20:59Z
 - Topics: Not supplied
 
 ## Required manual review

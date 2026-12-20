@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:24:30+00:00
+- Generated: 2026-12-20T12:49:04+00:00
 
 ## Project purpose
 
@@ -31,7 +31,7 @@ Guard offers a policy-as-code domain-specific language (DSL) to write rules and 
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust, TypeScript, JavaScript, Shell, Python, PowerShell, Dockerfile, C, Makefile, Handlebars
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/exec, @actions/github, @eslint/eslintrc, @eslint/js, @jest/globals, @stylistic/eslint-plugin, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vercel/ncc, cfn-guard, eslint, eslint-plugin-github, eslint-plugin-jest, eslint-plugin-jsonc, eslint-plugin-prettier, globals, jest, make-coverage-badge, prettier, prettier-eslint, ts-jest, typescript
 - Build/package tools: Cargo manifest, Docker build configuration, npm-compatible manifest, Python project manifest
@@ -71,7 +71,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: act
 - Manifests: Cargo.toml, Dockerfile, Makefile, pyproject.toml, .devcontainer/Dockerfile, action/package.json
 - Sampled source files: action/src/index.ts, guard-examples/library/src/main.rs, guard-ffi/src/lib.rs, guard-lambda/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 18ea678617df9e2b207e23b15bee56072f0560a1efd91521f93eee8f1f55c3d4
+- Evidence fingerprint: 133a56ad1c5d01ea61804624b91855620e820814313ab914670392ba3c12d691
 
 ## Unverified / unknown
 

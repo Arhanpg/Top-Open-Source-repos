@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:28:06+00:00'
-evidence_fingerprint: 3f2ecffc6a00c7d896aa152f649f69a5bfa0951bce8818819926961351b1b7ff
+generated_at: '2026-12-20T12:52:40+00:00'
+evidence_fingerprint: dff299cab31a1c022da96fb3b20f588f9e72a03d2acd3126e16faa5df87a31f3
 repository_metadata:
   company: SAP
   account: cap-js
@@ -42,7 +42,10 @@ analysis:
     SAP-RPT-1 and simplifying the SAP AI Core integration.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - CAP CDS
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - '@cap-js/ai'
@@ -109,7 +112,10 @@ evidence_sources:
   blob_sha: adb81ab9761043a1bff3ee53af75a4b4a2d84789
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 380061
+    CAP CDS: 22831
+    HTML: 1053
 - type: Git tree
   status: captured
   sha: f86ecd2a9ed049d935769e495ee52d06268c2b2d

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:54:19+00:00
+- Captured: 2026-12-20T11:25:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,854,681 |
+| Swift | 4,883,261 |
 | Python | 50,351 |
 | CMake | 47,654 |
 | C++ | 34,757 |
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4569
-- Forks at capture: 450
-- Last updated: 2026-12-12T13:50:16Z
-- Last pushed: 2026-12-12T19:19:47Z
+- Stars at capture: 4568
+- Forks at capture: 452
+- Last updated: 2026-12-20T03:24:37Z
+- Last pushed: 2026-12-17T03:37:47Z
 - Topics: collection, container, deque, dequeue, hash, ordered-dictionary, ordered-set, queue, sequence
 
 ## Required manual review

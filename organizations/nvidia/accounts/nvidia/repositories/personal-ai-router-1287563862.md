@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Personal-AI-Router](https://github.com/NVIDIA/Personal-AI-Router)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/NVIDIA/Personal-AI-Router/blob/develop/README.md)
-- README blob SHA: 0419fc971892037d76486d6c8e56b78de3b51b90
-- README bytes captured: 16304
+- README blob SHA: 95f313b6bc49c56d867404691af60f284237be1f
+- README bytes captured: 16383
 - README truncated at capture limit: False
 - Repository ID: 1287563862
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:26:26+00:00
+- Captured: 2026-12-20T11:22:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,15 +72,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,741,431 |
-| TypeScript | 1,934,872 |
-| CSS | 382,523 |
+| Go | 6,839,413 |
+| TypeScript | 1,958,760 |
+| CSS | 382,696 |
+| Python | 72,060 |
 | JavaScript | 69,682 |
-| Python | 63,234 |
-| Shell | 50,885 |
-| NSIS | 48,220 |
+| Shell | 55,749 |
+| NSIS | 49,991 |
 | Swift | 27,796 |
-| PowerShell | 16,906 |
+| PowerShell | 21,461 |
 | Batchfile | 15,130 |
 | Makefile | 6,366 |
 | HTML | 1,287 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1839
-- Forks at capture: 324
-- Last updated: 2026-12-13T13:53:20Z
-- Last pushed: 2026-12-11T21:00:28Z
+- Stars at capture: 1850
+- Forks at capture: 328
+- Last updated: 2026-12-20T00:23:51Z
+- Last pushed: 2026-12-17T22:43:12Z
 - Topics: Not supplied
 
 ## Required manual review

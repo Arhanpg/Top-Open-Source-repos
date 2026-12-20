@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:55:28+00:00
+- Captured: 2026-12-20T10:22:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 545
 - Forks at capture: 113
 - Last updated: 2026-12-13T04:03:18Z
-- Last pushed: 2026-12-13T13:42:41Z
+- Last pushed: 2026-12-20T06:51:06Z
 - Topics: open-source, react, typescript, ui-components, web-components
 
 ## Required manual review

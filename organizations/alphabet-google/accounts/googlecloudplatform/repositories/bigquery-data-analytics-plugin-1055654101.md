@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T13:28:53+00:00
+- Captured: 2026-12-20T11:12:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 54
+- Stars at capture: 56
 - Forks at capture: 4
-- Last updated: 2026-11-26T07:06:50Z
-- Last pushed: 2026-11-24T03:04:36Z
+- Last updated: 2026-12-15T00:24:11Z
+- Last pushed: 2026-12-19T00:57:45Z
 - Topics: antigravity, bigquery, claude-code, cli, codex, gemini, gemini-cli, gemini-cli-extension, plugin, skills
 
 ## Required manual review

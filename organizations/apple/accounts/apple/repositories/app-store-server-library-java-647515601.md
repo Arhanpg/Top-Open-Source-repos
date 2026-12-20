@@ -6,7 +6,7 @@
 - Repository: [apple/app-store-server-library-java](https://github.com/apple/app-store-server-library-java)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/app-store-server-library-java/blob/main/README.md)
-- README blob SHA: 640dc46e75d60c02dba76320e21f837800d686d9
+- README blob SHA: 3bae6be277f750cb35655d315d89c9ccd2cb48b9
 - README bytes captured: 7866
 - README truncated at capture limit: False
 - Repository ID: 647515601
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:51:55+00:00
+- Captured: 2026-12-20T08:31:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,703,241 |
+| Java | 1,750,412 |
 | Lua | 241 |
 
 ## Build and dependency manifest paths
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 282
+- Stars at capture: 284
 - Forks at capture: 68
-- Last updated: 2026-12-04T13:57:40Z
-- Last pushed: 2026-12-03T21:18:35Z
+- Last updated: 2026-12-18T04:06:54Z
+- Last pushed: 2026-12-18T22:30:14Z
 - Topics: Not supplied
 
 ## Required manual review

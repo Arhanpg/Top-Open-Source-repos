@@ -6,7 +6,7 @@
 - Repository: [aws/aws-application-networking-k8s](https://github.com/aws/aws-application-networking-k8s)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-application-networking-k8s/blob/main/README.md)
-- README blob SHA: 74a7dc34fe882498ce3033ea84d74034c6328498
+- README blob SHA: 5a6ca9185746d76f7f1416f52d0e34dd17757bb0
 - README bytes captured: 2252
 - README truncated at capture limit: False
 - Repository ID: 561149177
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:38:02+00:00
+- Captured: 2026-12-20T11:54:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,520,590 |
+| Go | 2,532,968 |
 | Shell | 36,493 |
 | Makefile | 10,927 |
 | Go Template | 6,476 |
@@ -88,8 +88,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 281
 - Forks at capture: 95
-- Last updated: 2026-11-16T08:56:19Z
-- Last pushed: 2026-12-13T02:36:17Z
+- Last updated: 2026-12-18T23:33:54Z
+- Last pushed: 2026-12-19T00:53:15Z
 - Topics: Not supplied
 
 ## Required manual review

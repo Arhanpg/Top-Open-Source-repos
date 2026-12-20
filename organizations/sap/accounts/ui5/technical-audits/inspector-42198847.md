@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:23:02+00:00
+- Generated: 2026-12-20T12:47:35+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: JavaScript, CSS, Less, HTML, TypeScript, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/exec, @actions/github, @commitlint/cli, @commitlint/config-conventional, browserify, browserify-istanbul, chai, chrome-stub, grunt, grunt-banner, grunt-browserify, grunt-cli, grunt-contrib-clean, grunt-contrib-compress, grunt-contrib-connect, grunt-contrib-copy, grunt-contrib-jshint, grunt-contrib-less, grunt-contrib-watch, grunt-eslint, grunt-karma, grunt-newer, grunt-text-replace, husky, jshint-stylish, karma, karma-browserify, karma-chai, karma-chrome-launcher, karma-coverage, karma-coverage-istanbul-reporter, karma-mocha, karma-sinon, load-grunt-config, load-grunt-tasks, lodash, mocha, package, prettify-xml, sinon, time-grunt, typescript
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml
 - Sampled source files: app/scripts/modules/ai/providers/index.js, app/scripts/background/main.js, app/scripts/content/detectUI5.js, app/scripts/content/detectWebComponents.js
 - Git tree state: captured
-- Evidence fingerprint: 788c6df2b2ba28582cd24c7eab696ce5d9812000c080370cac2d6aa7314bd95d
+- Evidence fingerprint: 8fc7b56a35e17f439615970163de453147b299ba7826702469ccd6f6a27b3ff7
 
 ## Unverified / unknown
 

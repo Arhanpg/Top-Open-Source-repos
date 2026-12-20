@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentcore-tool-quota-enforcement](https://github.com/aws-samples/sample-agentcore-tool-quota-enforcement)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentcore-tool-quota-enforcement/blob/main/README.md)
-- README blob SHA: 864a59f559948c18f45f43d21e62828bd2b3c81f
-- README bytes captured: 4196
+- README blob SHA: 998bf492227db22e27ed410518a6bd2ada9a1089
+- README bytes captured: 15722
 - README truncated at capture limit: False
 - Repository ID: 1276811889
 - Evidence state: evidence captured; manual review pending
@@ -23,22 +23,28 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:32:46+00:00
+- Captured: 2026-12-20T10:40:16+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **Option A — One Agent → AgentCore Gateway AWS CLI configured (aws See SECURITY.md for security
+> **Option A — One Agent (IAM role under AWS CLI configured (aws See SECURITY.md for security
 
 ### README headings
 
-- Tool Quota Enforcement with AWS AgentCore Gateway
+- Tool Quota Enforcement with Amazon Bedrock AgentCore Gateway
 - Architecture
+- How it works
+- How teams are identified
+- When the quota can't be checked: `FAIL_MODE`
+- What a denied caller sees
 - Prerequisites
 - Quick Start
 - Expected Test Output
+- Reset Quota Windows
 - Clean Up
 - Project Structure
 - Quota Configuration
+- Extending to other target types
 - Security
 
 ## README section evidence excerpts
@@ -51,7 +57,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Architecture and design: Architecture
 
-> Agent → AgentCore Gateway
+> Agent (IAM role under
 
 ### Technology and requirements: Prerequisites
 
@@ -67,10 +73,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 21,455 |
-| Shell | 9,225 |
-| TypeScript | 8,637 |
-| JavaScript | 490 |
+| Python | 47,279 |
+| TypeScript | 15,667 |
+| Shell | 5,002 |
 
 ## Build and dependency manifest paths
 
@@ -93,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-07-07T06:37:40Z
-- Last pushed: 2026-06-23T04:30:19Z
+- Last pushed: 2026-12-19T14:27:31Z
 - Topics: Not supplied
 
 ## Required manual review

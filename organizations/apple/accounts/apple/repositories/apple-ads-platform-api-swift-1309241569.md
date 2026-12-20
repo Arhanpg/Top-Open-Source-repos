@@ -6,7 +6,9 @@
 - Repository: [apple/apple-ads-platform-api-swift](https://github.com/apple/apple-ads-platform-api-swift)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/apple-ads-platform-api-swift/blob/main/README.md)
-- README blob SHA: fee4bd3076f53f9093edfe15581e9b261854606a
+- README blob SHA: 895c8fff9b3e65cbc9bc43391437d3d961dcedda
+- README bytes captured: 7249
+- README truncated at capture limit: False
 - Repository ID: 1309241569
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:21:36+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:33:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A Swift client library for the Apple Ads platform API. This README serves as the primary documentation for installation and usage of this library. For information on data models and API endpoints, consult the found on Apple's developer website. Add the dependency to your `Package.swift`: .package(url: "https://github.com/apple/apple-ads-platform-api-swift", from: "1.0.0") Add the library product to your target: .product(name: "AppleAdsClient", package: "apple-ads-platform-api-swift") This library provides a client for the Apple Ads Platform API. Built on authentication, token lifecycle management, and request authentication transparently. There are three ways to instantiate a client. All are valid and will result in a working client. Provide
+> Add the dependency to
 
 ### README headings
 
@@ -46,13 +49,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - Enum Types
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Add the dependency to
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Swift | 4,315,372 |
+| Swift | 4,453,360 |
 | Shell | 5,050 |
 
 ## Build and dependency manifest paths
@@ -73,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 5
 - Last updated: 2026-10-27T15:34:41Z
-- Last pushed: 2026-10-26T16:36:57Z
+- Last pushed: 2026-12-18T22:14:24Z
 - Topics: Not supplied
 
 ## Required manual review

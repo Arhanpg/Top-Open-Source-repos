@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nsight-perf-sdk-for-ai](https://github.com/NVIDIA/nsight-perf-sdk-for-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nsight-perf-sdk-for-ai/blob/main/README.md)
-- README blob SHA: e5dfb45a73cb4244baff644fa65392f4bfbad3cf
-- README bytes captured: 15797
+- README blob SHA: 92fd2b3a7da9dd5628ff604d7a43fd836f624403
+- README bytes captured: 15800
 - README truncated at capture limit: False
 - Repository ID: 1444563004
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:23:12+00:00
+- Captured: 2026-12-20T08:53:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 118
-- Forks at capture: 9
-- Last updated: 2026-11-23T17:03:42Z
-- Last pushed: 2026-11-17T21:10:53Z
+- Stars at capture: 128
+- Forks at capture: 10
+- Last updated: 2026-12-12T07:07:33Z
+- Last pushed: 2026-12-17T17:21:05Z
 - Topics: ai-infrastructure, cpp, cuda, developer-tools, gpu, nvidia, nvtx, observability, perfetto, performance, profiling, sdk, tracing
 
 ## Required manual review

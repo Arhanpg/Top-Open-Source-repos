@@ -6,8 +6,8 @@
 - Repository: [aws-actions/aws-cloudformation-github-deploy](https://github.com/aws-actions/aws-cloudformation-github-deploy)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-actions/aws-cloudformation-github-deploy/blob/master/README.md)
-- README blob SHA: c7412359f5dd41fcfb76ee7d194e696b03ac9f5f
-- README bytes captured: 18425
+- README blob SHA: 46894478adfa7daf689f1fd1cdfde63717e73dbd
+- README bytes captured: 23710
 - README truncated at capture limit: False
 - Repository ID: 248828679
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:51:15+00:00
+- Captured: 2026-12-20T09:15:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -46,9 +46,13 @@ This is repository-owner metadata, not an independently verified technical summa
 - stack-policy (OPTIONAL)
 - use-previous-template (OPTIONAL)
 - parameter-overrides (OPTIONAL)
+- tags (OPTIONAL)
+- use-previous-parameter-values (OPTIONAL)
+- no-wait (OPTIONAL)
 - capabilities (OPTIONAL)
 - Credentials and Region
 - Permissions
+- Permissions for optional inputs
 - API Calls Made by This Action
 - Example
 - Proxy Configuration
@@ -69,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 302,547 |
+| TypeScript | 337,878 |
 | JavaScript | 1,678 |
 
 ## Build and dependency manifest paths
@@ -87,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 283
-- Forks at capture: 132
-- Last updated: 2026-11-10T21:54:39Z
-- Last pushed: 2026-12-11T19:41:25Z
+- Stars at capture: 284
+- Forks at capture: 133
+- Last updated: 2026-12-15T23:07:46Z
+- Last pushed: 2026-12-16T20:06:55Z
 - Topics: aws, cloudformation, nodejs
 
 ## Required manual review

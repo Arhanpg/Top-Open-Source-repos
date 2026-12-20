@@ -6,8 +6,8 @@
 - Repository: [aws-ia/terraform-aws-tf-cloud-agents](https://github.com/aws-ia/terraform-aws-tf-cloud-agents)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-ia/terraform-aws-tf-cloud-agents/blob/main/README.md)
-- README blob SHA: 1e69b7cb0aaa308242718fa8656c512b59d778d5
-- README bytes captured: 12340
+- README blob SHA: 2aa8d5655bb3af68f61f406a8cce7bb615edc953
+- README bytes captured: 12366
 - README truncated at capture limit: False
 - Repository ID: 764898023
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:07:30+00:00
+- Captured: 2026-12-20T08:58:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,20 +60,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 26,994 |
-| Shell | 10,124 |
-| Dockerfile | 1,973 |
+| HCL | 27,661 |
+| Shell | 1,246 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- .project_automation/functional_tests/Dockerfile (capture: captured)
-- .project_automation/publication/Dockerfile (capture: captured)
-- .project_automation/static_tests/Dockerfile (capture: captured)
+- No recognised manifests found or captured
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: captured
+- Manifest capture state: none_found
 
 ## Lifecycle metadata
 
@@ -83,8 +80,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 9
 - Forks at capture: 7
-- Last updated: 2025-08-20T09:36:00Z
-- Last pushed: 2025-10-05T00:50:07Z
+- Last updated: 2026-12-18T23:09:13Z
+- Last pushed: 2026-12-18T22:13:09Z
 - Topics: ia-automator
 
 ## Required manual review

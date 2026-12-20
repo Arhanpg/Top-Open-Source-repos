@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:13:28+00:00
+- Captured: 2026-12-20T10:26:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,202,489 |
+| Go | 1,212,235 |
 | HTML | 213,751 |
 | Go Template | 3,941 |
 | Makefile | 3,549 |
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cel.dev/expr, github.com/MicahParks/jwkset, github.com/MicahParks/keyfunc/v3, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cert-manager/cert-manager, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/gardener/cert-management, github.com/gardener/cert-management/pkg/apis, github.com/gardener/external-dns-management, github.com/gardener/gardener/pkg/apis, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, github.com/MicahParks/jwkset, github.com/MicahParks/keyfunc/v3, github.com/antlr4-go/antlr/v4, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cert-manager/cert-manager, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/gardener/cert-management, github.com/gardener/cert-management/pkg/apis, github.com/gardener/external-dns-management, github.com/gardener/gardener/pkg/apis, github.com/go-logr/logr, github.com/go-logr/zapr, github.com/go-openapi/core/json, github.com/go-openapi/go-yaml
 - hack/Makefile (capture: captured)
 - website/package.json (capture: captured) — dependency clues: @docsy/theme, sass-embedded
 - build/controller/Dockerfile (capture: captured)
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 10
 - Last updated: 2026-11-12T16:24:33Z
-- Last pushed: 2026-12-11T09:01:48Z
+- Last pushed: 2026-12-18T07:45:33Z
 - Topics: cap-operator, k8s-operator, sap-cns
 
 ## Required manual review

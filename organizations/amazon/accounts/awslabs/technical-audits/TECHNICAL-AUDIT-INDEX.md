@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-20T07:29:55+00:00
+Updated: 2026-12-20T12:54:58+00:00
 
 ## Status counts
 
-- evidence_only: 274
+- evidence_only: 275
 
 ## Repository dossiers
 
@@ -12,6 +12,7 @@ Updated: 2026-12-20T07:29:55+00:00
 |---|---|---|---|
 | a2a-agent-registry-on-aws-1075669196 | evidence_only | [a2a-agent-registry-on-aws-1075669196.md](a2a-agent-registry-on-aws-1075669196.md) | [a2a-agent-registry-on-aws-1075669196.yaml](a2a-agent-registry-on-aws-1075669196.yaml) |
 | accelerated-compute-tutorials-1316639322 | evidence_only | [accelerated-compute-tutorials-1316639322.md](accelerated-compute-tutorials-1316639322.md) | [accelerated-compute-tutorials-1316639322.yaml](accelerated-compute-tutorials-1316639322.yaml) |
+| access-key-migration-assistant-1500127935 | evidence_only | [access-key-migration-assistant-1500127935.md](access-key-migration-assistant-1500127935.md) | [access-key-migration-assistant-1500127935.yaml](access-key-migration-assistant-1500127935.yaml) |
 | adatune-193592210 | evidence_only | [adatune-193592210.md](adatune-193592210.md) | [adatune-193592210.yaml](adatune-193592210.yaml) |
 | aft-blueprints-837738462 | evidence_only | [aft-blueprints-837738462.md](aft-blueprints-837738462.md) | [aft-blueprints-837738462.yaml](aft-blueprints-837738462.yaml) |
 | agent-behavior-validator-1352784824 | evidence_only | [agent-behavior-validator-1352784824.md](agent-behavior-validator-1352784824.md) | [agent-behavior-validator-1352784824.yaml](agent-behavior-validator-1352784824.yaml) |

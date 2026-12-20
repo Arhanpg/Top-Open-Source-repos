@@ -6,8 +6,8 @@
 - Repository: [Tencent/tencentcloud-agentobs-skill](https://github.com/Tencent/tencentcloud-agentobs-skill)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/tencentcloud-agentobs-skill/blob/main/README.md)
-- README blob SHA: 054a51bfac7701e83ff0a83485e73bbe2aa4524c
-- README bytes captured: 3933
+- README blob SHA: dc022504f809c96eff88c00d199686cbbc0fc30c
+- README bytes captured: 4199
 - README truncated at capture limit: False
 - Repository ID: 1490746155
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:00:42+00:00
+- Captured: 2026-12-20T11:40:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> tencentcloud-agentobs-skill 是一个 Agent Skill，帮助开发者把 AI Agent 的运行数据接入腾讯云日志服务（CLS）Agent 可观测，并基于真实 Trace 分析错误、性能、Token 消耗与会话质量。 Skill 由 SKILL.md、参考文档（references/）和 Python / Shell 辅助脚本（scripts/）组成，可在支持 Agent Skill 的客户端（如 WorkBuddy、CodeBuddy、Claude Code、Codex 等）中使用。
+> tencentcloud-agentobs-skill 是一个 Agent Skill，帮助开发者把 AI Agent 的运行数据接入腾讯云 Agent 可观测，并基于真实 Trace 分析错误、性能、Token 消耗与会话质量。 Skill 由 SKILL.md、参考文档（references/）和 Python / Shell 辅助脚本（scripts/）组成，可在支持 Agent Skill 的客户端（如 WorkBuddy、CodeBuddy、Claude Code、Codex 等）中使用。
 
 ### README headings
 
@@ -47,7 +47,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: 腾讯云 Agent 可观测 Skill
 
-> tencentcloud-agentobs-skill 是一个 Agent Skill，帮助开发者把 AI Agent 的运行数据接入腾讯云日志服务（CLS）Agent 可观测，并基于真实 Trace 分析错误、性能、Token 消耗与会话质量。 Skill 由 SKILL.md、参考文档（references/）和 Python / Shell 辅助脚本（scripts/）组成，可在支持 Agent Skill 的客户端（如 WorkBuddy、CodeBuddy、Claude Code、Codex 等）中使用。
+> tencentcloud-agentobs-skill 是一个 Agent Skill，帮助开发者把 AI Agent 的运行数据接入腾讯云 Agent 可观测，并基于真实 Trace 分析错误、性能、Token 消耗与会话质量。 Skill 由 SKILL.md、参考文档（references/）和 Python / Shell 辅助脚本（scripts/）组成，可在支持 Agent Skill 的客户端（如 WorkBuddy、CodeBuddy、Claude Code、Codex 等）中使用。
 
 ## GitHub language statistics
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 483,898 |
+| Python | 594,367 |
 | Shell | 9,382 |
 
 ## Build and dependency manifest paths
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-12-11T17:41:42Z
-- Last pushed: 2026-12-10T11:03:47Z
+- Last updated: 2026-12-14T15:38:39Z
+- Last pushed: 2026-12-17T13:41:09Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:21:40+00:00
+- Captured: 2026-12-20T09:39:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 23,771,049 |
+| Swift | 23,792,292 |
 | Python | 579,174 |
 | Shell | 469,872 |
 | C | 383,321 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 516
+- Stars at capture: 515
 - Forks at capture: 237
-- Last updated: 2026-11-23T09:13:34Z
-- Last pushed: 2026-12-13T10:50:16Z
+- Last updated: 2026-12-19T19:47:51Z
+- Last pushed: 2026-12-18T06:25:07Z
 - Topics: aws, aws-amplify, ios, swift
 
 ## Required manual review

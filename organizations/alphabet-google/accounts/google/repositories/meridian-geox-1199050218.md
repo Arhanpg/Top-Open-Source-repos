@@ -6,7 +6,7 @@
 - Repository: [google/meridian-geox](https://github.com/google/meridian-geox)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/meridian-geox/blob/main/README.md)
-- README blob SHA: eadbd6e9339b3a185decf8a295f610ebebffac28
+- README blob SHA: 2203d2a398028dcfdb69458e8f2a48b18b089757
 - README bytes captured: 8857
 - README truncated at capture limit: False
 - Repository ID: 1199050218
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:39:15+00:00
+- Captured: 2026-12-20T10:18:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,10 +63,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,013,309 |
-| Jupyter Notebook | 77,097 |
+| Python | 2,127,868 |
+| Jupyter Notebook | 90,933 |
 | Jinja | 43,124 |
-| CSS | 27,233 |
+| CSS | 27,405 |
 
 ## Build and dependency manifest paths
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 49
+- Stars at capture: 51
 - Forks at capture: 9
-- Last updated: 2026-12-10T08:46:38Z
-- Last pushed: 2026-12-12T09:40:21Z
+- Last updated: 2026-12-17T12:28:36Z
+- Last pushed: 2026-12-17T14:26:21Z
 - Topics: Not supplied
 
 ## Required manual review

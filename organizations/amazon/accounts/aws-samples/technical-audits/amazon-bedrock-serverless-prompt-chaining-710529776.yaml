@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T12:43:27+00:00'
+evidence_fingerprint: 8b62cdc77736ae511478165e16103b7eb7da76d6b68bfae0a97b731f1c6f1b22
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-serverless-prompt-chaining
+  repository_id: 710529776
+  url: https://github.com/aws-samples/amazon-bedrock-serverless-prompt-chaining
+  description: Build complex, serverless, and highly scalable generative AI applications with prompt chaining.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T18:14:59Z'
+  stars: 329
+  readme_url: https://github.com/aws-samples/amazon-bedrock-serverless-prompt-chaining/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f16086a4adb790d679237547927445a7cbf1af5d
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - pipeline/requirements.txt
+  - webapp/requirements.txt
+  - functions/most_popular_repo_strands/requirements.txt
+  - functions/generic/merge_map_output/requirements.txt
+  source_files_inspected:
+  - cdk_stacks.py
+  - functions/generic/merge_map_output/index.py
+  repository_tree:
+    status: captured
+    sha: 0f979cfd52e17e43ce6297e302fced0792270582
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides examples of how to build complex, serverless, and highly scalable generative
+    AI applications with prompt chaining and Amazon Bedrock.
+  why_used: Build complex, serverless, and highly scalable generative AI applications with prompt chaining.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyGithub
+    - aws-cdk-lib
+    - aws-cdk.aws-lambda-python-alpha
+    - beautifulsoup4
+    - boto3
+    - constructs
+    - requests
+    - strands-agents
+    - streamlit
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk_stacks.py, functions/generic/merge_map_output/__init__.py,
+    functions/generic/merge_map_output/index.py, functions/generic/parse_json_response/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-serverless-prompt-chaining/blob/main/README.md
+  path: README.md
+  blob_sha: f16086a4adb790d679237547927445a7cbf1af5d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b2adf857cff936bba2fedd23c489cfaa525d9728
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2687a87468a530a3058ec23c38ae3554a1f72fc8
+  retrieved: true
+- type: manifest
+  path: pipeline/requirements.txt
+  blob_sha: 797b33663e917c62572a4b849d56d0fd367df3b5
+  retrieved: true
+- type: manifest
+  path: webapp/requirements.txt
+  blob_sha: 8b19cce33867d0caf590851a03178aae6de23d0a
+  retrieved: true
+- type: manifest
+  path: functions/most_popular_repo_strands/requirements.txt
+  blob_sha: 0347423aaea040b67f1b026cca469b1592a5f17c
+  retrieved: true
+- type: manifest
+  path: functions/generic/merge_map_output/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 309720
+    Shell: 3163
+    Dockerfile: 339
+- type: Git tree
+  status: captured
+  sha: 0f979cfd52e17e43ce6297e302fced0792270582
+  truncated: false
+- type: source_file
+  path: cdk_stacks.py
+  blob_sha: 607fbb95c7fa59788c02fc85f98bc1b23efef449
+  retrieved: true
+- type: source_file
+  path: functions/generic/merge_map_output/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: functions/generic/merge_map_output/index.py
+  blob_sha: cf4c7de99247c59d9fdbbc0600354ac6b5646b6c
+  retrieved: true
+- type: source_file
+  path: functions/generic/parse_json_response/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

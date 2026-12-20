@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:12:21+00:00
+- Generated: 2026-12-20T12:36:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, black, flake8, mypy, mypy-extensions, pathspec, pytest, requests, typer, types-PyYAML, uv, yamale
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: requirements.txt, setup.py
 - Sampled source files: aws_doc_sdk_examples_tools/availability_test.py, aws_doc_sdk_examples_tools/categories.py, aws_doc_sdk_examples_tools/categories_test.py
 - Git tree state: captured
-- Evidence fingerprint: 77cb23f6631d60f31cacbcea26df0195c0b43f7e623c3acaac5a8439e0cbb7b4
+- Evidence fingerprint: cad2c12337be3abc71e5c6f6521687b28acf22f3a442ab3bdd14ab6a4d8a3e90
 
 ## Unverified / unknown
 

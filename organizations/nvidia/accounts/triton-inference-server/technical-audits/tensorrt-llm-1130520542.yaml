@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:08:22+00:00'
-evidence_fingerprint: c3c62430eb7d0442c2f4e0e45930725a8b1affdf702b4e4b5453297b53494070
+generated_at: '2026-12-20T12:32:52+00:00'
+evidence_fingerprint: 75f824bcfe903a131ce27519554ababe40f35a6696025826da5f29441241244b
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -36,7 +36,7 @@ repository_metadata:
   - agent-flow/agent_flow/workflows/perf_analyze/cli.py
   repository_tree:
     status: captured
-    sha: 95e60d19d7a90ef0d5d91a21fc18214a6c56a95f
+    sha: 3722ff8c27fdba8f94df31fbae39fd9b32e4da50
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -46,7 +46,19 @@ analysis:
     components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - C
+    - Groovy
+    - CMake
+    - Shell
+    - Jinja
+    - Makefile
+    - JavaScript
+    - Standard ML
+    - Linker Script
     frameworks_and_libraries: []
     dependencies:
     - PyNvVideoCodec
@@ -197,10 +209,22 @@ evidence_sources:
   blob_sha: be381812b778d9b33694c8be090bfabc8fd0f757
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 219675523
+    C++: 29399568
+    Cuda: 15122138
+    C: 5916786
+    Groovy: 917426
+    CMake: 485710
+    Shell: 411256
+    Jinja: 45167
+    Makefile: 36278
+    JavaScript: 12173
+    Standard ML: 11101
+    Linker Script: 907
 - type: Git tree
   status: captured
-  sha: 95e60d19d7a90ef0d5d91a21fc18214a6c56a95f
+  sha: 3722ff8c27fdba8f94df31fbae39fd9b32e4da50
   truncated: false
 - type: source_file
   path: scripts/attribution/sbom/src/trtllm_sbom/cli.py

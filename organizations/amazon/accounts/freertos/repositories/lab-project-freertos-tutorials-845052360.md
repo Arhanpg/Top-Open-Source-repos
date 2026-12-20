@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-FreeRTOS-Tutorials](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Tutorials)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Tutorials/blob/main/README.md)
-- README blob SHA: 9e48fbba0328c7f1c53b6cd922ae4d6083427d0d
+- README blob SHA: 16589d5c755d7d856791c127d176e42bcf1b5af0
+- README bytes captured: 2498
+- README truncated at capture limit: False
 - Repository ID: 845052360
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:14+00:00
+- Captured: 2026-12-20T09:33:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains a collection of tutorials designed to help users to get started with the FreeRTOS Kernel. * GCC compiler. * CMake 3.15.0 or later. * Clone this repository along with the submodules: git clone --recurse-submodules https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Tutorials.git Or git clone https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Tutorials.git cd Lab-Project-FreeRTOS-Tutorials git submodule update --init --recursive * Add FreeRTOS to a Bare Metal Project * Task Creation * Static Allocation * Task Priorities * Task Parameters * Scheduling Algorithm - Prioritized Preemptive Scheduling with Time Slicing * Scheduling Algorithm - Prioritized Preemptive Scheduling without Time Slicing * Scheduling Algorithm - Co-operative Scheduling * Using Queues for Inter-Task
+> GCC compiler. CMake 3.15.0
 
 ### README headings
 
@@ -42,6 +44,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Stream Buffer
 - Message Buffer
 - Resource Management
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Prerequisites
+
+> GCC compiler. CMake 3.15.0
 
 ## GitHub language statistics
 
@@ -67,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 106
+- Stars at capture: 108
 - Forks at capture: 25
-- Last updated: 2026-11-14T01:38:49Z
-- Last pushed: 2025-02-13T05:18:01Z
+- Last updated: 2026-12-18T02:06:47Z
+- Last pushed: 2026-12-17T22:02:40Z
 - Topics: Not supplied
 
 ## Required manual review

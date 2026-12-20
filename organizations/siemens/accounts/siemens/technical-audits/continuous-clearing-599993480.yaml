@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:16:53+00:00'
-evidence_fingerprint: 0d8a532531e6ff22c7bea8b02dbb0ac35e04ba341d8df27730e219bd0ceb7473
+generated_at: '2026-12-20T12:41:27+00:00'
+evidence_fingerprint: e9aec2f5d7d25b1fdf04d52aad2e229b6f5fdc56e1ede1480b12796cf1c16969
 repository_metadata:
   company: Siemens
   account: Siemens
@@ -46,7 +46,11 @@ analysis:
     SW360 and FOSSology for license clearing, using the respective project ID provided.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - PowerShell
+    - Dockerfile
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - '@angular-devkit/build-angular'
@@ -137,7 +141,11 @@ evidence_sources:
   blob_sha: e463a0d032e9b4de1c1705e9a8d8941cce77b265
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 3901210
+    PowerShell: 3752
+    Dockerfile: 2151
+    Batchfile: 1184
 - type: Git tree
   status: captured
   sha: 123b0f9a13bdae999560a6c84e518baf183b9ec6

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:30:33+00:00
+- Captured: 2026-12-20T10:49:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 10
-- Forks at capture: 44
+- Forks at capture: 45
 - Last updated: 2026-11-09T03:02:14Z
-- Last pushed: 2026-12-12T00:03:15Z
+- Last pushed: 2026-12-19T00:02:36Z
 - Topics: agent-landing-zone, ai-agents, azure, chainlit, chatbot, generative-ai, microsoft-foundry, python, rag
 
 ## Required manual review

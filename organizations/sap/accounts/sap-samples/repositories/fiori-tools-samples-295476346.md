@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T12:17:42+00:00
+- Captured: 2026-12-20T10:47:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 129
-- Forks at capture: 72
-- Last updated: 2026-11-19T07:14:32Z
-- Last pushed: 2026-11-25T20:52:28Z
+- Stars at capture: 130
+- Forks at capture: 73
+- Last updated: 2026-12-18T17:51:39Z
+- Last pushed: 2026-12-18T15:31:30Z
 - Topics: cap, nodejs, odata, odata-v2, odata-v4, sample, sample-code, sap-fiori-elements, sap-fiori-tools, typescript
 
 ## Required manual review

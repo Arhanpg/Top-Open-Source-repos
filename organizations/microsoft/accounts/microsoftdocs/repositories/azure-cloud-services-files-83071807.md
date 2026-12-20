@@ -7,6 +7,8 @@
 - Default branch: master
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-cloud-services-files/blob/master/README.md)
 - README blob SHA: Not captured
+- README bytes captured: 0
+- README truncated at capture limit: False
 - Repository ID: 83071807
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,15 +23,21 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-11-23T20:33:41+00:00
+- Captured: 2026-12-20T11:10:52+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
 > No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
 - No headings captured
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -56,9 +64,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 18
-- Forks at capture: 22
+- Forks at capture: 23
 - Last updated: 2026-11-22T17:58:42Z
-- Last pushed: 2026-10-16T11:22:27Z
+- Last pushed: 2026-12-19T00:03:16Z
 - Topics: azure, azure-cloudservice, cloud-services
 
 ## Required manual review

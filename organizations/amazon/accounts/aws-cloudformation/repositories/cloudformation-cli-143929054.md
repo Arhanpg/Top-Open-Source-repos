@@ -6,8 +6,8 @@
 - Repository: [aws-cloudformation/cloudformation-cli](https://github.com/aws-cloudformation/cloudformation-cli)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-cloudformation/cloudformation-cli/blob/master/README.md)
-- README blob SHA: c2ce507a87a8f26243a11841c4ceb2d98053075e
-- README bytes captured: 10982
+- README blob SHA: e8de45bddf67d12a8b35f124255a82ad5a3f9757
+- README bytes captured: 11252
 - README truncated at capture limit: False
 - Repository ID: 143929054
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:08:31+00:00
+- Captured: 2026-12-20T09:16:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 901,043 |
+| Python | 919,004 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 336
-- Forks at capture: 173
-- Last updated: 2026-11-19T21:03:01Z
-- Last pushed: 2026-12-03T19:04:52Z
+- Stars at capture: 337
+- Forks at capture: 174
+- Last updated: 2026-12-12T18:16:09Z
+- Last pushed: 2026-12-18T00:13:22Z
 - Topics: aws, aws-cloudformation, cloudformation
 
 ## Required manual review

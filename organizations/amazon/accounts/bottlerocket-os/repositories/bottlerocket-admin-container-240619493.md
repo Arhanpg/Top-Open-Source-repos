@@ -7,6 +7,8 @@
 - Default branch: develop
 - README: [Open upstream README](https://github.com/bottlerocket-os/bottlerocket-admin-container/blob/develop/README.md)
 - README blob SHA: c6f610b6ac2b96eef3a81abe05f2bb13225b3265
+- README bytes captured: 5942
+- README truncated at capture limit: False
 - Repository ID: 240619493
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:35:54+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T08:59:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the admin container for troubleshooting the Bottlerocket operating system. It runs outside of Bottlerocket's container orchestrator in a separate instance of `containerd`. The container hosts an SSH server to allow public key SSH access, as well as `agetty` services for serial console devices to allow console access. You can also connect to the admin container via the control container by running `enter-admin-container`. Unless otherwise specified through user-data, the default user is **ec2-user**. The admin container is disabled by default in Bottlerocket. For more information about how the admin container fits into the Bottlerocket operating system, please see the
+> Enter the admin container A GPU-enabled Bottlerocket variant
 
 ### README headings
 
@@ -35,6 +38,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - NVIDIA GPU Bug Report Script
 - Prerequisites
 - Usage
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Enter the admin container
+
+### Technology and requirements: Prerequisites
+
+> A GPU-enabled Bottlerocket variant
 
 ## GitHub language statistics
 
@@ -65,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 67
 - Forks at capture: 47
 - Last updated: 2026-10-22T00:05:55Z
-- Last pushed: 2026-11-13T18:52:26Z
+- Last pushed: 2026-12-14T23:11:50Z
 - Topics: Not supplied
 
 ## Required manual review

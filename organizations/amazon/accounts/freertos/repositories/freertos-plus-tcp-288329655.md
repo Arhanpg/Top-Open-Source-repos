@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/blob/main/README.md)
 - README blob SHA: 1a669d14cb3141408049b6c93fcbb44664202407
+- README bytes captured: 9798
+- README truncated at capture limit: False
 - Repository ID: 288329655
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:14:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:53:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> FreeRTOS-Plus-TCP is a lightweight TCP/IP stack for FreeRTOS. It provides a familiar Berkeley sockets interface, making it as simple to use and learn as possible. FreeRTOS-Plus-TCP's features and RAM footprint are fully scalable, making FreeRTOS-Plus-TCP equally applicable to smaller lower throughput microcontrollers as well as larger higher throughput microprocessors. This library has undergone static code analysis and checks for compliance with the MISRA coding standard. Any deviations from the MISRA C:2012 guidelines are documented under MISRA Deviations. The library is validated for memory safety and data structure invariance through the CBMC automated reasoning tool for the functions that parse data
+> The easiest way to If you wish to
 
 ### README headings
 
@@ -45,15 +48,27 @@ This is repository-owner metadata, not an independently verified technical summa
 - Kernel sources
 - CBMC
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting started
+
+> The easiest way to
+
+### Limitations and security: Generating pre V3.0.0 folder structure for backward compatibility:
+
+> If you wish to
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| C | 11,259,695 |
-| CMake | 313,967 |
-| Python | 99,163 |
+| C | 11,304,424 |
+| CMake | 313,928 |
+| Python | 98,975 |
 | Makefile | 611 |
 
 ## Build and dependency manifest paths
@@ -76,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 220
-- Forks at capture: 225
-- Last updated: 2026-11-21T10:02:18Z
-- Last pushed: 2026-10-16T17:04:48Z
+- Stars at capture: 223
+- Forks at capture: 231
+- Last updated: 2026-12-18T17:27:11Z
+- Last pushed: 2026-12-18T20:27:24Z
 - Topics: Not supplied
 
 ## Required manual review

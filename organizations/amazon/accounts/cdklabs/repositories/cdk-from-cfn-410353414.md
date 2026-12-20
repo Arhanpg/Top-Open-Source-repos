@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:35:26+00:00
+- Captured: 2026-12-20T11:45:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,12 +60,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 845,995 |
-| C# | 207,278 |
-| Java | 187,613 |
-| Go | 152,834 |
-| TypeScript | 142,034 |
-| Python | 136,793 |
+| Rust | 849,433 |
+| C# | 207,764 |
+| Java | 188,177 |
+| Go | 155,036 |
+| TypeScript | 142,500 |
+| Python | 137,271 |
 | Just | 819 |
 
 ## Build and dependency manifest paths
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 72
-- Forks at capture: 31
+- Forks at capture: 32
 - Last updated: 2026-12-02T19:33:46Z
-- Last pushed: 2026-12-12T00:29:11Z
+- Last pushed: 2026-12-19T00:21:46Z
 - Topics: Not supplied
 
 ## Required manual review

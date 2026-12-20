@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T07:51:48+00:00'
-evidence_fingerprint: 4567b16be0a18ce0288d8a11c7373ea5150f10edb780d14dbfa020c48ec22d13
+generated_at: '2026-12-20T12:53:04+00:00'
+evidence_fingerprint: b2d9b5abd6a6648bd4ed7445ff40ff19aaa348d1da0edae996c5ecf8fd12a6bf
 repository_metadata:
   company: SAP
   account: SAP
@@ -16,7 +16,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T19:45:01Z'
+  pushed_at: '2026-12-19T10:16:09Z'
   stars: 45
   readme_url: https://github.com/SAP/ai-sdk-java/blob/main/README.md
   readme_path: README.md
@@ -26,16 +26,16 @@ repository_metadata:
   - core/pom.xml
   - orchestration/pom.xml
   - core-services/batch/pom.xml
+  - core-services/context-registry/pom.xml
   - core-services/document-grounding/pom.xml
-  - core-services/prompt-registry/pom.xml
   source_files_inspected:
   - sample-code/spring-app/src/main/java/com/sap/ai/sdk/app/Application.java
+  - core-services/context-registry/src/main/java/com/sap/ai/sdk/context/registry/ContextRegistryClient.java
   - core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/MetadataConfigurationsApi.java
   - core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/PipelinesApi.java
-  - core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/RetrievalApi.java
   repository_tree:
     status: captured
-    sha: f817d17aa5fe2f2f17143a146d9a4b2ac7531cc2
+    sha: a8b30c9b5496bf5252a99fe5d4b25f8cc10bb761
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -53,7 +53,6 @@ analysis:
     - JavaScript
     frameworks_and_libraries: []
     dependencies:
-    - ${project.artifactId}
     - anthropic
     - anthropic-java-core
     - assertj-core
@@ -67,6 +66,7 @@ analysis:
     - commons-codec
     - connectivity-apache-httpclient5
     - connectivity-oauth
+    - context-registry
     - core
     - dependency-check-maven
     - document-grounding
@@ -143,6 +143,7 @@ analysis:
     - spring-ai-model
     - spring-app
     - swagger-annotations
+    - tabular-orchestration
     - vavr
     - wiremock
     build_and_package_tools:
@@ -152,8 +153,8 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample-code/spring-app/src/main/java/com/sap/ai/sdk/app/Application.java,
-    core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/MetadataConfigurationsApi.java,
-    core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/PipelinesApi.java, core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/RetrievalApi.java'
+    core-services/context-registry/src/main/java/com/sap/ai/sdk/context/registry/ContextRegistryClient.java, core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/MetadataConfigurationsApi.java,
+    core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/PipelinesApi.java'
   setup_and_usage: []
   limitations:
   - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
@@ -171,7 +172,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: 65c279eefde08651b312ee368368d23816131591
+  blob_sha: 34645eb23c21d2734b2d88b56c701acf84431e52
   retrieved: true
 - type: manifest
   path: core/pom.xml
@@ -186,26 +187,30 @@ evidence_sources:
   blob_sha: d05d23010c1bd9f696aaf0a33b156cd3f426a1a3
   retrieved: true
 - type: manifest
+  path: core-services/context-registry/pom.xml
+  blob_sha: 3ca618f31ad139f73c467b175b0cc01ca6f289fc
+  retrieved: true
+- type: manifest
   path: core-services/document-grounding/pom.xml
   blob_sha: f9894f7ac68c82aa89821f8247918268701f02c1
   retrieved: true
-- type: manifest
-  path: core-services/prompt-registry/pom.xml
-  blob_sha: bbf1970a992ba233df7639be7949ec5c1cdc4b96
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 8846805
-    HTML: 111134
+    Java: 10147270
+    HTML: 121075
     Python: 8851
     JavaScript: 5490
 - type: Git tree
   status: captured
-  sha: f817d17aa5fe2f2f17143a146d9a4b2ac7531cc2
+  sha: a8b30c9b5496bf5252a99fe5d4b25f8cc10bb761
   truncated: false
 - type: source_file
   path: sample-code/spring-app/src/main/java/com/sap/ai/sdk/app/Application.java
   blob_sha: ad3c97f32792e865a1f0a4599651ea89a2a5762f
+  retrieved: true
+- type: source_file
+  path: core-services/context-registry/src/main/java/com/sap/ai/sdk/context/registry/ContextRegistryClient.java
+  blob_sha: 668fc077c21dc8b44ac4d2870181f4f41dbab72b
   retrieved: true
 - type: source_file
   path: core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/MetadataConfigurationsApi.java
@@ -214,8 +219,4 @@ evidence_sources:
 - type: source_file
   path: core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/PipelinesApi.java
   blob_sha: acac2e18a835be7e1256097b2df314ef244f7c27
-  retrieved: true
-- type: source_file
-  path: core-services/document-grounding/src/main/java/com/sap/ai/sdk/grounding/client/RetrievalApi.java
-  blob_sha: 3b9608d4d1483af9165503d157a9bb57f3f7c34d
   retrieved: true

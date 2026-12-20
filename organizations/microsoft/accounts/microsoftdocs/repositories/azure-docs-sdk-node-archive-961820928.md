@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/MicrosoftDocs/azure-docs-sdk-node-archive/blob/main/README.md)
 - README blob SHA: 9828ee889cedf11924facfa7ebde50aa5fa14e84
+- README bytes captured: 2140
+- README truncated at capture limit: False
 - Repository ID: 961820928
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:47:01+00:00
+- Captured: 2026-12-20T11:36:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your contribution. For details, visit https://cla.opensource.microsoft.com. When you submit a pull request, a CLA bot will automatically determine whether you need to provide a CLA and decorate the PR appropriately (e.g., status check, comment). Simply follow the instructions provided by the bot. You will only need to do this once across all repos using our CLA. This project has adopted the Microsoft Open Source Code of
+> This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor License Agreement (CLA) declaring that you have the right to,
 
 ### README headings
 
 - Contributing
 - Legal Notices
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Contributing
+
+> This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor License Agreement (CLA) declaring that you have the right to,
 
 ## GitHub language statistics
 
@@ -58,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 3
 - Last updated: 2026-10-28T23:24:21Z
-- Last pushed: 2026-10-29T17:42:27Z
+- Last pushed: 2026-12-18T23:24:14Z
 - Topics: Not supplied
 
 ## Required manual review

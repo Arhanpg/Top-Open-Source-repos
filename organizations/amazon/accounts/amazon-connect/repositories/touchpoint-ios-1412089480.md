@@ -6,8 +6,8 @@
 - Repository: [amazon-connect/touchpoint-ios](https://github.com/amazon-connect/touchpoint-ios)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/touchpoint-ios/blob/main/README.md)
-- README blob SHA: f2b7f9ab66308ca483048cdacc5014eee449a883
-- README bytes captured: 33493
+- README blob SHA: c6280862c223a0126e26758acff2784d01217827
+- README bytes captured: 46842
 - README truncated at capture limit: False
 - Repository ID: 1412089480
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:20:51+00:00
+- Captured: 2026-12-20T09:45:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Developer guide
 - How the pieces fit
 - 1. Your backend
+- Using Touchpoint web's endpoints
 - 2. Chat
 - 3. The assistant: choices, cards and custom modalities
 - 4. Sign-in (Authenticate Customer)
@@ -73,10 +74,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,943,326 |
-| Shell | 64,570 |
-| Python | 13,570 |
-| Makefile | 3,963 |
+| Swift | 2,116,945 |
+| Shell | 64,594 |
+| Python | 13,341 |
+| Makefile | 3,929 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-11-12T01:26:14Z
-- Last pushed: 2026-12-11T18:32:46Z
+- Last pushed: 2026-12-17T20:32:59Z
 - Topics: amazon-connect, aws, callkit, chat, contact-center, customer-service, ios, sdk, swift, swift-package-manager, swiftui, webrtc
 
 ## Required manual review

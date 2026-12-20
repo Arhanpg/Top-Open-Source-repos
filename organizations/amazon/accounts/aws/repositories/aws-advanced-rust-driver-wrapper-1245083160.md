@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-rust-driver-wrapper](https://github.com/aws/aws-advanced-rust-driver-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-rust-driver-wrapper/blob/main/README.md)
-- README blob SHA: 885cdd7fdfbea2a98e3c7322085b7c329be2df30
-- README bytes captured: 4782
+- README blob SHA: 9259f6e8583c306e65b69f1e67ee4faa44cad282
+- README bytes captured: 5321
 - README truncated at capture limit: False
 - Repository ID: 1245083160
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:31:14+00:00
+- Captured: 2026-12-20T11:44:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 4,655,921 |
+| Rust | 4,659,886 |
 | Java | 236,908 |
 
 ## Build and dependency manifest paths
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 1
-- Last updated: 2026-12-11T15:58:03Z
-- Last pushed: 2026-12-12T03:02:23Z
+- Last updated: 2026-12-14T18:17:50Z
+- Last pushed: 2026-12-18T23:47:40Z
 - Topics: Not supplied
 
 ## Required manual review

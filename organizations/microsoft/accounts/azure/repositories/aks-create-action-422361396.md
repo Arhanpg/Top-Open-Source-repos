@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:27:47+00:00
+- Captured: 2026-12-20T11:21:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 9
-- Forks at capture: 19
+- Forks at capture: 20
 - Last updated: 2026-10-14T18:09:13Z
-- Last pushed: 2026-10-15T04:16:15Z
+- Last pushed: 2026-12-15T22:08:10Z
 - Topics: action, actions, aks, azure, create, github-action, github-actions, k8s, kubernetes
 
 ## Required manual review

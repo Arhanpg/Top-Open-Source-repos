@@ -6,7 +6,7 @@
 - Repository: [microsoft/amplifier-smart-tool-reality-check](https://github.com/microsoft/amplifier-smart-tool-reality-check)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-smart-tool-reality-check/blob/main/README.md)
-- README blob SHA: e07b2ca4421fe8684b0c9e75884b3718f13084f9
+- README blob SHA: 467cb59fbf627afbd94e074b787f9655ca5bac0e
 - README bytes captured: 9220
 - README truncated at capture limit: False
 - Repository ID: 1422469164
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:08:21+00:00
+- Captured: 2026-12-20T09:19:23+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HTML | 2,579,989 |
+| HTML | 2,511,329 |
 | Python | 1,102,284 |
 | TypeScript | 284,755 |
 | CSS | 53,271 |
@@ -86,7 +86,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured) — dependency clues: amplifier-agent, certifi, claude-agent-sdk, digital-twin-universe, fastapi, filelock, jsonschema, mcp, microsoft-copilot-sdk, openai-codex, platformdirs, psutil, pydantic, pyyaml, reality-check, typer, uvicorn
-- app/package.json (capture: captured) — dependency clues: @babel/core, @base-ui/react, @eslint/js, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/ext-apps, @rolldown/plugin-babel, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, babel-plugin-react-compiler, class-variance-authority, clsx, eslint, eslint-config-prettier, eslint-plugin-better-tailwindcss, eslint-plugin-react-hooks, eslint-plugin-react-refresh
+- app/package.json (capture: captured) — dependency clues: @babel/core, @base-ui/react, @eslint/js, @modelcontextprotocol/client, @modelcontextprotocol/core, @modelcontextprotocol/ext-apps, @rolldown/plugin-babel, @tailwindcss/vite, @types/node, @types/react, @types/react-dom, @typescript/native, @vitejs/plugin-react, babel-plugin-react-compiler, class-variance-authority, clsx, eslint, eslint-config-prettier, eslint-plugin-better-tailwindcss, eslint-plugin-react-hooks
 - site/requirements.txt (capture: captured) — dependency clues: PyYAML, markdown-it-py
 - evaluations/environment/Dockerfile (capture: captured)
 - evaluations/data/dtu-dashboard/Dockerfile (capture: captured)
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5
-- Forks at capture: 1
-- Last updated: 2026-11-28T19:18:01Z
-- Last pushed: 2026-12-11T21:35:19Z
+- Stars at capture: 4
+- Forks at capture: 2
+- Last updated: 2026-12-14T09:35:17Z
+- Last pushed: 2026-12-18T19:23:51Z
 - Topics: Not supplied
 
 ## Required manual review

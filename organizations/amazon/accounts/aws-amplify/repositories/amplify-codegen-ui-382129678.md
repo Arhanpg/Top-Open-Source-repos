@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-amplify/amplify-codegen-ui/blob/main/README.md)
 - README blob SHA: 95f88dd384b1efa45733d86b49befa61a6b71d9e
+- README bytes captured: 8997
+- README truncated at capture limit: False
 - Repository ID: 382129678
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:40:07+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:07:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Generate React components for use in an AWS Amplify project. Amplify Codegen UI supports component generation in Node or a browser environment. import { AmplifyRenderer, StudioTemplateRendererFactory, StudioTemplateRendererManager, } from '@aws-amplify/codegen-ui-react'; const renderConfig = {}; const outputConfig = { outputPathDir: './src/ui-components'; }; const componentRendererFactory = new StudioTemplateRendererFactory( (component) => new AmplifyRenderer(component, renderConfig), ); const rendererManager = new StudioTemplateRendererManager(componentRendererFactory, outputConfig); const component = { id: '1234-5678-9010', componentType: 'Text', name: 'TextPrimitive', properties: { label: { value: 'Hello world', }, }, }; rendererManager.renderSchemaToTemplate(component); import { ReactThemeStudioTemplateRenderer, StudioTemplateRendererFactory, StudioTemplateRendererManager, } from '@aws-amplify/codegen-ui-react'; const renderConfig = {}; const outputConfig = { outputPathDir: './src/ui-components'; }; const themeRendererFactory
+> Amplify Codegen UI supports import { AmplifyRenderer, StudioTemplateRendererFactory,
 
 ### README headings
 
@@ -47,6 +50,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - module
 - renderTypeDeclarations
 - Contributing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Usage
+
+> Amplify Codegen UI supports
+
+### Architecture and design: Components
+
+> import { AmplifyRenderer, StudioTemplateRendererFactory,
 
 ## GitHub language statistics
 
@@ -81,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 31
 - Last updated: 2026-11-09T13:26:39Z
-- Last pushed: 2026-11-09T13:26:36Z
+- Last pushed: 2026-12-18T10:43:45Z
 - Topics: amplify, aws, aws-amplify, javascript, react
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/CI-CD-Github-Actions/blob/main/README.md)
 - README blob SHA: 3b4ca5c4cda069923a45cdd7f6eb089c699bdd17
+- README bytes captured: 3247
+- README truncated at capture limit: False
 - Repository ID: 323997802
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,15 +22,24 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:36:39+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:47:40+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains common GitHub Actions for use in CI/CD on FreeRTOS, and Repositories. This currently includes: FreeRTOS Repositories: and FreeRTOS-Cellular-Interface, FreeRTOS-Library Repositories: and coreSNTP, AWS-Library Repositories: and Sigv4 Currently, this repository contains actions for the following code quality checks that are run on FreeRTOS libraries. * **Complexity** - Uses to verify that the complexity score of library functions is less than 16. * **Clang-Formatting** - Validates all code files of a repository comply to the formatting standard defined in clang-format. * **Uncrustify Formatting** - Validates all files of a repository comply to the formatting standard defined in uncrustify.cfg. *
+> This repository contains common GitHub Actions for use in CI/CD on FreeRTOS, and Repositories. This currently includes: FreeRTOS Repositories: and FreeRTOS-Cellular-Interface, FreeRTOS-Library Repositories: and coreSNTP,
 
 ### README headings
 
 - [CI-CD-Github-Actions](https://github.com/FreeRTOS/CI-CD-Github-Actions)
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: [CI-CD-Github-Actions](https://github.com/FreeRTOS/CI-CD-Github-Actions)
+
+> This repository contains common GitHub Actions for use in CI/CD on FreeRTOS, and Repositories. This currently includes: FreeRTOS Repositories: and FreeRTOS-Cellular-Interface, FreeRTOS-Library Repositories: and coreSNTP,
 
 ## GitHub language statistics
 
@@ -41,7 +52,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Rust | 8,322 |
 | HTML | 1,081 |
 | Makefile | 360 |
-| Tree-sitter Query | 80 |
 
 ## Build and dependency manifest paths
 
@@ -66,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 25
 - Forks at capture: 33
 - Last updated: 2026-07-20T19:08:38Z
-- Last pushed: 2026-11-17T17:47:58Z
+- Last pushed: 2026-12-15T17:40:16Z
 - Topics: Not supplied
 
 ## Required manual review

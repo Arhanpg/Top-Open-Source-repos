@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:05:25+00:00'
-evidence_fingerprint: bc5ae4a63c72b335897f42106d9f45445f314544835f8b667612421634bc3a71
+generated_at: '2026-12-20T12:29:55+00:00'
+evidence_fingerprint: a9eee38d59497cf0e042db45f326f73cd1cddb23c856adb88005998781a9b90b
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -43,7 +43,15 @@ analysis:
   why_used: Verification infrastructure for the Isabelle/HOL interactive proof assistant
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Isabelle
+    - Scala
+    - Python
+    - Standard ML
+    - Makefile
+    - Shell
+    - TeX
+    - OCaml
     frameworks_and_libraries: []
     dependencies:
     - mcp
@@ -100,7 +108,15 @@ evidence_sources:
   blob_sha: e192a3f3b486ec9b96d25b20455f52536a1a0935
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Isabelle: 3831909
+    Scala: 2333131
+    Python: 922374
+    Standard ML: 501044
+    Makefile: 38415
+    Shell: 35086
+    TeX: 26463
+    OCaml: 10094
 - type: Git tree
   status: captured
   sha: a45e3d130709357c60bc6cf76e9616f79f548b02

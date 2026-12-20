@@ -6,8 +6,8 @@
 - Repository: [cap-java/cds-feature-notifications](https://github.com/cap-java/cds-feature-notifications)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-notifications/blob/main/README.md)
-- README blob SHA: 3b1e7e21c01d8291d92a19a7a18fc6a4ddbc82bd
-- README bytes captured: 47688
+- README blob SHA: 17261ed7e9ddcba408637d662a3f1772d5c63272
+- README bytes captured: 48635
 - README truncated at capture limit: False
 - Repository ID: 1242394765
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:55:52+00:00
+- Captured: 2026-12-20T09:03:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,7 +85,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 324,064 |
-| CAP CDS | 38,037 |
+| CAP CDS | 39,476 |
 | HTML | 4,045 |
 | JavaScript | 408 |
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-10-02T15:30:31Z
-- Last pushed: 2026-12-09T13:39:55Z
+- Last pushed: 2026-12-18T07:45:06Z
 - Topics: btp, cap, java, notifications, plugin
 
 ## Required manual review

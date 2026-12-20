@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:28:09+00:00
+- Captured: 2026-12-20T10:41:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 189
-- Forks at capture: 102
+- Forks at capture: 103
 - Last updated: 2026-12-11T01:06:14Z
-- Last pushed: 2026-12-09T16:34:27Z
+- Last pushed: 2026-12-17T15:30:30Z
 - Topics: agent-landing-zone, ai-agents, azure, azure-ai-search, document-ingestion, generative-ai, microsoft-foundry, python, rag, sharepoint
 
 ## Required manual review

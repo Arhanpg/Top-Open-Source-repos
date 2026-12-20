@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-ai-acceleration-kr](https://github.com/aws-samples/sample-agentic-ai-acceleration-kr)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-ai-acceleration-kr/blob/main/README.md)
-- README blob SHA: 39dc137c8e35f12e052e2c94d00d7fde9950e1b5
-- README bytes captured: 3631
+- README blob SHA: 7732e923cd720548d9f5886347785bc61ef4dc4c
+- README bytes captured: 4073
 - README truncated at capture limit: False
 - Repository ID: 1236390867
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:49:43+00:00
+- Captured: 2026-12-20T10:48:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,20 +53,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 17,757,013 |
-| TypeScript | 4,401,906 |
-| HCL | 823,469 |
-| Shell | 421,665 |
+| Python | 18,235,615 |
+| TypeScript | 4,402,837 |
+| HCL | 824,413 |
+| Shell | 496,850 |
 | JavaScript | 291,945 |
 | PowerShell | 130,936 |
 | PLpgSQL | 127,592 |
 | CSS | 124,531 |
+| Dockerfile | 64,608 |
 | HTML | 63,796 |
-| Dockerfile | 53,186 |
 | Inno Setup | 50,486 |
 | Lua | 44,336 |
 | Go Template | 40,194 |
 | Batchfile | 11,988 |
+| Go | 5,545 |
 | Makefile | 4,162 |
 | Kotlin | 1,836 |
 | Ruby | 357 |
@@ -94,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 44
 - Forks at capture: 23
 - Last updated: 2026-11-08T01:15:56Z
-- Last pushed: 2026-12-13T11:38:17Z
+- Last pushed: 2026-12-20T06:18:36Z
 - Topics: agentic-ai, ai-agents, amazon-bedrock, aws, aws-samples, bedrock-agentcore
 
 ## Required manual review

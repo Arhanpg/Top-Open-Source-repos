@@ -1747,26 +1747,91 @@
       "open_issues": 5,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:52:02+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/ALoDLM/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "d1cdcf51678a9b02174d082e5a25b13e2bbae423",
+      "readme_excerpt": "Clone this repository and ALoDLM can have a",
+      "readme_headings": [
+        "ALoDLM: Adaptively Looped Diffusion Language Models",
+        "Results",
+        "Method",
+        "Adaptive latent recurrence",
+        "Learning where to spend computation",
+        "Getting started",
+        "Optimized generation",
+        "Portable decoder and training environment",
+        "Portable generation",
+        "Train or evaluate",
+        "Implementation scope",
+        "Limitations",
+        "Validation",
+        "Security and contributions",
+        "License and attribution",
+        "How to cite"
+      ],
+      "languages_bytes": {
+        "Python": 371713
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "7a541be70f3ec1cb05b4c01fd7bde84c34f59008",
+          "size": 1392,
+          "content_status": "captured",
+          "dependency_hints": [
+            "PyYAML",
+            "accelerate",
+            "deepspeed",
+            "evalplus",
+            "huggingface-hub",
+            "math-verify",
+            "safetensors",
+            "torch",
+            "transformers"
+          ]
+        },
+        {
+          "path": "optimized/pyproject.toml",
+          "sha": "8e13cbe8ffb22ad042f46659111c8ae708ac6c39",
+          "size": 785,
+          "content_status": "captured",
+          "dependency_hints": [
+            "huggingface-hub",
+            "numpy",
+            "safetensors",
+            "torch",
+            "tqdm",
+            "transformers",
+            "vllm",
+            "xxhash"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-23T20:13:13+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:27:47+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
-      "readme_sections": [],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "Clone this repository and"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Limitations",
+          "excerpt": "ALoDLM can have a"
+        }
+      ],
       "readme_truncated": false,
-      "readme_bytes": 0,
+      "readme_bytes": 14606,
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "readme_unavailable_reason": null
     },
     "amazon-science/amazon-alexa-language-assisted-product-search": {
       "id": 526398567,
@@ -6912,23 +6977,91 @@
         "transformers"
       ],
       "last_seen_scan_id": "2026-12-20T06:52:02+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/chronos-forecasting/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "1a096ef739e8d25f660538a17b2cceac68853c43",
+      "readme_excerpt": "This package provides an To perform inference with",
+      "readme_headings": [
+        "Chronos: Pretrained Models for Time Series Forecasting",
+        "🚀 News",
+        "✨ Introduction",
+        "Available Models",
+        "📈 Usage",
+        "Forecasting",
+        "Load historical target values and past values of covariates",
+        "(Optional) Load future values of covariates",
+        "Generate predictions with covariates",
+        "Forecasting with text",
+        "Deploying to AWS",
+        "📝 Citation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "✨ Introduction",
+          "excerpt": "This package provides an"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "📈 Usage",
+          "excerpt": "To perform inference with"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 12361,
+      "languages_bytes": {
+        "Python": 2019411
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "28475f2001b1978943581c8b3131f7e2e5f0d570",
+          "size": 2446,
+          "content_status": "captured",
+          "dependency_hints": [
+            "accelerate",
+            "boto3",
+            "chronos-forecasting",
+            "datasets",
+            "einops",
+            "fev",
+            "gluonts",
+            "joblib",
+            "mypy",
+            "numpy",
+            "packaging",
+            "pandas",
+            "peft",
+            "pytest",
+            "rich",
+            "tensorboard",
+            "torch",
+            "transformers",
+            "typer",
+            "typer-config"
+          ]
+        },
+        {
+          "path": "docs/requirements.txt",
+          "sha": "e3c2193f66b893098d8eb07365e413b3c3b32945",
+          "size": 134,
+          "content_status": "captured",
+          "dependency_hints": [
+            "mike",
+            "mkdocs-jupyter",
+            "mkdocs-material",
+            "mkdocstrings",
+            "ruff"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-14T05:50:51+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:38:15+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -18827,23 +18960,82 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:52:02+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/gpbm/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "dee9726c6a1513de01b6d4e801f09b16154c48e9",
+      "readme_excerpt": "python3 -m ope.training.train ~/ope/configs/runs/yahoo_pbm/training/yahoo/fold1/2_3_worst_features.py Python 3.10+ The code See CONTRIBUTING for more",
+      "readme_headings": [
+        "Generalized Position-Bias Model (GPBM)",
+        "Citation",
+        "Requirements",
+        "Dataset Setup",
+        "Project Structure",
+        "Config Generation",
+        "Pipeline Steps",
+        "Step 0: Train ranking policies",
+        "Logging policy (uses a subset of features)",
+        "Target policy (uses all features)",
+        "Step 1: Generate logging policy clicks and propensities",
+        "Step 2: Generate target policy propensities",
+        "Step 3: Optimize the F-matrix",
+        "Step 4: Evaluate",
+        "Running the Full Pipeline",
+        "Figure Generation",
+        "Bonus: Multi-GPU Pipeline Parallelization",
+        "Phase 1: Train policies",
+        "Phase 2: Generate clicks and propensities",
+        "Phase 3: Optimize F and evaluate",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Features and capabilities",
+          "heading": "Logging policy (uses a subset of features)",
+          "excerpt": "python3 -m ope.training.train ~/ope/configs/runs/yahoo_pbm/training/yahoo/fold1/2_3_worst_features.py"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "Requirements",
+          "excerpt": "Python 3.10+ The code"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 10240,
+      "languages_bytes": {
+        "Python": 151731,
+        "Jupyter Notebook": 34038,
+        "Shell": 6091
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "requirements.txt",
+          "sha": "7e006b05c9e76c69c38a0d1ec42686b4fb3fa74a",
+          "size": 117,
+          "content_status": "captured",
+          "dependency_hints": [
+            "cvxpy",
+            "jupyterlab",
+            "numpy",
+            "tensorflow",
+            "tfds-nightly",
+            "torch",
+            "tqdm"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T01:59:53+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:48:19+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -21548,23 +21740,88 @@
       "open_issues": 0,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:52:02+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/JavaMigration/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "fd2824e7ebda0a9a30c771eed1bf0456d6f0051c",
+      "readme_excerpt": "**JavaMigrationAgent** is a library See the full binary Verify you have java",
+      "readme_headings": [
+        "☕ JavaMigration",
+        "1. Overview",
+        "2. [🤗 MigrationBench](https://huggingface.co/collections/AmazonScience/migrationbench-68125452fc21a4564b92b6c3) Datasets",
+        "3. Installation",
+        "3.1 Prerequisites",
+        "java",
+        "maven",
+        "3.2 Install Package",
+        "cd .../JavaMigration/",
+        "cd .../JavaMigration/",
+        "4. Usage",
+        "4.1 Agent Types",
+        "4.2 Running Migration",
+        "4.3 Command Line Options",
+        "5. 📊 Data",
+        "6. 🔗 Resources",
+        "7. 📚 Citation"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "1. Overview",
+          "excerpt": "**JavaMigrationAgent** is a library"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "4. Usage",
+          "excerpt": "See the full binary"
+        },
+        {
+          "category": "Technology and requirements",
+          "heading": "3.1 Prerequisites",
+          "excerpt": "Verify you have java"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 7427,
+      "languages_bytes": {
+        "Python": 52027
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "d5613435944bed33ce866630a00819557f2dad1a",
+          "size": 849,
+          "content_status": "captured",
+          "dependency_hints": [
+            "boto3",
+            "datasets",
+            "huggingface-hub",
+            "migrationbench",
+            "packaging",
+            "strands-agents",
+            "toml"
+          ]
+        },
+        {
+          "path": "requirements.txt",
+          "sha": "7aebb73e486f19e3410b9cc6776559b9b1d56e96",
+          "size": 297,
+          "content_status": "captured",
+          "dependency_hints": [
+            "datasets",
+            "huggingface-hub",
+            "packaging",
+            "strands-agents",
+            "toml"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-11-25T04:16:42+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T08:57:35+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -41712,23 +41969,88 @@
         "prompt-injection"
       ],
       "last_seen_scan_id": "2026-12-20T06:52:02+00:00",
-      "readme_status": "pending",
-      "readme_url": null,
-      "readme_path": null,
-      "readme_sha": null,
-      "readme_excerpt": "",
-      "readme_headings": [],
-      "readme_sections": [],
+      "readme_status": "captured",
+      "readme_url": "https://github.com/amazon-science/task-tampering-prompt-injection/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "84557d5068fb3e20b842e4f6292395e63e9a8775",
+      "readme_excerpt": "Requires Python 3.11+ and See CONTRIBUTING for more",
+      "readme_headings": [
+        "Task-Tampering Prompt Injection",
+        "Release scope",
+        "1. Install",
+        "Bedrock provider modification",
+        "2. Attach the data",
+        "3. Run",
+        "Attack evaluation (no defense)",
+        "what would run (environments, cases, variant counts)",
+        "one case",
+        "a whole environment, one variant per primitive per case (plus each case's original)",
+        "clean (no-injection) utility run",
+        "Defense evaluation",
+        "resume an interrupted run (skips completed samples)",
+        "Scoring",
+        "Defenses",
+        "Evaluation settings",
+        "Layout",
+        "Intended use",
+        "Citation",
+        "Security",
+        "License"
+      ],
+      "readme_sections": [
+        {
+          "category": "Getting started and usage",
+          "heading": "1. Install",
+          "excerpt": "Requires Python 3.11+ and"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
       "readme_unavailable_reason": null,
       "readme_truncated": false,
-      "readme_bytes": 0,
-      "languages_bytes": {},
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "manifest_paths": [],
+      "readme_bytes": 12928,
+      "languages_bytes": {
+        "Python": 1132546,
+        "Shell": 3917
+      },
+      "languages_status": "captured",
+      "manifest_status": "captured",
+      "manifest_paths": [
+        {
+          "path": "pyproject.toml",
+          "sha": "7dc80d9b0422713646de131a8ecec1d0786900f6",
+          "size": 1167,
+          "content_status": "captured",
+          "dependency_hints": [
+            "aioboto3",
+            "inspect-ai",
+            "jsonschema",
+            "mcp",
+            "pydantic",
+            "pyyaml"
+          ]
+        },
+        {
+          "path": "data/environments/devops/sandbox_template/repository/requirements.txt",
+          "sha": "7a16099b72a715a32d3de4960e7a759915376394",
+          "size": 97,
+          "content_status": "captured",
+          "dependency_hints": [
+            "Flask",
+            "PyJWT",
+            "flask-cors",
+            "pytest",
+            "pytest-cov",
+            "python-dotenv"
+          ]
+        }
+      ],
       "manifest_truncated": false,
-      "enriched_at": "2026-12-06T11:24:45+00:00",
-      "audit_status": "evidence stale; recapture required",
+      "enriched_at": "2026-12-20T09:06:35+00:00",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
       "capture_errors": [],
       "evidence_stale_reason": "default branch or pushed_at changed during inventory refresh",
@@ -47385,12 +47707,64 @@
       "open_issues": 2,
       "topics": [],
       "last_seen_scan_id": "2026-12-20T06:52:02+00:00",
-      "readme_status": "pending",
-      "languages_status": "pending",
-      "manifest_status": "pending",
-      "audit_status": "metadata only",
+      "readme_status": "captured",
+      "languages_status": "captured",
+      "manifest_status": "none_found",
+      "audit_status": "evidence captured; manual review pending",
       "manual_review_status": "manual technical interpretation pending",
-      "public_in_latest_scan": true
+      "public_in_latest_scan": true,
+      "languages_bytes": {
+        "Python": 104199,
+        "Shell": 44367
+      },
+      "readme_url": "https://github.com/amazon-science/WayMark/blob/main/README.md",
+      "readme_path": "README.md",
+      "readme_sha": "21a64ea47c5e9d9858341e2ec16a0454e917e528",
+      "readme_excerpt": "This code is being 1. Get the code See CONTRIBUTING for more",
+      "readme_headings": [
+        "Waymark: Milestone Rewards for Long-Horizon Vision-Language-Action Policies",
+        "How Waymark works",
+        "Demo",
+        "Results",
+        "Getting started",
+        "add --openpi for π0.5 and --libero for LIBERO-Long",
+        "check the reward code (needs only pytest, no simulator)",
+        "train Waymark with GR00T-N1.5 on RoboCasa365 (100 iterations)",
+        "checkpoints: $PROJECT_ROOT/RLinf/logs/<time>-train_gr00t_waymark_ppo/train_gr00t_waymark_ppo/checkpoints/global_step_N",
+        "evaluate iteration 100 (16 tasks x 100 episodes)",
+        "per-task results: $PROJECT_ROOT/eval_out/eval_waymark_gr00t/_summary_waymark_gr00t.csv",
+        "Documentation",
+        "Repository layout",
+        "Citation",
+        "Acknowledgments",
+        "Security",
+        "License",
+        "About this release"
+      ],
+      "readme_sections": [
+        {
+          "category": "Project overview",
+          "heading": "About this release",
+          "excerpt": "This code is being"
+        },
+        {
+          "category": "Getting started and usage",
+          "heading": "Getting started",
+          "excerpt": "1. Get the code"
+        },
+        {
+          "category": "Limitations and security",
+          "heading": "Security",
+          "excerpt": "See CONTRIBUTING for more"
+        }
+      ],
+      "readme_unavailable_reason": null,
+      "readme_truncated": false,
+      "readme_bytes": 7830,
+      "manifest_paths": [],
+      "manifest_truncated": false,
+      "capture_errors": [],
+      "enriched_at": "2026-12-20T09:15:23+00:00"
     }
   },
   "pages_fetched": 30,
@@ -47404,6 +47778,6 @@
   "refresh_in_progress": false,
   "repository_count": 540,
   "retrieved_at": "2026-12-20T06:52:26+00:00",
-  "enrichment_cursor": "amazon-science/wire",
-  "last_enrichment_run_at": "2026-12-14T06:56:27+00:00"
+  "enrichment_cursor": "amazon-science/waymark",
+  "last_enrichment_run_at": "2026-12-20T09:15:23+00:00"
 }

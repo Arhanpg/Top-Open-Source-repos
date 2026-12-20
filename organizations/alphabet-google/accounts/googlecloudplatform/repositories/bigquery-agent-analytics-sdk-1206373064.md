@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/main/README.md)
-- README blob SHA: d3b7a742c707158fa6d841e7cac891929b3483e6
-- README bytes captured: 18111
+- README blob SHA: 574c03b23077ecf5d3bf6671701a35f23cd2d5a6
+- README bytes captured: 18220
 - README truncated at capture limit: False
 - Repository ID: 1206373064
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:45:07+00:00
+- Captured: 2026-12-20T11:08:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,12 +86,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,232,238 |
+| Python | 12,129,647 |
 | TypeScript | 373,607 |
-| JavaScript | 237,390 |
+| JavaScript | 248,649 |
 | Shell | 115,588 |
-| HTML | 51,479 |
-| CSS | 40,396 |
+| HTML | 49,974 |
+| CSS | 42,997 |
 | Go Template | 21,243 |
 | Dockerfile | 5,267 |
 | Jupyter Notebook | 4,083 |
@@ -117,10 +117,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 74
-- Forks at capture: 35
-- Last updated: 2026-12-08T03:22:36Z
-- Last pushed: 2026-12-13T13:43:50Z
+- Stars at capture: 78
+- Forks at capture: 36
+- Last updated: 2026-12-20T05:58:47Z
+- Last pushed: 2026-12-20T07:01:05Z
 - Topics: adk-python, agent, context-graph, evaluation, observability
 
 ## Required manual review

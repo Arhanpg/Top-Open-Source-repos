@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:16:05+00:00'
-evidence_fingerprint: e8df1c5574c0b2dd95d22220397d210bc38afc243a9f708d1b0f5dcbec2685f6
+generated_at: '2026-12-20T12:40:39+00:00'
+evidence_fingerprint: e2714811b1b3a9548d04908402335108969b0a69137de57dc306f5e8f03d6984
 repository_metadata:
   company: SAP
   account: SAP-cloud-infrastructure
@@ -42,7 +42,19 @@ analysis:
   why_used: An opinionated openstack Web UI for consumer self service and operations.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - JavaScript
+    - Ruby
+    - TypeScript
+    - Haml
+    - SCSS
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
+    - Makefile
+    - Nix
+    - Procfile
     frameworks_and_libraries: []
     dependencies:
     - '@babel/preset-env'
@@ -194,7 +206,19 @@ evidence_sources:
   blob_sha: 221447db1600a550d7e362b6b8dbd1ff2ca891d3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    JavaScript: 2429031
+    Ruby: 1843634
+    TypeScript: 1691179
+    Haml: 393889
+    SCSS: 193670
+    CSS: 33952
+    Shell: 26101
+    HTML: 10385
+    Dockerfile: 7517
+    Makefile: 1666
+    Nix: 161
+    Procfile: 137
 - type: Git tree
   status: captured
   sha: 21a21502a93e4d6a07aac63cfd536f4b86bc82ab

@@ -6,8 +6,8 @@
 - Repository: [dotnet/diagnostics](https://github.com/dotnet/diagnostics)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/diagnostics/blob/main/README.md)
-- README blob SHA: b27cb6a2a6688bf86e35e3cc677f560a15d4d686
-- README bytes captured: 12808
+- README blob SHA: 1fbd5a4d2accd52599d00f716d21c533cbd9c1ed
+- README bytes captured: 12797
 - README truncated at capture limit: False
 - Repository ID: 126257942
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:50:55+00:00
+- Captured: 2026-12-20T11:10:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,15 +52,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 22,668,904 |
-| C# | 10,613,416 |
-| C | 4,105,444 |
-| CMake | 460,351 |
-| Shell | 249,830 |
-| PowerShell | 230,789 |
+| C++ | 21,343,771 |
+| C# | 10,490,370 |
+| C | 4,089,387 |
+| CMake | 447,762 |
+| Shell | 256,520 |
+| PowerShell | 232,104 |
 | Assembly | 200,806 |
-| Python | 80,673 |
-| Batchfile | 53,855 |
+| Batchfile | 55,307 |
+| Python | 18,796 |
 | PHP | 3,380 |
 | Pawn | 2,645 |
 | Dockerfile | 658 |
@@ -86,9 +86,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1335
-- Forks at capture: 408
-- Last updated: 2026-12-13T08:38:11Z
-- Last pushed: 2026-12-13T08:05:08Z
+- Forks at capture: 409
+- Last updated: 2026-12-16T23:27:02Z
+- Last pushed: 2026-12-19T08:03:45Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [swiftlang/vscode-swift](https://github.com/swiftlang/vscode-swift)
 - Default branch: main
 - README: [Open upstream README](https://github.com/swiftlang/vscode-swift/blob/main/README.md)
-- README blob SHA: 21c8e6a3632cd54c1138e918046b170bab3134e5
-- README bytes captured: 5012
+- README blob SHA: a4acbaf9292f10cdbf013a53ea820a797756f2a7
+- README bytes captured: 8810
 - README truncated at capture limit: False
 - Repository ID: 431062272
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,25 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T09:06:46+00:00
+- Captured: 2026-12-20T12:20:14+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This extension adds language support for Swift to Visual Studio Code, providing a seamless experience for developing Swift applications on all supported platforms. It supports
+> **Language features**: code completion, 1. Install Swift on
 
 ### README headings
 
 - Swift for Visual Studio Code
-- Creating New Projects
-- Building and Running Executables
-- Debugging Executables
-- Running Tests
-- Documentation
+- Features
+- Getting started
+- Feature tour
+- Creating new projects
+- Building and running executables
+- Debugging executables
+- Running tests
+- Exploring packages in the Project Panel
+- Previewing documentation
+- Documentation and feedback
 - Extension API
 - Using the API
 - Contributing
@@ -45,9 +50,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Swift for Visual Studio Code
+### Features and capabilities: Features
 
-> This extension adds language support for Swift to Visual Studio Code, providing a seamless experience for developing Swift applications on all supported platforms. It supports
+> **Language features**: code completion,
+
+### Getting started and usage: Getting started
+
+> 1. Install Swift on
 
 ## GitHub language statistics
 
@@ -83,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1074
-- Forks at capture: 128
-- Last updated: 2026-12-11T16:16:10Z
-- Last pushed: 2026-12-13T14:35:13Z
+- Stars at capture: 1076
+- Forks at capture: 132
+- Last updated: 2026-12-17T17:37:26Z
+- Last pushed: 2026-12-16T19:15:05Z
 - Topics: swift, vscode, vscode-extension
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentic-arcade-game-starter](https://github.com/aws-samples/sample-agentic-arcade-game-starter)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentic-arcade-game-starter/blob/main/README.md)
-- README blob SHA: e5b14c85177ddfc64251bf2e9160b5ef069cbbf2
-- README bytes captured: 5899
+- README blob SHA: 26c74790c1a6529f4e6846f8226202a6269b6e85
+- README bytes captured: 6473
 - README truncated at capture limit: False
 - Repository ID: 1106409676
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:53:57+00:00
+- Captured: 2026-12-20T11:13:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,6 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Prerequisites
 - What is Steering?
 - 🚀 Currently Available: Vertical Shooter
+- Optional Amazon GameLift Streams deployment
 - 🎮 What This Creates
 - How to Use This Specification
 - Setup
@@ -99,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 5
-- Forks at capture: 1
-- Last updated: 2026-08-12T21:26:24Z
-- Last pushed: 2026-08-07T05:30:13Z
+- Stars at capture: 6
+- Forks at capture: 3
+- Last updated: 2026-12-17T05:50:37Z
+- Last pushed: 2026-12-18T02:51:49Z
 - Topics: Not supplied
 
 ## Required manual review

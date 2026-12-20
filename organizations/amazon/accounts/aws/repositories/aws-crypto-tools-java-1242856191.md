@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:25:35+00:00
+- Captured: 2026-12-20T12:19:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,15 +49,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 479,550 |
-| Shell | 1,839 |
+| Java | 809,243 |
+| Python | 69,534 |
+| Shell | 6,455 |
+| Kotlin | 4,076 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - build.gradle.kts (capture: captured)
+- build-logic/build.gradle.kts (capture: captured)
+- dbesdk/build.gradle.kts (capture: captured)
 - mpl/build.gradle.kts (capture: captured)
+- sel/build.gradle.kts (capture: captured)
+- build-logic/java-surface/build.gradle.kts (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-12-07T11:54:20Z
-- Last pushed: 2026-12-12T02:02:16Z
+- Last pushed: 2026-12-17T23:36:33Z
 - Topics: Not supplied
 
 ## Required manual review

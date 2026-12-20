@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:26:16+00:00
+- Captured: 2026-12-20T10:46:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 8
 - Last updated: 2026-10-29T12:43:06Z
-- Last pushed: 2026-12-11T10:21:25Z
+- Last pushed: 2026-12-18T13:19:07Z
 - Topics: alert-notifications, cap, cds, nodejs, notifications, plugin, sap-btp, sap-cap
 
 ## Required manual review

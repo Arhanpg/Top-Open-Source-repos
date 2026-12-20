@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:16:42+00:00
+- Captured: 2026-12-20T08:57:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,14 +71,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 51,813 |
+| Python | 52,027 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: boto3, datasets, huggingface-hub, migrationbench, packaging, strands-agents, strands-agents-tools, toml
-- requirements.txt (capture: captured) — dependency clues: datasets, huggingface-hub, packaging, strands, strands-agents-tools, toml
+- pyproject.toml (capture: captured) — dependency clues: boto3, datasets, huggingface-hub, migrationbench, packaging, strands-agents, toml
+- requirements.txt (capture: captured) — dependency clues: datasets, huggingface-hub, packaging, strands-agents, toml
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 9
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-09-30T18:32:37Z
-- Last pushed: 2026-09-30T18:32:14Z
+- Last pushed: 2026-12-16T01:47:15Z
 - Topics: Not supplied
 
 ## Required manual review

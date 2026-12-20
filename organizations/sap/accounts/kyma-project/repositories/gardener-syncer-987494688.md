@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:49:04+00:00
+- Captured: 2026-12-20T10:12:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,13 +64,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Go | 39,534 |
 | Dockerfile | 1,508 |
+| Makefile | 153 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/elliotchance/orderedmap/v3, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/gardener/gardener, github.com/gardener/gardener/pkg/apis, github.com/gardener/oidc-webhook-authenticator, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils, github.com/go-openapi/swag/jsonutils, github.com/go-openapi/swag/loading
+- go.mod (capture: captured) — dependency clues: github.com/Masterminds/semver/v3, github.com/beorn7/perks, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew, github.com/elliotchance/orderedmap/v3, github.com/emicklei/go-restful/v3, github.com/evanphx/json-patch/v5, github.com/fxamacker/cbor/v2, github.com/gardener/gardener, github.com/gardener/gardener/pkg/apis, github.com/gardener/oidc-webhook-authenticator, github.com/go-logr/logr, github.com/go-openapi/core/json, github.com/go-openapi/go-yaml, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/go-openapi/swag/cmdutils, github.com/go-openapi/swag/conv, github.com/go-openapi/swag/fileutils
 - Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -85,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 10
 - Last updated: 2026-10-21T12:38:17Z
-- Last pushed: 2026-12-09T15:17:28Z
+- Last pushed: 2026-12-19T00:55:17Z
 - Topics: Not supplied
 
 ## Required manual review

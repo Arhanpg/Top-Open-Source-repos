@@ -6,8 +6,8 @@
 - Repository: [aws-cloudformation/cloudformation-languageserver](https://github.com/aws-cloudformation/cloudformation-languageserver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-cloudformation/cloudformation-languageserver/blob/main/README.md)
-- README blob SHA: 1662055ad938e9b7674917788e7f72c9f5a88d7f
-- README bytes captured: 5291
+- README blob SHA: 8fc7a210d9f58b979c19fdd14424826252248ce5
+- README bytes captured: 6021
 - README truncated at capture limit: False
 - Repository ID: 1063392018
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:59:51+00:00
+- Captured: 2026-12-20T09:31:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 24
+- Stars at capture: 23
 - Forks at capture: 11
-- Last updated: 2026-12-13T02:57:09Z
-- Last pushed: 2026-12-10T16:26:41Z
+- Last updated: 2026-12-19T13:39:33Z
+- Last pushed: 2026-12-18T22:27:11Z
 - Topics: amazon, aws, aws-cloudformation, cloudformation, language-server, lsp, lsp-server
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentcore-launchpad](https://github.com/aws-samples/sample-agentcore-launchpad)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentcore-launchpad/blob/main/README.md)
-- README blob SHA: e7b837599f66c4020a74102feb647e103fcd8817
-- README bytes captured: 17121
+- README blob SHA: dbb36d7e3ec6ea0cd7b86fa8440ca90c51006b4b
+- README bytes captured: 17309
 - README truncated at capture limit: False
 - Repository ID: 1323656635
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:28:29+00:00
+- Captured: 2026-12-20T10:27:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,14 +75,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 16,213,875 |
-| TypeScript | 9,835,814 |
-| CSS | 629,056 |
+| Python | 16,714,906 |
+| TypeScript | 10,035,509 |
+| CSS | 661,694 |
 | JavaScript | 218,249 |
-| Go Template | 179,702 |
+| Go Template | 180,337 |
 | HTML | 99,251 |
-| Shell | 56,781 |
-| Dockerfile | 6,212 |
+| Shell | 57,056 |
+| Dockerfile | 6,333 |
 | Makefile | 284 |
 
 ## Build and dependency manifest paths
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 29
+- Stars at capture: 30
 - Forks at capture: 16
-- Last updated: 2026-12-09T10:18:17Z
-- Last pushed: 2026-12-08T09:46:34Z
+- Last updated: 2026-12-17T07:50:41Z
+- Last pushed: 2026-12-20T06:03:07Z
 - Topics: Not supplied
 
 ## Required manual review

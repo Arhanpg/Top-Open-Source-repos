@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:10:45+00:00
+- Captured: 2026-12-20T09:42:12+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,13 +54,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 39,030,499 |
-| JavaScript | 6,027,708 |
+| Python | 41,365,670 |
+| JavaScript | 6,049,675 |
 | C# | 269,488 |
 | PowerShell | 108,489 |
 | HTML | 43,790 |
 | Shell | 33,031 |
-| Inno Setup | 15,136 |
+| Inno Setup | 16,685 |
 | CSS | 12,864 |
 
 ## Build and dependency manifest paths
@@ -84,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 9
-- Last updated: 2026-12-12T20:40:55Z
-- Last pushed: 2026-12-13T14:11:19Z
+- Forks at capture: 8
+- Last updated: 2026-12-15T21:11:59Z
+- Last pushed: 2026-12-20T06:21:22Z
 - Topics: Not supplied
 
 ## Required manual review

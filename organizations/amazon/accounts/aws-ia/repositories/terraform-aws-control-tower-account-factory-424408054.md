@@ -6,8 +6,8 @@
 - Repository: [aws-ia/terraform-aws-control_tower_account_factory](https://github.com/aws-ia/terraform-aws-control_tower_account_factory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-ia/terraform-aws-control_tower_account_factory/blob/main/README.md)
-- README blob SHA: c4ac6502646d70f59475e2bd7c1762057ab6e160
-- README bytes captured: 42790
+- README blob SHA: e31c262c3f6961514b8c0dfbe6b9c8593ef8b428
+- README bytes captured: 48814
 - README truncated at capture limit: False
 - Repository ID: 424408054
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:24:50+00:00
+- Captured: 2026-12-20T08:39:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,9 +70,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 342,679 |
-| Python | 333,213 |
-| Smarty | 73,852 |
+| Python | 385,352 |
+| HCL | 360,404 |
+| Smarty | 74,482 |
 | Shell | 5,122 |
 | Jinja | 4,381 |
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- sources/aft-lambda-layer/pyproject.toml (capture: captured) — dependency clues: aws_lambda_powertools, black, boto3, boto3-stubs, botocore, certifi, click, filelock, isort, jsonschema, mypy, pre-commit, pygments, pytest, pytest-cov, pytest-subtests, requests, types-requests, urllib3, virtualenv
+- sources/aft-lambda-layer/pyproject.toml (capture: captured) — dependency clues: aws_lambda_powertools, black, boto3, boto3-stubs, botocore, certifi, click, filelock, isort, jsonschema, mypy, pre-commit, pygments, pytest, pytest-cov, pytest-subtests, pyyaml, requests, types-requests, urllib3
 - sources/aft-lambda-layer/setup.py (capture: captured)
 - examples/multiple-regions-customization/multiple-regions/api_helpers/python/requirements.txt (capture: captured)
 - sources/aft-customizations-repos/aft-global-customizations/api_helpers/python/requirements.txt (capture: captured)
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 824
-- Forks at capture: 600
-- Last updated: 2026-11-12T16:50:57Z
-- Last pushed: 2026-11-11T19:28:05Z
+- Stars at capture: 826
+- Forks at capture: 598
+- Last updated: 2026-12-18T01:25:28Z
+- Last pushed: 2026-12-18T00:25:26Z
 - Topics: control-tower-service-team-owned, repo-does-not-accept-pull-requests
 
 ## Required manual review

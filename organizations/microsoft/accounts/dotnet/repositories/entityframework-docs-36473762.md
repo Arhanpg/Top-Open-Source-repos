@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T09:04:11+00:00
+- Captured: 2026-12-20T12:14:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 1739
-- Forks at capture: 1969
-- Last updated: 2026-12-11T23:44:06Z
-- Last pushed: 2026-12-12T07:25:28Z
+- Stars at capture: 1740
+- Forks at capture: 1971
+- Last updated: 2026-12-17T15:01:24Z
+- Last pushed: 2026-12-19T00:08:40Z
 - Topics: documentation, entity-framework, entity-framework-6, entity-framework-core, orm
 
 ## Required manual review

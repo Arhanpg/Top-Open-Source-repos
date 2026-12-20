@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/amazon-ec2-instance-selector/blob/main/README.md)
 - README blob SHA: 442951eb61b22b89b6c9111f263ade8e9e17cf10
+- README bytes captured: 35081
+- README truncated at capture limit: False
 - Repository ID: 254246858
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:11:12+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:45:39+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> There are over 800 different instance types available on EC2 which can make the process of selecting appropriate instance types difficult. Instance Selector helps you select compatible instance types for your application to run on. The command line interface can be passed resource criteria like vcpus, memory, network performance, and much more and then return the available, matching instance types. If you are using spot instances to save on costs, it is a best practice to use multiple instances types within your auto-scaling group (ASG) to ensure your application doesn't experience downtime due to one instance type being interrupted. Instance
+> There are over 800 Filter AWS Instance Types brew tap aws/tap brew
 
 ### README headings
 
@@ -40,6 +43,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Communication
 - Contributing
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Summary
+
+> There are over 800
+
+### Features and capabilities: Major Features
+
+> Filter AWS Instance Types
+
+### Getting started and usage: Install w/ Homebrew
+
+> brew tap aws/tap brew
 
 ## GitHub language statistics
 
@@ -71,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 934
+- Stars at capture: 935
 - Forks at capture: 109
-- Last updated: 2026-11-19T21:46:21Z
-- Last pushed: 2025-12-22T15:45:18Z
+- Last updated: 2026-12-17T00:49:24Z
+- Last pushed: 2026-12-19T00:00:24Z
 - Topics: aws, aws-ec2, ec2, ec2-instance, ec2-spot
 
 ## Required manual review

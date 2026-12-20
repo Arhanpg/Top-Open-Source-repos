@@ -6,7 +6,7 @@
 - Repository: [apple/app-store-server-library-swift](https://github.com/apple/app-store-server-library-swift)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/app-store-server-library-swift/blob/main/README.md)
-- README blob SHA: 5e9de9ea5b72e438da8a9624dc050d77d0643597
+- README blob SHA: 5d7aedfbb572eb39abd0548dc57c56462632ebf4
 - README bytes captured: 6439
 - README truncated at capture limit: False
 - Repository ID: 647516197
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:25:39+00:00
+- Captured: 2026-12-20T09:00:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,061,813 |
+| Swift | 1,065,054 |
 | Lua | 241 |
 
 ## Build and dependency manifest paths
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 304
+- Stars at capture: 305
 - Forks at capture: 69
-- Last updated: 2026-12-13T05:10:06Z
-- Last pushed: 2026-12-09T17:51:53Z
+- Last updated: 2026-12-16T03:43:08Z
+- Last pushed: 2026-12-18T19:21:24Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-FreeRTOS-FAT](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md)
-- README blob SHA: 9de8194d406939e5f0383d36c895c66417b20a26
+- README blob SHA: f95467506b6a6c23c9108ab7a0d87530d6592f15
+- README bytes captured: 3820
+- README truncated at capture limit: False
 - Repository ID: 222826248
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:19+00:00
+- Captured: 2026-12-20T09:00:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already used in commercial products, and is the file system used in the and server examples that are documented on the pages. The includes a thread local errno value, and the lower level native API provides a rich set of detailed error codes. For more details, please visit If using CMake, it is recommended to use this repository using FetchContent. Add the following into your project's main or a subdirectory's `CMakeLists.txt`: include(FetchContent) FetchContent_Declare( freertos_plus_fat GIT_REPOSITORY "https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT.git"
+> FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already
 
 ### README headings
 
@@ -38,6 +40,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Consuming stand-alone
 - Running the unit tests
 - Notes
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: FreeRTOS+FAT: DOS Compatible Embedded FAT File System
+
+> FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by FreeRTOS+FAT is already
 
 ## GitHub language statistics
 
@@ -68,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 111
-- Forks at capture: 68
+- Forks at capture: 69
 - Last updated: 2026-10-03T11:06:54Z
-- Last pushed: 2026-06-24T19:47:59Z
+- Last pushed: 2026-12-18T23:46:34Z
 - Topics: Not supplied
 
 ## Required manual review

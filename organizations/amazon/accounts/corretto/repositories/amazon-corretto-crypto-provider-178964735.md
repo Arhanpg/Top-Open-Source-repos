@@ -6,8 +6,8 @@
 - Repository: [corretto/amazon-corretto-crypto-provider](https://github.com/corretto/amazon-corretto-crypto-provider)
 - Default branch: main
 - README: [Open upstream README](https://github.com/corretto/amazon-corretto-crypto-provider/blob/main/README.md)
-- README blob SHA: f90e59c79aefc3b153e7e03b9ab09c2195de0cf0
-- README bytes captured: 37192
+- README blob SHA: 543f3fa23b52722647fce86a19492d01b5aaf8b0
+- README bytes captured: 40440
 - README truncated at capture limit: False
 - Repository ID: 178964735
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:13:58+00:00
+- Captured: 2026-12-20T08:30:59+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,7 +36,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Performance Benchmarks
 - Supported Algorithms
 - ML-KEM Considerations
+- HPKE Considerations
 - Notes on ACCP-FIPS
+- What ACCP-FIPS does and does not provide
 - Compatibility & Requirements
 - JDK 25+ Native Access
 - Platform Support
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Modify the JVM settings
 - Verification (Optional)
 - Other system properties
-- Build Parameters
-- Target JDK Version
 
 ## README section evidence excerpts
 
@@ -84,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,832,853 |
-| C++ | 319,083 |
-| CMake | 49,660 |
+| Java | 1,970,536 |
+| C++ | 373,801 |
+| CMake | 50,614 |
 | Shell | 36,522 |
 | Python | 3,608 |
 | C | 740 |
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 275
 - Forks at capture: 83
 - Last updated: 2026-11-19T07:29:46Z
-- Last pushed: 2026-12-09T16:22:14Z
+- Last pushed: 2026-12-15T18:52:07Z
 - Topics: Not supplied
 
 ## Required manual review

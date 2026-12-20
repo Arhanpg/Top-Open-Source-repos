@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:52:40+00:00
+- Captured: 2026-12-20T09:17:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,11 +73,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 17,450,799 |
+| Python | 17,594,797 |
 | TypeScript | 3,204,423 |
-| Shell | 990,758 |
+| Shell | 1,233,539 |
 | JavaScript | 549,796 |
-| HTML | 457,384 |
+| HTML | 477,666 |
 | HCL | 298,374 |
 | Jupyter Notebook | 276,131 |
 | CSS | 190,761 |
@@ -86,8 +86,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Makefile | 20,651 |
 | Cedar | 19,953 |
 | C | 6,353 |
+| jq | 5,872 |
 | Swift | 2,254 |
 | Go Template | 1,922 |
+| Vim Snippet | 1,309 |
 | Batchfile | 437 |
 
 ## Build and dependency manifest paths
@@ -110,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3589
-- Forks at capture: 1412
-- Last updated: 2026-12-12T02:45:38Z
-- Last pushed: 2026-12-11T23:36:32Z
+- Stars at capture: 3596
+- Forks at capture: 1420
+- Last updated: 2026-12-19T18:47:47Z
+- Last pushed: 2026-12-18T07:23:20Z
 - Topics: agent, agentic-ai, agents, authentication, bedrock, core, gateway, identity-management, memory-management, production-code, runtime
 
 ## Required manual review

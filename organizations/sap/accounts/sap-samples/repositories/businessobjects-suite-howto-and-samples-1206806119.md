@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/businessobjects-suite-howto-and-samples](https://github.com/SAP-samples/businessobjects-suite-howto-and-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/businessobjects-suite-howto-and-samples/blob/main/README.md)
-- README blob SHA: ec54dd68604f1d8bee5beee2b15ad4cd7f0af5d5
-- README bytes captured: 2339
+- README blob SHA: d5e1b2ce867cb457ef0a0c61be165cd167b2d53d
+- README bytes captured: 2214
 - README truncated at capture limit: False
 - Repository ID: 1206806119
 - Evidence state: evidence captured; manual review pending
@@ -23,18 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:27:03+00:00
+- Captured: 2026-12-20T09:29:35+00:00
 
 ### Short excerpt (up to 300 words)
 
-> See the README in No known issues.
+> Clone or download the SAP BusinessObjects BI Platform No known issues.
 
 ### README headings
 
 - SAP-samples/businessobjects-suite-howto-and-samples
 - Containing Files
-- SAP BusinessObjects BI Suite — How-To and Samples
-- Download and Installation
+- Requirements
+- Installation & Configuration
 - Known Issues
 - How to Obtain Support
 - Contributing
@@ -44,9 +44,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Download and Installation
+### Getting started and usage: Installation & Configuration
 
-> See the README in
+> Clone or download the
+
+### Technology and requirements: Requirements
+
+> SAP BusinessObjects BI Platform
 
 ### Limitations and security: Known Issues
 
@@ -58,9 +62,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bru | 26,680 |
-| Java | 24,581 |
-| PowerShell | 15,591 |
+| Bru | 37,742 |
+| Java | 30,421 |
+| PowerShell | 25,527 |
 | Batchfile | 7,958 |
 
 ## Build and dependency manifest paths
@@ -81,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-09T13:27:02Z
-- Last pushed: 2026-10-08T09:04:36Z
+- Last pushed: 2026-12-18T10:38:25Z
 - Topics: ai-ready, custom-extensions, custom-integrations, custom-solutions, howto, samples, sdk
 
 ## Required manual review

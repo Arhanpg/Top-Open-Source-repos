@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-Espressif-Demos](https://github.com/FreeRTOS/Lab-Project-Espressif-Demos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-Espressif-Demos/blob/main/README.md)
-- README blob SHA: 6df5552f2d29ba3a303a2066af36e987ac10fa46
+- README blob SHA: 546a321c9e6c39aba34294d42d56d0a239366726
+- README bytes captured: 1450
+- README truncated at capture limit: False
 - Repository ID: 438439516
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:30:14+00:00
+- Captured: 2026-12-20T08:41:51+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains example of using the for Delta Over-the-Air Updates using Binary Difference mechanism. The example uses the jojodiff utility and the janpatch library to demonstrate Delta Over-the-Air Updates on Espressif's ESP32 system-on-chip (SoC). * Windows - To get started on Windows, please follow the instructions here. * Linux - To get started on Linux, please follow the instructions here. You can use your Github login to get support from both the FreeRTOS community and directly from the primary FreeRTOS developers on our active support forum. You can also find a list of frequently asked questions here. See CONTRIBUTING
+> Windows - To get See CONTRIBUTING for more
 
 ### README headings
 
@@ -34,6 +36,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Getting help
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Getting Started
+
+> Windows - To get
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -67,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 5
 - Last updated: 2026-06-26T23:03:02Z
-- Last pushed: 2026-06-26T23:02:55Z
+- Last pushed: 2026-12-17T21:57:19Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/capire/reviews-java/blob/main/README.md)
 - README blob SHA: d6bb35bd08c1c596b56af345184336225ad01ba6
+- README bytes captured: 912
+- README truncated at capture limit: False
 - Repository ID: 1118827554
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,16 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:39+00:00
+- Captured: 2026-12-20T09:12:47+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is a sample app which provides a generic reuse service for managing reviews, and a corresponding Vue UI. It is used in the bookstore sample. Copyright 2026 SAP SE or an SAP affiliate company and capire/reviews-java contributors. Please see our LICENSE for copyright and license information. Detailed information including third-party components and their licensing/copyright information is available via the REUSE tool.
+> This is a sample app which provides a generic reuse service for managing reviews, and a corresponding Vue UI. It is used in the bookstore
 
 ### README headings
 
 - @capire/reviews
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: @capire/reviews
+
+> This is a sample app which provides a generic reuse service for managing reviews, and a corresponding Vue UI. It is used in the bookstore
 
 ## GitHub language statistics
 
@@ -60,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-10-24T07:00:47Z
-- Last pushed: 2026-11-09T14:10:29Z
+- Last pushed: 2026-12-16T11:33:31Z
 - Topics: Not supplied
 
 ## Required manual review

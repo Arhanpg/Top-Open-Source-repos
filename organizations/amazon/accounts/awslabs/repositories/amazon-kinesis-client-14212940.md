@@ -6,7 +6,7 @@
 - Repository: [awslabs/amazon-kinesis-client](https://github.com/awslabs/amazon-kinesis-client)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-kinesis-client/blob/master/README.md)
-- README blob SHA: c1999c64f2fdacc4b95eedd8eab0d4df8fc36922
+- README blob SHA: 4de14131e46003280e1866343859da8269fc66fc
 - README bytes captured: 11593
 - README truncated at capture limit: False
 - Repository ID: 14212940
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:06:40+00:00
+- Captured: 2026-12-20T10:19:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 669
-- Forks at capture: 490
-- Last updated: 2026-12-13T02:47:46Z
-- Last pushed: 2026-12-10T22:35:20Z
+- Stars at capture: 668
+- Forks at capture: 492
+- Last updated: 2026-12-19T21:43:22Z
+- Last pushed: 2026-12-19T00:05:37Z
 - Topics: amazon-kinesis, java
 
 ## Required manual review

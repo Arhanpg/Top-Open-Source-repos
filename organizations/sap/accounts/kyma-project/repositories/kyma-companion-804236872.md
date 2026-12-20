@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:08:52+00:00
+- Captured: 2026-12-20T10:34:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,19 +75,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,440,095 |
-| Dockerfile | 53,433 |
-| Shell | 41,291 |
+| Python | 1,440,080 |
+| Dockerfile | 55,609 |
+| Shell | 41,847 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aiohttp, aioresponses, cryptography, deepeval, fakeredis, fastapi, hdbcli, ipython, kubernetes, langchain, langchain-core, langchain-hana, mypy, oauthlib, phonenumbers, poethepoet, poetry-plugin-sort, prettytable, prometheus-client
+- pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aiohttp, cryptography, fastapi, hdbcli, kubernetes, langchain, langchain-core, langchain-hana, oauthlib, phonenumbers, prometheus-client, python-decouple, python-json-logger, python-multipart, redis, sap-ai-sdk-gen, tenacity, tiktoken, uvicorn
 - doc_indexer/Dockerfile (capture: captured)
-- doc_indexer/pyproject.toml (capture: captured) — dependency clues: hdbcli, langchain-community, langchain-hana, mypy, poethepoet, poetry-plugin-sort, pydantic, pytest, python-decouple, python-json-logger, ruff, sap-ai-sdk-gen
-- tests/blackbox/pyproject.toml (capture: captured) — dependency clues: cryptography, deepeval, fakeredis, github-action-utils, ipython, mypy, poethepoet, poetry-plugin-sort, prettytable, pytest, pytest-asyncio, pytest-dotenv, pytest-mock, pytest-rerunfailures, python-decouple, pyyaml, redis, requests, ruff, sap-ai-sdk-gen
+- doc_indexer/pyproject.toml (capture: captured) — dependency clues: hdbcli, langchain-community, langchain-hana, pydantic, python-decouple, python-json-logger, sap-ai-sdk-gen
+- tests/blackbox/pyproject.toml (capture: captured) — dependency clues: cryptography, github-action-utils, python-decouple, redis, requests, sap-ai-sdk-gen
 - scripts/python/wait-for-commit-check/requirements.txt (capture: captured) — dependency clues: requests
 
 - Manifest scan truncated by GitHub: False
@@ -102,7 +102,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 24
 - Last updated: 2026-11-12T08:59:26Z
-- Last pushed: 2026-12-13T09:35:01Z
+- Last pushed: 2026-12-20T03:12:40Z
 - Topics: Not supplied
 
 ## Required manual review

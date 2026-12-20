@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/capire/samples-java/blob/main/README.md)
 - README blob SHA: 8a32c6242ffc414237c5934e6526f3eea33ff233
+- README bytes captured: 2359
+- README truncated at capture limit: False
 - Repository ID: 1118815560
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:48:44+00:00
+- Captured: 2026-12-20T09:20:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Find here a collection of samples for the SAP Cloud Application Programming Model organized in a simple monorepo setup. Assumed you did your initial setup of CAP Node.js, simply copy & paste these lines to a terminal for a jumpstart: git clone -q --recursive https://github.com/capire/samples-java cd samples-java npm install npm run start After downloading and setting up the project, the bookshop server is started. Then open a browser and go to _http://localhost:8080/vue/index.html_. Log in with user *alice* and leave the password field blank. After the jumpstart, have a look into the enclosed sub folders/projects, which are: - bookshop-java – a
+> Find here a collection of samples for the SAP Cloud Application Programming Model organized in a simple monorepo setup.
 
 ### README headings
 
@@ -35,6 +37,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Get Help
 - Get Support
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Welcome to cap/samples-java
+
+> Find here a collection of samples for the SAP Cloud Application Programming Model organized in a simple monorepo setup.
 
 ## GitHub language statistics
 
@@ -61,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-07-22T12:23:07Z
-- Last pushed: 2026-11-09T14:14:43Z
+- Last pushed: 2026-12-16T12:00:46Z
 - Topics: cap, capire, samples
 
 ## Required manual review

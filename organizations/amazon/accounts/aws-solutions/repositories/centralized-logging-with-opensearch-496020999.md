@@ -6,7 +6,9 @@
 - Repository: [aws-solutions/centralized-logging-with-opensearch](https://github.com/aws-solutions/centralized-logging-with-opensearch)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/centralized-logging-with-opensearch/blob/main/README.md)
-- README blob SHA: 0d26e92b838e4667e5c83e5ab763fb1ce1592983
+- README blob SHA: 4050b9de45f90e77bc1f62134df3319fb01f9ed3
+- README bytes captured: 3879
+- README truncated at capture limit: False
 - Repository ID: 496020999
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T20:04:06+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T08:50:19+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> **Important: This AWS Solution will retire in December 2026. We encourage customers to explore using [Amazon CloudWatch's new unified data management and analytics capabilities](https://aws.amazon.com/blogs/aws/amazon-cloudwatch-introduces-unified-data-management-and-analytics-for-operations-security-and-compliance/). Learn more about AWS CloudWatch unified data and telemetry and give it a try in the AWS CloudWatch console.** **For customers in the Amazon Web Services China (Ningxia) Region: Support for Amazon CloudFront in the Amazon Web Services China (Ningxia) Region will end on May 31, 2027, with no new customers accepted after September 30, 2026 (see the End of support notice for details). Because Centralized Logging with OpenSearch depends on Amazon CloudFront, it will follow
+> **Important: Centralized Logging with Deploying this solution with
 
 ### README headings
 
@@ -35,6 +38,18 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deployment
 - Customization
 - Data Collection
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> **Important: Centralized Logging with
+
+### Architecture and design: Architecture
+
+> Deploying this solution with
 
 ## GitHub language statistics
 
@@ -48,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Shell | 62,608 |
 | Velocity Template Language | 44,225 |
 | JavaScript | 6,061 |
-| Dockerfile | 2,216 |
+| Dockerfile | 2,217 |
 | HTML | 1,624 |
 | Lua | 359 |
 
@@ -68,14 +83,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 132
+- Stars at capture: 133
 - Forks at capture: 44
-- Last updated: 2026-11-10T17:08:41Z
-- Last pushed: 2026-11-10T17:14:00Z
+- Last updated: 2026-12-17T18:34:24Z
+- Last pushed: 2026-12-17T17:47:21Z
 - Topics: centralized-logging, log-analysis, log-analytics, opensearch
 
 ## Required manual review

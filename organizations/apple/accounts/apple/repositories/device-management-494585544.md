@@ -6,7 +6,9 @@
 - Repository: [apple/device-management](https://github.com/apple/device-management)
 - Default branch: release
 - README: [Open upstream README](https://github.com/apple/device-management/blob/release/README.md)
-- README blob SHA: 5b3466c957e28f3e77b6c15b4a774168ba887cd8
+- README blob SHA: 06da93791e2fe379b94068925ba39f4a26dfcb8f
+- README bytes captured: 1902
+- README truncated at capture limit: False
 - Repository ID: 494585544
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:40:00+00:00
+- Captured: 2026-12-20T10:05:16+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains Apple's Device Management Client schema data for the MDM (Mobile Device Management) protocol, and the Declarative Device Management feature. This release corresponds to the following OS versions See Changes for the significant changes in this release. The following schema items are available: * MDM commands - `mdm/commands` * MDM check-in requests - `mdm/checkin` * MDM profiles - `mdm/profiles` * MDM errors - `mdm/errors` * Declarative device management declarations - `declarative/declarations` * Declarative device management status items - `declarative/status` * Declarative device management protocol - `declarative/protocol` * Other device management data formats * OpenAPI specifications for select services
+> This repository contains Apple's Device Management Client schema data for the MDM (Mobile Device Management) protocol, and the Declarative Device Management feature.
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - What's Available
 - YAML Schema Definition
 - Providing Feedback
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: Device Management Client Schema
+
+> This repository contains Apple's Device Management Client schema data for the MDM (Mobile Device Management) protocol, and the Declarative Device Management feature.
 
 ## GitHub language statistics
 
@@ -58,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1019
+- Stars at capture: 1034
 - Forks at capture: 138
-- Last updated: 2026-11-23T08:17:41Z
-- Last pushed: 2026-11-17T03:42:15Z
+- Last updated: 2026-12-17T16:10:31Z
+- Last pushed: 2026-12-17T15:52:40Z
 - Topics: Not supplied
 
 ## Required manual review

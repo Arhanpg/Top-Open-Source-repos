@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:26:21+00:00
+- Captured: 2026-12-20T11:06:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,8 +91,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 1209
 - Forks at capture: 350
-- Last updated: 2026-12-09T14:20:10Z
-- Last pushed: 2026-12-11T06:33:14Z
+- Last updated: 2026-12-20T00:54:01Z
+- Last pushed: 2026-12-18T06:42:24Z
 - Topics: apphost, aspire, azure, cloud-native, containers, csharp, distributed-apps, docker, fastapi, go, hacktoberfest, javascript, microservices, nodejs, observability, opentelemetry, otel, python, typescript
 
 ## Required manual review

@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/apple-ads-platform-api-node/blob/main/README.md)
 - README blob SHA: e93dad668632c7f02d1e2d538a64498b214fe870
+- README bytes captured: 12224
+- README truncated at capture limit: False
 - Repository ID: 1235836066
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:21:34+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T09:18:23+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A Node.js / TypeScript client library for the Apple Ads Platform API. This README serves as the primary documentation for installation and usage of this library. For information on data models and API endpoints, see the found on Apple's developer website. Install this library from npm. Like nearly any software dependency, you should pin a specific version and update it only when you explicitly intend to do so. npm install @apple/apple-ads-platform Or add it to your `package.json` `dependencies`: { "dependencies": { "@apple/apple-ads-platform": "VERSION" } } The library ships with TypeScript type declarations — no separate `@types/...` package is needed. This
+> Install this library from
 
 ### README headings
 
@@ -58,13 +61,21 @@ This is repository-owner metadata, not an independently verified technical summa
 - `npm run update-deps`
 - License
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Installation
+
+> Install this library from
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 814,807 |
+| TypeScript | 834,684 |
 | Mustache | 28,341 |
 | Shell | 2,960 |
 | JavaScript | 959 |
@@ -87,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 2
 - Last updated: 2026-11-02T04:25:05Z
-- Last pushed: 2026-10-13T14:46:15Z
+- Last pushed: 2026-12-18T22:12:30Z
 - Topics: Not supplied
 
 ## Required manual review

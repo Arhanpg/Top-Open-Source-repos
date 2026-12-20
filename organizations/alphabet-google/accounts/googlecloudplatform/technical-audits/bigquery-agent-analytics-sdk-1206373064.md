@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:17:25+00:00
+- Generated: 2026-12-20T12:41:58+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ An open-source Python SDK for analyzing, evaluating, and curating agent traces s
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, JavaScript, Shell, HTML, CSS, Go Template, Dockerfile, Jupyter Notebook, Standard ML
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @google-cloud/bigquery, @modelcontextprotocol/ext-apps, @modelcontextprotocol/sdk, @tailwindcss/vite, @tanstack/react-query, @types/cors, @types/express, @types/node, @vitejs/plugin-react, @xyflow/react, autoprefixer, clsx, cors, date-fns, db-dtypes, esbuild, express, google-adk, google-auth-library, google-cloud-bigquery, lucide-react, motion, pandas, plotly, pydantic, pyyaml, react, react-dom, react-router, recharts, streamlit, tailwind-merge, tailwindcss, tsx, typer, typescript, vite, vite-plugin-singlefile, zod
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
@@ -86,7 +86,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, producers/pyproject.toml, dashboards/legacy_demo/requirements.txt, dashboards/mcp_app/Dockerfile, dashboards/mcp_app/package.json, dashboards/web/package.json
 - Sampled source files: producers/src/bigquery_agent_analytics_tracing/otlp/app.py, producers/src/bigquery_agent_analytics_tracing/otlp/cli.py, src/bigquery_agent_analytics/export/cli.py, src/bigquery_ontology/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 89baa2a6031646a5576ed4d9ee63d6e1352a61404c378a1c44a200243decb9f9
+- Evidence fingerprint: 09e0816047b2b9fe25a05d650e9e8b9b5a8c9372a872be67fa2841c4c7b03123
 
 ## Unverified / unknown
 

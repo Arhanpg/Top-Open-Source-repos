@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:41:29+00:00
+- Captured: 2026-12-20T10:12:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 25,148 |
-| HTML | 4,728 |
-| JavaScript | 692 |
+| Java | 29,554 |
+| HTML | 3,692 |
+| JavaScript | 782 |
+| CSS | 109 |
 
 ## Build and dependency manifest paths
 
@@ -102,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 7
 - Last updated: 2026-10-26T07:17:36Z
-- Last pushed: 2026-11-18T13:29:42Z
+- Last pushed: 2026-12-17T09:12:24Z
 - Topics: cloud-foundry, feature-flags, feature-toggles, sample, sample-code, sap-cloud-platform, scp
 
 ## Required manual review

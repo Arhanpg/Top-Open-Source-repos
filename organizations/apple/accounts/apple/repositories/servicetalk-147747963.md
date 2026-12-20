@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:29:05+00:00
+- Captured: 2026-12-20T11:09:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 17,456,924 |
+| Java | 17,578,900 |
 | Groovy | 40,988 |
 | Shell | 28,250 |
 | Dockerfile | 720 |
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1057
-- Forks at capture: 247
-- Last updated: 2026-12-09T14:35:18Z
-- Last pushed: 2026-12-12T05:22:44Z
+- Forks at capture: 251
+- Last updated: 2026-12-15T18:19:07Z
+- Last pushed: 2026-12-18T18:13:51Z
 - Topics: framework, grpc, http, http2, java, microservices, netty, reactive, reactive-streams, rpc
 
 ## Required manual review

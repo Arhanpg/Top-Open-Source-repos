@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:09:24+00:00
+- Generated: 2026-12-20T12:33:54+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: ABAP, HTML, ABAP CDS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -59,7 +59,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: non
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 8a903373cf7dabbc9753939deecd22f02a74f99f391f5d60ff5e6d9139318e80
+- Evidence fingerprint: b53f5bad5c3d20f8ab9db2561fa3661ee808bfae77c8abbda8c0c712e183100d
 
 ## Unverified / unknown
 

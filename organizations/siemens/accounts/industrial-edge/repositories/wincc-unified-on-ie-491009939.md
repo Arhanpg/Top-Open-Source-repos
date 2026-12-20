@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T09:07:15+00:00
+- Captured: 2026-12-20T08:36:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 2
 - Last updated: 2026-10-30T10:58:11Z
-- Last pushed: 2026-10-09T11:54:03Z
+- Last pushed: 2026-12-14T14:34:00Z
 - Topics: industrial-edge, wincc-unified
 
 ## Required manual review

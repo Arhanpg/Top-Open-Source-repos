@@ -6,7 +6,9 @@
 - Repository: [firecracker-microvm/firecracker-microvm.github.io](https://github.com/firecracker-microvm/firecracker-microvm.github.io)
 - Default branch: main
 - README: [Open upstream README](https://github.com/firecracker-microvm/firecracker-microvm.github.io/blob/main/README.md)
-- README blob SHA: 371bc8328e7572f719781e8fd8a6e5cbff602db0
+- README blob SHA: 994793b9f2bafc9557c38b055bbaaa82dd56b30f
+- README bytes captured: 878
+- README truncated at capture limit: False
 - Repository ID: 159268165
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,15 +22,24 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:36:22+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T08:31:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This is the presentation website for We take pull request for content and FAQ improvements, as well as additons to the list of Firecracker integrations. When contributing to HTML pages in this repo, please format the entire file with the latest stable Prettier release, using the settings below for the HTML parser. { "arrowParens": "always", "bracketSpacing": true, "embeddedLanguageFormatting": "auto", "htmlWhitespaceSensitivity": "ignore", "insertPragma": false, "jsxBracketSameLine": false, "jsxSingleQuote": false, "printWidth": 120, "proseWrap": "preserve", "quoteProps": "as-needed", "requirePragma": false, "semi": true, "singleQuote": false, "tabWidth": 2, "trailingComma": "es5", "useTabs": false, "vueIndentScriptAndStyle": false }
+> This is the presentation
 
 ### README headings
 
 - No headings captured
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> This is the presentation
 
 ## GitHub language statistics
 
@@ -36,9 +47,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Less | 56,413 |
-| CSS | 51,768 |
-| HTML | 22,959 |
+| Less | 56,438 |
+| CSS | 51,787 |
+| HTML | 29,335 |
 | JavaScript | 1,996 |
 
 ## Build and dependency manifest paths
@@ -57,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 7
-- Forks at capture: 25
+- Forks at capture: 27
 - Last updated: 2026-09-24T12:33:39Z
-- Last pushed: 2026-08-25T16:41:36Z
+- Last pushed: 2026-12-18T17:19:10Z
 - Topics: Not supplied
 
 ## Required manual review

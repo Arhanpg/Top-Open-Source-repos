@@ -6,8 +6,8 @@
 - Repository: [apple/swift-nio-quic-helpers](https://github.com/apple/swift-nio-quic-helpers)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-quic-helpers/blob/main/README.md)
-- README blob SHA: 189d7d0e2183ae4b1c5d14d88ffb40f6a389a5a2
-- README bytes captured: 1268
+- README blob SHA: fe144260221f64561bf3c22651e28554c261b9f8
+- README bytes captured: 1353
 - README truncated at capture limit: False
 - Repository ID: 1266598318
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:54:42+00:00
+- Captured: 2026-12-20T12:17:02+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Swift 6.3 and up
+> Swift 6.4 and up
 
 ### README headings
 
@@ -43,7 +43,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Swift 6.3 and up
+> Swift 6.4 and up
 
 ## GitHub language statistics
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 78,332 |
+| Swift | 78,755 |
 
 ## Build and dependency manifest paths
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 8
 - Last updated: 2026-11-02T04:21:23Z
-- Last pushed: 2026-12-09T16:38:48Z
+- Last pushed: 2026-12-15T18:15:36Z
 - Topics: networking, quic, swift-nio, swift-server
 
 ## Required manual review

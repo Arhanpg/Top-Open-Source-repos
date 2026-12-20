@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:31:50+00:00
+- Captured: 2026-12-20T11:31:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 77,978,095 |
+| Python | 77,994,617 |
 | TypeScript | 882,157 |
 | HTML | 727,576 |
 | Shell | 269,963 |
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 724
+- Stars at capture: 726
 - Forks at capture: 104
-- Last updated: 2026-12-09T03:00:39Z
-- Last pushed: 2026-12-12T18:23:29Z
+- Last updated: 2026-12-16T21:07:22Z
+- Last pushed: 2026-12-20T03:17:01Z
 - Topics: aws, awslabs, iac, sast, sca, scanner, security
 
 ## Required manual review

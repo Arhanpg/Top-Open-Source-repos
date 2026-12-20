@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:24:38+00:00'
-evidence_fingerprint: 6bbbf28e80bc05d9747324059518e1d4f0a215d581967d6692349fcb22e6a747
+generated_at: '2026-12-20T12:49:11+00:00'
+evidence_fingerprint: 6c43cf9e1b0093783f943af9863a9e3227e1204ef6513ac4da89f49625bc8798
 repository_metadata:
   company: Amazon
   account: aws-controllers-k8s
@@ -40,7 +40,11 @@ analysis:
     for AWS Auto Scaling Plans.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Go Template
+    - Makefile
+    - Go
     frameworks_and_libraries: []
     dependencies:
     - acktest
@@ -162,7 +166,11 @@ evidence_sources:
   blob_sha: 55f348e04631f201dff5ca94ca8974c027daafbd
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 7497
+    Go Template: 2927
+    Makefile: 565
+    Go: 184
 - type: Git tree
   status: captured
   sha: 40cad8b4d045129a7cb3ac73a123cc9296793f1b

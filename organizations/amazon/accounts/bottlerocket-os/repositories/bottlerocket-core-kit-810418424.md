@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:01:04+00:00
+- Captured: 2026-12-20T09:25:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 2,390,191 |
+| Rust | 2,415,481 |
 | Go | 72,492 |
 | Shell | 17,581 |
 | Makefile | 1,924 |
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 36
 - Forks at capture: 86
 - Last updated: 2026-11-11T20:26:00Z
-- Last pushed: 2026-12-13T02:23:20Z
+- Last pushed: 2026-12-18T06:23:14Z
 - Topics: bottlerocket
 
 ## Required manual review

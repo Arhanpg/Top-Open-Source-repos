@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:27:50+00:00'
-evidence_fingerprint: 890803630d361e5bac335fa9425aeaaeec6f90c2771d154aaf09a721ecb137d1
+generated_at: '2026-12-20T12:52:24+00:00'
+evidence_fingerprint: 36ebae691446b69c6e1f2c59541820cfd39385a49132e40cfa43bc682438df1f
 repository_metadata:
   company: NVIDIA
   account: triton-inference-server
@@ -41,7 +41,11 @@ analysis:
   why_used: The core library and APIs implementing the Triton Inference Server.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C++
+    - C
+    - Python
+    - CMake
     frameworks_and_libraries: []
     dependencies:
     - numpy
@@ -91,7 +95,11 @@ evidence_sources:
   blob_sha: 6e8a7136d397e5562a08df3a7f4055c56f6a3eca
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C++: 2183150
+    C: 250107
+    Python: 232071
+    CMake: 60410
 - type: Git tree
   status: captured
   sha: 89f9e4643e3a27d9290dc6e794d22063332852e6

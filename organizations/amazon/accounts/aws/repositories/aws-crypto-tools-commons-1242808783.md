@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:22:48+00:00
+- Captured: 2026-12-20T12:16:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,15 +49,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 2,261,946 |
-| HTML | 183,522 |
-| JavaScript | 158,690 |
-| Smithy | 127,335 |
-| CSS | 57,164 |
+| Java | 2,581,952 |
+| JavaScript | 817,479 |
+| Python | 709,927 |
+| Rust | 579,812 |
+| HTML | 426,958 |
+| Smithy | 128,711 |
+| CSS | 90,272 |
+| Shell | 71,918 |
 | Makefile | 56,484 |
-| Shell | 46,925 |
-| Python | 39,618 |
 | TypeScript | 23,054 |
+| Go | 18,652 |
+| C# | 17,401 |
 
 ## Build and dependency manifest paths
 
@@ -82,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-09T19:03:26Z
-- Last pushed: 2026-12-12T01:20:07Z
+- Last pushed: 2026-12-19T22:17:53Z
 - Topics: Not supplied
 
 ## Required manual review

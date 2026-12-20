@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:36:16+00:00
+- Captured: 2026-12-20T11:42:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 963
-- Forks at capture: 1709
-- Last updated: 2026-12-11T14:15:43Z
-- Last pushed: 2026-12-11T17:03:21Z
+- Stars at capture: 965
+- Forks at capture: 1718
+- Last updated: 2026-12-18T11:27:17Z
+- Last pushed: 2026-12-18T13:38:51Z
 - Topics: hacktoberfest
 
 ## Required manual review

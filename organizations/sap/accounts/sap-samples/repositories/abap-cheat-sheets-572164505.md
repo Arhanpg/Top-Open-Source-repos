@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/abap-cheat-sheets](https://github.com/SAP-samples/abap-cheat-sheets)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/abap-cheat-sheets/blob/main/README.md)
-- README blob SHA: 00c28bdf60492555c20d12db0eb5607bad3efd06
-- README bytes captured: 39826
+- README blob SHA: 90a628bb17a711df5a740d88baf4d19255248672
+- README bytes captured: 39636
 - README truncated at capture limit: False
 - Repository ID: 572164505
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:50:15+00:00
+- Captured: 2026-12-20T08:36:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1862
-- Forks at capture: 497
-- Last updated: 2026-11-28T17:56:18Z
-- Last pushed: 2026-11-26T14:27:36Z
+- Stars at capture: 1874
+- Forks at capture: 500
+- Last updated: 2026-12-19T05:34:24Z
+- Last pushed: 2026-12-15T13:30:23Z
 - Topics: abap, abap-cds, abap-cloud, abap-development, abap-environment, abap-oo, cheat-sheets, f1, rap, sample, sample-code
 
 ## Required manual review

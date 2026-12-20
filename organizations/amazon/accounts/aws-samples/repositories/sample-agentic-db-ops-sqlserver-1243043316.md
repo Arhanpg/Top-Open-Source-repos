@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:28:14+00:00
+- Captured: 2026-12-20T11:31:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,15 +67,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 880,260 |
-| TypeScript | 191,006 |
-| TSQL | 161,151 |
-| Shell | 74,833 |
-| Jupyter Notebook | 70,045 |
+| Python | 1,207,664 |
+| TypeScript | 242,971 |
+| TSQL | 237,657 |
+| Shell | 87,029 |
+| Jupyter Notebook | 70,043 |
 | PLpgSQL | 39,269 |
 | Cypher | 13,216 |
 | PowerShell | 4,054 |
-| CSS | 1,174 |
+| CSS | 1,297 |
 | JavaScript | 559 |
 
 ## Build and dependency manifest paths
@@ -83,11 +83,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - db-engines/sql-server/requirements.txt (capture: captured) — dependency clues: bedrock-agentcore, boto3, chardet, pymssql, strands-agents, urllib3
-- labs/action_agent/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, boto3, fastapi, pymssql, strands-agents, uvicorn
 - labs/agentcore_agents/requirements.txt (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, chardet, pymssql, strands-agents, urllib3
-- labs/hybrid_rag/agentcore/pyproject.toml (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, pymssql, strands-agents
-- labs/reefshark/backend/requirements.txt (capture: captured) — dependency clues: boto3, fastapi, pydantic, pymssql, uvicorn
-- labs/reefshark/frontend/package.json (capture: captured) — dependency clues: @tailwindcss/postcss, @types/node, @types/react, @types/react-dom, eslint, eslint-config-next, lucide-react, next, react, react-dom, tailwindcss, typescript
+- labs/pattern2/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, boto3, fastapi, pymssql, strands-agents, uvicorn
+- labs/atlas_adventures/backend/requirements.txt (capture: captured) — dependency clues: boto3, fastapi, pydantic, pymssql, uvicorn
+- labs/atlas_adventures/frontend/package.json (capture: captured) — dependency clues: @tailwindcss/postcss, @types/node, @types/react, @types/react-dom, eslint, eslint-config-next, lucide-react, next, react, react-dom, tailwindcss, typescript
+- labs/pattern3/agentcore/pyproject.toml (capture: captured) — dependency clues: aws-opentelemetry-distro, bedrock-agentcore, boto3, pymssql, strands-agents
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 2
 - Last updated: 2026-10-21T18:25:18Z
-- Last pushed: 2026-12-13T08:50:06Z
+- Last pushed: 2026-12-20T03:39:16Z
 - Topics: Not supplied
 
 ## Required manual review

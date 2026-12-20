@@ -6,8 +6,8 @@
 - Repository: [SAP/crossplane-provider-btp](https://github.com/SAP/crossplane-provider-btp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/crossplane-provider-btp/blob/main/README.md)
-- README blob SHA: e04da026e9094bf4f2d62c0d96fdcbf4f3d14360
-- README bytes captured: 13199
+- README blob SHA: ad6eecd991bb0594c1d942c11c13e63e5275a474
+- README bytes captured: 13556
 - README truncated at capture limit: False
 - Repository ID: 858123220
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:37:02+00:00
+- Captured: 2026-12-20T12:06:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,303,346 |
+| Go | 3,334,822 |
 | Shell | 27,218 |
 | Makefile | 23,809 |
 | Go Template | 13,182 |
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 28
-- Forks at capture: 37
+- Forks at capture: 38
 - Last updated: 2026-11-12T14:04:00Z
-- Last pushed: 2026-12-13T01:51:58Z
+- Last pushed: 2026-12-18T11:11:46Z
 - Topics: Not supplied
 
 ## Required manual review

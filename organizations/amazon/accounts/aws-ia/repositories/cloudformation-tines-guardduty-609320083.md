@@ -4,10 +4,10 @@
 - GitHub account: [https://github.com/aws-ia](https://github.com/aws-ia)
 - Mapping status: official-directory-listed
 - Repository: [aws-ia/cloudformation-tines-guardduty](https://github.com/aws-ia/cloudformation-tines-guardduty)
-- Default branch: main
-- README: [Open upstream README](https://github.com/aws-ia/cloudformation-tines-guardduty/blob/main/README.md)
-- README blob SHA: f24415011900e03d507631e7a32d4896e6afd88a
-- README bytes captured: 658
+- Default branch: archive
+- README: [Open upstream README](https://github.com/aws-ia/cloudformation-tines-guardduty/blob/archive/README.md)
+- README blob SHA: 68c3b305a2ad034f1b8b3a9a9f22fc5221d5d573
+- README bytes captured: 449
 - README truncated at capture limit: False
 - Repository ID: 609320083
 - Evidence state: evidence captured; manual review pending
@@ -23,24 +23,26 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:58:01+00:00
+- Captured: 2026-12-20T10:04:16+00:00
 
 ### Short excerpt (up to 300 words)
 
-> :x: This repository is
+> This repository has been archived and is now read-only.
 
 ### README headings
 
-- Deprecation Notice
-- Tines for Amazon GuardDuty—AWS Partner Solution
+- 📦 Repository Archived
+- What this means:
+- View Original Code
+- Need to make changes?
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Limitations and security: Deprecation Notice
+### Introduction: 📦 Repository Archived
 
-> :x: This repository is
+> This repository has been archived and is now read-only.
 
 ## GitHub language statistics
 
@@ -61,14 +63,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
-- Licence SPDX: Apache-2.0
+- Licence SPDX: Unknown
 - Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-10-21T14:35:45Z
-- Last pushed: 2024-10-03T18:56:39Z
+- Last updated: 2026-12-14T23:45:07Z
+- Last pushed: 2026-12-14T23:45:04Z
 - Topics: Not supplied
 
 ## Required manual review
@@ -78,7 +80,7 @@ Interpret the README's purpose and capabilities; confirm framework/library claim
 ## Upstream links
 
 - [Repository](https://github.com/aws-ia/cloudformation-tines-guardduty)
-- [README](https://github.com/aws-ia/cloudformation-tines-guardduty/blob/main/README.md)
+- [README](https://github.com/aws-ia/cloudformation-tines-guardduty/blob/archive/README.md)
 - [Issues](https://github.com/aws-ia/cloudformation-tines-guardduty/issues)
 - [Releases](https://github.com/aws-ia/cloudformation-tines-guardduty/releases)
 

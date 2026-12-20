@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:30:06+00:00
+- Captured: 2026-12-20T10:05:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,12 +48,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,675,268 |
-| HTML | 1,077,145 |
-| JavaScript | 357,919 |
-| CSS | 101,330 |
-| TypeScript | 11,242 |
+| C# | 2,672,270 |
+| HTML | 1,072,376 |
+| JavaScript | 358,146 |
+| CSS | 101,735 |
 | PowerShell | 8,250 |
+| TypeScript | 6,586 |
 | TSQL | 1,188 |
 | Java | 1,080 |
 | ASP.NET | 210 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 13157
-- Forks at capture: 24447
-- Last updated: 2026-12-13T01:24:50Z
-- Last pushed: 2026-12-13T12:40:16Z
+- Stars at capture: 13158
+- Forks at capture: 24428
+- Last updated: 2026-12-18T11:27:07Z
+- Last pushed: 2026-12-18T15:26:51Z
 - Topics: asp, aspnet, aspnet-core, aspnetcore, docs
 
 ## Required manual review

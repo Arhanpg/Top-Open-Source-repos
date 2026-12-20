@@ -6,8 +6,8 @@
 - Repository: [aws-solutions/aws-waf-security-automations](https://github.com/aws-solutions/aws-waf-security-automations)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-solutions/aws-waf-security-automations/blob/main/README.md)
-- README blob SHA: 13db3167ac7980f189b702e8cc59bb5542d01f7c
-- README bytes captured: 12737
+- README blob SHA: e398c199f34fc6b8d6343fda85a5e8f576a9333a
+- README bytes captured: 12444
 - README truncated at capture limit: False
 - Repository ID: 68951589
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:33:39+00:00
+- Captured: 2026-12-20T08:40:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,14 +93,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 930
-- Forks at capture: 377
-- Last updated: 2026-12-10T12:37:02Z
-- Last pushed: 2026-12-10T18:15:58Z
+- Forks at capture: 376
+- Last updated: 2026-12-15T23:34:30Z
+- Last pushed: 2026-12-15T21:44:30Z
 - Topics: Not supplied
 
 ## Required manual review

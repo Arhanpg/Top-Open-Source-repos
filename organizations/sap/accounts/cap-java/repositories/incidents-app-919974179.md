@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/incidents-app/blob/main/README.md)
 - README blob SHA: 080831f591c380cb41150cf1a02512fe393d40d3
+- README bytes captured: 2731
+- README truncated at capture limit: False
 - Repository ID: 919974179
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:36:09+00:00
+- Captured: 2026-12-20T09:20:36+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Welcome to the Incident Management reference sample application for CAP and development recommendations provided by the SAP BTP Developer Guide. The application support team members to create and process incidents on behalf of registered customers. The basic domain model is depicted below. Assumed you prepared for CAP development as documented in capire's *Getting Started > Jumpstart* page, ... Clone the repository and install dependencies: git clone https://github.com/cap-java/incidents-app cd incidents-app mvn clean compile Run the application locally: cd srv mvn cds:watch Then open http://localhost:8080/ . You can see all the default services and UI endpoints listed in the CAP default landing
+> If you find any
 
 ### README headings
 
@@ -38,6 +40,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Security / Disclosure
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Limitations and security: Security / Disclosure
+
+> If you find any
 
 ## GitHub language statistics
 
@@ -72,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 3
+- Forks at capture: 2
 - Last updated: 2026-11-11T11:12:14Z
-- Last pushed: 2026-11-11T10:12:09Z
+- Last pushed: 2026-12-15T13:45:35Z
 - Topics: Not supplied
 
 ## Required manual review

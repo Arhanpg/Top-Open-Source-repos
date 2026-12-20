@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:33:27+00:00
+- Captured: 2026-12-20T09:51:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 71
 - Forks at capture: 19
 - Last updated: 2026-11-12T04:42:00Z
-- Last pushed: 2026-12-10T21:53:02Z
+- Last pushed: 2026-12-17T21:50:58Z
 - Topics: alloydb, go, golang, libraries
 
 ## Required manual review

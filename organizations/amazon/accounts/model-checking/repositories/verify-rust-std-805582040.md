@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:14:34+00:00
+- Captured: 2026-12-20T08:42:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,10 +58,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 44,110,937 |
+| Rust | 44,135,227 |
 | C | 1,157,335 |
 | Python | 230,360 |
-| Shell | 74,970 |
+| Shell | 74,775 |
 | Assembly | 69,549 |
 | Dockerfile | 24,104 |
 | Julia | 4,196 |
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: True
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 392
-- Forks at capture: 109
-- Last updated: 2026-12-12T12:46:28Z
-- Last pushed: 2026-12-13T14:13:56Z
+- Stars at capture: 397
+- Forks at capture: 112
+- Last updated: 2026-12-18T18:44:02Z
+- Last pushed: 2026-12-20T05:01:26Z
 - Topics: Not supplied
 
 ## Required manual review

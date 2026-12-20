@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-kinesis-client-net](https://github.com/awslabs/amazon-kinesis-client-net)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-kinesis-client-net/blob/master/README.md)
-- README blob SHA: ea437b40d9ad92cb04c01b4a8d4ccf29acc5b0fb
-- README bytes captured: 22815
+- README blob SHA: 6f27421bebe7e716408678bb19bfe40d6cf48c5c
+- README bytes captured: 23062
 - README truncated at capture limit: False
 - Repository ID: 34128772
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:48:21+00:00
+- Captured: 2026-12-20T10:23:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Cleaning up
 - What you should know about the MultiLangDaemon
 - Release Notes
+- Release 4.2.1 (December 17, 2026)
 - Release 4.2.0 (October 20, 2026)
 - Release 4.1.1 (October 29, 2025)
 - Release 4.1.0 (October 1, 2025)
@@ -74,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - AWS_KCL_DotNet.sln (capture: captured)
-- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, animal-sniffer-annotations, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-java-sdk-sts, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4
+- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3
 - Bootstrap/Bootstrap.csproj (capture: captured)
 - ClientLibrary.Test/ClientLibrary.Test.csproj (capture: captured)
 - ClientLibrary/ClientLibrary.csproj (capture: captured)
@@ -92,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 62
 - Forks at capture: 68
 - Last updated: 2026-10-20T21:20:38Z
-- Last pushed: 2026-10-20T21:50:54Z
+- Last pushed: 2026-12-18T19:33:51Z
 - Topics: Not supplied
 
 ## Required manual review

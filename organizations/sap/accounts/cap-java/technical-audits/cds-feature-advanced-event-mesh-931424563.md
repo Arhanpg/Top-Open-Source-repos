@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:15:25+00:00
+- Generated: 2026-12-20T12:39:58+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Java
 - Frameworks/libraries: Unknown / not established
 - Dependency names: assertj-core, byte-buddy-agent, cds-feature-advanced-event-mesh, cds-feature-advanced-event-mesh-root, cds-services-api, cds-services-bom, cds-services-impl, cds-services-messaging, cds-services-utils, central-publishing-maven-plugin, commons-codec, commons-io, connectivity-apache-httpclient4, flatten-maven-plugin, guava, jackson-databind, jacoco-maven-plugin, jakarta.servlet-api, json-path, jsr305, junit-jupiter, maven-clean-plugin, maven-compiler-plugin, maven-dependency-plugin, maven-deploy-plugin, maven-enforcer-plugin, maven-failsafe-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-pmd-plugin, maven-source-plugin, maven-surefire-plugin, mockito-bom, mockito-core, mockserver-netty, netty-bom, pitest-junit5-plugin, pitest-maven, qpid-jms-client, sdk-bom, slf4j-api, slf4j-reload4j, spotbugs-maven-plugin
 - Build/package tools: Maven project manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pom.xml, cds-feature-advanced-event-mesh/pom.xml
 - Sampled source files: cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/AemManagementClient.java, cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/AemValidationClient.java, cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/binding/AemAuthenticationServiceView.java, cds-feature-advanced-event-mesh/src/main/java/com/sap/cds/feature/messaging/aem/client/binding/AemClientIdentity.java
 - Git tree state: captured
-- Evidence fingerprint: abb27f55847a8eb70dda723e376ede191a507cbe43a6f233cc6b352432f36b41
+- Evidence fingerprint: a0c01be3138b5bc29084b18920c4685fb08de93dba852ae93b62a80b8f49129f
 
 ## Unverified / unknown
 

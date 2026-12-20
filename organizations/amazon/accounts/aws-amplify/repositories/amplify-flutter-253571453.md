@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:59:40+00:00
+- Captured: 2026-12-20T09:23:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,9 +60,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 7,950,878 |
-| Swift | 2,137,677 |
-| Kotlin | 421,183 |
+| Dart | 8,175,911 |
+| Swift | 2,138,017 |
+| Kotlin | 421,267 |
 | TypeScript | 173,191 |
 | Shell | 79,742 |
 | Python | 36,239 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1357
-- Forks at capture: 288
-- Last updated: 2026-11-12T14:33:57Z
-- Last pushed: 2026-12-12T14:32:22Z
+- Stars at capture: 1358
+- Forks at capture: 289
+- Last updated: 2026-12-19T06:34:26Z
+- Last pushed: 2026-12-17T16:45:46Z
 - Topics: amplify, aws, dart, flutter, mobile-development
 
 ## Required manual review

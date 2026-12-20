@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:32:48+00:00
+- Captured: 2026-12-20T11:53:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 22,252,975 |
+| Python | 22,248,422 |
 | Standard ML | 10,386 |
 | Dockerfile | 10,006 |
 | Shell | 7,979 |
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Dockerfile (capture: captured)
 - Makefile (capture: captured)
-- pyproject.toml (capture: captured) — dependency clues: GitPython, PyYAML, cftime, cuml-cu12, cuml-cu13, cupy-cuda12x, cupy-cuda13x, dask, einops, fsspec, gpytorch, h5py, hydra-core, importlib-metadata, jaxtyping, line_profiler, matplotlib, mlflow, natten, netCDF4
+- pyproject.toml (capture: captured) — dependency clues: GitPython, PyYAML, cftime, cupy-cuda12x, cupy-cuda13x, dask, einops, fsspec, gpytorch, h5py, hydra-core, importlib-metadata, jaxtyping, line_profiler, matplotlib, mlflow, natten, netCDF4, numpy, nvidia-dali-cuda120
 - docs/Makefile (capture: captured)
 - examples/kinetic_monte_carlo/requirements.txt (capture: captured) — dependency clues: matplotlib
 - examples/multi_storage_client/requirements.txt (capture: captured) — dependency clues: multi-storage-client, zarr
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3569
-- Forks at capture: 876
-- Last updated: 2026-12-13T07:02:23Z
-- Last pushed: 2026-12-12T20:00:53Z
+- Stars at capture: 4186
+- Forks at capture: 912
+- Last updated: 2026-12-20T06:37:07Z
+- Last pushed: 2026-12-19T18:06:23Z
 - Topics: cfd, deep-learning, machine-learning, nvidia-gpu, nvidia-warp, pde, physics, physics-ai, pytorch, scientific-machine-learning, sciml, structural-engineering, weather
 
 ## Required manual review

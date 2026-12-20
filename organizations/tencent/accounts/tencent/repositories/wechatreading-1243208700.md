@@ -6,8 +6,8 @@
 - Repository: [Tencent/WeChatReading](https://github.com/Tencent/WeChatReading)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Tencent/WeChatReading/blob/main/README.md)
-- README blob SHA: 2f90d996881bfcb173b46d3bf269b08507207c84
-- README bytes captured: 1861
+- README blob SHA: 977f49f3294d3499372a150727a426e97d003832
+- README bytes captured: 2913
 - README truncated at capture limit: False
 - Repository ID: 1243208700
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T18:52:08+00:00
+- Captured: 2026-12-20T12:03:28+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 为 AI Agent 提供微信读书能力的 Skill 集合，支持搜书、书架管理、笔记导出、阅读统计等功能。
+> 为 AI Agent 提供微信读书能力，支持搜书、查看书架、导入 HTML 或 Markdown 文件、导出笔记、查询阅读统计和浏览朋友在读动态等功能。
 
 ### README headings
 
@@ -45,7 +45,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: 微信读书 Skills
 
-> 为 AI Agent 提供微信读书能力的 Skill 集合，支持搜书、书架管理、笔记导出、阅读统计等功能。
+> 为 AI Agent 提供微信读书能力，支持搜书、查看书架、导入 HTML 或 Markdown 文件、导出笔记、查询阅读统计和浏览朋友在读动态等功能。
 
 ## GitHub language statistics
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 298
-- Forks at capture: 19
-- Last updated: 2026-11-22T00:43:11Z
-- Last pushed: 2026-11-17T12:43:17Z
+- Stars at capture: 315
+- Forks at capture: 21
+- Last updated: 2026-12-19T16:20:53Z
+- Last pushed: 2026-12-18T11:37:55Z
 - Topics: Not supplied
 
 ## Required manual review

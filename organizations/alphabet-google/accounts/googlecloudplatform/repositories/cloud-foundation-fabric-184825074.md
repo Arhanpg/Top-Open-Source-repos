@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-foundation-fabric](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-foundation-fabric/blob/master/README.md)
-- README blob SHA: dec1b5be77033da6babbf292cfd37fd6b9e5ff7d
-- README bytes captured: 6842
+- README blob SHA: d16eaa16351967832226ff03577bb52619a16cb4
+- README bytes captured: 6776
 - README truncated at capture limit: False
 - Repository ID: 184825074
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:59:23+00:00
+- Captured: 2026-12-20T12:03:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,8 +49,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 3,731,714 |
-| Python | 1,024,588 |
+| HCL | 3,828,551 |
+| Python | 1,223,193 |
 | Smarty | 23,001 |
 | Shell | 22,865 |
 | Dockerfile | 3,500 |
@@ -62,7 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - tests/requirements.txt (capture: captured) — dependency clues: PyYAML, cloudpickle, jsonschema, marko, pytest, pytest-xdist, tftest, yamllint
 - tools/requirements.txt (capture: captured) — dependency clues: BeautifulSoup4, click, cloudpickle, ghapi, iso8601, jsonschema, marko, requests, yamale, yamllint, yapf
-- tools/skill-turn-harness/requirements.txt (capture: captured) — dependency clues: click, google-antigravity, google-genai, jsonschema, pydantic, pyyaml
+- tools/skill-turn-harness/requirements.txt (capture: captured) — dependency clues: click, google-antigravity, google-genai, jsonschema, openai, pydantic, pyyaml
 - fast/project-templates/secops-anonymization-pipeline/source/requirements.txt (capture: captured) — dependency clues: click, google-auth, google-cloud-dlp, google-cloud-logging, google-cloud-pubsub, google-cloud-secret-manager, google-cloud-storage, jinja2, jwt, requests, secops
 - modules/cloud-config-container/__need_fixing/squid/docker/Dockerfile (capture: captured)
 - tests/modules/geap_agent_runtime/assets/src/requirements.txt (capture: captured) — dependency clues: cloudpickle, google-adk, google-cloud-aiplatform
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2163
-- Forks at capture: 1297
-- Last updated: 2026-12-13T09:17:22Z
-- Last pushed: 2026-12-12T08:39:00Z
+- Stars at capture: 2169
+- Forks at capture: 1303
+- Last updated: 2026-12-18T23:22:55Z
+- Last pushed: 2026-12-19T10:41:35Z
 - Topics: gcp, google-cloud, terraform
 
 ## Required manual review

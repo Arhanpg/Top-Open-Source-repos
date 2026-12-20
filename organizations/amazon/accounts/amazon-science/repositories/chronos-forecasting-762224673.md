@@ -6,8 +6,8 @@
 - Repository: [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-science/chronos-forecasting/blob/main/README.md)
-- README blob SHA: a09f3b4f093015736de2a1f53224a785634bc53f
-- README bytes captured: 11509
+- README blob SHA: 1a096ef739e8d25f660538a17b2cceac68853c43
+- README bytes captured: 12361
 - README truncated at capture limit: False
 - Repository ID: 762224673
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:50:51+00:00
+- Captured: 2026-12-20T08:38:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - (Optional) Load future values of covariates
 - Generate predictions with covariates
 - Forecasting with text
+- Deploying to AWS
 - 📝 Citation
 
 ## README section evidence excerpts
@@ -61,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,014,607 |
+| Python | 2,019,411 |
 
 ## Build and dependency manifest paths
 
@@ -79,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6531
-- Forks at capture: 802
-- Last updated: 2026-12-13T13:42:45Z
-- Last pushed: 2026-12-10T12:26:33Z
+- Stars at capture: 6597
+- Forks at capture: 810
+- Last updated: 2026-12-20T05:27:46Z
+- Last pushed: 2026-12-18T14:57:48Z
 - Topics: artificial-intelligence, forecasting, foundation-models, huggingface, huggingface-transformers, large-language-models, llm, machine-learning, pretrained-models, time-series, time-series-forecasting, timeseries, transformers
 
 ## Required manual review

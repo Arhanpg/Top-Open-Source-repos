@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:08:53+00:00'
-evidence_fingerprint: 31d3747c6126b308cf3ae9dbdceadad403e87a7876e075118aa926270ce6f843
+generated_at: '2026-12-20T12:33:23+00:00'
+evidence_fingerprint: 9614033bb4bc290cc0a8f330d15ea854d380362cb245dcbc93dcd0206fb1a32c
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -40,7 +40,14 @@ analysis:
   why_used: API Gateway is a Kyma module with which you can expose and secure APIs.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - Gherkin
+    - Makefile
+    - Go Template
+    - JavaScript
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -186,7 +193,14 @@ evidence_sources:
   blob_sha: f517c7fc297bedeab98c384e72d76b8de06e23b9
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 2290910
+    Shell: 68445
+    Gherkin: 46482
+    Makefile: 24249
+    Go Template: 8409
+    JavaScript: 3768
+    Dockerfile: 1535
 - type: Git tree
   status: captured
   sha: 2d62e6ba83307af91ea464f8ac37f1d1052e3ec9

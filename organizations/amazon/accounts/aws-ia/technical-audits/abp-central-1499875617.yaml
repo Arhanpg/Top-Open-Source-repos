@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:04:45+00:00'
-evidence_fingerprint: 4a9ef964adf60e9f7f2740a1378d6744857db22f77683771f58e5d3b42473f4c
+generated_at: '2026-12-20T12:29:14+00:00'
+evidence_fingerprint: 2b491343e6a022f3ed9c0af4a6310f84bf596665d94801db1a1c024c8c526b9a
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -36,7 +36,9 @@ analysis:
   why_used: Central repo for reusable workflow
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Shell
+    - HCL
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -59,7 +61,9 @@ evidence_sources:
   blob_sha: c008cc9a6af1f8e334a263a5d42c1c93543137ba
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Shell: 334041
+    HCL: 1207
 - type: Git tree
   status: captured
   sha: 48ef61d36786d96eb5f6b23650070db18263943d

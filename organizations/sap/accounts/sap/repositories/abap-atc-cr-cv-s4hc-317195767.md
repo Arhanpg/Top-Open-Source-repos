@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T10:55:31+00:00
+- Captured: 2026-12-20T08:45:43+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 56,019 |
+| TypeScript | 57,235 |
 | JavaScript | 3,211 |
 | HTML | 1,075 |
 | CSS | 302 |
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- viewer/package.json (capture: captured) — dependency clues: @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-react, @vitejs/plugin-react, cypress, fuse.js, gh-pages, react, react-dom, react-router-dom, typescript, vite
+- viewer/package.json (capture: captured) — dependency clues: @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-icons-tnt, @ui5/webcomponents-react, @ui5/webcomponents-react-base, @vitejs/plugin-react, cypress, fuse.js, gh-pages, react
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 171
-- Forks at capture: 36
-- Last updated: 2026-11-24T21:38:37Z
-- Last pushed: 2026-12-05T19:38:14Z
+- Stars at capture: 172
+- Forks at capture: 37
+- Last updated: 2026-12-07T12:39:28Z
+- Last pushed: 2026-12-17T09:17:04Z
 - Topics: Not supplied
 
 ## Required manual review

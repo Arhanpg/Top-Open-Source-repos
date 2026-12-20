@@ -6,8 +6,8 @@
 - Repository: [aws/aws-codebuild-docker-images](https://github.com/aws/aws-codebuild-docker-images)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/aws-codebuild-docker-images/blob/master/README.md)
-- README blob SHA: 457df342c57621e2c73c5daf52886d975f5cae5f
-- README bytes captured: 5664
+- README blob SHA: 0698091169bd3c1124af515a10b23e18827d3e77
+- README bytes captured: 5528
 - README truncated at capture limit: False
 - Repository ID: 89520887
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T09:02:35+00:00
+- Captured: 2026-12-20T12:10:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 987,196 |
-| Shell | 44,477 |
+| Dockerfile | 1,023,766 |
+| Shell | 44,440 |
 | Makefile | 406 |
 
 ## Build and dependency manifest paths
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1164
-- Forks at capture: 972
-- Last updated: 2026-12-06T02:40:49Z
-- Last pushed: 2026-12-09T10:25:29Z
+- Stars at capture: 1165
+- Forks at capture: 974
+- Last updated: 2026-12-19T09:12:19Z
+- Last pushed: 2026-12-17T13:02:28Z
 - Topics: aws, aws-codebuild, codebuild, dockerfile
 
 ## Required manual review

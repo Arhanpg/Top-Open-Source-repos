@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-FreeRTOS-MCUBoot](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-MCUBoot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-MCUBoot/blob/main/README.md)
-- README blob SHA: 9037a7f8068d2899d73d939fbe83d1b2922641be
+- README blob SHA: 082e6278fa30cf8d17e01d3c173a69a8e61981b7
+- README bytes captured: 2750
+- README truncated at capture limit: False
 - Repository ID: 438032664
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:12+00:00
+- Captured: 2026-12-20T09:18:11+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> Reference example for FreeRTOS with MCUBoot support. MCUBoot is a configurable secure bootloader maintained by several industry leaders. It can operate as the first or second stage bootloader, with support for cryptographic verification of software images via one of the following: * ECDSA-P256 * RSA-2048 * RSA-3072 By default, it supports image reversion whereby uploaded image upgrades are tentatively booted once. Upon and image's initial boot, if the upgrade image marks itself as confirmed it is retained as the primary image. If the upgrade image is not confirmed, the subsequent boot will rollback to the prior confirmed image. If no
+> The demo consists of
 
 ### README headings
 
@@ -33,6 +35,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Demo Description
 - Patch Description
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Demo Description
+
+> The demo consists of
 
 ## GitHub language statistics
 
@@ -64,7 +74,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 8
 - Last updated: 2026-09-14T22:09:14Z
-- Last pushed: 2026-06-26T23:02:43Z
+- Last pushed: 2026-12-17T21:59:39Z
 - Topics: Not supplied
 
 ## Required manual review

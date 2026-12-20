@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/alloydb-auth-proxy](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/alloydb-auth-proxy/blob/main/README.md)
-- README blob SHA: 1e100f0bc492e476974a50a5cdc4d0cba87bac9b
+- README blob SHA: f786dffbd9fc033392f578258b7b66a61094970f
 - README bytes captured: 24850
 - README truncated at capture limit: False
 - Repository ID: 465813029
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:27:28+00:00
+- Captured: 2026-12-20T09:45:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 85
+- Stars at capture: 86
 - Forks at capture: 22
-- Last updated: 2026-12-06T16:37:12Z
-- Last pushed: 2026-12-12T23:23:31Z
+- Last updated: 2026-12-14T19:01:49Z
+- Last pushed: 2026-12-17T21:54:50Z
 - Topics: alloydb, libraries
 
 ## Required manual review

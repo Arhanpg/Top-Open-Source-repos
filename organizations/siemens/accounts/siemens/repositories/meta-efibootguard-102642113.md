@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:14:03+00:00
+- Captured: 2026-12-20T10:35:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 20
 - Last updated: 2026-11-09T14:42:59Z
-- Last pushed: 2026-12-12T11:31:36Z
+- Last pushed: 2026-12-14T09:32:37Z
 - Topics: efi-boot-guard, meta-layer, yocto
 
 ## Required manual review

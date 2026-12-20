@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/eventing-publisher-proxy/blob/main/README.md)
 - README blob SHA: 6d527667bdbd18893fbcbc8465f128952065531a
+- README bytes captured: 5002
+- README truncated at capture limit: False
 - Repository ID: 730578500
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:50+00:00
+- Captured: 2026-12-20T10:01:53+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> The Eventing Publisher Proxy receives legacy and Cloud Event publishing requests from the cluster workloads (microservice or Serverless functions) and redirects them to the Enterprise Messaging Service Cloud Event Gateway. It also fetches a list of subscriptions for a connected application. - Go - Docker - kubectl - kustomize - Access to a Kubernetes cluster (e.g. k3d / k8s) make build Run the unit and integration tests: make generate-and-test To run the E2E tests, refer to Testing. 1. Fix common lint issues: make imports make fmt make lint-fix Build and push your image to the location specified by `IMG`: make
+> The Eventing Publisher Proxy Go Docker kubectl kustomize
 
 ### README headings
 
@@ -48,13 +50,25 @@ This is repository-owner metadata, not an independently verified technical summa
 - Code of Conduct
 - Licensing
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Overview
+
+> The Eventing Publisher Proxy
+
+### Technology and requirements: Prerequisites
+
+> Go Docker kubectl kustomize
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Go | 253,903 |
+| Go | 253,804 |
 | Makefile | 7,008 |
 | Shell | 6,540 |
 | Dockerfile | 672 |
@@ -80,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 9
 - Last updated: 2026-10-28T12:16:44Z
-- Last pushed: 2026-11-16T07:09:00Z
+- Last pushed: 2026-12-14T13:34:40Z
 - Topics: Not supplied
 
 ## Required manual review

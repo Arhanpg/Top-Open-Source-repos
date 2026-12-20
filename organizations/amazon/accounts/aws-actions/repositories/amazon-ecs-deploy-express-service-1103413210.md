@@ -6,8 +6,8 @@
 - Repository: [aws-actions/amazon-ecs-deploy-express-service](https://github.com/aws-actions/amazon-ecs-deploy-express-service)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-actions/amazon-ecs-deploy-express-service/blob/main/README.md)
-- README blob SHA: 01f2609df77f3446b7d07eeee794bf5aa9c6ea3b
-- README bytes captured: 18765
+- README blob SHA: 610e4f45be7ca23fd88e46c30038a5ba576d8f43
+- README bytes captured: 19757
 - README truncated at capture limit: False
 - Repository ID: 1103413210
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:22:39+00:00
+- Captured: 2026-12-20T08:38:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,9 +58,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Deploy with ECR Image
 - Deploy with Environment Variables and Secrets
 - Deploy with Auto-Scaling
+- Deploy an ARM64 (Graviton) Service
 - Deploy with Your Own Task Definition
 - Best Practices
-- Deploy with Resource Tags
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 90,013 |
+| JavaScript | 95,360 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 6
 - Last updated: 2026-12-03T00:50:58Z
-- Last pushed: 2026-12-07T21:34:23Z
+- Last pushed: 2026-12-18T14:59:55Z
 - Topics: amazon, ecs, express-mode
 
 ## Required manual review

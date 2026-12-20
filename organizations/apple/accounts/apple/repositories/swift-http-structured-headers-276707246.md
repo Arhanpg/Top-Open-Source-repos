@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:39:29+00:00
+- Captured: 2026-12-20T11:45:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 254,554 |
+| Swift | 255,388 |
 
 ## Build and dependency manifest paths
 
@@ -75,8 +75,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 193
 - Forks at capture: 37
-- Last updated: 2026-10-13T11:16:01Z
-- Last pushed: 2026-07-27T07:58:13Z
+- Last updated: 2026-12-07T21:37:01Z
+- Last pushed: 2026-12-16T09:23:41Z
 - Topics: headers, http, structured-fields, swift
 
 ## Required manual review

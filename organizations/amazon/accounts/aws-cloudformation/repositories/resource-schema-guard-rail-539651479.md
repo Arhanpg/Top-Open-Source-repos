@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:16:47+00:00
+- Captured: 2026-12-20T08:49:19+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 177,677 |
+| Python | 198,683 |
 | TypeScript | 72,648 |
 | Kotlin | 65,791 |
 | Shell | 117 |
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 12
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-08-26T17:48:10Z
-- Last pushed: 2026-10-17T12:46:11Z
+- Last pushed: 2026-12-17T22:07:36Z
 - Topics: aws, aws-cloudformation, cfn-guard, cloudformation
 
 ## Required manual review

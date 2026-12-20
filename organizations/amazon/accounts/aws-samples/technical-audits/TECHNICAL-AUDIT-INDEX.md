@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-20T07:30:18+00:00
+Updated: 2026-12-20T12:54:55+00:00
 
 ## Status counts
 
-- evidence_only: 270
+- evidence_only: 274
 
 ## Repository dossiers
 
@@ -198,6 +198,10 @@ Updated: 2026-12-20T07:30:18+00:00
 | amazon-bedrock-rag-760079230 | evidence_only | [amazon-bedrock-rag-760079230.md](amazon-bedrock-rag-760079230.md) | [amazon-bedrock-rag-760079230.yaml](amazon-bedrock-rag-760079230.yaml) |
 | amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598 | evidence_only | [amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.md](amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.md) | [amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.yaml](amazon-bedrock-rag-knowledgebases-agents-cloudformation-795109598.yaml) |
 | amazon-bedrock-rag-workshop-684417930 | evidence_only | [amazon-bedrock-rag-workshop-684417930.md](amazon-bedrock-rag-workshop-684417930.md) | [amazon-bedrock-rag-workshop-684417930.yaml](amazon-bedrock-rag-workshop-684417930.yaml) |
+| amazon-bedrock-react-native-chat-app-741327873 | evidence_only | [amazon-bedrock-react-native-chat-app-741327873.md](amazon-bedrock-react-native-chat-app-741327873.md) | [amazon-bedrock-react-native-chat-app-741327873.yaml](amazon-bedrock-react-native-chat-app-741327873.yaml) |
+| amazon-bedrock-samples-662717361 | evidence_only | [amazon-bedrock-samples-662717361.md](amazon-bedrock-samples-662717361.md) | [amazon-bedrock-samples-662717361.yaml](amazon-bedrock-samples-662717361.yaml) |
+| amazon-bedrock-serverless-prompt-chaining-710529776 | evidence_only | [amazon-bedrock-serverless-prompt-chaining-710529776.md](amazon-bedrock-serverless-prompt-chaining-710529776.md) | [amazon-bedrock-serverless-prompt-chaining-710529776.yaml](amazon-bedrock-serverless-prompt-chaining-710529776.yaml) |
+| amazon-bedrock-slack-gateway-810931009 | evidence_only | [amazon-bedrock-slack-gateway-810931009.md](amazon-bedrock-slack-gateway-810931009.md) | [amazon-bedrock-slack-gateway-810931009.yaml](amazon-bedrock-slack-gateway-810931009.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

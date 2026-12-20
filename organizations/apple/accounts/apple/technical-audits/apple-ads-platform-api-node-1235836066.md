@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:13:41+00:00
+- Generated: 2026-12-20T12:38:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Mustache, Shell, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/jest, @types/jsonwebtoken, @types/node, @typescript-eslint/parser, agentkeepalive, axios, axios-mock-adapter, eslint, eslint-plugin-license-header, jest, jsonwebtoken, ts-jest, typescript
 - Build/package tools: npm-compatible manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/api/index.ts, src/auth/index.ts, src/index.ts, src/model/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 0244e161e04601dae00bbe76d185705b94ffca5c981c39a5f8d0dff78c718283
+- Evidence fingerprint: 106da983b1d08e6aad86a7b07c22fe9018cb4cf93b609d1bec0d6895980653ae
 
 ## Unverified / unknown
 

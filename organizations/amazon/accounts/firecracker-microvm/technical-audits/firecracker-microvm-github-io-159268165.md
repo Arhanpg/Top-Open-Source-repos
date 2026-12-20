@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:13:09+00:00
+- Generated: 2026-12-20T12:37:41+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Less, CSS, HTML, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: js/masonry.pkgd.min.js, js/scripts.js
 - Git tree state: captured
-- Evidence fingerprint: ca0cbf34b632c3b2b5cc6d33093039650529752ee632c563c6a97271d08d5272
+- Evidence fingerprint: faf641d51c9b7ec2b178dabd8e12ab1819c24a40372cc4a2399d3bd944340808
 
 ## Unverified / unknown
 

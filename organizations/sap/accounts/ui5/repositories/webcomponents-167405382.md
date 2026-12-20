@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:50:06+00:00
+- Captured: 2026-12-20T10:13:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 9,092,333 |
+| TypeScript | 9,100,532 |
 | HTML | 3,755,309 |
 | JavaScript | 1,343,250 |
-| CSS | 1,260,271 |
+| CSS | 1,259,426 |
 | MDX | 55,860 |
 | Handlebars | 699 |
 | Shell | 597 |
@@ -111,10 +111,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1804
-- Forks at capture: 290
-- Last updated: 2026-12-11T03:50:05Z
-- Last pushed: 2026-12-13T08:12:25Z
+- Stars at capture: 1805
+- Forks at capture: 292
+- Last updated: 2026-12-17T12:26:14Z
+- Last pushed: 2026-12-20T00:18:11Z
 - Topics: open-source, ui5, ui5-webcomponents, web-component, webcomponent
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:19:58+00:00
+- Generated: 2026-12-20T12:44:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: HTML, Gnuplot, Ruby, SCSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Cargo manifest, Bundler manifest
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Gemfile, examples/autoharness/Cargo.toml, examples/c-ffi/Cargo.toml, examples/concrete-playback/Cargo.toml, examples/contracts/Cargo.toml, examples/llbc-backend/Cargo.toml
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: a5e5aaab59451dcc7496aa549deb99e71f0b56d3f7e1a60d8508198fb36682c7
+- Evidence fingerprint: 41743ce08abd2ebfd23c9736ee78e7067ebdf4d3064348bd64f585723e9016d9
 
 ## Unverified / unknown
 

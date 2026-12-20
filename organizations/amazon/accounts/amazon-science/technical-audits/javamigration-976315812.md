@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:10:53+00:00
+- Generated: 2026-12-20T12:35:25+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: boto3, datasets, huggingface-hub, migrationbench@git+https://github.com/amazon-science/MigrationBench.git, packaging, strands-agents, toml
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt
 - Sampled source files: src/java_migration_agent/__main__.py, src/java_migration_agent/main.py, src/java_migration_agent/__init__.py, src/java_migration_agent/agents/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 79eec633f9a40e0963cb6cc2533cc685e777393cd56cd786a2d3e79521015457
+- Evidence fingerprint: 8314ad5768da6aed401ccbfb06c0fcd7e4c676e70fa7143c215e4fc02ea28986
 
 ## Unverified / unknown
 

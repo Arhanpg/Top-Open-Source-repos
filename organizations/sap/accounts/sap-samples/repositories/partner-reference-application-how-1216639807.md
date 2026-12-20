@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T03:24:21+00:00
+- Captured: 2026-12-20T11:04:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 1
 - Last updated: 2026-10-23T10:32:44Z
-- Last pushed: 2026-11-04T10:29:06Z
+- Last pushed: 2026-12-15T15:44:17Z
 - Topics: cloud-foundry, nodejs, s4hana-cloud, sample-code, sap-btp, sap-build, sap-cap, sap-fiori
 
 ## Required manual review

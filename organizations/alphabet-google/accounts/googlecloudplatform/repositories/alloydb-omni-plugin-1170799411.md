@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T06:22:27+00:00
+- Captured: 2026-12-20T10:03:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,9 +83,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-11-09T22:09:42Z
-- Last pushed: 2026-11-09T22:09:38Z
+- Last pushed: 2026-12-19T00:57:23Z
 - Topics: alloydb, antigravity, claude-code, cli, codex, gemini, gemini-cli, gemini-cli-extension, skills
 
 ## Required manual review

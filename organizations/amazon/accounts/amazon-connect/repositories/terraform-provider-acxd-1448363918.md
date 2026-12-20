@@ -6,7 +6,7 @@
 - Repository: [amazon-connect/terraform-provider-acxd](https://github.com/amazon-connect/terraform-provider-acxd)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/terraform-provider-acxd/blob/main/README.md)
-- README blob SHA: d79cac4a848ba7f580d3ec2caa50a59035485a00
+- README blob SHA: 2196545ac045fd135b94b8ce5ceda0d20b584476
 - README bytes captured: 17497
 - README truncated at capture limit: False
 - Repository ID: 1448363918
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:58:51+00:00
+- Captured: 2026-12-20T09:23:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,8 +66,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,739,160 |
-| Go Template | 25,524 |
+| Go | 1,884,079 |
+| Go Template | 26,137 |
 | Shell | 7,917 |
 | Makefile | 4,587 |
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 0
 - Last updated: 2026-12-10T16:31:32Z
-- Last pushed: 2026-12-11T15:27:15Z
+- Last pushed: 2026-12-19T15:09:46Z
 - Topics: acxd, amazon-connect, infrastructure-as-code, terraform, terraform-provider
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-cloudformation/cloudformation-guard](https://github.com/aws-cloudformation/cloudformation-guard)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-cloudformation/cloudformation-guard/blob/main/README.md)
-- README blob SHA: aa93e08bc8b3f0797d5a3173bcc0d6d7ecf40096
-- README bytes captured: 38616
+- README blob SHA: c6cc7b210e743f99a9b069a4bdb435f04f3ad623
+- README bytes captured: 38610
 - README truncated at capture limit: False
 - Repository ID: 271888852
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:51:39+00:00
+- Captured: 2026-12-20T09:24:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,716,303 |
+| Rust | 1,872,533 |
 | TypeScript | 53,861 |
 | JavaScript | 22,938 |
 | Shell | 11,782 |
@@ -124,9 +124,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1397
-- Forks at capture: 202
+- Forks at capture: 203
 - Last updated: 2026-12-13T04:02:46Z
-- Last pushed: 2026-12-12T23:07:20Z
+- Last pushed: 2026-12-16T18:52:49Z
 - Topics: cfn-guard, cloudformation, compliance, governance, k8s, policy-as-code, policy-rule-evaluation, security, terraform
 
 ## Required manual review

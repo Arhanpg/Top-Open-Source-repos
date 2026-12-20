@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:38:15+00:00
+- Captured: 2026-12-20T08:54:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 9
 - Last updated: 2026-10-28T14:14:17Z
-- Last pushed: 2026-12-08T04:42:55Z
+- Last pushed: 2026-12-15T04:42:15Z
 - Topics: cap, cds, nodejs, plugin
 
 ## Required manual review

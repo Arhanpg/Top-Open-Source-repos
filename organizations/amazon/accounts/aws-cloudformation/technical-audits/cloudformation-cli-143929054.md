@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:18:22+00:00
+- Generated: 2026-12-20T12:42:55+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: coverage, hypothesis, ipdb, ipython, pre-commit, pylint, pytest, pytest-cov, pytest-localserver, pytest-random-order, twine
 - Build/package tools: pip requirements file
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py
 - Sampled source files: src/rpdk/core/cli.py, src/rpdk/core/__init__.py, src/rpdk/core/boto_helpers.py, src/rpdk/core/build_image.py
 - Git tree state: captured
-- Evidence fingerprint: 8ea088d655161e597eb21bdd9010676adf246469b9875238e64496556a143712
+- Evidence fingerprint: 6d311b8cf2db322e0892812b1f08a4c15bd82f59f018e12de10696cad4775a06
 
 ## Unverified / unknown
 

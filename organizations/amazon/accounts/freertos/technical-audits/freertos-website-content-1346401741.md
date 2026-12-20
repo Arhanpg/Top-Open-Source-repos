@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:19:51+00:00
+- Generated: 2026-12-20T12:44:24+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: check_links.py, convert.py, copy_files.py, diff_report.py
 - Git tree state: captured
-- Evidence fingerprint: 4a4492aecdeef4258029ac762fcabf414b58aad963db4fd7493311e650148003
+- Evidence fingerprint: 5ef515226ac5ede99106c6ff45135a0695c1b97808d468c782e7ba22ebfd7bcc
 
 ## Unverified / unknown
 

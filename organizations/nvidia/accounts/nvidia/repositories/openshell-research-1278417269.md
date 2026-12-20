@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T14:00:02+00:00
+- Captured: 2026-12-20T11:14:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,16 +48,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,373,661 |
-| Go | 439,740 |
+| Python | 665,337 |
 | TypeScript | 157,911 |
 | Rust | 77,614 |
-| Shell | 63,843 |
+| Shell | 49,372 |
 | JavaScript | 46,470 |
-| CSS | 19,736 |
-| HTML | 19,200 |
+| HTML | 17,796 |
+| CSS | 17,202 |
 | Makefile | 6,830 |
-| Dockerfile | 3,026 |
+| Dockerfile | 892 |
 
 ## Build and dependency manifest paths
 
@@ -68,7 +67,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - projects/tools/cedar-lexer/pyproject.toml (capture: captured) — dependency clues: pygments
 - projects/tools/openshell-agent-runner/Makefile (capture: captured)
 - projects/tools/openshell-agent-runner/pyproject.toml (capture: captured) — dependency clues: jsonschema, pydantic, pyyaml, typer
-- projects/tools/openshell-exporter/Dockerfile (capture: captured)
+- projects/tools/openshell-middleware-manager/Makefile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 49
+- Stars at capture: 54
 - Forks at capture: 14
-- Last updated: 2026-11-30T19:18:25Z
-- Last pushed: 2026-11-30T17:36:30Z
+- Last updated: 2026-12-18T20:01:10Z
+- Last pushed: 2026-12-18T19:02:54Z
 - Topics: Not supplied
 
 ## Required manual review

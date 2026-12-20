@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:22:52+00:00
+- Captured: 2026-12-20T08:39:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 7,828,127 |
+| TypeScript | 7,849,045 |
 | JavaScript | 23,681 |
 | HTML | 2,090 |
 | Vue | 1,865 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 257
+- Stars at capture: 258
 - Forks at capture: 123
-- Last updated: 2026-11-28T08:09:42Z
-- Last pushed: 2026-12-11T16:43:16Z
+- Last updated: 2026-12-18T21:23:33Z
+- Last pushed: 2026-12-17T14:42:01Z
 - Topics: amplify, aws, backend, fullstack
 
 ## Required manual review

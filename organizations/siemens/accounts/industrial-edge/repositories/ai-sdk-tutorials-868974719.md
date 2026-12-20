@@ -6,8 +6,8 @@
 - Repository: [industrial-edge/ai-sdk-tutorials](https://github.com/industrial-edge/ai-sdk-tutorials)
 - Default branch: main
 - README: [Open upstream README](https://github.com/industrial-edge/ai-sdk-tutorials/blob/main/README.md)
-- README blob SHA: a5ed78909c90f0153e966514406b99958579a644
-- README bytes captured: 2592
+- README blob SHA: 72974fe94fb6be6bde247f6142452b30bdc723fb
+- README bytes captured: 2575
 - README truncated at capture limit: False
 - Repository ID: 868974719
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:49:27+00:00
+- Captured: 2026-12-20T08:46:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,8 +53,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 299,408 |
-| Python | 57,533 |
+| Jupyter Notebook | 300,052 |
+| Python | 57,949 |
 
 ## Build and dependency manifest paths
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 2
 - Last updated: 2026-10-25T05:01:04Z
-- Last pushed: 2026-12-11T16:54:26Z
+- Last pushed: 2026-12-14T09:00:38Z
 - Topics: ai, factory-automation, industrial-ai, industrial-automation, industrial-edge, mlops
 
 ## Required manual review

@@ -6,7 +6,9 @@
 - Repository: [FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core](https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core)
 - Default branch: main
 - README: [Open upstream README](https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core/blob/main/README.md)
-- README blob SHA: f11c2f5b8f84fcf4ee590b213a0871af9391a828
+- README blob SHA: 4370fcc735310f2133a8d56c9a5391f1fc2479a9
+- README bytes captured: 7468
+- README truncated at capture limit: False
 - Repository ID: 659950619
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:45:16+00:00
+- Captured: 2026-12-20T09:40:59+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> AWS IoT CoreOTA enables simple Over-The-Air (OTA) updates through an extensible and modular set of interfaces. When properly setup, the CoreOTA 'Orchestrator' (see CoreOTA concepts & architecture) will handle the standard OTA behaviors like downloading the OTA file, parsing update metadata, and updating OTA status remotely. These functions are performed through the different interfaces which allow for customization for new fields and extensibility to new services. Using this library will allow you to easily configure OTA updates from a variety of sources and keep OTA functionality separated from any on-device application. This repository contains the following two example OTA orchestrators.
+> nix develop --extra-experimental-features "nix-command A detailed breakdown of A personal computer running See CONTRIBUTING for more
 
 ### README headings
 
@@ -45,6 +47,26 @@ This is repository-owner metadata, not an independently verified technical summa
 - 4.1 Running the OTA Parser Unit tests
 - Security
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: optional command - skip if you do not have Nix installed
+
+> nix develop --extra-experimental-features "nix-command
+
+### Architecture and design: 0. Concepts and Architecture
+
+> A detailed breakdown of
+
+### Technology and requirements: 1. Demo Prerequisites
+
+> A personal computer running
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
 
 ## GitHub language statistics
 
@@ -74,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 10
 - Last updated: 2026-06-26T23:02:55Z
-- Last pushed: 2026-06-26T23:02:51Z
+- Last pushed: 2026-12-17T21:58:17Z
 - Topics: Not supplied
 
 ## Required manual review

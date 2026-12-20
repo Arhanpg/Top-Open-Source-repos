@@ -6,8 +6,8 @@
 - Repository: [aws-controllers-k8s/ack-dev-skills](https://github.com/aws-controllers-k8s/ack-dev-skills)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-controllers-k8s/ack-dev-skills/blob/main/README.md)
-- README blob SHA: 5a1e81a1923bebb3ccef122b0fefa6f7f3ebba8d
-- README bytes captured: 9202
+- README blob SHA: 56122c889d69787fdc57c2c5c4e4e536c25fc3be
+- README bytes captured: 10228
 - README truncated at capture limit: False
 - Repository ID: 1171951040
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T10:53:28+00:00
+- Captured: 2026-12-20T08:39:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Add Resource Workflow
 - Claude Code
 - Add Field Workflow
+- Claude Code
+- Fix Bug Workflow
 - Claude Code
 - Contributing
 - Structure
@@ -83,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
-- Forks at capture: 9
+- Forks at capture: 10
 - Last updated: 2026-11-11T21:54:45Z
-- Last pushed: 2026-11-25T18:22:16Z
+- Last pushed: 2026-12-18T23:34:15Z
 - Topics: Not supplied
 
 ## Required manual review

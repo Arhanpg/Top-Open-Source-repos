@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T20:51:09+00:00
+- Captured: 2026-12-20T10:17:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 4
 - Last updated: 2026-06-04T18:31:08Z
-- Last pushed: 2026-06-04T18:31:01Z
+- Last pushed: 2026-12-16T15:55:08Z
 - Topics: sample, sap-data-quality-management
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:19:34+00:00
+- Generated: 2026-12-20T12:44:07+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, Rust, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-cdk/integ-runner, @aws-cdk/integ-tests-alpha, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk-lib, cdklabs-projen-project-types, commit-and-tag-version, constructs, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, jest, jest-junit, jsii, jsii-diff, jsii-docgen, jsii-pacmak, jsii-rosetta, lambda_http, lambda_runtime, prettier, projen, tokio, toml, tracing, tracing-subscriber, ts-jest, ts-node, typescript
 - Build/package tools: Cargo manifest, Docker build configuration, npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, package.json, test/function.test.binary1/Cargo.toml, test/rust-bins/Cargo.toml, test/rust-standalone/Cargo.toml, test/rust-workspaces/Cargo.toml
 - Sampled source files: src/index.ts, src/bundling.ts, src/function.ts, src/package-manager.ts
 - Git tree state: captured
-- Evidence fingerprint: 18456be656a89e939cf4fd31e0ce78e3a42f0c1594021771816f21c88602b094
+- Evidence fingerprint: e567feded32eeba9d80b035129153766745d4a88ac8e6d26d0b4f283280051a1
 
 ## Unverified / unknown
 

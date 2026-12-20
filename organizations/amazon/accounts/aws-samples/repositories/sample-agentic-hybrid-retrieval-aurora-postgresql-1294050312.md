@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:38:26+00:00
+- Captured: 2026-12-20T11:48:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-12-09T18:29:17Z
-- Last pushed: 2026-12-13T14:03:57Z
+- Last pushed: 2026-12-13T15:11:17Z
 - Topics: amazon-bedrock, aurora-postgresql, bedrock-agentcore, hybrid-search, pgvector, postgresql, rag, reciprocal-rank-fusion, strands-agents
 
 ## Required manual review

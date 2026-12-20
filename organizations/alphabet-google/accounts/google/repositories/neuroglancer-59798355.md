@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:00:55+00:00
+- Captured: 2026-12-20T11:44:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,13 +64,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,778,715 |
+| TypeScript | 5,779,446 |
 | Python | 651,033 |
 | C++ | 190,794 |
 | CSS | 139,190 |
 | Go | 20,299 |
 | Jupyter Notebook | 10,465 |
-| JavaScript | 5,240 |
+| JavaScript | 5,099 |
 | Shell | 4,020 |
 | CMake | 3,180 |
 | Rust | 3,140 |
@@ -82,7 +82,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @eslint/js, @iodigital/vite-plugin-msw, @playwright/browser-chromium, @playwright/test, @rspack/cli, @rspack/core, @types/codemirror, @types/gl-matrix, @types/http-server, @types/jsdom, @types/lodash-es, @types/node, @types/yargs, @types/yauzl, @typescript/native-preview, @vitest/browser, @vitest/ui, @vitest/web-worker, codemirror, cookie
+- package.json (capture: captured) — dependency clues: @eslint/js, @iodigital/vite-plugin-msw, @playwright/browser-chromium, @playwright/test, @rspack/cli, @rspack/core, @types/codemirror, @types/gl-matrix, @types/http-server, @types/jsdom, @types/lodash-es, @types/node, @types/yargs, @types/yauzl, @typescript/native-preview, @vitest/browser, @vitest/browser-playwright, @vitest/ui, @vitest/web-worker, codemirror
 - pyproject.toml (capture: captured) — dependency clues: atomicwrites, google-apitools, google-auth, numpy, osteoid, pillow, requests, selenium, tornado
 - setup.py (capture: captured)
 - docs/pyproject.toml (capture: captured)
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1595
-- Forks at capture: 412
-- Last updated: 2026-12-11T17:50:18Z
-- Last pushed: 2026-12-11T17:54:29Z
+- Stars at capture: 1600
+- Forks at capture: 414
+- Last updated: 2026-12-18T22:17:47Z
+- Last pushed: 2026-12-17T21:22:11Z
 - Topics: Not supplied
 
 ## Required manual review

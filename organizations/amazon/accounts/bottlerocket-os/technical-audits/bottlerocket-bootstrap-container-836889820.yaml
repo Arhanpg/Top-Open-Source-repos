@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:19:26+00:00'
-evidence_fingerprint: 1c8e2d41565db18828a4707ba6ea29c24fdbc08c7060c0119480f57b343a982d
+generated_at: '2026-12-20T12:43:58+00:00'
+evidence_fingerprint: 0b9c954ece90c732d1e13d6517c2f8ff61531aea5045c39f6e16ad2a1643020c
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -38,7 +38,10 @@ analysis:
     user to provide their own script to run bootstrap commands to setup their own configuration during runtime.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Shell
+    - Makefile
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -70,7 +73,10 @@ evidence_sources:
   blob_sha: 2743e2b9bc4a68f979f6bcb0b51baff3b3816477
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Shell: 7437
+    Makefile: 4395
+    Dockerfile: 2455
 - type: Git tree
   status: captured
   sha: c08b47dbcd853644a34a2db3749c4de5e8e96016

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:20:54+00:00'
-evidence_fingerprint: a6b191d012f844a451a1a4f016a381cc19801231ce4ddc40fe8768c9a04934c6
+generated_at: '2026-12-20T12:45:27+00:00'
+evidence_fingerprint: 54d90ad0b4bd0b2376c708aebcd28ac401c51c37d8772585046b36a6eeffd6c9
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -40,7 +40,9 @@ analysis:
     in the form of bicep, terraform and portal
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - HTML
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -63,7 +65,9 @@ evidence_sources:
   blob_sha: 8f6b686b6246dd548382b3097da8fcbbef5dd060
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 193952
+    HTML: 2252
 - type: Git tree
   status: captured
   sha: c8c6c70dfaef406bd9496c63a6a3f8004f81d2f8

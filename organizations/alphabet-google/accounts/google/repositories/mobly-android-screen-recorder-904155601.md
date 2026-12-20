@@ -6,8 +6,8 @@
 - Repository: [google/mobly-android-screen-recorder](https://github.com/google/mobly-android-screen-recorder)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/mobly-android-screen-recorder/blob/main/README.md)
-- README blob SHA: 522f12839fecb04cd905da3d4b8ecd1e7ac1e5e6
-- README bytes captured: 5233
+- README blob SHA: 158036ba01bd1f9efd3ef5c0173e49d5270db021
+- README bytes captured: 22006
 - README truncated at capture limit: False
 - Repository ID: 904155601
 - Evidence state: evidence captured; manual review pending
@@ -23,21 +23,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:34:36+00:00
+- Captured: 2026-12-20T11:00:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> pip install mobly-android-screen-recorder Python 3.11+ Mobly 1.12.2+
+> All four modules are pip install mobly-android-screen-recorder Install Python 3.11 or newer. VideoService records audio only
 
 ### README headings
 
 - Mobly Android Screen Recorder
 - Responsible Use
+- What is in the package
 - Requirements
 - Installation
-- Start to Use
-- To enable audio recording, set `enable_audio=True` in the configs.
-- Example 1: Hello World!
+- Quick start
+- Which recorder `VideoService` uses
+- Recording an emulator
+- Recording audio
+- Using a recorder directly
+- Either: the scrcpy recorder, at no more than 15 frames per second.
+- Or: the on-device recorder, with a 720x1280 video.
+- Or: the emulator recorder, at 15 frames per second.
+- Options
+- Output files
+- Upgrading from 1.0.x
+- Troubleshooting
+- Known limitations
+- What the scrcpy recorder does on the device
+- Contributing
 - Disclaimer
 - Licensing
 
@@ -45,13 +58,21 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
+### Project overview: What is in the package
+
+> All four modules are
+
 ### Getting started and usage: Installation
 
-> pip install mobly-android-screen-recorder
+> pip install mobly-android-screen-recorder Install
 
 ### Technology and requirements: Requirements
 
-> Python 3.11+ Mobly 1.12.2+
+> Python 3.11 or newer.
+
+### Limitations and security: Known limitations
+
+> VideoService records audio only
 
 ## GitHub language statistics
 
@@ -59,14 +80,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 68,609 |
+| Python | 200,453 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured) — dependency clues: mobly
-- setup.py (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,9 +98,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-07-21T09:40:34Z
-- Last pushed: 2026-01-27T09:35:46Z
+- Last pushed: 2026-12-17T05:05:19Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:19:34+00:00'
-evidence_fingerprint: 18456be656a89e939cf4fd31e0ce78e3a42f0c1594021771816f21c88602b094
+generated_at: '2026-12-20T12:44:07+00:00'
+evidence_fingerprint: e567feded32eeba9d80b035129153766745d4a88ac8e6d26d0b4f283280051a1
 repository_metadata:
   company: Amazon
   account: cdklabs
@@ -41,7 +41,10 @@ analysis:
   why_used: '---'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Rust
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - '@aws-cdk/integ-runner'
@@ -124,7 +127,10 @@ evidence_sources:
   blob_sha: 13a21c2ea75327fe0819cf53fc6d6fa828dfc9f3
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 59393
+    Rust: 2949
+    Dockerfile: 1739
 - type: Git tree
   status: captured
   sha: b3f3c3a33e3ffdd62dc15f46afcfc0838727511e

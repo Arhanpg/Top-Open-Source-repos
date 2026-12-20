@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:32:30+00:00
+- Captured: 2026-12-20T10:52:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,682,379 |
+| Java | 1,689,238 |
 | Shell | 2,026 |
 | Makefile | 529 |
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 33
 - Forks at capture: 21
 - Last updated: 2026-11-09T08:15:57Z
-- Last pushed: 2026-12-11T18:42:28Z
+- Last pushed: 2026-12-15T19:19:19Z
 - Topics: amazon-s3, aws, aws-kms, client-side-encryption, encryption
 
 ## Required manual review

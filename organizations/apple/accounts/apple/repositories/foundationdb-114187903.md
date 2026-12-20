@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:29:28+00:00
+- Captured: 2026-12-20T10:15:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,13 +62,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 19,690,286 |
-| C | 5,798,314 |
-| Python | 1,841,138 |
-| Java | 921,049 |
-| Go | 699,107 |
-| CMake | 464,089 |
-| Shell | 307,329 |
+| C++ | 19,739,698 |
+| C | 5,799,888 |
+| Python | 1,844,776 |
+| Java | 924,196 |
+| Go | 708,843 |
+| CMake | 465,396 |
+| Shell | 311,341 |
 | HTML | 160,598 |
 | Ruby | 109,891 |
 | Swift | 89,776 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 16923
-- Forks at capture: 1611
-- Last updated: 2026-12-13T12:41:20Z
-- Last pushed: 2026-12-12T05:33:55Z
+- Stars at capture: 16945
+- Forks at capture: 1618
+- Last updated: 2026-12-20T04:07:30Z
+- Last pushed: 2026-12-20T05:45:11Z
 - Topics: acid, distributed-database, foundationdb, key-value-store, transactional
 
 ## Required manual review

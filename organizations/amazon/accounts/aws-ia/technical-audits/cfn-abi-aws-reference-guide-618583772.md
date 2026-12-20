@@ -6,7 +6,7 @@
 - Default branch: archive
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:11:48+00:00
+- Generated: 2026-12-20T12:36:19+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: HTML, CSS, JavaScript, Python, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 764257e30eaa1802e2e41798f5af8178c92c010632b7ff681575f04f355a0aaa
+- Evidence fingerprint: 8b7f56ac9a8871a39fcb0a8f52225a1c3a87b8d692743b379ae3094e29517c2a
 
 ## Unverified / unknown
 

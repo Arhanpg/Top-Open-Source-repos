@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:48:45+00:00'
-evidence_fingerprint: a848097351792f33fc181277ba55c701bb551f66abc2bbd50b3feda5deace5c9
+generated_at: '2026-12-20T12:47:04+00:00'
+evidence_fingerprint: f6ce68aea72a2a5ac62043168a4304e009475d49d39aaee57197dcdd27b1d6b6
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T12:41:42Z'
+  pushed_at: '2026-12-20T05:57:52Z'
   stars: 16
   readme_url: https://github.com/SAP/ai-sdk/blob/main/README.md
   readme_path: README.md
@@ -28,7 +28,7 @@ repository_metadata:
   - src/components/data/table-layouts.js
   repository_tree:
     status: captured
-    sha: c2334461f12c6f9b6bce9f451facb4f93f5e7634
+    sha: e4e9f9cdf9adbc24ea7916c09ddbb26277cbac74
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,6 +41,7 @@ analysis:
     - MDX
     - JavaScript
     - CSS
+    - TypeScript
     frameworks_and_libraries: []
     dependencies:
     - '@docusaurus/core'
@@ -71,7 +72,6 @@ analysis:
     - '@signalwire/docusaurus-plugin-llms-txt'
     - '@tanstack/react-table'
     - '@types/node'
-    - '@typescript/native'
     - assert
     - buffer
     - clsx
@@ -89,8 +89,7 @@ analysis:
     - react-markdown
     - remark-emoji
     - remark-gfm
-    - twoslash
-    - typescript
+    - tsrs
     - unist-util-visit
     - zod
     build_and_package_tools:
@@ -118,17 +117,18 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 4b6a4924c90d7c91ce92f124e16aa4bc76918631
+  blob_sha: ea384b5ee776a3cae2fc1508a10cfda089d8ce22
   retrieved: true
 - type: GitHub Languages API
   values:
     HTML: 161804664
-    MDX: 1078061
-    JavaScript: 170650
+    MDX: 1078463
+    JavaScript: 167295
     CSS: 153654
+    TypeScript: 6636
 - type: Git tree
   status: captured
-  sha: c2334461f12c6f9b6bce9f451facb4f93f5e7634
+  sha: e4e9f9cdf9adbc24ea7916c09ddbb26277cbac74
   truncated: false
 - type: source_file
   path: src/pages/index.js

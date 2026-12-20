@@ -6,7 +6,9 @@
 - Repository: [kyma-project/eventing-tools](https://github.com/kyma-project/eventing-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/kyma-project/eventing-tools/blob/main/README.md)
-- README blob SHA: 240c60eab813d04986c50d6e070c036ab66b45ea
+- README blob SHA: ed404e4ab54259557b5ffd81eb4bef98320d3a10
+- README bytes captured: 1277
+- README truncated at capture limit: False
 - Repository ID: 604195819
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T03:41:52+00:00
+- Captured: 2026-12-20T10:07:17+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> This repository contains useful tools for Kyma Eventing: - Loadtest for load-testing the Eventing components by continuously sending and receiving cloudevents. - Publisher for publishing legacy and cloudevents continuously. - Subscriber for consuming cloudevents. - Linter settings for Kyma modules - ko. - stern. - kubectl. See CONTRIBUTING.md See CODE_OF_CONDUCT.md See the LICENSE file
+> ko. stern. kubectl.
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Code of Conduct
 - Licensing
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Technology and requirements: Prerequisites
+
+> ko. stern. kubectl.
 
 ## GitHub language statistics
 
@@ -68,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 11
 - Last updated: 2026-10-23T09:46:13Z
-- Last pushed: 2026-10-23T09:46:08Z
+- Last pushed: 2026-12-14T13:53:30Z
 - Topics: Not supplied
 
 ## Required manual review

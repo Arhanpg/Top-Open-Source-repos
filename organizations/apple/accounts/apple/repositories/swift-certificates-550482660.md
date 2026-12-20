@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:50:19+00:00
+- Captured: 2026-12-20T11:21:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 1,533,689 |
+| Swift | 1,555,494 |
 | CMake | 12,424 |
 | Shell | 921 |
 
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 303
-- Forks at capture: 111
+- Forks at capture: 112
 - Last updated: 2026-12-08T13:33:21Z
-- Last pushed: 2026-12-09T16:50:58Z
+- Last pushed: 2026-12-17T14:34:21Z
 - Topics: certificates, swift, x509
 
 ## Required manual review

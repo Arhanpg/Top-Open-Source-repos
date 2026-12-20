@@ -6,8 +6,8 @@
 - Repository: [microsoft/applicationinsights-react-native](https://github.com/microsoft/applicationinsights-react-native)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/applicationinsights-react-native/blob/main/README.md)
-- README blob SHA: 326f2c81ca5e73d39243b87f0416ffa4dab8247b
-- README bytes captured: 14825
+- README blob SHA: 88dc5fe7c38e15a7f9b7bf18c34b3849ed06f201
+- README bytes captured: 14954
 - README truncated at capture limit: False
 - Repository ID: 516156581
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:20:57+00:00
+- Captured: 2026-12-20T10:45:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 29
-- Forks at capture: 15
+- Forks at capture: 16
 - Last updated: 2026-11-12T00:02:41Z
-- Last pushed: 2026-12-10T21:49:29Z
+- Last pushed: 2026-12-17T17:10:55Z
 - Topics: Not supplied
 
 ## Required manual review

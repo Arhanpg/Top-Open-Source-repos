@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:16:20+00:00
+- Generated: 2026-12-20T12:40:53+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: ABAP, ABAP CDS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 6e19ce0ba4521b243110afe1cd9b5a3c2d90d87fa83ed0256b0c7394afcba23e
+- Evidence fingerprint: 2f9c9c92434e4ebafcd1a1c40ae512baef8008ccb970ae7dd7491690e6c8d8b8
 
 ## Unverified / unknown
 

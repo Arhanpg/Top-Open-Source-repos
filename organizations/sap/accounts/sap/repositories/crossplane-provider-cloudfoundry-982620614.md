@@ -6,8 +6,8 @@
 - Repository: [SAP/crossplane-provider-cloudfoundry](https://github.com/SAP/crossplane-provider-cloudfoundry)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/crossplane-provider-cloudfoundry/blob/main/README.md)
-- README blob SHA: 99bf8a18b47f1a60ad3efde0475f4063fbc2aada
-- README bytes captured: 7295
+- README blob SHA: 88b3bc6a13d20717db92e0f385d811364c456510
+- README bytes captured: 7583
 - README truncated at capture limit: False
 - Repository ID: 982620614
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:40:26+00:00
+- Captured: 2026-12-20T12:09:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,7 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 📦 Installation
 - 🔬 Developing
 - Initial Setup
-- 1. Clone the repo
+- 1. Fork the repository on GitHub, then clone your fork (replace YOUR-GITHUB-LOGIN)
 - 2. Initialize the build submodule
 - 3. Spin up a local kind cluster with CRDs installed
 - Running the Controller
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,675,431 |
+| Go | 1,899,377 |
 | Makefile | 24,717 |
 | Shell | 6,130 |
 | Nix | 2,578 |
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/Microsoft/go-winio, github.com/SAP/xp-clifford, github.com/alecthomas/chroma/v2, github.com/alecthomas/kingpin/v2, github.com/alecthomas/units, github.com/atotto/clipboard, github.com/aymanbagabas/go-osc52/v2, github.com/aymerick/douceur, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/catppuccin/go, github.com/cespare/xxhash/v2, github.com/charmbracelet/bubbles, github.com/charmbracelet/bubbletea, github.com/charmbracelet/colorprofile, github.com/charmbracelet/glamour, github.com/charmbracelet/huh, github.com/charmbracelet/lipgloss, github.com/charmbracelet/log, github.com/charmbracelet/x/ansi
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, github.com/Microsoft/go-winio, github.com/SAP/xp-clifford, github.com/alecthomas/chroma/v2, github.com/alecthomas/kingpin/v2, github.com/alecthomas/units, github.com/antlr4-go/antlr/v4, github.com/atotto/clipboard, github.com/aymanbagabas/go-osc52/v2, github.com/aymerick/douceur, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/catppuccin/go, github.com/cespare/xxhash/v2, github.com/charmbracelet/bubbles, github.com/charmbracelet/bubbletea, github.com/charmbracelet/colorprofile, github.com/charmbracelet/glamour, github.com/charmbracelet/huh, github.com/charmbracelet/lipgloss
 - Makefile (capture: captured)
 - cluster/images/provider-cloudfoundry/Dockerfile (capture: captured)
 - cluster/images/provider-cloudfoundry/Makefile (capture: captured)
@@ -99,9 +99,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 6
-- Forks at capture: 12
+- Forks at capture: 14
 - Last updated: 2026-11-12T11:37:31Z
-- Last pushed: 2026-12-12T17:49:34Z
+- Last pushed: 2026-12-18T13:47:48Z
 - Topics: Not supplied
 
 ## Required manual review

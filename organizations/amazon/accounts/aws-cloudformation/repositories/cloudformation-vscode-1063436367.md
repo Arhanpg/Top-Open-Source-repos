@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:11:46+00:00
+- Captured: 2026-12-20T08:28:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-10-14T16:09:41Z
-- Last pushed: 2026-12-09T02:35:38Z
+- Last pushed: 2026-12-17T21:34:44Z
 - Topics: amazon, aws, aws-cloudformation, cloudformation, iac, vscode, vscode-extension
 
 ## Required manual review

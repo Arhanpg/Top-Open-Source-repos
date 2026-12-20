@@ -6,8 +6,8 @@
 - Repository: [awslabs/amazon-kinesis-client-nodejs](https://github.com/awslabs/amazon-kinesis-client-nodejs)
 - Default branch: master
 - README: [Open upstream README](https://github.com/awslabs/amazon-kinesis-client-nodejs/blob/master/README.md)
-- README blob SHA: 0dc417e18da89c98cc7fea896e8c4ac12e890811
-- README bytes captured: 35250
+- README blob SHA: 93ca7be870143c0c174cd1b76648d5fd5d4aecb8
+- README bytes captured: 35500
 - README truncated at capture limit: False
 - Repository ID: 31987680
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:47:39+00:00
+- Captured: 2026-12-20T10:27:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -46,6 +46,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Under the Hood: Supplemental information about the MultiLangDaemon
 - See Also
 - Release Notes
+- Release 3.2.1 (December 17, 2026)
 - Release 3.2.0 (October 26, 2026)
 - Release 3.1.2 (July 30, 2026)
 - Release 3.1.1 (October 29, 2025)
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Release 2.2.1 (January 3, 2023)
 - Release 2.2.0 (September 15, 2022)
 - Release 2.1.0 (January 31, 2020)
-- Release 2.0.0 (March 6, 2019)
 
 ## README section evidence excerpts
 
@@ -92,7 +92,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: async, aws-sdk, chai, commander, grunt, grunt-cli, grunt-contrib-clean, grunt-contrib-jshint, grunt-jsdoc, grunt-mocha-test, ink-docstrap, log4js, mocha, sinon, xml-js
-- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, animal-sniffer-annotations, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-java-sdk-sts, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4
+- pom.xml (capture: captured) — dependency clues: amazon-kinesis-client, amazon-kinesis-client-multilang, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -104,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 303
-- Forks at capture: 199
-- Last updated: 2026-11-19T19:30:25Z
-- Last pushed: 2026-12-02T02:19:41Z
+- Forks at capture: 198
+- Last updated: 2026-12-16T23:57:00Z
+- Last pushed: 2026-12-18T19:27:58Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG)
 - Default branch: main
 - README: [Open upstream README](https://github.com/baidu/Unlimited-SVG/blob/main/README.md)
-- README blob SHA: 5090eeba7eb09c90e9d1e8cc55c36b6b2a1a0360
-- README bytes captured: 11393
+- README blob SHA: a339d39bd46517924cbe632b05c9a1d8938245cb
+- README bytes captured: 14774
 - README truncated at capture limit: False
 - Repository ID: 1471167766
 - Evidence state: evidence captured; manual review pending
@@ -23,16 +23,17 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:45:14+00:00
+- Captured: 2026-12-20T09:10:23+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Generating a complete SVG
+> &emsp;
 
 ### README headings
 
 - Release
 - Overview
+- Unlimited SVG Bench
 - Inference
 - Temperature
 - Transformers
@@ -43,9 +44,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Overview
+### Project overview: Introduction
 
-> Generating a complete SVG
+> &emsp;
 
 ## GitHub language statistics
 
@@ -70,10 +71,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 5055
-- Forks at capture: 399
-- Last updated: 2026-12-13T14:11:44Z
-- Last pushed: 2026-12-12T17:07:58Z
+- Stars at capture: 5791
+- Forks at capture: 478
+- Last updated: 2026-12-20T06:28:09Z
+- Last pushed: 2026-12-16T06:53:11Z
 - Topics: Not supplied
 
 ## Required manual review

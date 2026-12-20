@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-agentcore-enterprise-platform-on-aws-for-sap](https://github.com/aws-samples/sample-agentcore-enterprise-platform-on-aws-for-sap)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-agentcore-enterprise-platform-on-aws-for-sap/blob/main/README.md)
-- README blob SHA: cd6b61789df307d34fd0cfe312021b86e94b7404
-- README bytes captured: 7620
+- README blob SHA: eb33a5c4c66236716f383c30e46bcdd15a414791
+- README bytes captured: 7953
 - README truncated at capture limit: False
 - Repository ID: 1472441013
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:10:52+00:00
+- Captured: 2026-12-20T10:14:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,16 +70,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,412,022 |
-| Shell | 231,392 |
+| Python | 3,267,549 |
+| TypeScript | 476,437 |
+| Shell | 251,455 |
 | HTML | 58,088 |
-| CSS | 46,365 |
-| JavaScript | 44,820 |
-| TypeScript | 26,176 |
+| CSS | 52,189 |
+| JavaScript | 47,213 |
+| Dockerfile | 17,275 |
 | HCL | 16,333 |
-| Dockerfile | 15,081 |
 | ABAP | 11,406 |
 | Makefile | 2,317 |
+| Cedar | 1,331 |
 | ABAP CDS | 1,023 |
 
 ## Build and dependency manifest paths
@@ -102,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 0
+- Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-12-01T03:47:32Z
-- Last pushed: 2026-12-10T06:36:23Z
+- Last updated: 2026-12-15T06:51:42Z
+- Last pushed: 2026-12-17T06:36:34Z
 - Topics: agentcore, agentcore-gateway, agentcore-identity, agentcore-runtime, agentic-ai, agentic-ai-platform, ai-agents, amazon-bedrock-agentcore, aws-cdk, enterprise-ai, generative-ai, langgraph, mcp, sap, sap-ecc, sap-s4hana, security, strands-agents
 
 ## Required manual review

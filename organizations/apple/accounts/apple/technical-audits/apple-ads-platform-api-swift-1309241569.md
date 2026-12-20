@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:26:14+00:00
+- Generated: 2026-12-20T12:50:47+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Swift, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -59,7 +59,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: none
 - Sampled source files: Package.swift, scripts/check-license-headers.sh, scripts/format.sh, scripts/lint.sh
 - Git tree state: captured
-- Evidence fingerprint: b3b518f2070266e450722078f34ca5eed0e94054b15d3f8751e16824709c9d2d
+- Evidence fingerprint: 15547bdb5146e6d12c44c8afb25380e6ad26c858fcdbbf6df92a03ceea4c96b5
 
 ## Unverified / unknown
 

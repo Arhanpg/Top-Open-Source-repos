@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/amazon-connect-chat-android/blob/main/README.md)
 - README blob SHA: 72db513f6cc2a3ea564c5a678c0e3ce151f72cb4
+- README bytes captured: 36824
+- README truncated at capture limit: False
 - Repository ID: 777463654
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -20,11 +22,12 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README capture
 
 - Status: captured
-- Captured: 2026-11-23T19:38:33+00:00
+- Unavailable reason: Not applicable
+- Captured: 2026-12-20T08:38:03+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> * About * Installation Steps * Getting Started * How to receive messages * API List * GlobalConfig * GlobalConfig.init * Updating configuration * SDKLogger * ChatSession APIs * ChatSession Events * Classes and Structs * Security * License The Amazon Connect Chat SDK for Android is a Kotlin library that gives you the power to easily integrate Amazon Connect Chat directly into your native Android applications. The Amazon Connect Chat SDK helps handle client side chat logic and back-end communications similar to the Amazon Connect ChatJS Library. The SDK wraps the Amazon Connect Participant Service APIs and abstracts away
+> The Amazon Connect Chat Features are a list There are two options Version 3.0 and later See CONTRIBUTING for more
 
 ### README headings
 
@@ -59,6 +62,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - `ChatSession.resumeWebSocketConnection`
 - `ChatSession.reset`
 
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: About
+
+> The Amazon Connect Chat
+
+### Features and capabilities: Features
+
+> Features are a list
+
+### Getting started and usage: Installation Steps
+
+> There are two options
+
+### Technology and requirements: Requirements
+
+> Version 3.0 and later
+
+### Limitations and security: Security
+
+> See CONTRIBUTING for more
+
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
@@ -87,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 4
 - Last updated: 2026-11-03T00:04:32Z
-- Last pushed: 2026-11-03T00:04:26Z
+- Last pushed: 2026-12-17T07:34:00Z
 - Topics: amazon-connect, amazon-connect-chat, android-sdk, kotlin
 
 ## Required manual review

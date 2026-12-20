@@ -6,8 +6,8 @@
 - Repository: [ai-dynamo/frontend-crates](https://github.com/ai-dynamo/frontend-crates)
 - Default branch: main
 - README: [Open upstream README](https://github.com/ai-dynamo/frontend-crates/blob/main/README.md)
-- README blob SHA: 32fbbc77d7a89349dfd52562775eb5d4451f3f84
-- README bytes captured: 4429
+- README blob SHA: 6e9cb858232c97fdad3411351f510a6e7e472cd7
+- README bytes captured: 6296
 - README truncated at capture limit: False
 - Repository ID: 1237159425
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:24:40+00:00
+- Captured: 2026-12-20T09:27:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - frontend-crates
 - Layout
 - Building
+- Bazel
 
 ## README section evidence excerpts
 
@@ -50,11 +51,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | HTML | 14,442,465 |
-| Rust | 11,756,585 |
-| Python | 3,264,784 |
+| Rust | 12,004,948 |
+| Python | 3,374,933 |
 | JavaScript | 792,709 |
 | CSS | 100,916 |
-| Shell | 21,512 |
+| Starlark | 62,444 |
+| Shell | 50,554 |
 | RenderScript | 1 |
 
 ## Build and dependency manifest paths
@@ -78,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 35
-- Forks at capture: 110
+- Forks at capture: 115
 - Last updated: 2026-11-28T23:01:45Z
-- Last pushed: 2026-12-13T14:44:28Z
+- Last pushed: 2026-12-19T01:35:02Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [cap-java/cds-feature-advanced-event-mesh](https://github.com/cap-java/cds-feature-advanced-event-mesh)
 - Default branch: main
 - README: [Open upstream README](https://github.com/cap-java/cds-feature-advanced-event-mesh/blob/main/README.md)
-- README blob SHA: 4ff15f5cb52bbdf4390aa8715bdd544f5875c091
-- README bytes captured: 7091
+- README blob SHA: e5d7799879a312ab236fc9293001690d32143761
+- README bytes captured: 8574
 - README truncated at capture limit: False
 - Repository ID: 931424563
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:28:27+00:00
+- Captured: 2026-12-20T08:44:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Setting Up the Broker
 - Broker Validation
 - Additional Configuration Options
+- Queue Access Control
 - Support, Feedback, Contributing
 - Security / Disclosure
 - Code of Conduct
@@ -67,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 106,238 |
+| Java | 113,620 |
 
 ## Build and dependency manifest paths
 
@@ -88,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-07-30T07:01:41Z
-- Last pushed: 2026-12-11T15:33:38Z
+- Last pushed: 2026-12-14T10:11:00Z
 - Topics: cap, cds, java, plugin
 
 ## Required manual review

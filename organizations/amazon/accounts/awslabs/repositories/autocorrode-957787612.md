@@ -6,8 +6,8 @@
 - Repository: [awslabs/AutoCorrode](https://github.com/awslabs/AutoCorrode)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/AutoCorrode/blob/main/README.md)
-- README blob SHA: 2395a1596373f045ee5eb034a0ac04d679b89921
-- README bytes captured: 12507
+- README blob SHA: 4d25b3aed3a1c64f2f30699865ac7650187eeef2
+- README bytes captured: 12503
 - README truncated at capture limit: False
 - Repository ID: 957787612
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T23:21:38+00:00
+- Captured: 2026-12-20T11:28:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,12 +72,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Isabelle | 3,816,686 |
-| Scala | 2,327,478 |
-| Python | 918,911 |
-| Standard ML | 492,256 |
-| Makefile | 38,250 |
-| Shell | 35,135 |
+| Isabelle | 3,831,909 |
+| Scala | 2,333,131 |
+| Python | 922,374 |
+| Standard ML | 501,044 |
+| Makefile | 38,415 |
+| Shell | 35,086 |
 | TeX | 26,463 |
 | OCaml | 10,094 |
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 116
+- Stars at capture: 119
 - Forks at capture: 30
-- Last updated: 2026-11-16T01:43:14Z
-- Last pushed: 2026-11-09T21:35:55Z
+- Last updated: 2026-12-18T21:20:19Z
+- Last pushed: 2026-12-19T00:09:41Z
 - Topics: formal-verification, isabelle-hol, proof-automation, rust
 
 ## Required manual review

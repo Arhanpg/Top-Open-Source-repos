@@ -6,8 +6,8 @@
 - Repository: [triton-inference-server/TensorRT-LLM](https://github.com/triton-inference-server/TensorRT-LLM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/triton-inference-server/TensorRT-LLM/blob/main/README.md)
-- README blob SHA: 1d3f956812c07ad28516353730cb975a45a3b250
-- README bytes captured: 33019
+- README blob SHA: 85ec9e829bc1343cb929ba52655259cdea842fbd
+- README bytes captured: 33255
 - README truncated at capture limit: False
 - Repository ID: 1130520542
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:48:41+00:00
+- Captured: 2026-12-20T09:49:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,15 +63,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 203,354,981 |
-| C++ | 28,574,411 |
-| Cuda | 14,555,243 |
+| Python | 219,675,523 |
+| C++ | 29,399,568 |
+| Cuda | 15,122,138 |
 | C | 5,916,786 |
-| Groovy | 902,821 |
-| CMake | 443,530 |
-| Shell | 394,500 |
-| Jinja | 63,215 |
-| Makefile | 36,079 |
+| Groovy | 917,426 |
+| CMake | 485,710 |
+| Shell | 411,256 |
+| Jinja | 45,167 |
+| Makefile | 36,278 |
 | JavaScript | 12,173 |
 | Standard ML | 11,101 |
 | Linker Script | 907 |
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 2
 - Last updated: 2026-11-12T15:07:06Z
-- Last pushed: 2026-12-13T14:05:31Z
+- Last pushed: 2026-12-20T03:05:30Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:17:58+00:00'
-evidence_fingerprint: 725d9c61feb03a7f36cdd62ebbd5cb40292485ef1b8e8fb336b5a779aab06ee9
+generated_at: '2026-12-20T12:35:41+00:00'
+evidence_fingerprint: 73441c9ae7b2f1aa74d97ce6235234c77be9fb395357f003c706ab49af782cc2
 repository_metadata:
   company: Amazon
   account: aws
@@ -41,7 +41,16 @@ analysis:
   why_used: This repository contains related testing code for the Amazon CloudWatch Agent.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - HCL
+    - Shell
+    - PowerShell
+    - Smarty
+    - Makefile
+    - Dockerfile
+    - Python
+    - Go Template
     frameworks_and_libraries: []
     dependencies:
     - collectd.org
@@ -191,7 +200,16 @@ evidence_sources:
   blob_sha: d54dbbd3ac4d5a904d44c8b199af830b3235dc04
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 2337680
+    HCL: 949474
+    Shell: 56233
+    PowerShell: 24257
+    Smarty: 17308
+    Makefile: 5631
+    Dockerfile: 2406
+    Python: 1480
+    Go Template: 616
 - type: Git tree
   status: captured
   sha: 56100374eec680a4249d0da4fdc8983460f9c7d1

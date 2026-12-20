@@ -6,8 +6,8 @@
 - Repository: [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)
 - Default branch: main
 - README: [Open upstream README](https://github.com/baidu/Unlimited-OCR/blob/main/README.md)
-- README blob SHA: c02b5c1661100586c2395508b10b03d99ea51940
-- README bytes captured: 15286
+- README blob SHA: f04882d4020bf14c7f6383637e05fdbf07b6467e
+- README bytes captured: 15296
 - README truncated at capture limit: False
 - Repository ID: 1273138090
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T11:11:19+00:00
+- Captured: 2026-12-20T09:01:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 33200
-- Forks at capture: 3590
-- Last updated: 2026-12-06T08:51:35Z
-- Last pushed: 2026-12-02T10:23:54Z
+- Stars at capture: 33741
+- Forks at capture: 3664
+- Last updated: 2026-12-20T04:27:45Z
+- Last pushed: 2026-12-16T06:17:57Z
 - Topics: Not supplied
 
 ## Required manual review

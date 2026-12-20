@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/lifecycle-operations-for-joule-studio](https://github.com/SAP-samples/lifecycle-operations-for-joule-studio)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/lifecycle-operations-for-joule-studio/blob/main/README.md)
-- README blob SHA: ad8d21af7e2cedcf02fbe71f469b137db0d78d2c
-- README bytes captured: 4265
+- README blob SHA: 2de2d11925d15b9336cf30b0f113c3cb2463f0e8
+- README bytes captured: 4175
 - README truncated at capture limit: False
 - Repository ID: 1349423934
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:31:09+00:00
+- Captured: 2026-12-20T10:59:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 3
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-10-20T06:25:30Z
-- Last pushed: 2026-11-17T09:50:04Z
+- Last pushed: 2026-12-17T07:11:19Z
 - Topics: Not supplied
 
 ## Required manual review

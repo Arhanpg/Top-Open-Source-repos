@@ -6,8 +6,8 @@
 - Repository: [SAP-samples/ui5-cap-event-app](https://github.com/SAP-samples/ui5-cap-event-app)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP-samples/ui5-cap-event-app/blob/main/README.md)
-- README blob SHA: 10f37fc3e03dc522b8bbd6cd6cac8a7cc01e6133
-- README bytes captured: 4849
+- README blob SHA: f5a56dd32fa804fedbf9dcb8804e9a66b868b026
+- README bytes captured: 4599
 - README truncated at capture limit: False
 - Repository ID: 303769820
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:30:26+00:00
+- Captured: 2026-12-20T11:40:29+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This app uses simple 1. Clone the project. Node.js (latest LTS version The local database uses
+> This app uses simple 1. Clone the project. Node.js 22, 24, or The local database uses
 
 ### README headings
 
@@ -58,7 +58,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Requirements
 
-> Node.js (latest LTS version
+> Node.js 22, 24, or
 
 ### Limitations and security: Limitations
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | JavaScript | 14,318 |
 | HTML | 6,732 |
-| CAP CDS | 3,379 |
+| CAP CDS | 4,061 |
 
 ## Build and dependency manifest paths
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 104
 - Forks at capture: 38
 - Last updated: 2026-12-07T07:53:23Z
-- Last pushed: 2026-12-07T05:15:01Z
+- Last pushed: 2026-12-18T11:52:00Z
 - Topics: odata, openui5, sample, sample-code, sap-cap, sapui5, ui5, wip
 
 ## Required manual review

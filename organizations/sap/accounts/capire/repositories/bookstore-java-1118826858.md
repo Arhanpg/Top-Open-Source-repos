@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/capire/bookstore-java/blob/main/README.md)
 - README blob SHA: 1217dcd7c89368f25d082591e14d01f2a73f9024
+- README bytes captured: 1864
+- README truncated at capture limit: False
 - Repository ID: 1118826858
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:36:42+00:00
+- Captured: 2026-12-20T08:45:19+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> A composite app of - bookshop – a simple primer app - reviews - a generic reuse service - orders - a generic reuse service - common - a reuse content package - SAP Fiori Elements UIs git clone https://github.com/capire/bookstore-java bookstore cd bookstore npm install mvn spring-boot:run To connect the different apps together locally, start `bookstore` with the `with-orders` and `with-reviews` spring profiles: SPRING_PROFILES_ACTIVE=default,with-orders,with-reviews mvn cds:watch Start the orders and reviews apps with `mvn cds:watch`. Copyright 2026 SAP SE or an SAP affiliate company and capire/bookstore-java contributors. Please see our LICENSE for copyright and license information. Detailed information including third-party
+> A composite app of bookshop – a simple primer app reviews - a generic reuse service orders - a generic reuse service common - a
 
 ### README headings
 
@@ -34,6 +36,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - Run it
 - Together with Orders and Reviews
 - License
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Introduction: @capire/bookstore
+
+> A composite app of bookshop – a simple primer app reviews - a generic reuse service orders - a generic reuse service common - a
 
 ## GitHub language statistics
 
@@ -64,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-04-08T10:39:59Z
-- Last pushed: 2026-11-09T14:10:23Z
+- Last pushed: 2026-12-16T11:34:12Z
 - Topics: Not supplied
 
 ## Required manual review

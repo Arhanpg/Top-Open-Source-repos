@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:12:59+00:00
+- Captured: 2026-12-20T08:40:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 7,034,617 |
-| Python | 4,864,103 |
+| Python | 4,918,517 |
 | C# | 3,189,851 |
 | JavaScript | 2,401,459 |
 | C++ | 2,283,514 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10473
-- Forks at capture: 5827
-- Last updated: 2026-12-11T03:18:58Z
-- Last pushed: 2026-12-10T18:04:36Z
+- Stars at capture: 10472
+- Forks at capture: 5833
+- Last updated: 2026-12-19T21:24:07Z
+- Last pushed: 2026-12-19T01:12:55Z
 - Topics: aws, cpp, documentation, dotnet, examples, go, java, javascript, php, programming, python, ruby
 
 ## Required manual review

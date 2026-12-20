@@ -6,8 +6,8 @@
 - Repository: [aws/aws-advanced-ruby-driver-wrapper](https://github.com/aws/aws-advanced-ruby-driver-wrapper)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-advanced-ruby-driver-wrapper/blob/main/README.md)
-- README blob SHA: e863a02c71f141c8d4e0caf201e2fe5682495330
-- README bytes captured: 28443
+- README blob SHA: b271b472b066f9637ebb314ad579897caa1953fc
+- README bytes captured: 28711
 - README truncated at capture limit: False
 - Repository ID: 1233308150
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:27:49+00:00
+- Captured: 2026-12-20T11:41:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 3,270,540 |
+| Ruby | 3,427,274 |
 | Java | 297,654 |
 | PLpgSQL | 2,167 |
 
@@ -107,7 +107,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 1
 - Last updated: 2026-11-30T17:44:46Z
-- Last pushed: 2026-12-12T00:19:21Z
+- Last pushed: 2026-12-19T00:24:04Z
 - Topics: Not supplied
 
 ## Required manual review

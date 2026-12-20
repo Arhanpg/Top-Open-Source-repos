@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/phosphor-post-code-manager](https://github.com/NVIDIA/phosphor-post-code-manager)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/NVIDIA/phosphor-post-code-manager/blob/develop/README.md)
-- README blob SHA: 56aac33e0009c72315744cfade68f66509f83ddd
-- README bytes captured: 3190
+- README blob SHA: 34c72ba9b68a212611963719de2f2d73a5c9a414
+- README bytes captured: 3230
 - README truncated at capture limit: False
 - Repository ID: 796799905
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T09:04:46+00:00
+- Captured: 2026-12-20T11:50:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 4
 - Last updated: 2026-11-03T22:23:06Z
-- Last pushed: 2026-12-09T16:17:21Z
+- Last pushed: 2026-12-18T02:52:33Z
 - Topics: Not supplied
 
 ## Required manual review

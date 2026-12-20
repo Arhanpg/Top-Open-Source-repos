@@ -6,8 +6,8 @@
 - Repository: [amazon-connect/agentic-cx-designer-sdk](https://github.com/amazon-connect/agentic-cx-designer-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/amazon-connect/agentic-cx-designer-sdk/blob/main/README.md)
-- README blob SHA: f378f7cbaa5ab0ec54f4f44c69da485919672703
-- README bytes captured: 10928
+- README blob SHA: f8b6002bf2eb1a0df4df8e7d6b1df8dccab1367a
+- README bytes captured: 14300
 - README truncated at capture limit: False
 - Repository ID: 1325707121
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:10:33+00:00
+- Captured: 2026-12-20T08:27:35+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,6 +43,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Paginating list results
 - Handling errors
 - Copying resources between workspaces
+- Exporting and importing a bundle
+- Exporting without the helper
 - Runnable example applications
 - Architecture
 - Development
@@ -81,14 +83,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Smithy | 178,065 |
-| JavaScript | 67,346 |
-| TypeScript | 4,147 |
+| Smithy | 182,183 |
+| JavaScript | 68,055 |
+| TypeScript | 26,410 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- package.json (capture: captured) — dependency clues: typescript, vitest
 - example-scripts/package.json (capture: captured) — dependency clues: amazon-connect-acxd-sdk
 
 - Manifest scan truncated by GitHub: False
@@ -103,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 1
 - Last updated: 2026-12-09T21:03:06Z
-- Last pushed: 2026-12-11T23:03:28Z
+- Last pushed: 2026-12-18T23:03:43Z
 - Topics: Not supplied
 
 ## Required manual review

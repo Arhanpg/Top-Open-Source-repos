@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:39:56+00:00
+- Generated: 2026-12-20T12:48:16+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, HTML, Shell, HCL, TypeScript, Dockerfile, JavaScript, Go Template
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, a2a-sdk, aiohttp, annotated-types, anyio, certifi, cffi, charset-normalizer, click, cryptography, distro, docstring-parser, fastapi, gcsfs, google-adk, google-api-core, google-auth, google-cloud-agentplatform, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-core, google-cloud-logging, google-cloud-resource-manager, google-cloud-storage, google-crc32c, google-genai, google-resumable-media, googleapis-common-protos, grpc-google-iam-v1, grpcio, grpcio-status, h11, httpcore, httpx, idna, jinja2, jsonpath-ng, markupsafe, mistune, numpy, opentelemetry-resourcedetector-gcp, pillow, protobuf, pydantic, pydantic-settings, python-dotenv, python-multipart, requests, starlette, uvicorn, zstandard
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: applications/sentinel/Dockerfile, applications/sentinel/pyproject.toml, applications/open-agentic-science-engine/surface-bridge/pyproject.toml, applications/open-agentic-science-engine/tools/pyproject.toml, applications/open-agentic-science-engine/tools/requirements.txt, applications/pharma-on-gemini-enterprise/alphagenome-fastq-to-atlas-agent/Dockerfile
 - Sampled source files: applications/protein-structure-prediction/src/foldrun-analysis-job/foldrun_analysis/main.py, applications/protein-structure-prediction/src/foldrun-viewer/app.py, applications/sentinel/frontend/src/types/index.ts, applications/open-agentic-science-engine/eval/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: cb28c00e2a6cf7b94987152cb83fb9163ac9bbde8fc10d84326dd5e8a1e5157c
+- Evidence fingerprint: e898f780ceacbab46897aba02a94ed20e8ac75a4d8d661059709e0b78d5946ec
 
 ## Unverified / unknown
 

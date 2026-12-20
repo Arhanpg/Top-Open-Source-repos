@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:22:23+00:00'
-evidence_fingerprint: 31f841e44f3894ac1e230611e06f6b6f9ccb156c5d4403d343ed295e44acdc96
+generated_at: '2026-12-20T12:46:56+00:00'
+evidence_fingerprint: 3d3e6b3d50c26d223ec38c2d83035885289454be3b9ba9e2d36d57cfac6ace9c
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -44,7 +44,13 @@ analysis:
   why_used: BTP Manager installs SAP BTP Service Operator as a Kyma module
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Shell
+    - JavaScript
+    - Makefile
+    - Python
+    - Dockerfile
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -177,7 +183,13 @@ evidence_sources:
   blob_sha: 13f99a2ff7e18b8a27ecb183f09774a7b7c00586
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 484988
+    Shell: 168065
+    JavaScript: 11796
+    Makefile: 7808
+    Python: 4419
+    Dockerfile: 2871
 - type: Git tree
   status: captured
   sha: 61f3df2c109ab8d606ab87701e6795294f5d01f7

@@ -6,8 +6,8 @@
 - Repository: [apple/swift-nio-http2](https://github.com/apple/swift-nio-http2)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-nio-http2/blob/main/README.md)
-- README blob SHA: fa8afbc2e255933f663f02ce809b08a60aa35602
-- README bytes captured: 2305
+- README blob SHA: 15c707f4e73a392f7bcab95843c3ca5c2d9dce1a
+- README bytes captured: 2331
 - README truncated at capture limit: False
 - Repository ID: 123651404
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:42:26+00:00
+- Captured: 2026-12-20T12:04:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 2,908,744 |
+| Swift | 2,913,247 |
 | Shell | 23,764 |
 | Python | 7,530 |
 | Ruby | 4,958 |
@@ -74,8 +74,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 503
 - Forks at capture: 116
-- Last updated: 2026-12-06T22:29:54Z
-- Last pushed: 2026-12-09T17:31:29Z
+- Last updated: 2026-12-15T22:04:08Z
+- Last pushed: 2026-12-16T11:45:06Z
 - Topics: async, beta, http2, swift5, swiftnio
 
 ## Required manual review

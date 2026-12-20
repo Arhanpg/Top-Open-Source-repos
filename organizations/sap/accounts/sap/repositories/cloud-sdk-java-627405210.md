@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:04:07+00:00
+- Captured: 2026-12-20T11:26:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Java | 12,657,445 |
 | Mustache | 84,612 |
-| Python | 48,697 |
+| Python | 48,462 |
 | HTML | 4,217 |
 | Shell | 206 |
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 42
-- Forks at capture: 33
-- Last updated: 2026-12-03T02:56:06Z
-- Last pushed: 2026-12-09T00:33:09Z
+- Stars at capture: 43
+- Forks at capture: 34
+- Last updated: 2026-12-18T21:12:48Z
+- Last pushed: 2026-12-19T00:27:51Z
 - Topics: odata, openapi, sap-btp, sap-business-technology-platform, sap-cloud-platform, sap-cloud-sdk
 
 ## Required manual review

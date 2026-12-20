@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T05:18:03+00:00
+- Captured: 2026-12-20T12:01:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- multiazobservability/go.mod (capture: captured) — dependency clues: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v53
+- multiazobservability/go.mod (capture: captured) — dependency clues: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-09-28T17:41:25Z
-- Last pushed: 2026-09-28T17:41:20Z
+- Last pushed: 2026-12-17T15:30:18Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:11:39+00:00
+- Captured: 2026-12-20T09:36:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 172,045 |
-| CAP CDS | 21,160 |
+| JavaScript | 178,644 |
+| CAP CDS | 21,218 |
 
 ## Build and dependency manifest paths
 
@@ -66,6 +66,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - test/integration/package.json (capture: captured) — dependency clues: @cap-js/audit-logging
 - test/mtx/package.json (capture: captured) — dependency clues: @cap-js/audit-logging, @cap-js/sqlite, @sap/cds, @sap/cds-mtxs
 - test/personal-data/package.json (capture: captured) — dependency clues: @cap-js/audit-logging, @cap-js/sqlite
+- test/restv2/package.json (capture: captured) — dependency clues: @cap-js/audit-logging, @cap-js/sqlite
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 9
 - Last updated: 2026-11-02T08:51:55Z
-- Last pushed: 2026-12-11T16:13:06Z
+- Last pushed: 2026-12-18T11:49:26Z
 - Topics: audit-logging, cap, cds, nodejs, plugin, sap-btp, sap-cap
 
 ## Required manual review

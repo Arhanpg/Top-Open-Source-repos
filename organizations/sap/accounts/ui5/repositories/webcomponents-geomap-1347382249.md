@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T12:16:23+00:00
+- Captured: 2026-12-20T10:17:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T14:39:26Z
-- Last pushed: 2026-12-03T14:02:46Z
+- Last pushed: 2026-12-15T04:09:57Z
 - Topics: geomap, geospatial, map, open-source, ui5, ui5-webcomponents, web-component, webcomponent
 
 ## Required manual review

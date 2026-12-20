@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:20:14+00:00'
-evidence_fingerprint: bb06387c9f157751dc77e7b0ac11cc9f1a4b208514b25c53bb22c973cdfd8cfa
+generated_at: '2026-12-20T12:44:47+00:00'
+evidence_fingerprint: ba492558eee9e90cf38946d73c8dd86100a7b47ceb5f203d7737ba398b2b8855
 repository_metadata:
   company: Apple
   account: apple
@@ -36,7 +36,10 @@ analysis:
   why_used: A Python client library for the Apple Ads Platform API
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Mustache
+    - Shell
     frameworks_and_libraries: []
     dependencies:
     - cryptography
@@ -79,7 +82,10 @@ evidence_sources:
   blob_sha: ba26d0a2b8439a5be0b00c3645329cf637657b2e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 3069229
+    Mustache: 31815
+    Shell: 2451
 - type: Git tree
   status: captured
   sha: 0a240bcd07ca1616393d4a5ba10217af45a2b47f

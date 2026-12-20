@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T12:43:43+00:00'
+evidence_fingerprint: 830bc4ea6c463b5415bae5c2527ebe663288971d55383c95b71fa0155a95cc2f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/access-key-migration-assistant
+  repository_id: 1500127935
+  url: https://github.com/awslabs/access-key-migration-assistant
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T08:36:17Z'
+  stars: 0
+  readme_url: https://github.com/awslabs/access-key-migration-assistant/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1df463e6ba4313fa76ba795df249715e26c67f15
+  manifest_paths:
+  - Makefile
+  - infra/package.json
+  - web/package.json
+  source_files_inspected:
+  - infra/lib/alarms.ts
+  - infra/lib/alerts.ts
+  - infra/lib/api-stack.ts
+  - infra/lib/bedrock.ts
+  repository_tree:
+    status: captured
+    sha: 9572a810e4fb56c13df8d7a28dfedcabb8fa0faf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**From long-lived IAM access keys to confident, controlled remediation.**'
+  why_used: '**From long-lived IAM access keys to confident, controlled remediation.**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - CSS
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - react
+    - react-dom
+    - react-router-dom
+    - ts-node
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: infra/lib/alarms.ts,
+    infra/lib/alerts.ts, infra/lib/api-stack.ts, infra/lib/bedrock.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security scans: Run bash tools/run_security_scans.sh to scan the code (Bandit), the Python and Node dependencies
+    (pip-audit,'
+  - 'Security scans: npm audit), the CloudFormation (Checkov) and the shell scripts (ShellCheck), and to check that
+    no real account ID,'
+  - 'Security scans: key ID or private key is in a shipped file. Results for each release, and the findings that
+    are accepted on purpose,'
+  - 'Security scans: are in docs/SECURITY_SCANS.md.'
+  - 'Security, contributing and licence: - Security posture, data handling and how to report a problem: SECURITY.md.'
+  - 'Security, contributing and licence: - Threat model (STRIDE): docs/THREAT_MODEL.md.'
+  - 'Security, contributing and licence: - Contributing: CONTRIBUTING.md. Code of conduct: CODE_OF_CONDUCT.md.'
+  - 'Security, contributing and licence: - Licence: Apache-2.0, see LICENSE and NOTICE.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/access-key-migration-assistant/blob/main/README.md
+  path: README.md
+  blob_sha: 1df463e6ba4313fa76ba795df249715e26c67f15
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 25cfc34e931ac7840c68fa962729dd99e8796a9d
+  retrieved: true
+- type: manifest
+  path: infra/package.json
+  blob_sha: 54c492c1b8f2c643f3720c0bdea8652eb6b5ec71
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 16dd492434fade25769e105952048a2a90767417
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 897552
+    TypeScript: 167515
+    Shell: 10703
+    CSS: 6617
+    Makefile: 1451
+    HTML: 445
+- type: Git tree
+  status: captured
+  sha: 9572a810e4fb56c13df8d7a28dfedcabb8fa0faf
+  truncated: false
+- type: source_file
+  path: infra/lib/alarms.ts
+  blob_sha: a9428b8c1a241c15209810849255e32ba1d46b6f
+  retrieved: true
+- type: source_file
+  path: infra/lib/alerts.ts
+  blob_sha: 2fb6ecdc3d68de6abe02989b85696284b466737d
+  retrieved: true
+- type: source_file
+  path: infra/lib/api-stack.ts
+  blob_sha: 33e6af5d5df2f8dc49ce15ba0ea8b83bd470f733
+  retrieved: true
+- type: source_file
+  path: infra/lib/bedrock.ts
+  blob_sha: c1e7e6ed6f79b4420739aa989ea3df666b333745
+  retrieved: true
