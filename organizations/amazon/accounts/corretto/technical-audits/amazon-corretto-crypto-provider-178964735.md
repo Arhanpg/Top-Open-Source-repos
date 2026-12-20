@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:13:24+00:00
+- Generated: 2026-12-20T07:05:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, C++, CMake, Shell, Python, C
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle build file, Gradle Kotlin build file, CMake configuration
@@ -60,11 +60,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ben
 ## Evidence and provenance
 
 - README: https://github.com/corretto/amazon-corretto-crypto-provider/blob/main/README.md
-- README SHA: f90e59c79aefc3b153e7e03b9ab09c2195de0cf0
+- README SHA: 543f3fa23b52722647fce86a19492d01b5aaf8b0
 - Manifests: build.gradle, CMakeLists.txt, benchmarks/lib/build.gradle.kts, CMake/trycompile/CMakeLists.txt, examples/gradle-kt-dsl/lib/build.gradle.kts
 - Sampled source files: benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesBase.java, benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesCbcOneShot.java, benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesCbcUpdate.java, benchmarks/lib/src/jmh/java/com/amazon/corretto/crypto/provider/benchmarks/AesCfbBase.java
 - Git tree state: captured
-- Evidence fingerprint: 124a9551b6a5cadf7cebbe7629dec3496aebe78ede9c4fcaeb9c578a1f272740
+- Evidence fingerprint: 5cbd3f7a3789b3f5c99ac42b9bfea3efad2e6318e0239cd164093d853e8f49e9
 
 ## Unverified / unknown
 

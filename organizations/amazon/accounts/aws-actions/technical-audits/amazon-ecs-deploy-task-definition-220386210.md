@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:26:19+00:00
+- Generated: 2026-12-20T07:18:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @aws-sdk/client-codedeploy, @aws-sdk/client-ecs, @eslint/js, @vercel/ncc, eslint, globals, jest, yaml
 - Build/package tools: npm-compatible manifest
@@ -52,11 +52,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ind
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/amazon-ecs-deploy-task-definition/blob/master/README.md
-- README SHA: 5b45ca995f891b03bd72944ff4d607e13d9247a5
+- README SHA: 74e3b167a4e490581ad5623c77622520f6bd4cbf
 - Manifests: package.json
 - Sampled source files: index.js, index.test.js
 - Git tree state: captured
-- Evidence fingerprint: 2d9dd2ef01a608979e128ddf0817d6d9c802e27337c55c2afdca798778354646
+- Evidence fingerprint: 67d5dccab7b30d23e507930bc799d578220b1841dd5452746bd92bfa5c82ada6
 
 ## Unverified / unknown
 

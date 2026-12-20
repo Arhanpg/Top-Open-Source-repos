@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:29:09+00:00
+- Generated: 2026-12-20T07:20:46+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Cuda, Python, C++, CMake, Shell, C
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, cinn/CMakeLists.txt, tests/CMakeLists.txt, tests/rnn/CMakeLists.txt
 - Sampled source files: build_inc.sh, build_paddle.sh, cinn/cinn_interface.cc, cinn/cinn_interface.h
 - Git tree state: captured
-- Evidence fingerprint: be8049d83abdad7dc42eb6ec42019e2e4b8feefffea5caa049322500f4b52307
+- Evidence fingerprint: 04b8ce66d83626e6d06fc39cbf8136c0cebfd0295e435bf378bd365a6c74647a
 
 ## Unverified / unknown
 

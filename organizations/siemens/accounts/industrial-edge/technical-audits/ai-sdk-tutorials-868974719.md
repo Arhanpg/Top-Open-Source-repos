@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:25:00+00:00
+- Generated: 2026-12-20T07:09:49+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Jupyter Notebook, Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Parsley, Pillow, PyYAML, absl-py, ai-edge-litert, astunparse, attrs, backports.strenum, certifi, charset-normalizer, cloudpickle, contourpy, cycler, filelock, flatbuffers, fonttools, fsspec, gast, google-pasta, grpcio, h5py, idna, jinja2, joblib, jsonschema, jsonschema-specifications, keras, kiwisolver, libclang, llvmlite, markdown-it-py, markuppy, markupsafe, matplotlib, mdurl, ml-dtypes, mpmath, namex, networkx, numba, numpy, onnx, onnxruntime, opencv-python, opencv-python-headless, opt-einsum, optree, packaging, pandas, patsy, platformdirs, protobuf, psutil, py-cpuinfo, pygments, pyparsing, python-dateutil, pytz, pywavelets, referencing, requests, rich, rpds-py, scikit-learn, scipy, seaborn, setuptools, simaticai, six, statsmodels, stumpy, sympy, tensorflow, termcolor, threadpoolctl, tomli, torch, torchvision, tqdm, tsfresh, typing-extensions, tzdata, ultralytics, ultralytics-thop, urllib3, wheel, wrapt
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: e2e-tutorials/batch_state_identifier/requirements.txt, e2e-tutorials/image_classification/requirements.txt, e2e-tutorials/object_detection/requirements.txt, e2e-tutorials/segmentation/requirements.txt, e2e-tutorials/soft_sensor/requirements.txt, e2e-tutorials/state_identifier/requirements.txt
 - Sampled source files: e2e-tutorials/batch_state_identifier/src/si/__init__.py, e2e-tutorials/batch_state_identifier/src/si/pipeline.py, e2e-tutorials/batch_state_identifier/src/si/preprocessing.py, e2e-tutorials/image_classification/src/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 850c55de227c20e731c51cb8bcbedfb891b0ea7d30e51b3589bbc06feb5d554b
+- Evidence fingerprint: bb8c794518ceecbfe5d8c9d6e3ecc1f00878b300c3bc71d5e9da381addb234ba
 
 ## Unverified / unknown
 

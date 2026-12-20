@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:40:27+00:00
+- Generated: 2026-12-20T07:24:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Shell, JavaScript, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-crypto/sha256-js, @changesets/changelog-github, @changesets/cli, @eslint/js, @playwright/test, @types/jest, @types/node, amazon-cognito-identity-js, aws-jwt-verify, buffer, esbuild, eslint, express, express-rate-limit, jest, next, react, react-dom, ts-jest, tsup, typescript, typescript-eslint, vite
 - Build/package tools: npm-compatible manifest
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-cognito-identity-js/blob/main/README.md
-- README SHA: dd7ce328496371f391c5ca16be6296b14ef1cc05
+- README SHA: f1c8a972f1bfdef6133d015c2b38b6f55c478e8f
 - Manifests: package.json, apps/browser/package.json, apps/server/package.json, examples/browser/package.json, examples/express/package.json, examples/node/package.json
 - Sampled source files: src/browser/index.ts, src/index.ts, src/passkey/index.ts, src/server/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 5c0a2ccdefd749ca30790a2721875f2490fa8cf6d644cb508fbf04f9019b64fb
+- Evidence fingerprint: d7751bc20ae2c065577b4d2c80c704d368ef0479dd13aa8d8eadf1f888092d67
 
 ## Unverified / unknown
 

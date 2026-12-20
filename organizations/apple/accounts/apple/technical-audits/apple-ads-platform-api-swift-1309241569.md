@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:07:28+00:00
+- Generated: 2026-12-20T07:26:14+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -41,10 +41,10 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Installation: .package(url: "https://github.com/apple/apple-ads-platform-api-swift", from: "1.0.0")
 - Installation: Add the library product to your target:
 - Installation: .product(name: "AppleAdsClient", package: "apple-ads-platform-api-swift")
+- Installation: This library requires Swift 6.2 or newer.
 - Getting Started: This library provides a client for the Apple Ads Platform API. Built on
 - Getting Started: Swift OpenAPI Generator, it handles
 - Getting Started: authentication, token lifecycle management, and request authentication transparently.
-- Server Usage: For server applications using swift-service-lifecycle, the ServiceLifecycle trait is enabled
 
 ## Limitations and caveats
 
@@ -55,11 +55,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 ## Evidence and provenance
 
 - README: https://github.com/apple/apple-ads-platform-api-swift/blob/main/README.md
-- README SHA: fee4bd3076f53f9093edfe15581e9b261854606a
+- README SHA: 895c8fff9b3e65cbc9bc43391437d3d961dcedda
 - Manifests: none
 - Sampled source files: Package.swift, scripts/check-license-headers.sh, scripts/format.sh, scripts/lint.sh
 - Git tree state: captured
-- Evidence fingerprint: 125f20f986ec2e6948461ec645793c4e6d27569d773303ea0cca8f194f07124a
+- Evidence fingerprint: b3b518f2070266e450722078f34ca5eed0e94054b15d3f8751e16824709c9d2d
 
 ## Unverified / unknown
 

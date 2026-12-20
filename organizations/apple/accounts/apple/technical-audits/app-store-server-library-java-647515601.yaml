@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:48:36+00:00'
-evidence_fingerprint: 009e51913aec1cdc8f0ff02adb3ed3ef1abd4acea51f74a0ba417ce95c7fefe5
+generated_at: '2026-12-20T07:06:37+00:00'
+evidence_fingerprint: 5de6edc128386511bc460f74d419ded31ec4dba53f410e515a35c0e8ffb4fe6a
 repository_metadata:
   company: Apple
   account: apple
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T21:18:35Z'
-  stars: 282
+  pushed_at: '2026-12-18T22:30:14Z'
+  stars: 284
   readme_url: https://github.com/apple/app-store-server-library-java/blob/main/README.md
   readme_path: README.md
-  readme_sha: 640dc46e75d60c02dba76320e21f837800d686d9
+  readme_sha: 3bae6be277f750cb35655d315d89c9ccd2cb48b9
   manifest_paths:
   - build.gradle
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - src/main/java/com/apple/itunes/storekit/client/AppStoreServerAPIClient.java
   repository_tree:
     status: captured
-    sha: ddd828568df673487164ba7426d23d03e5e3e6c6
+    sha: de3750a6fad5b26a3c91a95ff2ad3ca273464f1c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -37,9 +37,7 @@ analysis:
   why_used: The Java server library for the App Store Server API and App Store Server Notifications.
   core_features: []
   technology_stack:
-    languages:
-    - Java
-    - Lua
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -69,19 +67,17 @@ evidence_sources:
 - type: README
   url: https://github.com/apple/app-store-server-library-java/blob/main/README.md
   path: README.md
-  blob_sha: 640dc46e75d60c02dba76320e21f837800d686d9
+  blob_sha: 3bae6be277f750cb35655d315d89c9ccd2cb48b9
   retrieved: true
 - type: manifest
   path: build.gradle
-  blob_sha: 381c2353352740a25b2a3d93036a2f3cc14dce15
+  blob_sha: 95437cc93fb018ab076b65dd83942070db736907
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Java: 1703241
-    Lua: 241
+  values: {}
 - type: Git tree
   status: captured
-  sha: ddd828568df673487164ba7426d23d03e5e3e6c6
+  sha: de3750a6fad5b26a3c91a95ff2ad3ca273464f1c
   truncated: false
 - type: source_file
   path: src/main/java/com/apple/itunes/storekit/advancedcommerce/AdvancedCommerceInAppSignatureCreator.java
@@ -89,7 +85,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/main/java/com/apple/itunes/storekit/client/APIError.java
-  blob_sha: dad1007af514ee28c025ccc65bdc3b4d22608fc4
+  blob_sha: dbb9b3d8596c4659214a6dbad857f7506cdcaf6f
   retrieved: true
 - type: source_file
   path: src/main/java/com/apple/itunes/storekit/client/APIException.java

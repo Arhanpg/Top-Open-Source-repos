@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:11:48+00:00
+- Generated: 2026-12-20T07:04:21+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Kotlin, Shell, Python, Ruby
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-amplify/amplify-android/blob/main/README.md
-- README SHA: 3a1df3e95cb2f5597784622bedfb2ba4c4021c93
+- README SHA: 2a52647bade8e519cb50494f414d3ed2f25742c7
 - Manifests: build.gradle.kts, annotations/build.gradle.kts, aws-analytics-pinpoint/build.gradle.kts, aws-api-appsync/build.gradle.kts, aws-api/build.gradle.kts, aws-auth-cognito/build.gradle.kts
 - Sampled source files: annotations/src/main/java/com/amplifyframework/annotations/AmplifyFlutterApi.kt, annotations/src/main/java/com/amplifyframework/annotations/ExperimentalAmplifyApi.kt, annotations/src/main/java/com/amplifyframework/annotations/InternalAmplifyApi.kt, annotations/src/main/java/com/amplifyframework/annotations/InternalApiWarning.kt
 - Git tree state: captured
-- Evidence fingerprint: 0e797f7e4a6710ea4b30b51744b354b04be3e3b947ae0eba8f470a6da5bb41f0
+- Evidence fingerprint: 0ef181d69bc309197d50d9b2cfba5f90de6bb84a487c396842b59aa3c85f0a20
 
 ## Unverified / unknown
 

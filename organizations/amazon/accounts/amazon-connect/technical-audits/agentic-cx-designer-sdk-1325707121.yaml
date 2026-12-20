@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:18:47+00:00'
-evidence_fingerprint: 884b362f8b93abcc9f69b142ab595b8d5045a0157f4c3bdeafc4a94b23c8fed8
+generated_at: '2026-12-20T07:10:45+00:00'
+evidence_fingerprint: 47d9fd30d47867fa099c9860574f99028603fe2630861dad5d449400ca28d740
 repository_metadata:
   company: Amazon
   account: amazon-connect
@@ -14,12 +14,13 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T23:03:28Z'
+  pushed_at: '2026-12-18T23:03:43Z'
   stars: 13
   readme_url: https://github.com/amazon-connect/agentic-cx-designer-sdk/blob/main/README.md
   readme_path: README.md
-  readme_sha: f378f7cbaa5ab0ec54f4f44c69da485919672703
+  readme_sha: f8b6002bf2eb1a0df4df8e7d6b1df8dccab1367a
   manifest_paths:
+  - package.json
   - example-scripts/package.json
   source_files_inspected:
   - example-scripts/lib/client.js
@@ -28,7 +29,7 @@ repository_metadata:
   - example-scripts/autocare-voice-assistant/build-deploy.js
   repository_tree:
     status: captured
-    sha: 720e908bfa7a28a8d868e92ec5fa172ebe9f18b3
+    sha: d0e06d7cafaa10f23004f494b15e5d2123597112
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,13 +39,12 @@ analysis:
     resources including applications, flows, knowledge bases, guardrails, and more.
   core_features: []
   technology_stack:
-    languages:
-    - Smithy
-    - JavaScript
-    - TypeScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - amazon-connect-acxd-sdk
+    - typescript
+    - vitest
     build_and_package_tools:
     - npm-compatible manifest
     runtimes: []
@@ -71,24 +71,25 @@ evidence_sources:
 - type: README
   url: https://github.com/amazon-connect/agentic-cx-designer-sdk/blob/main/README.md
   path: README.md
-  blob_sha: f378f7cbaa5ab0ec54f4f44c69da485919672703
+  blob_sha: f8b6002bf2eb1a0df4df8e7d6b1df8dccab1367a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 028b4ddf59e105d4e00585e846a240461acbe469
   retrieved: true
 - type: manifest
   path: example-scripts/package.json
   blob_sha: 7a1afb6361f07d5334b42a380a0829efc0224cfd
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Smithy: 178065
-    JavaScript: 67346
-    TypeScript: 4147
+  values: {}
 - type: Git tree
   status: captured
-  sha: 720e908bfa7a28a8d868e92ec5fa172ebe9f18b3
+  sha: d0e06d7cafaa10f23004f494b15e5d2123597112
   truncated: false
 - type: source_file
   path: example-scripts/lib/client.js
-  blob_sha: ea99e8780d7bfc5ce21d4d919b76dc3da4e0374b
+  blob_sha: 3f8d8b7b19aaaaf48d95a6080782aef0f4c212ec
   retrieved: true
 - type: source_file
   path: example-scripts/lib/ensure.js

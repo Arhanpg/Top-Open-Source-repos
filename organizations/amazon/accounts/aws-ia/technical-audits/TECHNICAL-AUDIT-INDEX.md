@@ -1,16 +1,17 @@
 # Technical audits — aws-ia
 
-Updated: 2026-12-17T09:06:20+00:00
+Updated: 2026-12-20T07:30:01+00:00
 
 ## Status counts
 
-- evidence_only: 230
+- evidence_only: 231
 - insufficient_evidence: 5
 
 ## Repository dossiers
 
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
+| abp-central-1499875617 | evidence_only | [abp-central-1499875617.md](abp-central-1499875617.md) | [abp-central-1499875617.yaml](abp-central-1499875617.yaml) |
 | addons-transformer-for-amazon-eks-816876526 | evidence_only | [addons-transformer-for-amazon-eks-816876526.md](addons-transformer-for-amazon-eks-816876526.md) | [addons-transformer-for-amazon-eks-816876526.yaml](addons-transformer-for-amazon-eks-816876526.yaml) |
 | announcements-866429812 | insufficient_evidence | [announcements-866429812.md](announcements-866429812.md) | [announcements-866429812.yaml](announcements-866429812.yaml) |
 | aws-ia-documentation-base-common-448028246 | evidence_only | [aws-ia-documentation-base-common-448028246.md](aws-ia-documentation-base-common-448028246.md) | [aws-ia-documentation-base-common-448028246.yaml](aws-ia-documentation-base-common-448028246.yaml) |

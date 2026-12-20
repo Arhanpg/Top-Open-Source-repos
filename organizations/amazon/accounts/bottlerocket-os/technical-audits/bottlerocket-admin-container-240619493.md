@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:55:47+00:00
+- Generated: 2026-12-20T07:12:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell, Dockerfile, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, Makefile
 - Sampled source files: nvidia-bug-report.sh, start_admin.sh, update-nvidia-bug-report.sh
 - Git tree state: captured
-- Evidence fingerprint: 38c145e7bd91fd37cfcf4f2461042da5588c20d20d789d04000ad10c6fbc6b47
+- Evidence fingerprint: 7f25281090f1c50fc48e1e19c741b4136c15bc39a3f88dd56cbda819bb33dfcd
 
 ## Unverified / unknown
 

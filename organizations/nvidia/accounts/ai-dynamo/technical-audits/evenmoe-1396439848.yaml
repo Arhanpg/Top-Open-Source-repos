@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:37:47+00:00'
-evidence_fingerprint: 056b9d59d27ffad0f3ac94c32d6eebce7b99334171e8570cf29d998644894d9b
+generated_at: '2026-12-20T07:27:26+00:00'
+evidence_fingerprint: c15f3e4810d831cdb2fdb5aab050f97b58efbcb3395db23345751fcc27aeadbd
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T04:37:21Z'
+  pushed_at: '2026-12-18T09:41:40Z'
   stars: 18
   readme_url: https://github.com/ai-dynamo/evenmoe/blob/main/README.md
   readme_path: README.md
-  readme_sha: 795d2cb49648bb5a19ee51ed271178ad89fbdbcd
+  readme_sha: 055306e08921155abebde723e2e48dd07231f8bf
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - src/evenmoe/adapters/sglang/placement.py
   repository_tree:
     status: captured
-    sha: 8f61df4b0a75e7bc8111743e9e15d158fc373107
+    sha: 9f5e83a1ea3a73260d1f6599c9348c330eb75163
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,11 +36,7 @@ analysis:
   why_used: '> **Experimental.** This is an early release. Interfaces and behavior may change between versions.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Cuda
-    - C++
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - apache-tvm-ffi
@@ -73,25 +69,21 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/evenmoe/blob/main/README.md
   path: README.md
-  blob_sha: 795d2cb49648bb5a19ee51ed271178ad89fbdbcd
+  blob_sha: 055306e08921155abebde723e2e48dd07231f8bf
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 7edddfb1865266e7a0c6d7f8c6246ed56bab5017
+  blob_sha: 019e86c8654de748ea7093b72015acac044a50cd
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 660049
-    Cuda: 152495
-    C++: 24379
-    Shell: 1122
+  values: {}
 - type: Git tree
   status: captured
-  sha: 8f61df4b0a75e7bc8111743e9e15d158fc373107
+  sha: 9f5e83a1ea3a73260d1f6599c9348c330eb75163
   truncated: false
 - type: source_file
   path: src/evenmoe/__init__.py
-  blob_sha: 2bf4112a17f1bfbbc89f2c035a45c7dbf1509997
+  blob_sha: 121ef9263bd471d38bf63d9d969f14ff88651dd2
   retrieved: true
 - type: source_file
   path: src/evenmoe/adapters/__init__.py

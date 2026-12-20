@@ -1,12 +1,12 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-18T00:23:53+05:30
+Updated: 2026-12-20T07:30:03+00:00
 
 ## Status counts
 
 - evidence_only: 129
-- manual_reviewed: 2
 - insufficient_evidence: 2
+- manual_reviewed: 2
 
 ## Repository dossiers
 

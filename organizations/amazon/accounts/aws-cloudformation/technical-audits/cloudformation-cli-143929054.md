@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:21:53+00:00
+- Generated: 2026-12-20T07:18:22+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: coverage, hypothesis, ipdb, ipython, pre-commit, pylint, pytest, pytest-cov, pytest-localserver, pytest-random-order, twine
 - Build/package tools: pip requirements file
@@ -47,11 +47,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-cloudformation/cloudformation-cli/blob/master/README.md
-- README SHA: c2ce507a87a8f26243a11841c4ceb2d98053075e
+- README SHA: e8de45bddf67d12a8b35f124255a82ad5a3f9757
 - Manifests: requirements.txt, setup.py
 - Sampled source files: src/rpdk/core/cli.py, src/rpdk/core/__init__.py, src/rpdk/core/boto_helpers.py, src/rpdk/core/build_image.py
 - Git tree state: captured
-- Evidence fingerprint: 6adc9f8d4c615c82a9812db5c2a0e46300eb6a92b03ad3830aedd2dda9be8899
+- Evidence fingerprint: 8ea088d655161e597eb21bdd9010676adf246469b9875238e64496556a143712
 
 ## Unverified / unknown
 

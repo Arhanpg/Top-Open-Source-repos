@@ -1,13 +1,11 @@
 # Technical audits — baidu
 
-Updated: 2026-12-17T17:21:23.779Z
+Updated: 2026-12-20T07:30:11+00:00
 
 ## Status counts
 
-- evidence_only: 118
+- evidence_only: 119
 - manual_reviewed: 13
-
-These are account-specific counts. They are not the global catalogue totals.
 
 ## Repository dossiers
 
@@ -17,9 +15,10 @@ These are account-specific counts. They are not the global catalogue totals.
 | aiqicha-dsh-mcp-oauth-1479151656 | evidence_only | [aiqicha-dsh-mcp-oauth-1479151656.md](aiqicha-dsh-mcp-oauth-1479151656.md) | [aiqicha-dsh-mcp-oauth-1479151656.yaml](aiqicha-dsh-mcp-oauth-1479151656.yaml) |
 | aiqicha-dsh-mcp-tender-oauth-1479152496 | evidence_only | [aiqicha-dsh-mcp-tender-oauth-1479152496.md](aiqicha-dsh-mcp-tender-oauth-1479152496.md) | [aiqicha-dsh-mcp-tender-oauth-1479152496.yaml](aiqicha-dsh-mcp-tender-oauth-1479152496.yaml) |
 | amis-183874244 | manual_reviewed | [amis-183874244.md](amis-183874244.md) | [amis-183874244.yaml](amis-183874244.yaml) |
-| anyq-139385775 | evidence_only | [anyq-139385775.md](anyq-139385775.md) | [anyq-139385775.yaml](anyq-139385775.yaml) |
+| anyq-139385775 | manual_reviewed | [anyq-139385775.md](anyq-139385775.md) | [anyq-139385775.yaml](anyq-139385775.yaml) |
 | ar-sdk-99781329 | evidence_only | [ar-sdk-99781329.md](ar-sdk-99781329.md) | [ar-sdk-99781329.yaml](ar-sdk-99781329.yaml) |
-| ark-140906275 | evidence_only | [ark-140906275.md](ark-140906275.md) | [ark-140906275.yaml](ark-140906275.yaml) |
+| ark-140906275 | manual_reviewed | [ark-140906275.md](ark-140906275.md) | [ark-140906275.yaml](ark-140906275.yaml) |
+| assayer-1472771006 | evidence_only | [assayer-1472771006.md](assayer-1472771006.md) | [assayer-1472771006.yaml](assayer-1472771006.yaml) |
 | babylon-791729011 | evidence_only | [babylon-791729011.md](babylon-791729011.md) | [babylon-791729011.yaml](babylon-791729011.yaml) |
 | baidu-iot-samples-109917694 | evidence_only | [baidu-iot-samples-109917694.md](baidu-iot-samples-109917694.md) | [baidu-iot-samples-109917694.yaml](baidu-iot-samples-109917694.yaml) |
 | baiduads-sdk-446718177 | evidence_only | [baiduads-sdk-446718177.md](baiduads-sdk-446718177.md) | [baiduads-sdk-446718177.yaml](baiduads-sdk-446718177.yaml) |
@@ -45,7 +44,7 @@ These are account-specific counts. They are not the global catalogue totals.
 | cppcheck-226070324 | evidence_only | [cppcheck-226070324.md](cppcheck-226070324.md) | [cppcheck-226070324.yaml](cppcheck-226070324.yaml) |
 | cup-31452813 | evidence_only | [cup-31452813.md](cup-31452813.md) | [cup-31452813.yaml](cup-31452813.yaml) |
 | curve-107930664 | evidence_only | [curve-107930664.md](curve-107930664.md) | [curve-107930664.yaml](curve-107930664.yaml) |
-| ddparser-284605403 | evidence_only | [ddparser-284605403.md](ddparser-284605403.md) | [ddparser-284605403.yaml](ddparser-284605403.yaml) |
+| ddparser-284605403 | manual_reviewed | [ddparser-284605403.md](ddparser-284605403.md) | [ddparser-284605403.yaml](ddparser-284605403.yaml) |
 | dialogue-149082884 | evidence_only | [dialogue-149082884.md](dialogue-149082884.md) | [dialogue-149082884.yaml](dialogue-149082884.yaml) |
 | dify-baidu-ai-guard-1032217323 | manual_reviewed | [dify-baidu-ai-guard-1032217323.md](dify-baidu-ai-guard-1032217323.md) | [dify-baidu-ai-guard-1032217323.yaml](dify-baidu-ai-guard-1032217323.yaml) |
 | dlock-86292669 | evidence_only | [dlock-86292669.md](dlock-86292669.md) | [dlock-86292669.yaml](dlock-86292669.yaml) |
@@ -57,7 +56,7 @@ These are account-specific counts. They are not the global catalogue totals.
 | dureader-110076861 | evidence_only | [dureader-110076861.md](dureader-110076861.md) | [dureader-110076861.yaml](dureader-110076861.yaml) |
 | easyfaas-355200354 | evidence_only | [easyfaas-355200354.md](easyfaas-355200354.md) | [easyfaas-355200354.yaml](easyfaas-355200354.yaml) |
 | elasticsearch-100230325 | evidence_only | [elasticsearch-100230325.md](elasticsearch-100230325.md) | [elasticsearch-100230325.yaml](elasticsearch-100230325.yaml) |
-| ernie-image-1210026347 | evidence_only | [ernie-image-1210026347.md](ernie-image-1210026347.md) | [ernie-image-1210026347.yaml](ernie-image-1210026347.yaml) |
+| ernie-image-1210026347 | manual_reviewed | [ernie-image-1210026347.md](ernie-image-1210026347.md) | [ernie-image-1210026347.yaml](ernie-image-1210026347.yaml) |
 | familia-94299010 | evidence_only | [familia-94299010.md](familia-94299010.md) | [familia-94299010.yaml](familia-94299010.yaml) |
 | fast-rgf-66996997 | evidence_only | [fast-rgf-66996997.md](fast-rgf-66996997.md) | [fast-rgf-66996997.yaml](fast-rgf-66996997.yaml) |
 | galaxy-28955570 | evidence_only | [galaxy-28955570.md](galaxy-28955570.md) | [galaxy-28955570.yaml](galaxy-28955570.yaml) |

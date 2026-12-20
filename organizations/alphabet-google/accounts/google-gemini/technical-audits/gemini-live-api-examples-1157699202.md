@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T01:58:21+00:00
+- Generated: 2026-12-20T07:29:34+00:00
 
 ## Project purpose
 
@@ -18,6 +18,10 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 ## Core features
 
+- **Live Interactions & Native WebRTC**:: **Live Interactions & Native WebRTC**:
+  - Evidence: README.md#Key features
+- **Full-Duplex Audio-Visual Conversations**:: **Full-Duplex Audio-Visual Conversations**:
+  - Evidence: README.md#Key features
 - **Multilingual support**:: **Multilingual support**:
   - Evidence: README.md#Key features
 - **Unified thinking**:: **Unified thinking**:
@@ -28,16 +32,12 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
   - Evidence: README.md#Key features
 - **Audio transcriptions**:: **Audio transcriptions**:
   - Evidence: README.md#Key features
-- **Proactive audio & video**:: **Proactive audio & video**:
-  - Evidence: README.md#Key features
-- **Mid-session context updates**:: **Mid-session context updates**:
-  - Evidence: README.md#Key features
 
 ## Technology stack
 
-- Languages: JavaScript, HTML, Python, CSS, TypeScript, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @google/genai, @types/node, aiohttp, fastapi, google-genai, mic, python-dotenv, python-multipart, speaker, twilio, typescript, uvicorn, websockets
+- Dependency names: @google/genai, @types/express, @types/node, aiohttp, dotenv, express, fastapi, google-genai, mic, python-dotenv, python-multipart, speaker, tsx, twilio, typescript, uvicorn, vite, websockets
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,7 +46,7 @@ Gemini Live provides multimodal realtime agent capabilities. Build voice agents 
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py, command-line/node/mic.d.ts
+Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py
 
 ## Setup and usage
 
@@ -54,16 +54,22 @@ No setup information established.
 
 ## Limitations and caveats
 
-No explicit limitations extracted; this does not mean none exist.
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Gen AI SDK Python example**: Connect to the legacy BidiGenerateContent Live API using the Python Gen AI SDK (google-genai) and a FastAPI WebSocket backend.
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Ephemeral tokens & raw WebSocket example**: Legacy raw BidiGenerateContentConstrained WebSocket protocol example with a vanilla JavaScript frontend and a Python token server.
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Python example**: Minimal command-line app that streams microphone audio to BidiGenerateContent using Python.
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Node.js example**: Minimal command-line app that streams microphone audio to BidiGenerateContent using Node.js (@google/genai >= 3.7.0).
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Translation Python example**: Command-line tool that streams a remote audio URL into Gemini 4 Live Translate (gemini-4-live-translate).
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Broadcast Translation Web App (LiveKit)**: Production-ready multilingual broadcast app built with Next.js, LiveKit, and the Gemini Live API. *(Standalone repository)*
+- Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): > Install the Gemini Live API Dev skill for AI-assisted development with the Live API in your coding agents.
 
 ## Evidence and provenance
 
 - README: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
-- README SHA: 0c28f374535efee6db66c188563dd24d49fa7b86
-- Manifests: gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, gemini-live-genai-python-sdk/Dockerfile, gemini-live-genai-python-sdk/requirements.txt, command-line/node/package.json
-- Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py, command-line/node/mic.d.ts
+- README SHA: ae7938cfb83aadde808b08a3808ac0b9bac890ad
+- Manifests: gemini-live-ephemeral-tokens-webrtc/package.json, gemini-live-ephemeral-tokens-websocket/pyproject.toml, gemini-live-ephemeral-tokens-websocket/requirements.txt, gemini-live-genai-python-sdk/Dockerfile, gemini-live-genai-python-sdk/requirements.txt, command-line/node/package.json
+- Sampled source files: command-line/python/main.py, gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py
 - Git tree state: captured
-- Evidence fingerprint: 2051c00a305ffcf6a8f8b9cc5e52d68bcfce32eb8a446163168848b4cb9e9b6c
+- Evidence fingerprint: 720c579f0a735d9eca99070bfcb3ee0866a828600d722094e18db259140606f6
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:22:56+00:00
+- Generated: 2026-12-20T07:13:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Less, CSS, HTML, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/firecracker-microvm/firecracker-microvm.github.io/blob/main/README.md
-- README SHA: 371bc8328e7572f719781e8fd8a6e5cbff602db0
+- README SHA: 994793b9f2bafc9557c38b055bbaaa82dd56b30f
 - Manifests: none
 - Sampled source files: js/masonry.pkgd.min.js, js/scripts.js
 - Git tree state: captured
-- Evidence fingerprint: 507d9e5248cb4e10c3a0e852963743a9cfe122ebdde4b9ac0d88a1b0b938d797
+- Evidence fingerprint: ca0cbf34b632c3b2b5cc6d33093039650529752ee632c563c6a97271d08d5272
 
 ## Unverified / unknown
 

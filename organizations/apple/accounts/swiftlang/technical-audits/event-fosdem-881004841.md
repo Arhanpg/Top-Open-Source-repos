@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:14:19+00:00
+- Generated: 2026-12-20T07:13:56+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, CSS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: d00bb05e8ed1e858665de978963e6cba8cdfa4fa606ef2339471a69f01a9b57e
+- Evidence fingerprint: dd0f63e501b82c954b0de0a429182bdad2b424e949fd0c5f4096f3b1da78c7c2
 
 ## Unverified / unknown
 

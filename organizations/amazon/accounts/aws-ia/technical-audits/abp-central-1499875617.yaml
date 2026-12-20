@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T07:04:45+00:00'
+evidence_fingerprint: 4a9ef964adf60e9f7f2740a1378d6744857db22f77683771f58e5d3b42473f4c
+repository_metadata:
+  company: Amazon
+  account: aws-ia
+  full_name: aws-ia/abp-central
+  repository_id: 1499875617
+  url: https://github.com/aws-ia/abp-central
+  description: Central repo for reusable workflow
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T21:35:12Z'
+  stars: 0
+  readme_url: https://github.com/aws-ia/abp-central/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c008cc9a6af1f8e334a263a5d42c1c93543137ba
+  manifest_paths: []
+  source_files_inspected:
+  - .github/scripts/destroy-protection-check.sh
+  - actions/ai-comment/ai-comment.sh
+  - actions/ai-comment/check-converse.sh
+  - actions/ai-comment/check-tools.sh
+  repository_tree:
+    status: captured
+    sha: 48ef61d36786d96eb5f6b23650070db18263943d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Central repository hosting reusable GitHub Actions workflows, composite actions, and default configurations
+    for all Terraform module repos in your GitHub organization.
+  why_used: Central repo for reusable workflow
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/destroy-protection-check.sh,
+    actions/ai-comment/ai-comment.sh, actions/ai-comment/check-converse.sh, actions/ai-comment/check-tools.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-ia/abp-central/blob/main/README.md
+  path: README.md
+  blob_sha: c008cc9a6af1f8e334a263a5d42c1c93543137ba
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 48ef61d36786d96eb5f6b23650070db18263943d
+  truncated: false
+- type: source_file
+  path: .github/scripts/destroy-protection-check.sh
+  blob_sha: f0a32b24a4b39313b87ca27721ec09e27b365ce8
+  retrieved: true
+- type: source_file
+  path: actions/ai-comment/ai-comment.sh
+  blob_sha: 8954d9713d07f5e2609345c9cca48e00167359f5
+  retrieved: true
+- type: source_file
+  path: actions/ai-comment/check-converse.sh
+  blob_sha: 5d6c7ea2a45d446eb3e85c5745fb1f7abf092e57
+  retrieved: true
+- type: source_file
+  path: actions/ai-comment/check-tools.sh
+  blob_sha: dc8440621ba08e627be0ce2a9433b5eb82a47bb9
+  retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:22:59+00:00'
-evidence_fingerprint: da2ab1b2b83903616f7dd862fd3a0998e0c78ba7ce3c10e3e24db3097a85194d
+generated_at: '2026-12-20T07:23:42+00:00'
+evidence_fingerprint: fd1112092557517452a4d88c6cd6b048375a33c5403eda6f7444ae80b6c5d41e
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -17,11 +17,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-10T04:55:12Z'
+  pushed_at: '2026-12-17T09:56:52Z'
   stars: 8
   readme_url: https://github.com/GoogleCloudPlatform/CloudGauge/blob/main/README.md
   readme_path: README.md
-  readme_sha: d91bfb8679596aca6d747f6d83f2cc837be2839d
+  readme_sha: 776b4d4c49a8d5fc3303a316c9ccabeaffa97d6b
   manifest_paths:
   - Dockerfile
   - requirements.txt
@@ -32,7 +32,7 @@ repository_metadata:
   - app/checks/alerting.py
   repository_tree:
     status: captured
-    sha: ebcc9334497c02ecf8d4ec38ed85147f61df0ef4
+    sha: 792108400e306d81f94f66adac272b6a9ad53a3f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,18 +44,12 @@ analysis:
     leaves it.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - HTML
-    - CSS
-    - JavaScript
-    - HCL
-    - Shell
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - Flask
     - MarkupSafe
+    - cryptography
     - google-api-python-client
     - google-auth
     - google-auth-httplib2
@@ -86,7 +80,7 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/CloudGauge/blob/main/README.md
   path: README.md
-  blob_sha: d91bfb8679596aca6d747f6d83f2cc837be2839d
+  blob_sha: 776b4d4c49a8d5fc3303a316c9ccabeaffa97d6b
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -94,20 +88,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: requirements.txt
-  blob_sha: a80d14226c54bbffdae154d7527c41cbbc581cd4
+  blob_sha: 4a836eb69804bffa66ba18b601cd197c1688191f
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3182167
-    HTML: 86465
-    CSS: 36205
-    JavaScript: 33495
-    HCL: 28251
-    Shell: 26613
-    Dockerfile: 2127
+  values: {}
 - type: Git tree
   status: captured
-  sha: ebcc9334497c02ecf8d4ec38ed85147f61df0ef4
+  sha: 792108400e306d81f94f66adac272b6a9ad53a3f
   truncated: false
 - type: source_file
   path: app/__init__.py

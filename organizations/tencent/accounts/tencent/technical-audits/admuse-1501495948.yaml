@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T07:17:01+00:00'
+evidence_fingerprint: 2dffa89829d8aacd667c297256b0246a83d0301396f678c99a48fc7cb669257c
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/Admuse
+  repository_id: 1501495948
+  url: https://github.com/Tencent/Admuse
+  description: Prompt in. Ad out. Make high-performing ad with your agent.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T15:59:33Z'
+  stars: 7
+  readme_url: https://github.com/Tencent/Admuse/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be735a3d6f42e8527c1c0f88210a1ca60283a78d
+  manifest_paths:
+  - admuse-video/pyproject.toml
+  - admuse-video/setup.py
+  - studio/requirements.txt
+  - admuse-video/node/package.json
+  - studio/frontend/package.json
+  source_files_inspected:
+  - admuse-video/fx_src/src/subtitle/substyles/index.ts
+  - studio/server/__main__.py
+  - admuse-video/videokit/__main__.py
+  - admuse-video/fx_src/src/cards/CatalogCards.tsx
+  repository_tree:
+    status: captured
+    sha: 99a3ad44dc011e0cc0fee4c83de5fed9f97850c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**AdMuse Video** turns winning ads into open-source skills and samples. Pick one or bring a reference
+    ad. Your agent delivers an ad video and an editable project.'
+  why_used: Prompt in. Ad out. Make high-performing ad with your agent.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - '@monaco-editor/react'
+    - '@tailwindcss/vite'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@xyflow/react'
+    - Pillow
+    - PyYAML
+    - anyio
+    - dompurify
+    - esbuild
+    - fastapi
+    - jieba
+    - marked
+    - monaco-editor
+    - numpy
+    - onnxruntime
+    - packaging
+    - pixi.js
+    - playwright
+    - pydantic
+    - pyinstrument
+    - pypinyin
+    - python-multipart
+    - rapidocr_onnxruntime
+    - react
+    - react-dom
+    - requests
+    - starlette
+    - tailwindcss
+    - tomli
+    - typescript
+    - uvicorn
+    - vite
+    - websockets
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: admuse-video/fx_src/src/subtitle/substyles/index.ts,
+    studio/server/__main__.py, admuse-video/videokit/__main__.py, admuse-video/fx_src/src/cards/CatalogCards.tsx'
+  setup_and_usage:
+  - 'Quickstart: Ask your agent (such as **Codex** or **WorkBuddy**) to install tencent/admuse, then attach your
+    product photo:'
+  - 'Quickstart: npx skills add tencent/admuse'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/Admuse/blob/main/README.md
+  path: README.md
+  blob_sha: be735a3d6f42e8527c1c0f88210a1ca60283a78d
+  retrieved: true
+- type: manifest
+  path: admuse-video/pyproject.toml
+  blob_sha: 6475066e349fc3b145531abdeed7489f1f441d67
+  retrieved: true
+- type: manifest
+  path: admuse-video/setup.py
+  blob_sha: 4564e589d176bd6d378741da49f22e66ff8ccd48
+  retrieved: true
+- type: manifest
+  path: studio/requirements.txt
+  blob_sha: cc20e556bd573f1d908c1d16a6d726f01f5cf5a8
+  retrieved: true
+- type: manifest
+  path: admuse-video/node/package.json
+  blob_sha: 76f7d636464a5e14e1cb7cc253d5e3557c23b73f
+  retrieved: true
+- type: manifest
+  path: studio/frontend/package.json
+  blob_sha: 33704d5ab2b7061cceb2849b62940d646cb815cb
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 99a3ad44dc011e0cc0fee4c83de5fed9f97850c8
+  truncated: false
+- type: source_file
+  path: admuse-video/fx_src/src/subtitle/substyles/index.ts
+  blob_sha: 327a6daca4889355537c2fe8fcadd086c7d283f6
+  retrieved: true
+- type: source_file
+  path: studio/server/__main__.py
+  blob_sha: 14b1d9044c614ae1b0c3f989a89060f511a785e4
+  retrieved: true
+- type: source_file
+  path: admuse-video/videokit/__main__.py
+  blob_sha: 5581064dddfa64dcc7f18b07addd273e0f0b9e4d
+  retrieved: true
+- type: source_file
+  path: admuse-video/fx_src/src/cards/CatalogCards.tsx
+  blob_sha: a0e3884a0a7e705f225f97f2fab1749b99e226db
+  retrieved: true

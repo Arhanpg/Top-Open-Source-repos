@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T07:57:06+00:00'
-evidence_fingerprint: 3baf6873e449327315e794024bf3ebe7432d555e0dc12c58b83e23be59c7834f
+generated_at: '2026-12-20T07:10:21+00:00'
+evidence_fingerprint: be2d753531e7ee490aeb43a0ddd14c8b4551746716f68cd1768ac90ec36b76d7
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,32 +14,29 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T11:33:48Z'
-  stars: 1691
+  pushed_at: '2026-12-20T03:10:27Z'
+  stars: 3236
   readme_url: https://github.com/google/GNM/blob/main/README.md
   readme_path: README.md
-  readme_sha: bd4c725b3e92fd13f20dbdbc081af4283d6fdc27
+  readme_sha: 03b2c62f858ac9bbce3a1575070ce699d0b9289a
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
-  - conftest.py
-  - gnm/gnm_specs.py
-  - gnm/shape/__init__.py
-  - gnm/shape/data/__init__.py
+  - gnm/prediction/predictors/core/__init__.py
+  - gnm/prediction/predictors/core/camera.py
+  - gnm/prediction/predictors/core/camera_test.py
+  - gnm/prediction/predictors/core/npz_io.py
   repository_tree:
     status: captured
-    sha: 14aeb7716474686210f8de31301f869ee2d53a39
+    sha: c9ddd61a892d080cfdf3c4d1c7e22d962559cdad
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to
-    the human genome - strives to be the most accurate and complete 3D parametric human model.
+  purpose: '[ 🌐 Project Webpage ]'
   why_used: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Jupyter Notebook
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - absl-py
@@ -66,8 +63,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: conftest.py, gnm/gnm_specs.py,
-    gnm/shape/__init__.py, gnm/shape/data/__init__.py'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gnm/prediction/predictors/core/__init__.py,
+    gnm/prediction/predictors/core/camera.py, gnm/prediction/predictors/core/camera_test.py, gnm/prediction/predictors/core/npz_io.py'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -78,33 +75,31 @@ evidence_sources:
 - type: README
   url: https://github.com/google/GNM/blob/main/README.md
   path: README.md
-  blob_sha: bd4c725b3e92fd13f20dbdbc081af4283d6fdc27
+  blob_sha: 03b2c62f858ac9bbce3a1575070ce699d0b9289a
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: 5804d90d717361c20fc403f3d6f0f69fbbb9832e
+  blob_sha: 37f97fdc549ba39dbec5cf9b881a32ab2318636e
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 771251
-    Jupyter Notebook: 29513
+  values: {}
 - type: Git tree
   status: captured
-  sha: 14aeb7716474686210f8de31301f869ee2d53a39
+  sha: c9ddd61a892d080cfdf3c4d1c7e22d962559cdad
   truncated: false
 - type: source_file
-  path: conftest.py
-  blob_sha: cc09761fd3d22b5a6210cf78b2ad1fb6f065f8c4
+  path: gnm/prediction/predictors/core/__init__.py
+  blob_sha: f901da83089fcaaf563df6ec01b43399d8426a6a
   retrieved: true
 - type: source_file
-  path: gnm/gnm_specs.py
-  blob_sha: aa1587bc911549979954d67f0677c7f6af7268cb
+  path: gnm/prediction/predictors/core/camera.py
+  blob_sha: ca46c1e3d572e6cb1881e874f1758d7a3d0548f0
   retrieved: true
 - type: source_file
-  path: gnm/shape/__init__.py
-  blob_sha: efe45e8cc0ac10563ee7fad364ab911dc65ba58f
+  path: gnm/prediction/predictors/core/camera_test.py
+  blob_sha: 9818783d9303ecc4403d938466c6614eeb5e620b
   retrieved: true
 - type: source_file
-  path: gnm/shape/data/__init__.py
-  blob_sha: 75edc9bba7f3e7ec22e8282aa66852a536959013
+  path: gnm/prediction/predictors/core/npz_io.py
+  blob_sha: 7ec81db0029a8168c03add7619838c5c3d78a52a
   retrieved: true

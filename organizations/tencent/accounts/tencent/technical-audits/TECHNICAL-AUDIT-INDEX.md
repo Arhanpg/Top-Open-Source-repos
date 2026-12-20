@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-19T23:41:03+00:00
+Updated: 2026-12-20T07:30:10+00:00
 
 ## Status counts
 
-- evidence_only: 288
+- evidence_only: 290
 - insufficient_evidence: 2
 - manual_reviewed: 7
 
@@ -13,8 +13,10 @@ Updated: 2026-12-19T23:41:03+00:00
 | Repository | Status | Markdown | YAML |
 |---|---|---|---|
 | 3ts-286680935 | evidence_only | [3ts-286680935.md](3ts-286680935.md) | [3ts-286680935.yaml](3ts-286680935.yaml) |
+| a5-1477947832 | evidence_only | [a5-1477947832.md](a5-1477947832.md) | [a5-1477947832.yaml](a5-1477947832.yaml) |
 | actiondetection-dbg-221115094 | evidence_only | [actiondetection-dbg-221115094.md](actiondetection-dbg-221115094.md) | [actiondetection-dbg-221115094.yaml](actiondetection-dbg-221115094.yaml) |
 | adaskill-1264818119 | evidence_only | [adaskill-1264818119.md](adaskill-1264818119.md) | [adaskill-1264818119.yaml](adaskill-1264818119.yaml) |
+| admuse-1501495948 | evidence_only | [admuse-1501495948.md](admuse-1501495948.md) | [admuse-1501495948.yaml](admuse-1501495948.yaml) |
 | agentlymail-1256004258 | evidence_only | [agentlymail-1256004258.md](agentlymail-1256004258.md) | [agentlymail-1256004258.yaml](agentlymail-1256004258.yaml) |
 | agentobs-1489808834 | evidence_only | [agentobs-1489808834.md](agentobs-1489808834.md) | [agentobs-1489808834.yaml](agentobs-1489808834.yaml) |
 | ai-infra-guard-908108028 | evidence_only | [ai-infra-guard-908108028.md](ai-infra-guard-908108028.md) | [ai-infra-guard-908108028.yaml](ai-infra-guard-908108028.yaml) |

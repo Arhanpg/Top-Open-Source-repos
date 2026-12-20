@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:43:44+00:00
+- Generated: 2026-12-20T07:28:30+00:00
 
 ## Project purpose
 
@@ -22,9 +22,9 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, JavaScript, HTML, CSS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-react, @vitejs/plugin-react, cypress, fuse.js, gh-pages, react, react-dom, react-router-dom, typescript, vite, web-vitals
+- Dependency names: @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/jest, @types/node, @types/react, @types/react-dom, @ui5/webcomponents, @ui5/webcomponents-base, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @ui5/webcomponents-icons-tnt, @ui5/webcomponents-react, @ui5/webcomponents-react-base, @vitejs/plugin-react, cypress, fuse.js, gh-pages, react, react-dom, react-router-dom, typescript, vite, web-vitals
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: viewer/package.json
 - Sampled source files: viewer/src/App.tsx, viewer/src/components/ElementTab.tsx, viewer/src/components/PageBar.tsx, viewer/src/components/PageFilter.tsx
 - Git tree state: captured
-- Evidence fingerprint: a0e0c44166fdcca1fc2c7b0ce5eccd90666bdb5b3aa0fe2dd398558ec15d8ee8
+- Evidence fingerprint: 6e9f5a756c3e0592895fa27ae1dc031482cc82b89d0cc1ec5b7796d9ec35dac1
 
 ## Unverified / unknown
 

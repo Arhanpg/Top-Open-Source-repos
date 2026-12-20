@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:07:41+00:00
+- Generated: 2026-12-20T07:27:34+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Jupyter Notebook
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/GFMBench-api/blob/main/README.md
-- README SHA: 8215fe1886df6034529b7d70c705d08e789285da
+- README SHA: 3277ff919abc4db1c5213f77171d87004311af7d
 - Manifests: none
 - Sampled source files: gfmbench_api/__init__.py, gfmbench_api/benchmark_report/__init__.py, gfmbench_api/benchmark_report/benchmark_report.py, gfmbench_api/metrics/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 32e6aee2e09c69c627772ec71bcc268904bf2bf7cb252e2678b45942798f496f
+- Evidence fingerprint: 901dc109e761d975718470f960b96a878653bb7da619ef003293dd5123e12a3d
 
 ## Unverified / unknown
 

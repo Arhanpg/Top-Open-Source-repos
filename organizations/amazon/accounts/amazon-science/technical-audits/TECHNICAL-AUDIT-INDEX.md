@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-19T23:41:04+00:00
+Updated: 2026-12-20T07:30:16+00:00
 
 ## Status counts
 
-- evidence_only: 356
+- evidence_only: 357
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -366,5 +366,6 @@ Updated: 2026-12-19T23:41:04+00:00
 | vendster-1443721595 | evidence_only | [vendster-1443721595.md](vendster-1443721595.md) | [vendster-1443721595.yaml](vendster-1443721595.yaml) |
 | videolisa-891490994 | evidence_only | [videolisa-891490994.md](videolisa-891490994.md) | [videolisa-891490994.yaml](videolisa-891490994.yaml) |
 | vila-865638917 | evidence_only | [vila-865638917.md](vila-865638917.md) | [vila-865638917.yaml](vila-865638917.yaml) |
+| waymark-1396077713 | evidence_only | [waymark-1396077713.md](waymark-1396077713.md) | [waymark-1396077713.yaml](waymark-1396077713.yaml) |
 | xplainrecommendation-1353867861 | evidence_only | [xplainrecommendation-1353867861.md](xplainrecommendation-1353867861.md) | [xplainrecommendation-1353867861.yaml](xplainrecommendation-1353867861.yaml) |
 | xrag-989250745 | evidence_only | [xrag-989250745.md](xrag-989250745.md) | [xrag-989250745.yaml](xrag-989250745.yaml) |

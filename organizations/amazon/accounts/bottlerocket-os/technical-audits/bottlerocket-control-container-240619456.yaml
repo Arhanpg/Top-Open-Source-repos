@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:20:51+00:00'
-evidence_fingerprint: 7675f086a3f635e33891cc8b0453c6d32e0b099780a87193bb6a8a4232bd1654
+generated_at: '2026-12-20T07:25:26+00:00'
+evidence_fingerprint: cfadb077e2e78e0683b4393022636ae1aa1325ab0d001077dd92cfeff9e3fcd0
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-07T18:54:58Z'
+  pushed_at: '2026-12-14T23:13:54Z'
   stars: 44
   readme_url: https://github.com/bottlerocket-os/bottlerocket-control-container/blob/develop/README.md
   readme_path: README.md
@@ -31,7 +31,7 @@ repository_metadata:
   - sources/corgid/src/inspector.rs
   repository_tree:
     status: captured
-    sha: 2d67fad9530a98331f9e8d1faa2c360685a6129c
+    sha: db96815aa08e6d967c6ed7748fed8f65ce6acdeb
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,11 +41,7 @@ analysis:
   why_used: A container for remote control of Bottlerocket
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - Shell
-    - Dockerfile
-    - Makefile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - aws-credential-types
@@ -92,7 +88,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 2ed411309f4630a5f4692675739cfc5a2dbb4a63
+  blob_sha: 491f5d8cde3356233ae62d479c8f0be97851fc6b
   retrieved: true
 - type: manifest
   path: sources/Cargo.toml
@@ -103,14 +99,10 @@ evidence_sources:
   blob_sha: 35c4260b6c2ecf74991e1751b4730ad93640a75a
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 39534
-    Shell: 7016
-    Dockerfile: 5209
-    Makefile: 5150
+  values: {}
 - type: Git tree
   status: captured
-  sha: 2d67fad9530a98331f9e8d1faa2c360685a6129c
+  sha: db96815aa08e6d967c6ed7748fed8f65ce6acdeb
   truncated: false
 - type: source_file
   path: sources/corgid/src/main.rs

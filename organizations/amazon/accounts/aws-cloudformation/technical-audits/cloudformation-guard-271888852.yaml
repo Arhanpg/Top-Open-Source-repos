@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:26:36+00:00'
-evidence_fingerprint: 94637159dbad39561019511fecc641186a68e33f1c7b29464d4a06232c56b822
+generated_at: '2026-12-20T07:24:30+00:00'
+evidence_fingerprint: 18ea678617df9e2b207e23b15bee56072f0560a1efd91521f93eee8f1f55c3d4
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -16,11 +16,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T23:07:20Z'
+  pushed_at: '2026-12-16T18:52:49Z'
   stars: 1397
   readme_url: https://github.com/aws-cloudformation/cloudformation-guard/blob/main/README.md
   readme_path: README.md
-  readme_sha: aa93e08bc8b3f0797d5a3173bcc0d6d7ecf40096
+  readme_sha: c6cc7b210e743f99a9b069a4bdb435f04f3ad623
   manifest_paths:
   - Cargo.toml
   - Dockerfile
@@ -35,7 +35,7 @@ repository_metadata:
   - guard-lambda/src/lib.rs
   repository_tree:
     status: captured
-    sha: a61891225abe452ba773f9b1495844a912833e8a
+    sha: 3a366c6bbef6a20a9ba55d3fddf467ea7dd94b3a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -85,17 +85,7 @@ analysis:
     evidence:
     - README.md#Features of Guard DSL
   technology_stack:
-    languages:
-    - Rust
-    - TypeScript
-    - JavaScript
-    - Shell
-    - Python
-    - PowerShell
-    - Dockerfile
-    - C
-    - Makefile
-    - Handlebars
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -160,7 +150,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-cloudformation/cloudformation-guard/blob/main/README.md
   path: README.md
-  blob_sha: aa93e08bc8b3f0797d5a3173bcc0d6d7ecf40096
+  blob_sha: c6cc7b210e743f99a9b069a4bdb435f04f3ad623
   retrieved: true
 - type: manifest
   path: Cargo.toml
@@ -187,20 +177,10 @@ evidence_sources:
   blob_sha: 9eb39b73fbde4f3d4e281af420baa0949e27f448
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 1716303
-    TypeScript: 53861
-    JavaScript: 22938
-    Shell: 11782
-    Python: 7841
-    PowerShell: 4127
-    Dockerfile: 1221
-    C: 966
-    Makefile: 810
-    Handlebars: 225
+  values: {}
 - type: Git tree
   status: captured
-  sha: a61891225abe452ba773f9b1495844a912833e8a
+  sha: 3a366c6bbef6a20a9ba55d3fddf467ea7dd94b3a
   truncated: false
 - type: source_file
   path: action/src/index.ts

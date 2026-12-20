@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-25T08:05:33+00:00'
-evidence_fingerprint: fc5ed842d3c721a0c546ec57e54c806cdfbe4d5c7d7853a9eeb0293b3dc7b1cb
+generated_at: '2026-12-20T07:05:25+00:00'
+evidence_fingerprint: bc5ae4a63c72b335897f42106d9f45445f314544835f8b667612421634bc3a71
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-09T21:35:55Z'
-  stars: 116
+  pushed_at: '2026-12-19T00:09:41Z'
+  stars: 119
   readme_url: https://github.com/awslabs/AutoCorrode/blob/main/README.md
   readme_path: README.md
-  readme_sha: 2395a1596373f045ee5eb034a0ac04d679b89921
+  readme_sha: 4d25b3aed3a1c64f2f30699865ac7650187eeef2
   manifest_paths:
   - Makefile
   - Fine_Grained_Timing_Panel/Makefile
@@ -33,7 +33,7 @@ repository_metadata:
   - Fine_Grained_Timing_Panel/src/FineGrainedTimingPlugin.scala
   repository_tree:
     status: captured
-    sha: c1184d26de1fc142307a9be35f7815fd9d198350
+    sha: a45e3d130709357c60bc6cf76e9616f79f548b02
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,15 +43,7 @@ analysis:
   why_used: Verification infrastructure for the Isabelle/HOL interactive proof assistant
   core_features: []
   technology_stack:
-    languages:
-    - Isabelle
-    - Scala
-    - Python
-    - Standard ML
-    - Makefile
-    - Shell
-    - TeX
-    - OCaml
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - mcp
@@ -81,19 +73,19 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/AutoCorrode/blob/main/README.md
   path: README.md
-  blob_sha: 2395a1596373f045ee5eb034a0ac04d679b89921
+  blob_sha: 4d25b3aed3a1c64f2f30699865ac7650187eeef2
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 077b338af7d7e8574d9c4b63856f535e5e751533
+  blob_sha: 82d97cec38b68411c9928df62ee71169e34c4975
   retrieved: true
 - type: manifest
   path: Fine_Grained_Timing_Panel/Makefile
-  blob_sha: 84cbf9792c18b95e5ab9c33b1be949646854c937
+  blob_sha: e6b2480ed9d5ac08ec0541bac24455d6a90472d1
   retrieved: true
 - type: manifest
   path: ic2/Makefile
-  blob_sha: 138223c34febec24c108ad4f24a4f7b0ab6b6f98
+  blob_sha: 337b6e1b5d19862858af245c79e3866a4ffffcd5
   retrieved: true
 - type: manifest
   path: ip/requirements.txt
@@ -101,25 +93,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: iq/Makefile
-  blob_sha: 05d7676912c2dff2613b7f90bfb70efca4a671d4
+  blob_sha: 7f79e5a402aac699bc1dbb48be343489999df39e
   retrieved: true
 - type: manifest
   path: ir/requirements.txt
-  blob_sha: 787673074c4eb121e2fc44e2c96f56bc506cd226
+  blob_sha: e192a3f3b486ec9b96d25b20455f52536a1a0935
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Isabelle: 3816686
-    Scala: 2327478
-    Python: 918911
-    Standard ML: 492256
-    Makefile: 38250
-    Shell: 35135
-    TeX: 26463
-    OCaml: 10094
+  values: {}
 - type: Git tree
   status: captured
-  sha: c1184d26de1fc142307a9be35f7815fd9d198350
+  sha: a45e3d130709357c60bc6cf76e9616f79f548b02
   truncated: false
 - type: source_file
   path: Fine_Grained_Timing_Panel/src/FineGrainedTiming.scala
@@ -127,7 +111,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: Fine_Grained_Timing_Panel/src/FineGrainedTimingDockable.scala
-  blob_sha: 3f7d5410f4ad01bf8df4f99128a49292e4efdbe4
+  blob_sha: d2e21275792dd17632ec2c964f2e9df270ced165
   retrieved: true
 - type: source_file
   path: Fine_Grained_Timing_Panel/src/FineGrainedTimingHierarchy.scala

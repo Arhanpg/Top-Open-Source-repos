@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T14:43:44+00:00'
-evidence_fingerprint: a0e0c44166fdcca1fc2c7b0ce5eccd90666bdb5b3aa0fe2dd398558ec15d8ee8
+generated_at: '2026-12-20T07:28:30+00:00'
+evidence_fingerprint: 6e9f5a756c3e0592895fa27ae1dc031482cc82b89d0cc1ec5b7796d9ec35dac1
 repository_metadata:
   company: SAP
   account: SAP
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T19:38:14Z'
-  stars: 171
+  pushed_at: '2026-12-17T09:17:04Z'
+  stars: 172
   readme_url: https://github.com/SAP/abap-atc-cr-cv-s4hc/blob/main/README.md
   readme_path: README.md
   readme_sha: 0d8d1265f4faec7c4b9b85f6d10803ff85b76f3d
@@ -28,7 +28,7 @@ repository_metadata:
   - viewer/src/components/PageFilter.tsx
   repository_tree:
     status: captured
-    sha: f13987f40596fbe3e400f4afa391ebbab52b3ff1
+    sha: c9602bdad0e75a6f45642ab3d5037a08a9ff0095
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,13 +41,10 @@ analysis:
   why_used: ABAP test cockpit cloud readiness check variants for SAP S/4HANA Cloud
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - JavaScript
-    - HTML
-    - CSS
+    languages: []
     frameworks_and_libraries: []
     dependencies:
+    - '@testing-library/dom'
     - '@testing-library/jest-dom'
     - '@testing-library/react'
     - '@testing-library/user-event'
@@ -58,7 +55,10 @@ analysis:
     - '@ui5/webcomponents'
     - '@ui5/webcomponents-base'
     - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - '@ui5/webcomponents-icons-tnt'
     - '@ui5/webcomponents-react'
+    - '@ui5/webcomponents-react-base'
     - '@vitejs/plugin-react'
     - cypress
     - fuse.js
@@ -91,17 +91,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: viewer/package.json
-  blob_sha: c56ab81e034a91fb3e316f33634ad644b7f3416b
+  blob_sha: b4d0d0c78b0c3cb260c9e0cb7d5086db3fb7a61f
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 56019
-    JavaScript: 3211
-    HTML: 1075
-    CSS: 302
+  values: {}
 - type: Git tree
   status: captured
-  sha: f13987f40596fbe3e400f4afa391ebbab52b3ff1
+  sha: c9602bdad0e75a6f45642ab3d5037a08a9ff0095
   truncated: false
 - type: source_file
   path: viewer/src/App.tsx
@@ -113,7 +109,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: viewer/src/components/PageBar.tsx
-  blob_sha: dddae88880abc24060a7ec3412bf035c4aaa2bda
+  blob_sha: d07101e2b5177621886194ce63f023adf8c97bf1
   retrieved: true
 - type: source_file
   path: viewer/src/components/PageFilter.tsx

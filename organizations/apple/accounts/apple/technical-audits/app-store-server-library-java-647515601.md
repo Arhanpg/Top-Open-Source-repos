@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:48:36+00:00
+- Generated: 2026-12-20T07:06:37+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Lua
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle build file
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/app-store-server-library-java/blob/main/README.md
-- README SHA: 640dc46e75d60c02dba76320e21f837800d686d9
+- README SHA: 3bae6be277f750cb35655d315d89c9ccd2cb48b9
 - Manifests: build.gradle
 - Sampled source files: src/main/java/com/apple/itunes/storekit/advancedcommerce/AdvancedCommerceInAppSignatureCreator.java, src/main/java/com/apple/itunes/storekit/client/APIError.java, src/main/java/com/apple/itunes/storekit/client/APIException.java, src/main/java/com/apple/itunes/storekit/client/AppStoreServerAPIClient.java
 - Git tree state: captured
-- Evidence fingerprint: 009e51913aec1cdc8f0ff02adb3ed3ef1abd4acea51f74a0ba417ce95c7fefe5
+- Evidence fingerprint: 5de6edc128386511bc460f74d419ded31ec4dba53f410e515a35c0e8ffb4fe6a
 
 ## Unverified / unknown
 

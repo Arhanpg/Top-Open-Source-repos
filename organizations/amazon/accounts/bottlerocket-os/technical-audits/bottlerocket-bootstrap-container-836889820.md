@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:05:48+00:00
+- Generated: 2026-12-20T07:19:26+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell, Makefile, Dockerfile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, Makefile
 - Sampled source files: bootstrap-script.sh, eks-hybrid-iam-ra-setup.sh, eks-hybrid-ssm-setup.sh
 - Git tree state: captured
-- Evidence fingerprint: 4c3cd73a275e3740d4c2fa85fd8d7f93faaada53b9a7c7bb5728e91817e27b0c
+- Evidence fingerprint: 1c8e2d41565db18828a4707ba6ea29c24fdbc08c7060c0119480f57b343a982d
 
 ## Unverified / unknown
 

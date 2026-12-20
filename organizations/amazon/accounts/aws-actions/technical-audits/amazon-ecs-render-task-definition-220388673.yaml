@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-06T15:00:05+00:00'
-evidence_fingerprint: baf065e45d9932d84b4b0ae3a2d43a555cd72167454e0dc16169bf6fcd057bfd
+generated_at: '2026-12-20T07:24:14+00:00'
+evidence_fingerprint: 47b39730caf6e427e8c9dee6781ddd3a55137d56ae1fc7b917d353d3fa5aad2c
 repository_metadata:
   company: Amazon
   account: aws-actions
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-05T17:47:57Z'
+  pushed_at: '2026-12-17T22:54:20Z'
   stars: 349
   readme_url: https://github.com/aws-actions/amazon-ecs-render-task-definition/blob/master/README.md
   readme_path: README.md
@@ -26,7 +26,7 @@ repository_metadata:
   - index.test.js
   repository_tree:
     status: captured
-    sha: f5fdb75c57fcc94d604ae56fdae320d3d15a8f83
+    sha: 6b03480ff649cb6648c6f1bcc5ffb20d8b337525
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -35,8 +35,7 @@ analysis:
   why_used: Inserts a container image URI into an Amazon ECS task definition JSON file.
   core_features: []
   technology_stack:
-    languages:
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@actions/core'
@@ -79,14 +78,13 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: b0d6ceaf51b40ae338311aeb78ff9cefbdc2713f
+  blob_sha: fd0b73463646da63d3560b1324d122f0bb3337c4
   retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 83860
+  values: {}
 - type: Git tree
   status: captured
-  sha: f5fdb75c57fcc94d604ae56fdae320d3d15a8f83
+  sha: 6b03480ff649cb6648c6f1bcc5ffb20d8b337525
   truncated: false
 - type: source_file
   path: index.js

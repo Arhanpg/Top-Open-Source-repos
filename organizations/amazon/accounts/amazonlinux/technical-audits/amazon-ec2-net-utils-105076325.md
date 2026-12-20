@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:53:39+00:00
+- Generated: 2026-12-20T07:03:57+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Shell, Makefile
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: lib/lib.sh, .github/container-tests-al2023.sh, .github/container-tests-debian12.sh, bin/set-hostname-imds.sh
 - Git tree state: captured
-- Evidence fingerprint: a721f534a125ed3e737002bad73a661a6e881076cc0cb44bc7f0b3149de04c1e
+- Evidence fingerprint: 3df999e8f5f972cf5ea252487415bc53ba68519647a0178b49cca7670bd4965f
 
 ## Unverified / unknown
 

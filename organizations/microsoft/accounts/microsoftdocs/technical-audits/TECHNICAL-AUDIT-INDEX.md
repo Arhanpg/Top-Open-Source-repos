@@ -1,6 +1,6 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-19T23:41:09+00:00
+Updated: 2026-12-20T07:29:59+00:00
 
 ## Status counts
 

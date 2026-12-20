@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:23:31+00:00'
-evidence_fingerprint: bada65eb77c7f9650955180b69fdfb7c2cb021afd10e4ae8789a323ecb0ec743
+generated_at: '2026-12-20T07:04:05+00:00'
+evidence_fingerprint: 23f89a67d6a945d622aa01574ff02e5a3d6e95ee62a472bc5eec8d9a1185ccb0
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T19:56:23Z'
+  pushed_at: '2026-12-16T20:14:26Z'
   stars: 19
   readme_url: https://github.com/aws/CICD-for-SageMakerUnifiedStudio/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - src/smus_cicd/__init__.py
   repository_tree:
     status: captured
-    sha: d93911c8b6d1ecae04c97bd7573c25a55b990249
+    sha: b0eac8fb1743fabc4f2ca70ecc17773b663b0694
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,10 +45,7 @@ analysis:
     may be required — see the setup scripts in each example directory.'
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Jupyter Notebook
-    - Shell
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -210,24 +207,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: examples/analytic-workflow/data-notebooks/notebooks/requirements.txt
-  blob_sha: 267cc99cbf7855dcde84d4c73c36d2e786b0e489
+  blob_sha: fc13e57c48954a32376e90ee3af87c4127c925cb
   retrieved: true
 - type: manifest
   path: examples/analytic-workflow/genai/job-code/requirements.txt
   blob_sha: c391e30650d31deb9fa5dd32ea532dc6126ff6c4
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 3129904
-    Jupyter Notebook: 162414
-    Shell: 91624
+  values: {}
 - type: Git tree
   status: captured
-  sha: d93911c8b6d1ecae04c97bd7573c25a55b990249
+  sha: b0eac8fb1743fabc4f2ca70ecc17773b663b0694
   truncated: false
 - type: source_file
   path: src/smus_cicd/cli.py
-  blob_sha: 4da3d667330144f4a5298c31957d1f4212624b54
+  blob_sha: 878e6254b5c7a33ff49a8145c6193eca47c64fa1
   retrieved: true
 - type: source_file
   path: src/smus_cicd/mcp/__main__.py

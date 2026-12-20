@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:22:37+00:00
+- Generated: 2026-12-20T07:21:03+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#, HTML, JavaScript, Less, CSS, TypeScript, PowerShell, TSQL, Java, ASP.NET, Ruby
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aspnet/signalr, @microsoft/signalr, @types/node, clean-webpack-plugin, css-loader, html-webpack-plugin, maven-compiler-plugin, mini-css-extract-plugin, signalr, test, ts-loader, typescript, webpack, webpack-cli
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/src/index.ts, aspnetcore/tutorials/signalr-typescript-webpack/samples/2.x/src/index.ts, aspnetcore/tutorials/signalr-typescript-webpack/samples/3.x/src/index.ts, aspnetcore/security/anti-request-forgery/samples/6.x/AntiRequestForgerySample/Snippets/Index.js
+Architecture is not interpreted in evidence-only mode. Sampled source files: aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/src/index.ts, aspnetcore/security/anti-request-forgery/samples/6.x/AntiRequestForgerySample/Snippets/Index.js, aspnetcore/data/ef-rp/intro/samples/cu30/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, aspnetcore/data/ef-rp/intro/samples/cu50/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
 
 ## Setup and usage
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/AspNetCore.Docs.Automation/blob/main/README.md
-- README SHA: 0537752e87f851445eaef072a9124bf2cc6275d1
-- Manifests: aspnetcore/signalr/authn-and-authz/sample/package.json, aspnetcore/signalr/groups/sample/package.json, aspnetcore/signalr/hubcontext/sample/package.json, aspnetcore/signalr/java-client/sample/pom.xml, aspnetcore/signalr/streaming/samples/3.0/package.json, aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/package.json
-- Sampled source files: aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/src/index.ts, aspnetcore/tutorials/signalr-typescript-webpack/samples/2.x/src/index.ts, aspnetcore/tutorials/signalr-typescript-webpack/samples/3.x/src/index.ts, aspnetcore/security/anti-request-forgery/samples/6.x/AntiRequestForgerySample/Snippets/Index.js
+- README SHA: 495d9a8946e791ef9ad4fd50ddd83514ae92d2b1
+- Manifests: aspnetcore/signalr/groups/samples/package.json, aspnetcore/signalr/hubcontext/samples/package.json, aspnetcore/signalr/java-client/samples/pom.xml, aspnetcore/signalr/streaming/samples/3.0/package.json, aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/package.json
+- Sampled source files: aspnetcore/tutorials/signalr-typescript-webpack/samples/10.x/src/index.ts, aspnetcore/security/anti-request-forgery/samples/6.x/AntiRequestForgerySample/Snippets/Index.js, aspnetcore/data/ef-rp/intro/samples/cu30/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, aspnetcore/data/ef-rp/intro/samples/cu50/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
 - Git tree state: captured
-- Evidence fingerprint: 6b06bdd0dc649445c861f61bac73e1f745d61df9f79a06d651e4214ea7684308
+- Evidence fingerprint: 40c3c12c0473dab5cc670e393740cb9ec14bbf44d3b903d9e884e4f694bea0a8
 
 ## Unverified / unknown
 

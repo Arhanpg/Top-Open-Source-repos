@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-30T16:06:58+00:00'
-evidence_fingerprint: bb3659e333deedddd4049962f88c2b58ecdd715cd33969dfc4a7e3ef5a4c58c1
+generated_at: '2026-12-20T07:25:18+00:00'
+evidence_fingerprint: 9a36d300b1c097465e5f0128c52c0c493521c56588b2d67c6e34d8e44483fbc4
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-28T18:55:23Z'
-  stars: 13
+  pushed_at: '2026-12-18T08:35:28Z'
+  stars: 14
   readme_url: https://github.com/awslabs/TraceForge/blob/main/README.md
   readme_path: README.md
   readme_sha: a1c9a24a3d42d7fdcfdb0e019e9bc771faa0cc4b
@@ -30,7 +30,7 @@ repository_metadata:
   - traceforge/src/monitors/mod.rs
   repository_tree:
     status: captured
-    sha: 63bfcff490482451cfadde5012e5b0d6be79e261
+    sha: 6186c2ec7e11de50e2b3bc3cbdfcab174c5a585d
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,8 +50,7 @@ analysis:
     that check a property on termination.
   core_features: []
   technology_stack:
-    languages:
-    - Rust
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - bitvec
@@ -126,11 +125,10 @@ evidence_sources:
   blob_sha: 98024e43101acb2a0456d12fe7187719d5c8b82c
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 1343265
+  values: {}
 - type: Git tree
   status: captured
-  sha: 63bfcff490482451cfadde5012e5b0d6be79e261
+  sha: 6186c2ec7e11de50e2b3bc3cbdfcab174c5a585d
   truncated: false
 - type: source_file
   path: traceforge-macros/src/lib.rs
@@ -142,7 +140,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: traceforge/src/lib.rs
-  blob_sha: d83b93a44ccfd20a5fc0d1482ce1adb9128000c3
+  blob_sha: 7abcdc41c27724bfcb7572a58c6a828e5f5293d3
   retrieved: true
 - type: source_file
   path: traceforge/src/monitors/mod.rs

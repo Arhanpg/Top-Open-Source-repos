@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:32:21+00:00
+- Generated: 2026-12-20T07:17:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Go, TypeScript, Shell, PowerShell, Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @types/node, al.essio.dev/pkg/shellescape, charm.land/bubbles/v2, charm.land/bubbletea/v2, charm.land/lipgloss/v2, github.com/alpkeskin/gotoon, github.com/atotto/clipboard, github.com/charmbracelet/colorprofile, github.com/charmbracelet/ultraviolet, github.com/charmbracelet/x/ansi, github.com/charmbracelet/x/term, github.com/charmbracelet/x/termios, github.com/charmbracelet/x/windows, github.com/clipperhouse/displaywidth, github.com/clipperhouse/uax29/v2, github.com/cpuguy83/go-md2man/v2, github.com/danieljoos/wincred, github.com/godbus/dbus/v5, github.com/google/go-cmp, github.com/gorilla/websocket, github.com/inconshreveable/mousetrap, github.com/itchyny/gojq, github.com/itchyny/timefmt-go, github.com/lucasb-eyer/go-colorful, github.com/mattn/go-runewidth, github.com/muesli/cancelreader, github.com/rivo/uniseg, github.com/russross/blackfriday/v2, github.com/spf13/cobra, github.com/spf13/pflag, github.com/spyzhov/ajson, github.com/xo/terminfo, github.com/zalando/go-keyring, go.ate.dev/substrate, go.yaml.in/yaml/v3, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/term, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/grpc, google.golang.org/protobuf, gopkg.in/yaml.v3, tsx, typescript, wrangler
 - Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google-gemini/gemini-api-cli/blob/main/README.md
-- README SHA: 34aea461d7f8c1ad5f007710758565b4329d0d56
+- README SHA: 1df0c0f91ac0f7a2143d59fe39706ec8e0387fb9
 - Manifests: go.mod, evals/harness-comparison/package.json, docs/self-hosted/agent-substrate/go.mod, docs/self-hosted/containers/Dockerfile, docs/self-hosted/providers/cloudflare/Dockerfile, docs/self-hosted/providers/cloudflare/package.json
 - Sampled source files: cmd/gemini-api/main.go, cmd/gendocs/main.go, cmd/gendocs/main_test.go, evals/harness-comparison/src/harnesses.ts
 - Git tree state: captured
-- Evidence fingerprint: 6a3c9094e00d08653295cdf40a67e3f05078167a6252e48e8f33b2f6d5061a62
+- Evidence fingerprint: bf6738fd182a49bfe53bbef5d152b84201f8c89c9542356d8825b03dd932a4dd
 
 ## Unverified / unknown
 

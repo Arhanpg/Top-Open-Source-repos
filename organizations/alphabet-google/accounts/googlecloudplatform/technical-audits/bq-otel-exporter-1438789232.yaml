@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:10:52+00:00'
-evidence_fingerprint: ad89dadbc3c03c02cb04bb977aaee4f31e6b13b28db51fd9a0b8b92072f5c474
+generated_at: '2026-12-20T07:03:33+00:00'
+evidence_fingerprint: 54ae66bea11cfc9ac5eeedc2c884332f3ea1b49162c821549f15703df84704be
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:57:43Z'
-  stars: 2
+  pushed_at: '2026-12-20T06:43:52Z'
+  stars: 4
   readme_url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   readme_path: README.md
-  readme_sha: e3acdcce579d28ad6dc0bae36afb0d04a7767273
+  readme_sha: 890e9c78a6a578679e2b2a505f2de71122b11ba5
   manifest_paths:
   - go.mod
   - Makefile
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/bq-quarantine-replay/main.go
   repository_tree:
     status: captured
-    sha: 1b707cddcad8e1c8636974832799ec4b74f8ea19
+    sha: 332165ada1a04402a3c16250fe457d795d80af42
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,14 +40,7 @@ analysis:
     and metrics at scale via the Storage Write API.
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - HCL
-    - Shell
-    - Python
-    - Go Template
-    - Makefile
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - cloud.google.com/go
@@ -63,6 +56,7 @@ analysis:
     - github.com/dlclark/regexp2
     - github.com/ebitengine/purego
     - github.com/felixge/httpsnoop
+    - github.com/foxboron/go-tpm-keyfiles
     - github.com/go-logr/logr
     - github.com/go-logr/stdr
     - github.com/go-ole/go-ole
@@ -70,6 +64,7 @@ analysis:
     - github.com/gobwas/glob
     - github.com/goccy/go-json
     - github.com/google/flatbuffers
+    - github.com/google/go-tpm
     - github.com/google/s2a-go
     - github.com/google/uuid
     - github.com/googleapis/enterprise-certificate-proxy
@@ -115,6 +110,7 @@ analysis:
     - go.opentelemetry.io/collector/config/configretry
     - go.opentelemetry.io/collector/config/configstorage
     - go.opentelemetry.io/collector/config/configtelemetry
+    - go.opentelemetry.io/collector/config/configtls
     - go.opentelemetry.io/collector/confmap
     - go.opentelemetry.io/collector/connector
     - go.opentelemetry.io/collector/connector/connectortest
@@ -147,9 +143,6 @@ analysis:
     - go.opentelemetry.io/collector/receiver
     - go.opentelemetry.io/collector/receiver/receivertest
     - go.opentelemetry.io/collector/receiver/xreceiver
-    - go.opentelemetry.io/collector/service
-    - go.opentelemetry.io/collector/service/hostcapabilities
-    - go.opentelemetry.io/collector/service/telemetry/telemetrytest
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -160,32 +153,7 @@ analysis:
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/bq-otel-backfill/main.go,
     cmd/bq-otel-testbench/main.go, cmd/bq-otel-validate/main.go, cmd/bq-quarantine-replay/main.go'
   setup_and_usage: []
-  limitations:
-  - 'Known limitations and misuse: - **Exactly-once.** See delivery semantics above.'
-  - 'Known limitations and misuse: - **In-exporter aggregation or sampling.** Use the Collector''s processors for
-    pre-export aggregation or sampling; the companion rollup views (v_gen_ai_model_costs, v_gen_ai_sessions, v_gen_ai_tool_usage)
-    are SQL views in BigQuery.'
-  - 'Known limitations and misuse: - **GCS batch LOAD inside bigqueryexporter.** Storage Write API is the single
-    export path (one schema, one exporter); stock OTel googlecloudstorageexporter + cron bq load cannot satisfy
-    the flattened row, insert_id, intra-batch ordinal, or object_refs contracts, and shared-pool LOAD has no SLA
-    under BigQuery''s 1,500 jobs/table/day limit (including '
-  - 'Known limitations and misuse: Operational limits and common misuse:'
-  - 'Known limitations and misuse: - **At-least-once delivery and _dedup views.** Appends go through Storage Write
-    API default streams (AppendRows), so transient retries or uncertain acknowledgements can leave duplicate rows
-    in otel_spans, otel_logs, or otel_metrics. Read the companion _dedup views (otel_spans_dedup, otel_logs_dedup,
-    otel_metrics_dedup) whenever query correctness re'
-  - 'Known limitations and misuse: - **Persistent-queue crash replays.** When sending_queue.storage is enabled,
-    unacknowledged batches replayed from disk after a Collector crash or unclean shutdown can produce duplicates
-    outside the in-process uncertain-ack duplicate bound because batches already committed on the server may be
-    re-read before the queue cursor advances.'
-  - 'Known limitations and misuse: - **Structural rejections drop rows unless quarantine is enabled.** Records rejected
-    by limits.* bounds (limits.max_attribute_count, limits.max_event_count, limits.max_link_count, limits.max_nesting_depth,
-    limits.max_collection_size, limits.max_attribute_key_bytes, limits.max_value_bytes), serialized row-size bounds
-    (write.max_row_bytes), or server'
-  - 'Known limitations and misuse: - **Storage Write API quotas, write.stream_pool_size, and BACKGROUND slots.**
-    write.stream_pool_size (1..16, default 1, experimental) opens N default-stream writers per destination signal
-    table (otel_spans, otel_logs, otel_metrics), and quarantine.enabled: true opens a separate client and stream
-    for quarantine.table. Increasing write.stream_pool_si'
+  limitations: []
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -194,46 +162,39 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter/blob/main/README.md
   path: README.md
-  blob_sha: e3acdcce579d28ad6dc0bae36afb0d04a7767273
+  blob_sha: 890e9c78a6a578679e2b2a505f2de71122b11ba5
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 56af13a335870dd5e7ad43f1e5113423d1d8202c
+  blob_sha: 870ba9893acbb7e4f328ccd41cb83cc965ace0ea
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: f175306ff19fc790d04c818f4549b7467560623d
+  blob_sha: 8b8834202f1f5108362097453d13dbeedb39daa5
   retrieved: true
 - type: manifest
   path: example/Dockerfile
   blob_sha: bfe0e1edd425962650041e7514916bc71811cc88
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 17146882
-    HCL: 229799
-    Shell: 173918
-    Python: 14917
-    Go Template: 10009
-    Makefile: 8188
-    Dockerfile: 1884
+  values: {}
 - type: Git tree
   status: captured
-  sha: 1b707cddcad8e1c8636974832799ec4b74f8ea19
+  sha: 332165ada1a04402a3c16250fe457d795d80af42
   truncated: false
 - type: source_file
   path: cmd/bq-otel-backfill/main.go
-  blob_sha: 258219713c2a549f7853f71b1ad25dcbdc1fcf10
+  blob_sha: 7ad5662c9f3a95faa02a0ff26d8cce340259aba6
   retrieved: true
 - type: source_file
   path: cmd/bq-otel-testbench/main.go
-  blob_sha: 1ef12c70278319a7c8d8bcb4a00464e0439555d0
+  blob_sha: 0d439282852bb6bc4abc293583f215b4769eaa25
   retrieved: true
 - type: source_file
   path: cmd/bq-otel-validate/main.go
-  blob_sha: c417e5ef037592cfe40fc143085abd7853472a38
+  blob_sha: 4eac7af30b1f3c388e3eb32a1398ef2c32ccec4b
   retrieved: true
 - type: source_file
   path: cmd/bq-quarantine-replay/main.go
-  blob_sha: fd7fd39daf42e047a93cc3bf91b2b0cedeb20794
+  blob_sha: a08b7c6ceaeba656fcf1278ade978c31fb5c8521
   retrieved: true

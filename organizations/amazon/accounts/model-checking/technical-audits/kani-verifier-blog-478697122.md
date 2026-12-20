@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:28:12+00:00
+- Generated: 2026-12-20T07:19:58+00:00
 
 ## Project purpose
 
@@ -22,10 +22,10 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, Gnuplot, Ruby, SCSS
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
-- Build/package tools: Bundler manifest
+- Build/package tools: Cargo manifest, Bundler manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -47,10 +47,10 @@ No setup information established.
 
 - README: https://github.com/model-checking/kani-verifier-blog/blob/main/README.md
 - README SHA: fc078a63116b765ad54268f8b505ef4e7c9927bb
-- Manifests: Gemfile
+- Manifests: Gemfile, examples/autoharness/Cargo.toml, examples/c-ffi/Cargo.toml, examples/concrete-playback/Cargo.toml, examples/contracts/Cargo.toml, examples/llbc-backend/Cargo.toml
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: e5efc11aed80d76b7d303550cb53bad437dd1b8ec92924af3c4af3e94e762f47
+- Evidence fingerprint: a5e5aaab59451dcc7496aa549deb99e71f0b56d3f7e1a60d8508198fb36682c7
 
 ## Unverified / unknown
 

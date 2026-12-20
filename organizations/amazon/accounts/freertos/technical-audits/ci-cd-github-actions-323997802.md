@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T03:47:40+00:00
+- Generated: 2026-12-20T07:06:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C, Python, Rust, HTML, Makefile, Tree-sitter Query
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: amqtt, beautifulsoup4, bs4, certifi, chardet, gitpython, idna, pyOpenSSL, pyyaml, requests, soupsieve, termcolor, urllib3
 - Build/package tools: pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: executable-monitor/requirements.txt, link-verifier/requirements.txt, localhost-http-1.1-server/requirements.txt, localhost-mqtt-broker/requirements.txt, manifest-verifier/requirements.txt, memory_statistics/makefile
 - Sampled source files: rust-spell-check/crates/libaspell-sys/src/lib.rs, rust-spell-check/src/main.rs, clang-formatting/filesWithCRLFEndings/fileWithCRLFEnding.h, clang-formatting/filesWithCRLFEndings/testWithCRLFEnding.c
 - Git tree state: captured
-- Evidence fingerprint: ec2ea1895618f24e5bb14daa7eb50c616e76876754f52bee41649c8ae3a597e6
+- Evidence fingerprint: 8f87899c587d70a05fcb58366b49ecb99fe783f5520f766d61492d800e80bc7e
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:31:40+00:00
+- Generated: 2026-12-20T07:23:02+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, CSS, Less, HTML, TypeScript, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @actions/exec, @actions/github, @commitlint/cli, @commitlint/config-conventional, browserify, browserify-istanbul, chai, chrome-stub, grunt, grunt-banner, grunt-browserify, grunt-cli, grunt-contrib-clean, grunt-contrib-compress, grunt-contrib-connect, grunt-contrib-copy, grunt-contrib-jshint, grunt-contrib-less, grunt-contrib-watch, grunt-eslint, grunt-karma, grunt-newer, grunt-text-replace, husky, jshint-stylish, karma, karma-browserify, karma-chai, karma-chrome-launcher, karma-coverage, karma-coverage-istanbul-reporter, karma-mocha, karma-sinon, load-grunt-config, load-grunt-tasks, lodash, mocha, package, prettify-xml, sinon, time-grunt, typescript
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: app/scripts/background/main.js, app/scripts/content/detectUI5.js, app/scripts/content/detectWebComponents.js, app/scripts/content/main.js
+Architecture is not interpreted in evidence-only mode. Sampled source files: app/scripts/modules/ai/providers/index.js, app/scripts/background/main.js, app/scripts/content/detectUI5.js, app/scripts/content/detectWebComponents.js
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/UI5/inspector/blob/master/README.md
 - README SHA: fe0eeed41eeca0984e629db1fdf4130b1a0afcb2
 - Manifests: package.json, pom.xml
-- Sampled source files: app/scripts/background/main.js, app/scripts/content/detectUI5.js, app/scripts/content/detectWebComponents.js, app/scripts/content/main.js
+- Sampled source files: app/scripts/modules/ai/providers/index.js, app/scripts/background/main.js, app/scripts/content/detectUI5.js, app/scripts/content/detectWebComponents.js
 - Git tree state: captured
-- Evidence fingerprint: 4efa96b69e27e5d88d5e363e482a85cc55b12936f3e00e727c99f84b056a0a0d
+- Evidence fingerprint: 788c6df2b2ba28582cd24c7eab696ce5d9812000c080370cac2d6aa7314bd95d
 
 ## Unverified / unknown
 

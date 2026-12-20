@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:13:09+00:00'
-evidence_fingerprint: 9e76a405dfdca51006a806ef735a0cdf91470da10a4621bb3ec4d05712682477
+generated_at: '2026-12-20T07:05:41+00:00'
+evidence_fingerprint: f5ccbcca2473fdcb040e4bed5d9dff3233dfb14ef920d0455a819557558dd2ac
 repository_metadata:
   company: Amazon
   account: bottlerocket-os
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T01:30:29Z'
-  stars: 9714
+  pushed_at: '2026-12-19T18:53:46Z'
+  stars: 9720
   readme_url: https://github.com/bottlerocket-os/bottlerocket/blob/develop/README.md
   readme_path: README.md
   readme_sha: b0c9500779c2d3cfe5afd662e126385ce28fcbf4
@@ -33,7 +33,7 @@ repository_metadata:
   - sources/api/migration/migration-helpers/src/lib.rs
   repository_tree:
     status: captured
-    sha: 05527790226bd8b8ab4f7d7f47f3e98058b52782
+    sha: 11514b2b10e07fa14e9a8cfab1ab2948a766d341
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,10 +41,7 @@ analysis:
   why_used: An operating system designed for hosting containers
   core_features: []
   technology_stack:
-    languages:
-    - Rust
-    - Shell
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - envy
@@ -85,11 +82,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 68da646a270767d322649351aacddbec3b76c95b
+  blob_sha: d7269b276ea3c8f59dad032667907b3171b4bf6c
   retrieved: true
 - type: manifest
   path: sources/Cargo.toml
-  blob_sha: 8275ff7f85bb69a7f39d322cb36797a174d64751
+  blob_sha: db9ea4bc580be15c3545dcca9ad0af7802b70881
   retrieved: true
 - type: manifest
   path: packages/settings-defaults/Cargo.toml
@@ -108,13 +105,10 @@ evidence_sources:
   blob_sha: 26bd3d38f2049a581ca09429b778b79bc484ba58
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Rust: 555771
-    Shell: 46945
-    JavaScript: 1902
+  values: {}
 - type: Git tree
   status: captured
-  sha: 05527790226bd8b8ab4f7d7f47f3e98058b52782
+  sha: 11514b2b10e07fa14e9a8cfab1ab2948a766d341
   truncated: false
 - type: source_file
   path: sources/api/datastore/src/deserialization/mod.rs
@@ -122,7 +116,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: sources/api/datastore/src/lib.rs
-  blob_sha: 53fb25369af24d0b332018eba46e37bcb0232fa5
+  blob_sha: d502c477d2f04457dabb65bf7b70677c9f929bf5
   retrieved: true
 - type: source_file
   path: sources/api/datastore/src/serialization/mod.rs

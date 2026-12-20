@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:21:53+00:00'
-evidence_fingerprint: 6adc9f8d4c615c82a9812db5c2a0e46300eb6a92b03ad3830aedd2dda9be8899
+generated_at: '2026-12-20T07:18:22+00:00'
+evidence_fingerprint: 8ea088d655161e597eb21bdd9010676adf246469b9875238e64496556a143712
 repository_metadata:
   company: Amazon
   account: aws-cloudformation
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T19:04:52Z'
-  stars: 336
+  pushed_at: '2026-12-18T00:13:22Z'
+  stars: 337
   readme_url: https://github.com/aws-cloudformation/cloudformation-cli/blob/master/README.md
   readme_path: README.md
-  readme_sha: c2ce507a87a8f26243a11841c4ceb2d98053075e
+  readme_sha: e8de45bddf67d12a8b35f124255a82ad5a3f9757
   manifest_paths:
   - requirements.txt
   - setup.py
@@ -30,7 +30,7 @@ repository_metadata:
   - src/rpdk/core/build_image.py
   repository_tree:
     status: captured
-    sha: a69d696a119c018ca45eec5603a285940eb55c04
+    sha: f3c14587f194ba62fb1d48a0bab8eb199445bce4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,8 +40,7 @@ analysis:
     modules that can be used by CloudFormation.
   core_features: []
   technology_stack:
-    languages:
-    - Python
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - coverage
@@ -79,7 +78,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-cloudformation/cloudformation-cli/blob/master/README.md
   path: README.md
-  blob_sha: c2ce507a87a8f26243a11841c4ceb2d98053075e
+  blob_sha: e8de45bddf67d12a8b35f124255a82ad5a3f9757
   retrieved: true
 - type: manifest
   path: requirements.txt
@@ -90,11 +89,10 @@ evidence_sources:
   blob_sha: 081c2fd64f5fc736a0d46f7ed97730f994d9fce2
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 901043
+  values: {}
 - type: Git tree
   status: captured
-  sha: a69d696a119c018ca45eec5603a285940eb55c04
+  sha: f3c14587f194ba62fb1d48a0bab8eb199445bce4
   truncated: false
 - type: source_file
   path: src/rpdk/core/cli.py
@@ -102,7 +100,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: src/rpdk/core/__init__.py
-  blob_sha: 85d7a6cc4aa5409289d6d820a44070ab883b8274
+  blob_sha: 29d989f6d88cfe7d4431317d79bcf59861233ee8
   retrieved: true
 - type: source_file
   path: src/rpdk/core/boto_helpers.py

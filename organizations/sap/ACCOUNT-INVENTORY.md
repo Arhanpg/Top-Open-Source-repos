@@ -9,9 +9,9 @@ Each account is tracked separately. Completion of one account does not prove com
 | [cap-js-community](https://github.com/cap-js-community) | org | official-directory-listed | 11 | True | [Open](accounts/cap-js-community/README.md) |
 | [capire](https://github.com/capire) | org | official-directory-listed | 26 | True | [Open](accounts/capire/README.md) |
 | [kyma-project](https://github.com/kyma-project) | org | official-directory-listed | 72 | True | [Open](accounts/kyma-project/README.md) |
-| [SAP](https://github.com/SAP) | org | verified | 280 | True | [Open](accounts/sap/README.md) |
+| [SAP](https://github.com/SAP) | org | verified | 281 | True | [Open](accounts/sap/README.md) |
 | [SAP-cloud-infrastructure](https://github.com/SAP-cloud-infrastructure) | org | official-directory-listed | 20 | True | [Open](accounts/sap-cloud-infrastructure/README.md) |
 | [SAP-docs](https://github.com/SAP-docs) | org | official-directory-listed | 38 | True | [Open](accounts/sap-docs/README.md) |
-| [SAP-samples](https://github.com/SAP-samples) | org | official-directory-listed | 372 | True | [Open](accounts/sap-samples/README.md) |
-| [sap-tutorials](https://github.com/sap-tutorials) | org | official-directory-listed | 27 | True | [Open](accounts/sap-tutorials/README.md) |
+| [SAP-samples](https://github.com/SAP-samples) | org | official-directory-listed | 373 | True | [Open](accounts/sap-samples/README.md) |
+| [sap-tutorials](https://github.com/sap-tutorials) | org | official-directory-listed | 29 | True | [Open](accounts/sap-tutorials/README.md) |
 | [UI5](https://github.com/UI5) | org | official-directory-listed | 27 | True | [Open](accounts/ui5/README.md) |

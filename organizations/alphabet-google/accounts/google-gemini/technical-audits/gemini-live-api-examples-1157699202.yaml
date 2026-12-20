@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T01:58:21+00:00'
-evidence_fingerprint: 2051c00a305ffcf6a8f8b9cc5e52d68bcfce32eb8a446163168848b4cb9e9b6c
+generated_at: '2026-12-20T07:29:34+00:00'
+evidence_fingerprint: 720c579f0a735d9eca99070bfcb3ee0866a828600d722094e18db259140606f6
 repository_metadata:
   company: Alphabet (Google)
   account: google-gemini
@@ -15,12 +15,13 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T17:37:26Z'
-  stars: 599
+  pushed_at: '2026-12-16T20:28:33Z'
+  stars: 619
   readme_url: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
   readme_path: README.md
-  readme_sha: 0c28f374535efee6db66c188563dd24d49fa7b86
+  readme_sha: ae7938cfb83aadde808b08a3808ac0b9bac890ad
   manifest_paths:
+  - gemini-live-ephemeral-tokens-webrtc/package.json
   - gemini-live-ephemeral-tokens-websocket/pyproject.toml
   - gemini-live-ephemeral-tokens-websocket/requirements.txt
   - gemini-live-genai-python-sdk/Dockerfile
@@ -28,12 +29,12 @@ repository_metadata:
   - command-line/node/package.json
   source_files_inspected:
   - command-line/python/main.py
+  - gemini-live-ephemeral-tokens-webrtc/server.ts
   - gemini-live-ephemeral-tokens-websocket/server.py
   - gemini-live-genai-python-sdk/main.py
-  - command-line/node/mic.d.ts
   repository_tree:
     status: captured
-    sha: 18b3dbab4bae644920e35ba7b87d28e57f338b6e
+    sha: a877b03dfa6c7c021bc3d9762d4c1cd9e4c15290
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,6 +44,14 @@ analysis:
   why_used: Gemini Live provides multimodal realtime agent capabilities. Build voice agents that can process vision
     and text in realtime.
   core_features:
+  - name: '**Live Interactions & Native WebRTC**:'
+    description: '**Live Interactions & Native WebRTC**:'
+    evidence:
+    - README.md#Key features
+  - name: '**Full-Duplex Audio-Visual Conversations**:'
+    description: '**Full-Duplex Audio-Visual Conversations**:'
+    evidence:
+    - README.md#Key features
   - name: '**Multilingual support**:'
     description: '**Multilingual support**:'
     evidence:
@@ -63,36 +72,27 @@ analysis:
     description: '**Audio transcriptions**:'
     evidence:
     - README.md#Key features
-  - name: '**Proactive audio & video**:'
-    description: '**Proactive audio & video**:'
-    evidence:
-    - README.md#Key features
-  - name: '**Mid-session context updates**:'
-    description: '**Mid-session context updates**:'
-    evidence:
-    - README.md#Key features
   technology_stack:
-    languages:
-    - JavaScript
-    - HTML
-    - Python
-    - CSS
-    - TypeScript
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@google/genai'
+    - '@types/express'
     - '@types/node'
     - aiohttp
+    - dotenv
+    - express
     - fastapi
     - google-genai
     - mic
     - python-dotenv
     - python-multipart
     - speaker
+    - tsx
     - twilio
     - typescript
     - uvicorn
+    - vite
     - websockets
     build_and_package_tools:
     - Docker build configuration
@@ -104,9 +104,27 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: command-line/python/main.py,
-    gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py, command-line/node/mic.d.ts'
+    gemini-live-ephemeral-tokens-webrtc/server.ts, gemini-live-ephemeral-tokens-websocket/server.py, gemini-live-genai-python-sdk/main.py'
   setup_and_usage: []
-  limitations: []
+  limitations:
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Gen AI SDK Python example**: Connect
+    to the legacy BidiGenerateContent Live API using the Python Gen AI SDK (google-genai) and a FastAPI WebSocket
+    backend.'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Ephemeral tokens & raw WebSocket
+    example**: Legacy raw BidiGenerateContentConstrained WebSocket protocol example with a vanilla JavaScript frontend
+    and a Python token server.'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Python example**:
+    Minimal command-line app that streams microphone audio to BidiGenerateContent using Python.'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Node.js example**:
+    Minimal command-line app that streams microphone audio to BidiGenerateContent using Node.js (@google/genai >=
+    3.7.0).'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Command-line Translation Python
+    example**: Command-line tool that streams a remote audio URL into Gemini 4 Live Translate (gemini-4-live-translate).'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): * **Broadcast Translation Web App
+    (LiveKit)**: Production-ready multilingual broadcast app built with Next.js, LiveKit, and the Gemini Live API.
+    *(Standalone repository)*'
+  - 'Legacy BidiGenerateContent WebSocket Examples (Backwards Compatibility): > Install the Gemini Live API Dev
+    skill for AI-assisted development with the Live API in your coding agents.'
   unknowns:
   - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
@@ -115,7 +133,11 @@ evidence_sources:
 - type: README
   url: https://github.com/google-gemini/gemini-live-api-examples/blob/main/README.md
   path: README.md
-  blob_sha: 0c28f374535efee6db66c188563dd24d49fa7b86
+  blob_sha: ae7938cfb83aadde808b08a3808ac0b9bac890ad
+  retrieved: true
+- type: manifest
+  path: gemini-live-ephemeral-tokens-webrtc/package.json
+  blob_sha: 391b32e4b538cea5ef717cff2a9cfcc8ff0698e8
   retrieved: true
 - type: manifest
   path: gemini-live-ephemeral-tokens-websocket/pyproject.toml
@@ -135,23 +157,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: command-line/node/package.json
-  blob_sha: 46c591e7e67e8471b5282f4fbb54450e9091f29f
+  blob_sha: 1013448e7017001695a59e0cb644e0ab059b4e05
   retrieved: true
 - type: GitHub Languages API
-  values:
-    JavaScript: 77351
-    HTML: 46956
-    Python: 45575
-    CSS: 6047
-    TypeScript: 4262
-    Dockerfile: 833
+  values: {}
 - type: Git tree
   status: captured
-  sha: 18b3dbab4bae644920e35ba7b87d28e57f338b6e
+  sha: a877b03dfa6c7c021bc3d9762d4c1cd9e4c15290
   truncated: false
 - type: source_file
   path: command-line/python/main.py
-  blob_sha: cdcc43578eefd9af15cb329ac01f8c71106d2b9b
+  blob_sha: 298118c6640654378df8de92bd14262a4b630078
+  retrieved: true
+- type: source_file
+  path: gemini-live-ephemeral-tokens-webrtc/server.ts
+  blob_sha: 5c751aab169b74af35ef67dd934d034e14cb5d57
   retrieved: true
 - type: source_file
   path: gemini-live-ephemeral-tokens-websocket/server.py
@@ -159,9 +179,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: gemini-live-genai-python-sdk/main.py
-  blob_sha: 1fb8c079cbb872d43205501ffd7f032a607d464c
-  retrieved: true
-- type: source_file
-  path: command-line/node/mic.d.ts
-  blob_sha: 1f37b9093c742f2f4baeb7172318432b79235a7f
+  blob_sha: 34055a48b87944fbbd6dfa762ddabcfd11712301
   retrieved: true

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:13:00+00:00'
-evidence_fingerprint: 3d9b0ee779aa66bf167f4cd6f1c8fe7ddf446b2776f9377d53bd43ae8948a628
+generated_at: '2026-12-20T07:05:33+00:00'
+evidence_fingerprint: 1013947481322afb0f820115a656720e92a2b7ba7d35d5b236f8ce1dedaef181
 repository_metadata:
   company: Amazon
   account: boto
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-10T20:16:27Z'
-  stars: 9949
+  pushed_at: '2026-12-18T23:21:58Z'
+  stars: 9950
   readme_url: https://github.com/boto/boto3/blob/develop/README.rst
   readme_path: README.rst
   readme_sha: d005390475edb449816d827e4825875814e0bc5c
@@ -31,7 +31,7 @@ repository_metadata:
   - boto3/dynamodb/__init__.py
   repository_tree:
     status: captured
-    sha: b0d33ccee5bb1c62b555f1ed0f36d566291e22cd
+    sha: 7e29bcdca462a9bfa5e84fc87cb5fcf033e514d7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -39,8 +39,7 @@ analysis:
   why_used: AWS SDK for Python (Boto3)
   core_features: []
   technology_stack:
-    languages:
-    - Python
+    languages: []
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -74,22 +73,21 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: 30270514b3311312e6c290451606b9ea8553d769
+  blob_sha: 6c5835729ffdc6236fabd2cacdba6e889228b446
   retrieved: true
 - type: manifest
   path: docs/Makefile
   blob_sha: ea72d10b5089beaf95a11caf784fea91171f51db
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 754064
+  values: {}
 - type: Git tree
   status: captured
-  sha: b0d33ccee5bb1c62b555f1ed0f36d566291e22cd
+  sha: 7e29bcdca462a9bfa5e84fc87cb5fcf033e514d7
   truncated: false
 - type: source_file
   path: boto3/__init__.py
-  blob_sha: 5898a0a7585fb2ad0de9fb49c469312ecd9d419d
+  blob_sha: 266ad3df8057d0e59d78f5e07cfc779bfa257830
   retrieved: true
 - type: source_file
   path: boto3/compat.py
@@ -97,7 +95,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: boto3/crt.py
-  blob_sha: fb30401d5bf827ee5e4eeba439f8080f1f70d646
+  blob_sha: 856a297dbda7d6e6bfd4478bf6f3feb375f68da8
   retrieved: true
 - type: source_file
   path: boto3/dynamodb/__init__.py

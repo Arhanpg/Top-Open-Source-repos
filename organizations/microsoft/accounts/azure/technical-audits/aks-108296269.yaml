@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T07:59:07+00:00'
-evidence_fingerprint: 96d484336956c3fc74c95d9e67b2299e284654110a2674585241a6ffac995363
+generated_at: '2026-12-20T07:26:55+00:00'
+evidence_fingerprint: 514dca7a7d8d54aa7e56947d50bd4272cafb033bae0d7f9c0ddddf474a60e23d
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T00:56:52Z'
+  pushed_at: '2026-12-18T21:08:58Z'
   stars: 2156
   readme_url: https://github.com/Azure/AKS/blob/master/README.md
   readme_path: README.md
@@ -23,6 +23,8 @@ repository_metadata:
   - website/package.json
   - examples/cost-analysis-export/Dockerfile
   - examples/cost-analysis-export/go.mod
+  - examples/identity-binding-fic-chaining/Dockerfile
+  - examples/identity-binding-fic-chaining/go.mod
   - examples/kueue-and-ray-on-aks/2-kueue-queues/tests/requirements.txt
   source_files_inspected:
   - website/src/components/CookieConsent.tsx
@@ -31,7 +33,7 @@ repository_metadata:
   - website/src/pages/webinars.tsx
   repository_tree:
     status: captured
-    sha: 7698f712f59563d1c239a12bff8f4dda4fa5ad9b
+    sha: 17bc53c1a5f3f2945d7e6b90a37fb59ea1a6b2bc
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,11 +43,7 @@ analysis:
   why_used: Azure Kubernetes Service
   core_features: []
   technology_stack:
-    languages:
-    - TypeScript
-    - CSS
-    - Mermaid
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@cmfcmf/docusaurus-search-local'
@@ -67,6 +65,8 @@ analysis:
     - github.com/Azure/azure-sdk-for-go/sdk/azcore
     - github.com/Azure/azure-sdk-for-go/sdk/azidentity
     - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/azsecrets
+    - github.com/Azure/azure-sdk-for-go/sdk/security/keyvault/internal
     - github.com/Azure/azure-sdk-for-go/sdk/storage/azblob
     - github.com/Azure/go-ansiterm
     - github.com/AzureAD/microsoft-authentication-library-for-go
@@ -132,6 +132,7 @@ analysis:
     - go.opentelemetry.io/proto/otlp
     - golang.org/x/crypto
     - golang.org/x/net
+    - golang.org/x/sync
     - golang.org/x/sys
     - golang.org/x/text
     - google.golang.org/protobuf
@@ -176,18 +177,22 @@ evidence_sources:
   blob_sha: 4e791dd3972226c7d721ac5c27c2fd5e7b957cb4
   retrieved: true
 - type: manifest
+  path: examples/identity-binding-fic-chaining/Dockerfile
+  blob_sha: 44e3b8b756c6b2fa8650bfe2d916bae221b3ee7c
+  retrieved: true
+- type: manifest
+  path: examples/identity-binding-fic-chaining/go.mod
+  blob_sha: c0ac920781ab84f899c71c3b5acae2793f46f8b7
+  retrieved: true
+- type: manifest
   path: examples/kueue-and-ray-on-aks/2-kueue-queues/tests/requirements.txt
   blob_sha: f62ce0c56db2b5d134cff98f7fb1625023cd2874
   retrieved: true
 - type: GitHub Languages API
-  values:
-    TypeScript: 29305
-    CSS: 24456
-    Mermaid: 4865
-    JavaScript: 2459
+  values: {}
 - type: Git tree
   status: captured
-  sha: 7698f712f59563d1c239a12bff8f4dda4fa5ad9b
+  sha: 17bc53c1a5f3f2945d7e6b90a37fb59ea1a6b2bc
   truncated: false
 - type: source_file
   path: website/src/components/CookieConsent.tsx

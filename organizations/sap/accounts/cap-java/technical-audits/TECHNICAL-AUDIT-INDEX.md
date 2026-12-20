@@ -1,6 +1,6 @@
 # Technical audits — cap-java
 
-Updated: 2026-12-15T09:49:23+00:00
+Updated: 2026-12-20T07:30:20+00:00
 
 ## Status counts
 

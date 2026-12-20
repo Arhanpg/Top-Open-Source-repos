@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:29:49+00:00'
-evidence_fingerprint: 68cc1d4c4ed785683007c84d4d415e0ca3e9299ada35f68e002a548e3fe4f06a
+generated_at: '2026-12-20T07:07:49+00:00'
+evidence_fingerprint: 0bb60d399e47d8364b65a9c49abc1dd708d5723058af03ba62e6f857789d357b
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T08:08:00Z'
-  stars: 169
+  pushed_at: '2026-12-20T05:37:49Z'
+  stars: 180
   readme_url: https://github.com/ai-dynamo/aisim/blob/main/README.md
   readme_path: README.md
-  readme_sha: b038283af24e436af1b72eef8d6f313a229ca7d5
+  readme_sha: aa55ee595d7bbd49016cd226d37101b8aee1fe0b
   manifest_paths:
   - Cargo.toml
   - scripts/pyproject.toml
@@ -34,7 +34,7 @@ repository_metadata:
   - crates/core/src/engine/common/mod.rs
   repository_tree:
     status: captured
-    sha: 2e3ca8d763749a5ba3f6d1db51864a52e606fbce
+    sha: 4ebdc6298a3c05bf393f19d11705dedf6c438e90
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,17 +44,7 @@ analysis:
     bringing up a GPU serving cluster
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - Rust
-    - JavaScript
-    - HTML
-    - Shell
-    - Jinja
-    - CSS
-    - Jupyter Notebook
-    - Standard ML
-    - Dockerfile
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - anyhow
@@ -63,22 +53,14 @@ analysis:
     - bincode
     - blake3
     - bokeh
-    - chex
     - colorama
     - derive_builder
-    - equinox
     - fixedbitset
     - flate2
-    - flax
-    - google-vizier-dev
-    - googleapis-common-protos
-    - grpcio
     - huggingface_hub
     - ijson
     - indicatif
     - iniconfig
-    - jax
-    - jaxlib
     - jinja2
     - log
     - markdown-it-py
@@ -89,8 +71,6 @@ analysis:
     - num-integer
     - numpy
     - nvidia-ml-py
-    - optax
-    - orbax-checkpoint
     - packaging
     - pandas
     - parquet
@@ -100,7 +80,6 @@ analysis:
     - plotly
     - pluggy
     - prettytable
-    - protobuf
     - psutil
     - pyarrow
     - pydantic
@@ -122,7 +101,6 @@ analysis:
     - sha2
     - slotmap
     - tempfile
-    - tfp-nightly
     - thiserror
     - tikv-jemallocator
     - tqdm
@@ -164,7 +142,7 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/aisim/blob/main/README.md
   path: README.md
-  blob_sha: b038283af24e436af1b72eef8d6f313a229ca7d5
+  blob_sha: aa55ee595d7bbd49016cd226d37101b8aee1fe0b
   retrieved: true
 - type: manifest
   path: Cargo.toml
@@ -184,27 +162,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: python/aisim/pyproject.toml
-  blob_sha: 842defabe6bf98f2102f12c18a11fadca3e1c02d
+  blob_sha: f338cba401d834915a01d9badb6df02f39eed0af
   retrieved: true
 - type: manifest
   path: scripts/ci/requirements.txt
   blob_sha: d802b9e29e9d0caad0fdc288469def3ec07b0459
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 34990471
-    Rust: 15121736
-    JavaScript: 404603
-    HTML: 289243
-    Shell: 273606
-    Jinja: 191743
-    CSS: 71510
-    Jupyter Notebook: 60086
-    Standard ML: 12122
-    Dockerfile: 6897
+  values: {}
 - type: Git tree
   status: captured
-  sha: 2e3ca8d763749a5ba3f6d1db51864a52e606fbce
+  sha: 4ebdc6298a3c05bf393f19d11705dedf6c438e90
   truncated: false
 - type: source_file
   path: .agents/skills/aisim-dev-replay-parity/scripts/replay-parity-runner/src/main.rs

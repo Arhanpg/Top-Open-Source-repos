@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:01:26+00:00
+- Generated: 2026-12-20T07:17:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, Objective-C, Ruby
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Bundler manifest
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: Gemfile
 - Sampled source files: GTMAppAuth/Sources/AuthSession.swift, GTMAppAuth/Sources/AuthSessionDelegate.swift, GTMAppAuth/Sources/AuthSessionStore.swift, GTMAppAuth/Sources/KeychainStore/GTMOAuth2Compatibility.swift
 - Git tree state: captured
-- Evidence fingerprint: a785ed818becae977a9e796579b87c50ea034630d3f5b3d18d12c9c65fe26e40
+- Evidence fingerprint: 6721c8c49befdf6315f83c90fb5530ec539611051b96af84102ddde0d400fa2a
 
 ## Unverified / unknown
 

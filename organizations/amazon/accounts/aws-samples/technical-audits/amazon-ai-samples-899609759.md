@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:13:37+00:00
+- Generated: 2026-12-20T07:12:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Jupyter Notebook, Python, TypeScript, HTML, JavaScript, Shell, CSS, Java, C#, Ruby, Dockerfile, PLSQL
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Jinja2, MarkupSafe, Pillow, PyPika, PyYAML, Pygments, Send2Trash, annotated-types, anyio, appnope, argon2-cffi, argon2-cffi-bindings, arrow, asttokens, async-lru, attrs, aws-bedrock-token-generator, babel, backoff, bcrypt, beautifulsoup4, bedrock-agentcore, bedrock-agentcore-starter-toolkit, bleach, boto3, botocore, build, cachetools, certifi, cffi, charset-normalizer, chromadb, click, coloredlogs, comm, datasets, debugpy, decorator, defusedxml, distro, durationpy, executing, fastjsonschema, filelock, flatbuffers, fqdn, fsspec, google-auth, googleapis-common-protos, grpcio, h11, hf-xet, httpcore, httptools, httpx, huggingface-hub, humanfriendly, idna, importlib_metadata, importlib_resources, ipykernel, ipython, ipython_pygments_lexers, ipywidgets, isoduration, jedi, jmespath, json5, jsonpointer, jsonschema, jsonschema-specifications, jupyter, jupyter-console, jupyter-events, jupyter-lsp, jupyter_client, jupyter_core, jupyter_server, jupyter_server_terminals, jupyterlab, jupyterlab_pygments, jupyterlab_server, jupyterlab_widgets, kubernetes, lark, markdown-it-py, matplotlib-inline, mdurl, mistune, mmh3, mpmath, mysql-connector-python, nbclient, nbconvert, nbformat, nest-asyncio, notebook, notebook_shim, numpy, oauthlib, onnxruntime, openai, opentelemetry-api, opentelemetry-exporter-otlp-proto-common, opentelemetry-exporter-otlp-proto-grpc, opentelemetry-proto, pandas, pickleshare, playsound3, retrying, sqlalchemy, strands-agents, strands-agents-tools, typing_extensions
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Ergo/getting-started/requirements.txt, multimodal-embeddings/getting-started/requirements.txt, multimodal-understanding/nova-meta-prompter/pyproject.toml, multimodal-understanding/workshop/requirements.txt, text-to-speech/features/requirements.txt, text-to-speech/getting-started/requirements.txt
 - Sampled source files: multimodal-understanding/sample-apps/02-bedrock-notebook-lm/src/app.py, speech-to-speech/amazon-nova-2-sonic/repeatable-patterns/bedrock-knowledge-base/src/server.ts, speech-to-speech/amazon-nova-2-sonic/repeatable-patterns/customer-service/hotel-cancellation-websocket/src/server.ts, speech-to-speech/amazon-nova-2-sonic/repeatable-patterns/nova-sonic-speaks-first/src/server.ts
 - Git tree state: captured
-- Evidence fingerprint: 537183980d13c2fea81170d6cf657cf4e09d406da20f1f5c1668a36a9b1bd86f
+- Evidence fingerprint: 4fe265faed4c036464ffca672a3b73681dca344c0d0f67f71e977b60c5836369
 
 ## Unverified / unknown
 

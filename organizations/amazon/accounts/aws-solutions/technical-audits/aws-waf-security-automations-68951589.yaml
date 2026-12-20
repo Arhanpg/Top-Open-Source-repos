@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:20:19+00:00'
-evidence_fingerprint: c4b136f296dd9a0766146f23c99b0520bef42ac0ef0b852692e70731c5a507c0
+generated_at: '2026-12-20T07:05:09+00:00'
+evidence_fingerprint: 6ec982b9305d16e6de9b9fd96e933d2f010d61b77db5f50d34e95f98b2aac707
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -12,14 +12,14 @@ repository_metadata:
     WAF rules designed to filter common web-based attacks.
   default_branch: main
   license_spdx: Apache-2.0
-  archived: false
+  archived: true
   fork: false
   disabled: false
-  pushed_at: '2026-12-10T18:15:58Z'
+  pushed_at: '2026-12-15T21:44:30Z'
   stars: 930
   readme_url: https://github.com/aws-solutions/aws-waf-security-automations/blob/main/README.md
   readme_path: README.md
-  readme_sha: 13db3167ac7980f189b702e8cc59bb5542d01f7c
+  readme_sha: e398c199f34fc6b8d6343fda85a5e8f576a9333a
   manifest_paths:
   - source/custom_resource/pyproject.toml
   - source/helper/pyproject.toml
@@ -34,25 +34,19 @@ repository_metadata:
   - source/infrastructure/lib/components/badBot/bad-bot.ts
   repository_tree:
     status: captured
-    sha: 91ddf28ccefc9f01b62523088ad6e2ba57d4f50a
+    sha: b71e2a85c34839b32b4b1ba52ead610acea3841b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: '**Important: Security Automations for AWS WAF will retire in December 2026. Deployments (via CloudFormation
-    or GitHub) will remain operational, but customers will assume responsibility for maintenance and API-related
-    updates post-retirement. Customers can explore using native AWS WAF capabilities including AWS Managed Rules,
-    native rate-based rules, and the AWS WAF Console for intuitive configuration and management. These native capabilities
-    provide superior functionality, better performance, real-time updates, and enhanced security features compared
-    to the solution.**'
+  purpose: '**Important: Security Automations for AWS WAF has been archived. We encourage customers to explore using
+    native AWS WAF capabilities including AWS Managed Rules, native rate-based rules, and the AWS WAF Console for
+    intuitive configuration and management. These native capabilities provide superior functionality, better performance,
+    real-time updates, and enhanced security features compared to the solution.**'
   why_used: This solution automatically deploys a single web access control list (web ACL) with a set of AWS WAF
     rules designed to filter common web-based attacks.
   core_features: []
   technology_stack:
-    languages:
-    - Python
-    - TypeScript
-    - Shell
-    - JavaScript
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - '@eslint/js'
@@ -98,7 +92,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-solutions/aws-waf-security-automations/blob/main/README.md
   path: README.md
-  blob_sha: 13db3167ac7980f189b702e8cc59bb5542d01f7c
+  blob_sha: e398c199f34fc6b8d6343fda85a5e8f576a9333a
   retrieved: true
 - type: manifest
   path: source/custom_resource/pyproject.toml
@@ -125,14 +119,10 @@ evidence_sources:
   blob_sha: 2d0adb5893d5e57482c849460e26baafc9279078
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Python: 410653
-    TypeScript: 401576
-    Shell: 16607
-    JavaScript: 583
+  values: {}
 - type: Git tree
   status: captured
-  sha: 91ddf28ccefc9f01b62523088ad6e2ba57d4f50a
+  sha: b71e2a85c34839b32b4b1ba52ead610acea3841b
   truncated: false
 - type: source_file
   path: source/infrastructure/lib/aws-waf-security-automations-stack.ts

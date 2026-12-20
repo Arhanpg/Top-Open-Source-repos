@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T08:17:53+00:00
+- Generated: 2026-12-20T07:08:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: CAP CDS, Java, HTML, JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @capire/bookshop, @capire/common, @capire/data-viewer, @capire/orders, @capire/reviews, @sap/cds, @sap/cds-dk, bookstore, bookstore-parent, cds-adapter-odata-v4, cds-feature-enterprise-messaging, cds-feature-remote-odata, cds-maven-plugin, cds-services-bom, cds-starter-cloudfoundry, cds-starter-spring-boot, flatten-maven-plugin, h2, maven-compiler-plugin, maven-enforcer-plugin, maven-surefire-plugin, scp-cf, sdk-bom, spring-boot-dependencies, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-test
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml, srv/pom.xml
 - Sampled source files: srv/src/main/java/customer/bookstore/Application.java, app/admin-authors/webapp/Component.js, app/admin-books/webapp/Component.js, app/browse-books/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: 6dd63d2527eedd96955bf1a3f8d50c35f5f1f24779f8db321b0150c06a6c1388
+- Evidence fingerprint: 52abec984bf694142dbd55af36193adfc6fdd84541b215ab9c071428ba1563c4
 
 ## Unverified / unknown
 

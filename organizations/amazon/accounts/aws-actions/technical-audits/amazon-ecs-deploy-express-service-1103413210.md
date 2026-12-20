@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:19:22+00:00
+- Generated: 2026-12-20T07:11:17+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @actions/core, @aws-sdk/client-ecs, @eslint/js, @vercel/ncc, eslint, jest
 - Build/package tools: npm-compatible manifest
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ind
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/amazon-ecs-deploy-express-service/blob/main/README.md
-- README SHA: 01f2609df77f3446b7d07eeee794bf5aa9c6ea3b
+- README SHA: 610e4f45be7ca23fd88e46c30038a5ba576d8f43
 - Manifests: package.json
 - Sampled source files: index.js, index.test.js
 - Git tree state: captured
-- Evidence fingerprint: b4617d2c003bd9cf8a0aab6bc8056f538be2cb063ed1d5b14f57ac384d37146b
+- Evidence fingerprint: 7817a32031820f23390050915b71255d2dd1c692db07d8ae024e79c805ba706c
 
 ## Unverified / unknown
 

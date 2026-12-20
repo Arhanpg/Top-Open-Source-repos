@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T22:50:13+00:00
+- Generated: 2026-12-20T07:28:14+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, CAP CDS, HTML
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @sap/cds, @sap/cds-dk, cds-adapter-odata-v4, cds-feature-enterprise-messaging, cds-maven-plugin, cds-services-bom, cds-starter-cloudfoundry, cds-starter-spring-boot, flatten-maven-plugin, h2, maven-compiler-plugin, maven-enforcer-plugin, maven-surefire-plugin, reviews, reviews-parent, spring-boot-dependencies, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-test
 - Build/package tools: npm-compatible manifest, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml, srv/pom.xml
 - Sampled source files: app/vue/app.js, srv/src/main/java/customer/reviews/Application.java, app/vue/cap.js, srv/src/main/java/customer/reviews/ReviewsHandler.java
 - Git tree state: captured
-- Evidence fingerprint: f4a4564e66cf2d6cad440d66f1654f1c4836cbe82701ea034e7463448cfa13a1
+- Evidence fingerprint: 6bf3a5aaacd2e8cabad4dca1b1dc2ad6dab221cef0fa98cdf59b83f8b40928ef
 
 ## Unverified / unknown
 

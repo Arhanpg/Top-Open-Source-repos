@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-19T23:41:14+00:00
+Updated: 2026-12-20T07:30:13+00:00
 
 ## Status counts
 
-- evidence_only: 276
+- evidence_only: 277
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -18,6 +18,7 @@ Updated: 2026-12-19T23:41:14+00:00
 | 2lcs-123261435 | evidence_only | [2lcs-123261435.md](2lcs-123261435.md) | [2lcs-123261435.yaml](2lcs-123261435.yaml) |
 | 3-in-1-dock-38279022 | evidence_only | [3-in-1-dock-38279022.md](3-in-1-dock-38279022.md) | [3-in-1-dock-38279022.yaml](3-in-1-dock-38279022.yaml) |
 | 30daysof-514348074 | evidence_only | [30daysof-514348074.md](30daysof-514348074.md) | [30daysof-514348074.yaml](30daysof-514348074.yaml) |
+| 35mm-of-music-1446340753 | evidence_only | [35mm-of-music-1446340753.md](35mm-of-music-1446340753.md) | [35mm-of-music-1446340753.yaml](35mm-of-music-1446340753.yaml) |
 | 3dtelecommunications-790468692 | evidence_only | [3dtelecommunications-790468692.md](3dtelecommunications-790468692.md) | [3dtelecommunications-790468692.yaml](3dtelecommunications-790468692.yaml) |
 | 50businessassignmentslog-514408713 | evidence_only | [50businessassignmentslog-514408713.md](50businessassignmentslog-514408713.md) | [50businessassignmentslog-514408713.yaml](50businessassignmentslog-514408713.yaml) |
 | a-clip-675644093 | manual_reviewed | [a-clip-675644093.md](a-clip-675644093.md) | [a-clip-675644093.yaml](a-clip-675644093.yaml) |

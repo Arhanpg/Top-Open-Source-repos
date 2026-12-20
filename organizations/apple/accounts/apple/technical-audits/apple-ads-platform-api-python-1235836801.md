@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:00:40+00:00
+- Generated: 2026-12-20T07:20:14+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Mustache, Shell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: cryptography, pydantic, pyjwt, python-dateutil, typing-extensions, urllib3
 - Build/package tools: Python project manifest
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: pyproject.toml
 - Sampled source files: apple_ads_platform/__init__.py, apple_ads_platform/api/__init__.py, apple_ads_platform/api_client.py, apple_ads_platform/api_response.py
 - Git tree state: captured
-- Evidence fingerprint: 0e7eba66b70b771e318bdbfff7e63487284faa863e0bb0f84c7cc653563d5566
+- Evidence fingerprint: bb06387c9f157751dc77e7b0ac11cc9f1a4b208514b25c53bb22c973cdfd8cfa
 
 ## Unverified / unknown
 

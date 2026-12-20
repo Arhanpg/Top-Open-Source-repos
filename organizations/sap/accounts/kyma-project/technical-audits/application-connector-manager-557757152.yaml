@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:24:04+00:00'
-evidence_fingerprint: 4281910fbf7e88cf6d1e808b6494392049c719573ba10be0df7dd91c58bbe846
+generated_at: '2026-12-20T07:15:49+00:00'
+evidence_fingerprint: 8f2812b778fcd80c7638a8c3d721bc851598da7ec7af2d08ccfdf2afc2f56d07
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T00:37:19Z'
+  pushed_at: '2026-12-15T17:52:44Z'
   stars: 0
   readme_url: https://github.com/kyma-project/application-connector-manager/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - components/central-application-connectivity-validator/cmd/centralapplicationconnectivityvalidator/options.go
   repository_tree:
     status: captured
-    sha: f5652ddad9f77c614d5a6c116166e1187af4b0dd
+    sha: 395103d6ed9f54326bf2acd582c563ec28192d45
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -41,14 +41,7 @@ analysis:
   why_used: -->
   core_features: []
   technology_stack:
-    languages:
-    - Go
-    - Makefile
-    - Shell
-    - Dockerfile
-    - JavaScript
-    - Go Template
-    - Mustache
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - github.com/99designs/gqlgen
@@ -145,6 +138,7 @@ analysis:
     - google.golang.org/genproto/googleapis/api
     - google.golang.org/protobuf
     - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/evanphx/json-patch.v5
     - gopkg.in/inf.v0
     - istio.io/api
     - istio.io/client-go
@@ -188,11 +182,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 058f5550d4934decb0dbdc1408742c5fef6ac3fd
+  blob_sha: cf6e41fd94e1aa7f96403c5c70e7d2fe9726227a
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: c2b3c291695857aab8b9fad9e8db8bbd5eb8d301
+  blob_sha: 47bcb792c72666ff187fbfc0a6f932433db4e11e
   retrieved: true
 - type: manifest
   path: tests/go.mod
@@ -207,17 +201,10 @@ evidence_sources:
   blob_sha: e7e226269a306a428158726dbd655c92d6712314
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 1003410
-    Makefile: 32871
-    Shell: 11886
-    Dockerfile: 4819
-    JavaScript: 2900
-    Go Template: 1410
-    Mustache: 591
+  values: {}
 - type: Git tree
   status: captured
-  sha: f5652ddad9f77c614d5a6c116166e1187af4b0dd
+  sha: 395103d6ed9f54326bf2acd582c563ec28192d45
   truncated: false
 - type: source_file
   path: components/compass-runtime-agent/cmd/main.go

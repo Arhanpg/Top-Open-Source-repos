@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:14:35+00:00
+- Generated: 2026-12-20T07:14:04+00:00
 
 ## Project purpose
 
-Generating a complete SVG for a complex image often exceeds 10,000 tokens—a long-context regime where large models quickly become slow and prohibitive. Built on DeepSeek-OCR, Unlimited SVG breaks this bottleneck from both ends.
+&emsp;
 
 ## Why this project is used
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/baidu/Unlimited-SVG/blob/main/README.md
-- README SHA: 5090eeba7eb09c90e9d1e8cc55c36b6b2a1a0360
+- README SHA: a339d39bd46517924cbe632b05c9a1d8938245cb
 - Manifests: none
 - Sampled source files: infer_hf.py, infer_vllm.py
 - Git tree state: captured
-- Evidence fingerprint: c686f7108b96b717b03e3431bcbf1dee0ac330d857d908e23ac18eed7877a7a3
+- Evidence fingerprint: 7fb4524da0eb117839340344f2d84939b7456a0a1050ecae5650ded855ff384f
 
 ## Unverified / unknown
 
