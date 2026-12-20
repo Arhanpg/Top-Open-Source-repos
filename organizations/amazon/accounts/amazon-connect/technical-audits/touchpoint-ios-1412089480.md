@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:45:07+00:00
+- Generated: 2026-12-20T23:00:59+00:00
 
 ## Project purpose
 
-**Status: pre-release.** The public API will change without notice until a 1.0 release is tagged.
+Native iOS SDK for Amazon Connect Customer Touchpoint: chat, outbound voice, and Live Sync, as separately linkable Swift packages so an app pays only for the modalities it uses.
 
 ## Why this project is used
 
@@ -38,13 +38,13 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 ## Setup and usage
 
 - Installation: Add the package with Swift Package Manager and depend on the products you use:
-- Installation: // Before 1.0.0 a minor release may change the API, so take patches only.
-- Installation: .package(url: "https://github.com/amazon-connect/touchpoint-ios", .upToNextMinor(from: "0.1.0")),
+- Installation: .package(url: "https://github.com/amazon-connect/touchpoint-ios", from: "1.0.0"),
 - Installation: .target(name: "MyApp", dependencies: [
 - Installation: .product(name: "TouchpointChat", package: "touchpoint-ios"),
 - Installation: .product(name: "TouchpointVoice", package: "touchpoint-ios"), // only if you call
 - Installation: .product(name: "TouchpointLiveSync", package: "touchpoint-ios"), // only if you use Live Sync
 - Installation: The package depends on the Connect chat SDK, which is built on the AWS SDK for Swift:
+- Installation: - Package resolution downloads the AWS SDK for Swift repository. It takes about 3 GB in SwiftPM's
 
 ## Limitations and caveats
 
@@ -56,11 +56,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/touchpoint-ios/blob/main/README.md
-- README SHA: c5bea3592b008014d5c2455f62ecdd90f6a703da
+- README SHA: c6280862c223a0126e26758acff2784d01217827
 - Manifests: Makefile
 - Sampled source files: Package.swift, Scripts/check-api-breaks.sh, Scripts/check-build-graph.sh, Scripts/check-competing-pins.sh
 - Git tree state: captured
-- Evidence fingerprint: 14617e1b013a57da552148881a143c0813c56ce917179fd375135fb6c2eed499
+- Evidence fingerprint: e099c9b439c832b05db627febbd5fb5efb9b886d35c04ea6136036785e6acbf5
 
 ## Unverified / unknown
 

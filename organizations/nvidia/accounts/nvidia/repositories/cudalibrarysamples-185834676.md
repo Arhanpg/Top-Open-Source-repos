@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:28:24+00:00
+- Captured: 2026-12-20T21:43:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,11 +56,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 3,214,034 |
-| C++ | 3,009,028 |
+| Cuda | 3,222,937 |
+| C++ | 3,009,478 |
 | Python | 2,023,060 |
 | C | 1,691,110 |
-| CMake | 918,367 |
+| CMake | 926,438 |
 | Fortran | 849,902 |
 | Makefile | 161,328 |
 | AMPL | 95,606 |
@@ -73,12 +73,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- cuBLAS/CMakeLists.txt (capture: captured)
 - cuBLASLt/CMakeLists.txt (capture: captured)
 - cuBLASMp/CMakeLists.txt (capture: captured)
 - cuEST/pyproject.toml (capture: captured) — dependency clues: numpy, nvidia-cuest-cu12, nvidia-cuest-cu13, nvmath-python
 - cuPQC/Makefile (capture: captured)
 - cuSOLVERMp/CMakeLists.txt (capture: captured)
-- cuSOLVERSp2cuDSS/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2574
+- Stars at capture: 2579
 - Forks at capture: 489
-- Last updated: 2026-12-09T21:24:49Z
-- Last pushed: 2026-12-13T13:36:45Z
+- Last updated: 2026-12-19T17:24:11Z
+- Last pushed: 2026-12-18T10:10:52Z
 - Topics: cuda, cudss, cufft, curand, cusolver, cusparse, cutenros, gpu, linear-algebra, mathdx, nppcublas, nvcomp, nvjpeg, nvjpeg2000, nvtiff
 
 ## Required manual review

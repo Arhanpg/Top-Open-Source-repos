@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:28:29+00:00
+- Generated: 2026-12-20T22:47:12+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: kernel/build.sh, Package.swift, scripts/build-dist-x86_64.sh, scripts/build-glibc-x86_64-deps.sh
+Architecture is not interpreted in evidence-only mode. Sampled source files: ContainerizationCore/Package.swift, ContainerizationCore/Sources/CoreCgroup/Cgroup2Manager.swift, ContainerizationCore/Sources/CoreError/ContainerizationError.swift, ContainerizationCore/Sources/CoreNetlink/NetlinkSession.swift
 
 ## Setup and usage
 
@@ -50,11 +50,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/containerization/blob/main/README.md
-- README SHA: f658b08ddadf787997ad24b6b6cd4b05ca476f8a
-- Manifests: Makefile, kernel/Makefile, vminitd/Makefile, images/linux-dev/Dockerfile, kernel/image/Dockerfile, vminitd/.devcontainer/Dockerfile
-- Sampled source files: kernel/build.sh, Package.swift, scripts/build-dist-x86_64.sh, scripts/build-glibc-x86_64-deps.sh
+- README SHA: 30a3dff07e5c04e6f4662b2084c064703d905b7e
+- Manifests: Makefile, ContainerizationCore/Makefile, kernel/Makefile, vminitd/Makefile, images/linux-dev/Dockerfile, kernel/image/Dockerfile
+- Sampled source files: ContainerizationCore/Package.swift, ContainerizationCore/Sources/CoreCgroup/Cgroup2Manager.swift, ContainerizationCore/Sources/CoreError/ContainerizationError.swift, ContainerizationCore/Sources/CoreNetlink/NetlinkSession.swift
 - Git tree state: captured
-- Evidence fingerprint: c6ae3dbcaa703552a49082a46926d6fe7e1155835493e6a08e802bfa12fd87f0
+- Evidence fingerprint: b0ab014876f8dbfc238f339d5ca09a82e042a7472fb82aba6ab107a464fd7134
 
 ## Unverified / unknown
 

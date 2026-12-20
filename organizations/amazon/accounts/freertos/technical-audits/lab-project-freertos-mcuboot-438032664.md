@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:10:07+00:00
+- Generated: 2026-12-20T23:02:43+00:00
 
 ## Project purpose
 
-> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration and evaluation purposes only, and should not be used in production.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Why this project is used
 
-> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration and evaluation purposes only, and should not be used in production.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Core features
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-MCUBoot/blob/main/README.md
-- README SHA: 9037a7f8068d2899d73d939fbe83d1b2922641be
+- README SHA: 082e6278fa30cf8d17e01d3c173a69a8e61981b7
 - Manifests: proj/espressif/esp32/app/CMakeLists.txt, proj/espressif/esp32/bootloader/CMakeLists.txt, proj/espressif/esp32/app/main/CMakeLists.txt
 - Sampled source files: proj/espressif/esp32/app/main/main.c, port/espressif/src/base64_port.c, port/espressif/src/boot_assert_port.c, port/espressif/src/boot_heap_port.c
 - Git tree state: captured
-- Evidence fingerprint: 4cb62b9b4386db61a05fdb533cbf70b9406f05e3b79b7bfb7dddfa5b5e58e155
+- Evidence fingerprint: 4d14f6905f4cdffa3d41679a78b7bd01950ed1ed421049faaf77a438b4338226
 
 ## Unverified / unknown
 

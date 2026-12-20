@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:25:23+00:00
+- Generated: 2026-12-20T22:57:55+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: src/coreai_opt/__init__.py, src/coreai_opt/_about.py, src/coreai_opt/_plugins.py, src/coreai_opt/_utils/api_visibility_utils.py
 - Git tree state: captured
-- Evidence fingerprint: ebe88bcef7105b73012c04bf850855a09b64943a35dc2b1e070a87ba1275dd27
+- Evidence fingerprint: c5893a6f881350e199c6cef15b0872dd4fe08e1c0ae1360294be82630d1893d3
 
 ## Unverified / unknown
 

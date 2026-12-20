@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:01:48+00:00
+- Captured: 2026-12-20T22:01:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,9 +51,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 5,997,291 |
+| TypeScript | 7,524,570 |
+| Python | 2,440,359 |
 | HTML | 237,110 |
-| Python | 98,167 |
 | JavaScript | 15,550 |
 | CSS | 4,421 |
 
@@ -61,12 +61,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- kc-connector/pyproject.toml (capture: captured) — dependency clues: PyYAML, acryl-datahub, azure-core, azure-identity, azure-storage-blob, azure-storage-file-datalake, boto3, botocore, cachetools, datasketches, deltalake, google-auth, greenlet, more-itertools, parse, psycopg2-binary, pure-sasl, pyarrow, pymetastore, pymysql
 - okf/pyproject.toml (capture: captured) — dependency clues: google-adk, google-cloud-bigquery, markdownify, pydantic, pytest, pyyaml
 - samples/discovery/requirements.txt (capture: captured) — dependency clues: google-adk, google-api-core, google-cloud-dataplex
 - samples/governance-agent/Dockerfile (capture: captured)
 - samples/governance-agent/pyproject.toml (capture: captured) — dependency clues: authlib, fastapi, google-adk, google-auth, google-auth-httplib2, google-auth-oauthlib, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-bigquery-datapolicies, google-cloud-datacatalog, google-cloud-datacatalog-lineage, google-cloud-dataplex, google-cloud-recommender, google-cloud-storage, google-genai, gradio, openpyxl, pandas, pyOpenSSL, python-dotenv
 - samples/governance-agent/requirements.txt (capture: captured) — dependency clues: absl-py, aiohappyeyeballs, aiohttp, aiosignal, aiosqlite, annotated-doc, annotated-types, anyio, attrs, audioop-lts, authlib, boto3, botocore, brotli, certifi, cffi, charset-normalizer, click, cloudpickle, colorama
-- samples/policy-as-code-agent/pyproject.toml (capture: captured) — dependency clues: PyYAML, google-adk, google-api-python-client, google-cloud-aiplatform, google-cloud-dataplex, google-cloud-firestore, google-cloud-storage, vertexai
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 9804
-- Forks at capture: 823
-- Last updated: 2026-12-13T04:16:28Z
-- Last pushed: 2026-12-13T07:19:19Z
+- Stars at capture: 9819
+- Forks at capture: 827
+- Last updated: 2026-12-20T05:44:03Z
+- Last pushed: 2026-12-19T08:01:16Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/aerial-cuda-accelerated-ran](https://github.com/NVIDIA/aerial-cuda-accelerated-ran)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/README.md)
-- README blob SHA: 90fb25426cb06b6e45e0261b6a3b353e85a75d21
-- README bytes captured: 4612
+- README blob SHA: 1142a5a1d730231585f0021b7fdc639ad8ad8d3d
+- README bytes captured: 6059
 - README truncated at capture limit: False
 - Repository ID: 1080750691
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:30:48+00:00
+- Captured: 2026-12-20T20:47:16+00:00
 
 ### Short excerpt (up to 300 words)
 
-> NVIDIA Aerial™ CUDA-Accelerated RAN Vulnerability disclosure: SECURITY.md **Do
+> NVIDIA Aerial™ CUDA-Accelerated RAN (cd cuPHY-CP/container && ./build_base.sh Vulnerability disclosure: SECURITY.md **Do
 
 ### README headings
 
@@ -35,11 +35,15 @@ This is repository-owner metadata, not an independently verified technical summa
 - Overview
 - Repository Structure
 - Getting Started
-- Using Pre-Built Container (Recommended)
+- Third-party software and materials
+- Building and Using the Container
 - Clone repository
 - Enable git LFS and pull files
+- Build the container image once, on the machine that will run it (about 10 minutes).
+- See cuPHY-CP/container/README.md for the prerequisites.
 - Start interactive development container
 - Inside container: Build SDK
+- Running the Control-Plane Unit Tests
 - Further Information
 - Contribution Guidelines
 - Security
@@ -55,6 +59,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > NVIDIA Aerial™ CUDA-Accelerated RAN
 
+### Technology and requirements: See cuPHY-CP/container/README.md for the prerequisites.
+
+> (cd cuPHY-CP/container && ./build_base.sh
+
 ### Limitations and security: Security
 
 > Vulnerability disclosure: SECURITY.md **Do
@@ -65,17 +73,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 31,406,837 |
-| HTML | 16,678,113 |
-| Cuda | 14,316,052 |
-| MATLAB | 5,877,541 |
-| C | 4,477,066 |
-| Python | 4,372,194 |
-| Shell | 1,066,338 |
-| CMake | 552,029 |
-| Jupyter Notebook | 237,261 |
-| Makefile | 13,306 |
-| Dockerfile | 1,365 |
+| C++ | 40,909,636 |
+| Python | 25,195,021 |
+| HTML | 17,252,004 |
+| Cuda | 13,088,683 |
+| MATLAB | 6,181,039 |
+| Jupyter Notebook | 5,024,745 |
+| C | 4,514,431 |
+| Shell | 1,817,314 |
+| CMake | 842,679 |
+| PowerShell | 16,468 |
+| CSS | 15,350 |
+| Makefile | 13,757 |
+| JavaScript | 11,253 |
+| Dockerfile | 6,178 |
+| Standard ML | 6,013 |
 
 ## Build and dependency manifest paths
 
@@ -97,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 776
-- Forks at capture: 215
-- Last updated: 2026-12-13T13:58:31Z
-- Last pushed: 2026-12-08T17:54:43Z
+- Stars at capture: 850
+- Forks at capture: 228
+- Last updated: 2026-12-20T06:40:28Z
+- Last pushed: 2026-12-19T23:01:15Z
 - Topics: Not supplied
 
 ## Required manual review

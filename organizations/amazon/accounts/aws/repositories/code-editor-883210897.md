@@ -6,8 +6,8 @@
 - Repository: [aws/code-editor](https://github.com/aws/code-editor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/code-editor/blob/main/README.md)
-- README blob SHA: 9864af20aa0cd56ec8c64ed5293da7485e45b93f
-- README bytes captured: 1702
+- README blob SHA: f70f26022265c8673abaaa10203df7caa1f0fd0e
+- README bytes captured: 1749
 - README truncated at capture limit: False
 - Repository ID: 883210897
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:36:24+00:00
+- Captured: 2026-12-20T21:44:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 57,298 |
+| Shell | 61,223 |
 | TypeScript | 48,631 |
 | HTML | 1,931 |
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 30
 - Forks at capture: 24
 - Last updated: 2026-12-01T20:51:13Z
-- Last pushed: 2026-12-11T17:59:54Z
+- Last pushed: 2026-12-20T00:17:37Z
 - Topics: Not supplied
 
 ## Required manual review

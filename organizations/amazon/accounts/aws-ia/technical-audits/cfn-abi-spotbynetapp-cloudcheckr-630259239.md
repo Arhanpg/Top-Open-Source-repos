@@ -3,18 +3,18 @@
 - Company: Amazon
 - Account: aws-ia
 - Repository: https://github.com/aws-ia/cfn-abi-spotbynetapp-cloudcheckr
-- Default branch: main
+- Default branch: archive
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T06:57:08+00:00
+- Generated: 2026-12-20T22:51:19+00:00
 
 ## Project purpose
 
-:x: This repository is subject to deprecation on November 16th 2026. For more details, please review this announcement.
+This repository has been archived and is now read-only.
 
 ## Why this project is used
 
-:x: This repository is subject to deprecation on November 16th 2026. For more details, please review this announcement.
+This repository has been archived and is now read-only.
 
 ## Core features
 
@@ -24,8 +24,8 @@ No separately supported feature list extracted.
 
 - Languages: Python, CSS, Shell, HTML, Dockerfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: boto3
-- Build/package tools: Docker build configuration, Go module manifest, pip requirements file
+- Dependency names: Unknown / not established
+- Build/package tools: Unknown / not established
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: .project_automation/deprecation/entrypoint.sh, .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/functional_tests/scoutsuite/create-scoutsuite-custom-rule.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: none
 
 ## Setup and usage
 
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws-ia/cfn-abi-spotbynetapp-cloudcheckr/blob/main/readme.md
-- README SHA: 1d51f658bee2f6897bc26d02ef313ddfb2e63f8a
-- Manifests: guide/go.mod, .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile, .project_automation/functional_tests/scoutsuite/lambda_functions/source/lambda_s3_presignedurl/requirements.txt
-- Sampled source files: .project_automation/deprecation/entrypoint.sh, .project_automation/deprovision/entrypoint.sh, .project_automation/functional_tests/entrypoint.sh, .project_automation/functional_tests/scoutsuite/create-scoutsuite-custom-rule.py
+- README: https://github.com/aws-ia/cfn-abi-spotbynetapp-cloudcheckr/blob/archive/README.md
+- README SHA: 68c3b305a2ad034f1b8b3a9a9f22fc5221d5d573
+- Manifests: none
+- Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: ea90dbe575ef62847dd5a320192b48e023dfd267c14efb7f4cf8b1b9f2b441f1
+- Evidence fingerprint: 8b494cd68e7a6861814848a1a9250370cc6e6dccd2b8c194cad1ea2d94a8f4b0
 
 ## Unverified / unknown
 

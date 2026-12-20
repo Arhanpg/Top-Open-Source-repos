@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-bedrock-spend-controls](https://github.com/aws-samples/sample-bedrock-spend-controls)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-bedrock-spend-controls/blob/main/README.md)
-- README blob SHA: 50e05091a95f92e26f9d2d6150768a7f27ae3e13
-- README bytes captured: 27702
+- README blob SHA: b1ad68ccbee55eb4c74b4e39924dbc18885c140a
+- README bytes captured: 27981
 - README truncated at capture limit: False
 - Repository ID: 1398230714
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T20:54:01+00:00
+- Captured: 2026-12-20T20:10:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,10 +78,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,641,225 |
+| Python | 1,672,814 |
 | TypeScript | 514,346 |
 | CSS | 54,046 |
-| Shell | 26,376 |
+| Shell | 27,396 |
 | HTML | 941 |
 | JavaScript | 821 |
 
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 0
 - Last updated: 2026-11-01T18:04:39Z
-- Last pushed: 2026-10-28T16:05:20Z
+- Last pushed: 2026-12-18T10:31:01Z
 - Topics: Not supplied
 
 ## Required manual review

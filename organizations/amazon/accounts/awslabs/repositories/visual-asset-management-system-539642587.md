@@ -6,8 +6,8 @@
 - Repository: [awslabs/visual-asset-management-system](https://github.com/awslabs/visual-asset-management-system)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/visual-asset-management-system/blob/main/README.md)
-- README blob SHA: 9a777a780c72c36b015a005c9ae28f35d7bde9d8
-- README bytes captured: 16031
+- README blob SHA: fd64812d85cde479671248c29b857fff9ac46dec
+- README bytes captured: 21588
 - README truncated at capture limit: False
 - Repository ID: 539642587
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:15:12+00:00
+- Captured: 2026-12-20T22:08:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,11 +56,11 @@ This is repository-owner metadata, not an independently verified technical summa
 - 4. Configure deployment (edit infra/config/config.json)
 - See documentation/docusaurus-site/docs/deployment/configuration-reference.md
 - 5. Deploy
+- -c configFile names the configuration file in infra/config/ to deploy (default: config.json)
 - Documentation
 - Documentation sections
 - Access methods
 - Partner integrations
-- Configuration
 
 ## README section evidence excerpts
 
@@ -92,28 +92,28 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 21,063,883 |
-| TypeScript | 12,004,409 |
-| C# | 197,479 |
-| JavaScript | 126,518 |
-| CSS | 98,078 |
-| Dockerfile | 34,857 |
-| Shell | 28,357 |
-| SCSS | 17,417 |
-| PowerShell | 15,161 |
+| Python | 50,568,086 |
+| TypeScript | 25,132,781 |
+| C# | 204,443 |
+| JavaScript | 186,520 |
+| CSS | 103,695 |
+| Dockerfile | 95,710 |
+| Shell | 65,711 |
+| PowerShell | 25,498 |
+| SCSS | 19,123 |
 | HTML | 7,876 |
-| Makefile | 241 |
+| Makefile | 223 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/sanitize-html, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-plugin-react, minimist, prettier, standard-version
+- package.json (capture: captured) — dependency clues: @eslint/js, @types/sanitize-html, eslint, eslint-plugin-react, eslint-plugin-react-hooks, globals, minimist, prettier, standard-version, typescript, typescript-eslint
 - backend/makefile (capture: captured)
-- backend/pyproject.toml (capture: captured) — dependency clues: aws-lambda-powertools, boto3, casbin, coverage, flake8, geojson, joserfc, locked-dict, moto, mypy, opensearch-py, pydantic, pyjwt, pytest, pytest-mock, pytest-watch, pytest-xdist, urllib3
+- backend/pyproject.toml (capture: captured) — dependency clues: aws-lambda-powertools, boto3, botocore, casbin, locked-dict, opensearch-py, pydantic, requests, urllib3
 - backend/requirements.txt (capture: captured) — dependency clues: aws-lambda-powertools, boto3, botocore, casbin, certifi, charset-normalizer, events, idna, jmespath, locked-dict, opensearch-py, pydantic, python-dateutil, requests, s3transfer, simpleeval, six, typing-extensions, urllib3
 - infra/package.json (capture: captured) — dependency clues: @aws-cdk/aws-lambda-python-alpha, @aws-sdk/client-iam, @aws-sdk/client-ssm, @esbuild/darwin-arm64, @esbuild/darwin-x64, @esbuild/linux-x64, @opensearch-project/opensearch, @types/aws-lambda, @types/aws4, @types/jest, @types/node, aws-cdk, aws-cdk-lib, aws4, cdk-nag, constructs, dotenv, esbuild, jest, source-map-support
-- web/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @aws-sdk/client-s3, @aws-sdk/lib-storage, @aws-sdk/s3-request-presigner, @babel/plugin-proposal-private-property-in-object, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @badgateway/oauth2-client, @cloudscape-design/collection-hooks, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @cloudscape-design/jest-preset, @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @esbuild/darwin-arm64, @esbuild/darwin-x64, @esbuild/linux-x64
+- web/package.json (capture: captured) — dependency clues: @aws-amplify/ui-react, @babel/plugin-proposal-private-property-in-object, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @badgateway/oauth2-client, @cloudscape-design/collection-hooks, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @cloudscape-design/jest-preset, @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @esbuild/darwin-arm64, @esbuild/darwin-x64, @esbuild/linux-x64, @geomatico/maplibre-cog-protocol, @jest/types, @mapbox/mapbox-gl-draw
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -124,10 +124,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 160
-- Forks at capture: 73
-- Last updated: 2026-12-12T00:04:25Z
-- Last pushed: 2026-12-13T03:01:21Z
+- Stars at capture: 162
+- Forks at capture: 74
+- Last updated: 2026-12-20T00:22:27Z
+- Last pushed: 2026-12-19T21:30:52Z
 - Topics: 2d, 3d, datalake, digital-asset-management, extended-reality, metadata, physical-ai, pipelines, spatial-computing, spatial-data
 
 ## Required manual review

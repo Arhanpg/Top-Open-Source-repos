@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:41:43+00:00'
-evidence_fingerprint: 393cf5eac792a19094a0a2c2d0d33faa9aa90d1e5899a3435abbf644c61a93e4
+generated_at: '2026-12-20T22:44:46+00:00'
+evidence_fingerprint: 55917d9c04aefe85b428defcdb5d3e88c1e459affced4886d83898e1ca0dfe23
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -44,7 +44,19 @@ analysis:
   why_used: High-efficiency floating-point neural network inference operators for mobile, server, and Web
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C
+    - C++
+    - Assembly
+    - Shell
+    - Starlark
+    - CMake
+    - Python
+    - Pawn
+    - SourcePawn
+    - NASL
+    - Batchfile
+    - Linker Script
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -92,7 +104,19 @@ evidence_sources:
   blob_sha: 3141a3242da62d38f8a47a1644296b9f89a2d267
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C: 122768161
+    C++: 23062176
+    Assembly: 6237318
+    Shell: 1783788
+    Starlark: 1122173
+    CMake: 865249
+    Python: 793824
+    Pawn: 244741
+    SourcePawn: 230049
+    NASL: 65626
+    Batchfile: 3031
+    Linker Script: 630
 - type: Git tree
   status: captured
   sha: 45a8ec742ca1705b24161bf75f7c699c119e5d55

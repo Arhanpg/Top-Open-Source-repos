@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:05:44+00:00
+- Captured: 2026-12-20T19:15:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,9 +63,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 29
-- Forks at capture: 16
+- Forks at capture: 17
 - Last updated: 2026-10-26T08:25:14Z
-- Last pushed: 2026-12-07T18:42:53Z
+- Last pushed: 2026-12-16T00:17:22Z
 - Topics: azure, extensions, gpu, hpc, infiniband
 
 ## Required manual review

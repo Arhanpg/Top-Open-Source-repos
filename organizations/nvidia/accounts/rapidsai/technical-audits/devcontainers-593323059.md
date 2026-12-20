@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:51:15+00:00
+- Generated: 2026-12-20T22:53:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: image/.devcontainer/Dockerfile
 - Sampled source files: features/src/cccl-dev/common/find-version-from-git-tags.sh, features/src/cccl-dev/common/install.sh, features/src/cccl-dev/common/utilities.sh, features/src/cccl-dev/install.sh
 - Git tree state: captured
-- Evidence fingerprint: 6e1cd5f8874c18afd13d0d4dd8a75624aef5906a1931ec418a780efb0d0066ab
+- Evidence fingerprint: bba38bb073de29bac588da7ffcb384c4156c0e6c9f06bbe0eb88e7edb8de61c0
 
 ## Unverified / unknown
 

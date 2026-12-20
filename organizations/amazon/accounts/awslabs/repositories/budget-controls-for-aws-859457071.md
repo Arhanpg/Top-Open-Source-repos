@@ -6,8 +6,8 @@
 - Repository: [awslabs/budget-controls-for-aws](https://github.com/awslabs/budget-controls-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/budget-controls-for-aws/blob/main/README.md)
-- README blob SHA: 7818f35385451829435fba6cf2caaa360e382cbe
-- README bytes captured: 14383
+- README blob SHA: 82532a8524aa76f38744d7fce559425e4f30845c
+- README bytes captured: 14518
 - README truncated at capture limit: False
 - Repository ID: 859457071
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:33:47+00:00
+- Captured: 2026-12-20T19:32:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 7
 - Last updated: 2026-12-04T19:24:11Z
-- Last pushed: 2026-12-11T20:10:01Z
+- Last pushed: 2026-12-16T16:53:43Z
 - Topics: Not supplied
 
 ## Required manual review

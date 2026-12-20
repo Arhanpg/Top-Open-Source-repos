@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:06:07+00:00
+- Captured: 2026-12-20T19:37:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - .github/workflows/pyproject.toml (capture: captured) — dependency clues: requests, zstandard
 - demo/flux1.dev/requirements.txt (capture: captured) — dependency clues: accelerate, cuda-python, diffusers, huggingface-hub, ipython, ipywidgets, jupyter, ml_dtypes, numpy, packaging, pillow, polygraphy, protobuf, requests, safetensors, sentencepiece, tensorrt-rtx, torch, tqdm, transformers
 - demo/flux2/requirements.txt (capture: captured) — dependency clues: accelerate, diffusers, huggingface-hub, ipython, ipywidgets, jupyter, nvidia-modelopt, pillow, safetensors, torch, torch-tensorrt-rtx, transformers
-- samples/apiUsage/CMakeLists.txt (capture: captured)
+- demo/flux3/requirements.txt (capture: captured) — dependency clues: accelerate, diffusers, huggingface-hub, ipython, ipywidgets, jupyter, nvidia-modelopt, pillow, safetensors, torch, torch-tensorrt-rtx, torchvision, transformers
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 117
-- Forks at capture: 22
-- Last updated: 2026-11-18T21:10:20Z
-- Last pushed: 2026-10-15T23:44:23Z
+- Stars at capture: 123
+- Forks at capture: 23
+- Last updated: 2026-12-19T21:08:14Z
+- Last pushed: 2026-12-17T20:58:07Z
 - Topics: Not supplied
 
 ## Required manual review

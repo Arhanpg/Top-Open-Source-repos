@@ -6,7 +6,7 @@
 - Repository: [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md)
-- README blob SHA: 1bdc473923cb610990da4213dc4abd2936c82694
+- README blob SHA: 0c1620b91705c850a7d151802d5c147213ab6aba
 - README bytes captured: 16488
 - README truncated at capture limit: False
 - Repository ID: 1278676884
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:16:47+00:00
+- Captured: 2026-12-20T18:53:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 29,032,540 |
+| Python | 29,204,896 |
 | Jinja | 428,646 |
-| Shell | 15,795 |
+| Shell | 15,985 |
 | Standard ML | 7,245 |
 | JavaScript | 5,341 |
 | Dockerfile | 965 |
@@ -100,11 +100,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4959
-- Forks at capture: 473
-- Last updated: 2026-12-13T14:34:38Z
-- Last pushed: 2026-12-11T19:53:59Z
-- Topics: agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluate, evaluation, github-actions, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills
+- Stars at capture: 5056
+- Forks at capture: 483
+- Last updated: 2026-12-20T00:45:55Z
+- Last pushed: 2026-12-19T07:03:27Z
+- Topics: agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluation, github-actions, harbor-framework, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills
 
 ## Required manual review
 

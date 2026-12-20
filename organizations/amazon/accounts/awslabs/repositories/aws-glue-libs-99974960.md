@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-glue-libs](https://github.com/awslabs/aws-glue-libs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-glue-libs/blob/main/README.md)
-- README blob SHA: 6e6e402bafb5704ae814c493a95f9f8b694993ee
-- README bytes captured: 5809
+- README blob SHA: 8a6aba0a19062904489e9e010c483c20f4e4e23b
+- README bytes captured: 6180
 - README truncated at capture limit: False
 - Repository ID: 99974960
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:18:45+00:00
+- Captured: 2026-12-20T18:59:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Setup guide
 - Licensing
 - Release Notes
+- December 17 2026
 - August 18 2026
 - Breaking change: `getResolvedOptions` no longer accepts abbreviated argument names
 - July 26 2023
@@ -79,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 701
 - Forks at capture: 304
 - Last updated: 2026-11-19T20:35:18Z
-- Last pushed: 2026-10-30T22:46:26Z
+- Last pushed: 2026-12-17T17:40:04Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:26:36+00:00
+- Captured: 2026-12-20T20:14:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -108,7 +108,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 0
 - Last updated: 2026-12-12T11:22:13Z
-- Last pushed: 2026-12-12T04:41:02Z
+- Last pushed: 2026-12-18T15:48:23Z
 - Topics: android, data-loss-prevention, ferret-scan, gomobile, ios, jetpack-compose, macos, on-device, pii, pii-detection, privacy, secrets-detection, security-tools, sensitive-data, swiftui
 
 ## Required manual review

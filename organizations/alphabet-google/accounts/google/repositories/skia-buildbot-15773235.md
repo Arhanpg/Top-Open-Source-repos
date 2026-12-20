@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:43:49+00:00
+- Captured: 2026-12-20T21:00:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,11 +64,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 16,884,618 |
-| TypeScript | 7,410,370 |
-| Starlark | 2,044,676 |
+| Go | 17,089,732 |
+| TypeScript | 7,414,282 |
+| Starlark | 2,048,736 |
 | SCSS | 310,972 |
-| HTML | 223,811 |
+| HTML | 223,815 |
 | Shell | 214,166 |
 | JavaScript | 155,748 |
 | Python | 91,314 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 178
-- Forks at capture: 90
-- Last updated: 2026-12-13T12:56:31Z
-- Last pushed: 2026-12-11T23:33:48Z
+- Stars at capture: 180
+- Forks at capture: 91
+- Last updated: 2026-12-18T19:06:23Z
+- Last pushed: 2026-12-18T20:33:48Z
 - Topics: Not supplied
 
 ## Required manual review

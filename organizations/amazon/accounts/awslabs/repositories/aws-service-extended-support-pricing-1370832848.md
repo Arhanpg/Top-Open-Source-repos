@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-service-extended-support-pricing](https://github.com/awslabs/aws-service-extended-support-pricing)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-service-extended-support-pricing/blob/main/README.md)
-- README blob SHA: 7c9cb3241e9580e8aa5c10ea1517255ff6365ec0
-- README bytes captured: 16728
+- README blob SHA: 57c8d16ff06c77c80c02c684fe40445a2367b8e6
+- README bytes captured: 18040
 - README truncated at capture limit: False
 - Repository ID: 1370832848
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:11:46+00:00
+- Captured: 2026-12-20T19:25:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,6 +47,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Project annual cost with tier escalation
 - Year 1-2 vs Year 3 comparison
 - Calculate ElastiCache Extended Support cost by node type
+- Calculate OpenSearch legacy-version cost from Nov 7, 2026
+- Output: Extended Support surcharge: $1.632/day, total $3.264/day (storage not included)
 - Relationship to aws-service-eol-data
 - Update Cadence
 - Contributing
@@ -73,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 46,864 |
+| Python | 56,719 |
 
 ## Build and dependency manifest paths
 
@@ -93,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 4
 - Last updated: 2026-10-26T22:01:32Z
-- Last pushed: 2026-11-27T06:04:01Z
+- Last pushed: 2026-12-14T23:57:55Z
 - Topics: aurora, aws, cost-management, cost-optimization, dataset, documentdb, eks, elasticache, elasticsearch, extended-support, finops, json, opensearch, pricing, rds
 
 ## Required manual review

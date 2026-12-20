@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:05:36+00:00
+- Captured: 2026-12-20T19:03:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 7,525,475 |
+| Rust | 7,619,600 |
 | Shell | 43,766 |
 | Makefile | 6,313 |
 | Python | 2,327 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 18
-- Forks at capture: 5
-- Last updated: 2026-12-12T00:00:17Z
-- Last pushed: 2026-12-13T14:24:04Z
+- Stars at capture: 19
+- Forks at capture: 6
+- Last updated: 2026-12-18T21:55:32Z
+- Last pushed: 2026-12-18T08:29:08Z
 - Topics: aws-lambda, durable-execution, durable-functions, rust, rust-library
 
 ## Required manual review

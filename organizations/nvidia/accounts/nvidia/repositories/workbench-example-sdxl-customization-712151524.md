@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-sdxl-customization](https://github.com/NVIDIA/workbench-example-sdxl-customization)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-sdxl-customization/blob/main/README.md)
-- README blob SHA: 43c3fcda68a0ce3156513b6cdc6b1f06c982ef53
-- README bytes captured: 3987
+- README blob SHA: 63e8d2d3ca5cac23a8058da9e96c76033bf17f43
+- README bytes captured: 11459
 - README truncated at capture limit: False
 - Repository ID: 712151524
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:53:54+00:00
+- Captured: 2026-12-20T20:35:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA If you have NVIDIA Operating System: Ubuntu 22.04
+> **Archived: NVIDIA AI Workbench If you have NVIDIA Operating System: Ubuntu 22.04
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA AI Workbench: Introduction
 - Project Description
 - System Requirements:
@@ -42,9 +48,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: NVIDIA AI Workbench: Introduction
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Quickstart
 
@@ -77,14 +83,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 65
+- Stars at capture: 64
 - Forks at capture: 223
-- Last updated: 2026-09-10T17:43:55Z
-- Last pushed: 2025-11-04T21:54:33Z
+- Last updated: 2026-12-17T16:49:33Z
+- Last pushed: 2026-12-17T16:49:01Z
 - Topics: Not supplied
 
 ## Required manual review

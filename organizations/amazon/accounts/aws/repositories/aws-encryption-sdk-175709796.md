@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:17:36+00:00
+- Captured: 2026-12-20T19:12:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 12,924,855 |
-| Go | 1,201,014 |
+| Rust | 12,925,507 |
+| Go | 1,201,471 |
 | Dafny | 544,005 |
 | C# | 442,661 |
 | Java | 125,179 |
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 68
 - Forks at capture: 30
 - Last updated: 2026-11-06T19:52:45Z
-- Last pushed: 2026-12-10T21:06:14Z
+- Last pushed: 2026-12-18T11:12:39Z
 - Topics: Not supplied
 
 ## Required manual review

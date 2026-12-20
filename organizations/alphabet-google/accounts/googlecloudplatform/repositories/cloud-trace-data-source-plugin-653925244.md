@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cloud-trace-data-source-plugin](https://github.com/GoogleCloudPlatform/cloud-trace-data-source-plugin)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-trace-data-source-plugin/blob/main/README.md)
-- README blob SHA: 0ace597fad2d8becff06ba7c15d038bb7796a262
-- README bytes captured: 13840
+- README blob SHA: 428ba4a08309b386c8b34b51ab2e6bad67a3790f
+- README bytes captured: 14577
 - README truncated at capture limit: False
 - Repository ID: 653925244
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:03:00+00:00
+- Captured: 2026-12-20T19:09:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,7 +35,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Overview
 - Supported Grafana Version
 - Setup
-- Download
 - Enable Cloud Resource Manager API
 - Authentication
 - Google JWT File
@@ -69,8 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 117,793 |
-| TypeScript | 115,084 |
+| Go | 141,781 |
+| TypeScript | 115,990 |
 | JavaScript | 5,114 |
 | Dockerfile | 1,454 |
 
@@ -95,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 6
 - Last updated: 2026-07-20T03:36:15Z
-- Last pushed: 2026-12-13T00:24:38Z
+- Last pushed: 2026-12-17T23:02:22Z
 - Topics: Not supplied
 
 ## Required manual review

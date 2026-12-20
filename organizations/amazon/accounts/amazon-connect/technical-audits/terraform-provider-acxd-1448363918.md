@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:29:07+00:00
+- Generated: 2026-12-20T22:45:00+00:00
 
 ## Project purpose
 
@@ -47,11 +47,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/terraform-provider-acxd/blob/main/README.md
-- README SHA: d79cac4a848ba7f580d3ec2caa50a59035485a00
+- README SHA: 2196545ac045fd135b94b8ce5ceda0d20b584476
 - Manifests: go.mod
 - Sampled source files: main.go, internal/client/client.go, internal/client/client_test.go, internal/client/credential_leak_test.go
 - Git tree state: captured
-- Evidence fingerprint: 1d795fb97d944f990bf3933d65ce98357575d2076707a7cb1db8fd404d74aba4
+- Evidence fingerprint: 2a788efb5aa7905e9bc434cabaf2e853341e3e714274c85395db4ab6cb6c215a
 
 ## Unverified / unknown
 

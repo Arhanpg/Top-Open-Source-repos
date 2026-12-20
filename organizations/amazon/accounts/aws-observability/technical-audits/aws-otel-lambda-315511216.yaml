@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:35:48+00:00'
-evidence_fingerprint: 4984e3a2712106badc0c83fcf9fe201f6cd75b699ec385aa050af3101adbaaa5
+generated_at: '2026-12-20T23:02:04+00:00'
+evidence_fingerprint: cb369c08dd91bf5da8a2ad171105ac18ac860a79f750cd78b667f911cf36c2cf
 repository_metadata:
   company: Amazon
   account: aws-observability
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-10T23:17:35Z'
+  pushed_at: '2026-12-15T17:47:03Z'
   stars: 177
   readme_url: https://github.com/aws-observability/aws-otel-lambda/blob/main/README.md
   readme_path: README.md
-  readme_sha: bdeaadd10221ce8202712ddcfc42b5646d761160
+  readme_sha: b07f53bfa9c174f4deab2bde23de25488f17eeb4
   manifest_paths:
   - java/build.gradle.kts
   - nodejs/wrapper-adot/package.json
@@ -33,13 +33,12 @@ repository_metadata:
   - nodejs/wrapper-adot/src/adot-extension.ts
   repository_tree:
     status: captured
-    sha: 1f3ccc6948af8bf07bca464ed7c57f4aab65025a
+    sha: 71c18eb91f1c0c30f13e0ce6f762eeae83190916
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: As a downstream Repo of opentelemetry-lambda, ___aws-otel-lambda___ publishes AWS managed OpenTelemetry
-    Lambda layers that are preconfigured for use with AWS services and bundle the reduced ADOT Collector. Users
-    can onboard to OpenTelemetry in their existing Lambda functions by adding these ready-made layers directly.
+  purpose: '> [!IMPORTANT] > 📢 **Recommended:** use the ADOT Lambda layers with Application Signals. They instrument
+    your function without a separate collector and send telemetry straight to Amazon CloudWatch.'
   why_used: AWS Distro for OpenTelemetry - AWS Lambda
   core_features: []
   technology_stack:
@@ -195,7 +194,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-observability/aws-otel-lambda/blob/main/README.md
   path: README.md
-  blob_sha: bdeaadd10221ce8202712ddcfc42b5646d761160
+  blob_sha: b07f53bfa9c174f4deab2bde23de25488f17eeb4
   retrieved: true
 - type: manifest
   path: java/build.gradle.kts
@@ -235,7 +234,7 @@ evidence_sources:
     Dockerfile: 112
 - type: Git tree
   status: captured
-  sha: 1f3ccc6948af8bf07bca464ed7c57f4aab65025a
+  sha: 71c18eb91f1c0c30f13e0ce6f762eeae83190916
   truncated: false
 - type: source_file
   path: adot/nodejs/sample-apps/aws-sdk/lambda/index.ts

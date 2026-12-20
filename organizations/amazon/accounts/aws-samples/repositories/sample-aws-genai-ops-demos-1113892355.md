@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-aws-genai-ops-demos](https://github.com/aws-samples/sample-aws-genai-ops-demos)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aws-genai-ops-demos/blob/main/README.md)
-- README blob SHA: fd61e405cbe685749d103feece5af52e4f62f5dc
-- README bytes captured: 13607
+- README blob SHA: 6a17be2160bd323b55a1111eb9fdaaccffbdde6a
+- README bytes captured: 14763
 - README truncated at capture limit: False
 - Repository ID: 1113892355
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:20:48+00:00
+- Captured: 2026-12-20T19:38:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,8 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - AWS GenAI for Operations Demos
 - Available Demos
+- Demos built on AWS Ops Agent
+- Standalone demos
 - Repository Structure
 - Getting Started
 - Prerequisites
@@ -69,15 +71,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,355,029 |
-| TypeScript | 2,173,960 |
-| PowerShell | 484,348 |
-| Shell | 480,145 |
-| HTML | 154,598 |
+| Python | 3,442,402 |
+| TypeScript | 2,271,340 |
+| PowerShell | 508,707 |
+| Shell | 503,062 |
+| HTML | 154,943 |
 | Java | 85,818 |
 | HCL | 80,087 |
 | CSS | 70,717 |
-| JavaScript | 16,354 |
+| JavaScript | 16,900 |
 | Dockerfile | 12,444 |
 | C# | 6,457 |
 
@@ -101,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 68
+- Stars at capture: 69
 - Forks at capture: 34
-- Last updated: 2026-11-11T14:58:33Z
-- Last pushed: 2026-12-09T16:16:56Z
+- Last updated: 2026-12-18T15:17:49Z
+- Last pushed: 2026-12-18T14:38:30Z
 - Topics: agentcore, amazon-bedrock, aws, cloudops-automation, cloudops-engineer, devops-agent, durable-functions, genai-usecase
 
 ## Required manual review

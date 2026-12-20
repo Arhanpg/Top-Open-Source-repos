@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/cluster-toolkit](https://github.com/GoogleCloudPlatform/cluster-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cluster-toolkit/blob/main/README.md)
-- README blob SHA: 5feb5e342f4edef4101a9fd01acde9170fc4d98c
-- README bytes captured: 21473
+- README blob SHA: 12d3150a1c097b1a186d3bef4d504120649f6c42
+- README bytes captured: 28106
 - README truncated at capture limit: False
 - Repository ID: 414313597
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:15:00+00:00
+- Captured: 2026-12-20T19:20:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,13 +34,19 @@ This is repository-owner metadata, not an independently verified technical summa
 - Google Cluster Toolkit (formerly HPC Toolkit)
 - Description
 - Detailed documentation and main components
-- Why use Cluster Toolkit (`gcluster`) instead of raw `gcloud` or raw Terraform?
+- Why use Cluster Toolkit (`gcluster`) instead of raw `gcloud`, raw Terraform, or Vertex AI?
 - AI Hypercomputer
 - Quickstart
 - Install Cluster Toolkit
+- Using `uv`, `pipx`, or `pip` (PyPI)
+- Linux and macOS (use a persistent install, not ephemeral uvx / pipx run)
+- or:
+- or inside an active Python virtual environment:
+- Optional: inside your project directory, install AI coding agent skills and guardrails
 - Using the pre-built bundle (recommended)
 - Bundle compatibility matrix
 - Building from source
+- Use with AI coding agents
 - Prerequisites
 - Enable APIs
 - Quotas
@@ -55,12 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Submit a JobSet
 - Submit with a pre-built image
 - Submit with on-the-fly image building
-- Manage jobs
-- List jobs
-- View job logs
-- Cancel a job
-- Advanced GKE infrastructure orchestration
-- VM image support
 
 ## README section evidence excerpts
 
@@ -92,19 +92,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 5,596,867 |
-| Python | 2,598,750 |
-| HCL | 1,949,551 |
-| Shell | 643,231 |
-| HTML | 306,806 |
-| Go Template | 33,958 |
+| Go | 9,965,524 |
+| Python | 3,165,866 |
+| HCL | 2,038,689 |
+| Shell | 713,761 |
+| HTML | 306,767 |
+| Go Template | 34,275 |
 | Smarty | 27,206 |
-| JavaScript | 20,616 |
-| Dockerfile | 19,106 |
+| Dockerfile | 25,722 |
+| JavaScript | 21,250 |
+| Makefile | 18,877 |
 | Jinja | 14,399 |
-| Makefile | 11,249 |
 | Jupyter Notebook | 3,345 |
-| Perl | 1,136 |
+| Perl | 1,176 |
 | CSS | 986 |
 | PowerShell | 697 |
 
@@ -112,7 +112,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/billing, cloud.google.com/go/compute/metadata, cloud.google.com/go/filestore, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/resourcemanager, cloud.google.com/go/storage, dario.cat/mergo, github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15
+- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/billing, cloud.google.com/go/compute/metadata, cloud.google.com/go/filestore, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/resourcemanager, cloud.google.com/go/storage, dario.cat/mergo, github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric, github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/agext/levenshtein, github.com/apparentlymart/go-textseg/v15, github.com/apparentlymart/go-textseg/v17
 - Makefile (capture: captured)
 - community/cluster-health-check/Dockerfile (capture: captured)
 - community/cluster-health-check/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/gogo/protobuf, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/uuid, github.com/josharian/intern, github.com/json-iterator/go, github.com/mailru/easyjson, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pkg/errors, github.com/rogpeppe/go-internal, github.com/stretchr/testify
@@ -129,9 +129,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 373
-- Forks at capture: 337
+- Forks at capture: 340
 - Last updated: 2026-12-07T14:24:14Z
-- Last pushed: 2026-12-13T11:41:01Z
+- Last pushed: 2026-12-18T20:59:11Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:09:12+00:00
+- Captured: 2026-12-20T21:18:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 7,328,158 |
+| Go | 7,327,985 |
 | Dockerfile | 38,763 |
 | HTML | 31,299 |
 | Shell | 30,393 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 4663
-- Forks at capture: 1891
-- Last updated: 2026-12-11T21:12:40Z
-- Last pushed: 2026-12-12T23:21:54Z
+- Stars at capture: 4666
+- Forks at capture: 1892
+- Last updated: 2026-12-19T22:32:53Z
+- Last pushed: 2026-12-19T02:55:25Z
 - Topics: appengine, go, golang, google-appengine, google-cloud, sample, samples
 
 ## Required manual review

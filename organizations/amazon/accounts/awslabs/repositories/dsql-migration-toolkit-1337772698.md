@@ -6,8 +6,8 @@
 - Repository: [awslabs/dsql-migration-toolkit](https://github.com/awslabs/dsql-migration-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/dsql-migration-toolkit/blob/main/README.md)
-- README blob SHA: 7778aa1c030ddbaf771bf84c5c7624b589d092bd
-- README bytes captured: 25712
+- README blob SHA: d566026dbc94ce036ea2b5d801ea9b720f06ee97
+- README bytes captured: 26081
 - README truncated at capture limit: False
 - Repository ID: 1337772698
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:23:22+00:00
+- Captured: 2026-12-20T20:04:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 22,145,434 |
-| Java | 899,904 |
+| Python | 23,078,642 |
+| Java | 949,039 |
 | Shell | 31,429 |
 | Dockerfile | 7,425 |
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-11T04:54:15Z
-- Last pushed: 2026-12-04T11:00:43Z
+- Last pushed: 2026-12-19T23:33:01Z
 - Topics: aurora-dsql, aws, cdc, database-migrations, debezium, dsql, mysql
 
 ## Required manual review

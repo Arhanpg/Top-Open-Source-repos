@@ -6,8 +6,8 @@
 - Repository: [apple/swift-system-metrics](https://github.com/apple/swift-system-metrics)
 - Default branch: main
 - README: [Open upstream README](https://github.com/apple/swift-system-metrics/blob/main/README.md)
-- README blob SHA: 54c350cac1b209c8ac43ec7f361b3f42eda74373
-- README bytes captured: 4725
+- README blob SHA: 996a93c34bc5fa07e82f8dce973ede616088dad8
+- README bytes captured: 4768
 - README truncated at capture limit: False
 - Repository ID: 303914782
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:23:47+00:00
+- Captured: 2026-12-20T18:48:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Swift | 84,604 |
+| Swift | 87,792 |
 | Shell | 1,514 |
 
 ## Build and dependency manifest paths
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 186
 - Forks at capture: 30
 - Last updated: 2026-12-13T14:25:58Z
-- Last pushed: 2026-12-07T11:37:16Z
+- Last pushed: 2026-12-17T12:45:07Z
 - Topics: metrics, process, server, swift, swift-server, system
 
 ## Required manual review

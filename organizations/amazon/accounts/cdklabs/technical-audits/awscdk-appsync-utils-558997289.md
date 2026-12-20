@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:25:07+00:00
+- Generated: 2026-12-20T22:41:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/mergeSourceApiSchemaHandler/index.ts, src/private.ts, src/schema-base.ts
 - Git tree state: captured
-- Evidence fingerprint: 043d7afdf7578cecb9de7a687d0e671911f7f8dac6a14646030726690f2218a4
+- Evidence fingerprint: 13543356ff7199bd94e3514c8fe3e3a723307a92fff87bebe98c2495c5dec8de
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:57:16+00:00
+- Generated: 2026-12-20T23:00:52+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: requirements.txt, .devcontainer/Dockerfile, .devcontainer/dependencies/package.json, .devcontainer/dependencies/requirements.txt, projects/workflow-api/Dockerfile, projects/workflow-api/go.mod
 - Sampled source files: container-images/cpu/async-load-generator/src/app.py, container-images/cpu/async-pubsub-subscriber/src/app.py, container-images/cpu/offline-batch-dataset-downloader/src/app.py, container-images/cpu/offline-batch-worker/src/app.py
 - Git tree state: captured
-- Evidence fingerprint: 78fd8c3058017d683dd348928f55b5c6b2c320dcf9ebab6c14f641f24607aeb8
+- Evidence fingerprint: 6584a06bdbd8644c93e057e367dc763c1746abac650f8f0d828e94468052ed8f
 
 ## Unverified / unknown
 

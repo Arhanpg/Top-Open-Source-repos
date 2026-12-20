@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:31:33+00:00
+- Captured: 2026-12-20T20:48:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 439
+- Stars at capture: 438
 - Forks at capture: 378
-- Last updated: 2026-12-11T10:46:53Z
-- Last pushed: 2026-12-08T19:23:42Z
+- Last updated: 2026-12-17T01:02:34Z
+- Last pushed: 2026-12-18T22:45:58Z
 - Topics: azure, azure-iot, azure-iot-device, azure-iot-sdks, azure-iothub, device-sdk, iot, iothub, microsoft, python, sdk
 
 ## Required manual review

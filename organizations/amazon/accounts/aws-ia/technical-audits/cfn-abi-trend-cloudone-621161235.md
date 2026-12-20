@@ -3,18 +3,18 @@
 - Company: Amazon
 - Account: aws-ia
 - Repository: https://github.com/aws-ia/cfn-abi-trend-cloudone
-- Default branch: main
+- Default branch: archive
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:05:09+00:00
+- Generated: 2026-12-20T22:56:41+00:00
 
 ## Project purpose
 
-:x: This repository is subject to deprecation on November 16th 2026. For more details, please review this announcement.
+This repository has been archived and is now read-only.
 
 ## Why this project is used
 
-:x: This repository is subject to deprecation on November 16th 2026. For more details, please review this announcement.
+This repository has been archived and is now read-only.
 
 ## Core features
 
@@ -25,7 +25,7 @@ No separately supported feature list extracted.
 - Languages: Python, CSS, Shell, HTML, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
-- Build/package tools: Docker build configuration, Go module manifest, pip requirements file
+- Build/package tools: Unknown / not established
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: lambda_functions/source/AddAWSAccountToCloudOneFunction/app.py, lambda_functions/source/AgentDeploymentScriptFunction/app.py, lambda_functions/source/AWSConnectorCreateLambda/app.py, lambda_functions/source/GetCloudOneRegionAndAccountFunction/app.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: none
 
 ## Setup and usage
 
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws-ia/cfn-abi-trend-cloudone/blob/main/README.md
-- README SHA: e1d845be5126878c4a51a5b7645da13b6d549537
-- Manifests: guide/go.mod, .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile, lambda_functions/source/AddAWSAccountToCloudOneFunction/requirements.txt, lambda_functions/source/AgentDeploymentScriptFunction/requirements.txt
-- Sampled source files: lambda_functions/source/AddAWSAccountToCloudOneFunction/app.py, lambda_functions/source/AgentDeploymentScriptFunction/app.py, lambda_functions/source/AWSConnectorCreateLambda/app.py, lambda_functions/source/GetCloudOneRegionAndAccountFunction/app.py
+- README: https://github.com/aws-ia/cfn-abi-trend-cloudone/blob/archive/README.md
+- README SHA: 68c3b305a2ad034f1b8b3a9a9f22fc5221d5d573
+- Manifests: none
+- Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: dea0ca84ce03aa80022bc43de9dacc85146960528862f78e7e07b1e75558fb7d
+- Evidence fingerprint: 138cba8b674c3fd9145b73a068f0706be0db9ffffe20c6c0b1b7db527ea5b092
 
 ## Unverified / unknown
 

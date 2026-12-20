@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:01:35+00:00'
-evidence_fingerprint: 8cd6c703b1ead3d8a5cc297034312ed5ebb4607a1078d8cedcfa70a4bc560ab9
+generated_at: '2026-12-20T23:05:40+00:00'
+evidence_fingerprint: 50c63099246dba3fd1a43ce88aec8f7e5369741ff836372f91bb260ec3e1462e
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-09T17:54:07Z'
-  stars: 23
+  pushed_at: '2026-12-18T23:41:15Z'
+  stars: 24
   readme_url: https://github.com/GoogleCloudPlatform/agent-assist-integrations/blob/main/README.md
   readme_path: README.md
   readme_sha: f2b3661f499c8f47c4ec178d6f068eddaa086d40
@@ -34,7 +34,7 @@ repository_metadata:
   - liveperson/proxy-server/src/routers/v2beta1/index.ts
   repository_tree:
     status: captured
-    sha: 83a26d46e75cb8e14f8e981043349f6289ddf6a6
+    sha: 47ef1d48fc306adcb934d66b2f3ad10d5fd71cb7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -63,8 +63,8 @@ analysis:
     - HCL
     - HTML
     - EJS
-    - CSS
     - Dockerfile
+    - CSS
     - Makefile
     frameworks_and_libraries: []
     dependencies:
@@ -149,7 +149,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: aa-integration-backend/cloud-pubsub-interceptor/Dockerfile
-  blob_sha: 610ef212d083e909d4f5e0ef04b53c63889038cc
+  blob_sha: c2f480e4e288cdf819c16188c498dcb7046873ad
   retrieved: true
 - type: manifest
   path: aa-integration-backend/cloud-pubsub-interceptor/requirements.txt
@@ -157,7 +157,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: aa-integration-backend/ui-connector/Dockerfile
-  blob_sha: 3812e83dda65f4998678d98fc4669d5a3a122cac
+  blob_sha: 480bb560b1adf304e47783ca5160c8880559b577
   retrieved: true
 - type: manifest
   path: aa-integration-backend/ui-connector/requirements.txt
@@ -165,23 +165,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: genesyscloud/frontend/Dockerfile
-  blob_sha: 8a866446a63ecb64708cf912dbfb5edf9c7c976f
+  blob_sha: 8562c70c7b9e843ccb4ef56eb6a868b42a7cf79a
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 424510
+    Python: 421943
     TypeScript: 360788
     JavaScript: 350299
-    Shell: 78224
-    HCL: 31576
+    Shell: 80681
+    HCL: 31660
     HTML: 29319
     EJS: 19141
+    Dockerfile: 18611
     CSS: 13239
-    Dockerfile: 11943
     Makefile: 9742
 - type: Git tree
   status: captured
-  sha: 83a26d46e75cb8e14f8e981043349f6289ddf6a6
+  sha: 47ef1d48fc306adcb934d66b2f3ad10d5fd71cb7
   truncated: false
 - type: source_file
   path: liveperson/proxy-server/src/app.ts

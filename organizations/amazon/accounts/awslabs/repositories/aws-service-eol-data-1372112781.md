@@ -6,8 +6,8 @@
 - Repository: [awslabs/aws-service-eol-data](https://github.com/awslabs/aws-service-eol-data)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/aws-service-eol-data/blob/main/README.md)
-- README blob SHA: b15a61a2a843f9857c65486a2fd034c0f4f83361
-- README bytes captured: 33304
+- README blob SHA: 59ea28a4192090ba3e348869bc2d644e3c1132f5
+- README bytes captured: 34884
 - README truncated at capture limit: False
 - Repository ID: 1372112781
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Machine-readable JSON dataset of AWS service version end-of-support and extended-support dates across EKS, RDS, Aurora, Lambda, ElastiCache, OpenSearch, MSK, Amazon MQ, and DocumentDB. Each entry includes lifecycle status, dates, post-support behavior, a confidence level, and a source URL. Sourced from official AWS documentation.
+Machine-readable JSON dataset of AWS service version lifecycle dates (EKS, RDS, Aurora, Lambda, ElastiCache, OpenSearch, MSK, EMR, Amazon MQ, DocumentDB, Bedrock): end of standard support, extended support, and what happens next. Built on the AWS Health Version Catalog API plus documentation-sourced entries, each marked in provenance.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T14:09:22+00:00
+- Captured: 2026-12-20T19:23:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 31
+- Stars at capture: 32
 - Forks at capture: 2
-- Last updated: 2026-11-27T13:40:59Z
-- Last pushed: 2026-11-27T06:00:01Z
+- Last updated: 2026-12-14T22:54:18Z
+- Last pushed: 2026-12-14T23:48:43Z
 - Topics: aurora, aws, dataset, deprecation, documentdb, eks, elasticache, elasticsearch, end-of-life, end-of-support, eol, json, lambda, lifecycle, msk, opensearch, rds, upgrade-planner
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-mainframe-easytrieve-transform](https://github.com/aws-samples/sample-mainframe-easytrieve-transform)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-mainframe-easytrieve-transform/blob/main/README.md)
-- README blob SHA: 68f2cc7c8a6cd86a8494ffb7fa6371201ba91799
-- README bytes captured: 4828
+- README blob SHA: 8590d63428784bf277228b332aae7ca1558100a5
+- README bytes captured: 4743
 - README truncated at capture limit: False
 - Repository ID: 1162013897
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:03:39+00:00
+- Captured: 2026-12-20T22:31:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-09T15:15:11Z
-- Last pushed: 2026-10-21T07:37:39Z
+- Last pushed: 2026-12-19T16:42:27Z
 - Topics: Not supplied
 
 ## Required manual review

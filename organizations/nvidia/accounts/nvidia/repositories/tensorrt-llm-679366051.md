@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md)
-- README blob SHA: fac94ba1fb1b2f390f89a4d114d88cff80a8d324
-- README bytes captured: 33019
+- README blob SHA: 85ec9e829bc1343cb929ba52655259cdea842fbd
+- README bytes captured: 33255
 - README truncated at capture limit: False
 - Repository ID: 679366051
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:59:48+00:00
+- Captured: 2026-12-20T19:33:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,15 +63,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 205,539,998 |
-| C++ | 28,677,180 |
-| Cuda | 14,631,566 |
+| Python | 219,923,072 |
+| C++ | 29,399,568 |
+| Cuda | 15,122,138 |
 | C | 5,916,786 |
-| Groovy | 906,022 |
-| CMake | 448,553 |
-| Shell | 394,500 |
-| Jinja | 63,215 |
-| Makefile | 36,079 |
+| Groovy | 917,526 |
+| CMake | 488,255 |
+| Shell | 411,236 |
+| Jinja | 45,167 |
+| Makefile | 36,278 |
 | JavaScript | 12,173 |
 | Standard ML | 11,101 |
 | Linker Script | 907 |
@@ -96,11 +96,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 15257
-- Forks at capture: 3027
-- Last updated: 2026-12-13T08:01:18Z
-- Last pushed: 2026-12-13T13:43:38Z
-- Topics: blackwell, cuda, llm-serving, moe, pytorch
+- Stars at capture: 15309
+- Forks at capture: 3047
+- Last updated: 2026-12-20T05:08:49Z
+- Last pushed: 2026-12-20T04:16:38Z
+- Topics: blackwell, cuda, llm-serving, moe, pytorch, rubin
 
 ## Required manual review
 

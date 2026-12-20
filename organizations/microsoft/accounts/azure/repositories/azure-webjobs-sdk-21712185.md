@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:55:56+00:00
+- Captured: 2026-12-20T22:25:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,8 +76,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 755
 - Forks at capture: 360
-- Last updated: 2026-10-29T23:24:03Z
-- Last pushed: 2026-11-18T06:13:19Z
+- Last updated: 2026-12-13T16:59:37Z
+- Last pushed: 2026-12-18T00:09:26Z
 - Topics: azure-functions, azure-webjobs-sdk
 
 ## Required manual review

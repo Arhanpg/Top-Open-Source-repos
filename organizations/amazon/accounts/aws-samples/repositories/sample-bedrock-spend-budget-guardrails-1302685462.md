@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-bedrock-spend-budget-guardrails](https://github.com/aws-samples/sample-bedrock-spend-budget-guardrails)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-bedrock-spend-budget-guardrails/blob/main/README.md)
-- README blob SHA: e14f8e95076fabf0134e3000dda474ae2da4b3b8
-- README bytes captured: 52842
+- README blob SHA: 9ff6c7f178219fc6819d831248ab037088c203b5
+- README bytes captured: 53369
 - README truncated at capture limit: False
 - Repository ID: 1302685462
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:55:12+00:00
+- Captured: 2026-12-20T20:08:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,697,082 |
+| TypeScript | 2,508,618 |
 | Python | 318,679 |
 | Shell | 24,750 |
 | JavaScript | 12,449 |
@@ -124,7 +124,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 5
 - Last updated: 2026-10-28T23:57:59Z
-- Last pushed: 2026-12-12T00:23:37Z
+- Last pushed: 2026-12-19T20:26:00Z
 - Topics: amazon-bedrock, aws, aws-cdk, cloudscape, cost-management, finops, generative-ai, iam, sample, serverless, typescript
 
 ## Required manual review

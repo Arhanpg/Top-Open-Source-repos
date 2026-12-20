@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-26T07:19:58+00:00
+- Generated: 2026-12-20T23:01:24+00:00
 
 ## Project purpose
 
@@ -55,11 +55,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ind
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/aws-lambda-deploy/blob/main/README.md
-- README SHA: 6ee0ff0f14faea33bd856aa32faca18c7c5976ab
+- README SHA: fd6260b13d5df866e0840a3fa872b58b80f7ae4f
 - Manifests: package.json
 - Sampled source files: index.js, .eslintrc.js, __tests__/code_artifacts.test.js, __tests__/container_image_support.test.js
 - Git tree state: captured
-- Evidence fingerprint: 3b177ae9dadd2e1a5683ab65acb0d88fb43ef95db9caadb62b28a9a664f05e1f
+- Evidence fingerprint: a46e078ec3540c96663500257ebfc7a1356d9d8fd473816ef6a245fdcf3a6584
 
 ## Unverified / unknown
 

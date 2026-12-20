@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:03:08+00:00
+- Generated: 2026-12-20T22:53:54+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml
 - Sampled source files: src/onnxruntime_loader.cc, src/onnxruntime_loader.h, src/onnxruntime_utils.cc, src/onnxruntime_utils.h
 - Git tree state: captured
-- Evidence fingerprint: e4b76f6debb88af44835be9e2c93385bfb5ef1e33906ed74ce5f082d518d0249
+- Evidence fingerprint: 73b8877ddcbf79b30c255b51cde68d76f542bb6d39355ca1c0fdaf2edbe180de
 
 ## Unverified / unknown
 

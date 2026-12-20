@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:33:08+00:00
+- Generated: 2026-12-20T22:39:45+00:00
 
 ## Project purpose
 
@@ -57,11 +57,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/application-observability-for-aws/blob/main/README.md
-- README SHA: da2d0424a5050e4a9139ab60be2c7b1324b3f555
+- README SHA: c98ddbd1df48383bdbaf3c3c2a901f1cc6e0949c
 - Manifests: package.json
 - Sampled source files: src/config/mcp-config.js, src/init.js, src/post-result.js, src/prepare-claude-config.js
 - Git tree state: captured
-- Evidence fingerprint: dee97a8e79dcf12ec88babf16c2abbf175b1acb6b45af36a818e9ff92d084a61
+- Evidence fingerprint: ebd352bd9017970e49912a1541db35565d9db8c677ec24784e172d31ff6d4e39
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:40:48+00:00
+- Captured: 2026-12-20T21:46:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-10-06T13:03:23Z
-- Last pushed: 2026-12-12T03:13:36Z
+- Last pushed: 2026-12-16T23:50:09Z
 - Topics: aws, computer-vision, iot, ubuntu-core
 
 ## Required manual review

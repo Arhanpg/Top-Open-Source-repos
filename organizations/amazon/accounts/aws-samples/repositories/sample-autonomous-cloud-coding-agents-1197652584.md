@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-autonomous-cloud-coding-agents](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents/blob/main/README.md)
-- README blob SHA: f566249283303c4f68ac01ad749c1a1258b2baa9
-- README bytes captured: 10413
+- README blob SHA: 09a7024ab11aa5fbbeb21d3597fde7c3decfa5e1
+- README bytes captured: 10525
 - README truncated at capture limit: False
 - Repository ID: 1197652584
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:58:48+00:00
+- Captured: 2026-12-20T19:19:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,11 +74,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 11,992,237 |
-| Python | 2,987,596 |
-| JavaScript | 97,325 |
-| Shell | 73,139 |
-| Dockerfile | 18,065 |
+| TypeScript | 12,311,950 |
+| Python | 3,079,629 |
+| JavaScript | 105,229 |
+| Shell | 74,618 |
+| Dockerfile | 20,854 |
+| Cedar | 10,592 |
 | HTML | 308 |
 
 ## Build and dependency manifest paths
@@ -101,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 222
-- Forks at capture: 63
-- Last updated: 2026-12-13T07:08:51Z
-- Last pushed: 2026-12-12T06:26:52Z
+- Stars at capture: 223
+- Forks at capture: 64
+- Last updated: 2026-12-19T16:06:58Z
+- Last pushed: 2026-12-19T06:25:39Z
 - Topics: agent-sandbox, agentcore, autonomous-agents, aws, background-agents, code-sandbox, coding-agents, dark-factory, sandbox, software-factory
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/anchor-bench](https://github.com/NVIDIA/anchor-bench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/anchor-bench/blob/main/README.md)
-- README blob SHA: 89626457d918befbfa0640435a8d62e3ffcc4292
-- README bytes captured: 4165
+- README blob SHA: 85cc2ec31af926d06a8a56dc36cc19feba50f3d6
+- README bytes captured: 4420
 - README truncated at capture limit: False
 - Repository ID: 1231368919
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:41:35+00:00
+- Captured: 2026-12-20T20:56:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,13 +51,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 649,655 |
+| Python | 947,931 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: GitPython, PyYAML, cmaes, huggingface-hub, mlflow, newton, numpy, optuna, pandas, protobuf, pyarrow, pydantic, pyright, pytest, pytest-cov, ruff, sqlparse, torch, typing-extensions, usd-core
+- pyproject.toml (capture: captured) — dependency clues: GitPython, PyYAML, cmaes, filelock, huggingface-hub, mlflow, newton, numpy, optuna, pandas, protobuf, pyarrow, pydantic, pyright, pytest, pytest-cov, ruff, scikit-learn, sqlparse, torch
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 13
 - Forks at capture: 4
 - Last updated: 2026-11-17T03:45:40Z
-- Last pushed: 2026-12-08T10:50:51Z
+- Last pushed: 2026-12-18T23:25:28Z
 - Topics: Not supplied
 
 ## Required manual review

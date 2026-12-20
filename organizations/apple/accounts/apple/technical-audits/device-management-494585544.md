@@ -6,7 +6,7 @@
 - Default branch: release
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-30T16:02:09+00:00
+- Generated: 2026-12-20T23:02:51+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/device-management/blob/release/README.md
-- README SHA: 5b3466c957e28f3e77b6c15b4a774168ba887cd8
+- README SHA: 06da93791e2fe379b94068925ba39f4a26dfcb8f
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 585ca49efd6b9e4a165adba285f90d7658e7463e3cd651e7315a03634d4b7813
+- Evidence fingerprint: cf7af6e6df5f422661cd116720b22ac73e2c9122b3a661504d24d9f1f1ecad0d
 
 ## Unverified / unknown
 

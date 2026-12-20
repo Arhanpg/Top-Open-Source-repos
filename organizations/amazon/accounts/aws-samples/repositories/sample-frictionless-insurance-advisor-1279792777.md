@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T15:32:04+00:00
+- Captured: 2026-12-20T21:29:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -113,9 +113,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 6
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-30T23:12:55Z
-- Last pushed: 2026-12-06T06:07:06Z
+- Last pushed: 2026-12-17T00:46:55Z
 - Topics: amazon-bedrock, bedrock-agentcore, generative-ai, mcp, nova-sonic, react, strands, voice-agent
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Repository: [google/safe-bindings](https://github.com/google/safe-bindings)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/safe-bindings/blob/main/README.md)
-- README blob SHA: 4f2161ffbe2eb87a224a7bcb29c28af007db6faa
+- README blob SHA: 49fccaa1f5ff64625a561b93c27c72acbc0c0d47
 - README bytes captured: 1627
 - README truncated at capture limit: False
 - Repository ID: 1156791809
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:02:12+00:00
+- Captured: 2026-12-20T20:11:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,18 +49,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,023,993 |
-| C++ | 1,001,363 |
-| CMake | 27,050 |
+| C++ | 1,312,960 |
+| Rust | 1,058,172 |
+| CMake | 34,582 |
 | C | 21,941 |
-| Shell | 20,682 |
+| Shell | 21,119 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - deflate/CMakeLists.txt (capture: captured)
-- elf/Cargo.toml (capture: captured) — dependency clues: anyhow, crubit_annotate, elf
+- elf/Cargo.toml (capture: captured) — dependency clues: anyhow, crubit_annotate, elf, googletest
 - elf/CMakeLists.txt (capture: captured)
 - fft/CMakeLists.txt (capture: captured)
 - kamadak_exif/CMakeLists.txt (capture: captured)
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 34
+- Stars at capture: 35
 - Forks at capture: 10
-- Last updated: 2026-12-13T12:30:28Z
-- Last pushed: 2026-12-13T13:57:08Z
+- Last updated: 2026-12-16T14:54:13Z
+- Last pushed: 2026-12-19T22:08:25Z
 - Topics: Not supplied
 
 ## Required manual review

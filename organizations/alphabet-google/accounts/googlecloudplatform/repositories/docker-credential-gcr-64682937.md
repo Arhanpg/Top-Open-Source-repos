@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:06:23+00:00
+- Captured: 2026-12-20T20:09:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 318
-- Forks at capture: 94
+- Forks at capture: 93
 - Last updated: 2026-11-19T20:05:21Z
-- Last pushed: 2026-12-09T06:23:17Z
+- Last pushed: 2026-12-16T06:25:15Z
 - Topics: compute-engine, docker, docker-client, docker-image-registry, docker-images, docker-registry, gcloud, gcloud-sdk
 
 ## Required manual review

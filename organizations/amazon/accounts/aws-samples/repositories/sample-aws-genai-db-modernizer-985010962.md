@@ -6,7 +6,7 @@
 - Repository: [aws-samples/sample-aws-genai-db-modernizer](https://github.com/aws-samples/sample-aws-genai-db-modernizer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-aws-genai-db-modernizer/blob/main/README.md)
-- README blob SHA: 51c6a586777d2fd59b497cbf348cf7135720f295
+- README blob SHA: 4a78b2615f4ad0a79ca1df5d6fa24d70304e8053
 - README bytes captured: 11370
 - README truncated at capture limit: False
 - Repository ID: 985010962
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:18:48+00:00
+- Captured: 2026-12-20T19:36:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 33,018,766 |
-| JavaScript | 2,357,830 |
-| Shell | 189,899 |
+| Python | 33,088,899 |
+| JavaScript | 2,357,955 |
+| Shell | 190,682 |
 | Go | 73,124 |
 | PLSQL | 40,040 |
 | TSQL | 38,344 |
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 16
-- Forks at capture: 21
-- Last updated: 2026-12-12T16:05:27Z
-- Last pushed: 2026-12-12T19:31:46Z
+- Stars at capture: 15
+- Forks at capture: 20
+- Last updated: 2026-12-17T00:42:49Z
+- Last pushed: 2026-12-16T08:25:56Z
 - Topics: ai-agents, amazon-bedrock, anthropic, aurora, aws, claude, claude-code, database-assessment, database-migration, database-modernization, documentdb, dynamodb, elasticache, generative-ai, llm, mysql, opensearch, polyglot-persistence, postgresql, schema-design
 
 ## Required manual review

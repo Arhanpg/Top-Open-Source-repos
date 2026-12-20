@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:17:13+00:00
+- Captured: 2026-12-20T22:34:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 83
+- Stars at capture: 84
 - Forks at capture: 63
-- Last updated: 2026-12-11T09:40:10Z
-- Last pushed: 2026-12-10T02:21:41Z
+- Last updated: 2026-12-14T05:44:07Z
+- Last pushed: 2026-12-18T16:38:37Z
 - Topics: azurelocal, azurestackhci
 
 ## Required manual review

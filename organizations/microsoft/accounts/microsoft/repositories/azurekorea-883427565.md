@@ -6,8 +6,8 @@
 - Repository: [microsoft/azurekorea](https://github.com/microsoft/azurekorea)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/azurekorea/blob/main/README.md)
-- README blob SHA: 3292415c06ec57e63f040cf7eb6cf93bdfb03280
-- README bytes captured: 5500
+- README blob SHA: 077aeb7308bea043edb16147c678a8c97be13669
+- README bytes captured: 5986
 - README truncated at capture limit: False
 - Repository ID: 883427565
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:07:06+00:00
+- Captured: 2026-12-20T19:28:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,11 +32,17 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - 블로그 포스팅 가이드
+- 로컬에서 실행
 - 레포지토리 복제
 - Codespaces 구성
 - 포스트 작성 가이드
-- 포스트 업로드
-- Azure Korea 블로그
+- 작성자 등록 (최초 1회)
+- 새 글 작성
+- 본문 작성 예시
+- 구성 요소
+- 검토 및 게시
+- 라이선스 및 콘텐츠 이용
+- 문의 및 보안 신고
 
 ## README section evidence excerpts
 
@@ -50,17 +56,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 102,134 |
-| HTML | 41,783 |
-| SCSS | 38,433 |
-| CSS | 15,943 |
-| Ruby | 435 |
+| JavaScript | 98,703 |
+| CSS | 26,215 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Gemfile (capture: captured)
+- package.json (capture: captured) — dependency clues: @11ty/eleventy, fast-xml-parser, js-yaml, lucide-static, markdown-it, parse5
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -72,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 6
-- Forks at capture: 24
+- Forks at capture: 25
 - Last updated: 2026-08-31T04:19:44Z
-- Last pushed: 2026-11-18T15:28:14Z
+- Last pushed: 2026-12-19T21:04:52Z
 - Topics: azure, azure-ai, azure-ai-foundry, azure-data, azure-databricks, azure-devops, azure-ml, azure-openai, azure-tech-blog, cloud, data-engineering, devsecops, fsi, generative-ai, korea, microsoft, microsoft-fabric, microsoft-korea, mlops, technical-blog
 
 ## Required manual review

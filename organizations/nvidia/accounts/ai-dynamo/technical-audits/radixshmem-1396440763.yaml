@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:03:51+00:00'
-evidence_fingerprint: b2fdabea7a37a85a4db40a72310d8ee9d62049136db32dcbdb5c3d085392c34d
+generated_at: '2026-12-20T22:58:52+00:00'
+evidence_fingerprint: 173f35007847f83e298bffb3894a77fa9337ae128507708a845ca78289349ff5
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-10T12:28:40Z'
+  pushed_at: '2026-12-16T09:54:50Z'
   stars: 16
   readme_url: https://github.com/ai-dynamo/radixshmem/blob/main/README.md
   readme_path: README.md
@@ -31,7 +31,7 @@ repository_metadata:
   - src/indexer/component/aux_list.cpp
   repository_tree:
     status: captured
-    sha: a31cb189e31460229a905cb65701b74921c32d6f
+    sha: cda2c0391b3655a538df40e6be34fb9fc68f0a2a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -63,6 +63,7 @@ analysis:
     - github.com/grpc-ecosystem/grpc-gateway/v2
     - go.etcd.io/etcd/api/v3
     - go.etcd.io/etcd/client/pkg/v3
+    - go.etcd.io/etcd/client/v3
     - go.uber.org/multierr
     - go.uber.org/zap
     - golang.org/x/net
@@ -99,7 +100,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 4d003c9a975c4bd6f64c555419ae894237a4bf2e
+  blob_sha: 78a60ed32477dd775df40a36b06cbc963332fe9c
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -111,19 +112,19 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/registry/etcd_go/go.mod
-  blob_sha: 9252f43e84e90c881374bccf9a4254845e3c8dd3
+  blob_sha: ac75c343d24c1c772a508dc766b5d76d4eb40be4
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 1743544
-    Python: 643733
-    CMake: 47443
-    Go: 14744
+    C++: 1821738
+    Python: 685623
+    CMake: 47939
+    Go: 20045
     Shell: 7416
     Dockerfile: 3152
 - type: Git tree
   status: captured
-  sha: a31cb189e31460229a905cb65701b74921c32d6f
+  sha: cda2c0391b3655a538df40e6be34fb9fc68f0a2a
   truncated: false
 - type: source_file
   path: python/radixshmem/cli.py
@@ -131,11 +132,11 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: python/radixshmem/server.py
-  blob_sha: f26449f08a48f95d91c9015ad55a2abf27270df8
+  blob_sha: 2bb84fb160e6ba3a77aafd08bf607a78c9bced15
   retrieved: true
 - type: source_file
   path: src/indexer/client.cpp
-  blob_sha: 0783f6983659a8430ccbf94289762a79806d5f33
+  blob_sha: a0c5258d72b4cde5ff803d15c19f7d45ad5b7945
   retrieved: true
 - type: source_file
   path: src/indexer/component/aux_list.cpp

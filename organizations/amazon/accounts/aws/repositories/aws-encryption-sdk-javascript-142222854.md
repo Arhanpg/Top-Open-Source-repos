@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:24:24+00:00
+- Captured: 2026-12-20T19:21:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,8 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,534,033 |
+| TypeScript | 2,640,545 |
 | JavaScript | 388,430 |
+| Makefile | 5,675 |
 | HTML | 2,281 |
 | Shell | 795 |
 
@@ -68,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: @aws-crypto/branch-keystore-node, @aws-crypto/cache-material, @aws-crypto/caching-materials-manager-browser, @aws-crypto/caching-materials-manager-node, @aws-crypto/client-browser, @aws-crypto/client-node, @aws-crypto/decrypt-browser, @aws-crypto/decrypt-node, @aws-crypto/encrypt-browser, @aws-crypto/encrypt-node, @aws-crypto/example-browser, @aws-crypto/example-node, @aws-crypto/hkdf-node, @aws-crypto/integration-browser, @aws-crypto/integration-node, @aws-crypto/integration-vectors, @aws-crypto/kdf-ctr-mode-node, @aws-crypto/kms-keyring, @aws-crypto/kms-keyring-browser, @aws-crypto/kms-keyring-node
 - stream_mem_stress_test/package.json (capture: captured) — dependency clues: @aws-crypto/client-node, @types/express, @types/node, express, ts-node, typescript
+- test-server/Makefile (capture: captured)
+- test-server/package.json (capture: captured)
 - modules/branch-keystore-node/package.json (capture: captured) — dependency clues: @aws-crypto/kms-keyring, @aws-sdk/client-dynamodb, @aws-sdk/client-kms, @aws-sdk/util-dynamodb, tslib, uuid
 - modules/cache-material/package.json (capture: captured) — dependency clues: @aws-crypto/material-management, @aws-crypto/serialize, @types/lru-cache, lru-cache, tslib
-- modules/caching-materials-manager-browser/package.json (capture: captured) — dependency clues: @aws-crypto/cache-material, @aws-crypto/material-management-browser, @aws-crypto/serialize, @aws-crypto/web-crypto-backend, @aws-sdk/util-base64, @smithy/util-utf8, tslib
-- modules/caching-materials-manager-node/package.json (capture: captured) — dependency clues: @aws-crypto/cache-material, @aws-crypto/material-management-node, tslib
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -85,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 260
 - Forks at capture: 69
 - Last updated: 2026-12-13T03:00:56Z
-- Last pushed: 2026-12-11T20:50:22Z
+- Last pushed: 2026-12-18T23:34:32Z
 - Topics: Not supplied
 
 ## Required manual review

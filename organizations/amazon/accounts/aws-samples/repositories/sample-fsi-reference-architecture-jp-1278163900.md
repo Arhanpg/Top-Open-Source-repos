@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:17:49+00:00
+- Captured: 2026-12-20T21:31:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 1,523,926 |
-| Python | 786,616 |
+| Python | 1,374,925 |
 | HTML | 361,610 |
 | JavaScript | 155,426 |
-| CSS | 19,524 |
+| CSS | 43,574 |
 | Shell | 9,815 |
 | HCL | 9,501 |
 | Dockerfile | 1,995 |
@@ -69,12 +69,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- skills/aws-architecture-svg/scripts/pyproject.toml (capture: captured) — dependency clues: cairosvg, pillow, pyvips, pyvips-binary
 - skills/aws-blogs/scripts/pyproject.toml (capture: captured)
 - skills/aws-blogs/scripts/requirements.txt (capture: captured)
 - skills/aws-customer-references/scripts/pyproject.toml (capture: captured)
 - skills/aws-customer-references/scripts/requirements.txt (capture: captured)
 - skills/aws-security-bulletins/scripts/pyproject.toml (capture: captured)
-- skills/aws-security-bulletins/scripts/requirements.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -88,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 0
 - Last updated: 2026-12-02T01:05:20Z
-- Last pushed: 2026-12-11T20:37:05Z
+- Last pushed: 2026-12-17T23:41:57Z
 - Topics: Not supplied
 
 ## Required manual review

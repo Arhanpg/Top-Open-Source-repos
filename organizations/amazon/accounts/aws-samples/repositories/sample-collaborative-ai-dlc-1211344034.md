@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-collaborative-ai-dlc/blob/main/README.md)
-- README blob SHA: 33a9ea7d037ab4a91b38b3e961734e941a9df5a0
-- README bytes captured: 36812
+- README blob SHA: 7225f2d0fc54f9a6796487f2b684665bb06c8e6a
+- README bytes captured: 36805
 - README truncated at capture limit: False
 - Repository ID: 1211344034
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:39:48+00:00
+- Captured: 2026-12-20T20:38:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,14 +88,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 16,309,340 |
-| TypeScript | 7,149,522 |
-| HCL | 1,241,371 |
-| Shell | 140,139 |
+| JavaScript | 17,504,320 |
+| TypeScript | 7,713,510 |
+| HCL | 1,352,927 |
+| Shell | 188,706 |
 | Python | 37,894 |
+| CSS | 20,153 |
 | Dockerfile | 13,065 |
-| CSS | 12,249 |
-| HTML | 1,691 |
+| HTML | 1,825 |
 | Cedar | 694 |
 
 ## Build and dependency manifest paths
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 198
-- Forks at capture: 83
-- Last updated: 2026-12-13T11:28:26Z
-- Last pushed: 2026-12-13T14:10:01Z
+- Stars at capture: 208
+- Forks at capture: 88
+- Last updated: 2026-12-19T05:16:00Z
+- Last pushed: 2026-12-19T22:04:56Z
 - Topics: Not supplied
 
 ## Required manual review

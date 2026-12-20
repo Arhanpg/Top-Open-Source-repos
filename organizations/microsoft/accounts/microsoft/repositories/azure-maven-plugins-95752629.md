@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:23:49+00:00
+- Captured: 2026-12-20T18:48:48+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,9 +81,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 292
-- Forks at capture: 163
+- Forks at capture: 164
 - Last updated: 2026-10-26T01:37:44Z
-- Last pushed: 2026-12-02T01:02:59Z
+- Last pushed: 2026-12-18T02:05:27Z
 - Topics: azure, azure-functions, azure-webapp, maven-plugin
 
 ## Required manual review

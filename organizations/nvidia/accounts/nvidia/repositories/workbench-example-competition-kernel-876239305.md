@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-competition-kernel](https://github.com/NVIDIA/workbench-example-competition-kernel)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-competition-kernel/blob/main/README.md)
-- README blob SHA: 342a0cd63b4f8b55fe20830934cb5df233b15500
-- README bytes captured: 8675
+- README blob SHA: 7bdf75e072a8bf58bf3906332c434b29fe68b37b
+- README bytes captured: 16147
 - README truncated at capture limit: False
 - Repository ID: 876239305
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:32:54+00:00
+- Captured: 2026-12-20T20:05:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA If you do not AI Workbench will prompt
+> **Archived: NVIDIA AI Workbench If you do not AI Workbench will prompt
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - Table of Contents
 - NVIDIA AI Workbench: Introduction [![Open In AI Workbench](https://img.shields.io/badge/Open_In-AI_Workbench-76B900)](https://ngc.nvidia.com/open-ai-workbench/aHR0cHM6Ly9naXRodWIuY29tL05WSURJQS93b3JrYmVuY2gtZXhhbXBsZS1rYWdnbGUtYW55d2hlcmU=)
 - Project Description
@@ -45,9 +51,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Project Description
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Tutorial (Desktop App)
 
@@ -64,7 +70,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Shell | 597 |
-| Jupyter Notebook | 388 |
 
 ## Build and dependency manifest paths
 
@@ -77,14 +82,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
 - Forks at capture: 13
-- Last updated: 2026-07-21T12:39:05Z
-- Last pushed: 2024-10-22T17:58:56Z
+- Last updated: 2026-12-17T16:56:57Z
+- Last pushed: 2026-12-17T16:52:33Z
 - Topics: Not supplied
 
 ## Required manual review

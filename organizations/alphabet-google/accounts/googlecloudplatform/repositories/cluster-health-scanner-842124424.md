@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:12:36+00:00
+- Captured: 2026-12-20T19:18:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 40
 - Forks at capture: 12
 - Last updated: 2026-11-17T08:10:27Z
-- Last pushed: 2026-12-11T12:57:17Z
+- Last pushed: 2026-12-18T16:48:59Z
 - Topics: gpu, gpu-benchmark, tpu, tpu-benchmarks, tpus
 
 ## Required manual review

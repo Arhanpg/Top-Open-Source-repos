@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:58:00+00:00
+- Generated: 2026-12-20T22:52:26+00:00
 
 ## Project purpose
 
-FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded FAT file system which was recently acquired by [Real Time Engineers ltd](). for use with and without FreeRTOS.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md
-- README SHA: 9de8194d406939e5f0383d36c895c66417b20a26
+- README SHA: f95467506b6a6c23c9108ab7a0d87530d6592f15
 - Manifests: CMakeLists.txt, portable/CMakeLists.txt, test/CMakeLists.txt, test/build-combination/CMakeLists.txt, test/unit-test/CMakeLists.txt
 - Sampled source files: ff_crc.c, ff_dev_support.c, ff_error.c, ff_fat.c
 - Git tree state: captured
-- Evidence fingerprint: 76a7ba38224d342446bf070b60a465aafc47d9cec8157b79cfa56dd5835e8e1c
+- Evidence fingerprint: c742189f9ab5d0520ada206a19cbbab5335690562981710dedbef2d242056c83
 
 ## Unverified / unknown
 

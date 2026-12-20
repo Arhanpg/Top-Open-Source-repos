@@ -6,8 +6,8 @@
 - Repository: [SAP/smart-test-picker](https://github.com/SAP/smart-test-picker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/smart-test-picker/blob/main/README.md)
-- README blob SHA: 1a2c52f6d4748e9579414e8f67688e4308a74f64
-- README bytes captured: 11623
+- README blob SHA: 5c8bb9d0ca1badbeb07d3f8e2517fc81e448dd8e
+- README bytes captured: 12606
 - README truncated at capture limit: False
 - Repository ID: 1253346370
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:09:05+00:00
+- Captured: 2026-12-20T21:00:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 2,354,350 |
+| Java | 2,541,185 |
 | Python | 37,371 |
 | Shell | 1,985 |
 
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 13
+- Stars at capture: 14
 - Forks at capture: 2
-- Last updated: 2026-11-21T08:36:51Z
-- Last pushed: 2026-11-24T14:57:20Z
+- Last updated: 2026-12-16T06:50:01Z
+- Last pushed: 2026-12-19T22:47:09Z
 - Topics: ci-cd, code-coverage, developer-tools, git-diff, gradle-plugin, jacoco, java, junit5, maven-plugin, regression-testing, rts, test-optimization, test-selection
 
 ## Required manual review

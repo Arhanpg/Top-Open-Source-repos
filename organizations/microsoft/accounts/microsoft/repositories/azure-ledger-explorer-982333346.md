@@ -6,8 +6,8 @@
 - Repository: [microsoft/Azure-Ledger-Explorer](https://github.com/microsoft/Azure-Ledger-Explorer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Azure-Ledger-Explorer/blob/main/README.md)
-- README blob SHA: a7d74983532f7447471b887847b5bd9cd03c15cb
-- README bytes captured: 5992
+- README blob SHA: 3dc70ec319c13fbd5beb9db94a70671fdcebfce2
+- README bytes captured: 6169
 - README truncated at capture limit: False
 - Repository ID: 982333346
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:41:57+00:00
+- Captured: 2026-12-20T18:41:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,351,522 |
+| TypeScript | 1,407,702 |
 | JavaScript | 12,357 |
 | PowerShell | 8,409 |
 | HTML | 2,374 |
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 4
 - Last updated: 2026-11-10T23:44:06Z
-- Last pushed: 2026-12-10T11:16:14Z
+- Last pushed: 2026-12-17T17:08:01Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T19:16:56+00:00
+- Captured: 2026-12-20T21:31:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 169,679 |
+| Ruby | 169,680 |
 | HTML | 279 |
 
 ## Build and dependency manifest paths
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 60
-- Forks at capture: 54
+- Forks at capture: 53
 - Last updated: 2026-11-06T17:45:04Z
-- Last pushed: 2026-11-06T17:45:00Z
+- Last pushed: 2026-12-15T00:17:31Z
 - Topics: Not supplied
 
 ## Required manual review

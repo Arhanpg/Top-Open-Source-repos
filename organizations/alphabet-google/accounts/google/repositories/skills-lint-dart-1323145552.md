@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:49:11+00:00
+- Captured: 2026-12-20T21:05:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dart | 2,123,242 |
+| Dart | 2,180,134 |
 | Shell | 8,655 |
 | Ruby | 2,062 |
 | Go Template | 1,090 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 7
-- Forks at capture: 8
-- Last updated: 2026-12-09T16:33:02Z
-- Last pushed: 2026-12-09T22:08:52Z
+- Stars at capture: 8
+- Forks at capture: 11
+- Last updated: 2026-12-19T08:12:32Z
+- Last pushed: 2026-12-16T22:04:54Z
 - Topics: Not supplied
 
 ## Required manual review

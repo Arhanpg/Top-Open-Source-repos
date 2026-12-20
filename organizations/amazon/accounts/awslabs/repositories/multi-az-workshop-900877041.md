@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:13:24+00:00
+- Captured: 2026-12-20T21:06:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,21 +51,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 974,332 |
-| Python | 226,174 |
-| C# | 113,154 |
+| TypeScript | 951,858 |
+| Python | 238,433 |
+| Rust | 201,857 |
 | Shell | 2,589 |
+| Dockerfile | 2,214 |
 | JavaScript | 1,311 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-cdk/lambda-layer-kubectl-v35, @cdklabs/multi-az-observability, @cre/constructs, @stylistic/eslint-plugin, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, commit-and-tag-version, constructs, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, fast-check, jest, jest-junit, projen
-- build/dockerfile (capture: captured)
+- Cargo.toml (capture: captured)
+- package.json (capture: captured) — dependency clues: @aws-cdk/lambda-layer-kubectl-v37, @cdklabs/multi-az-observability, @cre/constructs, @stylistic/eslint-plugin, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, commit-and-tag-version, constructs, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, fast-check, jest, jest-junit, projen
 - cre-constructs/package.json (capture: captured)
-- src/app/multi-az-workshop-application.csproj (capture: captured)
-- test/app/MultiAzWorkshopApplication.Tests.csproj (capture: captured)
+- test/contract/Cargo.toml (capture: captured) — dependency clues: anyhow, axum, rcgen, serde, serde_json, tokio, ureq
+- src/app/emf-axum/Cargo.toml (capture: captured) — dependency clues: axum, emf, http, serde_json, tokio, tower
+- src/app/emf-tracing/Cargo.toml (capture: captured) — dependency clues: emf, serde_json, tracing, tracing-subscriber
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 2
 - Last updated: 2026-11-09T00:17:14Z
-- Last pushed: 2026-12-13T00:15:12Z
+- Last pushed: 2026-12-20T01:19:57Z
 - Topics: Not supplied
 
 ## Required manual review

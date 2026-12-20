@@ -6,8 +6,8 @@
 - Repository: [aws/jsii-rosetta](https://github.com/aws/jsii-rosetta)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/jsii-rosetta/blob/main/README.md)
-- README blob SHA: 7c98ca01fa8e2b55dcd6dd7cd321d3062da36391
-- README bytes captured: 20254
+- README blob SHA: ed3d4a8b35f9d6c1ec870031bfdbcfd5c5b4e3b9
+- README bytes captured: 20775
 - README truncated at capture limit: False
 - Repository ID: 598711841
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:49:12+00:00
+- Captured: 2026-12-20T22:25:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 734,155 |
+| TypeScript | 739,588 |
 | Go | 13,055 |
 | Java | 13,038 |
 | C# | 10,583 |
@@ -95,7 +95,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @jsii/check-node, @jsii/spec, @types/commonmark, @types/jest, @types/node, @types/semver, @types/tar, @types/workerpool, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @xmldom/xmldom, chalk, commonmark, constructs, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import
+- package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @jsii/check-node, @jsii/spec, @types/commonmark, @types/jest, @types/node, @types/semver, @types/tar, @types/workerpool, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @typescript/native, @xmldom/xmldom, chalk, commonmark, constructs, eslint, eslint-config-prettier, eslint-import-resolver-typescript
 - test/translations/structs/optional_array_compile_stub/go.mod (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 30
-- Forks at capture: 26
-- Last updated: 2026-12-07T11:45:32Z
-- Last pushed: 2026-12-13T05:12:38Z
+- Forks at capture: 30
+- Last updated: 2026-12-18T12:32:37Z
+- Last pushed: 2026-12-20T05:09:49Z
 - Topics: aws, cdk, constructs, jsii, jsii-rosetta, transpiler, typescript
 
 ## Required manual review

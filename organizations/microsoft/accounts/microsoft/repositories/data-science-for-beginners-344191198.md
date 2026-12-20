@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:46:15+00:00
+- Captured: 2026-12-20T22:01:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 38346
-- Forks at capture: 7720
-- Last updated: 2026-12-13T14:19:18Z
-- Last pushed: 2026-12-13T10:20:30Z
+- Stars at capture: 38446
+- Forks at capture: 7749
+- Last updated: 2026-12-20T04:47:54Z
+- Last pushed: 2026-12-19T22:55:47Z
 - Topics: data-analysis, data-science, data-visualization, microsoft-for-beginners, pandas, python
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:02:46+00:00
+- Captured: 2026-12-20T19:41:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,8 +58,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 3,873,858 |
-| Python | 3,523,183 |
+| JavaScript | 4,036,430 |
+| Python | 3,791,418 |
 
 ## Build and dependency manifest paths
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 19
+- Stars at capture: 20
 - Forks at capture: 4
-- Last updated: 2026-11-30T17:30:12Z
-- Last pushed: 2026-12-01T12:10:41Z
+- Last updated: 2026-12-12T16:34:15Z
+- Last pushed: 2026-12-17T14:54:14Z
 - Topics: ai-agent, data-analytics, data-foundation, enterprise-ai, google, google-cloud, sap
 
 ## Required manual review

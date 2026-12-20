@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:46:20+00:00
+- Captured: 2026-12-20T18:44:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,19 +77,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 989,474 |
+| C# | 991,420 |
 | Dockerfile | 1,380 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- AWS.Messaging.sln (capture: captured)
 - sampleapps/AppHost/AppHost.csproj (capture: captured)
 - sampleapps/LambdaMessaging/LambdaMessaging.csproj (capture: captured)
 - sampleapps/PollyIntegration/PollyIntegration.csproj (capture: captured)
 - sampleapps/PublisherAPI/PublisherAPI.csproj (capture: captured)
 - sampleapps/SubscriberService/SubscriberService.csproj (capture: captured)
+- src/AWS.Messaging.Lambda/AWS.Messaging.Lambda.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,9 +101,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 144
-- Forks at capture: 27
+- Forks at capture: 28
 - Last updated: 2026-10-21T17:05:18Z
-- Last pushed: 2026-12-11T19:08:18Z
+- Last pushed: 2026-12-15T17:29:54Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:30:28+00:00
+- Generated: 2026-12-20T22:46:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, source/agent-runtime/package.json, source/api-client/package.json, source/api-model/build.gradle.kts, source/api-model/package.json, source/api-server/package.json
 - Sampled source files: source/frontend/src/domains/blueprints/components/forms/index.ts, source/frontend/src/mocks/handlers/index.ts, source/frontend/src/mocks/server.ts, source/lambdas/account-cleanup/durable-cleanup-orchestration/src/steps/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 2524a9e1e3a047d0ad00ba9026c6160f2c6628ad0b06e33d63895aad469f7af7
+- Evidence fingerprint: 782154e65e9fc2cf59a505eb464222e4633894a89fffc518dc42ab65a2f4ac93
 
 ## Unverified / unknown
 

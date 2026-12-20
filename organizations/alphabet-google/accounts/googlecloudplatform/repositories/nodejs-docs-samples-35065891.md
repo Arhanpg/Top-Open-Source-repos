@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:02:01+00:00
+- Captured: 2026-12-20T22:36:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 6,056,756 |
+| JavaScript | 6,056,740 |
 | Shell | 56,326 |
 | HTML | 32,796 |
 | Dockerfile | 28,631 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2995
-- Forks at capture: 2029
-- Last updated: 2026-12-11T13:51:36Z
-- Last pushed: 2026-12-11T16:31:02Z
+- Stars at capture: 2997
+- Forks at capture: 2031
+- Last updated: 2026-12-19T22:33:21Z
+- Last pushed: 2026-12-18T14:26:18Z
 - Topics: api, cloud, examples, google-cloud, javascript, nodejs, sample, samples
 
 ## Required manual review

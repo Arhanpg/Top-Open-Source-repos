@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-api-proxy-for-multi-region-location-service](https://github.com/aws-samples/sample-api-proxy-for-multi-region-location-service)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-api-proxy-for-multi-region-location-service/blob/main/README.md)
-- README blob SHA: bc4a610b9a8c0f60c942e5ab4f2b418c31ce5f60
-- README bytes captured: 39783
+- README blob SHA: 3f9f85cc7749c66bd6c41ac7f0647a6bdc374593
+- README bytes captured: 53052
 - README truncated at capture limit: False
 - Repository ID: 1310755086
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:41:09+00:00
+- Captured: 2026-12-20T19:10:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,15 +36,17 @@ This is repository-owner metadata, not an independently verified technical summa
 - Features
 - How Multi-Region Routing Works
 - Architecture
+- Map data attribution
 - API protection & security notes
 - API endpoints
 - Prerequisites
 - Environment Variables
 - The Country→Region Mapping File
+- Country resolution (`COUNTRY_RESOLVER`)
+- Updating the country boundary data
 - Identify a place by clicking the map
 - Map label language
 - The cheap path for a language-only change
-- Upstream cache behavior (measured)
 - Deployment
 - 0. Create the mapping file
 - then edit config/country-region-map.json for your regions/countries
@@ -57,10 +59,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Log in to ECR
 - Build and push (config/country-region-map.json must exist — it is baked into the image)
 - 4. Optional: edge rate limiting with AWS WAF
-- Updating the country→region mapping
-- Tests
-- Security
-- License
+- App / API distribution
+- Map-tile distribution (higher limit; tune to your traffic)
 
 ## README section evidence excerpts
 
@@ -88,8 +88,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 231,682 |
-| HTML | 43,178 |
+| JavaScript | 276,530 |
+| HTML | 45,230 |
 | Shell | 9,292 |
 | Dockerfile | 795 |
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-09-08T15:08:19Z
-- Last pushed: 2026-10-31T08:36:10Z
+- Last pushed: 2026-12-18T07:15:53Z
 - Topics: address-autocomplete, amazon-location-service, api-key-security, api-proxy, aws-sample, geocoding, maplibre-gl, maps, multi-region, reverse-geocoding, serverless-proxy
 
 ## Required manual review

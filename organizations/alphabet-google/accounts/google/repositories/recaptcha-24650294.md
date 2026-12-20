@@ -6,7 +6,7 @@
 - Repository: [google/recaptcha](https://github.com/google/recaptcha)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/recaptcha/blob/main/README.md)
-- README blob SHA: f02eae54b4ee1d346cdf2d4e085beb9fa20ced2c
+- README blob SHA: 69bf2e9f27c973d452f42bdc9fe8e5036717b0cc
 - README bytes captured: 9336
 - README truncated at capture limit: False
 - Repository ID: 24650294
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:00:42+00:00
+- Captured: 2026-12-20T19:53:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 104,010 |
+| PHP | 113,089 |
 
 ## Build and dependency manifest paths
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 3581
-- Forks at capture: 769
-- Last updated: 2026-11-25T00:29:06Z
-- Last pushed: 2026-11-19T11:22:51Z
+- Stars at capture: 3584
+- Forks at capture: 766
+- Last updated: 2026-12-19T11:20:15Z
+- Last pushed: 2026-12-16T13:46:01Z
 - Topics: abuse, recaptcha, spam
 
 ## Required manual review

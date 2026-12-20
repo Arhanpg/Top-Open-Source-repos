@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:25:18+00:00
+- Generated: 2026-12-20T22:51:52+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Rust
 - Frameworks/libraries: Unknown / not established
 - Dependency names: bitvec, bytes, convert_case, dyn-clone, dyn-eq, dyn-hash, exitcode, futures, generator, indexmap, lazy_static, log, merging-iterator, num-integer, num_cpus, paste, proc-macro2, quote, rand, rand_pcg, rayon, scoped-tls, serde, serde_json, serial_test, simplelog, smallvec, syn, tokio, traceforge-macros, z3
 - Build/package tools: Cargo manifest
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, traceforge-macros/Cargo.toml, traceforge/Cargo.toml
 - Sampled source files: traceforge-macros/src/lib.rs, traceforge/src/future/mod.rs, traceforge/src/lib.rs, traceforge/src/monitors/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 9a36d300b1c097465e5f0128c52c0c493521c56588b2d67c6e34d8e44483fbc4
+- Evidence fingerprint: 5b677c13910de2a024b34e7008b8a80d61beb8246c2de383521f35d5411ca25d
 
 ## Unverified / unknown
 

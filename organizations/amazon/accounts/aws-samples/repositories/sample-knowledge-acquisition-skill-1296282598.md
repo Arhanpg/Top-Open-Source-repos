@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-knowledge-acquisition-skill](https://github.com/aws-samples/sample-knowledge-acquisition-skill)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-knowledge-acquisition-skill/blob/main/README.md)
-- README blob SHA: 49144a5edb919f3e2e5b30f9d7b227ca35e355f3
-- README bytes captured: 12669
+- README blob SHA: d2ffab99bc419e7b09ccc8daaad32cec128b83fe
+- README bytes captured: 12847
 - README truncated at capture limit: False
 - Repository ID: 1296282598
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:28:27+00:00
+- Captured: 2026-12-20T22:18:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 182,667 |
+| Python | 204,323 |
 | TypeScript | 58,496 |
 | JavaScript | 18,930 |
 | Shell | 11,808 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 8
+- Stars at capture: 9
 - Forks at capture: 0
-- Last updated: 2026-10-26T13:45:07Z
-- Last pushed: 2026-12-01T08:53:38Z
+- Last updated: 2026-12-18T07:19:27Z
+- Last pushed: 2026-12-17T05:12:13Z
 - Topics: Not supplied
 
 ## Required manual review

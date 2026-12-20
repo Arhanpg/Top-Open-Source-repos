@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:41:56+00:00
+- Generated: 2026-12-20T23:02:36+00:00
 
 ## Project purpose
 
@@ -54,17 +54,17 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: bin
 - Why does security scanner show that a docker image has a CVE?: If a security scanner reports that an amazoncorretto image includes a CVE, the first recommended action is to pull an updated version of this image with docker pull amazoncorretto: .
 - Why does security scanner show that a docker image has a CVE?: If no updated image is available, run the appropriate command to update packages for the platform in your Dockerfiles or running systems to resolve the issue immediately.
 - Why does security scanner show that a docker image has a CVE?: * AmazonLinux 2023 (default images): dnf update -y --security --releasever=latest
-- Why does security scanner show that a docker image has a CVE?: * AmazonLinux 2 and many other RPM based distrobutions: yum update -y --security
+- Why does security scanner show that a docker image has a CVE?: * AmazonLinux 2 and many other RPM based distributions: yum update -y --security
 - Why does security scanner show that a docker image has a CVE?: * AlpineLinux: apk -U upgrade
 
 ## Evidence and provenance
 
 - README: https://github.com/corretto/corretto-docker/blob/main/README.md
-- README SHA: add77e1cc23ed5ea4e69404e22306b8feab87b5c
+- README SHA: 3b7f3c3c743efaa5327b7a62b8fa9daf63bce794
 - Manifests: 11/headful/al2023/Dockerfile, 11/headful/al2027/Dockerfile, 11/headless/al2/Dockerfile, 11/headless/al2023/Dockerfile, 11/headless/al2027/Dockerfile, 11/jdk/al2-generic/Dockerfile
 - Sampled source files: bin/apply-template.py, bin/create-images.sh, bin/tag-generator.py, bin/test-image.sh
 - Git tree state: captured
-- Evidence fingerprint: 38c8440331f1d856f04a496f0d16029037bc2a3ae36075cb2971cca40aa0c303
+- Evidence fingerprint: bffc152e2960f461f8f4d9e2f23ea7aa7976ab21085cfed6328c1ee3dd8d4128
 
 ## Unverified / unknown
 

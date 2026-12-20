@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:29:24+00:00
+- Captured: 2026-12-20T19:20:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,10 +54,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- requirements.txt (capture: captured) — dependency clues: babel, backrefs, certifi, charset-normalizer, click, colorama, ghp-import, idna, jinja2, markdown, markupsafe, mergedeep, mkdocs, mkdocs-get-deps, mkdocs-material, mkdocs-material-extensions, packaging, paginate, pathspec, platformdirs
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -65,10 +65,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 88
-- Forks at capture: 32
-- Last updated: 2026-07-19T01:42:19Z
-- Last pushed: 2026-12-02T17:20:45Z
+- Stars at capture: 87
+- Forks at capture: 33
+- Last updated: 2026-12-08T05:53:17Z
+- Last pushed: 2026-12-16T15:54:42Z
 - Topics: Not supplied
 
 ## Required manual review

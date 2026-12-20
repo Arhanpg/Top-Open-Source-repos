@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:20:09+00:00
+- Captured: 2026-12-20T20:10:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 10,524,818 |
+| C# | 10,536,320 |
 | HTML | 152,461 |
 | JavaScript | 36,535 |
 | PowerShell | 14,758 |
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 2025
-- Forks at capture: 493
-- Last updated: 2026-12-12T06:14:02Z
-- Last pushed: 2026-12-13T05:24:27Z
+- Stars at capture: 2024
+- Forks at capture: 495
+- Last updated: 2026-12-17T15:22:37Z
+- Last pushed: 2026-12-18T06:08:20Z
 - Topics: azure, azure-functions, azure-webjobs-sdk, serverless
 
 ## Required manual review

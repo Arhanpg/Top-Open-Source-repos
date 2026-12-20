@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:29:12+00:00
+- Captured: 2026-12-20T19:03:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -112,7 +112,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-18T16:53:11Z
-- Last pushed: 2026-12-11T09:34:01Z
+- Last pushed: 2026-12-14T00:00:28Z
 - Topics: amazon-managed-blockchain, aws-samples, blockchain, chaincode, data-migration, dynamodb, hyperledger-fabric, ledger, migration, postgresql, private-data, sample-code, typescript
 
 ## Required manual review

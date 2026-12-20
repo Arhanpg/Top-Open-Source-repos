@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-crm-agent-eval](https://github.com/aws-samples/sample-crm-agent-eval)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-crm-agent-eval/blob/main/README.md)
-- README blob SHA: 01667377da6cb4562d7d7ef3c813bb25ababb736
-- README bytes captured: 40800
+- README blob SHA: 8dec5bddc7bfe12372a85824e7f4095afce8daab
+- README bytes captured: 40975
 - README truncated at capture limit: False
 - Repository ID: 1443158294
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:47:48+00:00
+- Captured: 2026-12-20T20:51:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,15 +79,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 14,442,024 |
-| TypeScript | 2,002,083 |
+| Python | 14,490,602 |
+| TypeScript | 2,002,237 |
 | HCL | 463,303 |
-| Shell | 312,761 |
+| Shell | 312,897 |
 | JavaScript | 37,212 |
 | CSS | 19,361 |
 | Makefile | 7,866 |
+| Dockerfile | 1,966 |
 | HTML | 1,961 |
-| Dockerfile | 1,955 |
 
 ## Build and dependency manifest paths
 
@@ -109,10 +109,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 2
+- Stars at capture: 3
 - Forks at capture: 0
-- Last updated: 2026-12-05T02:37:29Z
-- Last pushed: 2026-12-11T07:48:25Z
+- Last updated: 2026-12-17T21:17:24Z
+- Last pushed: 2026-12-16T05:52:34Z
 - Topics: agentcore-gateway, agentcore-runtime, agentic-ai, bedrock, bedrock-agentcore, cognito, crm, eval, eval-harness, evals, evaluation-framework, evaluation-harness, evaluations, genai, genai-models, genai-poc, genai-security, mcp, mcp-server, mcp-servers
 
 ## Required manual review

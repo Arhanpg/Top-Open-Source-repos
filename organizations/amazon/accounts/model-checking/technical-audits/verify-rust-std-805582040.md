@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:34:56+00:00
+- Generated: 2026-12-20T22:41:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: library/Cargo.toml, testable-simd-models/Cargo.toml, doc/mdbook-metrics/Cargo.toml, library/alloc/Cargo.toml, library/alloctests/Cargo.toml, library/compiler-builtins/Cargo.toml
 - Sampled source files: doc/mdbook-metrics/src/main.rs, library/alloc/src/collections/binary_heap/mod.rs, library/alloc/src/collections/btree/mod.rs, library/alloc/src/collections/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 45614f34eb7e3e341987091773ba8fa04a77b023ddf7fa8cb773ea4a23f47b69
+- Evidence fingerprint: 5beb74c6a091732df202d7f99af595dd2c75c17b3b40be38aef833ed9643895d
 
 ## Unverified / unknown
 

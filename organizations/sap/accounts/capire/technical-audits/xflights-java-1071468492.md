@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T14:57:49+00:00
+- Generated: 2026-12-20T22:48:55+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pom.xml, db/package.json, srv/pom.xml, apis/data-service/pom.xml
 - Sampled source files: srv/src/main/java/sap/capire/xflights/Application.java
 - Git tree state: captured
-- Evidence fingerprint: d39dc7bd44119af2684ed27cdae9a892585bfcbe9bff2ffd102914b65f577165
+- Evidence fingerprint: 36d65df717f59357084fbdc3c0a8975598b2bbc3be044d4ce4fc1ab737cc797c
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-20T12:54:46+00:00
+Updated: 2026-12-20T23:05:44+00:00
 
 ## Status counts
 
-- evidence_only: 290
+- evidence_only: 292
 - insufficient_evidence: 2
 - manual_reviewed: 7
 
@@ -53,6 +53,7 @@ Updated: 2026-12-20T12:54:46+00:00
 | cos-mcp-969914972 | evidence_only | [cos-mcp-969914972.md](cos-mcp-969914972.md) | [cos-mcp-969914972.yaml](cos-mcp-969914972.yaml) |
 | covo-audio-1182868007 | manual_reviewed | [covo-audio-1182868007.md](covo-audio-1182868007.md) | [covo-audio-1182868007.yaml](covo-audio-1182868007.yaml) |
 | cuarewardbench-1244147963 | evidence_only | [cuarewardbench-1244147963.md](cuarewardbench-1244147963.md) | [cuarewardbench-1244147963.yaml](cuarewardbench-1244147963.yaml) |
+| data-center-operations-1497402985 | evidence_only | [data-center-operations-1497402985.md](data-center-operations-1497402985.md) | [data-center-operations-1497402985.yaml](data-center-operations-1497402985.yaml) |
 | dcache-177738321 | evidence_only | [dcache-177738321.md](dcache-177738321.md) | [dcache-177738321.yaml](dcache-177738321.yaml) |
 | deepx-core-350930956 | evidence_only | [deepx-core-350930956.md](deepx-core-350930956.md) | [deepx-core-350930956.yaml](deepx-core-350930956.yaml) |
 | depthcrafter-852027111 | evidence_only | [depthcrafter-852027111.md](depthcrafter-852027111.md) | [depthcrafter-852027111.yaml](depthcrafter-852027111.yaml) |
@@ -127,6 +128,7 @@ Updated: 2026-12-20T12:54:46+00:00
 | light-sq-1293256827 | evidence_only | [light-sq-1293256827.md](light-sq-1293256827.md) | [light-sq-1293256827.yaml](light-sq-1293256827.yaml) |
 | lightdiffusionflow-693072929 | evidence_only | [lightdiffusionflow-693072929.md](lightdiffusionflow-693072929.md) | [lightdiffusionflow-693072929.yaml](lightdiffusionflow-693072929.yaml) |
 | lightningmoba-1448262441 | evidence_only | [lightningmoba-1448262441.md](lightningmoba-1448262441.md) | [lightningmoba-1448262441.yaml](lightningmoba-1448262441.yaml) |
+| livoice-simul-1496248258 | evidence_only | [livoice-simul-1496248258.md](livoice-simul-1496248258.md) | [livoice-simul-1496248258.yaml](livoice-simul-1496248258.yaml) |
 | lkimagekit-116080655 | evidence_only | [lkimagekit-116080655.md](lkimagekit-116080655.md) | [lkimagekit-116080655.yaml](lkimagekit-116080655.yaml) |
 | llm-hunyuan-t1-951663217 | evidence_only | [llm-hunyuan-t1-951663217.md](llm-hunyuan-t1-951663217.md) | [llm-hunyuan-t1-951663217.yaml](llm-hunyuan-t1-951663217.yaml) |
 | loli-profiler-344332325 | evidence_only | [loli-profiler-344332325.md](loli-profiler-344332325.md) | [loli-profiler-344332325.yaml](loli-profiler-344332325.yaml) |

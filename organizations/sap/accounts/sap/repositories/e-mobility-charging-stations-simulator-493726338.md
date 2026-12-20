@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:30:24+00:00
+- Captured: 2026-12-20T18:44:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,007,817 |
+| TypeScript | 8,072,121 |
 | Python | 228,227 |
 | Vue | 79,513 |
 | CSS | 51,264 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 233
-- Forks at capture: 103
-- Last updated: 2026-12-09T08:37:47Z
-- Last pushed: 2026-12-13T14:24:10Z
+- Stars at capture: 234
+- Forks at capture: 102
+- Last updated: 2026-12-15T15:02:00Z
+- Last pushed: 2026-12-20T03:09:49Z
 - Topics: charging-station, load-testing, ocpp, ocpp-j, ocpp16, ocpp20
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:35:11+00:00
+- Generated: 2026-12-20T22:52:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, python/pyproject.toml
 - Sampled source files: python/src/coreai_models/__init__.py, python/src/coreai_models/_constants.py, python/src/coreai_models/_hf.py, python/src/coreai_models/converter.py
 - Git tree state: captured
-- Evidence fingerprint: c9bc41d1993da41eb65ac18525ba946485996963610eb791249cfac90b7add0a
+- Evidence fingerprint: b6d05378b223d0fedc684f92e14859208c3c2fcc901091b28766a18cb6beb86c
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:45:08+00:00
+- Captured: 2026-12-20T20:59:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 439,758 |
+| Python | 555,640 |
 | HTML | 123,346 |
 | CSS | 13,767 |
 | Shell | 7,599 |
@@ -87,22 +87,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - requirements.txt (capture: captured) — dependency clues: Flask, Flask-SocketIO, Pillow, azure-identity, eventlet, gunicorn, openai, python-dotenv, python-engineio, python-socketio, simple-websocket
+- reproduce_paper_results/requirements.txt (capture: captured) — dependency clues: matplotlib, nltk, numpy, pandas, scipy, seaborn, statsmodels
 - uncertainty_grading/pyproject.toml (capture: captured) — dependency clues: Flask, gunicorn, python-dotenv, waitress
 - uncertainty_grading/requirements.txt (capture: captured) — dependency clues: Flask, gunicorn, python-dotenv, waitress
+- uncertainty_grading/reproduce_paper_results/requirements.txt (capture: captured) — dependency clues: matplotlib, numpy, pandas, scipy, statsmodels
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 0
-- Forks at capture: 0
-- Last updated: 2026-11-17T14:38:42Z
-- Last pushed: 2026-11-20T14:31:03Z
+- Stars at capture: 2
+- Forks at capture: 1
+- Last updated: 2026-12-15T13:01:17Z
+- Last pushed: 2026-12-15T13:00:44Z
 - Topics: Not supplied
 
 ## Required manual review

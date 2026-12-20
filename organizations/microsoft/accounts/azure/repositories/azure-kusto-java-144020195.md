@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:33:21+00:00
+- Captured: 2026-12-20T20:57:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Java | 1,001,390 |
-| Kotlin | 623,366 |
+| Kotlin | 732,671 |
 
 ## Build and dependency manifest paths
 
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 45
-- Forks at capture: 50
+- Forks at capture: 51
 - Last updated: 2026-12-09T14:49:33Z
-- Last pushed: 2026-12-09T06:16:03Z
+- Last pushed: 2026-12-18T15:27:22Z
 - Topics: azure-data-explorer, java, kusto, sdk
 
 ## Required manual review

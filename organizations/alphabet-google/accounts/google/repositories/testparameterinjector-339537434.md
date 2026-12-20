@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:37:58+00:00
+- Captured: 2026-12-20T21:35:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,8 +69,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 513,669 |
-| Kotlin | 65,893 |
+| Java | 530,872 |
+| Kotlin | 118,760 |
 
 ## Build and dependency manifest paths
 
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 426
-- Forks at capture: 40
+- Forks at capture: 41
 - Last updated: 2026-11-28T14:36:31Z
-- Last pushed: 2026-12-02T22:04:37Z
+- Last pushed: 2026-12-18T13:12:48Z
 - Topics: java, junit4, junit5, parameterized-tests, testing
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-nemotron-finetune](https://github.com/NVIDIA/workbench-example-nemotron-finetune)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-nemotron-finetune/blob/main/README.md)
-- README blob SHA: 4d864cbca34086eea7fb8ce7bc75881e82b747dd
-- README bytes captured: 6211
+- README blob SHA: 87e2e23cae44a3635a03981872f0bf8e88ed2db4
+- README bytes captured: 13683
 - README truncated at capture limit: False
 - Repository ID: 734093792
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:46:54+00:00
+- Captured: 2026-12-20T20:25:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA If you do not 1. AI Workbench will
+> **Archived: NVIDIA AI Workbench If you do not 1. AI Workbench will
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA AI Workbench: Introduction
 - Sizing Guide
 - Project Description
@@ -45,9 +51,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: NVIDIA AI Workbench: Introduction
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Tutorial (Desktop App)
 
@@ -77,14 +83,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 76
-- Forks at capture: 41
-- Last updated: 2026-10-04T23:38:36Z
-- Last pushed: 2024-04-15T17:34:04Z
+- Stars at capture: 77
+- Forks at capture: 42
+- Last updated: 2026-12-17T16:58:48Z
+- Last pushed: 2026-12-17T16:52:58Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:00:24+00:00
+- Captured: 2026-12-20T21:04:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,9 +66,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 62,099,440 |
-| Java | 17,015 |
-| Makefile | 13,709 |
+| Python | 141,511,792 |
+| Java | 38,318 |
+| Makefile | 14,365 |
 | HTML | 5,206 |
 
 ## Build and dependency manifest paths
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Makefile (capture: captured)
 - codegen/build.gradle.kts (capture: captured)
+- clients/aws-sdk-account/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
 - clients/aws-sdk-acm/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
+- clients/aws-sdk-amplify/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
 - clients/aws-sdk-api-gateway/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
-- clients/aws-sdk-appconfigdata/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
-- clients/aws-sdk-bedrock-agent-runtime/pyproject.toml (capture: captured) — dependency clues: smithy_aws_core, smithy_core, smithy_http
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 191
 - Forks at capture: 26
 - Last updated: 2026-12-11T21:06:10Z
-- Last pushed: 2026-12-12T00:42:29Z
+- Last pushed: 2026-12-18T21:14:11Z
 - Topics: Not supplied
 
 ## Required manual review

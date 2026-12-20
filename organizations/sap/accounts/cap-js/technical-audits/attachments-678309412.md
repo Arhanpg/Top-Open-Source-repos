@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:26:59+00:00
+- Generated: 2026-12-20T22:48:47+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, tests/incidents-app/package.json, tests/incidents-app/app/incidents/package.json
 - Sampled source files: lib/mtx/server.js, lib/csn-runtime-extension.js, lib/generic-handlers.js, lib/helper.js
 - Git tree state: captured
-- Evidence fingerprint: eacedcb9ef75fe3324fb99e329b69f3aec72d122b5dbe2eca1d0ea94f45c18a3
+- Evidence fingerprint: 09fb858b349893697fa906fae9d2c98b0398d0e85da86fd07f22131ca67d1616
 
 ## Unverified / unknown
 

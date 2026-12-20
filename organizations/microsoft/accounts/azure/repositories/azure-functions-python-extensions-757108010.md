@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:23:09+00:00
+- Captured: 2026-12-20T20:16:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 15
+- Forks at capture: 16
 - Last updated: 2026-11-04T21:24:39Z
-- Last pushed: 2026-12-08T21:41:46Z
+- Last pushed: 2026-12-17T16:11:36Z
 - Topics: Not supplied
 
 ## Required manual review

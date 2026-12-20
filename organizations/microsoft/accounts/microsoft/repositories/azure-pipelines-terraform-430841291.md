@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:46:46+00:00
+- Captured: 2026-12-20T19:04:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,308,158 |
+| TypeScript | 1,307,576 |
 | SCSS | 6,126 |
 | JavaScript | 3,043 |
 | HTML | 233 |
@@ -60,10 +60,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: copy-webpack-plugin, glob-exec, rimraf, terser-webpack-plugin, tfx-cli, typescript, webpack, webpack-cli
 - views/terraform-plan/package.json (capture: captured) — dependency clues: @types/mocha, @types/react, @types/react-dom, @types/url-parse, ansi_up, azure-devops-extension-api, azure-devops-extension-sdk, azure-devops-ui, css-loader, html-webpack-plugin, mocha, react, react-dom, sass, sass-loader, style-loader, ts-loader, ts-node, typescript, url-parse
-- Tasks/TerraformInstaller/TerraformInstallerV0/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-pipelines-task-lib, azure-pipelines-tool-lib, https-proxy-agent, mocha, node-fetch, ts-node, typescript
-- Tasks/TerraformInstaller/TerraformInstallerV1/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-pipelines-task-lib, azure-pipelines-tool-lib, https-proxy-agent, mocha, node-fetch, ts-node, typescript
-- Tasks/TerraformTask/TerraformTaskV1/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, @types/uuid, azure-pipelines-task-lib, del, typescript, uuid
-- Tasks/TerraformTask/TerraformTaskV2/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, @types/uuid, azure-pipelines-task-lib, del, ts-loader, typescript, uuid
+- Tasks/TerraformInstaller/TerraformInstallerV0/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-pipelines-task-lib, azure-pipelines-tool-lib, https-proxy-agent, mocha, node-fetch, ts-node, typescript, uuid
+- Tasks/TerraformInstaller/TerraformInstallerV1/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, azure-pipelines-task-lib, azure-pipelines-tool-lib, https-proxy-agent, mocha, node-fetch, ts-node, typescript, uuid
+- Tasks/TerraformTask/TerraformTaskV1/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, @types/uuid, azure-pipelines-task-lib, typescript, uuid
+- Tasks/TerraformTask/TerraformTaskV2/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/q, @types/uuid, azure-pipelines-task-lib, ts-loader, typescript, uuid
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 148
-- Forks at capture: 85
+- Forks at capture: 87
 - Last updated: 2026-12-01T11:00:37Z
-- Last pushed: 2026-12-09T23:33:24Z
+- Last pushed: 2026-12-16T15:37:52Z
 - Topics: Not supplied
 
 ## Required manual review

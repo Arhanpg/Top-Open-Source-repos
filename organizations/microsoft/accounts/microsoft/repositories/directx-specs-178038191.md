@@ -6,8 +6,8 @@
 - Repository: [microsoft/DirectX-Specs](https://github.com/microsoft/DirectX-Specs)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/DirectX-Specs/blob/master/README.md)
-- README blob SHA: 765a771fe63b6672f889298a20799a848f0b814f
-- README bytes captured: 11045
+- README blob SHA: 5e43290f222695bdf42e5a1e54c2bf80d0fd0486
+- README bytes captured: 11126
 - README truncated at capture limit: False
 - Repository ID: 178038191
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:54:29+00:00
+- Captured: 2026-12-20T22:32:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
 - Stars at capture: 864
-- Forks at capture: 190
+- Forks at capture: 191
 - Last updated: 2026-12-06T08:08:54Z
-- Last pushed: 2026-12-12T00:57:24Z
+- Last pushed: 2026-12-17T22:37:22Z
 - Topics: Not supplied
 
 ## Required manual review

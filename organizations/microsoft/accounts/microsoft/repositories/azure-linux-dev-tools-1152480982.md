@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:42:34+00:00
+- Captured: 2026-12-20T18:43:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,10 +56,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 4,601,660 |
-| Go Template | 138,976 |
+| Go | 4,642,706 |
+| Go Template | 148,030 |
 | Python | 24,510 |
-| Shell | 8,254 |
+| Shell | 8,306 |
 | Dockerfile | 1,519 |
 | Rust | 214 |
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go.mod (capture: captured) — dependency clues: cyphar.com/go-pathrs, dario.cat/mergo, github.com/Azure/go-ansiterm, github.com/Microsoft/go-winio, github.com/ProtonMail/go-crypto, github.com/acarl005/stripansi, github.com/acobaugh/osrelease, github.com/auribuo/stylishcobra, github.com/aymanbagabas/go-osc52/v2, github.com/bahlo/generic-list-go, github.com/binalyze/ctxio, github.com/bmatcuk/doublestar/v4, github.com/briandowns/spinner, github.com/brunoga/deep, github.com/buger/jsonparser, github.com/cavaliergopher/cpio, github.com/cavaliergopher/rpm, github.com/cenkalti/backoff/v4, github.com/cespare/xxhash/v2, github.com/charmbracelet/bubbles
 - internal/tmt/requirements.txt (capture: captured) — dependency clues: testcloud, tmt
 - scenario/docker/Dockerfile (capture: captured)
-- tools/editorconfig-checker/go.mod (capture: captured) — dependency clues: github.com/baulk/chardet, github.com/editorconfig-checker/editorconfig-checker/v3, github.com/editorconfig/editorconfig-core-go/v2, github.com/gabriel-vasile/mimetype, golang.org/x/mod, golang.org/x/net, golang.org/x/text, gopkg.in/ini.v1
+- tools/editorconfig-checker/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/editorconfig-checker/editorconfig-checker/v3, github.com/editorconfig/editorconfig-core-go/v2, github.com/gabriel-vasile/mimetype, github.com/pmezard/go-difflib, github.com/wlynxg/chardet, golang.org/x/mod, golang.org/x/text, gopkg.in/ini.v1, gopkg.in/yaml.v3
 - tools/git-cliff/Cargo.toml (capture: captured) — dependency clues: git-cliff
 - tools/go-licenses/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/go-logr/logr, github.com/golang/groupcache, github.com/google/go-licenses/v2, github.com/google/licenseclassifier/v2, github.com/inconshreveable/mousetrap, github.com/otiai10/copy, github.com/sergi/go-diff, github.com/spf13/cobra, github.com/spf13/pflag, go.opencensus.io, golang.org/x/mod, golang.org/x/net, golang.org/x/sync, golang.org/x/sys, golang.org/x/text, golang.org/x/tools, k8s.io/klog/v2
 
@@ -84,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 22
-- Forks at capture: 32
+- Forks at capture: 34
 - Last updated: 2026-12-02T09:10:18Z
-- Last pushed: 2026-12-11T22:54:24Z
+- Last pushed: 2026-12-19T00:43:32Z
 - Topics: Not supplied
 
 ## Required manual review

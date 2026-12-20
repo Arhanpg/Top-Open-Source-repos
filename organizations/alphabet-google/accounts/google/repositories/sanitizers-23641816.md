@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T07:35:55+00:00
+- Captured: 2026-12-20T20:21:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | TeX | 203,123 |
 | C++ | 28,605 |
 | Go | 21,040 |
-| Shell | 18,314 |
+| Shell | 18,258 |
 | CMake | 1,816 |
 | SMT | 1,783 |
 | Makefile | 1,682 |
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 12540
-- Forks at capture: 1101
-- Last updated: 2026-11-28T19:20:21Z
-- Last pushed: 2026-11-08T21:07:07Z
+- Forks at capture: 1100
+- Last updated: 2026-12-19T15:18:31Z
+- Last pushed: 2026-12-18T20:54:11Z
 - Topics: Not supplied
 
 ## Required manual review

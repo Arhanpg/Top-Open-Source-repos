@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:09:36+00:00
+- Captured: 2026-12-20T22:22:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 341,893 |
+| Python | 372,525 |
 
 ## Build and dependency manifest paths
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 172
-- Forks at capture: 17
+- Forks at capture: 18
 - Last updated: 2026-11-11T06:21:48Z
-- Last pushed: 2026-12-07T21:44:37Z
+- Last pushed: 2026-12-16T16:09:09Z
 - Topics: beam, dask, xarray, zarr
 
 ## Required manual review

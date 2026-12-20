@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:56:11+00:00
+- Captured: 2026-12-20T18:44:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,9 +49,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go Template | 23,446 |
+| Go Template | 25,866 |
 | Shell | 19,375 |
-| HCL | 18,142 |
+| HCL | 19,003 |
 | Dockerfile | 1,865 |
 
 ## Build and dependency manifest paths
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 218
+- Stars at capture: 217
 - Forks at capture: 35
-- Last updated: 2026-11-22T09:51:49Z
-- Last pushed: 2026-12-11T00:23:02Z
+- Last updated: 2026-12-17T01:01:24Z
+- Last pushed: 2026-12-17T21:28:13Z
 - Topics: cloud, deployment, dfir, forensics, kubernetes, security
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md)
-- README blob SHA: 7e4315d9c118e822785d7cf2366ba5c268ee8b28
-- README bytes captured: 37716
+- README blob SHA: 20c7208e82a3cd30b84a5b2e17cc45b9c451a099
+- README bytes captured: 45724
 - README truncated at capture limit: False
 - Repository ID: 1445864628
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:05:00+00:00
+- Captured: 2026-12-20T22:08:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,17 +34,24 @@ This is repository-owner metadata, not an independently verified technical summa
 - How It Helps in Day-to-Day Work
 - Quick Start (60-Second Walkthrough)
 - Option 1: Install in Antigravity (Recommended, 1 Command)
-- Option 2: Standalone CLI, CI, or Other Coding Agents
+- Option 2: Other AI Coding Agents (Gemini CLI, Claude Code, Cursor, Copilot, Codex, OpenCode, Hermes &amp; OpenClaw)
+- Option 3: Standalone CLI, Universal Installer (`kc-install-plugin`), or CI
 - 1. Explore the Included 21-Note OKF v0.3 Starter Vault
-- Audit strict OKF v0.3 conformance, relative Markdown links, [[wikilinks]], and footnotes
-- Query with zero-index-file Okapi BM25 ranking (no .sqlite files created)
-- Launch the 60 FPS 2D/3D WebGL Workbench & inline Mermaid/table Reader (http://127.0.0.1:8765)
-- 2. Initialize or Upgrade Your Own Knowledge Vault
-- Scaffold a fresh OKF v0.3 vault (bundle root '.', compiled concepts in wiki/)
-- Extract a slide deck, PDF, Office doc, or web page into raw/ (with SHA-256 caching)
-- Upgrade an existing OKF v0.2 vault (index.md, log.md, bundle paths, x-kc-* keys, wiki/**/index.md)
-- Optional: convert legacy Obsidian [[wikilinks]] into portable OKF v0.3 relative Markdown links
-- Optional: install portable skills & enable opt-in Git sync hooks for non-Marketplace setups
+- Audit strict OKF v0.3 conformance, links, and footnotes
+- Query with zero-index-file Okapi BM25 ranking (no .sqlite files)
+- Launch the 60 FPS 2D/3D WebGL Workbench (http://127.0.0.1:8765)
+- 2. Initialize Your Vault &amp; Sync Across All Local Agents
+- Scaffold a fresh OKF v0.3 vault (bundle root '.', concepts in wiki/)
+- Extract a deck, PDF, Office doc, or URL into raw/ (SHA-256 cached)
+- Upgrade an OKF v0.2 vault (index.md, log.md, x-kc-* keys, wiki/**/index.md)
+- Optional: rewrite legacy [[wikilinks]] to portable OKF v0.3 .md links
+- Install into ~/.gemini/config/plugins/knowledge-compiler and link detected agents
+- (Cursor/Codex/Copilot/OpenCode/Gemini -> ~/.agents/skills;
+- Claude Code -> ~/.claude/skills; Hermes -> ~/.hermes/skills;
+- OpenClaw -> ~/.openclaw/skills)
+- Or link every cross-agent skill directory unconditionally:
+- kc-install-plugin --agents all
+- Optional: enable Git sync & WikiSkill hooks in the Antigravity plugin
 - Compile Once, Consume Anywhere
 - Interactive 60 FPS WebGL Workbench
 - 4-Layer OKF v0.3 Vault Architecture
@@ -54,13 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Optional Opt-In MCP Server
 - Local-First Privacy and Offline Proof
 - Stability, Troubleshooting, Contributing and Security
-- Release History
-- **v1.4.3** (`Latest`)
-- **v1.4.2**
-- **v1.4.1**
-- **v1.4.0**
-- **v1.3.2**
-- **v1.3.1**
 
 ## README section evidence excerpts
 
@@ -88,10 +88,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,224,723 |
+| Python | 2,389,178 |
 | JavaScript | 24,583 |
 | HCL | 19,836 |
-| Makefile | 1,883 |
+| Makefile | 2,473 |
 | Dockerfile | 1,552 |
 
 ## Build and dependency manifest paths
@@ -112,10 +112,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 297
-- Forks at capture: 21
-- Last updated: 2026-12-13T11:33:03Z
-- Last pushed: 2026-12-11T21:02:02Z
+- Stars at capture: 417
+- Forks at capture: 24
+- Last updated: 2026-12-19T17:48:11Z
+- Last pushed: 2026-12-19T11:40:10Z
 - Topics: agent-memory, agent-skills, ai-agents, antigravity, gemini-cli, knowledge-base, knowledge-graph, llm-wiki, markdown, obsidian, okf, open-knowledge-format, python, webgl, wikiskill
 
 ## Required manual review

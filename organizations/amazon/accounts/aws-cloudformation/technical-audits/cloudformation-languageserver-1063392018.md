@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:33:24+00:00
+- Generated: 2026-12-20T22:40:02+00:00
 
 ## Project purpose
 
@@ -45,7 +45,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cfn
 ## Setup and usage
 
 - Installation: For standalone editors like Neovim, Emacs, Helix, or Sublime Text, install the @aws/cloudformation-languageserver package with npm install -g @aws/cloudformation-languageserver or download a platform build from GitHub Releases; see the Installation Guide.
-- Installation: For JetBrains and Visual Studio Code, the language server is bundled with the ***AWS Toolkit*** extension.
+- Installation: Choose the integration based on the features you need:
+- Installation: - **AWS CloudFormation extension for Visual Studio Code:** Provides local template authoring features such as completion, validation, navigation, and quick fixes. It does not require AWS credentials. Install it from the Visual Studio Marketplace or Open VSX.
+- Installation: - **AWS Toolkit for Visual Studio Code or JetBrains IDEs:** Includes the same local authoring features and adds AWS-connected workflows such as browsing stacks and resources, service-side validation, deployment, change set comparison, and stack event monitoring. These connected workflows require AWS credentials. Install it for Visual Studio Code or
 
 ## Limitations and caveats
 
@@ -54,11 +56,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-cloudformation/cloudformation-languageserver/blob/main/README.md
-- README SHA: 1662055ad938e9b7674917788e7f72c9f5a88d7f
+- README SHA: 8fc7a210d9f58b979c19fdd14424826252248ce5
 - Manifests: package.json, cfn-init/go.mod
 - Sampled source files: cfn-init/cmd/main.go, tst/resources/templates/artifact/code/app.py, cfn-init/cmd/create.go, cfn-init/cmd/create_test.go
 - Git tree state: captured
-- Evidence fingerprint: 59f2e440caabff6370b888f95c2d1ca0767bf305d9c8f7c6ff140d874c4e1881
+- Evidence fingerprint: 63c68a8ce99e73ab6c35f4c39bacea2cc6d875ccc9f2b7e2f4fc55c734a3e1e7
 
 ## Unverified / unknown
 

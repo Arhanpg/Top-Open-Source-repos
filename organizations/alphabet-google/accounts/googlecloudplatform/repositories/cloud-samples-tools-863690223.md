@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/cloud-samples-tools](https://github.com/GoogleCloudPlatform/cloud-samples-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/cloud-samples-tools/blob/main/README.md)
-- README blob SHA: 9a2764fc1ed0dc76035d1d2d4a43460d9850fbcf
+- README blob SHA: 29a18f752fad2b47fadd48e6afab89ceea6ba466
 - README bytes captured: 7447
 - README truncated at capture limit: False
 - Repository ID: 863690223
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T21:58:22+00:00
+- Captured: 2026-12-20T18:44:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 45,590 |
+| TypeScript | 48,633 |
 | Go | 22,390 |
 | Shell | 2,390 |
 | JavaScript | 58 |
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 5
 - Last updated: 2026-06-30T16:47:40Z
-- Last pushed: 2026-12-04T16:45:24Z
+- Last pushed: 2026-12-17T23:32:17Z
 - Topics: Not supplied
 
 ## Required manual review

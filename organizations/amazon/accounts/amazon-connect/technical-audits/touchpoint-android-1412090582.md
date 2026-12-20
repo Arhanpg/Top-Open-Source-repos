@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:40:12+00:00
+- Generated: 2026-12-20T22:55:47+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/amazon-connect/touchpoint-android/blob/main/README.md
-- README SHA: 4171295144b7894f0421c483fc79f038d346d2f4
+- README SHA: c5711ff2eb096e1c560786d0c8d2677b6e2998d1
 - Manifests: build.gradle.kts, Makefile, touchpoint-chat/build.gradle.kts, touchpoint-core-android/build.gradle.kts, touchpoint-core/build.gradle.kts, touchpoint-development/build.gradle.kts
 - Sampled source files: Scripts/lib/kotlin_source.py, touchpoint-chat/src/androidTest/kotlin/com/amazon/connect/touchpoint/chat/ui/AccessibilityAudit.kt, touchpoint-chat/src/androidTest/kotlin/com/amazon/connect/touchpoint/chat/ui/AuthenticationCardTest.kt, touchpoint-chat/src/androidTest/kotlin/com/amazon/connect/touchpoint/chat/ui/ChatSurfaceTest.kt
 - Git tree state: captured
-- Evidence fingerprint: a08f8daa76692bad18e3e44c828787e220a767387b5a2082d887f74d0d156b1d
+- Evidence fingerprint: 636e5afcfae318574feeb0cfa80e5b9a2a8aeb3aa709f7d678f48a08e42f5fc8
 
 ## Unverified / unknown
 

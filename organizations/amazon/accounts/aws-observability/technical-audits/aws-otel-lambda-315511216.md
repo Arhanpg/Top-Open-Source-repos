@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:35:48+00:00
+- Generated: 2026-12-20T23:02:04+00:00
 
 ## Project purpose
 
-As a downstream Repo of opentelemetry-lambda, ___aws-otel-lambda___ publishes AWS managed OpenTelemetry Lambda layers that are preconfigured for use with AWS services and bundle the reduced ADOT Collector. Users can onboard to OpenTelemetry in their existing Lambda functions by adding these ready-made layers directly.
+> [!IMPORTANT] > 📢 **Recommended:** use the ADOT Lambda layers with Application Signals. They instrument your function without a separate collector and send telemetry straight to Amazon CloudWatch.
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/aws-observability/aws-otel-lambda/blob/main/README.md
-- README SHA: bdeaadd10221ce8202712ddcfc42b5646d761160
+- README SHA: b07f53bfa9c174f4deab2bde23de25488f17eeb4
 - Manifests: java/build.gradle.kts, nodejs/wrapper-adot/package.json, adot/collector/lambdacomponents/go.mod, adot/collector/lambdacomponents/Makefile, adot/utils/soak/Dockerfile, python/sample-apps/function/requirements.txt
 - Sampled source files: adot/nodejs/sample-apps/aws-sdk/lambda/index.ts, java/src/main/java/software/amazon/opentelemetry/lambda/AwsLambdaXrayContextAutoConfigurationCustomizerProvider.java, java/src/main/java/software/amazon/opentelemetry/lambda/AwsOtelTracerProviderConfigurer.java, nodejs/wrapper-adot/src/adot-extension.ts
 - Git tree state: captured
-- Evidence fingerprint: 4984e3a2712106badc0c83fcf9fe201f6cd75b699ec385aa050af3101adbaaa5
+- Evidence fingerprint: cb369c08dd91bf5da8a2ad171105ac18ac860a79f750cd78b667f911cf36c2cf
 
 ## Unverified / unknown
 

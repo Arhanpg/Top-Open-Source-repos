@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-rapids-cuml](https://github.com/NVIDIA/workbench-example-rapids-cuml)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-rapids-cuml/blob/main/README.md)
-- README blob SHA: 197ace560711b7fba87231713a61b12392317ef7
-- README bytes captured: 5610
+- README blob SHA: d31b54ece39575dfbdd00ce7f13628b8b6a079e8
+- README bytes captured: 13082
 - README truncated at capture limit: False
 - Repository ID: 702687961
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:52:30+00:00
+- Captured: 2026-12-20T20:33:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA The notebook(s) in this Operating System: Ubuntu 22.04
+> **Archived: NVIDIA AI Workbench The notebook(s) in this Operating System: Ubuntu 22.04
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA AI Workbench: Introduction
 - Project Description
 - System Requirements:
@@ -42,9 +48,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: NVIDIA AI Workbench: Introduction
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Quickstart
 
@@ -74,14 +80,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 14
 - Forks at capture: 29
-- Last updated: 2026-07-21T12:34:57Z
-- Last pushed: 2025-05-08T19:08:31Z
+- Last updated: 2026-12-17T16:54:44Z
+- Last pushed: 2026-12-17T16:50:57Z
 - Topics: Not supplied
 
 ## Required manual review

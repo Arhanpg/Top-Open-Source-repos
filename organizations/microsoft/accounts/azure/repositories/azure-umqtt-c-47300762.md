@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:12:26+00:00
+- Captured: 2026-12-20T22:18:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 356,866 |
+| C | 361,474 |
 | Batchfile | 14,224 |
 | Shell | 12,677 |
 | C++ | 11,306 |
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 52
 - Forks at capture: 56
 - Last updated: 2026-10-26T17:52:03Z
-- Last pushed: 2026-12-11T22:18:18Z
+- Last pushed: 2026-12-19T00:19:08Z
 - Topics: c, mqtt, mqtt-client, mqtt-protocol
 
 ## Required manual review

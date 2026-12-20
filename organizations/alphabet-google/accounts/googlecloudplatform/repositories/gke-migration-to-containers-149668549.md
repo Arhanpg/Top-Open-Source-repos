@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gke-migration-to-containers](https://github.com/GoogleCloudPlatform/gke-migration-to-containers)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gke-migration-to-containers/blob/master/README.md)
-- README blob SHA: 7585fa45250e33763ee274d0c66c30a99145251c
-- README bytes captured: 10197
+- README blob SHA: 28123e9f055fefbb94daf880b9d8c4c03e68603b
+- README bytes captured: 10736
 - README truncated at capture limit: False
 - Repository ID: 149668549
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:15:06+00:00
+- Captured: 2026-12-20T21:09:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,14 +91,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 109
 - Forks at capture: 102
-- Last updated: 2026-07-17T20:25:26Z
-- Last pushed: 2026-02-20T21:28:52Z
+- Last updated: 2026-12-16T18:30:40Z
+- Last pushed: 2026-12-16T05:50:47Z
 - Topics: containers, gke, gke-helmsman, kubernetes, kubernetes-engine
 
 ## Required manual review

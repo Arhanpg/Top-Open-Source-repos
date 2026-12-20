@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-28T06:58:00+00:00'
-evidence_fingerprint: 76a7ba38224d342446bf070b60a465aafc47d9cec8157b79cfa56dd5835e8e1c
+generated_at: '2026-12-20T22:52:26+00:00'
+evidence_fingerprint: c742189f9ab5d0520ada206a19cbbab5335690562981710dedbef2d242056c83
 repository_metadata:
   company: Amazon
   account: freertos
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-06-24T19:47:59Z'
+  pushed_at: '2026-12-18T23:46:34Z'
   stars: 111
   readme_url: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md
   readme_path: README.md
-  readme_sha: 9de8194d406939e5f0383d36c895c66417b20a26
+  readme_sha: f95467506b6a6c23c9108ab7a0d87530d6592f15
   manifest_paths:
   - CMakeLists.txt
   - portable/CMakeLists.txt
@@ -32,12 +32,13 @@ repository_metadata:
   - ff_fat.c
   repository_tree:
     status: captured
-    sha: c3cc2fb7603fcece5a95f31567bf9daa47f8fd7c
+    sha: 454c8e18b561b2d5758df2b7a68fe83f6a269922
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: FreeRTOS+FAT is an open source, thread aware and scalable FAT12/FAT16/FAT32 DOS /Windows compatible embedded
-    FAT file system which was recently acquired by [Real Time Engineers ltd](). for use with and without FreeRTOS.
+  purpose: '> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support
+    and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported
+    security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.'
   why_used: This repository contains FreeRTOS+FAT source code, which could be consumed as a submodule.
   core_features: []
   technology_stack:
@@ -64,7 +65,7 @@ evidence_sources:
 - type: README
   url: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-FAT/blob/main/README.md
   path: README.md
-  blob_sha: 9de8194d406939e5f0383d36c895c66417b20a26
+  blob_sha: f95467506b6a6c23c9108ab7a0d87530d6592f15
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
@@ -92,7 +93,7 @@ evidence_sources:
     CMake: 29400
 - type: Git tree
   status: captured
-  sha: c3cc2fb7603fcece5a95f31567bf9daa47f8fd7c
+  sha: 454c8e18b561b2d5758df2b7a68fe83f6a269922
   truncated: false
 - type: source_file
   path: ff_crc.c

@@ -6,8 +6,8 @@
 - Repository: [awslabs/graphstorm](https://github.com/awslabs/graphstorm)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/graphstorm/blob/main/README.md)
-- README blob SHA: 2634d2e70c965c01602ac9baf80110ef0f20a937
-- README bytes captured: 8455
+- README blob SHA: 0e17fe04f06b2eeab8958fa08653e83e2de6d1ca
+- README bytes captured: 8328
 - README truncated at capture limit: False
 - Repository ID: 573398710
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:12:57+00:00
+- Captured: 2026-12-20T20:28:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 460
+- Stars at capture: 461
 - Forks at capture: 76
-- Last updated: 2026-11-24T23:18:04Z
-- Last pushed: 2026-11-24T22:07:10Z
+- Last updated: 2026-11-30T07:21:22Z
+- Last pushed: 2026-12-18T23:14:22Z
 - Topics: graph, graphneuralnetwork, machine-learning, pytorch
 
 ## Required manual review

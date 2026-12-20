@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/iam-federation-tools](https://github.com/GoogleCloudPlatform/iam-federation-tools)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/iam-federation-tools/blob/master/README.md)
-- README blob SHA: c88d5025eb5a93c0d160fb2a5559abb8ebdc74cc
-- README bytes captured: 1843
+- README blob SHA: 566a7b71fe200903a4f10f5f85570eed367e3f3a
+- README bytes captured: 1952
 - README truncated at capture limit: False
 - Repository ID: 523904246
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Integration tools for letting workloads authenticate to Google Cloud using IAM workload identity federation
+Integration tools and examples for letting users, workloads and agents authenticate to Google Cloud using federation
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:06:22+00:00
+- Captured: 2026-12-20T21:42:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,11 +71,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 32
+- Stars at capture: 33
 - Forks at capture: 7
-- Last updated: 2026-11-11T00:08:18Z
-- Last pushed: 2026-11-30T11:27:15Z
-- Topics: active-directory, federation, google-cloud, iam, kerberos
+- Last updated: 2026-12-14T23:25:56Z
+- Last pushed: 2026-12-15T23:04:21Z
+- Topics: a2a, active-directory, adk-python, ai-agents, federation, gemini-enterprise, google-cloud, iam, kerberos, mcp
 
 ## Required manual review
 

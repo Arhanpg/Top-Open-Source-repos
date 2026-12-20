@@ -6,8 +6,8 @@
 - Repository: [microsoft/CreditUsage](https://github.com/microsoft/CreditUsage)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/CreditUsage/blob/main/README.md)
-- README blob SHA: 47b5883016fc40c252a7ca3b788e4156d0df7165
-- README bytes captured: 37215
+- README blob SHA: b002bebcef084d8697689243164d2f681ef5cf2f
+- README bytes captured: 43065
 - README truncated at capture limit: False
 - Repository ID: 1277249059
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:41:25+00:00
+- Captured: 2026-12-20T21:48:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -40,6 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 3. Wait for results and copy the two identifiers
 - 4. Open the connected report and load data
 - 5. Check the report before sharing
+- Policy billing attribution
 - 6. Publish and enable both refreshes
 - If something is missing
 - Manual CSV workflow
@@ -96,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 19
 - Forks at capture: 8
 - Last updated: 2026-11-10T16:53:20Z
-- Last pushed: 2026-12-07T19:29:18Z
+- Last pushed: 2026-12-16T19:57:19Z
 - Topics: Not supplied
 
 ## Required manual review

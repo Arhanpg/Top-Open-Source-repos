@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:09:00+00:00
+- Captured: 2026-12-20T21:29:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,9 +49,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 7,838,233 |
-| C++ | 872,637 |
-| C | 794,928 |
+| Go | 7,868,902 |
+| C++ | 873,138 |
+| C | 831,489 |
 | HTML | 176,193 |
 | Shell | 121,740 |
 | Python | 61,432 |
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 6436
-- Forks at capture: 1482
-- Last updated: 2026-12-13T09:37:11Z
-- Last pushed: 2026-12-13T00:40:55Z
+- Stars at capture: 6442
+- Forks at capture: 1484
+- Last updated: 2026-12-19T18:31:54Z
+- Last pushed: 2026-12-19T10:11:50Z
 - Topics: fuzz-testing, fuzzer, fuzzing, kernel, linux, security, security-tools, security-vulnerability, testing
 
 ## Required manual review

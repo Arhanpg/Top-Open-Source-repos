@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:33:12+00:00
+- Captured: 2026-12-20T20:33:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,11 +81,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 45
+- Stars at capture: 44
 - Forks at capture: 12
-- Last updated: 2026-12-12T02:32:57Z
-- Last pushed: 2026-12-09T19:28:50Z
-- Topics: compliance-as-code, gcp, gemini-cli-extension, google-cloud-platform, policy-as-code, security-hardening, terraform
+- Last updated: 2026-12-20T05:40:25Z
+- Last pushed: 2026-12-14T22:18:53Z
+- Topics: antigravity, antigravity-cli, antigravity-ide, compliance-as-code, gcp, google-cloud-platform, policy-as-code, security-hardening, terraform
 
 ## Required manual review
 

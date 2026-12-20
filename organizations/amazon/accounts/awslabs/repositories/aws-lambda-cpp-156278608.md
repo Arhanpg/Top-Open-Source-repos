@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:35:34+00:00
+- Captured: 2026-12-20T19:08:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,9 +69,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 227,955 |
+| C++ | 231,074 |
 | Shell | 14,829 |
-| CMake | 7,691 |
+| CMake | 7,737 |
 
 ## Build and dependency manifest paths
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 464
-- Forks at capture: 98
-- Last updated: 2026-11-22T05:36:43Z
-- Last pushed: 2026-09-16T16:04:45Z
+- Stars at capture: 463
+- Forks at capture: 99
+- Last updated: 2026-12-13T17:03:42Z
+- Last pushed: 2026-12-15T13:06:27Z
 - Topics: aws, aws-lambda, cpp, cpp11, cpp14, cpp17, lambda
 
 ## Required manual review

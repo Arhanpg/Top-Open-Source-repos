@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-agentic-rag](https://github.com/NVIDIA/workbench-example-agentic-rag)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-agentic-rag/blob/main/README.md)
-- README blob SHA: 9a6f651b316f94aa9bdbc24050f812fccf1b195f
-- README bytes captured: 7730
+- README blob SHA: 54838e9364ef92012075ea4a69b3cb5bdcb4a9be
+- README bytes captured: 15202
 - README truncated at capture limit: False
 - Repository ID: 842595801
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:31:30+00:00
+- Captured: 2026-12-20T20:03:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 1. Get NVIDIA and
+> **Archived: NVIDIA AI Workbench 1. Get NVIDIA and
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - Agentic RAG - Web Search with Accuracy and Hallucination Controls
 - Boost RAG with an Agentic Layer
 - Modify Agentic RAG
@@ -52,6 +58,10 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Easy Mode (< 5 minutes if Workbench installed)
 
@@ -80,14 +90,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 177
-- Forks at capture: 233
-- Last updated: 2026-11-01T21:37:46Z
-- Last pushed: 2026-06-11T22:51:59Z
+- Forks at capture: 231
+- Last updated: 2026-12-17T16:46:44Z
+- Last pushed: 2026-12-17T16:46:21Z
 - Topics: Not supplied
 
 ## Required manual review

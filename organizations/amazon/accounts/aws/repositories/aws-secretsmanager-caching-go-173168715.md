@@ -6,7 +6,7 @@
 - Repository: [aws/aws-secretsmanager-caching-go](https://github.com/aws/aws-secretsmanager-caching-go)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws/aws-secretsmanager-caching-go/blob/master/README.md)
-- README blob SHA: e3b0ce78de181e97b2b14d2fd5d6c6677750eda3
+- README blob SHA: c834640140b48c2567ce5aa5e173c2bc119e9ca4
 - README bytes captured: 3936
 - README truncated at capture limit: False
 - Repository ID: 173168715
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T07:18:21+00:00
+- Captured: 2026-12-20T21:07:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 77,963 |
+| Go | 88,122 |
 
 ## Build and dependency manifest paths
 
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 103
-- Forks at capture: 33
+- Forks at capture: 32
 - Last updated: 2026-11-16T17:56:42Z
-- Last pushed: 2026-11-16T02:17:14Z
+- Last pushed: 2026-12-17T22:12:51Z
 - Topics: aws-secrets-manager, caching, golang, secret
 
 ## Required manual review

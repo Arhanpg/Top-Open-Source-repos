@@ -6,8 +6,8 @@
 - Repository: [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/cli-agent-orchestrator/blob/main/README.md)
-- README blob SHA: abe922db5914ec3c007ce3680eaa8c7c12cf61df
-- README bytes captured: 9197
+- README blob SHA: f6ad188bbdfe317f465ff8d44f726580d54beb8f
+- README bytes captured: 10135
 - README truncated at capture limit: False
 - Repository ID: 1028432181
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:40:24+00:00
+- Captured: 2026-12-20T19:36:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,15 +66,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 27,262,137 |
-| TypeScript | 2,216,470 |
-| Rust | 1,339,992 |
-| JavaScript | 114,973 |
+| Python | 29,391,071 |
+| TypeScript | 2,549,140 |
+| Rust | 1,359,311 |
+| JavaScript | 260,244 |
 | HTML | 103,155 |
+| Shell | 78,848 |
 | CSS | 59,309 |
-| Shell | 53,964 |
 | Jinja | 24,109 |
-| Makefile | 5,163 |
+| Makefile | 11,102 |
 
 ## Build and dependency manifest paths
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1956
-- Forks at capture: 381
-- Last updated: 2026-12-13T08:50:58Z
-- Last pushed: 2026-12-13T12:04:14Z
+- Stars at capture: 1987
+- Forks at capture: 411
+- Last updated: 2026-12-20T03:42:20Z
+- Last pushed: 2026-12-20T03:39:31Z
 - Topics: agent-orchestration, ai-agents, ai-coding-assistant, antigravity, claude-code, codex, copilot-cli, cursor-cli, developer-tools, hermes, kimi-cli, kiro, mcp, model-context-protocol, multi-agent-systems, opencode, orchestration, python, tmux
 
 ## Required manual review

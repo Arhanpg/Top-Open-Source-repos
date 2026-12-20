@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:43:33+00:00
+- Captured: 2026-12-20T20:18:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,6 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | CSS | 5,038 |
 | Makefile | 4,448 |
 | HTML | 4,224 |
+| Cedar | 3,190 |
 | JavaScript | 912 |
 
 ## Build and dependency manifest paths
@@ -93,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 614
-- Forks at capture: 196
-- Last updated: 2026-12-04T16:52:45Z
-- Last pushed: 2026-12-02T14:09:52Z
+- Stars at capture: 615
+- Forks at capture: 198
+- Last updated: 2026-12-19T23:36:06Z
+- Last pushed: 2026-12-16T21:22:00Z
 - Topics: agent, agentcore, agentic-ai, ai, artificial-intelligence, aws, cdk, full-stack, fullstack, infrastructure-as-code, react, runtime, template
 
 ## Required manual review

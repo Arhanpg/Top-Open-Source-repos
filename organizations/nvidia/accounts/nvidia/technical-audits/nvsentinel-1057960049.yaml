@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-18T19:20:48+00:00'
-evidence_fingerprint: defefd6f86d1df52a508d92db90ea3dd2d1b539023c242fce7d12538b533293e
+generated_at: '2026-12-20T23:03:56+00:00'
+evidence_fingerprint: ecfc9063e3ccd48b1ba23674a1feeed5cf0c3f832577fe14732e26a76bbd09bd
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T13:47:02Z'
-  stars: 464
+  pushed_at: '2026-12-18T18:46:00Z'
+  stars: 468
   readme_url: https://github.com/NVIDIA/NVSentinel/blob/main/README.md
   readme_path: README.md
   readme_sha: 9dfe4f03c02df3f2e7c493a1ab9423f5d63837b4
@@ -33,7 +33,7 @@ repository_metadata:
   - demos/local-custom-remediation-demo/memory-reclaim-controller/main.go
   repository_tree:
     status: captured
-    sha: 4ed8413b0050c302559ca222f6437387ec235494
+    sha: 09dbdbce9a4e34a3dc17e3b943969e5f1a37237a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -193,7 +193,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: commons/go.mod
-  blob_sha: 8ba4c55e827a9a3d942cf40e7ee6492104159d84
+  blob_sha: cf367c0dedd851931ec704bc96972f4bce9cae33
   retrieved: true
 - type: manifest
   path: commons/Makefile
@@ -201,22 +201,22 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: data-models/go.mod
-  blob_sha: 3a918d1af9b2f4144e27030c89ca521bf6bc2af0
+  blob_sha: 9b9bb4b54f3f79eca1c0ca29a4f624b43843332c
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 13440899
-    Python: 1195186
-    Go Template: 416743
-    Shell: 380572
-    Makefile: 192615
-    Starlark: 46859
-    Dockerfile: 29437
+    Go: 14444985
+    Python: 1231823
+    Go Template: 434165
+    Shell: 383000
+    Makefile: 193489
+    Starlark: 48045
+    Dockerfile: 32137
     HCL: 26052
     Mustache: 3336
 - type: Git tree
   status: captured
-  sha: 4ed8413b0050c302559ca222f6437387ec235494
+  sha: 09dbdbce9a4e34a3dc17e3b943969e5f1a37237a
   truncated: false
 - type: source_file
   path: health-monitors/csp-health-monitor/cmd/csp-health-monitor/main.go

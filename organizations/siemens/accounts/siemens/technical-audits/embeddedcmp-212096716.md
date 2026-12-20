@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:11:34+00:00
+- Generated: 2026-12-20T23:05:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile
 - Sampled source files: cmpclient/cmp_main.c, cmpclient/cmp_main.h, cmpclient/cmpclient.c, cmpclient/cmpclient.h
 - Git tree state: captured
-- Evidence fingerprint: 32531a5666bcd48be468c59b21ce2b7d54aaa63aa2392cfb146ffa13a925e25a
+- Evidence fingerprint: f2cc894f08f087cbae0470ce2b454b2258088e5bfe153db2249e02386a95c651
 
 ## Unverified / unknown
 

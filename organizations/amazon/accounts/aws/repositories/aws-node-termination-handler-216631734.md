@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:28:59+00:00
+- Captured: 2026-12-20T20:10:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -120,10 +120,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1769
-- Forks at capture: 291
-- Last updated: 2026-12-04T14:52:06Z
-- Last pushed: 2026-12-01T15:31:18Z
+- Stars at capture: 1771
+- Forks at capture: 297
+- Last updated: 2026-12-19T09:10:07Z
+- Last pushed: 2026-12-18T22:30:28Z
 - Topics: aws-ec2, eks, golang, kubernetes, maintenance-events, spot-instances
 
 ## Required manual review

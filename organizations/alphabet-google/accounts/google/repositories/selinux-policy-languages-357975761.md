@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:11:07+00:00
+- Captured: 2026-12-20T20:43:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 16
-- Forks at capture: 4
+- Forks at capture: 5
 - Last updated: 2026-10-21T09:53:36Z
-- Last pushed: 2026-10-21T09:53:40Z
+- Last pushed: 2026-12-15T23:32:05Z
 - Topics: cil, selinux, vscode
 
 ## Required manual review

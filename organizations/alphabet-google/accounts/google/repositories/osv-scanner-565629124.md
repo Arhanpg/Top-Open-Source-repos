@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:25:12+00:00
+- Captured: 2026-12-20T18:56:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 941,516 |
+| Go | 949,499 |
 | Python | 33,349 |
 | Go Template | 22,557 |
 | JavaScript | 17,841 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 11767
-- Forks at capture: 900
-- Last updated: 2026-12-13T12:15:42Z
-- Last pushed: 2026-12-12T20:55:13Z
+- Stars at capture: 11832
+- Forks at capture: 911
+- Last updated: 2026-12-20T03:10:59Z
+- Last pushed: 2026-12-19T20:57:34Z
 - Topics: osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:06:00+00:00
+- Captured: 2026-12-20T20:11:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 103
-- Forks at capture: 26
-- Last updated: 2026-12-10T15:54:37Z
-- Last pushed: 2026-12-10T07:55:04Z
+- Stars at capture: 105
+- Forks at capture: 24
+- Last updated: 2026-12-19T19:10:48Z
+- Last pushed: 2026-12-17T07:56:07Z
 - Topics: abap, clean, clean-core, cloud, cockpit, core, s-4hana, sap, test
 
 ## Required manual review

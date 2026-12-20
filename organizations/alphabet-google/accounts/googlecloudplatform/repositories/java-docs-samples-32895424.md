@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:47:24+00:00
+- Captured: 2026-12-20T21:47:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,14 +53,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 11,791,518 |
+| Java | 11,784,619 |
 | JavaScript | 466,479 |
 | HTML | 65,206 |
 | Shell | 57,731 |
 | Dockerfile | 17,648 |
 | Scala | 17,342 |
+| Kotlin | 10,644 |
 | HCL | 9,613 |
-| Kotlin | 7,435 |
 | CSS | 3,169 |
 | Groovy | 2,906 |
 | Makefile | 1,467 |
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - build.gradle (capture: captured)
 - Makefile (capture: captured)
-- aiplatform/pom.xml (capture: captured) — dependency clues: aiplatform-snippets, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-storage, gson, junit, junit-jupiter, libraries-bom, mockito-core, proto-google-cloud-aiplatform-v1beta1, protobuf-java-util, resilience4j-core, resilience4j-retry, shared-configuration, truth
+- aiplatform/pom.xml (capture: captured) — dependency clues: aiplatform-snippets, google-cloud-aiplatform, google-cloud-bigquery, google-cloud-storage, gson, junit, junit-jupiter, junit-vintage-engine, libraries-bom, mockito-core, proto-google-cloud-aiplatform-v1beta1, protobuf-java-util, resilience4j-core, resilience4j-retry, shared-configuration, truth
 - asset/pom.xml (capture: captured) — dependency clues: cloudasset-snippets, google-cloud-asset, google-cloud-bigquery, google-cloud-core, google-cloud-pubsub, google-cloud-resourcemanager, google-cloud-storage, junit, libraries-bom, shared-configuration, truth
 - auth/pom.xml (capture: captured) — dependency clues: auth, bom, exec-maven-plugin, google-auth-library-appengine, google-auth-library-cab-token-generator, google-auth-library-oauth2-http, google-cloud-apikeys, google-cloud-language, google-cloud-storage, junit, libraries-bom, regions, shared-configuration, truth
 - contact-center-insights/pom.xml (capture: captured) — dependency clues: contact-center-insights-snippets, google-cloud-bigquery, google-cloud-contact-center-insights, google-cloud-pubsub, junit, libraries-bom, shared-configuration, truth
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1905
+- Stars at capture: 1909
 - Forks at capture: 2874
-- Last updated: 2026-12-13T07:55:33Z
-- Last pushed: 2026-12-11T23:02:32Z
+- Last updated: 2026-12-19T22:33:54Z
+- Last pushed: 2026-12-19T02:46:25Z
 - Topics: appengine, auth, automl, cdn, java, kotlin, samples, translate, video, vision
 
 ## Required manual review

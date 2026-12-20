@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/auto-ontology/blob/main/README.md)
-- README blob SHA: 6e0a1e5c9eeda9d3bfd4f23739d15810f0b42135
-- README bytes captured: 28029
+- README blob SHA: 335d5cd6257e17c6f7fea59d1d9822312e132062
+- README bytes captured: 27918
 - README truncated at capture limit: False
 - Repository ID: 1222953295
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:47:00+00:00
+- Captured: 2026-12-20T21:05:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,15 +75,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,140,442 |
-| TypeScript | 2,008,653 |
+| Python | 7,475,422 |
+| TypeScript | 2,194,362 |
 | PLpgSQL | 1,174,902 |
-| CSS | 29,585 |
+| CSS | 29,733 |
 | Standard ML | 15,935 |
 | Dockerfile | 15,748 |
-| Shell | 8,547 |
+| Shell | 10,568 |
 | Go Template | 7,859 |
-| Makefile | 5,351 |
+| Makefile | 5,545 |
 | JavaScript | 1,974 |
 | Mako | 845 |
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 20040
-- Forks at capture: 1855
-- Last updated: 2026-12-13T14:07:48Z
-- Last pushed: 2026-12-13T14:15:14Z
+- Stars at capture: 20588
+- Forks at capture: 1936
+- Last updated: 2026-12-20T06:39:02Z
+- Last pushed: 2026-12-20T04:45:13Z
 - Topics: Not supplied
 
 ## Required manual review

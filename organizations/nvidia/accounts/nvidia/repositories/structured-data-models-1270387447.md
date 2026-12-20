@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/structured-data-models](https://github.com/NVIDIA/structured-data-models)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/structured-data-models/blob/main/README.md)
-- README blob SHA: f37acc5e6ae05c852937d8be8d4228405ba0b886
-- README bytes captured: 10280
+- README blob SHA: d9c658c964698c110e15d8aef456212cee4b3eff
+- README bytes captured: 11009
 - README truncated at capture limit: False
 - Repository ID: 1270387447
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:41:11+00:00
+- Captured: 2026-12-20T19:15:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,558,051 |
+| Python | 2,623,684 |
 | Standard ML | 4,833 |
 
 ## Build and dependency manifest paths
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 566
-- Forks at capture: 67
-- Last updated: 2026-12-10T08:30:33Z
-- Last pushed: 2026-12-13T14:01:25Z
+- Stars at capture: 600
+- Forks at capture: 75
+- Last updated: 2026-12-19T09:11:54Z
+- Last pushed: 2026-12-18T23:39:20Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-29T15:00:52+00:00
+- Generated: 2026-12-20T22:52:01+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: scr
 - Manifests: go.mod, Makefile, package.json
 - Sampled source files: scripts/nvidia-driver-versions/create_data_file_from_cargo.sh, scripts/nvidia-driver-versions/create_markdown.sh, scripts/nvidia-driver-versions/get_cargos.sh, scripts/software-versions-inventory/software-versions-index.sh
 - Git tree state: captured
-- Evidence fingerprint: 28ba146a744e701cf5bafbb733af5c06967f76b870480ac16e2205188ed3a867
+- Evidence fingerprint: 2dde8fd55748d61676670648d4af65904fd250a16854aa2090689f56789f4bef
 
 ## Unverified / unknown
 

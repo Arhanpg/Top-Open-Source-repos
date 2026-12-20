@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-14T09:34:21+00:00'
-evidence_fingerprint: 6101065c5996b950845b788cba71286e727dc2a89302096d800a9a171823ab55
+generated_at: '2026-12-20T23:02:20+00:00'
+evidence_fingerprint: c8bb8fa67599d80d9c031d665019757fce185d43d6ccd0f6389e651d23632720
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T06:17:04Z'
-  stars: 130
+  pushed_at: '2026-12-19T00:43:08Z'
+  stars: 132
   readme_url: https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md
   readme_path: README.md
-  readme_sha: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
+  readme_sha: 19869231fa1d7bde64ac488dc7b1b89fe1e1d6dc
   manifest_paths:
   - pyproject.toml
   - sandboxd/go.mod
@@ -33,7 +33,7 @@ repository_metadata:
   - sandboxd/main.go
   repository_tree:
     status: captured
-    sha: 046eb169b438332f1168aa2734498ed262b2b313
+    sha: d19f97960590c5da013ff74438dcdc866d1eb4c5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,8 +43,8 @@ analysis:
   technology_stack:
     languages:
     - Python
-    - Go
     - Shell
+    - Go
     - Dockerfile
     frameworks_and_libraries: []
     dependencies:
@@ -91,7 +91,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md
   path: README.md
-  blob_sha: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
+  blob_sha: 19869231fa1d7bde64ac488dc7b1b89fe1e1d6dc
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -119,13 +119,13 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 1335216
+    Python: 1526680
+    Shell: 44612
     Go: 38738
-    Shell: 36102
-    Dockerfile: 256
+    Dockerfile: 4697
 - type: Git tree
   status: captured
-  sha: 046eb169b438332f1168aa2734498ed262b2b313
+  sha: d19f97960590c5da013ff74438dcdc866d1eb4c5
   truncated: false
 - type: source_file
   path: src/agentcore_rl_toolkit/app.py

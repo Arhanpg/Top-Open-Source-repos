@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:55:08+00:00
+- Generated: 2026-12-20T23:01:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml
 - Sampled source files: src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/AmazonInspectorBuilder.java, src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvConverter.java, src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/csvconversion/CsvData.java, src/main/java/com/amazon/inspector/jenkins/amazoninspectorbuildstep/exception/MalformedScanOutputException.java
 - Git tree state: captured
-- Evidence fingerprint: f1d7ac6c4427d1e7deb320548b014aa83d936c41587e15c55af38e67283c4a45
+- Evidence fingerprint: 8abadffa74b60e407a718704edbe663ed97c0c30e9f2c3594991e966a594075f
 
 ## Unverified / unknown
 

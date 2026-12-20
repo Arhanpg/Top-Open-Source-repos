@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-managed-knowledge-base-patterns](https://github.com/aws-samples/sample-managed-knowledge-base-patterns)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-managed-knowledge-base-patterns/blob/main/README.md)
-- README blob SHA: 1879976cbb456e7fe12f80f8423fcb15916c8535
-- README bytes captured: 6187
+- README blob SHA: 93b1c7a58534bd3c5f7c722f3def451a81839355
+- README bytes captured: 6782
 - README truncated at capture limit: False
 - Repository ID: 1383550233
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:14:25+00:00
+- Captured: 2026-12-20T22:32:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,15 +56,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,478,892 |
-| Python | 584,500 |
+| TypeScript | 1,480,308 |
+| Python | 923,416 |
+| Shell | 69,019 |
 | HCL | 47,655 |
 | CSS | 22,248 |
 | JavaScript | 22,059 |
-| Shell | 16,634 |
 | Makefile | 12,534 |
 | HTML | 3,303 |
 | Mermaid | 2,470 |
+| Dockerfile | 1,528 |
 
 ## Build and dependency manifest paths
 
@@ -87,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 4
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-11-28T15:22:59Z
-- Last pushed: 2026-12-09T16:35:22Z
+- Last pushed: 2026-12-16T20:20:29Z
 - Topics: Not supplied
 
 ## Required manual review

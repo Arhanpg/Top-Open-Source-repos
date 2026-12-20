@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:18:37+00:00
+- Generated: 2026-12-20T22:54:48+00:00
 
 ## Project purpose
 
@@ -37,7 +37,10 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: web
 
 ## Setup and usage
 
-- Download and Installation: See the README in each respective folder.
+- Installation & Configuration: Clone or download the repository, then follow the instructions in each sample's README.
+- Installation & Configuration: git clone https://github.com/SAP-samples/businessobjects-suite-howto-and-samples.git
+- Installation & Configuration: cd businessobjects-suite-howto-and-samples
+- Installation & Configuration: Each sub-folder is self-contained — navigate to the sample you want and follow its own README.
 
 ## Limitations and caveats
 
@@ -46,11 +49,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/businessobjects-suite-howto-and-samples/blob/main/README.md
-- README SHA: ec54dd68604f1d8bee5beee2b15ad4cd7f0af5d5
+- README SHA: d5e1b2ce867cb457ef0a0c61be165cd167b2d53d
 - Manifests: none
 - Sampled source files: web-intelligence/tools/Automation/ChangeSource/java/java/ChangeSource.java
 - Git tree state: captured
-- Evidence fingerprint: 1bc8232faf122ae312c6c91f201b85c1903c66131fea6e654766b7922f9988f8
+- Evidence fingerprint: 559a52feecb746f07142ea29cf7a60db0f326e8fb934299be2d3576860d96c81
 
 ## Unverified / unknown
 

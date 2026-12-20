@@ -6,8 +6,8 @@
 - Repository: [aws/aws-emulator-evaluation-suite](https://github.com/aws/aws-emulator-evaluation-suite)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-emulator-evaluation-suite/blob/main/README.md)
-- README blob SHA: b5f32eb3be95c1575b231d554ae80f8e1e8cff71
-- README bytes captured: 6747
+- README blob SHA: d68312b073b83525164358df3d20f57717b3ba67
+- README bytes captured: 7164
 - README truncated at capture limit: False
 - Repository ID: 1434990196
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:15:13+00:00
+- Captured: 2026-12-20T19:10:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 325,995,755 |
+| Python | 380,715,573 |
 | JavaScript | 27,336 |
 | Shell | 4,827 |
 | Dockerfile | 1,381 |
@@ -63,7 +63,6 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: PyMySQL, PyYAML, acme, aiortc, aws-cdk-lib, aws-lambda-powertools, boto3, botocore, cassandra-driver, cassandra-sigv4, cbor2, certifi, constructs, cryptography, josepy, kafka-python, kubernetes, lz4, opensearch-py, oracledb
 - behavioral/cloudwatch__ecr__ecs__elbv2__logs/deployments/container_service_cdk/container/Dockerfile (capture: captured)
 - behavioral/apigateway__cloudfront__ecs__elbv2__lambda__opensearch__redshift__stepfunctions/deployments/cdk_api_observability_estate/assets/motion-detection-task/Dockerfile (capture: captured)
 - behavioral/apigateway__cloudfront__ecs__elbv2__lambda__opensearch__redshift__stepfunctions/deployments/cdk_api_observability_estate/assets/tigris-api/Dockerfile (capture: captured)
@@ -78,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC0-1.0
-- Stars at capture: 74
-- Forks at capture: 11
-- Last updated: 2026-12-11T15:12:05Z
-- Last pushed: 2026-12-09T10:52:48Z
+- Stars at capture: 77
+- Forks at capture: 12
+- Last updated: 2026-12-16T20:27:10Z
+- Last pushed: 2026-12-17T15:38:29Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [google/service-worker-detector](https://github.com/google/service-worker-detector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/service-worker-detector/blob/main/README.md)
-- README blob SHA: c2583496bd7fe29a45261d007cd7e3a49342e04b
-- README bytes captured: 2648
+- README blob SHA: 56890725cc87431b36f52ea791efb7f3e49c56e0
+- README bytes captured: 5111
 - README truncated at capture limit: False
 - Repository ID: 91439791
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:20:43+00:00
+- Captured: 2026-12-20T20:47:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,11 +31,12 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- 👷‍♀️ 👷 Service Worker Detector
+- 👷 Service Worker Detector
 - 💻 💬 Description
 - 🖥 🔫 Screenshots
 - 🔧 🛍 Installation
-- ⚤ 👍 Diversity in Tech
+- 🛠 🧪 Development
+- Publishing to the Chrome Web Store
 - 📄 💼 License
 
 ## README section evidence excerpts
@@ -56,15 +57,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 35,643 |
-| CSS | 1,501 |
-| HTML | 525 |
+| JavaScript | 79,198 |
+| CSS | 3,575 |
+| HTML | 517 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: eslint, eslint-config-google, eslint-config-prettier, esprima, js-beautify, prettier, prismjs, shx, stylelint, stylelint-csstree-validator
+- package.json (capture: captured) — dependency clues: @eslint/js, acorn, acorn-walk, eslint, eslint-config-prettier, globals, microlighter, playwright-core, prettier, stylelint, stylelint-csstree-validator
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 185
 - Forks at capture: 27
 - Last updated: 2026-11-21T02:51:17Z
-- Last pushed: 2024-06-16T09:52:47Z
+- Last pushed: 2026-12-14T19:04:25Z
 - Topics: browser-extension, cache-storage, chrome-extension, developer-tools, devtools, extension, manifest, progressive-web-app, progressive-web-apps, pwa, service-worker, service-workers, serviceworker, web-app-manifest
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:35:23+00:00
+- Generated: 2026-12-20T22:56:26+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: pyproject.toml
 - Sampled source files: src/cfn_schemas/cli.py, src/cfn_schemas/__init__.py, src/cfn_schemas/assembly.py, src/cfn_schemas/audit.py
 - Git tree state: captured
-- Evidence fingerprint: 499045faf9fdfbd67df9f23b039a86dc65096e01a75518f6abed0903ed4c8a26
+- Evidence fingerprint: 840d8f03106121766b9d96fe83a8a70f7b5f6fe7a47134a1cf6713ef2d4ab2a1
 
 ## Unverified / unknown
 

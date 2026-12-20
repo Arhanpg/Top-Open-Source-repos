@@ -6,8 +6,8 @@
 - Repository: [dotnet/WatsonWebserver](https://github.com/dotnet/WatsonWebserver)
 - Default branch: main
 - README: [Open upstream README](https://github.com/dotnet/WatsonWebserver/blob/main/README.md)
-- README blob SHA: 0a69d99cc3aa4e39bee93c345d4c9ee7f1dc63cc
-- README bytes captured: 54826
+- README blob SHA: 7007919e8e2b2bd3167b14efe2b005be87003b9c
+- README bytes captured: 55121
 - README truncated at capture limit: False
 - Repository ID: 65032440
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:07:24+00:00
+- Captured: 2026-12-20T20:28:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Watson Webserver
 - .NET Foundation
+- What's New In v8.1.1
 - What's New In v8.1.0
 - What's New In v8.0.4
 - What's New In v8.0.3
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - TLS expectations
 - WebSocket client package
 - Current limitations
-- Default behavior
 
 ## README section evidence excerpts
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,601,233 |
+| C# | 3,624,676 |
 | Python | 8,414 |
 | Batchfile | 675 |
 | PowerShell | 353 |
@@ -114,7 +114,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 505
 - Forks at capture: 105
 - Last updated: 2026-12-06T02:52:40Z
-- Last pushed: 2026-12-12T07:17:34Z
+- Last pushed: 2026-12-20T04:41:34Z
 - Topics: cloud, dynamic-routes, endpoint, http, http-server, httpresponse, https, https-server, multithreading, nuget, rest, rest-api, restapi, restful, server, watson, watson-webserver, web, webapp, websockets
 
 ## Required manual review

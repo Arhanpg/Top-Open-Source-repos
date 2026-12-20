@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T23:00:35+00:00'
+evidence_fingerprint: 26b4e4ca52c2ae6c231757ea88994c94457567cd96d17debe1afc5825df76175
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/LIVoice-Simul
+  repository_id: 1496248258
+  url: https://github.com/Tencent/LIVoice-Simul
+  description: End-to-end Simultaneous Speech-to-Speech Translation
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T09:18:56Z'
+  stars: 23
+  readme_url: https://github.com/Tencent/LIVoice-Simul/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a93f2b871daa8b285fa717db8562a13b87f3328
+  manifest_paths:
+  - requirements.txt
+  - deploy/Dockerfile
+  source_files_inspected:
+  - data/si_encode.py
+  - data/stream_tokens.py
+  repository_tree:
+    status: captured
+    sha: ef9602aae282c9960f9fd474fb8b4a9e8b66f01f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: End-to-end Simultaneous Speech-to-Speech Translation
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - HyperPyYAML
+    - conformer
+    - diffusers
+    - einops
+    - fla-core
+    - huggingface_hub
+    - hydra-core
+    - librosa
+    - numpy
+    - onnxruntime
+    - silero-vad
+    - soundfile
+    - transformers
+    - x-transformers
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/__init__.py,
+    data/si_encode.py, data/stream_tokens.py, inference/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/LIVoice-Simul/blob/main/README.md
+  path: README.md
+  blob_sha: 7a93f2b871daa8b285fa717db8562a13b87f3328
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bd35d903a84db9cdb099d936d0b6c0dfd9f715ce
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: 3218e858390727add7c06aae98581d2b56131d12
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 596210
+    Dockerfile: 1211
+- type: Git tree
+  status: captured
+  sha: ef9602aae282c9960f9fd474fb8b4a9e8b66f01f
+  truncated: false
+- type: source_file
+  path: data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data/si_encode.py
+  blob_sha: e43df09c1d8fa1e63fd248bb9d8548582393102e
+  retrieved: true
+- type: source_file
+  path: data/stream_tokens.py
+  blob_sha: 575cdec50412a26474dc3f1ab45bcdf60b4564db
+  retrieved: true
+- type: source_file
+  path: inference/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

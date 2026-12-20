@@ -6,8 +6,8 @@
 - Repository: [awslabs/threat-modeling-mcp-server](https://github.com/awslabs/threat-modeling-mcp-server)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/threat-modeling-mcp-server/blob/main/README.md)
-- README blob SHA: ee5566bdcc5fc2e007f08d0b53bed0c888a5abb9
-- README bytes captured: 19525
+- README blob SHA: f8644033f44949dfa1debde77b3067165557b39d
+- README bytes captured: 19769
 - README truncated at capture limit: False
 - Repository ID: 1115477581
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:58:07+00:00
+- Captured: 2026-12-20T21:55:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 823,117 |
+| Python | 826,658 |
 | Shell | 4,971 |
 
 ## Build and dependency manifest paths
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 130
+- Stars at capture: 135
 - Forks at capture: 22
-- Last updated: 2026-11-23T11:59:22Z
-- Last pushed: 2026-11-11T15:42:18Z
+- Last updated: 2026-12-17T17:26:02Z
+- Last pushed: 2026-12-17T17:08:05Z
 - Topics: Not supplied
 
 ## Required manual review

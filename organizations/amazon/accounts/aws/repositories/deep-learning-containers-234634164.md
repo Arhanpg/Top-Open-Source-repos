@@ -6,8 +6,8 @@
 - Repository: [aws/deep-learning-containers](https://github.com/aws/deep-learning-containers)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/deep-learning-containers/blob/main/README.md)
-- README blob SHA: 8574f74f59c48bd0e857d0a56eaaa2ee6683671d
-- README bytes captured: 19805
+- README blob SHA: c24423d8c12a8c71d4a11ca1442ae07ab4e28861
+- README bytes captured: 18503
 - README truncated at capture limit: False
 - Repository ID: 234634164
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,24 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:44:25+00:00
+- Captured: 2026-12-20T21:53:52+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ______________________________________________________________________ **[2026/12/14]** Ray Serve v2.0
+> Built, tested on real Pull from ECR Public **Patching:** supported images are
 
 ### README headings
 
-- About
-- 🔥 What's New
+- Why Deep Learning Containers
+- Quick Start
+- Find Your Image
+- Choosing a tag
+- What's New
 - 🚀 Release Highlights
-- 📢 Support Updates
 - 📝 Blog Posts
 - 🎓 Workshop
+- Security and Support
+- Contributing
 - License
 
 ## README section evidence excerpts
@@ -45,11 +49,15 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Project overview: Introduction
 
-> ______________________________________________________________________
+> Built, tested on real
 
-### Features and capabilities: 🚀 Release Highlights
+### Getting started and usage: Quick Start
 
-> **[2026/12/14]** Ray Serve v2.0
+> Pull from ECR Public
+
+### Limitations and security: Security and Support
+
+> **Patching:** supported images are
 
 ## GitHub language statistics
 
@@ -57,9 +65,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,618,646 |
-| Shell | 447,131 |
-| Dockerfile | 166,315 |
+| Python | 1,627,611 |
+| Shell | 448,793 |
+| Dockerfile | 166,367 |
 | JavaScript | 8,358 |
 | Jinja | 625 |
 | C | 620 |
@@ -84,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1213
-- Forks at capture: 585
-- Last updated: 2026-12-11T12:18:44Z
-- Last pushed: 2026-12-12T06:47:01Z
+- Stars at capture: 1214
+- Forks at capture: 586
+- Last updated: 2026-12-18T14:22:58Z
+- Last pushed: 2026-12-18T23:23:32Z
 - Topics: ai, aws, ml
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:21:47+00:00
+- Captured: 2026-12-20T19:46:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,9 +50,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 159,061 |
+| Shell | 159,502 |
 | PowerShell | 150,192 |
-| C# | 105,570 |
+| C# | 103,044 |
 | Python | 21,828 |
 | CMake | 14,295 |
 | Batchfile | 1,117 |
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 27
 - Last updated: 2026-11-06T20:33:44Z
-- Last pushed: 2026-12-03T10:05:01Z
+- Last pushed: 2026-12-14T10:18:06Z
 - Topics: Not supplied
 
 ## Required manual review

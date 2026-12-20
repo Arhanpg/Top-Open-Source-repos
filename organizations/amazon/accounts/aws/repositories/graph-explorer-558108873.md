@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:13:12+00:00
+- Captured: 2026-12-20T22:16:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,8 +56,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,317,130 |
-| MDX | 191,977 |
+| TypeScript | 4,603,676 |
+| MDX | 193,278 |
 | CSS | 23,900 |
 | Astro | 22,279 |
 | Shell | 8,990 |
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- package.json (capture: captured) — dependency clues: @tanstack/eslint-plugin-query, @types/node, eslint-plugin-baseline-js, eslint-plugin-es-x, eslint-plugin-react-hooks, fast-check, typescript, vite-plus
+- package.json (capture: captured) — dependency clues: @tanstack/eslint-plugin-query, @types/node, eslint-plugin-baseline-js, eslint-plugin-es-x, eslint-plugin-react-hooks, fast-check, typescript, vite-plus, zod
 - packages/docs/package.json (capture: captured) — dependency clues: @astrojs/markdown-satteri, @astrojs/starlight, @fontsource/inter, @lucide/astro, astro, astro-vtbot, playwright-core, satteri, sharp, vite-plus
 - packages/graph-explorer-proxy-server/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/credential-providers, @graph-explorer/shared, @smithy/protocol-http, @smithy/signature-v4, @types/body-parser, @types/compression, @types/cors, @types/express, @types/node, @types/supertest, body-parser, compression, cors, date-fns, dotenv, express, node-fetch, pino, pino-pretty
 - packages/graph-explorer/package.json (capture: captured) — dependency clues: @babel/core, @base-ui/react, @graph-explorer/shared, @monaco-editor/react, @react-aria/textfield, @react-types/shared, @rolldown/plugin-babel, @tailwindcss/vite, @tanstack/react-form, @tanstack/react-pacer, @tanstack/react-query, @tanstack/react-virtual, @testing-library/dom, @testing-library/jest-dom, @testing-library/react, @testing-library/user-event, @types/color, @types/file-saver, @types/lodash, @types/node
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 497
-- Forks at capture: 117
-- Last updated: 2026-12-11T10:15:32Z
-- Last pushed: 2026-12-11T19:04:12Z
+- Stars at capture: 498
+- Forks at capture: 119
+- Last updated: 2026-12-19T16:40:50Z
+- Last pushed: 2026-12-19T23:52:16Z
 - Topics: amazon-neptune, apache-tinkerpop, graph, graph-database, graph-visualization, opencypher, rdf
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:42:48+00:00
+- Captured: 2026-12-20T20:34:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 2
 - Last updated: 2026-11-11T14:32:55Z
-- Last pushed: 2026-12-13T04:02:02Z
+- Last pushed: 2026-12-18T08:52:05Z
 - Topics: aws, aws-iot, dataops, industrial-edge, industrial-iot, shopfloor
 
 ## Required manual review

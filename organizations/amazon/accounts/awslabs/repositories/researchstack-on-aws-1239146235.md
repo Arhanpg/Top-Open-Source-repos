@@ -6,8 +6,8 @@
 - Repository: [awslabs/researchstack-on-aws](https://github.com/awslabs/researchstack-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/researchstack-on-aws/blob/main/README.md)
-- README blob SHA: c7c4718d0eaf7437c305d35b50a29d4266f9e8f2
-- README bytes captured: 10668
+- README blob SHA: b4b35941c7892a26df3be48bec4f72a4e13229a5
+- README bytes captured: 10814
 - README truncated at capture limit: False
 - Repository ID: 1239146235
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T18:29:19+00:00
+- Captured: 2026-12-20T21:31:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,11 +36,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Templates
 - Quick Start
 - Deploy via AWS Console (recommended)
-- Deploy via CLI (repeatable deployments)
-- 1. Copy a parameter file and fill in your values
-- Edit my-project.json — replace REPLACE_ME with your VPC, subnet, project name, etc.
-- 2. Preview the deployment
-- 3. Deploy
+- Deploy via AI assistant (MCP server)
 - Deploy via Service Catalog (optional governance layer)
 - Accessing Your Resources
 - Deleting Resources
@@ -69,13 +65,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 87,151 |
-| Shell | 9,997 |
+| Python | 352,082 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- mcp-server/pyproject.toml (capture: captured) — dependency clues: boto3, mcp, moto, pytest, pytest-cov, pyyaml
 - service-catalog/pyproject.toml (capture: captured) — dependency clues: PyYAML, aws-cdk-lib, cdk-nag, pytest
 
 - Manifest scan truncated by GitHub: False
@@ -87,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5
+- Stars at capture: 6
 - Forks at capture: 0
-- Last updated: 2026-11-13T19:45:33Z
-- Last pushed: 2026-11-13T19:52:44Z
+- Last updated: 2026-12-16T15:22:57Z
+- Last pushed: 2026-12-16T23:32:31Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-20T12:54:40+00:00
+Updated: 2026-12-20T23:05:45+00:00
 
 ## Status counts
 
-- evidence_only: 288
+- evidence_only: 289
 
 ## Repository dossiers
 
@@ -55,6 +55,7 @@ Updated: 2026-12-20T12:54:40+00:00
 | analytics-and-insights-samples-1375707008 | evidence_only | [analytics-and-insights-samples-1375707008.md](analytics-and-insights-samples-1375707008.md) | [analytics-and-insights-samples-1375707008.yaml](analytics-and-insights-samples-1375707008.yaml) |
 | analytics-cloud-datasphere-community-content-667740317 | evidence_only | [analytics-cloud-datasphere-community-content-667740317.md](analytics-cloud-datasphere-community-content-667740317.md) | [analytics-cloud-datasphere-community-content-667740317.yaml](analytics-cloud-datasphere-community-content-667740317.yaml) |
 | analytics-cloud-rpt15-prediction-demo-1324844330 | evidence_only | [analytics-cloud-rpt15-prediction-demo-1324844330.md](analytics-cloud-rpt15-prediction-demo-1324844330.md) | [analytics-cloud-rpt15-prediction-demo-1324844330.yaml](analytics-cloud-rpt15-prediction-demo-1324844330.yaml) |
+| analytics-cloud-scim-api-samples-370728477 | evidence_only | [analytics-cloud-scim-api-samples-370728477.md](analytics-cloud-scim-api-samples-370728477.md) | [analytics-cloud-scim-api-samples-370728477.yaml](analytics-cloud-scim-api-samples-370728477.yaml) |
 | apm-migration-tools-901699553 | evidence_only | [apm-migration-tools-901699553.md](apm-migration-tools-901699553.md) | [apm-migration-tools-901699553.yaml](apm-migration-tools-901699553.yaml) |
 | application-vulnerability-report-scan-user-automation-1138243447 | evidence_only | [application-vulnerability-report-scan-user-automation-1138243447.md](application-vulnerability-report-scan-user-automation-1138243447.md) | [application-vulnerability-report-scan-user-automation-1138243447.yaml](application-vulnerability-report-scan-user-automation-1138243447.yaml) |
 | asug-handson-1228917070 | evidence_only | [asug-handson-1228917070.md](asug-handson-1228917070.md) | [asug-handson-1228917070.yaml](asug-handson-1228917070.yaml) |

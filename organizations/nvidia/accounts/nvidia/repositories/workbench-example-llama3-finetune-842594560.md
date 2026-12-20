@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-llama3-finetune](https://github.com/NVIDIA/workbench-example-llama3-finetune)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-llama3-finetune/blob/main/README.md)
-- README blob SHA: e7c089240f400a716d3e3783ab86bbb40135f1a5
-- README bytes captured: 8285
+- README blob SHA: d5d7637b93614e9e176acebce23cde4a537b600b
+- README bytes captured: 15757
 - README truncated at capture limit: False
 - Repository ID: 842594560
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:38:30+00:00
+- Captured: 2026-12-20T20:13:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The Llama3-8B model is If you do not AI Workbench will prompt
+> **Archived: NVIDIA AI Workbench If you do not AI Workbench will prompt
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - Table of Contents
 - NVIDIA AI Workbench: Introduction [![Open In AI Workbench](https://img.shields.io/badge/Open_In-AI_Workbench-76B900)](https://ngc.nvidia.com/open-ai-workbench/aHR0cHM6Ly9naXRodWIuY29tL05WSURJQS93b3JrYmVuY2gtZXhhbXBsZS1sbGFtYTMtZmluZXR1bmU=)
 - Project Description
@@ -46,9 +52,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Project Description
+### Project overview: Introduction
 
-> The Llama3-8B model is
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Tutorial (Desktop App)
 
@@ -79,14 +85,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 20
 - Forks at capture: 57
-- Last updated: 2026-07-30T12:35:05Z
-- Last pushed: 2025-04-29T16:19:39Z
+- Last updated: 2026-12-17T16:55:29Z
+- Last pushed: 2026-12-17T16:50:52Z
 - Topics: Not supplied
 
 ## Required manual review

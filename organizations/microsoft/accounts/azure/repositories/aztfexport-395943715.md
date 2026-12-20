@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:09:21+00:00
+- Captured: 2026-12-20T19:26:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 315,994 |
+| Go | 318,451 |
 | Shell | 5,019 |
 | Dockerfile | 398 |
 | Makefile | 390 |
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MPL-2.0
 - Stars at capture: 1924
-- Forks at capture: 226
-- Last updated: 2026-12-13T09:23:57Z
-- Last pushed: 2026-12-11T00:29:15Z
+- Forks at capture: 227
+- Last updated: 2026-12-19T02:15:54Z
+- Last pushed: 2026-12-18T21:46:07Z
 - Topics: azure, devops, iac, terraform, terraform-azurerm, tool
 
 ## Required manual review

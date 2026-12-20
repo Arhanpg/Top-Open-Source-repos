@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:32:36+00:00
+- Generated: 2026-12-20T22:48:32+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, ops/Dockerfile, rapids_triton_python/pyproject.toml, test/CMakeLists.txt
 - Sampled source files: src/api.cc, src/cpu_forest_model.h, src/cpu_treeshap_model.h, src/detail/omp_helpers.h
 - Git tree state: captured
-- Evidence fingerprint: 010dcb94b9697cd44fa2298814c596309f639315e53bf8890d8147cd93548837
+- Evidence fingerprint: c257850563461c81f7a001219b225a191973ed8e0864a9ee1b4894a6240f2b07
 
 ## Unverified / unknown
 

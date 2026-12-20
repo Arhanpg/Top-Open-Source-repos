@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-MES-ClosedLoop-Strands-Agent](https://github.com/aws-samples/sample-MES-ClosedLoop-Strands-Agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-MES-ClosedLoop-Strands-Agent/blob/main/README.md)
-- README blob SHA: 58a67dd334cd57971f7178b3de576c9982432ec7
-- README bytes captured: 10978
+- README blob SHA: 8158d853c19ab05553fcd226a33911faf239c274
+- README bytes captured: 14099
 - README truncated at capture limit: False
 - Repository ID: 1108426420
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:28:51+00:00
+- Captured: 2026-12-20T22:38:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Architecture
 - Multi-Agent System
 - Agent Responsibilities
+- Safety and Guardrails
+- Control flow
+- What the Verifier Agent checks
+- Human-in-the-loop for critical actions
+- Audit trail
+- Recommended for production use
 - Features
 - Core Capabilities
 - Analysis Scope Configuration
@@ -55,12 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Running Defect Analysis
 - Workflow Execution
 - Configuration
-- AWS Configuration
-- Database Configuration
-- Report Configuration
-- Transform responsible AI from theory into practice
-- Disclaimer
-- Production Use
 
 ## README section evidence excerpts
 
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 2
 - Last updated: 2026-08-28T09:24:55Z
-- Last pushed: 2025-12-13T08:09:32Z
+- Last pushed: 2026-12-18T19:45:18Z
 - Topics: Not supplied
 
 ## Required manual review

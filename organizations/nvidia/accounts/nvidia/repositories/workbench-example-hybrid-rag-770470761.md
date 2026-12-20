@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-hybrid-rag](https://github.com/NVIDIA/workbench-example-hybrid-rag)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-hybrid-rag/blob/main/README.md)
-- README blob SHA: 631943ca99f9c3456f79e7ca0af2d894fb5e1567
-- README bytes captured: 24377
+- README blob SHA: 071ff637a5f2c2ef2a76260eeaf6fe662ae98987
+- README bytes captured: 31849
 - README truncated at capture limit: False
 - Repository ID: 770470761
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:35:42+00:00
+- Captured: 2026-12-20T20:09:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA This section demonstrates how An NGC account is
+> **Archived: NVIDIA AI Workbench This section demonstrates how An NGC account is
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - An Easy Button for Retrieval Augmented Generation (RAG) [![Open In AI Workbench](https://img.shields.io/badge/Open_In-AI_Workbench-76B900)](https://ngc.nvidia.com/open-ai-workbench/aHR0cHM6Ly9naXRodWIuY29tL05WSURJQS93b3JrYmVuY2gtZXhhbXBsZS1oeWJyaWQtcmFn)
 - Project Overview
 - Table 1 Default Supported Models by Inference Mode
@@ -57,9 +63,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Project Overview
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Quickstart
 
@@ -93,14 +99,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 385
-- Forks at capture: 995
-- Last updated: 2026-11-01T21:41:48Z
-- Last pushed: 2025-08-12T17:57:18Z
+- Stars at capture: 386
+- Forks at capture: 992
+- Last updated: 2026-12-17T16:54:28Z
+- Last pushed: 2026-12-17T16:50:37Z
 - Topics: Not supplied
 
 ## Required manual review

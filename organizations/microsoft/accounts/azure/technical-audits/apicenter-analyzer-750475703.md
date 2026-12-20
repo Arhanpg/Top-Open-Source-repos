@@ -6,7 +6,7 @@
 - Default branch: preview
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:48:31+00:00
+- Generated: 2026-12-20T23:03:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/analyzeAndUpload.ts, src/client/ApiCenterClient.ts, src/client/IApiCenterClient.ts, src/constants.ts
 - Git tree state: captured
-- Evidence fingerprint: 64656d4f4d52f08beabaa7a69b3e54617acdbd8eccc58d2e2a7077c794c766f2
+- Evidence fingerprint: 85eca12f3a3b2b96409f468d4cd600d4d8dd3712f8e9c73b16654ecd2d1a1292
 
 ## Unverified / unknown
 

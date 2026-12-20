@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:10:12+00:00
+- Captured: 2026-12-20T19:16:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,10 +56,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 19,483,476 |
-| Shell | 37,273 |
+| Go | 20,093,512 |
+| Shell | 35,769 |
 | Python | 25,861 |
-| Makefile | 12,821 |
+| Makefile | 12,888 |
 | Dockerfile | 5,955 |
 | Go Template | 3,774 |
 | Starlark | 1,339 |
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/resourcemanager, github.com/GoogleCloudPlatform/gke-networking-api, github.com/GoogleCloudPlatform/k8s-cloud-provider, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/NYTimes/gziphandler, github.com/antlr4-go/antlr/v4, github.com/awslabs/operatorpkg, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cenkalti/backoff/v4, github.com/cenkalti/backoff/v5, github.com/cespare/xxhash/v2
+- go.mod (capture: captured) — dependency clues: cel.dev/cel-go, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/longrunning, cloud.google.com/go/resourcemanager, github.com/GoogleCloudPlatform/gke-networking-api, github.com/GoogleCloudPlatform/k8s-cloud-provider, github.com/Masterminds/semver/v3, github.com/Microsoft/go-winio, github.com/antlr4-go/antlr/v4, github.com/awslabs/operatorpkg, github.com/beorn7/perks, github.com/blang/semver/v4, github.com/cenkalti/backoff/v7, github.com/cespare/xxhash/v2, github.com/davecgh/go-spew
 - Makefile (capture: captured)
 - apis/go.mod (capture: captured) — dependency clues: github.com/davecgh/go-spew, github.com/emicklei/go-restful/v3, github.com/fxamacker/cbor/v2, github.com/go-logr/logr, github.com/go-openapi/jsonpointer, github.com/go-openapi/jsonreference, github.com/go-openapi/swag, github.com/gogo/protobuf, github.com/google/gnostic-models, github.com/google/go-cmp, github.com/google/gofuzz, github.com/google/uuid, github.com/josharian/intern, github.com/json-iterator/go, github.com/mailru/easyjson, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/munnerz/goautoneg, github.com/pkg/errors, github.com/x448/float16
 - builder/Dockerfile (capture: captured)
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 33
 - Forks at capture: 4
 - Last updated: 2026-12-04T15:54:55Z
-- Last pushed: 2026-12-11T16:45:02Z
+- Last pushed: 2026-12-18T22:22:42Z
 - Topics: Not supplied
 
 ## Required manual review

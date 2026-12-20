@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:33:24+00:00
+- Captured: 2026-12-20T20:16:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 1,835,324 |
+| Ruby | 1,841,854 |
 | Python | 1,407,618 |
-| Shell | 144,475 |
-| HTML | 91,004 |
+| Shell | 144,612 |
+| HTML | 91,324 |
 | Perl | 24,905 |
 | Dockerfile | 1,230 |
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 115
 - Forks at capture: 111
 - Last updated: 2026-11-11T16:43:32Z
-- Last pushed: 2026-12-11T22:04:51Z
+- Last pushed: 2026-12-18T15:58:12Z
 - Topics: Not supplied
 
 ## Required manual review

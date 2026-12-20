@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:53:25+00:00
+- Captured: 2026-12-20T22:27:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,12 +61,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 113,403 |
-| Python | 108,851 |
+| Python | 108,915 |
 | HTML | 39,126 |
 | C# | 31,629 |
 | Shell | 25,614 |
-| Dockerfile | 18,019 |
 | CSS | 17,857 |
+| Dockerfile | 17,457 |
 | JavaScript | 15,886 |
 | Java | 11,755 |
 | HCL | 8,470 |
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 21263
-- Forks at capture: 10811
-- Last updated: 2026-12-13T14:08:34Z
-- Last pushed: 2026-12-12T00:38:33Z
+- Stars at capture: 21278
+- Forks at capture: 10830
+- Last updated: 2026-12-19T16:18:53Z
+- Last pushed: 2026-12-19T05:37:20Z
 - Topics: gcp, gke, google-cloud, grpc, istio, kubernetes, kustomize, sample-application, samples, skaffold, terraform
 
 ## Required manual review

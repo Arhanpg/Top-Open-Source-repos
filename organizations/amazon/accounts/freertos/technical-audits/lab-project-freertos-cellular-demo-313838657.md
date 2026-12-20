@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T06:51:43+00:00
+- Generated: 2026-12-20T22:47:03+00:00
 
 ## Project purpose
 
-> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration and evaluation purposes only, and should not be used in production.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Why this project is used
 
-> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration and evaluation purposes only, and should not be used in production.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Core features
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Cellular-Demo/blob/main/README.md
-- README SHA: a51e9d085cf252c1c54d77dc3014d657e1b8675a
+- README SHA: b3e2088fb09c9aa4bbf1abded97c340fd7dc8095
 - Manifests: none
 - Sampled source files: projects/1nce_bg96_zero_touch_provisioning_demo/main.c, projects/1nce_qgsm_zero_touch_provisioning_demo/main.c, projects/sim70x0_mqtt_mutual_auth_demo/main.c, projects/1nce_bg96_zero_touch_provisioning_demo/1nce_zero_touch_provisioning.c
 - Git tree state: captured
-- Evidence fingerprint: 1f030f736a9ba7e7451e9ab23d187155026e2094355c214fc4e43412f9141148
+- Evidence fingerprint: 7e2c620c2214e340fb32fc07d46f4649517b1bf6384d10af9dcf4300da7494ef
 
 ## Unverified / unknown
 

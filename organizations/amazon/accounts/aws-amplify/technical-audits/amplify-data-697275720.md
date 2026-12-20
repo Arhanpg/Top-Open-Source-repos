@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:23:47+00:00
+- Generated: 2026-12-20T22:45:33+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: package.json, examples/client-types-example/package.json, examples/tsc-compliance/package.json, packages/benches/package.json, packages/data-schema-types/package.json, packages/data-schema/package.json
 - Sampled source files: packages/data-schema-types/src/builder/index.ts, packages/data-schema-types/src/client/index.ts, packages/data-schema-types/src/index.ts, packages/data-schema/src/ClientSchema/Core/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 9da4e6d14bc65209da346389b7f0f4ecc6e460cf1ce7e0bd06de3f8679bdb2a5
+- Evidence fingerprint: 87ee6673643d6c79287e8e4817a5d7c11c5c5ed872be8d192849014478df9d78
 
 ## Unverified / unknown
 

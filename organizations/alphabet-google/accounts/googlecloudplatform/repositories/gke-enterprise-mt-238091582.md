@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:58:24+00:00
+- Captured: 2026-12-20T21:02:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 463,572 |
+| Go | 478,598 |
 | Shell | 4,540 |
 | Makefile | 861 |
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 14
 - Last updated: 2026-12-12T04:56:58Z
-- Last pushed: 2026-12-12T00:53:25Z
+- Last pushed: 2026-12-16T20:55:34Z
 - Topics: gcp, google, kubernetes, multi-tenancy
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-rapids-cudf](https://github.com/NVIDIA/workbench-example-rapids-cudf)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-rapids-cudf/blob/main/README.md)
-- README blob SHA: 13358f5c465b43f8be60cc30bc551c3c0d4be664
-- README bytes captured: 6865
+- README blob SHA: 3dfbe47b5587d5abeae1781c24e595d569fa0c75
+- README bytes captured: 14337
 - README truncated at capture limit: False
 - Repository ID: 702687547
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:51:06+00:00
+- Captured: 2026-12-20T20:31:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA The notebook(s) in this Operating System: Ubuntu 22.04
+> **Archived: NVIDIA AI Workbench The notebook(s) in this Operating System: Ubuntu 22.04
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA AI Workbench: Introduction
 - Project Description
 - System Requirements:
@@ -42,9 +48,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: NVIDIA AI Workbench: Introduction
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Quickstart
 
@@ -74,14 +80,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 19
-- Forks at capture: 59
-- Last updated: 2026-08-11T19:39:26Z
-- Last pushed: 2025-10-07T19:04:40Z
+- Forks at capture: 58
+- Last updated: 2026-12-17T16:54:13Z
+- Last pushed: 2026-12-17T16:50:22Z
 - Topics: Not supplied
 
 ## Required manual review

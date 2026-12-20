@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:42:20+00:00
+- Generated: 2026-12-20T22:52:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, requirements.txt, setup.py, docker/Dockerfile, docs/requirements.txt, examples/amgnet/requirements.txt
 - Sampled source files: jointContribution/AI_Disease_Climate/main.py, jointContribution/CFDGCN/main.py, jointContribution/CHGNet/main.py, jointContribution/DU_CNN/main.py
 - Git tree state: captured
-- Evidence fingerprint: 82fc365bcce9d9fe0f9f9287a972f393fb935dfa48f8d261104a0fcf5f83ac8c
+- Evidence fingerprint: 05a141f80d840b410dd9c9daa46d0e19018c00e9ae4fd17f0b0310872e086b9f
 
 ## Unverified / unknown
 

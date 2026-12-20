@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-11-26T07:01:24+00:00'
-evidence_fingerprint: da6fab72ff8719208e8d35aa4c5e8e1fc9cc7f21710706a320418f3e792e10e1
+generated_at: '2026-12-20T22:48:40+00:00'
+evidence_fingerprint: 8161e64d1e0a1e536a3afef08fabe9731ede4d1b5620cadabd0c2916cb55d03e
 repository_metadata:
   company: SAP
   account: cap-java
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-11-11T10:12:09Z'
+  pushed_at: '2026-12-15T13:45:35Z'
   stars: 1
   readme_url: https://github.com/cap-java/incidents-app/blob/main/README.md
   readme_path: README.md
@@ -36,29 +36,11 @@ repository_metadata:
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: "Incident Management is an SAP CAP reference sample application demonstrating customer incident creation and processing by an application-support team."
-  why_used: "Provides a learning/reference project for CAP development patterns and incident-management workflows using Java CAP."
-  core_features:
-  - name: "Incident workflow"
-    description: "Support-team members can create and process incidents for registered customers."
-    evidence:
-    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
-  - name: "Customer/incident domain model"
-    description: "The repository includes a documented domain model."
-    evidence:
-    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
-  - name: "CAP service layer"
-    description: "Exposes CAP services and local service/UI endpoints."
-    evidence:
-    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
-  - name: "Web application UI"
-    description: "The incident UI is served at /incidents/webapp."
-    evidence:
-    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
-  - name: "Local development and deployment guidance"
-    description: "Documents Maven compile, cds:watch and SAP BTP deployment guidance."
-    evidence:
-    - "Upstream README: https://github.com/cap-java/incidents-app/blob/main/README.md"
+  purpose: Welcome to the Incident Management reference sample application for CAP and development recommendations
+    provided by the SAP BTP Developer Guide.
+  why_used: Welcome to the Incident Management reference sample application for CAP and development recommendations
+    provided by the SAP BTP Developer Guide.
+  core_features: []
   technology_stack:
     languages:
     - Java
@@ -93,9 +75,9 @@ analysis:
     - spring-boot-starter-test
     - spring-security-test
     build_and_package_tools:
-    - "Maven"
-    - "npm"
-    - "Docker"
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
     runtimes: []
     databases_and_storage: []
     infrastructure: []
@@ -108,7 +90,7 @@ analysis:
     in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
     problems.'
   unknowns:
-  - Feature summaries were added from the upstream README; selected source files were not exhaustively reviewed and execution was not tested.
+  - Semantic feature and architecture interpretation is pending.
   - Framework, database, runtime and infrastructure require direct evidence.
   confidence: medium
 evidence_sources:

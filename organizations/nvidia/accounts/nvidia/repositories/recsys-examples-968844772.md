@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/recsys-examples](https://github.com/NVIDIA/recsys-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/recsys-examples/blob/main/README.md)
-- README blob SHA: 640df4f3b827ab98e76529feeb496d4231a71aee
-- README bytes captured: 18222
+- README blob SHA: 9bb2c650d4f3680636b35406e4cdd64f46bc8667
+- README bytes captured: 20056
 - README truncated at capture limit: False
 - Repository ID: 968844772
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:57:36+00:00
+- Captured: 2026-12-20T18:41:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 373
+- Stars at capture: 375
 - Forks at capture: 101
-- Last updated: 2026-12-09T16:49:32Z
-- Last pushed: 2026-12-11T07:03:31Z
+- Last updated: 2026-12-19T08:05:47Z
+- Last pushed: 2026-12-17T02:38:21Z
 - Topics: generative-recommenders, pytorch, recommender-system, recommenders
 
 ## Required manual review

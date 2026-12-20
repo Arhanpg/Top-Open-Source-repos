@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:48:54+00:00
+- Captured: 2026-12-20T19:38:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 654,297 |
+| Python | 654,294 |
 | Jinja | 9,938 |
 | JavaScript | 4,609 |
 | CSS | 3,528 |
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 92
-- Forks at capture: 138
-- Last updated: 2026-11-11T10:10:46Z
-- Last pushed: 2026-11-23T23:15:10Z
+- Stars at capture: 93
+- Forks at capture: 140
+- Last updated: 2026-12-17T00:06:59Z
+- Last pushed: 2026-12-16T04:01:59Z
 - Topics: azure, cli, developer, developer-tools, devops, devtools, microsoft
 
 ## Required manual review

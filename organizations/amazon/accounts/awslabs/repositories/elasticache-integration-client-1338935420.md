@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:21:00+00:00
+- Captured: 2026-12-20T20:10:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,088,543 |
-| TypeScript | 510,821 |
-| Python | 493,789 |
-| C# | 324,120 |
+| Java | 1,134,380 |
+| TypeScript | 551,231 |
+| Python | 537,173 |
+| C# | 340,681 |
 | JavaScript | 16,700 |
 | Shell | 3,274 |
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - node/package.json (capture: captured) — dependency clues: @arethetypeswrong/cli, @aws-sdk/client-dynamodb, @aws-sdk/core, @aws-sdk/credential-providers, @aws-sdk/nested-clients, @aws/developer-toolkit-elasticache, @eslint/js, @marcbachmann/cel-js, @smithy/core, @smithy/hash-node, @smithy/signature-v4, @smithy/types, @types/node, @vitest/coverage-v8, eslint, prettier, publint, typescript, typescript-eslint, vitest
 - python/pyproject.toml (capture: captured) — dependency clues: boto3, botocore, build, cel-python, cryptography, developer-toolkit-elasticache, mypy, packaging, pytest, pytest-cov, ruff, twine
 - dotnet/src/Amazon.ElastiCache.Integrations/Amazon.ElastiCache.Integrations.csproj (capture: captured)
-- dotnet/test/Amazon.ElastiCache.Integrations.Tests/Amazon.ElastiCache.Integrations.Tests.csproj (capture: captured)
+- dotnet/test/Amazon.ElastiCache.Integrations.LiveTests/Amazon.ElastiCache.Integrations.LiveTests.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 14
+- Stars at capture: 17
 - Forks at capture: 3
-- Last updated: 2026-12-10T02:25:08Z
-- Last pushed: 2026-12-13T11:09:05Z
+- Last updated: 2026-12-15T06:00:17Z
+- Last pushed: 2026-12-18T22:48:54Z
 - Topics: Not supplied
 
 ## Required manual review

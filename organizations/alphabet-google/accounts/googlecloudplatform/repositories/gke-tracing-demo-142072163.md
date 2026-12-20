@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gke-tracing-demo](https://github.com/GoogleCloudPlatform/gke-tracing-demo)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gke-tracing-demo/blob/master/README.md)
-- README blob SHA: 9b73c788f7aebb497d6e8c4f0856ea22c9bf7a34
-- README bytes captured: 20475
+- README blob SHA: fc7c4edf2aee64fff793399816dc5e4791d75bc4
+- README bytes captured: 21016
 - README truncated at capture limit: False
 - Repository ID: 142072163
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:54:18+00:00
+- Captured: 2026-12-20T21:13:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,14 +104,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 63
 - Forks at capture: 37
-- Last updated: 2026-11-23T17:10:21Z
-- Last pushed: 2026-02-20T19:45:02Z
+- Last updated: 2026-12-17T00:27:30Z
+- Last pushed: 2026-12-16T05:43:49Z
 - Topics: gke, gke-helmsman, google-cloud-platform, kubernetes, kubernetes-engine, stackdriver, tracing
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-20T12:55:07+00:00
+Updated: 2026-12-20T23:05:51+00:00
 
 ## Status counts
 
-- evidence_only: 357
+- evidence_only: 361
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -296,7 +296,11 @@ Updated: 2026-12-20T12:55:07+00:00
 | long-short-term-transformer-429509295 | evidence_only | [long-short-term-transformer-429509295.md](long-short-term-transformer-429509295.md) | [long-short-term-transformer-429509295.yaml](long-short-term-transformer-429509295.yaml) |
 | long-tailed-ood-detection-501844557 | evidence_only | [long-tailed-ood-detection-501844557.md](long-tailed-ood-detection-501844557.md) | [long-tailed-ood-detection-501844557.yaml](long-tailed-ood-detection-501844557.yaml) |
 | lume-llm-unlearning-935679288 | evidence_only | [lume-llm-unlearning-935679288.md](lume-llm-unlearning-935679288.md) | [lume-llm-unlearning-935679288.yaml](lume-llm-unlearning-935679288.yaml) |
+| lv-mae-1066940792 | evidence_only | [lv-mae-1066940792.md](lv-mae-1066940792.md) | [lv-mae-1066940792.yaml](lv-mae-1066940792.yaml) |
+| m3t-multi-modal-translation-bench-797315213 | evidence_only | [m3t-multi-modal-translation-bench-797315213.md](m3t-multi-modal-translation-bench-797315213.md) | [m3t-multi-modal-translation-bench-797315213.yaml](m3t-multi-modal-translation-bench-797315213.yaml) |
+| machine-translation-gender-eval-549159381 | evidence_only | [machine-translation-gender-eval-549159381.md](machine-translation-gender-eval-549159381.md) | [machine-translation-gender-eval-549159381.yaml](machine-translation-gender-eval-549159381.yaml) |
 | macro-1446763263 | evidence_only | [macro-1446763263.md](macro-1446763263.md) | [macro-1446763263.yaml](macro-1446763263.yaml) |
+| mada-optimizer-search-804580736 | evidence_only | [mada-optimizer-search-804580736.md](mada-optimizer-search-804580736.md) | [mada-optimizer-search-804580736.yaml](mada-optimizer-search-804580736.yaml) |
 | magid-814416683 | evidence_only | [magid-814416683.md](magid-814416683.md) | [magid-814416683.yaml](magid-814416683.yaml) |
 | massive-amr-791914895 | evidence_only | [massive-amr-791914895.md](massive-amr-791914895.md) | [massive-amr-791914895.yaml](massive-amr-791914895.yaml) |
 | mdseval-1058263483 | evidence_only | [mdseval-1058263483.md](mdseval-1058263483.md) | [mdseval-1058263483.yaml](mdseval-1058263483.yaml) |

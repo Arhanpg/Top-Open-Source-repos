@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T05:45:05+00:00
+- Captured: 2026-12-20T19:41:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 459
-- Forks at capture: 93
-- Last updated: 2026-11-19T05:38:28Z
-- Last pushed: 2026-11-21T07:18:57Z
+- Stars at capture: 462
+- Forks at capture: 94
+- Last updated: 2026-12-17T12:01:03Z
+- Last pushed: 2026-12-15T21:08:51Z
 - Topics: azure-storage
 
 ## Required manual review

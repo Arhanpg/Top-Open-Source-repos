@@ -6,8 +6,8 @@
 - Repository: [aws/context-ontology-accelerator](https://github.com/aws/context-ontology-accelerator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/context-ontology-accelerator/blob/main/README.md)
-- README blob SHA: 1a0e112ce4a0a0798a178d5fd96f6409752962d1
-- README bytes captured: 7740
+- README blob SHA: 4d8283e4bb4db6f5ef2f057eedfff24fe55303a1
+- README bytes captured: 7835
 - README truncated at capture limit: False
 - Repository ID: 1315496140
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:39:36+00:00
+- Captured: 2026-12-20T21:47:28+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The system follows a Python 3.12, Node.js 22.23.4+,
+> The system follows a Python 3.12, Node.js 24.24.0+,
 
 ### README headings
 
@@ -53,7 +53,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Python 3.12, Node.js 22.23.4+,
+> Python 3.12, Node.js 24.24.0+,
 
 ## GitHub language statistics
 
@@ -61,15 +61,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 30,614,956 |
-| TypeScript | 8,521,400 |
+| Python | 33,288,553 |
+| TypeScript | 9,011,018 |
 | Java | 768,514 |
-| Smithy | 663,677 |
-| Shell | 304,546 |
-| JavaScript | 46,441 |
-| Dockerfile | 34,336 |
-| CSS | 15,391 |
-| Makefile | 14,024 |
+| Smithy | 679,596 |
+| Shell | 316,482 |
+| JavaScript | 48,402 |
+| Dockerfile | 34,991 |
+| Makefile | 15,828 |
+| CSS | 15,804 |
 | Cedar | 9,055 |
 | HTML | 1,250 |
 | Lua | 1,133 |
@@ -95,10 +95,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1480
-- Forks at capture: 178
-- Last updated: 2026-12-13T13:50:25Z
-- Last pushed: 2026-12-13T12:04:09Z
+- Stars at capture: 1510
+- Forks at capture: 182
+- Last updated: 2026-12-20T01:23:29Z
+- Last pushed: 2026-12-19T01:57:48Z
 - Topics: Not supplied
 
 ## Required manual review

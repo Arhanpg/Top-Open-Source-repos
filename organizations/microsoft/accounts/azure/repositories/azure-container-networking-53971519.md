@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:12:22+00:00
+- Captured: 2026-12-20T19:42:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,11 +53,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 6,507,054 |
+| Go | 6,524,546 |
 | C | 2,673,284 |
-| Shell | 308,679 |
-| Makefile | 83,601 |
-| Dockerfile | 24,509 |
+| Shell | 311,609 |
+| Makefile | 83,495 |
+| Dockerfile | 24,185 |
 | PowerShell | 22,317 |
 | Python | 17,085 |
 | CodeQL | 6,920 |
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 438
 - Forks at capture: 283
 - Last updated: 2026-12-12T06:48:54Z
-- Last pushed: 2026-12-13T12:02:55Z
+- Last pushed: 2026-12-19T09:11:01Z
 - Topics: azure, azure-container, azure-container-service, container-networking, kubernetes-networking, linux-containers, windows-containers
 
 ## Required manual review

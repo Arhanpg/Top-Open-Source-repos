@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:54:00+00:00
+- Captured: 2026-12-20T19:59:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,8 +73,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 24,701,339 |
-| JavaScript | 7,197,610 |
+| TypeScript | 24,859,278 |
+| JavaScript | 7,198,706 |
 | HTML | 287,225 |
 | CSS | 259,634 |
 | CAP CDS | 150,807 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - package.json (capture: captured) — dependency clues: @changesets/cli, @eslint/eslintrc, @eslint/js, @playwright/test, @types/jest, @types/node, autoprefixer, check-dependency-version-consistency, cross-env, esbuild, esbuild-sass-plugin, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-jsdoc, eslint-plugin-prettier, eslint-plugin-promise, eslint-plugin-sonarjs, globals
 - types/package.json (capture: captured) — dependency clues: @types/mem-fs-editor, @types/vinyl
-- examples/fe-fpm-cli/package.json (capture: captured) — dependency clues: @sap-ux/fe-fpm-writer, @types/inquirer, @types/mem-fs, @types/mem-fs-editor, @types/vinyl, inquirer, mem-fs, mem-fs-editor, typescript-eslint
+- examples/fe-fpm-cli/package.json (capture: captured) — dependency clues: @sap-ux/fe-fpm-writer, @types/mem-fs, @types/mem-fs-editor, @types/vinyl, inquirer, mem-fs, mem-fs-editor, typescript-eslint
 - examples/odata-cli/package.json (capture: captured) — dependency clues: @sap-ux/axios-extension, @sap-ux/btp-utils, @sap-ux/logger, dotenv, fast-xml-parser
 - examples/simple-generator/package.json (capture: captured) — dependency clues: @sap-ux/axios-extension, @sap-ux/btp-utils, @sap-ux/fiori-elements-writer, @sap-ux/fiori-freestyle-writer, @sap-ux/logger, @sap-ux/odata-service-writer, @sap-ux/store, @sap-ux/system-access, @sap-ux/ui5-application-writer, @types/yeoman-environment, @types/yeoman-generator, axios, yeoman-generator
-- examples/ui-prompting-examples/package.json (capture: captured) — dependency clues: @babel/core, @babel/helper-define-map, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @sap-ux/fe-fpm-writer, @sap-ux/i18n, @sap-ux/project-access, @sap-ux/ui-components, @sap-ux/ui-prompting, @storybook/react, @storybook/react-webpack5, @types/inquirer, @types/mem-fs, @types/mem-fs-editor, @types/react, @types/react-dom, @types/sanitize-html, @types/ws, babel-loader
+- examples/ui-prompting-examples/package.json (capture: captured) — dependency clues: @babel/core, @babel/helper-define-map, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @sap-ux/fe-fpm-writer, @sap-ux/i18n, @sap-ux/inquirer-common, @sap-ux/project-access, @sap-ux/ui-components, @sap-ux/ui-prompting, @storybook/react, @storybook/react-webpack5, @types/mem-fs, @types/mem-fs-editor, @types/react, @types/react-dom, @types/sanitize-html, @types/ws, babel-loader
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 163
-- Forks at capture: 72
-- Last updated: 2026-12-08T07:27:03Z
-- Last pushed: 2026-12-11T15:49:15Z
+- Stars at capture: 164
+- Forks at capture: 74
+- Last updated: 2026-12-16T04:10:55Z
+- Last pushed: 2026-12-18T23:46:43Z
 - Topics: fiori, fiori-elements, fiori-tools, ui5
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T20:39:42+00:00
+- Captured: 2026-12-20T22:13:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 871,056 |
+| Python | 874,812 |
 | Dockerfile | 7,649 |
 | Shell | 1,706 |
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 254
+- Stars at capture: 255
 - Forks at capture: 65
-- Last updated: 2026-11-06T05:27:14Z
-- Last pushed: 2026-11-23T16:42:44Z
+- Last updated: 2026-12-02T01:34:25Z
+- Last pushed: 2026-12-15T07:54:43Z
 - Topics: apache-beam, python, weather
 
 ## Required manual review

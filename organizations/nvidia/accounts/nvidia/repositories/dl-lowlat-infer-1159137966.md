@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/dl-lowlat-infer](https://github.com/NVIDIA/dl-lowlat-infer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/dl-lowlat-infer/blob/main/README.md)
-- README blob SHA: b7ffc3703fe79e22bd07b698d828e5ab1eb6f03a
-- README bytes captured: 23016
+- README blob SHA: 6f6d8b966938d89f564d2e5e20c8c5d7743d7ed8
+- README bytes captured: 27412
 - README truncated at capture limit: False
 - Repository ID: 1159137966
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:15:06+00:00
+- Captured: 2026-12-20T22:27:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,13 +76,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 632,402 |
-| C++ | 162,975 |
-| Python | 29,505 |
-| CMake | 17,280 |
+| Cuda | 654,547 |
+| C++ | 181,119 |
+| Python | 33,525 |
+| CMake | 21,397 |
 | Shell | 5,582 |
 | Makefile | 4,707 |
-| Dockerfile | 4,330 |
+| Dockerfile | 4,366 |
 
 ## Build and dependency manifest paths
 
@@ -105,9 +105,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 18
-- Forks at capture: 7
-- Last updated: 2026-11-01T21:44:38Z
-- Last pushed: 2026-11-16T10:05:38Z
+- Forks at capture: 8
+- Last updated: 2026-12-17T16:54:03Z
+- Last pushed: 2026-12-17T15:33:19Z
 - Topics: Not supplied
 
 ## Required manual review

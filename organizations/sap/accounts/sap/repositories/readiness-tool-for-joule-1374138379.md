@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:54:32+00:00
+- Captured: 2026-12-20T20:29:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| ABAP | 594,781 |
-| ABAP CDS | 36,005 |
+| ABAP | 604,227 |
+| ABAP CDS | 36,777 |
 | HTML | 8,959 |
 
 ## Build and dependency manifest paths
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-12T04:22:26Z
-- Last pushed: 2026-12-04T18:36:55Z
+- Last pushed: 2026-12-20T01:16:26Z
 - Topics: configuration, diagnostics, joule, readiness, sap-fiori, sap-flp-plugin, sap-rap, sap-s4hana, sapui5
 
 ## Required manual review

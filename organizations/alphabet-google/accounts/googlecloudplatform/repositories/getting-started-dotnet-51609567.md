@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:19:06+00:00
+- Captured: 2026-12-20T20:55:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,21 +51,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 63,575 |
-| PowerShell | 58,509 |
-| HTML | 27,146 |
-| JavaScript | 20,507 |
-| CSS | 2,431 |
+| C# | 126,315 |
+| PowerShell | 54,669 |
+| HTML | 19,515 |
+| JavaScript | 18,350 |
+| CSS | 1,163 |
 | Batchfile | 673 |
-| Dockerfile | 568 |
+| Dockerfile | 456 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - BackgroundProcessing/BackgroundProcessing.sln (capture: captured)
+- Bookshelf.Tests/Bookshelf.Tests.csproj (capture: captured)
 - Bookshelf/Bookshelf.csproj (capture: captured)
-- Bookshelf/Dockerfile (capture: captured)
 - HelloWorld/Dockerfile (capture: captured)
 - HelloWorld/HelloWorld.csproj (capture: captured)
 - HelloWorld/HelloWorld.sln (capture: captured)
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 86
+- Stars at capture: 87
 - Forks at capture: 120
-- Last updated: 2026-11-14T10:50:08Z
-- Last pushed: 2026-02-09T20:06:17Z
+- Last updated: 2026-12-17T02:21:37Z
+- Last pushed: 2026-12-16T21:17:50Z
 - Topics: samples
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:27:48+00:00
+- Generated: 2026-12-20T22:40:58+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, Makefile, sources/Cargo.toml, kits/bottlerocket-core-kit/Cargo.toml, packages/amazon-ecs-cni-plugins/Cargo.toml, packages/amazon-ssm-agent/Cargo.toml
 - Sampled source files: sources/api/apiclient/src/lib.rs, sources/api/apiclient/src/main.rs, sources/api/apiserver/src/lib.rs, sources/api/apiserver/src/server/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: 2c34bbc7524c2529f4f446bd96b5a67c940f902e0df24148633c7dc3c1935b19
+- Evidence fingerprint: d88c363f119487cf77a952d68e5bd5118fbb6f1062d1b4c2e6d8eed72297d504
 
 ## Unverified / unknown
 

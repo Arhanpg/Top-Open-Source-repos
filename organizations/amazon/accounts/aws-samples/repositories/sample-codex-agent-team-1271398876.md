@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-codex-agent-team](https://github.com/aws-samples/sample-codex-agent-team)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-codex-agent-team/blob/main/README.md)
-- README blob SHA: 9c65958068870d73138dcf4fa94c8bdfe93d1b92
-- README bytes captured: 32702
+- README blob SHA: 728d0219446a5480588d677142a9464dc2fe8662
+- README bytes captured: 33139
 - README truncated at capture limit: False
 - Repository ID: 1271398876
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:16:00+00:00
+- Captured: 2026-12-20T20:34:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 33,600 |
+| Python | 35,578 |
 
 ## Build and dependency manifest paths
 
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 94
-- Forks at capture: 11
-- Last updated: 2026-11-13T22:53:38Z
-- Last pushed: 2026-10-06T22:01:40Z
+- Stars at capture: 97
+- Forks at capture: 12
+- Last updated: 2026-12-20T04:24:56Z
+- Last pushed: 2026-12-18T00:31:48Z
 - Topics: Not supplied
 
 ## Required manual review

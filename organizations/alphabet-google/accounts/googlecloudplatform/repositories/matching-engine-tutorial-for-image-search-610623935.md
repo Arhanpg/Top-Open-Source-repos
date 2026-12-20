@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/matching-engine-tutorial-for-image-search](https://github.com/GoogleCloudPlatform/matching-engine-tutorial-for-image-search)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/matching-engine-tutorial-for-image-search/blob/main/README.md)
-- README blob SHA: 499d929032eb042f21b880348566be63d49115a2
-- README bytes captured: 1035
+- README blob SHA: ec7831f7907676d3782aa220d42d3cc9e4bdbcf3
+- README bytes captured: 1621
 - README truncated at capture limit: False
 - Repository ID: 610623935
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T21:47:55+00:00
+- Captured: 2026-12-20T22:22:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,14 +70,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 25
 - Forks at capture: 3
-- Last updated: 2026-06-30T16:43:04Z
-- Last pushed: 2026-05-20T23:26:30Z
+- Last updated: 2026-12-16T18:30:21Z
+- Last pushed: 2026-12-16T05:42:27Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-bedrock-model-escalation-router](https://github.com/aws-samples/sample-bedrock-model-escalation-router)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-bedrock-model-escalation-router/blob/main/README.md)
-- README blob SHA: 51a004b379d28d40dac770df0ec2bdb5193eea04
-- README bytes captured: 13381
+- README blob SHA: d04a28f5998a868a7acdfc866091d2ee567f119a
+- README bytes captured: 21200
 - README truncated at capture limit: False
 - Repository ID: 1468946406
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:53:24+00:00
+- Captured: 2026-12-20T20:06:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Why it is different
 - Results
 - Quick start
+- Use the router as a model endpoint (optional)
+- One answer (JSON)
+- Streamed answer (Server-Sent Events)
 - Tuning the router
 - Trade-offs to plan for
 - When to use it — and alternatives
@@ -70,8 +73,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 248,313 |
-| Shell | 53,748 |
+| Python | 472,666 |
+| Shell | 61,263 |
 | TypeScript | 19,336 |
 | Dockerfile | 826 |
 
@@ -83,6 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - ui-infra/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, ts-node, typescript
 - ui/Dockerfile (capture: captured)
 - ui/requirements.txt (capture: captured) — dependency clues: PyJWT, boto3, streamlit
+- gateway/interceptor/requirements.txt (capture: captured) — dependency clues: PyJWT
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -96,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-09T20:23:34Z
-- Last pushed: 2026-11-25T18:14:22Z
+- Last pushed: 2026-12-15T23:44:32Z
 - Topics: Not supplied
 
 ## Required manual review

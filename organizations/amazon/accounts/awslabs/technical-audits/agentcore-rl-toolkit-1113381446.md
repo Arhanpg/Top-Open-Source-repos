@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:34:21+00:00
+- Generated: 2026-12-20T23:02:20+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Go, Shell, Dockerfile
+- Languages: Python, Shell, Go, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @astrojs/starlight, agentcore-rl-toolkit, astro, beautifulsoup4, bedrock-agentcore, biopython, duckdb, graphql-core, jsonschema, pandas, pyarrow, requests, sharp
 - Build/package tools: Docker build configuration, Go module manifest, npm-compatible manifest, Python project manifest
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/agentcore-rl-toolkit/blob/main/README.md
-- README SHA: 8aa909dc920c0625ca2e574b1e85436e0ebcd50c
+- README SHA: 19869231fa1d7bde64ac488dc7b1b89fe1e1d6dc
 - Manifests: pyproject.toml, sandboxd/go.mod, docs/site/package.json, examples/biomni_research_agent/Dockerfile, examples/biomni_research_agent/pyproject.toml, examples/openhands_swe_agent/Dockerfile
 - Sampled source files: src/agentcore_rl_toolkit/app.py, src/agentcore_rl_toolkit/rollout_gateway/server.py, src/agentcore_rl_toolkit/runtime/app.py, sandboxd/main.go
 - Git tree state: captured
-- Evidence fingerprint: 6101065c5996b950845b788cba71286e727dc2a89302096d800a9a171823ab55
+- Evidence fingerprint: c8bb8fa67599d80d9c031d665019757fce185d43d6ccd0f6389e651d23632720
 
 ## Unverified / unknown
 

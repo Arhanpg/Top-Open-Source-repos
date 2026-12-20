@@ -6,8 +6,8 @@
 - Repository: [microsoft/Code-Search](https://github.com/microsoft/Code-Search)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/Code-Search/blob/master/README.md)
-- README blob SHA: fd87eeed546c34fe4924e3feea576e6bf82eaeca
-- README bytes captured: 312
+- README blob SHA: 70dfec96681f25a87c797e6ecae30b021fe5dc50
+- README bytes captured: 239
 - README truncated at capture limit: False
 - Repository ID: 63138857
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T12:21:04+00:00
+- Captured: 2026-12-20T20:48:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 1,741,007 |
+| PowerShell | 1,743,106 |
 | TSQL | 438,515 |
 
 ## Build and dependency manifest paths
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 58
 - Forks at capture: 70
 - Last updated: 2026-10-03T21:04:14Z
-- Last pushed: 2026-07-26T12:00:14Z
+- Last pushed: 2026-12-15T17:54:25Z
 - Topics: Not supplied
 
 ## Required manual review

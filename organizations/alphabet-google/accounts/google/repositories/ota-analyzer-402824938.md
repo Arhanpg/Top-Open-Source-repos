@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:27:41+00:00
+- Captured: 2026-12-20T19:05:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 239,485 |
+| JavaScript | 268,314 |
 | TypeScript | 46,105 |
 | Vue | 37,015 |
 | Shell | 362 |
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/echarts, @types/jest, @vue/cli-plugin-babel, @vue/cli-plugin-router, @vue/cli-plugin-typescript, @vue/cli-plugin-unit-jest, @vue/cli-plugin-vuex, @vue/cli-service, @vue/compiler-sfc, @vue/test-utils, @zip.js/zip.js, axios, core-js, echarts, eslint-config-airbnb-base, i, npm, prettier, protobufjs, protobufjs-cli
+- package.json (capture: captured) — dependency clues: @types/echarts, @vue/cli-plugin-babel, @vue/cli-plugin-router, @vue/cli-plugin-typescript, @vue/cli-plugin-vuex, @vue/cli-service, @vue/compiler-sfc, @zip.js/zip.js, axios, core-js, echarts, eslint-config-airbnb-base, prettier, protobufjs, protobufjs-cli, sass, sass-loader, typescript, vue, vue-cli-plugin-vuetify
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,9 +71,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 16
-- Forks at capture: 5
+- Forks at capture: 6
 - Last updated: 2026-07-21T09:20:25Z
-- Last pushed: 2026-05-06T19:54:37Z
+- Last pushed: 2026-12-14T02:45:54Z
 - Topics: Not supplied
 
 ## Required manual review

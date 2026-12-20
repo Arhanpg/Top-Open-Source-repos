@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-20T12:54:55+00:00
+Updated: 2026-12-20T23:05:56+00:00
 
 ## Status counts
 
-- evidence_only: 274
+- evidence_only: 279
 
 ## Repository dossiers
 
@@ -202,6 +202,11 @@ Updated: 2026-12-20T12:54:55+00:00
 | amazon-bedrock-samples-662717361 | evidence_only | [amazon-bedrock-samples-662717361.md](amazon-bedrock-samples-662717361.md) | [amazon-bedrock-samples-662717361.yaml](amazon-bedrock-samples-662717361.yaml) |
 | amazon-bedrock-serverless-prompt-chaining-710529776 | evidence_only | [amazon-bedrock-serverless-prompt-chaining-710529776.md](amazon-bedrock-serverless-prompt-chaining-710529776.md) | [amazon-bedrock-serverless-prompt-chaining-710529776.yaml](amazon-bedrock-serverless-prompt-chaining-710529776.yaml) |
 | amazon-bedrock-slack-gateway-810931009 | evidence_only | [amazon-bedrock-slack-gateway-810931009.md](amazon-bedrock-slack-gateway-810931009.md) | [amazon-bedrock-slack-gateway-810931009.yaml](amazon-bedrock-slack-gateway-810931009.yaml) |
+| amazon-bedrock-summary-client-for-chrome-729328711 | evidence_only | [amazon-bedrock-summary-client-for-chrome-729328711.md](amazon-bedrock-summary-client-for-chrome-729328711.md) | [amazon-bedrock-summary-client-for-chrome-729328711.yaml](amazon-bedrock-summary-client-for-chrome-729328711.yaml) |
+| amazon-bedrock-synthetic-manufacturing-data-generator-745452994 | evidence_only | [amazon-bedrock-synthetic-manufacturing-data-generator-745452994.md](amazon-bedrock-synthetic-manufacturing-data-generator-745452994.md) | [amazon-bedrock-synthetic-manufacturing-data-generator-745452994.yaml](amazon-bedrock-synthetic-manufacturing-data-generator-745452994.yaml) |
+| amazon-bedrock-titan-multimodal-search-774633087 | evidence_only | [amazon-bedrock-titan-multimodal-search-774633087.md](amazon-bedrock-titan-multimodal-search-774633087.md) | [amazon-bedrock-titan-multimodal-search-774633087.yaml](amazon-bedrock-titan-multimodal-search-774633087.yaml) |
+| amazon-bedrock-voice-conversation-753295828 | evidence_only | [amazon-bedrock-voice-conversation-753295828.md](amazon-bedrock-voice-conversation-753295828.md) | [amazon-bedrock-voice-conversation-753295828.yaml](amazon-bedrock-voice-conversation-753295828.yaml) |
+| amazon-bedrock-vpc-endpoints-856045066 | evidence_only | [amazon-bedrock-vpc-endpoints-856045066.md](amazon-bedrock-vpc-endpoints-856045066.md) | [amazon-bedrock-vpc-endpoints-856045066.yaml](amazon-bedrock-vpc-endpoints-856045066.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

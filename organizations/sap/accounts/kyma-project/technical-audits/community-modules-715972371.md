@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:38:35+00:00
+- Generated: 2026-12-20T22:54:25+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: k8s.js, scripts/aggregate-modules.js
+Architecture is not interpreted in evidence-only mode. Sampled source files: k8s.js, scripts/aggregate-modules.js, scripts/aggregate-modules.test.js
 
 ## Setup and usage
 
@@ -50,9 +50,9 @@ No setup information established.
 - README: https://github.com/kyma-project/community-modules/blob/main/README.md
 - README SHA: 5d392398393821ec92b8b2f51798afdba3a81429
 - Manifests: package.json
-- Sampled source files: k8s.js, scripts/aggregate-modules.js
+- Sampled source files: k8s.js, scripts/aggregate-modules.js, scripts/aggregate-modules.test.js
 - Git tree state: captured
-- Evidence fingerprint: 75d2caa2c69790fa1a4741c0c21b81cb6210e65ca9fde61ee152c7b5ec2c943d
+- Evidence fingerprint: f6784b7f90e67d882ed015b9573eea69707ba0d0463fb19dffa98b1b2734f8da
 
 ## Unverified / unknown
 

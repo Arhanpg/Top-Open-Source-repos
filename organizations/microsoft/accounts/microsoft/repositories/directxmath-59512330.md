@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:54:54+00:00
+- Captured: 2026-12-20T22:34:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1828
-- Forks at capture: 268
-- Last updated: 2026-12-09T10:50:04Z
-- Last pushed: 2026-12-09T18:55:37Z
+- Stars at capture: 1831
+- Forks at capture: 270
+- Last updated: 2026-12-18T19:55:56Z
+- Last pushed: 2026-12-14T19:40:49Z
 - Topics: arm-neon, arm64, avx, avx2, clang, cpp-library, desktop, directx, directxmath, microsoft, msvc, neon, simd, sse, uwp, xbox
 
 ## Required manual review

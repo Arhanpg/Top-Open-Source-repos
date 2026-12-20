@@ -6,8 +6,8 @@
 - Repository: [google/struct2tensor](https://github.com/google/struct2tensor)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/struct2tensor/blob/master/README.md)
-- README blob SHA: ab37a9c2d91a0e306392063eb87d099005171013
-- README bytes captured: 6363
+- README blob SHA: 65b55798eeeeb7d816b8c27d4738e41e839baa0d
+- README bytes captured: 6450
 - README truncated at capture limit: False
 - Repository ID: 196274653
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:10:15+00:00
+- Captured: 2026-12-20T21:18:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,11 +60,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 728,739 |
+| Python | 728,745 |
 | C++ | 204,735 |
-| Starlark | 64,303 |
+| Starlark | 65,717 |
 | Shell | 17,585 |
-| Dockerfile | 7,893 |
+| Dockerfile | 5,775 |
 | Smarty | 1,293 |
 
 ## Build and dependency manifest paths
@@ -84,9 +84,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 36
-- Forks at capture: 22
+- Forks at capture: 23
 - Last updated: 2026-08-14T20:40:39Z
-- Last pushed: 2026-08-14T20:40:32Z
+- Last pushed: 2026-12-18T20:15:57Z
 - Topics: Not supplied
 
 ## Required manual review

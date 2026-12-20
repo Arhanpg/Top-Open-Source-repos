@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/kotlin-samples](https://github.com/GoogleCloudPlatform/kotlin-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/kotlin-samples/blob/main/README.md)
-- README blob SHA: 585097beafa46a49f13fecddffa4cfa571634571
-- README bytes captured: 1839
+- README blob SHA: 8ebe8eba53f3dea15cfa2c6a23884abaa27686e7
+- README bytes captured: 2509
 - README truncated at capture limit: False
 - Repository ID: 138930896
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:54:08+00:00
+- Captured: 2026-12-20T22:09:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository holds samples written in Kotlin that demonstrate the Google Cloud Platform.
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -40,9 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Google Cloud Platform Kotlin Samples
-
-> This repository holds samples written in Kotlin that demonstrate the Google Cloud Platform.
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -69,14 +67,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 285
 - Forks at capture: 85
-- Last updated: 2026-11-16T01:00:24Z
-- Last pushed: 2026-06-22T02:33:09Z
+- Last updated: 2026-12-16T00:33:47Z
+- Last pushed: 2026-12-16T00:28:31Z
 - Topics: samples
 
 ## Required manual review

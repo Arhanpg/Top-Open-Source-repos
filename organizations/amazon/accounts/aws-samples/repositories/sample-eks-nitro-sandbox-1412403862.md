@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-eks-nitro-sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-eks-nitro-sandbox/blob/main/README.md)
-- README blob SHA: 0f92271546843179eabff247cde6275944a23b54
-- README bytes captured: 12936
+- README blob SHA: abdbced30970becc31a5bddea93aa2e76c8ab87e
+- README bytes captured: 13236
 - README truncated at capture limit: False
 - Repository ID: 1412403862
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:58:13+00:00
+- Captured: 2026-12-20T21:18:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 30
+- Stars at capture: 31
 - Forks at capture: 10
-- Last updated: 2026-12-11T06:55:30Z
-- Last pushed: 2026-12-13T00:20:23Z
+- Last updated: 2026-12-17T22:25:51Z
+- Last pushed: 2026-12-19T17:22:11Z
 - Topics: Not supplied
 
 ## Required manual review

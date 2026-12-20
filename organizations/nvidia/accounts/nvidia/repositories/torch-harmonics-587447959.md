@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:07:48+00:00
+- Captured: 2026-12-20T19:41:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 734
+- Stars at capture: 735
 - Forks at capture: 79
-- Last updated: 2026-12-04T10:17:18Z
-- Last pushed: 2026-12-11T10:47:41Z
+- Last updated: 2026-12-15T18:47:02Z
+- Last pushed: 2026-12-16T13:33:33Z
 - Topics: machine-learning, pytorch, signal-processing, sphere
 
 ## Required manual review

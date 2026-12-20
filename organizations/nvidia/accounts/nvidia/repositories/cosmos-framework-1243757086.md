@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cosmos-framework](https://github.com/NVIDIA/cosmos-framework)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cosmos-framework/blob/main/README.md)
-- README blob SHA: 9a2e33de4cab542e66f770363dab75e5439afeca
-- README bytes captured: 15042
+- README blob SHA: 168c8325e9030d78412a95f723c46dbc219857db
+- README bytes captured: 15135
 - README truncated at capture limit: False
 - Repository ID: 1243757086
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Our inference and training framework to run on the Cosmos Models
+NVIDIA Physical AI Training Framework
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:10:24+00:00
+- Captured: 2026-12-20T21:32:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,15 +61,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 51,989,042 |
+| Python | 52,155,672 |
 | C++ | 705,221 |
-| Shell | 217,430 |
+| Shell | 217,420 |
 | Cuda | 164,676 |
-| Dockerfile | 80,729 |
+| Dockerfile | 80,816 |
 | C | 20,033 |
 | Jinja | 13,557 |
 | Makefile | 7,105 |
-| Just | 6,803 |
+| Just | 6,850 |
 | CSS | 1,640 |
 
 ## Build and dependency manifest paths
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 694
-- Forks at capture: 235
-- Last updated: 2026-12-12T16:18:28Z
-- Last pushed: 2026-12-13T04:05:21Z
+- Stars at capture: 704
+- Forks at capture: 237
+- Last updated: 2026-12-19T06:52:58Z
+- Last pushed: 2026-12-19T16:24:51Z
 - Topics: Not supplied
 
 ## Required manual review

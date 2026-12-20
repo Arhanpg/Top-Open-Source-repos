@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-llama2-finetune](https://github.com/NVIDIA/workbench-example-llama2-finetune)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-llama2-finetune/blob/main/README.md)
-- README blob SHA: 734c848f64ea0c3362015d3d4a0516cb65535b26
-- README bytes captured: 6938
+- README blob SHA: 7f9151b652f3effeeb8dc9a04a33709ff5962ea7
+- README bytes captured: 14410
 - README truncated at capture limit: False
 - Repository ID: 712151356
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:37:06+00:00
+- Captured: 2026-12-20T20:11:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA If you do not 1. AI Workbench will
+> **Archived: NVIDIA AI Workbench If you do not 1. AI Workbench will
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA AI Workbench: Introduction
 - Sizing Guide
 - Project Description
@@ -45,9 +51,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: NVIDIA AI Workbench: Introduction
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Tutorial (Desktop App)
 
@@ -77,14 +83,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 34
 - Forks at capture: 69
-- Last updated: 2026-07-21T12:35:11Z
-- Last pushed: 2024-08-29T18:19:00Z
+- Last updated: 2026-12-17T16:57:46Z
+- Last pushed: 2026-12-17T16:52:37Z
 - Topics: Not supplied
 
 ## Required manual review

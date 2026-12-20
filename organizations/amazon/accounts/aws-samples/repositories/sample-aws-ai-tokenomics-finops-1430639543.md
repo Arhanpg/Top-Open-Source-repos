@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:04:47+00:00
+- Captured: 2026-12-20T19:23:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-11-12T09:16:13Z
-- Last pushed: 2026-12-10T13:54:20Z
+- Last pushed: 2026-12-17T13:54:17Z
 - Topics: agentic-ai, ai-cost-optimization, amazon-bedrock, aws-samples, bedrock-cost, finops, generative-ai, llm-cost, tokenomics
 
 ## Required manual review

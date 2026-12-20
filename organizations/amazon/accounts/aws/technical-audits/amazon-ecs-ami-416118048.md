@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:45:23+00:00
+- Generated: 2026-12-20T22:56:02+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ama
 - Manifests: Makefile
 - Sampled source files: amazon-ecs-logs-collector/ecs-logs-collector.sh, generate-release-notes.sh, generate-release-vars.sh, scripts/al2/install-kernel5dot10.sh
 - Git tree state: captured
-- Evidence fingerprint: 90ea3253aac5ababdab71d64765b6e837a34ce80cb68270e420b1b193511e4c3
+- Evidence fingerprint: 0d543e4a26b40a08e08a2798a689689a24faf0448845f170e11beb159c6297a9
 
 ## Unverified / unknown
 

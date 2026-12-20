@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-20T12:55:05+00:00
+Updated: 2026-12-20T23:05:55+00:00
 
 ## Status counts
 
-- evidence_only: 237
+- evidence_only: 238
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -117,6 +117,7 @@ Updated: 2026-12-20T12:55:05+00:00
 | emsdk-347148137 | evidence_only | [emsdk-347148137.md](emsdk-347148137.md) | [emsdk-347148137.yaml](emsdk-347148137.yaml) |
 | entityframework-apidocs-69378996 | evidence_only | [entityframework-apidocs-69378996.md](entityframework-apidocs-69378996.md) | [entityframework-apidocs-69378996.yaml](entityframework-apidocs-69378996.yaml) |
 | entityframework-docs-36473762 | evidence_only | [entityframework-docs-36473762.md](entityframework-docs-36473762.md) | [entityframework-docs-36473762.yaml](entityframework-docs-36473762.yaml) |
+| entityframework-docs-automation-1496832040 | evidence_only | [entityframework-docs-automation-1496832040.md](entityframework-docs-automation-1496832040.md) | [entityframework-docs-automation-1496832040.yaml](entityframework-docs-automation-1496832040.yaml) |
 | eshop-706944893 | evidence_only | [eshop-706944893.md](eshop-706944893.md) | [eshop-706944893.yaml](eshop-706944893.yaml) |
 | eshopsupport-794031785 | evidence_only | [eshopsupport-794031785.md](eshopsupport-794031785.md) | [eshopsupport-794031785.yaml](eshopsupport-794031785.yaml) |
 | extensions-30932325 | evidence_only | [extensions-30932325.md](extensions-30932325.md) | [extensions-30932325.yaml](extensions-30932325.yaml) |

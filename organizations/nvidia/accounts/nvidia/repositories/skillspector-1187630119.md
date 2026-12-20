@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/SkillSpector/blob/main/README.md)
-- README blob SHA: 9c79c24faca38525b5ea4faef4cd961968d5ea88
-- README bytes captured: 79595
+- README blob SHA: c22af3ab1ef3720e7cde8b83635585d204bf928f
+- README bytes captured: 86185
 - README truncated at capture limit: False
 - Repository ID: 1187630119
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:21:24+00:00
+- Captured: 2026-12-20T18:58:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,18 +37,20 @@ This is repository-owner metadata, not an independently verified technical summa
 - Features
 - Quick Start
 - Installation
-- To include the optional MCP server:
-- Update later: uv tool update skillspector
+- Stable release from PyPI
+- Add MCP to a release
+- Install a Git revision for development
 - Clone the repository
 - Create and activate virtual environment
 - or: python3.13 -m venv .venv && source .venv/bin/activate
 - Install for production use
 - Python installation notes
 - Windows Application Control (WDAC)
+- Choose a scan mode
 - Docker (no Python required)
 - or: docker build -t skillspector .
 - Basic Usage
-- Scan a local skill directory
+- Format a checklist
 - Scan a single SKILL.md file
 - Scan a Git repository
 - Scan a zip file
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Markdown output - for documentation
 - SARIF output - for CI/CD integration and IDE tooling
 - Recursive Collection Scanning
-- Batch Scanning
-- Comparing MCP Registry snapshots
 
 ## README section evidence excerpts
 
@@ -92,8 +92,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 12,597,707 |
-| TypeScript | 70,505 |
+| Python | 12,800,438 |
+| TypeScript | 76,126 |
 | JavaScript | 37,375 |
 | YARA | 19,550 |
 | Makefile | 5,977 |
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 29609
-- Forks at capture: 2701
-- Last updated: 2026-12-13T14:38:25Z
-- Last pushed: 2026-12-11T17:47:16Z
+- Stars at capture: 30083
+- Forks at capture: 2769
+- Last updated: 2026-12-20T06:32:44Z
+- Last pushed: 2026-12-18T19:04:22Z
 - Topics: agent-security, agent-skills, agentic-ai, ai-security, claude-code, mcp, prompt-injection, security-scanner, security-tools, security-workflow, supply-chain-security
 
 ## Required manual review

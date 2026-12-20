@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:22:38+00:00'
-evidence_fingerprint: f8684acc27879935bf4335651b7ddb89e23aa44fff4be55a9b710b79edd76e3a
+generated_at: '2026-12-20T22:55:31+00:00'
+evidence_fingerprint: 843e3ff3d2d8c0a7e865f5031f2155771f5a2d3ce3d4ec37c62fb3f7b6fc5002
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-26T13:17:11Z'
+  pushed_at: '2026-12-17T12:14:18Z'
   stars: 7
   readme_url: https://github.com/google/aaos-sdv-telemetry-simulator/blob/develop/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - cloud_simulation/web_demo/frontend/main.py
   repository_tree:
     status: captured
-    sha: c3185761421ad7101f44e01f6aacfcd76c427b52
+    sha: ff0006c956861d56a38c153fe773724806f9819f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -65,15 +65,7 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages:
-    - Go
-    - Dart
-    - Starlark
-    - HCL
-    - Shell
-    - Python
-    - Dockerfile
-    - HTML
+    languages: []
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -119,6 +111,7 @@ analysis:
     - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
     - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
     - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
     - go.opentelemetry.io/otel/metric
     - go.opentelemetry.io/otel/sdk
     - go.opentelemetry.io/otel/sdk/metric
@@ -185,7 +178,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: pipeline_scripts/deployment_validation/go.mod
-  blob_sha: 8609303e31da82ebb04ab1642d8074fae9027a88
+  blob_sha: f3ade1b9cd405c1103b48f3a777c74d746ac7191
   retrieved: true
 - type: manifest
   path: cloud_simulation/simulation-agent/agent/go.mod
@@ -196,18 +189,10 @@ evidence_sources:
   blob_sha: 20fc548581bd419623bb56a188f0b6e22c2039da
   retrieved: true
 - type: GitHub Languages API
-  values:
-    Go: 257048
-    Dart: 41265
-    Starlark: 36984
-    HCL: 34292
-    Shell: 15744
-    Python: 8644
-    Dockerfile: 1612
-    HTML: 1214
+  values: {}
 - type: Git tree
   status: captured
-  sha: c3185761421ad7101f44e01f6aacfcd76c427b52
+  sha: ff0006c956861d56a38c153fe773724806f9819f
   truncated: false
 - type: source_file
   path: cloud_simulation/orchestrator/schedule-simulation/compute/cmd/update_golden/main.go

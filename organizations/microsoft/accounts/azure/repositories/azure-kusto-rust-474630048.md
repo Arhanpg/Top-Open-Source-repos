@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-kusto-rust](https://github.com/Azure/azure-kusto-rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-kusto-rust/blob/main/README.md)
-- README blob SHA: cce32f85027592aece58fbb574a77c4391d9ec2c
-- README bytes captured: 3381
+- README blob SHA: 8e30fb0fece2121602b67afe433946f2c8f8d56b
+- README bytes captured: 3253
 - README truncated at capture limit: False
 - Repository ID: 474630048
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T04:09:54+00:00
+- Captured: 2026-12-20T21:08:27+00:00
 
 ### Short excerpt (up to 300 words)
 
-> _This repo is still in the early stages of development, and doesn't yet have an official release - use with caution._
+> Rust Build, Test, and Lint: Azure Pipelines (internal) _This repo is still in the early stages of development, and doesn't yet have an official release
 
 ### README headings
 
@@ -44,7 +44,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: Microsoft Azure Kusto (Azure Data Explorer) SDK for Rust
 
-> _This repo is still in the early stages of development, and doesn't yet have an official release - use with caution._
+> Rust Build, Test, and Lint: Azure Pipelines (internal) _This repo is still in the early stages of development, and doesn't yet have an official release
 
 ## GitHub language statistics
 
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 21
-- Forks at capture: 16
+- Forks at capture: 17
 - Last updated: 2026-10-28T08:12:56Z
-- Last pushed: 2026-10-28T08:14:17Z
+- Last pushed: 2026-12-18T09:36:25Z
 - Topics: azure, azure-data-explorer, kusto, rust, sdk
 
 ## Required manual review

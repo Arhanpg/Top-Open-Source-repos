@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T01:01:08+00:00
+- Generated: 2026-12-20T23:01:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, intellij-extension/build.gradle.kts, vscode-extension/package.json
 - Sampled source files: src/cli.py, intellij-extension/src/main/kotlin/com/amazon/guardrail/CloudFormationSchemaFetcher.kt, intellij-extension/src/main/kotlin/com/amazon/guardrail/DataModels.kt, intellij-extension/src/main/kotlin/com/amazon/guardrail/GuardRailAnnotator.kt
 - Git tree state: captured
-- Evidence fingerprint: b1eda2a8a822080fded48277ed6be71430763d33299d7ae5c7e8962ea885b5fb
+- Evidence fingerprint: feb7c5ecff6d342400fbee841c534f51b6885579195b44872c791ddc28948eb6
 
 ## Unverified / unknown
 

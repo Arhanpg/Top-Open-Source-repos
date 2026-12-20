@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-nemo-punctuation](https://github.com/NVIDIA/workbench-example-nemo-punctuation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-nemo-punctuation/blob/main/README.md)
-- README blob SHA: b4158960a89b921480795cfba1a5d292c35fd29a
-- README bytes captured: 3352
+- README blob SHA: 697f16d5219380ca8704fe8ebd71d56e71762067
+- README bytes captured: 10824
 - README truncated at capture limit: False
 - Repository ID: 702687186
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:45:30+00:00
+- Captured: 2026-12-20T20:23:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA The notebook(s) in this Operating System: Ubuntu 22.04
+> **Archived: NVIDIA AI Workbench The notebook(s) in this Operating System: Ubuntu 22.04
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA AI Workbench: Introduction
 - Project Description
 - System Requirements:
@@ -42,9 +48,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: NVIDIA AI Workbench: Introduction
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Quickstart
 
@@ -74,14 +80,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
 - Forks at capture: 19
-- Last updated: 2026-07-21T12:34:53Z
-- Last pushed: 2024-04-16T22:14:04Z
+- Last updated: 2026-12-17T16:58:18Z
+- Last pushed: 2026-12-17T16:52:24Z
 - Topics: Not supplied
 
 ## Required manual review

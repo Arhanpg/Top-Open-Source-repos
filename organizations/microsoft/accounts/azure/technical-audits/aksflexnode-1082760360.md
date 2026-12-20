@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:07:22+00:00
+- Generated: 2026-12-20T22:47:35+00:00
 
 ## Project purpose
 
@@ -71,7 +71,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: go.mod, Makefile
 - Sampled source files: cmd/aks-flex-controller/main.go, cmd/aks-flex-node/main.go, cmd/aks-flex-node/cli_docs_test.go, cmd/aks-flex-node/main_test.go
 - Git tree state: captured
-- Evidence fingerprint: 625eb6aad8b40bc9ba29788b6e448a57ce31d507617a4ef33ab50764bef5981a
+- Evidence fingerprint: d01b5f03c82dfd61ab45053a0ff2586cb0ac93a1e6d24bd11f72ed3479d6bd32
 
 ## Unverified / unknown
 

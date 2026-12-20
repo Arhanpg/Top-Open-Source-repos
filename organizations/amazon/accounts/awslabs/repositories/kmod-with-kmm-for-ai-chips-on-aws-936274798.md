@@ -6,8 +6,8 @@
 - Repository: [awslabs/kmod-with-kmm-for-ai-chips-on-aws](https://github.com/awslabs/kmod-with-kmm-for-ai-chips-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/kmod-with-kmm-for-ai-chips-on-aws/blob/main/README.md)
-- README blob SHA: 988dd67c1fdfb802da77ecaa9c635f2e9cca7b5d
-- README bytes captured: 10475
+- README blob SHA: afbb4f3dfa8a8e0133a2872b1e8c1603b0c25696
+- README bytes captured: 10600
 - README truncated at capture limit: False
 - Repository ID: 936274798
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:46:23+00:00
+- Captured: 2026-12-20T20:44:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 45,445 |
+| Shell | 47,236 |
 | Dockerfile | 1,554 |
 
 ## Build and dependency manifest paths
@@ -109,7 +109,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 0
 - Last updated: 2026-10-30T15:06:50Z
-- Last pushed: 2026-12-13T02:03:06Z
+- Last pushed: 2026-12-18T02:03:08Z
 - Topics: Not supplied
 
 ## Required manual review

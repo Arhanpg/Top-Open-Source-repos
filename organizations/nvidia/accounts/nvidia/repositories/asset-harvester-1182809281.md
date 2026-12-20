@@ -7,6 +7,8 @@
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/asset-harvester/blob/main/README.md)
 - README blob SHA: 333dc1773cef5df9347652a82daa00ace3192a3d
+- README bytes captured: 13781
+- README truncated at capture limit: False
 - Repository ID: 1182809281
 - Evidence state: evidence captured; manual review pending
 - Manual review: manual technical interpretation pending
@@ -21,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-23T20:25:07+00:00
+- Captured: 2026-12-20T21:01:39+00:00
 
-### Short excerpt (up to 100 words)
+### Short excerpt (up to 300 words)
 
-> NVIDIA Asset Harvester is a generative AI model that extracts 3D Gaussian object representations directly from captured driving scenes, even from partial or obstructed views, removing manual asset creation. Each extracted asset feeds into Harmonizer for scene integration, enabling scalable data generation for autonomous vehicle simulation. Closed-loop simulation is a core component of autonomous vehicle (AV) development, enabling scalable testing, training, and safety validation before real-world deployment. Neural scene reconstruction converts driving logs into interactive 3D environments for simulation, but it does not produce complete 3D object assets required for agent manipulation and large-viewpoint novel-view synthesis. To address this challenge,
+> NCore V4 Data ─► python benchmark/eval.py --output_dir /path/to/run_inference_output **conda** (Miniconda or Miniforge)
 
 ### README headings
 
@@ -41,6 +43,22 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support
 - Citation
 - Disclaimer
+
+## README section evidence excerpts
+
+Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Pipeline Overview
+
+> NCore V4 Data ─►
+
+### Getting started and usage: Usage
+
+> python benchmark/eval.py --output_dir /path/to/run_inference_output
+
+### Technology and requirements: Prerequisites
+
+> **conda** (Miniconda or Miniforge)
 
 ## GitHub language statistics
 
@@ -66,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 277
-- Forks at capture: 26
-- Last updated: 2026-11-22T13:26:34Z
-- Last pushed: 2026-11-13T16:37:40Z
+- Stars at capture: 287
+- Forks at capture: 27
+- Last updated: 2026-12-15T06:37:47Z
+- Last pushed: 2026-12-18T00:40:51Z
 - Topics: Not supplied
 
 ## Required manual review

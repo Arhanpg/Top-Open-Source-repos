@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:11:14+00:00
+- Captured: 2026-12-20T22:15:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 63
-- Forks at capture: 69
-- Last updated: 2026-12-09T15:01:45Z
-- Last pushed: 2026-12-10T16:19:53Z
+- Stars at capture: 62
+- Forks at capture: 68
+- Last updated: 2026-12-17T00:53:15Z
+- Last pushed: 2026-12-19T01:08:05Z
 - Topics: amqp, amqp-client, amqp-messages, amqp-protocol, amqp10, amqplib, amqps, azure-uamqp, c
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:24:36+00:00
+- Captured: 2026-12-20T19:32:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 97
-- Forks at capture: 37
-- Last updated: 2026-11-18T22:23:52Z
-- Last pushed: 2026-11-17T16:39:36Z
+- Stars at capture: 98
+- Forks at capture: 38
+- Last updated: 2026-11-24T23:05:54Z
+- Last pushed: 2026-12-15T16:34:40Z
 - Topics: api-gateway, azure, azure-api-management, policies
 
 ## Required manual review

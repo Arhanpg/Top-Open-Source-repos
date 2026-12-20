@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:30:58+00:00
+- Captured: 2026-12-20T20:44:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 5,257,397 |
+| Java | 5,279,678 |
 | PowerShell | 27,565 |
 | Shell | 9,960 |
 | Bicep | 4,275 |
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pom.xml (capture: captured) — dependency clues: annotations, azure-core, bcmail-jdk15on, bcprov-jdk15on, commons-cli, commons-codec, commons-io, commons-lang3, flatten-maven-plugin, gson, iot-sdk-java, jackson-annotations, jackson-core, jackson-databind, jackson-datatype-joda, log4j-api, log4j-core, log4j-slf4j-impl, lombok, maven-compiler-plugin
+- pom.xml (capture: captured) — dependency clues: annotations, azure-core, bcmail-jdk15on, bcpkix-jdk15on, bcprov-jdk15on, commons-cli, commons-codec, commons-io, commons-lang3, flatten-maven-plugin, gson, iot-sdk-java, jackson-annotations, jackson-core, jackson-databind, jackson-datatype-joda, log4j-api, log4j-core, log4j-slf4j-impl, lombok
 - iot-e2e-tests/pom.xml (capture: captured) — dependency clues: iot-e2e-tests, iot-sdk-java, maven-compiler-plugin
 - iothub/pom.xml (capture: captured) — dependency clues: iot-sdk-java, iothub
 - provisioning/pom.xml (capture: captured) — dependency clues: iot-sdk-java, provisioning
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 209
-- Forks at capture: 239
+- Forks at capture: 240
 - Last updated: 2026-12-10T00:58:44Z
-- Last pushed: 2026-12-10T00:07:02Z
+- Last pushed: 2026-12-19T01:11:56Z
 - Topics: Not supplied
 
 ## Required manual review

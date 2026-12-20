@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T22:40:33+00:00'
+evidence_fingerprint: b4a2fe53175462f5b9141c86819dd1f3f533d15f71fe274cef8e9a2bcbe5b026
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-summary-client-for-chrome
+  repository_id: 729328711
+  url: https://github.com/aws-samples/amazon-bedrock-summary-client-for-chrome
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-07T18:41:54Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-bedrock-summary-client-for-chrome/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1888e58af0f6c395b60abcd48ea6f23a07f1ed1f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - content-script.js
+  - popup.js
+  - sdk.js
+  - webpack.config.js
+  repository_tree:
+    status: captured
+    sha: 7a82d2a0db5c715b7fb00ac901a219b66642d0b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Bedrock Summary Client for Chrome =============================
+  why_used: Amazon Bedrock Summary Client for Chrome =============================
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-bedrock-runtime'
+    - bootstrap
+    - copy-webpack-plugin
+    - css-loader
+    - html-webpack-plugin
+    - path
+    - style-loader
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: content-script.js,
+    popup.js, sdk.js, webpack.config.js'
+  setup_and_usage:
+  - '3. Installation: Click the "Load unpacked" button on the Extensions page.'
+  - '3. Installation: In the file browser that pops up, navigate to and select the folder containing the unzipped
+    extension.'
+  - '3. Installation: The extension should now be installed. You may need to click the puzzle piece icon next to
+    the address bar and pin the extension if it doesn''t automatically appear.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-summary-client-for-chrome/blob/main/README.md
+  path: README.md
+  blob_sha: 1888e58af0f6c395b60abcd48ea6f23a07f1ed1f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d812c5209ebe56c0059ddcb8879716c65ea229fe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6737
+    HTML: 3897
+    CSS: 251
+- type: Git tree
+  status: captured
+  sha: 7a82d2a0db5c715b7fb00ac901a219b66642d0b4
+  truncated: false
+- type: source_file
+  path: content-script.js
+  blob_sha: def9178a16e04c079339c0243585413217485a3c
+  retrieved: true
+- type: source_file
+  path: popup.js
+  blob_sha: f06f61e5a9d9475ada0328cb1a68b101fcc6e575
+  retrieved: true
+- type: source_file
+  path: sdk.js
+  blob_sha: c11c3b4f2b02f1cdf1df3d44fe0b8cfc1e97077b
+  retrieved: true
+- type: source_file
+  path: webpack.config.js
+  blob_sha: aed087052bcfbb954660d8031babb1c80f246a8a
+  retrieved: true

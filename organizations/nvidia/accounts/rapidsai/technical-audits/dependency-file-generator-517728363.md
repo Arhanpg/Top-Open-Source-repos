@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:43:16+00:00
+- Generated: 2026-12-20T22:43:02+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pyproject.toml, docs/Makefile, tests/examples/nested-pyproject/pyproject.toml, tests/examples/overlapping-deps/output/expected/pyproject.toml, tests/examples/pyproject_matrix/output/expected/pyproject.toml
 - Sampled source files: src/rapids_dependency_file_generator/__init__.py, src/rapids_dependency_file_generator/_cli.py, src/rapids_dependency_file_generator/_config.py, src/rapids_dependency_file_generator/_constants.py
 - Git tree state: captured
-- Evidence fingerprint: 018ae46be18aa7f11bb614c71837ad7259da8cb46e89d6b24c826e01e5bd78c6
+- Evidence fingerprint: 5f790a03d705d3d7ee400d385feb8afcd8c97018225a32cc2d407db0c5814c6c
 
 ## Unverified / unknown
 

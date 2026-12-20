@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-eks-hybrid-outposts-local-zone](https://github.com/aws-samples/sample-eks-hybrid-outposts-local-zone)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-eks-hybrid-outposts-local-zone/blob/main/README.md)
-- README blob SHA: 1d9bb701a3606400e322401d8ce0eff805e40d87
-- README bytes captured: 13673
+- README blob SHA: f1a6b904671c40a1538cb0c57e55bd7d197e243a
+- README bytes captured: 18455
 - README truncated at capture limit: False
 - Repository ID: 1458994486
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:55:16+00:00
+- Captured: 2026-12-20T21:11:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -45,6 +45,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - set admin_cidrs to your egress IP: curl -s https://checkip.amazonaws.com
 - 3. Mesh (`stacks/30-mesh`)
 - 4. Validate
+- 5. Direct connectivity between the Outposts and the Local Zone
 - Explore the sample workloads
 - Repository layout
 - Quality checks
@@ -79,11 +80,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 153,550 |
-| Shell | 28,404 |
-| Makefile | 5,233 |
-| Smarty | 1,400 |
-| Go Template | 544 |
+| HCL | 153,491 |
+| Shell | 43,552 |
+| Makefile | 5,430 |
+| Smarty | 2,631 |
+| Go Template | 539 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +105,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-24T21:27:23Z
-- Last pushed: 2026-12-13T13:45:42Z
+- Last pushed: 2026-12-19T17:52:31Z
 - Topics: Not supplied
 
 ## Required manual review

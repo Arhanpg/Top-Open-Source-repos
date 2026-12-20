@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:41:56+00:00'
-evidence_fingerprint: 38c8440331f1d856f04a496f0d16029037bc2a3ae36075cb2971cca40aa0c303
+generated_at: '2026-12-20T23:02:36+00:00'
+evidence_fingerprint: bffc152e2960f461f8f4d9e2f23ea7aa7976ab21085cfed6328c1ee3dd8d4128
 repository_metadata:
   company: Amazon
   account: corretto
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-08T00:25:25Z'
+  pushed_at: '2026-12-17T17:46:48Z'
   stars: 202
   readme_url: https://github.com/corretto/corretto-docker/blob/main/README.md
   readme_path: README.md
-  readme_sha: add77e1cc23ed5ea4e69404e22306b8feab87b5c
+  readme_sha: 3b7f3c3c743efaa5327b7a62b8fa9daf63bce794
   manifest_paths:
   - 11/headful/al2023/Dockerfile
   - 11/headful/al2027/Dockerfile
@@ -33,7 +33,7 @@ repository_metadata:
   - bin/test-image.sh
   repository_tree:
     status: captured
-    sha: 66fbb6e797c93fc07820978116f0918852ed1efe
+    sha: 16fb1809cdf3f1aa3a4c24fa8eef4fc02cb14909
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -78,7 +78,7 @@ analysis:
     command to update packages for the platform in your Dockerfiles or running systems to resolve the issue immediately.'
   - 'Why does security scanner show that a docker image has a CVE?: * AmazonLinux 2023 (default images): dnf update
     -y --security --releasever=latest'
-  - 'Why does security scanner show that a docker image has a CVE?: * AmazonLinux 2 and many other RPM based distrobutions:
+  - 'Why does security scanner show that a docker image has a CVE?: * AmazonLinux 2 and many other RPM based distributions:
     yum update -y --security'
   - 'Why does security scanner show that a docker image has a CVE?: * AlpineLinux: apk -U upgrade'
   unknowns:
@@ -89,7 +89,7 @@ evidence_sources:
 - type: README
   url: https://github.com/corretto/corretto-docker/blob/main/README.md
   path: README.md
-  blob_sha: add77e1cc23ed5ea4e69404e22306b8feab87b5c
+  blob_sha: 3b7f3c3c743efaa5327b7a62b8fa9daf63bce794
   retrieved: true
 - type: manifest
   path: 11/headful/al2023/Dockerfile
@@ -122,7 +122,7 @@ evidence_sources:
     Python: 10275
 - type: Git tree
   status: captured
-  sha: 66fbb6e797c93fc07820978116f0918852ed1efe
+  sha: 16fb1809cdf3f1aa3a4c24fa8eef4fc02cb14909
   truncated: false
 - type: source_file
   path: bin/apply-template.py

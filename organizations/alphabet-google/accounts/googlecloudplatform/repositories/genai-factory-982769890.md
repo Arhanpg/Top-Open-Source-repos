@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/genai-factory](https://github.com/GoogleCloudPlatform/genai-factory)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/genai-factory/blob/master/README.md)
-- README blob SHA: 792c7b3cab9689e73425e2ef30d7bdadbd29a75f
+- README blob SHA: cb13f514829ceaea244df9d6e4732dee9204acec
 - README bytes captured: 7870
 - README truncated at capture limit: False
 - Repository ID: 982769890
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:51:12+00:00
+- Captured: 2026-12-20T20:49:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,11 +64,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 574,636 |
-| Python | 483,590 |
-| Shell | 73,226 |
-| Smarty | 21,769 |
-| Dockerfile | 19,605 |
+| HCL | 599,542 |
+| Python | 476,021 |
+| Shell | 73,706 |
+| Smarty | 21,879 |
+| Dockerfile | 19,622 |
 
 ## Build and dependency manifest paths
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 196
-- Forks at capture: 42
-- Last updated: 2026-12-13T13:23:00Z
-- Last pushed: 2026-12-10T16:52:27Z
+- Stars at capture: 199
+- Forks at capture: 44
+- Last updated: 2026-12-17T02:19:27Z
+- Last pushed: 2026-12-18T17:55:13Z
 - Topics: ai, cloud-platform, gcp, generative-ai, google-cloud, google-cloud-platform, infrastructure-as-code, platform, security, terraform
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:24:57+00:00
+- Captured: 2026-12-20T20:22:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | C# | 117,182 |
 | Python | 74,672 |
 | PowerShell | 51,045 |
-| TypeScript | 19,207 |
+| TypeScript | 19,290 |
 | F# | 17,080 |
 | JavaScript | 16,917 |
 
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 365
-- Forks at capture: 206
+- Forks at capture: 207
 - Last updated: 2026-12-12T12:45:53Z
-- Last pushed: 2026-12-12T00:49:56Z
+- Last pushed: 2026-12-17T00:18:43Z
 - Topics: azure-functions
 
 ## Required manual review

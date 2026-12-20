@@ -6,8 +6,8 @@
 - Repository: [microsoft/confidential-aci-attestation](https://github.com/microsoft/confidential-aci-attestation)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/confidential-aci-attestation/blob/main/readme.md)
-- README blob SHA: 36d939480b168c7f0d46f4253cb742ec28f3e2b1
-- README bytes captured: 4024
+- README blob SHA: ae9bdbe12bac59cb657b949feae3372ed02930e4
+- README bytes captured: 4168
 - README truncated at capture limit: False
 - Repository ID: 1026048878
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T14:04:21+00:00
+- Captured: 2026-12-20T21:05:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Confidential-ACI-Attestation [![CI](https://github.com/microsoft/confidential-aci-attestation/actions/workflows/ci.yml/badge.svg)](https://github.com/microsoft/confidential-aci-attestation/actions/workflows/ci.yml)
+- NOTICE
 - Overview
 - Installation
 - From Source
@@ -80,14 +81,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 3
-- Last updated: 2026-04-06T06:14:57Z
-- Last pushed: 2026-11-19T07:32:38Z
+- Forks at capture: 4
+- Last updated: 2026-12-16T15:41:27Z
+- Last pushed: 2026-12-16T15:40:46Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [awslabs/virtual-engineering-workbench](https://github.com/awslabs/virtual-engineering-workbench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/virtual-engineering-workbench/blob/main/README.md)
-- README blob SHA: 4fa87e796e0060ab7c123eb6176dc00c794e6492
-- README bytes captured: 29641
+- README blob SHA: cde01c09f1815713516c66b48bd3f6eca74e8e6f
+- README bytes captured: 29678
 - README truncated at capture limit: False
 - Repository ID: 1192444283
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:13:36+00:00
+- Captured: 2026-12-20T22:07:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,312,361 |
+| Python | 8,334,246 |
 | TypeScript | 3,529,312 |
 | Rust | 261,011 |
-| JavaScript | 233,146 |
+| JavaScript | 233,393 |
 | Shell | 110,420 |
 | MDX | 73,336 |
 | CSS | 19,498 |
@@ -126,10 +126,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 46
+- Stars at capture: 47
 - Forks at capture: 17
-- Last updated: 2026-12-12T11:22:14Z
-- Last pushed: 2026-12-11T23:18:18Z
+- Last updated: 2026-12-15T10:52:10Z
+- Last pushed: 2026-12-19T22:24:44Z
 - Topics: Not supplied
 
 ## Required manual review

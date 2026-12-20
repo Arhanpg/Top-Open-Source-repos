@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:20:36+00:00
+- Captured: 2026-12-20T22:35:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,738,245 |
+| Python | 9,914,821 |
 | Standard ML | 44,488 |
 | Shell | 23,760 |
 | Dockerfile | 10,742 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1289
-- Forks at capture: 313
-- Last updated: 2026-12-12T22:12:25Z
-- Last pushed: 2026-12-12T01:35:51Z
+- Stars at capture: 1295
+- Forks at capture: 316
+- Last updated: 2026-12-19T16:45:02Z
+- Last pushed: 2026-12-17T20:19:45Z
 - Topics: ai, climate-science, deep-learning, weather
 
 ## Required manual review

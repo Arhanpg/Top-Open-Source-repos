@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:42:25+00:00
+- Captured: 2026-12-20T20:24:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,10 +63,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 644,546,001 |
-| CMake | 2,039,096 |
-| Java | 1,952,480 |
-| C | 1,092,605 |
+| C++ | 646,709,151 |
+| CMake | 2,045,781 |
+| Java | 1,972,917 |
+| C | 1,095,911 |
 | Python | 189,063 |
 | Shell | 26,857 |
 | Dockerfile | 11,688 |
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2215
-- Forks at capture: 1171
-- Last updated: 2026-12-12T17:13:19Z
-- Last pushed: 2026-12-11T21:51:26Z
+- Stars at capture: 2213
+- Forks at capture: 1174
+- Last updated: 2026-12-17T21:39:09Z
+- Last pushed: 2026-12-18T21:58:30Z
 - Topics: aws, cpp, cross-platform
 
 ## Required manual review

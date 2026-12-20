@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:00:26+00:00
+- Generated: 2026-12-20T23:04:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: plugins/aicore-skills/skills/aicore-admin-resources/scripts/check_setup.py, plugins/aicore-skills/skills/aicore-admin-resources/scripts/create_resource_group.py, plugins/aicore-skills/skills/aicore-admin-resources/scripts/delete_resource_group.py, plugins/aicore-skills/skills/aicore-admin-resources/scripts/get_token.py
 - Git tree state: captured
-- Evidence fingerprint: 43c1f32c6c0d617cf2ff134263a6190eaaffb1a31ba3687dc44a22d9ac571251
+- Evidence fingerprint: 7204fb581f0ef490c6204da9960df5f7ab27ce0b092306b9c8457b81ae3a2545
 
 ## Unverified / unknown
 

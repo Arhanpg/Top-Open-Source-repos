@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:25:18+00:00'
-evidence_fingerprint: 9a36d300b1c097465e5f0128c52c0c493521c56588b2d67c6e34d8e44483fbc4
+generated_at: '2026-12-20T22:51:52+00:00'
+evidence_fingerprint: 5b677c13910de2a024b34e7008b8a80d61beb8246c2de383521f35d5411ca25d
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -50,7 +50,8 @@ analysis:
     that check a property on termination.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
     frameworks_and_libraries: []
     dependencies:
     - bitvec
@@ -125,7 +126,8 @@ evidence_sources:
   blob_sha: 98024e43101acb2a0456d12fe7187719d5c8b82c
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 1402996
 - type: Git tree
   status: captured
   sha: 6186c2ec7e11de50e2b3bc3cbdfcab174c5a585d

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T07:56:11+00:00'
-evidence_fingerprint: 04d7bc534de2ecc946a6daa4b3b5fa953054bb3cfb03aea87c07c49feb0c756f
+generated_at: '2026-12-20T22:59:49+00:00'
+evidence_fingerprint: 9f1b4c9b6560a1cf8d2df07336df304f30ddd280c637bbe0077e141cfe5fb680
 repository_metadata:
   company: SAP
   account: SAP
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T13:22:55Z'
-  stars: 132
+  pushed_at: '2026-12-20T02:58:27Z'
+  stars: 133
   readme_url: https://github.com/SAP/ai-sdk-js/blob/main/README.md
   readme_path: README.md
   readme_sha: 528160ffaa87073ee39c3a2c3cc4b8d90909c304
@@ -34,7 +34,7 @@ repository_metadata:
   - packages/ai-api/src/utils/index.ts
   repository_tree:
     status: captured
-    sha: 3992fc55d2a0996784b3424af2ead798706a0b88
+    sha: 58a4855a7f3fa4e23f64938d7c74493cd3f92bc3
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -88,6 +88,7 @@ analysis:
     - '@typescript/native'
     - '@upstash/context7-mcp'
     - '@vitest/coverage-v8'
+    - eventsource-parser
     - express
     - hyparquet-writer
     - jose
@@ -136,7 +137,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 3f2f28c3ede73c56a8ba6abc0528d62116f554f8
+  blob_sha: 3fb9ab27af38704e815f008ba3cf9c7566429055
   retrieved: true
 - type: manifest
   path: sample-cap/package.json
@@ -144,7 +145,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: sample-code/package.json
-  blob_sha: c8171fb7941f9726b6495acf26545780cd3418a9
+  blob_sha: 4c0cba701533517e3546b09a0737b9e0982b70f5
   retrieved: true
 - type: manifest
   path: packages/ai-api/package.json
@@ -156,17 +157,17 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/core/package.json
-  blob_sha: ba33de16d657295c5a03ee56ea2a87f0c8944549
+  blob_sha: f216ddad71a82274a8cde46d92b534d1b604ed2b
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 2715171
+    TypeScript: 2728286
     HTML: 45109
-    JavaScript: 8762
+    JavaScript: 8789
     CAP CDS: 754
 - type: Git tree
   status: captured
-  sha: 3992fc55d2a0996784b3424af2ead798706a0b88
+  sha: 58a4855a7f3fa4e23f64938d7c74493cd3f92bc3
   truncated: false
 - type: source_file
   path: packages/ai-api/src/client/AI_CORE_API/index.ts

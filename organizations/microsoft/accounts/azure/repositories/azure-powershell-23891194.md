@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:40:36+00:00
+- Captured: 2026-12-20T21:26:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,8 +76,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,897,339,839 |
-| PowerShell | 191,476,051 |
+| C# | 1,897,654,881 |
+| PowerShell | 191,520,334 |
 | Python | 68,681 |
 | TypeScript | 53,952 |
 | Bicep | 13,776 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 4820
-- Forks at capture: 4297
-- Last updated: 2026-12-11T20:39:03Z
-- Last pushed: 2026-12-13T10:11:50Z
+- Stars at capture: 4819
+- Forks at capture: 4302
+- Last updated: 2026-12-19T13:21:20Z
+- Last pushed: 2026-12-19T10:07:16Z
 - Topics: arm, azure, microsoft, microsoft-azure-powershell, powershell
 
 ## Required manual review

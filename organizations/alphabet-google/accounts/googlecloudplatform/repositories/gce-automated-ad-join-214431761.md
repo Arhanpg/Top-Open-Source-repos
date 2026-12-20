@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:04:30+00:00
+- Captured: 2026-12-20T20:31:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,7 +48,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 71,342 |
+| Python | 72,366 |
 | PowerShell | 11,673 |
 | C | 6,089 |
 | Makefile | 3,847 |
@@ -61,7 +61,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - ad-joining/Dockerfile (capture: captured)
 - ad-joining/Makefile (capture: captured)
 - ad-joining/ksetpwd/Makefile (capture: captured)
-- ad-joining/register-computer/requirements.txt (capture: captured) — dependency clues: dnspython, flask, google-api-python-client, google-auth, google-auth-httplib2, google-cloud-secret-manager, gunicorn, ldap3, oauth2client, pycryptodome, requests
+- ad-joining/register-computer/requirements.txt (capture: captured) — dependency clues: dnspython, flask, google-api-python-client, google-auth, google-auth-httplib2, google-cloud-parametermanager, google-cloud-secret-manager, gunicorn, ldap3, oauth2client, pycryptodome, requests
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -73,9 +73,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 13
-- Forks at capture: 13
+- Forks at capture: 14
 - Last updated: 2026-11-10T23:42:16Z
-- Last pushed: 2026-11-22T21:44:14Z
+- Last pushed: 2026-12-15T00:12:15Z
 - Topics: Not supplied
 
 ## Required manual review

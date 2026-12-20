@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-functions-core-tools](https://github.com/Azure/azure-functions-core-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-functions-core-tools/blob/main/README.md)
-- README blob SHA: deeb0df1ff4b829f7399fd3ef20d9b405f87e2d9
-- README bytes captured: 11000
+- README blob SHA: 51fcba7700161292368d1fee992688ef488bb89a
+- README bytes captured: 15110
 - README truncated at capture limit: False
 - Repository ID: 77990768
 - Evidence state: evidence captured; manual review pending
@@ -23,34 +23,35 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:17:45+00:00
+- Captured: 2026-12-20T19:58:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ﻿!Azure Functions Logo func [context] <action> [-/--options]
+> **PowerShell** (Windows, macOS, Linux): The Template Engine infrastructure
 
 ### README headings
 
-- Azure Functions Core Tools
-- Helpful Documentation
+- Azure Functions CLI
+- Installation
+- One-line install
+- Options
+- Unattended install
 - Usage
-- Global Options
-- Versions
-- Installing the CLI
-- Windows
-- msi
-- npm
-- chocolatey
-- winget
-- Mac
-- homebrew
-- Linux
-- 1. Set up package feed
-- Ubuntu
-- Debian 12
-- 2. Install
-- Other Distributions
-- Default Directories
+- Architecture
+- Project Structure
+- Development
+- Build
+- Test
+- Run Locally
+- Option 1 — dotnet run
+- Option 2 — add to PATH
+- Package as a .NET tool
+- Set Up Language Workloads
+- Run Locally with Workloads
+- One-shot script
+- Publish a Self-Contained Build
+- Branches
+- Documentation
 - Telemetry
 - License
 - Contact Us
@@ -59,13 +60,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Introduction
+### Getting started and usage: One-line install
 
-> ﻿!Azure Functions Logo
+> **PowerShell** (Windows, macOS, Linux):
 
-### Getting started and usage: Usage
+### Architecture and design: Architecture
 
-> func [context] <action> [-/--options]
+> The Template Engine infrastructure
 
 ## GitHub language statistics
 
@@ -73,24 +74,26 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,134,185 |
-| PowerShell | 42,150 |
-| Python | 26,930 |
-| JavaScript | 21,152 |
-| Shell | 11,246 |
-| Go | 1,560 |
-| Dockerfile | 655 |
+| C# | 6,074,159 |
+| PowerShell | 82,902 |
+| JavaScript | 22,264 |
+| Shell | 20,543 |
+| Python | 15,247 |
+| Java | 9,222 |
+| F# | 6,564 |
+| Go | 6,462 |
+| TypeScript | 3,959 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Azure.Functions.Cli.sln (capture: captured)
-- docker/Dockerfile (capture: captured)
-- src/ArtifactAssembler/ArtifactAssembler.csproj (capture: captured)
-- src/CoreToolsHost/CoreToolsHost.csproj (capture: captured)
-- test/ZippedExe/ZippedExe.csproj (capture: captured)
-- eng/tools/publish-tools/requirements.txt (capture: captured) — dependency clues: distro, requests, wget
+- perf/EndToEnd/Performance.EndToEnd.csproj (capture: captured)
+- perf/Microbenchmarks/Performance.Microbenchmarks.csproj (capture: captured)
+- src/Abstractions/Abstractions.csproj (capture: captured)
+- src/Func/Func.csproj (capture: captured)
+- test/EndToEnd.Tests/EndToEnd.Tests.csproj (capture: captured)
+- test/Func.Tests/Func.Tests.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -101,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1466
-- Forks at capture: 506
-- Last updated: 2026-12-13T09:16:35Z
-- Last pushed: 2026-12-12T20:27:05Z
+- Stars at capture: 1468
+- Forks at capture: 509
+- Last updated: 2026-12-16T14:41:51Z
+- Last pushed: 2026-12-19T02:14:07Z
 - Topics: azure-functions
 
 ## Required manual review

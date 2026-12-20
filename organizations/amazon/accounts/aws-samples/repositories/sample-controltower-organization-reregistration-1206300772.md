@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-ControlTower-Organization-ReRegistration](https://github.com/aws-samples/sample-ControlTower-Organization-ReRegistration)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-ControlTower-Organization-ReRegistration/blob/main/README.md)
-- README blob SHA: ec1f707313ca23f239e4e63e06f9753765c61ce7
-- README bytes captured: 41957
+- README blob SHA: fce91b598c0d888bd8b17559611a36a6ef13a5a9
+- README bytes captured: 42574
 - README truncated at capture limit: False
 - Repository ID: 1206300772
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T22:32:00+00:00
+- Captured: 2026-12-20T20:50:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 1
 - Last updated: 2026-10-07T16:28:36Z
-- Last pushed: 2026-05-22T14:29:58Z
+- Last pushed: 2026-12-17T17:05:47Z
 - Topics: Not supplied
 
 ## Required manual review

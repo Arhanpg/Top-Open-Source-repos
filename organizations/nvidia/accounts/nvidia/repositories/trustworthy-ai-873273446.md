@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Trustworthy-AI](https://github.com/NVIDIA/Trustworthy-AI)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/Trustworthy-AI/blob/main/README.md)
-- README blob SHA: 7715af18dd587902120be38e00ed13f0c3a0ac05
-- README bytes captured: 6433
+- README blob SHA: 02ab39cce40049e511c6689f83e762740222e9e0
+- README bytes captured: 6385
 - README truncated at capture limit: False
 - Repository ID: 873273446
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:26:11+00:00
+- Captured: 2026-12-20T19:45:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC0-1.0
-- Stars at capture: 73
-- Forks at capture: 34
-- Last updated: 2026-11-22T11:36:24Z
-- Last pushed: 2026-11-30T23:32:25Z
+- Stars at capture: 75
+- Forks at capture: 36
+- Last updated: 2026-12-17T03:02:45Z
+- Last pushed: 2026-12-18T19:05:08Z
 - Topics: Not supplied
 
 ## Required manual review

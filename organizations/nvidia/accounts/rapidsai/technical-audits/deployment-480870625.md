@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:48:13+00:00
+- Generated: 2026-12-20T22:48:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml, source/examples/rapids-custom-docker/requirements.txt, source/examples/rapids-sagemaker-higgs/Dockerfile, source/examples/cuml-ray-hpo/setup/pyproject.toml, source/examples/fraud-detection-mlops-pipeline/triton/Dockerfile
 - Sampled source files: ci/release/update-version.sh, extensions/rapids_admonitions.py, extensions/rapids_docs_publishing.py, extensions/rapids_examples.py
 - Git tree state: captured
-- Evidence fingerprint: 3d0924b72c0e1f5f7249bffdb84997de7de824153b3a248025d9bf29b4ae1d35
+- Evidence fingerprint: 272df8712178d3943df2bce1b48ee85bbc40e209a5365b4e157923157b969f28
 
 ## Unverified / unknown
 

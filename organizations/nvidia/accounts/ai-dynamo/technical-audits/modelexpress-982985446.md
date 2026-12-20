@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:55:23+00:00
+- Generated: 2026-12-20T22:53:30+00:00
 
 ## Project purpose
 
@@ -45,7 +45,7 @@ Model Express is a Rust-based component meant to be placed next to existing mode
 
 ## Technology stack
 
-- Languages: Python, Rust, Lua, Shell, C++, Dockerfile, Go Template
+- Languages: Python, Rust, Shell, Lua, C++, Dockerfile, Go Template
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aiperf, anyhow, async-trait, chrono, clap, colored, config, crc32c, fd-lock, futures, google-cloud-auth, google-cloud-gax, google-cloud-storage, grpcio, grpcio-tools, hf-hub, jiff, modelexpress-common, object-store-reqwest, object_store, openssl, prost, pytest, reqwest, rustls, serde, serde_json, serde_yaml, sha2, tempfile, thiserror, tokio, tonic, tonic-build, tracing, tracing-subscriber, uuid, wiremock
 - Build/package tools: Cargo manifest, Docker build configuration, Python project manifest
@@ -81,7 +81,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mod
 - Manifests: Cargo.toml, .devcontainer/Dockerfile, ci/pyproject.toml, docker/Dockerfile, modelexpress_client/Cargo.toml, modelexpress_common/Cargo.toml
 - Sampled source files: modelexpress_client/src/lib.rs, modelexpress_common/src/lib.rs, modelexpress_server/src/lib.rs, modelexpress_server/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: 6f86b1d5b214b345ded09ef7e2438d9631e8f149fef386e4b3a9fa7d2d4b322c
+- Evidence fingerprint: 7a90eb26ca3f374d34421ad00f376cf3fb776a1d9c81e828a07556d0b8ece788
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-iot-operations](https://github.com/Azure/azure-iot-operations)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-iot-operations/blob/main/README.md)
-- README blob SHA: 86c5ecd5d27353c7e5a47f074ca851d9debfd9db
-- README bytes captured: 1875
+- README blob SHA: 1580697d9cb7f29f80d6344820a0dda0a6a99753
+- README bytes captured: 2314
 - README truncated at capture limit: False
 - Repository ID: 699376718
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T00:15:33+00:00
+- Captured: 2026-12-20T20:34:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - azure-iot-operations
 - Overview
+- Deployment and monitoring assets
 - Trademarks
 - Terms of Use
 - Contributing
@@ -57,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 98,642 |
+| Bicep | 96,278 |
 | Shell | 16,404 |
 | PowerShell | 3,622 |
 | Batchfile | 914 |
@@ -78,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 47
-- Forks at capture: 30
+- Forks at capture: 31
 - Last updated: 2026-11-12T00:09:19Z
-- Last pushed: 2026-12-04T00:18:34Z
+- Last pushed: 2026-12-18T01:11:19Z
 - Topics: Not supplied
 
 ## Required manual review

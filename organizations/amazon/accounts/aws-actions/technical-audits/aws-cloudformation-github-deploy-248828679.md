@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:23:39+00:00
+- Generated: 2026-12-20T22:45:24+00:00
 
 ## Project purpose
 
@@ -50,11 +50,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-actions/aws-cloudformation-github-deploy/blob/master/README.md
-- README SHA: 90dfa717e69f8822d58a3cabb406da288e0d2a16
+- README SHA: 46894478adfa7daf689f1fd1cdfde63717e73dbd
 - Manifests: package.json
 - Sampled source files: src/changeset-formatter.ts, src/deploy.ts, src/event-streaming.ts, src/main.ts
 - Git tree state: captured
-- Evidence fingerprint: d4ba56cb19c62da00dc92286873126880c4d69a01eaa8fa3c082431e5ac1fab2
+- Evidence fingerprint: a4621c3563bba15124f02c5624a714a12bd26054662723d7a4909f37e7e45dbb
 
 ## Unverified / unknown
 

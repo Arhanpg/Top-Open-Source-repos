@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/knfsd-cache-utils](https://github.com/GoogleCloudPlatform/knfsd-cache-utils)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/knfsd-cache-utils/blob/main/README.md)
-- README blob SHA: ae661a1f2ba2b0aa87669c81e629a286c8d14889
-- README bytes captured: 2620
+- README blob SHA: 7aac59148ede8d8a1d110f3a30bacfc9eb23e491
+- README bytes captured: 2693
 - README truncated at capture limit: False
 - Repository ID: 330630558
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T20:45:44+00:00
+- Captured: 2026-12-20T22:00:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,14 +72,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 70
 - Forks at capture: 21
-- Last updated: 2026-04-17T12:15:15Z
-- Last pushed: 2026-07-04T00:17:04Z
+- Last updated: 2026-12-14T09:55:01Z
+- Last pushed: 2026-12-14T09:54:45Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:23:55+00:00
+- Generated: 2026-12-20T22:45:42+00:00
 
 ## Project purpose
 
@@ -77,7 +77,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: src/Cargo.toml, src/bindings-go/Cargo.toml, src/bindings-jvm/build.gradle.kts, src/bindings-jvm/Cargo.toml, src/bindings-python/Cargo.toml, src/bindings-python/pyproject.toml
 - Sampled source files: src/bindings-go/bench/main.go, src/bindings-go/src/lib.rs, src/bindings-jvm/src/lib.rs, src/bindings-python/bench/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: cdb4274f8098721b35f6598bd6ec3a0a6c795cf837397f7a85d55588eed8ed02
+- Evidence fingerprint: 7856c55f3a70bf2b06d8c226a8e1b0044df4b8dac1cc0aae25c711245b4d7e0f
 
 ## Unverified / unknown
 

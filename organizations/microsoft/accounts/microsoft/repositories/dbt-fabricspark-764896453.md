@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:48:46+00:00
+- Captured: 2026-12-20T22:09:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 73
 - Forks at capture: 43
 - Last updated: 2026-12-02T17:59:12Z
-- Last pushed: 2026-12-13T13:05:02Z
+- Last pushed: 2026-12-18T15:51:01Z
 - Topics: dbt, fabric, spark
 
 ## Required manual review

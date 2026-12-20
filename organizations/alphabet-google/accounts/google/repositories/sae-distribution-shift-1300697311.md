@@ -6,8 +6,8 @@
 - Repository: [google/sae-distribution-shift](https://github.com/google/sae-distribution-shift)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/sae-distribution-shift/blob/main/README.md)
-- README blob SHA: 58c2ac59fadf34bff49320d3d1a79a70af34171f
-- README bytes captured: 4476
+- README blob SHA: 1d0040ad0942ade974ed58e879dd9cf37cc5e822
+- README bytes captured: 4353
 - README truncated at capture limit: False
 - Repository ID: 1300697311
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T23:10:34+00:00
+- Captured: 2026-12-20T20:09:39+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Code for the paper python3 -m venv .venv
+> We use **distribution shift** python3 -m venv .venv
 
 ### README headings
 
@@ -46,7 +46,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Features and capabilities: Computational or Data-Specific? Distinguishing Sparse Autoencoder Features via Distribution Shift
 
-> Code for the paper
+> We use **distribution shift**
 
 ### Getting started and usage: Install
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-12-01T10:34:20Z
-- Last pushed: 2026-07-21T18:54:11Z
+- Last pushed: 2026-12-15T18:08:05Z
 - Topics: Not supplied
 
 ## Required manual review

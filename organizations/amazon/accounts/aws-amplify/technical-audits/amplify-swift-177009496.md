@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:45:40+00:00
+- Generated: 2026-12-20T23:01:32+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Amp
 - Manifests: Gemfile, canaries/example/Gemfile, AmplifyPlugins/Auth/Tests/AuthWebAuthnApp/LocalServer/package.json, AmplifyPlugins/Notifications/Push/Tests/PushNotificationHostApp/LocalServer/package.json, AmplifyClients/AmplifyCognitoClient/Tests/IntegrationTests/infra/lambda/custom-sender/package.json
 - Sampled source files: Amplify/Core/Category/Category+Logging.swift, Amplify/Core/Category/Category.swift, Amplify/Core/Category/CategoryType.swift, Amplify/Core/Configuration/AmplifyConfiguration.swift
 - Git tree state: captured
-- Evidence fingerprint: a83675f0cd6709d8dee5ae19cdf58ca51b6b73b5448b77edd379e7c325ef87db
+- Evidence fingerprint: c1026966ee1e8dc0c6a3ce9e494f1d4965a09fef432c836f71c0cf4d4dcb63da
 
 ## Unverified / unknown
 

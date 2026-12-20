@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-llamafactory](https://github.com/NVIDIA/workbench-llamafactory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-llamafactory/blob/main/README.md)
-- README blob SHA: ee3e8d15f8bc10d24aa80eac7a7d6f1131b78650
-- README bytes captured: 720
+- README blob SHA: c7f125b016de7f4a7e289b0084582c37eef7042f
+- README bytes captured: 8192
 - README truncated at capture limit: False
 - Repository ID: 808783190
 - Evidence state: evidence captured; manual review pending
@@ -23,20 +23,30 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:55:18+00:00
+- Captured: 2026-12-20T20:37:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Fine-tune an LLM using
+> **Archived: NVIDIA AI Workbench Fine-tune an LLM using
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - LLaMA-Factory - AI Workbench Project
 - Features
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> **Archived: NVIDIA AI Workbench
 
 ### Features and capabilities: Features
 
@@ -63,14 +73,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 73
-- Forks at capture: 32
-- Last updated: 2026-11-13T15:22:49Z
-- Last pushed: 2024-10-17T02:30:19Z
+- Forks at capture: 31
+- Last updated: 2026-12-17T16:57:30Z
+- Last pushed: 2026-12-17T16:52:34Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T21:20:54+00:00
+- Captured: 2026-12-20T21:19:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 15
-- Forks at capture: 15
+- Forks at capture: 16
 - Last updated: 2026-11-10T01:28:27Z
-- Last pushed: 2026-11-26T19:40:32Z
+- Last pushed: 2026-12-14T18:04:24Z
 - Topics: amg, azure, azure-managed-grafana
 
 ## Required manual review

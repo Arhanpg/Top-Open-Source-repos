@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:36:12+00:00
+- Captured: 2026-12-20T21:36:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 46
-- Forks at capture: 54
+- Forks at capture: 55
 - Last updated: 2026-11-11T23:57:34Z
-- Last pushed: 2026-12-12T21:47:44Z
+- Last pushed: 2026-12-16T18:00:25Z
 - Topics: prow, test-infrastructure
 
 ## Required manual review

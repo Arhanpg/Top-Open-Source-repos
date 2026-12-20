@@ -6,8 +6,8 @@
 - Repository: [google/strangemeadowlark](https://github.com/google/strangemeadowlark)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/strangemeadowlark/blob/main/README.md)
-- README blob SHA: 6b1cceb1de8fb8af1eaefbbf422968fd301d0873
-- README bytes captured: 2098
+- README blob SHA: 8dcb4c151e138a4e923d91f22400ed86ae4f69ff
+- README bytes captured: 2542
 - README truncated at capture limit: False
 - Repository ID: 712877305
 - Evidence state: evidence captured; manual review pending
@@ -23,26 +23,29 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:03:51+00:00
+- Captured: 2026-12-20T21:16:29+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This package implements parsing
+> Install the smlk CLI:
 
 ### README headings
 
+- StrangeMeadowlark
+- Quick start
+- Documentation
+- Background
 - Development
 - Testing
-- Buildifier Parity Tests
-- Test with Leak Sanitizer
+- Testing with Leak Sanitizer
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Introduction
+### Getting started and usage: Quick start
 
-> This package implements parsing
+> Install the smlk CLI:
 
 ## GitHub language statistics
 
@@ -50,13 +53,18 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 483,276 |
+| Rust | 754,832 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Cargo.toml (capture: captured) — dependency clues: anyhow, bumpalo, googletest, num-bigint, num-traits, pretty, thiserror, unicode_categories
+- Cargo.toml (capture: captured)
+- crates/strangemeadowlark-codegen/Cargo.toml (capture: captured) — dependency clues: anyhow, mangle-ast, mangle-common, mangle-driver, mangle-interpreter, strangemeadowlark, wasm-encoder, wasmparser, wasmtime
+- crates/strangemeadowlark-driver/Cargo.toml (capture: captured) — dependency clues: anyhow, mangle-common, strangemeadowlark-mangle, strangemeadowlark-runtime
+- crates/strangemeadowlark-mangle/Cargo.toml (capture: captured) — dependency clues: anyhow, mangle-analysis, mangle-ast, mangle-common, mangle-driver, mangle-interpreter, mangle-ir, strangemeadowlark
+- crates/strangemeadowlark-runtime/Cargo.toml (capture: captured) — dependency clues: anyhow, mangle-common, mangle-driver, mangle-interpreter, serde, serde_json, strangemeadowlark, strangemeadowlark-codegen, strangemeadowlark-mangle, tempfile, wasmtime, wat
+- crates/strangemeadowlark/Cargo.toml (capture: captured) — dependency clues: anyhow, bumpalo, googletest, num-bigint, num-traits, pretty, thiserror, unicode_categories
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -68,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 5
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-07-21T09:35:23Z
-- Last pushed: 2026-06-12T16:48:51Z
+- Last pushed: 2026-12-19T20:41:45Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:05:12+00:00
+- Captured: 2026-12-20T21:24:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -78,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 4
-- Forks at capture: 1
+- Forks at capture: 0
 - Last updated: 2026-12-08T21:06:18Z
-- Last pushed: 2026-12-10T13:33:45Z
+- Last pushed: 2026-12-18T00:14:27Z
 - Topics: agent-skills, aws, cli, european-sovereign-cloud, infrastructure-as-code
 
 ## Required manual review

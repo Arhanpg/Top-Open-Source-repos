@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-resiliency-agent](https://github.com/Azure/azure-resiliency-agent)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/azure-resiliency-agent/blob/main/README.md)
-- README blob SHA: 8776c257c70f76dd476537aaa8cffd01525be2dd
-- README bytes captured: 10051
+- README blob SHA: b1c3b127fd5f30f7027d8c3021f460431a83141d
+- README bytes captured: 20742
 - README truncated at capture limit: False
 - Repository ID: 1393667655
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T06:47:54+00:00
+- Captured: 2026-12-20T21:36:51+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The plugin uses Azure Do not report security
+> Show whether ContosoAppFleetSG is The plugin uses Azure Do not report security
 
 ### README headings
 
@@ -46,16 +46,29 @@ This is repository-owner metadata, not an independently verified technical summa
 - Assess an application architecture
 - Generate new resilient infrastructure as code
 - Review existing Bicep, ARM JSON, or Terraform
+- Inspect or manage a zonal-resiliency goal
+- Inspect deployed zonal posture
+- Enable zonal resiliency
+- Generate zonal-resiliency scripts
+- Inspect or manage a Service Group
+- Discover an application and plan Service Groups
+- Inspect or manage a Standard Usage Plan
+- Assess Azure Backup and recovery posture
+- Orchestrate supported Azure Backup changes
+- Generate Azure Backup automation
+- Inspect and configure Stay Resilient drills
+- Inspect and configure Recovery Plans
 - Using local files
 - Results and generated files
 - Example prompts
-- Security
-- Contributing
-- License
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: Inspect or manage a Standard Usage Plan
+
+> Show whether ContosoAppFleetSG is
 
 ### Architecture and design: How it works
 
@@ -89,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-04T13:54:57Z
-- Last pushed: 2026-11-04T19:22:54Z
+- Last pushed: 2026-12-18T11:00:45Z
 - Topics: Not supplied
 
 ## Required manual review

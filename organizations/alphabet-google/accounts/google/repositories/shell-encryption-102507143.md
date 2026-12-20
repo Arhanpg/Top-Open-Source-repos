@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:36:35+00:00
+- Captured: 2026-12-20T20:51:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -71,8 +71,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 1,970,590 |
-| Starlark | 80,711 |
+| C++ | 2,002,579 |
+| Starlark | 80,294 |
 
 ## Build and dependency manifest paths
 
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 136
+- Stars at capture: 137
 - Forks at capture: 47
-- Last updated: 2026-12-09T15:34:59Z
-- Last pushed: 2026-12-12T10:07:30Z
+- Last updated: 2026-12-15T22:27:35Z
+- Last pushed: 2026-12-18T18:02:50Z
 - Topics: Not supplied
 
 ## Required manual review

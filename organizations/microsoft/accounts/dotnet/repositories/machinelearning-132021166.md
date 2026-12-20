@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:37:24+00:00
+- Captured: 2026-12-20T18:53:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,13 +63,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 23,157,201 |
+| C# | 23,181,263 |
 | C++ | 308,034 |
-| Shell | 166,256 |
-| PowerShell | 163,819 |
+| Shell | 194,636 |
+| PowerShell | 168,870 |
 | CMake | 35,815 |
-| Python | 17,130 |
-| C | 16,924 |
+| Python | 21,828 |
+| C | 16,920 |
 | Batchfile | 9,411 |
 | F# | 8,480 |
 | Assembly | 1,852 |
@@ -95,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 9358
-- Forks at capture: 1971
-- Last updated: 2026-12-12T03:56:52Z
-- Last pushed: 2026-12-11T09:04:39Z
+- Forks at capture: 1976
+- Last updated: 2026-12-20T01:15:08Z
+- Last pushed: 2026-12-19T12:48:08Z
 - Topics: algorithms, dotnet, machine-learning, ml
 
 ## Required manual review

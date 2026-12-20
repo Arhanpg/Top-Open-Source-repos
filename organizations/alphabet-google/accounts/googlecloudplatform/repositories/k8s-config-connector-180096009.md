@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/k8s-config-connector](https://github.com/GoogleCloudPlatform/k8s-config-connector)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/k8s-config-connector/blob/master/README.md)
-- README blob SHA: 1d625869b8ebb54921121bcbd166aa7942a3eda9
-- README bytes captured: 2176
+- README blob SHA: e28888113cdead858634da483675c9ff0f199e3a
+- README bytes captured: 3125
 - README truncated at capture limit: False
 - Repository ID: 180096009
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:55:25+00:00
+- Captured: 2026-12-20T21:55:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - The direct Config Connector guide is ready
 - GCP Config Connector
 - Usage
+- Community & Enterprise Prioritization
 - Contributing to Config Connector
 
 ## README section evidence excerpts
@@ -50,13 +51,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 42,421,816 |
-| Shell | 2,839,750 |
+| Go | 43,569,013 |
+| Shell | 4,110,606 |
 | HCL | 1,385,421 |
-| Python | 562,250 |
+| Python | 585,997 |
 | Go Template | 412,294 |
-| Starlark | 57,078 |
-| Makefile | 47,741 |
+| Starlark | 80,092 |
+| Makefile | 49,570 |
 | Dockerfile | 25,922 |
 | JavaScript | 23,510 |
 | CSS | 20,167 |
@@ -66,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/accesscontextmanager, cloud.google.com/go/advisorynotifications, cloud.google.com/go/agentidentity, cloud.google.com/go/agentregistry, cloud.google.com/go/aiplatform, cloud.google.com/go/alloydb, cloud.google.com/go/analytics, cloud.google.com/go/apigateway, cloud.google.com/go/apigeeregistry, cloud.google.com/go/apihub, cloud.google.com/go/apikeys, cloud.google.com/go/appengine, cloud.google.com/go/apphub, cloud.google.com/go/artifactregistry, cloud.google.com/go/asset, cloud.google.com/go/assuredworkloads, cloud.google.com/go/auth
+- go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/accessapproval, cloud.google.com/go/accesscontextmanager, cloud.google.com/go/advisorynotifications, cloud.google.com/go/agentidentity, cloud.google.com/go/agentregistry, cloud.google.com/go/aiplatform, cloud.google.com/go/alloydb, cloud.google.com/go/analytics, cloud.google.com/go/apigateway, cloud.google.com/go/apigeeregistry, cloud.google.com/go/apihub, cloud.google.com/go/apikeys, cloud.google.com/go/appengine, cloud.google.com/go/apphub, cloud.google.com/go/artifactregistry, cloud.google.com/go/asset, cloud.google.com/go/assuredworkloads
 - Makefile (capture: captured)
 - .devcontainer/Dockerfile (capture: captured)
 - mockgcp/go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cel.dev/expr, cloud.google.com/go, cloud.google.com/go/accesscontextmanager, cloud.google.com/go/advisorynotifications, cloud.google.com/go/agentidentity, cloud.google.com/go/aiplatform, cloud.google.com/go/alloydb, cloud.google.com/go/analytics, cloud.google.com/go/apigateway, cloud.google.com/go/apihub, cloud.google.com/go/apikeys, cloud.google.com/go/appengine, cloud.google.com/go/apphub, cloud.google.com/go/artifactregistry, cloud.google.com/go/asset, cloud.google.com/go/assuredworkloads, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/backupdr
@@ -82,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1099
-- Forks at capture: 418
-- Last updated: 2026-12-13T07:20:35Z
-- Last pushed: 2026-12-13T14:42:05Z
+- Stars at capture: 1101
+- Forks at capture: 420
+- Last updated: 2026-12-19T22:34:44Z
+- Last pushed: 2026-12-20T06:53:46Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T20:08:23+00:00
+- Captured: 2026-12-20T18:42:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,8 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 29,756 |
-| Dockerfile | 16,032 |
+| Shell | 31,396 |
+| Dockerfile | 16,618 |
 | Python | 13,577 |
 | Go | 10,993 |
 
@@ -77,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 314
-- Forks at capture: 115
+- Forks at capture: 117
 - Last updated: 2026-11-19T21:24:53Z
-- Last pushed: 2026-04-20T00:29:24Z
+- Last pushed: 2026-12-18T17:08:53Z
 - Topics: cloud-run, containers, golang, google-cloud, google-cloud-run, nodejs, python, sample, samples, serverless
 
 ## Required manual review

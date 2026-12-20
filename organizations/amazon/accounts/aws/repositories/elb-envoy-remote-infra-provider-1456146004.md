@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:06:48+00:00
+- Captured: 2026-12-20T22:12:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,8 +58,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 1,577,923 |
-| Shell | 15,617 |
-| Go Template | 14,170 |
+| Shell | 15,779 |
+| Go Template | 14,214 |
 | Makefile | 11,177 |
 | Dockerfile | 964 |
 
@@ -83,8 +83,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 23
 - Forks at capture: 4
-- Last updated: 2026-12-11T08:04:36Z
-- Last pushed: 2026-12-10T00:16:35Z
+- Last updated: 2026-12-14T09:46:32Z
+- Last pushed: 2026-12-18T20:01:52Z
 - Topics: Not supplied
 
 ## Required manual review

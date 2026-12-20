@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:53:24+00:00
+- Captured: 2026-12-20T18:58:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 397,640 |
+| TypeScript | 423,086 |
 | JavaScript | 32,406 |
 | Shell | 6,110 |
 
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 99
 - Forks at capture: 20
 - Last updated: 2026-12-02T22:24:05Z
-- Last pushed: 2026-12-11T18:02:22Z
+- Last pushed: 2026-12-18T20:24:32Z
 - Topics: cloud-sql, libraries, node, nodejs, npm
 
 ## Required manual review

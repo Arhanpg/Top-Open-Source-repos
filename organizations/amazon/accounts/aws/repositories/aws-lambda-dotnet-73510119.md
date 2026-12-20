@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:04:36+00:00
+- Captured: 2026-12-20T19:46:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,12 +63,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 7,518,204 |
-| PowerShell | 940,949 |
+| C# | 7,524,256 |
+| PowerShell | 3,603,417 |
 | HTML | 114,609 |
 | F# | 114,405 |
-| Dockerfile | 39,973 |
-| Shell | 17,087 |
+| Dockerfile | 47,939 |
+| Shell | 20,828 |
 | CSS | 12,772 |
 | Python | 5,721 |
 | JavaScript | 2,339 |
@@ -95,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1666
-- Forks at capture: 507
+- Forks at capture: 508
 - Last updated: 2026-12-12T17:13:22Z
-- Last pushed: 2026-12-09T02:46:56Z
+- Last pushed: 2026-12-18T17:20:13Z
 - Topics: aws, aws-apigateway, aws-lambda, netcore, serverless
 
 ## Required manual review

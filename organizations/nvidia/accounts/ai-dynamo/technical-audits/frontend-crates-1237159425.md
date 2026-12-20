@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:43:00+00:00
+- Generated: 2026-12-20T22:42:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HTML, Rust, Python, JavaScript, CSS, Shell, RenderScript
+- Languages: HTML, Rust, Python, JavaScript, CSS, Starlark, Shell, RenderScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aho-corasick, anyhow, async-openai, base64, blake3, chrono, derive_builder, dynamo-parsers, dynamo-parsers-v2, dynamo-protocols, dynamo-renderer, dynamo-tokenizers, either, futures, gif, image, indexmap, ipnet, jsonschema, libwebp-sys, matroska-demuxer, memchr, minijinja, minijinja-contrib, png, rayon, rcgen, realfft, reqwest, rubato, rustls, serde, serde_json, serde_yaml, sha2, symphonia, tempfile, thiserror, tokio, tokio-rustls, tokio-test, tracing, turbojpeg, unicode-properties, url, utoipa, uuid, xxhash-rust
 - Build/package tools: Cargo manifest
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/ai-dynamo/frontend-crates/blob/main/README.md
-- README SHA: 32fbbc77d7a89349dfd52562775eb5d4451f3f84
+- README SHA: 6e9cb858232c97fdad3411351f510a6e7e472cd7
 - Manifests: Cargo.toml, conformance/Cargo.toml, decisions/Cargo.toml, multimodal/Cargo.toml, protocols/Cargo.toml, renderer/Cargo.toml
 - Sampled source files: conformance/publisher/src/lib.rs, conformance/publisher/src/main.rs, conformance/src/lib.rs, decisions/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 22f35cf12c41a9348d8f55da96fe1f217ff2605265f3f99b33eb267e43f5ce44
+- Evidence fingerprint: dbc755e79cbcbdcc5ca81ff17bd1b0a751e1f623c828243fcd93ea5c5909639e
 
 ## Unverified / unknown
 

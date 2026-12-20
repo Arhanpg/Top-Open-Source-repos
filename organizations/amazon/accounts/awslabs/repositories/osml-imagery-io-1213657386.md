@@ -6,8 +6,8 @@
 - Repository: [awslabs/osml-imagery-io](https://github.com/awslabs/osml-imagery-io)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/osml-imagery-io/blob/main/README.md)
-- README blob SHA: bcd1a33fc99c3a3e22b7047eb428d639fbe587db
-- README bytes captured: 10566
+- README blob SHA: c07aeaf9344b2dfec04ee08e2c9987b9defc619d
+- README bytes captured: 12664
 - README truncated at capture limit: False
 - Repository ID: 1213657386
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:57:30+00:00
+- Captured: 2026-12-20T21:20:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,6 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Cloud-Native Access
 - Build a tile index (works for NITF, TIFF, JPEG 2000)
 - Open tiles directly from S3 — only fetches the bytes you need
+- Using from Rust
 - Documentation
 - Development
 - Security
@@ -72,18 +73,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 4,098,567 |
-| Python | 1,787,341 |
-| Kaitai Struct | 530,261 |
-| Shell | 13,003 |
+| Rust | 4,268,535 |
+| Python | 1,855,432 |
+| Kaitai Struct | 530,297 |
+| Shell | 82,530 |
+| Jupyter Notebook | 57,042 |
+| Handlebars | 870 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- Cargo.toml (capture: captured) — dependency clues: criterion, memmap2, numpy, png, proptest, pyo3, rayon, serde, serde_json, serde_yaml, tempfile, thiserror
+- Cargo.toml (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: fsspec, furo, myst-parser, numpy, pyarrow, sphinx, sphinx-autodoc-typehints, sphinxcontrib-mermaid, virtualizarr, zarr
 - docs/Makefile (capture: captured)
+- fuzz/Cargo.toml (capture: captured) — dependency clues: libfuzzer-sys, osml-imagery-io, serde_json
+- crates/osml-imagery-io-py/Cargo.toml (capture: captured) — dependency clues: bytes, numpy, osml-imagery-io, pyo3, serde_json, tempfile
+- crates/osml-imagery-io/Cargo.toml (capture: captured) — dependency clues: arrow-array, arrow-buffer, arrow-schema, bytes, criterion, memmap2, ndarray, osml-libjpeg-turbo-sys, osml-libtiff-sys, osml-openjpeg-sys, png, proptest, rayon, serde, serde-saphyr, serde_json, tempfile, thiserror
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -97,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 2
 - Last updated: 2026-11-02T17:03:41Z
-- Last pushed: 2026-09-21T15:22:59Z
+- Last pushed: 2026-12-19T21:23:41Z
 - Topics: cloud-optimized-geotiff, geospatial, geotiff, jpeg2000, nitf, numpy, python, remote-sensing, rust, satellite-imagery, zarr
 
 ## Required manual review

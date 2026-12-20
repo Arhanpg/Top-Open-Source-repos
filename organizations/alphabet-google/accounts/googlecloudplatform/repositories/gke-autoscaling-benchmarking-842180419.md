@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gke-autoscaling-benchmarking](https://github.com/GoogleCloudPlatform/gke-autoscaling-benchmarking)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gke-autoscaling-benchmarking/blob/main/README.md)
-- README blob SHA: 1fbd7ed00f0851fd3d3cefd85f89490031d65503
-- README bytes captured: 1904
+- README blob SHA: fb6e1075dc7bb9a3f1a2caeefd213029cd0fa328
+- README bytes captured: 1900
 - README truncated at capture limit: False
 - Repository ID: 842180419
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:00:27+00:00
+- Captured: 2026-12-20T21:00:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 20,232 |
+| HCL | 20,127 |
 | Python | 2,162 |
 | Dockerfile | 1,520 |
 | Shell | 648 |
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 2
 - Last updated: 2026-03-11T05:05:50Z
-- Last pushed: 2026-11-27T20:22:12Z
+- Last pushed: 2026-12-14T19:59:41Z
 - Topics: Not supplied
 
 ## Required manual review

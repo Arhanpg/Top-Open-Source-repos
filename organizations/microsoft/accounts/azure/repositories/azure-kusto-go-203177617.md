@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:32:45+00:00
+- Captured: 2026-12-20T20:55:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 703,025 |
+| Go | 714,511 |
 | Python | 11,317 |
 
 ## Build and dependency manifest paths
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 65
-- Forks at capture: 59
-- Last updated: 2026-11-12T10:03:12Z
-- Last pushed: 2026-12-10T14:52:46Z
-- Topics: azure, azure-data-explorer, golang, kusto
+- Forks at capture: 61
+- Last updated: 2026-12-16T06:04:28Z
+- Last pushed: 2026-12-17T04:17:26Z
+- Topics: azure, azure-data-explorer, fabric, golang, kusto, micorosft
 
 ## Required manual review
 

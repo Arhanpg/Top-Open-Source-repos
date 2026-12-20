@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-downloadable-nim](https://github.com/NVIDIA/workbench-example-downloadable-nim)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-downloadable-nim/blob/main/README.md)
-- README blob SHA: b42687daf4a66b76faf90c9197b7a8390b3bda14
-- README bytes captured: 5832
+- README blob SHA: b4f67ba2dc6fa5d4deb44981af5c0c66754876ee
+- README bytes captured: 13304
 - README truncated at capture limit: False
 - Repository ID: 946728108
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:34:18+00:00
+- Captured: 2026-12-20T20:07:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 1. Install AI Workbench.
+> **Archived: NVIDIA AI Workbench 1. Install AI Workbench.
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - An Easy Button for NVIDIA Endpoints and NIMs [![Open In AI Workbench](https://img.shields.io/badge/Open_In-AI_Workbench-76B900)](https://build.nvidia.com/open-ai-workbench/aHR0cHM6Ly9naXRodWIuY29tL05WSURJQS93b3JrYmVuY2gtZXhhbXBsZS1kb3dubG9hZGFibGUtbmlt)
 - Project Overview
 - Using the Application
@@ -47,6 +53,10 @@ This is repository-owner metadata, not an independently verified technical summa
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Project overview: Introduction
+
+> **Archived: NVIDIA AI Workbench
 
 ### Technology and requirements: Prerequisites
 
@@ -72,14 +82,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 18
 - Forks at capture: 32
-- Last updated: 2026-09-18T05:59:53Z
-- Last pushed: 2026-06-20T04:12:39Z
+- Last updated: 2026-12-17T16:45:58Z
+- Last pushed: 2026-12-17T16:45:25Z
 - Topics: Not supplied
 
 ## Required manual review

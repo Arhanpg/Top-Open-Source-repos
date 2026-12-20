@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:43:00+00:00'
-evidence_fingerprint: 22f35cf12c41a9348d8f55da96fe1f217ff2605265f3f99b33eb267e43f5ce44
+generated_at: '2026-12-20T22:42:45+00:00'
+evidence_fingerprint: dbc755e79cbcbdcc5ca81ff17bd1b0a751e1f623c828243fcd93ea5c5909639e
 repository_metadata:
   company: NVIDIA
   account: ai-dynamo
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:44:28Z'
+  pushed_at: '2026-12-19T01:35:02Z'
   stars: 35
   readme_url: https://github.com/ai-dynamo/frontend-crates/blob/main/README.md
   readme_path: README.md
-  readme_sha: 32fbbc77d7a89349dfd52562775eb5d4451f3f84
+  readme_sha: 6e9cb858232c97fdad3411351f510a6e7e472cd7
   manifest_paths:
   - Cargo.toml
   - conformance/Cargo.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - decisions/src/lib.rs
   repository_tree:
     status: captured
-    sha: 7afccd9b66d93991d882b15856755330b615f220
+    sha: a9ded62f4ff2149eeafbe4c2efffc548fb4cfbaf
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,6 +49,7 @@ analysis:
     - Python
     - JavaScript
     - CSS
+    - Starlark
     - Shell
     - RenderScript
     frameworks_and_libraries: []
@@ -119,15 +120,15 @@ evidence_sources:
 - type: README
   url: https://github.com/ai-dynamo/frontend-crates/blob/main/README.md
   path: README.md
-  blob_sha: 32fbbc77d7a89349dfd52562775eb5d4451f3f84
+  blob_sha: 6e9cb858232c97fdad3411351f510a6e7e472cd7
   retrieved: true
 - type: manifest
   path: Cargo.toml
-  blob_sha: 0fdd9b2ecc04575f487020f4299383cf8ea6c802
+  blob_sha: 37e83630752fbaa714bf1d1f43e20830fe672af4
   retrieved: true
 - type: manifest
   path: conformance/Cargo.toml
-  blob_sha: ba9fbde6190d285fe1b20b8e0cb00cc8e57a06dc
+  blob_sha: b4b145b643148c35c8017bb9e9cdfa23189eacf9
   retrieved: true
 - type: manifest
   path: decisions/Cargo.toml
@@ -135,28 +136,29 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: multimodal/Cargo.toml
-  blob_sha: cee5b7f04a1de9b6bdccd5e53c066e9ace23b946
+  blob_sha: d53c1c93a5f37a9481d049d48627f5c7a6a2e2a0
   retrieved: true
 - type: manifest
   path: protocols/Cargo.toml
-  blob_sha: e647690e3972e76f2cbbb07df3cff51df3c17970
+  blob_sha: af4b5dfd1cfd57cda4d00a44adfd40480cc09fc1
   retrieved: true
 - type: manifest
   path: renderer/Cargo.toml
-  blob_sha: 4caf5605c1c323404aa4ca91048db117d2448b9d
+  blob_sha: 3cb39843a388ade0f8d321aa8e4edfc1317eb5ac
   retrieved: true
 - type: GitHub Languages API
   values:
     HTML: 14442465
-    Rust: 11756585
-    Python: 3264784
+    Rust: 12004948
+    Python: 3374933
     JavaScript: 792709
     CSS: 100916
-    Shell: 21512
+    Starlark: 62444
+    Shell: 50554
     RenderScript: 1
 - type: Git tree
   status: captured
-  sha: 7afccd9b66d93991d882b15856755330b615f220
+  sha: a9ded62f4ff2149eeafbe4c2efffc548fb4cfbaf
   truncated: false
 - type: source_file
   path: conformance/publisher/src/lib.rs

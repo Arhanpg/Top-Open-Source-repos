@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:07:02+00:00
+- Captured: 2026-12-20T22:04:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 450
-- Forks at capture: 120
+- Forks at capture: 121
 - Last updated: 2026-12-12T06:13:57Z
-- Last pushed: 2026-12-09T06:26:03Z
+- Last pushed: 2026-12-16T08:53:10Z
 - Topics: asp-net, aspnet-core, azure, azure-signalr, dotnet, long-polling, net461, netstandard20, real-time, server-sent-events, signalr, websockets
 
 ## Required manual review

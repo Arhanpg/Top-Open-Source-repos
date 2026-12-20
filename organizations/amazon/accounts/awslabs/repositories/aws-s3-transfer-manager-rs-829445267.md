@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:15:48+00:00
+- Captured: 2026-12-20T19:10:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,8 +52,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 6,696,234 |
-| Kotlin | 243,967 |
+| Rust | 6,813,979 |
+| Kotlin | 246,598 |
 | Python | 88,786 |
 | Smithy | 5,615 |
 | Just | 2,386 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 69
 - Forks at capture: 17
 - Last updated: 2026-12-13T02:56:16Z
-- Last pushed: 2026-12-11T23:38:09Z
+- Last pushed: 2026-12-17T21:35:36Z
 - Topics: Not supplied
 
 ## Required manual review

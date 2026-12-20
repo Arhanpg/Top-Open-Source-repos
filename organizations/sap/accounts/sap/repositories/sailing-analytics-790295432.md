@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:34:37+00:00
+- Captured: 2026-12-20T20:43:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,9 +72,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 45,312,397 |
+| Java | 45,372,157 |
 | JavaScript | 9,362,628 |
-| HTML | 1,717,214 |
+| HTML | 1,718,634 |
 | Objective-C | 1,301,114 |
 | Shell | 777,748 |
 | Swift | 385,871 |
@@ -114,8 +114,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 39
 - Forks at capture: 18
-- Last updated: 2026-11-20T14:49:01Z
-- Last pushed: 2026-12-13T11:20:50Z
+- Last updated: 2026-12-16T19:30:09Z
+- Last pushed: 2026-12-19T02:00:55Z
 - Topics: analytics, android, gwt, java, osgi, sailing, sap, web
 
 ## Required manual review

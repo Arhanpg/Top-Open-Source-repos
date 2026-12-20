@@ -6,8 +6,8 @@
 - Repository: [awslabs/open-agentic-platform](https://github.com/awslabs/open-agentic-platform)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/open-agentic-platform/blob/main/README.md)
-- README blob SHA: f3831ba3637fabfbf81b78d81148d3aa3579ecd9
-- README bytes captured: 24777
+- README blob SHA: 14cde40e2df940465ddb568e21d2d0d09722f6c6
+- README bytes captured: 25239
 - README truncated at capture limit: False
 - Repository ID: 1287544236
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:24:12+00:00
+- Captured: 2026-12-20T21:15:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,11 +86,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 769,197 |
-| Shell | 225,791 |
+| Python | 917,648 |
+| Shell | 229,844 |
 | JavaScript | 182,180 |
-| CUE | 166,372 |
-| Go Template | 26,434 |
+| CUE | 175,370 |
+| Go Template | 45,299 |
 | HCL | 9,242 |
 | Dockerfile | 6,203 |
 
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
-- Stars at capture: 38
-- Forks at capture: 17
-- Last updated: 2026-12-12T22:16:33Z
-- Last pushed: 2026-12-12T21:54:15Z
+- Stars at capture: 46
+- Forks at capture: 19
+- Last updated: 2026-12-18T03:42:31Z
+- Last pushed: 2026-12-19T18:22:39Z
 - Topics: Not supplied
 
 ## Required manual review

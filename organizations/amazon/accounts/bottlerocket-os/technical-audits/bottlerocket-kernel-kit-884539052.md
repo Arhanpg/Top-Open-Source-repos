@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:34:29+00:00
+- Generated: 2026-12-20T22:46:37+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, Makefile, sources/Cargo.toml, kits/bottlerocket-kernel-kit/Cargo.toml, packages/grub/Cargo.toml, packages/kernel-6.1/Cargo.toml
 - Sampled source files: sources/generate-readme/src/lib.rs, sources/nvidia-migmanager/src/main.rs, sources/nvidia-migmanager/src/mig_profile.rs, kits/build.rs
 - Git tree state: captured
-- Evidence fingerprint: a0e34f11daaa3890de5215454c98058fcc85b5dd0352fff87f3f4482509c34ff
+- Evidence fingerprint: 49da95ba7f709ce1b14be8c1ba4beded0855a9892cdc70e80dc022a7ad5bbdd9
 
 ## Unverified / unknown
 

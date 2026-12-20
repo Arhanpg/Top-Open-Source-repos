@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/compute-eval](https://github.com/NVIDIA/compute-eval)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/compute-eval/blob/main/README.md)
-- README blob SHA: 0243738b2bf2768a4820701a45d85bcf824f0c82
-- README bytes captured: 34444
+- README blob SHA: 89a8fe68cbca6d711a34e88fb9b4a622872029dd
+- README bytes captured: 49624
 - README truncated at capture limit: False
 - Repository ID: 959472680
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:33:39+00:00
+- Captured: 2026-12-20T21:26:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Benchmark Structure and Evaluation
 - Problem Organization
 - Problem Groups
+- Default Selection
 - Problem Specification Format
 - Build and test configuration
 - Optional: override the container image used by the Podman evaluator.
@@ -43,7 +44,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Requirements
 - Optional metadata
 - Evaluation Rules of Engagement
-- Continuous Integration Validation
 - Performance Measurement
 - Opting In
 - Functional correctness (required)
@@ -80,13 +80,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 315,456 |
-| C++ | 45,074 |
+| Python | 430,720 |
+| C++ | 47,551 |
 | Cuda | 9,197 |
-| Dockerfile | 5,858 |
+| Dockerfile | 9,103 |
+| Shell | 4,613 |
 | Makefile | 1,557 |
 | C | 1,140 |
-| Shell | 286 |
 
 ## Build and dependency manifest paths
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 150
-- Forks at capture: 19
-- Last updated: 2026-11-01T21:38:24Z
-- Last pushed: 2026-11-19T00:03:45Z
+- Stars at capture: 153
+- Forks at capture: 20
+- Last updated: 2026-12-16T15:46:09Z
+- Last pushed: 2026-12-15T21:47:08Z
 - Topics: Not supplied
 
 ## Required manual review

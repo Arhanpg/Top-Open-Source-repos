@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:06:04+00:00
+- Captured: 2026-12-20T21:52:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 8,249 |
+| JavaScript | 8,442 |
 | Meson | 350 |
 | CSS | 45 |
 
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 5
 - Last updated: 2026-03-09T16:30:01Z
-- Last pushed: 2026-11-24T10:51:47Z
+- Last pushed: 2026-12-17T10:32:00Z
 - Topics: dcv, gnome-shell-extension
 
 ## Required manual review

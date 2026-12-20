@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:16:24+00:00
+- Captured: 2026-12-20T21:23:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,8 +72,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: LGPL-2.1
 - Stars at capture: 66
 - Forks at capture: 43
-- Last updated: 2026-10-29T19:25:37Z
-- Last pushed: 2026-12-09T06:32:18Z
+- Last updated: 2026-12-18T16:08:27Z
+- Last pushed: 2026-12-14T10:31:21Z
 - Topics: Not supplied
 
 ## Required manual review

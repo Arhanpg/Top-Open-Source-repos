@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-27T07:09:36+00:00
+- Generated: 2026-12-20T22:43:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .deploy/app-router/package.json
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: eed7cccb743d27da234c91560ace988a9a8cf607a01ef6896836b0d8d5e8731f
+- Evidence fingerprint: 95eb8bf20606bf2e358cca7a2e0ca37b1f9f5d529460302d7650f40518ffbc4f
 
 ## Unverified / unknown
 

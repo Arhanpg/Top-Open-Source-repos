@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:52:30+00:00
+- Captured: 2026-12-20T22:21:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,13 +61,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 826,224 |
+| C# | 871,709 |
+| Rust | 664,375 |
 | TypeScript | 488,388 |
 | Go | 233,888 |
 | Java | 232,625 |
-| Rust | 220,097 |
-| JavaScript | 16,824 |
-| PowerShell | 461 |
+| JavaScript | 30,019 |
+| PowerShell | 18,458 |
 
 ## Build and dependency manifest paths
 
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - go.mod (capture: captured) — dependency clues: github.com/gorilla/websocket, github.com/rodaine/table, golang.org/x/crypto, golang.org/x/sys, gopkg.in/yaml.v3
 - cs/TunnelsSDK.sln (capture: captured)
 - java/pom.xml (capture: captured) — dependency clues: checkstyle, commons-io, flatten-maven-plugin, gson, junit, maven-checkstyle-plugin, maven-clean-plugin, maven-compiler-plugin, maven-deploy-plugin, maven-install-plugin, maven-jar-plugin, maven-project-info-reports-plugin, maven-resources-plugin, maven-shared-utils, maven-site-plugin, maven-surefire-plugin, netty-codec-http, netty-handler, netty-transport, slf4j-api
-- rs/Cargo.toml (capture: captured) — dependency clues: async-trait, futures-util, http-body-util, hyper, hyper-util, jiff, log, opentelemetry, os_info, rand, regex, reqwest, russh, russh-keys, serde, serde_json, thiserror, tokio, tokio-tungstenite, tokio-util
+- rs/Cargo.toml (capture: captured) — dependency clues: base64, futures-util, http-body-util, hyper, hyper-util, jiff, log, native-tls, opentelemetry, os_info, rand, regex, reqwest, serde, serde_json, thiserror, tokio, tokio-tungstenite, tunnels-ssh, url
 - ts/package.json (capture: captured) — dependency clues: @microsoft/dev-tunnels-ssh, @microsoft/dev-tunnels-ssh-tcp, @testdeck/mocha, @types/debug, @types/mocha, @types/node, @types/tmp, @types/websocket, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, await-semaphore, axios, brfs, browserify, buffer, chalk, debug, eslint, eslint-config-prettier
-- cs/src/Connections/DevTunnels.Connections.csproj (capture: captured)
+- rs/ssh/Cargo.toml (capture: captured) — dependency clues: log, openssl, openssl-sys, thiserror, tokio
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6
+- Stars at capture: 7
 - Forks at capture: 4
-- Last updated: 2026-12-13T02:59:08Z
-- Last pushed: 2026-12-12T21:48:33Z
+- Last updated: 2026-12-19T12:37:49Z
+- Last pushed: 2026-12-18T20:23:36Z
 - Topics: dev-tunnels, microsoft
 
 ## Required manual review

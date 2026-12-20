@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:00:39+00:00
+- Captured: 2026-12-20T21:48:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,7 +64,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 13,795,918 |
+| Go | 13,708,665 |
 | PowerShell | 1,053,269 |
 | TypeScript | 270,584 |
 | Bicep | 48,401 |
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1859
-- Forks at capture: 1028
-- Last updated: 2026-12-13T01:29:24Z
-- Last pushed: 2026-12-13T10:03:27Z
+- Forks at capture: 1031
+- Last updated: 2026-12-14T13:23:56Z
+- Last pushed: 2026-12-19T03:46:15Z
 - Topics: azure, azure-sdk, go, golang, hacktoberfest, microsoft, rest, sdk
 
 ## Required manual review

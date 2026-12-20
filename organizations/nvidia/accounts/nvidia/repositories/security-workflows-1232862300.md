@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/security-workflows](https://github.com/NVIDIA/security-workflows)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/security-workflows/blob/main/README.md)
-- README blob SHA: db04a05dfde64a6724c2fbe1ec0d92336933221b
-- README bytes captured: 18529
+- README blob SHA: 1930bb360b9c0603e5deb311d48401dc8cae4c73
+- README bytes captured: 18801
 - README truncated at capture limit: False
 - Repository ID: 1232862300
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:12:00+00:00
+- Captured: 2026-12-20T18:49:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10
-- Forks at capture: 9
-- Last updated: 2026-11-08T11:50:30Z
-- Last pushed: 2026-12-10T05:13:35Z
+- Stars at capture: 11
+- Forks at capture: 10
+- Last updated: 2026-12-19T21:46:11Z
+- Last pushed: 2026-12-18T13:00:17Z
 - Topics: Not supplied
 
 ## Required manual review

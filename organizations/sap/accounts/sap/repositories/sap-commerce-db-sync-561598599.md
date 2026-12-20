@@ -6,7 +6,7 @@
 - Repository: [SAP/sap-commerce-db-sync](https://github.com/SAP/sap-commerce-db-sync)
 - Default branch: main-jdk21
 - README: [Open upstream README](https://github.com/SAP/sap-commerce-db-sync/blob/main-jdk21/README.md)
-- README blob SHA: 27c927046a641f8758e7fdb3a6a6e57904a7b5b4
+- README blob SHA: be04ca44f678dd0ff4353aac19892e441206c5ad
 - README bytes captured: 5749
 - README truncated at capture limit: False
 - Repository ID: 561598599
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T04:47:42+00:00
+- Captured: 2026-12-20T20:49:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,12 +69,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 791,444 |
-| JavaScript | 38,997 |
-| PLSQL | 35,010 |
-| TSQL | 7,977 |
-| PLpgSQL | 7,530 |
-| Groovy | 5,423 |
+| Java | 838,454 |
+| JavaScript | 42,683 |
+| PLSQL | 34,072 |
+| TSQL | 7,632 |
+| PLpgSQL | 7,193 |
+| Groovy | 5,424 |
 | CSS | 3,313 |
 
 ## Build and dependency manifest paths
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 40
-- Forks at capture: 16
+- Forks at capture: 15
 - Last updated: 2026-08-12T13:27:27Z
-- Last pushed: 2026-11-20T06:47:25Z
+- Last pushed: 2026-12-17T06:16:43Z
 - Topics: azuresql, commerce, commerce-cloud, cx-boosters, hana, hybris
 
 ## Required manual review

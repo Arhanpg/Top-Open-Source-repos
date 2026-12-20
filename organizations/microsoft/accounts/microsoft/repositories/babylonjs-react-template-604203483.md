@@ -6,8 +6,8 @@
 - Repository: [microsoft/BabylonJS-React-Template](https://github.com/microsoft/BabylonJS-React-Template)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/BabylonJS-React-Template/blob/main/README.md)
-- README blob SHA: d4d855a6f6253509d5fb70c4557f0aeaa14ef50b
-- README bytes captured: 4718
+- README blob SHA: 9a1c6d38c3f0c35872d6ab97ac80b7dbb8643d54
+- README bytes captured: 4536
 - README truncated at capture limit: False
 - Repository ID: 604203483
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:33:48+00:00
+- Captured: 2026-12-20T19:45:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 22
 - Forks at capture: 6
 - Last updated: 2026-11-25T16:36:33Z
-- Last pushed: 2026-12-06T02:30:40Z
+- Last pushed: 2026-12-14T10:59:21Z
 - Topics: babylonjs, react, starter, webgl, webgl2, webgpu
 
 ## Required manual review

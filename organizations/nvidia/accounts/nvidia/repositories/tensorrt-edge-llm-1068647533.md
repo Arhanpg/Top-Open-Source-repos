@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/TensorRT-Edge-LLM](https://github.com/NVIDIA/TensorRT-Edge-LLM)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/TensorRT-Edge-LLM/blob/main/README.md)
-- README blob SHA: af11f5222bc261d3bc125467764f481a5c28484d
-- README bytes captured: 15824
+- README blob SHA: d76c3c74e6d6a9e47238b0e4ebee537206526431
+- README bytes captured: 16191
 - README truncated at capture limit: False
 - Repository ID: 1068647533
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:57:48+00:00
+- Captured: 2026-12-20T19:31:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,11 +75,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 16,834,420 |
-| C++ | 15,512,540 |
+| Python | 16,837,637 |
+| C++ | 15,515,132 |
 | Cuda | 4,059,403 |
-| CMake | 239,842 |
-| Shell | 74,468 |
+| CMake | 240,390 |
+| Shell | 74,529 |
 | Standard ML | 44,521 |
 | C | 11,047 |
 | Dockerfile | 3,506 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 670
-- Forks at capture: 159
-- Last updated: 2026-12-12T14:00:04Z
-- Last pushed: 2026-12-10T23:21:28Z
+- Stars at capture: 672
+- Forks at capture: 164
+- Last updated: 2026-12-20T02:41:29Z
+- Last pushed: 2026-12-18T20:16:32Z
 - Topics: Not supplied
 
 ## Required manual review

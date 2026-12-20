@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:17:09+00:00
+- Captured: 2026-12-20T19:56:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -89,9 +89,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 4
+- Forks at capture: 5
 - Last updated: 2026-11-25T00:25:59Z
-- Last pushed: 2026-12-08T06:01:49Z
+- Last pushed: 2026-12-16T19:23:40Z
 - Topics: azure, connector, function-app, functions
 
 ## Required manual review

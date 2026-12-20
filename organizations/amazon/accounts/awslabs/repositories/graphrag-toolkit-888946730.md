@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:35:36+00:00
+- Captured: 2026-12-20T20:26:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,11 +52,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,905,911 |
-| MDX | 444,328 |
+| Python | 6,274,383 |
+| MDX | 454,079 |
 | Shell | 37,658 |
 | TypeScript | 5,052 |
-| JavaScript | 4,844 |
+| JavaScript | 4,965 |
 | CSS | 4,487 |
 
 ## Build and dependency manifest paths
@@ -66,7 +66,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - benchmarks/requirements.txt (capture: captured) — dependency clues: anthropic, boto3, botocore, hypothesis, numpy, pytest, python-dotenv
 - byokg-rag/pyproject.toml (capture: captured) — dependency clues: hypothesis, pre-commit, pytest, pytest-cov, pytest-mock
 - docs-site/package.json (capture: captured) — dependency clues: @astrojs/react, @astrojs/starlight, @types/react, @types/react-dom, astro, react, react-dom, sharp
-- lexical-graph/pyproject.toml (capture: captured) — dependency clues: hypothesis, pre-commit, pymupdf, pytest, pytest-asyncio, pytest-cov, pytest-mock
+- lexical-graph/pyproject.toml (capture: captured) — dependency clues: hypothesis, neo4j, pre-commit, pymupdf, pytest, pytest-asyncio, pytest-cov, pytest-mock
 - lexical-graph-contrib/falkordb/pyproject.toml (capture: captured)
 - lexical-graph-contrib/sparql/pyproject.toml (capture: captured) — dependency clues: botocore
 
@@ -79,10 +79,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 484
-- Forks at capture: 120
-- Last updated: 2026-12-13T12:34:38Z
-- Last pushed: 2026-12-11T21:46:17Z
+- Stars at capture: 485
+- Forks at capture: 121
+- Last updated: 2026-12-18T11:31:27Z
+- Last pushed: 2026-12-18T21:49:02Z
 - Topics: amazon-neptune, amazon-opensearch-serverless, graph-database, graphrag, llama-index, mcp, postgresql
 
 ## Required manual review

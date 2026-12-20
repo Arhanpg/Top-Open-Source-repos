@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T00:42:53+00:00
+- Captured: 2026-12-20T19:45:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,8 +62,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 584,726 |
-| C | 12,059 |
+| Objective-C | 677,345 |
+| C | 12,965 |
 | Shell | 4,753 |
 | Rich Text Format | 869 |
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2116
-- Forks at capture: 188
-- Last updated: 2026-11-23T09:28:09Z
-- Last pushed: 2026-11-23T14:50:25Z
+- Stars at capture: 2134
+- Forks at capture: 189
+- Last updated: 2026-12-20T05:07:39Z
+- Last pushed: 2026-12-18T15:41:11Z
 - Topics: macos, open-source, privileges
 
 ## Required manual review

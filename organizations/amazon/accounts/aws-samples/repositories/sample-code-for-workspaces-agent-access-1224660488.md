@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-code-for-workspaces-agent-access](https://github.com/aws-samples/sample-code-for-workspaces-agent-access)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-code-for-workspaces-agent-access/blob/main/README.md)
-- README blob SHA: 8fdb1e1ae32f2cf2392e42f722852f729ba01695
-- README bytes captured: 48865
+- README blob SHA: e9d47caea6abdadd548a9c42d8bcb7b9aa173d17
+- README bytes captured: 51679
 - README truncated at capture limit: False
 - Repository ID: 1224660488
 - Evidence state: evidence captured; manual review pending
@@ -23,17 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:34:48+00:00
+- Captured: 2026-12-20T20:30:16+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Clone the repo and The Quick Start helps
+> There are two ways The Quick Start helps
 
 ### README headings
 
 - Sample Code for Amazon WorkSpaces Applications with agent access
 - Prerequisites
 - Quick Start
+- Option 1: AgentCore Harness quick start (CDK)
+- Option 2: Setup script with local agents
 - macOS / Linux
 - Windows (PowerShell)
 - Run agents again after setup
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Troubleshooting
 - Cleanup
 - Appendix: Deploy to Bedrock AgentCore Runtime
-- Local CLI logs
-- CloudWatch logs (runtime)
 
 ## README section evidence excerpts
 
@@ -68,7 +68,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Quick Start
 
-> Clone the repo and
+> There are two ways
 
 ### Technology and requirements: Prerequisites
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 389,789 |
+| Python | 442,083 |
 | Shell | 114,473 |
 | PowerShell | 18,272 |
 
@@ -90,6 +90,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pyproject.toml (capture: captured)
 - requirements.txt (capture: captured) — dependency clues: annotated-types, anyio, attrs, aws-bedrock-token-generator, awscrt, boto3, botocore, certifi, cffi, click, colorama, cryptography, distro, docstring-parser, exceptiongroup, h11, httpcore, httpcore2, httpx, httpx2
+- harness_quickstart/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, boto3, constructs
+- harness_quickstart/image_builder_tools/requirements.txt (capture: captured) — dependency clues: boto3, botocore
 - utils/mcpforwardingtester/pyproject.toml (capture: captured) — dependency clues: mcp, pytest, pytest-asyncio
 
 - Manifest scan truncated by GitHub: False
@@ -104,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 26
 - Forks at capture: 7
 - Last updated: 2026-11-30T18:21:08Z
-- Last pushed: 2026-12-10T19:50:34Z
+- Last pushed: 2026-12-16T14:54:49Z
 - Topics: Not supplied
 
 ## Required manual review

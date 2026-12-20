@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:18:11+00:00
+- Captured: 2026-12-20T21:25:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 37
+- Stars at capture: 38
 - Forks at capture: 3
-- Last updated: 2026-12-13T11:20:16Z
-- Last pushed: 2026-12-10T05:32:52Z
+- Last updated: 2026-12-14T15:39:06Z
+- Last pushed: 2026-12-19T00:58:07Z
 - Topics: antigravity, claude-code, codex, error-diagnosis, gcs, gcs-bucket-creation, gcs-fus, gcs-fuse, gemini-cli, gemini-cli-extension, google, google-cloud, google-cloud-storage, google-skills, secure-storage, skills
 
 ## Required manual review

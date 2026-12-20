@@ -6,8 +6,8 @@
 - Repository: [awslabs/hybrid-model-factory](https://github.com/awslabs/hybrid-model-factory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/hybrid-model-factory/blob/main/README.md)
-- README blob SHA: e326eddda6a689ba97c77d0613456f96b1e1db6f
-- README bytes captured: 29545
+- README blob SHA: 3208bbd8fc41c8f8a22dc9a3101853ebbd98c762
+- README bytes captured: 29790
 - README truncated at capture limit: False
 - Repository ID: 1165251340
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T22:14:56+00:00
+- Captured: 2026-12-20T20:30:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,9 +84,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 4,519,045 |
+| Python | 5,202,829 |
 | Shell | 10,324 |
-| Dockerfile | 2,568 |
+| Dockerfile | 2,830 |
 
 ## Build and dependency manifest paths
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 97
+- Stars at capture: 98
 - Forks at capture: 10
-- Last updated: 2026-11-20T03:08:19Z
-- Last pushed: 2026-11-24T02:16:36Z
+- Last updated: 2026-12-01T23:52:01Z
+- Last pushed: 2026-12-16T10:25:55Z
 - Topics: Not supplied
 
 ## Required manual review

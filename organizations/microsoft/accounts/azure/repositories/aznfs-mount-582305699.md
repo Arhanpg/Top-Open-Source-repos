@@ -6,8 +6,8 @@
 - Repository: [Azure/AZNFS-mount](https://github.com/Azure/AZNFS-mount)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/AZNFS-mount/blob/main/README.md)
-- README blob SHA: a3839e927c7806e751b100adf3b21ab0a8cd36a0
-- README bytes captured: 15500
+- README blob SHA: f61712d1a676a079e4aeb18bea3c09bd439f4cf7
+- README bytes captured: 15355
 - README truncated at capture limit: False
 - Repository ID: 582305699
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:07:33+00:00
+- Captured: 2026-12-20T19:21:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | C++ | 1,170,572 |
-| Shell | 272,814 |
+| Shell | 272,154 |
 | C | 32,486 |
 | CMake | 20,548 |
 
@@ -85,9 +85,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 25
-- Forks at capture: 24
+- Forks at capture: 25
 - Last updated: 2026-11-11T09:01:14Z
-- Last pushed: 2026-12-12T00:43:37Z
+- Last pushed: 2026-12-18T14:14:37Z
 - Topics: Not supplied
 
 ## Required manual review

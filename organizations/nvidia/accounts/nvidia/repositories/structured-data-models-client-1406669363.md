@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:43:25+00:00
+- Captured: 2026-12-20T19:18:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,9 +73,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 7,318,684 |
-| Python | 6,980,420 |
-| Java | 1,570,186 |
+| Rust | 7,321,811 |
+| Python | 6,982,273 |
+| Java | 1,571,428 |
 | Jupyter Notebook | 18,909 |
 | Shell | 9,567 |
 | C | 2,273 |
@@ -102,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 17
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-12-11T05:38:03Z
-- Last pushed: 2026-12-13T09:51:03Z
+- Last pushed: 2026-12-20T04:01:42Z
 - Topics: foundation-models, in-context-learning, machine-learning, nvidia-nim, predictive-analytics, python, relational-databases, tabular-data
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/cuda-q-academic](https://github.com/NVIDIA/cuda-q-academic)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/cuda-q-academic/blob/main/README.md)
-- README blob SHA: b192555d9b01262cb516672e3cea0f67cfce759b
-- README bytes captured: 9098
+- README blob SHA: 9fd0cac59d33b6d37bd58f9fce514d8ed67c999d
+- README bytes captured: 9385
 - README truncated at capture limit: False
 - Repository ID: 826972051
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:23:00+00:00
+- Captured: 2026-12-20T21:38:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 430
-- Forks at capture: 127
-- Last updated: 2026-12-13T07:51:31Z
-- Last pushed: 2026-12-12T17:31:23Z
+- Stars at capture: 431
+- Forks at capture: 126
+- Last updated: 2026-12-15T05:03:49Z
+- Last pushed: 2026-12-17T21:16:08Z
 - Topics: ai, ai-for-quantum, cuda-q, hpc, hybrid-quantum-classical, nvidia, parallel-programming, quantum-chemistry, quantum-computing, quantum-education, quantum-error-correction
 
 ## Required manual review

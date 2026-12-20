@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:20:00+00:00
+- Captured: 2026-12-20T19:14:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,10 +59,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 1,531,033 |
-| C++ | 1,458,454 |
-| Makefile | 273,682 |
-| CMake | 46,422 |
+| C++ | 1,559,775 |
+| C | 1,531,904 |
+| Makefile | 280,976 |
+| CMake | 48,229 |
 | Shell | 26,427 |
 | Python | 24,347 |
 | Dockerfile | 7,013 |
@@ -76,9 +76,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - CMakeLists.txt (capture: captured)
 - aws-encryption-sdk-cpp/CMakeLists.txt (capture: captured)
 - examples/CMakeLists.txt (capture: captured)
+- test-server/CMakeLists.txt (capture: captured)
+- test-server/Makefile (capture: captured)
 - tests/CMakeLists.txt (capture: captured)
-- cmake/header-tester/CMakeLists.txt (capture: captured)
-- codebuild/test-install-project-cpp/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -90,9 +90,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 63
-- Forks at capture: 60
-- Last updated: 2026-11-14T20:48:42Z
-- Last pushed: 2026-12-11T22:04:21Z
+- Forks at capture: 59
+- Last updated: 2026-12-15T21:31:43Z
+- Last pushed: 2026-12-16T04:02:16Z
 - Topics: Not supplied
 
 ## Required manual review

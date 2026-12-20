@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/network-observability-tutorials](https://github.com/GoogleCloudPlatform/network-observability-tutorials)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/network-observability-tutorials/blob/main/README.md)
-- README blob SHA: cb1df5c49c367d253a9aa8c763277e882b77e847
-- README bytes captured: 1685
+- README blob SHA: 26e2bb35afa629c92210385c180acb724d083f52
+- README bytes captured: 2312
 - README truncated at capture limit: False
 - Repository ID: 1273778591
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:10:29+00:00
+- Captured: 2026-12-20T22:33:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 2,948 |
+| Shell | 5,443 |
 
 ## Build and dependency manifest paths
 
@@ -70,9 +70,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 1
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-09-09T13:55:01Z
-- Last pushed: 2026-09-09T13:49:12Z
+- Last pushed: 2026-12-17T09:08:23Z
 - Topics: Not supplied
 
 ## Required manual review

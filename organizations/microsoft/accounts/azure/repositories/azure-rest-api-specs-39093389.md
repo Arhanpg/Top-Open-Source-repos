@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:44:46+00:00
+- Captured: 2026-12-20T21:40:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,9 +56,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeSpec | 50,869,239 |
-| TypeScript | 2,125,112 |
-| PowerShell | 992,516 |
+| TypeSpec | 52,523,670 |
+| TypeScript | 2,225,598 |
+| PowerShell | 996,610 |
 | HCL | 96,443 |
 | Shell | 10,901 |
 | JavaScript | 9,717 |
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @azure-tools/lint-diff, @azure-tools/oav-runner, @azure-tools/openai-typespec, @azure-tools/openapi-diff-runner, @azure-tools/release-plan, @azure-tools/spec-change-policies, @azure-tools/spec-gen-sdk, @azure-tools/summarize-impact, @azure-tools/suppressions, @azure-tools/typespec-autorest, @azure-tools/typespec-azure-core, @azure-tools/typespec-azure-examples, @azure-tools/typespec-azure-portal-core, @azure-tools/typespec-azure-resource-manager, @azure-tools/typespec-azure-rulesets, @azure-tools/typespec-azure-rulesets-original, @azure-tools/typespec-client-generator-cli, @azure-tools/typespec-client-generator-core, @azure-tools/typespec-foundry-core, @azure-tools/typespec-liftr-base
+- package.json (capture: captured) — dependency clues: @azure-tools/lint-diff, @azure-tools/oav-runner, @azure-tools/openai-typespec, @azure-tools/openapi-diff-runner, @azure-tools/release-plan, @azure-tools/spec-change-policies, @azure-tools/spec-gen-sdk, @azure-tools/summarize-impact, @azure-tools/suppressions, @azure-tools/typespec-autorest, @azure-tools/typespec-azure-core, @azure-tools/typespec-azure-examples, @azure-tools/typespec-azure-portal-core, @azure-tools/typespec-azure-resource-manager, @azure-tools/typespec-azure-rulesets, @azure-tools/typespec-azure-rulesets-original, @azure-tools/typespec-breaking-change, @azure-tools/typespec-client-generator-cli, @azure-tools/typespec-client-generator-core, @azure-tools/typespec-foundry-core
 - .github/package.json (capture: captured) — dependency clues: @actions/core, @actions/github, @apidevtools/json-schema-ref-parser, @azure-tools/github-core, @azure-tools/specs-shared, @js-temporal/polyfill, @octokit/core, @octokit/endpoint, @octokit/openapi-webhooks-types, @octokit/plugin-paginate-rest, @octokit/plugin-rest-endpoint-methods, @octokit/request-error, @octokit/rest, @octokit/types, @types/debug, @types/node, @types/semver, @vitest/utils, cross-spawn, debug
 - .github/shared/package.json (capture: captured) — dependency clues: @apidevtools/json-schema-ref-parser, @types/debug, @types/node, @types/semver, cross-spawn, debug, marked, pathe, picocolors, semver, simple-git, tinybench, yaml, zod
 - eng/scripts/package.json (capture: captured) — dependency clues: @types/node, vitest, yaml
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3117
-- Forks at capture: 6065
-- Last updated: 2026-12-11T18:02:37Z
-- Last pushed: 2026-12-13T12:53:58Z
+- Stars at capture: 3122
+- Forks at capture: 6074
+- Last updated: 2026-12-19T16:03:31Z
+- Last pushed: 2026-12-20T06:54:14Z
 - Topics: azure, cloud, openapi, rest, swagger
 
 ## Required manual review

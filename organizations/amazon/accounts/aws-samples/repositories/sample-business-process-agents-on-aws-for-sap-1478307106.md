@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-business-process-agents-on-aws-for-sap](https://github.com/aws-samples/sample-business-process-agents-on-aws-for-sap)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-business-process-agents-on-aws-for-sap/blob/main/README.md)
-- README blob SHA: 96775d147e1065739b604f562b16bc0d1c544c14
-- README bytes captured: 13658
+- README blob SHA: 04c7b9376b6c4b6a04dd3196a42b904bf2bf3d2f
+- README bytes captured: 14076
 - README truncated at capture limit: False
 - Repository ID: 1478307106
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T21:18:01+00:00
+- Captured: 2026-12-20T20:14:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,096,654 |
-| TypeScript | 1,561,344 |
-| CSS | 11,456 |
-| JavaScript | 9,661 |
+| Python | 3,314,825 |
+| TypeScript | 1,268,111 |
+| JavaScript | 9,044 |
+| CSS | 2,582 |
 | HTML | 1,300 |
 | Dockerfile | 1,290 |
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - agent/Dockerfile (capture: captured)
 - agent/requirements.txt (capture: captured) — dependency clues: PyJWT, ag-ui-protocol, ag-ui-strands, bedrock-agentcore, fastapi, httptools, mcp, strands-agents, uvicorn
+- agent_knowledge/requirements.txt (capture: captured) — dependency clues: boto3, botocore, jmespath, python-dateutil, s3transfer, six, urllib3
 - api_authorizer/requirements.txt (capture: captured) — dependency clues: cffi, cryptography, pycparser, pyjwt
-- frontend/package.json (capture: captured) — dependency clues: @axe-core/playwright, @base-ui/react, @codemirror/autocomplete, @codemirror/commands, @codemirror/state, @codemirror/view, @fontsource-variable/geist, @fontsource-variable/geist-mono, @playwright/test, @tailwindcss/postcss, @tanstack/react-query, @testing-library/jest-dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, axe-core
+- frontend/package.json (capture: captured) — dependency clues: @axe-core/playwright, @base-ui/react, @codemirror/autocomplete, @codemirror/commands, @codemirror/state, @codemirror/view, @fontsource-variable/geist, @fontsource-variable/geist-mono, @playwright/test, @sap-kit/app, @tailwindcss/postcss, @tanstack/react-query, @testing-library/jest-dom, @testing-library/react, @types/node, @types/react, @types/react-dom, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react
 - pipeline/requirements.txt (capture: captured) — dependency clues: cffi, cryptography, pycparser, pyjwt
-- packages/run-client/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-12-01T03:47:35Z
-- Last pushed: 2026-12-03T17:53:52Z
+- Last pushed: 2026-12-14T18:15:07Z
 - Topics: accounts-payable, agentcore, agentic-ai, agentic-sops, ai-agents, amazon-bedrock-agentcore, business-process-agents, business-process-automation, generative-ai, human-in-the-loop, invoice-processing, mcp, sap, sap-ecc, sap-s4hana, strands-agents, three-way-match
 
 ## Required manual review

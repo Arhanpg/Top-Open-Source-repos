@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-eks-inference-platform](https://github.com/aws-samples/sample-eks-inference-platform)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-eks-inference-platform/blob/main/README.md)
-- README blob SHA: 4c9809e0e3b3e302d39af4f496d327f83ffdc204
-- README bytes captured: 30166
+- README blob SHA: 57a86817de8d4936634ffef0bb1746b8ac0da264
+- README bytes captured: 21585
 - README truncated at capture limit: False
 - Repository ID: 1316870642
 - Evidence state: evidence captured; manual review pending
@@ -23,44 +23,34 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T00:04:49+00:00
+- Captured: 2026-12-20T21:15:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 0. Create a **GitHub Baseline EKS Cluster via **Tools** (on the machine
+> **1. Fork and clone.** git push → Argo **Tools** on the machine
 
 ### README headings
 
-- Self-Service Inference Platform on Amazon EKS
+- Inference Platform on Amazon EKS
 - Architecture
-- Custom Dashboard
 - Prerequisites
+- Instance ARN and identity store id (try the regions you may have enabled it in):
+- The user id (not the user name) for argocd_rbac_mappings:
 - Quick start
-- edit terraform/00.global/vars/dev.tfvars - fill every REPLACE marker e.g. `gitops_repo_url` (your fork), `region` and `cluster_endpoint_public_access_cidrs` (your operator IP/CIDR - **required**)
-- In case of using EKS Managed Capabilities `eks_capabilities = true`: Your Identity Center ARN + **its region** (`argocd_idc_region`, may differ from `region`) + your **SSO user id** (`argocd_rbac_mappings`),
-- platformctl reads `region` from dev.tfvars and pins AWS_REGION for you.
-- in a second terminal:
-- See what's invokable in your region/partition (alias, invocation id, pricing):
-- Enroll one: resolves the region/partition-correct invocation id (a cross-region
-- inference profile where one exists, else the base model id) + per-token price,
-- commits a BedrockModel CR, and litellm-sync registers it on the /v1 API.
-- `new-model` right-sizes it and ships it end to end:
-- - reads the model's config from Hugging Face and computes its VRAM +
-- tensor-parallelism needs;
-- - picks a cost-ranked GPU instance type allowed by your Karpenter NodePools;
-- - scaffolds the matching endpoint CRD - VLLMEndpoint, or an LLMDEndpoint /
-- LLMDDisaggEndpoint for the llm-d scale tier (--tier, else auto-selected);
-- - with --deploy: writes it to workloads/models/inference/<name>.yaml
-- (llm-d tiers: workloads/scale-models/<name>.yaml), then git commits +
-- pushes and nudges ArgoCD to sync.
-- ArgoCD applies it -> Karpenter provisions a GPU node -> vLLM loads the model
-- -> LiteLLM registers it on the /v1 API.
-- Credentials
+- Sign-ins
+- Operating the platform
+- Serving tiers
+- Large models and cold starts
+- GPU capacity and cost
+- Public access and sign-in
+- Platform Health Agent
+- EKS add-ons
 - AWS European Sovereign Cloud
-- Beyond the basics
 - Upgrading
 - Cleanup
-- If `down` stops
+- Repository layout
+- Acknowledgments
+- License
 
 ## README section evidence excerpts
 
@@ -68,15 +58,15 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Quick start
 
-> 0. Create a **GitHub
+> **1. Fork and clone.**
 
 ### Architecture and design: Architecture
 
-> Baseline EKS Cluster via
+> git push → Argo
 
 ### Technology and requirements: Prerequisites
 
-> **Tools** (on the machine
+> **Tools** on the machine
 
 ## GitHub language statistics
 
@@ -84,12 +74,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,141,964 |
-| HCL | 244,480 |
-| Shell | 127,858 |
-| HTML | 108,870 |
+| Python | 2,178,032 |
+| HCL | 253,705 |
+| Shell | 150,342 |
+| HTML | 146,278 |
 | Makefile | 13,979 |
-| JavaScript | 2,890 |
+| JavaScript | 3,674 |
 | Smarty | 966 |
 
 ## Build and dependency manifest paths
@@ -109,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 4
+- Stars at capture: 5
 - Forks at capture: 3
-- Last updated: 2026-10-23T06:04:28Z
-- Last pushed: 2026-12-03T07:33:50Z
+- Last updated: 2026-12-16T22:50:29Z
+- Last pushed: 2026-12-17T14:52:16Z
 - Topics: Not supplied
 
 ## Required manual review

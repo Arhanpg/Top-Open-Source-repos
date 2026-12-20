@@ -6,8 +6,8 @@
 - Repository: [awslabs/cognito-at-edge](https://github.com/awslabs/cognito-at-edge)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/cognito-at-edge/blob/main/README.md)
-- README blob SHA: e9b6d3e364c130c8eefca8743930ee5081c19774
-- README bytes captured: 9775
+- README blob SHA: ebc9e16c29475776c2ee724be6d9e1e2bdf8684f
+- README bytes captured: 9897
 - README truncated at capture limit: False
 - Repository ID: 220572706
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:46:59+00:00
+- Captured: 2026-12-20T19:40:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,14 +58,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 115,470 |
-| JavaScript | 238 |
+| TypeScript | 223,981 |
+| JavaScript | 306 |
+| HTML | 38 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @eslint/js, @types/aws-lambda, @types/jest, aws-jwt-verify, axios, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-jest, globals, husky, jest, jiti, lint-staged, pino, prettier, ts-jest, typescript, typescript-eslint
+- package.json (capture: captured) — dependency clues: @aws-sdk/client-cloudformation, @aws-sdk/client-cloudfront, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-lambda, @aws-sdk/client-ssm, @eslint/js, @playwright/test, @types/aws-lambda, @types/jest, @types/node, aws-cdk, aws-cdk-lib, aws-jwt-verify, axios, constructs, esbuild, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-jest
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -77,9 +78,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 244
-- Forks at capture: 73
+- Forks at capture: 74
 - Last updated: 2026-12-13T02:59:11Z
-- Last pushed: 2026-12-07T11:23:06Z
+- Last pushed: 2026-12-16T19:36:45Z
 - Topics: Not supplied
 
 ## Required manual review

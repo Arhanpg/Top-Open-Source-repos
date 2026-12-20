@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/workbench-example-multimodal-virtual-assistant](https://github.com/NVIDIA/workbench-example-multimodal-virtual-assistant)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/workbench-example-multimodal-virtual-assistant/blob/main/README.md)
-- README blob SHA: d959f0f658702ea61125f827f071f269a17f5df4
-- README bytes captured: 19427
+- README blob SHA: fd8262041df977997093883bfaf2ad8de7e0546d
+- README bytes captured: 26899
 - README truncated at capture limit: False
 - Repository ID: 876238811
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:42:42+00:00
+- Captured: 2026-12-20T20:19:15+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This is an NVIDIA If you do not AI Workbench will prompt
+> **Archived: NVIDIA AI Workbench If you do not AI Workbench will prompt
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - Table of Contents
 - NVIDIA AI Workbench: Introduction [![Open In AI Workbench](https://img.shields.io/badge/Open_In-AI_Workbench-76B900)](https://ngc.nvidia.com/open-ai-workbench/aHR0cHM6Ly9naXRodWIuY29tL05WSURJQS93b3JrYmVuY2gtZXhhbXBsZS1tdWx0aW1vZGFsLXZpcnR1YWwtYXNzaXN0YW50)
 - Project Description
@@ -48,9 +54,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Project Description
+### Project overview: Introduction
 
-> This is an NVIDIA
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Tutorial (Desktop App)
 
@@ -82,14 +88,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 23
-- Forks at capture: 114
-- Last updated: 2026-08-31T03:26:47Z
-- Last pushed: 2025-04-17T18:17:38Z
+- Forks at capture: 113
+- Last updated: 2026-12-17T16:56:08Z
+- Last pushed: 2026-12-17T16:52:31Z
 - Topics: Not supplied
 
 ## Required manual review

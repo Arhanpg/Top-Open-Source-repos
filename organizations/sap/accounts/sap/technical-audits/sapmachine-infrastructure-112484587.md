@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:22:30+00:00
+- Generated: 2026-12-20T22:54:33+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Docker build configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: dockerfiles/17/distroless/debian11/debug-nonroot/Dockerfile, dockerfiles/17/distroless/debian11/debug/Dockerfile, dockerfiles/17/distroless/debian11/latest/Dockerfile, dockerfiles/17/distroless/debian11/nonroot/Dockerfile, dockerfiles/17/gardenlinux/1877/jdk-headless/Dockerfile, dockerfiles/17/gardenlinux/1877/jdk/Dockerfile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: c1698d6e3a3421bdad62bb799efdbdc57a3a3dac5a116598bf41691372cebea5
+- Evidence fingerprint: 106e611cf5f739ae8413675167e019143d7d57711f525bf51ee872726e68850c
 
 ## Unverified / unknown
 

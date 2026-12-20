@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:58:24+00:00
+- Captured: 2026-12-20T18:56:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 4,739,853 |
+| Java | 4,829,473 |
 | Python | 262,521 |
 
 ## Build and dependency manifest paths
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 28
 - Forks at capture: 17
 - Last updated: 2026-11-09T23:10:16Z
-- Last pushed: 2026-12-13T07:21:18Z
+- Last pushed: 2026-12-18T17:48:45Z
 - Topics: aws, durable-execution, java, lambda, serverless
 
 ## Required manual review

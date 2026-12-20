@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-25T23:00:17+00:00
+- Generated: 2026-12-20T22:39:54+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/codegen-ui-react/package.json, packages/codegen-ui/package.json, packages/test-generator/package.json
 - Sampled source files: packages/codegen-ui-react/lib/__tests__/__utils__/index.ts, packages/codegen-ui-react/lib/forms/form-renderer-helper/index.ts, packages/codegen-ui-react/lib/forms/index.ts, packages/codegen-ui-react/lib/helpers/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 12bb1ba9a25750ff41944ef9caf79a42a8960f5f19e52769497d857776df802b
+- Evidence fingerprint: cdbc4d45c7443145e47d2dc6f81612b7d9b82f361a3a6408b0d6a25505fdb129
 
 ## Unverified / unknown
 

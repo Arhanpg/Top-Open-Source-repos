@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:41:24+00:00'
-evidence_fingerprint: 3d04f2292e4a6693a29c1f4ec4eeec0b6fe1ba2e5d595fe40d31f824d7953259
+generated_at: '2026-12-20T22:51:45+00:00'
+evidence_fingerprint: c5808062953f628dae0a30ed1ce9b4e70b010e104a8e4604da8439eef14221f3
 repository_metadata:
   company: Amazon
   account: aws-solutions
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:28:40Z'
-  stars: 12
+  pushed_at: '2026-12-20T06:45:55Z'
+  stars: 14
   readme_url: https://github.com/aws-solutions/konductor/blob/main/README.md
   readme_path: README.md
-  readme_sha: f86f8d248317a67162ed16e3b98a6ebd3e586d76
+  readme_sha: 4988401bf8e765560aca468317bac25a8b09c768
   manifest_paths:
   - Makefile
   - package.json
@@ -34,7 +34,7 @@ repository_metadata:
   - cli/konductor-rs/src/main.rs
   repository_tree:
     status: captured
-    sha: c793c9f86d3078ebd17c059d42ca8b5c04eea492
+    sha: 008bd2dc85b81952bb1205b3202661805a0630d4
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,10 +45,13 @@ analysis:
   technology_stack:
     languages:
     - Rust
+    - TypeScript
     - Python
     - Shell
     - JavaScript
+    - CSS
     - Makefile
+    - HTML
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -81,11 +84,11 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-solutions/konductor/blob/main/README.md
   path: README.md
-  blob_sha: f86f8d248317a67162ed16e3b98a6ebd3e586d76
+  blob_sha: 4988401bf8e765560aca468317bac25a8b09c768
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: 90fdb7159f9cea6409384e392c74ea40d929444b
+  blob_sha: 6a818fcc62d204f29841200a678dc41c21f3befb
   retrieved: true
 - type: manifest
   path: package.json
@@ -97,7 +100,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: mcp/Cargo.toml
-  blob_sha: 33982918e503e09595baa3d8679e44827bdf858f
+  blob_sha: f9240ed2f2dc25d06092b782641e22c9936e6547
   retrieved: true
 - type: manifest
   path: mcp/Makefile
@@ -109,14 +112,17 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 5492759
-    Python: 1121003
-    Shell: 559182
-    JavaScript: 254962
-    Makefile: 56377
+    Rust: 9829996
+    TypeScript: 4364013
+    Python: 1174934
+    Shell: 575653
+    JavaScript: 260462
+    CSS: 68806
+    Makefile: 58954
+    HTML: 1337
 - type: Git tree
   status: captured
-  sha: c793c9f86d3078ebd17c059d42ca8b5c04eea492
+  sha: 008bd2dc85b81952bb1205b3202661805a0630d4
   truncated: false
 - type: source_file
   path: cli/konductor-rs/src/cli/install/resource_rewrite/mod.rs

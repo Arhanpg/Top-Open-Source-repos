@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:15:27+00:00
+- Captured: 2026-12-20T22:28:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,8 +96,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 144
 - Forks at capture: 98
-- Last updated: 2026-11-03T05:16:55Z
-- Last pushed: 2026-12-10T04:35:45Z
+- Last updated: 2026-12-17T12:41:46Z
+- Last pushed: 2026-12-18T05:46:03Z
 - Topics: azure, pubsub, real-time, websocket
 
 ## Required manual review

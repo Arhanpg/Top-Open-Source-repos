@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/auto-ontology-eval](https://github.com/NVIDIA/auto-ontology-eval)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/auto-ontology-eval/blob/main/README.md)
-- README blob SHA: 6973391e77a38e65f1fb986312341b97e8a3bee9
-- README bytes captured: 13446
+- README blob SHA: 556a1e6415bd5622addf859b41532f551640eaf0
+- README bytes captured: 13429
 - README truncated at capture limit: False
 - Repository ID: 1287342429
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:48:48+00:00
+- Captured: 2026-12-20T21:07:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,8 +68,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,056,212 |
-| Shell | 18,418 |
+| Python | 937,995 |
+| Shell | 18,358 |
 | Dockerfile | 1,969 |
 
 ## Build and dependency manifest paths
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 237
-- Forks at capture: 51
-- Last updated: 2026-12-12T08:47:30Z
-- Last pushed: 2026-12-11T13:43:58Z
+- Stars at capture: 258
+- Forks at capture: 54
+- Last updated: 2026-12-19T03:20:06Z
+- Last pushed: 2026-12-17T14:30:02Z
 - Topics: Not supplied
 
 ## Required manual review

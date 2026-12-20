@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:48:54+00:00
+- Generated: 2026-12-20T22:45:17+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/ec2-metadata-mock/main.go, pkg/cmd/asglifecycle/asglifecycle.go, pkg/cmd/asglifecycle/asglifecycle_test.go, pkg/cmd/cmdutil/cmdutil.go
 - Git tree state: captured
-- Evidence fingerprint: 882677994006c504191350ca65f5ee3191b3db7ca31c528d4ab641361b793bb1
+- Evidence fingerprint: 18d8d92af6576cf504c49760bee93df097cdb4538f7b9dc62455eb37c03e1967
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/gke-ip-address-management](https://github.com/GoogleCloudPlatform/gke-ip-address-management)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gke-ip-address-management/blob/master/README.md)
-- README blob SHA: ffef1c2034bca7255912b8f8ad142ffd547b1869
-- README bytes captured: 4636
+- README blob SHA: b0e9bed6204e647f6723d0a5912e69d9f37a964f
+- README bytes captured: 5215
 - README truncated at capture limit: False
 - Repository ID: 217123032
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T05:01:06+00:00
+- Captured: 2026-12-20T21:05:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,14 +88,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Unknown
 - Stars at capture: 60
 - Forks at capture: 11
-- Last updated: 2026-11-16T18:49:53Z
-- Last pushed: 2026-06-22T03:27:09Z
+- Last updated: 2026-12-16T18:13:08Z
+- Last pushed: 2026-12-16T17:28:46Z
 - Topics: containers, gcp, gke, gke-helmsman, gke-networking, kubernetes-engine, kubernetes-networking
 
 ## Required manual review

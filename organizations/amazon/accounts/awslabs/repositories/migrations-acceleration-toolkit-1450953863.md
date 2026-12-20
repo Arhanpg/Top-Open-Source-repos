@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:06:12+00:00
+- Captured: 2026-12-20T20:59:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @agentclientprotocol/sdk, @apidevtools/swagger-parser, @astrojs/starlight, @aws-lambda-powertools/logger, @aws-lambda-powertools/metrics, @aws-lambda-powertools/parameters, @aws-lambda-powertools/tracer, @aws-sdk/client-appconfigdata, @aws-sdk/client-cognito-identity, @aws-sdk/client-cognito-identity-provider, @aws-sdk/client-ecr, @aws-sdk/client-resource-groups-tagging-api, @aws-sdk/client-secrets-manager, @aws-sdk/credential-provider-cognito-identity, @aws-sdk/credential-providers, @aws/nx-plugin, @cloudscape-design/board-components, @cloudscape-design/chat-components, @cloudscape-design/components, @cloudscape-design/global-styles
-- docs/package.json (capture: captured) — dependency clues: @astrojs/starlight, astro, sharp, starlight-links-validator
+- docs/package.json (capture: captured) — dependency clues: @astrojs/react, @astrojs/starlight, @fontsource-variable/jetbrains-mono, astro, astro-contributors, react, react-dom, sharp, starlight-links-validator
 - engines/database/Dockerfile (capture: captured)
 - engines/database/package.json (capture: captured) — dependency clues: @types/ejs, ejs, prettier, vite-plugin-css-injected-by-js
 - packages/e2e/package.json (capture: captured)
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5
-- Forks at capture: 5
-- Last updated: 2026-12-07T22:55:18Z
-- Last pushed: 2026-12-09T00:02:20Z
+- Stars at capture: 6
+- Forks at capture: 6
+- Last updated: 2026-12-15T05:01:07Z
+- Last pushed: 2026-12-16T19:47:42Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:55:36+00:00
+- Captured: 2026-12-20T22:37:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,11 +65,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 162,099 |
-| Python | 159,067 |
+| Python | 159,166 |
 | HCL | 36,722 |
 | CSS | 18,414 |
 | HTML | 13,420 |
-| Dockerfile | 2,071 |
+| Dockerfile | 2,338 |
 | Shell | 1,793 |
 | JavaScript | 457 |
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - assets/pyproject.toml (capture: captured) — dependency clues: dataproc-spark-connect, faker, fastavro, google-cloud-bigquery, google-cloud-datacatalog-lineage, google-cloud-dataplex, google-cloud-storage, google-colabsqlviz, jupyter, pyspark, sodapy
 - webapp/Dockerfile (capture: captured)
 - webapp/package.json (capture: captured) — dependency clues: @tailwindcss/cli, tailwindcss
-- webapp/pyproject.toml (capture: captured) — dependency clues: confluent-kafka, flask, flask-executor, google-auth, google-cloud-bigquery, google-cloud-core, google-cloud-dataproc, google-cloud-logging, google-cloud-storage
+- webapp/pyproject.toml (capture: captured) — dependency clues: confluent-kafka, flask, flask-executor, google-auth, google-cloud-bigquery, google-cloud-core, google-cloud-dataproc, google-cloud-logging, google-cloud-storage, gunicorn
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 3
 - Last updated: 2026-07-08T16:09:30Z
-- Last pushed: 2026-12-03T05:02:12Z
+- Last pushed: 2026-12-16T08:33:56Z
 - Topics: Not supplied
 
 ## Required manual review

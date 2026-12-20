@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T22:45:08+00:00'
+evidence_fingerprint: f349587913ac03fd6689d4c1b26e5bd4379217fa48607cd46f8ca4b2e76aff08
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/lv-mae
+  repository_id: 1066940792
+  url: https://github.com/amazon-science/lv-mae
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-30T07:50:30Z'
+  stars: 18
+  readme_url: https://github.com/amazon-science/lv-mae/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ab464c3cb4a05c267c1a092ffc5b5ebdf90ec8dd
+  manifest_paths: []
+  source_files_inspected:
+  - data/CombinedData.py
+  - data/MovieClipsData.py
+  - data_preprocess/helper_functions.py
+  - data_preprocess/langbind_preprocessing.py
+  repository_tree:
+    status: captured
+    sha: af3a4da1fb69f3f3ec1dc26b9251d1e13f35b5c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'We introduce LV-MAE, a self-supervised learning framework for long video representation. The idea is
+    simple: LV-MAE leverages powerful off-the-shelf multimodal encoders to extract embeddings from short video segments,
+    then pre-trains a masked-embedding autoencoder to model high-level interactions across the entire video. We
+    welcome you to use our code and benchmark to develop new methods and applications for time series data. Our
+    model can serve as a strong baseline for comparison and evaluation of new models.'
+  why_used: 'We introduce LV-MAE, a self-supervised learning framework for long video representation. The idea is
+    simple: LV-MAE leverages powerful off-the-shelf multimodal encoders to extract embeddings from short video segments,
+    then pre-trains a masked-embedding autoencoder to model high-level interactions across the entire video. We
+    welcome you to use our code and benchmark to develop new methods and applications for time series data. Our
+    model can serve as a strong baseline for comparison and evaluation of new models.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/CombinedData.py,
+    data/MovieClipsData.py, data_preprocess/helper_functions.py, data_preprocess/langbind_preprocessing.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/lv-mae/blob/main/README.md
+  path: README.md
+  blob_sha: ab464c3cb4a05c267c1a092ffc5b5ebdf90ec8dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 497651
+- type: Git tree
+  status: captured
+  sha: af3a4da1fb69f3f3ec1dc26b9251d1e13f35b5c5
+  truncated: false
+- type: source_file
+  path: data/CombinedData.py
+  blob_sha: 3ad84dddaffceafaf634eff51c163fdc6b4f9d1e
+  retrieved: true
+- type: source_file
+  path: data/MovieClipsData.py
+  blob_sha: 8d9eb8a55440d9d27cd90cbce9c0a5b188ec503b
+  retrieved: true
+- type: source_file
+  path: data_preprocess/helper_functions.py
+  blob_sha: d4f1272ef34047c42129a995ed7557dc649fdaf3
+  retrieved: true
+- type: source_file
+  path: data_preprocess/langbind_preprocessing.py
+  blob_sha: 75d0228f096748995fdaee6107789a835d556318
+  retrieved: true

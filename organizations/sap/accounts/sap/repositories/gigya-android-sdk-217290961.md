@@ -6,8 +6,8 @@
 - Repository: [SAP/gigya-android-sdk](https://github.com/SAP/gigya-android-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/SAP/gigya-android-sdk/blob/main/README.md)
-- README blob SHA: fb89f32cf095e29858f676b5eadb303cc3730298
-- README bytes captured: 1605
+- README blob SHA: 34f1886bd0e1688c544d46425121462b57a41a41
+- README bytes captured: 2589
 - README truncated at capture limit: False
 - Repository ID: 217290961
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T21:33:38+00:00
+- Captured: 2026-12-20T18:56:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Description
 - Requirements
 - Download and Installation
+- Release Tags
+- Migration Guide
+- sdk-biometric 2.2.0
 - Configuration
 - Limitations
 - Known Issues
@@ -70,8 +73,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 961,901 |
-| Kotlin | 242,567 |
+| Java | 964,611 |
+| Kotlin | 387,704 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 19
 - Last updated: 2026-07-20T08:47:07Z
-- Last pushed: 2026-11-06T17:22:59Z
+- Last pushed: 2026-12-17T13:25:16Z
 - Topics: open-source
 
 ## Required manual review

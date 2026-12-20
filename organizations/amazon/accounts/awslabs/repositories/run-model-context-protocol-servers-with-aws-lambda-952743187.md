@@ -6,8 +6,8 @@
 - Repository: [awslabs/run-model-context-protocol-servers-with-aws-lambda](https://github.com/awslabs/run-model-context-protocol-servers-with-aws-lambda)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/run-model-context-protocol-servers-with-aws-lambda/blob/main/README.md)
-- README blob SHA: 4460f3cc2265206921e4f8a87b562f54da0e2b44
-- README bytes captured: 28364
+- README blob SHA: c3bb9f1c1b3a2282043632a292e89c8bc04a4335
+- README bytes captured: 28530
 - README truncated at capture limit: False
 - Repository ID: 952743187
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:40:00+00:00
+- Captured: 2026-12-20T21:33:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,9 +69,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 150,021 |
-| TypeScript | 137,381 |
-| Shell | 5,152 |
+| Python | 139,263 |
+| TypeScript | 137,383 |
+| Shell | 5,167 |
 | JavaScript | 1,698 |
 
 ## Build and dependency manifest paths
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pipeline/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, typescript
 - e2e_tests/python/requirements.txt (capture: captured) — dependency clues: aiohttp, anyio, boto3, certifi, mcp, strands-agents, strands-agents-evals, uvicorn
 - e2e_tests/typescript/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-runtime, @aws-sdk/client-cloudformation, @aws-sdk/client-s3, @aws-sdk/client-secrets-manager, @aws-sdk/client-ssm, @cfworker/json-schema, @eslint/js, @modelcontextprotocol/sdk, @strands-agents/sdk, @types/aws-lambda, @types/json-schema, @types/node, eslint, typescript, typescript-eslint, winston
-- src/python/pyproject.toml (capture: captured) — dependency clues: aiobotocore, anyio, aws-lambda-powertools, mcp, mcp-proxy-for-aws, types-aiobotocore
+- src/python/pyproject.toml (capture: captured) — dependency clues: aiobotocore, anyio, aws-lambda-powertools, httpx2, mcp, mcp-proxy-for-aws, types-aiobotocore
 - src/typescript/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-lambda, @aws-sdk/credential-provider-node, @aws-sdk/protocol-http, @aws-sdk/types, @cfworker/json-schema, @eslint/js, @modelcontextprotocol/sdk, @smithy/signature-v4, @smithy/util-stream, @tsconfig/recommended, @types/aws-lambda, @types/jest, @types/node, aws-sdk-client-mock, aws-sdk-client-mock-jest, eslint, eslint-plugin-check-file, jest, ts-jest
 - examples/chatbots/python/requirements.txt (capture: captured) — dependency clues: anyio, boto3, certifi, mcp, strands-agents, uvicorn
 
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 384
 - Forks at capture: 47
 - Last updated: 2026-12-13T00:47:54Z
-- Last pushed: 2026-12-11T09:41:57Z
+- Last pushed: 2026-12-15T23:52:52Z
 - Topics: Not supplied
 
 ## Required manual review

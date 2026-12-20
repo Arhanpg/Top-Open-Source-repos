@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:31:47+00:00
+- Generated: 2026-12-20T22:42:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: samples/core/Benchmarks/AverageBlogRanking.cs, samples/core/Benchmarks/CompiledQueries.cs, samples/core/Benchmarks/ContextPooling.cs, samples/core/Benchmarks/DynamicallyConstructedQueries.cs
 - Git tree state: captured
-- Evidence fingerprint: 4cc4b95d4c1c1fd2c446bd0ce96f77c3c2431b057b3ad263cdfbc6f85a62308c
+- Evidence fingerprint: 745468f1605d6a81abbfa2b4b83de373957398b2682502c9bccf1906602057db
 
 ## Unverified / unknown
 

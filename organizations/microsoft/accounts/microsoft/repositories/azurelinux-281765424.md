@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:06:03+00:00
+- Captured: 2026-12-20T19:31:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,8 +61,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,139,289 |
-| Shell | 1,010,783 |
+| Python | 1,201,306 |
+| Shell | 1,014,667 |
 | C | 399,220 |
 | Emacs Lisp | 311,905 |
 | Roff | 261,805 |
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | TeX | 4,473 |
 | Vim Script | 4,353 |
 | METAFONT | 3,802 |
-| Dockerfile | 2,541 |
+| Dockerfile | 3,163 |
 | sed | 2,264 |
 | OCaml | 1,396 |
 | NewLisp | 1,335 |
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - scripts/batch-triage/Dockerfile (capture: captured)
 - scripts/mcps/requirements.txt (capture: captured) — dependency clues: mcp, python-dotenv
-- base/images/tests/pyproject.toml (capture: captured) — dependency clues: pefile, pytest, python-on-whales
+- base/images/tests/pyproject.toml (capture: captured) — dependency clues: pefile, pytest, python-on-whales, scapy
 - scripts/ci/ado/requirements.txt (capture: captured) — dependency clues: azure-devops
 - scripts/ci/control-tower/requirements.txt (capture: captured) — dependency clues: azure-identity, requests
 - scripts/ci/pre-commit/requirements.txt (capture: captured) — dependency clues: lychee-bin, pre-commit
@@ -116,9 +116,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 5392
-- Forks at capture: 721
-- Last updated: 2026-12-13T13:22:23Z
-- Last pushed: 2026-12-13T12:59:57Z
+- Forks at capture: 722
+- Last updated: 2026-12-19T19:35:55Z
+- Last pushed: 2026-12-20T03:24:37Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/azure-kusto-python](https://github.com/Azure/azure-kusto-python)
 - Default branch: master
 - README: [Open upstream README](https://github.com/Azure/azure-kusto-python/blob/master/README.md)
-- README blob SHA: 19d526837a01aea12c1ac93627c5ebe49f820972
-- README bytes captured: 10705
+- README blob SHA: c47a8ed86aa69893d868daee52573b26681a8150
+- README bytes captured: 12340
 - README truncated at capture limit: False
 - Repository ID: 108257720
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:34:33+00:00
+- Captured: 2026-12-20T21:06:40+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Python 3.9 and above
+> Python 3.10 or later
 
 ### README headings
 
@@ -38,6 +38,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Option 3: Source Zip
 - Optionals:
 - Minimum Requirements
+- Upgrading from Python 3.9
+- Windows x86 and Intel macOS
 - Authentication methods:
 - Samples:
 - Handling errors
@@ -54,7 +56,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Minimum Requirements
 
-> Python 3.9 and above
+> Python 3.10 or later
 
 ## GitHub language statistics
 
@@ -62,14 +64,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 676,633 |
+| Python | 679,781 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured) — dependency clues: azure-kusto-data, azure-kusto-ingest, quick-start
-- azure-kusto-data/pyproject.toml (capture: captured) — dependency clues: aiohttp, asgiref, azure-core, azure-identity, ijson, msal, pandas, python-dateutil, requests
+- azure-kusto-data/pyproject.toml (capture: captured) — dependency clues: aiohttp, asgiref, azure-core, azure-identity, certifi, cryptography, ijson, msal, pandas, python-dateutil, requests, urllib3
 - azure-kusto-ingest/pyproject.toml (capture: captured) — dependency clues: azure-kusto-data, azure-storage-blob, azure-storage-queue, pandas, tenacity
 - quick-start/pyproject.toml (capture: captured) — dependency clues: azure-core-tracing-opentelemetry, azure-kusto-data, azure-kusto-ingest, azure-monitor-opentelemetry-exporter, inflection, opentelemetry-sdk, tqdm
 - quick-start/requirements.txt (capture: captured) — dependency clues: azure-core-tracing-opentelemetry, azure-kusto-data, azure-kusto-ingest, azure-monitor-opentelemetry-exporter, inflection, opentelemetry-sdk, tqdm
@@ -86,7 +88,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 205
 - Forks at capture: 122
 - Last updated: 2026-12-12T22:32:49Z
-- Last pushed: 2026-12-13T11:42:05Z
+- Last pushed: 2026-12-18T05:39:03Z
 - Topics: azure-data-explorer, kusto, python, sdk
 
 ## Required manual review

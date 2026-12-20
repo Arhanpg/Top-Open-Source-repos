@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock](https://github.com/aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-llm-search-citation-analysis-with-amazon-bedrock/blob/main/README.md)
-- README blob SHA: c29d60f4fdacb40907735473b23a04a1393a3a96
-- README bytes captured: 97548
+- README blob SHA: 2dde19f31c951ef99465c4dadd47c5aabcbc0224
+- README bytes captured: 99072
 - README truncated at capture limit: False
 - Repository ID: 1160213756
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:12:01+00:00
+- Captured: 2026-12-20T22:25:28+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Generative engine optimization (GEO), The dashboard sidebar has 1. **Create the first The editable source is Node.js 22 (22.13 or **Authentication:** Cognito user pool,
+> Generative engine optimization (GEO), The dashboard sidebar has 1. **Create the first The editable source is Node.js 26 and npm. **Authentication:** Cognito user pool,
 
 ### README headings
 
@@ -84,7 +84,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Node.js 22 (22.13 or
+> Node.js 26 and npm.
 
 ### Limitations and security: Security
 
@@ -96,10 +96,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,451,836 |
-| TypeScript | 6,998,531 |
-| Shell | 104,026 |
-| JavaScript | 96,274 |
+| Python | 7,455,545 |
+| TypeScript | 7,011,950 |
+| Shell | 106,578 |
+| JavaScript | 96,791 |
 | CSS | 29,776 |
 | HTML | 392 |
 
@@ -123,10 +123,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 26
+- Stars at capture: 28
 - Forks at capture: 5
-- Last updated: 2026-12-11T01:47:28Z
-- Last pushed: 2026-12-13T10:53:10Z
+- Last updated: 2026-12-18T21:54:25Z
+- Last pushed: 2026-12-18T11:01:46Z
 - Topics: aeo, ai-search, ai-visibility, amazon-bedrock, answer-engine-optimization, aws-cdk, bedrock-agentcore, brand-monitoring, citation-analysis, competitive-intelligence, gemini, generative-ai, generative-engine-optimization, geo, llm-seo, openai, perplexity, seo, serverless, step-functions
 
 ## Required manual review

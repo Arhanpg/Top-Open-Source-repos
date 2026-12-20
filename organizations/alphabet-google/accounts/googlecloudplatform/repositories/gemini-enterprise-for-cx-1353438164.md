@@ -6,7 +6,7 @@
 - Repository: [GoogleCloudPlatform/gemini-enterprise-for-cx](https://github.com/GoogleCloudPlatform/gemini-enterprise-for-cx)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/gemini-enterprise-for-cx/blob/main/README.md)
-- README blob SHA: f7254b39ff14cf572b9e144aacc64f42962596b9
+- README blob SHA: 63ecf3b17b447fc1812baf58c501851e95aca4ca
 - README bytes captured: 9788
 - README truncated at capture limit: False
 - Repository ID: 1353438164
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:47:36+00:00
+- Captured: 2026-12-20T20:47:52+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Gemini Enterprise for CX 1. Upload the gemini-enterprise-for-cx WordPress 6.2+ WooCommerce 7.1+
+> Gemini Enterprise for CX 1. Upload the gemini-enterprise-for-cx WordPress 6.3+ WooCommerce 7.1+
 
 ### README headings
 
@@ -57,7 +57,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Requirements
 
-> WordPress 6.2+ WooCommerce 7.1+
+> WordPress 6.3+ WooCommerce 7.1+
 
 ## GitHub language statistics
 
@@ -65,16 +65,17 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PHP | 1,295,974 |
-| JavaScript | 212,623 |
-| CSS | 20,084 |
+| PHP | 1,310,042 |
+| JavaScript | 215,785 |
+| CSS | 28,336 |
+| TypeScript | 22,876 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - composer.json (capture: captured) — dependency clues: php-stubs/woocommerce-stubs, php-stubs/wordpress-tests-stubs, phpcompatibility/phpcompatibility-wp, phpstan/extension-installer, phpstan/phpstan-deprecation-rules, phpstan/phpstan-phpunit, phpstan/phpstan-strict-rules, phpunit/phpunit, roots/wordpress, swissspidy/phpstan-no-private, szepeviktor/phpstan-wordpress, woocommerce/qit-cli, wp-coding-standards/wpcs, wp-phpunit/wp-phpunit, yoast/wp-test-utils
-- package.json (capture: captured) — dependency clues: @playwright/test, @wordpress/api-fetch, @wordpress/block-editor, @wordpress/blocks, @wordpress/build, @wordpress/components, @wordpress/e2e-test-utils-playwright, @wordpress/element, @wordpress/env, @wordpress/eslint-plugin, @wordpress/i18n, eslint, eslint-plugin-oxlint, oxlint
+- package.json (capture: captured) — dependency clues: @playwright/test, @wordpress/api-fetch, @wordpress/block-editor, @wordpress/blocks, @wordpress/build, @wordpress/components, @wordpress/e2e-test-utils-playwright, @wordpress/element, @wordpress/env, @wordpress/eslint-plugin, @wordpress/i18n, @wordpress/stylelint-config, eslint, eslint-plugin-oxlint, jsdom, oxlint, stylelint, typescript, vitest
 - packages/admin/package.json (capture: captured) — dependency clues: @wordpress/api-fetch, @wordpress/i18n
 - packages/editor-blocks/package.json (capture: captured) — dependency clues: @wordpress/block-editor, @wordpress/blocks, @wordpress/components, @wordpress/element, @wordpress/i18n
 - packages/storefront/package.json (capture: captured)
@@ -91,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 4
 - Last updated: 2026-11-11T17:40:49Z
-- Last pushed: 2026-12-11T23:23:40Z
+- Last pushed: 2026-12-18T17:27:56Z
 - Topics: Not supplied
 
 ## Required manual review

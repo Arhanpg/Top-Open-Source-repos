@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T22:56:57+00:00'
+evidence_fingerprint: 26a877ee762bb09400d3c90b9efd85e2cc2feec4cafa001b65a68d7a4a00236b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-voice-conversation
+  repository_id: 753295828
+  url: https://github.com/aws-samples/amazon-bedrock-voice-conversation
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-05T21:22:40Z'
+  stars: 65
+  readme_url: https://github.com/aws-samples/amazon-bedrock-voice-conversation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 063a5ca032efed20a0e56b8525a9114fb9271858
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - api_request_schema.py
+  repository_tree:
+    status: captured
+    sha: 53467ead991592c625fd09f0e50f0d888abb6a33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a sample implementation of using Amazon Bedrock and other supporting AWS services
+    to have a voice conversation with a Foundational AI model. The code demonstrates how to build an application
+    with GenAI that supports natural back-and-forth voice conversations.
+  why_used: This repository provides a sample implementation of using Amazon Bedrock and other supporting AWS services
+    to have a voice conversation with a Foundational AI model. The code demonstrates how to build an application
+    with GenAI that supports natural back-and-forth voice conversations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyAudio
+    - amazon-transcribe
+    - boto3
+    - sounddevice
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, api_request_schema.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-voice-conversation/blob/main/README.md
+  path: README.md
+  blob_sha: 063a5ca032efed20a0e56b8525a9114fb9271858
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 96589c6854bbd25005ec627efe03378819cb4a0f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16733
+- type: Git tree
+  status: captured
+  sha: 53467ead991592c625fd09f0e50f0d888abb6a33
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 44acc03bde13dcaaf122843d019e803c5d640e0b
+  retrieved: true
+- type: source_file
+  path: api_request_schema.py
+  blob_sha: 1cea1387178ccb1e9972d34e03e979ff26817755
+  retrieved: true

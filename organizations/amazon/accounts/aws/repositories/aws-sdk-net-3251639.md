@@ -6,8 +6,8 @@
 - Repository: [aws/aws-sdk-net](https://github.com/aws/aws-sdk-net)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-sdk-net/blob/main/README.md)
-- README blob SHA: 6cbc3da1d6b3ec085e4abaa4698aac1fe6aeaf9b
-- README bytes captured: 13569
+- README blob SHA: bf286d017da16d81d35f6bc821d3a309760004eb
+- README bytes captured: 13604
 - README truncated at capture limit: False
 - Repository ID: 3251639
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:53:13+00:00
+- Captured: 2026-12-20T20:36:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,8 +62,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 28,268,451 |
-| PowerShell | 128,572 |
+| C# | 27,644,387 |
+| PowerShell | 126,326 |
 | Java | 109,215 |
 | Python | 53,971 |
 | Smithy | 29,859 |
@@ -80,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - docgenerator/AWSSDKDocGenerator.sln (capture: captured)
 - extensions/AWSSDK.Extensions.sln (capture: captured)
-- generator/AWSSDKGenerator.sln (capture: captured)
 - sdk/AWSSDK.CodeAnalysis.sln (capture: skipped_size_limit)
 - sdk/AWSSDK.NetFramework.sln (capture: skipped_size_limit)
 - sdk/AWSSDK.NetStandard.sln (capture: skipped_size_limit)
+- buildtools/CustomRoslynAnalyzers/CustomRoslynAnalyzers.sln (capture: captured)
 
 - Manifest scan truncated by GitHub: True
 - Manifest capture state: captured
@@ -95,9 +95,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 161
-- Forks at capture: 896
-- Last updated: 2026-12-11T23:06:46Z
-- Last pushed: 2026-12-11T22:03:31Z
+- Forks at capture: 894
+- Last updated: 2026-12-15T17:10:57Z
+- Last pushed: 2026-12-18T22:27:59Z
 - Topics: Not supplied
 
 ## Required manual review

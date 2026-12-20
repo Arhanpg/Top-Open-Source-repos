@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:05:19+00:00
+- Captured: 2026-12-20T21:41:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 2,187,163 |
+| C# | 2,200,676 |
 
 ## Build and dependency manifest paths
 
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 56
-- Forks at capture: 27
-- Last updated: 2026-11-04T22:13:00Z
-- Last pushed: 2026-11-24T19:06:43Z
+- Stars at capture: 59
+- Forks at capture: 28
+- Last updated: 2026-12-16T05:16:53Z
+- Last pushed: 2026-12-19T22:19:02Z
 - Topics: cbor, cose, cose-parser
 
 ## Required manual review

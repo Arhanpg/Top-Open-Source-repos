@@ -3,14 +3,14 @@
 - Company: Amazon
 - Account: aws-ia
 - Repository: https://github.com/aws-ia/cloudformation-tines-guardduty
-- Default branch: main
+- Default branch: archive
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:56:25+00:00
+- Generated: 2026-12-20T23:01:55+00:00
 
 ## Project purpose
 
-:x: This repository is subject to deprecation in Q4 2024. For more details, please review this announcement.
+This repository has been archived and is now read-only.
 
 ## Why this project is used
 
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/aws-ia/cloudformation-tines-guardduty/blob/main/README.md
-- README SHA: f24415011900e03d507631e7a32d4896e6afd88a
+- README: https://github.com/aws-ia/cloudformation-tines-guardduty/blob/archive/README.md
+- README SHA: 68c3b305a2ad034f1b8b3a9a9f22fc5221d5d573
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 3cf071b8c25f7ab2a391f49fee0e42955ede51554ab99fef6e861248db280aeb
+- Evidence fingerprint: c38dbec7552abb513f465c3a7c3a47e9319c1d81cac56ea0af50c83fb18c4312
 
 ## Unverified / unknown
 

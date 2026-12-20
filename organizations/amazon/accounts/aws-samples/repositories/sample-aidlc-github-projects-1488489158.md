@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:01:11+00:00
+- Captured: 2026-12-20T18:54:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 0
+- Stars at capture: 1
 - Forks at capture: 0
-- Last updated: 2026-12-08T14:14:16Z
-- Last pushed: 2026-12-09T02:44:17Z
+- Last updated: 2026-12-14T12:51:52Z
+- Last pushed: 2026-12-14T10:04:21Z
 - Topics: agent-skills, ai-dlc, github-projects, kiro, software-development-lifecycle
 
 ## Required manual review

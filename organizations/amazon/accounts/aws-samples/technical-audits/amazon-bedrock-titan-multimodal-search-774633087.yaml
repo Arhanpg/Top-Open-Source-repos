@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-20T22:51:37+00:00'
+evidence_fingerprint: 165cdef5f41205073a828c84d64ab6a7518d7196f5c192f9deb6d5af9778ed14
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-titan-multimodal-search
+  repository_id: 774633087
+  url: https://github.com/aws-samples/amazon-bedrock-titan-multimodal-search
+  description: Multimodal saree search app built using Amazon Titan Multimodal Embeddings model
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-25T06:13:53Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-bedrock-titan-multimodal-search/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a55b35b4c98057bc3560e35c039c14ebf112e19
+  manifest_paths:
+  - backend/package.json
+  - frontend/package.json
+  - backend/lambda/package.json
+  - frontend/infra/package.json
+  source_files_inspected:
+  - backend/lambda/batchInput/index.ts
+  - backend/lambda/generateEmbeddings/index.ts
+  - backend/lambda/imageSearch/index.ts
+  - backend/lambda/saveEmbeddings/index.ts
+  repository_tree:
+    status: captured
+    sha: 66d640c6df5574f1c92e4255b11de5c243519120
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Titan Multimodal Embeddings helps you build more accurate and contextually relevant multimodal
+    search and recommendation experiences for end users. Multimodal refers to a system’s ability to process and
+    generate information using distinct types of data (modalities). With Titan Multimodal Embeddings, you can submit
+    text, image, or a combination of the two as input. The model converts images and short English text up to 128
+    tokens into embeddings, which capture semantic meaning and relationships between your data. By default, Titan
+    Multimodal Embeddings generates vectors of 1,024 dimensions, which you can use to build search experiences that
+    offer a high degree of accuracy and speed.
+  why_used: Multimodal saree search app built using Amazon Titan Multimodal Embeddings model
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-lambda-powertools/commons'
+    - '@aws-lambda-powertools/logger'
+    - '@aws-lambda-powertools/metrics'
+    - '@aws-lambda-powertools/tracer'
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/s3-request-presigner'
+    - '@aws-sdk/util-retry'
+    - '@cdklabs/generative-ai-cdk-constructs'
+    - '@middy/core'
+    - '@middy/http-header-normalizer'
+    - '@middy/http-json-body-parser'
+    - '@middy/util'
+    - '@opensearch-project/opensearch'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/uuid'
+    - aws-cdk
+    - aws-cdk-lib
+    - bootstrap
+    - cdk-nag
+    - constructs
+    - jest
+    - node-fetch
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-scripts
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/lambda/batchInput/index.ts,
+    backend/lambda/generateEmbeddings/index.ts, backend/lambda/imageSearch/index.ts, backend/lambda/saveEmbeddings/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-titan-multimodal-search/blob/main/README.md
+  path: README.md
+  blob_sha: 6a55b35b4c98057bc3560e35c039c14ebf112e19
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: d87a5ac678409eca2594372cf068e4bc299fcc75
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: ba0692889d3a67bf3804e04c67eaf81b7bed2155
+  retrieved: true
+- type: manifest
+  path: backend/lambda/package.json
+  blob_sha: 726a2d68ba8153d325865993ab792347b24e7260
+  retrieved: true
+- type: manifest
+  path: frontend/infra/package.json
+  blob_sha: 6a9f5fe3f25c33dee7cf2b3909993996c52600ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 65575
+    HTML: 1617
+    JavaScript: 1429
+    CSS: 1222
+- type: Git tree
+  status: captured
+  sha: 66d640c6df5574f1c92e4255b11de5c243519120
+  truncated: false
+- type: source_file
+  path: backend/lambda/batchInput/index.ts
+  blob_sha: b004f7dffb4a11ff1241f905dfdd82fc33b87c97
+  retrieved: true
+- type: source_file
+  path: backend/lambda/generateEmbeddings/index.ts
+  blob_sha: 8da0b622dd867eda3777f7c1c327664999e2e28b
+  retrieved: true
+- type: source_file
+  path: backend/lambda/imageSearch/index.ts
+  blob_sha: eed863eeb208f768eed72eac01476f7b4a4fd275
+  retrieved: true
+- type: source_file
+  path: backend/lambda/saveEmbeddings/index.ts
+  blob_sha: 947e05c16f76778ea2d5af083cafbde04c85c052
+  retrieved: true

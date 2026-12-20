@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:00:36+00:00
+- Captured: 2026-12-20T19:05:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: PyMySQL, Requests, aiohttp, asyncpg, cryptography, dnspython, google-auth, google-cloud-sql, pg8000, psycopg, python-tds
+- pyproject.toml (capture: captured) — dependency clues: PyMySQL, Requests, aiohttp, asyncpg, cryptography, dnspython, google-auth, google-cloud-sql, pg8000, psycopg, python-tds, urllib3
 - requirements.txt (capture: captured) — dependency clues: PyMySQL, certifi, cryptography, filelock, google-auth, google-cloud-sql, idna, packaging, pip, virtualenv
 - samples/cloudrun/mysql/Dockerfile (capture: captured)
 - samples/cloudrun/mysql/requirements.txt (capture: captured) — dependency clues: Flask, cloud-sql-python-connector, google-cloud-secret-manager, gunicorn, sqlalchemy
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 346
-- Forks at capture: 93
+- Forks at capture: 92
 - Last updated: 2026-11-19T21:26:54Z
-- Last pushed: 2026-12-11T20:21:26Z
+- Last pushed: 2026-12-18T23:00:55Z
 - Topics: cloud-sql, libraries, python
 
 ## Required manual review

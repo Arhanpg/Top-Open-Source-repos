@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:39:00+00:00
+- Captured: 2026-12-20T21:53:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,11 +48,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cuda | 2,191,292 |
-| Java | 2,010,615 |
-| C++ | 1,714,878 |
-| Shell | 59,789 |
-| CMake | 32,992 |
+| Cuda | 2,326,733 |
+| Java | 2,115,648 |
+| C++ | 1,862,947 |
+| Shell | 72,960 |
+| CMake | 60,674 |
 | Groovy | 16,454 |
 | Python | 12,559 |
 | Dockerfile | 3,812 |
@@ -64,10 +64,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - pom.xml (capture: captured) — dependency clues: arrow-vector, build-helper-maven-plugin, cudf-spark-jni, exec-maven-plugin, guava, hadoop-client-api, hadoop-client-runtime, hilbert-curve, iceberg-core, junit-jupiter-api, junit-jupiter-engine, junit-jupiter-params, junit-platform-surefire-provider, jython-standalone, maven-antrun-plugin, maven-compiler-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-resources-plugin, maven-shade-plugin
 - ci/Dockerfile (capture: captured)
+- cpp/lib/CMakeLists.txt (capture: captured)
 - .github/workflows/action-helper/Dockerfile (capture: captured)
+- cpp/lib/tests/CMakeLists.txt (capture: captured)
 - src/main/cpp/CMakeLists.txt (capture: captured)
-- src/main/cpp/benchmarks/CMakeLists.txt (capture: captured)
-- src/main/cpp/faultinj/CMakeLists.txt (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -79,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 65
-- Forks at capture: 102
-- Last updated: 2026-12-10T08:56:28Z
-- Last pushed: 2026-12-13T08:12:32Z
+- Forks at capture: 104
+- Last updated: 2026-12-13T19:59:02Z
+- Last pushed: 2026-12-20T04:11:36Z
 - Topics: Not supplied
 
 ## Required manual review

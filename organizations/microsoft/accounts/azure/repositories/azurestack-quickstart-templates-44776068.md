@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T03:04:54+00:00
+- Captured: 2026-12-20T22:38:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,16 +57,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 452,452 |
+| PowerShell | 350,773 |
 | CSS | 248,225 |
-| JavaScript | 189,278 |
-| Shell | 153,824 |
-| HTML | 57,350 |
-| C# | 39,286 |
+| JavaScript | 184,690 |
+| Shell | 85,385 |
+| HTML | 47,572 |
+| C# | 38,232 |
 | Bicep | 33,259 |
 | TSQL | 3,437 |
-| Handlebars | 2,405 |
-| Solidity | 944 |
 
 ## Build and dependency manifest paths
 
@@ -74,7 +72,6 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - sample-hybrid-application/Northwind.Insurance.Website.sln (capture: captured)
 - sample-hybrid-application/Northwind.Insurance.Website/Northwind.Insurance.Website.csproj (capture: captured)
-- ethereum-consortium-blockchain/scripts/etheradmin/package.json (capture: captured) — dependency clues: body-parser, express, express-handlebars, express-session, moment, promise, web3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -85,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 584
-- Forks at capture: 744
-- Last updated: 2026-11-19T19:45:38Z
-- Last pushed: 2025-12-16T15:58:23Z
+- Stars at capture: 583
+- Forks at capture: 743
+- Last updated: 2026-12-15T13:03:07Z
+- Last pushed: 2026-12-14T15:27:13Z
 - Topics: Not supplied
 
 ## Required manual review

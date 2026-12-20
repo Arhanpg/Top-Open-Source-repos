@@ -6,8 +6,8 @@
 - Repository: [aws/aws-lambda-python-runtime-interface-client](https://github.com/aws/aws-lambda-python-runtime-interface-client)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/aws-lambda-python-runtime-interface-client/blob/main/README.md)
-- README blob SHA: 305df08e45ca806a71118152ff79878b72549be3
-- README bytes captured: 6699
+- README blob SHA: b1cddd8eefaac0e018ca0ff1773ccb6b9337109d
+- README bytes captured: 6687
 - README truncated at capture limit: False
 - Repository ID: 292411453
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T02:36:09+00:00
+- Captured: 2026-12-20T19:52:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,12 +36,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Usage
 - Creating a Docker Image for Lambda with the Runtime Interface Client
 - Include global arg in this stage of the build
-- Install aws-lambda-cpp build dependencies
+- Install build dependencies
 - Copy function code
 - Install the function's dependencies
 - Define custom function directory
 - Include global arg in this stage of the build
-- Install aws-lambda-cpp build dependencies
+- Install build dependencies
 - Copy function code
 - Install the function's dependencies
 - Include global arg in this stage of the build
@@ -60,7 +60,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Getting started and usage: Install aws-lambda-cpp build dependencies
+### Getting started and usage: Install build dependencies
 
 > RUN apt-get update &&
 
@@ -78,8 +78,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 183,316 |
-| Shell | 6,095 |
+| Python | 183,318 |
+| Shell | 6,535 |
 | C++ | 6,036 |
 | Makefile | 2,046 |
 
@@ -100,9 +100,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 292
-- Forks at capture: 85
+- Forks at capture: 87
 - Last updated: 2026-11-22T18:50:42Z
-- Last pushed: 2026-10-27T15:56:18Z
+- Last pushed: 2026-12-14T11:59:40Z
 - Topics: Not supplied
 
 ## Required manual review

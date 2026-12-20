@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:21:12+00:00
+- Captured: 2026-12-20T21:37:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,10 +52,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Cython | 22,393,674 |
-| Python | 4,932,391 |
-| C++ | 336,485 |
-| Shell | 91,710 |
+| Cython | 24,237,748 |
+| Python | 5,119,313 |
+| C++ | 338,967 |
+| Shell | 91,444 |
 | PowerShell | 18,860 |
 | Standard ML | 7,141 |
 | C | 4,818 |
@@ -71,7 +71,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- ci/pyproject.toml (capture: captured) — dependency clues: PyYAML, packaging, pathspec, pytest, setuptools-scm, sphinx, wheel
+- ci/pyproject.toml (capture: captured) — dependency clues: PyGithub, PyYAML, packaging, pathspec, pytest, setuptools-scm, sphinx, wheel
 - cuda_bindings_12/pyproject.toml (capture: captured) — dependency clues: cuda-pathfinder, nvidia-cuda-nvcc-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cufile-cu12, nvidia-nvfatbin-cu12, nvidia-nvjitlink-cu12
 - cuda_bindings_12/setup.py (capture: captured)
 - cuda_bindings_13/pyproject.toml (capture: captured) — dependency clues: cuda-pathfinder, cuda-toolkit, nvidia-cudla
@@ -87,10 +87,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3437
-- Forks at capture: 358
-- Last updated: 2026-12-13T06:15:39Z
-- Last pushed: 2026-12-13T04:11:43Z
+- Stars at capture: 3441
+- Forks at capture: 361
+- Last updated: 2026-12-20T00:21:12Z
+- Last pushed: 2026-12-20T04:09:12Z
 - Topics: Not supplied
 
 ## Required manual review

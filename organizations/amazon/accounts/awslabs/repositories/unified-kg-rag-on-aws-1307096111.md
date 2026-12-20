@@ -6,8 +6,8 @@
 - Repository: [awslabs/unified-kg-rag-on-aws](https://github.com/awslabs/unified-kg-rag-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/unified-kg-rag-on-aws/blob/main/README.md)
-- README blob SHA: e5a3b920f38876ccfe2396987b99f50cda48a6fd
-- README bytes captured: 17881
+- README blob SHA: 1ed6e3bddf1d2c5e616605d927b2cb384c7949e9
+- README bytes captured: 17902
 - README truncated at capture limit: False
 - Repository ID: 1307096111
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:12:00+00:00
+- Captured: 2026-12-20T22:05:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,19 +66,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,949,761 |
-| TypeScript | 501,447 |
-| CSS | 60,050 |
+| Python | 19,628,640 |
+| TypeScript | 512,752 |
+| CSS | 60,961 |
 | JavaScript | 21,657 |
-| Dockerfile | 8,736 |
+| Dockerfile | 9,288 |
 | Shell | 1,650 |
+| Jinja | 1,265 |
 | HTML | 578 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: aiohttp, aws-assume-role-lib, boto3, botocore, charset-normalizer, datasets, datasketch, fastapi, graspologic-native, gremlinpython, httpx, langchain, langchain-aws, langchain-classic, langchain-community, langchain-core, langchain-ollama, langchain-openai, langchain-text-splitters, langsmith
+- pyproject.toml (capture: captured) — dependency clues: aiohttp, aws-assume-role-lib, boto3, botocore, charset-normalizer, datasets, datasketch, fastapi, graspologic-native, gremlinpython, httpx, langchain, langchain-aws, langchain-community, langchain-core, langchain-ollama, langchain-openai, langchain-text-splitters, langsmith, llvmlite
 - docker/Dockerfile (capture: captured)
 - iac/pyproject.toml (capture: captured) — dependency clues: aws-cdk-lib, aws-cdk.aws-neptune-alpha, cdk-nag, constructs
 - console/web/package.json (capture: captured) — dependency clues: @eslint/js, @fontsource-variable/atkinson-hyperlegible-mono, @fontsource-variable/atkinson-hyperlegible-next, @fontsource/jetbrains-mono, @playwright/test, @testing-library/jest-dom, @testing-library/react, @types/d3-force, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, axe-core, d3-force, eslint, eslint-plugin-react-hooks, globals, jsdom, pretendard, pretendard-jp
@@ -92,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 44
-- Forks at capture: 18
-- Last updated: 2026-12-08T14:46:19Z
-- Last pushed: 2026-12-12T18:34:25Z
+- Stars at capture: 48
+- Forks at capture: 20
+- Last updated: 2026-12-17T00:35:59Z
+- Last pushed: 2026-12-19T20:02:41Z
 - Topics: amazon-bedrock, amazon-neptune, amazon-opensearch, aws, generative-ai, graphrag, hexagonal-architecture, hipporag, incremental-indexing, knowledge-graph, lightrag, llm, multilingual, ontology, python, rag, raptor, retrieval-augmented-generation
 
 ## Required manual review

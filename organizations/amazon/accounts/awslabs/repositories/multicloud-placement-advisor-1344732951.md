@@ -6,7 +6,7 @@
 - Repository: [awslabs/multicloud-placement-advisor](https://github.com/awslabs/multicloud-placement-advisor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/awslabs/multicloud-placement-advisor/blob/main/README.md)
-- README blob SHA: 39b48d09194104a752547f97f2c2c49647ece76d
+- README blob SHA: 8673eedb300de1e3a547d041e1c1c58c0432e3f8
 - README bytes captured: 41564
 - README truncated at capture limit: False
 - Repository ID: 1344732951
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:17:00+00:00
+- Captured: 2026-12-20T21:08:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,086,728 |
-| TypeScript | 1,010,599 |
+| Python | 2,088,020 |
+| TypeScript | 1,010,906 |
 | CSS | 42,912 |
 | Jinja | 15,291 |
 | HTML | 315 |
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 23
+- Stars at capture: 24
 - Forks at capture: 1
-- Last updated: 2026-12-11T15:42:58Z
-- Last pushed: 2026-12-11T17:21:19Z
+- Last updated: 2026-12-14T18:25:00Z
+- Last pushed: 2026-12-17T17:41:44Z
 - Topics: Not supplied
 
 ## Required manual review

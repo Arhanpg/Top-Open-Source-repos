@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:31:02+00:00
+- Captured: 2026-12-20T21:08:40+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 37
 - Forks at capture: 16
 - Last updated: 2026-12-04T19:43:27Z
-- Last pushed: 2026-12-13T04:32:06Z
+- Last pushed: 2026-12-20T04:32:14Z
 - Topics: azure-ai, chargeback, copilot, copilot-studio, cost-management, finops, github-copilot, microsoft-copilot, power-bi, viva-insights
 
 ## Required manual review

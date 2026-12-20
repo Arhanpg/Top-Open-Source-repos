@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:00:24+00:00
+- Captured: 2026-12-20T22:08:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 41
 - Last updated: 2026-11-06T16:48:24Z
-- Last pushed: 2026-12-13T06:28:25Z
+- Last pushed: 2026-12-14T23:21:57Z
 - Topics: aws, eks, kubernetes-deployment, prow
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: next
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:35:30+00:00
+- Generated: 2026-12-20T22:41:51+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: LLVM, C++, C, Assembly, LLVM TableGen, MLIR, Python, Fortran, FIRRTL, CMake, Objective-C, HLSL, HTML, Starlark, HIP, Cuda, Objective-C++, SWIG, Swift, OCaml, JavaScript, Makefile, Shell, Perl, Awk, TypeScript, Pawn, Jupyter Notebook, Emacs Lisp, CSS, Roff, Batchfile, Mustache, Groovy, NASL, Vim Script, Dockerfile, Lua, M, GDB, Nix, MATLAB, Rust, Cool, Linker Script, TeX, AMPL, Wolfram Language, Go Template, AppleScript, POV-Ray SDL, DTrace, Limbo, PHP, RPC, Mercury
+- Languages: LLVM, C++, C, Assembly, LLVM TableGen, MLIR, Python, Fortran, FIRRTL, CMake, Objective-C, HLSL, HTML, Starlark, HIP, Cuda, Objective-C++, SWIG, Swift, OCaml, JavaScript, Makefile, Shell, Perl, Awk, TypeScript, Pawn, Jupyter Notebook, CSS, Emacs Lisp, Roff, Batchfile, Mustache, Groovy, NASL, Vim Script, Dockerfile, Lua, M, GDB, Nix, MATLAB, Rust, Cool, Linker Script, TeX, AMPL, Wolfram Language, Go Template, AppleScript, POV-Ray SDL, DTrace, Limbo, PHP, RPC, Mercury
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyGithub, google-cloud-storage, junitparser
 - Build/package tools: CMake configuration, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: .ci/requirements.txt, bolt/CMakeLists.txt, clang-tools-extra/CMakeLists.txt, clang/CMakeLists.txt, compiler-rt/CMakeLists.txt, cross-project-tests/CMakeLists.txt
 - Sampled source files: flang-rt/lib/runtime/main.cpp, flang/lib/Optimizer/Builder/Runtime/Main.cpp, bolt/utils/dot2html/__main__.py, clang-tools-extra/clang-doc/assets/index.js
 - Git tree state: captured
-- Evidence fingerprint: 797ecb09e32af15752b8fbfaf98be8f5adb235a7585d58fc566b9e8140bac940
+- Evidence fingerprint: 178373e3321602e0cc73f66593adada425197811369bce17d56da8c5b5b50502
 
 ## Unverified / unknown
 

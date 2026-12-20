@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T08:53:42+00:00
+- Generated: 2026-12-20T22:50:40+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile
 - Sampled source files: cmd/main.go, pkg/tui/main.go, pkg/cli/cli.go, pkg/itn/itn.go
 - Git tree state: captured
-- Evidence fingerprint: 2f33c7afad5381ba4a9c084383c932a2550025b867244860d0962c15bf91b9e3
+- Evidence fingerprint: 4e6d44a04107d560fd71d6dbd740b574dedc8080788bb57c86d3dfbb80ab07c7
 
 ## Unverified / unknown
 
