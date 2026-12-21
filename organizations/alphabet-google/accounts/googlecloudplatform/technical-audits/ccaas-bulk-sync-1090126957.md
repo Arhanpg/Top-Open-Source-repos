@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:29:22+00:00
+- Generated: 2026-12-21T22:33:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Dockerfile, package.json
 - Sampled source files: index.js, public/app.js, auth.js, authz.js
 - Git tree state: captured
-- Evidence fingerprint: 0b74e50b4c5795addc1a74e94761df3f00e7be979b8299e5189e3ffd5ebec6f5
+- Evidence fingerprint: cbe3bc40485e4881fbb21acd8f89f3548c2c9daa6d7ee915c9731255617b0b71
 
 ## Unverified / unknown
 

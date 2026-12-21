@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:26:45+00:00'
+evidence_fingerprint: 89b78f159633f4c6161dc586623cbfd2be6472196326620d1c1dc2d5c1e586f4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mxeval
+  repository_id: 549744904
+  url: https://github.com/amazon-science/mxeval
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-17T21:36:22Z'
+  stars: 113
+  readme_url: https://github.com/amazon-science/mxeval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1d8e0926c2a6374b100d805aed4e39764d43c62f
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - data/mbxp/fewshot_prompts/cpp_fewshot.cpp
+  - data/mbxp/fewshot_prompts/csharp_fewshot.cs
+  - data/mbxp/fewshot_prompts/go_fewshot.go
+  - data/mbxp/fewshot_prompts/java_fewshot_v1.java
+  repository_tree:
+    status: captured
+    sha: 894f4ed9b0ae759157eb4ccd71e3f729e4b273b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code to perform execution-based multi-lingual evaluation of code generation
+    capabilities and the corresponding data, namely, a multi-lingual benchmark MBXP, multi-lingual MathQA and multi-lingual
+    HumanEval. Results and findings can be found in the paper "Multi-lingual Evaluation of Code Generation Models"
+    (https://arxiv.org/abs/2210.14868).
+  why_used: This repository contains code to perform execution-based multi-lingual evaluation of code generation
+    capabilities and the corresponding data, namely, a multi-lingual benchmark MBXP, multi-lingual MathQA and multi-lingual
+    HumanEval. Results and findings can be found in the paper "Multi-lingual Evaluation of Code Generation Models"
+    (https://arxiv.org/abs/2210.14868).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Java
+    - TypeScript
+    - JavaScript
+    - C++
+    - C#
+    - Scala
+    - PHP
+    - Go
+    - Swift
+    - Kotlin
+    - Perl
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - fire
+    - numpy
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/mbxp/fewshot_prompts/cpp_fewshot.cpp,
+    data/mbxp/fewshot_prompts/csharp_fewshot.cs, data/mbxp/fewshot_prompts/go_fewshot.go, data/mbxp/fewshot_prompts/java_fewshot_v1.java'
+  setup_and_usage:
+  - 'Installation: Check out and install this repository:'
+  - 'Installation: git clone https://github.com/amazon-science/mxeval.git'
+  - 'Installation: pip install -e mxeval'
+  - 'Usage: **This program exists to run untrusted model-generated code. Users are strongly'
+  - 'Usage: encouraged not to do so outside of a robust security sandbox. See the comment in'
+  - 'Usage: execution.py for more information and instructions.**'
+  - 'Usage: Each sample is formatted into a single line:'
+  - 'Usage: {"task_id": "Corresponding task ID", "completion": "Completion only without the prompt",'
+  limitations:
+  - 'Known Issues: While evaluation uses very little memory, you might see the following error'
+  - 'Known Issues: message when the system is running out of RAM. Since this may cause some'
+  - 'Known Issues: correct programs to fail, we recommend that you free some memory and try again.'
+  - 'Known Issues: malloc: can''t allocate region'
+  - 'Known Issues: Some system might require longer compilation timeout. If you see that the execution fails due
+    to compilation timeout reason, this number should be increased accordingly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mxeval/blob/main/README.md
+  path: README.md
+  blob_sha: 1d8e0926c2a6374b100d805aed4e39764d43c62f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6883cc67339d638ac12d26462ebf831fd62a0a8d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6a930f984c8def96bd666158bb9b09b48b28c1ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 36792
+    Shell: 6787
+    Java: 3701
+    TypeScript: 2280
+    JavaScript: 2178
+    C++: 2157
+    C#: 1963
+    Scala: 1872
+    PHP: 1513
+    Go: 1504
+    Swift: 1460
+    Kotlin: 1457
+    Perl: 1054
+    Ruby: 1021
+- type: Git tree
+  status: captured
+  sha: 894f4ed9b0ae759157eb4ccd71e3f729e4b273b3
+  truncated: false
+- type: source_file
+  path: data/mbxp/fewshot_prompts/cpp_fewshot.cpp
+  blob_sha: cd48c794acc831a197180f94e2b70ad22adb75f9
+  retrieved: true
+- type: source_file
+  path: data/mbxp/fewshot_prompts/csharp_fewshot.cs
+  blob_sha: bd6be29a61e5f9c45053e2a78a56580f95c20020
+  retrieved: true
+- type: source_file
+  path: data/mbxp/fewshot_prompts/go_fewshot.go
+  blob_sha: 268dae68d612ab879279e219f4ca4ceb1d26f65c
+  retrieved: true
+- type: source_file
+  path: data/mbxp/fewshot_prompts/java_fewshot_v1.java
+  blob_sha: 03a373caf5f3b1ae12c51ff1fb1267325550bc78
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:31:29+00:00'
+evidence_fingerprint: d5f170744ad81691c1b96a11cfb03dc1ae433c3fed34d70b10c8c0fac636ba6e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/nameguess
+  repository_id: 707323363
+  url: https://github.com/amazon-science/nameguess
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-20T22:47:06Z'
+  stars: 16
+  readme_url: https://github.com/amazon-science/nameguess/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8bfb627e649cdb2b363d1b5151a3c0cf41c9466d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/cryptic_generator.py
+  - src/cryptic_identifier.py
+  - src/metric.py
+  - src/model_call.py
+  repository_tree:
+    status: captured
+    sha: ac6767b778dc5e2a7861a2fdf77a0e830c16604f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NameGuess task seeks to expand abbreviated column names into their full forms. For instance, it would
+    expand "D_ID" into "Department ID" and "E_NAME" into "Employee Name."
+  why_used: The NameGuess task seeks to expand abbreviated column names into their full forms. For instance, it
+    would expand "D_ID" into "Department ID" and "E_NAME" into "Employee Name."
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - evaluate
+    - openai
+    - spacy
+    - transformers
+    - wordninja
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cryptic_generator.py,
+    src/cryptic_identifier.py, src/metric.py, src/model_call.py'
+  setup_and_usage:
+  - 'Getting Started: Create a conda environment'
+  - 'Getting Started: conda create -n nameguess python=3.11 --file requirements.txt'
+  - 'Getting Started: conda activate nameguess'
+  - 'Getting Started: python -m spacy download en_core_web_sm'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/nameguess/blob/main/README.md
+  path: README.md
+  blob_sha: 8bfb627e649cdb2b363d1b5151a3c0cf41c9466d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2cb6dee89eabc54df72fe45ba9802eb8e0282f62
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 41993
+- type: Git tree
+  status: captured
+  sha: ac6767b778dc5e2a7861a2fdf77a0e830c16604f
+  truncated: false
+- type: source_file
+  path: src/cryptic_generator.py
+  blob_sha: 1b61398b5bb545c659638b60148a8d790cf2f80c
+  retrieved: true
+- type: source_file
+  path: src/cryptic_identifier.py
+  blob_sha: c3a81dbf3db9eaa5733ada3db65e15e1aeb03642
+  retrieved: true
+- type: source_file
+  path: src/metric.py
+  blob_sha: 4788a2a81b2d5054a6da5fbf4847d3ce81a5f4d8
+  retrieved: true
+- type: source_file
+  path: src/model_call.py
+  blob_sha: 3b63e331769c76c8d601775c7ea4ce30292b8769
+  retrieved: true

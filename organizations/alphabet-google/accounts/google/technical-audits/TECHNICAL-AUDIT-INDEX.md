@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-21T11:05:26+00:00
+Updated: 2026-12-21T22:37:21+00:00
 
 ## Status counts
 
 - evidence_only: 293
-- insufficient_evidence: 6
+- insufficient_evidence: 8
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -75,6 +75,7 @@ Updated: 2026-12-21T11:05:26+00:00
 | agency-ads-management-solutions-277670222 | evidence_only | [agency-ads-management-solutions-277670222.md](agency-ads-management-solutions-277670222.md) | [agency-ads-management-solutions-277670222.yaml](agency-ads-management-solutions-277670222.yaml) |
 | agent-security-cli-1406988971 | evidence_only | [agent-security-cli-1406988971.md](agent-security-cli-1406988971.md) | [agent-security-cli-1406988971.yaml](agent-security-cli-1406988971.yaml) |
 | agent-shell-tools-1189778129 | evidence_only | [agent-shell-tools-1189778129.md](agent-shell-tools-1189778129.md) | [agent-shell-tools-1189778129.yaml](agent-shell-tools-1189778129.yaml) |
+| agent-workforce-toolkit-1501449117 | insufficient_evidence | [agent-workforce-toolkit-1501449117.md](agent-workforce-toolkit-1501449117.md) | [agent-workforce-toolkit-1501449117.yaml](agent-workforce-toolkit-1501449117.yaml) |
 | agentmesh-1217128906 | evidence_only | [agentmesh-1217128906.md](agentmesh-1217128906.md) | [agentmesh-1217128906.yaml](agentmesh-1217128906.yaml) |
 | agents-cli-1205137520 | evidence_only | [agents-cli-1205137520.md](agents-cli-1205137520.md) | [agents-cli-1205137520.yaml](agents-cli-1205137520.yaml) |
 | agents-cli-extensions-1452376236 | evidence_only | [agents-cli-extensions-1452376236.md](agents-cli-extensions-1452376236.md) | [agents-cli-extensions-1452376236.yaml](agents-cli-extensions-1452376236.yaml) |
@@ -108,6 +109,7 @@ Updated: 2026-12-21T11:05:26+00:00
 | allstar-config-521778974 | evidence_only | [allstar-config-521778974.md](allstar-config-521778974.md) | [allstar-config-521778974.yaml](allstar-config-521778974.yaml) |
 | alu-api-888883628 | evidence_only | [alu-api-888883628.md](alu-api-888883628.md) | [alu-api-888883628.yaml](alu-api-888883628.yaml) |
 | amber-157452897 | evidence_only | [amber-157452897.md](amber-157452897.md) | [amber-157452897.yaml](amber-157452897.yaml) |
+| ambient-quality-agent-1499282558 | insufficient_evidence | [ambient-quality-agent-1499282558.md](ambient-quality-agent-1499282558.md) | [ambient-quality-agent-1499282558.yaml](ambient-quality-agent-1499282558.yaml) |
 | amot-718668385 | evidence_only | [amot-718668385.md](amot-718668385.md) | [amot-718668385.yaml](amot-718668385.yaml) |
 | amp-client-id-library-104796968 | evidence_only | [amp-client-id-library-104796968.md](amp-client-id-library-104796968.md) | [amp-client-id-library-104796968.yaml](amp-client-id-library-104796968.yaml) |
 | amp-pwa-demo-85561766 | evidence_only | [amp-pwa-demo-85561766.md](amp-pwa-demo-85561766.md) | [amp-pwa-demo-85561766.yaml](amp-pwa-demo-85561766.yaml) |

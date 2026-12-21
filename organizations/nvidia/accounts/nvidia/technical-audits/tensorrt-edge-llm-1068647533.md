@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:55:25+00:00
+- Generated: 2026-12-21T22:15:15+00:00
 
 ## Project purpose
 
@@ -68,7 +68,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, cpp/CMakeLists.txt, docs/Makefile, docs/requirements.txt, examples/CMakeLists.txt
 - Sampled source files: tensorrt_edgellm/server/__main__.py, tensorrt_edgellm/server/api/app.py, tensorrt_edgellm/server/cli.py, experimental/checkpoint_converters/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 71f89a1f4c91430b442294e3a1e4f81cc4de6d84c06b9184e9921f2c7d0c5238
+- Evidence fingerprint: 4bd7fb28671f7ac5574d17bc67972dd8971565fffc4d0d6ea17376ea14038b93
 
 ## Unverified / unknown
 

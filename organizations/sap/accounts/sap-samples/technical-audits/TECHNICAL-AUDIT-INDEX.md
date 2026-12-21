@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-21T11:05:19+00:00
+Updated: 2026-12-21T22:37:27+00:00
 
 ## Status counts
 
-- evidence_only: 289
+- evidence_only: 294
 
 ## Repository dossiers
 
@@ -299,3 +299,8 @@ Updated: 2026-12-21T11:05:19+00:00
 | teched2026-bt160-1353207213 | evidence_only | [teched2026-bt160-1353207213.md](teched2026-bt160-1353207213.md) | [teched2026-bt160-1353207213.yaml](teched2026-bt160-1353207213.yaml) |
 | teched2026-bt161-1353207281 | evidence_only | [teched2026-bt161-1353207281.md](teched2026-bt161-1353207281.md) | [teched2026-bt161-1353207281.yaml](teched2026-bt161-1353207281.yaml) |
 | teched2026-bt162-1353207341 | evidence_only | [teched2026-bt162-1353207341.md](teched2026-bt162-1353207341.md) | [teched2026-bt162-1353207341.yaml](teched2026-bt162-1353207341.yaml) |
+| teched2026-bt164-1353207408 | evidence_only | [teched2026-bt164-1353207408.md](teched2026-bt164-1353207408.md) | [teched2026-bt164-1353207408.yaml](teched2026-bt164-1353207408.yaml) |
+| teched2026-da160-1353207460 | evidence_only | [teched2026-da160-1353207460.md](teched2026-da160-1353207460.md) | [teched2026-da160-1353207460.yaml](teched2026-da160-1353207460.yaml) |
+| teched2026-da161-1353207523 | evidence_only | [teched2026-da161-1353207523.md](teched2026-da161-1353207523.md) | [teched2026-da161-1353207523.yaml](teched2026-da161-1353207523.yaml) |
+| teched2026-da162-1353207573 | evidence_only | [teched2026-da162-1353207573.md](teched2026-da162-1353207573.md) | [teched2026-da162-1353207573.yaml](teched2026-da162-1353207573.yaml) |
+| teched2026-da163-1353207626 | evidence_only | [teched2026-da163-1353207626.md](teched2026-da163-1353207626.md) | [teched2026-da163-1353207626.yaml](teched2026-da163-1353207626.yaml) |

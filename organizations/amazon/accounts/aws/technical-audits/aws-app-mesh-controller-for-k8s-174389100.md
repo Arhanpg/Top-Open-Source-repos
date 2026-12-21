@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:59:39+00:00
+- Generated: 2026-12-21T22:29:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Dockerfile, go.mod, Makefile, test/integration/test_app/backend/Dockerfile, test/integration/test_app/backend/requirements.txt, test/integration/test_app/frontend/Dockerfile
 - Sampled source files: main.go, mocks/apimachinery/pkg/conversion/mock_scope.go, mocks/aws-app-mesh-controller-for-k8s/pkg/cloudmap/mock_resource_manager.go, mocks/aws-app-mesh-controller-for-k8s/pkg/gatewayroute/mock_resource_manager.go
 - Git tree state: captured
-- Evidence fingerprint: 8fbb3e52a2c9c368f7aebfd8fdc0c038f74a25ceb26fb204d0edcfe1b1effab2
+- Evidence fingerprint: ea71ed45d7da294539f69e18fb3d290c4988fd3437e72e5c8ebfb5e134b2f180
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:20:37+00:00
+- Generated: 2026-12-21T22:21:07+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt
 - Sampled source files: src/main.py, src/architecture/__init__.py, src/architecture/base.py
 - Git tree state: captured
-- Evidence fingerprint: d592bbf4dc0944a2579eef9690126142d4e65a2ba2572def790dba614e64bb1e
+- Evidence fingerprint: e47d0e3944dc8b3a3a68877aec2e7166feeac53229ac26eb0c2845dcc827abf2
 
 ## Unverified / unknown
 

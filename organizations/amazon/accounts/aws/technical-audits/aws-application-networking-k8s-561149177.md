@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:43:41+00:00
+- Generated: 2026-12-21T22:31:38+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: Dockerfile, go.mod, Makefile, requirements.txt, test/go.mod
 - Sampled source files: cmd/aws-application-networking-k8s/main.go, pkg/apis/applicationnetworking/v1alpha1/accesslogpolicy_types.go, pkg/apis/applicationnetworking/v1alpha1/authpolicy_types.go, pkg/apis/applicationnetworking/v1alpha1/common.go
 - Git tree state: captured
-- Evidence fingerprint: b6cd975a5b32014e2f8683e7740f3de09ce0405056dd530ea98260877b84786f
+- Evidence fingerprint: dbda8beeed9cee9392a28f9983e7de734c2df2f0f97043af114a4eeb84aba89d
 
 ## Unverified / unknown
 

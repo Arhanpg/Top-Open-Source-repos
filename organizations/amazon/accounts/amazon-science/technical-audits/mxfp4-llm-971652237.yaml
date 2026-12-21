@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:29:05+00:00'
+evidence_fingerprint: e900aeff07a72c63c332354a730e86d58051ee1a6a75a49049403b0c6f6c1ce0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mxfp4-llm
+  repository_id: 971652237
+  url: https://github.com/amazon-science/mxfp4-llm
+  description: Official implementation for Training LLMs with MXFP4
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-25T06:28:35Z'
+  stars: 131
+  readme_url: https://github.com/amazon-science/mxfp4-llm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c065c011ff3a72bb3dfafbe701d0461af5e35b3c
+  manifest_paths: []
+  source_files_inspected:
+  - patch_override_scripts/te1.5/fp8.py
+  - patch_override_scripts/te1.5/layernorm_linear.py
+  - patch_override_scripts/te1.5/layernorm_mlp.py
+  - patch_override_scripts/te1.5/linear.py
+  repository_tree:
+    status: captured
+    sha: 3915fa3ef0443c2307a4c046f6f61824aeb71e2e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains official implementation for Training LLMs with MXFP4. Our MXFP4 training recipe achieves
+    near-lossless training by computing unbiased gradient estimates (with stochastic rounding and random Hadamard
+    transformation) using MXFP4-accelerated GEMMs. This allows us compute the backward pass in MXFP4, which constitutes
+    $>1/2$ of the FLOPs during training.
+  why_used: Official implementation for Training LLMs with MXFP4
+  core_features:
+  - name: Migrate to newer third_party package versions, e.g. Megatron-v0.13.0rc0 and TransformerEngine-v1.14.0,
+      in order to support --tp-comm-overlap for the forward pas
+    description: Migrate to newer third_party package versions, e.g. Megatron-v0.13.0rc0 and TransformerEngine-v1.14.0,
+      in order to support --tp-comm-overlap for the forward pass GEMM
+    evidence:
+    - README.md#Planned features
+  - name: Add LLaMA pretraining scripts
+    description: Add LLaMA pretraining scripts
+    evidence:
+    - README.md#Planned features
+  - name: Utilize MXFP4 GEMM support on Blackwell GPUs
+    description: Utilize MXFP4 GEMM support on Blackwell GPUs
+    evidence:
+    - README.md#Planned features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patch_override_scripts/te1.5/fp8.py,
+    patch_override_scripts/te1.5/layernorm_linear.py, patch_override_scripts/te1.5/layernorm_mlp.py, patch_override_scripts/te1.5/linear.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mxfp4-llm/blob/main/README.md
+  path: README.md
+  blob_sha: c065c011ff3a72bb3dfafbe701d0461af5e35b3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 202429
+    Shell: 14318
+- type: Git tree
+  status: captured
+  sha: 3915fa3ef0443c2307a4c046f6f61824aeb71e2e
+  truncated: false
+- type: source_file
+  path: patch_override_scripts/te1.5/fp8.py
+  blob_sha: 69ac536c5bb24b51fdbc05a0f95c0f0480dc4460
+  retrieved: true
+- type: source_file
+  path: patch_override_scripts/te1.5/layernorm_linear.py
+  blob_sha: e7555434f41b6ddf7949ea1244387427f5db6dc1
+  retrieved: true
+- type: source_file
+  path: patch_override_scripts/te1.5/layernorm_mlp.py
+  blob_sha: 0ec003088910102e416d75d048a3aa428eb3af84
+  retrieved: true
+- type: source_file
+  path: patch_override_scripts/te1.5/linear.py
+  blob_sha: ed1e6319cdcc41f912a94edb4c174480dc6a2128
+  retrieved: true

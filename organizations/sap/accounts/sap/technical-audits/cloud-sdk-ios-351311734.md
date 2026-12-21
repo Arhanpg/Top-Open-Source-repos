@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:18:30+00:00
+- Generated: 2026-12-21T22:15:39+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: none
 - Sampled source files: Package.swift, pre_10_update_version.sh, update_version.sh
 - Git tree state: captured
-- Evidence fingerprint: ca5cf9a72edfff4c6f259136cbf1f2b9819780327eee8d8a24e5036d6cfa3b60
+- Evidence fingerprint: d4f039359a4784288dfe5c0eec1a7dd5d93074f88cccec7aaf2c7793af1740e9
 
 ## Unverified / unknown
 

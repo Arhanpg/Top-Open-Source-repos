@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:05:34+00:00
+- Generated: 2026-12-21T22:32:43+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, TypeScript, C#, JavaScript, Batchfile, Makefile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @azure/core-auth, @microsoft/agents-m365copilot-core, @microsoft/eslint-config-msgraph, @microsoft/kiota-authentication-azure, @microsoft/kiota-bundle, @tony.ganchev/eslint-plugin-header, @types/node, @types/sinon, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitest/browser, @vitest/coverage-istanbul, @vitest/coverage-v8, @vitest/ui, azure-identity, esbuild, eslint, eslint-config-prettier, eslint-plugin-jsdoc, eslint-plugin-prefer-arrow, eslint-plugin-prettier, eslint-plugin-simple-import-sort, fs-extra, httpx, husky, lerna, microsoft-agents-m365copilot-core, microsoft-kiota-abstractions, microsoft-kiota-authentication-azure, microsoft-kiota-bundle, microsoft-kiota-http, prettier, rimraf, shx, sinon, tsc-alias, tslib, typescript, vitest, webdriverio
 - Build/package tools: npm-compatible manifest, Python project manifest
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: typescript/package.json, python/packages/microsoft_agents_m365copilot/pyproject.toml, python/packages/microsoft_agents_m365copilot_beta/pyproject.toml, python/packages/microsoft_agents_m365copilot_core/pyproject.toml, typescript/packages/agents-m365copilot-beta/package.json, typescript/packages/agents-m365copilot-core/package.json
 - Sampled source files: typescript/packages/agents-m365copilot-core/src/adapter/index.ts, typescript/packages/agents-m365copilot-core/src/authentication/index.ts, typescript/packages/agents-m365copilot-core/src/http/index.ts, typescript/packages/agents-m365copilot-core/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: f47e8e227531867061f5bd76f2a381f31679f08e1685a0ddcedcb2434ef31c5f
+- Evidence fingerprint: d922c0fd0779d2b857e9d5a0e1b02a7b5f75973de057d3e3cbdb28b2772d4937
 
 ## Unverified / unknown
 

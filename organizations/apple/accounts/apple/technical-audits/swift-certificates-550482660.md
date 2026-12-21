@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:32:18+00:00
+- Generated: 2026-12-21T22:11:39+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_CertificateInternals/CMakeLists.txt, Sources/X509/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/CertificatesBenchmark/Benchmarks.swift, Benchmarks/Benchmarks/CertificatesBenchmark/CACertificates.swift, Benchmarks/Benchmarks/CertificatesBenchmark/ParseWebPKI.swift, Benchmarks/Benchmarks/CertificatesBenchmark/TinyArrayAppend.swift
 - Git tree state: captured
-- Evidence fingerprint: 7badddf11c76dfe4e733baea5a1b868688e160c95204a585d0b85623bf3a5133
+- Evidence fingerprint: 58040553e57a159794a38c728883e4c7058e73135a65b3942583f3d0ec9b55c3
 
 ## Unverified / unknown
 

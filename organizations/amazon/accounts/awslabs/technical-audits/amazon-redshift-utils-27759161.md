@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:44:13+00:00
+- Generated: 2026-12-21T22:22:12+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/amazon-redshift-utils/blob/master/README.md
-- README SHA: d55bf0ace8de8e0d7b543647cd4ecd93d7bfce73
+- README SHA: b1adff7e6868f764ee49d5346ab167d7131cc965
 - Manifests: Dockerfile, src/requirements.txt, src/ColumnEncodingUtility/requirements.txt, src/ManifestGenerator/requirements.txt, src/RedshiftAutomation/requirements.txt, src/SimpleReplay/requirements.txt
 - Sampled source files: src/SimpleReplay/api/app.py, src/SimpleReplay/gui/src/App.js, src/SimpleReplay/gui/src/index.js, src/AnalyzeVacuumUtility/analyze-vacuum-schema.py
 - Git tree state: captured
-- Evidence fingerprint: 3d2f06aea0df7fd8254d2dc77753ef80475770ae8a600175d0567eeef4a75a1c
+- Evidence fingerprint: c68bdfdef2c2c6a3618e0d30c88cea98827f9ddd556892c13704fdf898dc07fb
 
 ## Unverified / unknown
 

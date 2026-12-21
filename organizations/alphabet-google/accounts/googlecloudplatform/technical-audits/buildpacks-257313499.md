@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:30:24+00:00
+- Generated: 2026-12-21T22:28:58+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod, tools/cloudbuild/Dockerfile, cmd/cpp/functions_framework/converter/CMakeLists.txt, cmd/php/functions_framework/converter/composer.json, cmd/python/functions_framework/converter/requirements.txt, cmd/python/functions_framework_compat/converter/requirements.txt
 - Sampled source files: builders/testdata/go/generic/entrypoints/cmd/first/main.go, builders/testdata/go/generic/entrypoints/cmd/second/main.go, builders/testdata/go/generic/gomod_package/cmd/main.go, builders/testdata/java/appengine/gradle_micronaut/src/main/java/example/Application.java
 - Git tree state: captured
-- Evidence fingerprint: 1421c14581be6a23f841aadea50929038c317816b40b5b0848e0f78356e4d3b9
+- Evidence fingerprint: 28a3d3d95ca77e4852fb2d2d2497a3ec330c7fc9b06c55c26ac924642e991dd3
 
 ## Unverified / unknown
 

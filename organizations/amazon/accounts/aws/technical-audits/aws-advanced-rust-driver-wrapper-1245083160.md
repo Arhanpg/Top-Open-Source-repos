@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:54:15+00:00
+- Generated: 2026-12-21T22:24:27+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aws
 - Manifests: Cargo.toml, aws-advanced-rust-wrapper-core/Cargo.toml, aws-advanced-rust-wrapper-deadpool-internal-pooling/Cargo.toml, aws-advanced-rust-wrapper-deadpool-sqlx-mysql/Cargo.toml, aws-advanced-rust-wrapper-deadpool-sqlx-postgres/Cargo.toml, aws-advanced-rust-wrapper-deadpool-tokio-postgres/Cargo.toml
 - Sampled source files: aws-advanced-rust-wrapper-core/src/lib.rs, aws-advanced-rust-wrapper-core/src/monitoring/blue_green/mod.rs, aws-advanced-rust-wrapper-deadpool-internal-pooling/src/lib.rs, aws-advanced-rust-wrapper-deadpool-sqlx-mysql/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: abd6ea827ac1f42103bcf9d850d830944a31ce45777d292be054ce700f9e3963
+- Evidence fingerprint: 5963be297f8fc599d3f25dae3edb8ce8b0353809fb990accdd6b139bae677d75
 
 ## Unverified / unknown
 

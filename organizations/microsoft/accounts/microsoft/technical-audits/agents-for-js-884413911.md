@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-21T04:08:37+00:00
+- Generated: 2026-12-21T22:35:06+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: TypeScript, JavaScript, PowerShell, HTML, Dockerfile, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @microsoft/agents-activity, @microsoft/agents-hosting, @microsoft/agents-telemetry, @microsoft/api-extractor, @microsoft/m365agentsplayground, @microsoft/microsoft-graph-client, @microsoft/microsoft-graph-types, @microsoft/recognizers-text-choice, @microsoft/recognizers-text-date-time, @microsoft/recognizers-text-number, @microsoft/recognizers-text-suite, @microsoft/teams.api, @rushstack/terminal, @types/debug, @types/express, @types/node, @types/sinon, @typescript/native, dependency-graph, diff, esbuild, eslint, eventsource-client, github-slugger, globalize, jsonwebtoken, knip, mdast-util-from-markdown, mdast-util-gfm, micromark-extension-gfm, neostandard, nerdbank-gitversioning, npm-run-all, parse5, rxjs, sinon, ts-semver-checks-core, tsx, typedoc, typescript, yaml, zod
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, samples/package.json, packages/agents-activity/package.json, packages/agents-copilotstudio-client/package.json, packages/agents-hosting-dialogs/package.json, packages/agents-hosting-directline-namedpipes/package.json
 - Sampled source files: packages/agents-activity/src/index.ts, packages/agents-copilotstudio-client/src/index.ts, packages/agents-copilotstudio-client/src/observability/index.ts, packages/agents-hosting-dialogs/src/choices/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 8089313905856c3941988a87fd40a1d65727412060dc365842b1cdf41a5289cf
+- Evidence fingerprint: 19ea26b30c2094a7062d234eaca95b1af913b2810aef015965e6834843bc6d40
 
 ## Unverified / unknown
 

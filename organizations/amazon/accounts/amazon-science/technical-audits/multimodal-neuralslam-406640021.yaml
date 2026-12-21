@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:13:47+00:00'
+evidence_fingerprint: 43a59a183a37139a659c765c3aae4401c9349af7c1ce3031dcd162648ca5d890
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/multimodal-neuralslam
+  repository_id: 406640021
+  url: https://github.com/amazon-science/multimodal-neuralslam
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-18T23:00:50Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/multimodal-neuralslam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7f4401a0d62d28ebc7ddeb5b8d568c1f9323810
+  manifest_paths:
+  - ET/alfred/gen/ff_planner/makefile
+  source_files_inspected:
+  - ET/alfred/gen/ff_planner/main.c
+  - ET/alfred/config.py
+  - ET/alfred/data/__init__.py
+  - ET/alfred/data/create_lmdb.py
+  repository_tree:
+    status: captured
+    sha: 4e1620347d10bc9a5429118f02b21471caef98a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The code is adapted from E.T. and most training as well as data processing files are in currently in
+    the ET/notebooks folder and the et_train folder.
+  why_used: The code is adapted from E.T. and most training as well as data processing files are in currently in
+    the ET/notebooks folder and the et_train folder.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - Yacc
+    - Lex
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ET/alfred/gen/ff_planner/main.c,
+    ET/alfred/config.py, ET/alfred/data/__init__.py, ET/alfred/data/create_lmdb.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/multimodal-neuralslam/blob/main/README.md
+  path: README.md
+  blob_sha: a7f4401a0d62d28ebc7ddeb5b8d568c1f9323810
+  retrieved: true
+- type: manifest
+  path: ET/alfred/gen/ff_planner/makefile
+  blob_sha: b8ace7b81b0270276fc4ad463271ee3e8180e817
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 598816
+    C: 568481
+    Yacc: 38288
+    Lex: 5270
+    Makefile: 1465
+    Shell: 81
+- type: Git tree
+  status: captured
+  sha: 4e1620347d10bc9a5429118f02b21471caef98a4
+  truncated: false
+- type: source_file
+  path: ET/alfred/gen/ff_planner/main.c
+  blob_sha: bc3a795b52a2a53cb47c6a15bab1334c9e2b2c04
+  retrieved: true
+- type: source_file
+  path: ET/alfred/config.py
+  blob_sha: 483c86a03c5b08def8eb8725cd6150b7cdc6e905
+  retrieved: true
+- type: source_file
+  path: ET/alfred/data/__init__.py
+  blob_sha: 35b079961db15619960cb4121103a81b4adddb39
+  retrieved: true
+- type: source_file
+  path: ET/alfred/data/create_lmdb.py
+  blob_sha: 14bdaf1d806a316d2ee47983809ba127afd4c2be
+  retrieved: true

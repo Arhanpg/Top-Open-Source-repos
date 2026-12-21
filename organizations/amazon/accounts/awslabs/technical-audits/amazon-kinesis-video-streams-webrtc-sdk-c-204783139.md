@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:42:06+00:00
+- Generated: 2026-12-21T22:11:23+00:00
 
 ## Project purpose
 
@@ -83,7 +83,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: ben
 - Manifests: CMakeLists.txt, bench/CMakeLists.txt, samples/CMakeLists.txt, src/CMakeLists.txt, tst/CMakeLists.txt, scripts/profile-stats/requirements.txt
 - Sampled source files: bench/main.cpp, tst/main.cpp, src/include/com/amazonaws/kinesis/video/webrtcclient/NullableDefs.h, src/include/com/amazonaws/kinesis/video/webrtcclient/Stats.h
 - Git tree state: captured
-- Evidence fingerprint: 763e983d961aa7d6225db88ed7df668d5237b93e73e4f13a176a59f204dffdc9
+- Evidence fingerprint: a3eacf12f3e6b78eb2a0f91cec85b21686dc386b8100d09a5234095ed648e1b5
 
 ## Unverified / unknown
 

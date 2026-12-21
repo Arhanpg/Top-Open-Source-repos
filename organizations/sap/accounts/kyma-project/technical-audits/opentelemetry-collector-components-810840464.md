@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:36:51+00:00
+- Generated: 2026-12-21T22:15:32+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, otel-collector/Dockerfile, cmd/otelkymacol/Makefile, internal/k8sconfig/go.mod, internal/k8sconfig/Makefile
 - Sampled source files: hack/scripts/check_artifacts_existence.sh, hack/scripts/check_release_tag.sh, hack/scripts/create_branch_and_tag.sh, internal/components/components.go
 - Git tree state: captured
-- Evidence fingerprint: 7120683617101aae20cdcf40764d3df25c7d213ae1161cf3cf60a0715927f94a
+- Evidence fingerprint: 6103e4a2802146b98662bebe1d88ebde1336e19f84850b4697e4f65438b5a454
 
 ## Unverified / unknown
 

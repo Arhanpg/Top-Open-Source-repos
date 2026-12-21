@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:59:09+00:00'
-evidence_fingerprint: 2768ad864d16d68d9819a357e3485eff9440bdd20ee610b05044c982f98e3b8e
+generated_at: '2026-12-21T22:27:58+00:00'
+evidence_fingerprint: 163d745f02bee96e248f2781909054b38111e47de9e0c121963563402a7da5d2
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -47,7 +47,15 @@ analysis:
     transformation.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - HTML
+    - CSS
+    - Dockerfile
+    - TeX
+    - Mermaid
     frameworks_and_libraries: []
     dependencies:
     - '@playwright/test'
@@ -179,7 +187,15 @@ evidence_sources:
   blob_sha: 26299c429aef38e8683857a80169d9c18bd94d31
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 3812861
+    Python: 3245359
+    JavaScript: 571707
+    HTML: 246878
+    CSS: 58378
+    Dockerfile: 6365
+    TeX: 3681
+    Mermaid: 3062
 - type: Git tree
   status: captured
   sha: a4eacbcad278298e82ee65910772bdd067ddb7a0

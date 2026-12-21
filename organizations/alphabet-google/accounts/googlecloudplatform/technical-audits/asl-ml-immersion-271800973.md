@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:33:10+00:00
+- Generated: 2026-12-21T22:10:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, asl_core/pyproject.toml, asl_core/requirements.txt, asl_genai/pyproject.toml, asl_genai/requirements.txt, asl_mlops/pyproject.toml
 - Sampled source files: asl_mlops/notebooks/intro_to_docker/labs/src/app.js, asl_mlops/notebooks/intro_to_docker/labs/src/server.js, asl_mlops/notebooks/intro_to_docker/solutions/src/app.js, asl_mlops/notebooks/intro_to_docker/solutions/src/server.js
 - Git tree state: captured
-- Evidence fingerprint: cc37dd522ca92833e6c52562087530f8a9df89c4bee9ffd6a9f6dd83ef10c010
+- Evidence fingerprint: db775ad626fd2ded7bd06108f620e72d9928d902f83efcdbc3feb7765bc0eee8
 
 ## Unverified / unknown
 

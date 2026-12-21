@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:33:53+00:00'
+evidence_fingerprint: 1c59c04def6c4a01a5e48e180980acb444740ff173a201bb3668750e572f6f2c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ndcb
+  repository_id: 1464502648
+  url: https://github.com/amazon-science/ndcb
+  description: 'NDCB (EACL 2027): Benchmarking Normative–Descriptive Calibration in LLMs across 697 matched-pair
+    scenarios.'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T19:42:20Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/ndcb/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b48cbe9cbd8fa58083d9331a7cad1436fad6e24
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/ndcb/cli.py
+  - src/ndcb/__init__.py
+  - src/ndcb/client.py
+  - src/ndcb/dataset.py
+  repository_tree:
+    status: captured
+    sha: 2bb5d266739c8ae8f81d435b6d7f64437504b8ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This code is being released solely for academic and scientific reproducibility purposes, in support
+    of the methods and findings described in the associated publication. Pull requests are not being accepted in
+    order to maintain the code exactly as it was used in the paper.'
+  why_used: 'NDCB (EACL 2027): Benchmarking Normative–Descriptive Calibration in LLMs across 697 matched-pair scenarios.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - httpx
+    - numpy
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ndcb/cli.py, src/ndcb/__init__.py,
+    src/ndcb/client.py, src/ndcb/dataset.py'
+  setup_and_usage:
+  - 'Quickstart: no AWS needed: You need an OpenAI-compatible endpoint for the model under test (OpenAI, a'
+  - 'Quickstart: no AWS needed: hosted provider, or your own vLLM/Ollama server) and an Anthropic API key for'
+  - 'Quickstart: no AWS needed: the judge. This runs 10 scenarios per domain as a smoke test:'
+  - 'Quickstart: no AWS needed: pip install "ndcb @ git+https://github.com/amazon-science/ndcb" && ndcb download'
+  - 'Quickstart: no AWS needed: ndcb run --api openai --base-url http://localhost:8000/v1 --api-key EMPTY \'
+  - 'Quickstart: no AWS needed: --model Qwen/Qwen3-32B --out runs/quickstart --limit 10'
+  - 'Quickstart: no AWS needed: ANTHROPIC_API_KEY=sk-ant-... ndcb judge --api anthropic --judge-model claude-fable-5-2
+    --out runs/quickstart'
+  - 'Quickstart: no AWS needed: ndcb score --out runs/quickstart'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ndcb/blob/main/README.md
+  path: README.md
+  blob_sha: 3b48cbe9cbd8fa58083d9331a7cad1436fad6e24
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e253192aa863f970d011f51749f8689f03ec37e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 145529
+    Shell: 4234
+- type: Git tree
+  status: captured
+  sha: 2bb5d266739c8ae8f81d435b6d7f64437504b8ec
+  truncated: false
+- type: source_file
+  path: src/ndcb/cli.py
+  blob_sha: 0f30ce5e26eb7dd4b1f73849fd5afe37327ad9ce
+  retrieved: true
+- type: source_file
+  path: src/ndcb/__init__.py
+  blob_sha: 5b4a5341883e9a2e7388f7b751ab662882139107
+  retrieved: true
+- type: source_file
+  path: src/ndcb/client.py
+  blob_sha: 7a637e73247e5af1264b1ba36bad4af63445ba25
+  retrieved: true
+- type: source_file
+  path: src/ndcb/dataset.py
+  blob_sha: dbaf41c5153316dfe72159d3c4c5766096006730
+  retrieved: true

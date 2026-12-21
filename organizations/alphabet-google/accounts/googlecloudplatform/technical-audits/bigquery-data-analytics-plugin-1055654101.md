@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:15:11+00:00
+- Generated: 2026-12-21T22:21:38+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: evals/substitute_env.py, scripts/adc-headers.sh
 - Git tree state: captured
-- Evidence fingerprint: 6826ff9814a4e57c11ab4b72fe9cb032f96d3e1ee4df6e3e1d8c53b6b1e0cdd4
+- Evidence fingerprint: ebd8f8aa3f2ea22c6ddc6c7fdc084a37afad17918155a13712bef50565716e94
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:57:26+00:00
+- Generated: 2026-12-21T22:17:56+00:00
 
 ## Project purpose
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md
-- README SHA: 85ec9e829bc1343cb929ba52655259cdea842fbd
+- README SHA: 58775668e78c9c8cd6452e660a3799fb9e23bf43
 - Manifests: pyproject.toml, requirements.txt, setup.py, 3rdparty/CMakeLists.txt, agent-flow/pyproject.toml, cpp/CMakeLists.txt
 - Sampled source files: scripts/attribution/sbom/src/trtllm_sbom/cli.py, agent-flow/agent_flow/workflows/agent_team/cli.py, agent-flow/agent_flow/workflows/modeling_bringup/cli.py, agent-flow/agent_flow/workflows/perf_analyze/cli.py
 - Git tree state: captured
-- Evidence fingerprint: b163379dc171c8cdea7035301a05bf2644b9af2458e2600d946f23a3b91b175c
+- Evidence fingerprint: 931b98bb019d9fee47bbb7db29943e1b1a04f1bc2c5ef1b6085fb71c57672858
 
 ## Unverified / unknown
 

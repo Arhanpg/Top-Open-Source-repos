@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:45:43+00:00
+- Generated: 2026-12-21T22:22:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Makefile, docs/Makefile, docs/requirements.txt, lib/CMakeLists.txt, perftests/CMakeLists.txt
 - Sampled source files: products/llbuild/main.cpp, products/swift-build-tool/main.cpp, products/ui/llbuildui/app.py, lib/Analysis/CriticalBuildPath.swift
 - Git tree state: captured
-- Evidence fingerprint: ec841e417b08cb1995582dedd18866ccadeea078c525048d0fad6f4358f5d178
+- Evidence fingerprint: 3014b005897b545c6fa496016930ff56310c9cac8820fa7bafac29088d54c261
 
 ## Unverified / unknown
 

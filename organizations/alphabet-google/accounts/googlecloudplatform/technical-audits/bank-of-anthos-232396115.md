@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:42:17+00:00
+- Generated: 2026-12-21T22:19:00+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pom.xml, src/frontend/Dockerfile, src/frontend/pyproject.toml, src/ledgermonolith/pom.xml, src/loadgenerator/Dockerfile
 - Sampled source files: src/frontend/static/scripts/index.js, .github/workflows/ui-tests/cypress/support/index.js, src/accounts/accounts-db/initdb/1-load-testdata.sh, src/accounts/contacts/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: e8c519cd1779155b6d192d527f3f5dc0a8f9e09ba29c2cc4ca725a3e1107cc82
+- Evidence fingerprint: ac4cc63677aa2302f595002985268e66233166b3fbbedd8336c2911b9679ade1
 
 ## Unverified / unknown
 

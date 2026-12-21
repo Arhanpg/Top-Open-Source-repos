@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:50:28+00:00
+- Generated: 2026-12-21T22:27:09+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No setup information established.
 - Manifests: pyproject.toml
 - Sampled source files: assisted_log_enabler.py, subfunctions/ALE_cleanup_single.py, subfunctions/ALE_dryrun_multi.py, subfunctions/ALE_dryrun_single.py
 - Git tree state: captured
-- Evidence fingerprint: 12538320dc514c7ffa1daba708cc6512307a80e55c23086037cdf1a46e8bb22e
+- Evidence fingerprint: 10d6d1b695d41905d9319eed70d9d3f3e95b0c85450a2e5187813adeaa39f16e
 
 ## Unverified / unknown
 

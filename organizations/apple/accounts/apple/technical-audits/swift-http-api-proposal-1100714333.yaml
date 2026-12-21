@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T02:46:35+00:00'
-evidence_fingerprint: 99edc151f6b15e7525f1abfda0d39467e1152454579a039a08d68b3d71fe0742
+generated_at: '2026-12-21T22:27:25+00:00'
+evidence_fingerprint: 2de479aab59e866b7f24a063b2f166637d2d1d2ffce115f50a64a893f12d88ab
 repository_metadata:
   company: Apple
   account: apple
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-02T23:21:09Z'
-  stars: 72
+  pushed_at: '2026-12-16T18:36:33Z'
+  stars: 75
   readme_url: https://github.com/apple/swift-http-api-proposal/blob/main/README.md
   readme_path: README.md
   readme_sha: 42a40afcdf048e8834cca698b73e683d87f5753d
@@ -23,11 +23,11 @@ repository_metadata:
   source_files_inspected:
   - Sources/HTTPAPIs/Server/HTTPResponseSender.swift
   - Sources/HTTPAPIs/Server/HTTPServer.swift
+  - Sources/HTTPAPIs/Server/HTTPServerCapability+HTTPVersion.swift
   - Sources/HTTPAPIs/Server/HTTPServerCapability+RequestContext.swift
-  - Sources/HTTPAPIs/Server/HTTPServerClosureRequestHandler.swift
   repository_tree:
     status: captured
-    sha: ac8c0ae01d20a161042547446064137e600d529a
+    sha: 0937e96fe95d4d8091adcc4cb6ef14cfc27a087b
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,8 +47,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sources/HTTPAPIs/Server/HTTPResponseSender.swift,
-    Sources/HTTPAPIs/Server/HTTPServer.swift, Sources/HTTPAPIs/Server/HTTPServerCapability+RequestContext.swift,
-    Sources/HTTPAPIs/Server/HTTPServerClosureRequestHandler.swift'
+    Sources/HTTPAPIs/Server/HTTPServer.swift, Sources/HTTPAPIs/Server/HTTPServerCapability+HTTPVersion.swift, Sources/HTTPAPIs/Server/HTTPServerCapability+RequestContext.swift'
   setup_and_usage:
   - 'Usage: The APIs are designed around streaming HTTP bodies using the AsyncReader'
   - 'Usage: and CallerAsyncWriter protocols. Both client and server support full bidirectional'
@@ -67,10 +66,10 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Swift: 284377
+    Swift: 285639
 - type: Git tree
   status: captured
-  sha: ac8c0ae01d20a161042547446064137e600d529a
+  sha: 0937e96fe95d4d8091adcc4cb6ef14cfc27a087b
   truncated: false
 - type: source_file
   path: Sources/HTTPAPIs/Server/HTTPResponseSender.swift
@@ -81,10 +80,10 @@ evidence_sources:
   blob_sha: 1cdd387ab6d50437a8cb5dfaa8e1a44abe4d480d
   retrieved: true
 - type: source_file
-  path: Sources/HTTPAPIs/Server/HTTPServerCapability+RequestContext.swift
-  blob_sha: 0da8039a154f32bb5c1d57c1726f148589000ea0
+  path: Sources/HTTPAPIs/Server/HTTPServerCapability+HTTPVersion.swift
+  blob_sha: 2b5e23f3bb4b040e82ed783ac091ef30370b3908
   retrieved: true
 - type: source_file
-  path: Sources/HTTPAPIs/Server/HTTPServerClosureRequestHandler.swift
-  blob_sha: 4ba5c9f49e3ff415773ab176afdb4cc646376a11
+  path: Sources/HTTPAPIs/Server/HTTPServerCapability+RequestContext.swift
+  blob_sha: 0da8039a154f32bb5c1d57c1726f148589000ea0
   retrieved: true

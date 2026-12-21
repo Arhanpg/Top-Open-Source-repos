@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:48:53+00:00
+- Generated: 2026-12-21T22:34:49+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: scripts/add-no-data-messages.js, scripts/add-show-analytics.js, scripts/add-show-export-to-excel.js, scripts/analyze-workbook.js
 - Git tree state: captured
-- Evidence fingerprint: 1cdbee4e6bc6b1e189b0e703108ac035f8a92687deab82ef55297b93dd1e6255
+- Evidence fingerprint: 69e074d922c64a8b423f81649284c4b8d93863ddce5fdff255ac37adb3a7e360
 
 ## Unverified / unknown
 

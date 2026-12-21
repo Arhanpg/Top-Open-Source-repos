@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:51:02+00:00
+- Generated: 2026-12-21T22:21:55+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws/aws-advanced-ruby-driver-wrapper/blob/main/README.md
-- README SHA: 2caee1a998ec5b0f76793d16ad2f4491c9e90a2f
+- README SHA: b271b472b066f9637ebb314ad579897caa1953fc
 - Manifests: Gemfile, spec/integration/host/build.gradle.kts
 - Sampled source files: lib/aws_advanced_ruby_driver_wrapper.rb, lib/aws_advanced_ruby_driver_wrapper/active_record/aws_action_cable_postgresql_support.rb, lib/aws_advanced_ruby_driver_wrapper/active_record/aws_connection_handler.rb, lib/aws_advanced_ruby_driver_wrapper/active_record/aws_mysql2_adapter.rb
 - Git tree state: captured
-- Evidence fingerprint: 55c2d7555d675b3b4d6e359138fa3e55f75de825729e803c515b9759bc19c841
+- Evidence fingerprint: 3609d24b2d8af0459124b10198b9bc694110415c6cf55cdb0f989078b3928a9c
 
 ## Unverified / unknown
 

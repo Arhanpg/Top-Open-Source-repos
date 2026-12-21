@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:17:54+00:00
+- Generated: 2026-12-21T22:25:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: site/kernel-search/package.json
 - Sampled source files: site/kernel-search/app.js, MobilityAgent/hotfix_install.sh, MobilityAgent/OS_details.sh, scripts/build_kernel_index.py
 - Git tree state: captured
-- Evidence fingerprint: 0a48958f9374c56ad3d621b78d8e0e113f0568b66351ff72a2906f715d675c11
+- Evidence fingerprint: 8235f9a91d4c87d59cdeaad5e0c6d9b08954a6dabf132a489933c6b318dd2d71
 
 ## Unverified / unknown
 

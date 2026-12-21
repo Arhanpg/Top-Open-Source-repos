@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:38:10+00:00
+- Generated: 2026-12-21T22:11:08+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, benchmarks/build.gradle.kts, buildSrc/build.gradle.kts, wrapper/build.gradle.kts, examples/AWSDriverExample/build.gradle.kts, examples/DBCPExample/build.gradle.kts
 - Sampled source files: benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/ConnectionPluginManagerBenchmarks.java, benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/ConnectionUrlParserBenchmarks.java, benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/EfmContentionBenchmarks.java, benchmarks/src/jmh/java/software/amazon/jdbc/benchmarks/EfmSoakHarness.java
 - Git tree state: captured
-- Evidence fingerprint: ca2e0a3db2a217492ed989df6132361e8f8bddfa2d41c0f8e179eaa95c9dfc7c
+- Evidence fingerprint: ff59f49983af3c0ce761e0c185861e843aefc213f1e898fb5e821b4d6d976d6d
 
 ## Unverified / unknown
 

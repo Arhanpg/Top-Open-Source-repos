@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:05:12+00:00
+- Generated: 2026-12-21T22:22:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .github/actions/Dockerfile, DataConnectors/AWS-CloudTrail-AzureFunction/requirements.txt, DataConnectors/AWS-S3-AzureFunction/requirements.txt, DataConnectors/AWS-SecurityHubFindings/requirements.txt, DataConnectors/microsoft-logstash-output-azure-loganalytics/Gemfile
 - Sampled source files: Solutions/IPinfo/Data Connectors/Core/AzureFunctionIPinfoCore/main.py, Solutions/Auth0/Data Connectors/Auth0Connector/main.py, Solutions/Box/Data Connectors/AzureFunctionBox/main.py, Solutions/Cisco Secure Endpoint/Data Connectors/AzureFunctionCiscoSecureEndpoint/main.py
 - Git tree state: captured
-- Evidence fingerprint: d8c1de3b3f0a3900c610d36820666266440507f64596d96b455f4850dc306c87
+- Evidence fingerprint: 0b5585349fb1ac30181c3127f1a72036b4ef46f1667413e5d13f3af80542df6b
 
 ## Unverified / unknown
 

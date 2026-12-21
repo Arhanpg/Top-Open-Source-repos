@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:22:17+00:00
+- Generated: 2026-12-21T22:34:17+00:00
 
 ## Project purpose
 
@@ -74,7 +74,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: composer.json, example/composer.json
 - Sampled source files: example/src/alternatives/manual_token/manual_token.php, example/src/example_preferred.php, src/AuroraDsql.php, src/DsqlConfig.php
 - Git tree state: captured
-- Evidence fingerprint: 7b8531457b3b8620363bffe261435df6e858d178e00e4c716a03d6c827198f62
+- Evidence fingerprint: 9a4acb79c64f7336e1acbbf1e8212de2c39ee3ca3d0aa808a404d96ec85b51db
 
 ## Unverified / unknown
 

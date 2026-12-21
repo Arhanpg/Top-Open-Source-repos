@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:47:17+00:00
+- Generated: 2026-12-21T22:24:43+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, requirements.txt, frontend/package.json, backend/ecs_tasks/delete_files/Dockerfile, backend/ecs_tasks/delete_files/requirements.txt
 - Sampled source files: frontend/src/App.js, frontend/src/components/help/index.js, frontend/src/components/pages/index.js, frontend/src/index.js
 - Git tree state: captured
-- Evidence fingerprint: e5e822404f017c8deca0a22518a93116b7ba92ec1d4cefae14c30412eed970ec
+- Evidence fingerprint: c59a5010eb5c496b1f6cefc91d5e0e58273eb88bf6efd78cc456b1b70edcefb1
 
 ## Unverified / unknown
 

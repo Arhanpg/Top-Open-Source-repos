@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:44:21+00:00
+- Generated: 2026-12-21T22:27:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: cdkecrdeployment/go.mod
 - Sampled source files: cdkecrdeployment/main.go, cdkecrdeployment/DockerImageName.go, cdkecrdeployment/DockerImageName__checks.go, cdkecrdeployment/DockerImageName__no_checks.go
 - Git tree state: captured
-- Evidence fingerprint: 541ce93c34a95ef00da199ac8bbdcec050ef0624cdf69e8f9cd9e2cddf2b7727
+- Evidence fingerprint: 2f64e3a728f37722dc301be48a113f893ed771faa029e562439d5c2e977e55dc
 
 ## Unverified / unknown
 

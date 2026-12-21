@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:27:35+00:00
+- Generated: 2026-12-21T22:31:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: v1/dataflow-worker/Dockerfile, v1/dataflow-worker/requirements.txt, v2/cloud-run-orchestrator/Dockerfile, v2/cloud-run-orchestrator/requirements.txt, v1/dataflow-worker/cloud-run-gcs-trigger/requirements.txt, v1/dataflow-worker/cloud-run-insights-trigger/requirements.txt
 - Sampled source files: v1/dataflow-worker/cloud-run-gcs-trigger/main.py, v1/dataflow-worker/cloud-run-insights-trigger/main.py, v1/dataflow-worker/main.py, v2/cloud-run-orchestrator/main.py
 - Git tree state: captured
-- Evidence fingerprint: d6a86c4630e9e5328febb52f485b02b343f6ce2eb1b80ea2777d52732b4673ed
+- Evidence fingerprint: 8ce2b305236846b817d87242b58569784c62672635791845e829066386eeb22a
 
 ## Unverified / unknown
 

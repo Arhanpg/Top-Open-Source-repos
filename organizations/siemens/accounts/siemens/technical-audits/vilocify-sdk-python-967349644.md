@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:59:49+00:00
+- Generated: 2026-12-21T22:23:47+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: vilocify/cli.py, scripts/lint.sh, scripts/release.sh, vilocify/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 03e4cf22ba4abd6e98f8a108e0c13a2017d1234cc4fe65e8c541406530a83629
+- Evidence fingerprint: adf156f1f4788b76508185d5340e44a4d0bc48af54c87505d73240f09ffb6e9d
 
 ## Unverified / unknown
 

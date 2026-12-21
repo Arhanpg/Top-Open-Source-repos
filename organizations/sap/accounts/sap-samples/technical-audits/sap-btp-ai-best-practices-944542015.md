@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:59:42+00:00
+- Generated: 2026-12-21T22:15:48+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Jupyter Notebook, Python, JavaScript, CSS, HTML, TypeScript, Linear Programming, Shell, CAP CDS, Java, Mermaid, Procfile, Dockerfile
+- Languages: Jupyter Notebook, Python, JavaScript, CSS, TypeScript, HTML, Linear Programming, Shell, CAP CDS, Java, Mermaid, Procfile, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @cap-js/cds-typer, @cap-js/cds-types, @cap-js/hana, @cap-js/sqlite, @sap-cloud-sdk/http-client, @sap-cloud-sdk/resilience, @sap-cloud-sdk/util, @sap/cds, @sap/cds-dk, @sap/xssec, @types/node, Pillow, PyMuPDF, PyPDF2, aioboto3, aiofiles, ajv, altair, bs4, cds-plugin-ui5, express, fastapi, generative-ai-hub-sdk, google-api-core, google-auth, google-cloud-aiplatform, grpcio, hdb, hdbcli, httpx, langchain, langchain_community, langchain_openai, matplotlib, mbt, networkx, openpyxl, pandas, pathlib2, pdfplumber, plotly, psutil, pulp, pydantic, python-dotenv, python-multipart, reportlab, rimraf, sap-ai-sdk-gen, scipy, st-link-analysis, streamlit, tabulate, tiktoken, tsx, typescript, uvicorn, wheel, xlrd
 - Build/package tools: npm-compatible manifest, pip requirements file
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: use-cases/ai-log-analyzer/package.json, use-cases/intelligent-procurement-assistant-with-contracts/requirements.txt, use-cases/intelligent-procurement-assistant/requirements.txt, use-cases/purchase-order-extractor/package.json, use-cases/rfqx-doc-analysis-utilities/requirements.txt, use-cases/vendor-selection-optimization/requirements.txt
 - Sampled source files: best-practices/generative-ai/access-to-generative-ai-models/typescript/src/index.ts, best-practices/generative-ai/content-filtering/typescript/src/server.ts, best-practices/generative-ai/data-masking/typescript/src/server.ts, best-practices/generative-ai/prompt-registry/typescript/src/server.ts
 - Git tree state: captured
-- Evidence fingerprint: 59df522829a3a5b5276116c13529e09dee7013e7f7f4441bea18f55f8835fd1a
+- Evidence fingerprint: 674e84cf366dce8659f92787b7bb490175a2111c4e78830c28f1856faeccfa56
 
 ## Unverified / unknown
 

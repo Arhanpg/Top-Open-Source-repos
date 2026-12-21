@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-19T14:27:35+00:00'
-evidence_fingerprint: d6a86c4630e9e5328febb52f485b02b343f6ce2eb1b80ea2777d52732b4673ed
+generated_at: '2026-12-21T22:31:22+00:00'
+evidence_fingerprint: 8ce2b305236846b817d87242b58569784c62672635791845e829066386eeb22a
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-04-11T19:06:10Z'
-  stars: 2
+  pushed_at: '2026-12-18T23:20:33Z'
+  stars: 3
   readme_url: https://github.com/GoogleCloudPlatform/ccaas-audio-redaction/blob/main/README.md
   readme_path: README.md
   readme_sha: 8d7cde2a6d80deea199b26d271a91342b5abecf3
@@ -33,7 +33,7 @@ repository_metadata:
   - v2/cloud-run-orchestrator/main.py
   repository_tree:
     status: captured
-    sha: c89fdcae2a235cf08a8331d0ae96a3127b19b9f5
+    sha: c8a826e2ee06959251b855a430d20723053a23c9
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -96,7 +96,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: v2/cloud-run-orchestrator/requirements.txt
-  blob_sha: 2a220bc9650ee2c428023a4381f4fb7a89ca1de2
+  blob_sha: 4e7f343e66c375794b1d80f39a0829d5daa9ca6c
   retrieved: true
 - type: manifest
   path: v1/dataflow-worker/cloud-run-gcs-trigger/requirements.txt
@@ -108,12 +108,12 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 42587
-    HCL: 16881
+    Python: 62903
+    HCL: 17773
     Dockerfile: 2411
 - type: Git tree
   status: captured
-  sha: c89fdcae2a235cf08a8331d0ae96a3127b19b9f5
+  sha: c8a826e2ee06959251b855a430d20723053a23c9
   truncated: false
 - type: source_file
   path: v1/dataflow-worker/cloud-run-gcs-trigger/main.py
@@ -129,5 +129,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: v2/cloud-run-orchestrator/main.py
-  blob_sha: 3172649fe99e0cb21e26db6ad339700ef43a450a
+  blob_sha: d52ce58c98bb298c28d31d8281f62554976e800d
   retrieved: true

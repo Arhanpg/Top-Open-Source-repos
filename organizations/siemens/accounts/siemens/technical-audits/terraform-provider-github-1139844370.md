@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:14:49+00:00
+- Generated: 2026-12-21T22:21:16+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, vendor/google.golang.org/grpc/Makefile, vendor/github.com/hashicorp/go-multierror/Makefile, vendor/github.com/hashicorp/go-retryablehttp/Makefile, vendor/github.com/hashicorp/terraform-json/Makefile, vendor/github.com/vmihailenco/msgpack/Makefile
 - Sampled source files: main.go, github/acc_test.go, github/apps.go, github/apps_test.go
 - Git tree state: captured
-- Evidence fingerprint: 6f358f5064cec1c317ded7a5d9bde5de386cae7011a14fb188ad1a2bbae09ae5
+- Evidence fingerprint: 02a86e7eb46a45632177a252130a87f5d7865de3c49aa6b5fa5ae2b3b3209a2a
 
 ## Unverified / unknown
 

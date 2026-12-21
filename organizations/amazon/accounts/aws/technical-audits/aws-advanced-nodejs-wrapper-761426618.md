@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:41:26+00:00
+- Generated: 2026-12-21T22:13:55+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, examples/javascript_example/package.json, examples/prisma_example/package.json, examples/typescript_example/package.json, tests/integration/host/build.gradle.kts
 - Sampled source files: common/lib/index.ts, mysql/lib/index.ts, pg/lib/index.ts, index.ts
 - Git tree state: captured
-- Evidence fingerprint: 7cf30fb7aaefc68d4ff9e530b57e09bb1afd9ebf81b5e1ca78814bdac92ca0e5
+- Evidence fingerprint: 286b3efb272d04c5505a2358b9b48007788683c62e1cb8c5d26971b8afbfa79a
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T08:49:46+00:00'
-evidence_fingerprint: 146d50240008a903a38f16c01ab08142e34abce51ce3cde2f109e80d2442baf2
+generated_at: '2026-12-21T22:34:03+00:00'
+evidence_fingerprint: 50640fe94b72a72c277ee25ada54cf6905be9a9f731e29c870e246354beec67d
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T11:26:42Z'
-  stars: 13003
+  pushed_at: '2026-12-19T16:12:27Z'
+  stars: 13006
   readme_url: https://github.com/aws/aws-cdk/blob/main/README.md
   readme_path: README.md
   readme_sha: 5b31e7346c7cb26ed77fbeb83fe005d8018663fd
@@ -33,7 +33,7 @@ repository_metadata:
   - packages/@aws-cdk/aws-applicationsignals-alpha/lib/index.ts
   repository_tree:
     status: captured
-    sha: dd51b1e73b8d0407cd5df6faa9ff2628fa730d9a
+    sha: 41662c4cd98e83c2cc1976b30431817ba86c5344
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -152,7 +152,6 @@ analysis:
     - jsii-rosetta
     - jsonschema
     - lambda-tester
-    - lerna
     - lodash
     - mime-types
     - minimatch
@@ -168,7 +167,6 @@ analysis:
     - ts-mock-imports
     - ts-node
     - typescript
-    - typescript-json-schema
     - yaml
     - yargs
     build_and_package_tools:
@@ -199,7 +197,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: d051295a65d8131b7f0dc099491d7605bd57a765
+  blob_sha: 56da01e1316f495c1e462c3a455a1e4c909950ad
   retrieved: true
 - type: manifest
   path: .devcontainer/Dockerfile
@@ -207,7 +205,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/aws-cdk-lib/package.json
-  blob_sha: 62964760b13cb422bbca40767985d083da60500d
+  blob_sha: 55a02263eca56681764edbea30ac3df507d46ba4
   retrieved: true
 - type: manifest
   path: packages/awslint/package.json
@@ -215,18 +213,18 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/@aws-cdk-testing/framework-integ/package.json
-  blob_sha: 93adec74f870b13edfbcfe2aa14cfebf1c152de1
+  blob_sha: 00b6fa93943b7ea5fbb7fb87277c88529a5402f3
   retrieved: true
 - type: manifest
   path: packages/@aws-cdk/app-staging-synthesizer-alpha/package.json
-  blob_sha: f9ea7b7bb1501ff5a9788442268e585eaeff112a
+  blob_sha: 7e96ee784b905f6d75eb51ef9eb8a0611e1ebfaf
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 43255870
-    JavaScript: 253660
-    Python: 252791
-    Shell: 78257
+    TypeScript: 43141427
+    JavaScript: 310280
+    Python: 250088
+    Shell: 73982
     Dockerfile: 13363
     Open Policy Agent: 7338
     Alloy: 6348
@@ -238,7 +236,7 @@ evidence_sources:
     Batchfile: 127
 - type: Git tree
   status: captured
-  sha: dd51b1e73b8d0407cd5df6faa9ff2628fa730d9a
+  sha: 41662c4cd98e83c2cc1976b30431817ba86c5344
   truncated: false
 - type: source_file
   path: packages/@aws-cdk/app-staging-synthesizer-alpha/lib/index.ts
@@ -246,7 +244,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: packages/@aws-cdk/aws-amplify-alpha/lib/app.ts
-  blob_sha: c832750fb7093fbbe4f473f326093a6bf4ce1c5c
+  blob_sha: 0c47f4106622e5ecaf8eac715e57c4431b69f16b
   retrieved: true
 - type: source_file
   path: packages/@aws-cdk/aws-amplify-alpha/lib/index.ts

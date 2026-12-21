@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:45:34+00:00
+- Generated: 2026-12-21T22:22:28+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CCryptoBoringSSL/CMakeLists.txt, Sources/Crypto/CMakeLists.txt, Sources/CryptoBoringWrapper/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/Benchmarks.swift, Benchmarks/Package.swift, Package.swift, scripts/build-asm.py
 - Git tree state: captured
-- Evidence fingerprint: e6941ed91bb3e014c96b35552005e6720dda75c1feca304db15ee8d926b590f7
+- Evidence fingerprint: b2ab20a3ddf91e718d3b0c1075a5d097fc54e5dd30c495f15770b3d8fb904350
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:07:06+00:00
+- Generated: 2026-12-21T22:18:51+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/google/agents-cli-extensions/blob/main/README.md
-- README SHA: 2090475996fd5d23c9fcd510c50c0e9050e57db2
+- README SHA: fe26f548321e2ac7e09fb0d124d2901cf291cc14
 - Manifests: Makefile, pyproject.toml, core/claude/template/Dockerfile, core/claude/template/pyproject.toml, core/langchain/template/pyproject.toml
 - Sampled source files: core/claude/template/app/__init__.py, core/claude/template/app/agent.py, core/claude/template/app/app_utils/a2a.py, core/claude/template/app/app_utils/agent_platform_sessions.py
 - Git tree state: captured
-- Evidence fingerprint: 1614d1392aacf033631329095e51d776b9acae27d3940be4ef41a7e6f83b19d8
+- Evidence fingerprint: 5cc27262f1e7202c9ab0d62c2af67c3d76cda80f6d8bfe32434c81b4d853f1aa
 
 ## Unverified / unknown
 

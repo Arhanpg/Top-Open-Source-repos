@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:20:09+00:00
+- Generated: 2026-12-21T22:31:54+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: nod
 - Manifests: node/drizzle/package.json, node/prisma/package.json, python/django/pyproject.toml, python/django/setup.py, python/sqlalchemy/pyproject.toml, python/tortoise-orm/pyproject.toml
 - Sampled source files: node/drizzle/src/cli/index.ts, node/drizzle/src/index.ts, node/prisma/src/cli/index.ts, dotnet/ef-core/src/Amazon.AuroraDsql.EntityFrameworkCore/Extensions/DsqlDbContextOptionsExtensions.cs
 - Git tree state: captured
-- Evidence fingerprint: ff5dc7a2259b4d7e370b7a6a1880065271a660a1b112f74b3cb200d84d1ace99
+- Evidence fingerprint: cab84d89bb2b543a49d2ad76616e236ddd6c7520d902a4487175a149077b867e
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:40:33+00:00
+- Generated: 2026-12-21T22:26:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, site/package.json
 - Sampled source files: site/src/components/ConfigBuilder/index.js, site/src/components/WrapperSwitcher/index.js, site/src/pages/index.js, site/src/clientModules/hashScroll.js
 - Git tree state: captured
-- Evidence fingerprint: 6acdc9a6b60f37988d3dd74379c32cb23ccabcdabaa15523d408127e6364548d
+- Evidence fingerprint: 6608803a3c8adf194bbb7f54a9b4ad03651ecf59162b986c1baab836d81d5d15
 
 ## Unverified / unknown
 

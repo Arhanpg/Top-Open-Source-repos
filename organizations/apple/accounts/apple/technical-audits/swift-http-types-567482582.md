@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:55:10+00:00
+- Generated: 2026-12-21T22:32:09+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/HTTPFieldsBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingBenchmarks.swift, Benchmarks/Benchmarks/HTTPFieldsBenchmarks/HTTPFieldsScalingFixtures.swift, Benchmarks/Benchmarks/HTTPTypesFoundationBenchmarks/Benchmarks.swift
 - Git tree state: captured
-- Evidence fingerprint: 3734b483647f95fd990c3328d79bb2fd589511dd05c86cde3bfd4104d8b02da7
+- Evidence fingerprint: dabaca411b4d7da50d5fa6a3ad21a1d962f3d98887bbe39ef45c46fcd2ce5e41
 
 ## Unverified / unknown
 

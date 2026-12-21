@@ -1,0 +1,215 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:34:09+00:00'
+evidence_fingerprint: bb7aae35ae891b0d0ce80eaca7c0fc1804df653505866ef0c203054174a0eb70
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-classroom-demo
+  repository_id: 251756314
+  url: https://github.com/aws-samples/amazon-chime-sdk-classroom-demo
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-17T14:25:32Z'
+  stars: 113
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-classroom-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7650223423ebaf2010349506df555631769d5abf
+  manifest_paths:
+  - package.json
+  - app/package.json
+  source_files_inspected:
+  - serverless/src/index.js
+  - app/chime/ChimeSdkWrapper.ts
+  - app/components/App.tsx
+  - app/components/Chat.tsx
+  repository_tree:
+    status: captured
+    sha: 3132e2c8e58483f743e46ffa3c59a97d66367d07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo shows how to use the Amazon Chime SDK to build an online classroom in Electron and React. This
+    demo will ship two packages to the end user, one for windows and another one for mac.
+  why_used: This demo shows how to use the Amazon Chime SDK to build an online classroom in Electron and React.
+    This demo will ship two packages to the end user, one for windows and another one for mac.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - CSS
+    - JavaScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-proposal-decorators'
+    - '@babel/plugin-proposal-do-expressions'
+    - '@babel/plugin-proposal-export-default-from'
+    - '@babel/plugin-proposal-export-namespace-from'
+    - '@babel/plugin-proposal-function-bind'
+    - '@babel/plugin-proposal-function-sent'
+    - '@babel/plugin-proposal-json-strings'
+    - '@babel/plugin-proposal-logical-assignment-operators'
+    - '@babel/plugin-proposal-nullish-coalescing-operator'
+    - '@babel/plugin-proposal-optional-chaining'
+    - '@babel/plugin-proposal-pipeline-operator'
+    - '@babel/plugin-proposal-throw-expressions'
+    - '@babel/plugin-syntax-dynamic-import'
+    - '@babel/plugin-syntax-import-meta'
+    - '@babel/plugin-transform-react-constant-elements'
+    - '@babel/plugin-transform-react-inline-elements'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@babel/register'
+    - '@fortawesome/fontawesome-free'
+    - '@hot-loader/react-dom'
+    - '@teamsupercell/typings-for-css-modules-loader'
+    - '@types/classnames'
+    - '@types/history'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-modal'
+    - '@types/react-redux'
+    - '@types/react-router'
+    - '@types/react-router-dom'
+    - '@types/react-test-renderer'
+    - '@types/redux-logger'
+    - '@types/sinon'
+    - '@types/tapable'
+    - '@types/vfile-message'
+    - '@types/webpack'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - amazon-chime-sdk-js
+    - babel-core
+    - babel-eslint
+    - babel-jest
+    - babel-loader
+    - babel-plugin-dev-expression
+    - babel-plugin-transform-react-remove-prop-types
+    - chalk
+    - classnames
+    - concurrently
+    - connected-react-router
+    - core-js
+    - cross-env
+    - cross-spawn
+    - css-loader
+    - css-minimizer-webpack-plugin
+    - detect-port
+    - electron
+    - electron-builder
+    - electron-debug
+    - electron-devtools-installer
+    - electron-log
+    - electron-rebuild
+    - electron-updater
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-webpack
+    - eslint-plugin-compat
+    - eslint-plugin-import
+    - eslint-plugin-jest
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - fbjs-scripts
+    - file-loader
+    - history
+    - husky
+    - identity-obj-proxy
+    - lint-staged
+    - lodash
+    - mini-css-extract-plugin
+    - minimist
+    - moment
+    - opencollective-postinstall
+    - prettier
+    - rc-tooltip
+    - react
+    - react-dom
+    - react-dropdown
+    - react-hot-loader
+    - react-intl
+    - react-modal
+    - react-redux
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: serverless/src/index.js,
+    app/chime/ChimeSdkWrapper.ts, app/components/App.tsx, app/components/Chat.tsx'
+  setup_and_usage:
+  - 'Installation: To package this demo, there are two options available. The first option is to package the demo
+    via Cloud9 and the second option is to package from the local machine.'
+  - 'Installation: The two options are very similar in their internal working. On a high level the following steps
+    are performed in the packaging of the demo:'
+  - 'Installation: 1. CLI arguments are parsed and the installation of prerequisites is verified. yarn is installed
+    globally in the environment.'
+  - 'Installation: 2. For installation option 1, Cloud9 volume size might be increased.'
+  - 'Installation: 3. S3 buckets are created.'
+  - 'Installation: 4. sam packages the application.'
+  - 'Installation: 5. sam deploys the application.'
+  - 'Installation: 6. The output of the AWS cloudformation stack is retrieved.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-classroom-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 7650223423ebaf2010349506df555631769d5abf
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 82237355629456c8d9142337665213ea81526f31
+  retrieved: true
+- type: manifest
+  path: app/package.json
+  blob_sha: 34742bbee9ec22421e2475abf20293c88ef96b4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 113482
+    CSS: 45326
+    JavaScript: 44166
+    HTML: 1463
+    Shell: 1285
+- type: Git tree
+  status: captured
+  sha: 3132e2c8e58483f743e46ffa3c59a97d66367d07
+  truncated: false
+- type: source_file
+  path: serverless/src/index.js
+  blob_sha: f8cbd9d30d9733a59193eb4ec809ce5e60aceb4f
+  retrieved: true
+- type: source_file
+  path: app/chime/ChimeSdkWrapper.ts
+  blob_sha: 8edae2cbcba0d4f3739956c9d48e9813806b2e04
+  retrieved: true
+- type: source_file
+  path: app/components/App.tsx
+  blob_sha: df8d40762c34d212e50e5e2cebb92848de27dbbd
+  retrieved: true
+- type: source_file
+  path: app/components/Chat.tsx
+  blob_sha: 6856947e579ee045b1fe107d74ed3f77aaa14d7d
+  retrieved: true

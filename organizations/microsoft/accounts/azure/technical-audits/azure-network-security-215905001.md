@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:01:54+00:00
+- Generated: 2026-12-21T22:17:23+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No setup information established.
 - Manifests: package.json, Lab Templates/Lab Template - WAF for GCP Coffeeshop/sql-injection-demo/composer.json
 - Sampled source files: Lab Templates/Lab Template - WAF for GCP Coffeeshop/sql-injection-demo/lib/add_to_cart.php, Lab Templates/Lab Template - WAF for GCP Coffeeshop/sql-injection-demo/lib/connectdb.php, Lab Templates/Lab Template - WAF for GCP Coffeeshop/sql-injection-demo/lib/delete_item.php, Lab Templates/Lab Template - WAF for GCP Coffeeshop/sql-injection-demo/lib/helpers.php
 - Git tree state: captured
-- Evidence fingerprint: 94a9389ffc83b1d8f40a9b33061b719228d5b089a53b78613a7db887124f45cb
+- Evidence fingerprint: fcc6d76de8ae4ae740d74f9596c9ac6f90345ce3b27066a312239b8ee9537cdc
 
 ## Unverified / unknown
 

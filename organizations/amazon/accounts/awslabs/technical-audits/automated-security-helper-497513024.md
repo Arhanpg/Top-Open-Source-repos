@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:56:46+00:00
+- Generated: 2026-12-21T22:36:42+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: dep
 - Manifests: Dockerfile, pyproject.toml, automated_security_helper/assets/Gemfile, deploy/cdk-constructs/package.json, deploy/cdk/package.json, docs/editor-tests/package.json
 - Sampled source files: deploy/cdk-constructs/src/index.ts, ash-agent-plugins/agentic-coding/transpiler/transpiler/cli.py, automated_security_helper/cli/main.py, automated_security_helper/core/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 44927ed52b60fc454e305d743e50805614ceef56bc6bbb82dbd7dcdbb59604cf
+- Evidence fingerprint: d5633e9158141bd6ceb61d08997f74b6784fb07af38556b5cd7564633e89d333
 
 ## Unverified / unknown
 

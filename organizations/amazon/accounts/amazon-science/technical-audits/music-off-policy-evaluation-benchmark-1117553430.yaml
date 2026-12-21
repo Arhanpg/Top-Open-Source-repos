@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:19:07+00:00'
+evidence_fingerprint: 65c3c5f04e76c3f750d642da4d76a6d417dd0a7690661ec1c0806bce720635ed
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/music-off-policy-evaluation-benchmark
+  repository_id: 1117553430
+  url: https://github.com/amazon-science/music-off-policy-evaluation-benchmark
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-18T19:03:26Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/music-off-policy-evaluation-benchmark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f56d005abac42455cdfcc2bc73952929df33b714
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - data/batch.py
+  - data/utils.py
+  - estimators/dm.py
+  - estimators/dr.py
+  repository_tree:
+    status: captured
+    sha: 85a8c59f1e3468ffe9e67a220c943a843980bf1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Music Off-Policy Evaluation Benchmark is a dataset designed for Off-Policy Evaluation (OPE) research.
+    It contains logged interactions from the home page of Amazon Music.
+  why_used: Music Off-Policy Evaluation Benchmark is a dataset designed for Off-Policy Evaluation (OPE) research.
+    It contains logged interactions from the home page of Amazon Music.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface-hub
+    - matplotlib
+    - numpy
+    - pandas
+    - pyarrow
+    - xgboost
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/batch.py, data/utils.py,
+    estimators/dm.py, estimators/dr.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/music-off-policy-evaluation-benchmark/blob/main/README.md
+  path: README.md
+  blob_sha: f56d005abac42455cdfcc2bc73952929df33b714
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: cce6897ce86d42b80fe66562d738e0a6da9fb684
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ed2afc4cbe13b2660d288e50c1e876ae40af0122
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 50163
+    Jupyter Notebook: 14619
+- type: Git tree
+  status: captured
+  sha: 85a8c59f1e3468ffe9e67a220c943a843980bf1b
+  truncated: false
+- type: source_file
+  path: data/batch.py
+  blob_sha: c78566a4a6f839b0cbfd99ebacc2919cd94a88ee
+  retrieved: true
+- type: source_file
+  path: data/utils.py
+  blob_sha: 5f26f7c8ba30752d0391e5a77437936a9ea30e92
+  retrieved: true
+- type: source_file
+  path: estimators/dm.py
+  blob_sha: 7ae289d195d63d18b2008eb280ab39a3f2866a5b
+  retrieved: true
+- type: source_file
+  path: estimators/dr.py
+  blob_sha: 2f8368d6deee06ba7865b911e9b4bf0a71eaceae
+  retrieved: true

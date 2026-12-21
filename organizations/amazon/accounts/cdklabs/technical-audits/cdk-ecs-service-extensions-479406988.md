@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:50:25+00:00
+- Generated: 2026-12-21T22:32:01+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, test/queue-handler/Dockerfile
 - Sampled source files: src/extensions/assign-public-ip/index.ts, src/extensions/index.ts, src/extensions/queue/index.ts, src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 3c9af5ecc1ce95cfa931a4b7d466a3d9161d59264453d865efdc6f711bee5121
+- Evidence fingerprint: 9e4d1302a4b3ed93499b2c4117097ee4f73d7a68d0b670f72fa86e201b019b2b
 
 ## Unverified / unknown
 

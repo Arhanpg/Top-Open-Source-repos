@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:50:38+00:00
+- Generated: 2026-12-21T22:20:35+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: demo/setup.py, samples/CMakeLists.txt, .github/workflows/pyproject.toml, demo/flux1.dev/requirements.txt, demo/flux2/requirements.txt, demo/flux3/requirements.txt
 - Sampled source files: .github/workflows/build.py, .github/workflows/test.py, .github/workflows/utils.py
 - Git tree state: captured
-- Evidence fingerprint: 9fc8d7f37a8bdeb3456f135a664943ccf6d373d0a720cb1206c9df738d248d11
+- Evidence fingerprint: b186e8230ce61aa3623cdf2db9786089bd6a81cfb275a698de02b357ce08539b
 
 ## Unverified / unknown
 

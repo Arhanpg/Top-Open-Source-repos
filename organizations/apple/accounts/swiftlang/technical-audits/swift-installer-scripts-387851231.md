@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:58:20+00:00
+- Generated: 2026-12-21T22:14:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: platforms/Linux/DEB/Ubuntu/focal/Dockerfile, platforms/Linux/RPM/Amazonlinux/2/Dockerfile, platforms/Linux/RPM/Centos/7/Dockerfile, platforms/Linux/RPM/Fedora/34/Dockerfile, platforms/Linux/RPM/Fedora/35/Dockerfile, platforms/Linux/RPM/Fedora/rawhide/Dockerfile
 - Sampled source files: platforms/Linux/DEB/Shared/build_deb.sh, platforms/Linux/DEB/Shared/build_source_package.sh, platforms/Linux/DEB/Shared/versions.sh, platforms/Linux/DEB/Ubuntu/focal/build_deb.sh
 - Git tree state: captured
-- Evidence fingerprint: c157583cff300859dd88b8329c36ce894732210482c4acf22f7af9b9fba98379
+- Evidence fingerprint: 18d1b2633b04c8832c8e71cf7265a1c9101f5fada4145cd2dedb298a295fdcf3
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:47:50+00:00
+- Generated: 2026-12-21T22:19:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, tests/integration/host/build.gradle.kts
 - Sampled source files: .github/scripts/next_rc_number.py, aws_advanced_python_wrapper/__init__.py, aws_advanced_python_wrapper/_dbapi.py, aws_advanced_python_wrapper/aio/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: a34a844d48b0dc66379581c123b3f2c76774d33a14b60201724b697121420aa5
+- Evidence fingerprint: a882f77b0f74d0f525a956a1c776a3246e99e8cb55e3b9edde54bdf8ba02290f
 
 ## Unverified / unknown
 

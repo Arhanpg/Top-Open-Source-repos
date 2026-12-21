@@ -6,7 +6,7 @@
 - Default branch: tutorial
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:18:55+00:00
+- Generated: 2026-12-21T22:12:58+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 05bd03deaceb1f6eadfae3cde130225b49dcbdbe6518143f5fc70e0cc3e04980
+- Evidence fingerprint: e9c47f451a2e317e348b7ecdda44e97038f2a44b27779a3fce4c86847348c322
 
 ## Unverified / unknown
 

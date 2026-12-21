@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-21T11:05:30+00:00
+Updated: 2026-12-21T22:37:25+00:00
 
 ## Status counts
 
-- evidence_only: 378
+- evidence_only: 389
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -328,8 +328,19 @@ Updated: 2026-12-21T11:05:30+00:00
 | multi-way-parallel-ccmatrix-716824755 | evidence_only | [multi-way-parallel-ccmatrix-716824755.md](multi-way-parallel-ccmatrix-716824755.md) | [multi-way-parallel-ccmatrix-716824755.yaml](multi-way-parallel-ccmatrix-716824755.yaml) |
 | multiatis-301538886 | evidence_only | [multiatis-301538886.md](multiatis-301538886.md) | [multiatis-301538886.yaml](multiatis-301538886.yaml) |
 | multilingual-faithfulness-1139925521 | evidence_only | [multilingual-faithfulness-1139925521.md](multilingual-faithfulness-1139925521.md) | [multilingual-faithfulness-1139925521.yaml](multilingual-faithfulness-1139925521.yaml) |
+| multilingual-robust-contrastive-pretraining-598820403 | evidence_only | [multilingual-robust-contrastive-pretraining-598820403.md](multilingual-robust-contrastive-pretraining-598820403.md) | [multilingual-robust-contrastive-pretraining-598820403.yaml](multilingual-robust-contrastive-pretraining-598820403.yaml) |
+| multimodal-neuralslam-406640021 | evidence_only | [multimodal-neuralslam-406640021.md](multimodal-neuralslam-406640021.md) | [multimodal-neuralslam-406640021.yaml](multimodal-neuralslam-406640021.yaml) |
+| multimodal-robustness-587912403 | evidence_only | [multimodal-robustness-587912403.md](multimodal-robustness-587912403.md) | [multimodal-robustness-587912403.yaml](multimodal-robustness-587912403.yaml) |
 | multiturnagentattack-1085221988 | evidence_only | [multiturnagentattack-1085221988.md](multiturnagentattack-1085221988.md) | [multiturnagentattack-1085221988.yaml](multiturnagentattack-1085221988.yaml) |
+| music-off-policy-evaluation-benchmark-1117553430 | evidence_only | [music-off-policy-evaluation-benchmark-1117553430.md](music-off-policy-evaluation-benchmark-1117553430.md) | [music-off-policy-evaluation-benchmark-1117553430.yaml](music-off-policy-evaluation-benchmark-1117553430.yaml) |
+| musketeer-657750033 | evidence_only | [musketeer-657750033.md](musketeer-657750033.md) | [musketeer-657750033.yaml](musketeer-657750033.yaml) |
+| muss-1279694831 | evidence_only | [muss-1279694831.md](muss-1279694831.md) | [muss-1279694831.yaml](muss-1279694831.yaml) |
+| mxeval-549744904 | evidence_only | [mxeval-549744904.md](mxeval-549744904.md) | [mxeval-549744904.yaml](mxeval-549744904.yaml) |
+| mxfp4-llm-971652237 | evidence_only | [mxfp4-llm-971652237.md](mxfp4-llm-971652237.md) | [mxfp4-llm-971652237.yaml](mxfp4-llm-971652237.yaml) |
+| nameguess-707323363 | evidence_only | [nameguess-707323363.md](nameguess-707323363.md) | [nameguess-707323363.yaml](nameguess-707323363.yaml) |
 | narvl-901164958 | evidence_only | [narvl-901164958.md](narvl-901164958.md) | [narvl-901164958.yaml](narvl-901164958.yaml) |
+| ndcb-1464502648 | evidence_only | [ndcb-1464502648.md](ndcb-1464502648.md) | [ndcb-1464502648.yaml](ndcb-1464502648.yaml) |
+| nearest-neighbor-crosslingual-classification-404863576 | evidence_only | [nearest-neighbor-crosslingual-classification-404863576.md](nearest-neighbor-crosslingual-classification-404863576.md) | [nearest-neighbor-crosslingual-classification-404863576.yaml](nearest-neighbor-crosslingual-classification-404863576.yaml) |
 | neoqa-888166284 | evidence_only | [neoqa-888166284.md](neoqa-888166284.md) | [neoqa-888166284.yaml](neoqa-888166284.yaml) |
 | network-usable-info-framework-767236028 | evidence_only | [network-usable-info-framework-767236028.md](network-usable-info-framework-767236028.md) | [network-usable-info-framework-767236028.yaml](network-usable-info-framework-767236028.yaml) |
 | nlpactivetesting-1350058053 | evidence_only | [nlpactivetesting-1350058053.md](nlpactivetesting-1350058053.md) | [nlpactivetesting-1350058053.yaml](nlpactivetesting-1350058053.yaml) |

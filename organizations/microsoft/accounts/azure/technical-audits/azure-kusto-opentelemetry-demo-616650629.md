@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:47:34+00:00
+- Generated: 2026-12-21T22:30:02+00:00
 
 ## Project purpose
 
@@ -39,6 +39,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 
 - Quick start: You can be up and running with the demo in a few minutes. Check out the docs for
 - Quick start: your preferred deployment method:
+- Quick start: - Kubernetes (TLS-enabled)
 
 ## Limitations and caveats
 
@@ -47,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Azure/Azure-kusto-opentelemetry-demo/blob/main/README.md
-- README SHA: 27048f2007e9001f0c18007c51e94c74e4e25e5e
+- README SHA: f49f5953a17fd51f70ee4f4fa5f22f97aa2eb14f
 - Manifests: Makefile, package.json, internal/tools/go.mod, src/accountingservice/Dockerfile, src/accountingservice/go.mod, src/adservice/build.gradle
 - Sampled source files: src/accountingservice/main.go, src/checkoutservice/main.go, src/featureflagservice/assets/js/app.js, src/frontend/components/Ad/index.ts
 - Git tree state: captured
-- Evidence fingerprint: f216cbfddd428a995d34bb3912d5f478402387a772b1d39d9cc9fc8ef08b69c1
+- Evidence fingerprint: c5aa0b9905d7a23c53b751545a7e3ff1ffd38d23883175e3edf072996f2713a0
 
 ## Unverified / unknown
 

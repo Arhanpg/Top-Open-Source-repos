@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:35:46+00:00
+- Generated: 2026-12-21T22:14:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/BasicContainers/CMakeLists.txt, Sources/BitCollections/CMakeLists.txt, Sources/Collections/CMakeLists.txt
 - Sampled source files: Benchmarks/Sources/CppBenchmarks/src/CustomHash.h, Benchmarks/Sources/CppBenchmarks/src/DequeBenchmarks.cpp, Benchmarks/Sources/CppBenchmarks/src/Hashing.cpp, Benchmarks/Sources/CppBenchmarks/src/MapBenchmarks.cpp
 - Git tree state: captured
-- Evidence fingerprint: d6771b2931aa0fef152418b043b1ec92ca9995a07d9461e7434330e1152095ef
+- Evidence fingerprint: f8cba29dd1bace5f68a1c52d804d3c6195e2ff34750311b0fd419591cb6f6e86
 
 ## Unverified / unknown
 

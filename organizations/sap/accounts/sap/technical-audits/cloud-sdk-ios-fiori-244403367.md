@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:49:58+00:00
+- Generated: 2026-12-21T22:18:19+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .gi
 - Manifests: Makefile
 - Sampled source files: .github/configActions/commitlint.config.js, Package.swift, scripts/addSwiftLintRunScriptToXcodeProj.py, scripts/generateDocumentation.sh
 - Git tree state: captured
-- Evidence fingerprint: 28843b9eb9134e7a38253e04db2e606517b65b88f624974972247f33e9ae8341
+- Evidence fingerprint: be920d0703dc13d2429d802a3e2a65dc3b8bc1d5a49172707c0e722b849967ba
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:07:16+00:00
+- Generated: 2026-12-21T22:29:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: nod
 - Manifests: go/pgx/go.mod, java/jdbc/build.gradle.kts, node/node-postgres/package.json, node/postgres-js/package.json, php/pdo_pgsql/composer.json, python/connector/pyproject.toml
 - Sampled source files: node/node-postgres/src/index.ts, node/postgres-js/src/index.ts, rust/sqlx/src/lib.rs, dotnet/npgsql/example/src/alternatives/ManualToken/ManualTokenExample.cs
 - Git tree state: captured
-- Evidence fingerprint: 0f564d5d365613d32d8c20062a56be7c8e4d43156234736bcefe320298da95ac
+- Evidence fingerprint: 8e084575a84649cc09b6bcfbeab3d23a78079d8fde7d6a31fbd52653c9c7062e
 
 ## Unverified / unknown
 

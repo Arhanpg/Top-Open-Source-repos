@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:59:25+00:00
+- Generated: 2026-12-21T22:23:16+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, setup.py, docs/Makefile, tests/cpp/CMakeLists.txt, tests/cpp_distributed/CMakeLists.txt, transformer_engine/common/CMakeLists.txt
 - Sampled source files: transformer_engine/common/cast/core/grouped_tma_workspace.h, .github/actions/build-pytorch-wheel/build.sh, .github/scripts/check_for_ngc_images.sh, benchmarks/attention/benchmark_attention.py
 - Git tree state: captured
-- Evidence fingerprint: 2c6770d65c6a4a23208b5acb69918d5d5e08e9a9ae534a01bf9ec924d5b67b0c
+- Evidence fingerprint: 559fd6d96ee6e5387c9af825825beb62f1d1bc14b79a75b132084c4636299ebf
 
 ## Unverified / unknown
 

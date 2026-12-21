@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:49:31+00:00
+- Generated: 2026-12-21T22:29:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/RawStructuredFieldValues/ASCII.swift, Sources/RawStructuredFieldValues/ComponentTypes.swift, Sources/RawStructuredFieldValues/Errors.swift
 - Git tree state: captured
-- Evidence fingerprint: 2b79040061a85f0dae074489423f7a4061a6c1e1686bc2d8e93391043658d676
+- Evidence fingerprint: 08d30f763ca163249e2a4d7c282093eec4fecd426636d59b4c3b55cda354fbaf
 
 ## Unverified / unknown
 

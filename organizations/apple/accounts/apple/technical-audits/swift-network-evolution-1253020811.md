@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:53:33+00:00
+- Generated: 2026-12-21T22:36:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: .github/workflows/scripts/benchmark-build.sh, .github/workflows/scripts/benchmark-count.sh, .github/workflows/scripts/benchmark-report.swift, .github/workflows/scripts/ci-fuzz.sh
 - Git tree state: captured
-- Evidence fingerprint: cad425d04b583708e0ce170252c5ff37b68e72d3f8b8dbafe6a5386d5fb61197
+- Evidence fingerprint: dca2383dbb497f70a870f6cbec97c315ecbc3e83133487d09d87ef0ba4a89c4c
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:03:10+00:00
+- Generated: 2026-12-21T22:25:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ASL Developer Community/Makefile, ASL Developer Community/pyproject.toml, Bias/BBQ/pyproject.toml, Bias/BBQ/bbq_eval/openai/requirements.txt
 - Sampled source files: Bias/BBQ/bbq_eval/__main__.py, Bias/BBQ/bbq_eval/main.py, ASL Developer Community/src/asl_data_pipeline/__init__.py, ASL Developer Community/src/asl_data_pipeline/data/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 26b75982b157a7b4c8cc387bd1462f692c71daadcf28f93dd091f3e7e412cf71
+- Evidence fingerprint: be65fe3960933a14ed0f0ad84605f7df0ca3e1ef1768b2247100f1c1f8ccddfb
 
 ## Unverified / unknown
 

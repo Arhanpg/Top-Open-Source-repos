@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:21:47+00:00'
+evidence_fingerprint: bfe23442d9adfcec2ece895561d0f2a2d3d58bb82c877c6a36cd7e01a9980d06
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/musketeer
+  repository_id: 657750033
+  url: https://github.com/amazon-science/musketeer
+  description: 'Musketeer: A Vision-Language Model with Task Explanation Prompts'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-21T21:59:52Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/musketeer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 281111d4f727887eeaeddc4c8741fd6aa0fff308
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - criterions/__init__.py
+  - criterions/clip_scst_loss.py
+  - criterions/label_smoothed_cross_entropy.py
+  - criterions/label_smoothed_encouraging_loss.py
+  repository_tree:
+    status: captured
+    sha: 40e78be9811e9ac5eb9c39868899d8dd0e4ec8ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This codebase is an official implementation for Musketeer, which aims at building a sequence-to-sequence
+    vision-language model whose parameters are jointly trained on all tasks (all for one) and fully shared among
+    multiple tasks (one for all).
+  why_used: 'Musketeer: A Vision-Language Model with Task Explanation Prompts'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - einops
+    - ftfy
+    - opencv-python
+    - pycocoevalcap
+    - pycocotools
+    - pytorch_lightning
+    - rouge_score
+    - tensorboardX
+    - timm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: criterions/__init__.py,
+    criterions/clip_scst_loss.py, criterions/label_smoothed_cross_entropy.py, criterions/label_smoothed_encouraging_loss.py'
+  setup_and_usage:
+  - 'Installation: This implementation based on OFA and fairseq.'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: git clone https://github.com/pytorch/fairseq'
+  - 'Installation: pip install --editable ./'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/musketeer/blob/main/README.md
+  path: README.md
+  blob_sha: 281111d4f727887eeaeddc4c8741fd6aa0fff308
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5ddfb52a8e3742dddea0d9e3f950bad342194201
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 989119
+    Shell: 41730
+- type: Git tree
+  status: captured
+  sha: 40e78be9811e9ac5eb9c39868899d8dd0e4ec8ee
+  truncated: false
+- type: source_file
+  path: criterions/__init__.py
+  blob_sha: 2eb7c2240c1171285d081e0b6b8ed9535aff5ddb
+  retrieved: true
+- type: source_file
+  path: criterions/clip_scst_loss.py
+  blob_sha: 5e2c5bbd804e55cb7f4e51ba1a6a1c0e5392c1a7
+  retrieved: true
+- type: source_file
+  path: criterions/label_smoothed_cross_entropy.py
+  blob_sha: 17d25ef6a47ac261ffff00dbb9811bea851cc245
+  retrieved: true
+- type: source_file
+  path: criterions/label_smoothed_encouraging_loss.py
+  blob_sha: c55ea9eb93bc57356fe0be78c74b4d5233744548
+  retrieved: true

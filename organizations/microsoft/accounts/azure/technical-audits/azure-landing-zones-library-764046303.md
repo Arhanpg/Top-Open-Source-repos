@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:50:49+00:00
+- Generated: 2026-12-21T22:14:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile
 - Sampled source files: scripts/build-docs.sh, scripts/check-docs.sh, scripts/check-lib.sh
 - Git tree state: captured
-- Evidence fingerprint: 8a94c1e193c77fef3de9051b3eb506f743ce6da2fb64f02c6907e7610b7c5571
+- Evidence fingerprint: 65103e291104b5baa96d36c923e98b63bac99752d9286f11e3bffb89d41d9f23
 
 ## Unverified / unknown
 

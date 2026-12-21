@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:02:25+00:00
+- Generated: 2026-12-21T22:33:30+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tdesign-site/package.json, tdesign-component/example/android/build.gradle, tdesign-component/example/android/app/build.gradle
 - Sampled source files: tdesign-site/site/plugin-tdoc/index.ts, tdesign-component/example/android/app/src/main/kotlin/com/tdesign/tdesign_flutter_example/MainActivity.kt, tdesign-component/example/ohos/entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ts, scripts/run-tooling-checks.sh
 - Git tree state: captured
-- Evidence fingerprint: a3df5544c623468226637a8057fd92c6b70dd0149da6fcc9c67dfe9ce95bb8c4
+- Evidence fingerprint: 668faa0309bf1ec2569fc8e5539c1329880bda846da6ded49895bb72450effc0
 
 ## Unverified / unknown
 

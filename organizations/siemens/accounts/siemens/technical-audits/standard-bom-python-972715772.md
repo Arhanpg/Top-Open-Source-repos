@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:51:44+00:00
+- Generated: 2026-12-21T22:13:15+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: siemens_standard_bom/__init__.py, siemens_standard_bom/immutable.py, siemens_standard_bom/model.py, siemens_standard_bom/parser.py
 - Git tree state: captured
-- Evidence fingerprint: 4d7db23241cd4fe30b5ed979c88caf7e6c04200688dee3113620587ed8bcdcf9
+- Evidence fingerprint: e7a274e0d32e21241937b86527d0ec0c700ca913e5d37c733a6b276cfd89876e
 
 ## Unverified / unknown
 

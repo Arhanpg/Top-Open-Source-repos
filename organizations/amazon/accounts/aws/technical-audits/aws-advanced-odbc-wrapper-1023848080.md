@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:44:39+00:00
+- Generated: 2026-12-21T22:16:36+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C++, Python, CMake, Shell, C, PowerShell, GDB
+- Languages: C++, Python, CMake, C, Shell, PowerShell, GDB
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-advanced-python-wrapper, boto3, deepdiff, mysql-connector-python, orderly-set, psycopg
 - Build/package tools: CMake configuration, pip requirements file
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: dri
 - Manifests: CMakeLists.txt, driver/CMakeLists.txt, scripts/requirements.txt, test/compatibility/CMakeLists.txt, test/compatibility/requirements.txt, test/integration/CMakeLists.txt
 - Sampled source files: driver/dialect/dialect.h, driver/dialect/dialect_aurora_mysql.h, driver/dialect/dialect_aurora_postgres.h, driver/driver.cpp
 - Git tree state: captured
-- Evidence fingerprint: ba4973cb2d6c91cf6a4cf36065373bb1fc23c306ed9aaf662df493ee45f8b5f2
+- Evidence fingerprint: 524716abc599618f5228ba05e1686b0b9c56582603ba3a2e0ba4895848139ff0
 
 ## Unverified / unknown
 

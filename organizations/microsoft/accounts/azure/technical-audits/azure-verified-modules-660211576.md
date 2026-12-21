@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:29:02+00:00
+- Generated: 2026-12-21T22:27:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, .devcontainer/Dockerfile, docs/go.mod, docs/themes/hugo-theme-relearn/go.mod
 - Sampled source files: utilities/tools/platform/Parse-WAF-Security-Recommendations.py
 - Git tree state: captured
-- Evidence fingerprint: 7c13cbdbe44965ea757ee96b810bf26144e0ec0f1bf2b3ea23a36d82a54be565
+- Evidence fingerprint: aaf533e71944715154fb4696fad7309436eaeb02369b0714501d957d4678d4f7
 
 ## Unverified / unknown
 

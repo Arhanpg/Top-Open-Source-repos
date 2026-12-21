@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:31:46+00:00'
+evidence_fingerprint: 037e72785e88f92a3121d2caad76b263f36d72fa751bc8a55ec19a366877889a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-call-analytics-recorder
+  repository_id: 624280239
+  url: https://github.com/aws-samples/amazon-chime-sdk-call-analytics-recorder
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-25T11:47:01Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-call-analytics-recorder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0d86b0fc9cd398ff34c39b89c9fac2c4ccc0691
+  manifest_paths:
+  - package.json
+  - src/resources/startSummarization/Dockerfile
+  - src/resources/startSummarization/pyproject.toml
+  - src/resources/startSummarization/requirements.txt
+  - src/resources/server/assets/site/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/resources/controlSageMaker/index.ts
+  - src/resources/notificationLambda/index.ts
+  - src/resources/sageMakerCustomResource/index.ts
+  repository_tree:
+    status: captured
+    sha: ba332dac85e030274ede7a9a44319f2e33647c0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will configure and deploy an example of a call recording application using the Amazon Chime
+    SDK Call Analytics Media Insights Pipeline feature. Additionally, this demo will produce a call summarization
+    using the transcription of the call.
+  why_used: This demo will configure and deploy an example of a call recording application using the Amazon Chime
+    SDK Call Analytics Media Insights Pipeline feature. Additionally, this demo will produce a call summarization
+    using the transcription of the call.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Velocity Template Language
+    - JavaScript
+    - Shell
+    - HTML
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '7'
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/aws-apigatewayv2-alpha'
+    - '@aws-cdk/aws-apigatewayv2-integrations-alpha'
+    - '@aws-sdk/client-apigatewaymanagementapi'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-sagemaker'
+    - '@aws-sdk/client-transcribe'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - amazon-cognito-identity-js
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - boto3
+    - botocore
+    - cdk-amazon-chime-resources
+    - certifi
+    - charset-normalizer
+    - cohere-sagemaker
+    - constructs
+    - css-loader
+    - dotenv
+    - dotenv-webpack
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - graphql
+    - graphql-request
+    - graphql-tag
+    - html-webpack-plugin
+    - idna
+    - jest
+    - jest-junit
+    - jmespath
+    - projen
+    - python-dateutil
+    - react
+    - react-dom
+    - requests
+    - s3transfer
+    - six
+    - style-loader
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - urllib3
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/resources/controlSageMaker/index.ts,
+    src/resources/notificationLambda/index.ts, src/resources/sageMakerCustomResource/index.ts'
+  setup_and_usage:
+  - 'Getting started: This demo uses a Cohere Generate Model that is available in the AWS Marketplace. In order
+    to use this demo, you will need to subscribe to this product. This demo uses this model through a SageMaker
+    endpoint. In order to use this model with SageMaker, you will need access to Foundation models in the SageMaker
+    JumpStart section. Once these steps have'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-call-analytics-recorder/blob/main/README.md
+  path: README.md
+  blob_sha: a0d86b0fc9cd398ff34c39b89c9fac2c4ccc0691
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b0563135a1b7ac02fdcf7a8d02a3c2eb3aa31147
+  retrieved: true
+- type: manifest
+  path: src/resources/startSummarization/Dockerfile
+  blob_sha: 0ce37ef4189c0cf3de524c9f854dea16f4842c80
+  retrieved: true
+- type: manifest
+  path: src/resources/startSummarization/pyproject.toml
+  blob_sha: 0a32117c2655665a57bf3e50311ef35b94f22bac
+  retrieved: true
+- type: manifest
+  path: src/resources/startSummarization/requirements.txt
+  blob_sha: 9f054fa8bacf6e4261a0d5acaeb3345c8cdb2591
+  retrieved: true
+- type: manifest
+  path: src/resources/server/assets/site/package.json
+  blob_sha: 5774ee303039f006180f75cb5dcc5445c43dacd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 105999
+    Python: 16514
+    Velocity Template Language: 4510
+    JavaScript: 1552
+    Shell: 1323
+    HTML: 329
+    Dockerfile: 124
+    CSS: 50
+- type: Git tree
+  status: captured
+  sha: ba332dac85e030274ede7a9a44319f2e33647c0b
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 942e69b8625131b2b8aaf6004eb34676a7fb6842
+  retrieved: true
+- type: source_file
+  path: src/resources/controlSageMaker/index.ts
+  blob_sha: 82f38e1cf76247b5ed0ccc1bef42ff78602ea08b
+  retrieved: true
+- type: source_file
+  path: src/resources/notificationLambda/index.ts
+  blob_sha: 1f5299e4743eeb6d529370f730863323c5992756
+  retrieved: true
+- type: source_file
+  path: src/resources/sageMakerCustomResource/index.ts
+  blob_sha: 156c10de165ea2205535a6175cd1a180d8e21881
+  retrieved: true

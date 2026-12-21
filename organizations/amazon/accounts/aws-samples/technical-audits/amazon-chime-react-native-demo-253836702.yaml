@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:14:03+00:00'
+evidence_fingerprint: bcb734c98c4fd26d49aedb523c21ac90b4504afae16378e3d7b546e04e2c02fc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-react-native-demo
+  repository_id: 253836702
+  url: https://github.com/aws-samples/amazon-chime-react-native-demo
+  description: A React Native demo application for Android and iOS using the Amazon Chime SDK.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-15T16:50:34Z'
+  stars: 105
+  readme_url: https://github.com/aws-samples/amazon-chime-react-native-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 701d9ef91e76b0277580fa7fb77d9e46e1e64082
+  manifest_paths:
+  - package.json
+  - android/build.gradle
+  - android/app/build.gradle
+  source_files_inspected:
+  - src/App.js
+  - index.js
+  - android/app/src/debug/java/com/amazonaws/services/chime/rndemo/ReactNativeFlipper.java
+  - android/app/src/main/java/com/amazonaws/services/chime/rndemo/MainActivity.java
+  repository_tree:
+    status: captured
+    sha: 6fe7487df88d2b6c68427ba6837c11351cc15f16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Chime SDK is a set of real-time communications components that developers can use to quickly
+    add audio calling, video calling, and screen sharing capabilities to their own applications. Developers can
+    leverage the same communication infrastructure and services that power Amazon Chime, an online meetings service
+    from AWS, to deliver engaging experiences in their applications. For instance, they can add video calling to
+    a healthcare application so patients can consult remotely with doctors on health issues, or add audio calling
+    to a company website so customers can quickly connect with sales. By using the Amazon Chime SDK, developers
+    can eliminate the cost, complexity, and friction of creating and maintaining their own real-time communication
+    infrastructure and services.
+  why_used: A React Native demo application for Android and iOS using the Amazon Chime SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - Kotlin
+    - JavaScript
+    - Java
+    - Ruby
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/runtime'
+    - '@react-native-community/eslint-config'
+    - babel-jest
+    - eslint
+    - jest
+    - metro-react-native-babel-preset
+    - react
+    - react-native
+    - react-test-renderer
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, index.js,
+    android/app/src/debug/java/com/amazonaws/services/chime/rndemo/ReactNativeFlipper.java, android/app/src/main/java/com/amazonaws/services/chime/rndemo/MainActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-react-native-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 701d9ef91e76b0277580fa7fb77d9e46e1e64082
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 98c77c12f9f53eb56f7b206837561ed0b21a70b3
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: 396dde51824aec3f6ee7a127ed6e689fc12a4d61
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle
+  blob_sha: 57ede27864de31c2c937661ceb42ef1ee4f873aa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 26010
+    Kotlin: 24055
+    JavaScript: 20419
+    Java: 6692
+    Ruby: 2542
+    Starlark: 602
+- type: Git tree
+  status: captured
+  sha: 6fe7487df88d2b6c68427ba6837c11351cc15f16
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: 5efad5ce2bbf6162415593a15eeac40992c53d3e
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: 780222856b402dc886122502ce78c8b8be8da0ee
+  retrieved: true
+- type: source_file
+  path: android/app/src/debug/java/com/amazonaws/services/chime/rndemo/ReactNativeFlipper.java
+  blob_sha: 9f0624821ad8ba941bff5f6658c4fb3824abdc9c
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/amazonaws/services/chime/rndemo/MainActivity.java
+  blob_sha: ddbfbb7104f349c28ba4454f27ab9c7545988787
+  retrieved: true

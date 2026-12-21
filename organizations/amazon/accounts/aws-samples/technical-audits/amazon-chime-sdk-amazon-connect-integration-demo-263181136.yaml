@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:22:03+00:00'
+evidence_fingerprint: 62c4aa147e017e64051fecefcae33fe82ba5f9f54ba25886750936b623960020
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-amazon-connect-integration-demo
+  repository_id: 263181136
+  url: https://github.com/aws-samples/amazon-chime-sdk-amazon-connect-integration-demo
+  description: Amazon Chime SDK and Amazon Connect Integration Demo
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-05T18:50:03Z'
+  stars: 19
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-amazon-connect-integration-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9264cfb5cfefb48205d5ed4735aae8d536a411c0
+  manifest_paths:
+  - agent/package.json
+  - customer/package.json
+  source_files_inspected:
+  - agent/src/agent/index.js
+  - customer/src/customer/index.js
+  - agent/src/AgentConfig.js
+  - agent/src/ApiGatewayClient.js
+  repository_tree:
+    status: captured
+    sha: 6e92400dafe483c6f25a9240dcd6c157ac01d63e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo explains how you can use Amazon Chime SDK and Amazon Connect to develop a video enabled contact
+    center. Currently, Amazon Connect provides a great service to develop a chat and voice-based contact center.
+    Using Amazon Chime SDK, you can enhance the current support experience by enabling video meeting between the
+    agent and the customer. In this demo, you get the information on how to use Amazon Connect with Amazon Chime
+    SDK to develop a video enabled contact center.
+  why_used: Amazon Chime SDK and Amazon Connect Integration Demo
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - add
+    - amazon-chime-sdk-js
+    - amazon-connect-chatjs
+    - amazon-connect-streams
+    - aws-api-gateway-client
+    - buffer
+    - css-loader
+    - html-loader
+    - html-webpack-plugin
+    - jquery
+    - postcss-loader
+    - sass
+    - sass-loader
+    - style-loader
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agent/src/agent/index.js,
+    customer/src/customer/index.js, agent/src/AgentConfig.js, agent/src/ApiGatewayClient.js'
+  setup_and_usage:
+  - 'Getting Started: > Note: Setting up and running the Amazon Chime SDK and the Amazon Connect integration demo
+    may incur extra charges in your AWS account.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-amazon-connect-integration-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 9264cfb5cfefb48205d5ed4735aae8d536a411c0
+  retrieved: true
+- type: manifest
+  path: agent/package.json
+  blob_sha: 5e0a49f50763df0f139bc5a7ec3aa339e90089a3
+  retrieved: true
+- type: manifest
+  path: customer/package.json
+  blob_sha: 026c4c82b1ebf6d2b2c39bbd6131035de04e78e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 21019
+    CSS: 11103
+    HTML: 5696
+- type: Git tree
+  status: captured
+  sha: 6e92400dafe483c6f25a9240dcd6c157ac01d63e
+  truncated: false
+- type: source_file
+  path: agent/src/agent/index.js
+  blob_sha: c24d79a2548f6a4530fe83a71225568dbdd979c3
+  retrieved: true
+- type: source_file
+  path: customer/src/customer/index.js
+  blob_sha: 67ca60cdea1ac71b80fa13557b5128af61d98787
+  retrieved: true
+- type: source_file
+  path: agent/src/AgentConfig.js
+  blob_sha: bc5b8765dc7ea5bef8e6fae4841be5937aec0d7c
+  retrieved: true
+- type: source_file
+  path: agent/src/ApiGatewayClient.js
+  blob_sha: 91aee32d41994c8ba778857e5788d02244bc67ae
+  retrieved: true

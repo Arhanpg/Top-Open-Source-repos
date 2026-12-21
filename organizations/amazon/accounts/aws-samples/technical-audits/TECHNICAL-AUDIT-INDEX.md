@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-21T11:05:38+00:00
+Updated: 2026-12-21T22:37:19+00:00
 
 ## Status counts
 
-- evidence_only: 291
+- evidence_only: 302
 
 ## Repository dossiers
 
@@ -219,6 +219,17 @@ Updated: 2026-12-21T11:05:38+00:00
 | amazon-chime-private-bot-demo-185873279 | evidence_only | [amazon-chime-private-bot-demo-185873279.md](amazon-chime-private-bot-demo-185873279.md) | [amazon-chime-private-bot-demo-185873279.yaml](amazon-chime-private-bot-demo-185873279.yaml) |
 | amazon-chime-proxy-sessions-demo-301501657 | evidence_only | [amazon-chime-proxy-sessions-demo-301501657.md](amazon-chime-proxy-sessions-demo-301501657.md) | [amazon-chime-proxy-sessions-demo-301501657.yaml](amazon-chime-proxy-sessions-demo-301501657.yaml) |
 | amazon-chime-pstn-audio-with-amazon-lex-477230387 | evidence_only | [amazon-chime-pstn-audio-with-amazon-lex-477230387.md](amazon-chime-pstn-audio-with-amazon-lex-477230387.md) | [amazon-chime-pstn-audio-with-amazon-lex-477230387.yaml](amazon-chime-pstn-audio-with-amazon-lex-477230387.yaml) |
+| amazon-chime-pstn-audio-with-amazon-lex-ivr-513768920 | evidence_only | [amazon-chime-pstn-audio-with-amazon-lex-ivr-513768920.md](amazon-chime-pstn-audio-with-amazon-lex-ivr-513768920.md) | [amazon-chime-pstn-audio-with-amazon-lex-ivr-513768920.yaml](amazon-chime-pstn-audio-with-amazon-lex-ivr-513768920.yaml) |
+| amazon-chime-react-native-demo-253836702 | evidence_only | [amazon-chime-react-native-demo-253836702.md](amazon-chime-react-native-demo-253836702.md) | [amazon-chime-react-native-demo-253836702.yaml](amazon-chime-react-native-demo-253836702.yaml) |
+| amazon-chime-sa-tools-240585129 | evidence_only | [amazon-chime-sa-tools-240585129.md](amazon-chime-sa-tools-240585129.md) | [amazon-chime-sa-tools-240585129.yaml](amazon-chime-sa-tools-240585129.yaml) |
+| amazon-chime-sdk-357716007 | evidence_only | [amazon-chime-sdk-357716007.md](amazon-chime-sdk-357716007.md) | [amazon-chime-sdk-357716007.yaml](amazon-chime-sdk-357716007.yaml) |
+| amazon-chime-sdk-amazon-connect-integration-demo-263181136 | evidence_only | [amazon-chime-sdk-amazon-connect-integration-demo-263181136.md](amazon-chime-sdk-amazon-connect-integration-demo-263181136.md) | [amazon-chime-sdk-amazon-connect-integration-demo-263181136.yaml](amazon-chime-sdk-amazon-connect-integration-demo-263181136.yaml) |
+| amazon-chime-sdk-aws-appsync-sample-323780907 | evidence_only | [amazon-chime-sdk-aws-appsync-sample-323780907.md](amazon-chime-sdk-aws-appsync-sample-323780907.md) | [amazon-chime-sdk-aws-appsync-sample-323780907.yaml](amazon-chime-sdk-aws-appsync-sample-323780907.yaml) |
+| amazon-chime-sdk-call-analytics-producer-749540434 | evidence_only | [amazon-chime-sdk-call-analytics-producer-749540434.md](amazon-chime-sdk-call-analytics-producer-749540434.md) | [amazon-chime-sdk-call-analytics-producer-749540434.yaml](amazon-chime-sdk-call-analytics-producer-749540434.yaml) |
+| amazon-chime-sdk-call-analytics-real-time-summarizer-653701739 | evidence_only | [amazon-chime-sdk-call-analytics-real-time-summarizer-653701739.md](amazon-chime-sdk-call-analytics-real-time-summarizer-653701739.md) | [amazon-chime-sdk-call-analytics-real-time-summarizer-653701739.yaml](amazon-chime-sdk-call-analytics-real-time-summarizer-653701739.yaml) |
+| amazon-chime-sdk-call-analytics-recorder-624280239 | evidence_only | [amazon-chime-sdk-call-analytics-recorder-624280239.md](amazon-chime-sdk-call-analytics-recorder-624280239.md) | [amazon-chime-sdk-call-analytics-recorder-624280239.yaml](amazon-chime-sdk-call-analytics-recorder-624280239.yaml) |
+| amazon-chime-sdk-classroom-demo-251756314 | evidence_only | [amazon-chime-sdk-classroom-demo-251756314.md](amazon-chime-sdk-classroom-demo-251756314.md) | [amazon-chime-sdk-classroom-demo-251756314.yaml](amazon-chime-sdk-classroom-demo-251756314.yaml) |
+| amazon-chime-sdk-click-to-call-460755170 | evidence_only | [amazon-chime-sdk-click-to-call-460755170.md](amazon-chime-sdk-click-to-call-460755170.md) | [amazon-chime-sdk-click-to-call-460755170.yaml](amazon-chime-sdk-click-to-call-460755170.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

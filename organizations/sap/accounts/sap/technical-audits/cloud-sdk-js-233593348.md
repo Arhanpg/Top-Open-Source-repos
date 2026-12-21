@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:56:22+00:00
+- Generated: 2026-12-21T22:23:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .devcontainer/Dockerfile, build-packages/package.json, build-packages/changesets-fixed-version-bump/package.json, build-packages/check-license/package.json, build-packages/check-pr/package.json
 - Sampled source files: packages/connectivity/src/http-agent/index.ts, packages/connectivity/src/index.ts, packages/connectivity/src/scp-cf/destination/index.ts, packages/connectivity/src/scp-cf/environment-accessor/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 24eea163abec9edca109ef80bb70ee74e17af91606f4d6c7336aef13ce7119db
+- Evidence fingerprint: d7cdd135bf8d5afc587a5a23987c0c51a2416ef7943bae7b62b28a2e914c46a4
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:14:59+00:00
+- Generated: 2026-12-21T22:19:47+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: none
 - Sampled source files: Package.swift, Plugins/ContainerImageBuilder/main.swift, Plugins/ContainerImageBuilder/Pipe+lines.swift, Plugins/ContainerImageBuilder/runner.swift
 - Git tree state: captured
-- Evidence fingerprint: 33167397e9c91b10693f0f00ebd267d3a5f85713e8bf94915b3a90c379c9ae0c
+- Evidence fingerprint: db54f3824950c52d6207e6ee78cc634bc7124c1bc315595e24ded25091fe0808
 
 ## Unverified / unknown
 

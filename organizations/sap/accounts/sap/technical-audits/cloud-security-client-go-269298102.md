@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:10:25+00:00
+- Generated: 2026-12-21T22:28:29+00:00
 
 ## Project purpose
 
@@ -58,7 +58,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aut
 - Manifests: go.mod, Makefile
 - Sampled source files: auth/certificate.go, auth/certificate_test.go, auth/extractor.go, auth/middleware.go
 - Git tree state: captured
-- Evidence fingerprint: 0e48ac3375f2bb5d6ed6f9528b787362ccc4ab5f2cfc8997e628a198ddf3d579
+- Evidence fingerprint: 969d823f2c4aa16554c5dcbfcde5c20bc9ab5bc38be637f353b1c91e27a2a431
 
 ## Unverified / unknown
 

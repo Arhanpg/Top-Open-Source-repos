@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:41:37+00:00
+- Generated: 2026-12-21T22:32:17+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/NetworkingTypesBenchmarks/Benchmarks.swift, Benchmarks/Package.swift, Package.swift, Sources/NetworkingTypes/IPAddress/IPAddress.swift
 - Git tree state: captured
-- Evidence fingerprint: 13aff74b8a74828d4cc5827a3d587cb491c6eaf612b07af330bdd3f948e41f7e
+- Evidence fingerprint: c0495ecc81af7f87ac19e08ab07cc46731069fb4ef3b43698e3a7b92c67fa251
 
 ## Unverified / unknown
 

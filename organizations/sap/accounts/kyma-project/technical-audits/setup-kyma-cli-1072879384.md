@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:42:29+00:00
+- Generated: 2026-12-21T22:33:05+00:00
 
 ## Project purpose
 
@@ -37,7 +37,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: non
 
 ## Setup and usage
 
-- Usage: This action downloads the Kyma CLI binary, and caches the result.
+- Usage: This action downloads the Kyma CLI binary and verifies it against the checksums.txt published with the release.
 - Usage: This action can be used in a GitHub Actions workflow file as follows:
 - Usage: - uses: kyma-project/setup-kyma-cli@v1
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/kyma-project/setup-kyma-cli/blob/main/README.md
-- README SHA: 4cf18865a8d0d8a1e75f420b768a76a6e074e7e7
+- README SHA: 1898c5c595ddb5e05611f7dc739b35fc4670d732
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 9af85f0134c716aab86eba7a9781bbaa60553d208c9203378f6a88ad9d7c5129
+- Evidence fingerprint: 03685dbe41baf554eeab41d348117ba09506d7e499b17fce78dc957626276ed4
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:55:35+00:00
+- Generated: 2026-12-21T22:34:58+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: src/clickonce/native/CMakeLists.txt, src/clickonce/native/projects/CMakeLists.txt, src/clickonce/native/projects/NetCoreCheck/CMakeLists.txt, src/clickonce/native/projects/NetCoreCheck/CA/CMakeLists.txt, src/clickonce/native/projects/NetCoreCheck/EXE/CMakeLists.txt
 - Sampled source files: src/clickonce/launcher/Constants.cs, src/clickonce/launcher/HostFinder.cs, src/clickonce/launcher/LauncherException.cs, src/clickonce/launcher/Logger.cs
 - Git tree state: captured
-- Evidence fingerprint: 454b96ce04bf50d4854676702e984c9f8e9cf6072170265f9867f3ec55ed379d
+- Evidence fingerprint: bc9f038c6df1db5f226c723ec4ff99ea78aa013a26a1f2f6bf302e572e79ce3e
 
 ## Unverified / unknown
 

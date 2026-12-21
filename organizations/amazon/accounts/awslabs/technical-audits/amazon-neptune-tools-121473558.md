@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:54:55+00:00
+- Generated: 2026-12-21T22:19:32+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: neo4j-to-neptune/pom.xml, neptune-gremlin-js/package.json, neptune-python-utils/setup.py, neptune-schema-stats/pyproject.toml, neptune-serverless-evaluator/requirements.txt, export-neptune-to-elasticsearch/lambda/requirements.txt
 - Sampled source files: neptune-schema-stats/src/neptune_schema_stats/__main__.py, neo4j-to-neptune/src/main/java/com/amazonaws/services/neptune/ConvertCsv.java, neo4j-to-neptune/src/main/java/com/amazonaws/services/neptune/io/Directories.java, neo4j-to-neptune/src/main/java/com/amazonaws/services/neptune/io/Neo4jStreamWriter.java
 - Git tree state: captured
-- Evidence fingerprint: 19567317e663c55c953763de72ad5897dcf1546a19fba697479ff98c99b560d5
+- Evidence fingerprint: 5c8a908c4833dc1df7bd3d820e269df644b1f2ed9217483ba4020a3a1b147f99
 
 ## Unverified / unknown
 

@@ -1,0 +1,199 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:19:24+00:00'
+evidence_fingerprint: 4df2b39aa11875a5ccfd8d5f8886d1cee7ea31131d19e8603c6daf33afed8699
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk
+  repository_id: 357716007
+  url: https://github.com/aws-samples/amazon-chime-sdk
+  description: This repository contains samples intended to demonstrate different use cases for the Amazon Chime
+    SDK (JavaScript, iOS, Android, React, Messaging and Telephony)
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T18:54:57Z'
+  stars: 118
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c7c1d57f709b1d470ee195da89c459de61f8fa11
+  manifest_paths:
+  - apps/amplify-demo/package.json
+  - apps/android-webview-sample/build.gradle
+  - apps/chat-android/build.gradle
+  - apps/chat/package.json
+  - apps/meeting/package.json
+  - apps/moderated-chat-and-sentiment-analysis/package.json
+  source_files_inspected:
+  - apps/chat/src/components/ContactPicker/index.js
+  - apps/chat/src/constants/index.ts
+  - apps/chat/src/index.js
+  - apps/meeting/serverless/src/index.js
+  repository_tree:
+    status: captured
+    sha: 1041ae15ded25219859058784b0725b646693300
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Chime SDK is a set of real-time communications components that developers can use to quickly
+    add messaging, audio, video, and screen sharing capabilities to their web or mobile applications. Developers
+    can leverage the same communication infrastructure and services that power Amazon Chime, an online meetings
+    service from AWS, and deliver engaging experiences in their applications.
+  why_used: This repository contains samples intended to demonstrate different use cases for the Amazon Chime SDK
+    (JavaScript, iOS, Android, React, Messaging and Telephony)
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Kotlin
+    - Swift
+    - CSS
+    - Python
+    - HTML
+    - Shell
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-amplify/storage'
+    - '@aws-sdk/client-chime-sdk-meetings'
+    - '@babel/core'
+    - '@babel/eslint-parser'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@types/lodash.isequal'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/styled-components'
+    - '@types/styled-system'
+    - '@types/throttle-debounce'
+    - '@types/webpack-env'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - amazon-chime-sdk-component-library-react
+    - amazon-chime-sdk-js
+    - aws-amplify
+    - aws-sdk
+    - babel-loader
+    - body-parser
+    - concurrently
+    - core-js
+    - css-loader
+    - eslint
+    - eslint-config-airbnb
+    - eslint-config-prettier
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - fs-extra
+    - html-webpack-plugin
+    - lodash.isequal
+    - morgan-body
+    - prettier
+    - react
+    - react-dev-utils
+    - react-dom
+    - react-is
+    - react-router-dom
+    - react-scripts
+    - react-select
+    - regenerator-runtime
+    - resize-observer-polyfill
+    - style-loader
+    - styled-components
+    - styled-system
+    - stylis
+    - throttle-debounce
+    - ts-loader
+    - typescript
+    - util
+    - uuid
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/chat/src/components/ContactPicker/index.js,
+    apps/chat/src/constants/index.ts, apps/chat/src/index.js, apps/meeting/serverless/src/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: c7c1d57f709b1d470ee195da89c459de61f8fa11
+  retrieved: true
+- type: manifest
+  path: apps/amplify-demo/package.json
+  blob_sha: f6a4be76796874693f09e1498416e511947cba33
+  retrieved: true
+- type: manifest
+  path: apps/android-webview-sample/build.gradle
+  blob_sha: b46a4c31285edd887726b8097340d8dd16d9d667
+  retrieved: true
+- type: manifest
+  path: apps/chat-android/build.gradle
+  blob_sha: e2effb6b66eec88f11fab0abf645befe041b4c0e
+  retrieved: true
+- type: manifest
+  path: apps/chat/package.json
+  blob_sha: 6bc8670bc80ebccb4f2062b77286b46559510c10
+  retrieved: true
+- type: manifest
+  path: apps/meeting/package.json
+  blob_sha: 7addace844cc251a16bb81a40465ce3f14a00824
+  retrieved: true
+- type: manifest
+  path: apps/moderated-chat-and-sentiment-analysis/package.json
+  blob_sha: 3efd4e43353a0ee64fc1b1096fe48e014a245b45
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 677249
+    JavaScript: 483312
+    Kotlin: 145035
+    Swift: 97806
+    CSS: 49176
+    Python: 4787
+    HTML: 3983
+    Shell: 1516
+    Ruby: 460
+    Dockerfile: 312
+- type: Git tree
+  status: captured
+  sha: 1041ae15ded25219859058784b0725b646693300
+  truncated: false
+- type: source_file
+  path: apps/chat/src/components/ContactPicker/index.js
+  blob_sha: cb159b4ca2dd8e51aeb0add5cae8bc02c2b37e53
+  retrieved: true
+- type: source_file
+  path: apps/chat/src/constants/index.ts
+  blob_sha: 89fb0b601cb90bc6234b991bef3d269c94ada69a
+  retrieved: true
+- type: source_file
+  path: apps/chat/src/index.js
+  blob_sha: 50825f0507ac85ba62e54fccca2e3e2bfdeff9c4
+  retrieved: true
+- type: source_file
+  path: apps/meeting/serverless/src/index.js
+  blob_sha: d19964cf432a063745cfa5a2cf8c8fdd92283ed9
+  retrieved: true

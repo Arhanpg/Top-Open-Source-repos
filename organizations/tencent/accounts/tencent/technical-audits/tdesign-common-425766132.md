@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:00:33+00:00
+- Generated: 2026-12-21T22:31:06+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, docs/package.json, js/package.json, style/package.json
 - Sampled source files: js/color-picker/index.ts, js/log/index.ts, js/message/index.ts, style/mobile/index.js
 - Git tree state: captured
-- Evidence fingerprint: f9c691b1933cc4b2ec85ab9a09b150fa2daa942e8c7b5c20f8cc486a146d0366
+- Evidence fingerprint: fdd2c36964ce4988afc791de48d77ea07b3688cc8ef16c06630964e57f71fa98
 
 ## Unverified / unknown
 

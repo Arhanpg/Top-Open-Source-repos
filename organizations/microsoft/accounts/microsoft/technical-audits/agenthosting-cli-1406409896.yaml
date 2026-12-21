@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T03:52:13+00:00'
-evidence_fingerprint: 9626ff8414a871f4d2d2b22f99ae5890bf4f0391857cc23601b751bbbf854736
+generated_at: '2026-12-21T22:22:59+00:00'
+evidence_fingerprint: b40281550bf9140c8dffac006e431c9e84b9dd44dfabc23fc762626ca6a68625
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -44,7 +44,10 @@ analysis:
     agents on the Microsoft Copilot Managed Runtime
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - C#
+    - TypeScript
+    - PowerShell
     frameworks_and_libraries: []
     dependencies:
     - '@azure/msal-node'
@@ -81,7 +84,10 @@ evidence_sources:
   blob_sha: f30e8cf305f63467b481e6fcb93289fc407ae943
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    C#: 11455243
+    TypeScript: 25718
+    PowerShell: 7589
 - type: Git tree
   status: captured
   sha: b6dfb17dbd9e5ef666bd2a61f7dfcb383f75ecb1

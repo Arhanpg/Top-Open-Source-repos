@@ -6,7 +6,7 @@
 - Default branch: 2025.1
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:51:09+00:00
+- Generated: 2026-12-21T22:21:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, spring-cloud-starter-tencent-all/pom.xml, spring-cloud-starter-tencent-metadata-transfer/pom.xml, spring-cloud-starter-tencent-polaris-auth/pom.xml, spring-cloud-starter-tencent-polaris-circuitbreaker/pom.xml, spring-cloud-starter-tencent-polaris-config/pom.xml
 - Sampled source files: spring-cloud-starter-tencent-all/src/main/java/com/tencent/cloud/package-info.java, spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/config/MetadataTransferAutoConfiguration.java, spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/CustomTransitiveMetadataResolver.java, spring-cloud-starter-tencent-metadata-transfer/src/main/java/com/tencent/cloud/metadata/core/DecodeTransferMetadataReactiveFilter.java
 - Git tree state: captured
-- Evidence fingerprint: 36b4ec88436c404b6718ea0167e67cb7e0e80e27fca78dd1f13fc1dd44a08be9
+- Evidence fingerprint: e24528663c3c550b6212dd2001dcccb10a5a390711fac9add6135c1a85006bad
 
 ## Unverified / unknown
 

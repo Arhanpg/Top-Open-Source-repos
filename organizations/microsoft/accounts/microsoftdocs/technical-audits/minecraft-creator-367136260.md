@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:34:11+00:00
+- Generated: 2026-12-21T22:35:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, tools/package.json
 - Sampled source files: tools/buildscripts/gulp-downloadResources/index.js, tools/buildscripts/gulp-downloadResources/DownloadResources.js, tools/gulpfile.js, tools/lint-forms.js
 - Git tree state: captured
-- Evidence fingerprint: 4efef16f43f627912c7e0e57c3782ca187e180a4fc79a41295520e3c325c933e
+- Evidence fingerprint: 29bbb9b6e056a2286526762b9e08adbd3d0be3d82e6e853bc07e60af05ee5d6b
 
 ## Unverified / unknown
 

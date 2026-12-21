@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T22:36:17+00:00'
+evidence_fingerprint: 613fc8dbf30ead8d21d8439cc5295d389f7b895fdb52aaabc782d1a6df1c082d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/nearest-neighbor-crosslingual-classification
+  repository_id: 404863576
+  url: https://github.com/amazon-science/nearest-neighbor-crosslingual-classification
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-18T16:38:15Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/nearest-neighbor-crosslingual-classification/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91bceb50dd2205b982d3c7e255c6a3aad07e4748
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - args.py
+  - evaluate.py
+  - few_shot_modules.py
+  repository_tree:
+    status: captured
+    sha: 2eb4b45496c69d0cb59b35a2bc6266c7df5d81ed
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Even though large pre-trained multilingual models (e.g. mBERT, XLM-R) have led to significant performance
+    gains on a wide range of cross-lingual NLP tasks, success on many downstream tasks still relies on the availability
+    of sufficient annotated data. Traditional fine-tuning of pre-trained models using only a few target samples
+    can cause over-fitting. This can be quite limiting as most languages in the world are under-resourced. In this
+    work, we investigate cross-lingual adaptation using a simple nearest neighbor few-shot (<15 samples) inference
+    technique for classification tasks. We experiment using a total of 16 distinct languages across two NLP tasks-
+    XNLI and PAWS-X. Our approach consistently improves traditional fine-tuning using only a handful of labeled
+    samples in target locales. We also demonstrate its generalization capability across tasks.
+  why_used: Even though large pre-trained multilingual models (e.g. mBERT, XLM-R) have led to significant performance
+    gains on a wide range of cross-lingual NLP tasks, success on many downstream tasks still relies on the availability
+    of sufficient annotated data. Traditional fine-tuning of pre-trained models using only a few target samples
+    can cause over-fitting. This can be quite limiting as most languages in the world are under-resourced. In this
+    work, we investigate cross-lingual adaptation using a simple nearest neighbor few-shot (<15 samples) inference
+    technique for classification tasks. We experiment using a total of 16 distinct languages across two NLP tasks-
+    XNLI and PAWS-X. Our approach consistently improves traditional fine-tuning using only a handful of labeled
+    samples in target locales. We also demonstrate its generalization capability across tasks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, args.py,
+    evaluate.py, few_shot_modules.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/nearest-neighbor-crosslingual-classification/blob/main/README.md
+  path: README.md
+  blob_sha: 91bceb50dd2205b982d3c7e255c6a3aad07e4748
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 172682
+    Shell: 10696
+- type: Git tree
+  status: captured
+  sha: 2eb4b45496c69d0cb59b35a2bc6266c7df5d81ed
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: ae74f67e044776d9695457da1b8fb3ac1185f6b4
+  retrieved: true
+- type: source_file
+  path: args.py
+  blob_sha: da72cb2364805be2a51535e4f773f5ebfb2603db
+  retrieved: true
+- type: source_file
+  path: evaluate.py
+  blob_sha: 09c3f48e7ab9de84db5d6e4e2db0ae336eeec58a
+  retrieved: true
+- type: source_file
+  path: few_shot_modules.py
+  blob_sha: eb88a2ae4f6b03a1c45d52c368e7642842839643
+  retrieved: true

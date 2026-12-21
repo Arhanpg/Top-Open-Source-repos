@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:39:05+00:00
+- Generated: 2026-12-21T22:17:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Documentation/Example/Package.swift, Documentation/Example/Sources/kalimba-benchmark/main.swift, Documentation/Example/Sources/Kalimba/Kalimba.swift, Package.swift
 - Git tree state: captured
-- Evidence fingerprint: e1edf013713538868f8d66e8226df57e348e7ab6ff6ad1f4591b1c30a87ab65f
+- Evidence fingerprint: e34ab133d66afe5554ae0fd3dfed8b5db7bb37666e3336bbe7d4b7d9a8a19aae
 
 ## Unverified / unknown
 

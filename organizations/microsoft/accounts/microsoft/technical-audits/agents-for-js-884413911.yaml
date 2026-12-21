@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-21T04:08:37+00:00'
-evidence_fingerprint: 8089313905856c3941988a87fd40a1d65727412060dc365842b1cdf41a5289cf
+generated_at: '2026-12-21T22:35:06+00:00'
+evidence_fingerprint: 19ea26b30c2094a7062d234eaca95b1af913b2810aef015965e6834843bc6d40
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -44,7 +44,13 @@ analysis:
   why_used: This repository is for active development of the Microsoft 365 Agent SDK components for JavaScript
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - TypeScript
+    - JavaScript
+    - PowerShell
+    - HTML
+    - Dockerfile
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - '@microsoft/agents-activity'
@@ -136,7 +142,13 @@ evidence_sources:
   blob_sha: f488843709c781dae1d035659a26917d2cd50270
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    TypeScript: 4056310
+    JavaScript: 470485
+    PowerShell: 9229
+    HTML: 714
+    Dockerfile: 652
+    CSS: 97
 - type: Git tree
   status: captured
   sha: 851fc54cf1c877cfb49d16747c9665f881916285

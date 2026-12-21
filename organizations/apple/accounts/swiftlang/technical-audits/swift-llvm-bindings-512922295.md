@@ -6,7 +6,7 @@
 - Default branch: llvm.org/main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:14:48+00:00
+- Generated: 2026-12-21T22:25:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, Sources/Clang/CMakeLists.txt, Sources/LLVM/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/LLVM/LLVM_Utils.swift
 - Git tree state: captured
-- Evidence fingerprint: f3b83ad98a20b470b1999427ab6007998ecc45e6f0a0076a2ca35917e077a751
+- Evidence fingerprint: 68f7eec83479838398bf8e3b9037409ef8c50da3e4fdd6b0580d625f805f2b82
 
 ## Unverified / unknown
 

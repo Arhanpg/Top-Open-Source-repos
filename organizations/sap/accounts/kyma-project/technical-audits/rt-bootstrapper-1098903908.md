@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:49:50+00:00
+- Generated: 2026-12-21T22:25:58+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/main.go, internal/webhook/server/server.go, internal/webhook/server/suite_test.go, pkg/api/v1/ctb_values.go
 - Git tree state: captured
-- Evidence fingerprint: 8c18131cf63ef6b092a4cd3ed2c7a1a3163c81f1b0d866b4216914350e9f1840
+- Evidence fingerprint: d6d370693ed8c0b262a4e12d79b3dbcb832e6d36be1d56c73616d31e1f439392
 
 ## Unverified / unknown
 

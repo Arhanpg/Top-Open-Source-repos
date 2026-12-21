@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-19T08:12:46+00:00'
-evidence_fingerprint: eb8933853e532b4a05c8c5fee4bc5f765abbcb248720c0afea6f1a0cae2cc9df
+generated_at: '2026-12-21T22:28:14+00:00'
+evidence_fingerprint: 343ad21434e25bb49e15ffc42715015e98db78de5f3fe9b0403f81a8584df3a3
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T08:12:39Z'
-  stars: 498
+  pushed_at: '2026-12-20T00:15:32Z'
+  stars: 508
   readme_url: https://github.com/NVIDIA/aicr/blob/main/README.md
   readme_path: README.md
-  readme_sha: 54f3c2d8abaf17d4ba4a097d6dccf7f0d5589856
+  readme_sha: b3f16271dc477b3e1e6dca2e2af96d68b05bae5c
   manifest_paths:
   - go.mod
   - Makefile
@@ -33,7 +33,7 @@ repository_metadata:
   - tools/api-diff-closure/main.go
   repository_tree:
     status: captured
-    sha: ae6ebab892a6bbd38bd28a0fff432472861d0ae9
+    sha: 8a4b1b73a5820e55d04a0e3d4f681825b35938a1
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -59,7 +59,9 @@ analysis:
     - Go Template
     - Dockerfile
     - Go Module
+    - SVG
     - TOML
+    - CSS
     - Text
     - jq
     - Pip Requirements
@@ -195,15 +197,15 @@ evidence_sources:
 - type: README
   url: https://github.com/NVIDIA/aicr/blob/main/README.md
   path: README.md
-  blob_sha: 54f3c2d8abaf17d4ba4a097d6dccf7f0d5589856
+  blob_sha: b3f16271dc477b3e1e6dca2e2af96d68b05bae5c
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 382dfc4066f99c84810c9c955d6a09fb8bba24ca
+  blob_sha: 5ed15a7c690db6b68cf4ba2eaf75c16e3070da37
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: be3a54564ea9be69cd893ded8345b2a6b17ab7e7
+  blob_sha: e191c16b1a0a943f4cc1f6b1bdfa083d2bcb3174
   retrieved: true
 - type: manifest
   path: .devcontainer/Dockerfile
@@ -211,7 +213,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: cmd/gate/Dockerfile
-  blob_sha: acfedbc653dc6d56751df58b1d0ec58ac485d408
+  blob_sha: 8ea125355c0d0194f280936ec9e7ffa9f02a7232
   retrieved: true
 - type: manifest
   path: tools/mdx/package.json
@@ -219,34 +221,36 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: validators/conformance/Dockerfile
-  blob_sha: d7cb3467f4964eb0ae65d97b5bd9718c59a26240
+  blob_sha: 8fd33932d919824c0455f9ee9090495fde52488a
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 30076796
-    YAML: 6174646
-    Shell: 2666912
-    Markdown: 1574104
-    HTML: 205815
-    OpenAPI Specification v3: 180432
+    Go: 28995543
+    YAML: 6076603
+    Shell: 2665597
+    Markdown: 1577785
+    HTML: 218831
+    OpenAPI Specification v3: 182478
     JavaScript: 148355
-    JSON: 119326
-    Python: 89235
-    Makefile: 84483
-    Go Checksums: 79319
+    JSON: 114479
+    Python: 89167
+    Makefile: 77405
+    Go Checksums: 71753
     HCL: 46833
-    Go Template: 41229
-    Dockerfile: 17037
-    Go Module: 15517
-    TOML: 7611
-    Text: 3026
+    Go Template: 33033
+    Dockerfile: 16638
+    Go Module: 13543
+    SVG: 11038
+    TOML: 7587
+    CSS: 7531
+    Text: 1522
     jq: 1052
     Pip Requirements: 816
     Starlark: 767
     Ignore List: 255
 - type: Git tree
   status: captured
-  sha: ae6ebab892a6bbd38bd28a0fff432472861d0ae9
+  sha: 8a4b1b73a5820e55d04a0e3d4f681825b35938a1
   truncated: false
 - type: source_file
   path: cmd/aicr/main.go
