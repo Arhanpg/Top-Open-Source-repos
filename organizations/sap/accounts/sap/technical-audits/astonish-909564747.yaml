@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T21:46:00+00:00'
-evidence_fingerprint: eadb320703b228422908df0425c6d5c09738a298c89ace1b8f306a64d60b37e2
+generated_at: '2026-12-21T03:56:37+00:00'
+evidence_fingerprint: 54d7e958535f906b6cb4155dbaaf5c323d9800e0cc9a6e5bc315485758e8d648
 repository_metadata:
   company: SAP
   account: SAP
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T13:44:11Z'
-  stars: 35
+  pushed_at: '2026-12-20T06:11:26Z'
+  stars: 36
   readme_url: https://github.com/SAP/astonish/blob/main/README.md
   readme_path: README.md
   readme_sha: 7db4130f024735bccba290dfdf282a99be51bb3c
@@ -28,13 +28,13 @@ repository_metadata:
   - extension/package.json
   - web/package.json
   source_files_inspected:
+  - cmd/astonish-sandbox-base-tools-script/main.go
   - cmd/astonish-sandbox-entrypoint-script/main.go
   - main.go
   - tools/e2e-inspector/main.go
-  - cmd/astonish-sandbox-entrypoint-script/main_test.go
   repository_tree:
     status: captured
-    sha: ce79da62a2f1ad196d5e5fa43ea0eed1ccd5c7e9
+    sha: d7d4731ea83c8c736a7a0891328d90a79fe5b52a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -184,8 +184,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/astonish-sandbox-entrypoint-script/main.go,
-    main.go, tools/e2e-inspector/main.go, cmd/astonish-sandbox-entrypoint-script/main_test.go'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/astonish-sandbox-base-tools-script/main.go,
+    cmd/astonish-sandbox-entrypoint-script/main.go, main.go, tools/e2e-inspector/main.go'
   setup_and_usage:
   - 'Quick Start: **Personal mode** — zero config, single user, SQLite:'
   - 'Quick Start: brew install SAP/astonish/astonish # or: curl -fsSL https://raw.githubusercontent.com/SAP/astonish/refs/heads/main/install.sh
@@ -227,7 +227,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: f3529c3fbfe55475b202f1ed8eb2b0925c38a5f9
+  blob_sha: 08c84139ceca73ecac928c9c3174e7773b9b226c
   retrieved: true
 - type: manifest
   path: docs/Makefile
@@ -247,20 +247,24 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 33223307
-    TypeScript: 4598936
-    Python: 1207060
-    JavaScript: 229316
-    Shell: 88761
+    Go: 36904265
+    TypeScript: 4967676
+    Python: 1455107
+    JavaScript: 253806
+    Shell: 106448
     CSS: 58821
-    Makefile: 44353
-    Dockerfile: 24666
-    Go Template: 12007
+    Makefile: 57561
+    Dockerfile: 27867
+    Go Template: 13616
     HTML: 4196
 - type: Git tree
   status: captured
-  sha: ce79da62a2f1ad196d5e5fa43ea0eed1ccd5c7e9
+  sha: d7d4731ea83c8c736a7a0891328d90a79fe5b52a
   truncated: false
+- type: source_file
+  path: cmd/astonish-sandbox-base-tools-script/main.go
+  blob_sha: 7ca9a0c3224b217df0bef35e18952e532376e5e7
+  retrieved: true
 - type: source_file
   path: cmd/astonish-sandbox-entrypoint-script/main.go
   blob_sha: 4d53920556d883bc4c65718bc9399c7733b4723b
@@ -272,8 +276,4 @@ evidence_sources:
 - type: source_file
   path: tools/e2e-inspector/main.go
   blob_sha: 61a638c3f04dd54c2ccb6604839d327055465be3
-  retrieved: true
-- type: source_file
-  path: cmd/astonish-sandbox-entrypoint-script/main_test.go
-  blob_sha: 6d53328db862e95e539af9d031dcee1e3e53972e
   retrieved: true

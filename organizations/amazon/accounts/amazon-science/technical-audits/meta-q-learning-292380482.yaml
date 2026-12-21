@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:04:12+00:00'
+evidence_fingerprint: 3253239686f9ba43c93ea266ac2af22018d2a67fe404faf3c0e0e6210e3cba0b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/meta-q-learning
+  repository_id: 292380482
+  url: https://github.com/amazon-science/meta-q-learning
+  description: Code for the paper "Meta-Q-Learning"( ICLR 2020)
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-18T02:06:09Z'
+  stars: 108
+  readme_url: https://github.com/amazon-science/meta-q-learning/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 883b151fbc0f30930873d5f6bb5b41574db74c09
+  manifest_paths:
+  - rand_param_envs/mujoco_py/Gemfile
+  source_files_inspected:
+  - main.py
+  - rlkit/core/__init__.py
+  - rlkit/core/serializable.py
+  - algs/MQL/__init__.py
+  repository_tree:
+    status: captured
+    sha: 211546507a65430e74f8e6b767524987ca56e9b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Meta-Q-Learning ============================================= This paper introduces Meta-Q-Learning (MQL),
+    a new off-policy algorithm for meta-Reinforcement Learning (meta-RL). MQL builds upon three simple ideas. First,
+    we show that Q-learning is competitive with state-of-the-art meta-RL algorithms if given access to a context
+    variable that is a representation of the past trajectory. Second, a multi-task objective to maximize the average
+    reward across the training tasks is an effective method to meta-train RL policies. Third, past data from the
+    meta-training replay buffer can be recycled to adapt the policy on a new task using off-policy updates. MQL
+    draws upon ideas in propensity estimation to do so and thereby amplifies the amount of available data for adaptation.
+    Experiments on standard continuous-control benchmarks suggest that MQL compares favorably with the state of
+    the art in meta
+  why_used: Code for the paper "Meta-Q-Learning"( ICLR 2020)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Ruby
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, rlkit/core/__init__.py,
+    rlkit/core/serializable.py, algs/MQL/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: python run_script.py --env cheetah-dir --gpu_id 0 --seed 0'
+  - 'Getting Started: ''env'' can be humanoid-dir, ant-dir, cheetah-vel, cheetah-dir, ant-goal, and walker-rand-params.
+    The code works on GPU and CPU machine. For the experiments in this paper, we used p3.2xlarge. For complete list
+    of hyperparameters, please refer to the paper appendix.'
+  - 'Getting Started: In order to run this code, you will need to install Pytorch and MuJoCo. If you face any problem,
+    please follow PEARL steps to install.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/meta-q-learning/blob/master/README.md
+  path: README.md
+  blob_sha: 883b151fbc0f30930873d5f6bb5b41574db74c09
+  retrieved: true
+- type: manifest
+  path: rand_param_envs/mujoco_py/Gemfile
+  blob_sha: 60bd65d5343bc30e1e789f8c47bb7758d07945ed
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1031397
+    Ruby: 9661
+    Shell: 487
+- type: Git tree
+  status: captured
+  sha: 211546507a65430e74f8e6b767524987ca56e9b5
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: fa8662781ae0a207632638dfd8af5134b0353205
+  retrieved: true
+- type: source_file
+  path: rlkit/core/__init__.py
+  blob_sha: 4898cc56bfec357cf1895eb51e883c4405076ffc
+  retrieved: true
+- type: source_file
+  path: rlkit/core/serializable.py
+  blob_sha: c6f1627214f0896c583567e244f271b89b490390
+  retrieved: true
+- type: source_file
+  path: algs/MQL/__init__.py
+  blob_sha: af366277fb0804cc68b9d010af85411b01711b32
+  retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:18:12+00:00
+- Captured: 2026-12-21T03:34:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1229
-- Forks at capture: 252
-- Last updated: 2026-12-13T11:34:39Z
-- Last pushed: 2026-12-13T05:31:04Z
+- Stars at capture: 1251
+- Forks at capture: 256
+- Last updated: 2026-12-19T05:04:52Z
+- Last pushed: 2026-12-19T23:03:17Z
 - Topics: claude-code-plugin, claude-code-skills, code-apps, github-copilot-plugin, power-apps, power-pages, power-platform
 
 ## Required manual review

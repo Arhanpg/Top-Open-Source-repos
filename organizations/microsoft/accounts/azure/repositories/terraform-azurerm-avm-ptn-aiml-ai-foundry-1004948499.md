@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-aiml-ai-foundry](https://github.com/Azure/terraform-azurerm-avm-ptn-aiml-ai-foundry)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-aiml-ai-foundry/blob/main/README.md)
-- README blob SHA: a3e9df59a6a2d8cc30e48fbbb8d53f1160bbadb3
-- README bytes captured: 81715
+- README blob SHA: 55623fac060b4072cf365247f3069ebd570ea41c
+- README bytes captured: 77325
 - README truncated at capture limit: False
 - Repository ID: 1004948499
 - Evidence state: evidence captured; manual review pending
@@ -23,26 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:51:59+00:00
+- Captured: 2026-12-21T02:44:45+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Feature requests that **only** The following requirements are Release 0.13.0 skipped explicit
+> Description: The resource ID Create a Foundry account The following requirements are
 
 ### README headings
 
-- Azure AI Foundry Pattern Module
-- What this module deploys
-- Production guidance: BYOR vs CYOR
-- Why BYOR is the production path
-- What this means for issues and feature requests
-- Unit testing
-- Agent capability hosts with private network injection
-- Ownership and compatibility
-- User-assigned identities created in the same deployment
-- Utility dependency upgrades
-- Example Deployments
-- Consumer access to Foundry and projects
+- Azure AI Foundry
+- Quick start
+- Examples
+- Terraform reference
 - Requirements
 - Resources
 - Required Inputs
@@ -61,22 +53,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
 - <a name="input_ignore_body_changes"></a> [ignore\_body\_changes](#input\_ignore\_body\_changes)
 - <a name="input_key_vault_definition"></a> [key\_vault\_definition](#input\_key\_vault\_definition)
+- <a name="input_private_endpoint_resource_group_location"></a> [private\_endpoint\_resource\_group\_location](#input\_private\_endpoint\_resource\_group\_location)
+- <a name="input_private_endpoint_resource_group_name"></a> [private\_endpoint\_resource\_group\_name](#input\_private\_endpoint\_resource\_group\_name)
+- <a name="input_private_endpoint_subnet_resource_id"></a> [private\_endpoint\_subnet\_resource\_id](#input\_private\_endpoint\_subnet\_resource\_id)
+- <a name="input_private_endpoints_manage_dns_zone_groups"></a> [private\_endpoints\_manage\_dns\_zone\_groups](#input\_private\_endpoints\_manage\_dns\_zone\_groups)
+- <a name="input_resource_names"></a> [resource\_names](#input\_resource\_names)
+- <a name="input_resource_types"></a> [resource\_types](#input\_resource\_types)
+- <a name="input_retry"></a> [retry](#input\_retry)
+- <a name="input_role_assignments"></a> [role\_assignments](#input\_role\_assignments)
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Features and capabilities: What this means for issues and feature requests
+### Features and capabilities: <a name="output_ai_agent_account_capability_host_id"></a> [ai\_agent\_account\_capability\_host\_id](#output\_ai\_agent\_account\_capability\_host\_id)
 
-> Feature requests that **only**
+> Description: The resource ID
+
+### Getting started and usage: Quick start
+
+> Create a Foundry account
 
 ### Technology and requirements: Requirements
 
 > The following requirements are
-
-### Limitations and security: Ownership and compatibility
-
-> Release 0.13.0 skipped explicit
 
 ## GitHub language statistics
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 219,969 |
+| HCL | 345,837 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 34
 - Last updated: 2026-11-23T20:20:07Z
-- Last pushed: 2026-12-11T13:55:41Z
+- Last pushed: 2026-12-17T06:16:59Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:42:04+00:00
+- Generated: 2026-12-21T03:47:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, bindings/CMakeLists.txt, contrib/CMakeLists.txt, documentation/CMakeLists.txt, fdbbackup/CMakeLists.txt, fdbcli/CMakeLists.txt
 - Sampled source files: bindings/go/src/internal/gen_errors/main.go, packaging/docker/samples/golang/app/main.go, packaging/docker/samples/python/app/server.py, contrib/replay/main.go
 - Git tree state: captured
-- Evidence fingerprint: 328656b53cc5b0395a06f8ebef38537fba7e5adce0eb01977f6e04f384e922cd
+- Evidence fingerprint: 8fd6da13e90e08bb19b728135a86cd202ef9e6fa00574e1afafc800abbba3159
 
 ## Unverified / unknown
 

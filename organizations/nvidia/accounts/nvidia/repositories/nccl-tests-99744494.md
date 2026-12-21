@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nccl-tests](https://github.com/NVIDIA/nccl-tests)
 - Default branch: master
 - README: [Open upstream README](https://github.com/NVIDIA/nccl-tests/blob/master/README.md)
-- README blob SHA: e25541b1a762df3f08c3fc9646bd4d52ecbb7ca5
-- README bytes captured: 14669
+- README blob SHA: dc77f6165cfcac13092588aca5427fa7e2a59397
+- README bytes captured: 18290
 - README truncated at capture limit: False
 - Repository ID: 99744494
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-29T23:14:17+00:00
+- Captured: 2026-12-21T00:53:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Single process (single node only)
 - Multi-process with MPI
 - Multi-process without MPI
+- SSH
+- SLURM
+- Kubernetes
 - Performance
 - Arguments
 - Running multiple operations in parallel
@@ -62,7 +65,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Cuda | 370,285 |
 | C++ | 71,645 |
-| Python | 46,509 |
+| Python | 58,563 |
 | C | 34,053 |
 | Makefile | 17,189 |
 | CMake | 12,966 |
@@ -88,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: BSD-3-Clause
-- Stars at capture: 1713
+- Stars at capture: 1722
 - Forks at capture: 416
-- Last updated: 2026-11-24T08:22:53Z
-- Last pushed: 2026-11-24T03:32:29Z
+- Last updated: 2026-12-20T03:09:48Z
+- Last pushed: 2026-12-16T22:17:39Z
 - Topics: Not supplied
 
 ## Required manual review

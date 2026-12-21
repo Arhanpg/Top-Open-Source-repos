@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:13:39+00:00'
-evidence_fingerprint: c237701ce3acab4f4c825b59f3460872576e637689d01b8e9dd9e2db9b92a919
+generated_at: '2026-12-21T03:50:05+00:00'
+evidence_fingerprint: 7ae5963840d6c058682b576d377e6b1498ed2c7406bae94de889ae8d4b6c10f2
 repository_metadata:
   company: Alphabet (Google)
   account: GoogleCloudPlatform
@@ -14,26 +14,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T01:43:53Z'
-  stars: 2
+  pushed_at: '2026-12-18T23:09:42Z'
+  stars: 4
   readme_url: https://github.com/GoogleCloudPlatform/ai-security/blob/main/README.md
   readme_path: README.md
-  readme_sha: 9e795998edf1745b999fab68b66397a5d317e5a3
+  readme_sha: da28441b74827aa70e36beacabcb9208f2fb3e9c
   manifest_paths:
   - codemender/cicd/Makefile
   - codemender/cicd/pyproject.toml
+  - codemender/self-evaluation/sandwich-shop/Dockerfile
+  - codemender/self-evaluation/sandwich-shop/package.json
+  - redteam/pentest-sandbox/cyberstrike_harness/Dockerfile
   - codemender/cicd/packages/artifactstore/pyproject.toml
-  - codemender/cicd/packages/codemender/pyproject.toml
-  - codemender/cicd/packages/launcher/pyproject.toml
-  - codemender/cicd/packages/repohost/pyproject.toml
   source_files_inspected:
   - codemender/cicd/packages/codemender/src/codemender/runner/__main__.py
   - codemender/cicd/packages/repohost/src/repohost/github/__main__.py
   - codemender/cicd/packages/repohost/src/repohost/gitlab/__main__.py
-  - codemender/cicd/packages/artifactstore/src/artifactstore/__init__.py
+  - codemender/self-evaluation/sandwich-shop/public/js/app.js
   repository_tree:
     status: captured
-    sha: 286c4432fdc9eedad752eaa5caa249b42fa88959
+    sha: 6ac5fcbf95b2313be497bbd73979cf00ad6b8cf5
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -44,18 +44,22 @@ analysis:
     languages:
     - Python
     - HCL
+    - JavaScript
     - Dockerfile
+    - HTML
+    - CSS
     - Makefile
     - Shell
     frameworks_and_libraries: []
     dependencies:
-    - PyYAML
-    - attrs
-    - codemender
-    - codemender-artifactstore
-    - codemender-launcher
-    - fsspec
+    - cookie-parser
+    - cors
+    - express
+    - jsonwebtoken
+    - multer
     build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
     - Python project manifest
     runtimes: []
     databases_and_storage: []
@@ -63,7 +67,7 @@ analysis:
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codemender/cicd/packages/codemender/src/codemender/runner/__main__.py,
     codemender/cicd/packages/repohost/src/repohost/github/__main__.py, codemender/cicd/packages/repohost/src/repohost/gitlab/__main__.py,
-    codemender/cicd/packages/artifactstore/src/artifactstore/__init__.py'
+    codemender/self-evaluation/sandwich-shop/public/js/app.js'
   setup_and_usage: []
   limitations:
   - 'AI Security: Umbrella repository hosting Google Cloud AI Security reference toolkits and CI/CD integrations.'
@@ -75,42 +79,45 @@ evidence_sources:
 - type: README
   url: https://github.com/GoogleCloudPlatform/ai-security/blob/main/README.md
   path: README.md
-  blob_sha: 9e795998edf1745b999fab68b66397a5d317e5a3
+  blob_sha: da28441b74827aa70e36beacabcb9208f2fb3e9c
   retrieved: true
 - type: manifest
   path: codemender/cicd/Makefile
-  blob_sha: 34122eaad3c97750edf960b81968c2136ea72681
+  blob_sha: 850ca9126268b60d8b1df22ac753288a7f619cd2
   retrieved: true
 - type: manifest
   path: codemender/cicd/pyproject.toml
   blob_sha: dcf59585e66d6a5fcbf8e7922d8e595e565cd155
   retrieved: true
 - type: manifest
+  path: codemender/self-evaluation/sandwich-shop/Dockerfile
+  blob_sha: eb0c7f82065de7f3f308a5ea67f194077fc7b7ca
+  retrieved: true
+- type: manifest
+  path: codemender/self-evaluation/sandwich-shop/package.json
+  blob_sha: d475f13ce826229506716792089d3b82e46e671d
+  retrieved: true
+- type: manifest
+  path: redteam/pentest-sandbox/cyberstrike_harness/Dockerfile
+  blob_sha: c91f05c026385fc68708783256d3c2b50bfefb4d
+  retrieved: true
+- type: manifest
   path: codemender/cicd/packages/artifactstore/pyproject.toml
   blob_sha: 252b2b42306f9e765b141c3a57d5672d8844d7ad
   retrieved: true
-- type: manifest
-  path: codemender/cicd/packages/codemender/pyproject.toml
-  blob_sha: 7382188a95dbcfb80247bd2cf551ef6ad02a7138
-  retrieved: true
-- type: manifest
-  path: codemender/cicd/packages/launcher/pyproject.toml
-  blob_sha: 1b8fdaf8ccba0f1705a9e634cbbd27b7afca4136
-  retrieved: true
-- type: manifest
-  path: codemender/cicd/packages/repohost/pyproject.toml
-  blob_sha: af04a453a335268d7514fcc10026153d6229a90c
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 2049093
-    HCL: 182981
-    Dockerfile: 5548
-    Makefile: 4813
+    Python: 2090589
+    HCL: 261375
+    JavaScript: 58551
+    Dockerfile: 11317
+    HTML: 9608
+    CSS: 8998
+    Makefile: 4983
     Shell: 4533
 - type: Git tree
   status: captured
-  sha: 286c4432fdc9eedad752eaa5caa249b42fa88959
+  sha: 6ac5fcbf95b2313be497bbd73979cf00ad6b8cf5
   truncated: false
 - type: source_file
   path: codemender/cicd/packages/codemender/src/codemender/runner/__main__.py
@@ -125,6 +132,6 @@ evidence_sources:
   blob_sha: 0e4a0428960e9ef207c8a2348a8c10e1d7efb868
   retrieved: true
 - type: source_file
-  path: codemender/cicd/packages/artifactstore/src/artifactstore/__init__.py
-  blob_sha: cc5223e73462041429aeee3a295e96076ba757c9
+  path: codemender/self-evaluation/sandwich-shop/public/js/app.js
+  blob_sha: 8a23fc2203c61607a6f34ca6001bc35c0cf0d849
   retrieved: true

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:15:37+00:00
+- Captured: 2026-12-21T00:05:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,8 +55,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,832,733 |
-| Shell | 108,987 |
+| Go | 2,852,854 |
+| Shell | 109,140 |
 | Makefile | 18,389 |
 | Dockerfile | 9,919 |
 | Mustache | 7,873 |
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3008
-- Forks at capture: 611
-- Last updated: 2026-12-12T12:47:49Z
-- Last pushed: 2026-12-12T09:12:42Z
+- Stars at capture: 3018
+- Forks at capture: 613
+- Last updated: 2026-12-20T05:07:51Z
+- Last pushed: 2026-12-19T09:09:54Z
 - Topics: cuda, gpu, kubernetes, nvidia
 
 ## Required manual review

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-20T23:05:56+00:00
+Updated: 2026-12-21T04:08:51+00:00
 
 ## Status counts
 
-- evidence_only: 279
+- evidence_only: 282
 
 ## Repository dossiers
 
@@ -207,6 +207,9 @@ Updated: 2026-12-20T23:05:56+00:00
 | amazon-bedrock-titan-multimodal-search-774633087 | evidence_only | [amazon-bedrock-titan-multimodal-search-774633087.md](amazon-bedrock-titan-multimodal-search-774633087.md) | [amazon-bedrock-titan-multimodal-search-774633087.yaml](amazon-bedrock-titan-multimodal-search-774633087.yaml) |
 | amazon-bedrock-voice-conversation-753295828 | evidence_only | [amazon-bedrock-voice-conversation-753295828.md](amazon-bedrock-voice-conversation-753295828.md) | [amazon-bedrock-voice-conversation-753295828.yaml](amazon-bedrock-voice-conversation-753295828.yaml) |
 | amazon-bedrock-vpc-endpoints-856045066 | evidence_only | [amazon-bedrock-vpc-endpoints-856045066.md](amazon-bedrock-vpc-endpoints-856045066.md) | [amazon-bedrock-vpc-endpoints-856045066.yaml](amazon-bedrock-vpc-endpoints-856045066.yaml) |
+| amazon-bedrock-workshop-666102450 | evidence_only | [amazon-bedrock-workshop-666102450.md](amazon-bedrock-workshop-666102450.md) | [amazon-bedrock-workshop-666102450.yaml](amazon-bedrock-workshop-666102450.yaml) |
+| amazon-braket-community-detection-424986371 | evidence_only | [amazon-braket-community-detection-424986371.md](amazon-braket-community-detection-424986371.md) | [amazon-braket-community-detection-424986371.yaml](amazon-braket-community-detection-424986371.yaml) |
+| amazon-braket-examples-jp-419012481 | evidence_only | [amazon-braket-examples-jp-419012481.md](amazon-braket-examples-jp-419012481.md) | [amazon-braket-examples-jp-419012481.yaml](amazon-braket-examples-jp-419012481.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

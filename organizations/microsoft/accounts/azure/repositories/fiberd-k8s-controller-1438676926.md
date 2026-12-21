@@ -6,8 +6,8 @@
 - Repository: [Azure/fiberd-k8s-controller](https://github.com/Azure/fiberd-k8s-controller)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/fiberd-k8s-controller/blob/main/README.md)
-- README blob SHA: b4290d76227dfd78d93a9201f802133498947b24
-- README bytes captured: 8394
+- README blob SHA: dbe6ab15109e0b8d613c0efb6027277a773ae900
+- README bytes captured: 9618
 - README truncated at capture limit: False
 - Repository ID: 1438676926
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:46:26+00:00
+- Captured: 2026-12-21T00:57:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 898,209 |
+| Go | 903,757 |
 | Shell | 47,491 |
 | Dockerfile | 5,941 |
 | Makefile | 4,638 |
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-07T03:56:20Z
-- Last pushed: 2026-12-13T02:39:17Z
+- Last pushed: 2026-12-18T21:32:48Z
 - Topics: Not supplied
 
 ## Required manual review

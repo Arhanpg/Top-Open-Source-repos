@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:20:01+00:00
+- Captured: 2026-12-21T01:08:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,10 +53,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,127,128 |
+| Python | 8,174,261 |
 | HTML | 543,668 |
 | Shell | 98,982 |
-| Dockerfile | 88,756 |
+| Dockerfile | 89,089 |
 | HCL | 57,729 |
 | C++ | 22,946 |
 | ANTLR | 21,721 |
@@ -89,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5647
-- Forks at capture: 642
-- Last updated: 2026-12-13T12:56:46Z
-- Last pushed: 2026-12-12T01:31:27Z
+- Stars at capture: 5649
+- Forks at capture: 641
+- Last updated: 2026-12-17T04:31:48Z
+- Last pushed: 2026-12-18T22:58:17Z
 - Topics: fuzzing, security, stability, vulnerabilities
 
 ## Required manual review

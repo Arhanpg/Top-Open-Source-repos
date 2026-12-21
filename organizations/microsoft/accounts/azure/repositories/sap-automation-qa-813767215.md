@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T09:06:58+00:00
+- Captured: 2026-12-21T02:13:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,416,245 |
+| Python | 1,428,616 |
 | HTML | 98,337 |
 | Shell | 90,854 |
 | Dockerfile | 2,210 |
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 26
 - Last updated: 2026-10-30T14:28:39Z
-- Last pushed: 2026-12-10T16:11:39Z
+- Last pushed: 2026-12-17T18:03:06Z
 - Topics: functional-testing, hana-database, sap, sap-automation, sap-hana, sap-hana-check, sap-hana-database, sap-high-availability, sap-quality-tests
 
 ## Required manual review

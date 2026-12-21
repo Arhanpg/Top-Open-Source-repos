@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:01:38+00:00
+- Generated: 2026-12-21T04:01:09+00:00
 
 ## Project purpose
 
@@ -51,11 +51,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-redshift-odbc-driver/blob/main/README.md
-- README SHA: 613b55d7f0240aef33044f96eae03bbcab0d64d2
+- README SHA: f5265d4e82c86634c591fbaf30f8f8e20a173eff
 - Manifests: CMakeLists.txt, unittest/CMakeLists.txt, cmake/postinstall/CMakeLists.txt, src/logging/CMakeLists.txt, src/logging/makefile, src/odbc/rsodbc/CMakeLists.txt
 - Sampled source files: src/logging/rslog.cpp, src/logging/rslog.h, src/odbc/rsodbc/create64bit-deb.sh, src/odbc/rsodbc/create64bit-rpm.sh
 - Git tree state: captured
-- Evidence fingerprint: 7711a32a052094f487e8036b9d502745f5095940a4db6cd6d271329f072054ae
+- Evidence fingerprint: 1f802d015be0a5ff7ed812b83df7087618d053b573b4b1e0581dc7db1195bb2a
 
 ## Unverified / unknown
 

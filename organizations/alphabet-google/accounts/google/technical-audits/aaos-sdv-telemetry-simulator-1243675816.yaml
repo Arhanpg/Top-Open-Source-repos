@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T22:55:31+00:00'
-evidence_fingerprint: 843e3ff3d2d8c0a7e865f5031f2155771f5a2d3ce3d4ec37c62fb3f7b6fc5002
+generated_at: '2026-12-21T04:00:45+00:00'
+evidence_fingerprint: e72e12d48354315f0041a4c5a90e26c5fd4c1c0fb7f484ab8fe95de72b32b404
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -65,7 +65,15 @@ analysis:
     evidence:
     - README.md#Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Go
+    - Dart
+    - Starlark
+    - HCL
+    - Shell
+    - Python
+    - Dockerfile
+    - HTML
     frameworks_and_libraries: []
     dependencies:
     - Flask
@@ -189,7 +197,15 @@ evidence_sources:
   blob_sha: 20fc548581bd419623bb56a188f0b6e22c2039da
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Go: 257048
+    Dart: 41265
+    Starlark: 36984
+    HCL: 34292
+    Shell: 15744
+    Python: 8644
+    Dockerfile: 1612
+    HTML: 1214
 - type: Git tree
   status: captured
   sha: ff0006c956861d56a38c153fe773724806f9819f

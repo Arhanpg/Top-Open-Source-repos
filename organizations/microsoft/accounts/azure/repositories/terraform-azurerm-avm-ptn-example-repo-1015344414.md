@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-example-repo](https://github.com/Azure/terraform-azurerm-avm-ptn-example-repo)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-example-repo/blob/main/README.md)
-- README blob SHA: 260233df7667500e2bd9b7cedda6b2c9f0e8a1f8
-- README bytes captured: 12914
+- README blob SHA: 3b4b956d87728c5992ea680b2b98f289413e1622
+- README bytes captured: 12765
 - README truncated at capture limit: False
 - Repository ID: 1015344414
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Pattern Module for Example Repository for Testing
+Terraform Azure Verified Pattern Module for Example Repository for Testing Source: https://github.com/Azure/avm/tree/main/tf/ptn/example-repo
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:35:12+00:00
+- Captured: 2026-12-21T02:48:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 33,158 |
+| HCL | 33,250 |
 
 ## Build and dependency manifest paths
 
@@ -92,8 +92,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 6
-- Last updated: 2026-11-09T13:17:45Z
-- Last pushed: 2026-12-11T14:01:06Z
+- Last updated: 2026-12-19T01:09:43Z
+- Last pushed: 2026-12-19T01:09:53Z
 - Topics: avm, avm-tier-1, azure-verified-modules, canary
 
 ## Required manual review

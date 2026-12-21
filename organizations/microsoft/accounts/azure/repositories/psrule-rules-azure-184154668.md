@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:49:15+00:00
+- Captured: 2026-12-21T02:08:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 450
+- Stars at capture: 452
 - Forks at capture: 114
-- Last updated: 2026-12-06T19:25:46Z
-- Last pushed: 2026-12-11T15:22:13Z
+- Last updated: 2026-12-17T13:30:58Z
+- Last pushed: 2026-12-17T15:22:20Z
 - Topics: azure, azure-templates, cicd, devops, devops-tools, hacktoberfest, infrastructure-as-code, powershell, powershell-module, ps-rule, rule, testing-tools
 
 ## Required manual review

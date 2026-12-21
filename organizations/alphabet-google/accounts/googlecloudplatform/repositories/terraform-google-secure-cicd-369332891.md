@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:26:13+00:00
+- Captured: 2026-12-21T00:38:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 140
+- Stars at capture: 141
 - Forks at capture: 65
-- Last updated: 2026-11-10T21:42:18Z
-- Last pushed: 2026-12-13T00:48:37Z
+- Last updated: 2026-12-19T22:26:04Z
+- Last pushed: 2026-12-18T19:37:29Z
 - Topics: cft-terraform, developer-tools, end-to-end, security-identity
 
 ## Required manual review

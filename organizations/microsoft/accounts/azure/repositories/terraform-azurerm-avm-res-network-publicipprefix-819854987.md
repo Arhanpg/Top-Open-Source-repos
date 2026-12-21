@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-network-publicipprefix](https://github.com/Azure/terraform-azurerm-avm-res-network-publicipprefix)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-network-publicipprefix/blob/main/README.md)
-- README blob SHA: 1d05f0e0430d5efed98076aeaee5a418bb0434ee
-- README bytes captured: 7871
+- README blob SHA: 7fee6643c4b1b6987a7ccb7e9da5ea9a4d4d14f8
+- README bytes captured: 6371
 - README truncated at capture limit: False
 - Repository ID: 819854987
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Resource Module for Public IP Prefix
+Terraform Azure Verified Resource Module for Public IP Prefix Source: https://github.com/Azure/avm/tree/main/tf/res/network/public-ip-prefix
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:44:14+00:00
+- Captured: 2026-12-21T03:04:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- terraform-azurerm-avm-template
+- Public IP Prefix
 - Requirements
 - Resources
 - Required Inputs
@@ -88,8 +88,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 6
-- Last updated: 2026-11-09T15:02:18Z
-- Last pushed: 2026-12-09T23:15:58Z
+- Last updated: 2026-12-19T01:10:46Z
+- Last pushed: 2026-12-19T00:35:20Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

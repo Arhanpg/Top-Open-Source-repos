@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:24:45+00:00
+- Captured: 2026-12-21T01:59:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,8 +88,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 649,819 |
-| Shell | 268,538 |
+| TypeScript | 664,062 |
+| Shell | 262,510 |
 | CSS | 43,580 |
 | JavaScript | 28,559 |
 | MDX | 13,989 |
@@ -115,9 +115,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 107
-- Forks at capture: 68
+- Forks at capture: 69
 - Last updated: 2026-11-28T04:10:48Z
-- Last pushed: 2026-12-12T01:23:26Z
+- Last pushed: 2026-12-19T01:08:08Z
 - Topics: aws, base-blockchain, bitcoin, blockchain, bnb-smart-chain, ethereum, solana
 
 ## Required manual review

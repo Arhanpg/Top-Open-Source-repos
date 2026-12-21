@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:08:06+00:00
+- Captured: 2026-12-21T02:54:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 947,717 |
+| Python | 951,474 |
 | Dockerfile | 1,267 |
 
 ## Build and dependency manifest paths
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 199985
-- Forks at capture: 15249
-- Last updated: 2026-12-06T09:00:19Z
-- Last pushed: 2026-12-03T04:59:30Z
+- Stars at capture: 202946
+- Forks at capture: 15584
+- Last updated: 2026-12-20T06:33:04Z
+- Last pushed: 2026-12-14T08:12:46Z
 - Topics: autogen, autogen-extension, langchain, markdown, microsoft-office, openai, pdf
 
 ## Required manual review

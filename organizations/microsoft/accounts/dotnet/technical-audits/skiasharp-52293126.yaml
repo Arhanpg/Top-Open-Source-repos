@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T03:59:02+00:00'
+evidence_fingerprint: 2e07c070033e18eb42b71df97e8464d227d099318c8293ffd1668e52a89afa54
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/SkiaSharp
+  repository_id: 52293126
+  url: https://github.com/dotnet/SkiaSharp
+  description: SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics
+    Library. It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render
+    images.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T06:53:30Z'
+  stars: 5668
+  readme_url: https://github.com/dotnet/SkiaSharp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 26c5a11b7baa3b1eb2b7c9a6886d9b9107cfb8d4
+  manifest_paths:
+  - samples/SkiaFiddle/scripts/package.json
+  - utils/NativeLibraryMiniTest/docker/Dockerfile
+  - .agents/skills/issue-triage/scripts/requirements.txt
+  - .agents/skills/sample-scout/scripts/requirements.txt
+  - .agents/skills/skia-analyst/scripts/requirements.txt
+  - samples/Gallery/Uno/scripts/package.json
+  source_files_inspected:
+  - .agents/skills/ci-status/scripts/ci-progress.py
+  - .agents/skills/ci-status/scripts/ci-status.py
+  - .agents/skills/ci-status/scripts/render-ci-status-md.py
+  - .agents/skills/ci-status/scripts/render-ci-status.py
+  repository_tree:
+    status: captured
+    sha: eff66f00bb09afa84206c5fe7419155fd273ead8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library
+    (skia.org). It provides a comprehensive 2D API that can be used across mobile, server and desktop models to
+    render images.
+  why_used: SkiaSharp is a cross-platform 2D graphics API for .NET platforms based on Google's Skia Graphics Library.
+    It provides a comprehensive 2D API that can be used across mobile, server and desktop models to render images.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Python
+    - PowerShell
+    - HTML
+    - Shell
+    - Dockerfile
+    - CMake
+    - TypeScript
+    - Jinja
+    - C
+    - C++
+    - JavaScript
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - jinja2
+    - jsonschema
+    - playwright
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .agents/skills/ci-status/scripts/ci-progress.py,
+    .agents/skills/ci-status/scripts/ci-status.py, .agents/skills/ci-status/scripts/render-ci-status-md.py, .agents/skills/ci-status/scripts/render-ci-status.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/SkiaSharp/blob/main/README.md
+  path: README.md
+  blob_sha: 26c5a11b7baa3b1eb2b7c9a6886d9b9107cfb8d4
+  retrieved: true
+- type: manifest
+  path: samples/SkiaFiddle/scripts/package.json
+  blob_sha: 02f9d5324e90658ed6cdd996d82f2fec40edeeb3
+  retrieved: true
+- type: manifest
+  path: utils/NativeLibraryMiniTest/docker/Dockerfile
+  blob_sha: 65f547c94ac2cf2317b56be65af42a2580fc3b34
+  retrieved: true
+- type: manifest
+  path: .agents/skills/issue-triage/scripts/requirements.txt
+  blob_sha: e366a31aacaaa75f2d0b3ba1b881d39395a390f0
+  retrieved: true
+- type: manifest
+  path: .agents/skills/sample-scout/scripts/requirements.txt
+  blob_sha: b28700e4b17f4acd59d644ac9c9fb68f6687ef88
+  retrieved: true
+- type: manifest
+  path: .agents/skills/skia-analyst/scripts/requirements.txt
+  blob_sha: b28700e4b17f4acd59d644ac9c9fb68f6687ef88
+  retrieved: true
+- type: manifest
+  path: samples/Gallery/Uno/scripts/package.json
+  blob_sha: 03d01370350fb7c9238fc4a7608cc7d010e666e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4849457
+    Python: 1139727
+    PowerShell: 843406
+    HTML: 235467
+    Shell: 216495
+    Dockerfile: 36487
+    CMake: 15510
+    TypeScript: 10549
+    Jinja: 7291
+    C: 5339
+    C++: 4634
+    JavaScript: 4009
+    Batchfile: 1325
+    Makefile: 1136
+- type: Git tree
+  status: captured
+  sha: eff66f00bb09afa84206c5fe7419155fd273ead8
+  truncated: false
+- type: source_file
+  path: .agents/skills/ci-status/scripts/ci-progress.py
+  blob_sha: 6500e237862b39baea0cb4659166d18df21af4d5
+  retrieved: true
+- type: source_file
+  path: .agents/skills/ci-status/scripts/ci-status.py
+  blob_sha: 1d0059cb2a3941b311c0fd3f151b939e643dd2b9
+  retrieved: true
+- type: source_file
+  path: .agents/skills/ci-status/scripts/render-ci-status-md.py
+  blob_sha: 822a2880a3ecb193b1d3869030537d6c32473e94
+  retrieved: true
+- type: source_file
+  path: .agents/skills/ci-status/scripts/render-ci-status.py
+  blob_sha: ec86e987cf43be5412b020368a5cfaf609d93a53
+  retrieved: true

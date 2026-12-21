@@ -6,8 +6,8 @@
 - Repository: [microsoft/durabletask-js](https://github.com/microsoft/durabletask-js)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/durabletask-js/blob/main/README.md)
-- README blob SHA: 1530f7be8e507b4ec63bd0bbff4915dcd96f64b2
-- README bytes captured: 33556
+- README blob SHA: 6b3c90a05210dce18118fec9ebfdad61c4fb6c0a
+- README bytes captured: 34351
 - README truncated at capture limit: False
 - Repository ID: 713423796
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:02:42+00:00
+- Captured: 2026-12-21T00:08:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,368,811 |
+| TypeScript | 3,418,858 |
 | JavaScript | 1,061,621 |
 | Shell | 7,496 |
 
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 14
+- Stars at capture: 15
 - Forks at capture: 16
-- Last updated: 2026-11-11T18:46:22Z
-- Last pushed: 2026-12-10T16:21:18Z
+- Last updated: 2026-12-16T05:08:32Z
+- Last pushed: 2026-12-19T02:18:36Z
 - Topics: azure, durable, durable-task, durable-task-scheduler, durable-task-sdk
 
 ## Required manual review

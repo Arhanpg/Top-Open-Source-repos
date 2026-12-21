@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:42:45+00:00
+- Captured: 2026-12-21T02:15:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1175
-- Forks at capture: 304
-- Last updated: 2026-12-12T01:37:17Z
-- Last pushed: 2026-12-10T21:08:18Z
+- Stars at capture: 1178
+- Forks at capture: 303
+- Last updated: 2026-12-17T23:48:50Z
+- Last pushed: 2026-12-15T15:44:00Z
 - Topics: aws, aws-cloudformation, aws-control-tower, aws-security, aws-security-automation
 
 ## Required manual review

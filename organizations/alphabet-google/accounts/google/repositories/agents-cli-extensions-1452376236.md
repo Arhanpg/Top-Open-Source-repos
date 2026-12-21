@@ -6,8 +6,8 @@
 - Repository: [google/agents-cli-extensions](https://github.com/google/agents-cli-extensions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/agents-cli-extensions/blob/main/README.md)
-- README blob SHA: 2090475996fd5d23c9fcd510c50c0e9050e57db2
-- README bytes captured: 7571
+- README blob SHA: fe26f548321e2ac7e09fb0d124d2901cf291cc14
+- README bytes captured: 8111
 - README truncated at capture limit: False
 - Repository ID: 1452376236
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T11:55:06+00:00
+- Captured: 2026-12-21T00:08:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> An extension overrides or Each extension's README, linked Extensions run on top
+> An extension overrides or Each extension's README, linked Read the companion Google Extensions run on top
 
 ### README headings
 
 - Available extensions
+- How it works
 - Prerequisites
 - Installing an extension
 - Installing from PyPI
@@ -54,6 +55,10 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Each extension's README, linked
 
+### Architecture and design: How it works
+
+> Read the companion Google
+
 ### Technology and requirements: Prerequisites
 
 > Extensions run on top
@@ -64,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 659,774 |
+| Python | 766,763 |
 | Dockerfile | 2,123 |
 | Makefile | 1,037 |
 
@@ -87,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
-- Forks at capture: 2
-- Last updated: 2026-12-02T12:40:41Z
-- Last pushed: 2026-12-02T14:22:29Z
+- Stars at capture: 13
+- Forks at capture: 4
+- Last updated: 2026-12-19T04:25:25Z
+- Last pushed: 2026-12-18T18:45:43Z
 - Topics: adk-google, agent, claude, google-cloud, langchain
 
 ## Required manual review

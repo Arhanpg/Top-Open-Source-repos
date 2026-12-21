@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:26:49+00:00
+- Captured: 2026-12-21T00:14:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 629,031 |
+| Go | 638,424 |
 | Shell | 32,685 |
 | Makefile | 16,180 |
-| Mustache | 9,004 |
+| Mustache | 9,606 |
 | Dockerfile | 4,084 |
 
 ## Build and dependency manifest paths
@@ -118,10 +118,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3941
-- Forks at capture: 893
-- Last updated: 2026-12-13T13:46:28Z
-- Last pushed: 2026-12-13T07:42:00Z
+- Stars at capture: 3948
+- Forks at capture: 896
+- Last updated: 2026-12-19T08:53:33Z
+- Last pushed: 2026-12-18T17:57:31Z
 - Topics: kubernetes
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:00:43+00:00
+- Generated: 2026-12-21T04:06:29+00:00
 
 ## Project purpose
 
@@ -81,7 +81,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: package.json, app/datastores-ui/package.json
 - Sampled source files: app/datastores-ui/webapp/Component.js, app/datastores-ui/webapp/ext/ControllerExt.js, app/datastores-ui/webapp/ext/CustomActions.js, srv/service.js
 - Git tree state: captured
-- Evidence fingerprint: 88f5a2801402aff7e4f62c45d75ffb654d7ac89db8e541de8c65070e45fc6993
+- Evidence fingerprint: b54508f27fe19740095b7f99768ceb3eeaa00e48e26b25d839608165a3f15f8f
 
 ## Unverified / unknown
 

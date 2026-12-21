@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-cdn-profile](https://github.com/Azure/terraform-azurerm-avm-res-cdn-profile)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-cdn-profile/blob/main/README.md)
-- README blob SHA: a9c478c704b45980a9205ca2fa3726dc327c3686
-- README bytes captured: 119194
+- README blob SHA: 22753bfe1d2687b7a7db0112bfc0a61eb8111567
+- README bytes captured: 119638
 - README truncated at capture limit: False
 - Repository ID: 720959520
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:54:00+00:00
+- Captured: 2026-12-21T02:53:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,10 +57,10 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_lock"></a> [lock](#input\_lock)
 - <a name="input_managed_identities"></a> [managed\_identities](#input\_managed\_identities)
 - <a name="input_metric_alerts"></a> [metric\_alerts](#input\_metric\_alerts)
+- <a name="input_resource_types"></a> [resource\_types](#input\_resource\_types)
 - <a name="input_response_timeout_seconds"></a> [response\_timeout\_seconds](#input\_response\_timeout\_seconds)
 - <a name="input_role_assignments"></a> [role\_assignments](#input\_role\_assignments)
 - <a name="input_sku"></a> [sku](#input\_sku)
-- <a name="input_tags"></a> [tags](#input\_tags)
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 234,534 |
+| HCL | 236,833 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 21
 - Last updated: 2026-11-11T14:22:40Z
-- Last pushed: 2026-12-10T01:53:35Z
+- Last pushed: 2026-12-18T21:42:32Z
 - Topics: avm, azure-verified-modules, canary
 
 ## Required manual review

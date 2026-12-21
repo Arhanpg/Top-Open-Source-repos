@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T19:50:27+00:00
+- Captured: 2026-12-21T01:39:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 13
 - Last updated: 2026-10-05T13:35:04Z
-- Last pushed: 2026-10-17T11:01:59Z
+- Last pushed: 2026-12-16T08:54:35Z
 - Topics: amazon-cloudwatch, amazon-dynamodb, amazon-eventbridge, amazon-s3, amazon-sns, aws-cdk, aws-lambda, aws-step-functions, cicd
 
 ## Required manual review

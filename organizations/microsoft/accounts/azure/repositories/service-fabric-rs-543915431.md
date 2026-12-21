@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:24:00+00:00
+- Captured: 2026-12-21T02:18:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 3,935,477 |
+| Rust | 3,836,714 |
 | PowerShell | 21,558 |
 | Shell | 19,708 |
 | Dockerfile | 7,494 |
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Cargo.toml (capture: captured)
 - .devcontainer/azl3/Dockerfile (capture: captured)
 - .devcontainer/u22/Dockerfile (capture: captured)
-- tests/mssf-tests/Cargo.toml (capture: captured) — dependency clues: arc-swap, bytes, futures, http, http-body, http-body-util, hyper, hyper-util, mssf-util, prost, tokio, tokio-util, tonic, tonic-prost, tonic-prost-build, tower
+- tests/mssf-tests/Cargo.toml (capture: captured) — dependency clues: envoy-types, mssf-net, prost, test-log, tokio, tokio-stream, tokio-util, tonic, tonic-prost, tonic-prost-build, tonic-xds, tracing, tracing-subscriber
 - crates/libs/com/Cargo.toml (capture: captured) — dependency clues: mssf-pal
 - crates/libs/core/Cargo.toml (capture: captured) — dependency clues: async-trait, bitflags, config, futures-channel, lazy_static, libloading, mssf-com, mssf-pal, tokio, tracing
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 18
 - Forks at capture: 24
 - Last updated: 2026-11-09T20:06:30Z
-- Last pushed: 2026-12-11T22:27:51Z
+- Last pushed: 2026-12-17T00:55:50Z
 - Topics: Not supplied
 
 ## Required manual review

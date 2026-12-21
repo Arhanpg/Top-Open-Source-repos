@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:57:46+00:00
+- Generated: 2026-12-21T03:50:28+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/main.ts
 - Git tree state: captured
-- Evidence fingerprint: 238a5c5556fbe9a773c99fb19215c71845b55233c1a287287b0dceb1d1e6ffba
+- Evidence fingerprint: 7235274949dad1d3e77f20a89b6303d6b99aea3f1455ac5c755424c23c01aedd
 
 ## Unverified / unknown
 

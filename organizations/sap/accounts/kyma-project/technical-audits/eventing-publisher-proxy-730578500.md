@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:00:08+00:00
+- Generated: 2026-12-21T03:52:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, hack/ci/Makefile
 - Sampled source files: cmd/eventing-publisher-proxy/main.go, pkg/application/applicationtest/applicationtest.go, pkg/application/clean.go, pkg/application/clean_test.go
 - Git tree state: captured
-- Evidence fingerprint: 68c717ad70f68796473fde67aca8bf80f519c3f554268e9287337d1ec65e3723
+- Evidence fingerprint: c66580b082bf17fdfffd60077a52b08892781fe4315444c5fecadcadb789aa35
 
 ## Unverified / unknown
 

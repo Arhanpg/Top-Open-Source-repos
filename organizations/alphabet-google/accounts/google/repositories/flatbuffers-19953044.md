@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:00:39+00:00
+- Captured: 2026-12-21T01:43:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 26692
-- Forks at capture: 3778
-- Last updated: 2026-12-13T01:56:10Z
-- Last pushed: 2026-12-12T16:17:34Z
+- Stars at capture: 26699
+- Forks at capture: 3794
+- Last updated: 2026-12-18T22:25:44Z
+- Last pushed: 2026-12-15T19:02:09Z
 - Topics: c, c-plus-plus, c-sharp, cross-platform, flatbuffers, go, grpc, java, javascript, json-parser, marshalling, mmap, protobuf, python, rpc, rust, serialization, serialization-library, typescript, zero-copy
 
 ## Required manual review

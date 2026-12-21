@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:19:49+00:00
+- Captured: 2026-12-21T00:09:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,11 +47,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 28,372,822 |
-| Python | 5,845,486 |
-| C++ | 221,319 |
-| TLA | 159,957 |
-| C | 67,666 |
+| Rust | 30,561,045 |
+| Python | 6,280,866 |
+| C++ | 223,432 |
+| TLA | 192,757 |
+| C | 67,876 |
 | Cuda | 58,706 |
 | Shell | 48,986 |
 | PowerShell | 31,230 |
@@ -78,10 +78,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 987
-- Forks at capture: 185
-- Last updated: 2026-12-13T08:36:41Z
-- Last pushed: 2026-12-13T04:40:14Z
+- Stars at capture: 1039
+- Forks at capture: 204
+- Last updated: 2026-12-20T05:13:07Z
+- Last pushed: 2026-12-20T06:23:50Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:20:22+00:00
+- Generated: 2026-12-21T04:07:48+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/amazon-dynamodb-lock-client/blob/master/README.md
-- README SHA: 0083ea382a81de635fa144f47e8c622997a8e626
+- README SHA: 7e77c790c655a6d8e7e5d9e09ec4332947c14c00
 - Manifests: pom.xml
 - Sampled source files: src/main/java/com/amazonaws/services/dynamodbv2/AcquireLockOptions.java, src/main/java/com/amazonaws/services/dynamodbv2/AmazonDynamoDBLockClient.java, src/main/java/com/amazonaws/services/dynamodbv2/AmazonDynamoDBLockClientOptions.java, src/main/java/com/amazonaws/services/dynamodbv2/CreateDynamoDBTableOptions.java
 - Git tree state: captured
-- Evidence fingerprint: 4477f0581d718776e8e4d0225670a5cae51e7ade6ee6ff27077168bc10dd6a85
+- Evidence fingerprint: 85838f1c7c86c099232502875aa1699e255e52cf0617b55c55baaf7072a94d61
 
 ## Unverified / unknown
 

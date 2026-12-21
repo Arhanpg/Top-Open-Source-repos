@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:15:00+00:00
+- Captured: 2026-12-21T03:31:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 7,070,834 |
+| C# | 7,094,997 |
 | TypeScript | 164,522 |
 | JavaScript | 82,106 |
 | Shell | 14,566 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3038
+- Stars at capture: 3040
 - Forks at capture: 313
-- Last updated: 2026-12-13T12:41:59Z
-- Last pushed: 2026-12-11T22:22:31Z
+- Last updated: 2026-12-20T01:16:03Z
+- Last pushed: 2026-12-18T12:30:07Z
 - Topics: chrome, chromium, csharp, firefox, playwright, webkit
 
 ## Required manual review

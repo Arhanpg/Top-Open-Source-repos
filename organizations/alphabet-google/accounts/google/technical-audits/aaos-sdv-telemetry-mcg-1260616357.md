@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:53:59+00:00
+- Generated: 2026-12-21T03:57:25+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Go, Starlark, HCL, Shell, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: github.com/Azure/go-ansiterm, github.com/Microsoft/go-winio, github.com/Nvveen/Gotty, github.com/bazelbuild/buildtools, github.com/bytedance/gopkg, github.com/bytedance/sonic, github.com/bytedance/sonic/loader, github.com/cenkalti/backoff, github.com/cespare/xxhash/v2, github.com/cloudwego/base64x, github.com/containerd/continuity, github.com/docker/go-connections, github.com/docker/go-units, github.com/gabriel-vasile/mimetype, github.com/gin-contrib/sse, github.com/gin-gonic/gin, github.com/go-playground/locales, github.com/go-playground/universal-translator, github.com/go-playground/validator/v10, github.com/goccy/go-json, github.com/golang/protobuf, github.com/google/go-cmp, github.com/google/uuid, github.com/gotestyourself/gotestyourself, github.com/json-iterator/go, github.com/klauspost/cpuid/v2, github.com/kr/pretty, github.com/leodido/go-urn, github.com/lib/pq, github.com/mattn/go-isatty, github.com/mitchellh/go-wordwrap, github.com/moby/sys/user, github.com/modern-go/concurrent, github.com/modern-go/reflect2, github.com/opencontainers/go-digest, github.com/opencontainers/image-spec, github.com/opencontainers/runc, github.com/ory/dockertest, github.com/pelletier/go-toml/v2, github.com/pkg/errors, github.com/protocolbuffers/txtpbfmt, github.com/redis/go-redis/v9, github.com/rogpeppe/go-internal, github.com/sirupsen/logrus, github.com/twitchyliquid64/golang-asm, github.com/ugorji/go/codec, go.uber.org/atomic, golang.org/x/arch, golang.org/x/crypto, golang.org/x/net, golang.org/x/sys, golang.org/x/text, google.golang.org/genproto/googleapis/rpc, google.golang.org/protobuf, gopkg.in/check.v1, gopkg.in/yaml.v3, gotest.tools
 - Build/package tools: Docker build configuration, Go module manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, mcg/testdata/redis-standalone/Dockerfile, mcg/testdata/redis/Dockerfile
 - Sampled source files: main.go, build-and-run-docker.sh, docs.go, get-coverage.sh
 - Git tree state: captured
-- Evidence fingerprint: 154a1e3fb8356eeb5953d014892d69eb8e709a1437ee0730d678db51d62d3446
+- Evidence fingerprint: 83f67dddd524cbb2e4cfa09adbc97cf0f952fe1517c0a1221bdb2f737e6354d8
 
 ## Unverified / unknown
 

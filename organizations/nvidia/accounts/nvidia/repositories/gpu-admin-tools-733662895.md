@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/gpu-admin-tools](https://github.com/NVIDIA/gpu-admin-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/gpu-admin-tools/blob/main/README.md)
-- README blob SHA: 94a86dd5d2c71ba179e206266d6ab568b4375505
-- README bytes captured: 25505
+- README blob SHA: 64461e2e58360194568926ac07e8f8b605695547
+- README bytes captured: 26817
 - README truncated at capture limit: False
 - Repository ID: 733662895
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T06:00:15+00:00
+- Captured: 2026-12-21T00:02:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,6 +42,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Disable BMSAI mode on a specific GPU in the system
 - Generic debug dump from GPU
 - Debug dump of NVLINK state
+- MSE response validation
 - Device discovery and selection
 - MMIO through vfio-pci
 - Prepare GPUs for QEMU with VFIO
@@ -71,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,386,209 |
+| Python | 9,504,795 |
 
 ## Build and dependency manifest paths
 
@@ -88,10 +89,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 104
-- Forks at capture: 45
-- Last updated: 2026-11-18T10:13:22Z
-- Last pushed: 2026-09-30T17:41:08Z
+- Stars at capture: 108
+- Forks at capture: 47
+- Last updated: 2026-12-17T07:31:36Z
+- Last pushed: 2026-12-17T04:36:36Z
 - Topics: Not supplied
 
 ## Required manual review

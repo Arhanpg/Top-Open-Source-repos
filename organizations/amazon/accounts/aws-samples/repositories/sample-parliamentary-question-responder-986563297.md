@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-parliamentary-question-responder](https://github.com/aws-samples/sample-parliamentary-question-responder)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-parliamentary-question-responder/blob/main/README.md)
-- README blob SHA: c89dfe96ef850e36699ec6f43ab75edefeb67471
-- README bytes captured: 1085
+- README blob SHA: 05361971cfe2eec401c16717980a28c88c6ecb1a
+- README bytes captured: 1691
 - README truncated at capture limit: False
 - Repository ID: 986563297
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:01:02+00:00
+- Captured: 2026-12-21T00:23:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,14 +73,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-08-13T09:35:13Z
-- Last pushed: 2026-12-01T08:00:19Z
+- Last updated: 2026-12-16T09:04:52Z
+- Last pushed: 2026-12-16T09:02:42Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:04:36+00:00'
+evidence_fingerprint: 7654f2164902cd62ef9fb0129b7ed5f924ff913a6df2d1a9e16110131de82c0c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-braket-community-detection
+  repository_id: 424986371
+  url: https://github.com/aws-samples/amazon-braket-community-detection
+  description: Community detection in complex networks using hybrid quantum annealing on Amazon Braket
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T22:17:41Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-braket-community-detection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 801ff223d66053e8a5cbf8782998c7b3c40441fc
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/graph_community.py
+  - src/hybrid_job_community_detection.py
+  - src/qbsolv_community.py
+  - src/qubo_community.py
+  repository_tree:
+    status: captured
+    sha: e98f265244aac50799293a7f5f2430c496b0791a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code package is for solving network community detection problems using hybrid quantum annealing
+    on Amazon Braket. To learn more background information, you can read our AWS quantum blog post series on community
+    detection Part 1 and Part 2.
+  why_used: Community detection in complex networks using hybrid quantum annealing on Amazon Braket
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-braket-ocean-plugin
+    - amazon-braket-sdk
+    - dwave-ocean-sdk
+    - matplotlib
+    - minorminer
+    - networkx
+    - pandas
+    - scipy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/graph_community.py,
+    src/hybrid_job_community_detection.py, src/qbsolv_community.py, src/qubo_community.py'
+  setup_and_usage:
+  - 'Quick Start: The tutorial notebook Notebook_QBSolv_community_detection provides a step-by-step guide on how
+    to formulate community detection as a Quadratic Unconstrained Binary Optimization (QUBO) problem, similar to
+    the work done by Negre et. al. We then demonstrate how to use the open source QBSolv library, which provides
+    quantum-classical hybrid solvers for '
+  - 'Quick Start: **Table of Contents for the Tutorial Notebook**'
+  - 'Quick Start: * Modularity-based community detection'
+  - 'Quick Start: * Community detection as a QUBO problem'
+  - 'Quick Start: * List of key functions for community detection'
+  - 'Quick Start: * Download graph data'
+  - 'Quick Start: * Prepare graph data for community detection'
+  - 'Quick Start: * Apply QBSolv for community detection'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-braket-community-detection/blob/main/README.md
+  path: README.md
+  blob_sha: 801ff223d66053e8a5cbf8782998c7b3c40441fc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 272abb3b7f86bae6228297987550c6ab5919b4da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 879800
+    Python: 30566
+- type: Git tree
+  status: captured
+  sha: e98f265244aac50799293a7f5f2430c496b0791a
+  truncated: false
+- type: source_file
+  path: src/graph_community.py
+  blob_sha: 290935c9e968fe29e87c69fbfb93c8e73815f9a7
+  retrieved: true
+- type: source_file
+  path: src/hybrid_job_community_detection.py
+  blob_sha: 31ad1413a838bbedec82578889e4b370429a4d14
+  retrieved: true
+- type: source_file
+  path: src/qbsolv_community.py
+  blob_sha: 286c48a4a1ba0fa0b3adb42f4953a1e22e91dee2
+  retrieved: true
+- type: source_file
+  path: src/qubo_community.py
+  blob_sha: 85a26caaa932ed5fa008d4c619b9584dc28b00c5
+  retrieved: true

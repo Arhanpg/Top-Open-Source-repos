@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:48:02+00:00
+- Captured: 2026-12-21T00:27:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 3
 - Last updated: 2026-12-08T06:28:15Z
-- Last pushed: 2026-12-13T12:15:45Z
+- Last pushed: 2026-12-19T00:08:26Z
 - Topics: amazon-bedrock, amazon-nova, anthropic, bedrock, claude, converse-api, deepseek, foundation-models, gemma, generative-ai, grok, jupyter-notebook, llama, llm, mistral, nemotron, openai-compatible, python, qwen, sample-code
 
 ## Required manual review

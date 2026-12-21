@@ -6,8 +6,8 @@
 - Repository: [aws-samples/anthropic-on-aws](https://github.com/aws-samples/anthropic-on-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/anthropic-on-aws/blob/main/README.md)
-- README blob SHA: 2bf8222de7eb4611064ca07c82035c9664aead94
-- README bytes captured: 1730
+- README blob SHA: ebf7a8478a5287e7557961b3f034659a0ef6e88a
+- README bytes captured: 1622
 - README truncated at capture limit: False
 - Repository ID: 807704410
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:19:22+00:00
+- Captured: 2026-12-21T01:52:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,12 +52,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Jupyter Notebook | 18,251,415 |
 | JavaScript | 1,415,039 |
-| Python | 1,336,885 |
-| TypeScript | 818,877 |
+| Python | 1,321,468 |
+| TypeScript | 819,499 |
 | Shell | 276,987 |
 | Dockerfile | 37,821 |
 | CSS | 13,842 |
-| Velocity Template Language | 8,020 |
+| Velocity Template Language | 9,218 |
 | Go | 3,665 |
 | HTML | 1,483 |
 | Cedar | 762 |
@@ -71,7 +71,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - classification-with-intercom/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-runtime, @aws-sdk/client-secrets-manager, @stylistic/eslint-plugin, @types/aws-lambda, @types/node, @types/node-fetch, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, constructs, dotenv, esbuild, eslint, eslint-import-resolver-typescript, eslint-plugin-import, node-fetch, ts-node, typescript
 - claude-agent-sdk-dynamic-skills-on-agentcore/requirements.txt (capture: captured) — dependency clues: anthropic, bedrock-agentcore, boto3, pyyaml
 - claude-code-on-lambda-microvm/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-js, @aws-sdk/client-cloudformation, @aws-sdk/client-dynamodb, @aws-sdk/client-lambda, @aws-sdk/client-lambda-core, @aws-sdk/client-lambda-microvms, @aws-sdk/client-s3, @aws-sdk/client-ssm, @aws-sdk/credential-provider-node, @aws-sdk/lib-dynamodb, @aws-sdk/s3-request-presigner, @smithy/protocol-http, @smithy/signature-v4, @types/archiver, @types/aws-lambda, @types/node, @types/ws, @xterm/addon-fit, @xterm/xterm, archiver
-- claude-managed-agents-approvals/requirements.txt (capture: captured) — dependency clues: boto3
+- claude-managed-agents-for-amazon-bedrock/requirements.txt (capture: captured) — dependency clues: anthropic, boto3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 446
-- Forks at capture: 126
-- Last updated: 2026-12-13T12:15:39Z
-- Last pushed: 2026-12-11T22:05:54Z
+- Stars at capture: 447
+- Forks at capture: 127
+- Last updated: 2026-12-16T16:29:45Z
+- Last pushed: 2026-12-18T22:04:12Z
 - Topics: Not supplied
 
 ## Required manual review

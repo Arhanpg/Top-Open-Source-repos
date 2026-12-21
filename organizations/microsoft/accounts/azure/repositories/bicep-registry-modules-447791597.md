@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:21:26+00:00
+- Captured: 2026-12-20T23:52:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 11,502,420 |
+| Bicep | 11,515,160 |
 | PowerShell | 2,584,083 |
 | Shell | 33,260 |
 | XSLT | 1,269 |
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 748
-- Forks at capture: 579
-- Last updated: 2026-12-12T17:42:00Z
-- Last pushed: 2026-12-12T02:12:58Z
+- Stars at capture: 750
+- Forks at capture: 578
+- Last updated: 2026-12-19T20:44:35Z
+- Last pushed: 2026-12-19T08:06:43Z
 - Topics: avm, azure-verified-modules, bicep, iac, infrastructure-as-code
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T14:57:54+00:00
+- Generated: 2026-12-21T03:57:48+00:00
 
 ## Project purpose
 
@@ -39,8 +39,8 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 
 - Installation and Configuration of Driver: See Amazon Redshift JDBC Driver Installation and Configuration Guide for more information.
 - Installation and Configuration of Driver: Here are download links for the latest release:
-- Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.0/redshift-jdbc42-2.3.0.jar
-- Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.0/redshift-jdbc42-2.3.0.zip
+- Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.1/redshift-jdbc42-2.3.1.jar
+- Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.1/redshift-jdbc42-2.3.1.zip
 - Installation and Configuration of Driver: It also available on Maven Central, groupId: com.amazon.redshift and artifactId: redshift-jdbc42.
 
 ## Limitations and caveats
@@ -50,11 +50,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 ## Evidence and provenance
 
 - README: https://github.com/aws/amazon-redshift-jdbc-driver/blob/master/README.md
-- README SHA: 7bd19e90a3b779d15f5fba1e51e08ab1e457e29f
+- README SHA: a57edb81cdbe0c4d21414c4c65cb8dd33c638ff6
 - Manifests: build.gradle, pom.xml
 - Sampled source files: src/main/java-templates/com/amazon/redshift/util/BuildInfo.java, src/main/java/com/amazon/redshift/AuthMech.java, src/main/java/com/amazon/redshift/core/BaseConnection.java, src/main/java/com/amazon/redshift/core/BaseQueryKey.java
 - Git tree state: captured
-- Evidence fingerprint: e3b25d9bfb1be5990f1a90eaee11ac172087c14390350cd64bfc06b694cfe01a
+- Evidence fingerprint: 33bf2ee3b018b7fe80888450a8f933bcd956e57df0f26cc8bbfa37b17ecb840f
 
 ## Unverified / unknown
 

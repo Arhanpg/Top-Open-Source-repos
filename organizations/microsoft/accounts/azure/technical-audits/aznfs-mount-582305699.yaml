@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T22:05:47+00:00'
-evidence_fingerprint: 68878066efafbade39f8f1db4ee8c77bc9e7c40c6c6073312383c38a928411cf
+generated_at: '2026-12-21T03:58:52+00:00'
+evidence_fingerprint: ee9edecb1308b60ed97cc78477bc768e925760be349095bc30202d2a71584b3d
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T00:43:37Z'
+  pushed_at: '2026-12-18T14:14:37Z'
   stars: 25
   readme_url: https://github.com/Azure/AZNFS-mount/blob/main/README.md
   readme_path: README.md
-  readme_sha: a3839e927c7806e751b100adf3b21ab0a8cd36a0
+  readme_sha: f61712d1a676a079e4aeb18bea3c09bd439f4cf7
   manifest_paths:
   - turbonfs/CMakeLists.txt
   source_files_inspected:
@@ -28,7 +28,7 @@ repository_metadata:
   - src/mountscript.sh
   repository_tree:
     status: captured
-    sha: 70544f987c6136ef9124115587f1b5b1fa8515d6
+    sha: da9049288fafafb472e008a59088f6d3abe8e3cb
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -56,13 +56,11 @@ analysis:
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: turbonfs/src/main.cpp,
     lib/common.sh, src/mount.aznfs.c, src/mountscript.sh'
   setup_and_usage:
-  - 'Non-Interactive Installation: - If your setup requires a noninteractive install, set the following environment
-    variables before installing AZNFS:'
-  - 'Non-Interactive Installation: For all distros, you can use:'
-  - 'Non-Interactive Installation: export AZNFS_NONINTERACTIVE_INSTALL=1'
-  - 'Non-Interactive Installation: For DEBIAN based distos, you can additionally use:'
-  - 'Non-Interactive Installation: export DEBIAN_FRONTEND=noninteractive'
-  - 'Non-Interactive Installation: > Installing noninteractively will set AUTO_UPDATE_AZNFS=true by default.'
+  - 'Non-Interactive Installation: - Installation and upgrades do not prompt, so no extra setup is needed for a
+    noninteractive install.'
+  - 'Non-Interactive Installation: > AZNFS_NONINTERACTIVE_INSTALL=1 and DEBIAN_FRONTEND=noninteractive no longer
+    enable auto-update. To opt in, set'
+  - 'Non-Interactive Installation: > AUTO_UPDATE_AZNFS=true in /opt/microsoft/aznfs/data/config.'
   limitations:
   - 'Limitations: - Lazy unmount doesn''t work as expected. Lazy unmount allows a share to be unmounted even if
     it''s in use by some application and the way it works is that kernel detaches the mounted filesystem from the
@@ -79,7 +77,7 @@ evidence_sources:
 - type: README
   url: https://github.com/Azure/AZNFS-mount/blob/main/README.md
   path: README.md
-  blob_sha: a3839e927c7806e751b100adf3b21ab0a8cd36a0
+  blob_sha: f61712d1a676a079e4aeb18bea3c09bd439f4cf7
   retrieved: true
 - type: manifest
   path: turbonfs/CMakeLists.txt
@@ -88,12 +86,12 @@ evidence_sources:
 - type: GitHub Languages API
   values:
     C++: 1170572
-    Shell: 272814
+    Shell: 272154
     C: 32486
     CMake: 20548
 - type: Git tree
   status: captured
-  sha: 70544f987c6136ef9124115587f1b5b1fa8515d6
+  sha: da9049288fafafb472e008a59088f6d3abe8e3cb
   truncated: false
 - type: source_file
   path: turbonfs/src/main.cpp

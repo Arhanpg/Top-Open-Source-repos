@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-quicksight-visual-embedding](https://github.com/aws-samples/sample-quicksight-visual-embedding)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-quicksight-visual-embedding/blob/main/README.md)
-- README blob SHA: 9a15ee0b4189c5dad67680b0ac95d6bb5054f211
-- README bytes captured: 17198
+- README blob SHA: c63d4b8e51c3acba9b776ced07e0f1be6a8ae793
+- README bytes captured: 17394
 - README truncated at capture limit: False
 - Repository ID: 1073484075
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:44:13+00:00
+- Captured: 2026-12-21T00:41:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -115,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-09-04T14:58:22Z
-- Last pushed: 2026-11-29T14:29:37Z
+- Last pushed: 2026-12-14T04:37:08Z
 - Topics: Not supplied
 
 ## Required manual review

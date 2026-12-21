@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-01T23:27:18+00:00
+- Generated: 2026-12-21T03:55:16+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/vrepir/process/ByteCount.swift, Sources/vrepir/process/Clustering.swift, Sources/vrepir/process/Codebook.swift
 - Git tree state: captured
-- Evidence fingerprint: 1feabca1bcd58584b00e69f7306f94c9ef376244d59702f702f5bd0405946465
+- Evidence fingerprint: a9ba319f3546c0574daa9bbd14f1099ecb4219c94742e3d7fec79545b4ac2662
 
 ## Unverified / unknown
 

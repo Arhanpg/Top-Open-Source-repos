@@ -1,10 +1,10 @@
 # Technical audits — rapidsai
 
-Updated: 2026-12-20T23:06:01+00:00
+Updated: 2026-12-21T04:08:46+00:00
 
 ## Status counts
 
-- evidence_only: 129
+- evidence_only: 130
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -66,6 +66,7 @@ Updated: 2026-12-20T23:06:01+00:00
 | docs-archive-627984440 | evidence_only | [docs-archive-627984440.md](docs-archive-627984440.md) | [docs-archive-627984440.yaml](docs-archive-627984440.yaml) |
 | frigate-259679457 | evidence_only | [frigate-259679457.md](frigate-259679457.md) | [frigate-259679457.yaml](frigate-259679457.yaml) |
 | gaas-483302477 | evidence_only | [gaas-483302477.md](gaas-483302477.md) | [gaas-483302477.yaml](gaas-483302477.yaml) |
+| gh-nv-gha-aws-845087662 | evidence_only | [gh-nv-gha-aws-845087662.md](gh-nv-gha-aws-845087662.md) | [gh-nv-gha-aws-845087662.yaml](gh-nv-gha-aws-845087662.yaml) |
 | gha-tools-514317981 | evidence_only | [gha-tools-514317981.md](gha-tools-514317981.md) | [gha-tools-514317981.yaml](gha-tools-514317981.yaml) |
 | github-506698882 | insufficient_evidence | [github-506698882.md](github-506698882.md) | [github-506698882.yaml](github-506698882.yaml) |
 | gpu-bdb-249531822 | evidence_only | [gpu-bdb-249531822.md](gpu-bdb-249531822.md) | [gpu-bdb-249531822.yaml](gpu-bdb-249531822.yaml) |

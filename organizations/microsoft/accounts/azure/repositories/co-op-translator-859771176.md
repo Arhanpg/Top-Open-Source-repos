@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:30:50+00:00
+- Captured: 2026-12-21T00:17:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 680
+- Stars at capture: 683
 - Forks at capture: 114
-- Last updated: 2026-12-11T03:24:19Z
-- Last pushed: 2026-12-12T11:48:54Z
+- Last updated: 2026-12-20T01:56:00Z
+- Last pushed: 2026-12-16T05:35:10Z
 - Topics: azure, azure-ai-vision, azure-openai, co-op-translator, image-translation, localization, markdown-translation, multilingual-translation, open-source, python-package
 
 ## Required manual review

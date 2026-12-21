@@ -1,6 +1,6 @@
 # Technical audits — cap-js
 
-Updated: 2026-12-20T23:05:59+00:00
+Updated: 2026-12-21T04:08:39+00:00
 
 ## Status counts
 

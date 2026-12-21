@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:04:49+00:00
+- Captured: 2026-12-20T23:43:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Makefile (capture: captured)
-- package.json (capture: captured) — dependency clues: @kt3k/license-checker, markdown-link-check, markdown-toc, markdownlint-cli
+- package.json (capture: captured) — dependency clues: @kt3k/license-checker, markdownlint-cli
 - internal/tools/go.mod (capture: captured) — dependency clues: github.com/client9/misspell
 - gcp/charts/otel-collector-external-service/Chart.yaml (capture: captured)
 - internal/e2e/verifier/go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/auth/oauth2adapt, cloud.google.com/go/compute/metadata, cloud.google.com/go/iam, cloud.google.com/go/logging, cloud.google.com/go/longrunning, cloud.google.com/go/monitoring, cloud.google.com/go/trace, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/google/s2a-go, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, go.opentelemetry.io/auto/sdk, go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc, go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp, go.opentelemetry.io/otel
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 13
 - Last updated: 2026-08-24T14:09:52Z
-- Last pushed: 2026-12-13T09:10:28Z
+- Last pushed: 2026-12-16T19:20:32Z
 - Topics: Not supplied
 
 ## Required manual review

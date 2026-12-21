@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/GFMBench-api](https://github.com/NVIDIA/GFMBench-api)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/GFMBench-api/blob/main/README.md)
-- README blob SHA: 8215fe1886df6034529b7d70c705d08e789285da
-- README bytes captured: 27899
+- README blob SHA: 3277ff919abc4db1c5213f77171d87004311af7d
+- README bytes captured: 28591
 - README truncated at capture limit: False
 - Repository ID: 1164561650
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T05:23:43+00:00
+- Captured: 2026-12-20T23:57:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 17
+- Stars at capture: 16
 - Forks at capture: 9
-- Last updated: 2026-10-30T07:09:55Z
-- Last pushed: 2026-11-22T12:50:16Z
+- Last updated: 2026-12-08T00:06:06Z
+- Last pushed: 2026-12-16T20:11:04Z
 - Topics: Not supplied
 
 ## Required manual review

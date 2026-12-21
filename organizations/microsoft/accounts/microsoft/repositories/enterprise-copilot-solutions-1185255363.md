@@ -6,8 +6,8 @@
 - Repository: [microsoft/enterprise-copilot-solutions](https://github.com/microsoft/enterprise-copilot-solutions)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/enterprise-copilot-solutions/blob/main/README.md)
-- README blob SHA: 951adcf31cba6cc93316164b92f3a20218a805d1
-- README bytes captured: 3279
+- README blob SHA: 56acf483bba70a68975414bd5ffbcd88de069137
+- README bytes captured: 5854
 - README truncated at capture limit: False
 - Repository ID: 1185255363
 - Evidence state: evidence captured; manual review pending
@@ -23,22 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:48:46+00:00
+- Captured: 2026-12-21T00:27:34+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Production-ready samples for building enterprise agents with **Microsoft Copilot Studio** and the **M365 Agents SDK** using pro-code patterns. **Browse the docs site**
+> Working examples for building enterprise agents, with implementation guides and source code. Use these alongside Microsoft Learn reference architectures for architectural guidance. **Browse the docs
 
 ### README headings
 
-- Copilot Enterprise Agents — Pro-Code Patterns
+- Microsoft Copilot agent samples
 - Samples
-- For Your Employees
-- For Your Customers
 - Repository Structure
 - Local Development (Docs Site)
-- macOS / Linux
-- Windows (PowerShell)
+- GitHub Pages deployment
 - Contributing
 - Trademarks
 
@@ -46,9 +43,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Copilot Enterprise Agents — Pro-Code Patterns
+### Introduction: Microsoft Copilot agent samples
 
-> Production-ready samples for building enterprise agents with **Microsoft Copilot Studio** and the **M365 Agents SDK** using pro-code patterns. **Browse the docs site**
+> Working examples for building enterprise agents, with implementation guides and source code. Use these alongside Microsoft Learn reference architectures for architectural guidance. **Browse the docs
 
 ## GitHub language statistics
 
@@ -65,6 +62,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - docs/Gemfile (capture: captured)
 - samples/adk-mcs-delegated-auth/requirements.txt (capture: captured) — dependency clues: authlib, google-adk, microsoft-agents-copilotstudio-client
 - samples/m365-langgraph-mcs-tool/package.json (capture: captured) — dependency clues: @azure/ai-agents, @azure/core-auth, @azure/identity, @langchain/core, @langchain/langgraph, @langchain/openai, @microsoft/agents-activity, @microsoft/agents-copilotstudio-client, @microsoft/agents-hosting, @microsoft/agents-hosting-express, @types/express, @types/jsonwebtoken, @types/node, env-cmd, jsonwebtoken, langchain, nodemon, ts-node, typescript, zod
+- samples/workiq-scoped-retrieval/package.json (capture: captured) — dependency clues: @azure/msal-node, @azure/msal-node-extensions, @langchain/core, @langchain/langgraph, @langchain/mcp-adapters, @langchain/openai, @types/node, typescript, zod
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -78,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-12-03T17:29:30Z
-- Last pushed: 2026-03-18T21:37:37Z
+- Last pushed: 2026-12-16T12:00:40Z
 - Topics: Not supplied
 
 ## Required manual review

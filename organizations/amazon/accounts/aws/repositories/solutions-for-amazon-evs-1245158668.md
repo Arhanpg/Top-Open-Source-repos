@@ -6,8 +6,8 @@
 - Repository: [aws/solutions-for-amazon-evs](https://github.com/aws/solutions-for-amazon-evs)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/solutions-for-amazon-evs/blob/main/README.md)
-- README blob SHA: 281c014ff98b4b9b1c87b45a68c6195376e90e3d
-- README bytes captured: 7414
+- README blob SHA: 0fa0ac2992bebf84151b657d8d5410a2b0ef98d0
+- README bytes captured: 8364
 - README truncated at capture limit: False
 - Repository ID: 1245158668
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T06:22:59+00:00
+- Captured: 2026-12-21T00:04:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,12 +56,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 891,995 |
+| Python | 1,068,010 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- Plan/EVS-Sizer/pyproject.toml (capture: captured) — dependency clues: openpyxl
 - Deploy/EVS-Deployment-Orchestrator/orchestrator/evs_environment/requirements.txt (capture: captured) — dependency clues: boto3, vcf-installer
 - Deploy/EVS-Deployment-Orchestrator/orchestrator/vcf_deployment/requirements.txt (capture: captured) — dependency clues: boto3, pyvmomi, requests, urllib3, vcf-installer, vcf-nsx
 
@@ -74,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8
+- Stars at capture: 10
 - Forks at capture: 4
-- Last updated: 2026-11-18T18:14:17Z
-- Last pushed: 2026-11-19T01:54:11Z
+- Last updated: 2026-12-14T20:31:31Z
+- Last pushed: 2026-12-17T06:53:16Z
 - Topics: Not supplied
 
 ## Required manual review

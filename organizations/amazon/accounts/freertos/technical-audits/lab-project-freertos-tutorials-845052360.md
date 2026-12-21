@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:07:25+00:00
+- Generated: 2026-12-21T03:47:40+00:00
 
 ## Project purpose
 
-This repository contains a collection of tutorials designed to help users to get started with the FreeRTOS Kernel.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/FreeRTOS/Lab-Project-FreeRTOS-Tutorials/blob/main/README.md
-- README SHA: 9e48fbba0328c7f1c53b6cd922ae4d6083427d0d
+- README SHA: 16589d5c755d7d856791c127d176e42bcf1b5af0
 - Manifests: source/CMakeLists.txt
 - Sampled source files: source/tutorials/tutorial_1/include/FreeRTOSConfig.h, source/tutorials/tutorial_1/source/tutorial_1.c, source/tutorials/tutorial_10/include/FreeRTOSConfig.h, source/tutorials/tutorial_10/source/tutorial_10.c
 - Git tree state: captured
-- Evidence fingerprint: c9970431b1fcc3c24fb575326e2a19000088107d54cefa22133ccb1b49be7db0
+- Evidence fingerprint: 88c4db8c447a6372edb471bc3577d60bfaeeb3357910d09d43abdca01fb69c4b
 
 ## Unverified / unknown
 

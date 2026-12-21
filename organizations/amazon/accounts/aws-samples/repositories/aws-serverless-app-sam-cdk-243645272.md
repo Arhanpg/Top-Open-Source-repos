@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:53:50+00:00
+- Captured: 2026-12-21T02:16:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 50
 - Forks at capture: 10
 - Last updated: 2026-10-05T13:35:49Z
-- Last pushed: 2026-10-05T13:50:12Z
+- Last pushed: 2026-12-15T08:17:58Z
 - Topics: aws-cdk, aws-sam, typescript
 
 ## Required manual review

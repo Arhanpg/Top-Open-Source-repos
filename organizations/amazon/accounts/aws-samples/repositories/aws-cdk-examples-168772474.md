@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:25:22+00:00
+- Captured: 2026-12-21T02:00:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,12 +59,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 648,330 |
-| Python | 586,372 |
-| Java | 226,847 |
-| Go | 136,761 |
-| C# | 104,437 |
-| JavaScript | 93,022 |
+| TypeScript | 648,316 |
+| Python | 590,845 |
+| Java | 226,849 |
+| Go | 136,777 |
+| C# | 104,426 |
+| JavaScript | 93,015 |
 | C++ | 42,975 |
 | Shell | 40,767 |
 | HTML | 19,015 |
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5668
+- Stars at capture: 5667
 - Forks at capture: 2467
-- Last updated: 2026-12-13T09:21:33Z
-- Last pushed: 2026-12-10T23:43:00Z
+- Last updated: 2026-12-17T14:49:25Z
+- Last pushed: 2026-12-17T20:18:07Z
 - Topics: cdk, cdk-examples
 
 ## Required manual review

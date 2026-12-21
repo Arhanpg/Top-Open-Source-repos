@@ -6,8 +6,8 @@
 - Repository: [Azure/connectors-python-sdk](https://github.com/Azure/connectors-python-sdk)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/connectors-python-sdk/blob/main/README.md)
-- README blob SHA: 5af0f1662d82fc9419682b9447a3adc3c8fa371d
-- README bytes captured: 26534
+- README blob SHA: 76a10f9b46bc0bf79dcf011c69e76fbd29a0b328
+- README bytes captured: 26933
 - README truncated at capture limit: False
 - Repository ID: 1205261632
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:35:38+00:00
+- Captured: 2026-12-21T00:28:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 11,657,251 |
+| Python | 78,521,481 |
 | PowerShell | 5,617 |
 
 ## Build and dependency manifest paths
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 3
 - Last updated: 2026-11-11T05:26:37Z
-- Last pushed: 2026-12-09T20:05:45Z
+- Last pushed: 2026-12-19T20:45:19Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-utl-network-ip-addresses](https://github.com/Azure/terraform-azurerm-avm-utl-network-ip-addresses)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-utl-network-ip-addresses/blob/main/README.md)
-- README blob SHA: b02240dc5f3fbfcea609375ada9b7d86e44a6055
-- README bytes captured: 4493
+- README blob SHA: 2eb84886e5bc8c01902fcd2afc52a16199674c74
+- README bytes captured: 4510
 - README truncated at capture limit: False
 - Repository ID: 948438595
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Utility Module for AVM Network IP Addresses
+Terraform Azure Verified Utility Module for AVM Network IP Addresses Source: https://github.com/Azure/avm/tree/main/tf/utl/network-ip-addresses
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:05:50+00:00
+- Captured: 2026-12-21T03:09:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Azure Verified Utility Module for generating IPv4 CIDR address prefixes
+- AVM Network IP Addresses
 - Requirements
 - Resources
 - Required Inputs
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 3,882 |
+| HCL | 3,765 |
 
 ## Build and dependency manifest paths
 
@@ -79,8 +79,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 3
 - Forks at capture: 5
-- Last updated: 2026-11-10T21:35:56Z
-- Last pushed: 2026-12-09T23:49:05Z
+- Last updated: 2026-12-19T01:09:54Z
+- Last pushed: 2026-12-19T01:10:05Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

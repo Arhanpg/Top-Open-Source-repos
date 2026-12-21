@@ -6,8 +6,8 @@
 - Repository: [aws-samples/gen-ai-video-short-form-generator](https://github.com/aws-samples/gen-ai-video-short-form-generator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/gen-ai-video-short-form-generator/blob/main/README.md)
-- README blob SHA: 613c2898acd6ed17935f49031d0afbdc7396d17f
-- README bytes captured: 3425
+- README blob SHA: 3f201b80df618d278450b11488588341cc648e5b
+- README bytes captured: 5713
 - README truncated at capture limit: False
 - Repository ID: 826622605
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T11:16:01+00:00
+- Captured: 2026-12-21T02:36:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,9 +35,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - Architecture
 - Deployment
 - Prerequisites
+- Version 3 Update (12/2026)
 - Version 2 Update (10/31/24)
 - Sandbox Deployment
 - Amplify Deployment
+- Access Model
+- Upgrading from an Earlier Version
 - Clean Up
 - Sandbox Environment
 - Amplify Development
@@ -64,9 +67,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,139,205 |
-| TypeScript | 110,194 |
-| JavaScript | 4,487 |
+| Python | 1,139,031 |
+| TypeScript | 114,894 |
+| JavaScript | 4,822 |
 | CSS | 1,840 |
 | HTML | 297 |
 
@@ -74,7 +77,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @aws-amplify/backend, @aws-amplify/backend-cli, @aws-amplify/ui-react, @aws-amplify/ui-react-storage, @aws-sdk/client-sfn, @cloudscape-design/components, @cloudscape-design/global-styles, @react-spring/web, @types/node, @types/react, @types/react-dom, @types/react-router-dom, @types/uuid, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @use-gesture/react, @vitejs/plugin-react, aws-amplify, aws-cdk, aws-cdk-lib
+- package.json (capture: captured) — dependency clues: @aws-amplify/backend, @aws-amplify/backend-cli, @aws-amplify/ui-react, @aws-amplify/ui-react-storage, @aws-sdk/client-dynamodb, @aws-sdk/client-s3, @aws-sdk/client-sfn, @cloudscape-design/components, @cloudscape-design/global-styles, @eslint/js, @react-spring/web, @types/node, @types/react, @types/react-dom, @types/react-router-dom, @types/uuid, @use-gesture/react, @vitejs/plugin-react, aws-amplify, aws-cdk
 - amplify/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -89,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 47
 - Forks at capture: 50
 - Last updated: 2026-10-15T02:34:26Z
-- Last pushed: 2025-07-01T02:01:20Z
+- Last pushed: 2026-12-18T05:21:38Z
 - Topics: bedrock, genai, serverless, shortform, stepfunctions, transcribe, video-processing
 
 ## Required manual review

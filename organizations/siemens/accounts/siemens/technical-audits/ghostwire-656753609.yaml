@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:01:08+00:00'
-evidence_fingerprint: 135903b3657dba49803bf1ec973e53710bb03d0d9a6a825bb2640ac7005a842f
+generated_at: '2026-12-21T03:49:41+00:00'
+evidence_fingerprint: 1efc665e0d526fe68706034e7363ad31323f93b8607286cda227bb2d8f8e9ad0
 repository_metadata:
   company: Siemens
   account: Siemens
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T18:21:11Z'
+  pushed_at: '2026-12-17T15:14:54Z'
   stars: 42
   readme_url: https://github.com/siemens/ghostwire/blob/main/README.md
   readme_path: README.md
-  readme_sha: 3e91d09ba5fdacda0f057f44fd4db9a8e76a5ff1
+  readme_sha: 9d635e0c901c1829e4e22020afe6ac0c6eb0e209
   manifest_paths:
   - go.mod
   - Makefile
   - webui/package.json
   - deployments/gostwire/Dockerfile
+  - examples/downstream/Dockerfile
   - examples/downstream/go.mod
-  - webui/mock/Makefile
   source_files_inspected:
   - cmd/gostdump/main.go
   - cmd/gostwire/main.go
@@ -33,14 +33,14 @@ repository_metadata:
   - cmd/lsnetdev/main.go
   repository_tree:
     status: captured
-    sha: ece64de389bd183960bac1ddb0b93968eb03016b
+    sha: 5a456573836fe6edc77d0f5fb07790b13420c63a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: '**G(h)ostwire** discovers the virtual (or not) network configuration inside _Linux_ hosts – and can
     be deployed as a REST service or consumed as a Go module. It comes with its unique container engine discovery
     that auto-discovers multiple container engines in hosts, including engines _inside containers_. Ghostwire not
-    only understands containers, but also Composer projects and Kubernetes pods.'
+    only understands containers, but also Composer projects, Kubernetes pods, and devcontainers.'
   why_used: '[Edgeshark] Virtual communication discovery in container hosts'
   core_features: []
   technology_stack:
@@ -50,8 +50,8 @@ analysis:
     - C
     - MDX
     - HTML
-    - Dockerfile
     - JavaScript
+    - Dockerfile
     - Shell
     - Makefile
     - Python
@@ -153,8 +153,6 @@ analysis:
     - github.com/moby/term
     - github.com/morikuni/aec
     - github.com/ncruces/go-strftime
-    - github.com/oasdiff/yaml
-    - github.com/oasdiff/yaml3
     - github.com/ohler55/ojg
     - github.com/onsi/ginkgo/v2
     - github.com/onsi/gomega
@@ -179,6 +177,8 @@ analysis:
     - github.com/spf13/cobra
     - github.com/spf13/pflag
     - github.com/thediveo/clippy
+    - github.com/thediveo/cpus
+    - github.com/thediveo/faf
     build_and_package_tools:
     - Docker build configuration
     - Go module manifest
@@ -207,11 +207,11 @@ evidence_sources:
 - type: README
   url: https://github.com/siemens/ghostwire/blob/main/README.md
   path: README.md
-  blob_sha: 3e91d09ba5fdacda0f057f44fd4db9a8e76a5ff1
+  blob_sha: 9d635e0c901c1829e4e22020afe6ac0c6eb0e209
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: dace669a02b4b024a270faf687a6afc84c18cc0e
+  blob_sha: e3c51b4b210a8e9f5ca69ca80758fbd6dbe1e20c
   retrieved: true
 - type: manifest
   path: Makefile
@@ -219,29 +219,29 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: webui/package.json
-  blob_sha: ab6102f93f69c1c2fab9ba8bfdbca613b3ec4cc9
+  blob_sha: ffe23fa3737debb2c333551e6951491a93b6c948
   retrieved: true
 - type: manifest
   path: deployments/gostwire/Dockerfile
-  blob_sha: 6db5c7a146ddf081e5331c36787f7360237b638f
+  blob_sha: dc8c1a40f364c4586e6490c1fd41f63932fea4fb
+  retrieved: true
+- type: manifest
+  path: examples/downstream/Dockerfile
+  blob_sha: edd0bbe64683e4699be971ff87f127077fe4c104
   retrieved: true
 - type: manifest
   path: examples/downstream/go.mod
-  blob_sha: e53bc8317c5e4be0e2d574860add8282ebec8ca1
-  retrieved: true
-- type: manifest
-  path: webui/mock/Makefile
-  blob_sha: e855772b1007d3b147b952d1f10fe34499814e20
+  blob_sha: fabd8186ef316a99d955efcabebadb98a79eb799
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 1048723
-    Go: 810635
+    TypeScript: 1229555
+    Go: 828261
     C: 236980
-    MDX: 75645
+    MDX: 80801
     HTML: 49226
-    Dockerfile: 16913
-    JavaScript: 16842
+    JavaScript: 30286
+    Dockerfile: 16940
     Shell: 11316
     Makefile: 6821
     Python: 5850
@@ -249,7 +249,7 @@ evidence_sources:
     Handlebars: 883
 - type: Git tree
   status: captured
-  sha: ece64de389bd183960bac1ddb0b93968eb03016b
+  sha: 5a456573836fe6edc77d0f5fb07790b13420c63a
   truncated: false
 - type: source_file
   path: cmd/gostdump/main.go

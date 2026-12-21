@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T04:52:18+00:00
+- Captured: 2026-12-21T02:04:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Open Policy Agent | 150,432 |
+| Open Policy Agent | 150,431 |
 
 ## Build and dependency manifest paths
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 9
 - Last updated: 2026-11-11T08:14:17Z
-- Last pushed: 2026-07-30T16:28:38Z
+- Last pushed: 2026-12-16T08:45:14Z
 - Topics: Not supplied
 
 ## Required manual review

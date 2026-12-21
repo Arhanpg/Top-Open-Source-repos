@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/serverless-game-contest](https://github.com/GoogleCloudPlatform/serverless-game-contest)
 - Default branch: master
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/serverless-game-contest/blob/master/README.md)
-- README blob SHA: 927a019ef1ffa4d722c136186ea822a59f3c0648
-- README bytes captured: 2558
+- README blob SHA: e87582beb85136e665dbf74290a4c1f1e8dd808f
+- README bytes captured: 3062
 - README truncated at capture limit: False
 - Repository ID: 173358892
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:42:31+00:00
+- Captured: 2026-12-21T00:19:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **This is not an officially supported Google product** This repository contains code that can be used as is or modified to run a programming contest
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -40,9 +40,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Serverless Game Contest
-
-> **This is not an officially supported Google product** This repository contains code that can be used as is or modified to run a programming contest
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -68,14 +66,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 22
 - Forks at capture: 8
-- Last updated: 2026-04-22T16:56:17Z
-- Last pushed: 2026-02-20T18:09:09Z
+- Last updated: 2026-12-17T20:47:45Z
+- Last pushed: 2026-12-17T14:40:11Z
 - Topics: Not supplied
 
 ## Required manual review

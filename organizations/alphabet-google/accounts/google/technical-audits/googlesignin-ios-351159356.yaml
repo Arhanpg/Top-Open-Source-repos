@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:23:26+00:00'
-evidence_fingerprint: d2d6d8a2acce24c764ff175906bb3da6ab29c1f8c69d2f8e020c5e07d516212f
+generated_at: '2026-12-21T03:53:48+00:00'
+evidence_fingerprint: 777816a7c883d512c67bbe74bbbad4e1452d8f4ca528b4c116f48ed55466791f
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -38,7 +38,10 @@ analysis:
   why_used: Enables iOS and macOS apps to sign in with Google.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Objective-C
+    - Swift
+    - Ruby
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -75,7 +78,10 @@ evidence_sources:
   blob_sha: 1aebea35a7f6a0dc21223ac9b5eb672266ccc212
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Objective-C: 690964
+    Swift: 31648
+    Ruby: 3318
 - type: Git tree
   status: captured
   sha: 1cc8ce38a1e1382a71e8059422c82fba15795b49

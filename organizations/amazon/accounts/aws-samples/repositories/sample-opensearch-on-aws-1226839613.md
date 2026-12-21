@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:43:15+00:00
+- Captured: 2026-12-21T00:21:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 4
-- Last updated: 2026-10-06T13:37:24Z
-- Last pushed: 2026-12-06T18:04:00Z
+- Last updated: 2026-12-16T12:52:58Z
+- Last pushed: 2026-12-14T12:47:32Z
 - Topics: amazon-opensearch, aws, aws-cdk, data-ingestion, opensearch-ingestion, py, sample
 
 ## Required manual review

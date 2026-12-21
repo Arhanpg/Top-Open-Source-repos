@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:36:42+00:00
+- Captured: 2026-12-21T02:29:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,9 +77,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 9,094,240 |
+| Rust | 9,079,623 |
 | Go | 3,144,902 |
-| Shell | 1,438,504 |
+| Shell | 1,438,106 |
 | Logos | 698,626 |
 | Makefile | 152,984 |
 | Go Template | 66,644 |
@@ -111,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 98
 - Forks at capture: 50
 - Last updated: 2026-12-01T18:28:37Z
-- Last pushed: 2026-12-12T16:51:40Z
+- Last pushed: 2026-12-19T00:15:20Z
 - Topics: Not supplied
 
 ## Required manual review

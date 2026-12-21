@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:13:08+00:00
+- Generated: 2026-12-21T04:06:45+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: makefile, package.json, examples/nextjs-app/package.json, examples/nextjs-pages/package.json, examples/react-router-ts/package.json, examples/vite-ts/package.json
 - Sampled source files: packages/ai/src/index.ts, packages/base/src/Device/index.ts, packages/base/src/hooks/index.ts, packages/base/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: cc6943018e8935fff79d990e6cf38279eee3fdd9bbd1ac1b5d7c2da60f683fb0
+- Evidence fingerprint: 0fc1c65db9078bc99cfe90e701d6511f239df5534e564be4bb804a97941a269b
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-once-upon-spring-ai](https://github.com/aws-samples/sample-once-upon-spring-ai)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-once-upon-spring-ai/blob/main/README.md)
-- README blob SHA: 7953b6a238bc14b5376b0dae6d86389731b5be5c
-- README bytes captured: 18518
+- README blob SHA: 20284b741210933d1438f93e57d1556eb9d66fd2
+- README bytes captured: 19350
 - README truncated at capture limit: False
 - Repository ID: 1172588745
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:38:38+00:00
+- Captured: 2026-12-21T00:13:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 172,859 |
+| Java | 174,367 |
 | Shell | 4,636 |
 
 ## Build and dependency manifest paths
@@ -103,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 31
-- Forks at capture: 7
-- Last updated: 2026-10-25T20:25:43Z
-- Last pushed: 2026-11-24T23:30:15Z
+- Stars at capture: 32
+- Forks at capture: 8
+- Last updated: 2026-12-12T23:44:40Z
+- Last pushed: 2026-12-16T20:49:50Z
 - Topics: Not supplied
 
 ## Required manual review

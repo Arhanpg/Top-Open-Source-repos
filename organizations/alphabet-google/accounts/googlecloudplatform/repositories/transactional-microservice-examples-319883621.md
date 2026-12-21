@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/transactional-microservice-examples](https://github.com/GoogleCloudPlatform/transactional-microservice-examples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/transactional-microservice-examples/blob/main/README.md)
-- README blob SHA: 39965f603b2035bead89483abf7e46924495eb30
-- README bytes captured: 26554
+- README blob SHA: b6bcd104b70c3dccc1c6830ece2c92bd5b8dcacd
+- README bytes captured: 27151
 - README truncated at capture limit: False
 - Repository ID: 319883621
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T20:40:58+00:00
+- Captured: 2026-12-21T00:44:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -105,14 +105,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 141
+- Stars at capture: 140
 - Forks at capture: 17
-- Last updated: 2026-08-04T13:33:52Z
-- Last pushed: 2026-06-22T11:03:16Z
+- Last updated: 2026-12-16T18:12:21Z
+- Last pushed: 2026-12-16T17:29:35Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:58:21+00:00
+- Captured: 2026-12-21T01:24:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -107,10 +107,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 353
+- Stars at capture: 355
 - Forks at capture: 148
-- Last updated: 2026-12-01T19:52:09Z
-- Last pushed: 2026-12-10T16:20:57Z
+- Last updated: 2026-12-17T20:38:01Z
+- Last pushed: 2026-12-16T22:50:26Z
 - Topics: api-gateway, lambda, serverless
 
 ## Required manual review

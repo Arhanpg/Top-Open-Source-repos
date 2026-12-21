@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:05:23+00:00
+- Generated: 2026-12-21T03:50:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Gemfile
 - Sampled source files: HostApp/HostApp/HostAppApp.swift, HostApp/HostApp/Model/CreateSessionResponse.swift, HostApp/HostApp/Model/LivenessResult.swift, HostApp/HostApp/Utilities/Color+DynamicColors.swift
 - Git tree state: captured
-- Evidence fingerprint: 706f46e5d2867723157f8d91f1bbd79939d1f35a962957030315ca5e09cbb349
+- Evidence fingerprint: d129c499d58abe2316fb7643af3c5decd6f4d918a93fbcdae75209ab77b71cc7
 
 ## Unverified / unknown
 

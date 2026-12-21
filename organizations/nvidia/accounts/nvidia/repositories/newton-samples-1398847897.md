@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/newton-samples](https://github.com/NVIDIA/newton-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/newton-samples/blob/main/README.md)
-- README blob SHA: 563f335d7a5fe59d5b83ecde5142c937c4bb8dec
-- README bytes captured: 4576
+- README blob SHA: a327db0a877be207ebcde20a1d8f863cfeeaae27
+- README bytes captured: 4940
 - README truncated at capture limit: False
 - Repository ID: 1398847897
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:24:36+00:00
+- Captured: 2026-12-21T01:03:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 2
+- Stars at capture: 3
 - Forks at capture: 3
-- Last updated: 2026-12-13T08:37:02Z
-- Last pushed: 2026-12-08T10:46:28Z
+- Last updated: 2026-12-18T02:28:28Z
+- Last pushed: 2026-12-18T01:43:25Z
 - Topics: newton-physics, nvidia-warp, physics-simulation, robotics
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/sap-edge-integration-cell-on-azure-accelerator](https://github.com/Azure/sap-edge-integration-cell-on-azure-accelerator)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/sap-edge-integration-cell-on-azure-accelerator/blob/main/README.md)
-- README blob SHA: 187bb6fac405d8535c59f5bda2402d8a22212faa
-- README bytes captured: 5936
+- README blob SHA: f203721f872d4bafda372033aac2a19e22ceedb0
+- README bytes captured: 5941
 - README truncated at capture limit: False
 - Repository ID: 773743527
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:24:57+00:00
+- Captured: 2026-12-21T02:15:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 16,541 |
+| HCL | 16,388 |
 
 ## Build and dependency manifest paths
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 12
 - Last updated: 2026-09-03T12:37:21Z
-- Last pushed: 2026-11-30T12:25:57Z
+- Last pushed: 2026-12-16T15:40:09Z
 - Topics: aks, azure-kubernetes-service, sap-edge-integration-cell, sap-on-azure, terraform
 
 ## Required manual review

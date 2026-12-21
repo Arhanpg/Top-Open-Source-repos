@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:06:50+00:00'
-evidence_fingerprint: f7f4e3c3202e590ceb790e1a9a5ae119cb1f0eed8dd914f77d8ef06424c545bf
+generated_at: '2026-12-21T03:55:01+00:00'
+evidence_fingerprint: ba5b5e92e7e92a47c8da83dbe7b86b04354c23be54e28f6edf80033713477842
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-09T22:22:56Z'
-  stars: 241
+  pushed_at: '2026-12-16T21:07:12Z'
+  stars: 242
   readme_url: https://github.com/awslabs/ai-on-eks/blob/main/README.md
   readme_path: README.md
   readme_sha: 808a42b0bb78f97616cdaef342129d024987c846
@@ -33,7 +33,7 @@ repository_metadata:
   - website/src/components/SectionDivider/index.js
   repository_tree:
     status: captured
-    sha: b83b142cf3fb4c38d4c7bebf2a68c8f51ef97d51
+    sha: 07587c91e4d85c1d6f819e98d277031bb39be507
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -53,26 +53,16 @@ analysis:
     frameworks_and_libraries: []
     dependencies:
     - '@babel/core'
-    - '@babel/eslint-parser'
     - '@babel/plugin-syntax-jsx'
     - '@babel/preset-react'
     - '@docusaurus/core'
     - '@docusaurus/logger'
     - '@docusaurus/plugin-client-redirects'
-    - '@docusaurus/plugin-ideal-image'
     - '@docusaurus/preset-classic'
     - '@docusaurus/theme-mermaid'
     - '@mdx-js/react'
     - clsx
     - docusaurus-lunr-search
-    - eslint
-    - eslint-config-airbnb
-    - eslint-config-prettier
-    - eslint-plugin-header
-    - eslint-plugin-import
-    - eslint-plugin-jsx-a11y
-    - eslint-plugin-react
-    - eslint-plugin-react-hooks
     - front-matter-loader
     - js-yaml
     - prettier
@@ -83,7 +73,6 @@ analysis:
     - react-slick
     - remark-frontmatter
     - slick-carousel
-    - stylelint
     build_and_package_tools:
     - Docker build configuration
     - npm-compatible manifest
@@ -123,7 +112,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: website/package.json
-  blob_sha: b28611ced01200d844bda9cb27329724d2438c58
+  blob_sha: 7ee6849b2b85be9f6e9a14b544426f26a612a61f
   retrieved: true
 - type: manifest
   path: blueprints/inference/gradio-ui/Dockerfile
@@ -147,7 +136,7 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    HCL: 251157
+    HCL: 251223
     Python: 213871
     Jupyter Notebook: 182197
     Shell: 171605
@@ -157,7 +146,7 @@ evidence_sources:
     Smarty: 3713
 - type: Git tree
   status: captured
-  sha: b83b142cf3fb4c38d4c7bebf2a68c8f51ef97d51
+  sha: 07587c91e4d85c1d6f819e98d277031bb39be507
   truncated: false
 - type: source_file
   path: website/src/components/ComparisonTable/index.js

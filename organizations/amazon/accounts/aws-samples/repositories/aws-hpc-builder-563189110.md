@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-hpc-builder](https://github.com/aws-samples/aws-hpc-builder)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-hpc-builder/blob/main/README.md)
-- README blob SHA: 71efd7d3605fa7608d413eff90bf60086a69ee06
-- README bytes captured: 2958
+- README blob SHA: bb1e10b2ad8b73751ac71584385579e69281a475
+- README bytes captured: 7141
 - README truncated at capture limit: False
 - Repository ID: 563189110
 - Evidence state: evidence captured; manual review pending
@@ -23,16 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T16:52:03+00:00
+- Captured: 2026-12-21T02:05:30+00:00
 
 ### Short excerpt (up to 300 words)
 
-> **IMPORTANT**: you will need See CONTRIBUTING for more
+> **IMPORTANT**: run the tool See CONTRIBUTING for more
 
 ### README headings
 
 - AWS HPC Builder - HPC Application Builder for Cloud
 - Quick Start
+- Amazon Linux 2023 on AWS Graviton with FSx for Lustre
+- WRF optimisation profiles (aarch64, armgcc/gcc)
+- Source cache for regions with slow downloads
 - Security
 - Changes
 - License
@@ -43,7 +46,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Quick Start
 
-> **IMPORTANT**: you will need
+> **IMPORTANT**: run the tool
 
 ### Limitations and security: Security
 
@@ -55,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 319,850 |
+| Shell | 383,553 |
 | Python | 1,301 |
 
 ## Build and dependency manifest paths
@@ -74,9 +77,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 17
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-01-27T05:52:01Z
-- Last pushed: 2025-07-25T05:17:00Z
+- Last pushed: 2026-12-16T08:08:08Z
 - Topics: Not supplied
 
 ## Required manual review

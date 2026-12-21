@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:14:06+00:00
+- Captured: 2026-12-21T01:56:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 626,789 |
+| Go | 631,105 |
 
 ## Build and dependency manifest paths
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 454
 - Forks at capture: 121
 - Last updated: 2026-12-09T13:06:58Z
-- Last pushed: 2026-12-10T14:22:01Z
+- Last pushed: 2026-12-17T22:31:03Z
 - Topics: attestation, device-identifier, tpm, tpm2
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:07:42+00:00
+- Captured: 2026-12-21T00:33:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 86,169 |
+| TypeScript | 86,391 |
 | JavaScript | 3,123 |
 
 ## Build and dependency manifest paths
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-12-02T10:38:21Z
-- Last pushed: 2026-12-11T00:37:19Z
+- Last pushed: 2026-12-17T23:26:20Z
 - Topics: Not supplied
 
 ## Required manual review

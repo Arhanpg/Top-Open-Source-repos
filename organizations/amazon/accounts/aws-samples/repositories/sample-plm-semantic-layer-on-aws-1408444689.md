@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:51:15+00:00
+- Captured: 2026-12-21T00:30:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-10-08T13:50:17Z
-- Last pushed: 2026-12-11T12:29:04Z
+- Last pushed: 2026-12-17T13:16:14Z
 - Topics: ai-agents, amazon-bedrock, amazon-neptune, apache-jena, aurora-postgresql, aws, aws-cdk, digital-thread, knowledge-graph, mcp, model-context-protocol, ontology, ontop, plm, r2rml, semantic-layer, shacl, sparql, strands-agents, virtual-knowledge-graph
 
 ## Required manual review

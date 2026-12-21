@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:24:01+00:00
+- Captured: 2026-12-21T00:12:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 8,473,320 |
+| Python | 9,914,019 |
 | C++ | 5,503,786 |
 | CMake | 350,947 |
 | Shell | 113,227 |
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - CMakeLists.txt (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: Pillow, cmeel-tinyxml2, cmeel-urdfdom, cryptography, cuda-bindings, cupy-cuda12x, daqp, dex-retargeting, imgui, loop-rate-limiters, nlopt, numpy, ovui, ovxr, pin, pin-pink, pybind11-stubgen, pytest, pytest-cov, pyyaml
-- data_quality_toolkit/pyproject.toml (capture: captured) — dependency clues: jsonschema, numpy, opencv-python-headless, pyarrow, pytest, pytest-cov, pyyaml, ruff, zarr
+- data_quality_toolkit/pyproject.toml (capture: captured) — dependency clues: av, jsonschema, numpy, opencv-python-headless, pyarrow, pytest, pytest-cov, ruff
 - deps/CMakeLists.txt (capture: captured)
 - docs/Makefile (capture: captured)
 - docs/requirements.txt (capture: captured) — dependency clues: myst-parser, nvidia-sphinx-theme, pyyaml, sphinx, sphinx-copybutton, sphinx-design, sphinx-multiversion
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 465
+- Stars at capture: 471
 - Forks at capture: 120
-- Last updated: 2026-12-13T03:27:23Z
-- Last pushed: 2026-12-12T20:36:41Z
+- Last updated: 2026-12-19T16:43:10Z
+- Last pushed: 2026-12-19T04:23:04Z
 - Topics: Not supplied
 
 ## Required manual review

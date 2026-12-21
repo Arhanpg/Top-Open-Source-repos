@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T15:58:20+00:00
+- Generated: 2026-12-21T03:59:41+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lib
 - Manifests: package.json, test/package.json, app/data-inspector-ui/package.json
 - Sampled source files: lib/configurators/index.ts, app/data-inspector-ui/webapp/Component.js, app/data-inspector-ui/webapp/controller/App.controller.js, app/data-inspector-ui/webapp/controller/columnview.controller.js
 - Git tree state: captured
-- Evidence fingerprint: 14195c53a3ed5eab0962c6d51c5153daf719cdc22fa2881d853bbb3e0d5bca67
+- Evidence fingerprint: 5e6b5ab2e4d763bba56883313b54a1e3f931c6d7dd0d478664e06933844aa25a
 
 ## Unverified / unknown
 

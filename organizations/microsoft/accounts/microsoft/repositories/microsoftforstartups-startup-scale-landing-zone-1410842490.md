@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:49:21+00:00
+- Captured: 2026-12-21T03:06:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 0
+- Stars at capture: 6
 - Forks at capture: 0
-- Last updated: 2026-12-11T01:24:39Z
-- Last pushed: 2026-12-13T02:29:51Z
+- Last updated: 2026-12-19T01:33:31Z
+- Last pushed: 2026-12-15T15:06:54Z
 - Topics: Not supplied
 
 ## Required manual review

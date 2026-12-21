@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:57:55+00:00
+- Generated: 2026-12-21T03:46:45+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 ## Evidence and provenance
 
 - README: https://github.com/aws-amplify/amplify-ui-android/blob/main/README.md
-- README SHA: 487e0ab1243fda24918745024916190028cc5558
+- README SHA: 419b986597e9821a2a9dcb71732307b3b79b7bc3
 - Manifests: build.gradle.kts, authenticator/build.gradle.kts, liveness/build.gradle.kts, scripts/Gemfile, testing/build.gradle.kts, build-logic/plugins/build.gradle.kts
 - Sampled source files: samples/backend-lambda-functions/createSession/index.js, samples/backend-lambda-functions/getResults/index.js, authenticator/src/main/java/com/amplifyframework/ui/authenticator/auth/AmplifyAuthConfiguration.kt, authenticator/src/main/java/com/amplifyframework/ui/authenticator/AuthenticatorConfiguration.kt
 - Git tree state: captured
-- Evidence fingerprint: b78d64da3be413faa77082bcf659b449546d5b5f6a448188ae807a599a4cc3e2
+- Evidence fingerprint: c49ec65f2a6c02a7fe302a28016daaadedfe6b9d5d55b89143c54edd0804945f
 
 ## Unverified / unknown
 

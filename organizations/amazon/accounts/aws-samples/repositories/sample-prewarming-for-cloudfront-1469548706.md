@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-prewarming-for-cloudfront](https://github.com/aws-samples/sample-prewarming-for-cloudfront)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-prewarming-for-cloudfront/blob/main/README.md)
-- README blob SHA: 1208b1661bcccae550ca4c2c34f46a1acf96793a
-- README bytes captured: 11072
+- README blob SHA: cde921dda4640f65832c6cda58626a72d8de129d
+- README bytes captured: 11117
 - README truncated at capture limit: False
 - Repository ID: 1469548706
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:25:49+00:00
+- Captured: 2026-12-21T00:33:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 37,051 |
+| Python | 37,163 |
 
 ## Build and dependency manifest paths
 
@@ -78,7 +78,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-24T03:21:04Z
-- Last pushed: 2026-11-25T03:07:43Z
+- Last pushed: 2026-12-14T02:17:17Z
 - Topics: Not supplied
 
 ## Required manual review

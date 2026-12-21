@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:05:47+00:00
+- Generated: 2026-12-21T03:58:52+00:00
 
 ## Project purpose
 
@@ -37,12 +37,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: tur
 
 ## Setup and usage
 
-- Non-Interactive Installation: - If your setup requires a noninteractive install, set the following environment variables before installing AZNFS:
-- Non-Interactive Installation: For all distros, you can use:
-- Non-Interactive Installation: export AZNFS_NONINTERACTIVE_INSTALL=1
-- Non-Interactive Installation: For DEBIAN based distos, you can additionally use:
-- Non-Interactive Installation: export DEBIAN_FRONTEND=noninteractive
-- Non-Interactive Installation: > Installing noninteractively will set AUTO_UPDATE_AZNFS=true by default.
+- Non-Interactive Installation: - Installation and upgrades do not prompt, so no extra setup is needed for a noninteractive install.
+- Non-Interactive Installation: > AZNFS_NONINTERACTIVE_INSTALL=1 and DEBIAN_FRONTEND=noninteractive no longer enable auto-update. To opt in, set
+- Non-Interactive Installation: > AUTO_UPDATE_AZNFS=true in /opt/microsoft/aznfs/data/config.
 
 ## Limitations and caveats
 
@@ -53,11 +50,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: tur
 ## Evidence and provenance
 
 - README: https://github.com/Azure/AZNFS-mount/blob/main/README.md
-- README SHA: a3839e927c7806e751b100adf3b21ab0a8cd36a0
+- README SHA: f61712d1a676a079e4aeb18bea3c09bd439f4cf7
 - Manifests: turbonfs/CMakeLists.txt
 - Sampled source files: turbonfs/src/main.cpp, lib/common.sh, src/mount.aznfs.c, src/mountscript.sh
 - Git tree state: captured
-- Evidence fingerprint: 68878066efafbade39f8f1db4ee8c77bc9e7c40c6c6073312383c38a928411cf
+- Evidence fingerprint: ee9edecb1308b60ed97cc78477bc768e925760be349095bc30202d2a71584b3d
 
 ## Unverified / unknown
 

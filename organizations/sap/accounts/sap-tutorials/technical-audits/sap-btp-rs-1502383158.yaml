@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:00:13+00:00'
+evidence_fingerprint: cbd32fa054af309f7431b50737ad290d66f93438f3cc78ba86ba69350fd79a47
+repository_metadata:
+  company: SAP
+  account: sap-tutorials
+  full_name: sap-tutorials/sap-btp-rs
+  repository_id: 1502383158
+  url: https://github.com/sap-tutorials/sap-btp-rs
+  description: Pure-Rust SDK crates, AppRouter/img-cdn wrapper, and CAP edge accelerator for SAP BTP Cloud Foundry
+    & Kyma
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T20:40:58Z'
+  stars: 0
+  readme_url: https://github.com/sap-tutorials/sap-btp-rs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1485c12d6baf4d47ebec1b97352566ba405ef0cd
+  manifest_paths:
+  - Cargo.toml
+  - bins/sap-approuter-rs/Cargo.toml
+  - bins/sap-cap-edge-rs/Cargo.toml
+  - crates/sap-btp-connectivity/Cargo.toml
+  - crates/sap-btp-credstore/Cargo.toml
+  - crates/sap-btp-destination/Cargo.toml
+  source_files_inspected:
+  - bins/sap-approuter-rs/src/main.rs
+  - bins/sap-cap-edge-rs/src/main.rs
+  - crates/sap-btp-connectivity/src/lib.rs
+  - crates/sap-btp-credstore/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 1c66cbdc538faea5a9f4bb4ee7953d9070a4e0e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pure-Rust SDK crates, Cloud Foundry canary, and MTA deployment templates for **SAP Business Technology
+    Platform (BTP)** — supporting Cloud Foundry (VCAP_SERVICES / VCAP_APPLICATION), Kyma / Kubernetes (SERVICE_BINDING_ROOT),
+    and local development (default-env.json).
+  why_used: Pure-Rust SDK crates, AppRouter/img-cdn wrapper, and CAP edge accelerator for SAP BTP Cloud Foundry
+    & Kyma
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aes-gcm
+    - axum
+    - base64
+    - clap
+    - moka
+    - rand
+    - reqwest
+    - rsa
+    - sap-btp-env
+    - sap-btp-oauth
+    - sap-btp-observability
+    - sap-cap-edge
+    - sap-hdbhelper-pool
+    - sap-img-cdn
+    - sap-xs-router
+    - serde
+    - serde_json
+    - sha2
+    - tempfile
+    - thiserror
+    - tokio
+    - toml
+    - tracing
+    - url
+    - wiremock
+    - zeroize
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bins/sap-approuter-rs/src/main.rs,
+    bins/sap-cap-edge-rs/src/main.rs, crates/sap-btp-connectivity/src/lib.rs, crates/sap-btp-credstore/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/sap-tutorials/sap-btp-rs/blob/main/README.md
+  path: README.md
+  blob_sha: 1485c12d6baf4d47ebec1b97352566ba405ef0cd
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 4ca4c0cd0d460da8ed478d6540ed684f37bd0c76
+  retrieved: true
+- type: manifest
+  path: bins/sap-approuter-rs/Cargo.toml
+  blob_sha: 42e45f7285469acee7f6e547f3e2230892806bc7
+  retrieved: true
+- type: manifest
+  path: bins/sap-cap-edge-rs/Cargo.toml
+  blob_sha: e9dfc1f6285d9a873418553eaaa8f3b6451d09b2
+  retrieved: true
+- type: manifest
+  path: crates/sap-btp-connectivity/Cargo.toml
+  blob_sha: 754c6bcc8d4e5a862f2e46f5ba16ec26b5e06a3c
+  retrieved: true
+- type: manifest
+  path: crates/sap-btp-credstore/Cargo.toml
+  blob_sha: 0dae31a5b180c7367b2f4dc37db61f8ea22d67c0
+  retrieved: true
+- type: manifest
+  path: crates/sap-btp-destination/Cargo.toml
+  blob_sha: c53c6398ae21b5ae8b4427a2f3d3e68ff510cd50
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1116973
+    JavaScript: 21146
+- type: Git tree
+  status: captured
+  sha: 1c66cbdc538faea5a9f4bb4ee7953d9070a4e0e1
+  truncated: false
+- type: source_file
+  path: bins/sap-approuter-rs/src/main.rs
+  blob_sha: 512dea15d20be950e3be6367aedf9060ab360859
+  retrieved: true
+- type: source_file
+  path: bins/sap-cap-edge-rs/src/main.rs
+  blob_sha: d5474eb1f73dc57a492c92c926ec36cf41c8fae1
+  retrieved: true
+- type: source_file
+  path: crates/sap-btp-connectivity/src/lib.rs
+  blob_sha: 61c5ba826f7938620cf8f1854562c499bc34f57e
+  retrieved: true
+- type: source_file
+  path: crates/sap-btp-credstore/src/lib.rs
+  blob_sha: 8191f043fd4decdad886e4115be037301a5fb017
+  retrieved: true

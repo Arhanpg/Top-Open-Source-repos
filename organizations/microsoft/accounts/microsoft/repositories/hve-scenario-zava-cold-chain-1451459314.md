@@ -6,8 +6,8 @@
 - Repository: [microsoft/hve-scenario-zava-cold-chain](https://github.com/microsoft/hve-scenario-zava-cold-chain)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/hve-scenario-zava-cold-chain/blob/main/README.md)
-- README blob SHA: 388b964341e6d4b510ad059d5e8e31935b2f4e61
-- README bytes captured: 24168
+- README blob SHA: eabc29f0fce166397f3c8105615f3b866e6ed6fc
+- README bytes captured: 28137
 - README truncated at capture limit: False
 - Repository ID: 1451459314
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T09:31:33+00:00
+- Captured: 2026-12-21T02:09:54+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Open <http://127.0.0.1:8740/journey>. It opens You need Python 3.9
+> This step is for You need Python 3.9
 
 ### README headings
 
@@ -35,7 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - About this repository
 - How to run the workshop
 - 1. Get ready (everyone, before Day 1)
-- 2. Frame the problem (everyone together, about 30 minutes)
+- 2. Open the workshop (facilitator script, about 30 minutes)
 - 3. Enter the journey
 - 4. Work through the chapters
 - 5. Use the prototype dashboard as evidence
@@ -45,6 +45,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - What is in the code
 - Workshop Journey
 - Night Gauntlet
+- Validate a run
+- a table's branch, from the repository folder
+- the recorded reference run
 - API
 - Important notes
 - Contributing
@@ -55,9 +58,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: 2. Frame the problem (everyone together, about 30 minutes)
+### Project overview: 2. Open the workshop (facilitator script, about 30 minutes)
 
-> Open <http://127.0.0.1:8740/journey>. It opens
+> This step is for
 
 ### Getting started and usage: Quick start
 
@@ -69,9 +72,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 134,072 |
-| CSS | 81,736 |
-| JavaScript | 48,139 |
+| Python | 195,903 |
+| CSS | 82,074 |
+| JavaScript | 49,437 |
 | HTML | 6,928 |
 
 ## Build and dependency manifest paths
@@ -90,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 0
+- Forks at capture: 2
 - Last updated: 2026-11-23T17:46:16Z
-- Last pushed: 2026-11-20T10:59:29Z
+- Last pushed: 2026-12-16T14:08:03Z
 - Topics: Not supplied
 
 ## Required manual review

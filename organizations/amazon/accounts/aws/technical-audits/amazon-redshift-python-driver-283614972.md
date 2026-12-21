@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T15:05:14+00:00
+- Generated: 2026-12-21T04:04:20+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py
 - Sampled source files: build.sh, redshift_connector/__init__.py, redshift_connector/auth/__init__.py, redshift_connector/auth/aws_credentials_provider.py
 - Git tree state: captured
-- Evidence fingerprint: 823eb0ed81dafe50325897b99c6585a15bb2cbbff490ef31d38db7b3ef857a1a
+- Evidence fingerprint: 584f9bcfa24039fc16c86e6220b591153c9051b5537d69ebd0a975c93217a0d8
 
 ## Unverified / unknown
 

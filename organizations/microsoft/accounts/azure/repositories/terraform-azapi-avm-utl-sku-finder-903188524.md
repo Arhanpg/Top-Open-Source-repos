@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azapi-avm-utl-sku-finder](https://github.com/Azure/terraform-azapi-avm-utl-sku-finder)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azapi-avm-utl-sku-finder/blob/main/README.md)
-- README blob SHA: 2ef7c2561309878e39a88ab5e0b1fa54bc23337b
-- README bytes captured: 10494
+- README blob SHA: db240787d2218108dd5eaa74c4a0c03299614121
+- README bytes captured: 10638
 - README truncated at capture limit: False
 - Repository ID: 903188524
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Utility Module for AVM SKU Finder 
+Terraform Azure Verified Utility Module for AVM SKU Finder Source: https://github.com/Azure/avm/tree/main/tf/utl/sku-finder
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:33:59+00:00
+- Captured: 2026-12-21T02:37:44+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- terraform-azapi-avm-utl-sku-finder
+- AVM SKU Finder
 - Upgrading to v0.4.0
 - Requirements
 - Resources
@@ -84,8 +84,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 1
 - Forks at capture: 7
-- Last updated: 2026-11-11T10:55:17Z
-- Last pushed: 2026-12-09T23:53:31Z
+- Last updated: 2026-12-19T01:10:41Z
+- Last pushed: 2026-12-19T00:35:18Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

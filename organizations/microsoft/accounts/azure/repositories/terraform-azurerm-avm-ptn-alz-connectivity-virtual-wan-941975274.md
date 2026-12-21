@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-alz-connectivity-virtual-wan](https://github.com/Azure/terraform-azurerm-avm-ptn-alz-connectivity-virtual-wan)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-alz-connectivity-virtual-wan/blob/main/README.md)
-- README blob SHA: 493f8ef069e5fc2647bb909d4012d1cd6783237f
-- README bytes captured: 93368
+- README blob SHA: 763dc355ffb9c219b13d81f4ebc4b739d035a4f5
+- README bytes captured: 93496
 - README truncated at capture limit: False
 - Repository ID: 941975274
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:04:35+00:00
+- Captured: 2026-12-21T02:47:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 637,171 |
+| HCL | 662,386 |
 | PowerShell | 10,306 |
 | Go Template | 3,583 |
 
@@ -98,7 +98,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 5
 - Forks at capture: 24
 - Last updated: 2026-11-04T15:56:32Z
-- Last pushed: 2026-12-09T21:11:22Z
+- Last pushed: 2026-12-17T13:35:09Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

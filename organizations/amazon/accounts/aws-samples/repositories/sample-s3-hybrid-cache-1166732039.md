@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-s3-hybrid-cache](https://github.com/aws-samples/sample-s3-hybrid-cache)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-s3-hybrid-cache/blob/main/README.md)
-- README blob SHA: c97a61fff87294df16cce3d8c9e5a116103b2166
-- README bytes captured: 32998
+- README blob SHA: ee4776a5ee741db34bd580df1267ae7e56cbd8f7
+- README bytes captured: 32970
 - README truncated at capture limit: False
 - Repository ID: 1166732039
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:32:48+00:00
+- Captured: 2026-12-21T00:53:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,8 +81,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 18,342,201 |
-| Shell | 10,985 |
+| Rust | 18,525,482 |
+| Shell | 944,430 |
+| Python | 33,964 |
+| Dockerfile | 1,391 |
 
 ## Build and dependency manifest paths
 
@@ -101,8 +103,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 48
 - Forks at capture: 12
-- Last updated: 2026-12-05T10:32:42Z
-- Last pushed: 2026-12-03T07:20:28Z
+- Last updated: 2026-12-18T07:10:42Z
+- Last pushed: 2026-12-17T16:26:03Z
 - Topics: cache, cache-storage, hybrid, s3, s3-compatible, s3-compatible-storage, storage
 
 ## Required manual review

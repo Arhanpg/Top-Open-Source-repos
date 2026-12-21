@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:01:48+00:00
+- Generated: 2026-12-21T03:51:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, cmake/modules/CMakeLists.txt, src/BlocksRuntime/CMakeLists.txt
 - Sampled source files: src/BlocksRuntime/Block.h, src/BlocksRuntime/Block_private.h, src/BlocksRuntime/data.c, src/BlocksRuntime/runtime.c
 - Git tree state: captured
-- Evidence fingerprint: 236f7ad9bee14a1d3934f4d0af12718b3e4a47f1b365c798998d0e1934b5f6de
+- Evidence fingerprint: bbb1c734224aa0d100c3193fa6abb786bb9146e27c94350247eab4ce62894e78
 
 ## Unverified / unknown
 

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:01:01+00:00'
+evidence_fingerprint: ad29aacaa209fbccc9bf5f0c326d01efc91fe780e13248b7d55705bcc1da1ca6
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/meta-learning-the-difference
+  repository_id: 446625267
+  url: https://github.com/amazon-science/meta-learning-the-difference
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:33:43Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/meta-learning-the-difference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a66d369ebe105fcc3c1fa2e79d679b38c4bb65cb
+  manifest_paths:
+  - setup.py
+  - abstractive_summarization/requirements.txt
+  - dialogue_personalization/requirements.txt
+  source_files_inspected:
+  - dialogue_personalization/main.py
+  - abstractive_summarization/src/cal_rouge.py
+  - abstractive_summarization/src/dapt_pretraining.py
+  - abstractive_summarization/src/inference.py
+  repository_tree:
+    status: captured
+    sha: 929d34612333676c9d61d206a7b6842f42be16fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the code for the paper "Meta-Learning the Difference: Preparing Large Language Models for Efficient
+    Adaptation" by Zejiang Hou, Julian Salazar, and George Polovets, to appear in TACL 2022 (Transactions of the
+    ACL, Vol. 10).'
+  why_used: 'This is the code for the paper "Meta-Learning the Difference: Preparing Large Language Models for Efficient
+    Adaptation" by Zejiang Hou, Julian Salazar, and George Polovets, to appear in TACL 2022 (Transactions of the
+    ACL, Vol. 10).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Perl
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - nltk
+    - numpy
+    - pytorch-pretrained-bert
+    - tensorboardX
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dialogue_personalization/main.py,
+    abstractive_summarization/src/cal_rouge.py, abstractive_summarization/src/dapt_pretraining.py, abstractive_summarization/src/inference.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/meta-learning-the-difference/blob/main/README.md
+  path: README.md
+  blob_sha: a66d369ebe105fcc3c1fa2e79d679b38c4bb65cb
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b3c73f2a8d25c107fff209789962cee716dce38a
+  retrieved: true
+- type: manifest
+  path: abstractive_summarization/requirements.txt
+  blob_sha: 2c05a65da75c0095a165dce250731ef3d65963d8
+  retrieved: true
+- type: manifest
+  path: dialogue_personalization/requirements.txt
+  blob_sha: 2ddba51bf4980ccbdafd6249046f46c557f265bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 512783
+    Jupyter Notebook: 244927
+    Perl: 5230
+    Shell: 4248
+- type: Git tree
+  status: captured
+  sha: 929d34612333676c9d61d206a7b6842f42be16fa
+  truncated: false
+- type: source_file
+  path: dialogue_personalization/main.py
+  blob_sha: 2a30e9eb597ce2ed64253f3cd7468d032cea97d6
+  retrieved: true
+- type: source_file
+  path: abstractive_summarization/src/cal_rouge.py
+  blob_sha: fb5a0ad15d463d8aaeca773e72ec17aa8cc8c2d0
+  retrieved: true
+- type: source_file
+  path: abstractive_summarization/src/dapt_pretraining.py
+  blob_sha: 790cf8aa27b10f4715d6d4ea418e882eee85a64e
+  retrieved: true
+- type: source_file
+  path: abstractive_summarization/src/inference.py
+  blob_sha: f190dd6d1fe5c20a1dad44941c6136ba2103f3b8
+  retrieved: true

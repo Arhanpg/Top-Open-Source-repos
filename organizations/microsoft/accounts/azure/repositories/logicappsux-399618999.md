@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:09:52+00:00
+- Captured: 2026-12-21T01:38:39+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 32,775,887 |
-| JavaScript | 724,495 |
+| TypeScript | 33,633,826 |
+| JavaScript | 750,375 |
 | C# | 597,093 |
-| Less | 219,548 |
+| Less | 220,428 |
 | CSS | 103,320 |
 | MDX | 78,374 |
 | HTML | 43,363 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 117
-- Forks at capture: 122
-- Last updated: 2026-12-11T03:23:47Z
-- Last pushed: 2026-12-12T20:10:12Z
+- Stars at capture: 118
+- Forks at capture: 121
+- Last updated: 2026-12-16T21:08:39Z
+- Last pushed: 2026-12-19T01:36:56Z
 - Topics: azure, logicapps, nodejs, react
 
 ## Required manual review

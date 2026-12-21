@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:37:06+00:00
+- Captured: 2026-12-21T02:09:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 303,470 |
+| HCL | 303,497 |
 
 ## Build and dependency manifest paths
 
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 3
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-04-16T22:18:40Z
-- Last pushed: 2026-04-16T22:18:38Z
+- Last pushed: 2026-12-17T14:19:57Z
 - Topics: azapi, azure, azurerm, iac, infrastructure, infrastructure-as-code, relational-model, terraform
 
 ## Required manual review

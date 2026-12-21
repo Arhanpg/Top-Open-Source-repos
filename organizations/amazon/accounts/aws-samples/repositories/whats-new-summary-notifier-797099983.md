@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:04:21+00:00
+- Captured: 2026-12-21T01:32:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,7 +94,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 50
 - Forks at capture: 7
 - Last updated: 2026-08-16T04:05:09Z
-- Last pushed: 2026-12-13T02:51:06Z
+- Last pushed: 2026-12-18T05:22:12Z
 - Topics: amazon-bedrock, aws, aws-lambda, bedrock, claude, claude3, lambda, llm, python, typescript
 
 ## Required manual review

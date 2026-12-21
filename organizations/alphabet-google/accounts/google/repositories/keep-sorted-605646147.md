@@ -6,8 +6,8 @@
 - Repository: [google/keep-sorted](https://github.com/google/keep-sorted)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/keep-sorted/blob/main/README.md)
-- README blob SHA: 9e43bf0ac601cfa40f945d565d3be49da1478702
-- README bytes captured: 22255
+- README blob SHA: 9d8028759ffddfa947cc992e1685041097c8ad54
+- README bytes captured: 23622
 - README truncated at capture limit: False
 - Repository ID: 605646147
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:54:57+00:00
+- Captured: 2026-12-21T02:35:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 156,675 |
+| Go | 169,252 |
 | Shell | 1,086 |
 
 ## Build and dependency manifest paths
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 408
-- Forks at capture: 43
-- Last updated: 2026-12-09T01:03:00Z
-- Last pushed: 2026-12-11T21:22:36Z
+- Stars at capture: 407
+- Forks at capture: 46
+- Last updated: 2026-12-15T15:46:39Z
+- Last pushed: 2026-12-19T15:43:22Z
 - Topics: developer-tools, formatter, language-agnostic
 
 ## Required manual review

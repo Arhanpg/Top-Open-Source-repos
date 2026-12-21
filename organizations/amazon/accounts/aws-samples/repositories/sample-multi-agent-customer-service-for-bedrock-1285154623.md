@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-multi-agent-customer-service-for-bedrock](https://github.com/aws-samples/sample-multi-agent-customer-service-for-bedrock)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-multi-agent-customer-service-for-bedrock/blob/main/README.md)
-- README blob SHA: 249a728cf9251def9b7399ffa7a5fcaa5dd3da7c
-- README bytes captured: 32048
+- README blob SHA: d5b9ed2620ff9bc92bd2b5030564683643f04642
+- README bytes captured: 51199
 - README truncated at capture limit: False
 - Repository ID: 1285154623
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T19:00:03+00:00
+- Captured: 2026-12-20T23:52:34+00:00
 
 ### Short excerpt (up to 300 words)
 
-> *Editable source: docs/architecture.drawio — An **AWS account** and The agents apply the
+> python3 -m venv .venv *Editable source: docs/architecture.drawio — An **AWS account** and The agents apply the
 
 ### README headings
 
@@ -45,26 +45,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - AWS_REGION, STRANDS_KNOWLEDGE_BASE_ID (=KnowledgeBaseId), GUARDRAIL_ID
 - from the repo root:
 - then, with AWS_REGION / STRANDS_KNOWLEDGE_BASE_ID / GUARDRAIL_ID set, from anywhere:
+- 4. Run the unit tests (no AWS needed)
+- from the repo root:
+- 5. Run the adversarial account-access set (needs Bedrock, not the stack)
 - Sample accounts (synthetic)
+- Account access
+- MCP server: share the read-only tools
+- Run it locally in five minutes
+- 1. Install (from the repo root)
+- 2. List the tools and call one with MCP Inspector's command-line mode
+- -> {"error": "ACCESS_DENIED", "reason": "ACCOUNT_MISMATCH", ...}
+- 3. Connect Claude Code, then ask it "What's the balance on ACC-100123?"
+- The signed-in account
+- Why booking, cancelling and tickets stay in the agents
+- MCP or in-code tools?
 - Guardrails
 - Guardrail design notes
-- Guardrail PII tradeoff
-- What the guardrail doesn't cover
-- Observability
-- Customise for your industry
-- Example: rebrand the infra resources
-- ...and rebrand the running agents (no code change):
-- Model configuration
-- Knowledge base: use your own data
-- Production deployment
-- agentcore_app.py
-- Configure the runtime from your entrypoint (auto-creates the execution role
-- and ECR repo; pass -er <role-arn> to use an existing role):
-- Build the container, push to ECR, and deploy to AgentCore Runtime:
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
+
+### Getting started and usage: 1. Install (from the repo root)
+
+> python3 -m venv .venv
 
 ### Architecture and design: Architecture — agents as tools
 
@@ -84,13 +88,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 127,922 |
+| Python | 270,733 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: boto3, strands-agents
+- pyproject.toml (capture: captured) — dependency clues: boto3, mcp, pytest, strands-agents
 - agents/requirements.txt (capture: captured) — dependency clues: boto3, strands-agents
 - demo/requirements.txt (capture: captured) — dependency clues: boto3, strands-agents, streamlit
 - infrastructure/requirements.txt (capture: captured) — dependency clues: aws-cdk-lib, cdklabs.generative-ai-cdk-constructs, constructs
@@ -107,7 +111,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 3
 - Last updated: 2026-11-24T06:54:35Z
-- Last pushed: 2026-11-04T14:21:43Z
+- Last pushed: 2026-12-17T11:48:21Z
 - Topics: Not supplied
 
 ## Required manual review

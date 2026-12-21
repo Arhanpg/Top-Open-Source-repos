@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-r-server](https://github.com/aws-samples/sample-r-server)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-r-server/blob/main/README.md)
-- README blob SHA: 241a96c6d4c1a7b0d9541f6d553edbaeaf58440c
-- README bytes captured: 31529
+- README blob SHA: d74913c33d7d9142d282accbbe8467998ee83fc5
+- README bytes captured: 32665
 - README truncated at capture limit: False
 - Repository ID: 1172323341
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:50:23+00:00
+- Captured: 2026-12-21T00:42:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,6 +48,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Remote access
 - EBS volume
 - Amazon CloudFront
+- Custom CloudFront Certificate and Domain Names (CNAMEs)
 - AWS Backup
 - Posit download URLs
 - Others
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Amazon Bedrock model access
 - Install and Configure Posit Assistant
 - RStudio
-- Positron
 
 ## README section evidence excerpts
 
@@ -116,7 +116,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 0
 - Last updated: 2026-11-02T14:29:13Z
-- Last pushed: 2026-12-04T08:24:54Z
+- Last pushed: 2026-12-16T07:52:48Z
 - Topics: paws, positron, r, rstudio, rstudio-desktop, rstudio-server, shiny-r
 
 ## Required manual review

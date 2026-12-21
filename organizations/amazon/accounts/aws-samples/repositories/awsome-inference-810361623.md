@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T09:18:58+00:00
+- Captured: 2026-12-21T02:24:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,11 +70,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Jupyter Notebook | 231,872 |
 | Python | 146,080 |
-| Shell | 47,837 |
+| Shell | 49,002 |
 | TypeScript | 33,778 |
 | HTML | 10,593 |
 | Dockerfile | 7,075 |
-| Smarty | 2,070 |
+| Go Template | 2,070 |
 
 ## Build and dependency manifest paths
 
@@ -97,9 +97,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 64
-- Forks at capture: 24
+- Forks at capture: 25
 - Last updated: 2026-11-18T03:22:57Z
-- Last pushed: 2026-07-15T01:02:24Z
+- Last pushed: 2026-12-15T04:36:26Z
 - Topics: Not supplied
 
 ## Required manual review

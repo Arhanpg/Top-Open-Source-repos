@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:28:11+00:00
+- Captured: 2026-12-21T01:58:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,9 +74,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 153
-- Forks at capture: 49
+- Forks at capture: 50
 - Last updated: 2026-12-12T05:36:01Z
-- Last pushed: 2026-12-11T16:53:24Z
+- Last pushed: 2026-12-16T21:45:23Z
 - Topics: graphql, tooling, typescript
 
 ## Required manual review

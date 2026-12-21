@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:08:18+00:00
+- Generated: 2026-12-21T03:57:16+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: src/yuanbao_reranker/__init__.py, src/yuanbao_reranker/_compat.py, src/yuanbao_reranker/agree.py, src/yuanbao_reranker/data.py
 - Git tree state: captured
-- Evidence fingerprint: e1896e88a41d1135186a31c35c4c707d2f0bbf5ef73cb7b762b3674a196778c5
+- Evidence fingerprint: 9e07ccd86a93bba98aef046b21c112c76550581ebdc144527f6acb26ec2a6ab2
 
 ## Unverified / unknown
 

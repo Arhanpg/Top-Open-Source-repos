@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:21:35+00:00
+- Captured: 2026-12-21T03:38:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -49,7 +49,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,874,808 |
+| TypeScript | 2,877,757 |
 | Power Query | 281,037 |
 | JavaScript | 1,003 |
 
@@ -72,9 +72,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 49
-- Forks at capture: 20
+- Forks at capture: 22
 - Last updated: 2026-12-12T22:52:01Z
-- Last pushed: 2026-12-11T16:31:17Z
+- Last pushed: 2026-12-18T15:04:03Z
 - Topics: m, microsoft, opensource, powerquery, typescript
 
 ## Required manual review

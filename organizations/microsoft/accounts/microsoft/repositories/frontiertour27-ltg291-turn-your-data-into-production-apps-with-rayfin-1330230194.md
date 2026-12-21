@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:21:43+00:00
+- Captured: 2026-12-21T01:28:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 3
 - Last updated: 2026-11-10T10:41:45Z
-- Last pushed: 2026-12-12T08:23:16Z
+- Last pushed: 2026-12-17T01:11:15Z
 - Topics: agentic-engineering, ai-tour, ai-tour-2027, app-development, backend-as-a-service, data-governance, fabric-iq, github-copilot, microsoft, microsoft-fabric, production-apps, rayfin
 
 ## Required manual review

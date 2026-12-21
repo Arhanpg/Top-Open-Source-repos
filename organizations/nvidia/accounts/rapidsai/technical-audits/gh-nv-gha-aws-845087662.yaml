@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T03:44:52+00:00'
+evidence_fingerprint: 3ca82a37c01041b9cf160dd7b1484c01ab056633d1e2c3c15a9881ed2f7b958c
+repository_metadata:
+  company: NVIDIA
+  account: rapidsai
+  full_name: rapidsai/gh-nv-gha-aws
+  repository_id: 845087662
+  url: https://github.com/rapidsai/gh-nv-gha-aws
+  description: GitHub CLI extension for fetching temporary AWS credentials based on GitHub identity
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-10T10:40:22Z'
+  stars: 1
+  readme_url: https://github.com/rapidsai/gh-nv-gha-aws/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d9aa3ce2e552f496d9233e083f32e3e79b26c064
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - cmd/org.go
+  - cmd/root.go
+  - cmd/team.go
+  repository_tree:
+    status: captured
+    sha: 7816aac7d5eac917339236d935dc7032f2b3b766
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: gh-nv-gha-aws is a gh extension that allows users to obtain temporary AWS credentials for preconfigured
+    IAM roles based on GitHub organization or team membership.
+  why_used: GitHub CLI extension for fetching temporary AWS credentials based on GitHub identity
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/aymanbagabas/go-osc52/v2
+    - github.com/cli/go-gh/v2
+    - github.com/cli/safeexec
+    - github.com/cli/shurcooL-graphql
+    - github.com/go-viper/mapstructure/v2
+    - github.com/gookit/goutil
+    - github.com/gookit/ini/v2
+    - github.com/henvic/httpretty
+    - github.com/inconshreveable/mousetrap
+    - github.com/kr/pretty
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/mattn/go-isatty
+    - github.com/muesli/termenv
+    - github.com/rivo/uniseg
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/thlib/go-timezone-local
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/org.go,
+    cmd/root.go, cmd/team.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/rapidsai/gh-nv-gha-aws/blob/main/README.md
+  path: README.md
+  blob_sha: d9aa3ce2e552f496d9233e083f32e3e79b26c064
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 475c9b8f1807e02fd304fb751107e64ec7ab267d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 14188
+    Shell: 1373
+- type: Git tree
+  status: captured
+  sha: 7816aac7d5eac917339236d935dc7032f2b3b766
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 8245bca80a89786fca4c6f229410eecd157daac6
+  retrieved: true
+- type: source_file
+  path: cmd/org.go
+  blob_sha: 4466ae9d3dc02ec9044a556780140c96170997d0
+  retrieved: true
+- type: source_file
+  path: cmd/root.go
+  blob_sha: 603d9c186e0fcc2c0d885bbf2be650fc3b0ba9b4
+  retrieved: true
+- type: source_file
+  path: cmd/team.go
+  blob_sha: 659443964a1217909f1ebc61f09af5aa59f2bf5f
+  retrieved: true

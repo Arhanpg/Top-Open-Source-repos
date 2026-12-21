@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/spanner-omni](https://github.com/GoogleCloudPlatform/spanner-omni)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/spanner-omni/blob/main/README.md)
-- README blob SHA: 26b964635d21eb34ab8f493d22c61aa022a4264f
-- README bytes captured: 31748
+- README blob SHA: d070eaaadfdcc7d7770839ebd74ecbfdccfcdab0
+- README bytes captured: 31853
 - README truncated at capture limit: False
 - Repository ID: 1344929419
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:52:36+00:00
+- Captured: 2026-12-21T00:25:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go Template | 18,097 |
+| Go Template | 18,806 |
 | Shell | 15,795 |
 
 ## Build and dependency manifest paths
@@ -104,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-11-12T17:12:25Z
-- Last pushed: 2026-12-12T08:15:20Z
+- Last pushed: 2026-12-19T00:09:03Z
 - Topics: Not supplied
 
 ## Required manual review

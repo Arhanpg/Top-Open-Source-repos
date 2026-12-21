@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:36:02+00:00
+- Captured: 2026-12-21T00:29:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,744,405 |
+| TypeScript | 3,784,703 |
 | Open Policy Agent | 120,275 |
-| JavaScript | 55,800 |
+| JavaScript | 62,661 |
 | C# | 6,101 |
 | Shell | 5,138 |
 | Python | 4,796 |
@@ -95,11 +95,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - package.json (capture: captured) — dependency clues: @ai-sdk/azure, @ai-sdk/openai, @eslint/js, @iarna/toml, @jest/globals, @kubernetes-models/apimachinery, @kubernetes/client-node, @modelcontextprotocol/sdk, @open-policy-agent/opa-wasm, @types/dockerode, @types/glob, @types/jest, @types/js-yaml, @types/node, @types/tar, @types/tar-fs, @types/tmp, @types/xml2js, @typescript-eslint/eslint-plugin, @typescript-eslint/parser
+- docs/examples/pilot-857/eshop/Dockerfile (capture: captured)
+- docs/examples/pilot-857/petclinic/Dockerfile (capture: captured)
 - test/__support__/fixtures/aspnet-core-web/Web.csproj (capture: captured)
 - test/__support__/fixtures/blazor-server/BlazorApp.csproj (capture: captured)
 - test/__support__/fixtures/dotnet-console/Console.csproj (capture: captured)
-- test/__support__/fixtures/dotnet-framework-legacy/Legacy.csproj (capture: captured)
-- test/__support__/fixtures/dotnet-security-issues/SecurityApp.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 45
 - Forks at capture: 20
 - Last updated: 2026-11-10T02:02:28Z
-- Last pushed: 2026-12-10T22:09:27Z
+- Last pushed: 2026-12-18T17:52:34Z
 - Topics: Not supplied
 
 ## Required manual review

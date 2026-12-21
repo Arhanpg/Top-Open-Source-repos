@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:27:45+00:00
+- Captured: 2026-12-21T02:10:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 3,063,008 |
+| Go | 3,200,579 |
 | Dockerfile | 1,868 |
 
 ## Build and dependency manifest paths
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - Dockerfile (capture: captured)
-- go.mod (capture: captured) — dependency clues: bitbucket.org/creachadair/stringset, cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/compute/metadata, filippo.io/edwards25519, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-sql-driver/mysql, github.com/google/go-cmp, github.com/google/jsonschema-go, github.com/google/s2a-go, github.com/google/safehtml, github.com/google/tsunami-security-scanner, github.com/google/tsunami-security-scanner-plugins, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket
+- go.mod (capture: captured) — dependency clues: cloud.google.com/go, cloud.google.com/go/auth, cloud.google.com/go/compute/metadata, filippo.io/edwards25519, github.com/cespare/xxhash/v2, github.com/felixge/httpsnoop, github.com/go-logr/logr, github.com/go-logr/stdr, github.com/go-sql-driver/mysql, github.com/google/go-cmp, github.com/google/jsonschema-go, github.com/google/s2a-go, github.com/google/safehtml, github.com/google/tsunami-security-scanner, github.com/google/tsunami-security-scanner-plugins, github.com/google/uuid, github.com/googleapis/enterprise-certificate-proxy, github.com/googleapis/gax-go/v2, github.com/gorilla/websocket, github.com/lib/pq
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -69,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 41
+- Stars at capture: 42
 - Forks at capture: 10
-- Last updated: 2026-12-11T14:07:56Z
-- Last pushed: 2026-12-11T19:15:57Z
+- Last updated: 2026-12-20T02:02:12Z
+- Last pushed: 2026-12-19T14:38:34Z
 - Topics: Not supplied
 
 ## Required manual review

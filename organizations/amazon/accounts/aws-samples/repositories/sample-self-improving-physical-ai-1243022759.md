@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-self-improving-physical-AI](https://github.com/aws-samples/sample-self-improving-physical-AI)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-self-improving-physical-AI/blob/main/README.md)
-- README blob SHA: cebb95656fd4245035c5d4010153b2d9910cf199
-- README bytes captured: 12109
+- README blob SHA: e42f3bb8ff42ace388fe4950947db56e541ea75e
+- README bytes captured: 13393
 - README truncated at capture limit: False
 - Repository ID: 1243022759
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:14:49+00:00
+- Captured: 2026-12-21T00:57:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -39,6 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - 1. Download scene assets
 - 2. Run interactive streaming
 - 3. Connect: NVIDIA Streaming Client → localhost
+- USDCraft Asset Generation Skill
 - Demo: IoT Robot Control (Physical)
 - 1. Provision IoT device
 - 2. Deploy device code
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Generate robot simulation video
 - Quick Start
 - Search for assets
-- Generate a new asset (~3 min)
 
 ## README section evidence excerpts
 
@@ -99,10 +99,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 12
+- Stars at capture: 13
 - Forks at capture: 2
-- Last updated: 2026-12-01T12:29:21Z
-- Last pushed: 2026-10-06T00:44:11Z
+- Last updated: 2026-12-08T00:53:26Z
+- Last pushed: 2026-12-14T01:07:29Z
 - Topics: Not supplied
 
 ## Required manual review

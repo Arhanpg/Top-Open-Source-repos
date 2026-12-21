@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:17:09+00:00'
-evidence_fingerprint: 6721c8c49befdf6315f83c90fb5530ec539611051b96af84102ddde0d400fa2a
+generated_at: '2026-12-21T03:49:56+00:00'
+evidence_fingerprint: 022cd68a104bc5e5e68e52b12142c5211ae11d7c1895c3d76e9b07f93ce852be
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -38,7 +38,10 @@ analysis:
   why_used: Apple platforms SDK for using AppAuth with Google libraries.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Swift
+    - Objective-C
+    - Ruby
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -74,7 +77,10 @@ evidence_sources:
   blob_sha: 33f289b3961b27e3aa8ac9649a6e848b41d1d195
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Swift: 148143
+    Objective-C: 27882
+    Ruby: 2305
 - type: Git tree
   status: captured
   sha: 013245b35a4c50737f5cf0303c8d5dca5c252259

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-08T07:40:55+00:00'
-evidence_fingerprint: c90b66e8ce0a1d3bb7764a555060c7ef9b208fa109ea779e638c9cab57aef2c3
+generated_at: '2026-12-21T03:58:20+00:00'
+evidence_fingerprint: c1f14789d1457209eed730397f91f36ee0a41f8814cc4a53d19304cb8d08e301
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,18 +14,18 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T01:15:40Z'
+  pushed_at: '2026-12-17T18:52:52Z'
   stars: 16
   readme_url: https://github.com/awslabs/ai-on-eks-charts/blob/main/README.md
   readme_path: README.md
-  readme_sha: 7264c47e7a9e29f2c9b0a014662269efbedadb7d
+  readme_sha: fcec8314736d755c0873fdbf334c10246710a7a8
   manifest_paths:
   - charts/inference-charts/docker/qwen3-vllm-neuron/Dockerfile
   source_files_inspected:
   - charts/inference-charts/files/hf_s3_sync.py
   repository_tree:
     status: captured
-    sha: a6a6fba8d3bc3941996358bf24993c76b2d508a9
+    sha: e637ddf0ee6dd13f899ce4e0cc2602844b93f4ad
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -36,8 +36,8 @@ analysis:
     (EKS). This repository provides configurations for various AI models including large language models (LLMs),
     diffusion models, and other machine learning inference services.
   core_features:
-  - name: '**Multiple Inference Engines**: Support for vLLM, Ray, Triton, and Diffusers'
-    description: '**Multiple Inference Engines**: Support for vLLM, Ray, Triton, and Diffusers'
+  - name: '**Multiple Inference Engines**: Support for vLLM, SGLang, Ray, Triton, and Diffusers'
+    description: '**Multiple Inference Engines**: Support for vLLM, SGLang, Ray, Triton, and Diffusers'
     evidence:
     - README.md#Features
   - name: '**Model Variety**: Pre-configured charts for popular models including:'
@@ -110,7 +110,7 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/ai-on-eks-charts/blob/main/README.md
   path: README.md
-  blob_sha: 7264c47e7a9e29f2c9b0a014662269efbedadb7d
+  blob_sha: fcec8314736d755c0873fdbf334c10246710a7a8
   retrieved: true
 - type: manifest
   path: charts/inference-charts/docker/qwen3-vllm-neuron/Dockerfile
@@ -120,11 +120,11 @@ evidence_sources:
   values:
     Python: 26965
     Go Template: 12931
-    Shell: 2972
+    Shell: 4958
     Dockerfile: 2010
 - type: Git tree
   status: captured
-  sha: a6a6fba8d3bc3941996358bf24993c76b2d508a9
+  sha: e637ddf0ee6dd13f899ce4e0cc2602844b93f4ad
   truncated: false
 - type: source_file
   path: charts/inference-charts/files/hf_s3_sync.py

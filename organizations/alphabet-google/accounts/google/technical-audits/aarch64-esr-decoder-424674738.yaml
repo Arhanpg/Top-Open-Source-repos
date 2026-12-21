@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T23:00:44+00:00'
-evidence_fingerprint: f8634cf3dda98407db76f045ac06265142a7ffa17eb3d7ebbb6dfe03dde94bc0
+generated_at: '2026-12-21T04:03:57+00:00'
+evidence_fingerprint: 4be226a96621a5f9451c733c15899d767d4e36aecc21c169d4c7a9ab72443a8b
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -32,7 +32,7 @@ repository_metadata:
   - src/esr/mod.rs
   repository_tree:
     status: captured
-    sha: e9a66cf40842905ae7f853d2e8f0f2d1ccdb1325
+    sha: e14d21bf71089b22dd397cf2afb02febfba1ac11
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -40,7 +40,11 @@ analysis:
   why_used: A utility for decoding aarch64 ESR register values.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Rust
+    - HTML
+    - JavaScript
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - '@wasm-tool/wasm-pack-plugin'
@@ -100,7 +104,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: aarch64-esr-web/package.json
-  blob_sha: 5316046810dc70faee9ee9c0332ec45420b42eb2
+  blob_sha: 1b86f0571c0e3623300c301ff81ae86c25caba7e
   retrieved: true
 - type: manifest
   path: arm-sysregs-json/Cargo.toml
@@ -111,10 +115,14 @@ evidence_sources:
   blob_sha: d6d4e2497688cd576fd9f5f86bd7f7e2c91cb507
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Rust: 177302
+    HTML: 3644
+    JavaScript: 2639
+    CSS: 726
 - type: Git tree
   status: captured
-  sha: e9a66cf40842905ae7f853d2e8f0f2d1ccdb1325
+  sha: e14d21bf71089b22dd397cf2afb02febfba1ac11
   truncated: false
 - type: source_file
   path: aarch64-esr-web/src/lib.rs

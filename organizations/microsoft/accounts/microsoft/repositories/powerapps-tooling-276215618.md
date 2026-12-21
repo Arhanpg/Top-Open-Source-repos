@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T10:12:47+00:00
+- Captured: 2026-12-21T03:34:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,076,400 |
+| C# | 1,081,750 |
 | PowerShell | 2,373 |
 | Batchfile | 130 |
 | Shell | 25 |
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 450
-- Forks at capture: 128
-- Last updated: 2026-11-23T01:33:48Z
-- Last pushed: 2026-11-30T22:57:01Z
+- Stars at capture: 451
+- Forks at capture: 129
+- Last updated: 2026-12-11T21:44:58Z
+- Last pushed: 2026-12-16T22:08:26Z
 - Topics: canvas, msapp, power-apps, power-fx, power-platform
 
 ## Required manual review

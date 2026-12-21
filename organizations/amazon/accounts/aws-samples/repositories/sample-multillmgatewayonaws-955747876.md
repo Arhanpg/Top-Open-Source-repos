@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-MultiLLMGatewayonAWS](https://github.com/aws-samples/sample-MultiLLMGatewayonAWS)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-MultiLLMGatewayonAWS/blob/main/README.md)
-- README blob SHA: 6629584c2da841bbd2c2550d806124fe3f0dbb8e
-- README bytes captured: 582
+- README blob SHA: 52cde0f33998fc986311845a0ec4e87e06ae59b8
+- README bytes captured: 1446
 - README truncated at capture limit: False
 - Repository ID: 955747876
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:07:49+00:00
+- Captured: 2026-12-21T00:05:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,10 +48,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 50,213 |
-| TypeScript | 23,019 |
-| JavaScript | 16,149 |
+| TypeScript | 38,618 |
 | Dockerfile | 1,485 |
 | SCSS | 1,094 |
+| JavaScript | 550 |
 | Shell | 74 |
 
 ## Build and dependency manifest paths
@@ -70,14 +70,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 1
-- Forks at capture: 1
-- Last updated: 2025-04-08T06:07:24Z
-- Last pushed: 2026-01-29T02:48:11Z
+- Forks at capture: 2
+- Last updated: 2026-12-16T02:12:03Z
+- Last pushed: 2026-12-16T01:48:22Z
 - Topics: Not supplied
 
 ## Required manual review

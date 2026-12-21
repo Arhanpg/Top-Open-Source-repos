@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:20:06+00:00
+- Captured: 2026-12-21T01:25:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 59
 - Forks at capture: 17
 - Last updated: 2026-12-08T12:33:20Z
-- Last pushed: 2026-12-06T12:57:07Z
+- Last pushed: 2026-12-14T06:39:06Z
 - Topics: agile, azure, azure-devops, github-copilot, github-issues, microsoft, project-management, spec-driven-development
 
 ## Required manual review

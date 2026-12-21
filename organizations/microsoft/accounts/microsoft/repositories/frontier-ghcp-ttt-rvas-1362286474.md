@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:19:31+00:00
+- Captured: 2026-12-21T01:23:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,7 +103,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 1
 - Last updated: 2026-12-02T21:18:25Z
-- Last pushed: 2026-12-11T00:15:04Z
+- Last pushed: 2026-12-14T17:08:58Z
 - Topics: github-copilot, training
 
 ## Required manual review

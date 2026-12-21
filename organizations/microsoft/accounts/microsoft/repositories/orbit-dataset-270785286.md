@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T22:53:32+00:00
+- Captured: 2026-12-21T03:27:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 114
-- Forks at capture: 22
+- Forks at capture: 23
 - Last updated: 2026-10-03T21:23:05Z
-- Last pushed: 2026-07-17T22:27:32Z
+- Last pushed: 2026-12-14T14:31:39Z
 - Topics: benchmark, classification, computer-vision, dataset, few-shot-learning, machine-learning, meta-learning, microsoft, object-recognition, video
 
 ## Required manual review

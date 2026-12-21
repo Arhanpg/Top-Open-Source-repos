@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T19:23:00+00:00'
-evidence_fingerprint: a98e5d85401f5d266fe5f8295bd4beab6f1283d81c34244e129b971ec4f75318
+generated_at: '2026-12-21T03:57:08+00:00'
+evidence_fingerprint: 1ec7417b6fe602298ce06bd1f7fdd2df44b79c1dd593a062b4028e321f548ce8
 repository_metadata:
   company: Siemens
   account: Siemens
@@ -14,21 +14,21 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-09-28T17:55:04Z'
+  pushed_at: '2026-12-18T11:41:05Z'
   stars: 36
   readme_url: https://github.com/siemens/ix-blazor/blob/master/README.md
   readme_path: README.md
-  readme_sha: 7ea2e96fdbc109dbd22a46e8c91246be9841aec2
+  readme_sha: 40b071ccd2a0617ff62d17f29f139ca0a0169af2
   manifest_paths:
   - SiemensIXBlazor/SiemensIXBlazor_NpmJS/package.json
   source_files_inspected:
   - SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/index.js
   - SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/ag-grid-interop.js
-  - .github/build-npm.sh
-  - SiemensIXBlazor.Tests/ActionCardTests.cs
+  - SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/echartsInterop.js
+  - SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/themeInterop.js
   repository_tree:
     status: captured
-    sha: 911a0df0eff20fb8749a62769a49ee7454611a48
+    sha: 0ffdda01c906954bd72af3a55cbd30450f811ccc
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -38,6 +38,7 @@ analysis:
   technology_stack:
     languages:
     - C#
+    - CSS
     - HTML
     - JavaScript
     - Batchfile
@@ -60,7 +61,8 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/index.js,
-    SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/ag-grid-interop.js, .github/build-npm.sh, SiemensIXBlazor.Tests/ActionCardTests.cs'
+    SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/ag-grid-interop.js, SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/echartsInterop.js,
+    SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/themeInterop.js'
   setup_and_usage:
   - 'Installation: Install the Siemens.IX.Blazor package from NuGet.'
   limitations: []
@@ -72,35 +74,36 @@ evidence_sources:
 - type: README
   url: https://github.com/siemens/ix-blazor/blob/master/README.md
   path: README.md
-  blob_sha: 7ea2e96fdbc109dbd22a46e8c91246be9841aec2
+  blob_sha: 40b071ccd2a0617ff62d17f29f139ca0a0169af2
   retrieved: true
 - type: manifest
   path: SiemensIXBlazor/SiemensIXBlazor_NpmJS/package.json
-  blob_sha: 72f373d6730e1bcb8e278ff1c3ed6fee6e2e9783
+  blob_sha: e155517cc60607c09e1621119d2dd44d30035c9e
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 806468
-    HTML: 116211
-    JavaScript: 77374
+    C#: 1004051
+    CSS: 138909
+    HTML: 128148
+    JavaScript: 126104
     Batchfile: 453
 - type: Git tree
   status: captured
-  sha: 911a0df0eff20fb8749a62769a49ee7454611a48
+  sha: 0ffdda01c906954bd72af3a55cbd30450f811ccc
   truncated: false
 - type: source_file
   path: SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/index.js
-  blob_sha: 9dcdd773c22394e83f05906328c2fe7ca054cc65
+  blob_sha: e6c02eb6eaed876c14ec42dc41583a30f25f8d0f
   retrieved: true
 - type: source_file
   path: SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/ag-grid-interop.js
-  blob_sha: a07792495635c7b550750321c8065ebf22567daf
+  blob_sha: 63e140d943a3a08e0d302dd849051d2cce7b02b8
   retrieved: true
 - type: source_file
-  path: .github/build-npm.sh
-  blob_sha: 9ce41abf3b45fbb84d24f3f9a364fdda585d9f96
+  path: SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/echartsInterop.js
+  blob_sha: 0f677793ffa9685479ff0cbb825b7ae585885e4e
   retrieved: true
 - type: source_file
-  path: SiemensIXBlazor.Tests/ActionCardTests.cs
-  blob_sha: d40884d5519562225221777a813c762087c26103
+  path: SiemensIXBlazor/SiemensIXBlazor_NpmJS/src/themeInterop.js
+  blob_sha: aefbdc5592bd617ab576f20a09af2771294e3c97
   retrieved: true

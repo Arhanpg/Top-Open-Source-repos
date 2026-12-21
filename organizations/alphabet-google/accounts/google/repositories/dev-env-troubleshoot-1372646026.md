@@ -6,8 +6,8 @@
 - Repository: [google/dev-env-troubleshoot](https://github.com/google/dev-env-troubleshoot)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/dev-env-troubleshoot/blob/main/README.md)
-- README blob SHA: 7dfe5359067dee0841dc2c82e98219af8d35b945
-- README bytes captured: 5127
+- README blob SHA: b2e4b5fae3d62ef59cc981ca96cea08a0e9b517e
+- README bytes captured: 12155
 - README truncated at capture limit: False
 - Repository ID: 1372646026
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T21:48:27+00:00
+- Captured: 2026-12-21T01:21:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Manual install
 - recommended for active development
 - ⚙️ Configuration
+- 🧾 Quick checks without the TUI (JSON)
+- 🤖 AI Mode
 - 💻 Usage
 - 🗑️ Uninstall
 - 🧪 Testing
@@ -68,16 +70,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 315,327 |
-| Shell | 14,669 |
-| PowerShell | 11,109 |
+| Python | 629,814 |
+| Shell | 17,953 |
+| PowerShell | 12,812 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: click, pytest, pytest-asyncio, pytest-cov, pytest-mock, python-dotenv, textual
-- requirements.txt (capture: captured) — dependency clues: Pygments, altgraph, click, colorama, linkify-it-py, markdown-it-py, mdit-py-plugins, mdurl, packaging, pefile, platformdirs, pyinstaller, pyinstaller-hooks-contrib, python-dotenv, pywin32-ctypes, rich, setuptools, textual, typing_extensions, uc-micro-py
+- pyproject.toml (capture: captured) — dependency clues: click, google-antigravity, pytest, pytest-asyncio, pytest-cov, pytest-mock, python-dotenv, textual
+- requirements.txt (capture: captured) — dependency clues: click, linkify-it-py, markdown-it-py, mdit-py-plugins, mdurl, platformdirs, pygments, python-dotenv, rich, textual, typing-extensions
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -88,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 8
-- Forks at capture: 1
-- Last updated: 2026-11-21T02:35:48Z
-- Last pushed: 2026-11-10T08:00:33Z
+- Stars at capture: 13
+- Forks at capture: 2
+- Last updated: 2026-12-13T16:03:20Z
+- Last pushed: 2026-12-17T07:41:08Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T20:25:57+00:00
+- Captured: 2026-12-21T00:42:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 70,932 |
+| Python | 71,165 |
 
 ## Build and dependency manifest paths
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 223
+- Stars at capture: 224
 - Forks at capture: 35
-- Last updated: 2026-11-16T18:49:42Z
-- Last pushed: 2026-11-20T11:46:31Z
+- Last updated: 2026-12-09T16:24:27Z
+- Last pushed: 2026-12-16T11:16:44Z
 - Topics: python, terraform, testing
 
 ## Required manual review

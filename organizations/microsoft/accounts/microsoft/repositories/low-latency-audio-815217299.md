@@ -6,8 +6,8 @@
 - Repository: [microsoft/low-latency-audio](https://github.com/microsoft/low-latency-audio)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/low-latency-audio/blob/main/README.md)
-- README blob SHA: 56933289e37158e80fbdd985f98da2c4559bec96
-- README bytes captured: 4037
+- README blob SHA: 79d3dcba02216935044c30f6274f48d0e22efb1f
+- README bytes captured: 4127
 - README truncated at capture limit: False
 - Repository ID: 815217299
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:43:10+00:00
+- Captured: 2026-12-21T02:52:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,9 +53,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 2,024,872 |
-| C | 82,371 |
-| PowerShell | 57,074 |
+| C++ | 2,060,564 |
+| C | 82,353 |
+| PowerShell | 57,136 |
 
 ## Build and dependency manifest paths
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 222
-- Forks at capture: 22
-- Last updated: 2026-12-09T04:20:40Z
-- Last pushed: 2026-12-11T19:40:33Z
+- Stars at capture: 225
+- Forks at capture: 24
+- Last updated: 2026-12-20T04:59:55Z
+- Last pushed: 2026-12-18T20:20:24Z
 - Topics: Not supplied
 
 ## Required manual review

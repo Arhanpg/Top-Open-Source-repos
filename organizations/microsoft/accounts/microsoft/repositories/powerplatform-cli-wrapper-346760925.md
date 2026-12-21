@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:20:23+00:00
+- Captured: 2026-12-21T03:37:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,10 +70,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 30
+- Stars at capture: 31
 - Forks at capture: 13
-- Last updated: 2026-11-26T05:33:48Z
-- Last pushed: 2026-12-13T13:00:09Z
+- Last updated: 2026-12-15T01:24:38Z
+- Last pushed: 2026-12-14T22:46:11Z
 - Topics: dataverse, paccli, powerplatform
 
 ## Required manual review

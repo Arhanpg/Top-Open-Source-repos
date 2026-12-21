@@ -6,8 +6,8 @@
 - Repository: [Azure/odinforazurelocal](https://github.com/Azure/odinforazurelocal)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/odinforazurelocal/blob/main/README.md)
-- README blob SHA: 7ade42f01e715ddf95e353ed710424bae6197eef
-- README bytes captured: 20756
+- README blob SHA: 6495a8e35d36faa1676c1d1dae53b15b4cea3106
+- README bytes captured: 19992
 - README truncated at capture limit: False
 - Repository ID: 1143552582
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:20:40+00:00
+- Captured: 2026-12-21T01:50:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,12 +31,12 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- Version 0.23.10 - Available here: https://aka.ms/ODIN
+- Version 0.23.13 - Available here: https://aka.ms/ODIN
 - Table of Contents
 - Features
 - Core Functionality
 - What's New
-- Version 0.23.10 - December 3, 2026
+- Version 0.23.13 - December 17, 2026
 - Quick Start
 - Disconnected or Offline Access
 - Prerequisites Checklist
@@ -88,9 +88,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 3,211,494 |
-| HTML | 1,447,685 |
-| CSS | 160,483 |
+| JavaScript | 3,286,879 |
+| HTML | 1,462,570 |
+| CSS | 161,817 |
 | PowerShell | 2,261 |
 
 ## Build and dependency manifest paths
@@ -109,9 +109,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 21
-- Forks at capture: 12
+- Forks at capture: 13
 - Last updated: 2026-12-09T12:29:58Z
-- Last pushed: 2026-12-12T03:55:51Z
+- Last pushed: 2026-12-18T11:07:22Z
 - Topics: azurelocal, sovereign-ai
 
 ## Required manual review

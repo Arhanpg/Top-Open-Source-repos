@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:39:34+00:00
+- Generated: 2026-12-21T03:52:29+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Shell, Cuda, Jinja, C++, Standard ML, Jupyter Notebook, C
 - Frameworks/libraries: Unknown / not established
 - Dependency names: PyYAML, compressed-tensors, fire, flash-attn, kernels, mlflow-skinny, ninja, numpy, nvidia-ml-py, nvtx, omegaconf, opencv-python, packaging, psutil, pulp, pyarrow, pydantic, regex, rich, safetensors, scipy, setuptools, torch, torchao, torchvision, tqdm, trackio, transformers_stream_generator, trl, zstandard
 - Build/package tools: Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, examples/cnn_qat/requirements.txt, examples/diffusers/requirements.txt, examples/gpt-oss/requirements.txt, examples/hf_ptq/requirements.txt, examples/llm_distill/requirements.txt
 - Sampled source files: modelopt/onnx/autocast/__main__.py, modelopt/onnx/graph_surgery/__main__.py, modelopt/onnx/quantization/__main__.py, modelopt/onnx/quantization/autotune/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: 58502f0c675c796dc2d126aee98f2747b236b85d1e7dea70357ffebf24d7a6d5
+- Evidence fingerprint: b38494533670c25eb5c9eafeea14b6238311493d89e83cfda4eaf74993d02ce5
 
 ## Unverified / unknown
 

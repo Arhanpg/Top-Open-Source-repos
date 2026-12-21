@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:11:37+00:00
+- Captured: 2026-12-20T23:57:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,19 +53,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 18,017,240 |
-| TypeScript | 3,981,586 |
-| HCL | 281,096 |
+| Python | 20,490,236 |
+| TypeScript | 4,104,248 |
+| HCL | 284,957 |
 | HTML | 105,584 |
-| JavaScript | 96,033 |
-| Makefile | 87,781 |
+| JavaScript | 102,287 |
+| Makefile | 88,677 |
 | CSS | 86,823 |
 | Kotlin | 74,451 |
-| Shell | 70,407 |
+| Shell | 71,203 |
 | Java | 66,117 |
-| Dockerfile | 57,814 |
+| Dockerfile | 57,995 |
 | Go | 52,914 |
 | Jupyter Notebook | 21,786 |
+| Mako | 1,296 |
 
 ## Build and dependency manifest paths
 
@@ -87,10 +88,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 10788
-- Forks at capture: 2997
-- Last updated: 2026-12-13T07:08:21Z
-- Last pushed: 2026-12-11T00:13:38Z
+- Stars at capture: 10808
+- Forks at capture: 3002
+- Last updated: 2026-12-20T02:40:29Z
+- Last pushed: 2026-12-19T02:31:42Z
 - Topics: adk, agent-samples, agents
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/secops-toolkit](https://github.com/GoogleCloudPlatform/secops-toolkit)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/secops-toolkit/blob/main/README.md)
-- README blob SHA: 97e95f2b1549f535c40f2d3f9897a205c580e49a
-- README bytes captured: 9859
+- README blob SHA: f41d2c83ea02f2f6a38d330185451f9746c5ac1b
+- README bytes captured: 14798
 - README truncated at capture limit: False
 - Repository ID: 1000276578
 - Evidence state: evidence captured; manual review pending
@@ -23,43 +23,30 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T06:29:31+00:00
+- Captured: 2026-12-21T00:17:22+00:00
 
 ### Short excerpt (up to 300 words)
 
-> No README excerpt captured. Use the upstream README link.
+> Automate the deployment, configuration,
 
 ### README headings
 
-- SecOps Toolkit
+- Repository overview
 - Foundation
 - Blueprints
-- BindPlane OP Management container running on cos-based GCE instance
-- BindPlane OP Management on GKE
-- SecOps Archiver
-- SecOps Anonymization Pipeline
-- SecOps GKE Forwarder
-- SecOps Tenant
-- SecOps Tenant Factory
-- SecOps AI Migration Helper
 - Modules
-- SecOps Data RBAC
-- SecOps Data Tables
-- SecOps Rules and Reference lists
 - Pipelines
-- Dashboards As Code
-- Detection As Code
-- Detection As Code (Multitenant)
-- Parsers As Code
-- Response As Code
+- Integrations
 - Extensions
-- SecOps Grok Language
+- Contributing and license
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-No selected README section excerpts were captured.
+### Project overview: Introduction
+
+> Automate the deployment, configuration,
 
 ## GitHub language statistics
 
@@ -67,8 +54,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 918,790 |
-| HCL | 367,830 |
+| Python | 918,825 |
+| HCL | 446,575 |
 | JavaScript | 10,554 |
 | Smarty | 7,673 |
 | Shell | 6,550 |
@@ -95,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 96
+- Stars at capture: 98
 - Forks at capture: 29
-- Last updated: 2026-11-18T20:12:37Z
-- Last pushed: 2026-11-19T23:52:47Z
+- Last updated: 2026-12-14T23:12:52Z
+- Last pushed: 2026-12-17T11:38:20Z
 - Topics: Not supplied
 
 ## Required manual review

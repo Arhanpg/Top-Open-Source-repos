@@ -6,8 +6,8 @@
 - Repository: [microsoft/mssql-python](https://github.com/microsoft/mssql-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/mssql-python/blob/main/README.md)
-- README blob SHA: b58fed0d6e0f0fca949b6183b70537cc9b325853
-- README bytes captured: 81929
+- README blob SHA: f87ea3e93bdbc0c33cc0bb55ad1ce025f3c77ceb
+- README bytes captured: 82882
 - README truncated at capture limit: False
 - Repository ID: 921684538
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:56:34+00:00
+- Captured: 2026-12-21T03:14:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,8 +84,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,598,559 |
-| C++ | 940,535 |
+| Python | 5,631,493 |
+| C++ | 940,750 |
 | Shell | 39,460 |
 | CMake | 21,215 |
 | Batchfile | 14,697 |
@@ -113,8 +113,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: NOASSERTION
 - Stars at capture: 486
 - Forks at capture: 68
-- Last updated: 2026-12-12T05:34:54Z
-- Last pushed: 2026-12-13T06:51:44Z
+- Last updated: 2026-12-16T08:35:16Z
+- Last pushed: 2026-12-19T18:27:51Z
 - Topics: microsoft, microsoft-sql-server, python, sql-server
 
 ## Required manual review

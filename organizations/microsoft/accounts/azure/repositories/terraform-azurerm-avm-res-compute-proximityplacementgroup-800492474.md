@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-compute-proximityplacementgroup](https://github.com/Azure/terraform-azurerm-avm-res-compute-proximityplacementgroup)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-compute-proximityplacementgroup/blob/main/README.md)
-- README blob SHA: 28c6cd77a0ffd8cb0f740469de6837d3c7dd8404
-- README bytes captured: 6473
+- README blob SHA: 2a907923984f629297c90869c3a15b2768776266
+- README bytes captured: 6061
 - README truncated at capture limit: False
 - Repository ID: 800492474
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Resource Module for Proximity Placement Group
+Terraform Azure Verified Resource Module for Proximity Placement Group Source: https://github.com/Azure/avm/tree/main/tf/res/compute/proximity-placement-group
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,18 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:06:48+00:00
+- Captured: 2026-12-21T02:55:00+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Create a Proximity Placement To use this module The following requirements are
+> Create a Proximity Placement The following requirements are
 
 ### README headings
 
-- Azure Proximity Placement Group Module
+- Proximity Placement Group
 - Features
-- Usage
-- Example - Deploy a Proximity Placement Group
 - Requirements
 - Resources
 - Required Inputs
@@ -64,10 +62,6 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Create a Proximity Placement
 
-### Getting started and usage: Usage
-
-> To use this module
-
 ### Technology and requirements: Requirements
 
 > The following requirements are
@@ -78,7 +72,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 10,664 |
+| HCL | 7,162 |
 
 ## Build and dependency manifest paths
 
@@ -97,8 +91,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 9
-- Last updated: 2026-11-09T13:46:37Z
-- Last pushed: 2026-12-09T21:58:16Z
+- Last updated: 2026-12-19T01:10:31Z
+- Last pushed: 2026-12-19T00:35:21Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

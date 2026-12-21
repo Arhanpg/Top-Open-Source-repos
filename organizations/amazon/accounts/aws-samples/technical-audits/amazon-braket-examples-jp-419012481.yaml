@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:07:40+00:00'
+evidence_fingerprint: 33952460ab75f9ccada0b83c13260a4749204c3f1580c320ad359d67cf3436b2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-braket-examples-jp
+  repository_id: 419012481
+  url: https://github.com/aws-samples/amazon-braket-examples-jp
+  description: Amazon Braket で量子コンピューティングを試すためのサンプルノートブック (日本語) です。
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-05T18:34:50Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-braket-examples-jp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9748f6b82b3f77c9dbf34a4558a93409d1c67b6
+  manifest_paths: []
+  source_files_inspected:
+  - workshop/hybrid_jobs/0_Creating_your_first_Hybrid_Job/algorithm_script.py
+  - workshop/hybrid_jobs/0_Creating_your_first_Hybrid_Job/algorithm_script_parametrized_circuit.py
+  - workshop/hybrid_jobs/2_Using_PennyLane_with_Braket_Jobs/qaoa/qaoa_algorithm_script.py
+  - workshop/hybrid_jobs/2_Using_PennyLane_with_Braket_Jobs/qaoa/qaoa_utils.py
+  repository_tree:
+    status: captured
+    sha: 759606ea3556e4d68eddeb843c5eb4b9800889bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Braket を使って量子コンピューティングを試すためのチュートリアルです。 Braket Tutorials GitHub [aws/amazon-braket-examples] で公開されているノートブックの一部を日本語訳したり、オリジナルコンテンツを置いています。
+    Amazon Braket ノートブックインスタンス 上にリポジトリをクローンすれば、実際に Jupyter Notebook を実行して試すことができます。
+  why_used: Amazon Braket で量子コンピューティングを試すためのサンプルノートブック (日本語) です。
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: workshop/hybrid_jobs/0_Creating_your_first_Hybrid_Job/algorithm_script.py,
+    workshop/hybrid_jobs/0_Creating_your_first_Hybrid_Job/algorithm_script_parametrized_circuit.py, workshop/hybrid_jobs/2_Using_PennyLane_with_Braket_Jobs/qaoa/qaoa_algorithm_script.py,
+    workshop/hybrid_jobs/2_Using_PennyLane_with_Braket_Jobs/qaoa/qaoa_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-braket-examples-jp/blob/main/README.md
+  path: README.md
+  blob_sha: c9748f6b82b3f77c9dbf34a4558a93409d1c67b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2352894
+    Python: 19076
+- type: Git tree
+  status: captured
+  sha: 759606ea3556e4d68eddeb843c5eb4b9800889bd
+  truncated: false
+- type: source_file
+  path: workshop/hybrid_jobs/0_Creating_your_first_Hybrid_Job/algorithm_script.py
+  blob_sha: 63792191c6e592f5bdebdd9c225aa0f951e20683
+  retrieved: true
+- type: source_file
+  path: workshop/hybrid_jobs/0_Creating_your_first_Hybrid_Job/algorithm_script_parametrized_circuit.py
+  blob_sha: 89bf842ad38a347f19ad1b97d49a05957a264680
+  retrieved: true
+- type: source_file
+  path: workshop/hybrid_jobs/2_Using_PennyLane_with_Braket_Jobs/qaoa/qaoa_algorithm_script.py
+  blob_sha: 060cbd30b2771eca54add937dd2fccb2f7fde14f
+  retrieved: true
+- type: source_file
+  path: workshop/hybrid_jobs/2_Using_PennyLane_with_Braket_Jobs/qaoa/qaoa_utils.py
+  blob_sha: 4f5c4b27b4886265349035accaf0f13bfad4db6c
+  retrieved: true

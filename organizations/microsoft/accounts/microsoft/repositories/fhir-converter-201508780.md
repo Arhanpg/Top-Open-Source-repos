@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T10:57:03+00:00
+- Captured: 2026-12-21T01:00:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Liquid | 4,595,325 |
-| C# | 821,954 |
+| C# | 791,584 |
 | ANTLR | 835 |
 
 ## Build and dependency manifest paths
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 535
+- Stars at capture: 537
 - Forks at capture: 208
-- Last updated: 2026-11-11T02:39:58Z
-- Last pushed: 2026-11-06T18:14:57Z
+- Last updated: 2026-12-18T21:39:02Z
+- Last pushed: 2026-12-19T05:02:58Z
 - Topics: converter, fhir, fhir-converter, hl7v2
 
 ## Required manual review

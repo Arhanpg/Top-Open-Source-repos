@@ -6,8 +6,8 @@
 - Repository: [microsoft/powerplatform-vscode](https://github.com/microsoft/powerplatform-vscode)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/powerplatform-vscode/blob/main/README.md)
-- README blob SHA: 277c2472d40cc23a61af7ed99a98989ca4ba33bd
-- README bytes captured: 5842
+- README blob SHA: ad74d9a7d1177084adaf613b2eeb7f6dcc654623
+- README bytes captured: 5587
 - README truncated at capture limit: False
 - Repository ID: 309836236
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:21:11+00:00
+- Captured: 2026-12-21T03:38:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -36,7 +36,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Power Platform CLI (pac)
 - Authentication & Environment Management
 - Power Pages Development
-- Copilot for Power Pages
 - PCF Control Debugging
 - Language Server Support
 - VS Code for Web
@@ -72,9 +71,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 3,350,201 |
-| JavaScript | 97,332 |
-| CSS | 37,774 |
+| TypeScript | 3,265,955 |
+| JavaScript | 49,925 |
 | Shell | 25 |
 | Batchfile | 15 |
 
@@ -93,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 282
+- Stars at capture: 284
 - Forks at capture: 63
-- Last updated: 2026-12-09T21:25:16Z
-- Last pushed: 2026-12-11T06:41:48Z
+- Last updated: 2026-12-19T19:40:01Z
+- Last pushed: 2026-12-19T00:50:00Z
 - Topics: pac, powerplatform, vscode-extension
 
 ## Required manual review

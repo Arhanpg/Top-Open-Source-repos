@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T05:25:07+00:00
+- Captured: 2026-12-21T02:08:55+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 4
 - Last updated: 2026-10-27T17:51:29Z
-- Last pushed: 2026-11-17T17:55:36Z
+- Last pushed: 2026-12-15T17:54:41Z
 - Topics: ai, gpu, kubernetes, multimodal, video-generation
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-insights-datacollectionendpoint](https://github.com/Azure/terraform-azurerm-avm-res-insights-datacollectionendpoint)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-insights-datacollectionendpoint/blob/main/README.md)
-- README blob SHA: 3d1f9800d6c49c4c402c247676ff5e07361acd68
-- README bytes captured: 12787
+- README blob SHA: 3a1e812bc26f479d8d4bed243b0e5e5e78bf3eca
+- README bytes captured: 12918
 - README truncated at capture limit: False
 - Repository ID: 833019891
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Resource Module for Data Collection Endpoint
+Terraform Azure Verified Resource Module for Data Collection Endpoint Source: https://github.com/Azure/avm/tree/main/tf/res/insights/data-collection-endpoint
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:00:12+00:00
+- Captured: 2026-12-21T02:59:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- terraform-azurerm-avm-res-insights-datacollectionendpoint
+- Data Collection Endpoint
 - Features
 - Requirements
 - Resources
@@ -103,8 +103,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 9
-- Last updated: 2026-11-09T14:27:39Z
-- Last pushed: 2026-12-09T22:32:57Z
+- Last updated: 2026-12-19T01:10:31Z
+- Last pushed: 2026-12-19T00:35:19Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

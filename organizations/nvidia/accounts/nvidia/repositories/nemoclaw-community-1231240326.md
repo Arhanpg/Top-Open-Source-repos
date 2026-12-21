@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:23:25+00:00
+- Captured: 2026-12-21T01:02:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,7 +61,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 240,635 |
+| Python | 240,676 |
 | JavaScript | 53,257 |
 | CSS | 41,748 |
 | HTML | 15,870 |
@@ -70,7 +70,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- examples/tools/cae-freecad-agent-harness-optimization/requirements.txt (capture: captured) — dependency clues: PyYAML, numpy
+- examples/tools/cae-freecad-agent-optimization/requirements.txt (capture: captured) — dependency clues: PyYAML, numpy
 - examples/tools/enterprise-assistant-harness-optimization/Makefile (capture: captured)
 - examples/tools/enterprise-assistant-harness-optimization/pyproject.toml (capture: captured) — dependency clues: mcp
 - examples/tools/harness-engineering-playground/pyproject.toml (capture: captured) — dependency clues: deepagents, langchain, langchain-anthropic, typer
@@ -88,8 +88,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: Apache-2.0
 - Stars at capture: 156
 - Forks at capture: 73
-- Last updated: 2026-12-12T13:38:18Z
-- Last pushed: 2026-12-11T16:13:09Z
+- Last updated: 2026-12-20T02:11:28Z
+- Last pushed: 2026-12-18T02:32:06Z
 - Topics: Not supplied
 
 ## Required manual review

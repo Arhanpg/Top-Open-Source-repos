@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:46:08+00:00'
-evidence_fingerprint: e831c8a226154bd4074ddb9dfe3531b580e138d228128f1e43a8a1841af35504
+generated_at: '2026-12-21T03:56:05+00:00'
+evidence_fingerprint: d8f28d6052809e65a7e7b5dcd4b1f09b74368d52cfff2dd8ab85b565d1e3df7a
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -45,7 +45,17 @@ analysis:
     workflows on isolated target machines.'
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Go
+    - MDX
+    - Shell
+    - Batchfile
+    - Dockerfile
+    - JavaScript
+    - PowerShell
+    - HTML
+    - CSS
     frameworks_and_libraries: []
     dependencies:
     - Pillow
@@ -190,7 +200,17 @@ evidence_sources:
   blob_sha: 9187d2bf6638198c1ff2790acd2a3d4859f33572
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 5350635
+    Go: 3965582
+    MDX: 1060270
+    Shell: 147007
+    Batchfile: 22336
+    Dockerfile: 10197
+    JavaScript: 9568
+    PowerShell: 9555
+    HTML: 5439
+    CSS: 5029
 - type: Git tree
   status: captured
   sha: d25a7065a1b6cfa0800b08579607a77bf63bc0d7

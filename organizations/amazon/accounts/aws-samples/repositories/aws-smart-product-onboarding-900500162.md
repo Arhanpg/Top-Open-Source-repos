@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-smart-product-onboarding](https://github.com/aws-samples/aws-smart-product-onboarding)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-smart-product-onboarding/blob/main/README.md)
-- README blob SHA: ecfad533015bd79a69fb40e5dc6d010f96b709c7
-- README bytes captured: 21165
+- README blob SHA: 4f54b6c533f1905e63f49b97cfc387f29c9c1d09
+- README bytes captured: 21340
 - README truncated at capture limit: False
 - Repository ID: 900500162
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T13:32:15+00:00
+- Captured: 2026-12-21T02:21:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,23 +81,23 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 431,172 |
-| TypeScript | 369,073 |
+| TypeScript | 369,519 |
 | Jupyter Notebook | 105,713 |
+| JavaScript | 10,449 |
 | Shell | 9,910 |
 | Jinja | 5,763 |
 | Dockerfile | 5,473 |
 | CSS | 3,735 |
-| JavaScript | 2,787 |
 | HTML | 667 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @apidevtools/swagger-parser, @nx/js, @nx/vite, @nx/web, @swc-node/register, @swc/core, @swc/helpers, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @vitejs/plugin-react, @vitest/ui, aws-cdk-lib, cdk-nag, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, jsdom
+- package.json (capture: captured) — dependency clues: @apidevtools/swagger-parser, @nx/js, @nx/vite, @nx/web, @swc-node/register, @swc/core, @swc/helpers, @types/node, @vitejs/plugin-react, @vitest/ui, aws-cdk-lib, cdk-nag, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, globals, jsdom, lefthook
 - notebooks/pyproject.toml (capture: captured) — dependency clues: amazon-ion, amzn-smart-product-onboarding-metaclasses, boto3, faiss-cpu, inflect, nltk, numpy, pandas, pympler
 - .github/ai-review/requirements.txt (capture: captured) — dependency clues: boto3, botocore, jmespath, python-dateutil, s3transfer, six, urllib3
-- packages/infra/package.json (capture: captured) — dependency clues: @aws-cdk/aws-lambda-python-alpha, @aws-samples/smart-product-onboarding-api-types, @aws-samples/smart-product-onboarding-demo-website, @dontirun/state-machine-semaphore, @types/jest, @types/node, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, aws-cdk, aws-cdk-lib, cdk-nag, constructs, esbuild, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, jest, jest-junit
+- packages/infra/package.json (capture: captured) — dependency clues: @aws-cdk/aws-lambda-python-alpha, @aws-samples/smart-product-onboarding-api-types, @aws-samples/smart-product-onboarding-demo-website, @dontirun/state-machine-semaphore, @types/node, aws-cdk, aws-cdk-lib, cdk-nag, constructs, esbuild, eslint, eslint-config-prettier, eslint-import-resolver-typescript, eslint-plugin-import, eslint-plugin-prettier, globals, prettier, ts-node, typescript, typescript-eslint
 - packages/smart-product-onboarding/Dockerfile (capture: captured)
 - packages/smart-product-onboarding/pyproject.toml (capture: captured)
 
@@ -113,7 +113,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 31
 - Forks at capture: 10
 - Last updated: 2026-11-27T20:28:24Z
-- Last pushed: 2026-11-27T19:28:22Z
+- Last pushed: 2026-12-16T19:26:48Z
 - Topics: aws, bedrock, generative-ai, retail
 
 ## Required manual review

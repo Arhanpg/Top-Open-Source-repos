@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:23:36+00:00
+- Captured: 2026-12-21T02:57:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 87,990 |
+| HCL | 88,055 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 14
 - Last updated: 2026-10-23T14:11:52Z
-- Last pushed: 2026-12-09T22:10:27Z
+- Last pushed: 2026-12-17T20:49:55Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

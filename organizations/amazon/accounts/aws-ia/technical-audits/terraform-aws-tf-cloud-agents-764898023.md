@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:14:19+00:00
+- Generated: 2026-12-21T03:58:04+00:00
 
 ## Project purpose
 
@@ -22,10 +22,10 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: HCL, Shell, Dockerfile
+- Languages: HCL, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
-- Build/package tools: Docker build configuration
+- Build/package tools: Unknown / not established
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/aws-ia/terraform-aws-tf-cloud-agents/blob/main/README.md
-- README SHA: 1e69b7cb0aaa308242718fa8656c512b59d778d5
-- Manifests: .project_automation/functional_tests/Dockerfile, .project_automation/publication/Dockerfile, .project_automation/static_tests/Dockerfile
+- README SHA: 2aa8d5655bb3af68f61f406a8cce7bb615edc953
+- Manifests: none
 - Sampled source files: .config/functional_tests/post-entrypoint-helpers.sh, .config/functional_tests/pre-entrypoint-helpers.sh, .config/static_tests/post-entrypoint-helpers.sh, .config/static_tests/pre-entrypoint-helpers.sh
 - Git tree state: captured
-- Evidence fingerprint: a8dfbb29c38823f974bc784be6246a4759d1b88b601998d58e785e839e7444fb
+- Evidence fingerprint: bb6428faa563eb96b63ab4fe98e42739b7d1c0ed2a125143fc3dbd7d30a6ea9a
 
 ## Unverified / unknown
 

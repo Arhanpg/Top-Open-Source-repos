@@ -6,8 +6,8 @@
 - Repository: [microsoft/playwright-python](https://github.com/microsoft/playwright-python)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/playwright-python/blob/main/README.md)
-- README blob SHA: ebf3b7583745c1ae685a71361b782ee1730b1bf1
-- README bytes captured: 2893
+- README blob SHA: 1313b36c68459082772cd0c7c6c61541c79b9ba0
+- README bytes captured: 2894
 - README truncated at capture limit: False
 - Repository ID: 276414382
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:15:35+00:00
+- Captured: 2026-12-21T03:32:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 9,810,651 |
+| Python | 9,909,968 |
 | HTML | 462,054 |
 | JavaScript | 308,815 |
 | CSS | 34,627 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 15179
-- Forks at capture: 1268
-- Last updated: 2026-12-13T11:35:45Z
-- Last pushed: 2026-12-11T18:01:11Z
+- Stars at capture: 15187
+- Forks at capture: 1269
+- Last updated: 2026-12-20T03:06:54Z
+- Last pushed: 2026-12-20T01:14:42Z
 - Topics: chromium, firefox, playwright, webkit
 
 ## Required manual review

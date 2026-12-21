@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-smart-home-assistant-agent-on-agentcore](https://github.com/aws-samples/sample-smart-home-assistant-agent-on-agentcore)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-smart-home-assistant-agent-on-agentcore/blob/main/README.md)
-- README blob SHA: 1b7476557bd3dbb281e3bf64efb0c11662258962
-- README bytes captured: 111113
+- README blob SHA: 1c1eb943f2f0adb88ee7c9d3f3064bec0153cb16
+- README bytes captured: 129129
 - README truncated at capture limit: False
 - Repository ID: 1201409749
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T12:42:01+00:00
+- Captured: 2026-12-21T01:03:30+00:00
 
 ### Short excerpt (up to 300 words)
 
-> 面向"统一入口 Super App"管理员的运维视图，按监控大屏布局：顶部一条六信号状态条，下面三行成对面板。架构图默认折叠，打开页面即见运维数据。顶部可切换时间范围（24h / npm install -g @aws/agentcore Nine agents — one **Important:** In Bedrock Console See CONTRIBUTING for more
+> 面向"统一入口 Super App"管理员的运维视图，按监控大屏布局：顶部一条六信号状态条，下面三行成对面板。架构图默认折叠，打开页面即见运维数据。顶部可切换时间范围（24h / Nine agents — one **Important:** In Bedrock Console See CONTRIBUTING for more
 
 ### README headings
 
@@ -37,7 +37,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - 部署者 IAM 权限
 - 快速开始
 - 1. 配置 AWS 凭证
-- 2. 安装 agentcore CLI（npm 全局包，deploy.sh 会校验版本 >= 0.13.0）
+- 2. 安装 agentcore CLI（npm 全局包，deploy.sh 会校验版本 >= 1.7.0；脚本按 CLI 1.x 的命令集编写，已用 1.7.0 验证）
+- 用 CLI 0.x 部署过的环境：升级 CLI 后、下一次部署前，先跑一次
+- ./venv/bin/python scripts/migrate-agentcore-projects.py（先出计划，加 --apply 执行 `agentcore migrate`）
 - 3. 设置 Python 环境
 - 4. 一键部署
 - 部署内容概览
@@ -47,7 +49,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Agent 运维统计大屏（Overview 页内）
 - Skill ERP —— 用户自助发布技能
 - A2A 专家 Agent（可选，演示用）
-- 场景联动与定时自动化
+- 保存场景
 - 音乐盛宴与观影盛宴（实时驱动）
 - 发现能力：示例提示词库
 - 面向开发者的四件事
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - 聊天机器人
 - 管理控制台
 - Skill ERP
-- Strands Agent
-- 配置与自定义
 
 ## README section evidence excerpts
 
@@ -69,10 +69,6 @@ Short excerpts are selected from matching upstream README sections. They are sou
 ### Project overview: Agent 运维统计大屏（Overview 页内）
 
 > 面向"统一入口 Super App"管理员的运维视图，按监控大屏布局：顶部一条六信号状态条，下面三行成对面板。架构图默认折叠，打开页面即见运维数据。顶部可切换时间范围（24h /
-
-### Getting started and usage: 2. Install the agentcore CLI (global npm package; deploy.sh checks for >= 0.13.0)
-
-> npm install -g @aws/agentcore
 
 ### Architecture and design: Design principles (read this first)
 
@@ -92,10 +88,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,663,006 |
-| TypeScript | 1,138,032 |
-| CSS | 74,447 |
-| Shell | 32,901 |
+| Python | 4,184,755 |
+| TypeScript | 1,573,465 |
+| CSS | 75,631 |
+| Shell | 34,947 |
 | JavaScript | 6,407 |
 | HTML | 1,940 |
 | Dockerfile | 222 |
@@ -106,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - admin-console/package.json (capture: captured) — dependency clues: @aws-sdk/client-bedrock-agentcore, @aws-sdk/credential-providers, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @types/react, @types/react-dom, amazon-cognito-identity-js, css-loader, html-webpack-plugin, jwt-decode, react, react-dom, style-loader, ts-loader, typescript, webpack, webpack-cli, webpack-dev-server
 - agent/Dockerfile (capture: captured)
-- agent/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, aws_sdk_bedrock_runtime, bedrock-agentcore, boto3, browser-use, httpx, mcp, opentelemetry-exporter-otlp-proto-http, playwright, requests, strands-agents, strands-agents-tools, websockets
-- agent/requirements.txt (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, aws_sdk_bedrock_runtime, bedrock-agentcore, boto3, browser-use, httpx, mcp, opentelemetry-exporter-otlp-proto-http, playwright, requests, strands-agents, strands-agents-tools, websockets
+- agent/pyproject.toml (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, aws_sdk_bedrock_runtime, bedrock-agentcore, boto3, browser-use, httpx, mcp, opentelemetry-exporter-otlp-proto-http, playwright, python-jose, requests, strands-agents, strands-agents-tools, websockets
+- agent/requirements.txt (capture: captured) — dependency clues: a2a-sdk, aws-opentelemetry-distro, aws_sdk_bedrock_runtime, bedrock-agentcore, boto3, browser-use, httpx, mcp, opentelemetry-exporter-otlp-proto-http, playwright, python-jose, requests, strands-agents, strands-agents-tools, websockets
 - cdk/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, source-map-support, typescript
-- chatbot/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-browser, @aws-sdk/client-bedrock-agentcore, @aws-sdk/credential-providers, @aws-sdk/protocol-http, @aws-sdk/signature-v4, @aws-sdk/util-format-url, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @types/react, @types/react-dom, @types/uuid, amazon-cognito-identity-js, copy-webpack-plugin, css-loader, html-webpack-plugin, jwt-decode, react, react-dom, react-markdown
+- chatbot/package.json (capture: captured) — dependency clues: @aws-crypto/sha256-browser, @aws-sdk/client-bedrock-agentcore, @aws-sdk/credential-providers, @aws-sdk/protocol-http, @aws-sdk/signature-v4, @aws-sdk/util-format-url, @cloudscape-design/components, @cloudscape-design/design-tokens, @cloudscape-design/global-styles, @types/react, @types/react-dom, @types/uuid, amazon-cognito-identity-js, amazon-connect-chatjs, copy-webpack-plugin, css-loader, html-webpack-plugin, jwt-decode, react, react-dom
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -123,7 +119,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 0
 - Last updated: 2026-10-02T01:42:59Z
-- Last pushed: 2026-10-02T01:42:54Z
+- Last pushed: 2026-12-19T11:49:16Z
 - Topics: Not supplied
 
 ## Required manual review

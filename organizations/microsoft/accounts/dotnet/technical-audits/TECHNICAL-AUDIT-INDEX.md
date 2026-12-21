@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-20T23:05:55+00:00
+Updated: 2026-12-21T04:08:39+00:00
 
 ## Status counts
 
-- evidence_only: 238
+- evidence_only: 240
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -232,6 +232,8 @@ Updated: 2026-12-20T23:05:55+00:00
 | sign-67908016 | evidence_only | [sign-67908016.md](sign-67908016.md) | [sign-67908016.yaml](sign-67908016.yaml) |
 | signalr-client-swift-885214938 | evidence_only | [signalr-client-swift-885214938.md](signalr-client-swift-885214938.md) | [signalr-client-swift-885214938.yaml](signalr-client-swift-885214938.yaml) |
 | silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |
+| skiasharp-52293126 | evidence_only | [skiasharp-52293126.md](skiasharp-52293126.md) | [skiasharp-52293126.yaml](skiasharp-52293126.yaml) |
+| skiasharp-api-docs-175654027 | evidence_only | [skiasharp-api-docs-175654027.md](skiasharp-api-docs-175654027.md) | [skiasharp-api-docs-175654027.yaml](skiasharp-api-docs-175654027.yaml) |
 | skills-1149257427 | evidence_only | [skills-1149257427.md](skills-1149257427.md) | [skills-1149257427.yaml](skills-1149257427.yaml) |
 | skills-data-1257049875 | evidence_only | [skills-data-1257049875.md](skills-data-1257049875.md) | [skills-data-1257049875.yaml](skills-data-1257049875.yaml) |
 | smartcomponents-768051415 | evidence_only | [smartcomponents-768051415.md](smartcomponents-768051415.md) | [smartcomponents-768051415.yaml](smartcomponents-768051415.yaml) |

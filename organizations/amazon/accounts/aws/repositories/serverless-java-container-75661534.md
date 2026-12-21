@@ -6,8 +6,8 @@
 - Repository: [aws/serverless-java-container](https://github.com/aws/serverless-java-container)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/serverless-java-container/blob/main/README.md)
-- README blob SHA: 15fc7c60c5ee312d6541bdfce9065f72dde62dd4
-- README bytes captured: 4928
+- README blob SHA: 9bce593ec0a2c0a9fa9efdfcc6fb2a5c22c736e1
+- README bytes captured: 6326
 - README truncated at capture limit: False
 - Repository ID: 75661534
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:30:13+00:00
+- Captured: 2026-12-21T00:00:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Serverless Java container [![Build Status](https://github.com/aws/serverless-java-container/workflows/Continuous%20Integration/badge.svg)](https://github.com/aws/serverless-java-container/actions) [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.amazonaws.serverless/aws-serverless-java-container/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.amazonaws.serverless/aws-serverless-java-container) [![Help](http://img.shields.io/badge/help-gitter-E91E63.svg?style=flat-square)](https://gitter.im/aws/serverless-java-container)
+- Application Load Balancer authentication
 - Public Examples
 - Blogs
 - Workshops
@@ -52,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,071,184 |
+| Java | 1,106,275 |
 | Shell | 2,656 |
 | HTML | 165 |
 
@@ -79,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1565
 - Forks at capture: 579
 - Last updated: 2026-12-08T11:31:40Z
-- Last pushed: 2026-12-11T19:39:44Z
+- Last pushed: 2026-12-18T16:54:34Z
 - Topics: api, api-gateway, api-server, aws, aws-lambda, jersey, rest-api, serverless, sparkjava, sparkjava-framework, spring
 
 ## Required manual review

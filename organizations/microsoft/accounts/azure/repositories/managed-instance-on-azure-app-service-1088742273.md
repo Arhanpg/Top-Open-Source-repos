@@ -6,8 +6,8 @@
 - Repository: [Azure/Managed-Instance-on-Azure-App-Service](https://github.com/Azure/Managed-Instance-on-Azure-App-Service)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Managed-Instance-on-Azure-App-Service/blob/main/README.md)
-- README blob SHA: 436741ef40dcd13256c18c60cc319c8e703711d2
-- README bytes captured: 858
+- README blob SHA: 76f613aac13200c23dd6abc5d73ed337b6e2dc27
+- README bytes captured: 1765
 - README truncated at capture limit: False
 - Repository ID: 1088742273
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T06:35:52+00:00
+- Captured: 2026-12-21T01:41:50+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository supports Managed Instance on Azure App Service, which is generally available for Windows web apps in select regions on Pv4 and Pmv4 pricing
+> Managed Instance on Azure App Service is generally available for Windows web apps in select regions on Pv4 and Pmv4 plans. It doesn't support Linux
 
 ### README headings
 
 - Managed Instance on Azure App Service
+- Repository resources
 
 ## README section evidence excerpts
 
@@ -39,7 +40,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: Managed Instance on Azure App Service
 
-> This repository supports Managed Instance on Azure App Service, which is generally available for Windows web apps in select regions on Pv4 and Pmv4 pricing
+> Managed Instance on Azure App Service is generally available for Windows web apps in select regions on Pv4 and Pmv4 plans. It doesn't support Linux
 
 ## GitHub language statistics
 
@@ -47,10 +48,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 76,694 |
+| C# | 86,450 |
 | TSQL | 67,149 |
-| ASP.NET | 19,014 |
-| PowerShell | 17,590 |
+| ASP.NET | 35,359 |
+| PowerShell | 28,793 |
 | JavaScript | 9,358 |
 | Python | 8,414 |
 | PHP | 7,984 |
@@ -62,6 +63,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - DevShop/devShop.csproj (capture: captured)
 - DevShop/devShop.sln (capture: captured)
+- Example Pages/DotnetInfo/DotnetInfo.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -75,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 6
 - Last updated: 2026-10-23T10:58:01Z
-- Last pushed: 2026-12-12T22:29:08Z
+- Last pushed: 2026-12-16T22:29:01Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:43:35+00:00
+- Generated: 2026-12-21T04:03:33+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: package.json, website/package.json
 - Sampled source files: website/src/components/Editor/index.js, website/src/pages/index.js, lib/copy-css.js, lib/copy-worker.js
 - Git tree state: captured
-- Evidence fingerprint: db6cada6d4578352e3964104170f8294c29f9be6be25f65bd2b54e52033c9fcb
+- Evidence fingerprint: 2a4be16b02537fe620f97e3983af2a496c593efb475fdf2f5fcab2e0aa196b42
 
 ## Unverified / unknown
 

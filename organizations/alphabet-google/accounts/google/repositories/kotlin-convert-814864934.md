@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:57:20+00:00
+- Captured: 2026-12-21T02:38:56+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 261,033 |
+| Kotlin | 273,735 |
 | Starlark | 3,241 |
 
 ## Build and dependency manifest paths
@@ -68,7 +68,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 27
 - Forks at capture: 6
 - Last updated: 2026-11-16T23:19:56Z
-- Last pushed: 2026-12-10T21:21:17Z
+- Last pushed: 2026-12-18T21:06:22Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T12:29:49+00:00
+- Captured: 2026-12-21T03:12:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 265
+- Stars at capture: 266
 - Forks at capture: 92
-- Last updated: 2026-11-06T15:21:38Z
-- Last pushed: 2026-11-10T20:56:49Z
+- Last updated: 2026-11-29T18:35:16Z
+- Last pushed: 2026-12-15T17:57:34Z
 - Topics: msbuild, visual-studio
 
 ## Required manual review

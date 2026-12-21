@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:10:21+00:00'
-evidence_fingerprint: be2d753531e7ee490aeb43a0ddd14c8b4551746716f68cd1768ac90ec36b76d7
+generated_at: '2026-12-21T03:46:04+00:00'
+evidence_fingerprint: cef49f1483b38ade7859be1b87d2873715c584462f74a6b503509b24a342cca9
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -36,7 +36,9 @@ analysis:
   why_used: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
     frameworks_and_libraries: []
     dependencies:
     - absl-py
@@ -82,7 +84,9 @@ evidence_sources:
   blob_sha: 37f97fdc549ba39dbec5cf9b881a32ab2318636e
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 4101213
+    Jupyter Notebook: 164670
 - type: Git tree
   status: captured
   sha: c9ddd61a892d080cfdf3c4d1c7e22d962559cdad

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:32:26+00:00
+- Captured: 2026-12-21T00:21:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 32
 - Forks at capture: 40
 - Last updated: 2026-11-16T04:47:03Z
-- Last pushed: 2026-12-11T23:43:13Z
+- Last pushed: 2026-12-14T23:19:20Z
 - Topics: azure, calling, chat, communication
 
 ## Required manual review

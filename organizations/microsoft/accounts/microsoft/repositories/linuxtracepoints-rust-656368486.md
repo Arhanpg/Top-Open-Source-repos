@@ -6,8 +6,8 @@
 - Repository: [microsoft/LinuxTracepoints-Rust](https://github.com/microsoft/LinuxTracepoints-Rust)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/LinuxTracepoints-Rust/blob/main/README.md)
-- README blob SHA: 70aca746d33516c3957cbde28ecc1f184b41b635
-- README bytes captured: 2990
+- README blob SHA: 55cc6089bad28f07bdf868b36c5f4450c5c6cc98
+- README bytes captured: 3057
 - README truncated at capture limit: False
 - Repository ID: 656368486
 - Evidence state: evidence captured; manual review pending
@@ -23,15 +23,16 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:02:38+00:00
+- Captured: 2026-12-21T02:49:46+00:00
 
 ### Short excerpt (up to 300 words)
 
-> eventheader provides an efficient high-level macro-based API for generating compile-time specified events using the EventHeader convention. The events are written using the user_events system. This
+> All workspace crates require
 
 ### README headings
 
 - Linux Tracepoints for Rust
+- Requirements
 - Contributing
 - Trademarks
 
@@ -39,9 +40,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Linux Tracepoints for Rust
+### Technology and requirements: Requirements
 
-> eventheader provides an efficient high-level macro-based API for generating compile-time specified events using the EventHeader convention. The events are written using the user_events system. This
+> All workspace crates require
 
 ## GitHub language statistics
 
@@ -49,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 958,269 |
+| Rust | 958,310 |
 
 ## Build and dependency manifest paths
 
@@ -74,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 8
 - Last updated: 2026-07-17T18:02:34Z
-- Last pushed: 2026-12-03T05:41:08Z
+- Last pushed: 2026-12-17T21:58:26Z
 - Topics: Not supplied
 
 ## Required manual review

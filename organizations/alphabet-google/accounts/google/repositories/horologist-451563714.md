@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:42:10+00:00
+- Captured: 2026-12-21T02:23:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 5,437,316 |
+| Kotlin | 5,449,341 |
 | Shell | 9,273 |
 | Python | 4,435 |
 | Java | 708 |
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 707
+- Stars at capture: 706
 - Forks at capture: 127
-- Last updated: 2026-12-06T05:43:33Z
-- Last pushed: 2026-12-11T19:27:30Z
+- Last updated: 2026-12-16T06:29:59Z
+- Last pushed: 2026-12-19T11:19:47Z
 - Topics: compose, media3, wear-os
 
 ## Required manual review

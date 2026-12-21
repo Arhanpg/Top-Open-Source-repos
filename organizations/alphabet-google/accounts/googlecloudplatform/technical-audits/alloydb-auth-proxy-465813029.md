@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:50:23+00:00
+- Generated: 2026-12-21T04:00:53+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 - Manifests: Dockerfile, go.mod, Makefile, examples/go/Dockerfile, examples/go/go.mod, examples/multi-container/ruby/Dockerfile
 - Sampled source files: cmd/gendocs/main.go, main.go, cmd/config_test.go, cmd/errors.go
 - Git tree state: captured
-- Evidence fingerprint: abb2a0bfd3df90136067e5fc1bcafb93a67dda21dc8e494d716b6c7da228e797
+- Evidence fingerprint: cefd443e17deb0d7559315688c91edb006cb7eb4e450c3a64ff1ff04cc99aaee
 
 ## Unverified / unknown
 

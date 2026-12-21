@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:12:48+00:00
+- Generated: 2026-12-21T04:00:04+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ A sample application that demonstrates the consumption of Feature Flags service 
 
 ## Technology stack
 
-- Languages: Java, HTML, JavaScript
+- Languages: Java, HTML, JavaScript, CSS
 - Frameworks/libraries: Unknown / not established
 - Dependency names: feature-flags-demo, gson, spring-boot-devtools, spring-boot-maven-plugin, spring-boot-starter-parent, spring-boot-starter-test, spring-boot-starter-thymeleaf, spring-boot-starter-web, thymeleaf-layout-dialect
 - Build/package tools: Maven project manifest
@@ -62,7 +62,7 @@ A sample application that demonstrates the consumption of Feature Flags service 
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/resources/static/js/index.js, src/main/java/com/sap/cloud/service/flags/demo/config/CloudConfig.java, src/main/java/com/sap/cloud/service/flags/demo/config/OAuthTokenProvider.java, src/main/java/com/sap/cloud/service/flags/demo/config/WebMvcConfig.java
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/resources/static/js/index.js, src/main/java/com/sap/cloud/service/flags/demo/config/CloudConfig.java, src/main/java/com/sap/cloud/service/flags/demo/config/OAuthTokenProvider.java, src/main/java/com/sap/cloud/service/flags/demo/config/SecurityHeadersFilter.java
 
 ## Setup and usage
 
@@ -77,9 +77,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/SAP-samples/cloud-cf-feature-flags-sample/blob/main/README.md
 - README SHA: d7f84fbd219c6639e74b8012cd777dfb1c9e4c5a
 - Manifests: pom.xml
-- Sampled source files: src/main/resources/static/js/index.js, src/main/java/com/sap/cloud/service/flags/demo/config/CloudConfig.java, src/main/java/com/sap/cloud/service/flags/demo/config/OAuthTokenProvider.java, src/main/java/com/sap/cloud/service/flags/demo/config/WebMvcConfig.java
+- Sampled source files: src/main/resources/static/js/index.js, src/main/java/com/sap/cloud/service/flags/demo/config/CloudConfig.java, src/main/java/com/sap/cloud/service/flags/demo/config/OAuthTokenProvider.java, src/main/java/com/sap/cloud/service/flags/demo/config/SecurityHeadersFilter.java
 - Git tree state: captured
-- Evidence fingerprint: 18dda9f92a2d2365cc8a020e34c34e7876bba3763ce2244c133491b7fc1ab1dd
+- Evidence fingerprint: d3b469969b45e832d0be84c9462947c32dfd2c92bf8de8952158a108ab25204f
 
 ## Unverified / unknown
 

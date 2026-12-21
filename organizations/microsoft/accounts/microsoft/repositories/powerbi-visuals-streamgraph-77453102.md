@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:19:47+00:00
+- Captured: 2026-12-21T03:36:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,7 +70,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 21
 - Forks at capture: 32
 - Last updated: 2026-10-03T21:06:28Z
-- Last pushed: 2026-12-13T08:11:39Z
+- Last pushed: 2026-12-14T13:51:22Z
 - Topics: powerbi, powerbi-visuals, powerbi-visuals-streamgraph
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:32:32+00:00
+- Captured: 2026-12-21T02:16:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -47,7 +47,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 1,069,741 |
+| Objective-C | 1,122,413 |
 | Starlark | 4,127 |
 | Swift | 3,836 |
 
@@ -69,7 +69,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 293
 - Forks at capture: 201
 - Last updated: 2026-12-10T06:01:54Z
-- Last pushed: 2026-12-07T17:01:05Z
+- Last pushed: 2026-12-18T21:23:24Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/OfficeComprehensionBench](https://github.com/microsoft/OfficeComprehensionBench)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/OfficeComprehensionBench/blob/main/README.md)
-- README blob SHA: 4c1d53567c7fba1011ad459daf5a5d1a67178c18
-- README bytes captured: 18370
+- README blob SHA: 1db6a69188c18437ca08e7dc4dc0c40026b077c6
+- README bytes captured: 19835
 - README truncated at capture limit: False
 - Repository ID: 1082786894
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T21:58:06+00:00
+- Captured: 2026-12-21T03:21:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8
-- Forks at capture: 0
-- Last updated: 2026-10-01T05:17:31Z
-- Last pushed: 2026-08-29T03:03:00Z
+- Stars at capture: 9
+- Forks at capture: 1
+- Last updated: 2026-12-16T18:14:49Z
+- Last pushed: 2026-12-16T19:08:44Z
 - Topics: Not supplied
 
 ## Required manual review

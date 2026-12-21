@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:39:40+00:00
+- Generated: 2026-12-21T03:55:50+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Jupyter Notebook, PowerShell, Bicep, Python, Shell, TypeScript, HCL, C#, Java, HTML, JavaScript, CSS, TSQL, Dockerfile, Makefile, ABAP CDS, Mermaid, Gherkin, Smarty
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: agent-framework-core, agent-framework-foundry, azure-ai-projects, azure-core, azure-identity, azure-monitor-opentelemetry, azure-search-documents, azure-storage-blob, flask, gunicorn, httpx, pydantic, python-dotenv
 - Build/package tools: Docker build configuration, Python project manifest, pip requirements file
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: .devcontainer/03-azure-01-01-app-innovation-03-ghcpappmodernization/Dockerfile, .devcontainer/03-azure-01-04-ai-01-agentic-sdlc/Dockerfile, .devcontainer/03-azure-01-04-ai-05-claims-processing/Dockerfile, .devcontainer/03-azure-01-04-ai-07-fraud-intelligence/Dockerfile, 03-Azure/01-04-AI/05_Claims_Processing/pyproject.toml, 03-Azure/01-03-Infrastructure/12_Azure_Copilot/app/requirements.txt
 - Sampled source files: 03-Azure/01-02 Data/03-Talk_to_your_data/labautomation/src/server.js, 03-Azure/01-03-Infrastructure/12_Azure_Copilot/app/app.py, 03-Azure/01-04-AI/01_Agentic_SDLC/src/api-java/src/main/java/com/octocat/supply/Application.java, 03-Azure/01-04-AI/01_Agentic_SDLC/src/api-py/main.py
 - Git tree state: captured
-- Evidence fingerprint: cb6197a734a637be0fc3928ca5aa6492127e3c078b91a58b00b25acf2d94c33c
+- Evidence fingerprint: 49b1c08b050e1991abed309fc9f79445253733d910439ac2f6cfbd856528d628
 
 ## Unverified / unknown
 

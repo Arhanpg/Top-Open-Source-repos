@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:40:01+00:00
+- Captured: 2026-12-21T00:10:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -116,9 +116,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 10
-- Forks at capture: 0
+- Forks at capture: 1
 - Last updated: 2026-11-06T04:39:29Z
-- Last pushed: 2026-12-07T19:36:15Z
+- Last pushed: 2026-12-16T19:57:58Z
 - Topics: amazon-web-services, aws, blockchain, chainlink, cre, digital-asset-settlement, digital-assets, evm, financial-messaging, iso20022, orchestration, serverless, smart-contracts, solidity, stablecoin, swift, tokenization, tokenized-deposit, web3
 
 ## Required manual review

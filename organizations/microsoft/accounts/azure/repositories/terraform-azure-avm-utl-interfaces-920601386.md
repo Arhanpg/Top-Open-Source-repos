@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azure-avm-utl-interfaces](https://github.com/Azure/terraform-azure-avm-utl-interfaces)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azure-avm-utl-interfaces/blob/main/README.md)
-- README blob SHA: 476ba4db071eb511bcd326e5f502e1f92e620aed
-- README bytes captured: 29621
+- README blob SHA: 15b60867b32d848f16ceb2b6abcad2436cc9423f
+- README bytes captured: 29747
 - README truncated at capture limit: False
 - Repository ID: 920601386
 - Evidence state: evidence captured; manual review pending
@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-Terraform Azure Verified Utility Module for AVM Interfaces
+Terraform Azure Verified Utility Module for AVM Interfaces Source: https://github.com/Azure/avm/tree/main/tf/utl/interfaces
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T08:38:43+00:00
+- Captured: 2026-12-21T02:42:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- terraform-azure-avm-utl-interfaces
+- AVM Interfaces
 - Example usage
 - Role assignments
 - Private endpoints
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 88,796 |
+| HCL | 88,744 |
 
 ## Build and dependency manifest paths
 
@@ -99,8 +99,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 3
 - Forks at capture: 8
-- Last updated: 2026-11-09T15:29:32Z
-- Last pushed: 2026-11-20T17:53:06Z
+- Last updated: 2026-12-19T01:10:59Z
+- Last pushed: 2026-12-19T00:35:21Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

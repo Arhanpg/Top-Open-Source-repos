@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+Create and improve AI agents tailored to your business. Frontier Tuning helps you turn domain expertise into evaluation criteria, measure quality, optimize agent performance, and deploy with confidence.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:19:54+00:00
+- Captured: 2026-12-21T01:24:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,8 +80,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 1
-- Last updated: 2026-12-11T07:00:39Z
-- Last pushed: 2026-12-11T07:00:34Z
+- Last updated: 2026-12-15T09:54:39Z
+- Last pushed: 2026-12-14T17:42:37Z
 - Topics: Not supplied
 
 ## Required manual review

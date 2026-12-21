@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:04:19+00:00
+- Captured: 2026-12-21T00:15:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -64,21 +64,21 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| HTML | 4,528,012 |
 | Jupyter Notebook | 4,087,094 |
-| HTML | 2,636,269 |
-| TypeScript | 1,260,464 |
+| TypeScript | 3,944,842 |
+| JavaScript | 2,760,689 |
 | C# | 1,156,481 |
-| PowerShell | 594,587 |
+| PowerShell | 601,417 |
 | TSQL | 594,405 |
-| Python | 400,026 |
-| CSS | 325,039 |
+| CSS | 526,514 |
+| Python | 482,465 |
 | Roff | 116,583 |
 | PLpgSQL | 90,768 |
-| JavaScript | 54,085 |
 | Bicep | 18,254 |
+| Batchfile | 8,253 |
 | HCL | 7,888 |
 | Shell | 4,058 |
-| Batchfile | 3,245 |
 | XSLT | 931 |
 | Dockerfile | 334 |
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 519
-- Forks at capture: 314
-- Last updated: 2026-12-12T02:01:56Z
-- Last pushed: 2026-12-12T00:17:05Z
+- Stars at capture: 527
+- Forks at capture: 319
+- Last updated: 2026-12-20T03:44:45Z
+- Last pushed: 2026-12-19T10:51:47Z
 - Topics: Not supplied
 
 ## Required manual review

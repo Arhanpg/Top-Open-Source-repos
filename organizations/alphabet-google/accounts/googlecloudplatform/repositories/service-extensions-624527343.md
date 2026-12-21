@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:47:49+00:00
+- Captured: 2026-12-21T00:20:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,9 +52,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | C++ | 473,643 |
 | Python | 344,387 |
-| Go | 161,442 |
+| Go | 163,105 |
 | HCL | 121,493 |
-| Starlark | 114,241 |
+| Starlark | 114,421 |
 | Rust | 111,915 |
 | Java | 108,359 |
 | Shell | 65,861 |
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 62
 - Forks at capture: 42
 - Last updated: 2026-11-01T11:40:40Z
-- Last pushed: 2026-12-11T14:52:40Z
+- Last pushed: 2026-12-16T20:00:51Z
 - Topics: code-samples, ext-proc, google-cloud, google-cloud-platform, sdk
 
 ## Required manual review

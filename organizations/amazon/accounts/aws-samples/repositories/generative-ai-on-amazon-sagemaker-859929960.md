@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:40:45+00:00
+- Captured: 2026-12-21T02:38:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -70,8 +70,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 33,228,330 |
-| Python | 2,043,625 |
+| Jupyter Notebook | 33,338,208 |
+| Python | 2,237,522 |
 | Shell | 26,726 |
 | Jinja | 15,512 |
 | Dockerfile | 6,775 |
@@ -96,10 +96,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 119
-- Forks at capture: 111
-- Last updated: 2026-12-03T01:17:13Z
-- Last pushed: 2026-12-04T20:00:27Z
+- Stars at capture: 120
+- Forks at capture: 112
+- Last updated: 2026-12-11T06:42:33Z
+- Last pushed: 2026-12-16T15:56:28Z
 - Topics: amazon-sagemaker, generative-ai, llm
 
 ## Required manual review

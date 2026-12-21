@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/ruby-docs-samples](https://github.com/GoogleCloudPlatform/ruby-docs-samples)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/ruby-docs-samples/blob/main/README.md)
-- README blob SHA: c98a869d91a5441a0ea8fa884a6f9116cd478067
-- README bytes captured: 1585
+- README blob SHA: 660f3d39c7c87d3d7daaf9eb35ec0f35a68a9a18
+- README bytes captured: 2297
 - README truncated at capture limit: False
 - Repository ID: 41501829
 - Evidence state: evidence captured; manual review pending
@@ -23,19 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T00:32:25+00:00
+- Captured: 2026-12-21T00:12:34+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Ruby 2.4: ![Kokoro](https://storage.googleapis.com/cloud-devrel-public/ruby-docs-samples/badges/ruby2.4.html) Ruby 2.5: ![Kokoro](https://storage.googleapis.com/cloud-devrel-public/ruby-docs-samples/badges/ruby2.5.html) This repository holds samples used in the ruby documentation on cloud.google.com. See our other [Google Cloud Platform github repos](https://github.com/GoogleCloudPlatform)
+> This repository holds Ruby samples for Google Cloud documentation on environments (App Engine, Cloud Functions, and Cloud Run) and multi-product tutorials. Other Google Cloud Ruby
 
 ### README headings
 
 - Ruby docs samples
-- Google Cloud Samples
-- Run Locally
-- Contributing changes
-- Licensing
+- Run a sample locally
+- Lint
+- Continuous integration
+- Contributing
+- License
 
 ## README section evidence excerpts
 
@@ -43,7 +44,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: Ruby docs samples
 
-> Ruby 2.4: ![Kokoro](https://storage.googleapis.com/cloud-devrel-public/ruby-docs-samples/badges/ruby2.4.html) Ruby 2.5: ![Kokoro](https://storage.googleapis.com/cloud-devrel-public/ruby-docs-samples/badges/ruby2.5.html) This repository holds samples used in the ruby documentation on cloud.google.com. See our other [Google Cloud Platform github repos](https://github.com/GoogleCloudPlatform)
+> This repository holds Ruby samples for Google Cloud documentation on environments (App Engine, Cloud Functions, and Cloud Run) and multi-product tutorials. Other Google Cloud Ruby
 
 ## GitHub language statistics
 
@@ -51,14 +52,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Ruby | 1,570,644 |
-| HTML | 156,711 |
+| Ruby | 1,546,142 |
+| HTML | 63,207 |
 | JavaScript | 24,488 |
 | CSS | 20,170 |
 | SCSS | 12,452 |
 | Slim | 9,761 |
 | Shell | 8,690 |
-| Dockerfile | 8,283 |
+| Dockerfile | 7,798 |
 | Sass | 2,245 |
 | CoffeeScript | 2,026 |
 
@@ -82,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 235
+- Stars at capture: 236
 - Forks at capture: 212
-- Last updated: 2026-10-28T00:35:17Z
-- Last pushed: 2026-11-25T03:49:12Z
+- Last updated: 2026-12-18T10:08:45Z
+- Last pushed: 2026-12-17T00:07:01Z
 - Topics: google-cloud, rails, ruby, samples
 
 ## Required manual review

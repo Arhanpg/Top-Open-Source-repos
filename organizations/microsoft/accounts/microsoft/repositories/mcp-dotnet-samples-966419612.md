@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:45:09+00:00
+- Captured: 2026-12-21T02:57:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 206
+- Stars at capture: 207
 - Forks at capture: 63
-- Last updated: 2026-12-10T10:21:39Z
-- Last pushed: 2026-12-11T00:28:22Z
+- Last updated: 2026-12-17T14:01:26Z
+- Last pushed: 2026-12-18T00:24:02Z
 - Topics: dotnet, mcp, mcp-client, mcp-server
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T08:56:13+00:00
+- Captured: 2026-12-21T02:42:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 12
 - Forks at capture: 7
 - Last updated: 2026-11-11T19:27:21Z
-- Last pushed: 2026-12-04T11:09:31Z
+- Last pushed: 2026-12-17T13:50:39Z
 - Topics: go, golang, kiota, sdk-go, serialization, text
 
 ## Required manual review

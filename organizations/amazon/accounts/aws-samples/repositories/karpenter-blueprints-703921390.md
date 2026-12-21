@@ -6,8 +6,8 @@
 - Repository: [aws-samples/karpenter-blueprints](https://github.com/aws-samples/karpenter-blueprints)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/karpenter-blueprints/blob/main/README.md)
-- README blob SHA: 62724398301d2f0de843c628c9a5ae8375ccfe89
-- README bytes captured: 14495
+- README blob SHA: 489b754d2dde9c55919cf779411decf467d7fca8
+- README bytes captured: 14723
 - README truncated at capture limit: False
 - Repository ID: 703921390
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T13:38:22+00:00
+- Captured: 2026-12-21T02:43:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 105,899 |
-| HCL | 17,317 |
+| Shell | 135,219 |
+| HCL | 17,879 |
 | Python | 9,267 |
 | Makefile | 4,113 |
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 351
+- Stars at capture: 355
 - Forks at capture: 68
-- Last updated: 2026-11-21T12:10:58Z
-- Last pushed: 2026-09-11T10:04:38Z
+- Last updated: 2026-12-16T13:31:33Z
+- Last pushed: 2026-12-15T11:04:21Z
 - Topics: karpenter
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:50:35+00:00
+- Generated: 2026-12-21T03:52:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: src/Scaffolding/VS.Web.CG.Mvc/Templates/Identity/Bootstrap4/package.json, src/Scaffolding/VS.Web.CG.Mvc/Templates/Identity/Bootstrap5/package.json
 - Sampled source files: src/dotnet-scaffolding/dotnet-scaffold/Aspire/AspireCommandService.cs, src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/AspireOptions.cs, src/dotnet-scaffolding/dotnet-scaffold/Aspire/Command/CliStrings.cs, src/dotnet-scaffolding/dotnet-scaffold/Aspire/CommandSettings.cs
 - Git tree state: captured
-- Evidence fingerprint: b94e3ea324d9b38e0e1bab12c60ebf46f6e96d0cd829bd57c14d356d203cf67f
+- Evidence fingerprint: 8ea98c406b16c5cf99fed819abeb5500920a573efb37c071970ea1ad8828a4e3
 
 ## Unverified / unknown
 

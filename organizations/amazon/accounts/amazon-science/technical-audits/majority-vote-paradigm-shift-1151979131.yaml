@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T03:46:20+00:00'
+evidence_fingerprint: 791af44af60e8b27ad5f00f334536e75cb0a901e34fa3cc21c17a9879570f7b9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/majority_vote_paradigm_shift
+  repository_id: 1151979131
+  url: https://github.com/amazon-science/majority_vote_paradigm_shift
+  description: Experimental results capturing the limits on annotation noise under which MV can aggregate labels
+    optimally.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-27T09:25:56Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/majority_vote_paradigm_shift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc8348e47045a5baa3dc6b437103170b242b522e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - check_bound_looseness.py
+  - competitors/bwa.py
+  - competitors/data_handling_competitors.py
+  repository_tree:
+    status: captured
+    sha: 531fe9ba3cf31882964eb9852e4dec0f1f102bd9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The code is written in Python 3 and is based on the use of Jupyter.
+  why_used: Experimental results capturing the limits on annotation noise under which MV can aggregate labels optimally.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - crowd-kit
+    - cvxpy
+    - datasets
+    - ipykernel
+    - ipywidgets
+    - matplotlib
+    - numpy
+    - pandas
+    - requests
+    - scikit-learn
+    - scipy
+    - statsmodels
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: check_bound_looseness.py,
+    competitors/__init__.py, competitors/bwa.py, competitors/data_handling_competitors.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Security: This code is being released solely for academic and scientific reproducibility purposes, in support
+    of the methods and findings described in the associated publication. Pull requests are not being accepted in
+    order to maintain the code exactly as it was used in the paper.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/majority_vote_paradigm_shift/blob/main/README.md
+  path: README.md
+  blob_sha: cc8348e47045a5baa3dc6b437103170b242b522e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2231661284414148495c92fa45bf13f3dcf3fec5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 97802
+    Jupyter Notebook: 28949
+- type: Git tree
+  status: captured
+  sha: 531fe9ba3cf31882964eb9852e4dec0f1f102bd9
+  truncated: false
+- type: source_file
+  path: check_bound_looseness.py
+  blob_sha: 3ac59c10c01bdbd6ea50315c216b75e9e3915385
+  retrieved: true
+- type: source_file
+  path: competitors/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: competitors/bwa.py
+  blob_sha: 6dd30bf0cba0e87389de349f8b5b0bdcd80038ad
+  retrieved: true
+- type: source_file
+  path: competitors/data_handling_competitors.py
+  blob_sha: e7ca2df3274284a0ed907ea24d2002642fd0093c
+  retrieved: true

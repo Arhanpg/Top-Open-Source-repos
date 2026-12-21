@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T02:23:56+00:00
+- Generated: 2026-12-21T03:48:13+00:00
 
 ## Project purpose
 
@@ -37,7 +37,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 
 ## Setup and usage
 
-- Installation: ResXResourceManager is available as VS2019-2022 extension and as a standalone executable to support VS2017 and older or users without Visual Studio at all.
+- Installation: ResXResourceManager is available as VS2022-2026 extension and as a standalone executable to support VS2019 and older or users without Visual Studio at all.
 - Installation: A scripting module is available as well, so you can easily automate resource tasks, e.g. export untranslated string during build.
 - Installation: All versions can be downloaded from the releases page.
 - Installation: The Visual Studio Extension is also available at the Visual Studio Marketplace, or by searching for RESX in the Visual Studio extension manager.
@@ -52,11 +52,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/ResXResourceManager/blob/master/README.md
-- README SHA: 2fcdb56ad4ab7610b6f2473c619ed9ae876af65b
+- README SHA: 8e9f0942a327229b06bd1d91ab2fcb9855e490da
 - Manifests: src/ResXManager.Tests/WebExporterOutput/package.json
 - Sampled source files: src/ResXManager.Tests/WebExporterOutput/src/index.ts, src/Nullable.cs, src/ResXManager.Infrastructure/CultureHelper.cs, src/ResXManager.Infrastructure/CultureKey.cs
 - Git tree state: captured
-- Evidence fingerprint: e544d7158c97dbe01cd01e5488c940e6ff9bee5beaac1eb400ebe273fb1f0bc0
+- Evidence fingerprint: 19163f59d280342c01151af55293e899c47c71d9fbc8524ceab48a8dda9f013f
 
 ## Unverified / unknown
 

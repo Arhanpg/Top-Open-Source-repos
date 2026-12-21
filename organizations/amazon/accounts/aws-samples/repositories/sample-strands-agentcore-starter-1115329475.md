@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:31:23+00:00
+- Captured: 2026-12-21T01:08:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -121,8 +121,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 43
 - Forks at capture: 8
-- Last updated: 2026-12-04T18:43:57Z
-- Last pushed: 2026-12-01T18:46:14Z
+- Last updated: 2026-12-15T09:38:51Z
+- Last pushed: 2026-12-14T18:10:57Z
 - Topics: agentcore, agentic-ai, aws, bedrock, bedrock-agentcore-runtime, strands-agents-examples
 
 ## Required manual review

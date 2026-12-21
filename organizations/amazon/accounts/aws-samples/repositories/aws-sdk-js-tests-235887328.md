@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:42:10+00:00
+- Captured: 2026-12-21T02:15:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 67
 - Forks at capture: 67
 - Last updated: 2026-09-29T01:04:06Z
-- Last pushed: 2026-12-09T22:33:03Z
+- Last pushed: 2026-12-19T00:09:58Z
 - Topics: aws, aws-sdk-js, browser, javascript, nodejs, react-native, sdk, typescript
 
 ## Required manual review

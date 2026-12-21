@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T18:36:55+00:00
+- Captured: 2026-12-21T00:31:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,9 +48,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Shell | 192,584 |
+| Python | 11,678 |
 | HCL | 10,159 |
-| Python | 6,613 |
-| Dockerfile | 681 |
+| Dockerfile | 907 |
 
 ## Build and dependency manifest paths
 
@@ -58,6 +58,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Backup and DR/tag-based-protection/Dockerfile (capture: captured)
 - NetApp Volumes/autogrow/code/requirements.txt (capture: captured) — dependency clues: functions-framework, google, google-api-python-client, google-cloud-netapp, google.auth
+- NetApp Volumes/smb-file-access-audit/code/Dockerfile (capture: captured)
+- NetApp Volumes/smb-file-access-audit/code/requirements.txt (capture: captured) — dependency clues: google-cloud-logging
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 11
 - Last updated: 2026-09-29T19:54:08Z
-- Last pushed: 2026-09-29T19:54:04Z
+- Last pushed: 2026-12-14T13:56:51Z
 - Topics: Not supplied
 
 ## Required manual review

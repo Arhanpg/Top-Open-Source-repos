@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:01:21+00:00
+- Captured: 2026-12-21T02:00:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,14 +54,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 591,782 |
+| Go | 641,989 |
 | C | 12,384 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- go.mod (capture: captured) — dependency clues: github.com/NVIDIA/go-nvml, github.com/beevik/etree, github.com/davecgh/go-spew, github.com/google/go-cmp, github.com/google/subcommands, github.com/jonboulle/clockwork, github.com/kr/text, github.com/lestrrat-go/libxml2, github.com/pkg/errors, github.com/pmezard/go-difflib, github.com/russellhaering/goxmldsig, github.com/stretchr/testify, go.uber.org/multierr, golang.org/x/crypto, google.golang.org/protobuf, gopkg.in/yaml.v3
+- go.mod (capture: captured) — dependency clues: github.com/NVIDIA/go-nvml, github.com/beevik/etree, github.com/davecgh/go-spew, github.com/google/go-cmp, github.com/google/subcommands, github.com/jonboulle/clockwork, github.com/kr/text, github.com/pkg/errors, github.com/pmezard/go-difflib, github.com/russellhaering/goxmldsig, github.com/stretchr/testify, go.uber.org/multierr, golang.org/x/crypto, google.golang.org/protobuf, gopkg.in/yaml.v3
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -72,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3
-- Forks at capture: 7
-- Last updated: 2026-11-12T06:02:41Z
-- Last pushed: 2026-12-03T17:30:46Z
+- Stars at capture: 4
+- Forks at capture: 8
+- Last updated: 2026-12-16T19:27:32Z
+- Last pushed: 2026-12-18T12:32:27Z
 - Topics: Not supplied
 
 ## Required manual review

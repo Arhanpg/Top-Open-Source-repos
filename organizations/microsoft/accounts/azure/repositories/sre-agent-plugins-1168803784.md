@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:11:23+00:00
+- Captured: 2026-12-21T02:31:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,12 +48,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 25,661 |
+| Python | 848,124 |
+| CSS | 49,730 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- plugins/azure-finops/skills/finops-setup/setup.py (capture: captured)
 - plugins/service-health-impact-mapper/skills/service-health-impact-mapper/scripts/requirements.txt (capture: captured) — dependency clues: azure-identity
 
 - Manifest scan truncated by GitHub: False
@@ -66,9 +68,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 9
-- Forks at capture: 14
+- Forks at capture: 15
 - Last updated: 2026-12-10T19:11:25Z
-- Last pushed: 2026-12-10T19:11:18Z
+- Last pushed: 2026-12-19T00:22:05Z
 - Topics: Not supplied
 
 ## Required manual review

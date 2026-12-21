@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T00:00:53+00:00
+- Captured: 2026-12-21T03:30:45+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 90,676,774 |
+| Jupyter Notebook | 93,844,521 |
 | Python | 3,463 |
 | Shell | 629 |
 | Dockerfile | 56 |
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 465
-- Forks at capture: 226
-- Last updated: 2026-11-14T14:19:05Z
-- Last pushed: 2026-11-06T22:43:08Z
+- Stars at capture: 469
+- Forks at capture: 229
+- Last updated: 2026-12-18T20:16:29Z
+- Last pushed: 2026-12-18T21:18:11Z
 - Topics: aiforearth
 
 ## Required manual review

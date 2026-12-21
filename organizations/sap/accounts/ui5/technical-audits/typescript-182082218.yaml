@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:05:12+00:00'
-evidence_fingerprint: ed8ca62957e8c5972d9d32ea363817393469dcd62c6df4292342062da73ba2a8
+generated_at: '2026-12-21T03:57:02+00:00'
+evidence_fingerprint: a1189c3dc9b6bd4f25b0f545890f44cf40668995bb4afd1082e2af53767491fb
 repository_metadata:
   company: SAP
   account: UI5
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T12:49:04Z'
+  pushed_at: '2026-12-19T01:31:38Z'
   stars: 213
   readme_url: https://github.com/UI5/typescript/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - packages/dts-generator/src/checkCompile/ignore-check.ts
   repository_tree:
     status: captured
-    sha: e6b6bb310406fb19b2a87c7c1d67520e38d72d4e
+    sha: cf9ca618591a0888a7fabb76fec4d88771db8487
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -52,8 +52,6 @@ analysis:
     - '@changesets/cli'
     - '@commitlint/cli'
     - '@commitlint/config-conventional'
-    - '@definitelytyped/dtslint'
-    - '@definitelytyped/eslint-plugin'
     - '@eslint/eslintrc'
     - '@eslint/js'
     - '@microsoft/api-extractor'
@@ -63,7 +61,6 @@ analysis:
     - '@types/jquery'
     - '@types/lodash'
     - '@types/node'
-    - '@types/openui5'
     - '@types/qunit'
     - '@types/sanitize-html'
     - '@types/urijs'
@@ -96,7 +93,6 @@ analysis:
     - node-fetch
     - npm-run-all2
     - prettier
-    - resolve
     - sanitize-html
     - semver
     - shx
@@ -141,19 +137,19 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: f9fb553db3415c857e094a71ba54f2c038a802f9
+  blob_sha: ebc4c233b0a0d72c65eac4437f14a14f574dbb99
   retrieved: true
 - type: manifest
   path: packages/dts-generator/package.json
-  blob_sha: a24acf35bf725ee6f7167c44aaab472f18004f70
+  blob_sha: 64fe234ca5b7bcd78d33c59eb4ae3df526854baa
   retrieved: true
 - type: manifest
   path: packages/ts-interface-generator/package.json
-  blob_sha: 5e2d558c1353656f923cafc289bbcca7cac88605
+  blob_sha: 0dec05b164432d376e9dda2f2d8dc031e65fe181
   retrieved: true
 - type: manifest
   path: scripts/generate-api-docs/package.json
-  blob_sha: d893ca044f59aa9fc47a23e0ea3d99d7a5b41c75
+  blob_sha: 3da40aa62e2e82c4cd7ae1306348a085c400d49c
   retrieved: true
 - type: manifest
   path: test-packages/openui5-snapshot-test/package.json
@@ -161,20 +157,20 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: test-packages/typed-json-model/package.json
-  blob_sha: 0c40195412fab696b46664e93a59b16eabbfd225
+  blob_sha: 89c173a0d8118ecfe7dc31627d249349495f8d3c
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 567857
-    JavaScript: 77471
+    TypeScript: 541842
+    JavaScript: 84804
     HTML: 682
 - type: Git tree
   status: captured
-  sha: e6b6bb310406fb19b2a87c7c1d67520e38d72d4e
+  sha: cf9ca618591a0888a7fabb76fec4d88771db8487
   truncated: false
 - type: source_file
   path: packages/dts-generator/src/index.ts
-  blob_sha: e513ee2a3a11e71030a1dd3c9fef4359cc0a02a6
+  blob_sha: 4c49858b7adff32bdc21b225af700dc9d7b606c8
   retrieved: true
 - type: source_file
   path: packages/dts-generator/src/checkCompile/check-compile.ts

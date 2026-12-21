@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-spec-driven-presentation-maker](https://github.com/aws-samples/sample-spec-driven-presentation-maker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-spec-driven-presentation-maker/blob/main/README.md)
-- README blob SHA: de61afc0abdd1525d4e1d0616ea97bd6284d3fce
-- README bytes captured: 13422
+- README blob SHA: 50f240ca29361b3ed89ccd8fb5f2d49beb86f10b
+- README bytes captured: 13432
 - README truncated at capture limit: False
 - Repository ID: 1196740198
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:28:45+00:00
+- Captured: 2026-12-21T01:06:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,15 +72,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 5,955,969 |
-| TypeScript | 2,765,667 |
-| HTML | 342,997 |
-| JavaScript | 86,566 |
-| CSS | 74,412 |
-| Shell | 60,546 |
+| Python | 7,244,783 |
+| TypeScript | 3,944,833 |
+| HTML | 209,952 |
+| JavaScript | 121,030 |
+| CSS | 112,532 |
+| Shell | 65,436 |
 | PowerShell | 28,707 |
 | Dockerfile | 6,310 |
-| Makefile | 1,347 |
+| Makefile | 2,166 |
 
 ## Build and dependency manifest paths
 
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 141
-- Forks at capture: 25
-- Last updated: 2026-12-11T23:25:53Z
-- Last pushed: 2026-12-13T11:47:37Z
+- Stars at capture: 142
+- Forks at capture: 26
+- Last updated: 2026-12-17T05:44:57Z
+- Last pushed: 2026-12-20T06:46:34Z
 - Topics: Not supplied
 
 ## Required manual review

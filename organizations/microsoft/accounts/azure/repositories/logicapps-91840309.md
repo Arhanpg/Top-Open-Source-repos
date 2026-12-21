@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:36:27+00:00
+- Captured: 2026-12-21T01:36:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,10 +53,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | ABAP | 4,728,940 |
 | HTML | 278,421 |
-| PowerShell | 105,263 |
-| C# | 45,169 |
-| Python | 15,035 |
+| Python | 234,188 |
+| PowerShell | 194,043 |
+| C# | 48,549 |
+| Bicep | 19,443 |
 | Dockerfile | 3,121 |
+| JavaScript | 2,773 |
 
 ## Build and dependency manifest paths
 
@@ -78,10 +80,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 429
+- Stars at capture: 430
 - Forks at capture: 319
-- Last updated: 2026-12-10T12:09:55Z
-- Last pushed: 2026-12-12T02:12:54Z
+- Last updated: 2026-12-16T21:09:20Z
+- Last pushed: 2026-12-18T18:13:13Z
 - Topics: azure, logic-apps, serverless
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:09:25+00:00
+- Captured: 2026-12-21T00:35:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 59
 - Forks at capture: 44
 - Last updated: 2026-12-10T11:52:25Z
-- Last pushed: 2026-12-12T21:18:35Z
+- Last pushed: 2026-12-14T21:57:03Z
 - Topics: cft-terraform, cloudfunctions, functions, google-cloud-platform, serverless-computing, terraform-modules
 
 ## Required manual review

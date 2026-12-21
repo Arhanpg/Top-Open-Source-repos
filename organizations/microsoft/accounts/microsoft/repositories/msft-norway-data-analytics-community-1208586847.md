@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:55:34+00:00
+- Captured: 2026-12-21T03:13:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -126,8 +126,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 0
 - Forks at capture: 0
-- Last updated: 2026-12-11T10:05:51Z
-- Last pushed: 2026-12-11T11:11:30Z
+- Last updated: 2026-12-15T10:22:45Z
+- Last pushed: 2026-12-17T14:36:46Z
 - Topics: azure, azure-sql, cosmos-db, data-analytics, data-engineering, databricks, demos, fabric-iq, microsoft-fabric, postgresql
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:03:16+00:00
+- Generated: 2026-12-21T04:02:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, tests/bookshop-app/package.json, tests/incidents-mgmt/package.json, tests/information/extend-information-endpoint/package.json, tests/retention/extend-retention-endpoint/package.json, tests/bookshop-app/app/router/package.json
 - Sampled source files: lib/csn-enhancements/index.js, lib/csn-runtime-extensions/index.js, lib/add/add.js, lib/csn-enhancements/information/enhanceAnnotations.js
 - Git tree state: captured
-- Evidence fingerprint: df099fa68880c6457b2cbefaf906a14c875a9bfd5958c2348ae0c8d723602697
+- Evidence fingerprint: 916659d777350a010c44389608139c29df132729e205200dbc384f347a5f78d5
 
 ## Unverified / unknown
 

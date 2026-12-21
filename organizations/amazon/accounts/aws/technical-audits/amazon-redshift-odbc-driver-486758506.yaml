@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T15:01:38+00:00'
-evidence_fingerprint: 7711a32a052094f487e8036b9d502745f5095940a4db6cd6d271329f072054ae
+generated_at: '2026-12-21T04:01:09+00:00'
+evidence_fingerprint: 1f802d015be0a5ff7ed812b83df7087618d053b573b4b1e0581dc7db1195bb2a
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-20T01:08:50Z'
+  pushed_at: '2026-12-18T16:41:53Z'
   stars: 26
   readme_url: https://github.com/aws/amazon-redshift-odbc-driver/blob/main/README.md
   readme_path: README.md
-  readme_sha: 613b55d7f0240aef33044f96eae03bbcab0d64d2
+  readme_sha: f5265d4e82c86634c591fbaf30f8f8e20a173eff
   manifest_paths:
   - CMakeLists.txt
   - unittest/CMakeLists.txt
@@ -33,7 +33,7 @@ repository_metadata:
   - src/odbc/rsodbc/create64bit-rpm.sh
   repository_tree:
     status: captured
-    sha: cbb189e9b537ff29dcd44dd65e53a4ce000ef8d4
+    sha: 6e572474f4dd9dc9ba6153a551c5eeb47afe8277
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -83,7 +83,7 @@ evidence_sources:
 - type: README
   url: https://github.com/aws/amazon-redshift-odbc-driver/blob/main/README.md
   path: README.md
-  blob_sha: 613b55d7f0240aef33044f96eae03bbcab0d64d2
+  blob_sha: f5265d4e82c86634c591fbaf30f8f8e20a173eff
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
@@ -91,7 +91,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: unittest/CMakeLists.txt
-  blob_sha: e694bc323c486b17503ff392210dc9414d425c35
+  blob_sha: bc2ac1fdce5541d3498d56d51ac9df66e3d6ee09
   retrieved: true
 - type: manifest
   path: cmake/postinstall/CMakeLists.txt
@@ -107,16 +107,16 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/odbc/rsodbc/CMakeLists.txt
-  blob_sha: 7c33eb17a0bc5fd42b03e3a411e57888880ae4ec
+  blob_sha: 491dae5701d44f089ee7876d2cc686230d99b8b6
   retrieved: true
 - type: GitHub Languages API
   values:
-    C: 6786600
-    C++: 3943808
+    C: 6984012
+    C++: 4795578
     HTML: 322017
     Makefile: 82990
     Shell: 76968
-    CMake: 52175
+    CMake: 54923
     Rich Text Format: 27696
     Batchfile: 17390
     Python: 10061
@@ -124,15 +124,15 @@ evidence_sources:
     PowerShell: 563
 - type: Git tree
   status: captured
-  sha: cbb189e9b537ff29dcd44dd65e53a4ce000ef8d4
+  sha: 6e572474f4dd9dc9ba6153a551c5eeb47afe8277
   truncated: false
 - type: source_file
   path: src/logging/rslog.cpp
-  blob_sha: 89ec422c503efd44bfbf2f1716cc5fda54b46157
+  blob_sha: b08a01db40036a2c9537d1795bc586f833984f51
   retrieved: true
 - type: source_file
   path: src/logging/rslog.h
-  blob_sha: ace70818b1288895444883c93052eaa963873082
+  blob_sha: 5c698a581937f2d3a92715ae3b32d7d4c06e6f65
   retrieved: true
 - type: source_file
   path: src/odbc/rsodbc/create64bit-deb.sh

@@ -6,8 +6,8 @@
 - Repository: [Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints](https://github.com/Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Secure-Cross-Tenant-Azure-App-Access-with-Private-Endpoints/blob/main/README.md)
-- README blob SHA: 2a1941e46b047552d0df4442c81685f3d46fb787
-- README bytes captured: 6266
+- README blob SHA: af3fa4c82b785f22d1ce6e5de535671d4a6884c9
+- README bytes captured: 7621
 - README truncated at capture limit: False
 - Repository ID: 588246909
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:13:54+00:00
+- Captured: 2026-12-21T02:16:54+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,6 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Step 1: Provider subscription (Entra ID directory 1)
 - Step 2: Consumer subscription (Entra ID directory 2)
 - Step 3: Connection Approval
+- After reviewing the preview, rerun without -WhatIf and confirm the exact connection.
 - Clean-up
 - Contributing
 - Trademarks
@@ -59,8 +60,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Bicep | 27,894 |
-| PowerShell | 4,641 |
+| Bicep | 28,205 |
+| PowerShell | 5,998 |
 
 ## Build and dependency manifest paths
 
@@ -80,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 12
 - Last updated: 2026-09-15T09:18:56Z
-- Last pushed: 2026-09-15T09:19:39Z
+- Last pushed: 2026-12-15T12:47:30Z
 - Topics: Not supplied
 
 ## Required manual review

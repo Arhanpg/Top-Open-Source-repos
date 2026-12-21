@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:01:25+00:00'
+evidence_fingerprint: 7b8b1e479d9592ae83e202ec89cee35c349065f1356de6e3f95e273659bc04d2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-bedrock-workshop
+  repository_id: 666102450
+  url: https://github.com/aws-samples/amazon-bedrock-workshop
+  description: 'This is a workshop designed for Amazon Bedrock a foundational model service.  '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T05:03:40Z'
+  stars: 2226
+  readme_url: https://github.com/aws-samples/amazon-bedrock-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6fc3b8ccc9ff60d94c186a9aefa0c8a822d25871
+  manifest_paths:
+  - pyproject.toml
+  - 04_Agents/requirements.txt
+  - 03_Model_customization/model_distillation/dataset-validation/requirements.txt
+  - 03_Model_customization/bedrock-fine-tuning/nova/understanding/nova_tooluse_customization/tooluse_finetuner_main/requirements.txt
+  source_files_inspected:
+  - 02_Knowledge_Bases_and_RAG/utility.py
+  - 03_Model_customization/bedrock-fine-tuning/claude-haiku/DataValidation/data_validation.py
+  - 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/dataset_validation.py
+  - 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/utils/constants.py
+  repository_tree:
+    status: captured
+    sha: 7324488b2fbd53ef5eb0da4206b2271f253368dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample repository accompanies a hands-on workshop, aimed at developers and solution builders, introducing
+    how to leverage AI foundation models through Amazon Bedrock on AWS.
+  why_used: This is a workshop designed for Amazon Bedrock a foundational model service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anthropic
+    - aws-bedrock-token-generator
+    - bedrock-agentcore
+    - boto3
+    - botocore
+    - certifi
+    - charset-normalizer
+    - fsspec
+    - idna
+    - ipython
+    - jmespath
+    - jsonschema
+    - langchain
+    - langchain-aws
+    - langchain-openai
+    - numpy
+    - openai
+    - python-dateutil
+    - requests
+    - s3transfer
+    - six
+    - strands-agents
+    - strands-agents-tools
+    - universal-pathlib
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 02_Knowledge_Bases_and_RAG/utility.py,
+    03_Model_customization/bedrock-fine-tuning/claude-haiku/DataValidation/data_validation.py, 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/dataset_validation.py,
+    03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/utils/constants.py'
+  setup_and_usage:
+  - 'Getting started: The code samples are organized into numbered sub-folders corresponding to the modules of the
+    workshop.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-bedrock-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 6fc3b8ccc9ff60d94c186a9aefa0c8a822d25871
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fcb32825445bbbadf6ab6fcd4b68fe2b4080d4b1
+  retrieved: true
+- type: manifest
+  path: 04_Agents/requirements.txt
+  blob_sha: 612d674e39f179bd6bb6a2b937358589a1e05f72
+  retrieved: true
+- type: manifest
+  path: 03_Model_customization/model_distillation/dataset-validation/requirements.txt
+  blob_sha: 200832dfe1b9d2b48ca2fe3e560d03e89d9d6dd1
+  retrieved: true
+- type: manifest
+  path: 03_Model_customization/bedrock-fine-tuning/nova/understanding/nova_tooluse_customization/tooluse_finetuner_main/requirements.txt
+  blob_sha: e9bf5c64b291fe98aeb6e0ec6349147cfd7e12f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1354831
+    Python: 200750
+    Shell: 195
+- type: Git tree
+  status: captured
+  sha: 7324488b2fbd53ef5eb0da4206b2271f253368dc
+  truncated: false
+- type: source_file
+  path: 02_Knowledge_Bases_and_RAG/utility.py
+  blob_sha: 6a64f6afd151bb04c5264ffb1d9fc50b036f5164
+  retrieved: true
+- type: source_file
+  path: 03_Model_customization/bedrock-fine-tuning/claude-haiku/DataValidation/data_validation.py
+  blob_sha: d1a1c3604d14f65c380999ac0f79c492bf5d96e1
+  retrieved: true
+- type: source_file
+  path: 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/dataset_validation.py
+  blob_sha: 791d8a926619a76457749bc33da751cf704a718f
+  retrieved: true
+- type: source_file
+  path: 03_Model_customization/bedrock-fine-tuning/meta-llama/dataset_validation/utils/constants.py
+  blob_sha: 2c70e00a502751f58a01575b83944725fd56da9b
+  retrieved: true

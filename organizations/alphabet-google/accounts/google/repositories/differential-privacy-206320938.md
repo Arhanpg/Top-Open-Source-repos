@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:38:13+00:00
+- Captured: 2026-12-21T01:23:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,14 +66,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 1,523,905 |
-| C++ | 1,414,042 |
-| Python | 1,244,341 |
+| Go | 1,546,634 |
+| C++ | 1,428,019 |
+| Python | 1,250,032 |
 | Java | 1,000,632 |
-| Kotlin | 971,092 |
-| Starlark | 178,790 |
+| Kotlin | 971,087 |
+| Starlark | 176,371 |
 | Jupyter Notebook | 28,146 |
-| CMake | 4,841 |
+| CMake | 4,774 |
 | Dockerfile | 2,630 |
 | Shell | 1,712 |
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 3386
-- Forks at capture: 444
-- Last updated: 2026-12-13T12:25:41Z
-- Last pushed: 2026-12-11T18:08:27Z
+- Stars at capture: 3388
+- Forks at capture: 446
+- Last updated: 2026-12-17T13:36:01Z
+- Last pushed: 2026-12-18T15:53:24Z
 - Topics: anonymization, differential-privacy, privacy
 
 ## Required manual review

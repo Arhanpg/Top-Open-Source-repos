@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:56:05+00:00
+- Generated: 2026-12-21T03:49:18+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: JavaScript, TypeScript, CAP CDS, HTML, Vue, Go Template, Jupyter Notebook, CSS, Shell, Dockerfile
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @cap-js-community/odata-v2-adapter, @cap-js/ai, @cap-js/cds-test, @cap-js/cds-typer, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/notifications, @cap-js/ord, @cap-js/postgres, @cap-js/sqlite, @cap-js/telemetry, @sap-cloud-sdk/resilience, @sap/cds, @sap/cds-common-content, @sap/cds-fiori, @sap/dev-cap-tools, @sap/eslint-plugin-cds, @sap/hdi-deploy, @sap/xb-msg-amqp-v100, @tonejs/midi, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @vitejs/plugin-vue, cds-swagger-ui-express, cors, d3, eslint, express, mermaid, p-throttle, stringify-changelog, tone, uuid, vite, vitepress, vitepress-plugin-mermaid, vitest, vue, wtf_wikipedia
+- Dependency names: @cap-js-community/odata-v2-adapter, @cap-js/ai, @cap-js/cds-test, @cap-js/cds-typer, @cap-js/change-tracking, @cap-js/data-inspector, @cap-js/graphql, @cap-js/hana, @cap-js/mcp, @cap-js/notifications, @cap-js/ord, @cap-js/postgres, @cap-js/sqlite, @cap-js/telemetry, @sap-cloud-sdk/resilience, @sap/cds, @sap/cds-common-content, @sap/cds-dk, @sap/cds-fiori, @sap/dev-cap-tools, @sap/eslint-plugin-cds, @sap/hdi-deploy, @sap/xb-msg-amqp-v100, @tonejs/midi, @ui5/webcomponents, @ui5/webcomponents-fiori, @ui5/webcomponents-icons, @vitejs/plugin-vue, cds-swagger-ui-express, cors, d3, eslint, express, mermaid, p-throttle, stringify-changelog, tone, uuid, vite, vitepress, vitepress-plugin-mermaid, vitest, vue, wtf_wikipedia
 - Build/package tools: Docker build configuration, npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: cap/app/viewer/app.js, cap/@cds-models/_/index.js, cap/@cds-models/_/index.ts, cap/@cds-models/cds/outbox/index.js
+Architecture is not interpreted in evidence-only mode. Sampled source files: cap/app/viewer/app.js, cap/@cds-models/_/index.js, cap/@cds-models/_/index.ts, cap/@cds-models/AICore/index.js
 
 ## Setup and usage
 
@@ -54,9 +54,9 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cap
 - README: https://github.com/SAP-samples/cloud-cap-hana-swapi/blob/main/README.md
 - README SHA: 7cb4a30108859a340e603f99aeb13d2de871bfe4
 - Manifests: .devcontainer/Dockerfile, cap/package.json, site/package.json, cap/apis/package.json, scripts/scraper/package.json, cap/app/galaxy/package.json
-- Sampled source files: cap/app/viewer/app.js, cap/@cds-models/_/index.js, cap/@cds-models/_/index.ts, cap/@cds-models/cds/outbox/index.js
+- Sampled source files: cap/app/viewer/app.js, cap/@cds-models/_/index.js, cap/@cds-models/_/index.ts, cap/@cds-models/AICore/index.js
 - Git tree state: captured
-- Evidence fingerprint: f65c9c09ab522daf02f5e2265f9e1f873b1dda5bd70e906cd6f4d5e265c65cff
+- Evidence fingerprint: 5087540738a3363b77491571456b4a11c399473aca2a9b9dd10ff9fb5c534c8e
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:32:03+00:00
+- Captured: 2026-12-21T00:20:11+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,8 +83,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 204
 - Forks at capture: 85
-- Last updated: 2026-12-02T23:45:58Z
-- Last pushed: 2026-12-10T09:05:18Z
+- Last updated: 2026-12-15T15:16:22Z
+- Last pushed: 2026-12-15T16:18:36Z
 - Topics: azure, azure-communication-services, communication-application, fluent-ui, microsoft, react, storybook
 
 ## Required manual review

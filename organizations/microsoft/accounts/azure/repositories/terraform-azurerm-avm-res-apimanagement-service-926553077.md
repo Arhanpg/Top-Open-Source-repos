@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-apimanagement-service](https://github.com/Azure/terraform-azurerm-avm-res-apimanagement-service)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-apimanagement-service/blob/main/README.md)
-- README blob SHA: 1f9a8a5df0e93c1a6442a94fc28eb67d7c5acb4f
-- README bytes captured: 57771
+- README blob SHA: 145e8be589f476ddad63e07fb0e7e0c812939bab
+- README bytes captured: 57821
 - README truncated at capture limit: False
 - Repository ID: 926553077
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:05:48+00:00
+- Captured: 2026-12-21T02:51:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 119,864 |
+| HCL | 119,914 |
 | PowerShell | 4,586 |
 
 ## Build and dependency manifest paths
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 3
+- Stars at capture: 4
 - Forks at capture: 19
-- Last updated: 2026-10-14T00:55:37Z
-- Last pushed: 2026-12-09T21:42:04Z
+- Last updated: 2026-12-13T17:07:34Z
+- Last pushed: 2026-12-17T21:01:03Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

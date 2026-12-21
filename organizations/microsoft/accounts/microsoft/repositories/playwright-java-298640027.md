@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:15:12+00:00
+- Captured: 2026-12-21T03:31:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1578
+- Stars at capture: 1579
 - Forks at capture: 313
-- Last updated: 2026-12-08T22:55:49Z
-- Last pushed: 2026-12-11T19:09:22Z
+- Last updated: 2026-12-19T23:38:06Z
+- Last pushed: 2026-12-18T12:31:53Z
 - Topics: java, playwright
 
 ## Required manual review

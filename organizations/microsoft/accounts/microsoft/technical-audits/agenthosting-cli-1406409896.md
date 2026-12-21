@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:36:18+00:00
+- Generated: 2026-12-21T03:52:13+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C#, TypeScript, PowerShell
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @azure/msal-node, esbuild, js-yaml, markdown-it
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/AgentHostCli.Conformance/ts-oracle/package.json, .github/plugins/msagent-assistant/scripts/package.json
 - Sampled source files: .github/plugins/msagent-assistant/extensions/copilot-studio-chat/app.js, .github/plugins/msagent-assistant/scripts/src/add-skill.js, .github/plugins/msagent-assistant/scripts/src/build-canvas-markdown.js, .github/plugins/msagent-assistant/scripts/src/convert-actions-to-tools.js
 - Git tree state: captured
-- Evidence fingerprint: 05b1b7019290390c52f99089a1a61e4eff9773ea1b1953cb8996ae2905736b1e
+- Evidence fingerprint: 9626ff8414a871f4d2d2b22f99ae5890bf4f0391857cc23601b751bbbf854736
 
 ## Unverified / unknown
 

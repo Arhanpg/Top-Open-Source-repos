@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:27:48+00:00
+- Captured: 2026-12-21T02:58:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 60,324 |
+| HCL | 60,350 |
 | Shell | 1,654 |
 
 ## Build and dependency manifest paths
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 23
 - Last updated: 2026-11-06T00:49:21Z
-- Last pushed: 2026-12-09T22:15:41Z
+- Last pushed: 2026-12-18T19:23:38Z
 - Topics: avm, azure-verified-modules, canary
 
 ## Required manual review

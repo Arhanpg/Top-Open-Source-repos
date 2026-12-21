@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+An enterprise-level Layer-1 blockchain specifically designed for financial institutions and the payment industry
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:34:00+00:00
+- Captured: 2026-12-21T00:47:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,11 +69,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1
+- Stars at capture: 2
 - Forks at capture: 0
-- Last updated: 2026-12-10T13:24:24Z
-- Last pushed: 2026-12-09T21:03:27Z
-- Topics: Not supplied
+- Last updated: 2026-12-17T15:54:53Z
+- Last pushed: 2026-12-14T15:17:58Z
+- Topics: cryptocurrencies, ledger, tokenization
 
 ## Required manual review
 

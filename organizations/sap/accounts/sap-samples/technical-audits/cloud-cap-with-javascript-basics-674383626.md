@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:09:12+00:00
+- Generated: 2026-12-21T03:56:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, app/package.json
 - Sampled source files: app/resources/common/index.js, srv/server.js, app/admin-books/webapp/Component.js, app/browse/webapp/Component.js
 - Git tree state: captured
-- Evidence fingerprint: 2cd5b133e8804645019ff9b79a7a41530c92cb714c86740722bde78a152c56bf
+- Evidence fingerprint: c788af47385bbc83e6e3e4e080ac8257a2273a3cdb9d89d9554452cd1421c53a
 
 ## Unverified / unknown
 

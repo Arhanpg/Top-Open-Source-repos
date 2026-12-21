@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-quick-control](https://github.com/aws-samples/sample-quick-control)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-quick-control/blob/main/README.md)
-- README blob SHA: 0248b9e16fa3e5a33b1d19191a3f5c9d2df4d520
-- README bytes captured: 21669
+- README blob SHA: ca6f1a85a832230059d2fa4d9129c34da5c64bab
+- README bytes captured: 28603
 - README truncated at capture limit: False
 - Repository ID: 1331933796
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T10:41:49+00:00
+- Captured: 2026-12-21T00:40:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -43,6 +43,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - ── Desktop: make sure it runs with the debug port → ask a question → screenshot ──
 - ── Web: one command brings up the persistent-profile instance ──
 - ── Drive the web channel (the session persists; restarting the instance needs no re-login) ──
+- 🧱 Content pipeline: HTML portal → Space → App
 - 📦 Optional: install as a Claude Code Skill
 - 1. Clone wherever you keep code (any path works)
 - 2. Symlink it into the skills directory
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - 5. Delete the clone itself
 - 🔐 Security
 - 🤝 Contributing
-- 📜 License
 
 ## README section evidence excerpts
 
@@ -84,12 +84,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 134,318 |
+| Python | 303,178 |
+| Makefile | 1,687 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
+- Makefile (capture: captured)
 - pyproject.toml (capture: captured) — dependency clues: playwright, pytest, ruff
 
 - Manifest scan truncated by GitHub: False
@@ -101,10 +103,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 34
+- Stars at capture: 36
 - Forks at capture: 1
-- Last updated: 2026-12-04T15:50:12Z
-- Last pushed: 2026-11-04T13:44:26Z
+- Last updated: 2026-12-07T16:20:09Z
+- Last pushed: 2026-12-17T06:38:12Z
 - Topics: amazon-quick, automation, browser-automation, cdp, chrome-devtools-protocol, macos, python, sample-code, uv
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:45:33+00:00
+- Captured: 2026-12-21T02:58:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -114,10 +114,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 941
+- Stars at capture: 944
 - Forks at capture: 99
-- Last updated: 2026-12-12T16:31:59Z
-- Last pushed: 2026-12-11T12:43:15Z
+- Last updated: 2026-12-18T05:54:31Z
+- Last pushed: 2026-12-16T23:28:30Z
 - Topics: ai, api-gateway, arm-deployments, asp-net-core, azure, bicep, cloud-computing, cloud-computing-service, csharp, docker, gateway, infrastructure-as-code, kubernetes, llm, mcp, powershell, restful-api
 
 ## Required manual review

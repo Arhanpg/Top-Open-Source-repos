@@ -6,8 +6,8 @@
 - Repository: [google/earthengine-catalog](https://github.com/google/earthengine-catalog)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/earthengine-catalog/blob/main/README.md)
-- README blob SHA: 5707d96a76e41cee21590b635909a46bfb88ba72
-- README bytes captured: 3415
+- README blob SHA: af223b9e06e170055b15887dfb6500c491590c80
+- README bytes captured: 3128
 - README truncated at capture limit: False
 - Repository ID: 500527746
 - Evidence state: evidence captured; manual review pending
@@ -23,18 +23,17 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:47:02+00:00
+- Captured: 2026-12-21T01:33:26+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Copyright 2019 The Google If you'd like to
+> Copyright 2019 The Google
 
 ### README headings
 
 - Google Earth Engine Public Data Catalog
 - Quick links
 - STAC and Jsonnet
-- Local Install Instructions
 - Non-commercial datasets
 - Share-alike datasets
 - Other Earth Engine Github repositories
@@ -47,17 +46,13 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 > Copyright 2019 The Google
 
-### Getting started and usage: Local Install Instructions
-
-> If you'd like to
-
 ## GitHub language statistics
 
 GitHub's Languages API reports detected source-code bytes. It does not identify frameworks or architecture by itself.
 
 | Language | Bytes |
 |---|---:|
-| Jsonnet | 24,150,084 |
+| Jsonnet | 24,154,746 |
 | Python | 735,542 |
 | Starlark | 14,949 |
 
@@ -77,10 +72,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 148
+- Stars at capture: 150
 - Forks at capture: 116
-- Last updated: 2026-11-25T03:55:17Z
-- Last pushed: 2026-12-12T16:00:22Z
+- Last updated: 2026-12-18T02:15:44Z
+- Last pushed: 2026-12-19T00:12:51Z
 - Topics: earthengine, jsonnet, stac
 
 ## Required manual review

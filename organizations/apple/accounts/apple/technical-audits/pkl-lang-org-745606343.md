@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:07:06+00:00
+- Generated: 2026-12-21T04:08:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, package.json, buildSrc/build.gradle.kts, pkl-html-highlighter/Cargo.toml
 - Sampled source files: pkl-html-highlighter/src/main.rs, src/feed/index.ts, src/highlighter/index.ts, src/macros/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 329ee32d4cbf666761bef6ec3d1f371163810dca0da1568c8ff919d4bb23437a
+- Evidence fingerprint: c6c3239af2534aa721ed9914bf80acc430ee22c862e216041f6cca5045669fb6
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T07:56:04+00:00
+- Generated: 2026-12-21T03:45:09+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, hack/Makefile, components/operator/Dockerfile, components/operator/Makefile, components/registry-init/Dockerfile
 - Sampled source files: components/operator/main.go, .github/scripts/create-changelog.sh, .github/scripts/create-draft-release.sh, .github/scripts/publish-release.sh
 - Git tree state: captured
-- Evidence fingerprint: 3c1537f03f18177caa2e2165f2505bf7ae11336faf39a2d275a5c984af0e5b13
+- Evidence fingerprint: 71da1b46557bb9853f9135f115f4c37b3b177243cd7663f4cf90059e9cdb2ab7
 
 ## Unverified / unknown
 

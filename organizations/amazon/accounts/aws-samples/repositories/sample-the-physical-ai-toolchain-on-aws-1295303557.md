@@ -15,7 +15,7 @@
 
 ## Upstream description
 
-No GitHub description supplied.
+AWS sample toolchain for Physical AI: simulate, train and validate robot policies with NVIDIA and open-source tools.
 
 This is repository-owner metadata, not an independently verified technical summary.
 
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:38:21+00:00
+- Captured: 2026-12-21T01:12:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,11 +91,11 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 74
-- Forks at capture: 29
-- Last updated: 2026-12-09T15:16:34Z
-- Last pushed: 2026-12-12T01:34:15Z
-- Topics: Not supplied
+- Stars at capture: 77
+- Forks at capture: 31
+- Last updated: 2026-12-17T16:58:12Z
+- Last pushed: 2026-12-18T16:39:32Z
+- Topics: embodied-ai, physical-ai, physics-simulation, robotics, robotics-simulation
 
 ## Required manual review
 

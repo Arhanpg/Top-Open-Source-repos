@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-05T14:57:54+00:00'
-evidence_fingerprint: e3b25d9bfb1be5990f1a90eaee11ac172087c14390350cd64bfc06b694cfe01a
+generated_at: '2026-12-21T03:57:48+00:00'
+evidence_fingerprint: 33bf2ee3b018b7fe80888450a8f933bcd956e57df0f26cc8bbfa37b17ecb840f
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-15T00:27:25Z'
+  pushed_at: '2026-12-19T02:02:55Z'
   stars: 71
   readme_url: https://github.com/aws/amazon-redshift-jdbc-driver/blob/master/README.md
   readme_path: README.md
-  readme_sha: 7bd19e90a3b779d15f5fba1e51e08ab1e457e29f
+  readme_sha: a57edb81cdbe0c4d21414c4c65cb8dd33c638ff6
   manifest_paths:
   - build.gradle
   - pom.xml
@@ -29,7 +29,7 @@ repository_metadata:
   - src/main/java/com/amazon/redshift/core/BaseQueryKey.java
   repository_tree:
     status: captured
-    sha: 0a58e8e16b8c54e0a16ba4aaa7d7a36b25643806
+    sha: d6f49b9837bb9737adb370198d9132b8b50e0c47
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -118,8 +118,8 @@ analysis:
   - 'Installation and Configuration of Driver: See Amazon Redshift JDBC Driver Installation and Configuration Guide
     for more information.'
   - 'Installation and Configuration of Driver: Here are download links for the latest release:'
-  - 'Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.0/redshift-jdbc42-2.3.0.jar'
-  - 'Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.0/redshift-jdbc42-2.3.0.zip'
+  - 'Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.1/redshift-jdbc42-2.3.1.jar'
+  - 'Installation and Configuration of Driver: * https://s3.amazonaws.com/redshift-downloads/drivers/jdbc/2.3.1/redshift-jdbc42-2.3.1.zip'
   - 'Installation and Configuration of Driver: It also available on Maven Central, groupId: com.amazon.redshift
     and artifactId: redshift-jdbc42.'
   limitations:
@@ -132,23 +132,23 @@ evidence_sources:
 - type: README
   url: https://github.com/aws/amazon-redshift-jdbc-driver/blob/master/README.md
   path: README.md
-  blob_sha: 7bd19e90a3b779d15f5fba1e51e08ab1e457e29f
+  blob_sha: a57edb81cdbe0c4d21414c4c65cb8dd33c638ff6
   retrieved: true
 - type: manifest
   path: build.gradle
-  blob_sha: 532cf0e864a1e9b0aff6f1b0593f7195d0df234c
+  blob_sha: 6dc64abbc6bca2e9485beb85ced3de643e4b46df
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: eb6e0e1de1df59a574afa9a88e1d62bf0d0253e3
+  blob_sha: b22e0c9de0f776d72e5932c8cbda2a8e78da54a7
   retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 2914371
+    Java: 2958948
     Shell: 2418
 - type: Git tree
   status: captured
-  sha: 0a58e8e16b8c54e0a16ba4aaa7d7a36b25643806
+  sha: d6f49b9837bb9737adb370198d9132b8b50e0c47
   truncated: false
 - type: source_file
   path: src/main/java-templates/com/amazon/redshift/util/BuildInfo.java

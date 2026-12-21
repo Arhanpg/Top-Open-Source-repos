@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-network-applicationgateway](https://github.com/Azure/terraform-azurerm-avm-res-network-applicationgateway)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-network-applicationgateway/blob/main/README.md)
-- README blob SHA: 6a7a31e957035552c26f5a227f087827594766fc
-- README bytes captured: 67490
+- README blob SHA: a377e52ec9c47a3dafedbdea4f6c254210377733
+- README bytes captured: 68289
 - README truncated at capture limit: False
 - Repository ID: 695069999
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:19:24+00:00
+- Captured: 2026-12-21T03:02:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 238,830 |
+| HCL | 245,222 |
 
 ## Build and dependency manifest paths
 
@@ -100,7 +100,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 16
 - Forks at capture: 36
 - Last updated: 2026-11-09T14:49:01Z
-- Last pushed: 2026-12-09T22:57:41Z
+- Last pushed: 2026-12-17T21:01:10Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

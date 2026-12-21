@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-app-containerapp](https://github.com/Azure/terraform-azurerm-avm-res-app-containerapp)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-app-containerapp/blob/main/README.md)
-- README blob SHA: 72e28626ea793cdaaf018c743fcaa0c72deda61c
-- README bytes captured: 64720
+- README blob SHA: 2f9ad98e3f0415f001336465ba1fb7d8254ad037
+- README bytes captured: 64841
 - README truncated at capture limit: False
 - Repository ID: 722742064
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:07:24+00:00
+- Captured: 2026-12-21T02:51:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 182,254 |
+| HCL | 182,375 |
 
 ## Build and dependency manifest paths
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 14
 - Forks at capture: 26
 - Last updated: 2026-11-02T17:31:59Z
-- Last pushed: 2026-12-09T21:43:06Z
+- Last pushed: 2026-12-18T21:42:36Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

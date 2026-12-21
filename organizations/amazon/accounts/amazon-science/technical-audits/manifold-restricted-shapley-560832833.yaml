@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T03:50:12+00:00'
+evidence_fingerprint: 0619558376d55ddd279b1573235f2455ea811cdbfbb6a6c6d7a4fc93619021c0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/manifold-restricted-shapley
+  repository_id: 560832833
+  url: https://github.com/amazon-science/manifold-restricted-shapley
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-06T21:53:38Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/manifold-restricted-shapley/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d3623ff2babe346cf545f689dc8810748e465512
+  manifest_paths:
+  - OODShapley/requirements.txt
+  source_files_inspected:
+  - OODShapley/main.py
+  - OODShapley/conditional_expectation/shapley_calculations.py
+  - OODShapley/conditional_shap_library_comparison.py
+  - OODShapley/density_exp.py
+  repository_tree:
+    status: captured
+    sha: a72cec9b547ef905426c92ae2a77dc18b0765eb8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: By Muhammad Faaiz Taufiq, Patrick Blöbaum, Lenon Minorics.
+  why_used: By Muhammad Faaiz Taufiq, Patrick Blöbaum, Lenon Minorics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - shap
+    - sklearn
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: OODShapley/main.py,
+    OODShapley/conditional_expectation/shapley_calculations.py, OODShapley/conditional_shap_library_comparison.py,
+    OODShapley/density_exp.py'
+  setup_and_usage:
+  - 'Installation: To install this package, run the following command:'
+  - 'Installation: pip install -r requirements.txt'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/manifold-restricted-shapley/blob/main/README.md
+  path: README.md
+  blob_sha: d3623ff2babe346cf545f689dc8810748e465512
+  retrieved: true
+- type: manifest
+  path: OODShapley/requirements.txt
+  blob_sha: df1d34113364814e0ecf13918f65216055c6bc4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 5185549
+    Python: 159288
+- type: Git tree
+  status: captured
+  sha: a72cec9b547ef905426c92ae2a77dc18b0765eb8
+  truncated: false
+- type: source_file
+  path: OODShapley/main.py
+  blob_sha: 5e9269b4fa910b6b9cbae3081f8098d60ae401f7
+  retrieved: true
+- type: source_file
+  path: OODShapley/conditional_expectation/shapley_calculations.py
+  blob_sha: e6a91eaa3d7cfa61bf0d26f3ed6cfab643d900df
+  retrieved: true
+- type: source_file
+  path: OODShapley/conditional_shap_library_comparison.py
+  blob_sha: a55bcf5c7457699ef7026598c402a6b73b550bcc
+  retrieved: true
+- type: source_file
+  path: OODShapley/density_exp.py
+  blob_sha: bd6acfcaeaef5ade6292a09b129ed56d6aa95cb4
+  retrieved: true

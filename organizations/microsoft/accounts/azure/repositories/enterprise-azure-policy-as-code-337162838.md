@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:44:25+00:00
+- Captured: 2026-12-21T00:51:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,9 +67,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 560
-- Forks at capture: 333
+- Forks at capture: 335
 - Last updated: 2026-12-01T02:56:45Z
-- Last pushed: 2026-12-11T10:23:05Z
+- Last pushed: 2026-12-15T21:24:55Z
 - Topics: azure, azure-pipeline, azure-policy, devops, infrastructure-as-code, policy
 
 ## Required manual review

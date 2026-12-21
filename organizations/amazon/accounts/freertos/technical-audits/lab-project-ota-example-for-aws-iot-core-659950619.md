@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T21:12:49+00:00
+- Generated: 2026-12-21T03:51:32+00:00
 
 ## Project purpose
 
-> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project, provided for demonstration and evaluation purposes only, and should not be used in production.
+> ⚠️ **Disclaimer:** This repository is a FreeRTOS Labs reference project. It receives limited support and, because of its incomplete nature, may contain functional bugs or vulnerabilities. We will patch reported security issues. See SECURITY.md for more information, and evaluate the code carefully before using it in production.
 
 ## Why this project is used
 
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/FreeRTOS/Lab-Project-ota-example-for-AWS-IoT-Core/blob/main/README.md
-- README SHA: f11c2f5b8f84fcf4ee590b213a0871af9391a828
+- README SHA: 4370fcc735310f2133a8d56c9a5391f1fc2479a9
 - Manifests: CMakeLists.txt
 - Sampled source files: demo/ota-Agent-Orchestrator/main.c, demo/simple-Ota-Orchestrator/main.c, lib/mqtt_wrapper/mqtt_wrapper.c, lib/mqtt_wrapper/mqtt_wrapper.h
 - Git tree state: captured
-- Evidence fingerprint: 07b2578648e0edfeda04379c7b820cb8da198998ff60f70bdbbd57246b1965ae
+- Evidence fingerprint: 1427cff5b9a168d725620e8371534d276b5aac286c4b818921b49d5b78a08420
 
 ## Unverified / unknown
 

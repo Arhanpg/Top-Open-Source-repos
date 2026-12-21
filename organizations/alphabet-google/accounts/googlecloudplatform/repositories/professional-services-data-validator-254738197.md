@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/professional-services-data-validator](https://github.com/GoogleCloudPlatform/professional-services-data-validator)
 - Default branch: develop
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/professional-services-data-validator/blob/develop/README.md)
-- README blob SHA: d787a439192dfddbff696662bb69d5f46fdf183d
-- README bytes captured: 55292
+- README blob SHA: 4a1eacd598f14b60896ba31ab31ea28f05e36621
+- README bytes captured: 55693
 - README truncated at capture limit: False
 - Repository ID: 254738197
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:25:49+00:00
+- Captured: 2026-12-21T00:01:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,10 +80,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,658,454 |
+| Python | 1,659,048 |
 | TSQL | 61,739 |
 | PLSQL | 42,929 |
-| Shell | 7,717 |
+| Shell | 7,707 |
 | HCL | 2,694 |
 
 ## Build and dependency manifest paths
@@ -107,9 +107,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 539
-- Forks at capture: 188
+- Forks at capture: 190
 - Last updated: 2026-12-08T02:25:56Z
-- Last pushed: 2026-12-10T18:48:15Z
+- Last pushed: 2026-12-17T16:42:47Z
 - Topics: Not supplied
 
 ## Required manual review

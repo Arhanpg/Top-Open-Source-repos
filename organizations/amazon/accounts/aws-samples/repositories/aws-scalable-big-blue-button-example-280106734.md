@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-scalable-big-blue-button-example](https://github.com/aws-samples/aws-scalable-big-blue-button-example)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/aws-scalable-big-blue-button-example/blob/main/README.md)
-- README blob SHA: 7cf60d4d26e60fc615cd7804d58c33ee08af9b1b
-- README bytes captured: 26151
+- README blob SHA: 998c21a19ad647d5137d0661f6e25e50054a59f4
+- README bytes captured: 12552
 - README truncated at capture limit: False
 - Repository ID: 280106734
 - Evidence state: evidence captured; manual review pending
@@ -23,62 +23,39 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-03T12:26:14+00:00
+- Captured: 2026-12-21T02:14:18+00:00
 
 ### Short excerpt (up to 300 words)
 
-> ***Status:** Work-in-progress. Please create Just a few steps To run the automated, See CONTRIBUTING for more
+> From the repository root: Only the load balancers,
 
 ### README headings
 
-- **Scalable Big Blue Button Video Conference Example**
-- Summary
-- High-Level architecture
-- EC2 based deployment - architecture
-- Serverless based deployment - architecture
-- Disclaimer
-- Table of Contents
-- Getting started
-- Prerequisites
-- Parameters
-- Deployment
-- Automatic
-- Step-by-step
-- Logging into the Big Blue Button:
-- Template structure and deployment workflow
-- Main templates
-- Nested templates
-- Custom scripts
-- Configuration adjustments (diffs from the defaults)
-- Customizing your Big Blue Button deployment
-- Integrating with Learning Management Systems
-- Code updates
-- Versioning
-- Troubleshooting common errors
-- Resources
-- Security
-- License
-- 3rd party Licensing
+- Scalable BigBlueButton on AWS
+- Who it is for
+- What it deploys
+- CDK or Terraform
+- Before you start
+- Quick start with the CDK
+- Quick start with Terraform
+- Tear down
+- Costs
+- Security model
+- Documentation
+- History
+- Licence
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Introduction
+### Getting started and usage: Quick start with the CDK
 
-> ***Status:** Work-in-progress. Please create
+> From the repository root:
 
-### Getting started and usage: Getting started
+### Limitations and security: Security model
 
-> Just a few steps
-
-### Technology and requirements: Prerequisites
-
-> To run the automated,
-
-### Limitations and security: Security
-
-> See CONTRIBUTING for more
+> Only the load balancers,
 
 ## GitHub language statistics
 
@@ -86,16 +63,24 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Shell | 63,987 |
+| TypeScript | 2,943,520 |
+| HCL | 966,863 |
+| JavaScript | 391,615 |
+| Ruby | 14,861 |
+| Dockerfile | 863 |
+| Go Template | 275 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- acceptance/Dockerfile (capture: captured)
+- acceptance/package.json (capture: captured) — dependency clues: @aws-sdk/client-auto-scaling, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch, @aws-sdk/client-cloudwatch-logs, @aws-sdk/client-ec2, @aws-sdk/client-ecs, @aws-sdk/client-secrets-manager, @aws-sdk/client-service-quotas, @types/node, ajv, playwright, typescript
+- automation/package.json (capture: captured) — dependency clues: @aws-sdk/client-auto-scaling, @aws-sdk/client-cloudformation, @aws-sdk/client-cloudwatch, @aws-sdk/client-ec2, @aws-sdk/client-ecs, @aws-sdk/client-elastic-load-balancing-v2, @aws-sdk/client-iam, @aws-sdk/client-lambda, @aws-sdk/client-rds-data, @aws-sdk/client-secrets-manager, @aws-sdk/client-sns, @aws-sdk/client-sqs, @smithy/signature-v4, @types/node, esbuild, typescript
+- cdk/package.json (capture: captured) — dependency clues: @types/jest, @types/node, ajv, aws-cdk, aws-cdk-lib, cdk-nag, constructs, jest, ts-jest, tsx, typescript
 
 - Manifest scan truncated by GitHub: False
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -105,8 +90,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT-0
 - Stars at capture: 55
 - Forks at capture: 46
-- Last updated: 2026-11-11T08:10:07Z
-- Last pushed: 2024-12-05T23:11:42Z
+- Last updated: 2026-12-16T10:41:41Z
+- Last pushed: 2026-12-16T14:38:12Z
 - Topics: autoscaling, aws, bigbluebutton, cloudformation, container, ec2, ecs, education, efs, greenlight, opensource, scalability, scalelite, video-recording, webinar
 
 ## Required manual review

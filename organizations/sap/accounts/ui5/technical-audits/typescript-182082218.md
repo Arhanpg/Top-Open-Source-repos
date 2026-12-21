@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:05:12+00:00
+- Generated: 2026-12-21T03:57:02+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: TypeScript, JavaScript, HTML
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @changesets/changelog-github, @changesets/cli, @commitlint/cli, @commitlint/config-conventional, @definitelytyped/dtslint, @definitelytyped/eslint-plugin, @eslint/eslintrc, @eslint/js, @microsoft/api-extractor, @openui5/types, @types/hjson, @types/jest, @types/jquery, @types/lodash, @types/node, @types/openui5, @types/qunit, @types/sanitize-html, @types/urijs, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @ui5/cli, @ui5/dts-generator, @ui5/linter, @ui5/logger, argparse, chai, copyfiles, cz-conventional-changelog, del-cli, es-main, eslint, fs-extra, globals, hjson, http-server, husky, jest, lint-staged, lodash, lodash.combinations, loglevel, marked, mocha, node-fetch, npm-run-all2, prettier, resolve, sanitize-html, semver, shx, strip-json-comments, ts-jest, typedoc, typedoc-plugin-markdown, typescript, typescript-eslint, ui5-middleware-livereload, ui5-middleware-simpleproxy, ui5-tooling-transpile, yargs
+- Dependency names: @changesets/changelog-github, @changesets/cli, @commitlint/cli, @commitlint/config-conventional, @eslint/eslintrc, @eslint/js, @microsoft/api-extractor, @openui5/types, @types/hjson, @types/jest, @types/jquery, @types/lodash, @types/node, @types/qunit, @types/sanitize-html, @types/urijs, @types/yargs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, @ui5/cli, @ui5/dts-generator, @ui5/linter, @ui5/logger, argparse, chai, copyfiles, cz-conventional-changelog, del-cli, es-main, eslint, fs-extra, globals, hjson, http-server, husky, jest, lint-staged, lodash, lodash.combinations, loglevel, marked, mocha, node-fetch, npm-run-all2, prettier, sanitize-html, semver, shx, strip-json-comments, ts-jest, typedoc, typedoc-plugin-markdown, typescript, typescript-eslint, ui5-middleware-livereload, ui5-middleware-simpleproxy, ui5-tooling-transpile, yargs
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -53,7 +53,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/dts-generator/package.json, packages/ts-interface-generator/package.json, scripts/generate-api-docs/package.json, test-packages/openui5-snapshot-test/package.json, test-packages/typed-json-model/package.json
 - Sampled source files: packages/dts-generator/src/index.ts, packages/dts-generator/src/checkCompile/check-compile.ts, packages/dts-generator/src/checkCompile/diagnostic-analysis.ts, packages/dts-generator/src/checkCompile/ignore-check.ts
 - Git tree state: captured
-- Evidence fingerprint: ed8ca62957e8c5972d9d32ea363817393469dcd62c6df4292342062da73ba2a8
+- Evidence fingerprint: a1189c3dc9b6bd4f25b0f545890f44cf40668995bb4afd1082e2af53767491fb
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:08:42+00:00
+- Generated: 2026-12-21T03:49:09+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No setup information established.
 - Manifests: package.json, .github/workflows/cspell/package.json, .github/workflows/workflow-security/package.json, .github/workflows/wrangler/package.json
 - Sampled source files: src/components/Editor/core/index.ts, src/plugins/asset-types/index.js, src/plugins/docs-feed-generator/index.js, src/plugins/drawio-resources/index.js
 - Git tree state: captured
-- Evidence fingerprint: 3fe116e916a52b9ca7ed3231aef76dfe56b100c90a0ad190f009749f577d6a19
+- Evidence fingerprint: 26c3c4924e28a185bf8b4e150da8d1902b8a9d151ce6f5cb39af2d4162ffea09
 
 ## Unverified / unknown
 

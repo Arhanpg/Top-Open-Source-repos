@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-25T01:23:18+00:00
+- Captured: 2026-12-21T00:25:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,15 +50,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C | 2,048,626 |
-| C++ | 329,412 |
-| Python | 297,149 |
+| C | 2,060,852 |
+| C++ | 329,429 |
+| Python | 297,197 |
 | JavaScript | 202,072 |
 | Kotlin | 173,079 |
 | Jupyter Notebook | 110,253 |
 | HTML | 108,204 |
-| Starlark | 39,836 |
-| Makefile | 18,821 |
+| Starlark | 43,259 |
+| Makefile | 21,454 |
 | CSS | 5,330 |
 | CMake | 992 |
 
@@ -77,14 +77,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: True
+- Archived: False
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 110
-- Forks at capture: 18
-- Last updated: 2026-11-22T23:14:35Z
-- Last pushed: 2024-08-27T19:32:37Z
+- Stars at capture: 112
+- Forks at capture: 20
+- Last updated: 2026-12-17T04:32:08Z
+- Last pushed: 2026-12-17T03:58:08Z
 - Topics: audio, haptics, speech, tactile
 
 ## Required manual review

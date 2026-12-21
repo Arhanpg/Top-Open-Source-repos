@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/nim-anywhere](https://github.com/NVIDIA/nim-anywhere)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/nim-anywhere/blob/main/README.md)
-- README blob SHA: 2583b49b60b41b38faf0bd6c6537fb76fbb15adc
-- README bytes captured: 37691
+- README blob SHA: ac5e6d58132d4a16c7cf37c122680545ab806a86
+- README bytes captured: 45163
 - README truncated at capture limit: False
 - Repository ID: 528073285
 - Evidence state: evidence captured; manual review pending
@@ -23,14 +23,20 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:03:10+00:00
+- Captured: 2026-12-21T01:05:06+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The summary file contains This project is designed It is typically good
+> **Archived: NVIDIA AI Workbench This project is designed It is typically good
 
 ### README headings
 
+- Migration Instructions
+- Prepare Your Project
+- Recreate Your Environment
+- Connect to Remote Environments
+- Verify Your Migration
+- Develop Utilities and an Agent Skill
 - NVIDIA NIM Anywhere [![Clone Me with AI Workbench](https://img.shields.io/badge/Open_In-AI_Workbench-76B900)](https://ngc.nvidia.com/open-ai-workbench/aHR0cHM6Ly9naXRodWIuY29tL05WSURJQS9uaW0tYW55d2hlcmUK)
 - Quick-start
 - Generate your NGC Personal Key
@@ -55,20 +61,14 @@ This is repository-owner metadata, not an independently verified technical summa
 - ENV Variables: APP_REDIS_DSN
 - Type: string
 - Chat Frontend config schema
-- The URL to the chain on the chain server.
-- ENV Variables: APP_CHAIN_URL
-- Type: string
-- The url prefix when this is running behind a proxy.
-- ENV Variables: PROXY_PREFIX, APP_PROXY_PREFIX
-- Type: string
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Project overview: Summary file
+### Project overview: Introduction
 
-> The summary file contains
+> **Archived: NVIDIA AI Workbench
 
 ### Getting started and usage: Install AI Workbench
 
@@ -108,14 +108,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 289
+- Stars at capture: 288
 - Forks at capture: 116
-- Last updated: 2026-11-21T21:44:28Z
-- Last pushed: 2026-09-03T20:32:50Z
+- Last updated: 2026-12-17T16:44:53Z
+- Last pushed: 2026-12-17T16:43:34Z
 - Topics: genai, langchain, lcel, llama, llama3, llm, nim, nvidia, nvwb-project, rag
 
 ## Required manual review

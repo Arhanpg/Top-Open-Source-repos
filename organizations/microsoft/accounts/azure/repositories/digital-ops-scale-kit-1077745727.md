@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:42:01+00:00
+- Captured: 2026-12-21T00:45:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,7 +57,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 7,567,555 |
+| Python | 7,568,585 |
 | PowerShell | 440,298 |
 | Bicep | 301,006 |
 | Shell | 55,043 |
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 7
 - Forks at capture: 10
 - Last updated: 2026-12-03T17:56:11Z
-- Last pushed: 2026-12-12T00:59:33Z
+- Last pushed: 2026-12-17T18:43:18Z
 - Topics: arm-templates, azure, bicep, digital-operations, fleet-deployment, iot-operations, orchestration, site-mgmt
 
 ## Required manual review

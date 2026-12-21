@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T22:00:31+00:00'
-evidence_fingerprint: c92ecf52beda740f7f83802af1280e915a0e9c6dafbe3314f8cef0bd289dfa44
+generated_at: '2026-12-21T04:03:49+00:00'
+evidence_fingerprint: a43c9496ae08805a03d93f5cdb69f50c8538009265022a2fc4f47fd8fee90cda
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T07:36:24Z'
+  pushed_at: '2026-12-19T19:18:24Z'
   stars: 36
   readme_url: https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md
   readme_path: README.md
-  readme_sha: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
+  readme_sha: fde5caa529b23df0746369646e3c6f95ebfd25d4
   manifest_paths:
   - thvv/eval/requirements.txt
   - thvv/perf/requirements.txt
@@ -29,7 +29,7 @@ repository_metadata:
   - thvv/eval/scripts/cache_stats.py
   repository_tree:
     status: captured
-    sha: ba937a7488a1dd62d14fb788c54bc2a20ac4cb70
+    sha: bb700272c200ddbefe14f69b3ebcbd6f5ca353b6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -54,6 +54,7 @@ analysis:
     - nltk
     - openai
     - openpyxl
+    - protobuf
     - pyarrow
     - pycocoevalcap
     - pycocotools
@@ -61,6 +62,7 @@ analysis:
     - python-dotenv
     - requests
     - rich
+    - sentencepiece
     - sseclient
     - tabulate
     - tenacity
@@ -87,7 +89,7 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md
   path: README.md
-  blob_sha: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
+  blob_sha: fde5caa529b23df0746369646e3c6f95ebfd25d4
   retrieved: true
 - type: manifest
   path: thvv/eval/requirements.txt
@@ -95,15 +97,15 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: thvv/perf/requirements.txt
-  blob_sha: 15a9dda960fe654f67351b6e3cac63b10da84e8e
+  blob_sha: 7d8345158bd6b5ae31effb79e28c1215b59e5e81
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 441795
-    Shell: 53481
+    Python: 456041
+    Shell: 54573
 - type: Git tree
   status: captured
-  sha: ba937a7488a1dd62d14fb788c54bc2a20ac4cb70
+  sha: bb700272c200ddbefe14f69b3ebcbd6f5ca353b6
   truncated: false
 - type: source_file
   path: thvv/cli.py

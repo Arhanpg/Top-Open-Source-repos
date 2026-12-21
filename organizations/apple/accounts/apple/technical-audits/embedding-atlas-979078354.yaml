@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:36:52+00:00'
-evidence_fingerprint: e7c12490c5d160ec3981bd3de4e3cbebe2d739f85b41df2ef10b513bcffe60cb
+generated_at: '2026-12-21T03:43:57+00:00'
+evidence_fingerprint: 8e175d330710a25c5d80a484f07fc60649f97788f93ff3b3914a7af56d2aeebe
 repository_metadata:
   company: Apple
   account: apple
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T01:26:10Z'
-  stars: 5075
+  pushed_at: '2026-12-17T00:49:56Z'
+  stars: 5082
   readme_url: https://github.com/apple/embedding-atlas/blob/main/README.md
   readme_path: README.md
   readme_sha: dff74cad5e7f66e6238f8e852ed3d32551ff18de
@@ -34,7 +34,7 @@ repository_metadata:
   - packages/density-clustering/density_clustering/src/lib.rs
   repository_tree:
     status: captured
-    sha: 5da0a39e14248c20c5f648c9365a439e4b57869c
+    sha: 911a111dabac2a2088ce9688b3e04264b8284494
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -52,10 +52,10 @@ analysis:
     - JavaScript
     - WGSL
     - HTML
+    - Vue
     - Jupyter Notebook
     - CSS
     - Shell
-    - Vue
     frameworks_and_libraries: []
     dependencies:
     - '@embedding-atlas/utils'
@@ -142,7 +142,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: packages/backend/pyproject.toml
-  blob_sha: 9f967955523ccdf1931477cd66d67a7adbbf1493
+  blob_sha: f4820d9b458a435b482a216a5fa270e947af31a7
   retrieved: true
 - type: manifest
   path: packages/component/package.json
@@ -150,20 +150,20 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    TypeScript: 1043827
+    TypeScript: 1049248
     Rust: 830592
     Svelte: 603537
     Python: 368102
-    JavaScript: 167636
+    JavaScript: 192801
     WGSL: 99312
     HTML: 35411
+    Vue: 17274
     Jupyter Notebook: 5698
     CSS: 4339
     Shell: 2923
-    Vue: 1560
 - type: Git tree
   status: captured
-  sha: 5da0a39e14248c20c5f648c9365a439e4b57869c
+  sha: 911a111dabac2a2088ce9688b3e04264b8284494
   truncated: false
 - type: source_file
   path: packages/backend/src/anywidget/index.ts

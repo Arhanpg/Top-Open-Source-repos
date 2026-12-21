@@ -6,8 +6,8 @@
 - Repository: [microsoft/durabletask-go](https://github.com/microsoft/durabletask-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/durabletask-go/blob/main/README.md)
-- README blob SHA: 7ee2f7c2a8ec2cdced10286763e1fc17640c42c0
-- README bytes captured: 51676
+- README blob SHA: 644f201d374e8ce700fef5c489e392dc628815ac
+- README bytes captured: 51909
 - README truncated at capture limit: False
 - Repository ID: 537192023
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:02:18+00:00
+- Captured: 2026-12-21T00:05:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 2,901,605 |
+| Go | 3,044,708 |
 | Shell | 2,386 |
 
 ## Build and dependency manifest paths
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 314
-- Forks at capture: 77
-- Last updated: 2026-12-11T21:57:35Z
-- Last pushed: 2026-12-11T18:17:22Z
+- Stars at capture: 316
+- Forks at capture: 78
+- Last updated: 2026-12-18T16:51:18Z
+- Last pushed: 2026-12-17T22:32:54Z
 - Topics: azure, durable, durable-agents, durable-entities, durable-execution, durable-task-scheduler, durable-workflows, durabletask
 
 ## Required manual review

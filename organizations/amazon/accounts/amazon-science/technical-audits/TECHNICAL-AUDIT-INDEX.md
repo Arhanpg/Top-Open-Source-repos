@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-20T23:05:51+00:00
+Updated: 2026-12-21T04:08:57+00:00
 
 ## Status counts
 
-- evidence_only: 361
+- evidence_only: 369
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -301,11 +301,19 @@ Updated: 2026-12-20T23:05:51+00:00
 | machine-translation-gender-eval-549159381 | evidence_only | [machine-translation-gender-eval-549159381.md](machine-translation-gender-eval-549159381.md) | [machine-translation-gender-eval-549159381.yaml](machine-translation-gender-eval-549159381.yaml) |
 | macro-1446763263 | evidence_only | [macro-1446763263.md](macro-1446763263.md) | [macro-1446763263.yaml](macro-1446763263.yaml) |
 | mada-optimizer-search-804580736 | evidence_only | [mada-optimizer-search-804580736.md](mada-optimizer-search-804580736.md) | [mada-optimizer-search-804580736.yaml](mada-optimizer-search-804580736.yaml) |
+| madisse-931848519 | evidence_only | [madisse-931848519.md](madisse-931848519.md) | [madisse-931848519.yaml](madisse-931848519.yaml) |
 | magid-814416683 | evidence_only | [magid-814416683.md](magid-814416683.md) | [magid-814416683.yaml](magid-814416683.yaml) |
+| majority-vote-paradigm-shift-1151979131 | evidence_only | [majority-vote-paradigm-shift-1151979131.md](majority-vote-paradigm-shift-1151979131.md) | [majority-vote-paradigm-shift-1151979131.yaml](majority-vote-paradigm-shift-1151979131.yaml) |
+| manifold-restricted-shapley-560832833 | evidence_only | [manifold-restricted-shapley-560832833.md](manifold-restricted-shapley-560832833.md) | [manifold-restricted-shapley-560832833.yaml](manifold-restricted-shapley-560832833.yaml) |
+| masked-diffusion-lm-626021474 | evidence_only | [masked-diffusion-lm-626021474.md](masked-diffusion-lm-626021474.md) | [masked-diffusion-lm-626021474.yaml](masked-diffusion-lm-626021474.yaml) |
 | massive-amr-791914895 | evidence_only | [massive-amr-791914895.md](massive-amr-791914895.md) | [massive-amr-791914895.yaml](massive-amr-791914895.yaml) |
+| mdns-facial-exp-501357246 | evidence_only | [mdns-facial-exp-501357246.md](mdns-facial-exp-501357246.md) | [mdns-facial-exp-501357246.yaml](mdns-facial-exp-501357246.yaml) |
 | mdseval-1058263483 | evidence_only | [mdseval-1058263483.md](mdseval-1058263483.md) | [mdseval-1058263483.yaml](mdseval-1058263483.yaml) |
 | memerag-956501191 | evidence_only | [memerag-956501191.md](memerag-956501191.md) | [memerag-956501191.yaml](memerag-956501191.yaml) |
 | meminsight-1056956799 | evidence_only | [meminsight-1056956799.md](meminsight-1056956799.md) | [meminsight-1056956799.yaml](meminsight-1056956799.yaml) |
+| meta-learning-the-difference-446625267 | evidence_only | [meta-learning-the-difference-446625267.md](meta-learning-the-difference-446625267.md) | [meta-learning-the-difference-446625267.yaml](meta-learning-the-difference-446625267.yaml) |
+| meta-q-learning-292380482 | evidence_only | [meta-q-learning-292380482.md](meta-q-learning-292380482.md) | [meta-q-learning-292380482.yaml](meta-q-learning-292380482.yaml) |
+| mezo-svrg-807204244 | evidence_only | [mezo-svrg-807204244.md](mezo-svrg-807204244.md) | [mezo-svrg-807204244.yaml](mezo-svrg-807204244.yaml) |
 | migrationbench-983765841 | evidence_only | [migrationbench-983765841.md](migrationbench-983765841.md) | [migrationbench-983765841.yaml](migrationbench-983765841.yaml) |
 | mile-897918884 | evidence_only | [mile-897918884.md](mile-897918884.md) | [mile-897918884.yaml](mile-897918884.yaml) |
 | mixtureofadapters-1022341466 | evidence_only | [mixtureofadapters-1022341466.md](mixtureofadapters-1022341466.md) | [mixtureofadapters-1022341466.yaml](mixtureofadapters-1022341466.yaml) |

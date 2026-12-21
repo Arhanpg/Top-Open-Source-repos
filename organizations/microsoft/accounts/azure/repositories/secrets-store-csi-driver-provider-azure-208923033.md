@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-01T06:13:07+00:00
+- Captured: 2026-12-21T02:16:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -90,8 +90,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 465
 - Forks at capture: 222
-- Last updated: 2026-11-24T23:05:29Z
-- Last pushed: 2026-11-25T00:14:30Z
+- Last updated: 2026-12-11T16:11:25Z
+- Last pushed: 2026-12-14T10:04:15Z
 - Topics: azure, azure-keyvault-provider, csi-driver, kubernetes, kubernetes-secrets, secrets-store-csi-driver
 
 ## Required manual review

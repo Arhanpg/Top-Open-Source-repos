@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:35:13+00:00
+- Captured: 2026-12-21T00:03:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -119,7 +119,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-09-11T21:04:01Z
-- Last pushed: 2026-12-11T01:59:34Z
+- Last pushed: 2026-12-16T18:09:32Z
 - Topics: agentic-ai, amazon-bedrock, amazon-bedrock-agentcore, aws-cdk, cedar-policy, multi-tenancy, rag, sample-code, strands-agents, tenant-isolation
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:16:06+00:00
+- Captured: 2026-12-21T01:09:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,19 +74,19 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 3,623,046 |
-| HTML | 3,405,682 |
-| TypeScript | 1,324,856 |
-| CSS | 323,204 |
-| PowerShell | 68,813 |
-| JavaScript | 34,485 |
+| C# | 3,636,975 |
+| HTML | 3,432,016 |
+| TypeScript | 1,333,340 |
+| CSS | 323,808 |
+| PowerShell | 70,957 |
+| JavaScript | 34,795 |
 | Batchfile | 166 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- src/Charts.Scripts/package.json (capture: captured) — dependency clues: @fluentui/web-components, @microsoft/fast-element, @microsoft/fast-web-utilities, @types/d3-array, @types/d3-axis, @types/d3-format, @types/d3-hierarchy, @types/d3-sankey, @types/d3-scale, @types/d3-selection, @types/d3-shape, @types/d3-time-format, d3-array, d3-axis, d3-format, d3-hierarchy, d3-sankey, d3-scale, d3-selection, d3-shape
+- src/Charts.Scripts/package.json (capture: captured) — dependency clues: @fluentui/web-components, @microsoft/fast-element, @microsoft/fast-web-utilities, @types/d3-array, @types/d3-axis, @types/d3-format, @types/d3-hierarchy, @types/d3-sankey, @types/d3-scale, @types/d3-selection, @types/d3-shape, @types/d3-time-format, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, d3-array, d3-axis, d3-format, d3-hierarchy, d3-sankey, d3-scale
 - src/Charts/Microsoft.FluentUI.AspNetCore.Components.Charts.csproj (capture: captured)
 - src/Core.Generators/Microsoft.FluentUI.AspNetCore.Components.Generators.csproj (capture: captured)
 - src/Core.Scripts/package.json (capture: captured) — dependency clues: @fluentui/web-components, @types/sortablejs, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, esbuild, esbuild-plugin-inline-css, eslint, glob, imask, rimraf, tabbable, typescript
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4868
-- Forks at capture: 502
-- Last updated: 2026-12-13T01:47:59Z
-- Last pushed: 2026-12-12T19:15:24Z
+- Stars at capture: 4870
+- Forks at capture: 501
+- Last updated: 2026-12-19T12:14:35Z
+- Last pushed: 2026-12-18T21:19:43Z
 - Topics: adaptive-ui, blazor, component-architecture, component-library, components, csharp, csharp-library, design-systems, development-tools, fluent, fluentui, front-end-framework, web-components, web-standards, webassembly
 
 ## Required manual review

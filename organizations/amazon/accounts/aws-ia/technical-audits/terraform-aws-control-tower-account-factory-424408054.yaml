@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-12T02:54:36+00:00'
-evidence_fingerprint: c922cf1c6ac33c167e7ed4b056eb76ba34949401cc059be7724fb24c0e8cff9c
+generated_at: '2026-12-21T03:50:53+00:00'
+evidence_fingerprint: e45e454ae2eeda21359d6e299fae449ef36e7b0c661cb4ba9dfea0e5d0a49e69
 repository_metadata:
   company: Amazon
   account: aws-ia
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-11T19:28:05Z'
-  stars: 825
+  pushed_at: '2026-12-18T00:25:26Z'
+  stars: 826
   readme_url: https://github.com/aws-ia/terraform-aws-control_tower_account_factory/blob/main/README.md
   readme_path: README.md
-  readme_sha: c4ac6502646d70f59475e2bd7c1762057ab6e160
+  readme_sha: e31c262c3f6961514b8c0dfbe6b9c8593ef8b428
   manifest_paths:
   - sources/aft-lambda-layer/pyproject.toml
   - sources/aft-lambda-layer/setup.py
@@ -32,7 +32,7 @@ repository_metadata:
   - src/aft_lambda/aft_account_provisioning_framework/aft_account_provisioning_framework_account_metadata_ssm.py
   repository_tree:
     status: captured
-    sha: d3a0553e905ae0b96463635660d41962be997060
+    sha: cd1a850075a843a2690ac8f7c476342e22463155
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -43,8 +43,8 @@ analysis:
   core_features: []
   technology_stack:
     languages:
-    - HCL
     - Python
+    - HCL
     - Smarty
     - Shell
     - Jinja
@@ -79,11 +79,11 @@ evidence_sources:
 - type: README
   url: https://github.com/aws-ia/terraform-aws-control_tower_account_factory/blob/main/README.md
   path: README.md
-  blob_sha: c4ac6502646d70f59475e2bd7c1762057ab6e160
+  blob_sha: e31c262c3f6961514b8c0dfbe6b9c8593ef8b428
   retrieved: true
 - type: manifest
   path: sources/aft-lambda-layer/pyproject.toml
-  blob_sha: 08d3a1c6d96711b0851550c2f32b1a67e3c0344f
+  blob_sha: 53965f543f481e3aa46b1ec81d0bcc7061b67981
   retrieved: true
 - type: manifest
   path: sources/aft-lambda-layer/setup.py
@@ -103,14 +103,14 @@ evidence_sources:
   retrieved: false
 - type: GitHub Languages API
   values:
-    HCL: 342679
-    Python: 333213
-    Smarty: 73852
+    Python: 385352
+    HCL: 360404
+    Smarty: 74482
     Shell: 5122
     Jinja: 4381
 - type: Git tree
   status: captured
-  sha: d3a0553e905ae0b96463635660d41962be997060
+  sha: cd1a850075a843a2690ac8f7c476342e22463155
   truncated: false
 - type: source_file
   path: src/__init__.py

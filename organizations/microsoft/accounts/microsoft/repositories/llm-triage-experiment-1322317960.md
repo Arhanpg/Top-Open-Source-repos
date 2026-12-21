@@ -6,8 +6,8 @@
 - Repository: [microsoft/llm-triage-experiment](https://github.com/microsoft/llm-triage-experiment)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/llm-triage-experiment/blob/main/README.md)
-- README blob SHA: d0d839f5554ef2b6bc8caf90df76da65b8e23a69
-- README bytes captured: 8718
+- README blob SHA: 99275be6a3a76c43ac8da62baf56ddab0051b5fe
+- README bytes captured: 8715
 - README truncated at capture limit: False
 - Repository ID: 1322317960
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T23:28:15+00:00
+- Captured: 2026-12-21T02:50:57+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Code and data for the *Nature Medicine* commentary re-analysing the ChatGPT Health emergency-triage stress test. We argue that emergency triage is a **decision problem**, not
+> Code and data for the *Nature Medicine* article re-analysing the ChatGPT Health emergency-triage stress test. We argue that emergency triage is a **decision problem**, not
 
 ### README headings
 
@@ -49,7 +49,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Introduction: Triage as a Decision Problem: Beliefs vs. Utilities in LLM Emergency Triage
 
-> Code and data for the *Nature Medicine* commentary re-analysing the ChatGPT Health emergency-triage stress test. We argue that emergency triage is a **decision problem**, not
+> Code and data for the *Nature Medicine* article re-analysing the ChatGPT Health emergency-triage stress test. We argue that emergency triage is a **decision problem**, not
 
 ## GitHub language statistics
 
@@ -75,9 +75,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-11-02T01:19:06Z
-- Last pushed: 2026-11-02T01:19:02Z
+- Last pushed: 2026-12-19T07:14:55Z
 - Topics: Not supplied
 
 ## Required manual review

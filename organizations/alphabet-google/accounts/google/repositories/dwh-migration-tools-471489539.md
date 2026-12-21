@@ -6,8 +6,8 @@
 - Repository: [google/dwh-migration-tools](https://github.com/google/dwh-migration-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/dwh-migration-tools/blob/main/README.md)
-- README blob SHA: e7a231d93d5f650d0900d3d73e3ea55d0677d11d
-- README bytes captured: 3267
+- README blob SHA: ee1e1d237f8a121e515483a12c5f0383b142553a
+- README bytes captured: 3268
 - README truncated at capture limit: False
 - Repository ID: 471489539
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:44:39+00:00
+- Captured: 2026-12-21T01:31:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 61
 - Forks at capture: 75
 - Last updated: 2026-11-23T23:29:15Z
-- Last pushed: 2026-12-11T16:13:44Z
+- Last pushed: 2026-12-18T15:17:16Z
 - Topics: Not supplied
 
 ## Required manual review

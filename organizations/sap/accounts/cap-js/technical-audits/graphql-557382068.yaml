@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T21:45:44+00:00'
-evidence_fingerprint: 11ec0571364ee0db8d308d81eba71721510f5012386f973e56a75d749f71b1aa
+generated_at: '2026-12-21T04:06:05+00:00'
+evidence_fingerprint: 0302d34513f1df7b7aef9e99705fd1298c96e655482b1e63118c0ed48d468277
 repository_metadata:
   company: SAP
   account: cap-js
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-10T12:33:02Z'
+  pushed_at: '2026-12-18T20:44:54Z'
   stars: 33
   readme_url: https://github.com/cap-js/graphql/blob/main/README.md
   readme_path: README.md
-  readme_sha: 3035dec0010ae56cabbb283171db0024a33bb646
+  readme_sha: fddb0d5fac99bec7f7019e523a0f3e9b975cf48e
   manifest_paths:
   - package.json
   - test/resources/annotations/package.json
@@ -33,7 +33,7 @@ repository_metadata:
   - lib/resolvers/parse/ast/index.js
   repository_tree:
     status: captured
-    sha: 7144f20b471b891914cf90066df4de3b5e0eeb24
+    sha: 835ad7a65a159246e6a2dcfc7931f7aaec6657ea
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -55,6 +55,7 @@ analysis:
     - '@sap/cds'
     - graphql
     - graphql-http
+    - jest
     build_and_package_tools:
     - npm-compatible manifest
     runtimes: []
@@ -79,11 +80,11 @@ evidence_sources:
 - type: README
   url: https://github.com/cap-js/graphql/blob/main/README.md
   path: README.md
-  blob_sha: 3035dec0010ae56cabbb283171db0024a33bb646
+  blob_sha: fddb0d5fac99bec7f7019e523a0f3e9b975cf48e
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: a0671b717d3aa5d003700bfe6c616cd82f5389c3
+  blob_sha: 4836fbc73364aa444bd23ca03b9314b309cc9b14
   retrieved: true
 - type: manifest
   path: test/resources/annotations/package.json
@@ -107,12 +108,12 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 402677
-    CAP CDS: 8676
-    HTML: 4037
+    JavaScript: 444903
+    CAP CDS: 8783
+    HTML: 5153
 - type: Git tree
   status: captured
-  sha: 7144f20b471b891914cf90066df4de3b5e0eeb24
+  sha: 835ad7a65a159246e6a2dcfc7931f7aaec6657ea
   truncated: false
 - type: source_file
   path: lib/resolvers/crud/index.js

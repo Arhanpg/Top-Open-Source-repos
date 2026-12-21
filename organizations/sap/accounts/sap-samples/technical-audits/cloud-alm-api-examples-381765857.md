@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:48:12+00:00
+- Generated: 2026-12-21T03:45:25+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: jupyternotebooks/requirements.txt, applications/calm-api-consumer-java-sample/pom.xml, applications/calm-api-consumer-ui5-sample/package.json, applications/CustomProcessUpload/package.json, applications/ScopingAPI/package.json, applications/calm-api-consumer-ui5-sample/approuter/package.json
 - Sampled source files: applications/kanban4calm/server/server.js, applications/CustomProcessUpload/index.js, applications/ScopingAPI/index.js, applications/calm-api-consumer-java-sample/src/main/java/com/sap/refapps/cloudalm/CloudALMAPIAccessController.java
 - Git tree state: captured
-- Evidence fingerprint: abd11fca9e9856aeca321e723023f103a414940ba298e3f205ccdef83136252e
+- Evidence fingerprint: 30a1d0dbed498e9ac431c7d835061e500395b34c449fc68d9226559b945bc7d0
 
 ## Unverified / unknown
 

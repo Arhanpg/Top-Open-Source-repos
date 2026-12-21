@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:19:35+00:00
+- Generated: 2026-12-21T04:03:16+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: datasphere-dashboard/dqmm-dsp-dashboard.py, datasphere-python/dqmm-dsp.py
 - Git tree state: captured
-- Evidence fingerprint: bf326a8984675d097db5ac876aeb749b3a6b88d79b39e2bdff8420ed66bdf1a1
+- Evidence fingerprint: 36dc6aacb127516f754bb0f1d97da733eb27a1236bf84dee35a1120c45142f37
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:17:33+00:00
+- Captured: 2026-12-21T01:52:03+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 177
 - Forks at capture: 63
 - Last updated: 2026-12-09T23:19:01Z
-- Last pushed: 2026-12-11T03:23:57Z
+- Last pushed: 2026-12-16T15:36:56Z
 - Topics: ai, amazon-bedrock, amazon-transcribe, aws, meeting-assistant, real-time, summarization, transcription
 
 ## Required manual review

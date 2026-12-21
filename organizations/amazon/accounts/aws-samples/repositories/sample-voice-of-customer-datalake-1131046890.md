@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:49:34+00:00
+- Captured: 2026-12-21T01:17:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | TypeScript | 17,316,590 |
-| Python | 17,100,107 |
+| Python | 17,124,280 |
 | JavaScript | 1,976,346 |
 | Shell | 155,931 |
 | CSS | 75,253 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT-0
-- Stars at capture: 38
+- Stars at capture: 40
 - Forks at capture: 19
-- Last updated: 2026-11-28T06:13:11Z
-- Last pushed: 2026-12-13T05:35:44Z
+- Last updated: 2026-12-19T14:05:22Z
+- Last pushed: 2026-12-20T06:47:14Z
 - Topics: amazon-bedrock, aws, cdk, data-lake, dynamodb, feedback-analytics, lambda, sentiment-analysis, serverless, voice-of-customer
 
 ## Required manual review

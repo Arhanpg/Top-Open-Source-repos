@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/opentelemetry-trace-codelab-go](https://github.com/GoogleCloudPlatform/opentelemetry-trace-codelab-go)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/opentelemetry-trace-codelab-go/blob/main/README.md)
-- README blob SHA: ea3a5539bf268bca808052501f688f76e0d138f3
-- README bytes captured: 1346
+- README blob SHA: cf809140972c04b7b1f1cf3109ba81e8d033b019
+- README bytes captured: 1765
 - README truncated at capture limit: False
 - Repository ID: 526463783
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T04:04:30+00:00
+- Captured: 2026-12-20T23:46:18+00:00
 
 ### Short excerpt (up to 300 words)
 
-> These are the resource files needed for the Cloud Trace and Cloud Profiler codelab from Google.
+> This project is no
 
 ### README headings
 
@@ -40,9 +40,9 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Cloud Trace and Cloud Profiler codelab in Go
+### Project overview: Introduction
 
-> These are the resource files needed for the Cloud Trace and Cloud Profiler codelab from Google.
+> This project is no
 
 ## GitHub language statistics
 
@@ -70,14 +70,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 4
-- Forks at capture: 2
-- Last updated: 2024-04-22T16:15:53Z
-- Last pushed: 2026-09-18T06:04:39Z
+- Forks at capture: 3
+- Last updated: 2026-12-16T00:31:17Z
+- Last pushed: 2026-12-16T00:30:43Z
 - Topics: Not supplied
 
 ## Required manual review

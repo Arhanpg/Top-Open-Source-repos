@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-06T01:45:17+00:00
+- Captured: 2026-12-21T03:39:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 40
-- Forks at capture: 16
-- Last updated: 2026-11-24T04:38:08Z
-- Last pushed: 2026-11-27T16:29:58Z
+- Stars at capture: 42
+- Forks at capture: 19
+- Last updated: 2026-12-06T12:29:42Z
+- Last pushed: 2026-12-15T19:33:48Z
 - Topics: compression, deflate, deflate-algorithm, deflate-compression
 
 ## Required manual review

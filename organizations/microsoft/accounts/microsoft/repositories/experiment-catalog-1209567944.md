@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:09:42+00:00
+- Captured: 2026-12-21T00:40:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,12 +88,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 614,574 |
-| TypeScript | 341,548 |
-| Svelte | 205,200 |
-| Python | 67,041 |
-| Shell | 32,373 |
-| TLA | 26,723 |
+| C# | 616,442 |
+| TypeScript | 342,354 |
+| Svelte | 205,173 |
+| Python | 95,181 |
+| TLA | 37,593 |
+| Shell | 37,341 |
 | CSS | 3,664 |
 | Dockerfile | 1,790 |
 | HTML | 370 |
@@ -123,7 +123,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 6
 - Last updated: 2026-12-09T09:13:17Z
-- Last pushed: 2026-12-11T20:54:51Z
+- Last pushed: 2026-12-16T21:23:25Z
 - Topics: Not supplied
 
 ## Required manual review

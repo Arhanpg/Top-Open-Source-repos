@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T12:36:37+00:00
+- Generated: 2026-12-21T03:58:14+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Jupyter Notebook, Python, TypeScript, HTML, Shell, CSS, JavaScript, Java, Dockerfile, Batchfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: aws-cdk-lib, boto3, botocore, cdk-nag, constructs, crewai, crewai-tools, duckduckgo-search, ipython, ipywidgets, jupyter, langchain-aws, langchain-community, langchain-core, langgraph, strands-agents, strands-agents-tools, tqdm
 - Build/package tools: npm-compatible manifest, Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: age
 - Manifests: advanced-prompt-optimization/requirements.txt, advanced-prompt-optimization/setup.py, agents-and-function-calling/agentic-guardrails/requirements.txt, cost-reporting/converse-metadata-cost-reporting/package.json, cost-reporting/converse-metadata-cost-reporting/pyproject.toml, cost-reporting/converse-metadata-cost-reporting/requirements.txt
 - Sampled source files: agents-and-function-calling/bedrock-agents/use-case-examples/fine-grained-access-permissions-agent/005_Frontend/src/App.js, agents-and-function-calling/bedrock-agents/use-case-examples/fine-grained-access-permissions-agent/005_Frontend/src/index.js, evaluation-observe/deploy-langfuse-on-ecs-fargate-with-typescript-cdk/lib/langfuse/clickhouse/index.ts, evaluation-observe/deploy-langfuse-on-ecs-fargate-with-typescript-cdk/lib/langfuse/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 9a141eace991e19cfef8e6d179d27a799411442d1e48072af82dca263314f35d
+- Evidence fingerprint: 0c6518d28a77b4e11d32d41e1ad1aaf8ae77d0b281cfaa9981136f6b6a5feac6
 
 ## Unverified / unknown
 

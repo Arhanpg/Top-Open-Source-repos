@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-20T23:05:44+00:00
+Updated: 2026-12-21T04:08:45+00:00
 
 ## Status counts
 
-- evidence_only: 292
+- evidence_only: 294
 - insufficient_evidence: 2
 - manual_reviewed: 7
 
@@ -226,6 +226,7 @@ Updated: 2026-12-20T23:05:44+00:00
 | tbase-220177733 | evidence_only | [tbase-220177733.md](tbase-220177733.md) | [tbase-220177733.yaml](tbase-220177733.yaml) |
 | tcandon-router-1129569614 | evidence_only | [tcandon-router-1129569614.md](tcandon-router-1129569614.md) | [tcandon-router-1129569614.yaml](tcandon-router-1129569614.yaml) |
 | tclainit-552887400 | evidence_only | [tclainit-552887400.md](tclainit-552887400.md) | [tclainit-552887400.yaml](tclainit-552887400.yaml) |
+| tcrl-1497197091 | evidence_only | [tcrl-1497197091.md](tcrl-1497197091.md) | [tcrl-1497197091.yaml](tcrl-1497197091.yaml) |
 | tdesign-437900920 | evidence_only | [tdesign-437900920.md](tdesign-437900920.md) | [tdesign-437900920.yaml](tdesign-437900920.yaml) |
 | tdesign-common-425766132 | evidence_only | [tdesign-common-425766132.md](tdesign-common-425766132.md) | [tdesign-common-425766132.yaml](tdesign-common-425766132.yaml) |
 | tdesign-flutter-724563665 | evidence_only | [tdesign-flutter-724563665.md](tdesign-flutter-724563665.md) | [tdesign-flutter-724563665.yaml](tdesign-flutter-724563665.yaml) |
@@ -258,6 +259,7 @@ Updated: 2026-12-20T23:05:44+00:00
 | tencentkonasmsuite-534480348 | evidence_only | [tencentkonasmsuite-534480348.md](tencentkonasmsuite-534480348.md) | [tencentkonasmsuite-534480348.yaml](tencentkonasmsuite-534480348.yaml) |
 | tencentos-kernel-232006764 | evidence_only | [tencentos-kernel-232006764.md](tencentos-kernel-232006764.md) | [tencentos-kernel-232006764.yaml](tencentos-kernel-232006764.yaml) |
 | tencentpretrain-541386254 | evidence_only | [tencentpretrain-541386254.md](tencentpretrain-541386254.md) | [tencentpretrain-541386254.yaml](tencentpretrain-541386254.yaml) |
+| tencentyuanbaosearch-1492157139 | evidence_only | [tencentyuanbaosearch-1492157139.md](tencentyuanbaosearch-1492157139.md) | [tencentyuanbaosearch-1492157139.yaml](tencentyuanbaosearch-1492157139.yaml) |
 | tendbcluster-tdbctl-286694425 | evidence_only | [tendbcluster-tdbctl-286694425.md](tendbcluster-tdbctl-286694425.md) | [tendbcluster-tdbctl-286694425.yaml](tendbcluster-tdbctl-286694425.yaml) |
 | tendbcluster-tendb-286694839 | evidence_only | [tendbcluster-tendb-286694839.md](tendbcluster-tendb-286694839.md) | [tendbcluster-tendb-286694839.yaml](tendbcluster-tendb-286694839.yaml) |
 | tendbcluster-tspider-286692604 | evidence_only | [tendbcluster-tspider-286692604.md](tendbcluster-tspider-286692604.md) | [tendbcluster-tspider-286692604.yaml](tendbcluster-tspider-286692604.yaml) |

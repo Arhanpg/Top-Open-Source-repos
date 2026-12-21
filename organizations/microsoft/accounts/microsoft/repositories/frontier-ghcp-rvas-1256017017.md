@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:19:19+00:00
+- Captured: 2026-12-21T01:22:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -134,7 +134,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 6
 - Forks at capture: 5
 - Last updated: 2026-12-08T02:13:15Z
-- Last pushed: 2026-12-11T13:20:53Z
+- Last pushed: 2026-12-14T13:07:56Z
 - Topics: ghcp, github, github-copilot
 
 ## Required manual review

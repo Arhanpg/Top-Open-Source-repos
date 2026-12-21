@@ -6,8 +6,8 @@
 - Repository: [google/jetpack-camera-app](https://github.com/google/jetpack-camera-app)
 - Default branch: main
 - README: [Open upstream README](https://github.com/google/jetpack-camera-app/blob/main/README.md)
-- README blob SHA: bdb740fb97e50c7b0a36ee636dcd6d5a08f1c3c4
-- README bytes captured: 31069
+- README blob SHA: b68f32e6178df04a1cfb2d1044ac572c23585dda
+- README bytes captured: 33234
 - README truncated at capture limit: False
 - Repository ID: 591101391
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:49:22+00:00
+- Captured: 2026-12-21T02:30:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,7 +37,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Bypassing the Hook
 - Architecture 📐
 - Testing 🧪
-- Versioning 🏷️
+- Versioning and Reporting Issues 🏷️
 - Features ✨🧰✨
 - Standard Camera Features
 - Viewfinder
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Kotlin | 4,222,106 |
+| Kotlin | 4,470,752 |
 | C++ | 2,189 |
 | Shell | 1,557 |
 | CMake | 1,010 |
@@ -110,10 +110,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 355
-- Forks at capture: 87
-- Last updated: 2026-12-10T15:39:18Z
-- Last pushed: 2026-12-12T20:29:34Z
+- Stars at capture: 357
+- Forks at capture: 90
+- Last updated: 2026-12-18T02:15:41Z
+- Last pushed: 2026-12-19T00:33:13Z
 - Topics: Not supplied
 
 ## Required manual review

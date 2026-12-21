@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-30T13:05:41+00:00
+- Captured: 2026-12-21T01:42:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 66
 - Forks at capture: 67
 - Last updated: 2026-10-25T09:21:32Z
-- Last pushed: 2026-11-02T19:21:41Z
+- Last pushed: 2026-12-14T23:06:43Z
 - Topics: iot, iotedge, yocto-layer
 
 ## Required manual review

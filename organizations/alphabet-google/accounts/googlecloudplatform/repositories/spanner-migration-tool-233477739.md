@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:51:25+00:00
+- Captured: 2026-12-21T00:24:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,14 +54,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
+| Go | 3,929,596 |
 | PLpgSQL | 3,802,669 |
-| Go | 3,685,731 |
-| TypeScript | 519,377 |
-| HTML | 183,497 |
+| TypeScript | 522,478 |
+| HTML | 183,504 |
 | SCSS | 32,072 |
 | HCL | 10,810 |
 | Shell | 6,289 |
-| Dockerfile | 4,692 |
+| Dockerfile | 4,691 |
 | Makefile | 1,212 |
 
 ## Build and dependency manifest paths
@@ -83,10 +83,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 155
-- Forks at capture: 88
-- Last updated: 2026-12-09T09:20:48Z
-- Last pushed: 2026-12-11T13:44:33Z
+- Stars at capture: 156
+- Forks at capture: 89
+- Last updated: 2026-12-20T00:13:54Z
+- Last pushed: 2026-12-19T07:55:19Z
 - Topics: database, gcp, spanner
 
 ## Required manual review

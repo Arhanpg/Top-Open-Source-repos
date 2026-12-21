@@ -6,8 +6,8 @@
 - Repository: [aws-samples/sample-modernization-assessment-skills-for-aws](https://github.com/aws-samples/sample-modernization-assessment-skills-for-aws)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws-samples/sample-modernization-assessment-skills-for-aws/blob/main/README.md)
-- README blob SHA: 3388867cfc4fe8cc9d8fe3048b80b1b3d4606725
-- README bytes captured: 17552
+- README blob SHA: 181caf23203a11fe6c95284ad8f71fd5245dc8d1
+- README bytes captured: 17767
 - README truncated at capture limit: False
 - Repository ID: 1456162830
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:43:39+00:00
+- Captured: 2026-12-20T23:49:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -74,7 +74,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,674,659 |
+| Python | 2,689,781 |
 | PowerShell | 15,088 |
 | Shell | 11,860 |
 | JavaScript | 9,565 |
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 1
 - Last updated: 2026-12-01T01:49:51Z
-- Last pushed: 2026-12-04T07:16:33Z
+- Last pushed: 2026-12-19T15:47:58Z
 - Topics: Not supplied
 
 ## Required manual review

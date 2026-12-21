@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-20T23:05:52+00:00
+Updated: 2026-12-21T04:08:54+00:00
 
 ## Status counts
 
-- evidence_only: 285
+- evidence_only: 286
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -29,6 +29,7 @@ Updated: 2026-12-20T23:05:52+00:00
 | aef-orchestration-framework-819071328 | evidence_only | [aef-orchestration-framework-819071328.md](aef-orchestration-framework-819071328.md) | [aef-orchestration-framework-819071328.yaml](aef-orchestration-framework-819071328.yaml) |
 | aether-1042931775 | evidence_only | [aether-1042931775.md](aether-1042931775.md) | [aether-1042931775.yaml](aether-1042931775.yaml) |
 | agent-assist-integrations-575506522 | evidence_only | [agent-assist-integrations-575506522.md](agent-assist-integrations-575506522.md) | [agent-assist-integrations-575506522.yaml](agent-assist-integrations-575506522.yaml) |
+| agent-governance-labs-1114540317 | evidence_only | [agent-governance-labs-1114540317.md](agent-governance-labs-1114540317.md) | [agent-governance-labs-1114540317.yaml](agent-governance-labs-1114540317.yaml) |
 | agent-platform-model-tuning-1354087611 | evidence_only | [agent-platform-model-tuning-1354087611.md](agent-platform-model-tuning-1354087611.md) | [agent-platform-model-tuning-1354087611.yaml](agent-platform-model-tuning-1354087611.yaml) |
 | agent-starter-pack-925298844 | evidence_only | [agent-starter-pack-925298844.md](agent-starter-pack-925298844.md) | [agent-starter-pack-925298844.yaml](agent-starter-pack-925298844.yaml) |
 | agent-substrate-demos-1466089251 | evidence_only | [agent-substrate-demos-1466089251.md](agent-substrate-demos-1466089251.md) | [agent-substrate-demos-1466089251.yaml](agent-substrate-demos-1466089251.yaml) |

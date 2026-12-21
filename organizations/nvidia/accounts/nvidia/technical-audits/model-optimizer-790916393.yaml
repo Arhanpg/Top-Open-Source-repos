@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T12:39:34+00:00'
-evidence_fingerprint: 58502f0c675c796dc2d126aee98f2747b236b85d1e7dea70357ffebf24d7a6d5
+generated_at: '2026-12-21T03:52:29+00:00'
+evidence_fingerprint: b38494533670c25eb5c9eafeea14b6238311493d89e83cfda4eaf74993d02ce5
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -45,7 +45,15 @@ analysis:
     frameworks like TensorRT-LLM, TensorRT, vLLM, etc. to optimize inference speed.
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Shell
+    - Cuda
+    - Jinja
+    - C++
+    - Standard ML
+    - Jupyter Notebook
+    - C
     frameworks_and_libraries: []
     dependencies:
     - PyYAML
@@ -124,7 +132,15 @@ evidence_sources:
   blob_sha: b428b13575dec2571b2b4b0d2e8efdc8fdeab5b6
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 19817292
+    Shell: 193466
+    Cuda: 181595
+    Jinja: 40517
+    C++: 32729
+    Standard ML: 15703
+    Jupyter Notebook: 5071
+    C: 2748
 - type: Git tree
   status: captured
   sha: a288bc29fd630fd26b3fb9357ccdb496dd7fc0d2

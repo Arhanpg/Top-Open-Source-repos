@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-14T09:12:12+00:00
+- Generated: 2026-12-21T03:43:00+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: cdk/Makefile, cdk/requirements.txt, application-code/container-queue-proc/Dockerfile, application-code/data-pipeline-task/Dockerfile, application-code/data-pipeline-task/requirements.txt, application-code/ecsdemo-cicd/Dockerfile
 - Sampled source files: application-code/container-queue-proc/src/app.py, application-code/ecsdemo-queue-proc/src/app.py, application-code/ecsdemo-cicd/app.py, application-code/ecsdemo-nodejs/server.js
 - Git tree state: captured
-- Evidence fingerprint: ef1212ced21c896e027188cb253e25d62ba1e4a1234b7a3fd59bb3db8757568d
+- Evidence fingerprint: 69776d276bf72e8f9c49fbff159dff765807b116a8f537b5a2d11c0397212147
 
 ## Unverified / unknown
 

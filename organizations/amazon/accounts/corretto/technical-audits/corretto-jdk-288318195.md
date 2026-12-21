@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-15T09:46:56+00:00
+- Generated: 2026-12-21T03:43:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, Makefile, make/devkit/Makefile, installers/mac/pkg/build.gradle, installers/mac/tar/build.gradle, installers/windows/zip/build.gradle
 - Sampled source files: src/hotspot/share/adlc/main.cpp, src/java.base/share/native/launcher/main.c, src/java.desktop/macosx/classes/com/apple/eawt/Application.java, src/jdk.compiler/share/classes/com/sun/tools/javac/Main.java
 - Git tree state: captured
-- Evidence fingerprint: 1c001b59261a1715f3cdec1fa1a1b5c670bdc23e72ee2a69b5ac1d41def22595
+- Evidence fingerprint: 813a0b45c2518e74c002161b83654157ac5881711ff195d231c1663c1bda3f0a
 
 ## Unverified / unknown
 

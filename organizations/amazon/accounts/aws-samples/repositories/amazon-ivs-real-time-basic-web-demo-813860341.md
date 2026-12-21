@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:27:30+00:00
+- Captured: 2026-12-21T01:43:14+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 8
 - Forks at capture: 1
 - Last updated: 2026-09-03T20:17:19Z
-- Last pushed: 2026-11-20T08:15:27Z
+- Last pushed: 2026-12-18T08:13:17Z
 - Topics: amazon-ivs, aws, broadcasting, cdk, dynamodb, ivs-realtime, lambda, livestreaming, lvl-200, nextjs, react, realtime, serverless, web, webrtc
 
 ## Required manual review

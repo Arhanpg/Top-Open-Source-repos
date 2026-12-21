@@ -6,8 +6,8 @@
 - Repository: [GoogleCloudPlatform/solutions-workshops](https://github.com/GoogleCloudPlatform/solutions-workshops)
 - Default branch: main
 - README: [Open upstream README](https://github.com/GoogleCloudPlatform/solutions-workshops/blob/main/README.md)
-- README blob SHA: 9bb905f41765a03bdfa033bd0b99bc9e7fc33e06
-- README bytes captured: 616
+- README blob SHA: 0f2341d2e99bb682f00bd60a87ab3c7532a67851
+- README bytes captured: 1119
 - README truncated at capture limit: False
 - Repository ID: 684844078
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-28T17:56:56+00:00
+- Captured: 2026-12-21T00:22:10+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Resources for workshops developed by Google Cloud's Internal doc: go/sa-workshop-repo
+> No README excerpt captured. Use the upstream README link.
 
 ### README headings
 
@@ -39,9 +39,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: Solutions workshops
-
-> Resources for workshops developed by Google Cloud's Internal doc: go/sa-workshop-repo
+No selected README section excerpts were captured.
 
 ## GitHub language statistics
 
@@ -70,14 +68,14 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 ## Lifecycle metadata
 
-- Archived: False
+- Archived: True
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 7
 - Forks at capture: 4
-- Last updated: 2026-07-16T16:56:26Z
-- Last pushed: 2026-09-02T04:22:22Z
+- Last updated: 2026-12-16T00:51:43Z
+- Last pushed: 2026-12-16T00:51:33Z
 - Topics: Not supplied
 
 ## Required manual review

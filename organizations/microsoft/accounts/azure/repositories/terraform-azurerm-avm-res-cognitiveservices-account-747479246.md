@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-cognitiveservices-account](https://github.com/Azure/terraform-azurerm-avm-res-cognitiveservices-account)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-cognitiveservices-account/blob/main/README.md)
-- README blob SHA: f9537f3dc525210e183e65b52a14a0fc21642c92
-- README bytes captured: 79512
+- README blob SHA: 8b6d6a7a7690a7c64e0675379c0b0caec71cf68c
+- README bytes captured: 56120
 - README truncated at capture limit: False
 - Repository ID: 747479246
 - Evidence state: evidence captured; manual review pending
@@ -23,30 +23,18 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:56:56+00:00
+- Captured: 2026-12-21T02:53:49+00:00
 
 ### Short excerpt (up to 300 words)
 
-> The following requirements are Private endpoints now honor
+> Create an OpenAI account The following requirements are
 
 ### README headings
 
-- terraform-azurerm-avm-res-cognitiveservices-account
-- Upgrading from v0.14.0 to the AzAPI-only module
-- Diagnostics and encryption
-- State handoff
-- Project connections (preview)
-- Example: use the connection child through the account module
-- Deployment capacity and quota
-- Private endpoint interface compatibility
-- Child resource tags
-- Telemetry migration compatibility
-- Migration Guide for Private Endpoint Users
-- Migration guide for deployments and RAI policies
-- Option 1: Move state before upgrading (recommended)
-- Option 2: Import after the module forgot the old addresses
-- Review the upgrade plan
-- Migrating from terraform-azurerm-openai
+- Azure Cognitive Services account
+- Quick start
+- Examples
+- Terraform reference
 - Requirements
 - Resources
 - Required Inputs
@@ -61,18 +49,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - <a name="input_associated_projects"></a> [associated\_projects](#input\_associated\_projects)
 - <a name="input_cognitive_deployments"></a> [cognitive\_deployments](#input\_cognitive\_deployments)
 - <a name="input_custom_question_answering_search_service_id"></a> [custom\_question\_answering\_search\_service\_id](#input\_custom\_question\_answering\_search\_service\_id)
+- <a name="input_custom_question_answering_search_service_key"></a> [custom\_question\_answering\_search\_service\_key](#input\_custom\_question\_answering\_search\_service\_key)
+- <a name="input_custom_subdomain_name"></a> [custom\_subdomain\_name](#input\_custom\_subdomain\_name)
+- <a name="input_customer_managed_key"></a> [customer\_managed\_key](#input\_customer\_managed\_key)
+- <a name="input_default_project"></a> [default\_project](#input\_default\_project)
+- <a name="input_deployment_serialization_enabled"></a> [deployment\_serialization\_enabled](#input\_deployment\_serialization\_enabled)
+- <a name="input_diagnostic_settings"></a> [diagnostic\_settings](#input\_diagnostic\_settings)
+- <a name="input_dynamic_throttling_enabled"></a> [dynamic\_throttling\_enabled](#input\_dynamic\_throttling\_enabled)
+- <a name="input_enable_telemetry"></a> [enable\_telemetry](#input\_enable\_telemetry)
+- <a name="input_fqdns"></a> [fqdns](#input\_fqdns)
+- <a name="input_ignore_body_changes"></a> [ignore\_body\_changes](#input\_ignore\_body\_changes)
+- <a name="input_is_hsm_key"></a> [is\_hsm\_key](#input\_is\_hsm\_key)
+- <a name="input_local_auth_enabled"></a> [local\_auth\_enabled](#input\_local\_auth\_enabled)
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
+### Getting started and usage: Quick start
+
+> Create an OpenAI account
+
 ### Technology and requirements: Requirements
 
 > The following requirements are
-
-### Limitations and security: Private endpoint interface compatibility
-
-> Private endpoints now honor
 
 ## GitHub language statistics
 
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 14
+- Stars at capture: 13
 - Forks at capture: 31
-- Last updated: 2026-11-11T13:12:47Z
-- Last pushed: 2026-12-08T19:37:31Z
+- Last updated: 2026-12-15T09:10:47Z
+- Last pushed: 2026-12-17T09:18:21Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

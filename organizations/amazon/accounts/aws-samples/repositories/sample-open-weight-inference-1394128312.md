@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:41:49+00:00
+- Captured: 2026-12-21T00:17:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,7 +93,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 3
 - Forks at capture: 0
 - Last updated: 2026-10-15T20:26:38Z
-- Last pushed: 2026-12-01T09:49:58Z
+- Last pushed: 2026-12-16T18:24:20Z
 - Topics: amazon-bedrock, amazon-sagemaker, aws, cpu-inference, generative-ai, gpu-inference, llm-inference, open-weight-models, savings-plans, tokenomics
 
 ## Required manual review

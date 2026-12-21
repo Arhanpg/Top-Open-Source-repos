@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:29:37+00:00
+- Captured: 2026-12-21T01:36:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Objective-C | 890,616 |
+| Objective-C | 1,041,040 |
 | Swift | 24,747 |
 | Ruby | 3,111 |
 | C | 454 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 176
+- Stars at capture: 177
 - Forks at capture: 38
-- Last updated: 2026-08-12T16:57:37Z
-- Last pushed: 2026-12-04T03:54:28Z
+- Last updated: 2026-12-18T02:15:46Z
+- Last pushed: 2026-12-18T22:54:27Z
 - Topics: earlgrey2, edistantobject, edo, ios, remote-invocation, swift, whitebox-ui-test, xcuitest
 
 ## Required manual review

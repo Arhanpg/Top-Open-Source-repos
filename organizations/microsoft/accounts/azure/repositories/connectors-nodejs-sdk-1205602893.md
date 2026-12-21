@@ -6,8 +6,8 @@
 - Repository: [Azure/Connectors-NodeJS-SDK](https://github.com/Azure/Connectors-NodeJS-SDK)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/Connectors-NodeJS-SDK/blob/main/README.md)
-- README blob SHA: dfd4d1aaa994dc5416a880dbba77ecb4b7e84fe3
-- README bytes captured: 34686
+- README blob SHA: 9fd7fd1aea86aa9b1d139b3e27504ab1430b858f
+- README bytes captured: 35228
 - README truncated at capture limit: False
 - Repository ID: 1205602893
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T19:35:14+00:00
+- Captured: 2026-12-21T00:27:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,7 +80,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 4,512,879 |
+| TypeScript | 32,715,195 |
 | JavaScript | 21,173 |
 
 ## Build and dependency manifest paths
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 5
 - Last updated: 2026-11-11T18:21:58Z
-- Last pushed: 2026-12-10T03:01:50Z
+- Last pushed: 2026-12-17T20:57:12Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:50:36+00:00
+- Captured: 2026-12-21T03:08:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 309,800,485 |
-| HTML | 69,313,644 |
+| Jupyter Notebook | 309,799,141 |
+| HTML | 69,313,609 |
 | Python | 66,266 |
 | JavaScript | 24,856 |
 | Vue | 3,774 |
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 92780
-- Forks at capture: 23075
-- Last updated: 2026-12-13T14:19:21Z
-- Last pushed: 2026-12-12T20:58:32Z
+- Stars at capture: 92916
+- Forks at capture: 23111
+- Last updated: 2026-12-20T05:00:47Z
+- Last pushed: 2026-12-20T06:19:01Z
 - Topics: data-science, education, machine-learning, machine-learning-algorithms, machinelearning, machinelearning-python, microsoft-for-beginners, ml, python, r, scikit-learn, scikit-learn-python
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:03:02+00:00
+- Generated: 2026-12-21T04:05:00+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts
 - Sampled source files: src/externalReaderFixture/kotlin/org/pkl/intellij/externalreader/fixture/ExternalReaderFixture.kt, src/main/kotlin/org/pkl/intellij/action/PklClearExternalReaderCachesAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateFileAction.kt, src/main/kotlin/org/pkl/intellij/action/PklCreateProjectAction.kt
 - Git tree state: captured
-- Evidence fingerprint: bb8aa818e14d250f01c2f6a55082f0cb3b2f91866126b4b18c9616be34c45a39
+- Evidence fingerprint: 9ab84172cbf916cdf4e7cdeb12fc6919cf88c291dfce7e12964734204324b7af
 
 ## Unverified / unknown
 

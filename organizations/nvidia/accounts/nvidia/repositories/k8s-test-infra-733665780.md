@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:33:49+00:00
+- Captured: 2026-12-21T00:20:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,12 +57,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Go | 9,166,915 |
-| C | 167,847 |
-| Shell | 154,328 |
-| Makefile | 61,329 |
-| Go Template | 40,788 |
-| Dockerfile | 26,218 |
+| Go | 9,623,681 |
+| C | 172,158 |
+| Shell | 158,530 |
+| Makefile | 63,934 |
+| Go Template | 40,992 |
+| Dockerfile | 27,892 |
 | Python | 15,362 |
 | Starlark | 12,440 |
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 139
-- Forks at capture: 65
-- Last updated: 2026-12-11T07:16:04Z
-- Last pushed: 2026-12-13T11:24:53Z
+- Stars at capture: 143
+- Forks at capture: 69
+- Last updated: 2026-12-19T09:12:17Z
+- Last pushed: 2026-12-19T09:16:38Z
 - Topics: gpu, hardware-simulation, helm, k8s
 
 ## Required manual review

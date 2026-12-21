@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:30:56+00:00
+- Captured: 2026-12-21T02:00:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -67,7 +67,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- src/cdk/package.json (capture: captured) — dependency clues: @types/jest, @types/node, aws-cdk, aws-cdk-lib, constructs, jest, ts-jest, ts-node, typescript
+- src/cdk/package.json (capture: captured) — dependency clues: @types/node, aws-cdk, aws-cdk-lib, constructs, ts-node, typescript
 - src/image/src/Dockerfile (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -82,7 +82,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 20
 - Forks at capture: 13
 - Last updated: 2026-10-23T13:08:37Z
-- Last pushed: 2026-12-06T01:52:44Z
+- Last pushed: 2026-12-15T15:29:10Z
 - Topics: Not supplied
 
 ## Required manual review

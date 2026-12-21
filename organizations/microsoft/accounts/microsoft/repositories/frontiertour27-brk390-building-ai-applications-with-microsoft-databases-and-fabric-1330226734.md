@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:20:43+00:00
+- Captured: 2026-12-21T01:26:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 3
 - Last updated: 2026-12-05T19:53:56Z
-- Last pushed: 2026-12-10T08:03:54Z
+- Last pushed: 2026-12-17T12:08:36Z
 - Topics: agent-memory, agentic-ai, ai-tour, ai-tour-2027, azure-cosmos-db, azure-horizondb, azure-sql, data-governance, data-integration, fabric-iq, microsoft, microsoft-fabric, onelake, rayfin, semantic-models
 
 ## Required manual review

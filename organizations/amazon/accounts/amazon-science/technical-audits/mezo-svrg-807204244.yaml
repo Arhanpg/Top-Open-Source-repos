@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T04:07:24+00:00'
+evidence_fingerprint: 9f337f452b32ce35c4ddc86648b2fcd187b7a37878f13c22cfb7efc82ef35c57
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mezo_svrg
+  repository_id: 807204244
+  url: https://github.com/amazon-science/mezo_svrg
+  description: 'Code the ICML 2024 paper: "Variance-reduced Zeroth-Order Methods for Fine-Tuning Language Models"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-25T15:50:07Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/mezo_svrg/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c47ad05d010934c8f416b1edce503d661df348a2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - convergence_plots.py
+  - extract_model_info.py
+  - finetune_llm.py
+  - finetune_llm.sh
+  repository_tree:
+    status: captured
+    sha: 223d8f0602317dcf69150061b8b6b7f460761cad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository implements the Memory-Efficient Zeroth-Order Stochastic Variance-Reduced Gradient (MeZO-SVRG)
+    algorithm for fine-tuning pre-trained hugging face LMs. As baselines we also implement Memory-efficient ZO Optimizer
+    (MeZO) and first-order SGD (FO-SGD). The repository is written in PyTorch and leverages the Pytorch Lightning
+    framework.
+  why_used: 'Code the ICML 2024 paper: "Variance-reduced Zeroth-Order Methods for Fine-Tuning Language Models"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - lightning
+    - loralib
+    - matplotlib
+    - scikit-learn
+    - scipy
+    - torch
+    - torchmetrics
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: convergence_plots.py,
+    extract_model_info.py, finetune_llm.py, finetune_llm.sh'
+  setup_and_usage:
+  - 'Installation: To install the relevant python environment use the command'
+  - 'Installation: conda create --name zo_opt python=3.9'
+  - 'Installation: conda activate zo_opt'
+  - 'Installation: python -m pip install -r requirements.txt'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mezo_svrg/blob/main/README.md
+  path: README.md
+  blob_sha: c47ad05d010934c8f416b1edce503d661df348a2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c9c687921b5e860c74a54525c9c45dad005134c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 506660
+    Shell: 17157
+- type: Git tree
+  status: captured
+  sha: 223d8f0602317dcf69150061b8b6b7f460761cad
+  truncated: false
+- type: source_file
+  path: convergence_plots.py
+  blob_sha: ca2e4abe634ea72625183514d9294a9b233a13d0
+  retrieved: true
+- type: source_file
+  path: extract_model_info.py
+  blob_sha: 7e2017a947a91b2f2f9c10056bc65f5f893c3b72
+  retrieved: true
+- type: source_file
+  path: finetune_llm.py
+  blob_sha: 53bdcaface7ddacf4dd853394a8405654d8d6f3a
+  retrieved: true
+- type: source_file
+  path: finetune_llm.sh
+  blob_sha: bbb32ba99cda69458d3fce48bb29f9dda0cb2194
+  retrieved: true

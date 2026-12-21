@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:23:42+00:00
+- Captured: 2026-12-21T02:08:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 768
+- Stars at capture: 767
 - Forks at capture: 294
-- Last updated: 2026-12-13T12:56:41Z
-- Last pushed: 2026-12-12T00:44:42Z
+- Last updated: 2026-12-19T15:07:46Z
+- Last pushed: 2026-12-18T03:54:25Z
 - Topics: authentication, ios-sdk, oauth2, openid-connect
 
 ## Required manual review

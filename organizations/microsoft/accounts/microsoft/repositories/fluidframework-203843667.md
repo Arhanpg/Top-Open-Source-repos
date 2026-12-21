@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:17:19+00:00
+- Captured: 2026-12-21T01:15:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 37,065,255 |
+| TypeScript | 37,184,748 |
 | JavaScript | 3,744,328 |
-| MDX | 1,031,867 |
+| MDX | 1,041,081 |
 | Shell | 465,604 |
 | CSS | 23,289 |
 | Dockerfile | 21,713 |
@@ -113,10 +113,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 4956
+- Stars at capture: 4958
 - Forks at capture: 592
-- Last updated: 2026-12-13T12:41:03Z
-- Last pushed: 2026-12-13T00:17:03Z
+- Last updated: 2026-12-16T05:15:08Z
+- Last pushed: 2026-12-19T01:18:51Z
 - Topics: collaboration, crdt, datastructure, distributed, fluid, fluid-framework, microsoft, realtime
 
 ## Required manual review

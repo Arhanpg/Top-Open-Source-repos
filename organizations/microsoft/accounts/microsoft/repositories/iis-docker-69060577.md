@@ -6,8 +6,8 @@
 - Repository: [microsoft/iis-docker](https://github.com/microsoft/iis-docker)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/iis-docker/blob/main/README.md)
-- README blob SHA: cb7a631665f8f2b1203d2600e4385fd4ad399f04
-- README bytes captured: 4566
+- README blob SHA: 091b8fef56ff89a322ddbdd8a5954119a235f6e4
+- README bytes captured: 4543
 - README truncated at capture limit: False
 - Repository ID: 69060577
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-04T10:43:10+00:00
+- Captured: 2026-12-21T02:17:07+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Dockerfile | 4,728 |
+| Dockerfile | 4,770 |
 
 ## Build and dependency manifest paths
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 326
+- Stars at capture: 327
 - Forks at capture: 131
-- Last updated: 2026-11-19T20:09:27Z
-- Last pushed: 2025-04-08T21:35:47Z
+- Last updated: 2026-12-11T15:02:28Z
+- Last pushed: 2026-12-16T06:06:05Z
 - Topics: Not supplied
 
 ## Required manual review

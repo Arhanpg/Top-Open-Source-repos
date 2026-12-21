@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-20T07:27:34+00:00
+- Generated: 2026-12-21T03:44:44+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Unknown / not established
+- Languages: Python, Jupyter Notebook
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: gfmbench_api/__init__.py, gfmbench_api/benchmark_report/__init__.py, gfmbench_api/benchmark_report/benchmark_report.py, gfmbench_api/metrics/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 901dc109e761d975718470f960b96a878653bb7da619ef003293dd5123e12a3d
+- Evidence fingerprint: 14882bcfdbef0dcc4c5783a8329924a684e74391a041ae64d73f51f66c879a69
 
 ## Unverified / unknown
 

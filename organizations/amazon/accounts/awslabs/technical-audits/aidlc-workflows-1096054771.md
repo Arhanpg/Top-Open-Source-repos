@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:14:43+00:00
+- Generated: 2026-12-21T04:01:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, pyproject.toml, tests/fixtures/brownfield-todo/package.json, tests/fixtures/v05-mr9-sensor-fire/failing-linter/package.json, tests/fixtures/v05-mr9-sensor-fire/failing-type-check/package.json, tests/fixtures/v05-mr9-sensor-fire/passing-typescript/package.json
 - Sampled source files: core/hooks/aidlc-deliver-stage-rules.ts, core/hooks/aidlc-fold-usage.ts, core/hooks/aidlc-log-subagent.ts, core/hooks/aidlc-rebuild-stage-graph.ts
 - Git tree state: captured
-- Evidence fingerprint: 3f266863425954918c6a1a5fdae746408f99b891fbd160b9a4514985357d16f1
+- Evidence fingerprint: ed8c1b42fbe843400677fe17ff0a221ea483f1a963ca37cec695ee784cadea02
 
 ## Unverified / unknown
 

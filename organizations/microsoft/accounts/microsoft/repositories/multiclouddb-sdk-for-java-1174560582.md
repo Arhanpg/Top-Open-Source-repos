@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:00:34+00:00
+- Captured: 2026-12-21T03:17:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Java | 1,783,683 |
+| Java | 1,831,229 |
 | PowerShell | 197,423 |
 
 ## Build and dependency manifest paths
@@ -95,7 +95,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - multiclouddb-api/pom.xml (capture: captured) — dependency clues: jackson-databind, junit-jupiter, logback-classic, maven-javadoc-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, multiclouddb-api, multiclouddb-sdk-java-parent, slf4j-api
 - multiclouddb-conformance/pom.xml (capture: captured) — dependency clues: azure-cosmos, azure-identity, dynamodb, exec-maven-plugin, google-cloud-spanner, gson, jackson-databind, jcl-over-slf4j, junit-jupiter, logback-classic, maven-compiler-plugin, maven-dependency-plugin, maven-enforcer-plugin, maven-surefire-plugin, mockito-core, multiclouddb-api, multiclouddb-conformance, multiclouddb-provider-cosmos, multiclouddb-provider-dynamo, multiclouddb-provider-spanner
 - multiclouddb-e2e/pom.xml (capture: captured) — dependency clues: exec-maven-plugin, jcl-over-slf4j, junit-jupiter, logback-classic, mockito-core, multiclouddb-api, multiclouddb-e2e, multiclouddb-provider-cosmos, multiclouddb-provider-dynamo, multiclouddb-provider-spanner, multiclouddb-sdk-java-parent
-- multiclouddb-provider-cosmos/pom.xml (capture: captured) — dependency clues: azure-cosmos, azure-identity, junit-jupiter, logback-classic, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, moditect-maven-plugin, multiclouddb-api, multiclouddb-provider-cosmos, multiclouddb-sdk-java-parent
+- multiclouddb-provider-cosmos/pom.xml (capture: captured) — dependency clues: azure-cosmos, azure-identity, junit-jupiter, logback-classic, maven-compiler-plugin, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, moditect-maven-plugin, multiclouddb-api, multiclouddb-provider-cosmos, multiclouddb-sdk-java-parent
 - multiclouddb-provider-dynamo/pom.xml (capture: captured) — dependency clues: dynamodb, junit-jupiter, logback-classic, maven-jar-plugin, maven-javadoc-plugin, maven-shade-plugin, maven-source-plugin, maven-surefire-plugin, mockito-core, moditect-maven-plugin, multiclouddb-api, multiclouddb-provider-dynamo, multiclouddb-sdk-java-parent, sso, ssooidc, sts
 
 - Manifest scan truncated by GitHub: False
@@ -108,9 +108,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 7
-- Forks at capture: 8
+- Forks at capture: 9
 - Last updated: 2026-10-27T18:05:04Z
-- Last pushed: 2026-12-11T23:43:16Z
+- Last pushed: 2026-12-18T22:41:21Z
 - Topics: Not supplied
 
 ## Required manual review

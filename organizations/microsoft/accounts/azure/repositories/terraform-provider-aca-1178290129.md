@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-provider-aca](https://github.com/Azure/terraform-provider-aca)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-provider-aca/blob/main/README.md)
-- README blob SHA: aa4d6c66ff322d093149b2679020e76c448ae979
-- README bytes captured: 10990
+- README blob SHA: c4582bd20545fc1218c64548b8fedde12fba247c
+- README bytes captured: 11140
 - README truncated at capture limit: False
 - Repository ID: 1178290129
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:53:53+00:00
+- Captured: 2026-12-21T03:09:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 4
 - Last updated: 2026-09-24T06:42:30Z
-- Last pushed: 2026-12-02T17:20:47Z
+- Last pushed: 2026-12-16T19:08:50Z
 - Topics: Not supplied
 
 ## Required manual review

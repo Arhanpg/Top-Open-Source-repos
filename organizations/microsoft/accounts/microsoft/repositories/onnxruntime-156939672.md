@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:07:14+00:00
+- Captured: 2026-12-21T03:23:20+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,20 +52,20 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C++ | 183,700,741 |
-| Python | 14,020,335 |
-| Cuda | 7,808,031 |
-| C | 6,951,745 |
+| C++ | 184,318,728 |
+| Python | 14,140,630 |
+| Cuda | 8,224,694 |
+| C | 6,954,729 |
 | Assembly | 3,670,703 |
 | C# | 2,417,484 |
-| TypeScript | 2,071,814 |
-| CMake | 918,077 |
-| JavaScript | 827,286 |
+| TypeScript | 2,138,195 |
+| CMake | 921,243 |
+| JavaScript | 854,623 |
 | Java | 654,681 |
 | Rust | 254,244 |
-| Objective-C | 232,258 |
+| Objective-C | 233,093 |
 | Jupyter Notebook | 230,296 |
-| Objective-C++ | 177,800 |
+| Objective-C++ | 196,593 |
 | Go | 164,825 |
 | Shell | 159,033 |
 | PowerShell | 33,900 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 152
-- Forks at capture: 84
-- Last updated: 2026-12-13T13:16:52Z
-- Last pushed: 2026-12-13T09:39:02Z
+- Stars at capture: 229
+- Forks at capture: 145
+- Last updated: 2026-12-20T05:36:48Z
+- Last pushed: 2026-12-20T06:10:56Z
 - Topics: ai-framework, deep-learning, hardware-acceleration, machine-learning, neural-networks, onnx, pytorch, scikit-learn, tensorflow
 
 ## Required manual review

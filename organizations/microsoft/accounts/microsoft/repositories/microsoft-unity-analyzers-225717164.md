@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:49:09+00:00
+- Captured: 2026-12-21T03:05:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 708,953 |
+| C# | 707,753 |
 | Shell | 406 |
 
 ## Build and dependency manifest paths
@@ -77,10 +77,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 823
+- Stars at capture: 824
 - Forks at capture: 90
-- Last updated: 2026-12-08T03:11:01Z
-- Last pushed: 2026-12-11T15:56:21Z
+- Last updated: 2026-12-15T00:06:18Z
+- Last pushed: 2026-12-18T13:25:06Z
 - Topics: analyzers, csharp, unity3d
 
 ## Required manual review

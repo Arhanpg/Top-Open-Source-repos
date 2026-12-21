@@ -6,8 +6,8 @@
 - Repository: [Azure/enterprise-scale-aifactory](https://github.com/Azure/enterprise-scale-aifactory)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/enterprise-scale-aifactory/blob/main/README.md)
-- README blob SHA: 2e8383ed006506ee568bc111f8805b6ad7fa655c
-- README bytes captured: 11143
+- README blob SHA: 4642771cefb7ed48af53c67a44982a7ffd9a3f15
+- README bytes captured: 11939
 - README truncated at capture limit: False
 - Repository ID: 767611230
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:04:33+00:00
+- Captured: 2026-12-21T00:53:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,7 +55,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 153,145 |
+| Python | 153,668 |
 | Shell | 1,842 |
 
 ## Build and dependency manifest paths
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 11
 - Forks at capture: 13
 - Last updated: 2026-11-18T11:25:12Z
-- Last pushed: 2026-11-30T13:03:48Z
+- Last pushed: 2026-12-16T11:42:02Z
 - Topics: Not supplied
 
 ## Required manual review

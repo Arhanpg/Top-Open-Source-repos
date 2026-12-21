@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-27T03:28:54+00:00
+- Captured: 2026-12-21T01:44:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -99,7 +99,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 17
 - Forks at capture: 7
 - Last updated: 2026-10-02T02:08:44Z
-- Last pushed: 2026-11-20T08:10:25Z
+- Last pushed: 2026-12-18T08:10:45Z
 - Topics: amazon-ivs, appsync, aws, cdk, cognito, featured, ivs-chat, ivs-realtime, jwt-tokens, kms, live-chat, live-streaming, lvl-400, reactjs, serverless, web
 
 ## Required manual review

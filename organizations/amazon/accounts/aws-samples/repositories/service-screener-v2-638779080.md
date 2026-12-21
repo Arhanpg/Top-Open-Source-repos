@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:00:46+00:00
+- Captured: 2026-12-21T01:26:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -121,7 +121,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 577
 - Forks at capture: 133
 - Last updated: 2026-12-13T03:00:35Z
-- Last pushed: 2026-12-12T13:11:53Z
+- Last pushed: 2026-12-16T00:15:20Z
 - Topics: aws, cloudshell, cost-optimization, open-source, security, trusted-advisor, well-architected
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:04:24+00:00
+- Captured: 2026-12-21T00:59:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 9
 - Forks at capture: 6
 - Last updated: 2026-12-12T04:54:25Z
-- Last pushed: 2026-12-09T12:42:57Z
+- Last pushed: 2026-12-17T08:32:07Z
 - Topics: confidential-computing, device-plugin, gcp, gke, golang, google, kubernetes, remote-attestation
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [aws/sagemaker-training-sessions-cookbook](https://github.com/aws/sagemaker-training-sessions-cookbook)
 - Default branch: main
 - README: [Open upstream README](https://github.com/aws/sagemaker-training-sessions-cookbook/blob/main/README.md)
-- README blob SHA: de8eb48bab5fc5d91bb88f284b236ed3c8ae90c7
-- README bytes captured: 11861
+- README blob SHA: 935c1b26b2921521082cbd6ced904dc9e0da43ca
+- README bytes captured: 12360
 - README truncated at capture limit: False
 - Repository ID: 1334622193
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:26:00+00:00
+- Captured: 2026-12-20T23:56:33+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,16 +72,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 886,924 |
+| Python | 1,295,864 |
 | Jupyter Notebook | 25,563 |
-| Shell | 7,472 |
+| Shell | 8,256 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: aiohttp, boto3, datasets, hypothesis, matplotlib, mlflow, numpy, psutil, pyarrow, pydantic, pytest, rich, sagemaker-mlflow, sagemaker-train, transformers, typing_extensions
-- requirements.txt (capture: captured) — dependency clues: aiohttp, boto3, datasets, matplotlib, mlflow, numpy, psutil, pyarrow, pydantic, rich, sagemaker-mlflow, sagemaker-train, transformers, typing_extensions
+- pyproject.toml (capture: captured) — dependency clues: aiohttp, boto3, datasets, hypothesis, langdetect, matplotlib, mlflow, nltk, numpy, psutil, pyarrow, pydantic, pytest, rich, sagemaker-mlflow, sagemaker-train, transformers, typing_extensions
+- requirements.txt (capture: captured) — dependency clues: aiohttp, boto3, datasets, langdetect, matplotlib, mlflow, nltk, numpy, psutil, pyarrow, pydantic, rich, sagemaker-mlflow, sagemaker-train, transformers, typing_extensions
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +92,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 12
-- Forks at capture: 2
-- Last updated: 2026-12-11T19:10:21Z
-- Last pushed: 2026-12-11T20:04:34Z
+- Stars at capture: 13
+- Forks at capture: 4
+- Last updated: 2026-12-16T20:38:18Z
+- Last pushed: 2026-12-17T18:22:31Z
 - Topics: Not supplied
 
 ## Required manual review

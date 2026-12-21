@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:52:39+00:00
+- Generated: 2026-12-21T03:56:12+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: package.json, pyproject.toml
 - Sampled source files: src/accelerators/plugins/index.ts, src/charts/index.ts, src/index.ts, style/index.js
 - Git tree state: captured
-- Evidence fingerprint: 992b2044165af1d9b4687f024e416bda5a5b6c8675a98b5167f137123ef74588
+- Evidence fingerprint: 70af0fdced85d9b53de39f44e3a5b41ed0691e9750b666d049c178c2ec92b7d8
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/generative-ai-for-beginners/blob/main/README.md)
-- README blob SHA: a80afd9d2d9b8b50725fceda5c86ff8e9676cbc4
-- README bytes captured: 25219
+- README blob SHA: 0d93e1d73e71eb373ed46cb0ca710364f97a79a7
+- README bytes captured: 25525
 - README truncated at capture limit: False
 - Repository ID: 655806940
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:23:00+00:00
+- Captured: 2026-12-21T01:33:15+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Jupyter Notebook | 33,368,466 |
-| Python | 125,466 |
+| Python | 125,853 |
 | JavaScript | 26,203 |
 | TypeScript | 12,743 |
 | C# | 2,365 |
@@ -97,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 125325
-- Forks at capture: 67758
-- Last updated: 2026-12-13T14:32:27Z
-- Last pushed: 2026-12-12T07:47:11Z
+- Stars at capture: 125685
+- Forks at capture: 67923
+- Last updated: 2026-12-20T06:22:35Z
+- Last pushed: 2026-12-20T03:28:24Z
 - Topics: ai, azure, chatgpt, dall-e, generative-ai, generativeai, gpt, language-model, llms, microsoft-for-beginners, openai, prompt-engineering, semantic-search, transformers
 
 ## Required manual review

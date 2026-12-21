@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:23:59+00:00
+- Captured: 2026-12-21T03:40:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 103
 - Forks at capture: 26
 - Last updated: 2026-11-14T20:54:08Z
-- Last pushed: 2026-12-07T01:51:14Z
+- Last pushed: 2026-12-15T22:49:12Z
 - Topics: azure-devops, azure-pipelines, cicd, devops, devops-tools, hacktoberfest, iac, infrastructure-as-code, powershell, psrule, rule, yaml-pipelines
 
 ## Required manual review

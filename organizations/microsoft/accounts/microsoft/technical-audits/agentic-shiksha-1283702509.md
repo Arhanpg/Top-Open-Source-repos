@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:42:55+00:00
+- Generated: 2026-12-21T03:59:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, Python, JavaScript, HTML, CSS, Dockerfile, TeX, Mermaid
+- Languages: Unknown / not established
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @playwright/test, @radix-ui/react-dialog, @radix-ui/react-select, @radix-ui/react-slot, @tailwindcss/typography, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, aiohappyeyeballs, aiohttp, aiosignal, annotated-doc, annotated-types, anyio, attrs, autoprefixer, azure-ai-evaluation, azure-ai-projects, azure-core, azure-cosmos, azure-identity, azure-search-documents, azure-storage-blob, certifi, cffi, charset-normalizer, class-variance-authority, click, cloudpickle, clsx, colorama, cryptography, defusedxml, distro, fastapi, frozenlist, h11, httpcore, httpx, idna, isodate, jinja2, jiter, joblib, json-repair, katex, lucide-react, markupsafe, msal, msal-extensions, msrest, multidict, nltk, numpy, openai, postcss, pydantic, pydantic-settings, pyjwt, python-dotenv, react, react-dom, react-markdown, react-router-dom, rehype-autolink-headings, rehype-highlight, rehype-katex, rehype-raw, rehype-sanitize, rehype-slug, remark-gfm, remark-math, starlette, tailwind-merge, tailwindcss, tailwindcss-animate, typescript, uvicorn, vite, zustand
 - Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest, pip requirements file
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Admin-Dashboard/backend/Dockerfile, Admin-Dashboard/backend/pyproject.toml, Admin-Dashboard/backend/requirements.txt, Admin-Dashboard/frontend/Dockerfile, Admin-Dashboard/frontend/package.json, Agentic Shiksha Platform/Backend/Dockerfile
 - Sampled source files: Admin-Dashboard/backend/admin_backend/app.py, Admin-Dashboard/backend/main.py, Agentic Shiksha Platform/Backend/backend/app.py, Agentic Shiksha Platform/Backend/utils/tikzgeom/__main__.py
 - Git tree state: captured
-- Evidence fingerprint: b20bdffa75169035f37e0c84e1d533078a47927a68620fd78ff53d32ea9cc0a4
+- Evidence fingerprint: 2768ad864d16d68d9819a357e3485eff9440bdd20ee610b05044c982f98e3b8e
 
 ## Unverified / unknown
 

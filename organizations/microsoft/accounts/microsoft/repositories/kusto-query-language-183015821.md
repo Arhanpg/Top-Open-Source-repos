@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:40:41+00:00
+- Captured: 2026-12-21T02:46:09+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -53,7 +53,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 4,145,437 |
+| C# | 4,145,465 |
 | Java | 1,502,414 |
 | ANTLR | 52,774 |
 | Batchfile | 3,467 |
@@ -76,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 694
+- Stars at capture: 693
 - Forks at capture: 126
-- Last updated: 2026-12-12T12:28:33Z
-- Last pushed: 2026-12-08T01:33:33Z
+- Last updated: 2026-12-14T16:53:29Z
+- Last pushed: 2026-12-17T14:15:50Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:35:01+00:00
+- Captured: 2026-12-21T00:48:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -61,9 +61,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 43,894,105 |
-| Python | 1,256,447 |
-| Dockerfile | 123,419 |
+| Jupyter Notebook | 43,972,980 |
+| Python | 1,257,699 |
+| Dockerfile | 122,473 |
 | Shell | 28,319 |
 
 ## Build and dependency manifest paths
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 815
-- Forks at capture: 328
-- Last updated: 2026-12-12T17:45:38Z
-- Last pushed: 2026-12-12T14:28:36Z
+- Stars at capture: 816
+- Forks at capture: 327
+- Last updated: 2026-12-19T02:08:48Z
+- Last pushed: 2026-12-17T14:09:36Z
 - Topics: automl, colab, colab-enterprise, gemini, gemini-api, genai, generative-ai, google-cloud-platform, ml, mlops, model, model-garden, notebook, pipeline, predictions, samples, vertex-ai, vertexai, workbench
 
 ## Required manual review

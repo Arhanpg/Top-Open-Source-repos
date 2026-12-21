@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-11-28T07:06:08+00:00
+- Generated: 2026-12-21T03:56:29+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/kyma-project/eventing-tools/blob/main/README.md
-- README SHA: 240c60eab813d04986c50d6e070c036ab66b45ea
+- README SHA: ed404e4ab54259557b5ffd81eb4bef98320d3a10
 - Manifests: Dockerfile, go.mod, Makefile, scripts/wait-for-commit-check/requirements.txt
 - Sampled source files: cmd/local-subscriber/main.go, main.go, cmd/publisher.go, cmd/root.go
 - Git tree state: captured
-- Evidence fingerprint: 0b1942d973372e221efd2c5ff3bff3e8849584036828ea86a888425eab7ba9fd
+- Evidence fingerprint: 81945fa4dbd95db44c0d3443c79bbc8c802fa3268cfba8fcf76662b9c226c4e2
 
 ## Unverified / unknown
 

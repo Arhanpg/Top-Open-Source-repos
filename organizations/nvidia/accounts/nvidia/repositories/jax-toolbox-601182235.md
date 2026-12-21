@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/JAX-Toolbox](https://github.com/NVIDIA/JAX-Toolbox)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/JAX-Toolbox/blob/main/README.md)
-- README blob SHA: 2a4d3aaa193a82d6fbe4e7a7a823469b0c9c6be7
-- README bytes captured: 26270
+- README blob SHA: c1ac60a0d930932f070d3c529c2c1abfd2d3188b
+- README bytes captured: 26532
 - README truncated at capture limit: False
 - Repository ID: 601182235
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:25:25+00:00
+- Captured: 2026-12-21T00:13:22+00:00
 
 ### Short excerpt (up to 300 words)
 
-> JAX Toolbox =========================== **JAX [Nov 2026] **Diagnose Compute-
+> JAX Toolbox =========================== **JAX [Dec 2026] **Profile Launch
 
 ### README headings
 
@@ -56,7 +56,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Getting started and usage: Hands-on tutorials
 
-> [Nov 2026] **Diagnose Compute-
+> [Dec 2026] **Profile Launch
 
 ## GitHub language statistics
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Python | 319,670 |
-| Jupyter Notebook | 70,055 |
-| Shell | 34,035 |
+| Jupyter Notebook | 180,801 |
+| Shell | 35,741 |
 | Dockerfile | 3,596 |
 | Makefile | 490 |
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 441
-- Forks at capture: 86
-- Last updated: 2026-12-07T03:32:16Z
-- Last pushed: 2026-12-12T10:07:45Z
+- Stars at capture: 445
+- Forks at capture: 88
+- Last updated: 2026-12-19T13:40:12Z
+- Last pushed: 2026-12-19T09:19:59Z
 - Topics: Not supplied
 
 ## Required manual review

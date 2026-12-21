@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T08:04:31+00:00'
-evidence_fingerprint: fbb2c97610755e2aedd38a7c5506374bdf99892aed62065ac676d6a48ca6d6f7
+generated_at: '2026-12-21T03:59:49+00:00'
+evidence_fingerprint: d86f9495bd293345865c78444b9b5d3b91bc69558bfc8fbbbddec2e1c7a43964
 repository_metadata:
   company: SAP
   account: kyma-project
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-09T15:17:28Z'
+  pushed_at: '2026-12-19T00:55:17Z'
   stars: 0
   readme_url: https://github.com/kyma-project/gardener-syncer/blob/main/README.md
   readme_path: README.md
@@ -30,7 +30,7 @@ repository_metadata:
   - pkg/fetch.go
   repository_tree:
     status: captured
-    sha: f4cc36ce3a1cdcec46c370f380f161c5c10ce4b2
+    sha: 26f86f45c53f894fe03b7c6255479e5ece0b141e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,6 +45,7 @@ analysis:
     languages:
     - Go
     - Dockerfile
+    - Makefile
     frameworks_and_libraries: []
     dependencies:
     - github.com/Masterminds/semver/v3
@@ -59,6 +60,8 @@ analysis:
     - github.com/gardener/gardener/pkg/apis
     - github.com/gardener/oidc-webhook-authenticator
     - github.com/go-logr/logr
+    - github.com/go-openapi/core/json
+    - github.com/go-openapi/go-yaml
     - github.com/go-openapi/jsonpointer
     - github.com/go-openapi/jsonreference
     - github.com/go-openapi/swag
@@ -152,23 +155,24 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: Dockerfile
-  blob_sha: 2b1326ce11d6e7d382b0608f86f3373b229a544e
+  blob_sha: 015e42f9ba45222e74f019e855d9c09d5b83d7c0
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: 69f1e199377c97d86fd8e2cdd8777dfedb075652
+  blob_sha: e8d2a184210f8005123823ae1dae3732ad83e250
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
-  retrieved: false
+  blob_sha: d1a21b7beca0de19dd5fde8046373519e7042b6b
+  retrieved: true
 - type: GitHub Languages API
   values:
     Go: 39534
     Dockerfile: 1508
+    Makefile: 153
 - type: Git tree
   status: captured
-  sha: f4cc36ce3a1cdcec46c370f380f161c5c10ce4b2
+  sha: 26f86f45c53f894fe03b7c6255479e5ece0b141e
   truncated: false
 - type: source_file
   path: cmd/main.go

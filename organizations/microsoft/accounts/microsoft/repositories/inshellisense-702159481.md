@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:34:02+00:00
+- Captured: 2026-12-21T02:19:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -103,9 +103,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 10821
-- Forks at capture: 272
-- Last updated: 2026-12-13T03:07:05Z
-- Last pushed: 2026-12-12T04:45:36Z
+- Forks at capture: 274
+- Last updated: 2026-12-19T22:59:27Z
+- Last pushed: 2026-12-15T03:39:40Z
 - Topics: autocomplete, bash, cli, fish, linux, macos, nushell, powershell, pwsh, terminal, windows, xonsh, zsh
 
 ## Required manual review

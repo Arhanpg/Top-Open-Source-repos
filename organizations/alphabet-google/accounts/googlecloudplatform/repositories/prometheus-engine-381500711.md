@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:28:38+00:00
+- Captured: 2026-12-21T00:04:47+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,10 +68,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Language | Bytes |
 |---|---:|
 | Go | 1,392,157 |
-| Shell | 74,214 |
-| JavaScript | 54,418 |
+| Shell | 67,328 |
+| JavaScript | 65,746 |
 | Dockerfile | 27,240 |
-| Makefile | 11,477 |
+| Makefile | 11,489 |
 | Go Template | 10,231 |
 
 ## Build and dependency manifest paths
@@ -82,8 +82,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Makefile (capture: captured)
 - hack/Dockerfile (capture: captured)
 - charts/datasource-syncer/Chart.yaml (capture: captured)
-- charts/inject-gmp-sidecar/Chart.yaml (capture: captured)
 - charts/operator/Chart.yaml (capture: captured)
+- charts/rule-evaluator/Chart.yaml (capture: captured)
 
 - Manifest scan truncated by GitHub: True
 - Manifest capture state: captured
@@ -97,7 +97,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 234
 - Forks at capture: 113
 - Last updated: 2026-12-13T11:49:18Z
-- Last pushed: 2026-12-11T21:56:35Z
+- Last pushed: 2026-12-19T04:19:08Z
 - Topics: gcp, golang, kubernetes, prometheus
 
 ## Required manual review

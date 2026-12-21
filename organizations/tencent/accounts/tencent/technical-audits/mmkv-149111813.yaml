@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-07T02:15:13+00:00'
-evidence_fingerprint: d01c44aac99cd9c11de768b638ade0e83b3b26dfa9829a79ee0d0e6469d8e3e0
+generated_at: '2026-12-21T03:45:57+00:00'
+evidence_fingerprint: db2ea59ecfe9dd85e5a14b777db5d7e526d09b632294088c3bb43e53522e1767
 repository_metadata:
   company: Tencent
   account: Tencent
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-03T03:39:50Z'
-  stars: 18784
+  pushed_at: '2026-12-18T07:09:05Z'
+  stars: 18788
   readme_url: https://github.com/Tencent/MMKV/blob/master/README.md
   readme_path: README.md
-  readme_sha: e0ba1f824f14a21ea4db3841045d0a801d54fb2f
+  readme_sha: afd6632672eaa820289aafd159797e6ed3f0dba7
   manifest_paths:
   - Dockerfile
   - Makefile
@@ -34,7 +34,7 @@ repository_metadata:
   - Android/MMKV/mmkv/src/main/cpp/flutter-bridge.cpp
   repository_tree:
     status: captured
-    sha: 8b337ab5ef7e0e62fe68fd4e09ecee2c2c0f3a4b
+    sha: 566f8b2c59d1b7930616a38c78c9047ff0a84424
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -133,6 +133,7 @@ analysis:
     - C++
     - Java
     - Objective-C++
+    - ArkTS
     - Kotlin
     - Dart
     - Objective-C
@@ -163,21 +164,20 @@ analysis:
     Android/MMKV/mmkv/src/main/cpp/flutter-bridge.cpp'
   setup_and_usage:
   - 'Installation Via Maven: Add the following lines to build.gradle on your app module:'
-  - 'Installation Via Maven: implementation ''com.tencent:mmkv:2.4.3'''
-  - 'Installation Via Maven: // replace "2.4.3" with any available version'
+  - 'Installation Via Maven: implementation ''com.tencent:mmkv:2.5.0'''
+  - 'Installation Via Maven: // replace "2.5.0" with any available version'
   - 'Installation Via Maven: Starting from v2.0.0, MMKV **no longer supports 32-bit** arch and API level 22 or 21,
     if you want 32-bit or API level 21~22, use v1.3.x LTS series.'
   - 'Installation Via Maven: For other installation options, see Android Setup.'
-  - 'Installation Via CocoaPods:: 1. Install CocoaPods;'
-  - 'Installation Via CocoaPods:: 2. Open the terminal, cd to your project directory, run pod repo update to make
-    CocoaPods aware of the latest available MMKV versions;'
-  - 'Installation Via CocoaPods:: 3. Edit your Podfile, add pod ''MMKV'' to your app target;'
+  - 'Installation Via Source: 1. Getting source code from git repository:'
+  - 'Installation Via Source: git clone https://github.com/Tencent/MMKV.git'
+  - 'Installation Via Source: 2. Add Core/core.vcxproj to your solution;'
   limitations:
-  - 'MMKV for Kotlin Multiplatform: The v2.4.3 Kotlin Multiplatform package is experimental and currently targets'
+  - 'MMKV for Kotlin Multiplatform: The v2.5.0 Kotlin Multiplatform package is experimental and currently targets'
   - 'MMKV for Kotlin Multiplatform: Android and iOS. Its API and artifact layout may change in a future release.'
   - 'MMKV for Kotlin Multiplatform: Add it to the shared module:'
   - 'MMKV for Kotlin Multiplatform: commonMain.dependencies {'
-  - 'MMKV for Kotlin Multiplatform: implementation("com.tencent:mmkv-kmp:2.4.3")'
+  - 'MMKV for Kotlin Multiplatform: implementation("com.tencent:mmkv-kmp:2.5.0")'
   - 'MMKV for Kotlin Multiplatform: Supported targets are Android, iosArm64, iosSimulatorArm64, and iosX64. See
     the Kotlin Multiplatform guide for initialization and packaging details.'
   unknowns:
@@ -188,7 +188,7 @@ evidence_sources:
 - type: README
   url: https://github.com/Tencent/MMKV/blob/master/README.md
   path: README.md
-  blob_sha: e0ba1f824f14a21ea4db3841045d0a801d54fb2f
+  blob_sha: afd6632672eaa820289aafd159797e6ed3f0dba7
   retrieved: true
 - type: manifest
   path: Dockerfile
@@ -208,7 +208,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: POSIX/CMakeLists.txt
-  blob_sha: 36bc51e054764521cbb0c70bbe008819da8a32af
+  blob_sha: e66763580decedc80c47ffe1a5192f924bc7b714
   retrieved: true
 - type: manifest
   path: Python/CMakeLists.txt
@@ -216,18 +216,19 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 1067116
-    Java: 255584
-    Objective-C++: 185817
-    Kotlin: 155359
-    Dart: 98469
-    Objective-C: 74743
+    C++: 1134713
+    Java: 262101
+    Objective-C++: 188819
+    ArkTS: 183993
+    Kotlin: 159307
+    Dart: 106101
+    Objective-C: 76808
     C: 59800
-    CMake: 55992
-    Go: 48167
-    Python: 27571
-    Swift: 13451
-    Ruby: 9237
+    CMake: 58875
+    Go: 52378
+    Python: 29822
+    Swift: 13632
+    Ruby: 9234
     Shell: 7273
     TypeScript: 6344
     Assembly: 5709
@@ -236,7 +237,7 @@ evidence_sources:
     Makefile: 210
 - type: Git tree
   status: captured
-  sha: 8b337ab5ef7e0e62fe68fd4e09ecee2c2c0f3a4b
+  sha: 566f8b2c59d1b7930616a38c78c9047ff0a84424
   truncated: false
 - type: source_file
   path: flutter/mmkv/example/windows/runner/main.cpp
@@ -244,7 +245,7 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: Android/MMKV/mmkv/src/androidTest/java/com/tencent/mmkv/MMKVTest.java
-  blob_sha: 1aec5c8a8774c679eecd9f030b4f735d45bdbaaa
+  blob_sha: d19126dc9d2e80bc101deac32bb40516fac7d2bd
   retrieved: true
 - type: source_file
   path: Android/MMKV/mmkv/src/androidTest/java/com/tencent/mmkv/MMKVTestService.java
@@ -252,5 +253,5 @@ evidence_sources:
   retrieved: true
 - type: source_file
   path: Android/MMKV/mmkv/src/main/cpp/flutter-bridge.cpp
-  blob_sha: cbc5eb5b04a9c43579fceb1f80da4c78e7f17ec6
+  blob_sha: f09ed123e611a23190de7ff89e116e31e067cd35
   retrieved: true

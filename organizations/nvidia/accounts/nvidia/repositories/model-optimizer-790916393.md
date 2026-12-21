@@ -6,8 +6,8 @@
 - Repository: [NVIDIA/Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/NVIDIA/Model-Optimizer/blob/main/README.md)
-- README blob SHA: b15c2cc1f098d85ac7abbd1cb2f3912590eb1525
-- README bytes captured: 20575
+- README blob SHA: cf3f645e227c90b64b95f9f5d83d36a358ceb2af
+- README bytes captured: 20840
 - README truncated at capture limit: False
 - Repository ID: 790916393
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:01:49+00:00
+- Captured: 2026-12-21T00:46:58+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -65,8 +65,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 19,632,067 |
-| Shell | 185,647 |
+| Python | 19,817,292 |
+| Shell | 193,466 |
 | Cuda | 181,595 |
 | Jinja | 40,517 |
 | C++ | 32,729 |
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 5784
-- Forks at capture: 878
-- Last updated: 2026-12-13T12:48:55Z
-- Last pushed: 2026-12-13T13:22:45Z
+- Stars at capture: 5837
+- Forks at capture: 888
+- Last updated: 2026-12-19T21:20:11Z
+- Last pushed: 2026-12-20T00:32:31Z
 - Topics: Not supplied
 
 ## Required manual review

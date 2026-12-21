@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-05T14:51:47+00:00
+- Captured: 2026-12-21T03:21:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,9 +76,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,543,407 |
+| TypeScript | 1,546,007 |
 | SCSS | 92,390 |
-| Python | 76,455 |
+| Python | 77,075 |
 | JavaScript | 5,904 |
 | Shell | 3,165 |
 | HTML | 1,796 |
@@ -105,9 +105,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 540
-- Forks at capture: 177
-- Last updated: 2026-11-19T21:38:08Z
-- Last pushed: 2025-07-07T02:43:29Z
+- Forks at capture: 178
+- Last updated: 2026-12-17T00:37:00Z
+- Last pushed: 2026-12-17T07:30:39Z
 - Topics: form-recognizer, labeling-tool, machine-learning, machine-learning-algorithms, ocr-form-labeling, rpa, typescript
 
 ## Required manual review

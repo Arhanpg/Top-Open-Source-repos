@@ -6,8 +6,8 @@
 - Repository: [microsoft/microsoft-ui-reactor](https://github.com/microsoft/microsoft-ui-reactor)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/microsoft-ui-reactor/blob/main/README.md)
-- README blob SHA: 9ce6d814d97235bc9ac9d68a38ab5a012daf7c24
-- README bytes captured: 17602
+- README blob SHA: 78ffceb3ee47ad1901b72de962b33c54108f8abc
+- README bytes captured: 17724
 - README truncated at capture limit: False
 - Repository ID: 1212912877
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:48:46+00:00
+- Captured: 2026-12-21T03:04:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 33,835,258 |
-| PowerShell | 1,047,860 |
+| C# | 34,110,890 |
+| PowerShell | 1,371,701 |
 | TypeScript | 78,879 |
 | C++ | 21,552 |
 | HTML | 15,149 |
@@ -105,10 +105,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 978
-- Forks at capture: 78
-- Last updated: 2026-12-12T22:39:32Z
-- Last pushed: 2026-12-12T17:04:34Z
+- Stars at capture: 988
+- Forks at capture: 79
+- Last updated: 2026-12-19T21:01:20Z
+- Last pushed: 2026-12-19T17:39:37Z
 - Topics: Not supplied
 
 ## Required manual review

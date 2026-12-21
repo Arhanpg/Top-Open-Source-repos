@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-ptn-alz](https://github.com/Azure/terraform-azurerm-avm-ptn-alz)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-ptn-alz/blob/main/README.md)
-- README blob SHA: 5f81ec63cbd2525b055a0abb794c75f48b3bb0a4
-- README bytes captured: 53328
+- README blob SHA: a75e864e0a33a04162f2f7b22e7bbb0739bf8e72
+- README bytes captured: 53342
 - README truncated at capture limit: False
 - Repository ID: 627965891
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:16:57+00:00
+- Captured: 2026-12-21T02:46:32+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 139,197 |
+| HCL | 140,677 |
 | PowerShell | 706 |
 
 ## Build and dependency manifest paths
@@ -102,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 132
+- Stars at capture: 133
 - Forks at capture: 48
-- Last updated: 2026-12-05T01:22:13Z
-- Last pushed: 2026-12-04T17:59:54Z
+- Last updated: 2026-12-11T15:52:46Z
+- Last pushed: 2026-12-14T08:55:25Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

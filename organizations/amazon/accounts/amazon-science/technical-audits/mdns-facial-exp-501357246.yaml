@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T03:57:40+00:00'
+evidence_fingerprint: a82d99a699ba623f2d3cc9961eb594fe3be9e16eafd22ec8907c887ae11e83fc
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mdns-facial-exp
+  repository_id: 501357246
+  url: https://github.com/amazon-science/mdns-facial-exp
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-19T16:31:48Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/mdns-facial-exp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a55c8bbc4bebe14d20074847f82d0c26bef9b664
+  manifest_paths: []
+  source_files_inspected:
+  - src/benchmark_testing.py
+  - src/beta_fitting.py
+  - src/entropy_calculation.py
+  repository_tree:
+    status: captured
+    sha: d16de6bdbd6cd15e719985e37ff9ffe96b274b3e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is credited to De'Aira Bryant's internship project at Amazon AWS.
+  why_used: This project is credited to De'Aira Bryant's internship project at Amazon AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/benchmark_testing.py,
+    src/beta_fitting.py, src/entropy_calculation.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mdns-facial-exp/blob/main/README.md
+  path: README.md
+  blob_sha: a55c8bbc4bebe14d20074847f82d0c26bef9b664
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 30153
+    Python: 11785
+- type: Git tree
+  status: captured
+  sha: d16de6bdbd6cd15e719985e37ff9ffe96b274b3e
+  truncated: false
+- type: source_file
+  path: src/benchmark_testing.py
+  blob_sha: 96496fdec683b67568e870fecf9003ec6776e7a3
+  retrieved: true
+- type: source_file
+  path: src/beta_fitting.py
+  blob_sha: 8bbf423da3cc4d1472bb702838453ad73797cbe4
+  retrieved: true
+- type: source_file
+  path: src/entropy_calculation.py
+  blob_sha: 14c00eecba439f82cf76ff93c1e9b9605f3b27a0
+  retrieved: true

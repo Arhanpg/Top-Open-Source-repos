@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T07:28:20+00:00
+- Captured: 2026-12-21T02:03:06+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -72,7 +72,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-12-11T23:24:28Z
-- Last pushed: 2026-12-11T22:25:05Z
+- Last pushed: 2026-12-15T17:11:12Z
 - Topics: aws, aws-samples, blockchain, capital-markets, chainlink, cryptocurrency, defi, digital-assets, fintech, payments, price-feeds, proof-of-reserves, reference-architectures, settlement, smart-contracts, stablecoin, tokenization, web3
 
 ## Required manual review

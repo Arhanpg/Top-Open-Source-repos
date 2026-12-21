@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-08T07:40:55+00:00
+- Generated: 2026-12-21T03:58:20+00:00
 
 ## Project purpose
 
@@ -18,7 +18,7 @@ A comprehensive collection of Helm charts for deploying AI workloads on Amazon E
 
 ## Core features
 
-- **Multiple Inference Engines**: Support for vLLM, Ray, Triton, and Diffusers: **Multiple Inference Engines**: Support for vLLM, Ray, Triton, and Diffusers
+- **Multiple Inference Engines**: Support for vLLM, SGLang, Ray, Triton, and Diffusers: **Multiple Inference Engines**: Support for vLLM, SGLang, Ray, Triton, and Diffusers
   - Evidence: README.md#Features
 - **Model Variety**: Pre-configured charts for popular models including:: **Model Variety**: Pre-configured charts for popular models including:
   - Evidence: README.md#Features
@@ -71,11 +71,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cha
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/ai-on-eks-charts/blob/main/README.md
-- README SHA: 7264c47e7a9e29f2c9b0a014662269efbedadb7d
+- README SHA: fcec8314736d755c0873fdbf334c10246710a7a8
 - Manifests: charts/inference-charts/docker/qwen3-vllm-neuron/Dockerfile
 - Sampled source files: charts/inference-charts/files/hf_s3_sync.py
 - Git tree state: captured
-- Evidence fingerprint: c90b66e8ce0a1d3bb7764a555060c7ef9b208fa109ea779e638c9cab57aef2c3
+- Evidence fingerprint: c1f14789d1457209eed730397f91f36ee0a41f8814cc4a53d19304cb8d08e301
 
 ## Unverified / unknown
 

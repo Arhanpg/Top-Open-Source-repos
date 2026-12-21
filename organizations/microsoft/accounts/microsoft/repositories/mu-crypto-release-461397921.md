@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:34:05+00:00
+- Captured: 2026-12-21T03:16:05+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,7 +82,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Assembly | 24,871,761 |
 | C | 5,220,839 |
 | C++ | 892,879 |
-| Python | 71,890 |
+| Python | 103,293 |
 | DenizenScript | 34,332 |
 | Perl | 1,574 |
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 21
+- Stars at capture: 22
 - Forks at capture: 25
-- Last updated: 2026-10-30T20:26:48Z
-- Last pushed: 2026-11-30T22:57:13Z
+- Last updated: 2026-12-06T09:17:51Z
+- Last pushed: 2026-12-18T22:33:33Z
 - Topics: crypto, projectmu, uefi
 
 ## Required manual review

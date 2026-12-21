@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-15T09:46:36+00:00'
-evidence_fingerprint: 0fbc021261ec79fed549a645f1adf1d9fa18de567b61f948ca45d34fb163de8e
+generated_at: '2026-12-21T03:43:24+00:00'
+evidence_fingerprint: 6caef9c8e23ad443d81f700bfda37303fa5ae047ece892715d6f80f61b532359
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T23:36:32Z'
-  stars: 3589
+  pushed_at: '2026-12-18T07:23:20Z'
+  stars: 3596
   readme_url: https://github.com/awslabs/agentcore-samples/blob/main/README.md
   readme_path: README.md
   readme_sha: 083cd5ac82e19b7c7b8423bb2bb25971e31fd7b5
@@ -34,7 +34,7 @@ repository_metadata:
   - 01-features/02-host-your-agent/01-runtime/03-advanced/12-egress-coding-execution/broker/src/main.py
   repository_tree:
     status: captured
-    sha: 5d040a07d51bd2b4e6817cf48da3b70497150997
+    sha: 6dbf76333fc58c04e6ca03e435d918da8a5a4392
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -89,8 +89,10 @@ analysis:
     - Makefile
     - Cedar
     - C
+    - jq
     - Swift
     - Go Template
+    - Vim Snippet
     - Batchfile
     frameworks_and_libraries: []
     dependencies:
@@ -160,11 +162,11 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 17450799
+    Python: 17594797
     TypeScript: 3204423
-    Shell: 990758
+    Shell: 1233539
     JavaScript: 549796
-    HTML: 457384
+    HTML: 477666
     HCL: 298374
     Jupyter Notebook: 276131
     CSS: 190761
@@ -173,12 +175,14 @@ evidence_sources:
     Makefile: 20651
     Cedar: 19953
     C: 6353
+    jq: 5872
     Swift: 2254
     Go Template: 1922
+    Vim Snippet: 1309
     Batchfile: 437
 - type: Git tree
   status: captured
-  sha: 5d040a07d51bd2b4e6817cf48da3b70497150997
+  sha: 6dbf76333fc58c04e6ca03e435d918da8a5a4392
   truncated: false
 - type: source_file
   path: 00-getting-started/app/agent/main.py

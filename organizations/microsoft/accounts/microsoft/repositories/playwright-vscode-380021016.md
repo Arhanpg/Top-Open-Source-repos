@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:15:47+00:00
+- Captured: 2026-12-21T03:32:21+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 497
-- Forks at capture: 122
-- Last updated: 2026-12-11T08:26:23Z
-- Last pushed: 2026-12-12T01:37:27Z
+- Stars at capture: 498
+- Forks at capture: 124
+- Last updated: 2026-12-18T11:46:28Z
+- Last pushed: 2026-12-16T23:10:36Z
 - Topics: playwright, testing, typescript, vscode, vscode-extension
 
 ## Required manual review

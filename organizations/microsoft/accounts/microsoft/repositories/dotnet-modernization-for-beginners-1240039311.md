@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T07:37:35+00:00
+- Captured: 2026-12-20T23:57:10+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 63
-- Forks at capture: 26
-- Last updated: 2026-12-04T06:10:17Z
-- Last pushed: 2026-12-06T00:36:22Z
+- Stars at capture: 64
+- Forks at capture: 28
+- Last updated: 2026-12-14T05:07:07Z
+- Last pushed: 2026-12-15T00:40:52Z
 - Topics: dotnet, github-copilot, github-copilot-training, modernization
 
 ## Required manual review

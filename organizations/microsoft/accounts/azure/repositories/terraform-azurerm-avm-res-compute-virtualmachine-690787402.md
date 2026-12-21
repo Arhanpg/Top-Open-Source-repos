@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-compute-virtualmachine](https://github.com/Azure/terraform-azurerm-avm-res-compute-virtualmachine)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-compute-virtualmachine/blob/main/README.md)
-- README blob SHA: a77ff78fc3e8138ef58373d9aef03768b3e515ed
-- README bytes captured: 148955
+- README blob SHA: 50666dcb7494bc255f1425f755e24f9d76ee40aa
+- README bytes captured: 149667
 - README truncated at capture limit: False
 - Repository ID: 690787402
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:09:36+00:00
+- Captured: 2026-12-21T02:55:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 590,055 |
+| HCL | 594,126 |
 
 ## Build and dependency manifest paths
 
@@ -94,9 +94,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 42
-- Forks at capture: 63
+- Forks at capture: 64
 - Last updated: 2026-11-09T14:06:46Z
-- Last pushed: 2026-12-11T08:19:20Z
+- Last pushed: 2026-12-17T18:41:08Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

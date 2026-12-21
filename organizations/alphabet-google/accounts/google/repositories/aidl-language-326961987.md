@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T04:20:59+00:00
+- Captured: 2026-12-21T00:09:57+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,10 +69,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 31
-- Forks at capture: 8
-- Last updated: 2026-10-21T09:52:38Z
-- Last pushed: 2026-10-21T09:52:37Z
+- Stars at capture: 30
+- Forks at capture: 9
+- Last updated: 2026-12-05T13:59:07Z
+- Last pushed: 2026-12-15T18:42:05Z
 - Topics: aidl, android, hacktoberfest, syntax-highlighting, textmate-grammar, vscode
 
 ## Required manual review

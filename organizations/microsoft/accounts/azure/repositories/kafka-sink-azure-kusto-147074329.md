@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T13:34:50+00:00
+- Captured: 2026-12-21T01:25:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 51
+- Stars at capture: 50
 - Forks at capture: 35
-- Last updated: 2026-11-26T05:10:27Z
-- Last pushed: 2026-11-30T17:04:19Z
+- Last updated: 2026-12-09T14:48:58Z
+- Last pushed: 2026-12-17T05:42:40Z
 - Topics: azure-data-explorer, kafka-connector, kusto
 
 ## Required manual review

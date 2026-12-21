@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:27:34+00:00'
-evidence_fingerprint: 901dc109e761d975718470f960b96a878653bb7da619ef003293dd5123e12a3d
+generated_at: '2026-12-21T03:44:44+00:00'
+evidence_fingerprint: 14882bcfdbef0dcc4c5783a8329924a684e74391a041ae64d73f51f66c879a69
 repository_metadata:
   company: NVIDIA
   account: NVIDIA
@@ -40,7 +40,9 @@ analysis:
     for reproducible evaluation and reporting
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - Jupyter Notebook
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools: []
@@ -73,7 +75,9 @@ evidence_sources:
   blob_sha: 3277ff919abc4db1c5213f77171d87004311af7d
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 636482
+    Jupyter Notebook: 63491
 - type: Git tree
   status: captured
   sha: 868c1c02041c805c4b2ebd700554b40910752c64

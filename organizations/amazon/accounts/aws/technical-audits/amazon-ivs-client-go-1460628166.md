@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:00:12+00:00
+- Generated: 2026-12-21T03:42:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: realtime/go.mod
 - Sampled source files: realtime/audio.go, realtime/audio_source.go, realtime/audio_test.go, realtime/capi_cgo_gen.go
 - Git tree state: captured
-- Evidence fingerprint: b4a414ca46e23761c546ec6e08f72edf0e4255d789c7987ac4ba68181e40e6c1
+- Evidence fingerprint: dfc362a9d7992984c40b6a93daaaa17abc93cc3e338a36a9b1555979f0523f8a
 
 ## Unverified / unknown
 

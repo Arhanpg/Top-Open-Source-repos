@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T20:06:43+00:00
+- Captured: 2026-12-21T00:26:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -54,7 +54,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 13,857,145 |
+| Python | 13,894,746 |
 | PowerShell | 192,956 |
 | JavaScript | 113,544 |
 | Shell | 85,665 |
@@ -68,8 +68,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - tools/ess-ca-to-da/pyproject.toml (capture: captured) — dependency clues: httpx, msal, mypy, pytest, ruamel.yaml, ruff
 - tools/ess-nextgen-migration-toolkit/pyproject.toml (capture: captured) — dependency clues: httpx, msal
 - tools/tenant-inventory-discovery/pyproject.toml (capture: captured) — dependency clues: httpx
+- samples/WorkIQ/WebChat/package.json (capture: captured) — dependency clues: @azure/msal-node, @playwright/test, @types/express, @types/node, @types/react, @types/react-dom, @vitejs/plugin-react, adaptivecards, botframework-webchat-component, dompurify, eventsource-parser, express, micromark, react, react-chain-of-responsibility, react-dom, rxjs, tsx, typescript, vite
 - solutions/ess-maker-skills/scripts/requirements.txt (capture: captured) — dependency clues: Pillow, PyYAML, cryptography, defusedxml, httpx, jsonschema, mcp, msal, playwright, pythonnet, requests, urllib3
-- solutions/ess-maker-skills/scripts/setup.py (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -83,7 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 34
 - Forks at capture: 21
 - Last updated: 2026-12-09T04:27:17Z
-- Last pushed: 2026-12-12T06:29:24Z
+- Last pushed: 2026-12-18T23:56:14Z
 - Topics: Not supplied
 
 ## Required manual review

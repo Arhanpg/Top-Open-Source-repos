@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:58:43+00:00
+- Captured: 2026-12-21T01:55:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 | Java | 1,970,292 |
 | Gherkin | 100,223 |
 | ReScript | 68,512 |
-| Dockerfile | 11,258 |
+| Dockerfile | 12,785 |
 | Python | 10,899 |
 | Shell | 10,154 |
 
@@ -85,7 +85,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 0
 - Last updated: 2026-11-06T20:04:27Z
-- Last pushed: 2026-12-13T08:07:29Z
+- Last pushed: 2026-12-19T08:05:08Z
 - Topics: Not supplied
 
 ## Required manual review

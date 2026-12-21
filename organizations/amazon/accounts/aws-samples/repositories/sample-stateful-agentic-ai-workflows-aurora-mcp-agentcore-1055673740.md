@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:30:22+00:00
+- Captured: 2026-12-21T01:07:30+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -114,9 +114,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT-0
 - Stars at capture: 14
-- Forks at capture: 2
+- Forks at capture: 3
 - Last updated: 2026-12-03T03:05:37Z
-- Last pushed: 2026-12-12T16:09:20Z
+- Last pushed: 2026-12-15T10:49:01Z
 - Topics: agentcore, agentic-ai, amazon-aurora, amazon-bedrock, generative-ai, langgraph, model-context-protocol, pgvector, postgresql, strands-agents
 
 ## Required manual review

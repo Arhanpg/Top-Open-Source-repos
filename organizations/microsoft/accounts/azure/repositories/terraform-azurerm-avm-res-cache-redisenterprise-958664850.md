@@ -6,8 +6,8 @@
 - Repository: [Azure/terraform-azurerm-avm-res-cache-redisenterprise](https://github.com/Azure/terraform-azurerm-avm-res-cache-redisenterprise)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/terraform-azurerm-avm-res-cache-redisenterprise/blob/main/README.md)
-- README blob SHA: 650144da726e3b6e29c14aaf7749a575a77ecfee
-- README bytes captured: 21177
+- README blob SHA: f73fbfc78b3c2c5d96ad514db7a8808c5a4585c1
+- README bytes captured: 21175
 - README truncated at capture limit: False
 - Repository ID: 958664850
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T03:52:32+00:00
+- Captured: 2026-12-21T02:53:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| HCL | 51,952 |
+| HCL | 51,949 |
 
 ## Build and dependency manifest paths
 
@@ -104,7 +104,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 0
 - Forks at capture: 10
 - Last updated: 2026-11-09T13:40:14Z
-- Last pushed: 2026-12-09T21:52:10Z
+- Last pushed: 2026-12-17T19:09:13Z
 - Topics: avm, azure-verified-modules
 
 ## Required manual review

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T03:53:40+00:00'
+evidence_fingerprint: f8140bfd60b92d84f98d5010c1912d9a6cb6189e84f356c9851767cd899bea55
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/TCRL
+  repository_id: 1497197091
+  url: https://github.com/Tencent/TCRL
+  description: 'Official Python SDK for TCRL, Tencent Cloud''s serverless post-training service: programmable LoRA
+    fine-tuning, sampling and checkpoints via API'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T12:31:39Z'
+  stars: 6
+  readme_url: https://github.com/Tencent/TCRL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c87341fbfefbfced1620ff19ff901356047b7f0f
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/tcrl/cli/__main__.py
+  - src/tcrl/__init__.py
+  - src/tcrl/_base_client.py
+  - src/tcrl/_client.py
+  repository_tree:
+    status: captured
+    sha: abe4777300736d802b132d22043fbe105a2d6255
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The official Python SDK for TCRL (Tencent Cloud Reinforcement Learning)** — the cloud-native, serverless
+    post-training service on Tencent Cloud. It gives you LoRA fine-tuning, sampling/inference, checkpoint management
+    and a command-line tool through a small set of programmable APIs.'
+  why_used: 'Official Python SDK for TCRL, Tencent Cloud''s serverless post-training service: programmable LoRA
+    fine-tuning, sampling and checkpoints via API'
+  core_features:
+  - name: '**Training** — create_lora_training_client builds a LoRA training client supporting forward, forward_backward,
+      forward_backward_custom (custom loss), and optim_'
+    description: '**Training** — create_lora_training_client builds a LoRA training client supporting forward, forward_backward,
+      forward_backward_custom (custom loss), and optim_step'
+    evidence:
+    - README.md#Features
+  - name: '**Sampling** — SamplingClient.sample / compute_logprobs with temperature, top_k / top_p, stop sequences,
+      and more'
+    description: '**Sampling** — SamplingClient.sample / compute_logprobs with temperature, top_k / top_p, stop
+      sequences, and more'
+    evidence:
+    - README.md#Features
+  - name: '**Checkpoints** — save_state / load_state (optionally with optimizer state) and save_weights_for_sampler,
+      all using tcrl:// paths'
+    description: '**Checkpoints** — save_state / load_state (optionally with optimizer state) and save_weights_for_sampler,
+      all using tcrl:// paths'
+    evidence:
+    - README.md#Features
+  - name: '**Future-based concurrency** — every long-running call returns an APIFuture that you can block on with
+      .result() or await; submit many requests at once and coll'
+    description: '**Future-based concurrency** — every long-running call returns an APIFuture that you can block
+      on with .result() or await; submit many requests at once and collect results later'
+    evidence:
+    - README.md#Features
+  - name: '**Sync and async APIs** — synchronous methods plus *_async variants'
+    description: '**Sync and async APIs** — synchronous methods plus *_async variants'
+    evidence:
+    - README.md#Features
+  - name: '**Pluggable transport** — httpx by default, aiohttp optional; torch tensors are accepted directly'
+    description: '**Pluggable transport** — httpx by default, aiohttp optional; torch tensors are accepted directly'
+    evidence:
+    - README.md#Features
+  - name: '**CLI** — tcrl run, tcrl checkpoint, tcrl version, with --format json'
+    description: '**CLI** — tcrl run, tcrl checkpoint, tcrl version, with --format json'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - anyio
+    - click
+    - distro
+    - httpx
+    - numpy
+    - pydantic
+    - rich
+    - sniffio
+    - transformers
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/tcrl/cli/__main__.py,
+    src/tcrl/__init__.py, src/tcrl/_base_client.py, src/tcrl/_client.py'
+  setup_and_usage:
+  - 'Verify the installation: python -c "import tcrl; print(tcrl.__version__)" # 0.1.0'
+  - 'Verify the installation: tcrl version # tcrl 0.1.0'
+  - 'Quickstart: The shortest path: pip install tencent-tcrl → set TCRL_API_KEY → run the training loop below →
+    save_weights_for_sampler → sample.'
+  limitations:
+  - 'Compatibility notes: - **Version gate** — every request carries X-TCRL-SDK-Version: , which tells the server
+    this is a tcrl client and lets it skip the exact-version check it enforces for tinker SDK clients (pinned to
+    0.12.0). tcrl SDK clients are therefore never rejected with Unsupported SDK version.'
+  - 'Compatibility notes: - **Not exposed** — health_check() (/healthz) and unload_model() (/unload_model) are not
+    available: the tcrl server exposes no such endpoints, so the generated resource methods were removed.'
+  - 'Compatibility notes: - **Wire protocol** — everything you see is rebranded to tcrl:// (see Checkpoint path
+    scheme), while the wire format stays tinker:// URIs, the tinker_path JSON key, and the X-Tinker-* request headers.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/TCRL/blob/main/README.md
+  path: README.md
+  blob_sha: c87341fbfefbfced1620ff19ff901356047b7f0f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6c334a79452f5d612504ad4e5e40d9edc983e81e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 634365
+- type: Git tree
+  status: captured
+  sha: abe4777300736d802b132d22043fbe105a2d6255
+  truncated: false
+- type: source_file
+  path: src/tcrl/cli/__main__.py
+  blob_sha: b3d33ba19f9ba7f689abf6f55ac864fe25635aa8
+  retrieved: true
+- type: source_file
+  path: src/tcrl/__init__.py
+  blob_sha: ddcc692b4cb5adee2a87a34bddbf6dc3278dc03c
+  retrieved: true
+- type: source_file
+  path: src/tcrl/_base_client.py
+  blob_sha: 9c72f83df406689867926ba8c75342bf06af2531
+  retrieved: true
+- type: source_file
+  path: src/tcrl/_client.py
+  blob_sha: 4083c381d7b573aa39cd0369b5d871c42dedfbcd
+  retrieved: true

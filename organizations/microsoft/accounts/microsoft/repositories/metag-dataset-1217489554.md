@@ -6,8 +6,8 @@
 - Repository: [microsoft/Metag-dataset](https://github.com/microsoft/Metag-dataset)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/Metag-dataset/blob/main/README.md)
-- README blob SHA: 42277262dbc28f77086ae43fbfc30b23a9e05faa
-- README bytes captured: 5003
+- README blob SHA: 41d3fb092473e80d6254124e8e515aaa813226a9
+- README bytes captured: 6671
 - README truncated at capture limit: False
 - Repository ID: 1217489554
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-11T09:13:17+00:00
+- Captured: 2026-12-21T03:00:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - Example Schema
 - Prompt Windows
 - Validation
+- Evaluation
+- Lexical Baselines
 - Intended Use
 
 ## README section evidence excerpts
@@ -54,7 +56,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 27,469 |
+| Python | 38,435 |
 | JavaScript | 18,205 |
 | CSS | 6,894 |
 | HTML | 3,662 |
@@ -64,6 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - requirements.txt (capture: captured)
+- eval/requirements.txt (capture: captured) — dependency clues: rank-bm25, scikit-learn
 - ui/requirements.txt (capture: captured) — dependency clues: Flask, PyMuPDF
 
 - Manifest scan truncated by GitHub: False
@@ -76,9 +79,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 1
-- Forks at capture: 3
+- Forks at capture: 4
 - Last updated: 2026-09-30T06:03:53Z
-- Last pushed: 2026-11-29T21:22:56Z
+- Last pushed: 2026-12-17T00:13:53Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [Azure/template-analyzer](https://github.com/Azure/template-analyzer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/Azure/template-analyzer/blob/main/README.md)
-- README blob SHA: daf94444623297ae907528bb0048b3725e1a1714
-- README bytes captured: 10284
+- README blob SHA: a5586349a2f29a13f0808067258945716e2c2821
+- README bytes captured: 10804
 - README truncated at capture limit: False
 - Repository ID: 308101115
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T14:43:23+00:00
+- Captured: 2026-12-21T02:34:34+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - SARIF
 - Exit codes
 - Understanding and customizing rules
+- Using Template Analyzer from code
 - Contributing
 - Trademarks
 - Usage
@@ -63,8 +64,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 736,883 |
-| Bicep | 87,427 |
+| C# | 891,123 |
+| Bicep | 91,599 |
 
 ## Build and dependency manifest paths
 
@@ -87,9 +88,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 145
-- Forks at capture: 48
+- Forks at capture: 50
 - Last updated: 2026-11-24T23:05:42Z
-- Last pushed: 2026-12-02T18:32:24Z
+- Last pushed: 2026-12-18T22:51:44Z
 - Topics: Not supplied
 
 ## Required manual review

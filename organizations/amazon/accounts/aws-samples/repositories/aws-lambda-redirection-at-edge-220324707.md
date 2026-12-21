@@ -6,8 +6,8 @@
 - Repository: [aws-samples/aws-lambda-redirection-at-edge](https://github.com/aws-samples/aws-lambda-redirection-at-edge)
 - Default branch: master
 - README: [Open upstream README](https://github.com/aws-samples/aws-lambda-redirection-at-edge/blob/master/README.md)
-- README blob SHA: 6fe71fc22624ad2095d31de927b3a82505ab4e76
-- README bytes captured: 2351
+- README blob SHA: 8f60e4ee26746edc37b588d5bc4b0efad62c9323
+- README bytes captured: 2767
 - README truncated at capture limit: False
 - Repository ID: 220324707
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-12T02:33:45+00:00
+- Captured: 2026-12-21T02:09:31+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 786,650 |
+| JavaScript | 786,833 |
 | HTML | 15,466 |
 | CSS | 8,449 |
 | Makefile | 2,472 |
@@ -63,7 +63,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Dockerfile (capture: captured)
 - Makefile (capture: captured)
-- lambda/deploy-function/package.json (capture: captured) — dependency clues: adm-zip, generate-password, mime
+- lambda/deploy-function/package.json (capture: captured) — dependency clues: adm-zip, mime
 - lambda/origin-request-function/package.json (capture: captured) — dependency clues: node-rules, underscore
 - lambda/deploy-function/node_modules/adm-zip/package.json (capture: captured)
 - lambda/deploy-function/node_modules/generate-password/package.json (capture: captured) — dependency clues: chai, codecov, eslint, jscover, mocha, mocha-lcov-reporter, underscore
@@ -80,7 +80,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 46
 - Forks at capture: 15
 - Last updated: 2026-03-03T12:37:52Z
-- Last pushed: 2026-12-04T15:07:10Z
+- Last pushed: 2026-12-16T18:53:20Z
 - Topics: Not supplied
 
 ## Required manual review

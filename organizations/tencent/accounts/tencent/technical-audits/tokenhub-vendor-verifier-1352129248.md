@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:00:31+00:00
+- Generated: 2026-12-21T04:03:49+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Python, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: PyYAML, aiohttp, evalscope, jsonlines, jsonschema, litellm, loguru, modelscope, modelscope-hub, nltk, openai, openpyxl, pyarrow, pycocoevalcap, pycocotools, pydantic-settings, python-dotenv, requests, rich, sseclient, tabulate, tenacity, termcolor, tiktoken, tqdm, transformers, typer
+- Dependency names: PyYAML, aiohttp, evalscope, jsonlines, jsonschema, litellm, loguru, modelscope, modelscope-hub, nltk, openai, openpyxl, protobuf, pyarrow, pycocoevalcap, pycocotools, pydantic-settings, python-dotenv, requests, rich, sentencepiece, sseclient, tabulate, tenacity, termcolor, tiktoken, tqdm, transformers, typer
 - Build/package tools: pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Tencent/TokenHub-Vendor-Verifier/blob/main/README.md
-- README SHA: 618f1e2be31e5e1fe242e844f7fdba89f8f21f7b
+- README SHA: fde5caa529b23df0746369646e3c6f95ebfd25d4
 - Manifests: thvv/eval/requirements.txt, thvv/perf/requirements.txt
 - Sampled source files: thvv/cli.py, thvv/__init__.py, thvv/eval/run.sh, thvv/eval/scripts/cache_stats.py
 - Git tree state: captured
-- Evidence fingerprint: c92ecf52beda740f7f83802af1280e915a0e9c6dafbe3314f8cef0bd289dfa44
+- Evidence fingerprint: a43c9496ae08805a03d93f5cdb69f50c8538009265022a2fc4f47fd8fee90cda
 
 ## Unverified / unknown
 

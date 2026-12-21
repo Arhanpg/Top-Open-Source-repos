@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T23:05:32+00:00'
-evidence_fingerprint: c0458497ff28ae93ea3304d057db2864f8c8fd74f4026ce89c78fd3e89d6a01a
+generated_at: '2026-12-21T04:07:10+00:00'
+evidence_fingerprint: 164c0f5da6fcee901c7ca7e6595aeb19bfd38a5e1bc5093acf83cb92fb80fba1
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -64,7 +64,11 @@ analysis:
     evidence:
     - README.md#✨ Key Features
   technology_stack:
-    languages: []
+    languages:
+    - Shell
+    - Python
+    - HTML
+    - Go
     frameworks_and_libraries: []
     dependencies:
     - adk-agents
@@ -207,7 +211,11 @@ evidence_sources:
   blob_sha: d76893dbf2c3714a504f8d4e732893cfb5cb6634
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Shell: 50738
+    Python: 36867
+    HTML: 28666
+    Go: 2653
 - type: Git tree
   status: captured
   sha: ce4fec1050240f4c7315f79f237e19a6782b362e

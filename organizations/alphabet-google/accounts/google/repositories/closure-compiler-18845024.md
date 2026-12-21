@@ -6,8 +6,8 @@
 - Repository: [google/closure-compiler](https://github.com/google/closure-compiler)
 - Default branch: master
 - README: [Open upstream README](https://github.com/google/closure-compiler/blob/master/README.md)
-- README blob SHA: 2aa871a13b90f813b562f319e6ad5a0cec26d068
-- README bytes captured: 26632
+- README blob SHA: cab10cad7af0cb583065cfc02fdca83788dfb176
+- README bytes captured: 27568
 - README truncated at capture limit: False
 - Repository ID: 18845024
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:14:00+00:00
+- Captured: 2026-12-21T01:04:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - [Google Closure Compiler](https://developers.google.com/closure/compiler/)
 - Important Caveats
 - Supported uses
+- Browser support
 - Getting Started
 - OR
 - Downloading from Maven Repository
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Contributing
 - Contributor code of conduct
 - Reporting a bug
-- Suggesting a feature
 
 ## README section evidence excerpts
 
@@ -80,8 +80,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 26,804,076 |
-| Java | 23,567,983 |
+| JavaScript | 26,804,216 |
+| Java | 23,717,460 |
 | Starlark | 30,646 |
 | Go Template | 28,906 |
 | Shell | 7,358 |
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 7710
-- Forks at capture: 1194
-- Last updated: 2026-12-13T12:56:21Z
-- Last pushed: 2026-12-11T22:40:36Z
+- Stars at capture: 7713
+- Forks at capture: 1196
+- Last updated: 2026-12-19T23:25:28Z
+- Last pushed: 2026-12-19T18:33:57Z
 - Topics: closure-compiler, javascript, optimization, typechecking
 
 ## Required manual review

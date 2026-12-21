@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:27:13+00:00
+- Captured: 2026-12-21T00:03:22+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -80,9 +80,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: Apache-2.0
 - Stars at capture: 53
-- Forks at capture: 21
+- Forks at capture: 23
 - Last updated: 2026-10-27T04:05:09Z
-- Last pushed: 2026-12-11T21:45:38Z
+- Last pushed: 2026-12-17T18:49:21Z
 - Topics: alerting, gcp, graphing, metrics, monitoring, prometheus, time-series
 
 ## Required manual review

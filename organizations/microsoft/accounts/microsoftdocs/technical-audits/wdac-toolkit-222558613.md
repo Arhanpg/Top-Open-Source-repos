@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:12:36+00:00
+- Generated: 2026-12-21T03:44:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/AppLocker.cs, AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/cipolicy.cs, AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Helper.cs, AppLocker-Policy-Converter/app/AppLocker-Policy-Converter/AppLocker-Policy-Converter/Program.cs
 - Git tree state: captured
-- Evidence fingerprint: 4349190e8c70de66b852d18cd0c58994c841c5a50daf8bacdbf893edd2f704e1
+- Evidence fingerprint: 2282661ec4dc0a60c64071c13ad464017a97ef5f2146c8e53c57c9ef33a68401
 
 ## Unverified / unknown
 

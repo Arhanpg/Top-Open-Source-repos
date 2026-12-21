@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:47:16+00:00
+- Captured: 2026-12-21T00:26:00+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -106,7 +106,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 6
 - Last updated: 2026-12-02T17:34:01Z
-- Last pushed: 2026-12-13T13:21:39Z
+- Last pushed: 2026-12-15T09:52:58Z
 - Topics: agentcore, amazon-bedrock, aurora-postgresql, aws-reinvent, cedar, hybrid-search, pgvector, strands-agents
 
 ## Required manual review

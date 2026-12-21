@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:14:36+00:00
+- Generated: 2026-12-21T04:07:33+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cdk
 - Manifests: cdk/package.json, v3/go.mod, v4/go.mod, v3/testvectors/go.mod, v4/testvectors/go.mod, examples/migration/v3-to-v4/go.mod
 - Sampled source files: cdk/lib/cdk-stack.ts, v3/algorithms/algorithm_suite.go, v3/client/decrypt_middleware.go, v3/client/decrypt_middleware_matdesc_test.go
 - Git tree state: captured
-- Evidence fingerprint: fab8fbb8e190e28e279fb675fb789c96f2e2a1ab380a5db499f450eaa8400e01
+- Evidence fingerprint: dc6aeedaf27aab878a6deeb255427938405a23bf0da94707d6da40cf98baf696
 
 ## Unverified / unknown
 
