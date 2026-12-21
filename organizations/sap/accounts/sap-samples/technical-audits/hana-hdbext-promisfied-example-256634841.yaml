@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T01:50:07+00:00'
-evidence_fingerprint: 754315ce698d93cdb9016f9d12c668175203a9f38388744a4d09fe668f1b0630
+generated_at: '2026-12-21T11:01:42+00:00'
+evidence_fingerprint: ca698296f04a5986dbef54969e962e7a4543bb682d9b42058d0ee3d24749843a
 repository_metadata:
   company: SAP
   account: SAP-samples
@@ -14,34 +14,36 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-09T08:27:12Z'
+  pushed_at: '2026-12-18T19:25:55Z'
   stars: 15
   readme_url: https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md
   readme_path: README.md
-  readme_sha: 0acff939357c453dd47756e716ad3def4a57a961
+  readme_sha: 0dc706eea303996551c18daf99fa1b80d2ad2db2
   manifest_paths:
   - hdb/package.json
   - hdbext/package.json
   - hdbhelper-py/pyproject.toml
+  - hdbhelper-rs/Cargo.toml
   - hdbhelper/go.mod
   source_files_inspected:
+  - hdbhelper-rs/src/lib.rs
   - hdb/index.js
   - hdbext/index.js
-  - .claude/hooks/block-env-edits.js
-  - .claude/hooks/esm-cjs-drift-check.js
+  - hdbhelper-rs/src/async_db.rs
   repository_tree:
     status: captured
-    sha: e8c356ac6a4b7780a61ba556f72e072ac6e4dbd9
+    sha: c120bae9d265338e8d15f6bec89231475169d99c
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
   purpose: 'This repository contains high-level wrappers for SAP HANA client libraries, simplifying connection management,
-    query execution, and stored procedure invocation in Node.js, Go, and Python:'
+    query execution, and stored procedure invocation in Node.js, Go, Python, and Rust:'
   why_used: Example of how to use @sap/hdbext (standard node.js SAP HANA interface) via a promisfied wrapper.
   core_features: []
   technology_stack:
     languages:
     - JavaScript
+    - Rust
     - Python
     - Go
     - Shell
@@ -58,9 +60,19 @@ analysis:
     - dotenv
     - hdb
     - hdbcli
+    - hdbconnect
+    - hdbconnect_async
+    - log
     - mocha
+    - rustls
+    - serde
+    - serde_json
+    - tempfile
+    - thiserror
+    - tokio
     - typescript
     build_and_package_tools:
+    - Cargo manifest
     - Go module manifest
     - npm-compatible manifest
     - Python project manifest
@@ -68,8 +80,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hdb/index.js, hdbext/index.js,
-    .claude/hooks/block-env-edits.js, .claude/hooks/esm-cjs-drift-check.js'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hdbhelper-rs/src/lib.rs,
+    hdb/index.js, hdbext/index.js, hdbhelper-rs/src/async_db.rs'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -80,7 +92,7 @@ evidence_sources:
 - type: README
   url: https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md
   path: README.md
-  blob_sha: 0acff939357c453dd47756e716ad3def4a57a961
+  blob_sha: 0dc706eea303996551c18daf99fa1b80d2ad2db2
   retrieved: true
 - type: manifest
   path: hdb/package.json
@@ -95,20 +107,29 @@ evidence_sources:
   blob_sha: 088e3ce4393f371674fdcafcbff4de5088ca5345
   retrieved: true
 - type: manifest
+  path: hdbhelper-rs/Cargo.toml
+  blob_sha: 7c558818c021d6b2e296e8b3868d543629cb29f7
+  retrieved: true
+- type: manifest
   path: hdbhelper/go.mod
   blob_sha: 969ad09c0bbbb60074d31c42c29aebf7dbb44567
   retrieved: true
 - type: GitHub Languages API
   values:
     JavaScript: 68930
+    Rust: 66649
     Python: 23378
     Go: 21945
-    Shell: 13455
+    Shell: 15887
     TypeScript: 6845
 - type: Git tree
   status: captured
-  sha: e8c356ac6a4b7780a61ba556f72e072ac6e4dbd9
+  sha: c120bae9d265338e8d15f6bec89231475169d99c
   truncated: false
+- type: source_file
+  path: hdbhelper-rs/src/lib.rs
+  blob_sha: 322549845a42d615483efd5178c8586299bf04c4
+  retrieved: true
 - type: source_file
   path: hdb/index.js
   blob_sha: 9c32899a78c6d71c1edd10d5581de8deb2a0e7d5
@@ -118,10 +139,6 @@ evidence_sources:
   blob_sha: 9e4289de8fabd26738bffcc69e66422b7b446972
   retrieved: true
 - type: source_file
-  path: .claude/hooks/block-env-edits.js
-  blob_sha: 33b9dc757c3f95e8d8ddc23e4c363229ec8fb9ed
-  retrieved: true
-- type: source_file
-  path: .claude/hooks/esm-cjs-drift-check.js
-  blob_sha: 1e7b506dd8105a95001da337ff35f736412c7e6a
+  path: hdbhelper-rs/src/async_db.rs
+  blob_sha: 426167034737034f8a0fa37b7e7e7cf634fdddc2
   retrieved: true

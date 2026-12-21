@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T04:22:16+00:00
+- Captured: 2026-12-21T09:23:16+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 444
+- Stars at capture: 445
 - Forks at capture: 67
-- Last updated: 2026-12-04T20:33:58Z
-- Last pushed: 2026-08-20T16:58:20Z
+- Last updated: 2026-12-13T14:22:29Z
+- Last pushed: 2026-12-15T09:59:51Z
 - Topics: book, csharp, dotnet, rust
 
 ## Required manual review

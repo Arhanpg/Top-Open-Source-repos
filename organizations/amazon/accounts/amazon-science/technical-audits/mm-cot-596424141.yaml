@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:50:44+00:00'
+evidence_fingerprint: 09af7c52d168d9815f2d71e893894191e7419aae80d8cd4fbce6c12a27fb6792
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mm-cot
+  repository_id: 596424141
+  url: https://github.com/amazon-science/mm-cot
+  description: Official implementation for "Multimodal Chain-of-Thought Reasoning in Language Models" (stay tuned
+    and more will be updated)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-12T13:50:10Z'
+  stars: 3981
+  readme_url: https://github.com/amazon-science/mm-cot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9ba65c04c1c68325ba36b82b8d9626f641e052c
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - evaluations.py
+  - extract_caption.py
+  - extract_features.py
+  repository_tree:
+    status: captured
+    sha: 827be6414e68069bac42adea223e30baffdaef23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Multimodal-CoT incorporates vision features in a decoupled training framework. The framework consists
+    of two training stages: (i) rationale generation and (ii) answer inference. Both stages share the same model
+    architecture but differ in the input and output.'
+  why_used: Official implementation for "Multimodal Chain-of-Thought Reasoning in Language Models" (stay tuned and
+    more will be updated)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - evaluate
+    - huggingface-hub
+    - nltk
+    - numpy
+    - openai
+    - pandas
+    - rich
+    - rouge
+    - rouge_score
+    - sentence-transformers
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, evaluations.py,
+    extract_caption.py, extract_features.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mm-cot/blob/main/README.md
+  path: README.md
+  blob_sha: c9ba65c04c1c68325ba36b82b8d9626f641e052c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f6d4a32bbac14ad9a2ae2a8a7faec9b07cbf52ec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1297899
+    Shell: 4099
+- type: Git tree
+  status: captured
+  sha: 827be6414e68069bac42adea223e30baffdaef23
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 52f45e099ab31e2f04ce11277c3d0ce2d91ca0a4
+  retrieved: true
+- type: source_file
+  path: evaluations.py
+  blob_sha: fc885ab7aeced377974bfae3f7a06a11e368eba9
+  retrieved: true
+- type: source_file
+  path: extract_caption.py
+  blob_sha: 76088ecf9ed0a5964bfab275dfe95d44a25dac00
+  retrieved: true
+- type: source_file
+  path: extract_features.py
+  blob_sha: c40b7957037c25ab09f72590ddcb0809740d4890
+  retrieved: true

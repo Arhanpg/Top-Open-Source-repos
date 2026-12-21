@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:33:37+00:00
+- Captured: 2026-12-21T10:16:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,10 +55,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- No recognised manifests found or captured
+- .github/stale-pr/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: True
-- Manifest capture state: none_found
+- Manifest capture state: captured
 
 ## Lifecycle metadata
 
@@ -66,10 +66,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 11439
-- Forks at capture: 14650
-- Last updated: 2026-12-13T14:01:36Z
-- Last pushed: 2026-12-13T14:24:34Z
+- Stars at capture: 11464
+- Forks at capture: 15293
+- Last updated: 2026-12-20T05:52:05Z
+- Last pushed: 2026-12-20T06:23:06Z
 - Topics: hacktoberfest
 
 ## Required manual review

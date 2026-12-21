@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-21T04:08:57+00:00
+Updated: 2026-12-21T11:05:30+00:00
 
 ## Status counts
 
-- evidence_only: 369
+- evidence_only: 378
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -316,9 +316,18 @@ Updated: 2026-12-21T04:08:57+00:00
 | mezo-svrg-807204244 | evidence_only | [mezo-svrg-807204244.md](mezo-svrg-807204244.md) | [mezo-svrg-807204244.yaml](mezo-svrg-807204244.yaml) |
 | migrationbench-983765841 | evidence_only | [migrationbench-983765841.md](migrationbench-983765841.md) | [migrationbench-983765841.yaml](migrationbench-983765841.yaml) |
 | mile-897918884 | evidence_only | [mile-897918884.md](mile-897918884.md) | [mile-897918884.yaml](mile-897918884.yaml) |
+| minimax-fair-362961523 | evidence_only | [minimax-fair-362961523.md](minimax-fair-362961523.md) | [minimax-fair-362961523.yaml](minimax-fair-362961523.yaml) |
+| mintaka-533469861 | evidence_only | [mintaka-533469861.md](mintaka-533469861.md) | [mintaka-533469861.yaml](mintaka-533469861.yaml) |
+| mix-generation-508979024 | evidence_only | [mix-generation-508979024.md](mix-generation-508979024.md) | [mix-generation-508979024.yaml](mix-generation-508979024.yaml) |
 | mixtureofadapters-1022341466 | evidence_only | [mixtureofadapters-1022341466.md](mixtureofadapters-1022341466.md) | [mixtureofadapters-1022341466.yaml](mixtureofadapters-1022341466.yaml) |
+| mlp-rank-pruning-788115928 | evidence_only | [mlp-rank-pruning-788115928.md](mlp-rank-pruning-788115928.md) | [mlp-rank-pruning-788115928.yaml](mlp-rank-pruning-788115928.yaml) |
+| mm-cot-596424141 | evidence_only | [mm-cot-596424141.md](mm-cot-596424141.md) | [mm-cot-596424141.yaml](mm-cot-596424141.yaml) |
 | mo-lightgbm-930635731 | evidence_only | [mo-lightgbm-930635731.md](mo-lightgbm-930635731.md) | [mo-lightgbm-930635731.yaml](mo-lightgbm-930635731.yaml) |
+| mt-markup-tags-302728182 | evidence_only | [mt-markup-tags-302728182.md](mt-markup-tags-302728182.md) | [mt-markup-tags-302728182.yaml](mt-markup-tags-302728182.yaml) |
 | multi-agent-sycophancy-1091917957 | evidence_only | [multi-agent-sycophancy-1091917957.md](multi-agent-sycophancy-1091917957.md) | [multi-agent-sycophancy-1091917957.yaml](multi-agent-sycophancy-1091917957.yaml) |
+| multi-way-parallel-ccmatrix-716824755 | evidence_only | [multi-way-parallel-ccmatrix-716824755.md](multi-way-parallel-ccmatrix-716824755.md) | [multi-way-parallel-ccmatrix-716824755.yaml](multi-way-parallel-ccmatrix-716824755.yaml) |
+| multiatis-301538886 | evidence_only | [multiatis-301538886.md](multiatis-301538886.md) | [multiatis-301538886.yaml](multiatis-301538886.yaml) |
+| multilingual-faithfulness-1139925521 | evidence_only | [multilingual-faithfulness-1139925521.md](multilingual-faithfulness-1139925521.md) | [multilingual-faithfulness-1139925521.yaml](multilingual-faithfulness-1139925521.yaml) |
 | multiturnagentattack-1085221988 | evidence_only | [multiturnagentattack-1085221988.md](multiturnagentattack-1085221988.md) | [multiturnagentattack-1085221988.yaml](multiturnagentattack-1085221988.yaml) |
 | narvl-901164958 | evidence_only | [narvl-901164958.md](narvl-901164958.md) | [narvl-901164958.yaml](narvl-901164958.yaml) |
 | neoqa-888166284 | evidence_only | [neoqa-888166284.md](neoqa-888166284.md) | [neoqa-888166284.yaml](neoqa-888166284.yaml) |

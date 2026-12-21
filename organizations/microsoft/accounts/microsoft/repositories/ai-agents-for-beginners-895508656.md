@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:20:19+00:00
+- Captured: 2026-12-21T10:26:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 50,018,171 |
+| Jupyter Notebook | 50,018,234 |
 | Python | 100,584 |
 | C# | 62,957 |
 | PowerShell | 8,722 |
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 83064
-- Forks at capture: 27181
-- Last updated: 2026-12-13T14:27:39Z
-- Last pushed: 2026-12-13T01:00:35Z
+- Stars at capture: 83588
+- Forks at capture: 27371
+- Last updated: 2026-12-20T06:27:15Z
+- Last pushed: 2026-12-19T16:54:45Z
 - Topics: agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framework, autogen, foundry, foundry-local, generative-ai, microsoft-foundry, semantic-kernel
 
 ## Required manual review

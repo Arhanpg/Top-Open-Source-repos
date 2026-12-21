@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-context-managed](https://github.com/microsoft/amplifier-bundle-context-managed)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-context-managed/blob/main/README.md)
-- README blob SHA: eec8e2513e9acde18877746a22306af172eb640e
-- README bytes captured: 6023
+- README blob SHA: efff9a62426a85982c0c9b52c09f103984bf682a
+- README bytes captured: 6021
 - README truncated at capture limit: False
 - Repository ID: 1216039711
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:49:52+00:00
+- Captured: 2026-12-21T10:31:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -60,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 1,217,180 |
+| Python | 1,356,334 |
 
 ## Build and dependency manifest paths
 
@@ -81,7 +81,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 2
 - Forks at capture: 5
 - Last updated: 2026-11-11T21:59:10Z
-- Last pushed: 2026-11-30T08:39:15Z
+- Last pushed: 2026-12-19T17:10:31Z
 - Topics: Not supplied
 
 ## Required manual review

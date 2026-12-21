@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T00:47:47+00:00
+- Generated: 2026-12-21T11:01:24+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: md-check-link.js
 - Git tree state: captured
-- Evidence fingerprint: d0dab401acb02cc8e7209d9b1a537b9ee02853b78d82c4fc1d6bae434a9d3eda
+- Evidence fingerprint: 105960beb01431bc25c367e0a2b6ae580faa36ddc8211fc290e3d94d39ee2994
 
 ## Unverified / unknown
 

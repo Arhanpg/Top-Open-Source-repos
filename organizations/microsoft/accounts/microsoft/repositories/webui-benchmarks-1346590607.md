@@ -6,8 +6,8 @@
 - Repository: [microsoft/webui-benchmarks](https://github.com/microsoft/webui-benchmarks)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/webui-benchmarks/blob/main/README.md)
-- README blob SHA: 34de504c684b4211bec3886ee8d9818112051e84
-- README bytes captured: 21442
+- README blob SHA: 97829f86a05b8a72c59b2012a8b42cfd7f72cbe8
+- README bytes captured: 22441
 - README truncated at capture limit: False
 - Repository ID: 1346590607
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:11:13+00:00
+- Captured: 2026-12-21T10:12:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -56,13 +56,13 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| JavaScript | 1,388,022 |
-| Rust | 194,790 |
-| TypeScript | 60,142 |
-| HTML | 47,889 |
-| Vue | 47,601 |
-| CSS | 45,603 |
-| Svelte | 29,392 |
+| JavaScript | 1,517,552 |
+| Rust | 200,434 |
+| TypeScript | 65,269 |
+| Vue | 52,052 |
+| HTML | 50,359 |
+| CSS | 47,983 |
+| Svelte | 33,468 |
 | Astro | 4,428 |
 | Dockerfile | 2,043 |
 
@@ -89,7 +89,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 2
 - Last updated: 2026-12-12T04:20:54Z
-- Last pushed: 2026-12-12T06:18:56Z
+- Last pushed: 2026-12-19T07:42:11Z
 - Topics: Not supplied
 
 ## Required manual review

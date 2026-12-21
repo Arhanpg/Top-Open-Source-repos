@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:32:16+00:00
+- Captured: 2026-12-21T09:21:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1867
+- Stars at capture: 1868
 - Forks at capture: 520
-- Last updated: 2026-12-09T22:12:04Z
-- Last pushed: 2026-12-10T19:22:48Z
+- Last updated: 2026-12-16T07:20:44Z
+- Last pushed: 2026-12-17T07:46:01Z
 - Topics: data-analysis, data-science, data-visualization, error-analysis, explainability, explainable-ai, explainable-ml, fairness, fairness-ai, fairness-ml, interpretability, jupyter, machine-learning, machinelearning, ml, responsible-ai, ui, visualization, widget, widgets
 
 ## Required manual review

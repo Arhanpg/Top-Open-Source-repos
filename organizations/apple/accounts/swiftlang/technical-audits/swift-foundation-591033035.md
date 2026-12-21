@@ -3,10 +3,10 @@
 - Company: Apple
 - Account: swiftlang
 - Repository: https://github.com/swiftlang/swift-foundation
-- Default branch: release/6.5.x
+- Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:09:08+00:00
+- Generated: 2026-12-21T11:03:18+00:00
 
 ## Project purpose
 
@@ -45,12 +45,12 @@ No explicit limitations extracted; this does not mean none exist.
 
 ## Evidence and provenance
 
-- README: https://github.com/swiftlang/swift-foundation/blob/release/6.5.x/README.md
+- README: https://github.com/swiftlang/swift-foundation/blob/main/README.md
 - README SHA: b5527032c18218fed609f013ce63827138152906
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/_FoundationCShims/CMakeLists.txt, Sources/_FoundationInternationalizationData/CMakeLists.txt, Sources/FoundationEssentials/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/AttributedString/BenchmarkAttributedString.swift, Benchmarks/Benchmarks/Base64/Base64.swift, Benchmarks/Benchmarks/CharacterSet/BenchmarkCharacterSet.swift, Benchmarks/Benchmarks/Data/BenchmarkData.swift
 - Git tree state: captured
-- Evidence fingerprint: a6c5d6d144825f6ac3960dd1d1b48c558296b0cfa10150487c88f69cd777274e
+- Evidence fingerprint: 6a237d45394105151cf085d288fe8bedbe85dc527a00d6f41d8e939109bece5c
 
 ## Unverified / unknown
 

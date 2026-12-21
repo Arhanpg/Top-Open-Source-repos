@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:49:36+00:00
+- Captured: 2026-12-21T09:45:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,7 +91,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 129
 - Forks at capture: 75
 - Last updated: 2026-11-25T05:00:18Z
-- Last pushed: 2026-12-11T01:21:06Z
+- Last pushed: 2026-12-14T17:45:22Z
 - Topics: ab-testing, benchmark-framework, cloud-testing, monitoring, performance, workload-automation
 
 ## Required manual review

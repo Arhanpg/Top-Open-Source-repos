@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:56:52+00:00'
+evidence_fingerprint: bdbac804c489c5c5bf6868824960b1a3662ed5598a46db1261cbbdf5eb310bca
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-private-bot-demo
+  repository_id: 185873279
+  url: https://github.com/aws-samples/amazon-chime-private-bot-demo
+  description: Amazon Chime integration with Amazon Connect, Amazon Lex, and AWS Lambda.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T16:41:36Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-chime-private-bot-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 99876efa90606daf1627da671a6612cd64036259
+  manifest_paths:
+  - examples/inbound-call/package.json
+  - examples/private-bot/package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 00cda87cced03bdc8a597b35c8db75d5ad68f69a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository shows you how to build Amazon Chime Bot and integrates with Amazon Connect, Amazon Lex,
+    and AWS Lambda.
+  why_used: Amazon Chime integration with Amazon Connect, Amazon Lex, and AWS Lambda.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - request
+    - request-promise
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting started: * Part 1: Create Chime private bot'
+  - 'Getting started: * Part 2: Integrate Chime private bot with Amazon Connect and Amazon Lex.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-private-bot-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 99876efa90606daf1627da671a6612cd64036259
+  retrieved: true
+- type: manifest
+  path: examples/inbound-call/package.json
+  blob_sha: 92c40d4ec3662ba4a66b1ad850fd8df76abe5878
+  retrieved: true
+- type: manifest
+  path: examples/private-bot/package.json
+  blob_sha: dc727a860facf0eabb97699f2cf8c2a0f9ed7a9c
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 00cda87cced03bdc8a597b35c8db75d5ad68f69a
+  truncated: false

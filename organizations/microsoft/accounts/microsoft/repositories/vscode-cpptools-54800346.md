@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:59:24+00:00
+- Captured: 2026-12-21T09:52:27+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 6194
-- Forks at capture: 1749
-- Last updated: 2026-12-11T17:50:02Z
-- Last pushed: 2026-12-12T03:23:35Z
+- Stars at capture: 6195
+- Forks at capture: 1751
+- Last updated: 2026-12-16T02:56:36Z
+- Last pushed: 2026-12-17T22:43:46Z
 - Topics: microsoft, typescript, vscode-extension
 
 ## Required manual review

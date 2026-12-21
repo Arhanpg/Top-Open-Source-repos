@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T22:00:39+00:00'
-evidence_fingerprint: a361368ba4e21c21f942c2e785734a04d27efdda560a60d13c4d08d736595868
+generated_at: '2026-12-21T10:38:45+00:00'
+evidence_fingerprint: 2adf50d7e3373949aea6dcea2dd8c3a2f83adea706605736935b75c346f1c8a2
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T19:07:29Z'
-  stars: 9086
+  pushed_at: '2026-12-19T12:26:53Z'
+  stars: 9106
   readme_url: https://github.com/google/adk-go/blob/main/README.md
   readme_path: README.md
   readme_sha: ef68bd599521efd7f3015a7f46b01741ca8e852e
@@ -31,7 +31,7 @@ repository_metadata:
   - cmd/adkgo/internal/deploy/agentengine/agentengine_test.go
   repository_tree:
     status: captured
-    sha: 435bced1d8fe396a5f28fdc8a9053a24679cfa71
+    sha: f9390e984b753b0476172aa1fa5d0218ae8b43ff
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -99,7 +99,7 @@ analysis:
     - github.com/awalterschulze/gographviz
     - github.com/bahlo/generic-list-go
     - github.com/buger/jsonparser
-    - github.com/cenkalti/backoff/v5
+    - github.com/cenkalti/backoff/v7
     - github.com/cespare/xxhash/v2
     - github.com/cncf/xds/go
     - github.com/coder/websocket
@@ -168,6 +168,7 @@ analysis:
     - go.opentelemetry.io/otel/sdk/metric
     - go.opentelemetry.io/otel/trace
     - go.opentelemetry.io/proto/otlp
+    - go.opentelemetry.io/proto/slim/otlp
     - go.yaml.in/yaml/v4
     - golang.org/x/crypto
     - golang.org/x/exp
@@ -189,7 +190,6 @@ analysis:
     - google.golang.org/genproto/googleapis/rpc
     - google.golang.org/grpc
     - google.golang.org/protobuf
-    - gopkg.in/yaml.v3
     - rsc.io/omap
     - rsc.io/ordered
     build_and_package_tools:
@@ -218,7 +218,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: go.mod
-  blob_sha: e7ce056936ca4f2f7c9ff9f2febebac5a86cac2e
+  blob_sha: 759b0c5ca81067a13e6e9c58f58461127fdf3e8d
   retrieved: true
 - type: manifest
   path: plugin/agentanalytics/go.mod
@@ -230,7 +230,7 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Go: 18300351
+    Go: 19126088
     Shell: 59509
     HTML: 53359
     JavaScript: 4232
@@ -238,7 +238,7 @@ evidence_sources:
     Go Template: 1407
 - type: Git tree
   status: captured
-  sha: 435bced1d8fe396a5f28fdc8a9053a24679cfa71
+  sha: f9390e984b753b0476172aa1fa5d0218ae8b43ff
   truncated: false
 - type: source_file
   path: cmd/internal/adkcli/main.go

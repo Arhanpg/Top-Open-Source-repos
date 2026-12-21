@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T01:37:15+00:00'
-evidence_fingerprint: 187293b120054462039482d95c8ccf10880cf4fda89628f242a1d211db1fa65a
+generated_at: '2026-12-21T11:01:51+00:00'
+evidence_fingerprint: bfe2cecf2f042c1eb42339eef48b1cd40216bf9ec27d5e1884aea9805701d550
 repository_metadata:
   company: SAP
   account: sap-tutorials
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:39:28Z'
+  pushed_at: '2026-12-19T22:42:05Z'
   stars: 15
   readme_url: https://github.com/sap-tutorials/tutorials-ims/blob/main/README.md
   readme_path: README.md
@@ -33,7 +33,7 @@ repository_metadata:
   - hugo-apps/src/homepage-explainers/index.ts
   repository_tree:
     status: captured
-    sha: ac0efedd0fba58b3063a7fbc89fa80a51ef55343
+    sha: 3ea93f3013613391ba9063a18308ddc81bff3c23
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -84,6 +84,9 @@ analysis:
     - '@sap-ai-sdk/orchestration'
     - '@sap-cloud-sdk/connectivity'
     - '@sap-theming/theming-base-content'
+    - '@sap-tutorials/approuter-rs'
+    - '@sap-tutorials/cap-edge-rs'
+    - '@sap-tutorials/cap-native'
     - '@sap-tutorials/cds-alert-notification'
     - '@sap/approuter'
     - '@sap/cds'
@@ -175,7 +178,6 @@ analysis:
     - ws
     - yaml
     - yauzl
-    - zod
     build_and_package_tools:
     - npm-compatible manifest
     runtimes: []
@@ -213,7 +215,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 64c6b1882a2bbecd19742817556191ec562bac46
+  blob_sha: 92e4365e8d9956fdd70cf5cff62a368cf05c824e
   retrieved: true
 - type: manifest
   path: approuter-activity-badges/package.json
@@ -221,7 +223,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: approuter/package.json
-  blob_sha: 86a9692390f30b95f9b8d6d7678ab129d9c8d79d
+  blob_sha: 4b7148c1fdf409301b73d040c9e70badb3fbaca0
   retrieved: true
 - type: manifest
   path: db-qa/package.json
@@ -233,23 +235,23 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: srv-mcp/package.json
-  blob_sha: e60a3bec70886298c84882a6a462fa0ff052128a
+  blob_sha: e65933cdcc1ecf164ace6288fc25f8ee31a46cf4
   retrieved: true
 - type: GitHub Languages API
   values:
-    JavaScript: 15288097
-    TypeScript: 5278080
-    Vue: 1332173
-    CAP CDS: 732418
-    HTML: 638142
-    CSS: 464857
-    Shell: 40849
+    JavaScript: 16959406
+    TypeScript: 6753756
+    Vue: 1428317
+    CAP CDS: 808606
+    HTML: 651834
+    CSS: 633449
+    Shell: 41244
     PowerShell: 15137
     HCL: 14498
-    EJS: 8933
+    EJS: 9084
 - type: Git tree
   status: captured
-  sha: ac0efedd0fba58b3063a7fbc89fa80a51ef55343
+  sha: 3ea93f3013613391ba9063a18308ddc81bff3c23
   truncated: false
 - type: source_file
   path: hugo-apps/src/channels-directory/index.ts

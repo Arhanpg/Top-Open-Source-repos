@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:55:35+00:00
+- Generated: 2026-12-21T11:00:36+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: PowerShell, Python, C#, JavaScript
+- Languages: PowerShell, C#
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: workflows/pr-docs-check/scripts/Lib/AuthorBody.cs, workflows/pr-docs-check/scripts/Lib/CliArgs.cs, workflows/pr-docs-check/scripts/Lib/Config.cs, workflows/pr-docs-check/scripts/Lib/FindExistingDraft.cs
 - Git tree state: captured
-- Evidence fingerprint: a1ab91dc08dd99a9041613871a587624f8dd90f1ed034a198464f900ffb4d103
+- Evidence fingerprint: d8672bf4061eed6b846885ee427112c22485511e442d796d8c1ec79f235d06cf
 
 ## Unverified / unknown
 

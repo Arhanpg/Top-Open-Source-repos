@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:52:54+00:00
+- Generated: 2026-12-21T11:04:05+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, trigger-workflow-and-wait/Dockerfile
 - Sampled source files: check_nightly_success/check-nightly-success/check.py, ci/run_release_catalog_tests.sh, ci/test_release_catalog_schemas.py, release-catalog/error.sh
 - Git tree state: captured
-- Evidence fingerprint: ca07be7398cc5e9440b4875bdce1c863d96e73c850014360d1c9bb023dac66f7
+- Evidence fingerprint: 0b9f64f44aabca370af59a97021760b818327dedfc37011286c307ebf63cb1cd
 
 ## Unverified / unknown
 

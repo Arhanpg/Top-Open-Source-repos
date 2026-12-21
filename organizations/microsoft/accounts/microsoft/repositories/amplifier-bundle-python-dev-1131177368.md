@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-python-dev](https://github.com/microsoft/amplifier-bundle-python-dev)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-python-dev/blob/main/README.md)
-- README blob SHA: b38a3f1607f7901cc5def0dd6575a9078b640f54
-- README bytes captured: 12655
+- README blob SHA: dd7e0395cde8b76925b4348be82fe70a7945a0be
+- README bytes captured: 14437
 - README truncated at capture limit: False
 - Repository ID: 1131177368
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:50:40+00:00
+- Captured: 2026-12-21T10:32:18+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,6 +51,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - 3. Provide actionable recommendations
 - Hook Behavior
 - Complexity and size feedback
+- Optional explicit override for both Ruff and the AST fallback:
+- max_complexity = 20
 - Optional replacement for default structure-specific exclusions.
 - Preserve these defaults when adding project exclusions:
 - Architecture
@@ -77,15 +79,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 128,335 |
+| Python | 147,186 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: pyright, pytest, pytest-asyncio, ruff
-- modules/hooks-python-check/pyproject.toml (capture: captured)
-- modules/tool-python-check/pyproject.toml (capture: captured)
+- pyproject.toml (capture: captured) — dependency clues: pyright, pytest, pytest-asyncio, pyyaml, ruff
+- modules/hooks-python-check/pyproject.toml (capture: captured) — dependency clues: amplifier-bundle-python-dev
+- modules/tool-python-check/pyproject.toml (capture: captured) — dependency clues: amplifier-bundle-python-dev
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -99,7 +101,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 4
 - Forks at capture: 6
 - Last updated: 2026-11-09T10:24:20Z
-- Last pushed: 2026-11-23T20:03:28Z
+- Last pushed: 2026-12-13T17:26:06Z
 - Topics: Not supplied
 
 ## Required manual review

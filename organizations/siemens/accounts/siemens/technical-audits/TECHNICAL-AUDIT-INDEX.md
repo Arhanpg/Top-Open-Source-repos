@@ -1,10 +1,10 @@
 # Technical audits — siemens
 
-Updated: 2026-12-21T04:08:52+00:00
+Updated: 2026-12-21T11:05:34+00:00
 
 ## Status counts
 
-- evidence_only: 214
+- evidence_only: 215
 - insufficient_evidence: 2
 - manual_reviewed: 2
 
@@ -157,6 +157,7 @@ Updated: 2026-12-21T04:08:52+00:00
 | pkcs11-to-cmd-1098875167 | evidence_only | [pkcs11-to-cmd-1098875167.md](pkcs11-to-cmd-1098875167.md) | [pkcs11-to-cmd-1098875167.yaml](pkcs11-to-cmd-1098875167.yaml) |
 | plantuml-1076897707 | evidence_only | [plantuml-1076897707.md](plantuml-1076897707.md) | [plantuml-1076897707.yaml](plantuml-1076897707.yaml) |
 | plantuml-server-1076877233 | evidence_only | [plantuml-server-1076877233.md](plantuml-server-1076877233.md) | [plantuml-server-1076877233.yaml](plantuml-server-1076877233.yaml) |
+| polarion-mcp-server-1498119926 | evidence_only | [polarion-mcp-server-1498119926.md](polarion-mcp-server-1498119926.md) | [polarion-mcp-server-1498119926.yaml](polarion-mcp-server-1498119926.yaml) |
 | policy-search-bb-alpha-83678790 | evidence_only | [policy-search-bb-alpha-83678790.md](policy-search-bb-alpha-83678790.md) | [policy-search-bb-alpha-83678790.yaml](policy-search-bb-alpha-83678790.yaml) |
 | postgres-backup-s3-394335148 | evidence_only | [postgres-backup-s3-394335148.md](postgres-backup-s3-394335148.md) | [postgres-backup-s3-394335148.yaml](postgres-backup-s3-394335148.yaml) |
 | powergym-408240083 | evidence_only | [powergym-408240083.md](powergym-408240083.md) | [powergym-408240083.yaml](powergym-408240083.yaml) |

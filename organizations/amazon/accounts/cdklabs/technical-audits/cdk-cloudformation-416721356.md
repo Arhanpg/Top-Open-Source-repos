@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:05:24+00:00
+- Generated: 2026-12-21T10:51:18+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/@cdk-cloudformation/alexa-ask-skill/package.json, packages/@cdk-cloudformation/aqua-enterprise-enforcer/package.json, packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/package.json, packages/@cdk-cloudformation/aqua-enterprise-scanner/package.json, packages/@cdk-cloudformation/aqua-enterprise-server/package.json
 - Sampled source files: packages/@cdk-cloudformation/alexa-ask-skill/src/index.ts, packages/@cdk-cloudformation/aqua-enterprise-enforcer/src/index.ts, packages/@cdk-cloudformation/aqua-enterprise-kubeenforcer/src/index.ts, packages/@cdk-cloudformation/aqua-enterprise-scanner/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: cedfe9ce52b51592027980a9a7d7b87cf1479fd117d8321a116be386d736e98f
+- Evidence fingerprint: 1b19f8678686842878e74374f676e95563620d1f0edd050a2bab055793deedc1
 
 ## Unverified / unknown
 

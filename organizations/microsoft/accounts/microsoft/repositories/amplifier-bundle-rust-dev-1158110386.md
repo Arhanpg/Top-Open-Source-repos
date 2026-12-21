@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-rust-dev](https://github.com/microsoft/amplifier-bundle-rust-dev)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-rust-dev/blob/main/README.md)
-- README blob SHA: 859c49980f8d016b36a9b2ff090ef02b80a64cba
-- README bytes captured: 9008
+- README blob SHA: fc24f09d962a81c55b1bd5ef9ee7a988bae428f2
+- README bytes captured: 9719
 - README truncated at capture limit: False
 - Repository ID: 1158110386
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T04:20:47+00:00
+- Captured: 2026-12-21T10:32:42+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,15 +62,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 136,720 |
+| Python | 149,511 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
 - pyproject.toml (capture: captured) — dependency clues: pytest, pyyaml
-- modules/hooks-rust-check/pyproject.toml (capture: captured)
-- modules/tool-rust-check/pyproject.toml (capture: captured)
+- modules/hooks-rust-check/pyproject.toml (capture: captured) — dependency clues: amplifier-bundle-rust-dev
+- modules/tool-rust-check/pyproject.toml (capture: captured) — dependency clues: amplifier-bundle-rust-dev
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -82,9 +82,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-09T10:24:31Z
-- Last pushed: 2026-11-09T10:28:37Z
+- Last pushed: 2026-12-13T17:26:14Z
 - Topics: Not supplied
 
 ## Required manual review

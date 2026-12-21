@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T11:04:46+00:00'
+evidence_fingerprint: 47bec8e34c6b0ad5ff1f385cff1fac4d2bffac6cfc6396254f2a31e62b08cd02
+repository_metadata:
+  company: SAP
+  account: sap-tutorials
+  full_name: sap-tutorials/tutorials-rs
+  repository_id: 1503551695
+  url: https://github.com/sap-tutorials/tutorials-rs
+  description: Pure-Rust domain services and shared crates for SAP Developers Tutorials (tutorials-ims), built on
+    sap-btp-rs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T22:48:10Z'
+  stars: 0
+  readme_url: https://github.com/sap-tutorials/tutorials-rs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e221afc841b12ea827455760d721381d7f6bc468
+  manifest_paths:
+  - Cargo.toml
+  - bins/tutorials-highlight-cds/Cargo.toml
+  - bins/tutorials-lint-cli/Cargo.toml
+  - bins/tutorials-mcp-rs/Cargo.toml
+  - bins/tutorials-publisher-rs/Cargo.toml
+  - bins/tutorials-sage-rs/Cargo.toml
+  source_files_inspected:
+  - bins/tutorials-highlight-cds/src/lib.rs
+  - bins/tutorials-highlight-cds/src/main.rs
+  - bins/tutorials-lint-cli/src/lib.rs
+  - bins/tutorials-lint-cli/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 2d682070fda47a79374fd107b3fbfba696ec4d6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pure-Rust domain services and shared crates for the SAP Developers Tutorials platform (sap-tutorials/tutorials-ims),
+    built on top of sap-tutorials/sap-btp-rs.
+  why_used: Pure-Rust domain services and shared crates for SAP Developers Tutorials (tutorials-ims), built on sap-btp-rs
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - async-trait
+    - axum
+    - base64
+    - bytes
+    - chrono
+    - clap
+    - flate2
+    - http-body-util
+    - rayon
+    - regex
+    - reqwest
+    - sap-btp-credstore
+    - sap-btp-destination
+    - sap-btp-env
+    - sap-btp-observability
+    - sap-btp-xssec
+    - sap-hdbhelper-pool
+    - serde
+    - serde_json
+    - thiserror
+    - tokio
+    - tower
+    - tracing
+    - tutorials-catalog-html
+    - tutorials-cds-highlight
+    - tutorials-images
+    - tutorials-mcp-db
+    - tutorials-naming
+    - tutorials-parser
+    - tutorials-publish-db
+    - tutorials-renderer
+    - tutorials-rules-vr
+    - tutorials-sage-db
+    - tutorials-shell
+    - tutorials-step-slicer
+    - tutorials-webhook
+    - url
+    - wiremock
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bins/tutorials-highlight-cds/src/lib.rs,
+    bins/tutorials-highlight-cds/src/main.rs, bins/tutorials-lint-cli/src/lib.rs, bins/tutorials-lint-cli/src/main.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/sap-tutorials/tutorials-rs/blob/main/README.md
+  path: README.md
+  blob_sha: e221afc841b12ea827455760d721381d7f6bc468
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: b451adab07aa3d7a08796208b6e19774147e9595
+  retrieved: true
+- type: manifest
+  path: bins/tutorials-highlight-cds/Cargo.toml
+  blob_sha: 507539db8e6000e56a44108e063134cf21a15003
+  retrieved: true
+- type: manifest
+  path: bins/tutorials-lint-cli/Cargo.toml
+  blob_sha: 198e3e9f2dc49d7c5b29b763b202b2a31bd63f1e
+  retrieved: true
+- type: manifest
+  path: bins/tutorials-mcp-rs/Cargo.toml
+  blob_sha: 2ba768d44ebca82311b0018c97b3ae44aefa0849
+  retrieved: true
+- type: manifest
+  path: bins/tutorials-publisher-rs/Cargo.toml
+  blob_sha: b213ad104510211f952113728b4df57462266f80
+  retrieved: true
+- type: manifest
+  path: bins/tutorials-sage-rs/Cargo.toml
+  blob_sha: eb09b24fec01474f02007fca036381b24317e159
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2032301
+    Shell: 661
+- type: Git tree
+  status: captured
+  sha: 2d682070fda47a79374fd107b3fbfba696ec4d6c
+  truncated: false
+- type: source_file
+  path: bins/tutorials-highlight-cds/src/lib.rs
+  blob_sha: f151efc467717b9499704c50a26a7fd4be3abe88
+  retrieved: true
+- type: source_file
+  path: bins/tutorials-highlight-cds/src/main.rs
+  blob_sha: 745f2d8579da0d268954cd918891676fbf3be6a8
+  retrieved: true
+- type: source_file
+  path: bins/tutorials-lint-cli/src/lib.rs
+  blob_sha: e240ab1698d36e12af95597ccc71ecfed2b7e76f
+  retrieved: true
+- type: source_file
+  path: bins/tutorials-lint-cli/src/main.rs
+  blob_sha: c9592585f7c372fa9422ef8812a7dc0e1f9b1a74
+  retrieved: true

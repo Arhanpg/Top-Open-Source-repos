@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T19:03:27+00:00
+- Captured: 2026-12-21T10:10:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,9 +91,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 54
-- Forks at capture: 59
+- Forks at capture: 60
 - Last updated: 2026-11-30T18:47:07Z
-- Last pushed: 2026-12-02T07:55:02Z
+- Last pushed: 2026-12-16T10:40:44Z
 - Topics: tfs, vsts, vsts-extension, work-item-control
 
 ## Required manual review

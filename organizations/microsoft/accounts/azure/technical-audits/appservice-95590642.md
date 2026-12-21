@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:49:04+00:00
+- Generated: 2026-12-21T10:51:43+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Azure/AppService/blob/master/README.md
-- README SHA: 1b2c5254a1e9e4fae9a001886f823736d5efa935
+- README SHA: b779ebda6ee6dc2cc62884bf15f035eb3b0f4cec
 - Manifests: Gemfile, package.json, node_modules/ansi-styles/package.json, node_modules/anymatch/package.json, node_modules/arg/package.json, node_modules/balanced-match/package.json
 - Sampled source files: assets/js/_main.js, assets/js/lunr/lunr-en.js, assets/js/lunr/lunr-gr.js, assets/js/lunr/lunr-store.js
 - Git tree state: captured
-- Evidence fingerprint: 2f0a01a200438bac5e810469206fe3f22f20f32257a7f0cb1eeb811c1020d557
+- Evidence fingerprint: c41a1e8ff463b0bfeb801163e44f01bd26b835989a497a013ab5a04b76f83086
 
 ## Unverified / unknown
 

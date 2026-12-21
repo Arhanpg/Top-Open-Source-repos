@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:06:38+00:00
+- Generated: 2026-12-21T10:52:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod
 - Sampled source files: pkg/ams/api_test.go, pkg/ams/authorizationmanager.go, pkg/ams/authorizationmanager_concurrency_test.go, pkg/ams/authorizations.go
 - Git tree state: captured
-- Evidence fingerprint: ed669d89a2181b909477e52680a1126ce0cb86244c842267452a9ab9dd201684
+- Evidence fingerprint: 94634ace45d677a7b98c99db88524f29b9ec7d4b9f23d9e193dd379489725c9f
 
 ## Unverified / unknown
 

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:40:37+00:00
+- Captured: 2026-12-21T10:27:28+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,10 +75,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 114
-- Forks at capture: 23
-- Last updated: 2026-12-04T00:38:19Z
-- Last pushed: 2026-12-02T09:26:31Z
+- Stars at capture: 115
+- Forks at capture: 25
+- Last updated: 2026-12-08T21:12:06Z
+- Last pushed: 2026-12-16T12:04:15Z
 - Topics: agents, analytics, business-intelligence, copilot, microsoft, powerbi-report
 
 ## Required manual review

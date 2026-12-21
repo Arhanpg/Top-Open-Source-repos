@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:55:07+00:00
+- Captured: 2026-12-21T09:34:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -52,7 +52,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 |---|---:|
 | Python | 1,473,981 |
 | C++ | 390,314 |
-| Dockerfile | 129,843 |
+| Dockerfile | 132,329 |
 | Cuda | 128,485 |
 | HLSL | 40,784 |
 | CMake | 29,059 |
@@ -73,7 +73,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - third_party/Makefile (capture: captured)
 - website/package.json (capture: captured) — dependency clues: @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-search-algolia, @mdx-js/react, clsx, prism-react-renderer, react, react-dom
 - third_party/hpl-tests/Makefile (capture: captured)
-- third_party/Megatron/requirements.txt (capture: captured) — dependency clues: apex, black, einops, isort, mpi4py, nltk, parameterized, pybind11, regex, sentencepiece, six, tqdm, typing_extensions, wandb
+- third_party/Megatron/requirements.txt (capture: captured) — dependency clues: apex, black, einops, isort, mpi4py, nltk, parameterized, pybind11, regex, sentencepiece, six, tqdm, typing_extensions
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -87,7 +87,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 402
 - Forks at capture: 92
 - Last updated: 2026-12-03T07:03:52Z
-- Last pushed: 2026-12-12T05:03:19Z
+- Last pushed: 2026-12-15T21:47:29Z
 - Topics: ai-system, azure, benchmark, hacktoberfest, superbench
 
 ## Required manual review

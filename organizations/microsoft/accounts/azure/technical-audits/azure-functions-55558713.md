@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:41:45+00:00
+- Generated: 2026-12-21T11:00:28+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/validate-blog.rb
+Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/request-blog-draft.py, .github/scripts/validate-blog.rb
 
 ## Setup and usage
 
@@ -48,9 +48,9 @@ No explicit limitations extracted; this does not mean none exist.
 - README: https://github.com/Azure/Azure-Functions/blob/main/readme.md
 - README SHA: fa3dc0b78717209252e4382c12ee4b26c7280599
 - Manifests: docs/Gemfile
-- Sampled source files: .github/scripts/validate-blog.rb
+- Sampled source files: .github/scripts/request-blog-draft.py, .github/scripts/validate-blog.rb
 - Git tree state: captured
-- Evidence fingerprint: 9dfbb9bb537d64f1e4a4a040f2984c0ce05180189f552b231c19eacd369f677b
+- Evidence fingerprint: efaacde99a9121d658e5255cc5b56baa4fa2134d9e315d7d977553c1396c72af
 
 ## Unverified / unknown
 

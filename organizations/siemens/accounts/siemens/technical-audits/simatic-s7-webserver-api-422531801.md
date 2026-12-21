@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:01:05+00:00
+- Generated: 2026-12-21T11:04:53+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: src/Webserver.API/Enums/ApiAlarmAcknowledgementState.cs, src/Webserver.API/Enums/ApiAlarmsBrowseFilterAttribute.cs, src/Webserver.API/Enums/ApiAuthenticationMode.cs, src/Webserver.API/Enums/ApiBrowseFilterMode.cs
 - Git tree state: captured
-- Evidence fingerprint: a0d63e5a1320eee2208a31ad055d723e8e750c424af415be75c28319ffa23fa8
+- Evidence fingerprint: b9124b1731bf7e783784cd25fcb19b6afd72e4acaa2bc7f08fcbd65e14523384
 
 ## Unverified / unknown
 

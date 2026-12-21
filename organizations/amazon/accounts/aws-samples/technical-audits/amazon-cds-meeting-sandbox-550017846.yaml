@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:45:08+00:00'
+evidence_fingerprint: f43f8dc5046c888047dfab84e87b29bb6f08ea8fed899ee5c342239244e77566
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cds-meeting-sandbox
+  repository_id: 550017846
+  url: https://github.com/aws-samples/amazon-cds-meeting-sandbox
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-23T01:43:34Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-cds-meeting-sandbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7ef5dd8d75f47dea1436f585debf4a6b5e97ded6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - pages/index.js
+  - next.config.js
+  - pages/_app.js
+  - pages/_document.js
+  repository_tree:
+    status: captured
+    sha: ed0346b414190fcca4fa16074b657a773c06825a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Additional instructions for deploying to AWS Amplify.
+  why_used: Additional instructions for deploying to AWS Amplify.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-chime-sdk-meetings'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - amazon-chime-sdk-component-library-react
+    - amazon-chime-sdk-js
+    - babel-plugin-styled-components
+    - eslint
+    - eslint-config-next
+    - next
+    - react
+    - react-dom
+    - styled-components
+    - styled-system
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pages/index.js, next.config.js,
+    pages/_app.js, pages/_document.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cds-meeting-sandbox/blob/main/README.md
+  path: README.md
+  blob_sha: 7ef5dd8d75f47dea1436f585debf4a6b5e97ded6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9f2a4fcd772f37d3c25adf6fd766bdd71b3971c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 8866
+    CSS: 2452
+- type: Git tree
+  status: captured
+  sha: ed0346b414190fcca4fa16074b657a773c06825a
+  truncated: false
+- type: source_file
+  path: pages/index.js
+  blob_sha: d14c6bbee6da91f971eecc97cc0b96b238f62862
+  retrieved: true
+- type: source_file
+  path: next.config.js
+  blob_sha: b24c6d25a60485edaf81844c48685b4e769e0dfc
+  retrieved: true
+- type: source_file
+  path: pages/_app.js
+  blob_sha: e3a1b899ee7e0c672a5e360249753b1eb2ad7b81
+  retrieved: true
+- type: source_file
+  path: pages/_document.js
+  blob_sha: dd12315575d2381d2c62d0aaa463239fe6a004d2
+  retrieved: true

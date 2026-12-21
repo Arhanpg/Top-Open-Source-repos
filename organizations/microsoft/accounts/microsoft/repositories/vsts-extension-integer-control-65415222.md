@@ -6,8 +6,8 @@
 - Repository: [microsoft/vsts-extension-integer-control](https://github.com/microsoft/vsts-extension-integer-control)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/vsts-extension-integer-control/blob/master/README.md)
-- README blob SHA: 69feb871676ad5c5b57db4083ce1e2223c0eb317
-- README bytes captured: 6016
+- README blob SHA: 16a99319486d469b6ec47ee632eb82e24fab559a
+- README bytes captured: 6131
 - README truncated at capture limit: False
 - Repository ID: 65415222
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T19:03:03+00:00
+- Captured: 2026-12-21T10:10:37+00:00
 
 ### Short excerpt (up to 300 words)
 
-> Microsoft DevLabs is an Plus/minus buttons for integer npm install Node.js 18+ and npm Support for this project
+> Microsoft DevLabs is an Plus/minus buttons for integer npm install Node.js 20.19+ (20.x), 22.12+ Support for this project
 
 ### README headings
 
@@ -41,6 +41,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Development package (creates .vsix file)
 - Production build and package
 - Run tests
+- Install Chromium and run browser tests
 - Project Structure
 - Technology Stack
 - VS Code Integration
@@ -60,7 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Running Tests
 - Run all tests
 - Tests are located in test/model.test.ts
-- About Microsoft DevLabs
 
 ## README section evidence excerpts
 
@@ -80,7 +80,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Prerequisites
 
-> Node.js 18+ and npm
+> Node.js 20.19+ (20.x), 22.12+
 
 ### Limitations and security: Microsoft Support Policy
 
@@ -92,16 +92,16 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 14,877 |
+| TypeScript | 46,486 |
+| HTML | 5,869 |
 | CSS | 1,887 |
 | JavaScript | 1,429 |
-| HTML | 697 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/chai, @types/mocha, @types/node, azure-devops-extension-api, azure-devops-extension-sdk, chai, copy-webpack-plugin, css-loader, mocha, rimraf, style-loader, tfx-cli, ts-loader, typescript, webpack, webpack-cli, webpack-dev-server
+- package.json (capture: captured) — dependency clues: @playwright/test, @types/chai, @types/jsdom, @types/mocha, @types/node, azure-devops-extension-api, azure-devops-extension-sdk, chai, copy-webpack-plugin, css-loader, http-server, jsdom, mocha, rimraf, style-loader, tfx-cli, ts-loader, typescript, webpack, webpack-cli
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -115,7 +115,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 15
 - Forks at capture: 16
 - Last updated: 2026-10-03T21:04:34Z
-- Last pushed: 2026-11-19T08:39:47Z
+- Last pushed: 2026-12-18T14:43:34Z
 - Topics: tfs, vsts, vsts-extension, work-item-control
 
 ## Required manual review

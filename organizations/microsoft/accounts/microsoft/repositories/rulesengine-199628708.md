@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:33:40+00:00
+- Captured: 2026-12-21T09:22:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -68,7 +68,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 428,445 |
+| C# | 428,532 |
 | JavaScript | 10,325 |
 | PowerShell | 1,062 |
 
@@ -93,9 +93,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 4378
-- Forks at capture: 619
-- Last updated: 2026-12-12T13:00:21Z
-- Last pushed: 2026-12-11T21:56:41Z
+- Forks at capture: 621
+- Last updated: 2026-12-17T19:00:49Z
+- Last pushed: 2026-12-18T21:54:09Z
 - Topics: dotnet, engine, expression-evaluator, nuget, rules, rules-engine, workflow
 
 ## Required manual review

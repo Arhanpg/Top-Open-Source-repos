@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T07:36:36+00:00
+- Captured: 2026-12-21T09:32:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -92,7 +92,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 1
 - Forks at capture: 1
 - Last updated: 2026-11-19T02:58:33Z
-- Last pushed: 2026-11-17T16:28:56Z
+- Last pushed: 2026-12-17T02:15:04Z
 - Topics: azure-sql, azure-sql-database, hyperscale, microsoft-mechanics, samples, vector-search
 
 ## Required manual review

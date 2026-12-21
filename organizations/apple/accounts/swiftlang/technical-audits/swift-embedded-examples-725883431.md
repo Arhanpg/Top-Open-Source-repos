@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:55:20+00:00
+- Generated: 2026-12-21T10:51:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: esp32-led-blink-sdk/CMakeLists.txt, esp32-led-strip-sdk/CMakeLists.txt, esp32-uart-echo/CMakeLists.txt, harmony/CMakeLists.txt, nrfx-blink-sdk/CMakeLists.txt, nuttx-riscv-blink/CMakeLists.txt
 - Sampled source files: esp32-led-blink-sdk/main/BridgingHeader.h, esp32-led-blink-sdk/main/Led.swift, esp32-led-blink-sdk/main/Main.swift, esp32-led-strip-sdk/main/BridgingHeader.h
 - Git tree state: captured
-- Evidence fingerprint: ef21357ac43d536ccbcc1c59c2bfe8f57778d50f219ae058a82ed82e26108abb
+- Evidence fingerprint: 5923a16ec1adfa2b3243bf037a267e4f6f54d5d36ebc64d855024532f4a46abd
 
 ## Unverified / unknown
 

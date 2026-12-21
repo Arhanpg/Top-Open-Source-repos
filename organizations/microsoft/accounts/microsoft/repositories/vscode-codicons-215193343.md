@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-codicons](https://github.com/microsoft/vscode-codicons)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-codicons/blob/main/README.md)
-- README blob SHA: d72264a718460b7079118fc4f35a5b70f70fd688
-- README bytes captured: 6838
+- README blob SHA: bb6fefec51121ee465dc8925e33707814adba419
+- README bytes captured: 6943
 - README truncated at capture limit: False
 - Repository ID: 215193343
 - Evidence state: evidence captured; manual review pending
@@ -23,11 +23,11 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:48:36+00:00
+- Captured: 2026-12-21T09:51:13+00:00
 
 ### Short excerpt (up to 300 words)
 
-> You can use the Use Node.js 24.14.1 or
+> You can use the Use Node.js 24.23.0 or
 
 ### README headings
 
@@ -53,7 +53,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Technology and requirements: Install dependencies
 
-> Use Node.js 24.14.1 or
+> Use Node.js 24.23.0 or
 
 ## GitHub language statistics
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 1183
+- Stars at capture: 1185
 - Forks at capture: 217
-- Last updated: 2026-12-10T01:27:17Z
-- Last pushed: 2026-12-10T01:19:53Z
+- Last updated: 2026-12-16T14:29:19Z
+- Last pushed: 2026-12-19T10:56:06Z
 - Topics: Not supplied
 
 ## Required manual review

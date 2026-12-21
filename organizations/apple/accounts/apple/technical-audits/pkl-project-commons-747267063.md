@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:09:03+00:00
+- Generated: 2026-12-21T10:48:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, packages/build.gradle.kts, pkl-internal-intellij-plugin/build.gradle.kts
 - Sampled source files: pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestEditorProvider.kt, pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/SnippetTestSplitEditor.kt, pkl-internal-intellij-plugin/src/main/kotlin/org/pkl/internal/intellij/util.kt, scripts/approve_downstream_prs.sh
 - Git tree state: captured
-- Evidence fingerprint: fcf7f3eca515bbcc3f5df6cbda6a693af220c3d4c95d6b8a1eb679aeb87b9e4c
+- Evidence fingerprint: 03ba636c7d56102cea352b4f756dd247860a19e1835e55e9a3617b029384c196
 
 ## Unverified / unknown
 

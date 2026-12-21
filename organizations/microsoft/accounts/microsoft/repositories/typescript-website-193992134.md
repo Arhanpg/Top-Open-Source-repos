@@ -6,8 +6,8 @@
 - Repository: [microsoft/TypeScript-Website](https://github.com/microsoft/TypeScript-Website)
 - Default branch: v2
 - README: [Open upstream README](https://github.com/microsoft/TypeScript-Website/blob/v2/README.md)
-- README blob SHA: 801ccf3ee3572125626635e1e53dee5a1e020873
-- README bytes captured: 7902
+- README blob SHA: 6256fe4d7f947de1d4bf8e36e07024b4f055d0a6
+- README bytes captured: 7563
 - README truncated at capture limit: False
 - Repository ID: 193992134
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T06:19:00+00:00
+- Captured: 2026-12-21T09:43:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -50,7 +50,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - or to just run the linter without a build
 - or to just one one linter for a single doc
 - Documentation
-- JSON Schema
 - Playground Handbook
 - Playground Examples
 - Infra Packages
@@ -76,9 +75,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,334,263 |
+| TypeScript | 1,322,141 |
 | SCSS | 134,112 |
-| JavaScript | 122,122 |
+| JavaScript | 122,100 |
 | CSS | 30,599 |
 | HTML | 16,271 |
 | Dockerfile | 1,434 |
@@ -103,10 +102,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 2566
-- Forks at capture: 1541
-- Last updated: 2026-12-10T17:04:18Z
-- Last pushed: 2026-12-10T23:52:40Z
+- Stars at capture: 2571
+- Forks at capture: 1542
+- Last updated: 2026-12-17T03:29:27Z
+- Last pushed: 2026-12-17T23:53:08Z
 - Topics: Not supplied
 
 ## Required manual review

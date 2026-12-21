@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:27:44+00:00
+- Generated: 2026-12-21T10:54:05+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Python
 - Frameworks/libraries: Unknown / not established
-- Dependency names: amazon-kinesis-client, amazon-kinesis-client-multilang, animal-sniffer-annotations, annotations, apache-client, argparse, arns, auth, aws-cbor-protocol, aws-core, aws-java-sdk-sts, aws-json-protocol, aws-query-protocol, boto3, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3, commons-logging, dynamodb, dynamodb-enhanced, dynamodb-lock-client, endpoints-spi, error_prone_annotations, eventstream, flow, guava, http-auth, http-auth-aws, http-auth-aws-eventstream, http-auth-spi, http-client-spi, httpclient, httpcore, identity-spi, ion-java, j2objc-annotations, jackson-annotations, jackson-core, jackson-databind, jackson-dataformat-cbor, jcommander, joda-time, json-utils, jsr305, kinesis, logback-classic, logback-core, metrics-spi, netty-buffer, netty-codec, netty-codec-base, netty-codec-http, netty-codec-http2, netty-common, netty-handler, netty-nio-client, netty-reactive-streams, netty-reactive-streams-http, netty-resolver, netty-transport, netty-transport-native-epoll, netty-transport-native-unix-common, opentelemetry-api, opentelemetry-common, opentelemetry-context, profiles, protobuf-java, protocol-core, reactive-streams, regions, retries, retries-spi, rxjava, schema-registry-serde, sdk-core, slf4j-api, smithy-rpcv2-protocol, sts, third-party-jackson-core, third-party-jackson-dataformat-cbor, utils, utils-lite
+- Dependency names: amazon-kinesis-client, amazon-kinesis-client-multilang, annotations, apache-client, argparse, arns, auth, aws-cbor-protocol, aws-core, aws-json-protocol, aws-query-protocol, boto3, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3, commons-logging, dynamodb, dynamodb-enhanced, dynamodb-lock-client, endpoints-spi, error_prone_annotations, eventstream, failureaccess, guava, http-auth, http-auth-aws, http-auth-aws-eventstream, http-auth-spi, http-client-spi, httpclient, httpcore, identity-spi, j2objc-annotations, jackson-annotations, jackson-core, jackson-databind, jcommander, json-utils, jsr305, kinesis, listenablefuture, logback-classic, logback-core, metrics-spi, netty-buffer, netty-codec, netty-codec-http, netty-codec-http2, netty-common, netty-handler, netty-nio-client, netty-resolver, netty-transport, netty-transport-classes-epoll, netty-transport-native-unix-common, opentelemetry-api, opentelemetry-common, opentelemetry-context, profiles, protobuf-java, protocol-core, reactive-streams, regions, retries, retries-spi, rxjava, schema-registry-common, schema-registry-serde, sdk-core, slf4j-api, smithy-rpcv2-protocol, sts, third-party-jackson-core, third-party-jackson-dataformat-cbor, utils, utils-lite
 - Build/package tools: Maven project manifest, pip requirements file
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/amazon-kinesis-client-python/blob/master/README.md
-- README SHA: 62a3880ce61327441c625c72f4bbe1c7c7dbb24c
+- README SHA: e27138b8db505bcdae4dec42f80ce56226325114
 - Manifests: pom.xml, requirements.txt, setup.py, docs/Makefile
 - Sampled source files: .github/scripts/clean_up_stream_table.sh, .github/scripts/create_stream.sh, .github/scripts/manipulate_properties.sh, .github/scripts/put_words_to_stream.sh
 - Git tree state: captured
-- Evidence fingerprint: ff94132f6807fe82658fc6de2b821888f983a67df2a1448e339fb085b7130221
+- Evidence fingerprint: 7181588ce9bb7c5b06c4277234ed595bda87877a99fa55c7d8c6defcba719f85
 
 ## Unverified / unknown
 

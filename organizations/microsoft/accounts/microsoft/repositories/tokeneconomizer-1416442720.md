@@ -6,8 +6,8 @@
 - Repository: [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/TokenEconomizer/blob/main/README.md)
-- README blob SHA: 8a9c4f18b9969b8c2eeb0beb666a88c07e3f4565
-- README bytes captured: 32828
+- README blob SHA: e63f385a8c2efe40f2e32629ba24a5bfe6b8188e
+- README bytes captured: 40136
 - README truncated at capture limit: False
 - Repository ID: 1416442720
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T23:19:49+00:00
+- Captured: 2026-12-21T09:39:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -38,6 +38,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Install
 - Supported versions
 - Everyday commands
+- Feedback
 - Settings
 - What it does on each agent
 - When a turn gets stuck
@@ -68,11 +69,11 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 2,847,583 |
+| Python | 3,116,681 |
 | Shell | 77,899 |
-| TypeScript | 41,293 |
+| TypeScript | 47,327 |
+| JavaScript | 22,233 |
 | Batchfile | 4,781 |
-| JavaScript | 1,201 |
 
 ## Build and dependency manifest paths
 
@@ -82,6 +83,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - pyproject.toml (capture: captured) — dependency clues: aider-chat, pytest
 - experiments/requirements.txt (capture: captured) — dependency clues: pytest
 - plugin/package.json (capture: captured) — dependency clues: @earendil-works/pi-coding-agent
+- plugin/dsh/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -92,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 8416
-- Forks at capture: 608
-- Last updated: 2026-12-06T08:53:48Z
-- Last pushed: 2026-12-01T06:30:32Z
+- Stars at capture: 9507
+- Forks at capture: 693
+- Last updated: 2026-12-20T06:28:41Z
+- Last pushed: 2026-12-18T23:52:36Z
 - Topics: agentic-ai, agentic-coding, ai-coding, ai-coding-assistant, anthropic, artificial-intelligence, claude-code, codex, coding-agent, coding-agents, cost-optimization, cost-reduction, developer-tools, github-copilot, llm, open-source, openai, productivity, token-optimization
 
 ## Required manual review

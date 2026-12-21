@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T05:32:24+00:00
+- Captured: 2026-12-21T09:40:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -81,10 +81,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 60
+- Stars at capture: 59
 - Forks at capture: 29
-- Last updated: 2026-12-11T20:39:47Z
-- Last pushed: 2026-12-08T20:43:55Z
+- Last updated: 2026-12-14T09:31:57Z
+- Last pushed: 2026-12-19T00:06:16Z
 - Topics: etw, lttng, tracelogging, traceloggingdynamic, traceloggingprovider, windows
 
 ## Required manual review

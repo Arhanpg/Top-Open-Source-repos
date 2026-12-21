@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:32:55+00:00
+- Generated: 2026-12-21T10:50:22+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: finetune/requirements.txt, inference/requirements.txt, demos/photo-finder/requirements.txt, demos/pneumonia-assistant/requirements.txt, demos/remote-sensing-localization/requirements.txt, demos/screenshot-to-calendar/requirements.txt
 - Sampled source files: demos/airgap-doc-rag/app.py, demos/airgap-doc-rag/server.py, demos/moments-grid/app.py, demos/moments-grid/web/app.js
 - Git tree state: captured
-- Evidence fingerprint: aef233163d053b43b3a399c9d1c2d00f108e22e72983261aacab385292050d51
+- Evidence fingerprint: 22e2f1a408c72e8280db437894a1932bc44b57c5b8a59e5673399f8671ba234b
 
 ## Unverified / unknown
 

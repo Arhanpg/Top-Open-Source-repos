@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:47:48+00:00'
+evidence_fingerprint: a107c830f8a59cb6ad6cabbc8bf23ac191d87c7365762d1d364dac3e35d89f15
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mlp-rank-pruning
+  repository_id: 788115928
+  url: https://github.com/amazon-science/mlp-rank-pruning
+  description: 'MLP-Rank: A graph theoretical approach to structured pruning of deep neural networks based on weighted
+    Page Rank centrality as introduced by the related thesis.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-22T09:57:54Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/mlp-rank-pruning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9fce68aba1fbe4efd16bfa395076fa7be5bcc7a7
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - experiments/experiments.py
+  - mlprank/__init__.py
+  - mlprank/architectures/models.py
+  repository_tree:
+    status: captured
+    sha: 6d9fb7c501317f7654f9516bdeaf89f2d0e37754
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the PyTorch implementation of pruning neural networks based on the weighted PageRank centrality
+    measure as introduced by my thesis:'
+  why_used: 'MLP-Rank: A graph theoretical approach to structured pruning of deep neural networks based on weighted
+    Page Rank centrality as introduced by the related thesis.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experiments/experiments.py,
+    mlprank/__init__.py, mlprank/architectures/__init__.py, mlprank/architectures/models.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mlp-rank-pruning/blob/main/README.md
+  path: README.md
+  blob_sha: 9fce68aba1fbe4efd16bfa395076fa7be5bcc7a7
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 8164bc7f4c496d93e212bdd26ca398bdd555db9e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 98817
+- type: Git tree
+  status: captured
+  sha: 6d9fb7c501317f7654f9516bdeaf89f2d0e37754
+  truncated: false
+- type: source_file
+  path: experiments/experiments.py
+  blob_sha: fb0dfe6f6d6d8b935279f6c01bd7fbf7f059cf06
+  retrieved: true
+- type: source_file
+  path: mlprank/__init__.py
+  blob_sha: 4a86cf80845ef37c120963eee108a42f641554e5
+  retrieved: true
+- type: source_file
+  path: mlprank/architectures/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: mlprank/architectures/models.py
+  blob_sha: fccbb39409eefb8bf97d2b5ef716ec425c426d78
+  retrieved: true

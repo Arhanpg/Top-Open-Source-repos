@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:43:43+00:00
+- Generated: 2026-12-21T10:39:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Makefile, pom.xml, migration_examples/v3-to-v4/v3/pom.xml, migration_examples/v3-to-v4/v4/pom.xml
 - Sampled source files: src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmConstants.java, src/main/java/software/amazon/encryption/s3/algorithms/AlgorithmSuite.java, src/main/java/software/amazon/encryption/s3/CommitmentPolicy.java, src/main/java/software/amazon/encryption/s3/internal/ApiNameVersion.java
 - Git tree state: captured
-- Evidence fingerprint: 3f111bd1d1a3b3851f74a9b27d660b6057dc20b8512e58820c99feb75e55f814
+- Evidence fingerprint: 595157c634a0f816f10a017a79d0bd748f676f17d9d0aa839a8fa4026cdc8731
 
 ## Unverified / unknown
 

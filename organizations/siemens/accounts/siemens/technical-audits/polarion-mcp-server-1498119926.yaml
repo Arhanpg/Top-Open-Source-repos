@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:56:04+00:00'
+evidence_fingerprint: 1f0c91cb747ca7f754057bb093a06f785dd5a1f602c582c3496ae2fe3cfa4d8e
+repository_metadata:
+  company: Siemens
+  account: Siemens
+  full_name: siemens/polarion-mcp-server
+  repository_id: 1498119926
+  url: https://github.com/siemens/polarion-mcp-server
+  description: Official MCP server for Siemens Polarion ALM. Built into Polarion 2612 and later, it securely connects
+    requirements, tests, LiveDocs, plans and traceability to Claude, ChatGPT, GitHub Copilot, Cursor, VS Code and
+    other AI tools using personal access tokens.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T18:04:56Z'
+  stars: 7
+  readme_url: https://github.com/siemens/polarion-mcp-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 43cf1f63657be90fe55e43b40de9975a8ba31ad0
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fe3b26caed201911064a0c08c0ff2e9fe55eefe8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: 2026 Siemens SPDX-License-Identifier: MIT -->'
+  why_used: Official MCP server for Siemens Polarion ALM. Built into Polarion 2612 and later, it securely connects
+    requirements, tests, LiveDocs, plans and traceability to Claude, ChatGPT, GitHub Copilot, Cursor, VS Code and
+    other AI tools using personal access tokens.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick start: 1. **Enable the server (administrator).** Add both properties to polarion.properties and restart
+    Polarion:'
+  - 'Quick start: com.siemens.polarion.rest.enabled=true'
+  - 'Quick start: com.siemens.polarion.mcp.enabled=true'
+  - 'Quick start: 2. **Create a personal access token.** In Polarion, open your user menu and create a personal
+    access token.'
+  - 'Quick start: 3. **Connect your AI client** to https:// /polarion/mcp/ with the header Authorization: Bearer
+    :'
+  - 'Quick start: | Client | Command or configuration | Guide |'
+  - 'Quick start: | VS Code (GitHub Copilot) | .vscode/mcp.json with a token prompt | VS Code |'
+  - 'Quick start: | GitHub Copilot CLI | /mcp add, type HTTP | Copilot CLI |'
+  limitations:
+  - 'Security: * The server is **off by default**.'
+  - 'Security: * Users connect with **their own personal access token** and see only what they may see.'
+  - 'Security: * Data goes only to the AI client the user connected. Use an assistant your company has approved
+    for engineering data.'
+  - 'Security: * Never commit tokens to version control.'
+  - 'Security: To report a vulnerability, see SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/siemens/polarion-mcp-server/blob/main/README.md
+  path: README.md
+  blob_sha: 43cf1f63657be90fe55e43b40de9975a8ba31ad0
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: fe3b26caed201911064a0c08c0ff2e9fe55eefe8
+  truncated: false

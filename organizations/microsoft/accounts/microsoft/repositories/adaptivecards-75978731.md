@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:55:39+00:00
+- Captured: 2026-12-21T10:20:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -101,10 +101,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1977
-- Forks at capture: 598
-- Last updated: 2026-12-12T04:22:30Z
-- Last pushed: 2026-12-09T09:17:53Z
+- Stars at capture: 1978
+- Forks at capture: 600
+- Last updated: 2026-12-18T05:51:53Z
+- Last pushed: 2026-12-14T10:04:20Z
 - Topics: adaptive, adaptive-cards, adaptivecards, android, bot-framework, bots, cards, ios, timeline, uwp, windows, windows-uwp, wpf, xamarin, xaml
 
 ## Required manual review

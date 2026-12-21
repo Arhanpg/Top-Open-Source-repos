@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T12:24:49+00:00
+- Captured: 2026-12-21T09:15:24+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: CC-BY-4.0
-- Stars at capture: 2171
-- Forks at capture: 1158
-- Last updated: 2026-12-03T20:14:15Z
-- Last pushed: 2026-12-04T21:13:29Z
+- Stars at capture: 2177
+- Forks at capture: 1163
+- Last updated: 2026-12-19T21:27:49Z
+- Last pushed: 2026-12-14T23:36:13Z
 - Topics: code-analysis, language-server, language-server-protocol, python
 
 ## Required manual review

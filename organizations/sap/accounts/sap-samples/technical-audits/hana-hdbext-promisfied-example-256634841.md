@@ -6,11 +6,11 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:50:07+00:00
+- Generated: 2026-12-21T11:01:42+00:00
 
 ## Project purpose
 
-This repository contains high-level wrappers for SAP HANA client libraries, simplifying connection management, query execution, and stored procedure invocation in Node.js, Go, and Python:
+This repository contains high-level wrappers for SAP HANA client libraries, simplifying connection management, query execution, and stored procedure invocation in Node.js, Go, Python, and Rust:
 
 ## Why this project is used
 
@@ -22,10 +22,10 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: JavaScript, Python, Go, Shell, TypeScript
+- Languages: JavaScript, Rust, Python, Go, Shell, TypeScript
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @sap/hdbext, @sap/xsenv, @types/debug, @types/mocha, @types/node, @types/sap__xsenv, debug, dotenv, hdb, hdbcli, mocha, typescript
-- Build/package tools: Go module manifest, npm-compatible manifest, Python project manifest
+- Dependency names: @sap/hdbext, @sap/xsenv, @types/debug, @types/mocha, @types/node, @types/sap__xsenv, debug, dotenv, hdb, hdbcli, hdbconnect, hdbconnect_async, log, mocha, rustls, serde, serde_json, tempfile, thiserror, tokio, typescript
+- Build/package tools: Cargo manifest, Go module manifest, npm-compatible manifest, Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: hdb/index.js, hdbext/index.js, .claude/hooks/block-env-edits.js, .claude/hooks/esm-cjs-drift-check.js
+Architecture is not interpreted in evidence-only mode. Sampled source files: hdbhelper-rs/src/lib.rs, hdb/index.js, hdbext/index.js, hdbhelper-rs/src/async_db.rs
 
 ## Setup and usage
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP-samples/hana-hdbext-promisfied-example/blob/main/README.md
-- README SHA: 0acff939357c453dd47756e716ad3def4a57a961
-- Manifests: hdb/package.json, hdbext/package.json, hdbhelper-py/pyproject.toml, hdbhelper/go.mod
-- Sampled source files: hdb/index.js, hdbext/index.js, .claude/hooks/block-env-edits.js, .claude/hooks/esm-cjs-drift-check.js
+- README SHA: 0dc706eea303996551c18daf99fa1b80d2ad2db2
+- Manifests: hdb/package.json, hdbext/package.json, hdbhelper-py/pyproject.toml, hdbhelper-rs/Cargo.toml, hdbhelper/go.mod
+- Sampled source files: hdbhelper-rs/src/lib.rs, hdb/index.js, hdbext/index.js, hdbhelper-rs/src/async_db.rs
 - Git tree state: captured
-- Evidence fingerprint: 754315ce698d93cdb9016f9d12c668175203a9f38388744a4d09fe668f1b0630
+- Evidence fingerprint: ca698296f04a5986dbef54969e962e7a4543bb682d9b42058d0ee3d24749843a
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:57:43+00:00
+- Generated: 2026-12-21T10:47:57+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: mai
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: main.go, controllers/core/configmap_controller.go, controllers/core/configmap_controller_test.go, controllers/core/node_controller.go
 - Git tree state: captured
-- Evidence fingerprint: 446d19638bbfeb1c0cba5e3a18a2ac268ad91e578565df4ffff97547135c371c
+- Evidence fingerprint: 888164f82c70612189281d5181e5551e867f7f3790aaecf07c7ac730dd93528b
 
 ## Unverified / unknown
 

@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:51:00+00:00'
+evidence_fingerprint: e8b366158be257764b73ad09d393f959461a75e4de11f5f87b6a713130660a9d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-live-events
+  repository_id: 271898849
+  url: https://github.com/aws-samples/amazon-chime-live-events
+  description: An interactive broadcasting experience using Amazon Chime and AWS Elemental
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T07:33:11Z'
+  stars: 73
+  readme_url: https://github.com/aws-samples/amazon-chime-live-events/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fb31ab1982f7f2696c37f3359b8fc4e8d35778b1
+  manifest_paths:
+  - package.json
+  - site/package.json
+  source_files_inspected:
+  - site/src/App.js
+  - site/src/index.js
+  - src/index.ts
+  - site/src/Config.js
+  repository_tree:
+    status: captured
+    sha: d6134e8876cf7a99d39966ea70c50a6b0fb8a959
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will deploy several components to be used to create an Amazon Chime SDK Meeting and use the
+    Amazon Chime SDK media live connector to stream to a Real-Time Messaging Protocol (RTMP) endpoint. In this demo,
+    we will use Amazon Interactive Video Service as the RTMP endpoint.
+  why_used: An interactive broadcasting experience using Amazon Chime and AWS Elemental
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-sdk/client-chime-sdk-media-pipelines'
+    - '@aws-sdk/client-chime-sdk-meetings'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ivs'
+    - '@aws-sdk/lib-dynamodb'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - amazon-chime-sdk-component-library-react
+    - amazon-chime-sdk-js
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - aws-northstar
+    - babel-loader
+    - constructs
+    - copy-webpack-plugin
+    - css-loader
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - file-loader
+    - fs-extra
+    - html-webpack-plugin
+    - jest
+    - jest-junit
+    - projen
+    - react
+    - react-dom
+    - style-loader
+    - styled-components
+    - styled-system
+    - ts-jest
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/src/App.js, site/src/index.js,
+    src/index.ts, site/src/Config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-live-events/blob/main/README.md
+  path: README.md
+  blob_sha: fb31ab1982f7f2696c37f3359b8fc4e8d35778b1
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7f3bb57f80462b5a34c226e274cabc00d7019188
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: 212000212c5ab7fdf263053f49a40a705547a608
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 22848
+    JavaScript: 10864
+    HTML: 612
+    CSS: 372
+- type: Git tree
+  status: captured
+  sha: d6134e8876cf7a99d39966ea70c50a6b0fb8a959
+  truncated: false
+- type: source_file
+  path: site/src/App.js
+  blob_sha: ff7bec7353d923c7bffead9bf37037c0ece7f29b
+  retrieved: true
+- type: source_file
+  path: site/src/index.js
+  blob_sha: d93ed81927957577fa0c0ae0c3fd2a0df41cc663
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 39327f295d06a702f5729951085547c2b758e6d7
+  retrieved: true
+- type: source_file
+  path: site/src/Config.js
+  blob_sha: a3d4e1c8d85fd2a21aab82b1f8a3a6abb895326c
+  retrieved: true

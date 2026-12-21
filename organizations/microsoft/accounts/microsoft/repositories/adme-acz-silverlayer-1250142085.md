@@ -6,8 +6,8 @@
 - Repository: [microsoft/adme-acz-silverlayer](https://github.com/microsoft/adme-acz-silverlayer)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/adme-acz-silverlayer/blob/main/README.md)
-- README blob SHA: 8740a5499444214e2db7e80a5e9657ad8416b98d
-- README bytes captured: 27000
+- README blob SHA: 05ae11d2985b8fb269c09286a0aee06c394490a1
+- README bytes captured: 64318
 - README truncated at capture limit: False
 - Repository ID: 1250142085
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-24T08:50:03+00:00
+- Captured: 2026-12-21T10:20:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -37,21 +37,30 @@ This is repository-owner metadata, not an independently verified technical summa
 - Prerequisites
 - Quick start
 - Customer configuration
+- Notebook parameters and precedence
+- OneLake table layout
 - When to use advanced settings
+- Migrating existing automation
 - Selecting kinds
 - Choose an output mode
 - Handle multiple schema versions
 - Authentication guidance
+- Scalar relationship bridges
 - Upsert mode, watermarks, and merge keys
+- Scoped full refresh
+- Publication ownership and recovery
 - Run the pipeline
 - Development layout
+- Packaged schema-driven full rebuild
+- Self-contained notebook helpers
+- Notebook integration tests
+- Optional local Spark tests
 - Onboarding assets
 - Review results
 - Monitoring examples
 - Sizing, cost, and performance guidance
 - Troubleshooting
 - Security
-- License
 
 ## README section evidence excerpts
 
@@ -79,14 +88,14 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Jupyter Notebook | 333,288 |
-| Python | 111,748 |
+| Python | 513,660 |
+| Jupyter Notebook | 420,589 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- pyproject.toml (capture: captured) — dependency clues: pyspark
+- pyproject.toml (capture: captured) — dependency clues: azure-identity, cryptography, delta-spark, msal, pandas, pyarrow, pyspark, requests
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -98,9 +107,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 2
-- Forks at capture: 2
-- Last updated: 2026-08-27T10:54:12Z
-- Last pushed: 2026-07-03T12:32:08Z
+- Forks at capture: 4
+- Last updated: 2026-12-15T13:59:26Z
+- Last pushed: 2026-12-15T12:59:20Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:08:40+00:00
+- Generated: 2026-12-21T10:52:22+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, pyproject.toml, tests/CMakeLists.txt, python/rapids-logger/CMakeLists.txt, python/rapids-logger/pyproject.toml, tests/template/CMakeLists.txt
 - Sampled source files: src/logger.cpp, ci/build_conda.sh, ci/build_dynamic.sh, ci/build_static.sh
 - Git tree state: captured
-- Evidence fingerprint: 45cc17cfb8a2d8195aaea5104c9d6d68f9890da625d129109d674d524c8670b1
+- Evidence fingerprint: 25bba418f27fd096fa0abb444b86b40408726197b45d5ca60cccb3f1cb483d4f
 
 ## Unverified / unknown
 

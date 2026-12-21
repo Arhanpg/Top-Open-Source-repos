@@ -6,15 +6,15 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:06:10+00:00
+- Generated: 2026-12-21T10:41:31+00:00
 
 ## Project purpose
 
-为 AI Agent 提供微信读书能力，支持搜书、查看书架、导入 HTML 文件、导出笔记、查询阅读统计和浏览朋友在读动态等功能。
+为 AI Agent 提供微信读书能力，支持搜书、查看书架、导入 HTML 或 Markdown 文件、导出笔记、查询阅读统计和浏览朋友在读动态等功能。
 
 ## Why this project is used
 
-为 AI Agent 提供微信读书能力，支持搜书、查看书架、导入 HTML 文件、导出笔记、查询阅读统计和浏览朋友在读动态等功能。
+为 AI Agent 提供微信读书能力，支持搜书、查看书架、导入 HTML 或 Markdown 文件、导出笔记、查询阅读统计和浏览朋友在读动态等功能。
 
 ## Core features
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/Tencent/WeChatReading/blob/main/README.md
-- README SHA: 80ce70baf706798124a4799d950f979ff249b9c3
+- README SHA: 977f49f3294d3499372a150727a426e97d003832
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 167c384de5f46ef8bc817c4149bb95e4591461328ba40019f7ffec6688ba8364
+- Evidence fingerprint: ed3bbf76eb4f177a1b3bc861a036387ebdcecbb9fbf12f0048811daba541db0e
 
 ## Unverified / unknown
 

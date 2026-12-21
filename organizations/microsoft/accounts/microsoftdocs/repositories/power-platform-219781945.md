@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: unavailable
 - Unavailable reason: GitHub returned 404 for a README
-- Captured: 2026-12-20T23:48:37+00:00
+- Captured: 2026-12-21T09:14:28+00:00
 
 ### Short excerpt (up to 300 words)
 

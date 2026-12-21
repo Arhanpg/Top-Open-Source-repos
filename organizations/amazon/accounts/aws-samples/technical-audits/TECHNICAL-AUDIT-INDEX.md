@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-21T04:08:51+00:00
+Updated: 2026-12-21T11:05:38+00:00
 
 ## Status counts
 
-- evidence_only: 282
+- evidence_only: 291
 
 ## Repository dossiers
 
@@ -210,6 +210,15 @@ Updated: 2026-12-21T04:08:51+00:00
 | amazon-bedrock-workshop-666102450 | evidence_only | [amazon-bedrock-workshop-666102450.md](amazon-bedrock-workshop-666102450.md) | [amazon-bedrock-workshop-666102450.yaml](amazon-bedrock-workshop-666102450.yaml) |
 | amazon-braket-community-detection-424986371 | evidence_only | [amazon-braket-community-detection-424986371.md](amazon-braket-community-detection-424986371.md) | [amazon-braket-community-detection-424986371.yaml](amazon-braket-community-detection-424986371.yaml) |
 | amazon-braket-examples-jp-419012481 | evidence_only | [amazon-braket-examples-jp-419012481.md](amazon-braket-examples-jp-419012481.md) | [amazon-braket-examples-jp-419012481.yaml](amazon-braket-examples-jp-419012481.yaml) |
+| amazon-braket-experiment-tracking-with-sagemaker-619505855 | evidence_only | [amazon-braket-experiment-tracking-with-sagemaker-619505855.md](amazon-braket-experiment-tracking-with-sagemaker-619505855.md) | [amazon-braket-experiment-tracking-with-sagemaker-619505855.yaml](amazon-braket-experiment-tracking-with-sagemaker-619505855.yaml) |
+| amazon-braket-v1-bellstate-on-simulators-and-qpus-476508690 | evidence_only | [amazon-braket-v1-bellstate-on-simulators-and-qpus-476508690.md](amazon-braket-v1-bellstate-on-simulators-and-qpus-476508690.md) | [amazon-braket-v1-bellstate-on-simulators-and-qpus-476508690.yaml](amazon-braket-v1-bellstate-on-simulators-and-qpus-476508690.yaml) |
+| amazon-cds-meeting-sandbox-550017846 | evidence_only | [amazon-cds-meeting-sandbox-550017846.md](amazon-cds-meeting-sandbox-550017846.md) | [amazon-cds-meeting-sandbox-550017846.yaml](amazon-cds-meeting-sandbox-550017846.yaml) |
+| amazon-centralize-vpc-interface-endpoints-405033308 | evidence_only | [amazon-centralize-vpc-interface-endpoints-405033308.md](amazon-centralize-vpc-interface-endpoints-405033308.md) | [amazon-centralize-vpc-interface-endpoints-405033308.yaml](amazon-centralize-vpc-interface-endpoints-405033308.yaml) |
+| amazon-chime-live-events-271898849 | evidence_only | [amazon-chime-live-events-271898849.md](amazon-chime-live-events-271898849.md) | [amazon-chime-live-events-271898849.yaml](amazon-chime-live-events-271898849.yaml) |
+| amazon-chime-media-capture-pipeline-demo-383917222 | evidence_only | [amazon-chime-media-capture-pipeline-demo-383917222.md](amazon-chime-media-capture-pipeline-demo-383917222.md) | [amazon-chime-media-capture-pipeline-demo-383917222.yaml](amazon-chime-media-capture-pipeline-demo-383917222.yaml) |
+| amazon-chime-private-bot-demo-185873279 | evidence_only | [amazon-chime-private-bot-demo-185873279.md](amazon-chime-private-bot-demo-185873279.md) | [amazon-chime-private-bot-demo-185873279.yaml](amazon-chime-private-bot-demo-185873279.yaml) |
+| amazon-chime-proxy-sessions-demo-301501657 | evidence_only | [amazon-chime-proxy-sessions-demo-301501657.md](amazon-chime-proxy-sessions-demo-301501657.md) | [amazon-chime-proxy-sessions-demo-301501657.yaml](amazon-chime-proxy-sessions-demo-301501657.yaml) |
+| amazon-chime-pstn-audio-with-amazon-lex-477230387 | evidence_only | [amazon-chime-pstn-audio-with-amazon-lex-477230387.md](amazon-chime-pstn-audio-with-amazon-lex-477230387.md) | [amazon-chime-pstn-audio-with-amazon-lex-477230387.yaml](amazon-chime-pstn-audio-with-amazon-lex-477230387.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

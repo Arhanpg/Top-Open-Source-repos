@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:20:39+00:00
+- Captured: 2026-12-21T09:54:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,8 +66,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: CC-BY-SA-4.0
 - Stars at capture: 44
 - Forks at capture: 9
-- Last updated: 2026-11-28T10:56:35Z
-- Last pushed: 2026-10-22T09:35:15Z
+- Last updated: 2026-12-15T05:12:05Z
+- Last pushed: 2026-12-15T11:33:50Z
 - Topics: book, code, editor, epub, free, learning, vscode
 
 ## Required manual review

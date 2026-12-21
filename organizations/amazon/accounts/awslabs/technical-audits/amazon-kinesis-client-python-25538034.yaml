@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-09T19:27:44+00:00'
-evidence_fingerprint: ff94132f6807fe82658fc6de2b821888f983a67df2a1448e339fb085b7130221
+generated_at: '2026-12-21T10:54:05+00:00'
+evidence_fingerprint: 7181588ce9bb7c5b06c4277234ed595bda87877a99fa55c7d8c6defcba719f85
 repository_metadata:
   company: Amazon
   account: awslabs
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-10-15T20:31:17Z'
+  pushed_at: '2026-12-18T19:21:15Z'
   stars: 377
   readme_url: https://github.com/awslabs/amazon-kinesis-client-python/blob/master/README.md
   readme_path: README.md
-  readme_sha: 62a3880ce61327441c625c72f4bbe1c7c7dbb24c
+  readme_sha: e27138b8db505bcdae4dec42f80ce56226325114
   manifest_paths:
   - pom.xml
   - requirements.txt
@@ -31,7 +31,7 @@ repository_metadata:
   - .github/scripts/put_words_to_stream.sh
   repository_tree:
     status: captured
-    sha: e79ce9c1cd1c243c4e8bf58b2bfe2b54e80eb35b
+    sha: 0cf9579c4fcaa21e476e8b43b9e3883c4f8831a7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -51,7 +51,6 @@ analysis:
     dependencies:
     - amazon-kinesis-client
     - amazon-kinesis-client-multilang
-    - animal-sniffer-annotations
     - annotations
     - apache-client
     - argparse
@@ -59,7 +58,6 @@ analysis:
     - auth
     - aws-cbor-protocol
     - aws-core
-    - aws-java-sdk-sts
     - aws-json-protocol
     - aws-query-protocol
     - boto3
@@ -80,7 +78,7 @@ analysis:
     - endpoints-spi
     - error_prone_annotations
     - eventstream
-    - flow
+    - failureaccess
     - guava
     - http-auth
     - http-auth-aws
@@ -90,33 +88,28 @@ analysis:
     - httpclient
     - httpcore
     - identity-spi
-    - ion-java
     - j2objc-annotations
     - jackson-annotations
     - jackson-core
     - jackson-databind
-    - jackson-dataformat-cbor
     - jcommander
-    - joda-time
     - json-utils
     - jsr305
     - kinesis
+    - listenablefuture
     - logback-classic
     - logback-core
     - metrics-spi
     - netty-buffer
     - netty-codec
-    - netty-codec-base
     - netty-codec-http
     - netty-codec-http2
     - netty-common
     - netty-handler
     - netty-nio-client
-    - netty-reactive-streams
-    - netty-reactive-streams-http
     - netty-resolver
     - netty-transport
-    - netty-transport-native-epoll
+    - netty-transport-classes-epoll
     - netty-transport-native-unix-common
     - opentelemetry-api
     - opentelemetry-common
@@ -129,6 +122,7 @@ analysis:
     - retries
     - retries-spi
     - rxjava
+    - schema-registry-common
     - schema-registry-serde
     - sdk-core
     - slf4j-api
@@ -157,11 +151,11 @@ evidence_sources:
 - type: README
   url: https://github.com/awslabs/amazon-kinesis-client-python/blob/master/README.md
   path: README.md
-  blob_sha: 62a3880ce61327441c625c72f4bbe1c7c7dbb24c
+  blob_sha: e27138b8db505bcdae4dec42f80ce56226325114
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: c494848aa3ebf259ee54da8c52c27640b177e2c3
+  blob_sha: 56f435248f3324a8b718c644475c25236fe3be19
   retrieved: true
 - type: manifest
   path: requirements.txt
@@ -169,7 +163,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: setup.py
-  blob_sha: 2172cca8032ddde848546cfc6cd4c6d99f152f4e
+  blob_sha: 3503d610b5d7440429a11e36fae6d83101fc1437
   retrieved: true
 - type: manifest
   path: docs/Makefile
@@ -180,7 +174,7 @@ evidence_sources:
     Python: 64789
 - type: Git tree
   status: captured
-  sha: e79ce9c1cd1c243c4e8bf58b2bfe2b54e80eb35b
+  sha: 0cf9579c4fcaa21e476e8b43b9e3883c4f8831a7
   truncated: false
 - type: source_file
   path: .github/scripts/clean_up_stream_table.sh

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:28:17+00:00
+- Generated: 2026-12-21T10:54:37+00:00
 
 ## Project purpose
 
@@ -76,7 +76,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: requirements.txt
 - Sampled source files: src/azfilesauth.cpp, src/azfilesauthmanager.py, deploy/EV2_PMC/ServiceGroupRoot/Packages/ShellExt/start.sh, include/azfilesauth.h
 - Git tree state: captured
-- Evidence fingerprint: 106033309898c5c720a573fb5fc39849cfdbf686f2bab01e90a2bd29c90257d6
+- Evidence fingerprint: e27cecbbec7a4159cd10c210992b48ba5ad8cb5890c49d3965b83691f7b4c418
 
 ## Unverified / unknown
 

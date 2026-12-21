@@ -6,8 +6,8 @@
 - Repository: [microsoft/sqlsimtools](https://github.com/microsoft/sqlsimtools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/sqlsimtools/blob/main/README.md)
-- README blob SHA: 7bc4b809a6962a1369205b017650d54eca0b1b3b
-- README bytes captured: 9816
+- README blob SHA: 727b62c340933ab480d9e136acaf6e5fe83d0622
+- README bytes captured: 10851
 - README truncated at capture limit: False
 - Repository ID: 1387690623
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:25:28+00:00
+- Captured: 2026-12-21T09:33:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -32,6 +32,7 @@ This is repository-owner metadata, not an independently verified technical summa
 ### README headings
 
 - Four Ways to Work
+- What's new in 1.1.0
 - Get Started
 - Agent-Ready by Design
 - Explore
@@ -55,16 +56,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| PowerShell | 1,016,167 |
-| C++ | 421,147 |
-| JavaScript | 293,889 |
-| Shell | 186,821 |
-| Python | 145,359 |
-| C# | 90,845 |
-| CSS | 86,051 |
-| TSQL | 71,051 |
-| HTML | 45,672 |
-| CMake | 2,997 |
+| PowerShell | 1,238,939 |
+| C++ | 512,076 |
+| JavaScript | 437,758 |
+| Shell | 208,438 |
+| Python | 164,281 |
+| CSS | 105,460 |
+| C# | 105,303 |
+| HTML | 62,175 |
+| CMake | 3,677 |
 | C | 183 |
 
 ## Build and dependency manifest paths
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 50
+- Stars at capture: 52
 - Forks at capture: 6
-- Last updated: 2026-12-01T12:37:58Z
-- Last pushed: 2026-12-12T15:58:13Z
+- Last updated: 2026-12-17T17:26:16Z
+- Last pushed: 2026-12-16T16:21:05Z
 - Topics: azure-sql, azure-sql-database, benchmarking, database-performance, github-copilot, load-testing, microsoft-fabric, mssql-python, odbc, performance-testing, python, query-store, sql, sql-server, stress-testing, tsql, workload
 
 ## Required manual review

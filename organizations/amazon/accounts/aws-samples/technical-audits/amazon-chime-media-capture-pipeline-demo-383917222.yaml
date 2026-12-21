@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:53:56+00:00'
+evidence_fingerprint: 5c9839f8d2c7d20d53986ede76006d8e227cdcc9084c91e9281a3ace8fbf1aa5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-media-capture-pipeline-demo
+  repository_id: 383917222
+  url: https://github.com/aws-samples/amazon-chime-media-capture-pipeline-demo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-14T12:28:20Z'
+  stars: 54
+  readme_url: https://github.com/aws-samples/amazon-chime-media-capture-pipeline-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5a6aba26c2b98bff024d431de3a48f5349e643ef
+  manifest_paths:
+  - package.json
+  - site/package.json
+  source_files_inspected:
+  - site/src/App.js
+  - site/src/index.js
+  - src/index.ts
+  - site/src/Config.js
+  repository_tree:
+    status: captured
+    sha: 83cfed2ec01e6048fd90a08f1d6487067fe1d3a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Chime SDK Meetings consist of two different components that work together to add real-time voice
+    and video to an application. These components can be broken down into front end and back end components. The
+    front end uses the Amazon Chime SDK while the back end uses the AWS SDK. This distinction will be important
+    to understand how these two components work together.
+  why_used: Amazon Chime SDK Meetings consist of two different components that work together to add real-time voice
+    and video to an application. These components can be broken down into front end and back end components. The
+    front end uses the Amazon Chime SDK while the back end uses the AWS SDK. This distinction will be important
+    to understand how these two components work together.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-crypto/sha256-browser'
+    - '@aws-sdk/client-chime-sdk-media-pipelines'
+    - '@aws-sdk/client-chime-sdk-meetings'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/lib-dynamodb'
+    - '@aws-sdk/protocol-http'
+    - '@aws-sdk/s3-request-presigner'
+    - '@aws-sdk/url-parser'
+    - '@aws-sdk/util-format-url'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - amazon-chime-sdk-component-library-react
+    - amazon-chime-sdk-js
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - babel-loader
+    - constructs
+    - copy-webpack-plugin
+    - css-loader
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - file-loader
+    - fs-extra
+    - html-webpack-plugin
+    - projen
+    - react
+    - react-dom
+    - react-player
+    - react-router-dom
+    - style-loader
+    - styled-components
+    - styled-system
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/src/App.js, site/src/index.js,
+    src/index.ts, site/src/Config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-media-capture-pipeline-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 5a6aba26c2b98bff024d431de3a48f5349e643ef
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ac2bc4f0adbc6751860895529d077da08023c97d
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: c83390152f4c3c17b8244c5e89b56d14b402d0b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 40900
+    JavaScript: 18876
+    HTML: 612
+    CSS: 372
+- type: Git tree
+  status: captured
+  sha: 83cfed2ec01e6048fd90a08f1d6487067fe1d3a0
+  truncated: false
+- type: source_file
+  path: site/src/App.js
+  blob_sha: df6c127994d20b9dfb068605f8dac09b14030239
+  retrieved: true
+- type: source_file
+  path: site/src/index.js
+  blob_sha: 70c49534ce392b566ecdaee53377bb8f6fe5dfcc
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: a7c2a3693d9666a1c87be8af159edf3d894a85e3
+  retrieved: true
+- type: source_file
+  path: site/src/Config.js
+  blob_sha: 421bc0abaf7e6ac1d851824cd842d3305f7e203c
+  retrieved: true

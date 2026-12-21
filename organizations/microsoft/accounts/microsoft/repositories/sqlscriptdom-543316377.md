@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T20:38:41+00:00
+- Captured: 2026-12-21T09:33:13+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -110,7 +110,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 289
 - Forks at capture: 51
 - Last updated: 2026-11-27T17:16:29Z
-- Last pushed: 2026-11-09T14:13:35Z
+- Last pushed: 2026-12-18T15:31:33Z
 - Topics: dotnet, sql
 
 ## Required manual review

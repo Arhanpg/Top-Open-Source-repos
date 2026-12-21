@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:49:28+00:00
+- Generated: 2026-12-21T10:46:45+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, pyproject.toml, doc_indexer/Dockerfile, doc_indexer/pyproject.toml, tests/blackbox/pyproject.toml, scripts/python/wait-for-commit-check/requirements.txt
 - Sampled source files: doc_indexer/src/main.py, src/conversation_segmentation/main.py, src/main.py
 - Git tree state: captured
-- Evidence fingerprint: efb9b1965db8b29fa2a1810f35f83493037e836879a3960a5bfea641ceabb663
+- Evidence fingerprint: 3401bf228bafd642bf62cbd73d94c09b33c8377b94e1d06541eb052f8d8e66b1
 
 ## Unverified / unknown
 

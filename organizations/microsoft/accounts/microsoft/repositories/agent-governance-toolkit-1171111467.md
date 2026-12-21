@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:02:03+00:00
+- Captured: 2026-12-21T10:22:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 19,324,204 |
+| Python | 19,326,904 |
 | TypeScript | 2,533,151 |
 | Rust | 1,524,431 |
-| C# | 1,409,648 |
+| C# | 1,413,289 |
 | JavaScript | 1,000,979 |
 | Go | 489,762 |
 | Jupyter Notebook | 221,958 |
@@ -124,10 +124,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6655
-- Forks at capture: 1125
-- Last updated: 2026-12-12T06:14:39Z
-- Last pushed: 2026-12-12T03:00:46Z
+- Stars at capture: 6674
+- Forks at capture: 1094
+- Last updated: 2026-12-19T11:03:01Z
+- Last pushed: 2026-12-17T00:33:53Z
 - Topics: agent-framework, ai-agents, ai-safety, compliance, governance, microsoft, owasp, policy-engine, python, security, trust, zero-trust
 
 ## Required manual review

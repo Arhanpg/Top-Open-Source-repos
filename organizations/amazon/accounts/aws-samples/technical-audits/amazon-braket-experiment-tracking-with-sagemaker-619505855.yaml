@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:39:16+00:00'
+evidence_fingerprint: 1d46ffc06709edee008064587f76505b203131a8b0487b7b79508d7f35cb9853
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-braket-experiment-tracking-with-sagemaker
+  repository_id: 619505855
+  url: https://github.com/aws-samples/amazon-braket-experiment-tracking-with-sagemaker
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T00:01:16Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-braket-experiment-tracking-with-sagemaker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 03044e5aecc0c8f5f0455989de7c598a9f36b9fe
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - var_classifier/entrypoint.py
+  - var_classifier/utils.py
+  repository_tree:
+    status: captured
+    sha: 20a226d1345ceb99f635094b319dc3ce4814b62e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo demonstrates how you can track and manage your hybrid quantum-classical experiments using the
+    Hybrid Jobs feature of Amazon Braket and Amazon SageMaker Experiments, a feature used by machine learning developers
+    on AWS to organize their experiments and trials.
+  why_used: This repo demonstrates how you can track and manage your hybrid quantum-classical experiments using
+    the Hybrid Jobs feature of Amazon Braket and Amazon SageMaker Experiments, a feature used by machine learning
+    developers on AWS to organize their experiments and trials.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - sagemaker
+    - sagemaker-experiments
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: var_classifier/entrypoint.py,
+    var_classifier/utils.py'
+  setup_and_usage:
+  - 'Getting started: Open iris-quantum-experiment-tracking.ipynb and follow the section Step 1: Setting up the
+    environment for experiment tracking to set up your environment. Then clone the repository in the Braket Notebook
+    instance created in this step, open the Notebook iris-quantum-experiment-tracking.ipynb with the conda_braket
+    kernel, and start running the cells.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-braket-experiment-tracking-with-sagemaker/blob/main/README.md
+  path: README.md
+  blob_sha: 03044e5aecc0c8f5f0455989de7c598a9f36b9fe
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6c52e3c16b59ac9c5a633e13be1186ef3804b6be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 146205
+    Python: 6753
+- type: Git tree
+  status: captured
+  sha: 20a226d1345ceb99f635094b319dc3ce4814b62e
+  truncated: false
+- type: source_file
+  path: var_classifier/entrypoint.py
+  blob_sha: ba86354ee5863905489bd19ebd5a4a151a309a77
+  retrieved: true
+- type: source_file
+  path: var_classifier/utils.py
+  blob_sha: 31b0c3d79973e6edda802587dd1caaf0647ec3c7
+  retrieved: true

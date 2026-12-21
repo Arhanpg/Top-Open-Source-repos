@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:37:16+00:00
+- Captured: 2026-12-21T09:25:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,10 +104,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 49
-- Forks at capture: 35
-- Last updated: 2026-12-12T22:52:05Z
-- Last pushed: 2026-12-12T00:05:36Z
+- Stars at capture: 51
+- Forks at capture: 36
+- Last updated: 2026-12-19T04:32:57Z
+- Last pushed: 2026-12-20T00:37:34Z
 - Topics: ccf, cryptography, scitt, security, supply-chain
 
 ## Required manual review

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-11T11:28:48+00:00
+- Generated: 2026-12-21T10:59:17+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: js/Dockerfile, js/package.json, py/Dockerfile, py/pyproject.toml, py/requirements.txt, gcp/create-gaarf-wf/package.json
 - Sampled source files: gcp/create-gaarf-wf/src/index.ts, gcp/functions/src/index.ts, js/apps-script/src/index.ts, js/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 27a6028ad25b9d32b5d732b38e4cb67276247a526a504948cf9863189f560c0f
+- Evidence fingerprint: 7090e6d5a2710387da74acf4e28b026f467a731d863f1bd8ba19f185492b38e0
 
 ## Unverified / unknown
 

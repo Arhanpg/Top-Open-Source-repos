@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T09:59:14+00:00
+- Captured: 2026-12-21T10:14:51+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -63,7 +63,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 1,202,776 |
+| Rust | 1,199,786 |
 
 ## Build and dependency manifest paths
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: Apache-2.0
-- Stars at capture: 1949
+- Stars at capture: 1958
 - Forks at capture: 143
-- Last updated: 2026-12-05T14:40:36Z
-- Last pushed: 2026-12-03T23:42:13Z
+- Last updated: 2026-12-17T03:02:33Z
+- Last pushed: 2026-12-18T06:22:49Z
 - Topics: drivers, rust, rust-lang, rust-library, wdf, wdk, windows
 
 ## Required manual review

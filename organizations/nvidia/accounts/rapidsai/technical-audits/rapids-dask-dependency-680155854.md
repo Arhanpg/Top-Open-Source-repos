@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:43:18+00:00
+- Generated: 2026-12-21T10:49:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, setup.py
 - Sampled source files: ci/build_python.sh, ci/build_wheel.sh, ci/check_dask_versions.py, ci/release/update-version.sh
 - Git tree state: captured
-- Evidence fingerprint: 886af4742fb7263f14cc6cd61ecd8717bde6b3d36015224c1730c3d898d8893f
+- Evidence fingerprint: 713777b64ae8017fb9ab99cd98130d767ea47f4da23893874d26b6b102f955b6
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T02:50:12+00:00
+- Generated: 2026-12-21T10:52:14+00:00
 
 ## Project purpose
 
@@ -22,10 +22,10 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Python, Go, TypeScript, Rust, Shell, JavaScript, CSS, HTML, Makefile, Dockerfile
+- Languages: Python, TypeScript, Rust, Shell, JavaScript, HTML, CSS, Makefile, Dockerfile
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @nvidia/openshell-sdk, @types/node, jsonschema, pydantic, pygments, pyyaml, tsx, typer, typescript
-- Build/package tools: Docker build configuration, npm-compatible manifest, Python project manifest
+- Build/package tools: npm-compatible manifest, Python project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
 - Infrastructure: Unknown / not established
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py, projects/tools/openshell-exporter/cmd/healthcheck/main.go, projects/tools/openshell-exporter/cmd/openshell-event-exporter/main.go, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/templates/python/src/package/server.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/templates/rust/src/lib.rs
 
 ## Setup and usage
 
@@ -47,10 +47,10 @@ No explicit limitations extracted; this does not mean none exist.
 
 - README: https://github.com/NVIDIA/OpenShell-Research/blob/main/README.md
 - README SHA: bb90a9c9c85966282bd5e9fca39f27ccfc82294b
-- Manifests: projects/research/long-horizon-agent-evals/package.json, projects/tools/cedar-lexer/Makefile, projects/tools/cedar-lexer/pyproject.toml, projects/tools/openshell-agent-runner/Makefile, projects/tools/openshell-agent-runner/pyproject.toml, projects/tools/openshell-exporter/Dockerfile
-- Sampled source files: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py, projects/tools/openshell-exporter/cmd/healthcheck/main.go, projects/tools/openshell-exporter/cmd/openshell-event-exporter/main.go, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py
+- Manifests: projects/research/long-horizon-agent-evals/package.json, projects/tools/cedar-lexer/Makefile, projects/tools/cedar-lexer/pyproject.toml, projects/tools/openshell-agent-runner/Makefile, projects/tools/openshell-agent-runner/pyproject.toml, projects/tools/openshell-middleware-manager/Makefile
+- Sampled source files: projects/tools/openshell-agent-runner/src/openshell_agent_runner/cli.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/cli.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/templates/python/src/package/server.py, projects/tools/openshell-middleware-manager/src/openshell_middleware_manager/templates/rust/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 7c4d412a830efe14c1c4c443667b10f2bd210289be0913bd6ca1317e221e0146
+- Evidence fingerprint: 423ad2ef76b4be19ab36ffce266aa01e8728bb50bcdd9e2a2b1e635c930306b9
 
 ## Unverified / unknown
 

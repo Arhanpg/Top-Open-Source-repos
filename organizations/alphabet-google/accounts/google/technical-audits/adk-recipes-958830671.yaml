@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T01:37:39+00:00'
-evidence_fingerprint: caf8d248f905be1c01a73a3cfa7a9bf50bcf2d714ad098c7b173560281545341
+generated_at: '2026-12-21T10:53:27+00:00'
+evidence_fingerprint: 13459db928b01b19e55f763421925fe3820ce3d751f892d329a713852683ba42
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T00:13:38Z'
-  stars: 10788
+  pushed_at: '2026-12-19T02:31:42Z'
+  stars: 10808
   readme_url: https://github.com/google/adk-recipes/blob/main/README.md
   readme_path: README.md
   readme_sha: e0eae0b684f60935f674a0c39ecab37317fb3a74
@@ -34,7 +34,7 @@ repository_metadata:
   - core/python/long-horizon-harness/horizon/sandbox/runtime/server.py
   repository_tree:
     status: captured
-    sha: f4deb80b0f2214afe9d02a5373d3e4f4adb58546
+    sha: e1b5d3e912fb2b293de2c1961c95f4b7ae2aca41
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -59,6 +59,7 @@ analysis:
     - Dockerfile
     - Go
     - Jupyter Notebook
+    - Mako
     frameworks_and_libraries: []
     dependencies:
     - bcpkix-jdk18on
@@ -190,22 +191,23 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Python: 18017240
-    TypeScript: 3981586
-    HCL: 281096
+    Python: 20490236
+    TypeScript: 4104248
+    HCL: 284957
     HTML: 105584
-    JavaScript: 96033
-    Makefile: 87781
+    JavaScript: 102287
+    Makefile: 88677
     CSS: 86823
     Kotlin: 74451
-    Shell: 70407
+    Shell: 71203
     Java: 66117
-    Dockerfile: 57814
+    Dockerfile: 57995
     Go: 52914
     Jupyter Notebook: 21786
+    Mako: 1296
 - type: Git tree
   status: captured
-  sha: f4deb80b0f2214afe9d02a5373d3e4f4adb58546
+  sha: e1b5d3e912fb2b293de2c1961c95f4b7ae2aca41
   truncated: false
 - type: source_file
   path: core/python/adk-voice-agent/sandbox/server.py

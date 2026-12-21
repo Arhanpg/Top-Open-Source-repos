@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T05:58:12+00:00
+- Captured: 2026-12-21T09:27:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,7 +86,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 109
 - Forks at capture: 42
 - Last updated: 2026-11-03T20:20:28Z
-- Last pushed: 2026-11-26T04:25:34Z
+- Last pushed: 2026-12-17T00:59:09Z
 - Topics: cluster, csharp, fabric-observer, linux, net8, service-fabric, watchdog-service, windows
 
 ## Required manual review

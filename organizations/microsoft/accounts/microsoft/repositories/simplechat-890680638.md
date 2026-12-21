@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:42:08+00:00
+- Captured: 2026-12-21T09:28:46+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -85,10 +85,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 161
-- Forks at capture: 124
-- Last updated: 2026-12-12T10:54:58Z
-- Last pushed: 2026-12-13T13:45:21Z
+- Stars at capture: 163
+- Forks at capture: 125
+- Last updated: 2026-12-20T01:49:19Z
+- Last pushed: 2026-12-20T04:30:15Z
 - Topics: ai-chatbot, azure, azure-openai, collaboration, document-chat, document-classification, modular, orchestrated, orchestration, rag, rbac, secure, sovereign, sovereign-ai
 
 ## Required manual review

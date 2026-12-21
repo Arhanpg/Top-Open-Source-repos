@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T11:33:25+00:00
+- Captured: 2026-12-21T10:24:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 779,799 |
+| Python | 777,958 |
 | Bicep | 362,597 |
 | C# | 265,846 |
 | TypeScript | 155,318 |
@@ -98,10 +98,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 141
-- Forks at capture: 537
-- Last updated: 2026-12-02T13:44:56Z
-- Last pushed: 2026-12-02T00:17:28Z
+- Stars at capture: 144
+- Forks at capture: 608
+- Last updated: 2026-12-16T14:16:07Z
+- Last pushed: 2026-12-18T12:34:04Z
 - Topics: ai-azd-templates, azd-templates
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:49:15+00:00
+- Captured: 2026-12-21T10:19:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -48,10 +48,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,583,038 |
-| HTML | 42,904 |
-| XSLT | 31,703 |
-| Batchfile | 7,825 |
+| C# | 1,600,627 |
+| HTML | 126,994 |
+| XSLT | 31,714 |
+| Batchfile | 10,140 |
 | CSS | 1,032 |
 
 ## Build and dependency manifest paths
@@ -60,10 +60,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - src/xmlnotepad.sln (capture: captured)
 - src/xmlnotepadsetup.sln (capture: captured)
-- src/Application/Application.csproj (capture: captured)
 - src/FontBuilder/FontBuilder.csproj (capture: captured)
 - src/Model.Tests/Model.Tests.csproj (capture: captured)
 - src/Model/Model.csproj (capture: captured)
+- src/UnitTests/UnitTests.csproj (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -74,10 +74,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1201
+- Stars at capture: 1202
 - Forks at capture: 243
-- Last updated: 2026-11-24T09:03:05Z
-- Last pushed: 2026-12-10T10:55:06Z
+- Last updated: 2026-12-19T14:24:16Z
+- Last pushed: 2026-12-19T17:31:45Z
 - Topics: Not supplied
 
 ## Required manual review

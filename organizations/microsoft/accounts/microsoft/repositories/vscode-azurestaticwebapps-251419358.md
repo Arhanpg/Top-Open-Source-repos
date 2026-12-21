@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T07:36:00+00:00
+- Captured: 2026-12-21T09:49:38+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -84,10 +84,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 101
+- Stars at capture: 102
 - Forks at capture: 40
-- Last updated: 2026-11-09T19:19:31Z
-- Last pushed: 2026-12-07T06:09:49Z
+- Last updated: 2026-12-14T19:40:50Z
+- Last pushed: 2026-12-18T22:45:37Z
 - Topics: azure, jamstack, serverless, ssg, static-web-apps, vscode
 
 ## Required manual review

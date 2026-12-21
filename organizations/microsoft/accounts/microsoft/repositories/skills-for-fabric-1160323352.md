@@ -6,8 +6,8 @@
 - Repository: [microsoft/skills-for-fabric](https://github.com/microsoft/skills-for-fabric)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/skills-for-fabric/blob/main/README.md)
-- README blob SHA: 0c56a6923c882a8285e8cbe445005e4e667b1d9a
-- README bytes captured: 11889
+- README blob SHA: 8cdeb53a3a8ed4a19b2d3abf82fa76f9ff958ed2
+- README bytes captured: 11907
 - README truncated at capture limit: False
 - Repository ID: 1160323352
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T05:54:39+00:00
+- Captured: 2026-12-21T09:30:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -93,10 +93,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1430
-- Forks at capture: 425
-- Last updated: 2026-12-11T15:49:29Z
-- Last pushed: 2026-12-10T15:05:45Z
+- Stars at capture: 1445
+- Forks at capture: 432
+- Last updated: 2026-12-19T23:17:36Z
+- Last pushed: 2026-12-17T18:32:38Z
 - Topics: Not supplied
 
 ## Required manual review

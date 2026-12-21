@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:45:50+00:00
+- Generated: 2026-12-21T10:48:45+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, arc/conformance/plugin/Dockerfile
 - Sampled source files: cmd/main.go, api/v1/azureappconfigurationprovider_types.go, api/v1/groupversion_info.go, api/v1/zz_generated.deepcopy.go
 - Git tree state: captured
-- Evidence fingerprint: 46a1a20ed199e03a525568af89ca732f4872476082fa4611840acdb55d69646b
+- Evidence fingerprint: 2a0695e73409325f10baad45b71c92cb5ea2b2eb2c2925e73c3736b7b0c5fffa
 
 ## Unverified / unknown
 

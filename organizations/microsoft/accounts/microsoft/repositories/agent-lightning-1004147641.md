@@ -6,8 +6,8 @@
 - Repository: [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/agent-lightning/blob/main/README.md)
-- README blob SHA: 4af32c7768587ffbf0874962e0aa8b4755249677
-- README bytes captured: 11992
+- README blob SHA: f58b051435755aa5995cb215e3d080958dd04047
+- README bytes captured: 11929
 - README truncated at capture limit: False
 - Repository ID: 1004147641
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:04:27+00:00
+- Captured: 2026-12-21T10:23:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -91,10 +91,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 19098
-- Forks at capture: 1745
-- Last updated: 2026-12-13T07:41:41Z
-- Last pushed: 2026-12-09T03:24:02Z
+- Stars at capture: 19123
+- Forks at capture: 1746
+- Last updated: 2026-12-19T17:49:22Z
+- Last pushed: 2026-12-18T09:05:25Z
 - Topics: agent, agentic-ai, llm, mlops, reinforcement-learning
 
 ## Required manual review

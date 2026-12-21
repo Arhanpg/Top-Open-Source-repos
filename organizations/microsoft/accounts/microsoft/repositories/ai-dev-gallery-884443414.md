@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T06:21:07+00:00
+- Captured: 2026-12-21T10:26:53+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -66,7 +66,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 1,949,421 |
+| C# | 1,953,491 |
 | PowerShell | 2,645 |
 | Batchfile | 71 |
 
@@ -90,10 +90,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1530
-- Forks at capture: 233
-- Last updated: 2026-12-13T00:26:32Z
-- Last pushed: 2026-12-12T18:42:08Z
+- Stars at capture: 1533
+- Forks at capture: 235
+- Last updated: 2026-12-18T06:39:45Z
+- Last pushed: 2026-12-19T18:42:07Z
 - Topics: ai, csharp, developer-tools, directml, dotnet, genai, mistral, npu, onnx, onnxruntime, onnxruntime-genai, phi3, qnn, stable-diffusion, visual-studio, whisper, winappsdk, windows, winui3, wpf
 
 ## Required manual review

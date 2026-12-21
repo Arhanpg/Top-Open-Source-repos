@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:50:06+00:00
+- Generated: 2026-12-21T10:59:26+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, app-gradle-plugin/build.gradle.kts, app-maven-plugin/pom.xml, appengine-plugins-core/pom.xml, app-gradle-plugin/src/integTest/resources/projects/appyaml-project/build.gradle, app-gradle-plugin/src/integTest/resources/projects/sourcecontext-project/build.gradle
 - Sampled source files: app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineAppYamlPluginIntegrationTest.java, app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AppEngineStandardPluginIntegrationTest.java, app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/AssertConnection.java, app-gradle-plugin/src/integTest/java/com/google/cloud/tools/gradle/appengine/sourcecontext/SourceContextPluginIntegrationTest.java
 - Git tree state: captured
-- Evidence fingerprint: 00dc7f30ae62246f43d893bb96ee0f84796a73758fcd9c70a0ecfcd84687eedf
+- Evidence fingerprint: ec8c753b2e961bdca7f940a60f5a1c16c26fa631fee639cec77a88a3a3162e51
 
 ## Unverified / unknown
 

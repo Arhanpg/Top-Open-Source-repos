@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:59:49+00:00'
+evidence_fingerprint: 8b239bff04278a80de6a7c981e0eeb385f44c59ab8b7dfcf2bb59a3e4f507fae
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-proxy-sessions-demo
+  repository_id: 301501657
+  url: https://github.com/aws-samples/amazon-chime-proxy-sessions-demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-09T18:55:29Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-chime-proxy-sessions-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9bfb1e82e4a666403335c8300b3da1a3c5ec03b5
+  manifest_paths:
+  - chimeproxy-backend/package.json
+  - chimeproxy-frontend/package.json
+  source_files_inspected:
+  - chimeproxy-frontend/src/components/App.js
+  - chimeproxy-frontend/src/index.js
+  - chimeproxy-backend/index.js
+  - chimeproxy-frontend/src/api/api.js
+  repository_tree:
+    status: captured
+    sha: d905bcf7abd62cc8ed9e5d6dd8213c9b6caf32dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this sample, you will explore a use case where a plumbing company uses fake numbers to connect a customer
+    with their plumber. You will do this by leveraging Amazon Chime's proxy phone sessions, which you can learn
+    more about in a previous blog post about masking user phone numbers.
+  why_used: In this sample, you will explore a use case where a plumbing company uses fake numbers to connect a
+    customer with their plumber. You will do this by leveraging Amazon Chime's proxy phone sessions, which you can
+    learn more about in a previous blog post about masking user phone numbers.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - aws-sdk
+    - axios
+    - babel-jest
+    - body-parser
+    - bootstrap
+    - dotenv
+    - express
+    - jquery
+    - libphonenumber-js
+    - rc-table
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-loader-spinner
+    - react-router-dom
+    - react-scripts
+    - serverless
+    - serverless-dotenv-plugin
+    - serverless-http
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: chimeproxy-frontend/src/components/App.js,
+    chimeproxy-frontend/src/index.js, chimeproxy-backend/index.js, chimeproxy-frontend/src/api/api.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-proxy-sessions-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 9bfb1e82e4a666403335c8300b3da1a3c5ec03b5
+  retrieved: true
+- type: manifest
+  path: chimeproxy-backend/package.json
+  blob_sha: df71da0fb775dea646a682e59dcbc0b2ae7dfc00
+  retrieved: true
+- type: manifest
+  path: chimeproxy-frontend/package.json
+  blob_sha: 81aee7394e05c2a12d7e61534f30c9ab65df99a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9051
+    HTML: 1962
+    CSS: 1249
+- type: Git tree
+  status: captured
+  sha: d905bcf7abd62cc8ed9e5d6dd8213c9b6caf32dd
+  truncated: false
+- type: source_file
+  path: chimeproxy-frontend/src/components/App.js
+  blob_sha: 92372ad1e39688be7192cf67203fb7acebf18754
+  retrieved: true
+- type: source_file
+  path: chimeproxy-frontend/src/index.js
+  blob_sha: 07697bb6d5c31559d1f49db30c18ff1b196d94a2
+  retrieved: true
+- type: source_file
+  path: chimeproxy-backend/index.js
+  blob_sha: 202c9ef0cf9906c9af778c3eee65c10d9f5b4c51
+  retrieved: true
+- type: source_file
+  path: chimeproxy-frontend/src/api/api.js
+  blob_sha: aa6432889d5088f679c076440addeda08a74c406
+  retrieved: true

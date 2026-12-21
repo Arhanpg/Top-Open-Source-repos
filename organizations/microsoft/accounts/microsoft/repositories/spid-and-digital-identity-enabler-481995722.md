@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-08T07:22:12+00:00
+- Captured: 2026-12-21T09:31:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -55,12 +55,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 184,770 |
+| C# | 184,762 |
 | JavaScript | 158,807 |
 | HTML | 51,031 |
 | CSS | 30,936 |
 | PowerShell | 22,343 |
-| Dockerfile | 630 |
+| Dockerfile | 661 |
 
 ## Build and dependency manifest paths
 
@@ -84,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 30
 - Forks at capture: 13
 - Last updated: 2026-09-10T12:20:24Z
-- Last pushed: 2026-09-11T10:47:28Z
+- Last pushed: 2026-12-18T07:56:14Z
 - Topics: aad-b2c, adfs, cie, cns, eidas, saml2, spid, spidproxy
 
 ## Required manual review

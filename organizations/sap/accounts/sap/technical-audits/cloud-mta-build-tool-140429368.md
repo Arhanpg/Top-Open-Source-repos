@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:43:34+00:00
+- Generated: 2026-12-21T11:04:30+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, package.json, npm-packages/mbt-darwin-arm64/package.json, npm-packages/mbt-darwin-x64/package.json, npm-packages/mbt-linux-arm64/package.json
 - Sampled source files: cmd/testdata/mta-sbom/golang/main.go, cmd/testdata/mta-sbom/nodejs/node-js/server.js, cmd/testdata/mta/node-js/server.js, index.js
 - Git tree state: captured
-- Evidence fingerprint: 0b82c71a4a1a1d41917cd7df6a695fb6f31138216db6c93fcf422dcd61521517
+- Evidence fingerprint: 0da83f2781fef8204e88b8ec489cdc0b08245ac992e11c344c259402372da299
 
 ## Unverified / unknown
 

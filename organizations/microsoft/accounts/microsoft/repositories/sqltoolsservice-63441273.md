@@ -6,8 +6,8 @@
 - Repository: [microsoft/sqltoolsservice](https://github.com/microsoft/sqltoolsservice)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/sqltoolsservice/blob/main/README.md)
-- README blob SHA: 5814d7571650b5c8dc499603df91dbdeb13f7229
-- README bytes captured: 8748
+- README blob SHA: a4103e3d694b1ac6731ba27bad6e51a8c3079710
+- README bytes captured: 10042
 - README truncated at capture limit: False
 - Repository ID: 63441273
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T07:29:53+00:00
+- Captured: 2026-12-21T09:33:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -33,6 +33,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Microsoft SQL Tools Service
 - SQL Tools Service API Documentation
+- Microsoft Entra MFA token audiences
 - Setup, Building and Testing the codebase
 - Contribution Guidelines
 - Ways to Contribute
@@ -54,13 +55,12 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 13,450,611 |
+| C# | 12,375,498 |
 | TSQL | 5,564,803 |
-| PowerShell | 9,697 |
 | Smalltalk | 4,836 |
-| Shell | 3,571 |
+| Shell | 3,473 |
 | Batchfile | 3,135 |
-| Jupyter Notebook | 506 |
+| PowerShell | 3,066 |
 
 ## Build and dependency manifest paths
 
@@ -82,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 511
-- Forks at capture: 173
-- Last updated: 2026-11-25T04:58:58Z
-- Last pushed: 2026-12-11T23:30:23Z
+- Stars at capture: 510
+- Forks at capture: 174
+- Last updated: 2026-12-18T20:11:01Z
+- Last pushed: 2026-12-19T02:53:49Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:43:14+00:00
+- Captured: 2026-12-21T09:37:36+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -79,7 +79,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 131
 - Forks at capture: 37
 - Last updated: 2026-12-03T10:09:31Z
-- Last pushed: 2026-12-11T01:12:40Z
+- Last pushed: 2026-12-14T01:18:02Z
 - Topics: fabric, microsoft-fabric, terraform, terraform-provider
 
 ## Required manual review

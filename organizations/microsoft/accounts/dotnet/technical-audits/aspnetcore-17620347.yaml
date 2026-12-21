@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T21:59:04+00:00'
-evidence_fingerprint: 17eff76800ad624258e4b211687496b01f9be103553f708abf03d1a13408c105
+generated_at: '2026-12-21T11:03:35+00:00'
+evidence_fingerprint: 0ea4786add51469136246506fe7d5a9059a9b87fc704b6c538ccedc59dbd2023
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -15,8 +15,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T13:10:51Z'
-  stars: 38566
+  pushed_at: '2026-12-19T23:02:13Z'
+  stars: 38582
   readme_url: https://github.com/dotnet/aspnetcore/blob/main/README.md
   readme_path: README.md
   readme_sha: 9ec85f5c67f1e85be2c44c7604faaebcc784a308
@@ -34,7 +34,7 @@ repository_metadata:
   - src/Identity/samples/IdentitySample.PasskeyUI/wwwroot/app.js
   repository_tree:
     status: captured
-    sha: aa98062ec53f1be75263cf61db37907935ec5dbc
+    sha: 43ad46b35ee060acf7b4b70d3d8acf34a4b4e3ba
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -50,8 +50,8 @@ analysis:
     - C++
     - Java
     - PowerShell
-    - JavaScript
     - Shell
+    - JavaScript
     - CSS
     - C
     - Batchfile
@@ -68,7 +68,7 @@ analysis:
     - '@babel/core'
     - '@babel/preset-env'
     - '@babel/preset-typescript'
-    - '@github/copilot'
+    - '@github/copilot-sdk'
     - '@microsoft/dotnet-runtime'
     - '@microsoft/signalr'
     - '@microsoft/signalr-protocol-msgpack'
@@ -88,7 +88,6 @@ analysis:
     - jest-environment-jsdom
     - jest-junit
     - jquery-validation
-    - karma-sauce-launcher
     - rimraf
     - rollup
     - ts-node
@@ -121,7 +120,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: package.json
-  blob_sha: 1871cc99f2d8c1fee51014d90315f7d5255792a4
+  blob_sha: bec57508f9cff3cbfab3e5285075accd4b652607
   retrieved: true
 - type: manifest
   path: .devcontainer/Dockerfile
@@ -129,7 +128,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: eng/skill-evals/evaluation-tools/package.json
-  blob_sha: 22c7a31ee5216abcfdd148c4440df8f777089f90
+  blob_sha: 5121522822e81c970fee894413ebe0a1058eb555
   retrieved: true
 - type: manifest
   path: src/Components/dotnet-runtime-js/package.json
@@ -137,7 +136,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/Components/Web.JS/package.json
-  blob_sha: 15fefd024913a49f94559840ea6552f31cd244a1
+  blob_sha: c5a6502b120dcd8d8e852b5da5d123444fe52128
   retrieved: true
 - type: manifest
   path: src/Mvc/build/package.json
@@ -145,17 +144,17 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 62468620
-    HTML: 2176685
-    TypeScript: 1549983
-    C++: 1256586
+    C#: 62648143
+    HTML: 2184824
+    TypeScript: 1542706
+    C++: 1257754
     Java: 585505
-    PowerShell: 402635
-    JavaScript: 333165
-    Shell: 205470
+    PowerShell: 411299
+    Shell: 233853
+    JavaScript: 218993
     CSS: 165402
     C: 124711
-    Batchfile: 26615
+    Batchfile: 26609
     Python: 25280
     CMake: 14295
     F#: 7278
@@ -166,7 +165,7 @@ evidence_sources:
     SCSS: 12
 - type: Git tree
   status: captured
-  sha: aa98062ec53f1be75263cf61db37907935ec5dbc
+  sha: 43ad46b35ee060acf7b4b70d3d8acf34a4b4e3ba
   truncated: false
 - type: source_file
   path: src/Components/benchmarkapps/Wasm.Performance/TestApp/wwwroot/benchmarks/index.js

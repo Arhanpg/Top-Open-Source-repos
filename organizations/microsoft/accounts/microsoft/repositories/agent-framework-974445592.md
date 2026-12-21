@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:59:39+00:00
+- Captured: 2026-12-21T10:21:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,8 +75,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 29,450,174 |
-| C# | 19,278,131 |
+| Python | 29,701,768 |
+| C# | 19,415,493 |
 | TypeScript | 833,226 |
 | PowerShell | 60,935 |
 | HTML | 60,419 |
@@ -106,10 +106,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 322
-- Forks at capture: 2688
-- Last updated: 2026-12-13T13:32:32Z
-- Last pushed: 2026-12-13T08:35:33Z
+- Stars at capture: 433
+- Forks at capture: 2711
+- Last updated: 2026-12-20T03:49:17Z
+- Last pushed: 2026-12-18T21:42:21Z
 - Topics: agent-framework, agentic-ai, agents, ai, dotnet, multi-agent, orchestration, python, sdk, workflows
 
 ## Required manual review

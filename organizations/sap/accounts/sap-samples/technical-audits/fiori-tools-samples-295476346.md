@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:57:31+00:00
+- Generated: 2026-12-21T10:55:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: package.json, docs-linter/package.json, sample-fiori-gen-ext/package.json, cap/cap-fiori-hybrid/package.json, cap/cap-fiori-mta-standalone/package.json, cap/cap-fiori-mta/package.json
 - Sampled source files: sample-fiori-gen-ext/src/index.ts, app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/Component.js, app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/controller/ProcessFlow.controller.js, app-with-tutorials/cap/fiori-elements-incident-management/app/incidents/webapp/ext/fragment/CustomSectionGantt.js
 - Git tree state: captured
-- Evidence fingerprint: a6ff1f08bbe18e7127a284a3865b26ab2dfb68483675dfb243c705bc588d7205
+- Evidence fingerprint: f62f61a534e34a4ae9a00bc6105c7296925885390139da0d420e4b330887baf4
 
 ## Unverified / unknown
 

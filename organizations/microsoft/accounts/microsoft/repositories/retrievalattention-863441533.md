@@ -6,8 +6,8 @@
 - Repository: [microsoft/RetrievalAttention](https://github.com/microsoft/RetrievalAttention)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/RetrievalAttention/blob/main/README.md)
-- README blob SHA: 26b79c992d9980debc12af648ebb48cd8d164c05
-- README bytes captured: 14653
+- README blob SHA: bffd20e66f7917d290737901a33399ccb1dcf74c
+- README bytes captured: 15741
 - README truncated at capture limit: False
 - Repository ID: 863441533
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T15:46:35+00:00
+- Captured: 2026-12-21T09:21:41+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -31,7 +31,6 @@ This is repository-owner metadata, not an independently verified technical summa
 
 ### README headings
 
-- RetroInfer
 - :fire: News
 - :zap: Getting Started
 - Environment Setup
@@ -98,10 +97,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 159
-- Forks at capture: 38
-- Last updated: 2026-11-30T09:20:07Z
-- Last pushed: 2026-12-03T06:52:52Z
+- Stars at capture: 161
+- Forks at capture: 39
+- Last updated: 2026-12-17T06:13:35Z
+- Last pushed: 2026-12-18T00:56:41Z
 - Topics: Not supplied
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-languageserver-node](https://github.com/microsoft/vscode-languageserver-node)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-languageserver-node/blob/main/README.md)
-- README blob SHA: 6b3131550ca24a8be92b7590c6dc7ff3fa9c8bb6
-- README bytes captured: 42950
+- README blob SHA: d55f35a15b048b4920d930bf25e938a734213644
+- README bytes captured: 43212
 - README truncated at capture limit: False
 - Repository ID: 41861768
 - Evidence state: evidence captured; manual review pending
@@ -23,17 +23,19 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T09:09:12+00:00
+- Captured: 2026-12-21T09:59:50+00:00
 
 ### Short excerpt (up to 300 words)
 
-> support for request cancellation. Moved all libraries to Client: minimatch 11 declares
+> support for request cancellation. Moved all libraries to JSON-RPC: handleMessage is now
 
 ### README headings
 
 - VSCode Language Server - Node
 - Contributing
 - History
+- Next
+- Compatibility
 - 3.18.7 Protocol, 10.0.2 JSON-RPC, 12.0.0 Client and 11.0.2 Server.
 - Compatibility
 - Bug fixes and improvements
@@ -59,8 +61,6 @@ This is repository-owner metadata, not an independently verified technical summa
 - Semantic tokens — `textDocument/semanticTokens/*`
 - Code lens — `textDocument/codeLens` / `codeLens/resolve`
 - Window / messages
-- Document filters / file watching — affects every request that uses a `DocumentSelector`
-- Markdown content — affects every request that returns `MarkupContent`
 
 ## README section evidence excerpts
 
@@ -76,7 +76,7 @@ Short excerpts are selected from matching upstream README sections. They are sou
 
 ### Limitations and security: Compatibility
 
-> Client: minimatch 11 declares
+> JSON-RPC: handleMessage is now
 
 ## GitHub language statistics
 
@@ -84,7 +84,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 1,950,934 |
+| TypeScript | 2,013,372 |
 | JavaScript | 45,420 |
 | Batchfile | 6,019 |
 | HTML | 4,957 |
@@ -111,9 +111,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 1805
-- Forks at capture: 437
-- Last updated: 2026-12-12T18:30:28Z
-- Last pushed: 2026-12-13T14:33:16Z
+- Forks at capture: 440
+- Last updated: 2026-12-18T13:32:05Z
+- Last pushed: 2026-12-18T21:45:48Z
 - Topics: Not supplied
 
 ## Required manual review

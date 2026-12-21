@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:28:00+00:00
+- Captured: 2026-12-21T10:06:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -76,7 +76,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 259
 - Forks at capture: 130
 - Last updated: 2026-12-06T10:00:18Z
-- Last pushed: 2026-12-07T07:58:32Z
+- Last pushed: 2026-12-14T19:25:13Z
 - Topics: sublime-text, vscode
 
 ## Required manual review

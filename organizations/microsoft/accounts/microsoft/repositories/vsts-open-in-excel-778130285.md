@@ -6,8 +6,8 @@
 - Repository: [microsoft/vsts-open-in-excel](https://github.com/microsoft/vsts-open-in-excel)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vsts-open-in-excel/blob/main/readme.md)
-- README blob SHA: d98898f6c431bde170f3a498316f85b8e1e7bed2
-- README bytes captured: 2419
+- README blob SHA: f48d0a38ae7c1b97216abc6d344c70830dcbd77a
+- README bytes captured: 3260
 - README truncated at capture limit: False
 - Repository ID: 778130285
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-10T08:58:20+00:00
+- Captured: 2026-12-21T10:11:01+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -35,6 +35,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Support
 - How to file issues and get help
 - Microsoft Support Policy
+- Testing
 - Contributing
 - About Microsoft DevLabs
 
@@ -56,15 +57,15 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 8,811 |
-| JavaScript | 1,891 |
-| HTML | 135 |
+| TypeScript | 24,293 |
+| JavaScript | 4,266 |
+| HTML | 2,896 |
 
 ## Build and dependency manifest paths
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @pmmmwh/react-refresh-webpack-plugin, @types/react, @types/react-dom, azure-devops-extension-api, azure-devops-extension-sdk, azure-devops-ui, babel-loader, copy-webpack-plugin, css-loader, react, react-dom, react-refresh, rimraf, style-loader, ts-loader, typescript
+- package.json (capture: captured) — dependency clues: @babel/core, @babel/preset-env, @babel/preset-react, @babel/preset-typescript, @playwright/test, @pmmmwh/react-refresh-webpack-plugin, @types/react, @types/react-dom, azure-devops-extension-api, azure-devops-extension-sdk, azure-devops-ui, babel-loader, copy-webpack-plugin, css-loader, react, react-dom, react-refresh, rimraf, style-loader, ts-loader
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -75,10 +76,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 6
+- Stars at capture: 7
 - Forks at capture: 5
-- Last updated: 2026-09-02T13:22:11Z
-- Last pushed: 2026-11-19T11:18:13Z
+- Last updated: 2026-12-18T07:19:46Z
+- Last pushed: 2026-12-18T08:57:52Z
 - Topics: Not supplied
 
 ## Required manual review

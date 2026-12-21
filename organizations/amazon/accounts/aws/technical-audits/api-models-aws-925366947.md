@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:04:35+00:00
+- Generated: 2026-12-21T10:53:48+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, buildSrc/build.gradle.kts
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 8e6c51223f2f3e99f721ae9b877d65182f53a9e5bf4ae6979f3236a7736f784d
+- Evidence fingerprint: d84277b37d15b1fbd293d78be507cb587321d3c8d3ae746e87ab4b9f2751695e
 
 ## Unverified / unknown
 

@@ -6,8 +6,8 @@
 - Repository: [microsoft/typechat.net](https://github.com/microsoft/typechat.net)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/typechat.net/blob/main/README.md)
-- README blob SHA: c9df81380d4aa3817ee9bf27506a22273f665d15
-- README bytes captured: 21041
+- README blob SHA: 20455fedb4051b9a13763e80de78ae2d851be7b5
+- README bytes captured: 25067
 - README truncated at capture limit: False
 - Repository ID: 668903109
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T00:01:50+00:00
+- Captured: 2026-12-21T09:41:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,6 +34,8 @@ This is repository-owner metadata, not an independently verified technical summa
 - TypeChat.NET
 - Assemblies
 - Microsoft.TypeChat ##
+- Generated JSON inputs
+- Chat prompts in 0.3 preview
 - Accessing failed output
 - Optional completion metadata
 - Microsoft.TypeChat.Program ##
@@ -53,6 +55,7 @@ This is repository-owner metadata, not an independently verified technical summa
 - Configure Api Key or Azure Identity for examples
 - OpenAIConfig
 - Responses API
+- Temperature
 - Using Semantic Kernel
 - Using your own client
 - Code of Conduct
@@ -73,7 +76,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 576,797 |
+| C# | 623,076 |
 | JavaScript | 29,832 |
 | TypeScript | 1,446 |
 | Batchfile | 176 |
@@ -99,9 +102,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 229
-- Forks at capture: 32
+- Forks at capture: 33
 - Last updated: 2026-11-28T21:33:30Z
-- Last pushed: 2026-11-30T17:59:35Z
+- Last pushed: 2026-12-19T01:57:46Z
 - Topics: ai, artificial-intelligence, llm, openai, types
 
 ## Required manual review

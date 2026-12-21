@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:31:04+00:00
+- Generated: 2026-12-21T10:57:01+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Ruby
 - Frameworks/libraries: Unknown / not established
-- Dependency names: amazon-kinesis-client, amazon-kinesis-client-multilang, animal-sniffer-annotations, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-java-sdk-sts, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3, commons-logging, dynamodb, dynamodb-enhanced, dynamodb-lock-client, endpoints-spi, error_prone_annotations, eventstream, flow, guava, http-auth, http-auth-aws, http-auth-aws-eventstream, http-auth-spi, http-client-spi, httpclient, httpcore, identity-spi, ion-java, j2objc-annotations, jackson-annotations, jackson-core, jackson-databind, jackson-dataformat-cbor, jcommander, joda-time, json-utils, jsr305, kinesis, logback-classic, logback-core, metrics-spi, netty-buffer, netty-codec, netty-codec-base, netty-codec-http, netty-codec-http2, netty-common, netty-handler, netty-nio-client, netty-reactive-streams, netty-reactive-streams-http, netty-resolver, netty-transport, netty-transport-native-epoll, netty-transport-native-unix-common, opentelemetry-api, opentelemetry-common, opentelemetry-context, profiles, protobuf-java, protocol-core, reactive-streams, regions, retries, retries-spi, rxjava, schema-registry-serde, sdk-core, slf4j-api, smithy-rpcv2-protocol, sts, third-party-jackson-core, third-party-jackson-dataformat-cbor, utils, utils-lite
+- Dependency names: amazon-kinesis-client, amazon-kinesis-client-multilang, annotations, apache-client, arns, auth, aws-cbor-protocol, aws-core, aws-json-protocol, aws-query-protocol, checker-qual, checksums, checksums-spi, cloudwatch, commons-beanutils, commons-codec, commons-collections, commons-collections4, commons-io, commons-lang3, commons-logging, dynamodb, dynamodb-enhanced, dynamodb-lock-client, endpoints-spi, error_prone_annotations, eventstream, failureaccess, guava, http-auth, http-auth-aws, http-auth-aws-eventstream, http-auth-spi, http-client-spi, httpclient, httpcore, identity-spi, j2objc-annotations, jackson-annotations, jackson-core, jackson-databind, jcommander, json-utils, jsr305, kinesis, listenablefuture, logback-classic, logback-core, metrics-spi, netty-buffer, netty-codec, netty-codec-http, netty-codec-http2, netty-common, netty-handler, netty-nio-client, netty-resolver, netty-transport, netty-transport-classes-epoll, netty-transport-native-unix-common, opentelemetry-api, opentelemetry-common, opentelemetry-context, profiles, protobuf-java, protocol-core, reactive-streams, regions, retries, retries-spi, rxjava, schema-registry-common, schema-registry-serde, sdk-core, slf4j-api, smithy-rpcv2-protocol, sts, third-party-jackson-core, third-party-jackson-dataformat-cbor, utils, utils-lite
 - Build/package tools: Bundler manifest, Maven project manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/amazon-kinesis-client-ruby/blob/master/README.md
-- README SHA: 3a832a10ebc6af15511834df204dd525f659fa53
+- README SHA: f88c0362f9a1fa4c884afe091ad7ca50801cadaa
 - Manifests: Gemfile, pom.xml
 - Sampled source files: lib/aws/kclrb.rb, lib/aws/kclrb/checkpointer.rb, lib/aws/kclrb/io_proxy.rb, lib/aws/kclrb/kcl_process.rb
 - Git tree state: captured
-- Evidence fingerprint: 537e3cea2bf3983481faff8686f5e95b6237a7310dae79883063753587fa449f
+- Evidence fingerprint: 46a256e46664ad7773e42f26a920c6d1f89c0485ce0ce0178e917b34698fd41a
 
 ## Unverified / unknown
 

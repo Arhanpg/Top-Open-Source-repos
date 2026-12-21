@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-07T16:11:48+00:00
+- Generated: 2026-12-21T10:39:57+00:00
 
 ## Project purpose
 
@@ -59,7 +59,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, examples/javascript-sdk/package.json, src/Azure.AppConfiguration.Emulator.UI/ClientApp/package.json
 - Sampled source files: src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousCredentialValidator.cs, src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/AnonymousOptions.cs, src/Azure.AppConfiguration.Emulator.Authentication.Anonymous/ServiceCollectionExtensions.cs, src/Azure.AppConfiguration.Emulator.Authentication.EntraId/AuthorizationProvider.cs
 - Git tree state: captured
-- Evidence fingerprint: 26f19c8e43ee165bd861d58e13a4581617059b33e9029d80ea7a210bf1798d34
+- Evidence fingerprint: 09eff5f8ac650475f7df1a6ecdadc847463192c0763cc5fcad7f726a5a78b182
 
 ## Unverified / unknown
 

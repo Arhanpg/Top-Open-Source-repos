@@ -6,7 +6,7 @@
 - Repository: [microsoft/vscode-test](https://github.com/microsoft/vscode-test)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-test/blob/main/README.md)
-- README blob SHA: ccff298584a6b0d2aa24d3da9732a559d5b5b527
+- README blob SHA: b871927395c644a11ea679e7ce2d051ab0194a8a
 - README bytes captured: 4383
 - README truncated at capture limit: False
 - Repository ID: 175678244
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:32:12+00:00
+- Captured: 2026-12-21T10:06:49+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -51,7 +51,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 74,059 |
+| TypeScript | 78,457 |
 | Shell | 252 |
 | JavaScript | 169 |
 
@@ -59,8 +59,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @eslint/js, @types/node, @types/semver, eslint, http-proxy-agent, https-proxy-agent, husky, jszip, lint-staged, ora, prettier, semver, typescript, typescript-eslint, vitest
-- sample/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/vscode, glob, mocha, typescript
+- package.json (capture: captured) — dependency clues: @eslint/js, @types/node, @types/semver, eslint, husky, jszip, lint-staged, ora, prettier, semver, typescript, typescript-eslint, vitest
+- sample/package.json (capture: captured) — dependency clues: @types/mocha, @types/node, @types/vscode, mocha, typescript
 - sample/src/test-fixtures/cli-extension/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 320
 - Forks at capture: 76
 - Last updated: 2026-11-19T21:19:00Z
-- Last pushed: 2026-12-07T01:59:16Z
+- Last pushed: 2026-12-16T20:55:12Z
 - Topics: Not supplied
 
 ## Required manual review

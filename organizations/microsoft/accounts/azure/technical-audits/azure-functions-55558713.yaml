@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T08:41:45+00:00'
-evidence_fingerprint: 9dfbb9bb537d64f1e4a4a040f2984c0ce05180189f552b231c19eacd369f677b
+generated_at: '2026-12-21T11:00:28+00:00'
+evidence_fingerprint: efaacde99a9121d658e5255cc5b56baa4fa2134d9e315d7d977553c1396c72af
 repository_metadata:
   company: Microsoft
   account: Azure
@@ -14,18 +14,19 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T00:45:02Z'
-  stars: 1125
+  pushed_at: '2026-12-20T00:14:52Z'
+  stars: 1126
   readme_url: https://github.com/Azure/Azure-Functions/blob/main/readme.md
   readme_path: readme.md
   readme_sha: fa3dc0b78717209252e4382c12ee4b26c7280599
   manifest_paths:
   - docs/Gemfile
   source_files_inspected:
+  - .github/scripts/request-blog-draft.py
   - .github/scripts/validate-blog.rb
   repository_tree:
     status: captured
-    sha: 9b61c06948c3a168d3da0c0d4b57e7eca3f0163f
+    sha: ccc404896753852972db507bcc52f38cb5ce6dba
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -51,7 +52,8 @@ analysis:
     databases_and_storage: []
     infrastructure: []
     platforms: []
-  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/validate-blog.rb'
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/request-blog-draft.py,
+    .github/scripts/validate-blog.rb'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -73,8 +75,12 @@ evidence_sources:
     PowerShell: 737
 - type: Git tree
   status: captured
-  sha: 9b61c06948c3a168d3da0c0d4b57e7eca3f0163f
+  sha: ccc404896753852972db507bcc52f38cb5ce6dba
   truncated: false
+- type: source_file
+  path: .github/scripts/request-blog-draft.py
+  blob_sha: 81d1f3a702d3123b12dc0c210a5991d1e631b8e6
+  retrieved: true
 - type: source_file
   path: .github/scripts/validate-blog.rb
   blob_sha: 1f9687def0b087729ccac9f67d00ac8ed2c259a6

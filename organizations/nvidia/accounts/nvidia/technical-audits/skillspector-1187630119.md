@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:51:25+00:00
+- Generated: 2026-12-21T11:03:57+00:00
 
 ## Project purpose
 
@@ -77,7 +77,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Dockerfile, Makefile, package.json, pyproject.toml
 - Sampled source files: src/skillspector/__init__.py, src/skillspector/_workflow_warnings.py, src/skillspector/allowed_tools.py, src/skillspector/baseline_tokens.py
 - Git tree state: captured
-- Evidence fingerprint: 567f8e1067dbc71d40bf3c7bcf5259d72aa7d540c763b59be06577443914fdfe
+- Evidence fingerprint: 227e10e64f5af5b7ea2c0ecb290922875e7572fc694a98e12310cf61637c10b3
 
 ## Unverified / unknown
 

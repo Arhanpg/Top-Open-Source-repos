@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:44:45+00:00
+- Generated: 2026-12-21T11:03:24+00:00
 
 ## Project purpose
 
@@ -86,7 +86,7 @@ No setup information established.
 - Manifests: .devcontainer/Dockerfile
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 61565802d4d39aed3fc9d20188570260f9de2d4ae2e5492ecd71c7a8460bd240
+- Evidence fingerprint: 42e33be797ceb3db2652031435140c78793b9ffd2bbba29665ce6765873015da
 
 ## Unverified / unknown
 

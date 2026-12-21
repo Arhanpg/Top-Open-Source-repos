@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T22:08:43+00:00
+- Generated: 2026-12-21T10:59:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, src/CMakeLists.txt, tst/CMakeLists.txt
 - Sampled source files: tst/main.cpp, src/include/com/amazonaws/kinesis/video/common/Include.h, src/include/com/amazonaws/kinesis/video/common/jsmn.h, src/include/com/amazonaws/kinesis/video/cproducer/Include.h
 - Git tree state: captured
-- Evidence fingerprint: 223f2ac2c8adea961605311c878fe38939ae50f3b140cc1f655257b83ae68420
+- Evidence fingerprint: 502070c720d5d0f2dd4790df7d304fc08e8eaf28b91098203032b378a0ea0d2c
 
 ## Unverified / unknown
 

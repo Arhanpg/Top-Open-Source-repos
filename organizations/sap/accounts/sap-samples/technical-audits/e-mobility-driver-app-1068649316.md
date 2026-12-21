@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T08:12:52+00:00
+- Generated: 2026-12-21T10:49:58+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: app
 - Manifests: package.json, approuter/package.json, cli/package.json, app/driver-vue/package.json
 - Sampled source files: app/driver-vue/src/i18n/index.ts, app/driver-vue/src/router/index.ts, app/driver-vue/src/store/badges/index.ts, app/driver-vue/src/store/evse/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 257473edf6fa2132c7eefd9b4547e4cad7599238ea16b5214423ff72824e10a4
+- Evidence fingerprint: 430cb803321d3e4ee8e073fb3b3f45c0588b1ba73df79254b261bc45b222d9e2
 
 ## Unverified / unknown
 

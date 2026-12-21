@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-v8-heap-tools](https://github.com/microsoft/vscode-v8-heap-tools)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-v8-heap-tools/blob/main/README.md)
-- README blob SHA: ca85620c1489a1ab6daf887159e0e85c55734615
-- README bytes captured: 1584
+- README blob SHA: 76ba6717ab9f0bb495ac9bc7381c03b08c232675
+- README bytes captured: 3719
 - README truncated at capture limit: False
 - Repository ID: 709053917
 - Evidence state: evidence captured; manual review pending
@@ -23,24 +23,27 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:38:39+00:00
+- Captured: 2026-12-21T10:08:38+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This repository contains tools to view and parse V8 heap snapshots. This provides programmatic and command-line access to the data you would normally see in
+> Rust libraries, a CLI and WebAssembly bindings for analyzing V8 profiles: heap snapshots (.heapsnapshot), CPU profiles (.cpuprofile) and sampling heap profiles (.heapprofile). They power the
 
 ### README headings
 
-- @vscode/v8-heap-parser
+- vscode-v8-heap-tools
+- The npm package
+- Development
+- wasm package: needs the wasm32-unknown-unknown target and wasm-bindgen-cli 0.2.130
 - Contributing
 
 ## README section evidence excerpts
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Introduction: @vscode/v8-heap-parser
+### Introduction: vscode-v8-heap-tools
 
-> This repository contains tools to view and parse V8 heap snapshots. This provides programmatic and command-line access to the data you would normally see in
+> Rust libraries, a CLI and WebAssembly bindings for analyzing V8 profiles: heap snapshots (.heapsnapshot), CPU profiles (.cpuprofile) and sampling heap profiles (.heapprofile). They power the
 
 ## GitHub language statistics
 
@@ -48,7 +51,8 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Rust | 69,871 |
+| Rust | 604,396 |
+| JavaScript | 104,300 |
 
 ## Build and dependency manifest paths
 
@@ -56,8 +60,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 
 - Cargo.toml (capture: captured)
 - v8-heap-cli/Cargo.toml (capture: captured) — dependency clues: clap, num-format, serde_json, shlex, thiserror, v8-heap-parser
-- v8-heap-parser/Cargo.toml (capture: captured) — dependency clues: petgraph, serde, serde_json
-- v8-heap-parser/package.json (capture: captured)
+- v8-heap-parser/Cargo.toml (capture: captured) — dependency clues: flate2, regex-lite, serde, serde_json
+- v8-profile-parser/Cargo.toml (capture: captured) — dependency clues: flate2, serde, serde_json
+- v8-profile-wasm/Cargo.toml (capture: captured) — dependency clues: console_error_panic_hook, flate2, js-sys, regex-lite, serde, serde-wasm-bindgen, serde_json, v8-heap-parser, v8-profile-parser, wasm-bindgen
+- v8-profile-wasm/package.json (capture: captured)
 
 - Manifest scan truncated by GitHub: False
 - Manifest capture state: captured
@@ -71,7 +77,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 10
 - Forks at capture: 7
 - Last updated: 2026-10-20T04:28:09Z
-- Last pushed: 2026-10-19T22:54:53Z
+- Last pushed: 2026-12-18T18:25:25Z
 - Topics: Not supplied
 
 ## Required manual review

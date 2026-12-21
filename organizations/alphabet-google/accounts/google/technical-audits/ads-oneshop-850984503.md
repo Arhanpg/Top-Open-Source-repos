@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:40:54+00:00
+- Generated: 2026-12-21T11:02:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, extensions/merchant_excellence/model/requirements.txt
 - Sampled source files: acit/acit.py, acit/ads.py, acit/auth/oauth.py, acit/auth/test_oauth.py
 - Git tree state: captured
-- Evidence fingerprint: f80d48bcc921f70ff69fc5d8b9a781b607a270c31cbe841ed7160ce932087dc7
+- Evidence fingerprint: 60ac031f6eec8184aa7b3faee6009b99485af33fe92215a08a793ae8bf3edaba
 
 ## Unverified / unknown
 

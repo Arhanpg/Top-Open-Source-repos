@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-09T19:12:16+00:00
+- Generated: 2026-12-21T10:55:17+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: src/rapids_metadata/__init__.py, src/rapids_metadata/json.py, src/rapids_metadata/metadata.py, src/rapids_metadata/rapids_version.py
 - Git tree state: captured
-- Evidence fingerprint: 47874f5ea09f6c07cd2748168067d85dca746c70403109c7c57c1c2acc256436
+- Evidence fingerprint: 094e601d445722a0eb46ef1f1eb7b364eb34982efbc7f06ee992cf1a9c61d4e3
 
 ## Unverified / unknown
 

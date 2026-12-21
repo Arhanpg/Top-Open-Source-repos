@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:58:23+00:00
+- Generated: 2026-12-21T10:45:17+00:00
 
 ## Project purpose
 
@@ -62,11 +62,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/awslabs/amazon-kinesis-client/blob/master/README.md
-- README SHA: c1999c64f2fdacc4b95eedd8eab0d4df8fc36922
+- README SHA: 4de14131e46003280e1866343859da8269fc66fc
 - Manifests: pom.xml, amazon-kinesis-client-multilang/pom.xml, amazon-kinesis-client/pom.xml
 - Sampled source files: amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/coordinator/KinesisClientLibConfiguration.java, amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/multilang/auth/KclStsAssumeRoleCredentialsProvider.java, amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/multilang/config/AwsCredentialsProviderPropertyValueDecoder.java, amazon-kinesis-client-multilang/src/main/java/software/amazon/kinesis/multilang/config/BuilderDynaBean.java
 - Git tree state: captured
-- Evidence fingerprint: 7e9f67d0002d73b2ce5c9866963b4682fbfe9615b60bdb445841ebcab2eeb9a8
+- Evidence fingerprint: 3d60aa0854db5d3eabdfa2e36825fa717208ddbc1301457cec850a63c560fa52
 
 ## Unverified / unknown
 

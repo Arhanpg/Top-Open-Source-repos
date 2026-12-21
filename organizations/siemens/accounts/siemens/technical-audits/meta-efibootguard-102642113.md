@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:53:27+00:00
+- Generated: 2026-12-21T10:44:20+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: scripts/lib/wic/plugins/source/efibootguard_boot.py, scripts/lib/wic/plugins/source/efibootguard_efi.py, recipes-core/busybox/files/watchdog.sh
 - Git tree state: captured
-- Evidence fingerprint: e3f289dabdf3cd789d8516fbed9b68a349a24bdf177f5e39b2158b6b55c5396d
+- Evidence fingerprint: 22523526d63156329340a977b61706d740aeb983917509da2d8e7ede57ed7ad1
 
 ## Unverified / unknown
 

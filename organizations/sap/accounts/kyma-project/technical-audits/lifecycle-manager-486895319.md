@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:59:52+00:00
+- Generated: 2026-12-21T10:55:34+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, api/go.mod, api/Makefile, maintenancewindows/go.mod
 - Sampled source files: cmd/main.go, hack/crd-to-openapi/main.go, cmd/composition/oci/registry.go, cmd/composition/oci/repository.go
 - Git tree state: captured
-- Evidence fingerprint: 501d88228e8bce50493367a6201436f7d3e8cf27641b34cc5048ae1d887a0571
+- Evidence fingerprint: 535f1cba710e2a89570a86eae7213ce9e5306078dd09242548b5314789945c4e
 
 ## Unverified / unknown
 

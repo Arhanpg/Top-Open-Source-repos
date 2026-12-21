@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:46:48+00:00
+- Captured: 2026-12-21T09:56:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -62,7 +62,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 474,692 |
+| TypeScript | 475,022 |
 | Java | 241,102 |
 | JavaScript | 5,457 |
 | Groovy | 97 |
@@ -90,7 +90,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 200
 - Forks at capture: 109
 - Last updated: 2026-11-15T08:21:27Z
-- Last pushed: 2026-12-11T02:53:31Z
+- Last pushed: 2026-12-18T00:58:58Z
 - Topics: java, language-support, project-management, vscode-extension
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:57:47+00:00
+- Captured: 2026-12-21T09:15:04+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 63
 - Forks at capture: 161
 - Last updated: 2026-10-03T21:04:24Z
-- Last pushed: 2026-09-20T17:33:53Z
+- Last pushed: 2026-12-16T02:23:25Z
 - Topics: makecode, microbit, neopixels, pxt, ws2812b
 
 ## Required manual review

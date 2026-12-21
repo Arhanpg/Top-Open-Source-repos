@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:38:40+00:00
+- Captured: 2026-12-21T09:26:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -88,7 +88,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 13,141,236 |
+| C# | 13,143,456 |
 | Python | 7,999,660 |
 | Jupyter Notebook | 342,845 |
 | TypeScript | 75,580 |
@@ -123,10 +123,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 28874
-- Forks at capture: 4922
-- Last updated: 2026-12-13T03:48:46Z
-- Last pushed: 2026-12-11T22:48:49Z
+- Stars at capture: 28898
+- Forks at capture: 4933
+- Last updated: 2026-12-20T05:13:03Z
+- Last pushed: 2026-12-18T19:39:13Z
 - Topics: ai, artificial-intelligence, llm, openai, sdk
 
 ## Required manual review

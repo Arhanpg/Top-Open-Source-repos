@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-07T01:08:58+00:00
+- Captured: 2026-12-21T09:14:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -59,7 +59,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 857,418 |
+| TypeScript | 857,891 |
 | C++ | 189,463 |
 | JavaScript | 139,828 |
 | C# | 17,510 |
@@ -92,9 +92,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: NOASSERTION
 - Stars at capture: 48
-- Forks at capture: 33
+- Forks at capture: 34
 - Last updated: 2026-11-23T20:32:15Z
-- Last pushed: 2026-11-24T23:36:12Z
+- Last pushed: 2026-12-18T00:44:24Z
 - Topics: makecode, microbit
 
 ## Required manual review

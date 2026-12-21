@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:42:54+00:00
+- Generated: 2026-12-21T10:59:01+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, docker/Dockerfile, docs/Makefile, operator/Dockerfile, operator/go.mod, operator/Makefile
 - Sampled source files: operator/cmd/main.go, src/vllm_router/app.py, src/gateway_inference_extension/delete.sh, src/gateway_inference_extension/install.sh
 - Git tree state: captured
-- Evidence fingerprint: 84e9c9bb6af767b9683c6a6ccfd376ea6ef5054cd72dd50847cec70db5564e50
+- Evidence fingerprint: ecca267b90dc5fd9556f15a263592a070dae2a5b09c1c3933e9dc5fa0d50f72a
 
 ## Unverified / unknown
 

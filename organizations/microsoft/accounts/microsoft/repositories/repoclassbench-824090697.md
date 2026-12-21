@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:31:51+00:00
+- Captured: 2026-12-21T09:20:52+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -96,7 +96,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 18
 - Forks at capture: 5
 - Last updated: 2026-11-12T10:11:16Z
-- Last pushed: 2026-12-10T09:11:17Z
+- Last pushed: 2026-12-17T09:17:45Z
 - Topics: agent-based-framework, class-generation, code-generation, generative-ai, large-language-models, machine-learning, microsoft, tool-usage
 
 ## Required manual review

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T18:45:51+00:00
+- Captured: 2026-12-21T10:09:25+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -73,10 +73,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 33
+- Stars at capture: 32
 - Forks at capture: 9
-- Last updated: 2026-11-02T20:41:36Z
-- Last pushed: 2026-12-01T04:10:10Z
+- Last updated: 2026-12-16T23:28:54Z
+- Last pushed: 2026-12-16T04:05:19Z
 - Topics: visual-studio, visual-studio-installation
 
 ## Required manual review

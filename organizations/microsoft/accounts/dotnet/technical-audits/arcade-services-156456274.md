@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-16T21:52:07+00:00
+- Generated: 2026-12-21T10:57:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/ProductConstructionService/ProductConstructionService.Api/Dockerfile
 - Sampled source files: src/Maestro/Maestro.Data/ApplicationUser.cs, src/Maestro/Maestro.Data/ApplicationUserPersonalAccessToken.cs, src/Maestro/Maestro.Data/BuildAssetRegistryContext.cs, src/Maestro/Maestro.Data/BuildAssetRegistryInstallationLookup.cs
 - Git tree state: captured
-- Evidence fingerprint: 6d39be41f7db6158580265049200d6d5c67fb78fdb085196e9c308b2ec7770d6
+- Evidence fingerprint: bd2da854f84bb738ebaee7a73f2e5727c1727a7ef4f17ee42e98676349b718f5
 
 ## Unverified / unknown
 

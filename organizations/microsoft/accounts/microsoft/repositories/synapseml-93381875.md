@@ -6,8 +6,8 @@
 - Repository: [microsoft/SynapseML](https://github.com/microsoft/SynapseML)
 - Default branch: master
 - README: [Open upstream README](https://github.com/microsoft/SynapseML/blob/master/README.md)
-- README blob SHA: 5757daa2bfde9c90f737eeba6c632fdf91daa4a5
-- README bytes captured: 27799
+- README blob SHA: 99bb5043bc57677a9cbb306f7b1b1f95098a0342
+- README bytes captured: 27603
 - README truncated at capture limit: False
 - Repository ID: 93381875
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-14T08:07:08+00:00
+- Captured: 2026-12-21T09:35:02+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -42,9 +42,9 @@ This is repository-owner metadata, not an independently verified technical summa
 - Python Standalone
 - Spark 4.1. Select the coordinate matching the PySpark command used above.
 - Spark 4.0:
-- synapseml_coordinate = "com.microsoft.azure:synapseml_2.13:1.1.3-spark4.0"
+- synapseml_coordinate = "com.microsoft.azure:synapseml_2.13:1.2.1-spark4.0"
 - Spark 3.5:
-- synapseml_coordinate = "com.microsoft.azure:synapseml_2.12:1.2.0"
+- synapseml_coordinate = "com.microsoft.azure:synapseml_2.12:1.2.1"
 - Spark Submit
 - Spark 4.1
 - Spark 4.0
@@ -74,10 +74,10 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Scala | 7,427,130 |
-| Python | 2,450,318 |
-| JavaScript | 107,866 |
-| Shell | 41,033 |
+| Scala | 7,480,952 |
+| Python | 2,500,663 |
+| JavaScript | 125,724 |
+| Shell | 58,353 |
 | Dockerfile | 29,320 |
 | CSS | 11,381 |
 | Java | 1,229 |
@@ -104,9 +104,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 5264
-- Forks at capture: 878
-- Last updated: 2026-12-13T10:34:44Z
-- Last pushed: 2026-12-12T05:40:15Z
+- Forks at capture: 877
+- Last updated: 2026-12-18T15:55:01Z
+- Last pushed: 2026-12-19T22:24:54Z
 - Topics: ai, apache-spark, azure, big-data, cognitive-services, data-science, databricks, deep-learning, http, lightgbm, machine-learning, microsoft, ml, model-deployment, onnx, opencv, pyspark, scala, spark, synapse
 
 ## Required manual review

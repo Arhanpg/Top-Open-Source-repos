@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:22:02+00:00
+- Generated: 2026-12-21T11:05:17+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle, artifactregistry-auth-common/build.gradle, artifactregistry-gradle-plugin/build.gradle, artifactregistry-maven-wagon/build.gradle
 - Sampled source files: artifactregistry-auth-common/src/main/java/com/google/cloud/artifactregistry/auth/CommandExecutor.java, artifactregistry-auth-common/src/main/java/com/google/cloud/artifactregistry/auth/CommandExecutorResult.java, artifactregistry-auth-common/src/main/java/com/google/cloud/artifactregistry/auth/CredentialProvider.java, artifactregistry-auth-common/src/main/java/com/google/cloud/artifactregistry/auth/DefaultCredentialProvider.java
 - Git tree state: captured
-- Evidence fingerprint: f06206fa1442796897d67a5feb142a6052e0f9b9694ed6debb14b219ad4ebc17
+- Evidence fingerprint: 7af5887fdc5875a86f5fac087f6e0e9f0b3a8e73f6e935d13882ee7ca75ca9a2
 
 ## Unverified / unknown
 

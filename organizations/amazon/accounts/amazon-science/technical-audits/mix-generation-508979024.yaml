@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:44:52+00:00'
+evidence_fingerprint: eac009547ee91b985825c40e6b0906ed6065f5061cf10c0f506ee370bbac3eb5
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/mix-generation
+  repository_id: 508979024
+  url: https://github.com/amazon-science/mix-generation
+  description: 'MixGen: A New Multi-Modal Data Augmentation'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-09T21:46:27Z'
+  stars: 125
+  readme_url: https://github.com/amazon-science/mix-generation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b3fc0c8bcb5dee01a388ad5c715ed75973a4581
+  manifest_paths: []
+  source_files_inspected:
+  - mixgen.py
+  repository_tree:
+    status: captured
+    sha: 691977ba18766e887b8af4c35952e0946fef95ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official PyTorch implementation of MixGen, which is a joint data augmentation technique for
+    vision-language representation learning to improve data efficiency.
+  why_used: 'MixGen: A New Multi-Modal Data Augmentation'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mixgen.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/mix-generation/blob/main/README.md
+  path: README.md
+  blob_sha: 7b3fc0c8bcb5dee01a388ad5c715ed75973a4581
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 771
+- type: Git tree
+  status: captured
+  sha: 691977ba18766e887b8af4c35952e0946fef95ab
+  truncated: false
+- type: source_file
+  path: mixgen.py
+  blob_sha: 914f134050af91bc3a7617621a1374f99c87ebda
+  retrieved: true

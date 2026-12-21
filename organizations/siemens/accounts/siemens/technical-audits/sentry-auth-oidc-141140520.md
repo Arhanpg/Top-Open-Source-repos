@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:45:57+00:00
+- Generated: 2026-12-21T11:01:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, pyproject.toml
 - Sampled source files: oidc/apps.py, oidc/constants.py, oidc/provider.py
 - Git tree state: captured
-- Evidence fingerprint: 551c48704e1b850a6a2285918ca025ea14a8d838ed8176eb43830b61895e49d7
+- Evidence fingerprint: 83a2a6bb050242aef8c8f1a7f7e760375f8930c0049f088fb504c48fe5dbefb6
 
 ## Unverified / unknown
 

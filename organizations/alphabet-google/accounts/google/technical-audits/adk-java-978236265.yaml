@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-16T22:04:04+00:00'
-evidence_fingerprint: 5f158d452277ea4c4d1c5dadd3ec96ded346ddad009dfd96aae3228e815d069b
+generated_at: '2026-12-21T10:41:41+00:00'
+evidence_fingerprint: 5d8f7feb5d6abc1c534e45ca82c6234896526cab57bc99839b63cad23368e945
 repository_metadata:
   company: Alphabet (Google)
   account: google
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-11T16:40:23Z'
-  stars: 1802
+  pushed_at: '2026-12-18T16:03:03Z'
+  stars: 1817
   readme_url: https://github.com/google/adk-java/blob/main/README.md
   readme_path: README.md
-  readme_sha: ea08be908326ebe95bdc6034211b7c5c09645fbb
+  readme_sha: 131dc9f6438718c83ab709f7ab45299e4c55f636
   manifest_paths:
   - pom.xml
   - a2a/pom.xml
@@ -34,7 +34,7 @@ repository_metadata:
   - a2a/src/main/java/com/google/adk/a2a/common/GenAiFieldMissingException.java
   repository_tree:
     status: captured
-    sha: 2ebb21d557d424096b944e5e14133db3d8bf594a
+    sha: 91a7189d99e3bc0c03b863beec44383100a528bb
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -60,6 +60,7 @@ analysis:
     - Java
     - Kotlin
     - HTML
+    - Python
     - JavaScript
     frameworks_and_libraries: []
     dependencies:
@@ -82,6 +83,9 @@ analysis:
     - docker-java
     - docker-java-transport-httpclient5
     - error_prone_annotations
+    - flyway-core
+    - flyway-database-postgresql
+    - flyway-mysql
     - google-adk
     - google-adk-a2a
     - google-adk-a2a-webservice
@@ -192,41 +196,42 @@ evidence_sources:
 - type: README
   url: https://github.com/google/adk-java/blob/main/README.md
   path: README.md
-  blob_sha: ea08be908326ebe95bdc6034211b7c5c09645fbb
+  blob_sha: 131dc9f6438718c83ab709f7ab45299e4c55f636
   retrieved: true
 - type: manifest
   path: pom.xml
-  blob_sha: 1ed070bb54a0a2bd37702094042a5c9d640e7b83
+  blob_sha: faa96690a39a16226a7c6bc082cdbef62c2f9915
   retrieved: true
 - type: manifest
   path: a2a/pom.xml
-  blob_sha: aab1408aa2f9920bff6c1abc197a703d44cdc9da
+  blob_sha: 01d5a69968aa694b1311b27e7cb36dd224237b57
   retrieved: true
 - type: manifest
   path: core/pom.xml
-  blob_sha: 7a17177be5c8cf6c41cde7227017ad77238e9f8b
+  blob_sha: 639199d441fbeca6281bdc87e082767f9bbe868d
   retrieved: true
 - type: manifest
   path: dev/pom.xml
-  blob_sha: 2f1334248309d63cbbabb3a48a085b6dc812905c
+  blob_sha: ba3b341228b5612084a5d70e963147a02babf571
   retrieved: true
 - type: manifest
   path: examples/pom.xml
-  blob_sha: bf39282cc4df46e710110f9db99a0a916fd89b17
+  blob_sha: fefaf3db5122d11edb763e0a6b89e3bc6210dbe4
   retrieved: true
 - type: manifest
   path: maven_plugin/pom.xml
-  blob_sha: c3973333896ec3a240c9992b7420af77d808fc16
+  blob_sha: 5b62043f7c0a8e69f8733be88a97f74e2f0a3896
   retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 11048491
-    Kotlin: 608005
+    Java: 11617053
+    Kotlin: 609430
     HTML: 58486
+    Python: 9226
     JavaScript: 6270
 - type: Git tree
   status: captured
-  sha: 2ebb21d557d424096b944e5e14133db3d8bf594a
+  sha: 91a7189d99e3bc0c03b863beec44383100a528bb
   truncated: false
 - type: source_file
   path: a2a/src/main/java/com/google/adk/a2a/agent/RemoteA2AAgent.java

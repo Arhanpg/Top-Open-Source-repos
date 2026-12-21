@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T11:02:45+00:00'
+evidence_fingerprint: 8a2f5a4998f80cb70845e507555f8b12d01ff92958679e7c5326aad9f783ef6e
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-pstn-audio-with-amazon-lex
+  repository_id: 477230387
+  url: https://github.com/aws-samples/amazon-chime-pstn-audio-with-amazon-lex
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-25T08:41:36Z'
+  stars: 22
+  readme_url: https://github.com/aws-samples/amazon-chime-pstn-audio-with-amazon-lex/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 96c38db11fc2735069e7d20ca03b3fd356380750
+  manifest_paths:
+  - package.json
+  - site/package.json
+  source_files_inspected:
+  - site/src/App.js
+  - site/src/index.js
+  - src/index.ts
+  - src/resources/voiceAnalytics/index.js
+  repository_tree:
+    status: captured
+    sha: 1694f0adad3e6ae8ecee515336c79350f3f35bd4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This will demonstrate how you can add an Amazon Lex Bot to an existing contact center. In this example,
+    an Amazon Chime Voice Connector will be used to deliver PSTN calls but any carrier can be used in your environment.
+  why_used: This will demonstrate how you can add an Amazon Lex Bot to an existing contact center. In this example,
+    an Amazon Chime Voice Connector will be used to deliver PSTN calls but any carrier can be used in your environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - Python
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-lex-runtime-v2'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - async
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-northstar
+    - babel-loader
+    - cdk-amazon-chime-resources
+    - constructs
+    - css-loader
+    - esbuild
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - file-loader
+    - html-webpack-plugin
+    - jest
+    - jest-junit
+    - npm-check-updates
+    - projen
+    - react
+    - react-dom
+    - react-sip-phone
+    - style-loader
+    - svg-url-loader
+    - ts-jest
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/src/App.js, site/src/index.js,
+    src/index.ts, src/resources/voiceAnalytics/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-pstn-audio-with-amazon-lex/blob/main/README.md
+  path: README.md
+  blob_sha: 96c38db11fc2735069e7d20ca03b3fd356380750
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 467f2642005a3c3ebcb2fb583e93e581b74d6760
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: 8c483b7c41a824c2edc7bd9fa14224cf837331d0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 45037
+    JavaScript: 16584
+    CSS: 11714
+    Python: 7368
+    Shell: 5107
+    HTML: 531
+- type: Git tree
+  status: captured
+  sha: 1694f0adad3e6ae8ecee515336c79350f3f35bd4
+  truncated: false
+- type: source_file
+  path: site/src/App.js
+  blob_sha: ba7a64a69ebee03a18ef57a46ea6026006f4f6e9
+  retrieved: true
+- type: source_file
+  path: site/src/index.js
+  blob_sha: 7fa0938e3278aee5286f155db4c3889e36597450
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 6627db28bca98984e101780eea2473f996b5e6ee
+  retrieved: true
+- type: source_file
+  path: src/resources/voiceAnalytics/index.js
+  blob_sha: c6a1991a30c7bd4f3a0e348d1d42cf7091f73cde
+  retrieved: true

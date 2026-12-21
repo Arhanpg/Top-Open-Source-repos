@@ -6,8 +6,8 @@
 - Repository: [microsoft/amplifier-bundle-converge](https://github.com/microsoft/amplifier-bundle-converge)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/amplifier-bundle-converge/blob/main/README.md)
-- README blob SHA: 879ba57d43eb18f29a8ac6b54d7f0ffcf2a14463
-- README bytes captured: 22015
+- README blob SHA: 6c8d2cde4d4f40ed6d4d45b2dc81762a84908328
+- README bytes captured: 10190
 - README truncated at capture limit: False
 - Repository ID: 1353698874
 - Evidence state: evidence captured; manual review pending
@@ -23,29 +23,22 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-11-26T03:22:48+00:00
+- Captured: 2026-12-21T10:31:32+00:00
 
 ### Short excerpt (up to 300 words)
 
-> This bundle is stateless One command. It composes
+> New setups do not **Collaborative instructions package (packages/collaborative/,
 
 ### README headings
 
-- Amplifier Converge
-- Context loading
-- The three roles
-- The two places
+- Amplifier Converge (Compatibility Bundle)
+- The authoritative methodology (`microsoft/amplifier-converge`)
+- What changed in this bundle
 - Install
 - Advanced: Converge as the primary bundle
-- Did the install take?
-- Start your first manager session
-- Run the app
-- What appears where
-- What ships
-- The participant kit
-- Where everything lives
-- Reading order
-- What it does not do
+- Other retained compatibility surfaces
+- Methodology vs. this repository's own contracts
+- Getting started without this bundle
 - Contributing
 - Trademarks
 
@@ -53,13 +46,13 @@ This is repository-owner metadata, not an independently verified technical summa
 
 Short excerpts are selected from matching upstream README sections. They are source evidence, not generated or human-reviewed technical summaries.
 
-### Features and capabilities: What it does not do
-
-> This bundle is stateless
-
 ### Getting started and usage: Install
 
-> One command. It composes
+> New setups do not
+
+### Limitations and security: Other retained compatibility surfaces
+
+> **Collaborative instructions package (packages/collaborative/,
 
 ## GitHub language statistics
 
@@ -67,7 +60,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| Python | 3,712,192 |
+| Python | 3,716,847 |
 | JavaScript | 343,535 |
 | HTML | 120,113 |
 | CSS | 80,522 |
@@ -94,9 +87,9 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Disabled: False
 - Licence SPDX: MIT
 - Stars at capture: 0
-- Forks at capture: 1
+- Forks at capture: 2
 - Last updated: 2026-11-12T02:49:45Z
-- Last pushed: 2026-11-12T01:49:41Z
+- Last pushed: 2026-12-19T20:54:10Z
 - Topics: Not supplied
 
 ## Required manual review

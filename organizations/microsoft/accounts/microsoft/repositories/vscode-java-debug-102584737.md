@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:45:12+00:00
+- Captured: 2026-12-21T09:56:37+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -94,10 +94,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 596
-- Forks at capture: 434
-- Last updated: 2026-12-09T23:45:41Z
-- Last pushed: 2026-12-10T06:13:44Z
+- Stars at capture: 597
+- Forks at capture: 433
+- Last updated: 2026-12-17T01:55:04Z
+- Last pushed: 2026-12-17T05:56:39Z
 - Topics: java, java-debugger, vscode-java
 
 ## Required manual review

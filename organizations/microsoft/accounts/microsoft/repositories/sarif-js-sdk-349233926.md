@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T21:35:52+00:00
+- Captured: 2026-12-21T09:24:29+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -57,9 +57,9 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 These paths were found in the default-branch tree. A manifest filename alone is not proof of a framework or runtime.
 
-- package.json (capture: captured) — dependency clues: @types/jest, @types/node, @types/sarif, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-config-prettier, eslint-plugin-filenames, eslint-plugin-jest, eslint-plugin-node, eslint-plugin-prettier, eslint-plugin-unicorn, jest, prettier, release-it, release-it-lerna-changelog, ts-jest, typescript
-- packages/eslint-formatter-sarif/package.json (capture: captured) — dependency clues: eslint, jschardet, lodash, rewire, semver-regex, utf8
-- packages/jest-sarif/package.json (capture: captured) — dependency clues: @microsoft/sarif-matcher-utils, ajv, chalk, prettier, sync-fetch, tslib
+- package.json (capture: captured) — dependency clues: @types/jest, @types/node, @types/sarif, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, eslint, eslint-config-prettier, eslint-plugin-filenames, eslint-plugin-jest, eslint-plugin-node, eslint-plugin-prettier, eslint-plugin-unicorn, jest, jest-cli, prettier, release-it, release-it-lerna-changelog, ts-jest, typescript
+- packages/eslint-formatter-sarif/package.json (capture: captured) — dependency clues: eslint, jest, jschardet, lodash, rewire, semver-regex, utf8
+- packages/jest-sarif/package.json (capture: captured) — dependency clues: @microsoft/sarif-matcher-utils, ajv, chalk, jest, prettier, sync-fetch, ts-jest, tslib
 - packages/sarif-builder/package.json (capture: captured)
 - packages/sarif-matcher-utils/package.json (capture: captured) — dependency clues: @types/node, ajv, chalk, jest-matcher-utils, prettier, sync-fetch, tslib, vite, vitest
 
@@ -75,7 +75,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 34
 - Forks at capture: 16
 - Last updated: 2026-11-08T09:52:43Z
-- Last pushed: 2026-12-12T13:25:11Z
+- Last pushed: 2026-12-18T18:14:17Z
 - Topics: Not supplied
 
 ## Required manual review

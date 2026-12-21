@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-vsce](https://github.com/microsoft/vscode-vsce)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-vsce/blob/main/README.md)
-- README blob SHA: 4889e35e0fcb81e96a134f210314f4fca3b0404f
-- README bytes captured: 5775
+- README blob SHA: e551decbaa36615f50ad3eece8cd8e811318c4d0
+- README bytes captured: 11326
 - README truncated at capture limit: False
 - Repository ID: 42926209
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T04:44:49+00:00
+- Captured: 2026-12-21T10:08:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -34,8 +34,12 @@ This is repository-owner metadata, not an independently verified technical summa
 - @vscode/vsce
 - Requirements
 - Linux
+- Signing
 - Upgrading saved PATs
 - Usage
+- Packaging a Bun extension
+- Verifying a VSIX before publishing
+- Packaging a pnpm extension
 - Configuration
 - Trusted publishing
 - Development
@@ -54,7 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 421,817 |
+| TypeScript | 659,447 |
 | Dockerfile | 302 |
 | JavaScript | 57 |
 
@@ -78,10 +82,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 1061
-- Forks at capture: 267
-- Last updated: 2026-12-12T09:54:59Z
-- Last pushed: 2026-12-10T17:23:18Z
+- Stars at capture: 1062
+- Forks at capture: 268
+- Last updated: 2026-12-17T15:55:34Z
+- Last pushed: 2026-12-17T15:45:34Z
 - Topics: Not supplied
 
 ## Required manual review

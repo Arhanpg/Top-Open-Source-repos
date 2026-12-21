@@ -1,25 +1,25 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-11T11:22:39+00:00'
-evidence_fingerprint: 2a81c7a3f8e305a0383324e84c9b15f848611a538a5f58990f3c4b3d42181700
+generated_at: '2026-12-21T10:56:21+00:00'
+evidence_fingerprint: f6f2c4efb45973a752698ee4323fa8106b7eb7d5f685c6c9afbb5a90daf485bf
 repository_metadata:
   company: Alphabet (Google)
   account: google
   full_name: google/adk-web
   repository_id: 978236290
   url: https://github.com/google/adk-web
-  description: 'Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development
-    Kit for easier agent development and debugging. '
+  description: One visual workspace across your agent fleet and lifecycle to build, evaluate, deploy, and monitor
+    ADK agents on Google Cloud.
   default_branch: main
   license_spdx: Apache-2.0
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-11-18T17:35:03Z'
-  stars: 1083
+  pushed_at: '2026-12-18T18:39:33Z'
+  stars: 1090
   readme_url: https://github.com/google/adk-web/blob/main/README.md
   readme_path: README.md
-  readme_sha: 939b967850eaae490876072b80ce4934a6563ff0
+  readme_sha: a02246afd6892cb40e012a783943812250a95c5f
   manifest_paths:
   - package.json
   source_files_inspected:
@@ -29,14 +29,15 @@ repository_metadata:
   - src/app/components/a2ui-canvas/a2ui-canvas.component.spec.ts
   repository_tree:
     status: captured
-    sha: bbe4ca33ba5e66920415f2acc024dfeed1806b7a
+    sha: 15972c6468668c10c78a5a901d65d6606288679a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
-  purpose: 'Agent Development Kit Web is the built-in developer UI that integrated with Google Agent Development
-    Kit for easier agent development and debug. Important Links:'
-  why_used: Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development
-    Kit for easier agent development and debugging.
+  purpose: '> [!NOTE] > **Introducing Agent Command Center (2.0 alpha)** on the v2 branch: the visual workspace
+    for your local and deployed agents, powered by Agents CLI. Try it locally with uvx ''google-agents-cli>=2.0.0a0''
+    ui, or read the Command Center guide.'
+  why_used: One visual workspace across your agent fleet and lifecycle to build, evaluate, deploy, and monitor ADK
+    agents on Google Cloud.
   core_features: []
   technology_stack:
     languages:
@@ -100,7 +101,7 @@ evidence_sources:
 - type: README
   url: https://github.com/google/adk-web/blob/main/README.md
   path: README.md
-  blob_sha: 939b967850eaae490876072b80ce4934a6563ff0
+  blob_sha: a02246afd6892cb40e012a783943812250a95c5f
   retrieved: true
 - type: manifest
   path: package.json
@@ -114,7 +115,7 @@ evidence_sources:
     JavaScript: 5863
 - type: Git tree
   status: captured
-  sha: bbe4ca33ba5e66920415f2acc024dfeed1806b7a
+  sha: 15972c6468668c10c78a5a901d65d6606288679a
   truncated: false
 - type: source_file
   path: src/app/app-routing.module.ts

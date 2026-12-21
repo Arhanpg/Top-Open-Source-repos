@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-21T10:59:32+00:00'
+evidence_fingerprint: 316355536333b6f9419bd404d9671d6b9e7fe2e84d2626786dae2129d95a43d5
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/multiatis
+  repository_id: 301538886
+  url: https://github.com/amazon-science/multiatis
+  description: Data and code for the paper "End-to-End Slot Alignment and Recognition for Cross-Lingual NLU" (Accepted
+    to EMNLP 2020)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-13T20:10:08Z'
+  stars: 27
+  readme_url: https://github.com/amazon-science/multiatis/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff8a8940f97810de98b8a10ca89bea5a3dcb984c
+  manifest_paths: []
+  source_files_inspected:
+  - code/scripts/bert_alone.py
+  - code/scripts/bert_joint.py
+  - code/scripts/bert_mt.py
+  - code/scripts/bert_soft_align.py
+  repository_tree:
+    status: captured
+    sha: fb081b1a8fa8c20dcc94ed3d4898f129ac6e3daa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ATIS (Air Travel Information Services) collection was developed to support the research and development
+    of speech understanding systems [1]. The original English data includes intent and slot annotations, and was
+    later extended to Hindi and Turkish [2]. MultiATIS++ futher extends ATIS to 6 more languages, and hence, covers
+    a total of 9 languages, that is, English, Spanish, German, French, Portuguese, Chinese, Japanese, Hindi and
+    Turkish. These locales belong to a diverse set of language families- Indo-European, Sino-Tibetan, Japonic and
+    Altaic.
+  why_used: Data and code for the paper "End-to-End Slot Alignment and Recognition for Cross-Lingual NLU" (Accepted
+    to EMNLP 2020)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Perl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/scripts/bert_alone.py,
+    code/scripts/bert_joint.py, code/scripts/bert_mt.py, code/scripts/bert_soft_align.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/multiatis/blob/main/README.md
+  path: README.md
+  blob_sha: ff8a8940f97810de98b8a10ca89bea5a3dcb984c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 133689
+    Perl: 12685
+- type: Git tree
+  status: captured
+  sha: fb081b1a8fa8c20dcc94ed3d4898f129ac6e3daa
+  truncated: false
+- type: source_file
+  path: code/scripts/bert_alone.py
+  blob_sha: 324b2dc67566e1c9b7878e23ad5b8611a8a3aa24
+  retrieved: true
+- type: source_file
+  path: code/scripts/bert_joint.py
+  blob_sha: cb6005404ca2f29f38e3815967ba7162aba1218c
+  retrieved: true
+- type: source_file
+  path: code/scripts/bert_mt.py
+  blob_sha: 20577fe1b39741c1c92fb323dd4a95b5d74a8ece
+  retrieved: true
+- type: source_file
+  path: code/scripts/bert_soft_align.py
+  blob_sha: e788c758b1ee091cfe4620e385786b5be7e75515
+  retrieved: true

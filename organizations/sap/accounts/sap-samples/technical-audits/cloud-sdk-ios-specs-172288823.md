@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:02:02+00:00
+- Generated: 2026-12-21T10:41:09+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: Makefile
 - Sampled source files: .testing/TestApp/ContentView.swift, .testing/TestApp/SimpleAppApp.swift
 - Git tree state: captured
-- Evidence fingerprint: f498b6901dade9a87677b76eb579ff1c2c5089851399d02a4aca7dc04c7b6b24
+- Evidence fingerprint: 81da5c0088c11d0fef154a6d6566a01c59baa276ed9af877160e2fd8fbe3a9c9
 
 ## Unverified / unknown
 

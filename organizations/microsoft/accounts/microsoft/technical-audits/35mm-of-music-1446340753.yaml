@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-20T07:14:37+00:00'
-evidence_fingerprint: 1207a7cb880a8539d176c9d4c37c62f633f614e121bd8986c05b46fa82486d1f
+generated_at: '2026-12-21T10:43:09+00:00'
+evidence_fingerprint: 9c484f33f178842ca882e81fb45d9c163cdae4edb5712c356933a121fc228108
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -40,7 +40,13 @@ analysis:
   why_used: Full Python orchestration that turns auditory concepts into one continuous visualization
   core_features: []
   technology_stack:
-    languages: []
+    languages:
+    - Python
+    - CSS
+    - JavaScript
+    - HTML
+    - PowerShell
+    - Batchfile
     frameworks_and_libraries: []
     dependencies:
     - audioop-lts
@@ -85,7 +91,13 @@ evidence_sources:
   blob_sha: c675357871c3c7d1bcf9f7dc1904f22649c990d0
   retrieved: true
 - type: GitHub Languages API
-  values: {}
+  values:
+    Python: 535630
+    CSS: 22018
+    JavaScript: 19213
+    HTML: 14100
+    PowerShell: 1554
+    Batchfile: 451
 - type: Git tree
   status: captured
   sha: 578bfc145e9f7a1ff1153b971daeed9a80b05388

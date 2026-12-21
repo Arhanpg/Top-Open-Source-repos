@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:49:25+00:00
+- Generated: 2026-12-21T11:01:02+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: Dockerfile, Makefile, pyproject.toml, fern/package.json
 - Sampled source files: src/skillevaluator/registry_overlap/__main__.py, src/skillevaluator/reporting/cli.py, src/skillevaluator/__init__.py, src/skillevaluator/_ci_onboarding_all_tiers.py
 - Git tree state: captured
-- Evidence fingerprint: 38561f81af81df35307b158bf8efb6c1c8851692f3cf123e977fdf95eaa32400
+- Evidence fingerprint: c848728802442bc420510f274aabb3a20ed4fa07d6197b8a85fb71de7a2294e5
 
 ## Unverified / unknown
 

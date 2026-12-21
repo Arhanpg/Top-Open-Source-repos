@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:44:29+00:00
+- Generated: 2026-12-21T10:56:14+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: campus-tokenhub-assign/Dockerfile, campus-tokenhub-assign/package.json, packages/portal-activity/package.json, campus-tokenhub-assign/local-stack/octafuse-gateway/package.json, campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/package.json, campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/package.json
 - Sampled source files: campus-tokenhub-assign/local-stack/octafuse-gateway/packages/admin/lib/playground/samples/index.ts, campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/index.ts, campus-tokenhub-assign/local-stack/octafuse-gateway/packages/core/src/provider-quota/index.ts, campus-tokenhub-assign/local-stack/octafuse-gateway/packages/proxy/src/app.ts
 - Git tree state: captured
-- Evidence fingerprint: c62f9363d924603ba023c7639dd1ae2f70ee4c343c668028339f90ae26fc9113
+- Evidence fingerprint: db0f1c52b4b5fcebf6b51e9dca502b27c311e53ad4961eb291abf28bd4f3bcef
 
 ## Unverified / unknown
 

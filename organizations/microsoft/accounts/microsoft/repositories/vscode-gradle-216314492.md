@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:35:24+00:00
+- Captured: 2026-12-21T09:55:50+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -104,8 +104,8 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Licence SPDX: MIT
 - Stars at capture: 183
 - Forks at capture: 89
-- Last updated: 2026-11-30T06:55:22Z
-- Last pushed: 2026-12-11T08:46:33Z
+- Last updated: 2026-12-15T07:43:32Z
+- Last pushed: 2026-12-17T07:59:29Z
 - Topics: extension, gradle, gradle-tasks, vscode, vscode-gradle
 
 ## Required manual review

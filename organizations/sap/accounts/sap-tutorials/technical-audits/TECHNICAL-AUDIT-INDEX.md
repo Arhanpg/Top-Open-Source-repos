@@ -1,10 +1,10 @@
 # Technical audits — sap-tutorials
 
-Updated: 2026-12-21T04:08:46+00:00
+Updated: 2026-12-21T11:05:33+00:00
 
 ## Status counts
 
-- evidence_only: 28
+- evidence_only: 29
 
 ## Repository dossiers
 
@@ -37,4 +37,5 @@ Updated: 2026-12-21T04:08:46+00:00
 | tutorial-ci-1346408105 | evidence_only | [tutorial-ci-1346408105.md](tutorial-ci-1346408105.md) | [tutorial-ci-1346408105.yaml](tutorial-ci-1346408105.yaml) |
 | tutorials-47708831 | evidence_only | [tutorials-47708831.md](tutorials-47708831.md) | [tutorials-47708831.yaml](tutorials-47708831.yaml) |
 | tutorials-ims-1223662300 | evidence_only | [tutorials-ims-1223662300.md](tutorials-ims-1223662300.md) | [tutorials-ims-1223662300.yaml](tutorials-ims-1223662300.yaml) |
+| tutorials-rs-1503551695 | evidence_only | [tutorials-rs-1503551695.md](tutorials-rs-1503551695.md) | [tutorials-rs-1503551695.yaml](tutorials-rs-1503551695.yaml) |
 | xpa-tutorials-558747589 | evidence_only | [xpa-tutorials-558747589.md](xpa-tutorials-558747589.md) | [xpa-tutorials-558747589.yaml](xpa-tutorials-558747589.yaml) |

@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-09T17:01:28+00:00
+- Captured: 2026-12-21T09:51:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -86,10 +86,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: NOASSERTION
-- Stars at capture: 153
+- Stars at capture: 154
 - Forks at capture: 101
-- Last updated: 2026-12-02T07:53:07Z
-- Last pushed: 2026-11-30T20:19:42Z
+- Last updated: 2026-12-11T16:04:57Z
+- Last pushed: 2026-12-15T22:46:45Z
 - Topics: containers, docker, docker-compose, dockerfile, podman, vscode
 
 ## Required manual review

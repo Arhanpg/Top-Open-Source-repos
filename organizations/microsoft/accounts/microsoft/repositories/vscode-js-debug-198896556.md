@@ -6,8 +6,8 @@
 - Repository: [microsoft/vscode-js-debug](https://github.com/microsoft/vscode-js-debug)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/vscode-js-debug/blob/main/README.md)
-- README blob SHA: ba017c389ba0020353758e484d80f80789899535
-- README bytes captured: 7119
+- README blob SHA: 04b71382cb87ebe1cfc1d4566e9c848590d2fe67
+- README bytes captured: 7307
 - README truncated at capture limit: False
 - Repository ID: 198896556
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-15T08:51:36+00:00
+- Captured: 2026-12-21T09:57:26+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -69,7 +69,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| TypeScript | 2,485,950 |
+| TypeScript | 2,556,219 |
 | JavaScript | 552,769 |
 | HTML | 209,803 |
 | CSS | 3,066 |
@@ -100,10 +100,10 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Fork: False
 - Disabled: False
 - Licence SPDX: MIT
-- Stars at capture: 1999
-- Forks at capture: 394
-- Last updated: 2026-12-12T18:48:23Z
-- Last pushed: 2026-12-11T23:28:27Z
+- Stars at capture: 2001
+- Forks at capture: 396
+- Last updated: 2026-12-18T20:52:57Z
+- Last pushed: 2026-12-18T21:45:26Z
 - Topics: dap, debug, hacktoberfest, vscode, vscode-extension
 
 ## Required manual review

@@ -6,8 +6,8 @@
 - Repository: [microsoft/XamlBehaviors](https://github.com/microsoft/XamlBehaviors)
 - Default branch: main
 - README: [Open upstream README](https://github.com/microsoft/XamlBehaviors/blob/main/README.md)
-- README blob SHA: ffe586a9d1c9b1ecf96491b9ea44b76ffd035574
-- README bytes captured: 4610
+- README blob SHA: 8bd60edf627f7133d177acb2a1e3556e70b3e712
+- README bytes captured: 4501
 - README truncated at capture limit: False
 - Repository ID: 39399877
 - Evidence state: evidence captured; manual review pending
@@ -23,7 +23,7 @@ This is repository-owner metadata, not an independently verified technical summa
 
 - Status: captured
 - Unavailable reason: Not applicable
-- Captured: 2026-12-16T05:42:51+00:00
+- Captured: 2026-12-21T10:18:17+00:00
 
 ### Short excerpt (up to 300 words)
 
@@ -58,8 +58,7 @@ GitHub's Languages API reports detected source-code bytes. It does not identify 
 
 | Language | Bytes |
 |---|---:|
-| C# | 448,254 |
-| Smalltalk | 1,544 |
+| C# | 431,291 |
 | Batchfile | 117 |
 
 ## Build and dependency manifest paths
@@ -85,7 +84,7 @@ These paths were found in the default-branch tree. A manifest filename alone is 
 - Stars at capture: 795
 - Forks at capture: 123
 - Last updated: 2026-12-09T15:02:20Z
-- Last pushed: 2026-12-13T06:29:04Z
+- Last pushed: 2026-12-17T18:55:46Z
 - Topics: Not supplied
 
 ## Required manual review

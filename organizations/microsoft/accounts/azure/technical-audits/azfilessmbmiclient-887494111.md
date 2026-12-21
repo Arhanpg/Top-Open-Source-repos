@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T12:57:30+00:00
+- Generated: 2026-12-21T10:57:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Windows/dll/src/AzFilesSmbMI.cpp, Windows/dll/src/AzFilesSmbMI.h, Windows/dll/src/dllmain.cpp, Windows/dll/src/framework.h
 - Git tree state: captured
-- Evidence fingerprint: 9db903696593e4bb59b127499b8c4d06e64010bb30beb18891b787ea9134e5fa
+- Evidence fingerprint: 7b2a255b3b88ed908ae8317b6f445656cf32cd2886612c703ca296de819c1b4b
 
 ## Unverified / unknown
 

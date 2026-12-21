@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:08:21+00:00
+- Generated: 2026-12-21T11:04:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: bitbucket/.bitbucket/scripts/fetch.py, github-oidc/actions/token-fetch/fetch.py, github/actions/token-fetch/fetch.py, gitlab/scripts/fetch.py
 - Git tree state: captured
-- Evidence fingerprint: 2d4f55a0db30474621ae5d0119c8296bddc13139697129227253b27be5ac27b1
+- Evidence fingerprint: 2c41f536a55aa73004745f34fe2940ea4ac54902109db9e6501a88f7f6aa9d76
 
 ## Unverified / unknown
 
