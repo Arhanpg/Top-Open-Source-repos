@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:44:51+00:00
+- Generated: 2026-12-22T09:25:09+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, AWSCRTAndroidTestRunner/build.gradle, tests/CMakeLists.txt, AWSCRTAndroidTestRunner/app/build.gradle, bin/system_info/CMakeLists.txt, verification/cbmc/proofs/aws_add_size_checked/Makefile
 - Sampled source files: AWSCRTAndroidTestRunner/app/src/androidTest/java/software/amazon/awssdk/crt/awscrtandroidtestrunner/NativeTestFixture.kt, AWSCRTAndroidTestRunner/app/src/main/cpp/native-lib.cpp, verification/cbmc/proofs/lib/print_tool_versions.py
 - Git tree state: captured
-- Evidence fingerprint: ff32fdb2164963101a09eee6016346bcba02fe35428878f65a2a95c13cdb8efe
+- Evidence fingerprint: 0140e0733d9d02d341e70fceedfacc88d881d3a2076e92e9a72d6c4220aa048f
 
 ## Unverified / unknown
 

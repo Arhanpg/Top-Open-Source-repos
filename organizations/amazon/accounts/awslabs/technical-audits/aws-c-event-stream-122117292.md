@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:48:35+00:00
+- Generated: 2026-12-22T09:29:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, bin/CMakeLists.txt, tests/CMakeLists.txt
 - Sampled source files: bin/event_stream_pipe.c, bin/event_stream_write_test_case.c, clang-tidy/run-clang-tidy.sh, format-check.py
 - Git tree state: captured
-- Evidence fingerprint: b31bafc964a58facc8b9edd685b44c8293490d28e069f316444202db69625626
+- Evidence fingerprint: aa296db6d81937921807647d61eb4fa98366ffeef19cbcd015887f9ac360b735
 
 ## Unverified / unknown
 

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:34:45+00:00'
+evidence_fingerprint: 6b14299d1e93181674fbe3de186f4b57cc2c29eb13b1a3b0d6b0768e3d36a96a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Cloud-Native
+  repository_id: 503542728
+  url: https://github.com/Azure/Cloud-Native
+  description: This is a showcase on Azure Cloud Native, the products, events and how to get started or go deep
+    with cloud native technologies, including Serverless on Azure.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T20:31:20Z'
+  stars: 273
+  readme_url: https://github.com/Azure/Cloud-Native/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce18a705542e316faa2bb2a28338cbbdc167efaf
+  manifest_paths:
+  - website/package.json
+  - website/plugins/my-loaders/package.json
+  source_files_inspected:
+  - website/src/components/AnnouncementBar/index.js
+  - website/src/components/HomepageFeatures/index.js
+  - website/src/components/themeToggle/index.js
+  - website/src/components/UHFFooter/index.js
+  repository_tree:
+    status: captured
+    sha: 17a5ef8d4ceea4382ccdcd25d173957a4ca8bf13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright (c) Microsoft Corporation.
+  why_used: This is a showcase on Azure Cloud Native, the products, events and how to get started or go deep with
+    cloud native technologies, including Serverless on Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/plugin-client-redirects'
+    - '@docusaurus/plugin-ideal-image'
+    - '@docusaurus/preset-classic'
+    - '@mdx-js/react'
+    - clsx
+    - docusaurus-plugin-clarity
+    - my-loaders
+    - prism-react-renderer
+    - react
+    - react-dom
+    - react-popper
+    - stream-browserify
+    - timers-browserify
+    - xml2js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/components/AnnouncementBar/index.js,
+    website/src/components/HomepageFeatures/index.js, website/src/components/themeToggle/index.js, website/src/components/UHFFooter/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Cloud-Native/blob/main/README.md
+  path: README.md
+  blob_sha: ce18a705542e316faa2bb2a28338cbbdc167efaf
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: a47616817ff7129d82864fe8e33d6c0e4fd041c3
+  retrieved: true
+- type: manifest
+  path: website/plugins/my-loaders/package.json
+  blob_sha: a2c198d877d9d53095710ead0748e6870ecc60ff
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 196520
+    TypeScript: 34395
+    CSS: 31432
+- type: Git tree
+  status: captured
+  sha: 17a5ef8d4ceea4382ccdcd25d173957a4ca8bf13
+  truncated: false
+- type: source_file
+  path: website/src/components/AnnouncementBar/index.js
+  blob_sha: 9e16bb3e7b4ff73bd8118d1b9e90d1c067c28402
+  retrieved: true
+- type: source_file
+  path: website/src/components/HomepageFeatures/index.js
+  blob_sha: c8aa0f169ee05329a57f6ba4c3847a9858d05d64
+  retrieved: true
+- type: source_file
+  path: website/src/components/themeToggle/index.js
+  blob_sha: 367d89bbbd10f2d19af563ce715ae7002eb93a90
+  retrieved: true
+- type: source_file
+  path: website/src/components/UHFFooter/index.js
+  blob_sha: 36d4d0d405aa1bc30ffab23d8639f69e983541e3
+  retrieved: true

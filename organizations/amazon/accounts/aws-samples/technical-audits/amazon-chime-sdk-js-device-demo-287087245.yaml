@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:17:49+00:00'
+evidence_fingerprint: ece75703cb48d2357bc8c81b0b4443bab0914f0d3a970c0e58433909502b0caf
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-js-device-demo
+  repository_id: 287087245
+  url: https://github.com/aws-samples/amazon-chime-sdk-js-device-demo
+  description: The device demo showcases a minimal app that can run in various hardware environments.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T02:15:42Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-js-device-demo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 29b0ad5bf4fbadfdfc0e8e86c85a944b52dc6826
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - serverless/src/index.js
+  - src/routes/index.ts
+  - server.js
+  - serverless/src/handlers.js
+  repository_tree:
+    status: captured
+    sha: 32f3400bb449c475087dfa8640d667f09288aaa3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The device demo showcases a minimal app that can run in various hardware environments. It is comprised
+    of two parts:'
+  why_used: The device demo showcases a minimal app that can run in various hardware environments.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/aws-iot-device-sdk'
+    - '@types/aws-sdk'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/styled-components'
+    - amazon-chime-sdk-js
+    - aws-iot-device-sdk
+    - aws-sdk
+    - concurrently
+    - css-loader
+    - html-webpack-plugin
+    - mqtt
+    - process
+    - react
+    - react-dev-utils
+    - react-dom
+    - react-router-dom
+    - react-touch-screen-keyboard
+    - source-map-loader
+    - style-loader
+    - ts-loader
+    - typescript
+    - util
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: serverless/src/index.js,
+    src/routes/index.ts, server.js, serverless/src/handlers.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-js-device-demo/blob/master/README.md
+  path: README.md
+  blob_sha: 29b0ad5bf4fbadfdfc0e8e86c85a944b52dc6826
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cf16dbe0daf9eb7a18cc3635b2b63aa9420d2306
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 32716
+    JavaScript: 19892
+    CSS: 4203
+    HTML: 355
+- type: Git tree
+  status: captured
+  sha: 32f3400bb449c475087dfa8640d667f09288aaa3
+  truncated: false
+- type: source_file
+  path: serverless/src/index.js
+  blob_sha: d19964cf432a063745cfa5a2cf8c8fdd92283ed9
+  retrieved: true
+- type: source_file
+  path: src/routes/index.ts
+  blob_sha: bec25c9bd92b2642a63ba6b0f6351b5a3251010e
+  retrieved: true
+- type: source_file
+  path: server.js
+  blob_sha: 91df48a735839c4b3d3f299e368d66aaae04caee
+  retrieved: true
+- type: source_file
+  path: serverless/src/handlers.js
+  blob_sha: 55e91b5f07faeafbfc4ae1ef44f71cf8775da3af
+  retrieved: true

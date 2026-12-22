@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:15:09+00:00'
+evidence_fingerprint: 32f91183bc9f63b47ad245135eed484cf6cca49416294d1b694235b97bc1b3f2
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/network-deconvolution-pp
+  repository_id: 353084312
+  url: https://github.com/amazon-science/network-deconvolution-pp
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-30T23:52:55Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/network-deconvolution-pp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f7e9fef0aaacfbd081fbf93a135cde87468cc52
+  manifest_paths:
+  - Classification/requirements.txt
+  - MaskRCNN/Dockerfile
+  - MaskRCNN/pytorch/Dockerfile
+  - MaskRCNN/pytorch/requirements.txt
+  - MaskRCNN/pytorch/setup.py
+  - MaskRCNN/pytorch/docker/Dockerfile
+  source_files_inspected:
+  - Classification/main.py
+  - Classification/arg_parser.py
+  - Classification/gen_cmd.py
+  - Classification/imagenet_loader.py
+  repository_tree:
+    status: captured
+    sha: ed786c9a78919746284cfaaf075746f369ee64ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Inspired by two basic mechanisms in animal visual systems, we introduce a feature transform technique
+    that imposes invariance properties in the training of deep neural networks. The resulting algorithm requires
+    less parameter tuning, trains well with an initial learning rate 1.0, and easily generalizes to different tasks.
+    We enforce scale invariance with local statistics in the data to align similar samples generated in diverse
+    situations. To accelerate convergence, we enforce a GL(n)-invariance property with global statistics extracted
+    from a batch that the gradient descent solution should remain invariant under basis change. Tested on ImageNet,
+    MS COCO, and Cityscapes datasets, our proposed technique requires fewer iterations to train, surpasses all baselines
+    by a large margin, seamlessly works on both small and large batch size training, and applies to different computer
+    vision tasks '
+  why_used: 'Inspired by two basic mechanisms in animal visual systems, we introduce a feature transform technique
+    that imposes invariance properties in the training of deep neural networks. The resulting algorithm requires
+    less parameter tuning, trains well with an initial learning rate 1.0, and easily generalizes to different tasks.
+    We enforce scale invariance with local statistics in the data to align similar samples generated in diverse
+    situations. To accelerate convergence, we enforce a GL(n)-invariance property with global statistics extracted
+    from a batch that the gradient descent solution should remain invariant under basis change. Tested on ImageNet,
+    MS COCO, and Cityscapes datasets, our proposed technique requires fewer iterations to train, surpasses all baselines
+    by a large margin, seamlessly works on both small and large batch size training, and applies to different computer
+    vision tasks '
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Cuda
+    - C++
+    - Shell
+    - Dockerfile
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - diffdist
+    - mlperf-compliance
+    - numpy
+    - opencv-python
+    - scipy
+    - tensorboard
+    - tensorflow
+    - torch
+    - torchvision
+    - yacs
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Classification/main.py,
+    Classification/arg_parser.py, Classification/gen_cmd.py, Classification/imagenet_loader.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/network-deconvolution-pp/blob/main/README.md
+  path: README.md
+  blob_sha: 4f7e9fef0aaacfbd081fbf93a135cde87468cc52
+  retrieved: true
+- type: manifest
+  path: Classification/requirements.txt
+  blob_sha: ad31dcd9038d8bdc72c0f23392e3b058fce277ec
+  retrieved: true
+- type: manifest
+  path: MaskRCNN/Dockerfile
+  blob_sha: 0c017d7e73666d24d216cb659253cdcf58d80fc8
+  retrieved: true
+- type: manifest
+  path: MaskRCNN/pytorch/Dockerfile
+  blob_sha: 6e4c8d510066b4c6c8b58f8e960904eff1386282
+  retrieved: true
+- type: manifest
+  path: MaskRCNN/pytorch/requirements.txt
+  blob_sha: 12c1433c12610769d381dddfff68cbe5b8f3bbd4
+  retrieved: true
+- type: manifest
+  path: MaskRCNN/pytorch/setup.py
+  blob_sha: 81a2fd11b55a5999f114fedb83e76497108528c6
+  retrieved: true
+- type: manifest
+  path: MaskRCNN/pytorch/docker/Dockerfile
+  blob_sha: 29f50e98f2364805db91b1591cde5a52a97780a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 4896936
+    Python: 768470
+    Cuda: 68358
+    C++: 20971
+    Shell: 12078
+    Dockerfile: 6221
+    C: 4768
+- type: Git tree
+  status: captured
+  sha: ed786c9a78919746284cfaaf075746f369ee64ad
+  truncated: false
+- type: source_file
+  path: Classification/main.py
+  blob_sha: 8efc2a563be0a9e8960dd51d7b47c814d3bb919c
+  retrieved: true
+- type: source_file
+  path: Classification/arg_parser.py
+  blob_sha: d4400bedace19ad45fdae775ca3e789b0b53e23a
+  retrieved: true
+- type: source_file
+  path: Classification/gen_cmd.py
+  blob_sha: 1adf56dc4efbb5095a899e2fed105383c5597143
+  retrieved: true
+- type: source_file
+  path: Classification/imagenet_loader.py
+  blob_sha: f0ef1047b745980993b26bcf64c42ca99bbcd077
+  retrieved: true

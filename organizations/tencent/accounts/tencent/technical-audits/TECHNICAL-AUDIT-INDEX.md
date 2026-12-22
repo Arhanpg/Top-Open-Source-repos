@@ -1,11 +1,11 @@
 # Technical audits — tencent
 
-Updated: 2026-12-21T22:37:16+00:00
+Updated: 2026-12-22T09:41:57+00:00
 
 ## Status counts
 
-- evidence_only: 294
-- insufficient_evidence: 2
+- evidence_only: 295
+- insufficient_evidence: 3
 - manual_reviewed: 7
 
 ## Repository dossiers
@@ -251,12 +251,14 @@ Updated: 2026-12-21T22:37:16+00:00
 | tencent-ml-images-153042051 | evidence_only | [tencent-ml-images-153042051.md](tencent-ml-images-153042051.md) | [tencent-ml-images-153042051.yaml](tencent-ml-images-153042051.yaml) |
 | tencent-xr-3dgen-933935464 | evidence_only | [tencent-xr-3dgen-933935464.md](tencent-xr-3dgen-933935464.md) | [tencent-xr-3dgen-933935464.yaml](tencent-xr-3dgen-933935464.yaml) |
 | tencent-yuanbao-reranker-v1-5-1477324060 | evidence_only | [tencent-yuanbao-reranker-v1-5-1477324060.md](tencent-yuanbao-reranker-v1-5-1477324060.md) | [tencent-yuanbao-reranker-v1-5-1477324060.yaml](tencent-yuanbao-reranker-v1-5-1477324060.yaml) |
+| tencentcloud-agentobs-skill-1490746155 | evidence_only | [tencentcloud-agentobs-skill-1490746155.md](tencentcloud-agentobs-skill-1490746155.md) | [tencentcloud-agentobs-skill-1490746155.yaml](tencentcloud-agentobs-skill-1490746155.yaml) |
 | tencentkona-11-344089867 | evidence_only | [tencentkona-11-344089867.md](tencentkona-11-344089867.md) | [tencentkona-11-344089867.yaml](tencentkona-11-344089867.yaml) |
 | tencentkona-17-421384640 | evidence_only | [tencentkona-17-421384640.md](tencentkona-17-421384640.md) | [tencentkona-17-421384640.yaml](tencentkona-17-421384640.yaml) |
 | tencentkona-21-852109793 | evidence_only | [tencentkona-21-852109793.md](tencentkona-21-852109793.md) | [tencentkona-21-852109793.yaml](tencentkona-21-852109793.yaml) |
 | tencentkona-25-1114177280 | evidence_only | [tencentkona-25-1114177280.md](tencentkona-25-1114177280.md) | [tencentkona-25-1114177280.yaml](tencentkona-25-1114177280.yaml) |
 | tencentkona-8-218916293 | evidence_only | [tencentkona-8-218916293.md](tencentkona-8-218916293.md) | [tencentkona-8-218916293.yaml](tencentkona-8-218916293.yaml) |
 | tencentkonasmsuite-534480348 | evidence_only | [tencentkonasmsuite-534480348.md](tencentkonasmsuite-534480348.md) | [tencentkonasmsuite-534480348.yaml](tencentkonasmsuite-534480348.yaml) |
+| tencentmap-webservice-skill-1196019424 | insufficient_evidence | [tencentmap-webservice-skill-1196019424.md](tencentmap-webservice-skill-1196019424.md) | [tencentmap-webservice-skill-1196019424.yaml](tencentmap-webservice-skill-1196019424.yaml) |
 | tencentos-kernel-232006764 | evidence_only | [tencentos-kernel-232006764.md](tencentos-kernel-232006764.md) | [tencentos-kernel-232006764.yaml](tencentos-kernel-232006764.yaml) |
 | tencentpretrain-541386254 | evidence_only | [tencentpretrain-541386254.md](tencentpretrain-541386254.md) | [tencentpretrain-541386254.yaml](tencentpretrain-541386254.yaml) |
 | tencentyuanbaosearch-1492157139 | evidence_only | [tencentyuanbaosearch-1492157139.md](tencentyuanbaosearch-1492157139.md) | [tencentyuanbaosearch-1492157139.yaml](tencentyuanbaosearch-1492157139.yaml) |

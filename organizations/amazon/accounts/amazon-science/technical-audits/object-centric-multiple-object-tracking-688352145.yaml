@@ -1,0 +1,210 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:29:17+00:00'
+evidence_fingerprint: 50c3c80e3db156e6ee355a9d5d93b92901f958d34e3d96a2173688b5b5ab21d1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/object-centric-multiple-object-tracking
+  repository_id: 688352145
+  url: https://github.com/amazon-science/object-centric-multiple-object-tracking
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T03:37:42Z'
+  stars: 37
+  readme_url: https://github.com/amazon-science/object-centric-multiple-object-tracking/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42b0356ac9d16128784ff86cc4479df452d0712e
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - ocl/base.py
+  - ocl/cli/cli_utils.py
+  - ocl/cli/compute_dataset_size.py
+  repository_tree:
+    status: captured
+    sha: dc2d1a0e95e2f4f39a573246bb62d2af217ca720
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official implementation of the ICCV'23 paper Object-Centric Multiple Object Tracking. The
+    code was implemented by Zixu Zhao, Jiaze Wang, Max Horn and Tianjun Xiao.
+  why_used: This is the official implementation of the ICCV'23 paper Object-Centric Multiple Object Tracking. The
+    code was implemented by Zixu Zhao, Jiaze Wang, Max Horn and Tianjun Xiao.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - CacheControl
+    - Markdown
+    - Pillow
+    - PyYAML
+    - SecretStorage
+    - Werkzeug
+    - absl-py
+    - aiohttp
+    - aiosignal
+    - antlr4-python3-runtime
+    - async-timeout
+    - attrs
+    - awscli
+    - awscrt
+    - black
+    - botocore
+    - braceexpand
+    - cachetools
+    - cachy
+    - certifi
+    - cfgv
+    - charset-normalizer
+    - cleo
+    - click
+    - clikit
+    - clip
+    - colorama
+    - crashtest
+    - cycler
+    - decorator
+    - decord
+    - distlib
+    - docutils
+    - filelock
+    - filterpy
+    - flake8
+    - flake8-bugbear
+    - flake8-docstrings
+    - flake8-isort
+    - flake8-tidy-imports
+    - fonttools
+    - frozenlist
+    - fsspec
+    - ftfy
+    - google-auth
+    - google-auth-oauthlib
+    - grpcio
+    - html5lib
+    - hydra-core
+    - hydra-submitit-launcher
+    - hydra-zen
+    - identify
+    - idna
+    - imageio
+    - imageio-ffmpeg
+    - importlib-metadata
+    - importlib-resources
+    - iniconfig
+    - isort
+    - jeepney
+    - jmespath
+    - joblib
+    - keyring
+    - kiwisolver
+    - lap
+    - llvmlite
+    - lockfile
+    - matplotlib
+    - mccabe
+    - motmetrics
+    - moviepy
+    - msgpack
+    - multidict
+    - mypy-extensions
+    - nodeenv
+    - numba
+    - numpy
+    - oauthlib
+    - omegaconf
+    - packaging
+    - pandas
+    - pastel
+    - pathspec
+    - pexpect
+    - pkginfo
+    - platformdirs
+    - pluggy
+    - poetry
+    - poetry-core
+    - pre-commit
+    - proglog
+    - protobuf
+    - ptyprocess
+    - py
+    - pyDeprecate
+    - pyamg
+    - pyasn1
+    - pyasn1-modules
+    - pycodestyle
+    - pydocstyle
+    - pyflakes
+    - pylev
+    - pyparsing
+    - pytest
+    - pytorch-lightning
+    - regex
+    - scikit-learn
+    - scipy
+    - timm
+    - torch
+    - torchmetrics
+    - torchtyping
+    - torchvision
+    - webdataset
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ocl/__init__.py, ocl/base.py,
+    ocl/cli/cli_utils.py, ocl/cli/compute_dataset_size.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/object-centric-multiple-object-tracking/blob/main/README.md
+  path: README.md
+  blob_sha: 42b0356ac9d16128784ff86cc4479df452d0712e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7ef9f38d802aea9c95c07e9fa7873cad15f1e90f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e33e8516d896e4438a8bbd88b41a9704ad63e1f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 440206
+- type: Git tree
+  status: captured
+  sha: dc2d1a0e95e2f4f39a573246bb62d2af217ca720
+  truncated: false
+- type: source_file
+  path: ocl/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: ocl/base.py
+  blob_sha: 951ef7a41921e1fb61fb5dc17e2d03115c4fa7e8
+  retrieved: true
+- type: source_file
+  path: ocl/cli/cli_utils.py
+  blob_sha: c4efccf299b7e040dd14b384a26eaf932a4c0654
+  retrieved: true
+- type: source_file
+  path: ocl/cli/compute_dataset_size.py
+  blob_sha: fa6091caf43020850681c6171265b34dcaa20edb
+  retrieved: true

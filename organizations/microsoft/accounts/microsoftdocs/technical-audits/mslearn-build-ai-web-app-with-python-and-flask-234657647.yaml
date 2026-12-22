@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:35:09+00:00'
+evidence_fingerprint: 55658dcf0b08f0f78de06a9a34ed4115da6e15929c304fdcc103998771aa0f1f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-build-ai-web-app-with-python-and-flask
+  repository_id: 234657647
+  url: https://github.com/MicrosoftDocs/mslearn-build-ai-web-app-with-python-and-flask
+  description: 'Code samples for module: Build AI web app with Python and Flask'
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-11T14:19:25Z'
+  stars: 12
+  readme_url: https://github.com/MicrosoftDocs/mslearn-build-ai-web-app-with-python-and-flask/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d7d3d2ac2ed864a8797dd394f42041a40ff84e97
+  manifest_paths:
+  - src/final/requirements.txt
+  source_files_inspected:
+  - src/final/app.py
+  - src/starter/app.py
+  repository_tree:
+    status: captured
+    sha: 1b823ea58b1e6f38ddb1220d7278fcf2f0fca235
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the supporting code and deployment resources for the Build an AI web app by
+    using Python and Flask module on Microsoft Learn.
+  why_used: 'Code samples for module: Build AI web app with Python and Flask'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - azure-cognitiveservices-vision-computervision
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/final/app.py,
+    src/starter/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-build-ai-web-app-with-python-and-flask/blob/master/README.md
+  path: README.md
+  blob_sha: d7d3d2ac2ed864a8797dd394f42041a40ff84e97
+  retrieved: true
+- type: manifest
+  path: src/final/requirements.txt
+  blob_sha: bb59456a798a3b2f17f48c881b5485805ae6bac9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 7180
+    Python: 3618
+    CSS: 2114
+- type: Git tree
+  status: captured
+  sha: 1b823ea58b1e6f38ddb1220d7278fcf2f0fca235
+  truncated: false
+- type: source_file
+  path: src/final/app.py
+  blob_sha: 5fa54ee1590b662515bdc21f0b51fa2c4b2203c6
+  retrieved: true
+- type: source_file
+  path: src/starter/app.py
+  blob_sha: 77c699864de5dbd86f008c237b2ddfc841805edb
+  retrieved: true

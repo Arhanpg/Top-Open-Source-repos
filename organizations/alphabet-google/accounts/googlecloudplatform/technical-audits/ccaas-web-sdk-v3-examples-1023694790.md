@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:36:51+00:00
+- Generated: 2026-12-22T09:17:25+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: package.json
 - Sampled source files: app.js, app.test.js
 - Git tree state: captured
-- Evidence fingerprint: 8e3d4a489112d55df356286e6a3fb40cfe184b9337355345d0f2852f00110981
+- Evidence fingerprint: 92041fd8973e43f23dd348bf308742dbb3f1b000a0fae516b1437d0fd231dbb9
 
 ## Unverified / unknown
 

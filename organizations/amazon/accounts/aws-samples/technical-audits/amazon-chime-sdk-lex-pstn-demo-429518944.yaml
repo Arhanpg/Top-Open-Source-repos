@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:22:37+00:00'
+evidence_fingerprint: f33d7414267e9828f32a86d43c38aa24e6c60449d65418dfd377a7b5ae98829e
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-lex-pstn-demo
+  repository_id: 429518944
+  url: https://github.com/aws-samples/amazon-chime-sdk-lex-pstn-demo
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-10T18:39:19Z'
+  stars: 9
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-lex-pstn-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 824be2a3887b18af84e30c25438bdc1c76cfcc3a
+  manifest_paths:
+  - Makefile
+  - package.json
+  - lexLambda/Makefile
+  - src/Makefile
+  - lexLambda/layer/nodejs/package.json
+  - src/layer/nodejs/package.json
+  source_files_inspected:
+  - src/index.js
+  - lexLambda/index.js
+  - lib/chime_sdk_pstn_cdk-stack.ts
+  - bin/chime_sdk_pstn_cdk.ts
+  repository_tree:
+    status: captured
+    sha: 35a1c834d8c9ba155fb7486bd2409227865be824
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Chime SDK Public Switched Telephone Network (PSTN) Audio service makes it easy for developers
+    to build customized telephony applications using the agility and operational simplicity of a serverless AWS
+    Lambda functions. You can use the PSTN Audio service to build conversational self-service applications to reduce
+    call resolution times and automate informational responses.
+  why_used: The Amazon Chime SDK Public Switched Telephone Network (PSTN) Audio service makes it easy for developers
+    to build customized telephony applications using the agility and operational simplicity of a serverless AWS
+    Lambda functions. You can use the PSTN Audio service to build conversational self-service applications to reduce
+    call resolution times and automate informational responses.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-appsync'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-lambda-nodejs'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-s3-deployment'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/core'
+    - '@aws-cdk/custom-resources'
+    - '@aws-sdk/client-chime'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-lex-runtime-service'
+    - '@aws-sdk/client-lex-runtime-v2'
+    - '@aws-sdk/types'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-lambda
+    - aws-sdk
+    - esbuild
+    - jest
+    - path
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, lexLambda/index.js,
+    lib/chime_sdk_pstn_cdk-stack.ts, bin/chime_sdk_pstn_cdk.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-lex-pstn-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 824be2a3887b18af84e30c25438bdc1c76cfcc3a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: eee20c97ca8ebfa7b16a4e6daa16f23087c785f9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 74ed8452c95833bf31482a8acd8063a2171a326f
+  retrieved: true
+- type: manifest
+  path: lexLambda/Makefile
+  blob_sha: e46ee4a8b18b90a9db748ab5b9b59556c94269a3
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: e46ee4a8b18b90a9db748ab5b9b59556c94269a3
+  retrieved: true
+- type: manifest
+  path: lexLambda/layer/nodejs/package.json
+  blob_sha: 1b0ee7ae9b50fd860b512d13204dee1c7dfaba28
+  retrieved: true
+- type: manifest
+  path: src/layer/nodejs/package.json
+  blob_sha: f76427da7991ac38e2fb9e16f4a38c6c4731b2af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 30911
+    TypeScript: 16342
+    Makefile: 2677
+    Shell: 13
+- type: Git tree
+  status: captured
+  sha: 35a1c834d8c9ba155fb7486bd2409227865be824
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: c83e54dd3c908dc3e3182673147f8dbc026d3204
+  retrieved: true
+- type: source_file
+  path: lexLambda/index.js
+  blob_sha: 116f784dfbdb066937523f04a508ca76658e3ba6
+  retrieved: true
+- type: source_file
+  path: lib/chime_sdk_pstn_cdk-stack.ts
+  blob_sha: a9a605dceb39a0766a7bf32ad836dc88f8e22e7b
+  retrieved: true
+- type: source_file
+  path: bin/chime_sdk_pstn_cdk.ts
+  blob_sha: 44854c0c2c2af5ba19e958d1af3ebfea0819302c
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:21:57+00:00
+- Generated: 2026-12-22T09:24:21+00:00
 
 ## Project purpose
 
@@ -65,7 +65,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: package.json
 - Sampled source files: src/modules/global/index.ts, src/modules/user/index.ts, src/pages/Form/Step/components/index.ts, src/router/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 4bb89c15aa0039b2afc89a7fca3b3c81a8f7584c739e7270cdf323b48cea5cb9
+- Evidence fingerprint: b7f6163dedbdb67df194e94876d024f687dc84a44bfdb5ce88d5f9073476aaa2
 
 ## Unverified / unknown
 

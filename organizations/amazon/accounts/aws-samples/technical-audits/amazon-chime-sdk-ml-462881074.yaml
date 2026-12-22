@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:36:21+00:00'
+evidence_fingerprint: c235f76ce3f119fb02cf8954f01956b3ae66133815a98d303ebc97bee09a62a4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-ml
+  repository_id: 462881074
+  url: https://github.com/aws-samples/amazon-chime-sdk-ml
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T15:42:35Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-ml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a44814429c42f1904bc715488197d9478c769c4e
+  manifest_paths:
+  - Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/package.json
+  source_files_inspected:
+  - Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/lib/vf-ami-cdk-stack.ts
+  - Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/codebuild/codebuild_run_build.py
+  - Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/s3/resources/sqs_queue.py
+  - Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/s3/resources/worker.py
+  repository_tree:
+    status: captured
+    sha: 3057edcb111be50d7564dd28a33433c89a15c408
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples intended to demonstrate different use cases for the ML products of Amazon
+    Chime SDK. Each sample is accompanied by its own set of instructions to get you started.
+  why_used: This repository contains samples intended to demonstrate different use cases for the ML products of
+    Amazon Chime SDK. Each sample is accompanied by its own set of instructions to get you started.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - dotenv
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Amazon Voice Focus
+    AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/lib/vf-ami-cdk-stack.ts, Amazon Voice Focus AMI (Amazon
+    Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/codebuild/codebuild_run_build.py, Amazon Voice Focus AMI
+    (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/s3/resources/sqs_queue.py, Amazon Voice Focus AMI
+    (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/s3/resources/worker.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-ml/blob/main/README.md
+  path: README.md
+  blob_sha: a44814429c42f1904bc715488197d9478c769c4e
+  retrieved: true
+- type: manifest
+  path: Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/package.json
+  blob_sha: 811194bfcb4374f7b94c15b11cf0df3cf515cc8e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 13870
+    Python: 11614
+    JavaScript: 316
+- type: Git tree
+  status: captured
+  sha: 3057edcb111be50d7564dd28a33433c89a15c408
+  truncated: false
+- type: source_file
+  path: Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/lib/vf-ami-cdk-stack.ts
+  blob_sha: 554575c20cb61b37984f73d8d89bf50e9b04f45e
+  retrieved: true
+- type: source_file
+  path: Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/codebuild/codebuild_run_build.py
+  blob_sha: dfd3416192f4de392e2229a135dace8f87f5d7df
+  retrieved: true
+- type: source_file
+  path: Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/s3/resources/sqs_queue.py
+  blob_sha: 1aa23e351fd25520d0b8de7e0cfda0cdce9cc68a
+  retrieved: true
+- type: source_file
+  path: Amazon Voice Focus AMI (Amazon Linux 2)/VoiceFocusAMIAsyncFileProcessingCDK/assets/s3/resources/worker.py
+  blob_sha: 7afff7eff406da23277a9c8b5f8177620d967e30
+  retrieved: true

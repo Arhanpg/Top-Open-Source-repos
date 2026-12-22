@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:19:17+00:00'
+evidence_fingerprint: fd679450f485ff9e688397d3710236446bc776493ac3b98cad710cc6e388f085
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/commerce-ai-plugins
+  repository_id: 1372794886
+  url: https://github.com/SAP/commerce-ai-plugins
+  description: Plugins for AI coding agents that help build projects faster on SAP Commerce Cloud solutions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T14:28:20Z'
+  stars: 2
+  readme_url: https://github.com/SAP/commerce-ai-plugins/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9306cd862a1e0b1e3401f60f3ff5c5113d0107e
+  manifest_paths:
+  - plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-csf-untrusted/package.json
+  - plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-csf/package.json
+  - plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-service/package.json
+  source_files_inspected:
+  - .github/scripts/check_agent_commands.py
+  - .github/scripts/sarif_summary.py
+  - .github/scripts/test_check_agent_commands.py
+  - .github/scripts/test_ci_config.py
+  repository_tree:
+    status: captured
+    sha: df0da81d9db23577a6298eb185d644c4ba0e1285
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: commerce-ai-plugins is a collection of plugins for AI coding agents to help build projects faster on
+    SAP Commerce Cloud solutions.
+  why_used: Plugins for AI coding agents that help build projects faster on SAP Commerce Cloud solutions.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/check_agent_commands.py,
+    .github/scripts/sarif_summary.py, .github/scripts/test_check_agent_commands.py, .github/scripts/test_ci_config.py'
+  setup_and_usage:
+  - 'Download and Installation: This repository is also a plugin marketplace. A **plugin** is a collection of one
+    or more skills.'
+  - 'Download and Installation: The setup depends on which AI agent you use:'
+  - 'Download and Installation: - **For Claude Code**: in your terminal, run claude plugin marketplace add SAP/commerce-ai-plugins
+    to add the marketplace, then install a selected plugin, for example claude plugin install cce-platform@sap-commerce-ai-plugins'
+  - 'Download and Installation: - **For other AI agents**: Skills follow the Agent Skills open standard. Consult
+    your agent''s documentation for how to load them:'
+  - 'Download and Installation: - GitHub Copilot / VS Code'
+  - 'Download and Installation: - Other supported agents'
+  limitations:
+  - 'Security / Disclosure: See our security policy on how'
+  - 'Security / Disclosure: to report potential security issues. Please do not create GitHub issues for'
+  - 'Security / Disclosure: security-related doubts or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/commerce-ai-plugins/blob/main/README.md
+  path: README.md
+  blob_sha: c9306cd862a1e0b1e3401f60f3ff5c5113d0107e
+  retrieved: true
+- type: manifest
+  path: plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-csf-untrusted/package.json
+  blob_sha: 48c49a51b7b9d9c70ed67976faef34f2bbbe7dfb
+  retrieved: true
+- type: manifest
+  path: plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-csf/package.json
+  blob_sha: d1031e2d8bf1485489dd1c106ec60ba73ae9242e
+  retrieved: true
+- type: manifest
+  path: plugins/cce-platform/skills/cce-extensibility/evals/fixtures/existing-service/package.json
+  blob_sha: 670beb7b7b9e5252f4c13cbf6adc187acfcce3ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 233650
+    TypeScript: 39253
+    Shell: 3041
+- type: Git tree
+  status: captured
+  sha: df0da81d9db23577a6298eb185d644c4ba0e1285
+  truncated: false
+- type: source_file
+  path: .github/scripts/check_agent_commands.py
+  blob_sha: 66115ad883c4d1be4d52cf8cde71715360244821
+  retrieved: true
+- type: source_file
+  path: .github/scripts/sarif_summary.py
+  blob_sha: f9b20b9be99b11dd8a61688fb372565d49e0ace6
+  retrieved: true
+- type: source_file
+  path: .github/scripts/test_check_agent_commands.py
+  blob_sha: 7ca04f9c382f13bd466f3345d51a465ee3c087b2
+  retrieved: true
+- type: source_file
+  path: .github/scripts/test_ci_config.py
+  blob_sha: 3c773659fb54854fde5236215675f7f1fa518e04
+  retrieved: true

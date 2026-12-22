@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-21T22:37:25+00:00
+Updated: 2026-12-22T09:41:46+00:00
 
 ## Status counts
 
-- evidence_only: 389
+- evidence_only: 401
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -342,8 +342,20 @@ Updated: 2026-12-21T22:37:25+00:00
 | ndcb-1464502648 | evidence_only | [ndcb-1464502648.md](ndcb-1464502648.md) | [ndcb-1464502648.yaml](ndcb-1464502648.yaml) |
 | nearest-neighbor-crosslingual-classification-404863576 | evidence_only | [nearest-neighbor-crosslingual-classification-404863576.md](nearest-neighbor-crosslingual-classification-404863576.md) | [nearest-neighbor-crosslingual-classification-404863576.yaml](nearest-neighbor-crosslingual-classification-404863576.yaml) |
 | neoqa-888166284 | evidence_only | [neoqa-888166284.md](neoqa-888166284.md) | [neoqa-888166284.yaml](neoqa-888166284.yaml) |
+| network-deconvolution-pp-353084312 | evidence_only | [network-deconvolution-pp-353084312.md](network-deconvolution-pp-353084312.md) | [network-deconvolution-pp-353084312.yaml](network-deconvolution-pp-353084312.yaml) |
 | network-usable-info-framework-767236028 | evidence_only | [network-usable-info-framework-767236028.md](network-usable-info-framework-767236028.md) | [network-usable-info-framework-767236028.yaml](network-usable-info-framework-767236028.yaml) |
+| nl2sql-omop-cdm-404496557 | evidence_only | [nl2sql-omop-cdm-404496557.md](nl2sql-omop-cdm-404496557.md) | [nl2sql-omop-cdm-404496557.yaml](nl2sql-omop-cdm-404496557.yaml) |
 | nlpactivetesting-1350058053 | evidence_only | [nlpactivetesting-1350058053.md](nlpactivetesting-1350058053.md) | [nlpactivetesting-1350058053.yaml](nlpactivetesting-1350058053.yaml) |
+| nlu-slot-constraints-358328791 | evidence_only | [nlu-slot-constraints-358328791.md](nlu-slot-constraints-358328791.md) | [nlu-slot-constraints-358328791.yaml](nlu-slot-constraints-358328791.yaml) |
+| normalizer-free-robust-training-501843810 | evidence_only | [normalizer-free-robust-training-501843810.md](normalizer-free-robust-training-501843810.md) | [normalizer-free-robust-training-501843810.yaml](normalizer-free-robust-training-501843810.yaml) |
+| nowcasting-recession-risk-794823578 | evidence_only | [nowcasting-recession-risk-794823578.md](nowcasting-recession-risk-794823578.md) | [nowcasting-recession-risk-794823578.yaml](nowcasting-recession-risk-794823578.yaml) |
+| object-centric-learning-framework-607228365 | evidence_only | [object-centric-learning-framework-607228365.md](object-centric-learning-framework-607228365.md) | [object-centric-learning-framework-607228365.yaml](object-centric-learning-framework-607228365.yaml) |
+| object-centric-multiple-object-tracking-688352145 | evidence_only | [object-centric-multiple-object-tracking-688352145.md](object-centric-multiple-object-tracking-688352145.md) | [object-centric-multiple-object-tracking-688352145.yaml](object-centric-multiple-object-tracking-688352145.yaml) |
+| object-centric-vol-747229375 | evidence_only | [object-centric-vol-747229375.md](object-centric-vol-747229375.md) | [object-centric-vol-747229375.yaml](object-centric-vol-747229375.yaml) |
+| omni-detr-473821808 | evidence_only | [omni-detr-473821808.md](omni-detr-473821808.md) | [omni-detr-473821808.yaml](omni-detr-473821808.yaml) |
+| omnimatch-1005240168 | evidence_only | [omnimatch-1005240168.md](omnimatch-1005240168.md) | [omnimatch-1005240168.yaml](omnimatch-1005240168.yaml) |
+| on-off-screen-prosodic-alignment-489506676 | evidence_only | [on-off-screen-prosodic-alignment-489506676.md](on-off-screen-prosodic-alignment-489506676.md) | [on-off-screen-prosodic-alignment-489506676.yaml](on-off-screen-prosodic-alignment-489506676.yaml) |
+| ope-cluster-context-691491461 | evidence_only | [ope-cluster-context-691491461.md](ope-cluster-context-691491461.md) | [ope-cluster-context-691491461.yaml](ope-cluster-context-691491461.yaml) |
 | pae-904843912 | evidence_only | [pae-904843912.md](pae-904843912.md) | [pae-904843912.yaml](pae-904843912.yaml) |
 | paraamr-793767614 | evidence_only | [paraamr-793767614.md](paraamr-793767614.md) | [paraamr-793767614.yaml](paraamr-793767614.yaml) |
 | patientagentbench-1296717138 | evidence_only | [patientagentbench-1296717138.md](patientagentbench-1296717138.md) | [patientagentbench-1296717138.yaml](patientagentbench-1296717138.yaml) |

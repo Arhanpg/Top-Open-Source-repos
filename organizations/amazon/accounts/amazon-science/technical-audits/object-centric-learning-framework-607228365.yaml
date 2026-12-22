@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:27:01+00:00'
+evidence_fingerprint: 953406e1124185186eea84da928294d0a40439a71e732f8f8d18668ba83febb3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/object-centric-learning-framework
+  repository_id: 607228365
+  url: https://github.com/amazon-science/object-centric-learning-framework
+  description: null
+  default_branch: dependabot/pip/scripts/datasets/grpcio-1.54.3
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-13T14:59:46Z'
+  stars: 96
+  readme_url: https://github.com/amazon-science/object-centric-learning-framework/blob/dependabot/pip/scripts/datasets/grpcio-1.54.3/README.md
+  readme_path: README.md
+  readme_sha: a34892bfeadcfcdfd07c7957127b57283fb0d5c2
+  manifest_paths:
+  - pyproject.toml
+  - scripts/datasets/pyproject.toml
+  source_files_inspected:
+  - configs/__init__.py
+  - ocl/callbacks.py
+  repository_tree:
+    status: captured
+    sha: 40ab778ae4322c6d08e038a5525d0b004bb4d7bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OCLF (Object Centric Learning framework) is a framework designed to ease running experiments for object
+    centric learning research, yet is not limited to this use case. At its heart lies the idea that while code is
+    not typically composable many experiments in machine learning very similar with minor changes and only represent
+    minor changes.
+  why_used: OCLF (Object Centric Learning framework) is a framework designed to ease running experiments for object
+    centric learning research, yet is not limited to this use case. At its heart lies the idea that while code is
+    not typically composable many experiments in machine learning very similar with minor changes and only represent
+    minor changes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - botocore
+    - braceexpand
+    - clip
+    - decord
+    - einops
+    - ftfy
+    - gsutil
+    - hydra-core
+    - hydra-zen
+    - matplotlib
+    - motmetrics
+    - moviepy
+    - multi-object-datasets
+    - numpy
+    - pyamg
+    - pycocotools
+    - pytorch-lightning
+    - regex
+    - s3fs
+    - scikit-learn
+    - scipy
+    - tensorflow
+    - tensorflow-datasets
+    - timm
+    - torch
+    - torchdata
+    - torchmetrics
+    - torchtyping
+    - torchvision
+    - tqdm
+    - webdataset
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: configs/__init__.py,
+    ocl/__init__.py, ocl/callbacks.py, ocl/cli/__init__.py'
+  setup_and_usage:
+  - 'Quickstart - Development setup: Installing OCLF requires at least python3.8. Installation can be done using'
+  - 'Quickstart - Development setup: poetry. After installing'
+  - 'Quickstart - Development setup: poetry, check out the repo and setup a development environment:'
+  - 'Quickstart - Development setup: git clone https://github.com/amazon-science/object-centric-learning-framework.git'
+  - 'Quickstart - Development setup: cd object-centric-learning-framework'
+  - 'Quickstart - Development setup: This installs the ocl package and the cli scripts used for running'
+  - 'Quickstart - Development setup: experiments in a poetry managed virtual environment.'
+  - 'Quickstart - Development setup: Next we need to prepare a dataset. For this follow the steps below'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/object-centric-learning-framework/blob/dependabot/pip/scripts/datasets/grpcio-1.54.3/README.md
+  path: README.md
+  blob_sha: a34892bfeadcfcdfd07c7957127b57283fb0d5c2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8484ab9f0bb1854442b0df59c07003e10a999bb3
+  retrieved: true
+- type: manifest
+  path: scripts/datasets/pyproject.toml
+  blob_sha: d0d2950b37a226bd8e8aa4efadc7ce4de2b75d02
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 617778
+    Shell: 8929
+- type: Git tree
+  status: captured
+  sha: 40ab778ae4322c6d08e038a5525d0b004bb4d7bd
+  truncated: false
+- type: source_file
+  path: configs/__init__.py
+  blob_sha: 67795f766eac752e24d988b66cd36af637908ecc
+  retrieved: true
+- type: source_file
+  path: ocl/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: ocl/callbacks.py
+  blob_sha: 46f46291f0cc6eba4378e8c99804617cdf3aca09
+  retrieved: true
+- type: source_file
+  path: ocl/cli/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

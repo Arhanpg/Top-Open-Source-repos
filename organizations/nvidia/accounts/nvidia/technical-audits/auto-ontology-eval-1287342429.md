@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:43:39+00:00
+- Generated: 2026-12-22T09:30:45+00:00
 
 ## Project purpose
 
@@ -60,11 +60,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: aut
 ## Evidence and provenance
 
 - README: https://github.com/NVIDIA/auto-ontology-eval/blob/main/README.md
-- README SHA: 6973391e77a38e65f1fb986312341b97e8a3bee9
+- README SHA: 556a1e6415bd5622addf859b41532f551640eaf0
 - Manifests: pyproject.toml, docker/auto_ontology_agent/Dockerfile, resources_servers/auto_ontology_sql/requirements.txt, resources_servers/schema_only_sql/requirements.txt, responses_api_agents/auto_ontology_agent/requirements.txt
 - Sampled source files: auto_ontology_eval/bird_interact/server.py, main.py, resources_servers/auto_ontology_sql/app.py, resources_servers/schema_only_sql/app.py
 - Git tree state: captured
-- Evidence fingerprint: 20220f0f97ca548c597a7fbd8739998ffd82a1703c4f716a7933abd400a6ef53
+- Evidence fingerprint: e0e726ac5ea04ed0616c7aeddff66d71ab3bdb74abbd832d091bad43308fb87d
 
 ## Unverified / unknown
 

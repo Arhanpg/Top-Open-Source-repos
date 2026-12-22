@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:25:57+00:00
+- Generated: 2026-12-22T09:24:37+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: aerospike-bigtable-migration-tools/Dockerfile, aerospike-bigtable-migration-tools/pom.xml, kafka-connect-bigtable-sink/pom.xml, aerospike-bigtable-migration-tools/adapter/pom.xml, aerospike-bigtable-migration-tools/backup-loader-example/pom.xml, aerospike-bigtable-migration-tools/backup-loader/pom.xml
 - Sampled source files: kafka-connect-bigtable-sink/doc/performance/terraform/main.rs, aerospike-bigtable-migration-tools/adapter/src/main/java/com/google/cloud/aerospike/AerospikeRecord.java, aerospike-bigtable-migration-tools/adapter/src/main/java/com/google/cloud/aerospike/BigtableMutationBuilder.java, aerospike-bigtable-migration-tools/adapter/src/main/java/com/google/cloud/aerospike/RowBuilder.java
 - Git tree state: captured
-- Evidence fingerprint: 48eee902253f27a07cd66470179313df89fdd6ccf441dcdd9ba2fdeb06933a75
+- Evidence fingerprint: f87adb43c3d87d55d900aa9d73d0dfb6538a8e543bba2a9dd7610571d2824413
 
 ## Unverified / unknown
 

@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:35:49+00:00'
+evidence_fingerprint: 659e6af81abc5517b99b0b79d3e5eacb5b48d84bad68bb00fd1725a21402ed75
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/autocxx
+  repository_id: 287187657
+  url: https://github.com/google/autocxx
+  description: Tool for safe ergonomic Rust/C++ interop driven from existing C++ headers
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-15T20:13:49Z'
+  stars: 2563
+  readme_url: https://github.com/google/autocxx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11baaa84ada9df5cdb1e85090842e1edb005f669
+  manifest_paths:
+  - Cargo.toml
+  - demo/Cargo.toml
+  - engine/Cargo.toml
+  - integration-tests/Cargo.toml
+  - macro/Cargo.toml
+  - parser/Cargo.toml
+  source_files_inspected:
+  - demo/src/main.rs
+  - engine/src/conversion/analysis/fun/mod.rs
+  - engine/src/conversion/analysis/mod.rs
+  - engine/src/conversion/analysis/pod/mod.rs
+  repository_tree:
+    status: captured
+    sha: 9e4b52ffd27a57f85a61e3809cd018fd685d5db7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] Autocxx is no longer maintained by Google. If you rely on the project, you might want to consider
+    supporting an actively maintained fork, such as https://github.com/Choochmeque/autocxx.'
+  why_used: Tool for safe ergonomic Rust/C++ interop driven from existing C++ headers
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - CSS
+    - C++
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aquamarine
+    - autocxx
+    - autocxx-bindgen
+    - autocxx-build
+    - autocxx-engine
+    - autocxx-macro
+    - autocxx-parser
+    - cc
+    - cxx
+    - cxx-gen
+    - env_logger
+    - indexmap
+    - indoc
+    - itertools
+    - link-cplusplus
+    - log
+    - miette
+    - moveit
+    - once_cell
+    - prettyplease
+    - proc-macro-error
+    - proc-macro2
+    - quote
+    - regex
+    - regex_static
+    - rust_info
+    - rustversion
+    - serde
+    - serde_json
+    - static_assertions
+    - syn
+    - tempfile
+    - test-log
+    - thiserror
+    - trybuild
+    - version_check
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/src/main.rs,
+    engine/src/conversion/analysis/fun/mod.rs, engine/src/conversion/analysis/mod.rs, engine/src/conversion/analysis/pod/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/autocxx/blob/main/README.md
+  path: README.md
+  blob_sha: 11baaa84ada9df5cdb1e85090842e1edb005f669
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 88383b97a03c5fa295a92ca5b357c645429ba233
+  retrieved: true
+- type: manifest
+  path: demo/Cargo.toml
+  blob_sha: c6a74efe5399be14f7eb56f1b73d0a331a34e124
+  retrieved: true
+- type: manifest
+  path: engine/Cargo.toml
+  blob_sha: bde7cdc9553efe447489ed4159c9af93c6838434
+  retrieved: true
+- type: manifest
+  path: integration-tests/Cargo.toml
+  blob_sha: 228f023813b42f70b06fa467244fd6fa6a87a3f9
+  retrieved: true
+- type: manifest
+  path: macro/Cargo.toml
+  blob_sha: 20e47635d18c7c2ae16b85639082ed738abd3056
+  retrieved: true
+- type: manifest
+  path: parser/Cargo.toml
+  blob_sha: bd0a7289101e5471bd6bf7efd3dc95ff988c03f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1226619
+    Shell: 1922
+    CSS: 1683
+    C++: 1304
+    HTML: 164
+    JavaScript: 40
+- type: Git tree
+  status: captured
+  sha: 9e4b52ffd27a57f85a61e3809cd018fd685d5db7
+  truncated: false
+- type: source_file
+  path: demo/src/main.rs
+  blob_sha: 798f932452a482038561c768bd6bbfe89a190f6d
+  retrieved: true
+- type: source_file
+  path: engine/src/conversion/analysis/fun/mod.rs
+  blob_sha: 6ad07ef2c610a5b799e989295c74c2653240912e
+  retrieved: true
+- type: source_file
+  path: engine/src/conversion/analysis/mod.rs
+  blob_sha: 67462ef5d97b6df4fc8f9f2cbe5a2570a8eb843c
+  retrieved: true
+- type: source_file
+  path: engine/src/conversion/analysis/pod/mod.rs
+  blob_sha: 47baade936d07091b89bfb0f3b4007ecf847fbe3
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-10T13:17:55+00:00
+- Generated: 2026-12-22T09:21:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle.kts, build-plugin/build.gradle.kts, buildSrc/build.gradle.kts, cloud-plugin/build.gradle.kts, manualTest/build.gradle.kts, plugin-commons/build.gradle.kts
 - Sampled source files: cloud-plugin/src/integrationTest/groovy/mpern/sap/commerce/ccv2/validation/TestExtensionResolver.java, cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CCv2Extension.java, cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/CloudV2Plugin.java, cloud-plugin/src/main/java/mpern/sap/commerce/ccv2/model/Addon.java
 - Git tree state: captured
-- Evidence fingerprint: cd7581021037ac421a867e082fb0392a8af671036df05681e7ecef50a04e2ad3
+- Evidence fingerprint: 27f003536da63d9727bc5554478db75687b9042215a1fe39a01bcf2b0f6a70c5
 
 ## Unverified / unknown
 

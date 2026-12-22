@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:11:58+00:00
+- Generated: 2026-12-22T09:22:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, src/canaries/src/requirements.txt
 - Sampled source files: src/index.ts, src/alarmsandrules/AvailabilityAndLatencyAlarmsAndRules.ts, src/alarmsandrules/BaseOperationRegionalAlarmsAndRules.ts, src/alarmsandrules/BaseOperationZonalAlarmsAndRules.ts
 - Git tree state: captured
-- Evidence fingerprint: 53a8e3b0ede9831db2bd121df8176e226a5e4889c553d743e1a98878f7788d0d
+- Evidence fingerprint: 4bfd7d56093f646795ffd4a102f16b8e769e2afad1f176d3a5d499edc1d1e80c
 
 ## Unverified / unknown
 

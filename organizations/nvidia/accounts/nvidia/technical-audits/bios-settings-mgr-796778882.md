@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:51:07+00:00
+- Generated: 2026-12-22T09:35:17+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/main.cpp, src/boot_option.cpp, src/bootvalidflag.cpp, src/host_interface.cpp
 - Git tree state: captured
-- Evidence fingerprint: 6d2c50e21b89f08135007d8cbd8af22f251b47d68ef8951964a4e47cb0451c8b
+- Evidence fingerprint: 48e23e73e6eff3255c522de46f7a7dc23a207f8a204363be06b1161d033c6846
 
 ## Unverified / unknown
 

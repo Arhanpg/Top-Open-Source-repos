@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:40:52+00:00'
+evidence_fingerprint: 35b59c99982da36f6376a9556e2e577aaa7cabf0374b02704db7c82ec8d15517
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-notebooks
+  repository_id: 631061173
+  url: https://github.com/aws-samples/amazon-chime-sdk-notebooks
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-08T15:42:06Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-notebooks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 70b0673d8032927654d9b06b48df08191e5b5e06
+  manifest_paths: []
+  source_files_inspected:
+  - SummarizerDemo/send_to_transcribe.py
+  repository_tree:
+    status: captured
+    sha: 7d635f1aaed66e92e6796f1da3d9f1dc86826d1b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Chime SDK allows you to develop low-code solutions for real-time audio workloads.
+  why_used: Amazon Chime SDK allows you to develop low-code solutions for real-time audio workloads.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: SummarizerDemo/send_to_transcribe.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-notebooks/blob/main/README.md
+  path: README.md
+  blob_sha: 70b0673d8032927654d9b06b48df08191e5b5e06
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 49501
+    Python: 2419
+- type: Git tree
+  status: captured
+  sha: 7d635f1aaed66e92e6796f1da3d9f1dc86826d1b
+  truncated: false
+- type: source_file
+  path: SummarizerDemo/send_to_transcribe.py
+  blob_sha: aba73e36e3dba3ec4ae74ebcdea0ba49939d14f6
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:18:13+00:00
+- Generated: 2026-12-22T09:19:33+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ English | 简体中文
 
 ## Why this project is used
 
-A Vue3.x Mobile UI components lib for TDesign.
+A Vue3.x Mobile UI components lib for TDesign.（⚠️ 仓库已迁移至 https://github.com/Tencent/tdesign-vue-next ，请前往新仓库提交新功能与问题反馈。）
 
 ## Core features
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/action-sheet/index.ts, src/action-sheet/style/index.js, src/avatar/index.ts, src/avatar/style/index.js
 - Git tree state: captured
-- Evidence fingerprint: 7aacb9681fe29e73fb037252d3cdd7caf47eb47122d3e0ef2deaf8017c1e16f4
+- Evidence fingerprint: e0fff2b2c09d77c3369892986a073b946fd2b8e32315bb6c2e349f9be826c425
 
 ## Unverified / unknown
 

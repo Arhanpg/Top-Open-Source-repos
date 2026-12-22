@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:20:13+00:00'
+evidence_fingerprint: d7e9ebb59f58fe2acf4281d707e829e0aff2a4a5a72f21fe9476c844792ca7c7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-lex-lambda
+  repository_id: 478564315
+  url: https://github.com/aws-samples/amazon-chime-sdk-lex-lambda
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-24T16:25:05Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-lex-lambda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 873b4d250d45128cc0de47a32bf91a75d716865f
+  manifest_paths:
+  - package.json
+  - lambdas/call-and-bridge/package.json
+  - lambdas/call-lex-bot/package.json
+  - lambdas/call-me-back/package.json
+  - lambdas/call-play-recording/package.json
+  source_files_inspected:
+  - lambdas/call-and-bridge/src/index.ts
+  - lambdas/call-lex-bot/src/index.ts
+  - lambdas/call-me-back/src/index.ts
+  - lambdas/call-play-recording/src/index.ts
+  repository_tree:
+    status: captured
+    sha: f349b9b9424d936ec7c4c0e898f3ed3bc5016712
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple example of how to provision telephony resources (e.g. a real phone number) and easily
+    connect it to a chat bot that you can create with Amazon Lex.
+  why_used: This is a simple example of how to provision telephony resources (e.g. a real phone number) and easily
+    connect it to a chat bot that you can create with Amazon Lex.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/core'
+    - '@aws-sdk/client-chime'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-ssm'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-parameter-cache
+    - cdk-amazon-chime-resources
+    - constructs
+    - esbuild
+    - jest
+    - path
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambdas/call-and-bridge/src/index.ts,
+    lambdas/call-lex-bot/src/index.ts, lambdas/call-me-back/src/index.ts, lambdas/call-play-recording/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-lex-lambda/blob/main/README.md
+  path: README.md
+  blob_sha: 873b4d250d45128cc0de47a32bf91a75d716865f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 95ed53c43c31e2ed89e0053cfb1c09b3911d12a7
+  retrieved: true
+- type: manifest
+  path: lambdas/call-and-bridge/package.json
+  blob_sha: 1629005fac1a134249804c44be152b1adb09e8d0
+  retrieved: true
+- type: manifest
+  path: lambdas/call-lex-bot/package.json
+  blob_sha: fd0a87db0f6f769e67615dfa2ff22b61201d6880
+  retrieved: true
+- type: manifest
+  path: lambdas/call-me-back/package.json
+  blob_sha: fb7e5606e6dcbde5ef5f3c2dc2605018abc0b375
+  retrieved: true
+- type: manifest
+  path: lambdas/call-play-recording/package.json
+  blob_sha: 0f0eb8137d7aabfbb9e798dba78a75cb6ee64d93
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 54527
+    Shell: 6422
+    JavaScript: 5685
+- type: Git tree
+  status: captured
+  sha: f349b9b9424d936ec7c4c0e898f3ed3bc5016712
+  truncated: false
+- type: source_file
+  path: lambdas/call-and-bridge/src/index.ts
+  blob_sha: 1cf2527e3f9b7473381f00c096a6fe7596a90ff7
+  retrieved: true
+- type: source_file
+  path: lambdas/call-lex-bot/src/index.ts
+  blob_sha: 7117e080d42e0d3f699f36221a0088e65f504642
+  retrieved: true
+- type: source_file
+  path: lambdas/call-me-back/src/index.ts
+  blob_sha: 6330694b0f227547a8f01ef00ac298f0b84b693a
+  retrieved: true
+- type: source_file
+  path: lambdas/call-play-recording/src/index.ts
+  blob_sha: 668197756527f80b3fe04b58af3c55bad63b9180
+  retrieved: true

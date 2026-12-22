@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:25:01+00:00'
+evidence_fingerprint: d03d62ff3402570e199daa0850161658d605e4ec8094c38d0d21dcecad9074ed
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-media-streams
+  repository_id: 725473751
+  url: https://github.com/aws-samples/amazon-chime-sdk-media-streams
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-21T01:51:44Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-media-streams/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3a90210645747984997b292337cdfeb12507f28c
+  manifest_paths:
+  - package.json
+  - src/resources/kvsConsumer/Dockerfile
+  - src/resources/kvsConsumer/src/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/resources/callCountMetric/index.ts
+  - src/resources/createCalls/index.ts
+  - src/resources/eventBridge/index.ts
+  repository_tree:
+    status: captured
+    sha: fb6b40e38d9bf6a056e352046025908617227237
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '1. A call is placed to an Amazon Chime SDK SIP media application (SMA) number 2. The SMA handler creates
+    an Amazon Chime SDK meeting and stores the transactionId in the Dynamo DB table 3. The call is joined to the
+    Amazon Chime SDK meeting 4. Once the meeting has been created and joined, using EventBridge notifications, a
+    CreateMediaStreamPipelineCommand request is made to start KVS output from the Amazon Chime SDK meeting 5. The
+    Amazon Chime SDK meeting begins streaming the attendee''s audio to KVS 6. Once the KVS stream is established,
+    an EventBridge notification triggers the EventBridge Lambda which invokes the Fargate container 7. Within the
+    KVS Consumer 1. The KVS stream reads the MKV data from the KVS stream 2. This stream is passed through ffmpeg
+    to convert AAC to OPUS 3. The OPUS stream is sent to Amazon Transcribe for processing 8. When a non-Partial
+    Transcribe event is received, '
+  why_used: '1. A call is placed to an Amazon Chime SDK SIP media application (SMA) number 2. The SMA handler creates
+    an Amazon Chime SDK meeting and stores the transactionId in the Dynamo DB table 3. The call is joined to the
+    Amazon Chime SDK meeting 4. Once the meeting has been created and joined, using EventBridge notifications, a
+    CreateMediaStreamPipelineCommand request is made to start KVS output from the Amazon Chime SDK meeting 5. The
+    Amazon Chime SDK meeting begins streaming the attendee''s audio to KVS 6. Once the KVS stream is established,
+    an EventBridge notification triggers the EventBridge Lambda which invokes the Fargate container 7. Within the
+    KVS Consumer 1. The KVS stream reads the MKV data from the KVS stream 2. This stream is passed through ffmpeg
+    to convert AAC to OPUS 3. The OPUS stream is sent to Amazon Transcribe for processing 8. When a non-Partial
+    Transcribe event is received, '
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/client-chime-sdk-media-pipelines'
+    - '@aws-sdk/client-chime-sdk-meetings'
+    - '@aws-sdk/client-chime-sdk-voice'
+    - '@aws-sdk/client-cloudwatch'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-ecs'
+    - '@aws-sdk/client-kinesis-video'
+    - '@aws-sdk/client-kinesis-video-media'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-transcribe-streaming'
+    - '@types/aws-lambda'
+    - '@types/fluent-ffmpeg'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - axios
+    - cdk-amazon-chime-resources
+    - constructs
+    - dotenv
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - fastify
+    - fluent-ffmpeg
+    - fs-extra
+    - projen
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/resources/callCountMetric/index.ts,
+    src/resources/createCalls/index.ts, src/resources/eventBridge/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-media-streams/blob/main/README.md
+  path: README.md
+  blob_sha: 3a90210645747984997b292337cdfeb12507f28c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3f6838804388287a2e7219cf6d68971f410f5c12
+  retrieved: true
+- type: manifest
+  path: src/resources/kvsConsumer/Dockerfile
+  blob_sha: f68c27ebebe9961236793b2220d110bde6e0b7ce
+  retrieved: true
+- type: manifest
+  path: src/resources/kvsConsumer/src/package.json
+  blob_sha: 600d7e6f72507c720de12c7245422571ea0dc2c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 71848
+    Dockerfile: 226
+- type: Git tree
+  status: captured
+  sha: fb6b40e38d9bf6a056e352046025908617227237
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: da0e377b833916728a1c38aa9ac158deca8cf295
+  retrieved: true
+- type: source_file
+  path: src/resources/callCountMetric/index.ts
+  blob_sha: 3d6b1e19601016bd3026d08d0d941b18b9e83f86
+  retrieved: true
+- type: source_file
+  path: src/resources/createCalls/index.ts
+  blob_sha: c53cb9f81726c3e79b6f103db3a2532d1180a507
+  retrieved: true
+- type: source_file
+  path: src/resources/eventBridge/index.ts
+  blob_sha: b155db8f179ba28d4a6768e04e94b972032c9c7d
+  retrieved: true

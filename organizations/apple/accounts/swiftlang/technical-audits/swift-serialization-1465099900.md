@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:53:41+00:00
+- Generated: 2026-12-22T09:20:45+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Swift, JavaScript
+- Languages: Swift, C, JavaScript
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -39,7 +39,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ben
 
 - Getting Started: Add Swift Serialization as a dependency of your package:
 - Getting Started: url: "https://github.com/swiftlang/swift-serialization.git",
-- Getting Started: .upToNextMinor(from: "0.0.1")
+- Getting Started: .upToNextMinor(from: "0.1.0")
 - Getting Started: Then add the library to the target that needs it:
 - Getting Started: .product(name: "Serialization", package: "swift-serialization"),
 - Getting Started: .product(name: "SerializationJSON", package: "swift-serialization")
@@ -52,11 +52,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Ben
 ## Evidence and provenance
 
 - README: https://github.com/swiftlang/swift-serialization/blob/main/README.md
-- README SHA: 9469c5451dd53f2b067354b3c3ec9fd38c6031f4
+- README SHA: bd3df16f9479ebf622b52b5f9fb3e7cd337b93d9
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/JSON/Catalog.swift, Benchmarks/Benchmarks/JSON/CatalogCommon.swift, Benchmarks/Benchmarks/JSON/CoordinateFormat.swift, Benchmarks/Benchmarks/JSON/CoordinateFormatCommon.swift
 - Git tree state: captured
-- Evidence fingerprint: 13867c32011a5a3be180d5ea185f4e48f3f4b23ee0250c26648dde031e671c15
+- Evidence fingerprint: 8a7d5bf4aab2d9d2a2f740bfb5977c9205c13266d94f5708779891ffd317ad89
 
 ## Unverified / unknown
 

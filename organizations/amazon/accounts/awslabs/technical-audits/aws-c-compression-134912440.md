@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:46:43+00:00
+- Generated: 2026-12-22T09:27:25+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, tests/CMakeLists.txt, source/huffman_generator/CMakeLists.txt
 - Sampled source files: codebuild/common-posix.sh, format-check.py, include/aws/compression/compression.h, include/aws/compression/exports.h
 - Git tree state: captured
-- Evidence fingerprint: 51a33a0b7f6e89e0bc1ade321a67db807d16a4fa5b096801d9cd1dc418e5a33f
+- Evidence fingerprint: 0d51e0459e9009c1a2779a63ffcb529cb7933b49846175e1b866acdeeaf39ee9
 
 ## Unverified / unknown
 

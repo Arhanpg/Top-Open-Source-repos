@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:26:34+00:00
+- Generated: 2026-12-22T09:21:09+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: tools/video-analytics/package.json
 - Sampled source files: build_copilot_corpus.py, scripts/add_subscribe_button.js, scripts/build_report_metrics.js, scripts/build_report_ranking.py
 - Git tree state: captured
-- Evidence fingerprint: 133e0dded95bd62683a617156d585825d89860c9191e9a0db96ba122aac5d397
+- Evidence fingerprint: c4b11ca04b03a8e656f0036f8fa5682e805fac8de8451a81aa86eefd0616ded9
 
 ## Unverified / unknown
 

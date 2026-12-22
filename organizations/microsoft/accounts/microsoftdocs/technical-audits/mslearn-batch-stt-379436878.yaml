@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:21:17+00:00'
+evidence_fingerprint: 4adf21a330fec44cd5cbd6cdb15a9b8a5bc7a3a8344d36833e825214effdb1ab
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-batch-stt
+  repository_id: 379436878
+  url: https://github.com/MicrosoftDocs/mslearn-batch-stt
+  description: Introduction to Batch Transcripton
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-08T10:30:19Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-batch-stt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths: []
+  source_files_inspected:
+  - src/Clients/BatchClient.cs
+  - src/Clients/SpeechJsonContractResolver.cs
+  - src/Models/BatchTranscription/ArtifactKind.cs
+  - src/Models/BatchTranscription/CombinedResults.cs
+  repository_tree:
+    status: captured
+    sha: 05fb147efcc2b21c751f87a7097d26706d7dcf59
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Introduction to Batch Transcripton
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Clients/BatchClient.cs,
+    src/Clients/SpeechJsonContractResolver.cs, src/Models/BatchTranscription/ArtifactKind.cs, src/Models/BatchTranscription/CombinedResults.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-batch-stt/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 32252
+- type: Git tree
+  status: captured
+  sha: 05fb147efcc2b21c751f87a7097d26706d7dcf59
+  truncated: false
+- type: source_file
+  path: src/Clients/BatchClient.cs
+  blob_sha: 4e3c26593ab8b95e22bc44d00f5c20c4398f1215
+  retrieved: true
+- type: source_file
+  path: src/Clients/SpeechJsonContractResolver.cs
+  blob_sha: 32abdf112a13440e8899d282527ab87fb22a01e3
+  retrieved: true
+- type: source_file
+  path: src/Models/BatchTranscription/ArtifactKind.cs
+  blob_sha: a91a7f0ef7bf8ce98dd47ac71fb18f8a2d8fe4ad
+  retrieved: true
+- type: source_file
+  path: src/Models/BatchTranscription/CombinedResults.cs
+  blob_sha: 62ce678e3842857c39785fe10f91faa3f5bf4bcd
+  retrieved: true

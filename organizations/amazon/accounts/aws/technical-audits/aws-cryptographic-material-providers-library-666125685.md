@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:27:58+00:00
+- Generated: 2026-12-22T09:31:41+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: Makefile, AwsCryptographicMaterialProviders/Makefile, AwsCryptographyPrimitives/Makefile, ComAmazonawsDynamodb/Makefile, ComAmazonawsKms/Makefile, StandardLibrary/Makefile
 - Sampled source files: AwsCryptographicMaterialProviders/runtimes/rust/src/lib.rs, AwsCryptographyPrimitives/runtimes/rust/src/lib.rs, ComAmazonawsDynamodb/runtimes/rust/src/lib.rs, ComAmazonawsKms/runtimes/rust/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 457a0ba827e8d14cd1bbd650f66daf642afd3db68762dfb8d3655108d0ba0bf1
+- Evidence fingerprint: f4ed428da780652a356b179b5ba1f72c391fb848a3cb37bbbc5365b07967d636
 
 ## Unverified / unknown
 

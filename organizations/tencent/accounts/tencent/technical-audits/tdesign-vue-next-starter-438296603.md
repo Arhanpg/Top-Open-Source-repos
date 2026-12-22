@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:29:25+00:00
+- Generated: 2026-12-22T09:31:09+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, .cnb/Dockerfile
 - Sampled source files: src/constants/index.ts, src/hooks/index.ts, src/locales/index.ts, src/pages/dashboard/base/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 020434397e9b019ccb758c48ba63ccacb28cb0ceba211452b6382b2d8f77713b
+- Evidence fingerprint: 5d740d66b63a322aeeeeb995965becb77ecb99be10df3a5ba35e776b1a8d83e9
 
 ## Unverified / unknown
 

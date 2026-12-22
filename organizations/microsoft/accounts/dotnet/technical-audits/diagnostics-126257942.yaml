@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T08:44:54+00:00'
-evidence_fingerprint: 93fe3a5998cf987966f8bcbc3e3d37636883224ab6fb88fd0bd113aa26621277
+generated_at: '2026-12-22T09:21:01+00:00'
+evidence_fingerprint: 1e6d6507d794d7ce57f341f74069c92fadd365801fafb80711c3414a2b8c101f
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T08:05:08Z'
+  pushed_at: '2026-12-19T08:03:45Z'
   stars: 1335
   readme_url: https://github.com/dotnet/diagnostics/blob/main/README.md
   readme_path: README.md
-  readme_sha: b27cb6a2a6688bf86e35e3cc677f560a15d4d686
+  readme_sha: 1fbd5a4d2accd52599d00f716d21c533cbd9c1ed
   manifest_paths:
   - CMakeLists.txt
   - .devcontainer/Dockerfile
@@ -33,7 +33,7 @@ repository_metadata:
   - eng/release/DiagnosticsReleaseTool/Core/FileMapping.cs
   repository_tree:
     status: captured
-    sha: d91ffb4caab331395f0bfc9473c94b7b4e1f303d
+    sha: 64c1bcae45a8483111f28bb191b178ab848fb074
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,8 +49,8 @@ analysis:
     - Shell
     - PowerShell
     - Assembly
-    - Python
     - Batchfile
+    - Python
     - PHP
     - Pawn
     - Dockerfile
@@ -75,7 +75,7 @@ evidence_sources:
 - type: README
   url: https://github.com/dotnet/diagnostics/blob/main/README.md
   path: README.md
-  blob_sha: b27cb6a2a6688bf86e35e3cc677f560a15d4d686
+  blob_sha: 1fbd5a4d2accd52599d00f716d21c533cbd9c1ed
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
@@ -103,21 +103,21 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C++: 22668904
-    C#: 10613416
-    C: 4105444
-    CMake: 460351
-    Shell: 249830
-    PowerShell: 230789
+    C++: 21343771
+    C#: 10490370
+    C: 4089387
+    CMake: 447762
+    Shell: 256520
+    PowerShell: 232104
     Assembly: 200806
-    Python: 80673
-    Batchfile: 53855
+    Batchfile: 55307
+    Python: 18796
     PHP: 3380
     Pawn: 2645
     Dockerfile: 658
 - type: Git tree
   status: captured
-  sha: d91ffb4caab331395f0bfc9473c94b7b4e1f303d
+  sha: 64c1bcae45a8483111f28bb191b178ab848fb074
   truncated: false
 - type: source_file
   path: documentation/tutorial/src/triggerdump/CounterPayload.cs

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:38:05+00:00'
+evidence_fingerprint: fa7ea3787144cace45913544bc3d60927ec87c1ba803d4527041a656572b1580
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/autofdo
+  repository_id: 18347398
+  url: https://github.com/google/autofdo
+  description: AutoFDO
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-30T17:17:12Z'
+  stars: 628
+  readme_url: https://github.com/google/autofdo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 089c35cb09c96e6c140542c493df2988ddca28cc
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - addr2cu.cc
+  - addr2cu.h
+  - addr2cu_test.cc
+  - addr2line.cc
+  repository_tree:
+    status: captured
+    sha: 3662225b7cea1ed56e812dd938624f66d2d48b8e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AutoFDO tools can be built on Ubuntu 20.04, 22.04 or CentOS 9, choose 1a or 1b to install prerequisites.
+  why_used: AutoFDO
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: addr2cu.cc, addr2cu.h,
+    addr2cu_test.cc, addr2line.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/autofdo/blob/master/README.md
+  path: README.md
+  blob_sha: 089c35cb09c96e6c140542c493df2988ddca28cc
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1a78a3c67f1238e280370653949069d0b65c462e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1354304
+    CMake: 29715
+    C: 8067
+    Shell: 6842
+- type: Git tree
+  status: captured
+  sha: 3662225b7cea1ed56e812dd938624f66d2d48b8e
+  truncated: false
+- type: source_file
+  path: addr2cu.cc
+  blob_sha: d314003e6f94c9243f9781120883285170ff2c1e
+  retrieved: true
+- type: source_file
+  path: addr2cu.h
+  blob_sha: 426e7dfffa9f3ff04eb6b00b470c708f2ab83588
+  retrieved: true
+- type: source_file
+  path: addr2cu_test.cc
+  blob_sha: 12fc14bf3cddf1f456c63c56efdf236c568a99d2
+  retrieved: true
+- type: source_file
+  path: addr2line.cc
+  blob_sha: af9fba12b755cbbdf3b933bdad09732b49bd54e5
+  retrieved: true

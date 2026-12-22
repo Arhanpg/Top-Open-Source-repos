@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:04:54+00:00
+- Generated: 2026-12-22T09:23:01+00:00
 
 ## Project purpose
 
@@ -46,11 +46,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/apple/swift-nio-imap/blob/main/README.md
-- README SHA: 991c2dc0520e4d7af82f9d14ed2daed6acaee5de
+- README SHA: e08d294740ce4b488a7ba48d9e2a29ec810c9b1a
 - Manifests: none
 - Sampled source files: dev/process_grammar.sh, Package.swift, Sources/IMAPCommands/AppendWriter.swift, Sources/IMAPCommands/CommandStreamPartQueue.swift
 - Git tree state: captured
-- Evidence fingerprint: b497693e4044a9d64be8a0a356e33b3f25c72b240674fc5a6fae562bdb910d9a
+- Evidence fingerprint: d6def0a23c815bf0974ccf624d1753c768d4b3e1a1aeb55bed63a5e12e89f044
 
 ## Unverified / unknown
 

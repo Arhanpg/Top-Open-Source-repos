@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:35:04+00:00
+- Generated: 2026-12-22T09:35:01+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: package.json, test/performanceTests/package.json, test/backCompatibility/node10Types/package.json, test/backCompatibility/oldTSC/package.json, test/functionalTests/runner/package.json, test/functionalTests/testApp/package.json
 - Sampled source files: src/declarations/contracts/index.ts, src/declarations/contracts/telemetryTypes/index.ts, src/index.ts, src/shared/util/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 2e63be36b9746bf6aa0055ccd3dcd59a3914448eb3765a46344109cec302a46c
+- Evidence fingerprint: 1eeda924a6f08af8957ed8227a94fdb742921221af0fa6ceb968a2446d98e2e9
 
 ## Unverified / unknown
 

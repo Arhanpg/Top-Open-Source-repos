@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T01:55:42+00:00
+- Generated: 2026-12-22T09:16:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/libraries/Authentication/Authentication.EntraAuthSidecar/AssemblyInfo.cs, src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheck.cs, src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarHealthCheckBuilderExtensions.cs, src/libraries/Authentication/Authentication.EntraAuthSidecar/HealthChecks/SidecarStartupHealthCheck.cs
 - Git tree state: captured
-- Evidence fingerprint: 555eb69cfeb274f06de948782d69684ad70795265d2833900d80d625253cecdd
+- Evidence fingerprint: ac28cd3c8a8d04cc09873bc9fac3a6479c9f9328c9348f3b1e8247725095b2b9
 
 ## Unverified / unknown
 

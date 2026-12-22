@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-12T17:24:49+00:00
+- Generated: 2026-12-22T09:18:12+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: dev/vendor-zlib.sh, Package.swift, Sources/CNIOExtrasZlib/adler32.c, Sources/CNIOExtrasZlib/crc32.c
 - Git tree state: captured
-- Evidence fingerprint: 952bfb7acf7ab07d908ec40bc1eb07147c9821f5f28f9788b064467c3c629787
+- Evidence fingerprint: 1682c5db3171fe66205d444c7b2fd4c16bdc7123661f3cb6249272afdb57cfd1
 
 ## Unverified / unknown
 

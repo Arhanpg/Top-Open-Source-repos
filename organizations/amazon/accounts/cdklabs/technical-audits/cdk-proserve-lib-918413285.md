@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:25:54+00:00
+- Generated: 2026-12-22T09:38:53+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, examples/typescript/aos-provision-and-flow/package.json, examples/typescript/ec2-linux-stig-image-pipeline/package.json, examples/typescript/egress-network-firewall/package.json
 - Sampled source files: src/aspects/apply-removal-policy/index.ts, src/aspects/create-lambda-log-group/index.ts, src/aspects/ec2-automated-shutdown/handler/index.ts, src/aspects/ec2-automated-shutdown/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 408bbdb32d616ba251aadfaa83013539c94d3f50e20fdd00007785434f0aacdd
+- Evidence fingerprint: b323c7978de42ac9d5503fc2f2131b156402cc04d7ab7cca1ccf7eb0bac664a7
 
 ## Unverified / unknown
 

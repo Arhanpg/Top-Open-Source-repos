@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:19:57+00:00'
+evidence_fingerprint: ac80a12dc712559d43ed4929229326da0f61ce8a51fbb035efdeea4fc9d37080
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/nlu-slot-constraints
+  repository_id: 358328791
+  url: https://github.com/amazon-science/nlu-slot-constraints
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:29:05Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/nlu-slot-constraints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f38b5670ee73460e20bf1528e87e3f82671232e2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - data/vocab_process.py
+  - entity_linking.py
+  - generate_result_table.py
+  repository_tree:
+    status: captured
+    sha: fe758fb5889bb6183ffd755121df3ad71b7c520f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In goal-oriented dialogue systems, users provide information through slot values to achieve specific
+    goals. Practically, some combinations of slot values can be invalid according to external knowledge, i.e., **slot
+    constraints**. For example, a combination of "cheese pizza" (a menu item) and "oreo cookies" (a topping) from
+    an input utterance "Can I order a cheese pizza with oreo cookies on top?" exemplifies such invalid combinations
+    according to the menu of a restaurant business.
+  why_used: In goal-oriented dialogue systems, users provide information through slot values to achieve specific
+    goals. Practically, some combinations of slot values can be invalid according to external knowledge, i.e., **slot
+    constraints**. For example, a combination of "cheese pizza" (a menu item) and "oreo cookies" (a topping) from
+    an input utterance "Can I order a cheese pizza with oreo cookies on top?" exemplifies such invalid combinations
+    according to the menu of a restaurant business.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - editdistance
+    - hydra-core
+    - pandas
+    - pytorch-crf
+    - scikit-learn
+    - seqeval
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, data/vocab_process.py,
+    entity_linking.py, generate_result_table.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/nlu-slot-constraints/blob/main/README.md
+  path: README.md
+  blob_sha: f38b5670ee73460e20bf1528e87e3f82671232e2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ac4fa9d0e1bed3bf23b7600075849426bb892386
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 47255
+    Shell: 3081
+- type: Git tree
+  status: captured
+  sha: fe758fb5889bb6183ffd755121df3ad71b7c520f
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 7daf32665730cdc566263b64b93f162bfae4567a
+  retrieved: true
+- type: source_file
+  path: data/vocab_process.py
+  blob_sha: 3ef7e0318edc6a02e362a7e5dc5a9469eeba359f
+  retrieved: true
+- type: source_file
+  path: entity_linking.py
+  blob_sha: 55a18b19d816fdaf6309be22f8ae1e0cdaa4325a
+  retrieved: true
+- type: source_file
+  path: generate_result_table.py
+  blob_sha: 85909435c6e243b8f13557db318b23fedec0cc8b
+  retrieved: true

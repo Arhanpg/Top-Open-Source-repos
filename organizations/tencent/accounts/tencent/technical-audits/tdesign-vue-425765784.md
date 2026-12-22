@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:25:41+00:00
+- Generated: 2026-12-22T09:26:37+00:00
 
 ## Project purpose
 
@@ -65,7 +65,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, site/package.json
 - Sampled source files: src/affix/index.ts, src/affix/style/index.js, src/alert/index.ts, src/alert/style/index.js
 - Git tree state: captured
-- Evidence fingerprint: b470d4863015e5b60358db95b0c2e9a7a0511c3b689c5ee96ef757acc73e2054
+- Evidence fingerprint: 956edd678b42cba06c351d6ef35d31df0573ca71975044f9aec17e4ac3ede803
 
 ## Unverified / unknown
 

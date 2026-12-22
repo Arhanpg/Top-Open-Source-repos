@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:26:10+00:00
+- Generated: 2026-12-22T09:36:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/TSCBasic/CMakeLists.txt, Sources/TSCclibc/CMakeLists.txt, Sources/TSCLibc/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/TSCBasic/Await.swift, Sources/TSCBasic/ByteString.swift, Sources/TSCBasic/Closable.swift
 - Git tree state: captured
-- Evidence fingerprint: 4aa72e5f0e4036f82ebc5d232afbe6be2a066f4269272559be495c6e35282ec5
+- Evidence fingerprint: f0113863bee0224734e9ddfd8eb71e650bd24ab3b6d52958bb357d269d018984
 
 ## Unverified / unknown
 

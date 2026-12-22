@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:47:26+00:00
+- Generated: 2026-12-22T09:41:17+00:00
 
 ## Project purpose
 
@@ -74,7 +74,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Makefile, Sources/CMakeLists.txt, Performance/runners/CMakeLists.txt, Sources/protoc-gen-swift/CMakeLists.txt, Sources/SwiftProtobuf/CMakeLists.txt
 - Sampled source files: Sources/protobuf/abseil/absl/time/internal/cctz/src/cctz_benchmark.cc, Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_detail.cc, Sources/protobuf/abseil/absl/time/internal/cctz/src/civil_time_test.cc, Sources/protobuf/abseil/absl/time/internal/cctz/src/test_time_zone_names.cc
 - Git tree state: captured
-- Evidence fingerprint: d9893a3439696159ae1c53b6cf10019abfcd14ec4fd5db9e2a7c6de028897205
+- Evidence fingerprint: 5a96c2e335733a9e987ec72c64220c1147818f7cc878fbe5f6e2b50241e630fd
 
 ## Unverified / unknown
 

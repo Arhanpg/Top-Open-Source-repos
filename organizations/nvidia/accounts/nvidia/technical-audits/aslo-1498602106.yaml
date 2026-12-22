@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:21:25+00:00'
+evidence_fingerprint: 058f763eac5bb5726401a0be25d186437b58964c38ebb2e3009b1a8b263b5943
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/aslo
+  repository_id: 1498602106
+  url: https://github.com/NVIDIA/aslo
+  description: 'Agentic System Level Optimizer: AI agents that iteratively optimize CPU/GPU software, profiling
+    and benchmarking each candidate in containers.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T15:57:10Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/aslo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08657afa78ca6b2b2cc4305bcab347a62425368a
+  manifest_paths:
+  - post_processing/Dockerfile
+  - external/agent_wrappers/pyproject.toml
+  source_files_inspected:
+  - config.py
+  - external/agent_wrappers/agent_wrappers/__init__.py
+  - external/agent_wrappers/agent_wrappers/auth.py
+  - external/agent_wrappers/agent_wrappers/backend_specs.py
+  repository_tree:
+    status: captured
+    sha: 8bb7544a822ca7085d5d237d3faa51545c04703e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **ASLO 0.2 is a research preview and the initial release of the tool under > the Apache 2.0 license.**
+    It is still evolving: > > - The config format, task layout and command lines may change between > versions.
+    > - It has been validated on a limited set of Ubuntu-based platforms. > - Results vary with the model, the task
+    and the run.'
+  why_used: 'Agentic System Level Optimizer: AI agents that iteratively optimize CPU/GPU software, profiling and
+    benchmarking each candidate in containers.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - Shell
+    - Dockerfile
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config.py, external/agent_wrappers/agent_wrappers/__init__.py,
+    external/agent_wrappers/agent_wrappers/auth.py, external/agent_wrappers/agent_wrappers/backend_specs.py'
+  setup_and_usage:
+  - 'Quick start: > **GPU profiling:** ASLO starts its containers without Docker''s'
+  - 'Quick start: > --privileged flag. For Nsight Compute (ncu) to work in them, run'
+  - 'Quick start: > sudo external/agent_wrappers/scripts/enable-gpu-profiling.sh once on the'
+  - 'Quick start: > host, then reload the NVIDIA driver or reboot. The orchestrator prints a'
+  - 'Quick start: > warning at startup when a GPU task runs on a host that still needs this. See'
+  - 'Quick start: > Security for what an agent can do in its container.'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - **Do not file public issues for security reports.**'
+  - 'Security: **Container privileges.** By default, ASLO starts every agent container'
+  - 'Security: without Docker''s --privileged flag. So that the CPU and GPU profilers work,'
+  - 'Security: each container gets the PERFMON capability and the agent user gets'
+  - 'Security: passwordless sudo. On a host with the agent-bwrap AppArmor profile, a Codex'
+  - 'Security: container also runs with Docker''s seccomp filter off and without Docker''s'
+  - 'Security: default AppArmor confinement, which Codex''s own sandbox needs. These containers'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/aslo/blob/main/README.md
+  path: README.md
+  blob_sha: 08657afa78ca6b2b2cc4305bcab347a62425368a
+  retrieved: true
+- type: manifest
+  path: post_processing/Dockerfile
+  blob_sha: 8639063c427e215521468ca49ad0d6b82c3b4ec4
+  retrieved: true
+- type: manifest
+  path: external/agent_wrappers/pyproject.toml
+  blob_sha: 0ac8eea6c1053156fcbc3093c2ced78e7299c1d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 508555
+    Cuda: 33158
+    Shell: 7918
+    Dockerfile: 3050
+    C++: 2490
+- type: Git tree
+  status: captured
+  sha: 8bb7544a822ca7085d5d237d3faa51545c04703e
+  truncated: false
+- type: source_file
+  path: config.py
+  blob_sha: 2010b075c7256670e9dcac1e8a91b2ad78cfc847
+  retrieved: true
+- type: source_file
+  path: external/agent_wrappers/agent_wrappers/__init__.py
+  blob_sha: ad096404b044299cb07e229ac8bb74b5ea99ed8f
+  retrieved: true
+- type: source_file
+  path: external/agent_wrappers/agent_wrappers/auth.py
+  blob_sha: e55c8e02be07018b184535737a104c75100b0588
+  retrieved: true
+- type: source_file
+  path: external/agent_wrappers/agent_wrappers/backend_specs.py
+  blob_sha: 9b0f232273e1b9140ae0f54c52dcabba695cebfc
+  retrieved: true

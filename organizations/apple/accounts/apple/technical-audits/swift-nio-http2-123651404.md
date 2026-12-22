@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:59:22+00:00
+- Generated: 2026-12-22T09:20:37+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/NIOHPACKBenchmarks/HPACKBenchmarks.swift, Benchmarks/Package.swift, FuzzTesting/do_build.sh, FuzzTesting/Package.swift
 - Git tree state: captured
-- Evidence fingerprint: d145ed39a2c151e886c42d1942210a0401c9aaed4ee4374d9f363dc241075e7f
+- Evidence fingerprint: 34c865c90590193fcc28e59345e35ff81b805ee062b883afbe74b3ff288657ba
 
 ## Unverified / unknown
 

@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-19T23:32:25+00:00'
-evidence_fingerprint: 0d172c812764f7f52443a9339c84a3fab35440e6847d4157b464e35a38029871
+generated_at: '2026-12-22T09:39:33+00:00'
+evidence_fingerprint: 704498407f1ea307c1bb76e0db88aed3fca231e238d64f5745b4e0a37a5ea9a2
 repository_metadata:
   company: Microsoft
   account: microsoft
@@ -14,21 +14,21 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-07T16:13:50Z'
-  stars: 265
+  pushed_at: '2026-12-19T02:31:24Z'
+  stars: 266
   readme_url: https://github.com/microsoft/AutoSaddler/blob/main/README.md
   readme_path: README.md
-  readme_sha: 8b8303cd0c452fd8fd8e646492c955784cc496c8
+  readme_sha: 1408df2d0d2a8303782d782570c36203fed3875f
   manifest_paths:
   - pyproject.toml
   source_files_inspected:
   - src/autosaddler/v1/adapters/meta_are_adapter/__main__.py
   - src/autosaddler/v1/proposer/autosaddler/cli.py
   - src/autosaddler/v2/cli.py
-  - src/autosaddler/__init__.py
+  - src/autosaddler/v3/cli.py
   repository_tree:
     status: captured
-    sha: d16f90ee5082bb746f7f8959bb2954d81841873f
+    sha: dda56ddc6c3b36a29f43e6e873b954917b57748e
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -88,7 +88,7 @@ analysis:
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py,
-    src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/__init__.py'
+    src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/v3/cli.py'
   setup_and_usage:
   - '🛠️ Installation: AutoSaddler requires Python 3.12-3.14, uv, and Git.'
   - '🛠️ Installation: git clone https://github.com/microsoft/AutoSaddler.git'
@@ -108,11 +108,11 @@ evidence_sources:
 - type: README
   url: https://github.com/microsoft/AutoSaddler/blob/main/README.md
   path: README.md
-  blob_sha: 8b8303cd0c452fd8fd8e646492c955784cc496c8
+  blob_sha: 1408df2d0d2a8303782d782570c36203fed3875f
   retrieved: true
 - type: manifest
   path: pyproject.toml
-  blob_sha: c4089ed82123c6b0a5c1991be84e0023f8c0136e
+  blob_sha: db2b8c1121e9fdb63add03d1d27094e12dd7d15b
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -120,7 +120,7 @@ evidence_sources:
     Shell: 13259
 - type: Git tree
   status: captured
-  sha: d16f90ee5082bb746f7f8959bb2954d81841873f
+  sha: dda56ddc6c3b36a29f43e6e873b954917b57748e
   truncated: false
 - type: source_file
   path: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py
@@ -135,6 +135,6 @@ evidence_sources:
   blob_sha: e7675708cf655fddb0dbe4db47cc03ddbdd5aa22
   retrieved: true
 - type: source_file
-  path: src/autosaddler/__init__.py
-  blob_sha: 5e0a238d69b291c085a0336b5fe03e97e63bc24b
+  path: src/autosaddler/v3/cli.py
+  blob_sha: 45101e33c5b7089f3ba64b57688dd00471a4821f
   retrieved: true

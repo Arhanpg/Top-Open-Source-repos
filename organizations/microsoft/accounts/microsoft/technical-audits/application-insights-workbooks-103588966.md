@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:24:49+00:00
+- Generated: 2026-12-22T09:25:57+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, scripts/package.json
 - Sampled source files: scripts/src/AnalyzeTemplates.ts, scripts/src/BestPracticesAnalyzer.ts, scripts/src/Interfaces.ts, scripts/src/JsonPath.ts
 - Git tree state: captured
-- Evidence fingerprint: 3966bcffb80daceef9cc1af41aba46ba8be6d2ed9a20d493698549b5db904adb
+- Evidence fingerprint: a1e819c0e3292ad99a74014cb0cd9dcfa934d98953dc316bc1663810be2b8fbc
 
 ## Unverified / unknown
 

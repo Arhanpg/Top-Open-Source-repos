@@ -1,0 +1,182 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:38:37+00:00'
+evidence_fingerprint: bddd5fa1ac7dd5317e3dd4a94293edc57c6e59d0064f4f4c5d4aaaac621d46d4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-multi-meeting-management
+  repository_id: 408883858
+  url: https://github.com/aws-samples/amazon-chime-sdk-multi-meeting-management
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-29T23:25:47Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-multi-meeting-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 22e6cd7bc1a4e71ece9e3787740e42af7ac1f457
+  manifest_paths:
+  - package.json
+  - front-end-resources/react-meeting/package.json
+  - back-end-resources/lambda-layer/nodejs/node_modules/package.json
+  source_files_inspected:
+  - front-end-resources/react-meeting/src/constants/index.ts
+  - front-end-resources/react-meeting/src/types/index.ts
+  - index.ts
+  - back-end-resources/src/attendee.js
+  repository_tree:
+    status: captured
+    sha: 639d52e1e2dc377f7bb3d6f1fd86ebb61c2f2dd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample allows you to deploy a serverless website for hosting multiple meetings. You can sign up
+    and create users with admin or attendee level privileges. Admins can schedule new meetings, while attendees
+    can only join. Meetings are presented on a home page during their scheduled time.
+  why_used: This sample allows you to deploy a serverless website for hosting multiple meetings. You can sign up
+    and create users with admin or attendee level privileges. Admins can schedule new meetings, while attendees
+    can only join. Meetings are presented on a home page during their scheduled time.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-cdk/aws-apigateway'
+    - '@aws-cdk/aws-certificatemanager'
+    - '@aws-cdk/aws-cloudfront'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-route53'
+    - '@aws-cdk/aws-route53-targets'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-s3-deployment'
+    - '@aws-cdk/core'
+    - '@babel/core'
+    - '@babel/plugin-transform-regenerator'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@babel/runtime'
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/react-fontawesome'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@reach/menu-button'
+    - '@storybook/addon-knobs'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/material-ui'
+    - '@types/node'
+    - '@types/react-redux'
+    - '@types/react-router-dom'
+    - '@types/styled-system'
+    - '@types/throttle-debounce'
+    - amazon-chime-sdk-component-library-react
+    - amazon-chime-sdk-js
+    - aws-amplify
+    - concurrently
+    - css-loader
+    - customize-cra
+    - eslint-config-airbnb
+    - eslint-config-prettier
+    - eslint-config-wesbos
+    - eslint-plugin-html
+    - eslint-plugin-import
+    - eslint-plugin-jsx-a11y
+    - eslint-plugin-prettier
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    - formik
+    - html-webpack-inline-source-plugin
+    - html-webpack-plugin
+    - prettier
+    - react
+    - react-app-rewired
+    - react-dom
+    - react-fontawesome
+    - react-router-dom
+    - react-scripts
+    - react-select
+    - regenerator-runtime
+    - resize-observer-polyfill
+    - style-loader
+    - styled-components
+    - styled-components-ts
+    - styled-system
+    - terser-webpack-plugin
+    - ts-loader
+    - typescript
+    - web-vitals
+    - yup
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: front-end-resources/react-meeting/src/constants/index.ts,
+    front-end-resources/react-meeting/src/types/index.ts, index.ts, back-end-resources/src/attendee.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-multi-meeting-management/blob/main/README.md
+  path: README.md
+  blob_sha: 22e6cd7bc1a4e71ece9e3787740e42af7ac1f457
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5493e364db0f61be09a8f04a0b441893deb1e4db
+  retrieved: true
+- type: manifest
+  path: front-end-resources/react-meeting/package.json
+  blob_sha: b02e19374976f82d1a4f61ab124cea3f1007781b
+  retrieved: true
+- type: manifest
+  path: back-end-resources/lambda-layer/nodejs/node_modules/package.json
+  blob_sha: c40870c6f1b443fab3e999ef1af3cc0fdf25c898
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 118666
+    JavaScript: 12967
+    Shell: 2058
+    HTML: 377
+    CSS: 308
+- type: Git tree
+  status: captured
+  sha: 639d52e1e2dc377f7bb3d6f1fd86ebb61c2f2dd2
+  truncated: false
+- type: source_file
+  path: front-end-resources/react-meeting/src/constants/index.ts
+  blob_sha: 1e9dc7f0905be4ae453ee2ebe1b171ce7fa79326
+  retrieved: true
+- type: source_file
+  path: front-end-resources/react-meeting/src/types/index.ts
+  blob_sha: 3391468c71875eef932dc8cf6d95325cac1443bb
+  retrieved: true
+- type: source_file
+  path: index.ts
+  blob_sha: 27245269d8aa32aae383275480191bf826e4f2b5
+  retrieved: true
+- type: source_file
+  path: back-end-resources/src/attendee.js
+  blob_sha: 72401d0262f39e567efa15dbd1b09b056bc6a08d
+  retrieved: true

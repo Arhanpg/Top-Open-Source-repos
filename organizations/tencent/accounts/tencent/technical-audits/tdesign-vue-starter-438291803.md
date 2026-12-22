@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:31:17+00:00
+- Generated: 2026-12-22T09:33:25+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/constants/index.ts, src/pages/dashboard/base/index.ts, src/pages/dashboard/detail/index.ts, src/pages/detail/deploy/index.ts
 - Git tree state: captured
-- Evidence fingerprint: fe27fa91cda8df443bf8ab59d49cba9404c1d6a11536214b4b923a26fd6cdb36
+- Evidence fingerprint: 1a46674aec05eeb21338dc821fc5daaa37a012095337a26adc894812f6c8892f
 
 ## Unverified / unknown
 

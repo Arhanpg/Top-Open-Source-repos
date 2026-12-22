@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:31:33+00:00'
+evidence_fingerprint: 48a66cfa075fbfe7f2b1bbb04692dc8fa10b0fd91b61e612bb72d54871f282d8
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/object-centric-vol
+  repository_id: 747229375
+  url: https://github.com/amazon-science/object-centric-vol
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-03T21:22:50Z'
+  stars: 13
+  readme_url: https://github.com/amazon-science/object-centric-vol/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 53b1fe2d740929bb3e17f8431fd23be4c68583be
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - data/__init__.py
+  - data/resize_imagenet_VID.sh
+  - data/resize_short_bar_resize_patch.py
+  - data/vid_dataset_eval.py
+  repository_tree:
+    status: captured
+    sha: a102a7cb5165ac88636d10f4e86047ba5a8091c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Unsupervised Open-Vocabulary Object Localization in Videos** > Ke Fan\*, Zechen Bai\*, Tianjun Xiao,
+    Dominik Zietlow, Max Horn, Zixu Zhao, Carl-Johann Simon-Gabriel, Mike Zheng Shou, Francesco Locatello, Bernt
+    Schiele, Thomas Brox, Zheng Zhang†, Yanwei Fu†, Tong He'
+  why_used: '> **Unsupervised Open-Vocabulary Object Localization in Videos** > Ke Fan\*, Zechen Bai\*, Tianjun
+    Xiao, Dominik Zietlow, Max Horn, Zixu Zhao, Carl-Johann Simon-Gabriel, Mike Zheng Shou, Francesco Locatello,
+    Bernt Schiele, Thomas Brox, Zheng Zhang†, Yanwei Fu†, Tong He'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - decord
+    - einops
+    - ftfy
+    - matplotlib
+    - numpy
+    - opencv-python
+    - regex
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - tensorboard
+    - tensorboardX
+    - timm
+    - torchmetrics
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/__init__.py,
+    data/resize_imagenet_VID.sh, data/resize_short_bar_resize_patch.py, data/vid_dataset_eval.py'
+  setup_and_usage:
+  - 'Installation: This codebase is tested under PyTorch 1.11.0. You can config your PyTorch according to your machine
+    and CUDA.'
+  - 'Installation: git clone git@github.com:amazon-science/object-centric-vol.git'
+  - 'Installation: cd object-centric-vol'
+  - 'Installation: conda create --name OV-VOL -y python=3.9'
+  - 'Installation: source activate OV-VOL'
+  - 'Installation: conda install ipython pip'
+  - 'Installation: conda install pytorch=1.11.0 torchvision cudatoolkit=10.0 -c pytorch'
+  - 'Installation: pip install -r requirements.txt'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/object-centric-vol/blob/main/README.md
+  path: README.md
+  blob_sha: 53b1fe2d740929bb3e17f8431fd23be4c68583be
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 138ca1e59cc59ab0befec0d2c1c69f19883fbb96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 250462
+    Shell: 2077
+- type: Git tree
+  status: captured
+  sha: a102a7cb5165ac88636d10f4e86047ba5a8091c5
+  truncated: false
+- type: source_file
+  path: data/__init__.py
+  blob_sha: f487344ae2cf0449a76544f508470a1f292e6023
+  retrieved: true
+- type: source_file
+  path: data/resize_imagenet_VID.sh
+  blob_sha: 76fd7b9ff2c20baf3a06d48eaabf77960484b066
+  retrieved: true
+- type: source_file
+  path: data/resize_short_bar_resize_patch.py
+  blob_sha: 2a48bb358032a7bd504b18fc775009ea14f3c610
+  retrieved: true
+- type: source_file
+  path: data/vid_dataset_eval.py
+  blob_sha: d238b3a1c4fbd0cf9ee97272f439c877cde89fd3
+  retrieved: true

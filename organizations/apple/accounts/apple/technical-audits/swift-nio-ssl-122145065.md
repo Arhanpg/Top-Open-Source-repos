@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:20:26+00:00
+- Generated: 2026-12-22T09:34:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, docker/Dockerfile, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CNIOBoringSSL/CMakeLists.txt, Sources/CNIOBoringSSLShims/CMakeLists.txt
 - Sampled source files: Benchmarks/Benchmarks/NIOSSLBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/NIOSSLBenchmarks/ManyWrites.swift, Benchmarks/Benchmarks/NIOSSLBenchmarks/Shared.swift, Benchmarks/Benchmarks/NIOSSLBenchmarks/SimpleHandshake.swift
 - Git tree state: captured
-- Evidence fingerprint: 06721180f4a9722a63c700e250d18e16b8be1ab19bf4b6011c8e6ab5e00259af
+- Evidence fingerprint: 49afc9754bfe72f3875c68c881a6b9a23a9d00527d238a512edc2bd0d7ec7f79
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:16:21+00:00
+- Generated: 2026-12-22T09:17:09+00:00
 
 ## Project purpose
 
@@ -14,7 +14,7 @@ English | 简体中文
 
 ## Why this project is used
 
-A React Mobile UI components lib for TDesign.
+A React Mobile UI components lib for TDesign.（⚠️ 仓库已迁移至 https://github.com/Tencent/tdesign-react ，请前往新仓库提交新功能与问题反馈。）
 
 ## Core features
 
@@ -59,7 +59,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/action-sheet/style/index.js, src/avatar/index.ts, src/avatar/style/index.js, src/back-top/index.ts
 - Git tree state: captured
-- Evidence fingerprint: f910ddd21792ef1cf320cb21deaee92d3d045984e1bbdd2c0fdb4ea5360b703a
+- Evidence fingerprint: ad5b94e28c4c0bf963ac89b3fb1aa68a0eed19615c455fd958e632a79eccf542
 
 ## Unverified / unknown
 

@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:22:21+00:00'
+evidence_fingerprint: c837b2f7a2cec1db868e348bee13ff9a11673fbc3cc5bd7f76233de991a298c7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/normalizer-free-robust-training
+  repository_id: 501843810
+  url: https://github.com/amazon-science/normalizer-free-robust-training
+  description: Official implementation of "Removing Batch Normalization Boosts Adversarial Training" (ICML'22)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-20T18:10:24Z'
+  stars: 19
+  readme_url: https://github.com/amazon-science/normalizer-free-robust-training/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d7aa10a73abc1f721070a383d39346c7b9f9c88
+  manifest_paths: []
+  source_files_inspected:
+  - CRT_TDAT.py
+  - dataloaders/imagenet.py
+  - dataloaders/thousand_to_200.py
+  - deepaug/CAE_distort_imagenet.py
+  repository_tree:
+    status: captured
+    sha: b4b979d437723ed1ded319a1e3db6da4c75662aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official implementation of the Removing Batch Normalization Boosts Adversarial Training paper
+    at ICML'22.
+  why_used: Official implementation of "Removing Batch Normalization Boosts Adversarial Training" (ICML'22)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CRT_TDAT.py, dataloaders/imagenet.py,
+    dataloaders/thousand_to_200.py, deepaug/CAE_distort_imagenet.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/normalizer-free-robust-training/blob/main/README.md
+  path: README.md
+  blob_sha: 5d7aa10a73abc1f721070a383d39346c7b9f9c88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 174480
+- type: Git tree
+  status: captured
+  sha: b4b979d437723ed1ded319a1e3db6da4c75662aa
+  truncated: false
+- type: source_file
+  path: CRT_TDAT.py
+  blob_sha: 791e33b9c78746b6c97a81572b588e2f772e55c2
+  retrieved: true
+- type: source_file
+  path: dataloaders/imagenet.py
+  blob_sha: b65a9feefbd4f978382955118c75d9ba83f90706
+  retrieved: true
+- type: source_file
+  path: dataloaders/thousand_to_200.py
+  blob_sha: 96cdaa1b60f0c21a1c7eaae1e214975883ea269b
+  retrieved: true
+- type: source_file
+  path: deepaug/CAE_distort_imagenet.py
+  blob_sha: b8c40d89e8bd249b62c1c67865e8cf53c49ec4a4
+  retrieved: true

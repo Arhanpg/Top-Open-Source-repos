@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-21T22:37:21+00:00
+Updated: 2026-12-22T09:41:30+00:00
 
 ## Status counts
 
-- evidence_only: 293
+- evidence_only: 298
 - insufficient_evidence: 8
 - manual_reviewed: 8
 
@@ -196,6 +196,7 @@ Updated: 2026-12-21T22:37:21+00:00
 | argtail-check-103561043 | evidence_only | [argtail-check-103561043.md](argtail-check-103561043.md) | [argtail-check-103561043.yaml](argtail-check-103561043.yaml) |
 | arithmancer-81867937 | evidence_only | [arithmancer-81867937.md](arithmancer-81867937.md) | [arithmancer-81867937.yaml](arithmancer-81867937.yaml) |
 | arm-gic-627040602 | evidence_only | [arm-gic-627040602.md](arm-gic-627040602.md) | [arm-gic-627040602.yaml](arm-gic-627040602.yaml) |
+| armorjson-1491973744 | evidence_only | [armorjson-1491973744.md](armorjson-1491973744.md) | [armorjson-1491973744.yaml](armorjson-1491973744.yaml) |
 | arolla-693152067 | evidence_only | [arolla-693152067.md](arolla-693152067.md) | [arolla-693152067.yaml](arolla-693152067.yaml) |
 | array-record-479547958 | evidence_only | [array-record-479547958.md](array-record-479547958.md) | [array-record-479547958.yaml](array-record-479547958.yaml) |
 | arrow-logo-29755003 | evidence_only | [arrow-logo-29755003.md](arrow-logo-29755003.md) | [arrow-logo-29755003.yaml](arrow-logo-29755003.yaml) |
@@ -234,6 +235,10 @@ Updated: 2026-12-21T22:37:21+00:00
 | auto-service-67078830 | insufficient_evidence | [auto-service-67078830.md](auto-service-67078830.md) | [auto-service-67078830.yaml](auto-service-67078830.yaml) |
 | autobidding-readiness-monitor-345793796 | evidence_only | [autobidding-readiness-monitor-345793796.md](autobidding-readiness-monitor-345793796.md) | [autobidding-readiness-monitor-345793796.yaml](autobidding-readiness-monitor-345793796.yaml) |
 | autobound-569558428 | evidence_only | [autobound-569558428.md](autobound-569558428.md) | [autobound-569558428.yaml](autobound-569558428.yaml) |
+| autocjk-342905691 | evidence_only | [autocjk-342905691.md](autocjk-342905691.md) | [autocjk-342905691.yaml](autocjk-342905691.yaml) |
+| autocxx-287187657 | evidence_only | [autocxx-287187657.md](autocxx-287187657.md) | [autocxx-287187657.yaml](autocxx-287187657.yaml) |
+| autofdo-18347398 | evidence_only | [autofdo-18347398.md](autofdo-18347398.md) | [autofdo-18347398.yaml](autofdo-18347398.yaml) |
+| autol2-305827520 | evidence_only | [autol2-305827520.md](autol2-305827520.md) | [autol2-305827520.yaml](autol2-305827520.yaml) |
 | begin-dataset-372906577 | manual_reviewed | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
 | big-bench-330044683 | manual_reviewed | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:28:21+00:00'
+evidence_fingerprint: d5755b01b3748abcd7392818f087dfeda2db5644827ae94e361ab1dbb5611990
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-blob-storage-image-upload-static-web-app
+  repository_id: 362190063
+  url: https://github.com/MicrosoftDocs/mslearn-blob-storage-image-upload-static-web-app
+  description: Sample code for MS Learn module
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-28T14:44:53Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-blob-storage-image-upload-static-web-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - package.json
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - src/index.js
+  - credentials/index.js
+  - credentials/utils.js
+  repository_tree:
+    status: captured
+    sha: cae7db46fec343c3e4224a5d9da558600ad0a6e4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Sample code for MS Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/storage-blob'
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, credentials/index.js,
+    credentials/utils.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-blob-storage-image-upload-static-web-app/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 437c21a2309bf9f69699776bcac4137f98616c70
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 7f306501bc4c3604c23a7319f424b5254d993a7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 7774
+    HTML: 1271
+    Dockerfile: 659
+- type: Git tree
+  status: captured
+  sha: cae7db46fec343c3e4224a5d9da558600ad0a6e4
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: b5f9b397590afd8859d0f7109848dd8c7cf85810
+  retrieved: true
+- type: source_file
+  path: credentials/index.js
+  blob_sha: d940c47dbb70ceb04ceaa80b3dec51f7637e9634
+  retrieved: true
+- type: source_file
+  path: credentials/utils.js
+  blob_sha: 4cef2a0a822ab815b3d38722505d6af8e9fef9e4
+  retrieved: true

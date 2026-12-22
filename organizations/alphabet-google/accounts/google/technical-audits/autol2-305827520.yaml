@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:40:21+00:00'
+evidence_fingerprint: 6538f2f7b06918ed43402e8d6f3e11468975269b1a845676ac21f0103653ac51
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/autol2
+  repository_id: 305827520
+  url: https://github.com/google/autol2
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-20T20:51:26Z'
+  stars: 7
+  readme_url: https://github.com/google/autol2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e1d13aa3d24107abdff27a512e3b8a27e7dc696d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - jax_wideresnet_exps.py
+  - jaxwrn_utils.py
+  repository_tree:
+    status: captured
+    sha: 4e84078ef6e2e9354d8146a05360ca0559a0b754
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code trains a Wide ResNet on different datasets and includes the AutoL2 algorithm described in the
+    paper. Implemented by Aitor Lewkowycz, based on code by Sam Schoenholz. Requirements can be installed from requirements.txt.
+    It is made to work on TPUs. Can also work on GPU by adding -noTPU and installing the GPU jaxlib package of https://github.com/google/jax.
+  why_used: This code trains a Wide ResNet on different datasets and includes the AutoL2 algorithm described in
+    the paper. Implemented by Aitor Lewkowycz, based on code by Sam Schoenholz. Requirements can be installed from
+    requirements.txt. It is made to work on TPUs. Can also work on GPU by adding -noTPU and installing the GPU jaxlib
+    package of https://github.com/google/jax.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - jax
+    - jaxlib
+    - neural-tangents
+    - pandas
+    - pickleshare
+    - tensorflow
+    - tensorflow-datasets
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jax_wideresnet_exps.py,
+    jaxwrn_utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/autol2/blob/main/README.md
+  path: README.md
+  blob_sha: e1d13aa3d24107abdff27a512e3b8a27e7dc696d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3c4367e1962156c7954eb08b2df60e739bd203c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24009
+- type: Git tree
+  status: captured
+  sha: 4e84078ef6e2e9354d8146a05360ca0559a0b754
+  truncated: false
+- type: source_file
+  path: jax_wideresnet_exps.py
+  blob_sha: 3f59db8036409cc3f8c279beaeab36a1f7f9ed61
+  retrieved: true
+- type: source_file
+  path: jaxwrn_utils.py
+  blob_sha: 2ce59b1dabf6565aa2c6a9f619a3a2d2ca84f360
+  retrieved: true

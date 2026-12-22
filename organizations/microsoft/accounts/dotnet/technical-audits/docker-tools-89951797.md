@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:53:58+00:00
+- Generated: 2026-12-22T09:30:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: eng/tests/pipeline-validation/1.0/nanoserver-1809/amd64/Dockerfile, eng/tests/pipeline-validation/1.0/noble/amd64/Dockerfile, eng/tests/pipeline-validation/1.0/noble/arm64v8/Dockerfile, src/ImageBuilder.Models.Examples/Tree/src/aspnet/1.0/Dockerfile, src/ImageBuilder.Models.Examples/Tree/src/base/1.0/Dockerfile, src/ImageBuilder.Models.Examples/Tree/src/runtime/1.0/Dockerfile
 - Sampled source files: src/Common/IProcessRunner.cs, src/Common/ProcessRunner.cs, src/GitAutomation.AzureDevOps/AuthenticationHandler.cs, src/GitAutomation.AzureDevOps/AzureDevOpsClient.cs
 - Git tree state: captured
-- Evidence fingerprint: b631e3fdc2d31214831638fe00f0ecd74add45f5dfd809d22e0652c39643a4b4
+- Evidence fingerprint: e3b502f35032afec24cccb27ab7fbcd66718d6bb14b1b602e82780a10cfa7e9e
 
 ## Unverified / unknown
 

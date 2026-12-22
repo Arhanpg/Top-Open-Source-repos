@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-21T22:37:15+00:00
+Updated: 2026-12-22T09:41:34+00:00
 
 ## Status counts
 
-- evidence_only: 273
+- evidence_only: 280
 
 ## Repository dossiers
 
@@ -276,8 +276,15 @@ Updated: 2026-12-21T22:37:15+00:00
 | changeanalysisinsights-236767785 | evidence_only | [changeanalysisinsights-236767785.md](changeanalysisinsights-236767785.md) | [changeanalysisinsights-236767785.yaml](changeanalysisinsights-236767785.yaml) |
 | changetrackingandinventory-908530379 | evidence_only | [changetrackingandinventory-908530379.md](changetrackingandinventory-908530379.md) | [changetrackingandinventory-908530379.yaml](changetrackingandinventory-908530379.yaml) |
 | china-ai-solutions-106537211 | evidence_only | [china-ai-solutions-106537211.md](china-ai-solutions-106537211.md) | [china-ai-solutions-106537211.yaml](china-ai-solutions-106537211.yaml) |
+| china-data-solutions-76757094 | evidence_only | [china-data-solutions-76757094.md](china-data-solutions-76757094.md) | [china-data-solutions-76757094.yaml](china-data-solutions-76757094.yaml) |
 | ciqs-azure-cli-extension-135754607 | evidence_only | [ciqs-azure-cli-extension-135754607.md](ciqs-azure-cli-extension-135754607.md) | [ciqs-azure-cli-extension-135754607.yaml](ciqs-azure-cli-extension-135754607.yaml) |
 | cis-extension-iot-solution-predictive-maintenance-67829589 | evidence_only | [cis-extension-iot-solution-predictive-maintenance-67829589.md](cis-extension-iot-solution-predictive-maintenance-67829589.md) | [cis-extension-iot-solution-predictive-maintenance-67829589.yaml](cis-extension-iot-solution-predictive-maintenance-67829589.yaml) |
+| citypower-build-sample-82710626 | evidence_only | [citypower-build-sample-82710626.md](citypower-build-sample-82710626.md) | [citypower-build-sample-82710626.yaml](citypower-build-sample-82710626.yaml) |
+| cloud-data-security-403951637 | evidence_only | [cloud-data-security-403951637.md](cloud-data-security-403951637.md) | [cloud-data-security-403951637.yaml](cloud-data-security-403951637.yaml) |
+| cloud-katana-387658652 | evidence_only | [cloud-katana-387658652.md](cloud-katana-387658652.md) | [cloud-katana-387658652.yaml](cloud-katana-387658652.yaml) |
+| cloud-native-503542728 | evidence_only | [cloud-native-503542728.md](cloud-native-503542728.md) | [cloud-native-503542728.yaml](cloud-native-503542728.yaml) |
+| cloudespipeline-84241801 | evidence_only | [cloudespipeline-84241801.md](cloudespipeline-84241801.md) | [cloudespipeline-84241801.yaml](cloudespipeline-84241801.yaml) |
+| cloudiothack-106712270 | evidence_only | [cloudiothack-106712270.md](cloudiothack-106712270.md) | [cloudiothack-106712270.yaml](cloudiothack-106712270.yaml) |
 | convex-275003611 | evidence_only | [convex-275003611.md](convex-275003611.md) | [convex-275003611.yaml](convex-275003611.yaml) |
 | csapi-289801281 | evidence_only | [csapi-289801281.md](csapi-289801281.md) | [csapi-289801281.yaml](csapi-289801281.yaml) |
 | csu-blogs-470690681 | evidence_only | [csu-blogs-470690681.md](csu-blogs-470690681.md) | [csu-blogs-470690681.yaml](csu-blogs-470690681.yaml) |

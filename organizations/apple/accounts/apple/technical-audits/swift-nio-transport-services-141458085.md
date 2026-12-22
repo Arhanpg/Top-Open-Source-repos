@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:09:38+00:00
+- Generated: 2026-12-22T09:36:45+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/NIOTransportServices/AcceptHandler.swift, Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionBootstrap.swift, Sources/NIOTransportServices/Datagram/NIOTSDatagramConnectionChannel.swift
 - Git tree state: captured
-- Evidence fingerprint: 3fe202f1f52b601f685ce2563d6598cab386d4791b3e42d3e1bfa5f5cd2a6c0c
+- Evidence fingerprint: 244420044663de79d305f25c9f69f70cc02a78a366e22dcb39c3f898097c02d4
 
 ## Unverified / unknown
 

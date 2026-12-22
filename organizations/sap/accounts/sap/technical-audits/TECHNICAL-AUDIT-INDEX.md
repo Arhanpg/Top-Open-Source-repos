@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-21T22:37:17+00:00
+Updated: 2026-12-22T09:41:48+00:00
 
 ## Status counts
 
-- evidence_only: 207
+- evidence_only: 208
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -90,6 +90,7 @@ Updated: 2026-12-21T22:37:17+00:00
 | clustersecret-operator-helm-631990958 | evidence_only | [clustersecret-operator-helm-631990958.md](clustersecret-operator-helm-631990958.md) | [clustersecret-operator-helm-631990958.yaml](clustersecret-operator-helm-631990958.yaml) |
 | code-pal-for-abap-252472689 | evidence_only | [code-pal-for-abap-252472689.md](code-pal-for-abap-252472689.md) | [code-pal-for-abap-252472689.yaml](code-pal-for-abap-252472689.yaml) |
 | code-pal-for-abap-cloud-557740099 | evidence_only | [code-pal-for-abap-cloud-557740099.md](code-pal-for-abap-cloud-557740099.md) | [code-pal-for-abap-cloud-557740099.yaml](code-pal-for-abap-cloud-557740099.yaml) |
+| commerce-ai-plugins-1372794886 | evidence_only | [commerce-ai-plugins-1372794886.md](commerce-ai-plugins-1372794886.md) | [commerce-ai-plugins-1372794886.yaml](commerce-ai-plugins-1372794886.yaml) |
 | commerce-gradle-plugin-138153541 | evidence_only | [commerce-gradle-plugin-138153541.md](commerce-gradle-plugin-138153541.md) | [commerce-gradle-plugin-138153541.yaml](commerce-gradle-plugin-138153541.yaml) |
 | common-data-model-928418889 | evidence_only | [common-data-model-928418889.md](common-data-model-928418889.md) | [common-data-model-928418889.yaml](common-data-model-928418889.yaml) |
 | component-operator-805253055 | evidence_only | [component-operator-805253055.md](component-operator-805253055.md) | [component-operator-805253055.yaml](component-operator-805253055.yaml) |

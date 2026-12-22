@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:17:37+00:00
+- Generated: 2026-12-22T09:32:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Benchmarks/Benchmarks/NIOSSHBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/ManySmallCommandsPerConnection.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/OneCommandPerConnection.swift, Benchmarks/Benchmarks/NIOSSHBenchmarks/Shared.swift
 - Git tree state: captured
-- Evidence fingerprint: 6351ff7c431d4920dcd4308532ac012a83840e38e5977966fef7e5ba9d17277e
+- Evidence fingerprint: 1d01377556336799b7cd4f0116938d5e926a1df247be39328277ed5ec1d681ef
 
 ## Unverified / unknown
 

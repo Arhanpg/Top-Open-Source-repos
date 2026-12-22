@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:32:53+00:00'
+evidence_fingerprint: bf93e17e74c65c40921e4d242aa92ed39136c03c1f917b679b08ca36c70f4bbe
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-build-a-web-app-with-mean-on-a-linux-vm
+  repository_id: 155759469
+  url: https://github.com/MicrosoftDocs/mslearn-build-a-web-app-with-mean-on-a-linux-vm
+  description: Code used in the Build and run a web application with the MEAN stack module for Microsoft Learn
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-18T21:59:23Z'
+  stars: 36
+  readme_url: https://github.com/MicrosoftDocs/mslearn-build-a-web-app-with-mean-on-a-linux-vm/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths:
+  - Books/package.json
+  source_files_inspected:
+  - Books/server.js
+  - Books/app/model.js
+  - Books/app/routes.js
+  - Books/public/script.js
+  repository_tree:
+    status: captured
+    sha: e5d0956c24a5aaba1af50b1de8efa58cb041bf7c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Code used in the Build and run a web application with the MEAN stack module for Microsoft Learn
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - body-parser
+    - express
+    - mongoose
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Books/server.js, Books/app/model.js,
+    Books/app/routes.js, Books/public/script.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-build-a-web-app-with-mean-on-a-linux-vm/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: manifest
+  path: Books/package.json
+  blob_sha: b060f1015111f39d2d5f3a12606fa2d461170ba5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3207
+    HTML: 1184
+- type: Git tree
+  status: captured
+  sha: e5d0956c24a5aaba1af50b1de8efa58cb041bf7c
+  truncated: false
+- type: source_file
+  path: Books/server.js
+  blob_sha: b290c56001c0e7f0cde6a50724b7e1190e0690ee
+  retrieved: true
+- type: source_file
+  path: Books/app/model.js
+  blob_sha: 80d11f251312ce9e61dd66d0de38daa927e16c60
+  retrieved: true
+- type: source_file
+  path: Books/app/routes.js
+  blob_sha: 758b35e0c36e70fe0acc49597ed0222f69116f16
+  retrieved: true
+- type: source_file
+  path: Books/public/script.js
+  blob_sha: 432d98596fddeffe709f431c2d2f2258871ffb96
+  retrieved: true

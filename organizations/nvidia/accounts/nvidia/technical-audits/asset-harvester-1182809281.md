@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:30:34+00:00
+- Generated: 2026-12-22T09:23:49+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: asset_harvester/ncore_parser/__main__.py, asset_harvester/tokengs/main.py, asset_harvester/__init__.py, asset_harvester/camera_estimator/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 48037147352fe611a0d2d3cbf60ba6ab370f0265183634caa2d26a65c030df2d
+- Evidence fingerprint: 113bae9852478341caf39a31850a0fb776d25e906d72f4063325cabcae0779e2
 
 ## Unverified / unknown
 

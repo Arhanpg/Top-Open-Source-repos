@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:16:40+00:00
+- Generated: 2026-12-22T09:22:16+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, k8s/activemq/Makefile, k8s/airflow-operator/Makefile, k8s/airflow/Makefile, k8s/amppackager/Makefile, k8s/argo-workflows/Makefile
 - Sampled source files: tools/functional_test/src/runtest/main.go, tools/dockerversioning/scripts/cloudbuild/main.go, tools/dockerversioning/scripts/dockerfiles/main.go, tools/functional_test/src/runtest/asserts.go
 - Git tree state: captured
-- Evidence fingerprint: 9a703ce15b8fdcf9704e81cb5874e4f23cde74a4647d6ac5a7b874a6a09681ae
+- Evidence fingerprint: 4c5fb56f52f96435f7049cc8bbadb8e5a4fdc2b2de21958258a299e1501ed904
 
 ## Unverified / unknown
 

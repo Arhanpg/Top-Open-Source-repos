@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:15:25+00:00'
+evidence_fingerprint: fdc33de28d3d6fb8c06d53d2f265dab3382656b94c8731250af9e12c912f3574
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-flutter-demo
+  repository_id: 545670615
+  url: https://github.com/aws-samples/amazon-chime-sdk-flutter-demo
+  description: A Flutter demo application for Android and iOS using the Amazon Chime SDK.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-21T19:30:14Z'
+  stars: 33
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-flutter-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f55cb70ae79403092ec1092c010c4d1ff09fa912
+  manifest_paths:
+  - android/build.gradle
+  - android/app/build.gradle
+  source_files_inspected:
+  - android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+  - android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/AudioVideoObserver.kt
+  - android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/FlutterVideoTileFactory.kt
+  - android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/MainActivity.kt
+  repository_tree:
+    status: captured
+    sha: 7967d727e80b396605fb2fd2c04bfaba0b4ec8ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Chime SDK is a set of real-time communications components that developers can use to quickly
+    add audio calling, video calling, and screen sharing capabilities to their own applications. Developers can
+    leverage the same communication infrastructure and services that power Amazon Chime, an online meetings service
+    from AWS, to deliver engaging experiences in their applications. For instance, they can add video calling to
+    a healthcare application so patients can consult remotely with doctors on health issues, or add audio calling
+    to a company website so customers can quickly connect with sales. By using the Amazon Chime SDK, developers
+    can eliminate the cost, complexity, and friction of creating and maintaining their own real-time communication
+    infrastructure and services. ​ This demo shows how to integrate the Amazon Chime SDK into your Flutter application.
+    ​ For more details abo
+  why_used: A Flutter demo application for Android and iOS using the Amazon Chime SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - Swift
+    - Kotlin
+    - Java
+    - Ruby
+    - Objective-C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java,
+    android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/AudioVideoObserver.kt, android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/FlutterVideoTileFactory.kt,
+    android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/MainActivity.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-flutter-demo/blob/main/README.md
+  path: README.md
+  blob_sha: f55cb70ae79403092ec1092c010c4d1ff09fa912
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: 64278c89b6a8564d149c8da6a7cf9957b8bfcf71
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle
+  blob_sha: 8bbcebe94470274dcc2e692ca0c8dab17b00f9f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 65557
+    Swift: 29061
+    Kotlin: 27126
+    Java: 516
+    Ruby: 200
+    Objective-C: 38
+- type: Git tree
+  status: captured
+  sha: 7967d727e80b396605fb2fd2c04bfaba0b4ec8ac
+  truncated: false
+- type: source_file
+  path: android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+  blob_sha: 539ab022f2119642b2f43980e37176e6e4ab05ff
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/AudioVideoObserver.kt
+  blob_sha: 1921692187db7e7ee2167d8c97c5261e951d1049
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/FlutterVideoTileFactory.kt
+  blob_sha: 09295cdca2740e4c2307a5a8b116a8c1013a65c8
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/kotlin/com/amazonaws/services/chime/flutterdemo/MainActivity.kt
+  blob_sha: 0aed0aaae9ba137886e902ee54476d649d481bc1
+  retrieved: true

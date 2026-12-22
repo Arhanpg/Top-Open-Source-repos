@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-21T22:37:18+00:00
+Updated: 2026-12-22T09:41:39+00:00
 
 ## Status counts
 
-- evidence_only: 298
+- evidence_only: 309
 - insufficient_evidence: 10
 
 ## Repository dossiers
@@ -228,6 +228,17 @@ Updated: 2026-12-21T22:37:18+00:00
 | mslearn-azure-databricks-notebooks-fundamentals-165750690 | evidence_only | [mslearn-azure-databricks-notebooks-fundamentals-165750690.md](mslearn-azure-databricks-notebooks-fundamentals-165750690.md) | [mslearn-azure-databricks-notebooks-fundamentals-165750690.yaml](mslearn-azure-databricks-notebooks-fundamentals-165750690.yaml) |
 | mslearn-azure-pipelines-build-agent-186953532 | evidence_only | [mslearn-azure-pipelines-build-agent-186953532.md](mslearn-azure-pipelines-build-agent-186953532.md) | [mslearn-azure-pipelines-build-agent-186953532.yaml](mslearn-azure-pipelines-build-agent-186953532.yaml) |
 | mslearn-azure-sql-fundamentals-263088688 | evidence_only | [mslearn-azure-sql-fundamentals-263088688.md](mslearn-azure-sql-fundamentals-263088688.md) | [mslearn-azure-sql-fundamentals-263088688.yaml](mslearn-azure-sql-fundamentals-263088688.yaml) |
+| mslearn-azuremigrate-appcontainerization-aspnet-409181652 | evidence_only | [mslearn-azuremigrate-appcontainerization-aspnet-409181652.md](mslearn-azuremigrate-appcontainerization-aspnet-409181652.md) | [mslearn-azuremigrate-appcontainerization-aspnet-409181652.yaml](mslearn-azuremigrate-appcontainerization-aspnet-409181652.yaml) |
+| mslearn-azuremigrate-appcontainerization-javatomcat-409194809 | evidence_only | [mslearn-azuremigrate-appcontainerization-javatomcat-409194809.md](mslearn-azuremigrate-appcontainerization-javatomcat-409194809.md) | [mslearn-azuremigrate-appcontainerization-javatomcat-409194809.yaml](mslearn-azuremigrate-appcontainerization-javatomcat-409194809.yaml) |
+| mslearn-batch-stt-379436878 | evidence_only | [mslearn-batch-stt-379436878.md](mslearn-batch-stt-379436878.md) | [mslearn-batch-stt-379436878.yaml](mslearn-batch-stt-379436878.yaml) |
+| mslearn-beginning-python-path-434541838 | evidence_only | [mslearn-beginning-python-path-434541838.md](mslearn-beginning-python-path-434541838.md) | [mslearn-beginning-python-path-434541838.yaml](mslearn-beginning-python-path-434541838.yaml) |
+| mslearn-blazor-navigation-442836740 | evidence_only | [mslearn-blazor-navigation-442836740.md](mslearn-blazor-navigation-442836740.md) | [mslearn-blazor-navigation-442836740.yaml](mslearn-blazor-navigation-442836740.yaml) |
+| mslearn-blob-storage-image-upload-static-web-app-362190063 | evidence_only | [mslearn-blob-storage-image-upload-static-web-app-362190063.md](mslearn-blob-storage-image-upload-static-web-app-362190063.md) | [mslearn-blob-storage-image-upload-static-web-app-362190063.yaml](mslearn-blob-storage-image-upload-static-web-app-362190063.yaml) |
+| mslearn-branch-merge-git-411805053 | evidence_only | [mslearn-branch-merge-git-411805053.md](mslearn-branch-merge-git-411805053.md) | [mslearn-branch-merge-git-411805053.yaml](mslearn-branch-merge-git-411805053.yaml) |
+| mslearn-build-a-web-app-with-mean-on-a-linux-vm-155759469 | evidence_only | [mslearn-build-a-web-app-with-mean-on-a-linux-vm-155759469.md](mslearn-build-a-web-app-with-mean-on-a-linux-vm-155759469.md) | [mslearn-build-a-web-app-with-mean-on-a-linux-vm-155759469.yaml](mslearn-build-a-web-app-with-mean-on-a-linux-vm-155759469.yaml) |
+| mslearn-build-ai-web-app-with-python-and-flask-234657647 | evidence_only | [mslearn-build-ai-web-app-with-python-and-flask-234657647.md](mslearn-build-ai-web-app-with-python-and-flask-234657647.md) | [mslearn-build-ai-web-app-with-python-and-flask-234657647.yaml](mslearn-build-ai-web-app-with-python-and-flask-234657647.yaml) |
+| mslearn-build-an-ai-powered-workplace-helper-app-730958863 | evidence_only | [mslearn-build-an-ai-powered-workplace-helper-app-730958863.md](mslearn-build-an-ai-powered-workplace-helper-app-730958863.md) | [mslearn-build-an-ai-powered-workplace-helper-app-730958863.yaml](mslearn-build-an-ai-powered-workplace-helper-app-730958863.yaml) |
+| mslearn-build-api-azure-functions-237487402 | evidence_only | [mslearn-build-api-azure-functions-237487402.md](mslearn-build-api-azure-functions-237487402.md) | [mslearn-build-api-azure-functions-237487402.yaml](mslearn-build-api-azure-functions-237487402.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |

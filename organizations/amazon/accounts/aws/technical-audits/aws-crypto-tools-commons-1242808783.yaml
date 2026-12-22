@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T19:19:38+00:00'
-evidence_fingerprint: d0a56ecfdb77d1db567724da9b29fea347d0707e6126769a4aa938ff2f1b559f
+generated_at: '2026-12-22T09:24:53+00:00'
+evidence_fingerprint: 010c1ebcca16efca63085320f66cf2dd3507d38ab256b02ba7d8c513042f8473
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,7 +14,7 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T01:20:07Z'
+  pushed_at: '2026-12-19T22:17:53Z'
   stars: 1
   readme_url: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
   readme_path: README.md
@@ -24,8 +24,8 @@ repository_metadata:
   - esdk/test-server/Makefile
   - mpl/test-server/Makefile
   - primitives/test-server/Makefile
+  - s3ec/test-server/Makefile
   - test-server-common/orchestrator/build.gradle.kts
-  - test-server-common/tests-support/build.gradle.kts
   source_files_inspected:
   - api-examples/types/rust-scan/src/main.rs
   - test-server-common/tools/mutation/rust-control/src/lib.rs
@@ -33,7 +33,7 @@ repository_metadata:
   - test-server-common/tools/mutation/go-schemata/main.go
   repository_tree:
     status: captured
-    sha: 2aae4262329cbae8da01ea2d31684089fc498293
+    sha: 473ea60ad18beb20d4146e5400ecb16a4e6b3eb7
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -45,14 +45,17 @@ analysis:
   technology_stack:
     languages:
     - Java
-    - HTML
     - JavaScript
+    - Python
+    - Rust
+    - HTML
     - Smithy
     - CSS
-    - Makefile
     - Shell
-    - Python
+    - Makefile
     - TypeScript
+    - Go
+    - C#
     frameworks_and_libraries: []
     dependencies: []
     build_and_package_tools:
@@ -97,27 +100,30 @@ evidence_sources:
   blob_sha: ebda41850b412d2b4ae6725bca91d57edda9ed79
   retrieved: true
 - type: manifest
+  path: s3ec/test-server/Makefile
+  blob_sha: 8e7cf8e8915b4e048ced4a783fe0f3a8c726551f
+  retrieved: true
+- type: manifest
   path: test-server-common/orchestrator/build.gradle.kts
   blob_sha: 87ee43a19e2755ea350a035703571978491dfe09
   retrieved: true
-- type: manifest
-  path: test-server-common/tests-support/build.gradle.kts
-  blob_sha: a7b6a908143843275bda0495f63038f4b684eb7d
-  retrieved: true
 - type: GitHub Languages API
   values:
-    Java: 2261946
-    HTML: 183522
-    JavaScript: 158690
-    Smithy: 127335
-    CSS: 57164
+    Java: 2581952
+    JavaScript: 817479
+    Python: 709927
+    Rust: 579812
+    HTML: 426958
+    Smithy: 128711
+    CSS: 90272
+    Shell: 71918
     Makefile: 56484
-    Shell: 46925
-    Python: 39618
     TypeScript: 23054
+    Go: 18652
+    C#: 17401
 - type: Git tree
   status: captured
-  sha: 2aae4262329cbae8da01ea2d31684089fc498293
+  sha: 473ea60ad18beb20d4146e5400ecb16a4e6b3eb7
   truncated: false
 - type: source_file
   path: api-examples/types/rust-scan/src/main.rs

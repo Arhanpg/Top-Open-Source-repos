@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:48:33+00:00
+- Generated: 2026-12-22T09:19:09+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, dependencies/chown/Dockerfile, dependencies/chown/go.mod, dependencies/directory-size-exporter/Dockerfile
 - Sampled source files: dependencies/chown/main.go, dependencies/directory-size-exporter/main.go, dependencies/fault-backend/main.go, dependencies/populateimages/main.go
 - Git tree state: captured
-- Evidence fingerprint: 48ccda43cdb99d1641503c94b510d706267b03ec98e74eb89b4bab8c6efa6733
+- Evidence fingerprint: f8d9c048e7c113098f9e5912a736249f29d016e5ec29c9e1500c5a231500fa18
 
 ## Unverified / unknown
 

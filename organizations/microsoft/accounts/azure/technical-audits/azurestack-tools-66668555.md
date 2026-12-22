@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:29:10+00:00
+- Generated: 2026-12-22T09:18:29+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: ConfidentialComputing/CvmImageBuilder/Dockerfile
 - Sampled source files: ConfidentialComputing/CvmImageBuilder/build-cvm-image.sh, ConfidentialComputing/CvmImageBuilder/docker-build.sh, ConfidentialComputing/CvmImageBuilder/rootfs-files/apply-cloud-init-config.sh, ConfidentialComputing/CvmImageBuilder/rootfs-files/setup-etc-overlay.sh
 - Git tree state: captured
-- Evidence fingerprint: 03eac80fdc0da233ba061a48f4a68fc8cc9160e19d92b403ca0ab640aa13581f
+- Evidence fingerprint: 9ef222365cd78f33b15e961f6cd4537bafc994f71e26a3d1c5ce0eb2fc8eca94
 
 ## Unverified / unknown
 

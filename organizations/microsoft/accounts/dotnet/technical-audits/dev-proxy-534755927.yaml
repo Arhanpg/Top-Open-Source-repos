@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T08:41:53+00:00'
-evidence_fingerprint: 074819fb6fdfd50627c6014cab27d6c26e39432ed583fa7c8da889f9d3b377e2
+generated_at: '2026-12-22T09:18:37+00:00'
+evidence_fingerprint: 74e7a5522f0334bb011223b1bbee54dbb9835a9de575203063a6dcb9ca103378
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,24 +14,26 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-09T10:05:31Z'
-  stars: 859
+  pushed_at: '2026-12-19T11:03:18Z'
+  stars: 861
   readme_url: https://github.com/dotnet/dev-proxy/blob/main/README.md
   readme_path: README.md
-  readme_sha: 24edf66eed83d112753f6e66cb9d0f3583ba08ad
+  readme_sha: dd08afd39e17e6bc62fbca0b501f2c95586ccfc6
   manifest_paths:
   - Dockerfile
+  - npm/cli/package.json
   - tests/clients/python/requirements.txt
+  - tests/emulators/github/package.json
   - features/test/dev-proxy/no_trust_certificate/Dockerfile
   - features/test/dev-proxy/non_root_user/Dockerfile
   source_files_inspected:
   - features/src/dev-proxy/install.sh
   - features/src/dev-proxy/scripts/post-create.sh
   - features/src/dev-proxy/scripts/trust-cert.sh
-  - .github/skills/upgrade-devproxy-version/scripts/upgrade-version.sh
+  - npm/cli/lib/shim.js
   repository_tree:
     status: captured
-    sha: fba6de59bac88ee881a7ca6e0c5251fbf5cf24a9
+    sha: 5ba7a0223928b1365fd7245351e5be643fc80f40
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -51,6 +53,7 @@ analysis:
     dependencies:
     - anyio
     - certifi
+    - emulate
     - exceptiongroup
     - h11
     - httpcore
@@ -60,13 +63,14 @@ analysis:
     - websockets
     build_and_package_tools:
     - Docker build configuration
+    - npm-compatible manifest
     - pip requirements file
     runtimes: []
     databases_and_storage: []
     infrastructure: []
     platforms: []
   architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: features/src/dev-proxy/install.sh,
-    features/src/dev-proxy/scripts/post-create.sh, features/src/dev-proxy/scripts/trust-cert.sh, .github/skills/upgrade-devproxy-version/scripts/upgrade-version.sh'
+    features/src/dev-proxy/scripts/post-create.sh, features/src/dev-proxy/scripts/trust-cert.sh, npm/cli/lib/shim.js'
   setup_and_usage: []
   limitations: []
   unknowns:
@@ -77,15 +81,23 @@ evidence_sources:
 - type: README
   url: https://github.com/dotnet/dev-proxy/blob/main/README.md
   path: README.md
-  blob_sha: 24edf66eed83d112753f6e66cb9d0f3583ba08ad
+  blob_sha: dd08afd39e17e6bc62fbca0b501f2c95586ccfc6
   retrieved: true
 - type: manifest
   path: Dockerfile
   blob_sha: 96d9d40a0b86b95100756847b86499a3fbde6076
   retrieved: true
 - type: manifest
+  path: npm/cli/package.json
+  blob_sha: 4593e10dd3a2158f754f9c30267fdbd07fed988d
+  retrieved: true
+- type: manifest
   path: tests/clients/python/requirements.txt
   blob_sha: 3e036342d603b08a5faa1f616d2b4f022983f6bb
+  retrieved: true
+- type: manifest
+  path: tests/emulators/github/package.json
+  blob_sha: a23686a7c1594087f02949758c4d501d65c33c83
   retrieved: true
 - type: manifest
   path: features/test/dev-proxy/no_trust_certificate/Dockerfile
@@ -97,16 +109,16 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 3072936
+    C#: 3744280
     Shell: 47397
-    JavaScript: 10317
-    PowerShell: 9796
-    Inno Setup: 5497
+    JavaScript: 43028
+    PowerShell: 17451
+    Inno Setup: 5991
     Python: 3871
     Dockerfile: 2257
 - type: Git tree
   status: captured
-  sha: fba6de59bac88ee881a7ca6e0c5251fbf5cf24a9
+  sha: 5ba7a0223928b1365fd7245351e5be643fc80f40
   truncated: false
 - type: source_file
   path: features/src/dev-proxy/install.sh
@@ -121,6 +133,6 @@ evidence_sources:
   blob_sha: 57958021dfb6227f50a32a74e1eba998cb437e2b
   retrieved: true
 - type: source_file
-  path: .github/skills/upgrade-devproxy-version/scripts/upgrade-version.sh
-  blob_sha: bc438bf045104c888e90e9e7f74060a66bcbf5c9
+  path: npm/cli/lib/shim.js
+  blob_sha: 5f8d218a7e12d9465db7fdcd45cb7a346943a87b
   retrieved: true

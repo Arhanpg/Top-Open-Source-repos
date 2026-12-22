@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:32:25+00:00
+- Generated: 2026-12-22T09:39:33+00:00
 
 ## Project purpose
 
@@ -42,7 +42,7 @@
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py, src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/__init__.py
+Architecture is not interpreted in evidence-only mode. Sampled source files: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py, src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/v3/cli.py
 
 ## Setup and usage
 
@@ -62,11 +62,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/microsoft/AutoSaddler/blob/main/README.md
-- README SHA: 8b8303cd0c452fd8fd8e646492c955784cc496c8
+- README SHA: 1408df2d0d2a8303782d782570c36203fed3875f
 - Manifests: pyproject.toml
-- Sampled source files: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py, src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/__init__.py
+- Sampled source files: src/autosaddler/v1/adapters/meta_are_adapter/__main__.py, src/autosaddler/v1/proposer/autosaddler/cli.py, src/autosaddler/v2/cli.py, src/autosaddler/v3/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 0d172c812764f7f52443a9339c84a3fab35440e6847d4157b464e35a38029871
+- Evidence fingerprint: 704498407f1ea307c1bb76e0db88aed3fca231e238d64f5745b4e0a37a5ea9a2
 
 ## Unverified / unknown
 

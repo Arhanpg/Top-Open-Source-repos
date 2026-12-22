@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:05:46+00:00
+- Generated: 2026-12-22T09:30:53+00:00
 
 ## Project purpose
 
@@ -51,11 +51,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 ## Evidence and provenance
 
 - README: https://github.com/SAP/crossplane-provider-cloudfoundry/blob/main/README.md
-- README SHA: dfeaf73de9982d5cd24ffbab77ffa32b95bf891e
+- README SHA: 88b3bc6a13d20717db92e0f385d811364c456510
 - Manifests: go.mod, Makefile, cluster/images/provider-cloudfoundry/Dockerfile, cluster/images/provider-cloudfoundry/Makefile
 - Sampled source files: cmd/exporter/main.go, cmd/provider/main.go, cmd/exporter/cf/app/app.go, cmd/exporter/cf/app/app_test.go
 - Git tree state: captured
-- Evidence fingerprint: 4d16993934af496c7d0b5d21e9c267da44495f0c988d96fa34c777b8d31b28e8
+- Evidence fingerprint: c0feff5113ef2dc946f862d4478383e1308ffc6a59fa3e83d597a1f1858b367b
 
 ## Unverified / unknown
 

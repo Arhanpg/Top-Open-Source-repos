@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:53:53+00:00
+- Generated: 2026-12-22T09:25:25+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Package.swift, Sources/ObliviousDoH/Errors.swift, Sources/ObliviousDoH/ODoHRoutine.swift, Sources/ObliviousHTTP/BHTTPParser.swift
 - Git tree state: captured
-- Evidence fingerprint: 4206c5fb80cf95110c6a2607ec4c4bd39814f1da8559ee8f873a0970569eebc9
+- Evidence fingerprint: 66026a8be8f78fbd9a99e736607341d308940fe26b672d7d117e447186bb7d04
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:19:38+00:00
+- Generated: 2026-12-22T09:24:53+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, HTML, JavaScript, Smithy, CSS, Makefile, Shell, Python, TypeScript
+- Languages: Java, JavaScript, Python, Rust, HTML, Smithy, CSS, Shell, Makefile, TypeScript, Go, C#
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -50,10 +50,10 @@ No setup information established.
 
 - README: https://github.com/aws/aws-crypto-tools-commons/blob/main/README.md
 - README SHA: 6fc2e1109dbbbf83c8eca48cc4abd1a2f1f54707
-- Manifests: dbesdk/test-server/Makefile, esdk/test-server/Makefile, mpl/test-server/Makefile, primitives/test-server/Makefile, test-server-common/orchestrator/build.gradle.kts, test-server-common/tests-support/build.gradle.kts
+- Manifests: dbesdk/test-server/Makefile, esdk/test-server/Makefile, mpl/test-server/Makefile, primitives/test-server/Makefile, s3ec/test-server/Makefile, test-server-common/orchestrator/build.gradle.kts
 - Sampled source files: api-examples/types/rust-scan/src/main.rs, test-server-common/tools/mutation/rust-control/src/lib.rs, test-server-common/tools/mutation/rust-schemata/src/main.rs, test-server-common/tools/mutation/go-schemata/main.go
 - Git tree state: captured
-- Evidence fingerprint: d0a56ecfdb77d1db567724da9b29fea347d0707e6126769a4aa938ff2f1b559f
+- Evidence fingerprint: 010c1ebcca16efca63085320f66cf2dd3507d38ab256b02ba7d8c513042f8473
 
 ## Unverified / unknown
 

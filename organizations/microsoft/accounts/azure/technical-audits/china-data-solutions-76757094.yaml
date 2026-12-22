@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:25:41+00:00'
+evidence_fingerprint: d7dcfe3cb0b88255aa7fa913db764c92d634cac67c895f5db2691d77353c6ded
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/China-Data-Solutions
+  repository_id: 76757094
+  url: https://github.com/Azure/China-Data-Solutions
+  description: Used for China Cloud Group Data Solutions
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:35:52Z'
+  stars: 32
+  readme_url: https://github.com/Azure/China-Data-Solutions/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 559ca15163479e9dd24b812ed3eeac3de0edd818
+  manifest_paths:
+  - AI/ImageClassification/Deploy/PredictWebApps/requirements.txt
+  - AI/ImageClassification/Deploy/TrainingDSVM/requirements.txt
+  - VideoAnalytics/src/linuxhatdemo/Docker/linux-x64/Dockerfile
+  - VideoAnalytics/src/linuxhatdemo/Docker/windows-nano/Dockerfile
+  source_files_inspected:
+  - Marketing/ListeningCN/WebDemo/src/MediaMonitoring/Scripts/index.js
+  - Media/SnaCN/src/PowerBIEmbedded/PbiEmbeddedWeb/js/app.js
+  - VideoAnalytics/src/WebPortal/Iotc.Web.Frontend/ViewModels/app.js
+  - Marketing/CRDAnalytics/src/AppServiceHost/Global.asax.cs
+  repository_tree:
+    status: captured
+    sha: fd88dc474a55a07b22b140a9e9337a89b3f7cfd3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# 大数据智能行业解决方案 [[English]](./README-en.md) 大数据智能行业解决方案是服务于行业客户的一系列基于Azure大数据相关云服务的智能行业解决方案。解决方案针对行业客户典型业务场景，为客户提供了一系列基于Azure的可部署包。Azure客户可以通过部署解决方案的部署包，深入了解如何利用Azure云服务搭建行业业务场景。解决方案提供了包括部署包、部署文档、演示程序等一系列相关文件及文档。"
+  why_used: Used for China Cloud Group Data Solutions
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TSQL
+    - C#
+    - CSS
+    - HTML
+    - Jupyter Notebook
+    - PowerShell
+    - SCSS
+    - Python
+    - Batchfile
+    - R
+    - Dockerfile
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - azure.storage.blob
+    - flask-cors
+    - ggplot
+    - h5py
+    - imutils
+    - keras
+    - matplotlib
+    - numpy
+    - opencv-python
+    - scikit-learn
+    - scikit_image
+    - scipy
+    - tensorflow
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Marketing/ListeningCN/WebDemo/src/MediaMonitoring/Scripts/index.js,
+    Media/SnaCN/src/PowerBIEmbedded/PbiEmbeddedWeb/js/app.js, VideoAnalytics/src/WebPortal/Iotc.Web.Frontend/ViewModels/app.js,
+    Marketing/CRDAnalytics/src/AppServiceHost/Global.asax.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/China-Data-Solutions/blob/master/README.md
+  path: README.md
+  blob_sha: 559ca15163479e9dd24b812ed3eeac3de0edd818
+  retrieved: true
+- type: manifest
+  path: AI/ImageClassification/Deploy/PredictWebApps/requirements.txt
+  blob_sha: 404e4a32d87889e6e35d6d6f3bd656606ce77e52
+  retrieved: true
+- type: manifest
+  path: AI/ImageClassification/Deploy/TrainingDSVM/requirements.txt
+  blob_sha: d8b3093bd591fa17d7cd790acd4602b9610133a4
+  retrieved: true
+- type: manifest
+  path: VideoAnalytics/src/linuxhatdemo/Docker/linux-x64/Dockerfile
+  blob_sha: 1532b6a866b5de974b307896775397ce2019d87e
+  retrieved: true
+- type: manifest
+  path: VideoAnalytics/src/linuxhatdemo/Docker/windows-nano/Dockerfile
+  blob_sha: 68b5f8f665299694d2d3f66c649aaa8e75f137f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2123498
+    TSQL: 1585623
+    C#: 1041790
+    CSS: 266554
+    HTML: 256674
+    Jupyter Notebook: 212054
+    PowerShell: 107958
+    SCSS: 11643
+    Python: 7524
+    Batchfile: 3609
+    R: 2109
+    Dockerfile: 1636
+    ASP.NET: 670
+- type: Git tree
+  status: captured
+  sha: fd88dc474a55a07b22b140a9e9337a89b3f7cfd3
+  truncated: false
+- type: source_file
+  path: Marketing/ListeningCN/WebDemo/src/MediaMonitoring/Scripts/index.js
+  blob_sha: fdcfede01eec930c8da64ac2975f1125204f7ad5
+  retrieved: true
+- type: source_file
+  path: Media/SnaCN/src/PowerBIEmbedded/PbiEmbeddedWeb/js/app.js
+  blob_sha: 74820ed7b9b85f14293eecd5ffd6deab8f060df1
+  retrieved: true
+- type: source_file
+  path: VideoAnalytics/src/WebPortal/Iotc.Web.Frontend/ViewModels/app.js
+  blob_sha: b6c752114f78c5467ed7b9463f003dc7190ddbc2
+  retrieved: true
+- type: source_file
+  path: Marketing/CRDAnalytics/src/AppServiceHost/Global.asax.cs
+  blob_sha: 55cdd62c289f0bd882728bf34d758f3467beaa35
+  retrieved: true

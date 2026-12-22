@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:37:57+00:00'
+evidence_fingerprint: bd7d52b67ebfbc52b60244d441b23d83c7d061cf394c0250653782c94fd3f602
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tencentcloud-agentobs-skill
+  repository_id: 1490746155
+  url: https://github.com/Tencent/tencentcloud-agentobs-skill
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T13:41:09Z'
+  stars: 2
+  readme_url: https://github.com/Tencent/tencentcloud-agentobs-skill/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dc022504f809c96eff88c00d199686cbbc0fc30c
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/agentscope_java_integration.py
+  - scripts/check_env.py
+  - scripts/check_sdk_capabilities.py
+  - scripts/cls_search.py
+  repository_tree:
+    status: captured
+    sha: 413f3195069fb47cfc81bbf9d750e4e875439c2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: tencentcloud-agentobs-skill 是一个 Agent Skill，帮助开发者把 AI Agent 的运行数据接入腾讯云 Agent 可观测，并基于真实 Trace 分析错误、性能、Token
+    消耗与会话质量。
+  why_used: tencentcloud-agentobs-skill 是一个 Agent Skill，帮助开发者把 AI Agent 的运行数据接入腾讯云 Agent 可观测，并基于真实 Trace 分析错误、性能、Token
+    消耗与会话质量。
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/agentscope_java_integration.py,
+    scripts/check_env.py, scripts/check_sdk_capabilities.py, scripts/cls_search.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tencentcloud-agentobs-skill/blob/main/README.md
+  path: README.md
+  blob_sha: dc022504f809c96eff88c00d199686cbbc0fc30c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 594367
+    Shell: 9382
+- type: Git tree
+  status: captured
+  sha: 413f3195069fb47cfc81bbf9d750e4e875439c2c
+  truncated: false
+- type: source_file
+  path: scripts/agentscope_java_integration.py
+  blob_sha: 19af033b494359fbfb5b49507893c9fef9ec2c51
+  retrieved: true
+- type: source_file
+  path: scripts/check_env.py
+  blob_sha: 15544958ba1ed4623012d80469bf2cde570963da
+  retrieved: true
+- type: source_file
+  path: scripts/check_sdk_capabilities.py
+  blob_sha: 6b4b4bd535890ae7ea858f304daeae59b2efa1f2
+  retrieved: true
+- type: source_file
+  path: scripts/cls_search.py
+  blob_sha: b72e9e94b7517db9c5cc1386942d6b8d17d30bfc
+  retrieved: true

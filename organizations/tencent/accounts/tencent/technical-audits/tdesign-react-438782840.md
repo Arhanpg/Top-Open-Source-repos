@@ -6,7 +6,7 @@
 - Default branch: develop
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:20:05+00:00
+- Generated: 2026-12-22T09:21:57+00:00
 
 ## Project purpose
 
@@ -66,7 +66,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, internal/tests/package.json, internal/utils/package.json, packages/components/package.json, packages/mobile-components/package.json, packages/tdesign-mobile-react/package.json
 - Sampled source files: internal/utils/index.ts, packages/components/affix/index.ts, packages/components/affix/style/index.js, packages/components/alert/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 609e62f5e50077a422de6450d2949e2cdbd306ea9cc5af76fea4ebb97c3a97f2
+- Evidence fingerprint: 48bd5f0013c2743568a01cd198675ffdc9ad6fe8da651345d854a80968a9a7ef
 
 ## Unverified / unknown
 

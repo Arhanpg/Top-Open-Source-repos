@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-21T22:37:14+00:00
+Updated: 2026-12-22T09:41:41+00:00
 
 ## Status counts
 
-- evidence_only: 203
+- evidence_only: 204
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -46,6 +46,7 @@ Updated: 2026-12-21T22:37:14+00:00
 | apt-packaging-fabric-manager-346418257 | evidence_only | [apt-packaging-fabric-manager-346418257.md](apt-packaging-fabric-manager-346418257.md) | [apt-packaging-fabric-manager-346418257.yaml](apt-packaging-fabric-manager-346418257.yaml) |
 | apt-packaging-libnvidia-nscq-346418455 | evidence_only | [apt-packaging-libnvidia-nscq-346418455.md](apt-packaging-libnvidia-nscq-346418455.md) | [apt-packaging-libnvidia-nscq-346418455.yaml](apt-packaging-libnvidia-nscq-346418455.yaml) |
 | arm-kernels-685708170 | evidence_only | [arm-kernels-685708170.md](arm-kernels-685708170.md) | [arm-kernels-685708170.yaml](arm-kernels-685708170.yaml) |
+| aslo-1498602106 | evidence_only | [aslo-1498602106.md](aslo-1498602106.md) | [aslo-1498602106.yaml](aslo-1498602106.yaml) |
 | asset-harvester-1182809281 | evidence_only | [asset-harvester-1182809281.md](asset-harvester-1182809281.md) | [asset-harvester-1182809281.yaml](asset-harvester-1182809281.yaml) |
 | atex-518996662 | evidence_only | [atex-518996662.md](atex-518996662.md) | [atex-518996662.yaml](atex-518996662.yaml) |
 | atom-game-1429957135 | evidence_only | [atom-game-1429957135.md](atom-game-1429957135.md) | [atom-game-1429957135.yaml](atom-game-1429957135.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:44:53+00:00
+- Generated: 2026-12-22T09:39:01+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Misc/Dockerfile
 - Sampled source files: Benchmarks/Benchmarks/ConversionBenchmarks/Benchmarks.swift, Benchmarks/Benchmarks/SampleWorkload/ArrayAppend.swift, Benchmarks/Benchmarks/SamplingOverheadBenchmarks/Benchmarks.swift, Benchmarks/Package.swift
 - Git tree state: captured
-- Evidence fingerprint: 7bac9ed4077509fe9d6989a082fd4c2b44dd1040fc3b765422cd8767aea37979
+- Evidence fingerprint: fd7c2dc63862437ba3096bfb367d088d21c92adb21cdc2029d87060f1b69421e
 
 ## Unverified / unknown
 

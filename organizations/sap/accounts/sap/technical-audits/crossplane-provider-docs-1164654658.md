@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:13:02+00:00
+- Generated: 2026-12-22T09:33:09+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: JavaScript, CSS
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @docusaurus/core, @docusaurus/preset-classic, react, react-dom
+- Dependency names: @docusaurus/core, @docusaurus/preset-classic, js-yaml, react, react-dom
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -46,11 +46,11 @@ No setup information established.
 ## Evidence and provenance
 
 - README: https://github.com/SAP/crossplane-provider-docs/blob/main/README.md
-- README SHA: c234a6e7f5e34d5403adf7dfed347cfefa593d8c
+- README SHA: 648e78699ad64143fd6017662b0565e5e7a790bd
 - Manifests: package.json
 - Sampled source files: src/pages/index.js, src/components/Badge.jsx, src/components/Roadmap.jsx, src/plugins/remark-image-light.js
 - Git tree state: captured
-- Evidence fingerprint: 76d5f0de75615f8a5aca0e9ffc275aa9c5c06728df1b014dd8f11ae0d81ce03b
+- Evidence fingerprint: b75f9ed44f7639fa4b82e4c538ec6f5aa85baec246d185302435266aadce51b2
 
 ## Unverified / unknown
 

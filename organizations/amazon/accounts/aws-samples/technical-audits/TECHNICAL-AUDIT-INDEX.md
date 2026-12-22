@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-21T22:37:19+00:00
+Updated: 2026-12-22T09:41:43+00:00
 
 ## Status counts
 
-- evidence_only: 302
+- evidence_only: 314
 
 ## Repository dossiers
 
@@ -230,6 +230,18 @@ Updated: 2026-12-21T22:37:19+00:00
 | amazon-chime-sdk-call-analytics-recorder-624280239 | evidence_only | [amazon-chime-sdk-call-analytics-recorder-624280239.md](amazon-chime-sdk-call-analytics-recorder-624280239.md) | [amazon-chime-sdk-call-analytics-recorder-624280239.yaml](amazon-chime-sdk-call-analytics-recorder-624280239.yaml) |
 | amazon-chime-sdk-classroom-demo-251756314 | evidence_only | [amazon-chime-sdk-classroom-demo-251756314.md](amazon-chime-sdk-classroom-demo-251756314.md) | [amazon-chime-sdk-classroom-demo-251756314.yaml](amazon-chime-sdk-classroom-demo-251756314.yaml) |
 | amazon-chime-sdk-click-to-call-460755170 | evidence_only | [amazon-chime-sdk-click-to-call-460755170.md](amazon-chime-sdk-click-to-call-460755170.md) | [amazon-chime-sdk-click-to-call-460755170.yaml](amazon-chime-sdk-click-to-call-460755170.yaml) |
+| amazon-chime-sdk-flutter-demo-545670615 | evidence_only | [amazon-chime-sdk-flutter-demo-545670615.md](amazon-chime-sdk-flutter-demo-545670615.md) | [amazon-chime-sdk-flutter-demo-545670615.yaml](amazon-chime-sdk-flutter-demo-545670615.yaml) |
+| amazon-chime-sdk-js-device-demo-287087245 | evidence_only | [amazon-chime-sdk-js-device-demo-287087245.md](amazon-chime-sdk-js-device-demo-287087245.md) | [amazon-chime-sdk-js-device-demo-287087245.yaml](amazon-chime-sdk-js-device-demo-287087245.yaml) |
+| amazon-chime-sdk-lex-lambda-478564315 | evidence_only | [amazon-chime-sdk-lex-lambda-478564315.md](amazon-chime-sdk-lex-lambda-478564315.md) | [amazon-chime-sdk-lex-lambda-478564315.yaml](amazon-chime-sdk-lex-lambda-478564315.yaml) |
+| amazon-chime-sdk-lex-pstn-demo-429518944 | evidence_only | [amazon-chime-sdk-lex-pstn-demo-429518944.md](amazon-chime-sdk-lex-pstn-demo-429518944.md) | [amazon-chime-sdk-lex-pstn-demo-429518944.yaml](amazon-chime-sdk-lex-pstn-demo-429518944.yaml) |
+| amazon-chime-sdk-media-streams-725473751 | evidence_only | [amazon-chime-sdk-media-streams-725473751.md](amazon-chime-sdk-media-streams-725473751.md) | [amazon-chime-sdk-media-streams-725473751.yaml](amazon-chime-sdk-media-streams-725473751.yaml) |
+| amazon-chime-sdk-meeting-summarizer-751607105 | evidence_only | [amazon-chime-sdk-meeting-summarizer-751607105.md](amazon-chime-sdk-meeting-summarizer-751607105.md) | [amazon-chime-sdk-meeting-summarizer-751607105.yaml](amazon-chime-sdk-meeting-summarizer-751607105.yaml) |
+| amazon-chime-sdk-meetings-breakout-rooms-349199675 | evidence_only | [amazon-chime-sdk-meetings-breakout-rooms-349199675.md](amazon-chime-sdk-meetings-breakout-rooms-349199675.md) | [amazon-chime-sdk-meetings-breakout-rooms-349199675.yaml](amazon-chime-sdk-meetings-breakout-rooms-349199675.yaml) |
+| amazon-chime-sdk-meetings-load-test-450677669 | evidence_only | [amazon-chime-sdk-meetings-load-test-450677669.md](amazon-chime-sdk-meetings-load-test-450677669.md) | [amazon-chime-sdk-meetings-load-test-450677669.yaml](amazon-chime-sdk-meetings-load-test-450677669.yaml) |
+| amazon-chime-sdk-meetings-with-amplify-569909968 | evidence_only | [amazon-chime-sdk-meetings-with-amplify-569909968.md](amazon-chime-sdk-meetings-with-amplify-569909968.md) | [amazon-chime-sdk-meetings-with-amplify-569909968.yaml](amazon-chime-sdk-meetings-with-amplify-569909968.yaml) |
+| amazon-chime-sdk-ml-462881074 | evidence_only | [amazon-chime-sdk-ml-462881074.md](amazon-chime-sdk-ml-462881074.md) | [amazon-chime-sdk-ml-462881074.yaml](amazon-chime-sdk-ml-462881074.yaml) |
+| amazon-chime-sdk-multi-meeting-management-408883858 | evidence_only | [amazon-chime-sdk-multi-meeting-management-408883858.md](amazon-chime-sdk-multi-meeting-management-408883858.md) | [amazon-chime-sdk-multi-meeting-management-408883858.yaml](amazon-chime-sdk-multi-meeting-management-408883858.yaml) |
+| amazon-chime-sdk-notebooks-631061173 | evidence_only | [amazon-chime-sdk-notebooks-631061173.md](amazon-chime-sdk-notebooks-631061173.md) | [amazon-chime-sdk-notebooks-631061173.yaml](amazon-chime-sdk-notebooks-631061173.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

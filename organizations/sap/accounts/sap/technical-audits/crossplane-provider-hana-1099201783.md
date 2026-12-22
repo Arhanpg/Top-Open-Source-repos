@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:15:46+00:00
+- Generated: 2026-12-22T09:35:25+00:00
 
 ## Project purpose
 
@@ -53,11 +53,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 ## Evidence and provenance
 
 - README: https://github.com/SAP/crossplane-provider-hana/blob/main/README.md
-- README SHA: 8ba0a69be8cd2cb6d94fd3e393e9cc2ff48b1d44
+- README SHA: 1c469d413e06461a9cc5630e99c378104ddb1bf0
 - Manifests: go.mod, Makefile, cluster/Dockerfile, cluster/images/provider-hana/Dockerfile, cluster/images/provider-hana/Makefile
 - Sampled source files: cmd/provider/main.go, apis/admin/admin.go, apis/admin/v1alpha1/auditpolicy_types.go, apis/admin/v1alpha1/certificate_types.go
 - Git tree state: captured
-- Evidence fingerprint: 1ed34fc10d52ff9363385ed8dbbd13aab021f6abde563c89b03364ca3e6e8ff0
+- Evidence fingerprint: 1be1619d52568305f4332adb0e1ffc5ae31a8fc8c0a98233f13c84143799cf6d
 
 ## Unverified / unknown
 

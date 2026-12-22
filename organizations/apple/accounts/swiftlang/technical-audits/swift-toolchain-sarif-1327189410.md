@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:17:46+00:00
+- Generated: 2026-12-22T09:32:21+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/ImmutableJSON/CMakeLists.txt, Sources/SARIF/CMakeLists.txt, Sources/SARIFMerge/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/ImmutableJSON/JSONHelpers.swift, Sources/SARIF/Artifact.swift, Sources/SARIF/ArtifactLocation.swift
 - Git tree state: captured
-- Evidence fingerprint: 06fabe472cd11d209d2ef36dd05f9c8fdfb2ac77026883629e30bc60194a15a3
+- Evidence fingerprint: 5a190d7f5e42eeb64facb2a2918a5acd9cc94af56f64f846b78bfc117bafcac9
 
 ## Unverified / unknown
 

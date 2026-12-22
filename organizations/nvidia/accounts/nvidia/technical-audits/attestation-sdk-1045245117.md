@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:36:12+00:00
+- Generated: 2026-12-22T09:26:13+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: dev/Dockerfile, nv-attestation-cli/CMakeLists.txt, nv-attestation-cli/Makefile, nv-attestation-sdk-cpp/CMakeLists.txt, nv-attestation-sdk-cpp/Makefile, nv-attestation-sdk-rust/Cargo.toml
 - Sampled source files: nv-attestation-cli/src/main.cpp, nv-attestation-sdk-rust/nv-attestation-sdk-sys/src/lib.rs, nv-attestation-sdk-rust/nv-attestation-sdk/src/lib.rs, nv-attestation-sdk-cpp/unit-tests/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: aea88a3ca44d53d8dd822a5e54984894be709c037159cc3e6ef9c630645ae92c
+- Evidence fingerprint: 97d55e1b3e6dd7888deae9023369759eba5adae4c00a4177794f53d584c55c1a
 
 ## Unverified / unknown
 

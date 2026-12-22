@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T08:50:57+00:00
+- Generated: 2026-12-22T09:25:49+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/CoreHealthMonitor/CoreHealthMonitor.cs, src/CoreHealthMonitor/DriveMonitorOptions.cs, src/Microsoft.AspNetCore.ApiPagination/ApiPaginationApplicationModelConvention.cs, src/Microsoft.AspNetCore.ApiPagination/ApiPaginationMvcBuilderExtensions.cs
 - Git tree state: captured
-- Evidence fingerprint: ff2d4441386647e48bac3815dd3316d6e0e906d8c6289413f2fb88a44ac66a73
+- Evidence fingerprint: 6ef78a2a8c6266737b2c473dfd57f146640be65ba8d55611a36ac5255cdfaeb4
 
 ## Unverified / unknown
 

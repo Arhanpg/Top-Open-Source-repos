@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:32:09+00:00
+- Generated: 2026-12-22T09:14:53+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: athm/Cargo.toml
 - Sampled source files: athm/src/backend/mod.rs, athm/src/lib.rs, athm/src/backend/boringssl.rs, athm/src/backend/cross_backend_test.rs
 - Git tree state: captured
-- Evidence fingerprint: c2048c8d7ccf7ba417c530836f8c3b9ba0d8df4a417eea46ace005fa6136bb1a
+- Evidence fingerprint: 3d0a89929664b2cd3e5752252222cf511e3d64769b1a1770072d531a17d226b9
 
 ## Unverified / unknown
 

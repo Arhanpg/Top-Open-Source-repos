@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-21T22:37:28+00:00
+Updated: 2026-12-22T09:41:33+00:00
 
 ## Status counts
 
-- evidence_only: 286
+- evidence_only: 292
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -276,6 +276,12 @@ Updated: 2026-12-21T22:37:28+00:00
 | cloud-builders-61651709 | evidence_only | [cloud-builders-61651709.md](cloud-builders-61651709.md) | [cloud-builders-61651709.yaml](cloud-builders-61651709.yaml) |
 | cloud-builders-community-108133503 | evidence_only | [cloud-builders-community-108133503.md](cloud-builders-community-108133503.md) | [cloud-builders-community-108133503.yaml](cloud-builders-community-108133503.yaml) |
 | cloud-code-custom-samples-example-335105594 | evidence_only | [cloud-code-custom-samples-example-335105594.md](cloud-code-custom-samples-example-335105594.md) | [cloud-code-custom-samples-example-335105594.yaml](cloud-code-custom-samples-example-335105594.yaml) |
+| cloud-code-intellij-38834157 | evidence_only | [cloud-code-intellij-38834157.md](cloud-code-intellij-38834157.md) | [cloud-code-intellij-38834157.yaml](cloud-code-intellij-38834157.yaml) |
+| cloud-code-samples-178107430 | evidence_only | [cloud-code-samples-178107430.md](cloud-code-samples-178107430.md) | [cloud-code-samples-178107430.yaml](cloud-code-samples-178107430.yaml) |
+| cloud-code-test-775711048 | evidence_only | [cloud-code-test-775711048.md](cloud-code-test-775711048.md) | [cloud-code-test-775711048.yaml](cloud-code-test-775711048.yaml) |
+| cloud-code-vscode-165768566 | evidence_only | [cloud-code-vscode-165768566.md](cloud-code-vscode-165768566.md) | [cloud-code-vscode-165768566.yaml](cloud-code-vscode-165768566.yaml) |
+| cloud-composer-mssql-dataflow-bigquery-281690021 | evidence_only | [cloud-composer-mssql-dataflow-bigquery-281690021.md](cloud-composer-mssql-dataflow-bigquery-281690021.md) | [cloud-composer-mssql-dataflow-bigquery-281690021.yaml](cloud-composer-mssql-dataflow-bigquery-281690021.yaml) |
+| cloud-console-identity-platform-tutorials-379395293 | evidence_only | [cloud-console-identity-platform-tutorials-379395293.md](cloud-console-identity-platform-tutorials-379395293.md) | [cloud-console-identity-platform-tutorials-379395293.yaml](cloud-console-identity-platform-tutorials-379395293.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

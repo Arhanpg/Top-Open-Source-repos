@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:17:01+00:00'
+evidence_fingerprint: a5e14c9843a3d75a571c5833f6ac23f96e80be4203d9f89af771b8447aad32d1
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2026-DA164
+  repository_id: 1353207673
+  url: https://github.com/SAP-samples/teched2026-DA164
+  description: Building agentic applications with SAP HANA Cloud
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T12:16:26Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/teched2026-DA164/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bde87193acee7e03bd1c42b37c2fe07621727604
+  manifest_paths:
+  - solution/package.json
+  source_files_inspected:
+  - solution/srv/ai-core-client.js
+  - solution/srv/product-service.js
+  repository_tree:
+    status: captured
+    sha: d05809a2035f06937e69455f4c1b10bc618586ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the SAP TechEd 2026 hands-on session **DA164 – Build AI Agents
+    and Applications Natively on SAP HANA Cloud**.
+  why_used: Building agentic applications with SAP HANA Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/hana'
+    - '@cap-js/mcp'
+    - '@cap-js/sqlite'
+    - '@sap-ai-sdk/orchestration'
+    - '@sap-cloud-sdk/connectivity'
+    - '@sap-cloud-sdk/http-client'
+    - '@sap-cloud-sdk/resilience'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solution/srv/ai-core-client.js,
+    solution/srv/product-service.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2026-DA164/blob/main/README.md
+  path: README.md
+  blob_sha: bde87193acee7e03bd1c42b37c2fe07621727604
+  retrieved: true
+- type: manifest
+  path: solution/package.json
+  blob_sha: 11b17469033b06637d4a80670fe936658abaf73e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4068
+    CAP CDS: 1472
+- type: Git tree
+  status: captured
+  sha: d05809a2035f06937e69455f4c1b10bc618586ec
+  truncated: false
+- type: source_file
+  path: solution/srv/ai-core-client.js
+  blob_sha: c8677459b97ab2296d6fbc8de635d04ace2f173a
+  retrieved: true
+- type: source_file
+  path: solution/srv/product-service.js
+  blob_sha: 0b561bceb72fa3a9bd21d2d8f7f8519fcbb059c4
+  retrieved: true

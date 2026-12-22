@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:27:17+00:00'
+evidence_fingerprint: e811cc331060ca797d6bee88dbe83096af829e0bf9db585fa133272371ee360f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-meeting-summarizer
+  repository_id: 751607105
+  url: https://github.com/aws-samples/amazon-chime-sdk-meeting-summarizer
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-27T20:38:21Z'
+  stars: 12
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-meeting-summarizer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 86a58deba7499c78e19a1d2291c6b12064a7fec9
+  manifest_paths:
+  - package.json
+  - site/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/resources/callSummary/index.ts
+  - src/resources/cleanTranscript/index.ts
+  - src/resources/createTranscript/index.ts
+  repository_tree:
+    status: captured
+    sha: 00a88d70f3bdf7cb86087f65b29559d7c9c375ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This README provides an overview of the Chime Summarizer, a CDK application deploying infrastructure
+    for a generative AI cross-platform call transcription and summarization bot. The bot is designed to be compatible
+    with Amazon Chime, Cisco Webex, and Zoom. Leveraging Amazon Bedrock, Chime SDK, and Amazon Transcribe, it captures,
+    transcribes, diarizes, and summarizes meeting audio to deliver comprehensive call summaries.
+  why_used: This README provides an overview of the Chime Summarizer, a CDK application deploying infrastructure
+    for a generative AI cross-platform call transcription and summarization bot. The bot is designed to be compatible
+    with Amazon Chime, Cisco Webex, and Zoom. Leveraging Amazon Bedrock, Chime SDK, and Amazon Transcribe, it captures,
+    transcribes, diarizes, and summarizes meeting audio to deliver comprehensive call summaries.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-sdk/client-bedrock-agent'
+    - '@aws-sdk/client-bedrock-agent-runtime'
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/client-chime-sdk-voice'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/client-opensearchserverless'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-scheduler'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/client-transcribe'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/s3-request-presigner'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@cloudscape-design/code-view'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/global-styles'
+    - '@opensearch-project/opensearch'
+    - '@types/aws-lambda'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/moment'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-window'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - cdk-amazon-chime-resources
+    - cdk-nag
+    - constructs
+    - css-loader
+    - dotenv
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-react
+    - fs-extra
+    - html-webpack-plugin
+    - jest
+    - jest-junit
+    - moment
+    - moment-timezone
+    - projen
+    - react
+    - react-datetime
+    - react-dom
+    - react-router-dom
+    - react-window
+    - style-loader
+    - styled-components
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/resources/callSummary/index.ts,
+    src/resources/cleanTranscript/index.ts, src/resources/createTranscript/index.ts'
+  setup_and_usage:
+  - 'Getting Started: The easiest way to get started with Amazon Chime SDK Meeting Summarizer is to follow our Getting
+    Started guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-meeting-summarizer/blob/main/README.md
+  path: README.md
+  blob_sha: 86a58deba7499c78e19a1d2291c6b12064a7fec9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d19bc0cf1a224cec9502b9f8bef48afa3151dc55
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: f01c88f30820969bb233fb25c41af822bdf6cd36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 207684
+    JavaScript: 2500
+    HTML: 710
+    CSS: 524
+- type: Git tree
+  status: captured
+  sha: 00a88d70f3bdf7cb86087f65b29559d7c9c375ff
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 6325d1afa2ceb03f5dd269debd12dbe77099c8ed
+  retrieved: true
+- type: source_file
+  path: src/resources/callSummary/index.ts
+  blob_sha: 48fa508d6ff1a0f8310341e90b618c4cb6885cc2
+  retrieved: true
+- type: source_file
+  path: src/resources/cleanTranscript/index.ts
+  blob_sha: d084fa45bd895f421ca4bb26372ca2b692bdb454
+  retrieved: true
+- type: source_file
+  path: src/resources/createTranscript/index.ts
+  blob_sha: fcd4749c1af56bb4e545c8e07b94eed436a7e108
+  retrieved: true

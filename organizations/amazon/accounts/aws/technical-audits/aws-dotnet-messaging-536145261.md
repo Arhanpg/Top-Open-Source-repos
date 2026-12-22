@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:49:09+00:00
+- Generated: 2026-12-22T09:38:29+00:00
 
 ## Project purpose
 
@@ -61,7 +61,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: test/AWS.Messaging.IntegrationTests/aws-emulator/Dockerfile
 - Sampled source files: src/AWS.Messaging.Lambda/DefaultLambdaMessaging.cs, src/AWS.Messaging.Lambda/Exceptions.cs, src/AWS.Messaging.Lambda/Extensions/MessageBusBuilderExtensions.cs, src/AWS.Messaging.Lambda/ILambdaMessaging.cs
 - Git tree state: captured
-- Evidence fingerprint: 0f91fe20e18a6fc1b73e5f1e9c49571595386f661991462b36df8c50b2212338
+- Evidence fingerprint: 6e847956fcb2669a3c51e4b3942f44bc8257f769e4660db600039329b6eac424
 
 ## Unverified / unknown
 

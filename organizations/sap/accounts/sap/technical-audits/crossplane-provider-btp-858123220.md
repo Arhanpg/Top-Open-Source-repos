@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:03:03+00:00
+- Generated: 2026-12-22T09:28:37+00:00
 
 ## Project purpose
 
@@ -49,11 +49,11 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: cmd
 ## Evidence and provenance
 
 - README: https://github.com/SAP/crossplane-provider-btp/blob/main/README.md
-- README SHA: 9ce00e94c4c3131644b6de24b50662a02b2b10a9
+- README SHA: ad6eecd991bb0594c1d942c11c13e63e5275a474
 - Manifests: go.mod, Makefile, .devcontainer/Dockerfile, cluster/images/provider-btp/Dockerfile, cluster/images/provider-btp/Makefile, internal/openapi_clients/btp-xsuaa-service-api-go/Makefile
 - Sampled source files: cmd/exporter/main.go, cmd/generator/main.go, cmd/provider/main.go, cmd/exporter/btpcli/btp.go
 - Git tree state: captured
-- Evidence fingerprint: 5e2ae9ee5ee3c43a2e33840f04332eaee4de9ebdf6f29d33ab3570a346d31c0a
+- Evidence fingerprint: 5a763539dec27afd99631b3160517b13795a9ea42e334f740241af6c664f48da
 
 ## Unverified / unknown
 

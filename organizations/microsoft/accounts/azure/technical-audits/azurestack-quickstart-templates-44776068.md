@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:27:18+00:00
+- Generated: 2026-12-22T09:16:05+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: PowerShell, CSS, JavaScript, Shell, HTML, C#, Bicep, TSQL, Handlebars, Solidity
+- Languages: PowerShell, CSS, JavaScript, Shell, HTML, C#, Bicep, TSQL
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Unknown / not established
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: sam
 - Manifests: none
 - Sampled source files: sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, sample-hybrid-application/Northwind.Insurance.Website/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, 101-vm-linux-docker-registry/script.sh, 101-vm-linux-minikube/script.sh
 - Git tree state: captured
-- Evidence fingerprint: 26605b81c21e2b670833173e14bee1afe4453e42522d0f2735db83eb602c13e5
+- Evidence fingerprint: 8d3a78d43ff2c68742c62d4cce7d593f4f2b873996d4f136be6940a38888e057
 
 ## Unverified / unknown
 

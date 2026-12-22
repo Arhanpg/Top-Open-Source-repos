@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T09:04:46+00:00
+- Generated: 2026-12-22T09:20:29+00:00
 
 ## Project purpose
 
@@ -55,7 +55,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lib
 - Manifests: package.json
 - Sampled source files: lib/common/alarm/action/index.ts, lib/common/alarm/index.ts, lib/common/alarm/metric-adjuster/index.ts, lib/common/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 49aeb87d9a9e9319eb3274fbcb4d26ba657322564301d25aaa838558fb5a9014
+- Evidence fingerprint: c55f1269a7c56051272dc656b2f50ed02a4a8b3f313a7b659fc8665222928cde
 
 ## Unverified / unknown
 

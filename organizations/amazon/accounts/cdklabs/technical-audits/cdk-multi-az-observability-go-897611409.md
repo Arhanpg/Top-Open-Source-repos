@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-05T02:08:54+00:00
+- Generated: 2026-12-22T09:25:17+00:00
 
 ## Project purpose
 
@@ -24,7 +24,7 @@ No separately supported feature list extracted.
 
 - Languages: Go
 - Frameworks/libraries: Unknown / not established
-- Dependency names: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v53
+- Dependency names: github.com/aws/aws-cdk-go/awscdk/v2, github.com/aws/constructs-go/constructs/v10, github.com/aws/jsii-runtime-go, github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2, github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2, github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55
 - Build/package tools: Go module manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: multiazobservability/go.mod
 - Sampled source files: multiazobservability/main.go, multiazobservability/AddCanaryTestProps.go, multiazobservability/AlbTargetGroupMap.go, multiazobservability/ApplicationLoadBalancerAvailabilityOutlierAlgorithm.go
 - Git tree state: captured
-- Evidence fingerprint: 1fac15fe81d1814ab8344a0f5921acdaf5d8cbe4ee58250ea46e16f925968181
+- Evidence fingerprint: b8c9774efc92a38184be6a64a5209b5ae63f7a4917be5a7da8774f400fafcdb7
 
 ## Unverified / unknown
 

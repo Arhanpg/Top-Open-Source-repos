@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T09:40:29+00:00'
+evidence_fingerprint: 8634480f84f923b46379cea91ec76a15dcd3439c76646da164b28c4b8afeb31f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-console-identity-platform-tutorials
+  repository_id: 379395293
+  url: https://github.com/GoogleCloudPlatform/cloud-console-identity-platform-tutorials
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-23T16:27:52Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-console-identity-platform-tutorials/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 392d9b8c3f996f7b6f9494426f8e0bce042baace
+  manifest_paths:
+  - authui-firebaseui/package.json
+  source_files_inspected:
+  - authui-firebaseui/src/script.ts
+  - authui-firebaseui/webpack.config.js
+  repository_tree:
+    status: captured
+    sha: bbca63ef8834a586f0048c58cb38ba7af1453029
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud Identity-Aware Proxy (Cloud IAP) controls access to your cloud applications and VMs running on
+    Google Cloud Platform (GCP). Cloud IAP verifies user identity and the context of the request to determine if
+    a user should be allowed to access an application or a VM.
+  why_used: Cloud Identity-Aware Proxy (Cloud IAP) controls access to your cloud applications and VMs running on
+    Google Cloud Platform (GCP). Cloud IAP verifies user identity and the context of the request to determine if
+    a user should be allowed to access an application or a VM.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/preset-env'
+    - '@babel/register'
+    - babel-loader
+    - bootstrap
+    - css-loader
+    - file-loader
+    - firebase
+    - firebase-tools
+    - firebaseui
+    - gcip-iap
+    - handlebars
+    - jquery
+    - popper.js
+    - promise-polyfill
+    - semistandard
+    - style-loader
+    - ts-loader
+    - url-loader
+    - url-polyfill
+    - webpack
+    - webpack-cli
+    - whatwg-fetch
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: authui-firebaseui/src/script.ts,
+    authui-firebaseui/webpack.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'IAP External Identities Support with Identity Platform: Cloud Identity-Aware Proxy (Cloud IAP)'
+  - 'IAP External Identities Support with Identity Platform: controls access to your cloud applications and VMs
+    running on Google Cloud Platform (GCP).'
+  - 'IAP External Identities Support with Identity Platform: Cloud IAP verifies user identity and the context of
+    the request to determine if a user'
+  - 'IAP External Identities Support with Identity Platform: should be allowed to access an application or a VM.'
+  - 'IAP External Identities Support with Identity Platform: Google Cloud''s Identity Platform (GCIP))'
+  - 'IAP External Identities Support with Identity Platform: aims to provide Developers with Google-grade Authentication
+    and Security for their'
+  - 'IAP External Identities Support with Identity Platform: applications, services, APIs, or anything else that
+    requires identity and authentication.'
+  - 'IAP External Identities Support with Identity Platform: By default, IAP uses Google identities and Cloud IAM.
+    External identities can be used'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-console-identity-platform-tutorials/blob/main/README.md
+  path: README.md
+  blob_sha: 392d9b8c3f996f7b6f9494426f8e0bce042baace
+  retrieved: true
+- type: manifest
+  path: authui-firebaseui/package.json
+  blob_sha: e4ca3790b627d255a682f626a46590c67b312e90
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2309
+    HTML: 1850
+    JavaScript: 1748
+    CSS: 223
+- type: Git tree
+  status: captured
+  sha: bbca63ef8834a586f0048c58cb38ba7af1453029
+  truncated: false
+- type: source_file
+  path: authui-firebaseui/src/script.ts
+  blob_sha: b7db90718b6880b8a51c22d6b7b2fa2b895aa9a1
+  retrieved: true
+- type: source_file
+  path: authui-firebaseui/webpack.config.js
+  blob_sha: 4024714de1c01397b29eb4bc6caa25e17b2de23f
+  retrieved: true

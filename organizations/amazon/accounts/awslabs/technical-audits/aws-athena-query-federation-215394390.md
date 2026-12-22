@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:27:10+00:00
+- Generated: 2026-12-22T09:15:33+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, pom.xml, athena-aws-cmdb/Dockerfile, athena-aws-cmdb/pom.xml, athena-clickhouse/Dockerfile, athena-clickhouse/pom.xml
 - Sampled source files: validation_testing/cdk_federation_infra_provisioning/app/lib/app.ts, validation_testing/main.py, athena-aws-cmdb/src/main/java/com/amazonaws/athena/connectors/aws/cmdb/AwsCmdbCompositeHandler.java, athena-aws-cmdb/src/main/java/com/amazonaws/athena/connectors/aws/cmdb/AwsCmdbMetadataHandler.java
 - Git tree state: captured
-- Evidence fingerprint: 356e285e21a3b85fc2fdf486bcc0d766dc0c6d968f36c1acb709f53fb24f4027
+- Evidence fingerprint: 271aa6a7c1a7a0f821b8576b61d66b539d31a2cb38506cc4f09f40f5b95e6d59
 
 ## Unverified / unknown
 

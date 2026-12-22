@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:24:06+00:00
+- Generated: 2026-12-22T09:16:37+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml
 - Sampled source files: anchor_bench/__main__.py, anchor_bench/cli.py, anchor_bench/core/__init__.py, anchor_bench/core/artifacts.py
 - Git tree state: captured
-- Evidence fingerprint: 5804c71b417b8bec6ad9f32806196181ab3ad400802df80c83914c94915b17be
+- Evidence fingerprint: 25681202501f81cfb80a011093697882d700036137b64e0d3520133ee79f25ec
 
 ## Unverified / unknown
 

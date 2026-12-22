@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:22:26+00:00
+- Generated: 2026-12-22T09:27:09+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Shell
+- Languages: Java, Python, Shell, Kotlin
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: Gradle Kotlin build file
@@ -53,7 +53,7 @@ No setup information established.
 - Manifests: build.gradle.kts, build-logic/build.gradle.kts, dbesdk/build.gradle.kts, mpl/build.gradle.kts, sel/build.gradle.kts, build-logic/java-surface/build.gradle.kts
 - Sampled source files: build-logic/src/main/kotlin/JacocoLcov.kt, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/ErrorKind.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/MaterialProvidersException.java, mpl/src/main/java/software/amazon/cryptography/materialproviders/exceptions/package-info.java
 - Git tree state: captured
-- Evidence fingerprint: 83745488bf2df17d493c28186f411ff49b055e80235c367ca07dc781cdc1984b
+- Evidence fingerprint: cd165bddfdcaa1a645f324746ef200a6d7515564f43ae68adbe2956b52e13722
 
 ## Unverified / unknown
 

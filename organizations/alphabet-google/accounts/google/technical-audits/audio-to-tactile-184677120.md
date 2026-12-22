@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:18:21+00:00
+- Generated: 2026-12-22T09:29:01+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, extras/android/build.gradle, extras/web/Makefile, extras/android/app/build.gradle, extras/android/cpp/CMakeLists.txt
 - Sampled source files: extras/ses_apps/puck/analog_mic_app/main.cpp, src/accelerometer_lis3dh.cpp, src/accelerometer_lis3dh.h, src/analog_external_mic.cpp
 - Git tree state: captured
-- Evidence fingerprint: b72d45fa115b27e07f5f923b1ea0f954d9afaaecf8498fb2b6702a110e9bf39d
+- Evidence fingerprint: 407bc75b55849cf6485058ae8231696288bdfaf22a915550f0d4991c5a6b9fc8
 
 ## Unverified / unknown
 
