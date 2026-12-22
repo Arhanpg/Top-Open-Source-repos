@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:46:15+00:00'
+evidence_fingerprint: 9ff068e308da5ef70c801f8f90b9bdc1b56f93ce24ec7c2bea24767560435c32
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/avatar
+  repository_id: 638007771
+  url: https://github.com/google/avatar
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-30T09:33:18Z'
+  stars: 20
+  readme_url: https://github.com/google/avatar/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 769d6cee83625eb59abb9c56cd40caa42aead609
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - avatar/__init__.py
+  - avatar/aio.py
+  - avatar/cases/__init__.py
+  - avatar/cases/host_test.py
+  repository_tree:
+    status: captured
+    sha: 5df5e6d4f0d58a1bd109e3edf9890be9f75fde42
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Avatar is a python Bluetooth testing tool orchestrating multiple devices which implement the [Pandora
+    interfaces]( https://github.com/google/bt-test-interfaces).
+  why_used: Avatar is a python Bluetooth testing tool orchestrating multiple devices which implement the [Pandora
+    interfaces]( https://github.com/google/bt-test-interfaces).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - bt-test-interfaces
+    - bumble
+    - grpcio
+    - mobly
+    - portpicker
+    - protobuf
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: avatar/__init__.py,
+    avatar/aio.py, avatar/cases/__init__.py, avatar/cases/host_test.py'
+  setup_and_usage:
+  - 'Usage: python cases/host_test.py -c cases/config.yml --verbose'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/avatar/blob/main/README.md
+  path: README.md
+  blob_sha: 769d6cee83625eb59abb9c56cd40caa42aead609
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ab89e0f597189ec9c89c2e7b9622fe2d977458a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 131109
+- type: Git tree
+  status: captured
+  sha: 5df5e6d4f0d58a1bd109e3edf9890be9f75fde42
+  truncated: false
+- type: source_file
+  path: avatar/__init__.py
+  blob_sha: df3efe088448994ca66dc065ef207b35f716b3fa
+  retrieved: true
+- type: source_file
+  path: avatar/aio.py
+  blob_sha: b7bb40f46e6a33d88eab22fa9d94125b8db92db4
+  retrieved: true
+- type: source_file
+  path: avatar/cases/__init__.py
+  blob_sha: bb545f476ea378874d7ede14f04be3d5b813ed15
+  retrieved: true
+- type: source_file
+  path: avatar/cases/host_test.py
+  blob_sha: feaeaa5d44035fee4fb12b8bef7b8545d89b2807
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:46:32+00:00
+- Generated: 2026-12-22T20:47:51+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod
 - Sampled source files: maps/maps.go, maps/maps_suite_test.go, pairs/pairs.go, sets/sets.go
 - Git tree state: captured
-- Evidence fingerprint: 52df76400e6f531479ca4b2e46ebd8bda224ed1243810c31d75ac37098ff92d4
+- Evidence fingerprint: ff24351100efd7b75be8cf2313e31b5196b96098b5aab5cdb423a5b3f52ab0d8
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:58:23+00:00
+- Generated: 2026-12-22T20:41:52+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, libs/btp/package.json, libs/cdk/package.json, libs/core/package.json, libs/cx/package.json, libs/datetime-adapter/package.json
 - Sampled source files: libs/btp/navigation-menu/src/index.ts, libs/btp/search-field/src/index.ts, libs/btp/shared/src/index.ts, libs/btp/tool-header/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 583a8233da9598f1d72bbc7ce30d5e32241d6ec4f1aac2194a7bf1878761ac24
+- Evidence fingerprint: 83926467f0f3a08d69b2f9445f59f347f490b7f7843a31cff112fa1df300f033
 
 ## Unverified / unknown
 

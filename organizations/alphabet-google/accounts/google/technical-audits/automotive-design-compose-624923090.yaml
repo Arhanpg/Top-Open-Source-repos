@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:38:16+00:00'
+evidence_fingerprint: 9e7c5b36d13a4481bf13e18cd80202065da4ac723c81131b732e853dfd235eaa
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/automotive-design-compose
+  repository_id: 624923090
+  url: https://github.com/google/automotive-design-compose
+  description: Automotive Design for Compose is an extension to Jetpack Compose that allows every screen, component,
+    and overlay of your Android App to be defined in Figma, and lets you see the latest changes to your Figma design
+    in your app, immediately!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T15:05:05Z'
+  stars: 212
+  readme_url: https://github.com/google/automotive-design-compose/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fc0a84b574ed13e47a6cf8c8df2808322b880ee
+  manifest_paths:
+  - build.gradle.kts
+  - Cargo.toml
+  - annotation/build.gradle.kts
+  - build-logic/build.gradle.kts
+  - codegen/build.gradle.kts
+  - common/build.gradle.kts
+  source_files_inspected:
+  - crates/dc_bundle/src/lib.rs
+  - crates/dc_figma_import/src/lib.rs
+  - crates/dc_figma_import/src/tools/mod.rs
+  - crates/dc_jni/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: f25b805222b2ed3437d937f9a8a132cb8821ea02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Automotive Design for Compose (also called DesignCompose in the source) is an extension to Jetpack Compose
+    that allows every screen, component, and overlay of your Android App to be defined in Figma, and lets you see
+    the latest changes to your Figma design in your app, immediately!
+  why_used: Automotive Design for Compose is an extension to Jetpack Compose that allows every screen, component,
+    and overlay of your Android App to be defined in Figma, and lets you see the latest changes to your Figma design
+    in your app, immediately!
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Kotlin
+    - TypeScript
+    - HTML
+    - Shell
+    - CSS
+    - Python
+    - JavaScript
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/dc_bundle/src/lib.rs,
+    crates/dc_figma_import/src/lib.rs, crates/dc_figma_import/src/tools/mod.rs, crates/dc_jni/src/lib.rs'
+  setup_and_usage:
+  - 'Getting Started: The DesignCompose Tutorial app shows you the capabilities of DesignCompose through a series
+    of'
+  - 'Getting Started: interactive examples. You will need a Figma account'
+  - 'Getting Started: and personal access token'
+  - 'Getting Started: to view the Tutorial Figma file and a large-screen device to run it on.'
+  - 'Getting Started: You''ll work with your own copy of'
+  - 'Getting Started: the Tutorial Figma file.'
+  - 'Getting Started: Create your own by clicking **Open in Figma**, which creates a copy of the file in your account.'
+  - 'Getting Started: Once open, identify the Figma Document ID from your new file''s URL. It''s the alphanumeric
+    string'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/automotive-design-compose/blob/main/README.md
+  path: README.md
+  blob_sha: 3fc0a84b574ed13e47a6cf8c8df2808322b880ee
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: a84983404ce27eaa9d5feef32137b47f73a7d5a9
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 5574abd72521e230e94d81a24f00a34f6981c905
+  retrieved: true
+- type: manifest
+  path: annotation/build.gradle.kts
+  blob_sha: 535e1a6b888818f15f036a912f254ac90e23bb34
+  retrieved: true
+- type: manifest
+  path: build-logic/build.gradle.kts
+  blob_sha: cef59a521a1dd59876f2deb4ec80e4c01df38552
+  retrieved: true
+- type: manifest
+  path: codegen/build.gradle.kts
+  blob_sha: 94b047babb70704b9ad2f30069ab1a5e818a8ee5
+  retrieved: true
+- type: manifest
+  path: common/build.gradle.kts
+  blob_sha: 8eb80d0ba7f1a4877723e04b5839970be473faf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2178275
+    Kotlin: 1508624
+    TypeScript: 584693
+    HTML: 256676
+    Shell: 25350
+    CSS: 20194
+    Python: 14373
+    JavaScript: 14059
+    Java: 6896
+- type: Git tree
+  status: captured
+  sha: f25b805222b2ed3437d937f9a8a132cb8821ea02
+  truncated: false
+- type: source_file
+  path: crates/dc_bundle/src/lib.rs
+  blob_sha: 3d66c4607345d5db0f6740ffdff59656da55ee5b
+  retrieved: true
+- type: source_file
+  path: crates/dc_figma_import/src/lib.rs
+  blob_sha: 7d7344b785f97d94df571b78865cd384f717950b
+  retrieved: true
+- type: source_file
+  path: crates/dc_figma_import/src/tools/mod.rs
+  blob_sha: fbf3bf92e78e19126a2cde614a4c8a6cbbd9b99a
+  retrieved: true
+- type: source_file
+  path: crates/dc_jni/src/lib.rs
+  blob_sha: 6abd23569a0100a15668f171161d25e9b487f69c
+  retrieved: true

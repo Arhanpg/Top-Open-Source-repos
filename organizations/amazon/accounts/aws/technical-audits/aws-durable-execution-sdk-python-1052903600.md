@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:06:42+00:00
+- Generated: 2026-12-22T20:40:40+00:00
 
 ## Project purpose
 
@@ -70,7 +70,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, packages/aws-durable-execution-sdk-python-compute-worker/pyproject.toml, packages/aws-durable-execution-sdk-python-conformance-tests-otel/pyproject.toml, packages/aws-durable-execution-sdk-python-conformance-tests-telemetry/pyproject.toml, packages/aws-durable-execution-sdk-python-conformance-tests/pyproject.toml, packages/aws-durable-execution-sdk-python-examples/pyproject.toml
 - Sampled source files: packages/aws-durable-execution-sdk-python-testing/src/aws_durable_execution_sdk_python_testing/cli.py, packages/aws-durable-execution-sdk-python-testing/src/aws_durable_execution_sdk_python_testing/web/server.py, packages/aws-durable-execution-sdk-python-examples/agentcore-agent/app.py, packages/aws-durable-execution-sdk-python-examples/cli.py
 - Git tree state: captured
-- Evidence fingerprint: 29ed4f62c0e0ff301dd005ef78c11effa93612905d392a8c8b3ba090f3a2dae4
+- Evidence fingerprint: 772cdd6f73cbdaa07924dec0edd968f7fab6384cde955ca3454ccf50a7897176
 
 ## Unverified / unknown
 

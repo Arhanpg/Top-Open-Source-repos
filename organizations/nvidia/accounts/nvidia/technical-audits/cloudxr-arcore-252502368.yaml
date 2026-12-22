@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:51:44+00:00'
+evidence_fingerprint: 5622b7c1ee3507e4e31176a30f70bcb07dbb8c1166f46a3c8f1e232770fcf049
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cloudxr-arcore
+  repository_id: 252502368
+  url: https://github.com/NVIDIA/cloudxr-arcore
+  description: CloudXR sample applications for streaming AR/VR/MR content from the cloud
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-07T18:45:07Z'
+  stars: 85
+  readme_url: https://github.com/NVIDIA/cloudxr-arcore/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a757eebc236e02243f6998964f5f42e6ec42bd90
+  manifest_paths:
+  - arcore-android-sdk/samples/augmented_image_c/build.gradle
+  - arcore-android-sdk/samples/augmented_image_java/build.gradle
+  - arcore-android-sdk/samples/cloud_anchor_java/build.gradle
+  - arcore-android-sdk/samples/computervision_c/build.gradle
+  - arcore-android-sdk/samples/computervision_java/build.gradle
+  - arcore-android-sdk/samples/hello_ar_c/build.gradle
+  source_files_inspected:
+  - arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_application.cc
+  - arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_application.h
+  - arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_renderer.cc
+  - arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_renderer.h
+  repository_tree:
+    status: captured
+    sha: d8a5d946cf9063e11eb1df15c294ba5af577638d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CloudXR enables streaming of graphics-intensive augmented reality (AR) and virtual reality (VR) content
+    from the cloud.
+  why_used: CloudXR sample applications for streaming AR/VR/MR content from the cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Java
+    - C
+    - GLSL
+    - CMake
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_application.cc,
+    arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_application.h, arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_renderer.cc,
+    arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_renderer.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cloudxr-arcore/blob/master/README.md
+  path: README.md
+  blob_sha: a757eebc236e02243f6998964f5f42e6ec42bd90
+  retrieved: true
+- type: manifest
+  path: arcore-android-sdk/samples/augmented_image_c/build.gradle
+  blob_sha: 382bee5be39f3514b0c03c2d12bda7204df4bfc2
+  retrieved: true
+- type: manifest
+  path: arcore-android-sdk/samples/augmented_image_java/build.gradle
+  blob_sha: 382bee5be39f3514b0c03c2d12bda7204df4bfc2
+  retrieved: true
+- type: manifest
+  path: arcore-android-sdk/samples/cloud_anchor_java/build.gradle
+  blob_sha: c0d56b56fd0d82f4bc2a88736958d34ee5d74d6d
+  retrieved: true
+- type: manifest
+  path: arcore-android-sdk/samples/computervision_c/build.gradle
+  blob_sha: 382bee5be39f3514b0c03c2d12bda7204df4bfc2
+  retrieved: true
+- type: manifest
+  path: arcore-android-sdk/samples/computervision_java/build.gradle
+  blob_sha: 382bee5be39f3514b0c03c2d12bda7204df4bfc2
+  retrieved: true
+- type: manifest
+  path: arcore-android-sdk/samples/hello_ar_c/build.gradle
+  blob_sha: 382bee5be39f3514b0c03c2d12bda7204df4bfc2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1947601
+    Java: 619700
+    C: 235286
+    GLSL: 71276
+    CMake: 9232
+    Starlark: 1468
+- type: Git tree
+  status: captured
+  sha: d8a5d946cf9063e11eb1df15c294ba5af577638d
+  truncated: false
+- type: source_file
+  path: arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_application.cc
+  blob_sha: b6977d4e9dc8c813d5ac222e21dcdad626e30d6f
+  retrieved: true
+- type: source_file
+  path: arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_application.h
+  blob_sha: 4e98b3ce9530d801ff57b16fc8990aa74d85dd42
+  retrieved: true
+- type: source_file
+  path: arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_renderer.cc
+  blob_sha: 838d8eeed7c2148dcf53a1984bcd74bb1afb2477
+  retrieved: true
+- type: source_file
+  path: arcore-android-sdk/samples/augmented_image_c/app/src/main/cpp/augmented_image_renderer.h
+  blob_sha: 18ae82490a6a6e1cd84a36a531334b468cc5e161
+  retrieved: true

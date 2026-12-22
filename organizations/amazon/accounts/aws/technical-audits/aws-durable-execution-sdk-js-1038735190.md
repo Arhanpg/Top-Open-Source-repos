@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:04:14+00:00
+- Generated: 2026-12-22T20:38:40+00:00
 
 ## Project purpose
 
@@ -69,7 +69,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pac
 - Manifests: package.json, packages/aws-durable-execution-sdk-js-compute-worker/package.json, packages/aws-durable-execution-sdk-js-conformance-tests-otel/package.json, packages/aws-durable-execution-sdk-js-conformance-tests-telemetry/package.json, packages/aws-durable-execution-sdk-js-conformance-tests/package.json, packages/aws-durable-execution-sdk-js-eslint-plugin/package.json
 - Sampled source files: packages/aws-durable-execution-sdk-js-compute-worker/src/agentcore/index.ts, packages/aws-durable-execution-sdk-js-compute-worker/src/index.ts, packages/aws-durable-execution-sdk-js-compute-worker/src/microvm/index.ts, packages/aws-durable-execution-sdk-js-eslint-plugin/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: db43781d7288e1e3f8bf60fd0e21d8e09c764d94c8929d1044522fc7bc07fbb7
+- Evidence fingerprint: b014901af47daad6f9878135028ad6828751d78289c669735bca8721906695fc
 
 ## Unverified / unknown
 

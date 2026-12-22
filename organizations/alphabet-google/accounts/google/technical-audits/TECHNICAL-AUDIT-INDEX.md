@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-22T09:41:30+00:00
+Updated: 2026-12-22T20:56:34+00:00
 
 ## Status counts
 
-- evidence_only: 298
+- evidence_only: 312
 - insufficient_evidence: 8
 - manual_reviewed: 8
 
@@ -239,6 +239,20 @@ Updated: 2026-12-22T09:41:30+00:00
 | autocxx-287187657 | evidence_only | [autocxx-287187657.md](autocxx-287187657.md) | [autocxx-287187657.yaml](autocxx-287187657.yaml) |
 | autofdo-18347398 | evidence_only | [autofdo-18347398.md](autofdo-18347398.md) | [autofdo-18347398.yaml](autofdo-18347398.yaml) |
 | autol2-305827520 | evidence_only | [autol2-305827520.md](autol2-305827520.md) | [autol2-305827520.yaml](autol2-305827520.yaml) |
+| automated-native-creatives-611177757 | evidence_only | [automated-native-creatives-611177757.md](automated-native-creatives-611177757.md) | [automated-native-creatives-611177757.yaml](automated-native-creatives-611177757.yaml) |
+| automation-inspector-89924472 | evidence_only | [automation-inspector-89924472.md](automation-inspector-89924472.md) | [automation-inspector-89924472.yaml](automation-inspector-89924472.yaml) |
+| automl-246738676 | evidence_only | [automl-246738676.md](automl-246738676.md) | [automl-246738676.yaml](automl-246738676.yaml) |
+| automl-video-ondevice-203502187 | evidence_only | [automl-video-ondevice-203502187.md](automl-video-ondevice-203502187.md) | [automl-video-ondevice-203502187.yaml](automl-video-ondevice-203502187.yaml) |
+| automotive-design-compose-624923090 | evidence_only | [automotive-design-compose-624923090.md](automotive-design-compose-624923090.md) | [automotive-design-compose-624923090.yaml](automotive-design-compose-624923090.yaml) |
+| automotive-design-compose-protos-964209511 | evidence_only | [automotive-design-compose-protos-964209511.md](automotive-design-compose-protos-964209511.md) | [automotive-design-compose-protos-964209511.yaml](automotive-design-compose-protos-964209511.yaml) |
+| autoparse-3248531 | evidence_only | [autoparse-3248531.md](autoparse-3248531.md) | [autoparse-3248531.yaml](autoparse-3248531.yaml) |
+| autopiper-24963888 | evidence_only | [autopiper-24963888.md](autopiper-24963888.md) | [autopiper-24963888.yaml](autopiper-24963888.yaml) |
+| avatar-638007771 | evidence_only | [avatar-638007771.md](avatar-638007771.md) | [avatar-638007771.yaml](avatar-638007771.yaml) |
+| ax-1196447493 | evidence_only | [ax-1196447493.md](ax-1196447493.md) | [ax-1196447493.yaml](ax-1196447493.yaml) |
+| b-con-290644938 | evidence_only | [b-con-290644938.md](b-con-290644938.md) | [b-con-290644938.yaml](b-con-290644938.yaml) |
+| b2-circuit-lower-bound-1483871787 | evidence_only | [b2-circuit-lower-bound-1483871787.md](b2-circuit-lower-bound-1483871787.md) | [b2-circuit-lower-bound-1483871787.yaml](b2-circuit-lower-bound-1483871787.yaml) |
+| baby-alligator-534587220 | evidence_only | [baby-alligator-534587220.md](baby-alligator-534587220.md) | [baby-alligator-534587220.yaml](baby-alligator-534587220.yaml) |
+| backup-dr-custom-roles-513290853 | evidence_only | [backup-dr-custom-roles-513290853.md](backup-dr-custom-roles-513290853.md) | [backup-dr-custom-roles-513290853.yaml](backup-dr-custom-roles-513290853.yaml) |
 | begin-dataset-372906577 | manual_reviewed | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
 | big-bench-330044683 | manual_reviewed | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |

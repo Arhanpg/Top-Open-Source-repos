@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:50:46+00:00
+- Generated: 2026-12-22T20:35:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, docker/Dockerfile, docker/Makefile, tests/ocpp-server/pyproject.toml, ui/cli/package.json, ui/common/package.json
 - Sampled source files: src/charging-station/broadcast-channel/index.ts, src/charging-station/index.ts, src/charging-station/meter-values/index.ts, src/charging-station/ocpp/1.6/__testable__/index.ts
 - Git tree state: captured
-- Evidence fingerprint: 6f3faea0eb92aebca5d91d4c7dcbaeb2c0c551e5c217676b87bf7a1ba8436e71
+- Evidence fingerprint: af10a1ef8a7c6abe61499102768c16867c2236b1aedeb1fb391cf35845b6cf44
 
 ## Unverified / unknown
 

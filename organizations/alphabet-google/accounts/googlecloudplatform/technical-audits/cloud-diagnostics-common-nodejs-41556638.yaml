@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:54:23+00:00'
+evidence_fingerprint: 5b11eb1c0d3c52cfca288ffaae90767fe5a4d861eee88924ec0e2cf9ecaeb206
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-diagnostics-common-nodejs
+  repository_id: 41556638
+  url: https://github.com/GoogleCloudPlatform/cloud-diagnostics-common-nodejs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-08T23:05:02Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-diagnostics-common-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d12ba08b3573ac977a13ddb39824f439398d3eb4
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - lib/logger.js
+  - lib/utils.js
+  repository_tree:
+    status: captured
+    sha: 41b8b0422ed4fca8ee385e84acb9c0edbd540187
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ___This module has been superseded by @google-cloud/common.___
+  why_used: ___This module has been superseded by @google-cloud/common.___
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - coveralls
+    - google-auth-library
+    - istanbul
+    - jshint
+    - mocha
+    - mocha-lcov-reporter
+    - mock-fs
+    - nock
+    - proxyquire
+    - request
+    - shimmer
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, lib/logger.js,
+    lib/utils.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-diagnostics-common-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: d12ba08b3573ac977a13ddb39824f439398d3eb4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 31415d06692e7099ca6b8c2785d7b49924e02997
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 46217
+- type: Git tree
+  status: captured
+  sha: 41b8b0422ed4fca8ee385e84acb9c0edbd540187
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: a06063647224ebb573178a55041b6d9ecfc41e78
+  retrieved: true
+- type: source_file
+  path: lib/logger.js
+  blob_sha: 67df7cf073132c4a27740a473a8bed4efb73120a
+  retrieved: true
+- type: source_file
+  path: lib/utils.js
+  blob_sha: c1aa523b361ffaf870251489ad95a5b45cf6d0b4
+  retrieved: true

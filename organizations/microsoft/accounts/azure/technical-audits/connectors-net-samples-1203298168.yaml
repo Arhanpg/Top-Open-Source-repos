@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:55:12+00:00'
+evidence_fingerprint: 4d54eb9c7295fea025b7e570fba604a4557847bc081454640e05be749692b469
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Connectors-NET-Samples
+  repository_id: 1203298168
+  url: https://github.com/Azure/Connectors-NET-Samples
+  description: Sample Azure Functions applications demonstrating Azure Connectors .NET SDK usage with various connectors
+    (Office 365, SharePoint, Teams, etc.). Provides getting-started references, E2E validation targets for generated
+    connector clients, and integration test bed for connection setup flows.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T19:05:15Z'
+  stars: 3
+  readme_url: https://github.com/Azure/Connectors-NET-Samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d634e9a04e1a03526fb838daa91172633724ed9
+  manifest_paths: []
+  source_files_inspected:
+  - DirectConnector.Tests/AdditionalConnectorFunctionsTests.cs
+  - DirectConnector.Tests/ArmFunctionsTests.cs
+  - DirectConnector.Tests/AzureLogAnalyticsFunctionsTests.cs
+  - DirectConnector.Tests/AzureQueuesFunctionsTests.cs
+  repository_tree:
+    status: captured
+    sha: c54abe153b2301877fc287cef7c51cf519c0f03f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample Azure Functions demonstrating the Azure Connectors .NET SDK — calling managed connectors directly
+    from Azure Functions.
+  why_used: Sample Azure Functions applications demonstrating Azure Connectors .NET SDK usage with various connectors
+    (Office 365, SharePoint, Teams, etc.). Provides getting-started references, E2E validation targets for generated
+    connector clients, and integration test bed for connection setup flows.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DirectConnector.Tests/AdditionalConnectorFunctionsTests.cs,
+    DirectConnector.Tests/ArmFunctionsTests.cs, DirectConnector.Tests/AzureLogAnalyticsFunctionsTests.cs, DirectConnector.Tests/AzureQueuesFunctionsTests.cs'
+  setup_and_usage:
+  - 'Quick Start: git clone https://github.com/Azure/Connectors-NET-Samples.git'
+  - 'Quick Start: cd Connectors-NET-Samples/DirectConnector'
+  - 'Quick Start: copy local.settings.json.template local.settings.json # Windows'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Connectors-NET-Samples/blob/main/README.md
+  path: README.md
+  blob_sha: 9d634e9a04e1a03526fb838daa91172633724ed9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 565153
+    PowerShell: 19895
+- type: Git tree
+  status: captured
+  sha: c54abe153b2301877fc287cef7c51cf519c0f03f
+  truncated: false
+- type: source_file
+  path: DirectConnector.Tests/AdditionalConnectorFunctionsTests.cs
+  blob_sha: d9e9fb82c50edd1ec58b4f046c80a21d97e468f3
+  retrieved: true
+- type: source_file
+  path: DirectConnector.Tests/ArmFunctionsTests.cs
+  blob_sha: d269b6131951d2dc9af4278b91e16716970c0dae
+  retrieved: true
+- type: source_file
+  path: DirectConnector.Tests/AzureLogAnalyticsFunctionsTests.cs
+  blob_sha: 2ed0525485d26c4980a425c3c7807855a7023b18
+  retrieved: true
+- type: source_file
+  path: DirectConnector.Tests/AzureQueuesFunctionsTests.cs
+  blob_sha: 9d0e313549ca4c894fee83f3a03906b34d496e01
+  retrieved: true

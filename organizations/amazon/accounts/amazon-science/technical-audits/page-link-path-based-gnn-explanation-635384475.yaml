@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:36:35+00:00'
+evidence_fingerprint: d9a53c363641fb22e95b49b9363d1bda917372697012047cfe08487657124b1d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/page-link-path-based-gnn-explanation
+  repository_id: 635384475
+  url: https://github.com/amazon-science/page-link-path-based-gnn-explanation
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T00:07:10Z'
+  stars: 29
+  readme_url: https://github.com/amazon-science/page-link-path-based-gnn-explanation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 587122a1775e849860ddf85aafe9c1365d9d38d5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - baselines/baseline_explainer.py
+  - baselines/gnnexplainer_link.py
+  - baselines/pgexplainer_link.py
+  - data_processing.py
+  repository_tree:
+    status: captured
+    sha: e106ad1ea850af4af4a453a895e41e88ca32039d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for the WWW2023 paper [PaGE-Link: Path-based Graph Neural Network Explanation for Heterogeneous
+    Link Prediction](https://arxiv.org/pdf/2302.12465.pdf) by Shichang Zhang, Jiani Zhang, Xiang Song, Soji Adeshina,
+    Da Zheng, Christos Faloutsos , and Yizhou Sun.'
+  why_used: 'Code for the WWW2023 paper [PaGE-Link: Path-based Graph Neural Network Explanation for Heterogeneous
+    Link Prediction](https://arxiv.org/pdf/2302.12465.pdf) by Shichang Zhang, Jiani Zhang, Xiang Song, Soji Adeshina,
+    Da Zheng, Christos Faloutsos , and Yizhou Sun.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - networkx
+    - numpy
+    - pytz
+    - pyyaml
+    - scikit-learn
+    - scipy
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: baselines/baseline_explainer.py,
+    baselines/gnnexplainer_link.py, baselines/pgexplainer_link.py, data_processing.py'
+  setup_and_usage:
+  - 'Explainer Usage: - Run PaGE-Link to explain trained GNN models'
+  - 'Explainer Usage: - A simple example is shown below'
+  - 'Explainer Usage: python pagelink.py --dataset_name=aug_citation --save_explanation'
+  - 'Explainer Usage: - Hyperparameters maybe specified in the .yaml file and pass to the script using the --config_path
+    argument.'
+  - 'Explainer Usage: python pagelink.py --dataset_name=synthetic --config_path=config.yaml --save_explanation'
+  - 'Explainer Usage: - Train new GNNs for explanation'
+  - 'Explainer Usage: - Run train_linkpred.py as the examples below'
+  - 'Explainer Usage: python train_linkpred.py --dataset_name=aug_citation --save_model --emb_dim=128 --hidden_dim=128
+    --out_dim=128'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/page-link-path-based-gnn-explanation/blob/main/README.md
+  path: README.md
+  blob_sha: 587122a1775e849860ddf85aafe9c1365d9d38d5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 828b7eee173f2d2b97448fad3d1705d7f20c2074
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 123380
+    Jupyter Notebook: 41554
+- type: Git tree
+  status: captured
+  sha: e106ad1ea850af4af4a453a895e41e88ca32039d
+  truncated: false
+- type: source_file
+  path: baselines/baseline_explainer.py
+  blob_sha: 5acfbcb86355791e9c44dadb8ee558cff081be88
+  retrieved: true
+- type: source_file
+  path: baselines/gnnexplainer_link.py
+  blob_sha: 5732e81c3072e98c3c93a15a6e31a9c94e6834b5
+  retrieved: true
+- type: source_file
+  path: baselines/pgexplainer_link.py
+  blob_sha: 10e557cd510da6bbf19d65737c1edd7f46abba9c
+  retrieved: true
+- type: source_file
+  path: data_processing.py
+  blob_sha: cde4da04fc587b5d0f8c3205ddab849fbe9dce96
+  retrieved: true

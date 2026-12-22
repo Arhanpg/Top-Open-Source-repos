@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:56:32+00:00
+- Generated: 2026-12-22T20:53:51+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Casks/sapmachine11-ea-jdk.rb, Casks/sapmachine11-ea-jre.rb, Casks/sapmachine11-jdk.rb, Casks/sapmachine11-jre.rb
 - Git tree state: captured
-- Evidence fingerprint: 2f7d1eb403ae6e7146156ea93621f5e2d2fb2abcf45e19b0076b6b299e974c58
+- Evidence fingerprint: fd656ba6246420f83698e112e225e0e25d014cc5cdd03c4c8a17288546862941
 
 ## Unverified / unknown
 

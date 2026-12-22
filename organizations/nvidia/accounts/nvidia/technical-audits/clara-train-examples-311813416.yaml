@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:37:44+00:00'
+evidence_fingerprint: 430c8e96a98a95e116968271275467e7ea9115fb3d7684a0c6a833da97506227
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-train-examples
+  repository_id: 311813416
+  url: https://github.com/NVIDIA/clara-train-examples
+  description: Example notebooks demonstrating how to use Clara Train to build Medical Imaging Deep Learning models
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-22T23:55:36Z'
+  stars: 132
+  readme_url: https://github.com/NVIDIA/clara-train-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3b4eafb324c9f23e2783943cb804615abf85f47e
+  manifest_paths:
+  - DicomDemo/docker/Dockerfile
+  - Tensorflow-Deprecated/Docker/Dockerfile
+  - PyTorch/NoteBooks/FL/RealisticSetup/Dockerfile
+  - PyTorch/NoteBooks/scripts/dockerWGPUDashboardPlugin/Dockerfile
+  - PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/Dockerfile
+  - PyTorch/NoteBooks/FL/FLBYOTrainer/docker/Dockerfile
+  source_files_inspected:
+  - PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/AIAAService/index.js
+  - PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/components/index.js
+  - PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/index.js
+  - PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/platform/viewer/src/index.js
+  repository_tree:
+    status: captured
+    sha: 0cbb04eb831e67af0ba57856da8f6afa6ce05cac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Clara Train SDK is a domain optimized developer application framework that includes APIs for AI-Assisted
+    Annotation, making any medical viewer AI capable and v4.1 enables a MONAI based training framework with pre-trained
+    models to start AI development with techniques such as Transfer Learning, Federated Learning, and AutoML.
+  why_used: Example notebooks demonstrating how to use Clara Train to build Medical Imaging Deep Learning models
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - JavaScript
+    - Dockerfile
+    - Stylus
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/AIAAService/index.js,
+    PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/components/index.js, PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/index.js,
+    PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/platform/viewer/src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-train-examples/blob/master/README.md
+  path: README.md
+  blob_sha: 3b4eafb324c9f23e2783943cb804615abf85f47e
+  retrieved: true
+- type: manifest
+  path: DicomDemo/docker/Dockerfile
+  blob_sha: fb9d84fe25fe33918eccd12c187e40dd0b948081
+  retrieved: true
+- type: manifest
+  path: Tensorflow-Deprecated/Docker/Dockerfile
+  blob_sha: cc6d180ce5866575766e481527107a93b18e8881
+  retrieved: true
+- type: manifest
+  path: PyTorch/NoteBooks/FL/RealisticSetup/Dockerfile
+  blob_sha: ab47807b42e43601b1a51af40a0e5088b94142b9
+  retrieved: true
+- type: manifest
+  path: PyTorch/NoteBooks/scripts/dockerWGPUDashboardPlugin/Dockerfile
+  blob_sha: f78487f5fe021e7f096d448fdcbd2f420be81455
+  retrieved: true
+- type: manifest
+  path: PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/Dockerfile
+  blob_sha: 0865054ba352b7cd0bde60ecf52851316f8f3eb6
+  retrieved: true
+- type: manifest
+  path: PyTorch/NoteBooks/FL/FLBYOTrainer/docker/Dockerfile
+  blob_sha: cb6fba99d2ed026c271db950dc54b37689aa35a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 2930915
+    Jupyter Notebook: 638273
+    Python: 207456
+    Shell: 111515
+    JavaScript: 96328
+    Dockerfile: 6700
+    Stylus: 4232
+- type: Git tree
+  status: captured
+  sha: 0cbb04eb831e67af0ba57856da8f6afa6ce05cac
+  truncated: false
+- type: source_file
+  path: PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/AIAAService/index.js
+  blob_sha: b408c758c9cde62bd921d5b9ecddb9509189b748
+  retrieved: true
+- type: source_file
+  path: PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/components/index.js
+  blob_sha: fda8e861454a161fe11984f8f0ce70292d619ee9
+  retrieved: true
+- type: source_file
+  path: PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/extensions/nvidia-aiaa/src/index.js
+  blob_sha: 86271147e4f5c3edc74ed3aedf243094213399e2
+  retrieved: true
+- type: source_file
+  path: PyTorch/NoteBooks/AIAA/OHIF-Orthanc/docker/src/Viewers/platform/viewer/src/index.js
+  blob_sha: d0d5f6e64f267aca5a8b429a98477e1786ffe6ca
+  retrieved: true

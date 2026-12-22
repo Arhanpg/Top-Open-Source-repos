@@ -1,0 +1,239 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:48:16+00:00'
+evidence_fingerprint: ee58946d9084c5b630f283563bef4b5f1022fff8bd3a059987238f355b9f8c8e
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ax
+  repository_id: 1196447493
+  url: https://github.com/google/ax
+  description: Agent Executor (AX) is Google's open agentic orchestration runtime
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T20:43:06Z'
+  stars: 15384
+  readme_url: https://github.com/google/ax/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a0a83ba25dca28c792cf11fe2959f9b721d94d77
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - hack/tools/buf/go.mod
+  - hack/tools/code-generator/go.mod
+  - hack/tools/golangci-lint/go.mod
+  source_files_inspected:
+  - cmd/ax-runner/main.go
+  - cmd/ax-server/main.go
+  - cmd/ax/main.go
+  - cmd/ax-server/main_test.go
+  repository_tree:
+    status: captured
+    sha: a5edfd13ba296c722b05c2a9cac45636eccd674a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AX
+  why_used: Agent Executor (AX) is Google's open agentic orchestration runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - PLpgSQL
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - 4d63.com/gocheckcompilerdirectives
+    - 4d63.com/gochecknoglobals
+    - buf.build/gen/go/bufbuild/bufplugin/protocolbuffers/go
+    - buf.build/gen/go/bufbuild/protodescriptor/protocolbuffers/go
+    - buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go
+    - buf.build/gen/go/bufbuild/registry/connectrpc/go/v2
+    - buf.build/gen/go/bufbuild/registry/protocolbuffers/go
+    - buf.build/gen/go/pluginrpc/pluginrpc/protocolbuffers/go
+    - buf.build/go/app
+    - buf.build/go/bufplugin
+    - buf.build/go/bufprivateusage
+    - buf.build/go/interrupt
+    - buf.build/go/protovalidate
+    - buf.build/go/protoyaml
+    - buf.build/go/spdx
+    - buf.build/go/standard
+    - cel.dev/cel-go
+    - cel.dev/expr
+    - charm.land/lipgloss/v2
+    - codeberg.org/chavacava/garif
+    - codeberg.org/polyfloyd/go-errorlint
+    - connectrpc.com/connect/v2
+    - connectrpc.com/otelconnect
+    - dev.gaijin.team/go/exhaustruct/v4
+    - dev.gaijin.team/go/exhaustruct/v5
+    - dev.gaijin.team/go/golib
+    - github.com/4meepo/tagalign
+    - github.com/Abirdcfly/dupword
+    - github.com/AdminBenni/iota-mixing
+    - github.com/AlwxSin/noinlineerr
+    - github.com/Antonboom/errname
+    - github.com/Antonboom/nilnil
+    - github.com/Antonboom/testifylint
+    - github.com/BurntSushi/toml
+    - github.com/ClickHouse/clickhouse-go-linter
+    - github.com/Djarvur/go-err113
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/MirrexOne/unqueryvet
+    - github.com/OpenPeeDeeP/depguard/v2
+    - github.com/agent-substrate/env
+    - github.com/alecthomas/chroma/v2
+    - github.com/alecthomas/go-check-sumtype
+    - github.com/alexkohler/nakedret/v2
+    - github.com/alexkohler/prealloc
+    - github.com/alfatraining/structtag
+    - github.com/alingse/asasalint
+    - github.com/alingse/nilnesserr
+    - github.com/antlr4-go/antlr/v4
+    - github.com/ashanbrown/forbidigo/v2
+    - github.com/ashanbrown/makezero/v2
+    - github.com/beorn7/perks
+    - github.com/bkielbasa/cyclop
+    - github.com/blizzy78/varnamelen
+    - github.com/bombsimon/wsl/v4
+    - github.com/bombsimon/wsl/v5
+    - github.com/breml/bidichk
+    - github.com/breml/errchkjson
+    - github.com/bufbuild/buf
+    - github.com/bufbuild/protocompile
+    - github.com/bufbuild/protoplugin
+    - github.com/butuzov/ireturn
+    - github.com/butuzov/mirror
+    - github.com/catenacyber/perfsprint
+    - github.com/ccojocar/zxcvbn-go
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/charithe/durationcheck
+    - github.com/charmbracelet/colorprofile
+    - github.com/charmbracelet/ultraviolet
+    - github.com/charmbracelet/x/ansi
+    - github.com/charmbracelet/x/term
+    - github.com/charmbracelet/x/termios
+    - github.com/charmbracelet/x/windows
+    - github.com/ckaznocha/intrange
+    - github.com/cli/browser
+    - github.com/clipperhouse/displaywidth
+    - github.com/clipperhouse/uax29/v2
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/curioswitch/go-reassign
+    - github.com/daixiang0/gci
+    - github.com/dave/dst
+    - github.com/denis-tingaikin/go-header
+    - github.com/distribution/reference
+    - github.com/dlclark/regexp2/v2
+    - github.com/docker/cli
+    - github.com/docker/docker-credential-helpers
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/ettle/strcase
+    - github.com/fatih/color
+    - github.com/fatih/structtag
+    - github.com/felixge/httpsnoop
+    - github.com/firefart/nonamedreturns
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/fzipp/gocyclo
+    - github.com/ghostiam/protogetter
+    - github.com/go-critic/go-critic
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-toolsmith/astcast
+    - github.com/go-toolsmith/astcopy
+    - github.com/go-toolsmith/astequal
+    - github.com/go-toolsmith/astfmt
+    - github.com/go-toolsmith/astp
+    - github.com/go-toolsmith/strparse
+    - github.com/go-toolsmith/typep
+    - github.com/go-viper/mapstructure/v2
+    - github.com/go-xmlfmt/xmlfmt
+    - github.com/gobwas/glob
+    - github.com/godoc-lint/godoc-lint
+    - github.com/gofrs/flock
+    - github.com/golang/protobuf
+    - github.com/golangci/asciicheck
+    - github.com/golangci/canonicalheader
+    - github.com/golangci/dupl
+    - github.com/golangci/go-printf-func-name
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/ax-runner/main.go,
+    cmd/ax-server/main.go, cmd/ax/main.go, cmd/ax-server/main_test.go'
+  setup_and_usage:
+  - 'CLI usage: ax talks to the control plane over gRPC. It is deliberately kubectl-shaped: create, get, describe,
+    delete, plus a few agent-specific verbs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ax/blob/main/README.md
+  path: README.md
+  blob_sha: a0a83ba25dca28c792cf11fe2959f9b721d94d77
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 52ec00a558e48141d59b4ec9de0a2d9c92a41b7b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 35670e15205bd210037db1355e4a160eba05f0f2
+  retrieved: true
+- type: manifest
+  path: hack/tools/buf/go.mod
+  blob_sha: 3e0129922427ba90ed5c0c1a686755b891ca1571
+  retrieved: true
+- type: manifest
+  path: hack/tools/code-generator/go.mod
+  blob_sha: 1c75fe318cd6e31375625546aa8f2966b152108b
+  retrieved: true
+- type: manifest
+  path: hack/tools/golangci-lint/go.mod
+  blob_sha: 8f0b3d664942513cb11b85f6e75daf715918a308
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1762645
+    Shell: 202548
+    Makefile: 10868
+    PLpgSQL: 4503
+    Python: 2157
+- type: Git tree
+  status: captured
+  sha: a5edfd13ba296c722b05c2a9cac45636eccd674a
+  truncated: false
+- type: source_file
+  path: cmd/ax-runner/main.go
+  blob_sha: e22a3039c37a0e56baf629723a0aa20fec282cce
+  retrieved: true
+- type: source_file
+  path: cmd/ax-server/main.go
+  blob_sha: 97bcb9f5615c45c7fcd7affab0a42415c982a229
+  retrieved: true
+- type: source_file
+  path: cmd/ax/main.go
+  blob_sha: b524bc11491dc343f217a2582ca8e8f00a6cc887
+  retrieved: true
+- type: source_file
+  path: cmd/ax-server/main_test.go
+  blob_sha: 84039bfd5a224f8f764bbfa01ca2597c5bf6f94a
+  retrieved: true

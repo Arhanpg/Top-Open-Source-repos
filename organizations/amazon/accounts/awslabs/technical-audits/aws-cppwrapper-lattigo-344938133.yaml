@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:52:57+00:00'
+evidence_fingerprint: 5f8cc1344fe9ffb8d507518e462f11f99bc9bcb3b7103cd527b8c3a711714801
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cppwrapper-lattigo
+  repository_id: 344938133
+  url: https://github.com/awslabs/aws-cppwrapper-lattigo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-29T18:42:43Z'
+  stars: 18
+  readme_url: https://github.com/awslabs/aws-cppwrapper-lattigo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 97009421bd678ad50b6169f60d1513f75737b26f
+  manifest_paths:
+  - CMakeLists.txt
+  - examples/CMakeLists.txt
+  - src/CMakeLists.txt
+  - src/gowrapper/CMakeLists.txt
+  - src/gowrapper/go.mod
+  - src/latticpp/CMakeLists.txt
+  source_files_inspected:
+  - src/gowrapper/ckks/bootstrap.go
+  - src/gowrapper/ckks/bootstrap_params.go
+  - src/gowrapper/ckks/ciphertext.go
+  - src/gowrapper/ckks/dckks.go
+  repository_tree:
+    status: captured
+    sha: c4169c4ab18dee69387ebf4d1cab235645733ecf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library provides partial C++ bindings for the Lattigo v4.1.0 Go-lang homomorphic encryption library.
+    This wrapper does not attempt to provide a bindings for all public Lattigo APIs, but new bindings are quite
+    easy to add and PRs are welcome.
+  why_used: This library provides partial C++ bindings for the Lattigo v4.1.0 Go-lang homomorphic encryption library.
+    This wrapper does not attempt to provide a bindings for all public Lattigo APIs, but new bindings are quite
+    easy to add and PRs are welcome.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - C++
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/gowrapper/ckks/bootstrap.go,
+    src/gowrapper/ckks/bootstrap_params.go, src/gowrapper/ckks/ciphertext.go, src/gowrapper/ckks/dckks.go'
+  setup_and_usage:
+  - 'Usage: This library uses the CMake build system. You can build the library by running'
+  - 'Usage: cmake -Bbuild -GNinja'
+  - 'Usage: If you are using clang, you may need to compile dependent libraries with -Wno-c99-extensions to suppress
+    warnings in the cgo-generated header files.'
+  - 'Usage: This library includes examples which matches some of the corresponding Lattigo examples as closely as
+    possible.'
+  - 'Usage: The examples can be run with'
+  - 'Usage: cmake -Bbuild -GNinja -DLATTICPP_BUILD_EXAMPLES=ON'
+  - 'Usage: ninja -Cbuild run_bootstrapexample'
+  - 'Usage: ninja -Cbuild run_eulerexample'
+  limitations:
+  - 'Security: Lattigo is an experimental library and should only be used for research purposes. This wrapper directly
+    calls Lattigo, and does not provide any additional security measures. Use it with care, for RESEARCH ONLY.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cppwrapper-lattigo/blob/main/README.md
+  path: README.md
+  blob_sha: 97009421bd678ad50b6169f60d1513f75737b26f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e0f1fb14f70b37cc3d476c3060d5528da408f0f3
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 1190cd184136e6d0f1dfc2dbef020a94f6c69bcd
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: a2eec0d9e18ccebe2e81eedc4ca8f776d4169c08
+  retrieved: true
+- type: manifest
+  path: src/gowrapper/CMakeLists.txt
+  blob_sha: 1c5febebed6437b0af895e3b5f4733487ea64e7e
+  retrieved: true
+- type: manifest
+  path: src/gowrapper/go.mod
+  blob_sha: 2261166dd14ae784e20bea6b0ab5515e36a56b09
+  retrieved: true
+- type: manifest
+  path: src/latticpp/CMakeLists.txt
+  blob_sha: 5ad194d19cbe471b298e53ebb9856046b4a98081
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 81670
+    C++: 69085
+    CMake: 12515
+    Shell: 867
+    C: 706
+- type: Git tree
+  status: captured
+  sha: c4169c4ab18dee69387ebf4d1cab235645733ecf
+  truncated: false
+- type: source_file
+  path: src/gowrapper/ckks/bootstrap.go
+  blob_sha: 5443046f1144f55ef91ed8aee8457b26cab0b277
+  retrieved: true
+- type: source_file
+  path: src/gowrapper/ckks/bootstrap_params.go
+  blob_sha: d8abb2d639bfc49234c45d2080c4ca6b20aa9ad9
+  retrieved: true
+- type: source_file
+  path: src/gowrapper/ckks/ciphertext.go
+  blob_sha: e5b7b41338434a6c1d743d2190f7472cab45066f
+  retrieved: true
+- type: source_file
+  path: src/gowrapper/ckks/dckks.go
+  blob_sha: 3c7279dc5cbea9a6cc65de41b152fd141ee0b0f9
+  retrieved: true

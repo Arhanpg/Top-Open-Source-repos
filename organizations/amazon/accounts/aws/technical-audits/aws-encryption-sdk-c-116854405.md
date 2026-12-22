@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:21:54+00:00
+- Generated: 2026-12-22T20:52:40+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: C, C++, Makefile, CMake, Shell, Python, Dockerfile, Batchfile, PowerShell
+- Languages: C++, C, Makefile, CMake, Shell, Python, Dockerfile, Batchfile, PowerShell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: Unknown / not established
 - Build/package tools: CMake configuration
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, aws-encryption-sdk-cpp/CMakeLists.txt, examples/CMakeLists.txt, test-server/CMakeLists.txt, test-server/Makefile, tests/CMakeLists.txt
 - Sampled source files: test-server/main.cpp, verification/cbmc/proofs/lib/print_tool_versions.py, verification/cbmc/proofs/lib/summarize.py
 - Git tree state: captured
-- Evidence fingerprint: 587717b3da98cd05495f9903d94c9e7767d2e507e6e440233c5bb63d72c5ffd6
+- Evidence fingerprint: 74ebf8325410d8c8444317f1ee5594976a51fca87fa14756891ff20c3431ecf9
 
 ## Unverified / unknown
 

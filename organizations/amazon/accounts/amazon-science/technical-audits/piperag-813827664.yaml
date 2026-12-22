@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:52:31+00:00'
+evidence_fingerprint: 3b1e6c71b0173e0eff9b0e5477fa8f44c254d56d8a32827edbc924502182cfc7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/piperag
+  repository_id: 813827664
+  url: https://github.com/amazon-science/piperag
+  description: 'PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design (KDD 2025)'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-14T22:54:52Z'
+  stars: 32
+  readme_url: https://github.com/amazon-science/piperag/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5749f29371776fc006de65d1631a2348cd7919b8
+  manifest_paths: []
+  source_files_inspected:
+  - src/data/embed_chunks.py
+  - src/data/merge_populated_indexes.py
+  - src/data/populate_faiss_index.py
+  - src/data/retrieve_neighbours.py
+  repository_tree:
+    status: captured
+    sha: 30abab10d56a8b58187f1db8dfc2470e751bf94a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We developed our project based on this repository.
+  why_used: 'PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design (KDD 2025)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/data/embed_chunks.py,
+    src/data/merge_populated_indexes.py, src/data/populate_faiss_index.py, src/data/retrieve_neighbours.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/piperag/blob/main/README.md
+  path: README.md
+  blob_sha: 5749f29371776fc006de65d1631a2348cd7919b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 602758
+- type: Git tree
+  status: captured
+  sha: 30abab10d56a8b58187f1db8dfc2470e751bf94a
+  truncated: false
+- type: source_file
+  path: src/data/embed_chunks.py
+  blob_sha: a7568724982e1ff8f54271212086a8030cd56920
+  retrieved: true
+- type: source_file
+  path: src/data/merge_populated_indexes.py
+  blob_sha: d09f25f1115925ce9909c7c41824d678e5f0629f
+  retrieved: true
+- type: source_file
+  path: src/data/populate_faiss_index.py
+  blob_sha: 77b23b4b31ce4a40e34f5cb977f19d5e0004c143
+  retrieved: true
+- type: source_file
+  path: src/data/retrieve_neighbours.py
+  blob_sha: 54973e0e39aab132e7615a5a0b62e875ee79fe51
+  retrieved: true

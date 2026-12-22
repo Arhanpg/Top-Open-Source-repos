@@ -6,7 +6,7 @@
 - Default branch: mainline
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:19:44+00:00
+- Generated: 2026-12-22T20:50:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, AwsEncryptionSDK/Makefile, TestVectors/Makefile, esdk-test-servers/go/go.mod, esdk-test-servers/go/Makefile, esdk-test-servers/net/Makefile
 - Sampled source files: AwsEncryptionSDK/runtimes/rust/src/lib.rs, esdk-performance-testing/benchmarks/c/src/main.c, esdk-performance-testing/benchmarks/rust/src/main.rs, esdk-test-servers/rust/src/lib.rs
 - Git tree state: captured
-- Evidence fingerprint: 741ebd867cee4bbedc2a3cb6a9fd035a6ba7fa90dfa05e13c33ab09e8f6f9ba9
+- Evidence fingerprint: b33f46003b6bd5d8ee791a0ad95accf5a4cc22c013d8bf8a8104910776fb1f00
 
 ## Unverified / unknown
 

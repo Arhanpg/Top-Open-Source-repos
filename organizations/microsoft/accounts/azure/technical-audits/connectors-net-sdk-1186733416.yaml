@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:53:11+00:00'
+evidence_fingerprint: 39aac7f61139597f3a5bb63c1e60bde47aa80fd3737f7e37dc21db887ba7a873
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Connectors-NET-SDK
+  repository_id: 1186733416
+  url: https://github.com/Azure/Connectors-NET-SDK
+  description: A rich .NET SDK providing runtime components for typed Azure connector clients.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T20:25:58Z'
+  stars: 3
+  readme_url: https://github.com/Azure/Connectors-NET-SDK/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c74a85fcb5de62dc6c279292d7eba430743de2e3
+  manifest_paths: []
+  source_files_inspected:
+  - src/Azure.Connectors.Sdk/ConnectorClientBase.cs
+  - src/Azure.Connectors.Sdk/ConnectorClientOptions.cs
+  - src/Azure.Connectors.Sdk/ConnectorConnectionOptions.cs
+  - src/Azure.Connectors.Sdk/ConnectorConnectionResolver.cs
+  repository_tree:
+    status: captured
+    sha: 62ca4469e0e88a971a0c56b54c8c68a57a5aa892
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Type-safe .NET clients for Azure connectors — call Office 365, SharePoint, Teams, Dataverse, and 1,000+
+    connectors directly from Azure Functions and other .NET apps.
+  why_used: A rich .NET SDK providing runtime components for typed Azure connector clients.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Azure.Connectors.Sdk/ConnectorClientBase.cs,
+    src/Azure.Connectors.Sdk/ConnectorClientOptions.cs, src/Azure.Connectors.Sdk/ConnectorConnectionOptions.cs,
+    src/Azure.Connectors.Sdk/ConnectorConnectionResolver.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Known limitations: **Model Context Protocol (MCP):** Generated POST /mcp methods that return'
+  - 'Known limitations: Task without a result discard the response body and do not expose or carry'
+  - 'Known limitations: forward the Mcp-Session-Id header. An HTTP 200 can therefore appear successful'
+  - 'Known limitations: even when the response contains a JSON-RPC error. Do not use these methods for'
+  - 'Known limitations: operations that need a reply or a session, such as listing tools or reading tool'
+  - 'Known limitations: results. Follow the MCP reply and session support issue for the fix.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Connectors-NET-SDK/blob/main/README.md
+  path: README.md
+  blob_sha: c74a85fcb5de62dc6c279292d7eba430743de2e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 97938460
+    PowerShell: 9127
+- type: Git tree
+  status: captured
+  sha: 62ca4469e0e88a971a0c56b54c8c68a57a5aa892
+  truncated: false
+- type: source_file
+  path: src/Azure.Connectors.Sdk/ConnectorClientBase.cs
+  blob_sha: 8344b1b0fdcf70309e5bbb02a3a244d173c5309d
+  retrieved: true
+- type: source_file
+  path: src/Azure.Connectors.Sdk/ConnectorClientOptions.cs
+  blob_sha: c500d5cfbdf3fd85d6df96d74ac41669cc316919
+  retrieved: true
+- type: source_file
+  path: src/Azure.Connectors.Sdk/ConnectorConnectionOptions.cs
+  blob_sha: 850b35771d7537cb12c54cdee8cc7e6ac56c12ab
+  retrieved: true
+- type: source_file
+  path: src/Azure.Connectors.Sdk/ConnectorConnectionResolver.cs
+  blob_sha: 2ffc607bfc55d74c2cfb2e0df6ca3916ee53bff3
+  retrieved: true

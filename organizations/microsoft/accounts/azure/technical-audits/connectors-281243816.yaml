@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:49:11+00:00'
+evidence_fingerprint: a3b8e857eba359961f0a1324c1aa7402de5a7245511bf1b2c4e04d6dbae10ebc
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Connectors
+  repository_id: 281243816
+  url: https://github.com/Azure/Connectors
+  description: Connector Namespaces - Connect your AI agents and workloads to the apps you already use.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T18:23:12Z'
+  stars: 21
+  readme_url: https://github.com/Azure/Connectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f21db6e5f517f6b0065b707157e23f5e2baa7bef
+  manifest_paths:
+  - connector-namespaces/package.json
+  - connector-namespaces/extensions/package.json
+  source_files_inspected:
+  - plugin/skills/aca-sandboxes/scripts/trigger-getting-started.py
+  - public-preview/connector-namespace-cli/install.sh
+  repository_tree:
+    status: captured
+    sha: 59b7bc1bdadd40e5b93e87a8b2e62870ec69b5a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Connect your AI agents and workloads to the apps you already use.'
+  why_used: Connector Namespaces - Connect your AI agents and workloads to the apps you already use.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/identity'
+    - '@github/copilot-sdk'
+    - esbuild
+    - supports-color
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugin/skills/aca-sandboxes/scripts/trigger-getting-started.py,
+    public-preview/connector-namespace-cli/install.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: To report a security issue, see SECURITY.md. Please **do not** open public issues for security vulnerabilities.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Connectors/blob/main/README.md
+  path: README.md
+  blob_sha: f21db6e5f517f6b0065b707157e23f5e2baa7bef
+  retrieved: true
+- type: manifest
+  path: connector-namespaces/package.json
+  blob_sha: 703eaa92ac8155044ca132938b816e870dcab5c2
+  retrieved: true
+- type: manifest
+  path: connector-namespaces/extensions/package.json
+  blob_sha: 55896c1e5289783315d02a85476322e3056193f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 921500
+    Python: 15210
+    Shell: 8987
+    PowerShell: 4156
+- type: Git tree
+  status: captured
+  sha: 59b7bc1bdadd40e5b93e87a8b2e62870ec69b5a0
+  truncated: false
+- type: source_file
+  path: plugin/skills/aca-sandboxes/scripts/trigger-getting-started.py
+  blob_sha: 14521b9f0616b5818caa16c388c95eed53b5428f
+  retrieved: true
+- type: source_file
+  path: public-preview/connector-namespace-cli/install.sh
+  blob_sha: 02d1d50545cfd4d8991721589afb3ac52eb02de8
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:59:18+00:00
+- Generated: 2026-12-22T20:34:36+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod, Makefile, analysis/go.mod, conformance-telemetry/go.mod, conformance/go.mod, examples/go.mod
 - Sampled source files: analysis/cmd/durablelint/main.go, .github/scripts/release/main.go, conformance-telemetry/telemetry_1_success/main.go, conformance-telemetry/telemetry_2_failure/main.go
 - Git tree state: captured
-- Evidence fingerprint: beb8e6ddd1c91d27526c150f56119bc57c66bc1fd8d8b62057c538a1f094ee32
+- Evidence fingerprint: f36ef8286d718662f959bb72e5c8fed4e6fd9e999c33856df27c8ba808150fdc
 
 ## Unverified / unknown
 

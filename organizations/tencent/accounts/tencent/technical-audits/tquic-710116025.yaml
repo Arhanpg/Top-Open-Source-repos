@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:48:08+00:00'
+evidence_fingerprint: ee3683d2fb14a0e29a18008b0f91a5a12ec6d265f00331c6dbdbe7dea6910909
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tquic
+  repository_id: 710116025
+  url: https://github.com/Tencent/tquic
+  description: A high-performance, lightweight, and cross-platform QUIC library
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-08T02:14:32Z'
+  stars: 1455
+  readme_url: https://github.com/Tencent/tquic/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 863e7832e17f43bea9e5cd9f1992a0632199655a
+  manifest_paths:
+  - Cargo.toml
+  - fuzz/Cargo.toml
+  - interop/Dockerfile
+  - tools/Cargo.toml
+  source_files_inspected:
+  - src/lib.rs
+  - src/build.rs
+  - src/codec.rs
+  - src/congestion_control/bbr.rs
+  repository_tree:
+    status: captured
+    sha: 5bcc04ab7ea0995b601eefdb5b37569d5adf1264
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 中文
+  why_used: A high-performance, lightweight, and cross-platform QUIC library
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C
+    - Shell
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - brotli
+    - bytes
+    - clap
+    - cmake
+    - criterion
+    - ctor
+    - enumflags2
+    - env_logger
+    - flate2
+    - hex
+    - lazy_static
+    - libc
+    - libfuzzer-sys
+    - log
+    - lru
+    - md5
+    - mio
+    - priority-queue
+    - rand
+    - ring
+    - rustc-hash
+    - serde
+    - serde_derive
+    - serde_json
+    - serde_with
+    - sfv
+    - signal-hook
+    - slab
+    - smallvec
+    - statrs
+    - strum
+    - strum_macros
+    - tempfile
+    - timer_heap
+    - tquic
+    - url
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib.rs, src/build.rs,
+    src/codec.rs, src/congestion_control/bbr.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tquic/blob/develop/README.md
+  path: README.md
+  blob_sha: 863e7832e17f43bea9e5cd9f1992a0632199655a
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: eb978ad59372d6b39945d405d5be766ed8e32f70
+  retrieved: true
+- type: manifest
+  path: fuzz/Cargo.toml
+  blob_sha: 881403e6f0cff6ea6e7ba6159ea5dc8d6f497af4
+  retrieved: true
+- type: manifest
+  path: interop/Dockerfile
+  blob_sha: a849ccf8f9790325ef726235d0274b6f4de3fdd4
+  retrieved: true
+- type: manifest
+  path: tools/Cargo.toml
+  blob_sha: 83b3c43be703ffc76c1e6d0f30a584be2b772f2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 2305946
+    C: 52300
+    Shell: 14220
+    Python: 6148
+    Dockerfile: 1202
+- type: Git tree
+  status: captured
+  sha: 5bcc04ab7ea0995b601eefdb5b37569d5adf1264
+  truncated: false
+- type: source_file
+  path: src/lib.rs
+  blob_sha: d1d259dc5f4a8f3eec63803e88774db4fb418eab
+  retrieved: true
+- type: source_file
+  path: src/build.rs
+  blob_sha: 98f5ba68f9eabd77bfea597da1e337ce18762c4b
+  retrieved: true
+- type: source_file
+  path: src/codec.rs
+  blob_sha: a54cbc6e226e167caed52d1130ce0fc698139c31
+  retrieved: true
+- type: source_file
+  path: src/congestion_control/bbr.rs
+  blob_sha: 9b452dc42aca3d0efe846449fb0507924f8094e2
+  retrieved: true

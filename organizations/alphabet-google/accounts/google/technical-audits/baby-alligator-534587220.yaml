@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:54:15+00:00'
+evidence_fingerprint: 2d036ebd011f09328173c0387772521c9530800381aa138df3d659ebf764fd58
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/baby-alligator
+  repository_id: 534587220
+  url: https://github.com/google/baby-alligator
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-09T11:32:21Z'
+  stars: 3
+  readme_url: https://github.com/google/baby-alligator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b05ddc98b6a6ef8f2473a5e46161cd24d679f4b3
+  manifest_paths: []
+  source_files_inspected:
+  - code.js
+  - constants.js
+  - spreadsheetInitialization.js
+  - utilities.js
+  repository_tree:
+    status: captured
+    sha: 157e67a5729291296b361d177d8c59e2c279eae8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'DISCLAIMER: This is not an officially supported Google product.'
+  why_used: 'DISCLAIMER: This is not an officially supported Google product.'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code.js, constants.js,
+    spreadsheetInitialization.js, utilities.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/baby-alligator/blob/main/README.md
+  path: README.md
+  blob_sha: b05ddc98b6a6ef8f2473a5e46161cd24d679f4b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 61443
+- type: Git tree
+  status: captured
+  sha: 157e67a5729291296b361d177d8c59e2c279eae8
+  truncated: false
+- type: source_file
+  path: code.js
+  blob_sha: a2cf29b7f69e65142386c76d7ce171da8dc395ad
+  retrieved: true
+- type: source_file
+  path: constants.js
+  blob_sha: c8191d6f9b0c8e65126731da134e8a4408284ded
+  retrieved: true
+- type: source_file
+  path: spreadsheetInitialization.js
+  blob_sha: 87356860b10e10b616c2a70c22523da3c1eb1002
+  retrieved: true
+- type: source_file
+  path: utilities.js
+  blob_sha: a12b257ecec58365ba8f2205f59c55524e7e642f
+  retrieved: true

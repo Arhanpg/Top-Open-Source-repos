@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:31:55+00:00'
+evidence_fingerprint: 59b681a8be587e2c078aa83bd587e4828bc00b36d06dd79692f4cbdcec54ec5d
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/test
+  repository_id: 852565095
+  url: https://github.com/Tencent/test
+  description: 测试用
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-14T09:41:35Z'
+  stars: 1
+  readme_url: https://github.com/Tencent/test/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3016ca02ca5cdfad5fd59a0ba8234ae94d78fcfe
+  manifest_paths: []
+  source_files_inspected:
+  - hh4.py
+  - test.py
+  - test2.py
+  repository_tree:
+    status: captured
+    sha: cc50e16aa82a0e16c86bdb3fd72993c80bc1412f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 犀牛鸟ai贡献计划：
+  why_used: 测试用
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hh4.py, test.py, test2.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/test/blob/main/README.md
+  path: README.md
+  blob_sha: 3016ca02ca5cdfad5fd59a0ba8234ae94d78fcfe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 332
+- type: Git tree
+  status: captured
+  sha: cc50e16aa82a0e16c86bdb3fd72993c80bc1412f
+  truncated: false
+- type: source_file
+  path: hh4.py
+  blob_sha: 81ab17d7bbf57d4a6d0a0b19712a23c23ef889df
+  retrieved: true
+- type: source_file
+  path: test.py
+  blob_sha: af2ced0df9dc0da9284bed297aac9db6babb6e15
+  retrieved: true
+- type: source_file
+  path: test2.py
+  blob_sha: 3b65558d52bf763981257dba147b508522d620ea
+  retrieved: true

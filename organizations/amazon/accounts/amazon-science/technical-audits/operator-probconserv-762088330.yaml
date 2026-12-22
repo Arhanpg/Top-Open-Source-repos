@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:32:19+00:00'
+evidence_fingerprint: 1408c29106643d3ed64fcadb50457c6989f9a375ab6f5df65f4d8a3b484b8819
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/operator-probconserv
+  repository_id: 762088330
+  url: https://github.com/amazon-science/operator-probconserv
+  description: 'Official implementation of Operator-ProbConserv: OOD UQ for Neural Operators'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-28T22:18:07Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/operator-probconserv/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b1f5256d432408fd430725c206e60e8c718a2532
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - datasets.py
+  - experiment_ood_params.py
+  - models/__init__.py
+  - models/DiverseFNO2d.py
+  repository_tree:
+    status: captured
+    sha: b7ba25705208c4518c14ff7d292a06c711930738
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the paper "Using Uncertainty Quantification to Characterize and
+    Improve Out-of-Domain Learning for PDEs" by S. Chandra Mouli, Danielle C. Maddix, Shima Alizadeh, Gaurav Gupta,
+    Yuyang Wang, Andrew Stuart, Michael W. Mahoney
+  why_used: 'Official implementation of Operator-ProbConserv: OOD UQ for Neural Operators'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - backpack_for_pytorch
+    - dill
+    - docopt
+    - einops
+    - laplace_torch
+    - matplotlib
+    - numpy
+    - scipy
+    - torch
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets.py, experiment_ood_params.py,
+    models/__init__.py, models/DiverseFNO2d.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/operator-probconserv/blob/main/README.md
+  path: README.md
+  blob_sha: b1f5256d432408fd430725c206e60e8c718a2532
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 5553e628bbbc4944aefa1b9075a36384475706ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 82502
+- type: Git tree
+  status: captured
+  sha: b7ba25705208c4518c14ff7d292a06c711930738
+  truncated: false
+- type: source_file
+  path: datasets.py
+  blob_sha: 812143267769b88221be9b932c14dc936277c28c
+  retrieved: true
+- type: source_file
+  path: experiment_ood_params.py
+  blob_sha: 73a2958b82f96160a33eefd482a463be2bf37292
+  retrieved: true
+- type: source_file
+  path: models/__init__.py
+  blob_sha: f01f53b88b6bd365ab17be849d7b4899f41e22c7
+  retrieved: true
+- type: source_file
+  path: models/DiverseFNO2d.py
+  blob_sha: 32909811768fdb8e65b374f9e810540b678b1f32
+  retrieved: true

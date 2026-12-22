@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:57:28+00:00
+- Generated: 2026-12-22T20:44:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py
 - Sampled source files: ebcli/core/__init__.py, ebcli/core/abstractcontroller.py, ebcli/core/base.py, ebcli/core/ebcore.py
 - Git tree state: captured
-- Evidence fingerprint: 4e3b7556a24799d8cf21fba252941c13b88c31563a805b8e5da4cd77f259f08a
+- Evidence fingerprint: db2d72cb6b34d6283792ba6ffc3b258cf55104226f881f0dcae14790e5356568
 
 ## Unverified / unknown
 

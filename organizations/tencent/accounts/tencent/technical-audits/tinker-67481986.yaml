@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:36:12+00:00'
+evidence_fingerprint: 2ee7801decb6c64b15b78758f4f5ba6a494bed7a42e8af5b382a1dd89683101b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tinker
+  repository_id: 67481986
+  url: https://github.com/Tencent/tinker
+  description: Tinker is a hot-fix solution library for Android, it supports dex, library and resources update without
+    reinstall apk.
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T02:36:15Z'
+  stars: 17678
+  readme_url: https://github.com/Tencent/tinker/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 17bde1b1a75f92a46c03d106517210a34752a1ab
+  manifest_paths:
+  - build.gradle
+  - tinker-commons/build.gradle
+  - tinker-sample-android/build.gradle
+  - third-party/aosp-dexutils/build.gradle
+  - third-party/bsdiff-util/build.gradle
+  - third-party/tinker-ziputils/build.gradle
+  source_files_inspected:
+  - third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/Annotation.java
+  - third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationsDirectory.java
+  - third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationSet.java
+  - third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationSetRefList.java
+  repository_tree:
+    status: captured
+    sha: e6d1b7139339c0a3bd737dd0bba9d94b97e0b903
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 中文说明
+  why_used: Tinker is a hot-fix solution library for Android, it supports dex, library and resources update without
+    reinstall apk.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    - Python
+    - Shell
+    - Go Template
+    - AIDL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/Annotation.java,
+    third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationsDirectory.java, third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationSet.java,
+    third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationSetRefList.java'
+  setup_and_usage:
+  - 'Getting started: Add tinker-gradle-plugin as a dependency in your main build.gradle in the root of your project:'
+  - 'Getting started: classpath (''com.tencent.tinker:tinker-patch-gradle-plugin:1.9.1'')'
+  - 'Getting started: Then you need to "apply" the plugin and add dependencies by adding the following lines to
+    your app/build.gradle.'
+  - 'Getting started: //optional, help to generate the final application'
+  - 'Getting started: provided(''com.tencent.tinker:tinker-android-anno:1.9.1'')'
+  - 'Getting started: //tinker''s main Android lib'
+  - 'Getting started: compile(''com.tencent.tinker:tinker-android-lib:1.9.1'')'
+  - 'Getting started: apply plugin: ''com.tencent.tinker.patch'''
+  limitations:
+  - 'Tinker Known Issues: There are some issues which Tinker can''t dynamic update.'
+  - 'Tinker Known Issues: 1. Can''t update AndroidManifest.xml, such as add Android Component.'
+  - 'Tinker Known Issues: 2. Do not support some Samsung models with os version android-21.'
+  - 'Tinker Known Issues: 3. Due to Google Play Developer Distribution Agreement, we can''t dynamic update our apk.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tinker/blob/dev/README.md
+  path: README.md
+  blob_sha: 17bde1b1a75f92a46c03d106517210a34752a1ab
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: d5b6b68d002d335a2ef54ef8c7933c804385b3eb
+  retrieved: true
+- type: manifest
+  path: tinker-commons/build.gradle
+  blob_sha: 7bc25098738bd357848ac75e3fbb04220049a83c
+  retrieved: true
+- type: manifest
+  path: tinker-sample-android/build.gradle
+  blob_sha: bdb1e01e7505c3f8ab0c4eb937ecd2d5d95f3216
+  retrieved: true
+- type: manifest
+  path: third-party/aosp-dexutils/build.gradle
+  blob_sha: 9129cb4abd08bb263e2e11e035e97f828acc47cc
+  retrieved: true
+- type: manifest
+  path: third-party/bsdiff-util/build.gradle
+  blob_sha: 9129cb4abd08bb263e2e11e035e97f828acc47cc
+  retrieved: true
+- type: manifest
+  path: third-party/tinker-ziputils/build.gradle
+  blob_sha: 9129cb4abd08bb263e2e11e035e97f828acc47cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1760298
+    Groovy: 120649
+    Python: 11639
+    Shell: 2229
+    Go Template: 415
+    AIDL: 102
+- type: Git tree
+  status: captured
+  sha: e6d1b7139339c0a3bd737dd0bba9d94b97e0b903
+  truncated: false
+- type: source_file
+  path: third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/Annotation.java
+  blob_sha: c39d408c8878f12207b7a9c0d05d4ba6a33c6a20
+  retrieved: true
+- type: source_file
+  path: third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationsDirectory.java
+  blob_sha: e32ae14b260d885df98b04cef2be63ce2accf03a
+  retrieved: true
+- type: source_file
+  path: third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationSet.java
+  blob_sha: fcd0ce31c94c4226cbaa7e49a5842a943d951b8d
+  retrieved: true
+- type: source_file
+  path: third-party/aosp-dexutils/src/main/java/com/tencent/tinker/android/dex/AnnotationSetRefList.java
+  blob_sha: d5dccd692732917c182f2f06f994b51a2edce73f
+  retrieved: true

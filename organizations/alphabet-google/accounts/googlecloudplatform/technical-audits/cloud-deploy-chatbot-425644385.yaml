@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:44:23+00:00'
+evidence_fingerprint: 29140d0a39e77bca55e5a22acec154e1170deab466dd233fe8b7fc0ef7192c93
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-deploy-chatbot
+  repository_id: 425644385
+  url: https://github.com/GoogleCloudPlatform/cloud-deploy-chatbot
+  description: Push Google Cloud Deploy notifications to Slack or Google Chat!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-04T11:57:15Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-deploy-chatbot/blob/main/readme.md
+  readme_path: readme.md
+  readme_sha: 977a7dd370e358254269a906b4d5ba2aae924e80
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - bot/bot_interface.go
+  - bot/bot_test.go
+  - bot/chatter.go
+  - bot/chatter_msg.go
+  repository_tree:
+    status: captured
+    sha: e430caf8511a890c8d1489ab51391baac4325e6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is indended as an example, and as a first step, to adding Google Cloud Deploy to your _ChatOps_
+    suite of integrations.
+  why_used: Push Google Cloud Deploy notifications to Slack or Google Chat!
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - golang.org/x/oauth2
+    - google.golang.org/api
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bot/bot_interface.go,
+    bot/bot_test.go, bot/chatter.go, bot/chatter_msg.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-deploy-chatbot/blob/main/readme.md
+  path: readme.md
+  blob_sha: 977a7dd370e358254269a906b4d5ba2aae924e80
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 1178b71126171d6a9f2f53f3fe825a20dc1b2a74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 20770
+- type: Git tree
+  status: captured
+  sha: e430caf8511a890c8d1489ab51391baac4325e6f
+  truncated: false
+- type: source_file
+  path: bot/bot_interface.go
+  blob_sha: 04f2a6e7d5ceb1179576bb85b94d8db7082a1fef
+  retrieved: true
+- type: source_file
+  path: bot/bot_test.go
+  blob_sha: c595aa55bbe995e8f923845df5c2d1e8a0ae6938
+  retrieved: true
+- type: source_file
+  path: bot/chatter.go
+  blob_sha: 12a2a067835870ae9f199ff17a99a39126304a78
+  retrieved: true
+- type: source_file
+  path: bot/chatter_msg.go
+  blob_sha: 9765fd40bda968221f4f1d691e6f5a32ad8a5b3b
+  retrieved: true

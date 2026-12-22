@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:40:31+00:00'
+evidence_fingerprint: 9340f4e0bbe928e70d4dfd601948523616b6f8acb8a10dda2b61e978e13aaa69
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/papercode-coordinating-spot-and-contracts
+  repository_id: 1194577561
+  url: https://github.com/amazon-science/papercode-coordinating-spot-and-contracts
+  description: 'Code for Paper: "Coordinating Spot and Contract Supply in Freight Marketplaces"'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-28T15:11:32Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/papercode-coordinating-spot-and-contracts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6aa0ad5667e8056f7717e37ac8e915033db82697
+  manifest_paths: []
+  source_files_inspected:
+  - lane_level.py
+  - real_bipartite.py
+  - synthetic_bipartite.py
+  repository_tree:
+    status: captured
+    sha: 2323e00d9081b34796598f97017c30482160ab08
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code is being released solely for academic and scientific reproducibility purposes, in support of
+    the methods and findings described in the associated publication. Pull requests are not being accepted in order
+    to maintain the code exactly as it was used in the paper.
+  why_used: 'Code for Paper: "Coordinating Spot and Contract Supply in Freight Marketplaces"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lane_level.py, real_bipartite.py,
+    synthetic_bipartite.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/papercode-coordinating-spot-and-contracts/blob/main/README.md
+  path: README.md
+  blob_sha: 6aa0ad5667e8056f7717e37ac8e915033db82697
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32915
+- type: Git tree
+  status: captured
+  sha: 2323e00d9081b34796598f97017c30482160ab08
+  truncated: false
+- type: source_file
+  path: lane_level.py
+  blob_sha: 8b86d6efd2711d308a3ba09bb1e98feed5bd383a
+  retrieved: true
+- type: source_file
+  path: real_bipartite.py
+  blob_sha: f41275af4dce5c4c7d719d88487617728280f45d
+  retrieved: true
+- type: source_file
+  path: synthetic_bipartite.py
+  blob_sha: 7bd93084b49d6d05d47d2626a418e556d4580547
+  retrieved: true

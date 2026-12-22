@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:55:28+00:00'
+evidence_fingerprint: 474441b4a553ea8bebf2fc7f850686d49756ef690688d2d3f722e1368cfbe467
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Boost-Observability
+  repository_id: 1454297814
+  url: https://github.com/microsoft/Azure-Boost-Observability
+  description: Azure-Boost-Observability is a Windows command-line utility for interacting with NVMe™ drives on
+    Azure Boost-enabled virtual machines. It provides functionality to query performance statistics and identify
+    NVMe™ namespaces.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T11:47:11Z'
+  stars: 0
+  readme_url: https://github.com/microsoft/Azure-Boost-Observability/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d2f6f75214dcff3a6d79f9a0ab1dbba4d47f4a7
+  manifest_paths: []
+  source_files_inspected:
+  - AzureBoostObservability-Win/AzureBoostObservability.cpp
+  - AzureBoostObservability-Win/NVMeGetLogPage.cpp
+  - AzureBoostObservability-Win/NVMeGetLogPage.h
+  - AzureBoostObservability-Win/NVMeIdentifyNamespace.cpp
+  repository_tree:
+    status: captured
+    sha: ef8759b2df71738dd46b3757908c667439c5f80c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure-Boost-Observability is a Windows command-line utility for interacting with NVMe™ drives on Azure
+    Boost-enabled virtual machines. It provides functionality to query performance statistics and identify NVMe™
+    namespaces.
+  why_used: Azure-Boost-Observability is a Windows command-line utility for interacting with NVMe™ drives on Azure
+    Boost-enabled virtual machines. It provides functionality to query performance statistics and identify NVMe™
+    namespaces.
+  core_features:
+  - name: '**Performance Statistics**: Query performance counters and statistics from NVMe™ drives'
+    description: '**Performance Statistics**: Query performance counters and statistics from NVMe™ drives'
+    evidence:
+    - README.md#Features
+  - name: '**Device Identification**: Identify NVMe™ namespaces and map them from your guest VM to the Azure Portal'
+    description: '**Device Identification**: Identify NVMe™ namespaces and map them from your guest VM to the Azure
+      Portal'
+    evidence:
+    - README.md#Features
+  - name: '**Batch Processing**: Query all NVMe™ drives in the system automatically'
+    description: '**Batch Processing**: Query all NVMe™ drives in the system automatically'
+    evidence:
+    - README.md#Features
+  - name: '**Verbose Output**: Optional detailed logging for troubleshooting'
+    description: '**Verbose Output**: Optional detailed logging for troubleshooting'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureBoostObservability-Win/AzureBoostObservability.cpp,
+    AzureBoostObservability-Win/NVMeGetLogPage.cpp, AzureBoostObservability-Win/NVMeGetLogPage.h, AzureBoostObservability-Win/NVMeIdentifyNamespace.cpp'
+  setup_and_usage:
+  - 'Usage: Azure-Boost-Observability.exe [/json] [/verbose] (/perf|/identify) [ | ]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Boost-Observability/blob/main/README.md
+  path: README.md
+  blob_sha: 4d2f6f75214dcff3a6d79f9a0ab1dbba4d47f4a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 955544
+    Python: 22394
+    C: 2904
+- type: Git tree
+  status: captured
+  sha: ef8759b2df71738dd46b3757908c667439c5f80c
+  truncated: false
+- type: source_file
+  path: AzureBoostObservability-Win/AzureBoostObservability.cpp
+  blob_sha: 445b05351007e3c41d5ed6f003d62cc410a88578
+  retrieved: true
+- type: source_file
+  path: AzureBoostObservability-Win/NVMeGetLogPage.cpp
+  blob_sha: 2de518d0b859103429174ca4284e1ff3b9583e72
+  retrieved: true
+- type: source_file
+  path: AzureBoostObservability-Win/NVMeGetLogPage.h
+  blob_sha: 18182f82116577fbeb9438d33c23909a91c2c1cb
+  retrieved: true
+- type: source_file
+  path: AzureBoostObservability-Win/NVMeIdentifyNamespace.cpp
+  blob_sha: d05892fb6fb09ad915ab1c287a1c145f3e2cc92f
+  retrieved: true

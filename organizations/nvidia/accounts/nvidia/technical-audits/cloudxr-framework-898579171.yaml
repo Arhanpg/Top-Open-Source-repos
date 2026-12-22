@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:53:44+00:00'
+evidence_fingerprint: 62bc1526c24dea7ee710886fe5367ae27bd726ad7212889df42bed6b8cc580c1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cloudxr-framework
+  repository_id: 898579171
+  url: https://github.com/NVIDIA/cloudxr-framework
+  description: Swift frameworks for building client applications that connect to CloudXR servers. These frameworks
+    offer the base connection, streaming and communication systems needed to create a connection.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-26T20:24:04Z'
+  stars: 34
+  readme_url: https://github.com/NVIDIA/cloudxr-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2fbb930c66e81c1b978da55947bdb5b1e2f189a0
+  manifest_paths: []
+  source_files_inspected:
+  - CloudXRKit-iOS.doccarchive/js/127.978d0861.js
+  - CloudXRKit-iOS.doccarchive/js/416.eb5e5474.js
+  - CloudXRKit-iOS.doccarchive/js/981.e5fa04d9.js
+  - CloudXRKit-iOS.doccarchive/js/highlight-js-bash-js.f42a1d3a.js
+  repository_tree:
+    status: captured
+    sha: a2f7536b06813028ef183cd0e08cc441c5d1cc4a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CloudXR Framework is NVIDIA's native Swift framework for building Apple clients that stream XR experiences
+    from OpenXR-compatible server applications built with CloudXR Runtime. It provides a SwiftUI-based API for integrating
+    XR streaming into visionOS and iOS applications.
+  why_used: Swift frameworks for building client applications that connect to CloudXR servers. These frameworks
+    offer the base connection, streaming and communication systems needed to create a connection.
+  core_features:
+  - name: '**Session Management** — Connect to CloudXR Runtime servers and manage streaming sessions'
+    description: '**Session Management** — Connect to CloudXR Runtime servers and manage streaming sessions'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**Secure Connections** — TLS-encrypted connections with client token authentication'
+    description: '**Secure Connections** — TLS-encrypted connections with client token authentication'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**Message Channels** — Bidirectional custom data exchange between client and server'
+    description: '**Message Channels** — Bidirectional custom data exchange between client and server'
+    evidence:
+    - README.md#Key Capabilities
+  - name: '**SwiftUI & RealityKit** — Native integration with modern Apple frameworks'
+    description: '**SwiftUI & RealityKit** — Native integration with modern Apple frameworks'
+    evidence:
+    - README.md#Key Capabilities
+  technology_stack:
+    languages:
+    - C++
+    - JavaScript
+    - Objective-C
+    - HTML
+    - Swift
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CloudXRKit-iOS.doccarchive/js/127.978d0861.js,
+    CloudXRKit-iOS.doccarchive/js/416.eb5e5474.js, CloudXRKit-iOS.doccarchive/js/981.e5fa04d9.js, CloudXRKit-iOS.doccarchive/js/highlight-js-bash-js.f42a1d3a.js'
+  setup_and_usage:
+  - 'Installation: Add the package to your Xcode project via Swift Package Manager using this repository URL.'
+  limitations:
+  - 'Supported Platforms: - **visionOS** — Apple Vision Pro running visionOS 2.4 or later'
+  - 'Supported Platforms: - **iOS/iPadOS** — iPhone and iPad with ARKit support, iOS 18.0 or later'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cloudxr-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 2fbb930c66e81c1b978da55947bdb5b1e2f189a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 77158
+    JavaScript: 4972
+    Objective-C: 3180
+    HTML: 3146
+    Swift: 1203
+- type: Git tree
+  status: captured
+  sha: a2f7536b06813028ef183cd0e08cc441c5d1cc4a
+  truncated: false
+- type: source_file
+  path: CloudXRKit-iOS.doccarchive/js/127.978d0861.js
+  blob_sha: 795dfc81f71acb393a5fcff97abf9f49c2558b9a
+  retrieved: true
+- type: source_file
+  path: CloudXRKit-iOS.doccarchive/js/416.eb5e5474.js
+  blob_sha: f3fc5a3b15c00ed1127c70419828c372f2d68bb0
+  retrieved: true
+- type: source_file
+  path: CloudXRKit-iOS.doccarchive/js/981.e5fa04d9.js
+  blob_sha: 2a0300d244fa46652bc02fbc53e317830550aad2
+  retrieved: true
+- type: source_file
+  path: CloudXRKit-iOS.doccarchive/js/highlight-js-bash-js.f42a1d3a.js
+  blob_sha: 3c82660bbcf04f7d6d13e53465061494d9ef633f
+  retrieved: true

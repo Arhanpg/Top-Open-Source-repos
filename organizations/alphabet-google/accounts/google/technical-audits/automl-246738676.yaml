@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:34:11+00:00'
+evidence_fingerprint: 0b747175c5931370f7e869c8da302ccd941806d6d81174ea019d331518e50c5c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/automl
+  repository_id: 246738676
+  url: https://github.com/google/automl
+  description: Google Brain AutoML
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-02T07:46:39Z'
+  stars: 6475
+  readme_url: https://github.com/google/automl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: eb3b0b9d189c8644537d6de2675783e65691070e
+  manifest_paths:
+  - efficientdet/requirements.txt
+  - hero/requirements.txt
+  source_files_inspected:
+  - efficientdet/main.py
+  - efficientnetv2/main.py
+  - hero/main.py
+  - efficientdet/__init__.py
+  repository_tree:
+    status: captured
+    sha: 995911da8db4407ccae10dac8129683336bf86aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a list of AutoML related models and libraries.
+  why_used: Google Brain AutoML
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - Pillow
+    - PyYAML
+    - absl-py
+    - clu
+    - einops
+    - jax
+    - lxml
+    - matplotlib
+    - neural-structured-learning
+    - numpy
+    - orbax
+    - seqio
+    - six
+    - t5
+    - tensorflow
+    - tensorflow-addons
+    - tensorflow-hub
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: efficientdet/main.py,
+    efficientnetv2/main.py, hero/main.py, efficientdet/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/automl/blob/master/README.md
+  path: README.md
+  blob_sha: eb3b0b9d189c8644537d6de2675783e65691070e
+  retrieved: true
+- type: manifest
+  path: efficientdet/requirements.txt
+  blob_sha: a2d9bc1eac66a69f81ee589f696eb9c18d3b1229
+  retrieved: true
+- type: manifest
+  path: hero/requirements.txt
+  blob_sha: 53f2dd86fbea91e6f7de99955cca4c3d2272d934
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1782347
+    Python: 1293271
+    Shell: 2578
+- type: Git tree
+  status: captured
+  sha: 995911da8db4407ccae10dac8129683336bf86aa
+  truncated: false
+- type: source_file
+  path: efficientdet/main.py
+  blob_sha: 5037c6f4cf3409c08872e6d8a2684b3d322265b0
+  retrieved: true
+- type: source_file
+  path: efficientnetv2/main.py
+  blob_sha: d5a3d05a74bc303fa0473a0f935dd2bafe590838
+  retrieved: true
+- type: source_file
+  path: hero/main.py
+  blob_sha: fed356491997e57c191b2f94f5a3c432e5351b8c
+  retrieved: true
+- type: source_file
+  path: efficientdet/__init__.py
+  blob_sha: f059212c6ed5b74106e7d0f39753245b81646b6e
+  retrieved: true

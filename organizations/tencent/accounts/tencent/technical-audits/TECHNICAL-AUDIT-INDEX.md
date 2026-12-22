@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-22T09:41:57+00:00
+Updated: 2026-12-22T20:56:26+00:00
 
 ## Status counts
 
-- evidence_only: 295
+- evidence_only: 308
 - insufficient_evidence: 3
 - manual_reviewed: 7
 
@@ -266,16 +266,27 @@ Updated: 2026-12-22T09:41:57+00:00
 | tendbcluster-tendb-286694839 | evidence_only | [tendbcluster-tendb-286694839.md](tendbcluster-tendb-286694839.md) | [tendbcluster-tendb-286694839.yaml](tendbcluster-tendb-286694839.yaml) |
 | tendbcluster-tspider-286692604 | evidence_only | [tendbcluster-tspider-286692604.md](tendbcluster-tspider-286692604.md) | [tendbcluster-tspider-286692604.yaml](tendbcluster-tspider-286692604.yaml) |
 | tendis-321853986 | evidence_only | [tendis-321853986.md](tendis-321853986.md) | [tendis-321853986.yaml](tendis-321853986.yaml) |
+| test-852565095 | evidence_only | [test-852565095.md](test-852565095.md) | [test-852565095.yaml](test-852565095.yaml) |
 | tface-369133108 | evidence_only | [tface-369133108.md](tface-369133108.md) | [tface-369133108.yaml](tface-369133108.yaml) |
+| tgfx-707007021 | evidence_only | [tgfx-707007021.md](tgfx-707007021.md) | [tgfx-707007021.yaml](tgfx-707007021.yaml) |
 | th-covid19-international-250423021 | evidence_only | [th-covid19-international-250423021.md](th-covid19-international-250423021.md) | [th-covid19-international-250423021.yaml](th-covid19-international-250423021.yaml) |
 | timihokgametranslator-1459768393 | evidence_only | [timihokgametranslator-1459768393.md](timihokgametranslator-1459768393.md) | [timihokgametranslator-1459768393.yaml](timihokgametranslator-1459768393.yaml) |
+| tinker-67481986 | evidence_only | [tinker-67481986.md](tinker-67481986.md) | [tinker-67481986.yaml](tinker-67481986.yaml) |
+| tke-kms-plugin-262288431 | evidence_only | [tke-kms-plugin-262288431.md](tke-kms-plugin-262288431.md) | [tke-kms-plugin-262288431.yaml](tke-kms-plugin-262288431.yaml) |
+| tlbs-map-react-827094706 | evidence_only | [tlbs-map-react-827094706.md](tlbs-map-react-827094706.md) | [tlbs-map-react-827094706.yaml](tlbs-map-react-827094706.yaml) |
+| tlbs-map-vue-827093431 | evidence_only | [tlbs-map-vue-827093431.md](tlbs-map-vue-827093431.md) | [tlbs-map-vue-827093431.yaml](tlbs-map-vue-827093431.yaml) |
+| tmagic-editor-460314453 | evidence_only | [tmagic-editor-460314453.md](tmagic-editor-460314453.md) | [tmagic-editor-460314453.yaml](tmagic-editor-460314453.yaml) |
+| tmt-workflow-13672724 | evidence_only | [tmt-workflow-13672724.md](tmt-workflow-13672724.md) | [tmt-workflow-13672724.yaml](tmt-workflow-13672724.yaml) |
 | tnn-267792621 | evidence_only | [tnn-267792621.md](tnn-267792621.md) | [tnn-267792621.yaml](tnn-267792621.yaml) |
 | tokenhub-vendor-verifier-1352129248 | evidence_only | [tokenhub-vendor-verifier-1352129248.md](tokenhub-vendor-verifier-1352129248.md) | [tokenhub-vendor-verifier-1352129248.yaml](tokenhub-vendor-verifier-1352129248.yaml) |
 | tpat-464319944 | evidence_only | [tpat-464319944.md](tpat-464319944.md) | [tpat-464319944.yaml](tpat-464319944.yaml) |
+| tquic-710116025 | evidence_only | [tquic-710116025.md](tquic-710116025.md) | [tquic-710116025.yaml](tquic-710116025.yaml) |
 | tracemetis-1479369131 | evidence_only | [tracemetis-1479369131.md](tracemetis-1479369131.md) | [tracemetis-1479369131.yaml](tracemetis-1479369131.yaml) |
 | triplet-tuning-915977841 | evidence_only | [triplet-tuning-915977841.md](triplet-tuning-915977841.md) | [triplet-tuning-915977841.yaml](triplet-tuning-915977841.yaml) |
+| trpc-703847993 | evidence_only | [trpc-703847993.md](trpc-703847993.md) | [trpc-703847993.yaml](trpc-703847993.yaml) |
 | tscancode-32849372 | evidence_only | [tscancode-32849372.md](tscancode-32849372.md) | [tscancode-32849372.yaml](tscancode-32849372.yaml) |
 | tseer-125463234 | evidence_only | [tseer-125463234.md](tseer-125463234.md) | [tseer-125463234.yaml](tseer-125463234.yaml) |
+| tsf-38478437 | evidence_only | [tsf-38478437.md](tsf-38478437.md) | [tsf-38478437.yaml](tsf-38478437.yaml) |
 | tsifdef-1365170707 | evidence_only | [tsifdef-1365170707.md](tsifdef-1365170707.md) | [tsifdef-1365170707.yaml](tsifdef-1365170707.yaml) |
 | tstarbot1-162408157 | evidence_only | [tstarbot1-162408157.md](tstarbot1-162408157.md) | [tstarbot1-162408157.yaml](tstarbot1-162408157.yaml) |
 | tstarbot2-162408193 | evidence_only | [tstarbot2-162408193.md](tstarbot2-162408193.md) | [tstarbot2-162408193.yaml](tstarbot2-162408193.yaml) |
@@ -288,9 +299,11 @@ Updated: 2026-12-22T09:41:57+00:00
 | unified-audio-schema-1200229994 | evidence_only | [unified-audio-schema-1200229994.md](unified-audio-schema-1200229994.md) | [unified-audio-schema-1200229994.yaml](unified-audio-schema-1200229994.yaml) |
 | universal-audio-tokenizer-1250975162 | evidence_only | [universal-audio-tokenizer-1250975162.md](universal-audio-tokenizer-1250975162.md) | [universal-audio-tokenizer-1250975162.yaml](universal-audio-tokenizer-1250975162.yaml) |
 | unlua-202060771 | evidence_only | [unlua-202060771.md](unlua-202060771.md) | [unlua-202060771.yaml](unlua-202060771.yaml) |
+| vap-291653683 | evidence_only | [vap-291653683.md](vap-291653683.md) | [vap-291653683.yaml](vap-291653683.yaml) |
 | vasdolly-79435860 | evidence_only | [vasdolly-79435860.md](vasdolly-79435860.md) | [vasdolly-79435860.yaml](vasdolly-79435860.yaml) |
 | vassonic-98978879 | evidence_only | [vassonic-98978879.md](vassonic-98978879.md) | [vassonic-98978879.yaml](vassonic-98978879.yaml) |
 | vcb-bench-1122193859 | evidence_only | [vcb-bench-1122193859.md](vcb-bench-1122193859.md) | [vcb-bench-1122193859.yaml](vcb-bench-1122193859.yaml) |
+| vconsole-57180853 | evidence_only | [vconsole-57180853.md](vconsole-57180853.md) | [vconsole-57180853.yaml](vconsole-57180853.yaml) |
 | versavit-1183125094 | evidence_only | [versavit-1183125094.md](versavit-1183125094.md) | [versavit-1183125094.yaml](versavit-1183125094.yaml) |
 | videoharness-rsi-1356020565 | evidence_only | [videoharness-rsi-1356020565.md](videoharness-rsi-1356020565.md) | [videoharness-rsi-1356020565.yaml](videoharness-rsi-1356020565.yaml) |
 | vita-848268736 | evidence_only | [vita-848268736.md](vita-848268736.md) | [vita-848268736.yaml](vita-848268736.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T09:13:00+00:00
+- Generated: 2026-12-22T20:45:52+00:00
 
 ## Project purpose
 
@@ -33,7 +33,7 @@ No separately supported feature list extracted.
 
 ## Architecture
 
-Architecture is not interpreted in evidence-only mode. Sampled source files: example/src/androidTest/java/com/gigya/android/sample/ExampleInstrumentedTest.kt, example/src/main/java/com/gigya/android/sample/ExampleApplication.kt, example/src/main/java/com/gigya/android/sample/model/MyAccount.kt, example/src/main/java/com/gigya/android/sample/model/MyAccountData.kt
+Architecture is not interpreted in evidence-only mode. Sampled source files: example/src/androidTest/java/com/gigya/android/sample/SanityTest.kt, example/src/androidTest/java/com/gigya/android/sample/SanityTestRunner.kt, example/src/androidTest/java/com/gigya/android/sample/ScreenSetSanityTest.kt, example/src/androidTest/java/com/gigya/android/sample/SSOSanitySuite.kt
 
 ## Setup and usage
 
@@ -48,11 +48,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/SAP/gigya-android-sdk/blob/main/README.md
-- README SHA: fb89f32cf095e29858f676b5eadb303cc3730298
+- README SHA: 34f1886bd0e1688c544d46425121462b57a41a41
 - Manifests: build.gradle, example/build.gradle, sdk-auth/build.gradle, sdk-biometric/build.gradle, sdk-core/build.gradle, sdk-nss/build.gradle
-- Sampled source files: example/src/androidTest/java/com/gigya/android/sample/ExampleInstrumentedTest.kt, example/src/main/java/com/gigya/android/sample/ExampleApplication.kt, example/src/main/java/com/gigya/android/sample/model/MyAccount.kt, example/src/main/java/com/gigya/android/sample/model/MyAccountData.kt
+- Sampled source files: example/src/androidTest/java/com/gigya/android/sample/SanityTest.kt, example/src/androidTest/java/com/gigya/android/sample/SanityTestRunner.kt, example/src/androidTest/java/com/gigya/android/sample/ScreenSetSanityTest.kt, example/src/androidTest/java/com/gigya/android/sample/SSOSanitySuite.kt
 - Git tree state: captured
-- Evidence fingerprint: 15ce1d3acd9c5e35c33262757be95d9d335914ea5f62e1cd1788b41857ff1ebe
+- Evidence fingerprint: 4f4689210568fba26c5f8df4e916cb858bcfd37af00e59ef538da90698613e0e
 
 ## Unverified / unknown
 

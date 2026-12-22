@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:09:57+00:00
+- Generated: 2026-12-22T20:32:59+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: Examples/ServiceIntegration/Dockerfile
 - Sampled source files: Package.swift, Scripts/test-examples.sh, Sources/SystemMetrics/SystemMetricsMonitor+Darwin.swift, Sources/SystemMetrics/SystemMetricsMonitor+FreeBSD.swift
 - Git tree state: captured
-- Evidence fingerprint: a569ac14e651250d60fe980a8a2f3721534a5fb4bb3480f72bd861e7fb3bfcb4
+- Evidence fingerprint: 42c69a46438cd73715e091d75c3108bed5b14793976204bf4792c1e1f02e30ac
 
 ## Unverified / unknown
 

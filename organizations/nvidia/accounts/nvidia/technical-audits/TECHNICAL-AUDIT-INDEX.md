@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-22T09:41:41+00:00
+Updated: 2026-12-22T20:56:24+00:00
 
 ## Status counts
 
-- evidence_only: 204
+- evidence_only: 215
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -97,8 +97,19 @@ Updated: 2026-12-22T09:41:41+00:00
 | clara-ia-484176208 | evidence_only | [clara-ia-484176208.md](clara-ia-484176208.md) | [clara-ia-484176208.yaml](clara-ia-484176208.yaml) |
 | clara-pipeline-operator-sizing-tool-393485387 | evidence_only | [clara-pipeline-operator-sizing-tool-393485387.md](clara-pipeline-operator-sizing-tool-393485387.md) | [clara-pipeline-operator-sizing-tool-393485387.yaml](clara-pipeline-operator-sizing-tool-393485387.yaml) |
 | clara-platform-ansible-playbooks-385333488 | evidence_only | [clara-platform-ansible-playbooks-385333488.md](clara-platform-ansible-playbooks-385333488.md) | [clara-platform-ansible-playbooks-385333488.yaml](clara-platform-ansible-playbooks-385333488.yaml) |
+| clara-platform-python-client-291098494 | evidence_only | [clara-platform-python-client-291098494.md](clara-platform-python-client-291098494.md) | [clara-platform-python-client-291098494.yaml](clara-platform-python-client-291098494.yaml) |
+| clara-train-examples-311813416 | evidence_only | [clara-train-examples-311813416.md](clara-train-examples-311813416.md) | [clara-train-examples-311813416.yaml](clara-train-examples-311813416.yaml) |
+| clara-viz-434323932 | evidence_only | [clara-viz-434323932.md](clara-viz-434323932.md) | [clara-viz-434323932.yaml](clara-viz-434323932.yaml) |
 | cleanunet-510902455 | evidence_only | [cleanunet-510902455.md](cleanunet-510902455.md) | [cleanunet-510902455.yaml](cleanunet-510902455.yaml) |
+| clink-kernel-driver-841574846 | evidence_only | [clink-kernel-driver-841574846.md](clink-kernel-driver-841574846.md) | [clink-kernel-driver-841574846.yaml](clink-kernel-driver-841574846.yaml) |
+| cloud-native-docs-605573518 | evidence_only | [cloud-native-docs-605573518.md](cloud-native-docs-605573518.md) | [cloud-native-docs-605573518.yaml](cloud-native-docs-605573518.yaml) |
+| cloud-native-stack-248804561 | evidence_only | [cloud-native-stack-248804561.md](cloud-native-stack-248804561.md) | [cloud-native-stack-248804561.yaml](cloud-native-stack-248804561.yaml) |
 | cloud-trust-scripts-601713461 | evidence_only | [cloud-trust-scripts-601713461.md](cloud-trust-scripts-601713461.md) | [cloud-trust-scripts-601713461.yaml](cloud-trust-scripts-601713461.yaml) |
+| cloudai-781744819 | evidence_only | [cloudai-781744819.md](cloudai-781744819.md) | [cloudai-781744819.yaml](cloudai-781744819.yaml) |
+| cloudxr-apple-generic-viewer-1073284245 | evidence_only | [cloudxr-apple-generic-viewer-1073284245.md](cloudxr-apple-generic-viewer-1073284245.md) | [cloudxr-apple-generic-viewer-1073284245.yaml](cloudxr-apple-generic-viewer-1073284245.yaml) |
+| cloudxr-arcore-252502368 | evidence_only | [cloudxr-arcore-252502368.md](cloudxr-arcore-252502368.md) | [cloudxr-arcore-252502368.yaml](cloudxr-arcore-252502368.yaml) |
+| cloudxr-framework-898579171 | evidence_only | [cloudxr-framework-898579171.md](cloudxr-framework-898579171.md) | [cloudxr-framework-898579171.yaml](cloudxr-framework-898579171.yaml) |
+| cloudxr-js-samples-1146442579 | evidence_only | [cloudxr-js-samples-1146442579.md](cloudxr-js-samples-1146442579.md) | [cloudxr-js-samples-1146442579.yaml](cloudxr-js-samples-1146442579.yaml) |
 | comd-cuda-14217748 | evidence_only | [comd-cuda-14217748.md](comd-cuda-14217748.md) | [comd-cuda-14217748.yaml](comd-cuda-14217748.yaml) |
 | compileiq-1228891212 | evidence_only | [compileiq-1228891212.md](compileiq-1228891212.md) | [compileiq-1228891212.yaml](compileiq-1228891212.yaml) |
 | contrastivelosses4vrd-176369298 | evidence_only | [contrastivelosses4vrd-176369298.md](contrastivelosses4vrd-176369298.md) | [contrastivelosses4vrd-176369298.yaml](contrastivelosses4vrd-176369298.yaml) |

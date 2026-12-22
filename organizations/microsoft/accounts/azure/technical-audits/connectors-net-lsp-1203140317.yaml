@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:51:12+00:00'
+evidence_fingerprint: d61c00d91975263ecf1951a77e9fa6bbf51944d93191a4581ac7fc0ae0c93704
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Connectors-NET-LSP
+  repository_id: 1203140317
+  url: https://github.com/Azure/Connectors-NET-LSP
+  description: Language Server Protocol (LSP) server and VS Code extension for Azure Connectors .NET SDK - provides
+    IntelliSense, hover info, and live API Hub lookups for connector development.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T18:58:07Z'
+  stars: 0
+  readme_url: https://github.com/Azure/Connectors-NET-LSP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 082e74ce24f2d6d1bca06cc3e526fbc5cbdcff4d
+  manifest_paths:
+  - vscode-extension/package.json
+  source_files_inspected:
+  - Server/BufferManager.cs
+  - Server/Diagnostics/DiagnosticCodes.cs
+  - Server/Diagnostics/DiagnosticPublisher.cs
+  - Server/Diagnostics/IDiagnosticValidator.cs
+  repository_tree:
+    status: captured
+    sha: a1d5feadbee3e2382793b649cdf3dc7d38928023
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Language Server Protocol (LSP) server and VS Code extension that provides intelligent code assistance
+    for Azure Connectors SDK development. Built with OmniSharp.Extensions.LanguageServer and Roslyn for comprehensive
+    C# code analysis.
+  why_used: Language Server Protocol (LSP) server and VS Code extension for Azure Connectors .NET SDK - provides
+    IntelliSense, hover info, and live API Hub lookups for connector development.
+  core_features:
+  - name: '**Document Sync**: Real-time document tracking via thread-safe in-memory BufferManager'
+    description: '**Document Sync**: Real-time document tracking via thread-safe in-memory BufferManager'
+    evidence:
+    - README.md#Features
+  - name: '**Intelligent Hover**: Rich hover information with method signatures, documentation, and SDK-specific
+      guidance following LSP standards'
+    description: '**Intelligent Hover**: Rich hover information with method signatures, documentation, and SDK-specific
+      guidance following LSP standards'
+    evidence:
+    - README.md#Features
+  - name: '**CodeLens Integration**: Configurable code lenses for SDK methods with quick access to documentation
+      and connection creation (command names set via initializat'
+    description: '**CodeLens Integration**: Configurable code lenses for SDK methods with quick access to documentation
+      and connection creation (command names set via initializationOptions)'
+    evidence:
+    - README.md#Features
+  - name: '**Completion**: Context-aware completions with dynamic value suggestions for connector operations'
+    description: '**Completion**: Context-aware completions with dynamic value suggestions for connector operations'
+    evidence:
+    - README.md#Features
+  - name: '**SDK Assembly Analysis**: Automatic indexing and analysis of Connectors SDK assemblies from .nupkg packages,
+      plus Roslyn-based analysis of project code and its'
+    description: '**SDK Assembly Analysis**: Automatic indexing and analysis of Connectors SDK assemblies from .nupkg
+      packages, plus Roslyn-based analysis of project code and its references (including DirectClient usage)'
+    evidence:
+    - README.md#Features
+  - name: '**Connection Management**: Unified connection model supporting both managed API connections (connections.json)
+      and DirectClient connections (local.settings.json'
+    description: '**Connection Management**: Unified connection model supporting both managed API connections (connections.json)
+      and DirectClient connections (local.settings.json), with runtime updates via LSP notifications'
+    evidence:
+    - README.md#Features
+  - name: '**VS Code Extension**: Bundled extension that discovers SDK packages, watches connection files for changes,
+      and merges connections from multiple sources'
+    description: '**VS Code Extension**: Bundled extension that discovers SDK packages, watches connection files
+      for changes, and merges connections from multiple sources'
+    evidence:
+    - README.md#Features
+  - name: '**LSP Compliance**: Full compliance with Language Server Protocol standards for broad editor compatibility'
+    description: '**LSP Compliance**: Full compliance with Language Server Protocol standards for broad editor compatibility'
+    evidence:
+    - README.md#Features
+  - name: '**Text Document Sync**: Full document synchronization (TextDocumentSyncKind.Full)'
+    description: '**Text Document Sync**: Full document synchronization (TextDocumentSyncKind.Full)'
+    evidence:
+    - README.md#LSP Capabilities
+  - name: '**Hover Provider**: Context-aware hover information with SDK documentation'
+    description: '**Hover Provider**: Context-aware hover information with SDK documentation'
+    evidence:
+    - README.md#LSP Capabilities
+  - name: '**Code Lens Provider**: Configurable code lenses with editor-specified command names'
+    description: '**Code Lens Provider**: Configurable code lenses with editor-specified command names'
+    evidence:
+    - README.md#LSP Capabilities
+  - name: '**Completion Provider**: SDK-aware completions with dynamic value resolution'
+    description: '**Completion Provider**: SDK-aware completions with dynamic value resolution'
+    evidence:
+    - README.md#LSP Capabilities
+  - name: '**Custom Notifications**: Runtime connection updates via custom/updateConnections'
+    description: '**Custom Notifications**: Runtime connection updates via custom/updateConnections'
+    evidence:
+    - README.md#LSP Capabilities
+  technology_stack:
+    languages:
+    - C#
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/vscode'
+    - '@vscode/vsce'
+    - typescript
+    - vscode-languageclient
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Server/BufferManager.cs,
+    Server/Diagnostics/DiagnosticCodes.cs, Server/Diagnostics/DiagnosticPublisher.cs, Server/Diagnostics/IDiagnosticValidator.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Build for current platform (outputs to ../LSPServer): dotnet msbuild Server/SdkLspServer.csproj -t:PublishCurrentPlatform'
+  - 'Or build for a specific platform: dotnet msbuild Server/SdkLspServer.csproj -t:PublishWindows # ../LSPServer-win'
+  - 'Or build for a specific platform: dotnet msbuild Server/SdkLspServer.csproj -t:PublishMacOS # ../LSPServer-mac'
+  - 'Or build for a specific platform: dotnet msbuild Server/SdkLspServer.csproj -t:PublishLinux # ../LSPServer-linux'
+  - 'Or build for a specific platform: This creates a standalone executable (e.g., SdkLspServer.exe on Windows,
+    SdkLspServer on macOS/Linux) that:'
+  - 'Or build for a specific platform: - Requires no .NET runtime installation'
+  - 'Or build for a specific platform: - Bundles all dependencies in a single file'
+  - 'Or build for a specific platform: - Can be distributed directly with the VS Code extension'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Connectors-NET-LSP/blob/main/README.md
+  path: README.md
+  blob_sha: 082e74ce24f2d6d1bca06cc3e526fbc5cbdcff4d
+  retrieved: true
+- type: manifest
+  path: vscode-extension/package.json
+  blob_sha: bb0544119edd7b492d9dcb6867349fd3baca3cc8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 878801
+    TypeScript: 43562
+    Shell: 7081
+- type: Git tree
+  status: captured
+  sha: a1d5feadbee3e2382793b649cdf3dc7d38928023
+  truncated: false
+- type: source_file
+  path: Server/BufferManager.cs
+  blob_sha: af95cfb75549c98d63c532b0a7d52f577e2eccc9
+  retrieved: true
+- type: source_file
+  path: Server/Diagnostics/DiagnosticCodes.cs
+  blob_sha: 6418a32434390fc7b8c91a6138fddba53a3d9df6
+  retrieved: true
+- type: source_file
+  path: Server/Diagnostics/DiagnosticPublisher.cs
+  blob_sha: a2937adbb9f4122ff1a58ab4c37a5e2b85a053c5
+  retrieved: true
+- type: source_file
+  path: Server/Diagnostics/IDiagnosticValidator.cs
+  blob_sha: bfd42ebd15521c71802bbfe75522f772177b6d69
+  retrieved: true

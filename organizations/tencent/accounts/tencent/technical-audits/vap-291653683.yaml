@@ -1,0 +1,186 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:56:08+00:00'
+evidence_fingerprint: 01678ad2f0ae8498382732ba69737d803711101e6d9b85fc09b0b79020cefee5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/vap
+  repository_id: 291653683
+  url: https://github.com/Tencent/vap
+  description: VAP是腾讯云开发，用于播放特效动画的实现方案，已经升级为 VAP Pro SDK。具有高压缩率、硬件解码等优点。同时支持 iOS,Android,Web 平台。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T07:27:47Z'
+  stars: 4186
+  readme_url: https://github.com/Tencent/vap/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3e1c233171c16cc394a80ff10c3c03efb6372b9c
+  manifest_paths:
+  - web/package.json
+  - Android/VapProDemo/build.gradle
+  - web/demo/package.json
+  - Android/VapProDemo/app/build.gradle
+  source_files_inspected:
+  - web/demo/src/router/index.js
+  - web/src/index.ts
+  - web/demo/config/index.js
+  - Android/VapProDemo/app/src/main/java/com/tencent/vappro/demo/DemoApplication.java
+  repository_tree:
+    status: captured
+    sha: 6034ba1538ac11ee109fa44bdfd6bf0e5885f47b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 简体中文 | English
+  why_used: VAP是腾讯云开发，用于播放特效动画的实现方案，已经升级为 VAP Pro SDK。具有高压缩率、硬件解码等优点。同时支持 iOS,Android,Web 平台。
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - TypeScript
+    - Java
+    - JavaScript
+    - Ruby
+    - Vue
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-external-helpers'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@rollup/plugin-node-resolve'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - autoprefixer
+    - babel-core
+    - babel-eslint
+    - babel-helper-vue-jsx-merge-props
+    - babel-loader
+    - babel-plugin-async-to-promises
+    - babel-plugin-syntax-jsx
+    - babel-plugin-transform-runtime
+    - babel-plugin-transform-vue-jsx
+    - babel-preset-env
+    - babel-preset-stage-2
+    - babel-preset-typescript
+    - chalk
+    - copy-webpack-plugin
+    - css-loader
+    - eslint
+    - eslint-config-prettier
+    - eslint-config-standard
+    - eslint-friendly-formatter
+    - eslint-loader
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-prettier
+    - eslint-plugin-promise
+    - eslint-plugin-standard
+    - eslint-plugin-vue
+    - extract-text-webpack-plugin
+    - file-loader
+    - friendly-errors-webpack-plugin
+    - html-webpack-plugin
+    - node-notifier
+    - optimize-css-assets-webpack-plugin
+    - ora
+    - portfinder
+    - postcss-import
+    - postcss-loader
+    - postcss-url
+    - prettier
+    - rimraf
+    - rollup
+    - rollup-plugin-babel
+    - rollup-plugin-commonjs
+    - rollup-plugin-node-resolve
+    - rollup-plugin-typescript2
+    - rollup-plugin-uglify
+    - semver
+    - shelljs
+    - typescript
+    - uglifyjs-webpack-plugin
+    - url-loader
+    - vue
+    - vue-loader
+    - vue-router
+    - vue-style-loader
+    - vue-template-compiler
+    - webpack
+    - webpack-bundle-analyzer
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - Gradle build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/demo/src/router/index.js,
+    web/src/index.ts, web/demo/config/index.js, Android/VapProDemo/app/src/main/java/com/tencent/vappro/demo/DemoApplication.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/vap/blob/master/README.md
+  path: README.md
+  blob_sha: 3e1c233171c16cc394a80ff10c3c03efb6372b9c
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 8b714bf4b3392def1cbc1fc79d65942bf215fc02
+  retrieved: true
+- type: manifest
+  path: Android/VapProDemo/build.gradle
+  blob_sha: df3d54a932274f060e736dec5336ba6da834fffb
+  retrieved: true
+- type: manifest
+  path: web/demo/package.json
+  blob_sha: f874fb2f5a5d45e5a82c7d241b8307f4a2e15533
+  retrieved: true
+- type: manifest
+  path: Android/VapProDemo/app/build.gradle
+  blob_sha: d86f2278b756b4ea1f8300bfd20acdad7aa7c785
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 246616
+    TypeScript: 31202
+    Java: 27845
+    JavaScript: 22162
+    Ruby: 9440
+    Vue: 2889
+    HTML: 270
+    Shell: 257
+- type: Git tree
+  status: captured
+  sha: 6034ba1538ac11ee109fa44bdfd6bf0e5885f47b
+  truncated: false
+- type: source_file
+  path: web/demo/src/router/index.js
+  blob_sha: 5fa7f9d3191e33ac45048462ca4ad9a582a76e73
+  retrieved: true
+- type: source_file
+  path: web/src/index.ts
+  blob_sha: 80d8469f5f248ac8ea4f436d9a8267303cfc11da
+  retrieved: true
+- type: source_file
+  path: web/demo/config/index.js
+  blob_sha: 926ab3642358db09a10e976278d58d3b854b7640
+  retrieved: true
+- type: source_file
+  path: Android/VapProDemo/app/src/main/java/com/tencent/vappro/demo/DemoApplication.java
+  blob_sha: 3ee0bfed8823ba559b24552588fb06940de6b3e4
+  retrieved: true

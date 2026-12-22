@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-22T09:41:43+00:00
+Updated: 2026-12-22T20:56:37+00:00
 
 ## Status counts
 
-- evidence_only: 314
+- evidence_only: 327
 
 ## Repository dossiers
 
@@ -242,6 +242,19 @@ Updated: 2026-12-22T09:41:43+00:00
 | amazon-chime-sdk-ml-462881074 | evidence_only | [amazon-chime-sdk-ml-462881074.md](amazon-chime-sdk-ml-462881074.md) | [amazon-chime-sdk-ml-462881074.yaml](amazon-chime-sdk-ml-462881074.yaml) |
 | amazon-chime-sdk-multi-meeting-management-408883858 | evidence_only | [amazon-chime-sdk-multi-meeting-management-408883858.md](amazon-chime-sdk-multi-meeting-management-408883858.md) | [amazon-chime-sdk-multi-meeting-management-408883858.yaml](amazon-chime-sdk-multi-meeting-management-408883858.yaml) |
 | amazon-chime-sdk-notebooks-631061173 | evidence_only | [amazon-chime-sdk-notebooks-631061173.md](amazon-chime-sdk-notebooks-631061173.md) | [amazon-chime-sdk-notebooks-631061173.yaml](amazon-chime-sdk-notebooks-631061173.yaml) |
+| amazon-chime-sdk-pstn-audio-voice-focus-447582519 | evidence_only | [amazon-chime-sdk-pstn-audio-voice-focus-447582519.md](amazon-chime-sdk-pstn-audio-voice-focus-447582519.md) | [amazon-chime-sdk-pstn-audio-voice-focus-447582519.yaml](amazon-chime-sdk-pstn-audio-voice-focus-447582519.yaml) |
+| amazon-chime-sdk-pstn-cdk-428666259 | evidence_only | [amazon-chime-sdk-pstn-cdk-428666259.md](amazon-chime-sdk-pstn-cdk-428666259.md) | [amazon-chime-sdk-pstn-cdk-428666259.yaml](amazon-chime-sdk-pstn-cdk-428666259.yaml) |
+| amazon-chime-sdk-pstn-integration-259693253 | evidence_only | [amazon-chime-sdk-pstn-integration-259693253.md](amazon-chime-sdk-pstn-integration-259693253.md) | [amazon-chime-sdk-pstn-integration-259693253.yaml](amazon-chime-sdk-pstn-integration-259693253.yaml) |
+| amazon-chime-sdk-pstn-provider-427664078 | evidence_only | [amazon-chime-sdk-pstn-provider-427664078.md](amazon-chime-sdk-pstn-provider-427664078.md) | [amazon-chime-sdk-pstn-provider-427664078.yaml](amazon-chime-sdk-pstn-provider-427664078.yaml) |
+| amazon-chime-sdk-recording-demo-251752667 | evidence_only | [amazon-chime-sdk-recording-demo-251752667.md](amazon-chime-sdk-recording-demo-251752667.md) | [amazon-chime-sdk-recording-demo-251752667.yaml](amazon-chime-sdk-recording-demo-251752667.yaml) |
+| amazon-chime-sdk-sma-meeting-dialer-616233845 | evidence_only | [amazon-chime-sdk-sma-meeting-dialer-616233845.md](amazon-chime-sdk-sma-meeting-dialer-616233845.md) | [amazon-chime-sdk-sma-meeting-dialer-616233845.yaml](amazon-chime-sdk-sma-meeting-dialer-616233845.yaml) |
+| amazon-chime-sdk-smart-video-sending-demo-289056631 | evidence_only | [amazon-chime-sdk-smart-video-sending-demo-289056631.md](amazon-chime-sdk-smart-video-sending-demo-289056631.md) | [amazon-chime-sdk-smart-video-sending-demo-289056631.yaml](amazon-chime-sdk-smart-video-sending-demo-289056631.yaml) |
+| amazon-chime-sdk-visual-media-applications-918242955 | evidence_only | [amazon-chime-sdk-visual-media-applications-918242955.md](amazon-chime-sdk-visual-media-applications-918242955.md) | [amazon-chime-sdk-visual-media-applications-918242955.yaml](amazon-chime-sdk-visual-media-applications-918242955.yaml) |
+| amazon-chime-sdk-voice-voice-translator-739487548 | evidence_only | [amazon-chime-sdk-voice-voice-translator-739487548.md](amazon-chime-sdk-voice-voice-translator-739487548.md) | [amazon-chime-sdk-voice-voice-translator-739487548.yaml](amazon-chime-sdk-voice-voice-translator-739487548.yaml) |
+| amazon-chime-sma-bridging-373239521 | evidence_only | [amazon-chime-sma-bridging-373239521.md](amazon-chime-sma-bridging-373239521.md) | [amazon-chime-sma-bridging-373239521.yaml](amazon-chime-sma-bridging-373239521.yaml) |
+| amazon-chime-sma-call-forwarding-417558728 | evidence_only | [amazon-chime-sma-call-forwarding-417558728.md](amazon-chime-sma-call-forwarding-417558728.md) | [amazon-chime-sma-call-forwarding-417558728.yaml](amazon-chime-sma-call-forwarding-417558728.yaml) |
+| amazon-chime-sma-on-demand-recording-422286400 | evidence_only | [amazon-chime-sma-on-demand-recording-422286400.md](amazon-chime-sma-on-demand-recording-422286400.md) | [amazon-chime-sma-on-demand-recording-422286400.yaml](amazon-chime-sma-on-demand-recording-422286400.yaml) |
+| amazon-chime-sma-outbound-call-notifications-386503980 | evidence_only | [amazon-chime-sma-outbound-call-notifications-386503980.md](amazon-chime-sma-outbound-call-notifications-386503980.md) | [amazon-chime-sma-outbound-call-notifications-386503980.yaml](amazon-chime-sma-outbound-call-notifications-386503980.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

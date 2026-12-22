@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-06T02:12:33+00:00
+- Generated: 2026-12-22T20:39:03+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: cdklabscdkverifiedpermissions/go.mod
 - Sampled source files: cdklabscdkverifiedpermissions/main.go, cdklabscdkverifiedpermissions/AddPolicyOptions.go, cdklabscdkverifiedpermissions/CognitoGroupConfiguration.go, cdklabscdkverifiedpermissions/CognitoUserPoolConfiguration.go
 - Git tree state: captured
-- Evidence fingerprint: f817b41374f415949128c70313775658bebd1d6b77538d1c39d9adcf20c4fb32
+- Evidence fingerprint: 5752c94d9ec45e3167b2779e177f598ec206ad711303c6fb222edaacdb4ab653
 
 ## Unverified / unknown
 

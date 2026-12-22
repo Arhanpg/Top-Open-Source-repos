@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-18T19:15:30+00:00'
-evidence_fingerprint: 341af5852868c6980c1d51e2f03cea68e61ab25b306d56cc4a09f62c94b97ffb
+generated_at: '2026-12-22T20:46:42+00:00'
+evidence_fingerprint: bf31fd0223224ced8fd65578100b1a1a6a48d9a23b295f3f1255141c5c6c9803
 repository_metadata:
   company: Amazon
   account: aws
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T07:34:16Z'
-  stars: 10915
+  pushed_at: '2026-12-20T05:58:22Z'
+  stars: 11081
   readme_url: https://github.com/aws/aws-emulator/blob/main/README.md
   readme_path: README.md
   readme_sha: a9da2b52b83990d15bc4ecd64f9bf9598f9e2d0a
@@ -33,7 +33,7 @@ repository_metadata:
   - services/python-guest-substrate/src/lib.rs
   repository_tree:
     status: captured
-    sha: 94adefeaa34291a838cb95e6250e58170a540cb8
+    sha: b2c79b89a551f9b6d0a9f66d3c1a7cc66f1eb0da
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -105,6 +105,7 @@ analysis:
     - ipnet
     - iso8601-duration
     - jmespath
+    - jpeg-encoder
     - jsonata-rs
     - mailparse
     - malachite-bigint
@@ -113,6 +114,7 @@ analysis:
     - mp4
     - mqttbytes
     - nix
+    - num2words
     - oxrdf
     - oxttl
     - percent-encoding
@@ -166,8 +168,6 @@ analysis:
     - service-com-amazonaws-appconfigcloudextension-appconfig
     - service-com-amazonaws-appconfigdata-appconfigdata
     - service-com-amazonaws-appfabric-fabricfrontendservice
-    - service-com-amazonaws-appflow-sandstoneconfigurationservicelambda
-    - service-com-amazonaws-appintegrations-amazonappintegrationservice
     build_and_package_tools:
     - Cargo manifest
     runtimes: []
@@ -207,7 +207,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: services/common/Cargo.toml
-  blob_sha: 98535f7b0c498c1f99189e44d37f8898ef274eec
+  blob_sha: f2a59c989c7205177a533d9ee39cc8fdae32f12f
   retrieved: true
 - type: manifest
   path: services/python-guest-substrate/Cargo.toml
@@ -219,10 +219,10 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Rust: 1264371126
+    Rust: 1321497428
 - type: Git tree
   status: captured
-  sha: 94adefeaa34291a838cb95e6250e58170a540cb8
+  sha: b2c79b89a551f9b6d0a9f66d3c1a7cc66f1eb0da
   truncated: true
 - type: source_file
   path: core/embedded/src/lib.rs

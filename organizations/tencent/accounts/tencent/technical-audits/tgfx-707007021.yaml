@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:34:04+00:00'
+evidence_fingerprint: ed5c99bd7146da56fdfed5b1278cb227fb15df17c127ea4bb48af4455ecc20a4
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tgfx
+  repository_id: 707007021
+  url: https://github.com/Tencent/tgfx
+  description: A lightweight 2D graphics library for modern GPUs, delivering high-performance text, image, and vector
+    rendering across major platforms.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T05:57:05Z'
+  stars: 1627
+  readme_url: https://github.com/Tencent/tgfx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 35b1ac9ba89a0d32ebb08b32418764527f7542a4
+  manifest_paths:
+  - CMakeLists.txt
+  - android/build.gradle.kts
+  - linux/CMakeLists.txt
+  - qt/CMakeLists.txt
+  - web/package.json
+  - win/CMakeLists.txt
+  source_files_inspected:
+  - linux/src/main.cpp
+  - qt/src/main.cpp
+  - win/src/main.cpp
+  - web/demo/index.ts
+  repository_tree:
+    status: captured
+    sha: 3e3906a51d8388dacd6944a6b52047e784fc89a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TGFX (Tencent Graphics) is a lightweight 2D graphics library designed for modern GPUs. It delivers high-performance,
+    feature-rich rendering of text, images, and vector graphics on all major platforms, including iOS, Android,
+    macOS, Windows, Linux, OpenHarmony, and the Web. Initially developed as the default graphics engine for the
+    PAG project starting from version 4.0, TGFX aims to be a compelling alternative to the Skia graphics library
+    while maintaining a much smaller binary size. Over time, it has found its way into many other products, such
+    as Hippy, Tencent Docs and various video-editing apps.
+  why_used: A lightweight 2D graphics library for modern GPUs, delivering high-performance text, image, and vector
+    rendering across major platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Objective-C++
+    - TypeScript
+    - CMake
+    - JavaScript
+    - Python
+    - Objective-C
+    - Shell
+    - HTML
+    - Batchfile
+    - ArkTS
+    - Kotlin
+    - C
+    - QML
+    - Java
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@jridgewell/gen-mapping'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-json'
+    - '@rollup/plugin-node-resolve'
+    - '@types/emscripten'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - esbuild
+    - eslint
+    - eslint-config-alloy
+    - express
+    - rimraf
+    - rollup
+    - rollup-plugin-esbuild
+    - rollup-plugin-terser
+    - tslib
+    - typedoc
+    - typescript
+    - vue-eslint-parser
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: linux/src/main.cpp,
+    qt/src/main.cpp, win/src/main.cpp, web/demo/index.ts'
+  setup_and_usage:
+  - 'Getting Started: We provide concise demos for various platforms to help you integrate the tgfx library into
+    your'
+  - 'Getting Started: project. After building the project, you''ll have a simple app that renders different test
+    cases from'
+  - 'Getting Started: the drawers/ directory. These test cases include rendering shapes, images, and basic text.
+    You can'
+  - 'Getting Started: switch between test cases with a simple touch on the screen. For more guidance on API usage,
+    check'
+  - 'Getting Started: out the test cases in the test/ directories, which can offer valuable insights and assistance.'
+  - 'Getting Started: Before building the demo projects, please carefully follow the instructions in the'
+  - 'Getting Started: **Build Prerequisites** and **Dependencies** sections.'
+  - 'Getting Started: These will guide you through the necessary steps to set up your development environment.'
+  limitations:
+  - 'Platform Support: - Linux (No specific version requirement)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tgfx/blob/main/README.md
+  path: README.md
+  blob_sha: 35b1ac9ba89a0d32ebb08b32418764527f7542a4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 3c057cd3e53da3a89d12d82e3b37816f8664cb1a
+  retrieved: true
+- type: manifest
+  path: android/build.gradle.kts
+  blob_sha: ef164ea82105bad431956dba8b9da432d4bda113
+  retrieved: true
+- type: manifest
+  path: linux/CMakeLists.txt
+  blob_sha: c1d489a19327fda2c3a731615819ed0ba21d932d
+  retrieved: true
+- type: manifest
+  path: qt/CMakeLists.txt
+  blob_sha: 30ce7269de913f6df4e0c848cfda3c74e3706e60
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: bc9a2d65f8980364b6b3f60577e77963654b3c8f
+  retrieved: true
+- type: manifest
+  path: win/CMakeLists.txt
+  blob_sha: 85899dfa72e8cad099d31ada4aa2611adeefd562
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 10373380
+    Objective-C++: 310458
+    TypeScript: 131927
+    CMake: 88099
+    JavaScript: 62357
+    Python: 52627
+    Objective-C: 50805
+    Shell: 24766
+    HTML: 14910
+    Batchfile: 12495
+    ArkTS: 9742
+    Kotlin: 9131
+    C: 6120
+    QML: 3015
+    Java: 2093
+    CSS: 327
+- type: Git tree
+  status: captured
+  sha: 3e3906a51d8388dacd6944a6b52047e784fc89a8
+  truncated: false
+- type: source_file
+  path: linux/src/main.cpp
+  blob_sha: a88adb75a9eb75a22c8dea15918765dca4d2e149
+  retrieved: true
+- type: source_file
+  path: qt/src/main.cpp
+  blob_sha: 54a109eed78fcaac73fc2dc5af51c47e9e27ff8b
+  retrieved: true
+- type: source_file
+  path: win/src/main.cpp
+  blob_sha: 6f29a460a7850c35dad4d4aa797633fa55d0cdf3
+  retrieved: true
+- type: source_file
+  path: web/demo/index.ts
+  blob_sha: b8da6f9f88cb71d48225c9563cc97a5b2107de71
+  retrieved: true

@@ -1,0 +1,181 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:54:48+00:00'
+evidence_fingerprint: 3b0928411370db0705642765cb2582ca1f6fa9b0515539b10f109e754c42d673
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sma-outbound-call-notifications
+  repository_id: 386503980
+  url: https://github.com/aws-samples/amazon-chime-sma-outbound-call-notifications
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-10T17:57:07Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-chime-sma-outbound-call-notifications/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5147cf58c885150ac62f6234e1e82b88c68b0a5a
+  manifest_paths:
+  - package.json
+  - client-app/package.json
+  - utils/package.json
+  - utils/requirements.txt
+  - src/smaOutbound/package.json
+  - src/python_layer/python/lib/python3.8/requirements.txt
+  source_files_inspected:
+  - client-app/src/App.js
+  - client-app/src/index.js
+  - client-app/src/GraphQL/mutations.js
+  - client-app/src/GraphQL/queries.js
+  repository_tree:
+    status: captured
+    sha: 8c121593171381cc0deee24aacb249758ac6fcaa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will build and configure several services within AWS so that you can send a meeting reminder
+    with confirmation to a PSTN phone.
+  why_used: This demo will build and configure several services within AWS so that you can send a meeting reminder
+    with confirmation to a PSTN phone.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Python
+    - Shell
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@apollo/client'
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-amplify'
+    - '@aws-cdk/aws-appsync'
+    - '@aws-cdk/aws-codebuild'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-lambda-event-sources'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-s3-deployment'
+    - '@aws-cdk/aws-s3-notifications'
+    - '@aws-cdk/core'
+    - '@aws-cdk/custom-resources'
+    - '@fortawesome/fontawesome-svg-core'
+    - '@fortawesome/free-solid-svg-icons'
+    - '@fortawesome/react-fontawesome'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@types/styled-components'
+    - amazon-chime-sdk-component-library-react
+    - amazon-chime-sdk-js
+    - appointment-schedule
+    - aws-amplify
+    - aws-amplify-react
+    - aws-cdk
+    - axios
+    - boto3
+    - botocore
+    - csv-writer
+    - follow-redirects
+    - gql
+    - graphql
+    - graphql-core
+    - graphql-tag
+    - react
+    - react-csv-reader
+    - react-datepicker
+    - react-dom
+    - react-phone-number-input
+    - react-router-dom
+    - react-scripts
+    - source-map-support
+    - styled-components
+    - styled-system
+    - ts-node
+    - typescript
+    - url
+    - uuid
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client-app/src/App.js,
+    client-app/src/index.js, client-app/src/GraphQL/mutations.js, client-app/src/GraphQL/queries.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sma-outbound-call-notifications/blob/main/README.md
+  path: README.md
+  blob_sha: 5147cf58c885150ac62f6234e1e82b88c68b0a5a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b2dc7394cf13e7a61990de2a58a38770111d1e9e
+  retrieved: true
+- type: manifest
+  path: client-app/package.json
+  blob_sha: 551756a8b7837de32deade7864f51335df2e1a38
+  retrieved: true
+- type: manifest
+  path: utils/package.json
+  blob_sha: af674eb3d3826f9c2994728d05caae0fd19e2260
+  retrieved: true
+- type: manifest
+  path: utils/requirements.txt
+  blob_sha: 842834806cd76790b0bc63b3ca57716afef08f19
+  retrieved: true
+- type: manifest
+  path: src/smaOutbound/package.json
+  blob_sha: b05cba2958a07a2318bd7c3494bfa1474b2139e7
+  retrieved: true
+- type: manifest
+  path: src/python_layer/python/lib/python3.8/requirements.txt
+  blob_sha: 392ffea66069428a414fb6d064e104bd8d3eb355
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 20053
+    TypeScript: 16388
+    Python: 14388
+    Shell: 5600
+    CSS: 1966
+    HTML: 376
+- type: Git tree
+  status: captured
+  sha: 8c121593171381cc0deee24aacb249758ac6fcaa
+  truncated: false
+- type: source_file
+  path: client-app/src/App.js
+  blob_sha: 44f02ce1ea6d98343375191301ccc458a4f2274e
+  retrieved: true
+- type: source_file
+  path: client-app/src/index.js
+  blob_sha: df8ad9dac49fafde7e2deb5072d143961ec5f33f
+  retrieved: true
+- type: source_file
+  path: client-app/src/GraphQL/mutations.js
+  blob_sha: a84b14575ca59d120227a191c83f01fce551f192
+  retrieved: true
+- type: source_file
+  path: client-app/src/GraphQL/queries.js
+  blob_sha: eadf5d1bb3a2922cf603eee14f3ec5fb10871381
+  retrieved: true

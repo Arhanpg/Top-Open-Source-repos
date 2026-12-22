@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:30:58+00:00'
+evidence_fingerprint: 394314b86a72f122b5fef3204644b497bd56669e07da962589e4885e19a372ea
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/CloudShell
+  repository_id: 192577707
+  url: https://github.com/Azure/CloudShell
+  description: Container Image for Azure Cloud Shell (https://azure.microsoft.com/en-us/features/cloud-shell/)
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T21:05:53Z'
+  stars: 273
+  readme_url: https://github.com/Azure/CloudShell/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f1e24b285b08247af267b647393187c169f40af2
+  manifest_paths: []
+  source_files_inspected:
+  - linux/tdnfinstall.sh
+  repository_tree:
+    status: captured
+    sha: c756932ebc3adf497a1f926f44201ad8d13d8f84
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Cloud Shell is an interactive, authenticated, browser-accessible shell for managing Azure resources.
+    As a web-based environment, Cloud Shell provides immediate management access to any device with a network connection.
+    Azure Cloud Shell provides a host of tools, including Azure CLI, Azure PowerShell, Ansible, Terraform, kubectl,
+    and many more.
+  why_used: Container Image for Azure Cloud Shell (https://azure.microsoft.com/en-us/features/cloud-shell/)
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: linux/tdnfinstall.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/CloudShell/blob/master/README.md
+  path: README.md
+  blob_sha: f1e24b285b08247af267b647393187c169f40af2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 114074
+    Dockerfile: 14036
+    Shell: 2137
+- type: Git tree
+  status: captured
+  sha: c756932ebc3adf497a1f926f44201ad8d13d8f84
+  truncated: false
+- type: source_file
+  path: linux/tdnfinstall.sh
+  blob_sha: 55d7f4ad269fbf7eefb6540f115af9f0742ead4b
+  retrieved: true

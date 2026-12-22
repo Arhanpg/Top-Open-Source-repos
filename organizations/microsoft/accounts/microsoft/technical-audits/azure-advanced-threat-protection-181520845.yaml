@@ -1,0 +1,63 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:51:27+00:00'
+evidence_fingerprint: 89fa17e78e74b2ef1256852ff4c406401ec80a5cc0cff861cb0a589bd926fe56
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Advanced-Threat-Protection
+  repository_id: 181520845
+  url: https://github.com/microsoft/Azure-Advanced-Threat-Protection
+  description: Additional Resources to improve Customer Experience with Azure Advanced Threat Protection
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T18:22:30Z'
+  stars: 23
+  readme_url: https://github.com/microsoft/Azure-Advanced-Threat-Protection/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d90d789c98beea85cdc233ee56a2b29478f8cb94
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 8f56f37f7ca3b65bf2bc68b268bc546d2c58447d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is for Azure ATP. This repository hosts multiple projects, each solving a specific use-case.
+    If a workaround is no longer required, we will state that and point you to the official product documentation.
+  why_used: Additional Resources to improve Customer Experience with Azure Advanced Threat Protection
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Advanced-Threat-Protection/blob/master/README.md
+  path: README.md
+  blob_sha: d90d789c98beea85cdc233ee56a2b29478f8cb94
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 15008
+- type: Git tree
+  status: captured
+  sha: 8f56f37f7ca3b65bf2bc68b268bc546d2c58447d
+  truncated: false

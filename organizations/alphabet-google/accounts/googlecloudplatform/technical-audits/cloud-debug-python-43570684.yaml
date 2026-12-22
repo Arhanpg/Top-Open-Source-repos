@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:42:24+00:00'
+evidence_fingerprint: 39f530cbd3943c4bce8e82a947bb318f65a8f8b2ca645099537118f0e63f763d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-debug-python
+  repository_id: 43570684
+  url: https://github.com/GoogleCloudPlatform/cloud-debug-python
+  description: Python Cloud Debugger
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-17T14:21:41Z'
+  stars: 91
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-debug-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9f171b47e59e2221f19b2ef61d4f751557f851f7
+  manifest_paths:
+  - requirements.txt
+  - alpine/Dockerfile
+  - firebase-sample/requirements.txt
+  - src/setup.py
+  source_files_inspected:
+  - src/googleclouddebugger/__main__.py
+  - firebase-sample/app.py
+  - src/build-wheels.sh
+  - src/build.sh
+  repository_tree:
+    status: captured
+    sha: 48704c58753d2a51d864808ed471c5935fa8449b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Snapshot debugger agent for Python 3.6, Python 3.7, Python 3.8, Python 3.9, and Python 3.10.
+  why_used: Python Cloud Debugger
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Starlark
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - firebase_admin
+    - flask
+    - pyyaml
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/googleclouddebugger/__main__.py,
+    firebase-sample/app.py, src/build-wheels.sh, src/build.sh'
+  setup_and_usage:
+  - 'Installation: The easiest way to install the Python Cloud Debugger is with PyPI:'
+  - 'Installation: pip install google-python-cloud-debugger'
+  - 'Installation: You can also build the agent from source code:'
+  - 'Installation: git clone https://github.com/GoogleCloudPlatform/cloud-debug-python.git'
+  - 'Installation: cd cloud-debug-python/src/'
+  - 'Installation: pip install dist/google_python_cloud_debugger-*.whl'
+  - 'Installation: Note that the build script assumes some dependencies. To install these'
+  - 'Installation: dependencies on Debian, run this command:'
+  limitations:
+  - 'Google Cloud Platform: 1. First, make sure that the VM has the'
+  - 'Google Cloud Platform: 2. Install the Python debugger agent as explained in the'
+  - 'Google Cloud Platform: Installation section.'
+  - 'Google Cloud Platform: 3. Enable the debugger in your application:'
+  - 'Google Cloud Platform: # Attach Python Cloud Debugger'
+  - 'Google Cloud Platform: import googleclouddebugger'
+  - 'Google Cloud Platform: googleclouddebugger.enable(module=''[MODULE]'', version=''[VERSION]'')'
+  - 'Google Cloud Platform: * [MODULE] is the name of your app. This, along with the version, is'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-debug-python/blob/main/README.md
+  path: README.md
+  blob_sha: 9f171b47e59e2221f19b2ef61d4f751557f851f7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 784eb7efbbcd1f1208fea4413bd3147fe4691b3e
+  retrieved: true
+- type: manifest
+  path: alpine/Dockerfile
+  blob_sha: 888e4482e035423b24d8a7e1778167384e44e9f3
+  retrieved: true
+- type: manifest
+  path: firebase-sample/requirements.txt
+  blob_sha: 7e1060246fd6746a14204539a72e199a25469a05
+  retrieved: true
+- type: manifest
+  path: src/setup.py
+  blob_sha: 25f609552da93e4e1a733e75aa34f15e1782206c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 350478
+    C++: 170570
+    Shell: 7016
+    Starlark: 4136
+    Dockerfile: 1176
+- type: Git tree
+  status: captured
+  sha: 48704c58753d2a51d864808ed471c5935fa8449b
+  truncated: false
+- type: source_file
+  path: src/googleclouddebugger/__main__.py
+  blob_sha: edfe6c080ddef05fd63c036cfb30224dddb116e7
+  retrieved: true
+- type: source_file
+  path: firebase-sample/app.py
+  blob_sha: 0916e7cb3b3b0485dee6c51c87f2b30c631f8a9c
+  retrieved: true
+- type: source_file
+  path: src/build-wheels.sh
+  blob_sha: 8477d84901a4cde2d5b1cb0d55beaafd839a53f3
+  retrieved: true
+- type: source_file
+  path: src/build.sh
+  blob_sha: f61ef2fc6daedca0c078611e819c137bb9f875f8
+  retrieved: true

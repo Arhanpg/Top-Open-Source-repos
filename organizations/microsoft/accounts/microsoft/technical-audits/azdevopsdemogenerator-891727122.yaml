@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:39:27+00:00'
+evidence_fingerprint: 5f612566e101a8a071f2f63e0215d8796b28b0463958d07232c67ea79e4f50a7
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzDevOpsDemoGenerator
+  repository_id: 891727122
+  url: https://github.com/microsoft/AzDevOpsDemoGenerator
+  description: Azure DevOps Demo Generator helps teams create projects on their Team Services account with pre-populated
+    sample content that includes source code, work items, iterations, service endpoints, build and release definitions
+    based on a chosen template
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-18T13:20:27Z'
+  stars: 86
+  readme_url: https://github.com/microsoft/AzDevOpsDemoGenerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59a03be56e04d4617244529026996c1c43a4e70a
+  manifest_paths: []
+  source_files_inspected:
+  - src/ADOGenerator/IServices/IAuthService.cs
+  - src/ADOGenerator/IServices/IExtractorService.cs
+  - src/ADOGenerator/IServices/IInitService.cs
+  - src/ADOGenerator/IServices/IProjectService.cs
+  repository_tree:
+    status: captured
+    sha: af94717d8a688299c3b3185a1db964092ee4dbae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Azure DevOps Demo Generator can create projects in your Azure DevOps organization, prepopulated with
+    template-based content including source code, work items, iterations, service endpoints, build and release definitions,
+    and more!
+  why_used: Azure DevOps Demo Generator helps teams create projects on their Team Services account with pre-populated
+    sample content that includes source code, work items, iterations, service endpoints, build and release definitions
+    based on a chosen template
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ADOGenerator/IServices/IAuthService.cs,
+    src/ADOGenerator/IServices/IExtractorService.cs, src/ADOGenerator/IServices/IInitService.cs, src/ADOGenerator/IServices/IProjectService.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzDevOpsDemoGenerator/blob/main/README.md
+  path: README.md
+  blob_sha: 59a03be56e04d4617244529026996c1c43a4e70a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 691507
+    SCSS: 3863
+    HTML: 368
+- type: Git tree
+  status: captured
+  sha: af94717d8a688299c3b3185a1db964092ee4dbae
+  truncated: false
+- type: source_file
+  path: src/ADOGenerator/IServices/IAuthService.cs
+  blob_sha: 4b924b1821f8a88da46d44612d9e842f1128ed47
+  retrieved: true
+- type: source_file
+  path: src/ADOGenerator/IServices/IExtractorService.cs
+  blob_sha: f52425be4ec9b422afc7c9e4c4ce9f786184805e
+  retrieved: true
+- type: source_file
+  path: src/ADOGenerator/IServices/IInitService.cs
+  blob_sha: 73cea2a69627cd0c926a4d0a094e84eba0de50ff
+  retrieved: true
+- type: source_file
+  path: src/ADOGenerator/IServices/IProjectService.cs
+  blob_sha: c21caad670c57e6cccca769f9c534c90e0ff99a7
+  retrieved: true

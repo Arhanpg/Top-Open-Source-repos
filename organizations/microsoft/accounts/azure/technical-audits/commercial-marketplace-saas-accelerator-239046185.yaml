@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:35:15+00:00'
+evidence_fingerprint: 05f419c194e8fe328b41c28f89fa543fc92828ceea2cf4749098f53842fafac2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Commercial-Marketplace-SaaS-Accelerator
+  repository_id: 239046185
+  url: https://github.com/Azure/Commercial-Marketplace-SaaS-Accelerator
+  description: A reference example with sample code for developers interested publishing transactable, Software
+    as a-Service offers in the Microsoft commercial marketplace.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T04:54:39Z'
+  stars: 273
+  readme_url: https://github.com/Azure/Commercial-Marketplace-SaaS-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10a7c8e612c9d15a077ee8a7cf7c973a0b4a97e3
+  manifest_paths: []
+  source_files_inspected:
+  - src/AdminSite/Controllers/AccountController.cs
+  - src/AdminSite/Controllers/ApplicationConfigController.cs
+  - src/AdminSite/Controllers/ApplicationLogController.cs
+  - src/AdminSite/Controllers/BaseController.cs
+  repository_tree:
+    status: captured
+    sha: 8825828c8b838ff90a9bd184927551e4e63c0520
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: A reference example with sample code for developers interested publishing transactable, Software as
+    a-Service offers in the Microsoft commercial marketplace.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - PowerShell
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AdminSite/Controllers/AccountController.cs,
+    src/AdminSite/Controllers/ApplicationConfigController.cs, src/AdminSite/Controllers/ApplicationLogController.cs,
+    src/AdminSite/Controllers/BaseController.cs'
+  setup_and_usage:
+  - 'Installation: **Installation instructions are here**, as well as documents detailing architecture and scaled
+    installation considerations are also available. Following these instructions will typically have the SaaS Accelerator
+    installed in 20 minutes or less.'
+  - 'Installation: **Advanced Installation instructions are here**. These are detailed instructions to address different
+    deployment scenarios such as how-to run it locally or deploy it from Visual Studio.'
+  - 'Installation: **Video instructions** Additionally, there is a quick video on the installation process. Installing
+    the SaaS Accelerator with the Azure portal cloud shell available through Mastering the Marketplace.'
+  - 'Installation: **Upgrade to newer version** Follow these instructions to move your release to the current version.'
+  limitations:
+  - 'Security: The accelerator code has been scanned for vulnerabilities and use secure configurations. Versions
+    have been reviewed to ensure compatibility with the latest security guidelines. To enhance the best practices
+    please see Security best practices.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Commercial-Marketplace-SaaS-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 10a7c8e612c9d15a077ee8a7cf7c973a0b4a97e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 891892
+    HTML: 196143
+    PowerShell: 43261
+    CSS: 42827
+    JavaScript: 1110
+- type: Git tree
+  status: captured
+  sha: 8825828c8b838ff90a9bd184927551e4e63c0520
+  truncated: false
+- type: source_file
+  path: src/AdminSite/Controllers/AccountController.cs
+  blob_sha: 6f14dbd666ad5976a470e78da10aab3184db53a3
+  retrieved: true
+- type: source_file
+  path: src/AdminSite/Controllers/ApplicationConfigController.cs
+  blob_sha: 616c15ed641eee277872d941d24cd3cceeccfda5
+  retrieved: true
+- type: source_file
+  path: src/AdminSite/Controllers/ApplicationLogController.cs
+  blob_sha: 4da135d0666f20ea2897036dd62ce8f4d7a47c70
+  retrieved: true
+- type: source_file
+  path: src/AdminSite/Controllers/BaseController.cs
+  blob_sha: 383bfb2bb3981034787e2c066ffcfb2ddb25ee7e
+  retrieved: true

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:38:23+00:00'
+evidence_fingerprint: 37fec4f1778a5eb3d883adc000294637b6ed0b385f5038f180e2c13c591dae40
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-debug-proxy-chrome-devtools
+  repository_id: 142476840
+  url: https://github.com/GoogleCloudPlatform/cloud-debug-proxy-chrome-devtools
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-03-29T16:55:26Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-debug-proxy-chrome-devtools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 296adbdd832df029674a66feac67a72bb20f3c4f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/adapter.ts
+  - src/http-server.ts
+  - src/logger.ts
+  repository_tree:
+    status: captured
+    sha: a0aad1a527ef848cf468c57be656dad9189f8354
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an official Google product.** This library may be changed in backwards-incompatible ways
+    and is not subject to any SLA or deprecation policy.'
+  why_used: '**This is not an official Google product.** This library may be changed in backwards-incompatible ways
+    and is not subject to any SLA or deprecation policy.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/debug-proxy-common'
+    - '@types/globby'
+    - '@types/inquirer'
+    - '@types/meow'
+    - '@types/mocha'
+    - '@types/nock'
+    - '@types/p-limit'
+    - '@types/split'
+    - '@types/update-notifier'
+    - '@types/uuid'
+    - '@types/ws'
+    - assert-rejects
+    - codecov
+    - globby
+    - gts
+    - hard-rejection
+    - inquirer
+    - js-green-licenses
+    - meow
+    - mocha
+    - nock
+    - nyc
+    - p-limit
+    - source-map-support
+    - split
+    - typescript
+    - update-notifier
+    - uuid
+    - winston
+    - winston-transport
+    - ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/adapter.ts,
+    src/http-server.ts, src/logger.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-debug-proxy-chrome-devtools/blob/master/README.md
+  path: README.md
+  blob_sha: 296adbdd832df029674a66feac67a72bb20f3c4f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 87bd4afd30fad490b99f24cc761607f2f6282704
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 57129
+    JavaScript: 4295
+    HTML: 1277
+- type: Git tree
+  status: captured
+  sha: a0aad1a527ef848cf468c57be656dad9189f8354
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 37ab8aedd33afcc5acb14543d1465bc0e1563bfb
+  retrieved: true
+- type: source_file
+  path: src/adapter.ts
+  blob_sha: b3b510600bfd3407f8307e77c0b96c0ef3b0eba0
+  retrieved: true
+- type: source_file
+  path: src/http-server.ts
+  blob_sha: a096ed3b3aaf2c52811c2c4f275dcc3b32ccca0c
+  retrieved: true
+- type: source_file
+  path: src/logger.ts
+  blob_sha: 3ed3d55b23269444a8412a70e9eb586f5369a81f
+  retrieved: true

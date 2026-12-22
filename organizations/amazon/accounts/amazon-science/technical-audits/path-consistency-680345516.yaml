@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:44:31+00:00'
+evidence_fingerprint: 02ecf51174d6b77a8a83ec1d95034c6af47de7388deda7cf035d5fda1a05a160
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/path-consistency
+  repository_id: 680345516
+  url: https://github.com/amazon-science/path-consistency
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T10:53:28Z'
+  stars: 19
+  readme_url: https://github.com/amazon-science/path-consistency/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3643364eb369a77c5b388f9df79a3c098c9bf3d7
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/configs/default.py
+  - src/home.py
+  repository_tree:
+    status: captured
+    sha: 7003ab524f78631e13b631c5e8fa67e4f8f11a1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We propose a novel concept of path consistency to learn robust object matching without using manual object
+    identity supervision. Our key idea is that, to track a object through frames, we can obtain multiple different
+    association results from a model by varying the frames it can observe, i.e., skipping frames in observation.
+    As the differences in observations do not alter the identities of objects, the obtained association results
+    should be consistent. Based on this rationale, we formulate new Path Consistency Loss and have achieved SOTA
+    on three tracking datasets (MOT17, PersonPath22, KITTI).
+  why_used: We propose a novel concept of path consistency to learn robust object matching without using manual
+    object identity supervision. Our key idea is that, to track a object through frames, we can obtain multiple
+    different association results from a model by varying the frames it can observe, i.e., skipping frames in observation.
+    As the differences in observations do not alter the identities of objects, the obtained association results
+    should be consistent. Based on this rationale, we formulate new Path Consistency Loss and have achieved SOTA
+    on three tracking datasets (MOT17, PersonPath22, KITTI).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - filterpy
+    - lap
+    - motmetrics
+    - numpy
+    - pandas
+    - scipy
+    - skimage
+    - torch
+    - tqdm
+    - wandb
+    - yacs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/configs/__init__.py,
+    src/configs/default.py, src/home.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/path-consistency/blob/main/README.md
+  path: README.md
+  blob_sha: 3643364eb369a77c5b388f9df79a3c098c9bf3d7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dea67f2d483f3c23a046032b6971a002aca836c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 281221
+- type: Git tree
+  status: captured
+  sha: 7003ab524f78631e13b631c5e8fa67e4f8f11a1c
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/configs/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/configs/default.py
+  blob_sha: a28c42057d207ba36c10cafe7d0c21f795b44f74
+  retrieved: true
+- type: source_file
+  path: src/home.py
+  blob_sha: 2614d74a5dae95d9a219aabbc6d44749cc6ac554
+  retrieved: true

@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:46:31+00:00'
+evidence_fingerprint: 15e74858326882e1ee205eacce745d1d54ac1c0ab0387f6672ed2940d236df3a
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/peft-design-spaces
+  repository_id: 585280534
+  url: https://github.com/amazon-science/peft-design-spaces
+  description: Official implementation for "Parameter-Efficient Fine-Tuning Design Spaces"
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-04T19:24:53Z'
+  stars: 27
+  readme_url: https://github.com/amazon-science/peft-design-spaces/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68cd1945938d804d507a956022f76c2cbf68db0c
+  manifest_paths:
+  - models/Makefile
+  - models/setup.py
+  source_files_inspected:
+  - models/transformers/onnx/__main__.py
+  - models/setup.py
+  - models/transformers/activations.py
+  - models/transformers/activations_tf.py
+  repository_tree:
+    status: captured
+    sha: a2ec0c6d48b7b0416a44f0f06134866fa97c1a45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official implementation of the Parameter-Efficient Fine-Tuning Design Spaces.
+  why_used: Official implementation for "Parameter-Efficient Fine-Tuning Design Spaces"
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - C
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: models/transformers/onnx/__main__.py,
+    models/setup.py, models/transformers/activations.py, models/transformers/activations_tf.py'
+  setup_and_usage:
+  - 'Usage: One needs to setup the enrironment before running the experiments.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/peft-design-spaces/blob/main/README.md
+  path: README.md
+  blob_sha: 68cd1945938d804d507a956022f76c2cbf68db0c
+  retrieved: true
+- type: manifest
+  path: models/Makefile
+  blob_sha: aa8d05ed6b35ca76780555ece709fc9b16183b2c
+  retrieved: true
+- type: manifest
+  path: models/setup.py
+  blob_sha: 7ba7d41b29cce9dab674b964237472a67ddd3e10
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21320823
+    Cuda: 51931
+    C++: 6792
+    C: 6021
+    Makefile: 3553
+    Shell: 1591
+- type: Git tree
+  status: captured
+  sha: a2ec0c6d48b7b0416a44f0f06134866fa97c1a45
+  truncated: false
+- type: source_file
+  path: models/transformers/onnx/__main__.py
+  blob_sha: 6d665b35566f2c9f7f359aa31bc91fefd1d073eb
+  retrieved: true
+- type: source_file
+  path: models/setup.py
+  blob_sha: 7ba7d41b29cce9dab674b964237472a67ddd3e10
+  retrieved: true
+- type: source_file
+  path: models/transformers/activations.py
+  blob_sha: fad8d1061347662af5f395e8a9f89d6ede319fb5
+  retrieved: true
+- type: source_file
+  path: models/transformers/activations_tf.py
+  blob_sha: 4fcb1493e437bc2d1c055b0c8ccbcf3627dc8316
+  retrieved: true

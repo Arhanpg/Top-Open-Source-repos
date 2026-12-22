@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:42:55+00:00'
+evidence_fingerprint: 3e8f4b07c1a90ea34eed2eab0335a4febd194ce6da0315cf5d93564d94a20189
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-config-rdklib
+  repository_id: 234652938
+  url: https://github.com/awslabs/aws-config-rdklib
+  description: Python library to enable you to run custom AWS Config Rules at scale, using Lambda Layer.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T03:25:33Z'
+  stars: 98
+  readme_url: https://github.com/awslabs/aws-config-rdklib/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fdf655c4d48010d04101bde7c8151f482d1ddd27
+  manifest_paths:
+  - pyproject.toml
+  - docs/requirements.txt
+  source_files_inspected:
+  - rdklib/__init__.py
+  - rdklib/clientfactory.py
+  - rdklib/configrule.py
+  - rdklib/errors.py
+  repository_tree:
+    status: captured
+    sha: c50290d6747a0c62fdb5abbdcae797e63b21394c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'RDKlib is a Python library to enable you to **run custom AWS Config Rules at scale**. The library can
+    be used to:'
+  why_used: Python library to enable you to run custom AWS Config Rules at scale, using Lambda Layer.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - cached-property
+    - certifi
+    - charset-normalizer
+    - click
+    - colorama
+    - ghp-import
+    - griffe
+    - idna
+    - importlib-metadata
+    - jinja2
+    - markdown
+    - markdown-include
+    - markupsafe
+    - mergedeep
+    - mkdocs
+    - mkdocs-autorefs
+    - mkdocs-material
+    - mkdocs-material-extensions
+    - mkdocstrings
+    - mkdocstrings-python
+    - packaging
+    - pygments
+    - pymdown-extensions
+    - pyparsing
+    - python-dateutil
+    - pyyaml
+    - pyyaml-env-tag
+    - regex
+    - requests
+    - six
+    - typing-extensions
+    - urllib3
+    - watchdog
+    - zipp
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rdklib/__init__.py,
+    rdklib/clientfactory.py, rdklib/configrule.py, rdklib/errors.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-config-rdklib/blob/master/README.md
+  path: README.md
+  blob_sha: fdf655c4d48010d04101bde7c8151f482d1ddd27
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 87ff4aef3da861480286f76f274b5610d0b2a6cc
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 502ef9aee979cec9e4ccab51331965e0076c7fc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 93129
+- type: Git tree
+  status: captured
+  sha: c50290d6747a0c62fdb5abbdcae797e63b21394c
+  truncated: false
+- type: source_file
+  path: rdklib/__init__.py
+  blob_sha: 8b2f36a63b9578b8b48fe9d61c9942fb9c55cdcb
+  retrieved: true
+- type: source_file
+  path: rdklib/clientfactory.py
+  blob_sha: d2e07bde2f6bb5af37521f9ed9bdf00d00656b80
+  retrieved: true
+- type: source_file
+  path: rdklib/configrule.py
+  blob_sha: 91f6e3bc42366e51e577ff58fd119f2fd44ae4b7
+  retrieved: true
+- type: source_file
+  path: rdklib/errors.py
+  blob_sha: 65a7165be9b942f4342e9d151c3b6d388095f2bd
+  retrieved: true

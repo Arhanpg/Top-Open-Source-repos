@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:41:27+00:00'
+evidence_fingerprint: 274944387604d8b78124ce91be992c4208b7c3dd5dc8c57a08e6c7c4fb97f709
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzStackHCISandbox
+  repository_id: 374703586
+  url: https://github.com/microsoft/AzStackHCISandbox
+  description: Welcome to the easiest deployment of Azure Stack HCI, full stack of your life! With this ARM Template
+    you will be able to deploy a working, nested Azure Stack HCI cluster with Hyper-V, Storage Spaces Direct and
+    Software Defined Networking, all managed by Windows Admin Center. It's so simple!
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-09T14:07:08Z'
+  stars: 72
+  readme_url: https://github.com/microsoft/AzStackHCISandbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ffbf8987f2f4d7b3ecad527eccbd1943567f0d74
+  manifest_paths: []
+  source_files_inspected:
+  - DSC/DSCR_Shortcut/2.1.1/Libs/ShellLink/ShellLink.cs
+  - DSC/DSCR_Shortcut/2.1.1/Libs/VKeyUtil/VKeyUtil.cs
+  repository_tree:
+    status: captured
+    sha: a0343abeab57d6a994881827484eb1004f210424
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Newly announced at Microsoft Ignite 2022 is a new partnership with the Arc Jumpstart team. Now you can
+    build out the next generation of HCI-Sandbox in the newly announced Public Preview of Jumpstart HCIBox.
+  why_used: Welcome to the easiest deployment of Azure Stack HCI, full stack of your life! With this ARM Template
+    you will be able to deploy a working, nested Azure Stack HCI cluster with Hyper-V, Storage Spaces Direct and
+    Software Defined Networking, all managed by Windows Admin Center. It's so simple!
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DSC/DSCR_Shortcut/2.1.1/Libs/ShellLink/ShellLink.cs,
+    DSC/DSCR_Shortcut/2.1.1/Libs/VKeyUtil/VKeyUtil.cs'
+  setup_and_usage:
+  - 'Prefer a video, no problem! Watch this Getting Started video to well...Get Started with the Azure Stack HCI
+    Sandbox, and within about 2 hours you will be ready to test out Azure Stack HCI: [](https://youtu.be/nmQ12Ma1pD4
+    "AzStackHCISandbox-Getting Started")'
+  limitations:
+  - 'Easiest Method to Connect-Enable RDP on the Network Security Group.: In the Azure Portal, naviage to the Resource
+    Group that you created in the Deployment.'
+  - 'Easiest Method to Connect-Enable RDP on the Network Security Group.: Select the Network Security Group; named
+    AzSHCILabNSG.'
+  - 'Easiest Method to Connect-Enable RDP on the Network Security Group.: In the Inbound Security Rules you will
+    see a rule labeled RDP and with a Priority of 1000. That rule has a default setting for "Action" to be Denied.
+    The fasteds way to enable RDP to your Azure VM is to change this setting to "Allow."'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzStackHCISandbox/blob/main/README.md
+  path: README.md
+  blob_sha: ffbf8987f2f4d7b3ecad527eccbd1943567f0d74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 2239846
+    C#: 17239
+- type: Git tree
+  status: captured
+  sha: a0343abeab57d6a994881827484eb1004f210424
+  truncated: false
+- type: source_file
+  path: DSC/DSCR_Shortcut/2.1.1/Libs/ShellLink/ShellLink.cs
+  blob_sha: 0bb6a10e62b94ddcd265e3dae26910eb17d85e95
+  retrieved: true
+- type: source_file
+  path: DSC/DSCR_Shortcut/2.1.1/Libs/VKeyUtil/VKeyUtil.cs
+  blob_sha: fa31b8fef749cef806bae901cd7a21cd11aa7161
+  retrieved: true

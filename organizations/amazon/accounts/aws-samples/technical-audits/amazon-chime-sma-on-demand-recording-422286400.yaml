@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:52:48+00:00'
+evidence_fingerprint: 454d167bd2c8efdb2f2c8759699af86bda338e593cdb9e9962cf92e652939eb1
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sma-on-demand-recording
+  repository_id: 422286400
+  url: https://github.com/aws-samples/amazon-chime-sma-on-demand-recording
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-11T09:10:16Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-chime-sma-on-demand-recording/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d620ff6a561ce6feecbf97ebf822eab00776c815
+  manifest_paths:
+  - package.json
+  - utils/createWav/pyproject.toml
+  source_files_inspected:
+  - src/amazon-chime-sma-on-demand-recording.ts
+  - src/chime.ts
+  - src/infrastructure.ts
+  - src/parameters.ts
+  repository_tree:
+    status: captured
+    sha: 506f8692b0b0d2f5d3c96b1e89b08d2fe6847f6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will build and configure several services within AWS so that you can record and process calls
+    through Amazon Chime SIP media application.
+  why_used: This demo will build and configure several services within AWS so that you can record and process calls
+    through Amazon Chime SIP media application.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - boto3
+    - cdk-amazon-chime-resources
+    - constructs
+    - esbuild
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - jest
+    - jest-junit
+    - npm-check-updates
+    - projen
+    - pytest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/amazon-chime-sma-on-demand-recording.ts,
+    src/chime.ts, src/infrastructure.ts, src/parameters.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sma-on-demand-recording/blob/main/README.md
+  path: README.md
+  blob_sha: d620ff6a561ce6feecbf97ebf822eab00776c815
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4bebb205c2ffa9825efc85505d2a59e134169bee
+  retrieved: true
+- type: manifest
+  path: utils/createWav/pyproject.toml
+  blob_sha: a46093b5c98de0c1062f011d2b59e303fd388ea0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 14033
+    TypeScript: 7447
+    JavaScript: 1145
+    Shell: 332
+- type: Git tree
+  status: captured
+  sha: 506f8692b0b0d2f5d3c96b1e89b08d2fe6847f6e
+  truncated: false
+- type: source_file
+  path: src/amazon-chime-sma-on-demand-recording.ts
+  blob_sha: c066b321b11a4852195eb09048049448303d5807
+  retrieved: true
+- type: source_file
+  path: src/chime.ts
+  blob_sha: 59b2016fae059bf94a047209a6dacdb865935394
+  retrieved: true
+- type: source_file
+  path: src/infrastructure.ts
+  blob_sha: ade06952298c19fa3df93040f2a7aaaad2c5cd04
+  retrieved: true
+- type: source_file
+  path: src/parameters.ts
+  blob_sha: 1845034e4eb2c1da5c5d5e701b969da6e3cc4576
+  retrieved: true

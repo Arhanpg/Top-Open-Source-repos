@@ -1,0 +1,219 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:34:27+00:00'
+evidence_fingerprint: d089fcecc3d2e5c847024007c72a3f7b9a69d2afe5c3b21b0b4fbc0f5a03b3b6
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/owen-shapley-policy-optimization
+  repository_id: 1177277270
+  url: https://github.com/amazon-science/owen-shapley-policy-optimization
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-05T23:40:59Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/owen-shapley-policy-optimization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f7563e309b448d11ba20754ff509e86fb60988a
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/esci_search/data_processing/build_index.py
+  - src/esci_search/data_processing/create_item_metadata.py
+  - src/esci_search/data_processing/data_process.sh
+  - src/esci_search/data_processing/generate_dpo_sft_data.py
+  repository_tree:
+    status: captured
+    sha: 05cbadbc1c52ae976d15c7c5012454c09723fbbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository implements **Owen-Shapley Policy Optimization (OSPO)** for training large language models
+    on the Amazon ESCI (Shopping Queries) dataset. OSPO addresses the credit assignment gap in reinforcement learning
+    for search query generation by redistributing sequence-level rewards based on tokens' marginal contributions
+    to retrieval outcomes.
+  why_used: This repository implements **Owen-Shapley Policy Optimization (OSPO)** for training large language models
+    on the Amazon ESCI (Shopping Queries) dataset. OSPO addresses the credit assignment gap in reinforcement learning
+    for search query generation by redistributing sequence-level rewards based on tokens' marginal contributions
+    to retrieval outcomes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - MarkupSafe
+    - PyYAML
+    - Pygments
+    - Send2Trash
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - argon2-cffi
+    - argon2-cffi-bindings
+    - arrow
+    - asttokens
+    - async-lru
+    - attrs
+    - babel
+    - beautifulsoup4
+    - bitsandbytes
+    - bleach
+    - blis
+    - catalogue
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpathlib
+    - comm
+    - confection
+    - cut-cross-entropy
+    - cymem
+    - datasets
+    - debugpy
+    - decorator
+    - defusedxml
+    - diffusers
+    - dill
+    - distro
+    - docstring_parser
+    - en_core_web_sm
+    - executing
+    - faiss
+    - faiss-cpu
+    - fastjsonschema
+    - filelock
+    - fqdn
+    - frozenlist
+    - fsspec
+    - gitdb
+    - h11
+    - hf-xet
+    - hf_transfer
+    - httpcore
+    - httpx
+    - huggingface-hub
+    - idna
+    - importlib_metadata
+    - ipykernel
+    - ipython
+    - ipython-genutils
+    - ipython_pygments_lexers
+    - ipywidgets
+    - isoduration
+    - jedi
+    - jiter
+    - joblib
+    - json5
+    - jsonpointer
+    - jsonschema
+    - jsonschema-specifications
+    - jupyter
+    - jupyter-console
+    - jupyter-events
+    - jupyter-highlight-selected-word
+    - jupyter-lsp
+    - jupyter_client
+    - jupyter_contrib_core
+    - jupyter_contrib_nbextensions
+    - jupyter_core
+    - jupyter_nbextensions_configurator
+    - jupyter_server
+    - jupyter_server_terminals
+    - jupyterlab
+    - jupyterlab_pygments
+    - jupyterlab_server
+    - jupyterlab_widgets
+    - langcodes
+    - language_data
+    - lark
+    - lxml
+    - marisa-trie
+    - markdown-it-py
+    - matplotlib-inline
+    - mdurl
+    - mistune
+    - mpmath
+    - msgspec
+    - multidict
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/esci_search/data_processing/build_index.py,
+    src/esci_search/data_processing/create_item_metadata.py, src/esci_search/data_processing/data_process.sh, src/esci_search/data_processing/generate_dpo_sft_data.py'
+  setup_and_usage:
+  - 'Amazon Reviews 2023 Dataset Usage: **Important Note:** While this pipeline references the Amazon Reviews 2023
+    dataset, it does **NOT** use customer review data. We only extract:'
+  - 'Amazon Reviews 2023 Dataset Usage: 1. **ASIN-to-category mappings** (asin2category.json) - Publicly available
+    product taxonomy'
+  - 'Amazon Reviews 2023 Dataset Usage: 2. **Product metadata** (meta_*.jsonl files) - Product titles and descriptions
+    from the catalog'
+  - 'Amazon Reviews 2023 Dataset Usage: No customer reviews, ratings, or review text are accessed or processed.
+    The Amazon Reviews 2023 dataset serves as a source of product catalog information only, which is necessary to
+    enrich ESCI product ASINs with textual metadata for embedding generation.'
+  - 'Amazon Reviews 2023 Dataset Usage: If you cannot access the Amazon Reviews 2023 dataset, you can alternatively
+    use the ESCI product titles directly, though this may reduce retrieval quality due to less rich metadata.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/owen-shapley-policy-optimization/blob/main/README.md
+  path: README.md
+  blob_sha: 4f7563e309b448d11ba20754ff509e86fb60988a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4efd0331ebeb080ea53a950c15a577f19124f52b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 790fbfb795c0af950a2c5a9caa57a56bb7f2d9e4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4c9932e8f41603b573d01fc616d385ace1d6ac1a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 361411
+    Shell: 3202
+- type: Git tree
+  status: captured
+  sha: 05cbadbc1c52ae976d15c7c5012454c09723fbbd
+  truncated: false
+- type: source_file
+  path: src/esci_search/data_processing/build_index.py
+  blob_sha: 164db9356d129a49a1a7d3b376a498f48f310016
+  retrieved: true
+- type: source_file
+  path: src/esci_search/data_processing/create_item_metadata.py
+  blob_sha: ccba16514701e0404033df908b332f7a6ec2e20a
+  retrieved: true
+- type: source_file
+  path: src/esci_search/data_processing/data_process.sh
+  blob_sha: 18fbba86c3fc1e69a120201e62a9e1dc4884bd96
+  retrieved: true
+- type: source_file
+  path: src/esci_search/data_processing/generate_dpo_sft_data.py
+  blob_sha: c3494dc4b06de987180b3753569a1837a35f7cff
+  retrieved: true

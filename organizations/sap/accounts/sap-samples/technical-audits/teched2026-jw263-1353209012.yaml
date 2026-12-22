@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:52:00+00:00'
+evidence_fingerprint: f5e86e799a7b0a96aedb2c4b8a17738bec380be522c39c548cdb6f9d17ed9bfb
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2026-JW263
+  repository_id: 1353209012
+  url: https://github.com/SAP-samples/teched2026-JW263
+  description: Analyze and optimize front-end application performance
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-22T13:33:23Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/teched2026-JW263/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ca077d5daeacf002237e242fe0560c9a6d3a6be9
+  manifest_paths:
+  - package.json
+  - app/incidents/package.json
+  source_files_inspected:
+  - app/incidents/webapp/Component.js
+  - app/incidents/webapp/ext/fragment/TestSection.js
+  - backup-skill/analyze-har.js
+  - srv/services.js
+  repository_tree:
+    status: captured
+    sha: 9a14167e534b24a1f30797c0a66df63e9e30fa90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the SAP TechEd 2026 session called JW263 - AI-assisted optimization
+    of SAP front-end application performance.
+  why_used: Analyze and optimize front-end application performance
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-types'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    - express
+    - ui5-task-zipper
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/incidents/webapp/Component.js,
+    app/incidents/webapp/ext/fragment/TestSection.js, backup-skill/analyze-har.js, srv/services.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2026-JW263/blob/main/README.md
+  path: README.md
+  blob_sha: ca077d5daeacf002237e242fe0560c9a6d3a6be9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2ac443e2f359b9768a41c9c4ab3b89f0c747dfc0
+  retrieved: true
+- type: manifest
+  path: app/incidents/package.json
+  blob_sha: 1cbc4ddda18a11fced3c5a9eb4ff26151ef37210
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 10353
+    JavaScript: 8434
+    CAP CDS: 7372
+- type: Git tree
+  status: captured
+  sha: 9a14167e534b24a1f30797c0a66df63e9e30fa90
+  truncated: false
+- type: source_file
+  path: app/incidents/webapp/Component.js
+  blob_sha: 621b9f013ab507525b148ba516c14194b19e9575
+  retrieved: true
+- type: source_file
+  path: app/incidents/webapp/ext/fragment/TestSection.js
+  blob_sha: c7e7dcd1ab43a91dd76f437a2510227662f90c22
+  retrieved: true
+- type: source_file
+  path: backup-skill/analyze-har.js
+  blob_sha: d3e5f61b4e1d4f1cfc0ee45c0ab9b3e9e27970d9
+  retrieved: true
+- type: source_file
+  path: srv/services.js
+  blob_sha: a1cc99519710029a1928ff83f7679a3cdd605e43
+  retrieved: true

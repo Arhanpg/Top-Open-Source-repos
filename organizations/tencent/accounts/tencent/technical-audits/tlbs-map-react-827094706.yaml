@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:40:07+00:00'
+evidence_fingerprint: 2da5dda766201059a198aa20ae2d155e53a02c97caba31138bcc04352c082360
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tlbs-map-react
+  repository_id: 827094706
+  url: https://github.com/Tencent/tlbs-map-react
+  description: 基于腾讯位置服务 JavaScript API 封装的 React 版地图组件库
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-03T02:13:57Z'
+  stars: 61
+  readme_url: https://github.com/Tencent/tlbs-map-react/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 04a1161a259486ec24733282358aaf41c4c61df9
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/Arc/arcData.ts
+  - src/Arc/demo.tsx
+  - src/Arc/index.tsx
+  repository_tree:
+    status: captured
+    sha: 33037acb2540a9883d9994601c02ac968e8fa22a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 基于 腾讯位置服务 JavaScript API 封装的 React 版地图组件库。
+  why_used: 基于腾讯位置服务 JavaScript API 封装的 React 版地图组件库
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Less
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@umijs/lint'
+    - dumi
+    - eslint
+    - eslint-config-tencent
+    - father
+    - husky
+    - inquirer
+    - lint-staged
+    - prettier
+    - prettier-plugin-organize-imports
+    - prettier-plugin-packagejson
+    - react
+    - react-dom
+    - stylelint
+    - tdesign-react
+    - tmap-gl-types
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/Arc/arcData.ts,
+    src/Arc/demo.tsx, src/Arc/index.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tlbs-map-react/blob/master/README.md
+  path: README.md
+  blob_sha: 04a1161a259486ec24733282358aaf41c4c61df9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2ec45471081ab81f0b739206c6ddcad447f79d0e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 519765
+    JavaScript: 4854
+    Less: 244
+    Shell: 151
+- type: Git tree
+  status: captured
+  sha: 33037acb2540a9883d9994601c02ac968e8fa22a
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: f65f4db3a2fb0e4b6baa7dbc1ed295963eeb3c33
+  retrieved: true
+- type: source_file
+  path: src/Arc/arcData.ts
+  blob_sha: e5f1f473d0e3953e25c41446324ee1ce41cf385d
+  retrieved: true
+- type: source_file
+  path: src/Arc/demo.tsx
+  blob_sha: 531e7d482c834a9ca9d1c36a4a191c80fd771254
+  retrieved: true
+- type: source_file
+  path: src/Arc/index.tsx
+  blob_sha: 3945c0738047052ff44570a3a6c843bd50446338
+  retrieved: true

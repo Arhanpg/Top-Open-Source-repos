@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:17:38+00:00
+- Generated: 2026-12-22T20:48:42+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: behavioral/cloudwatch__ecr__ecs__elbv2__logs/deployments/container_service_cdk/container/Dockerfile, behavioral/apigateway__cloudfront__ecs__elbv2__lambda__opensearch__redshift__stepfunctions/deployments/cdk_api_observability_estate/assets/motion-detection-task/Dockerfile, behavioral/apigateway__cloudfront__ecs__elbv2__lambda__opensearch__redshift__stepfunctions/deployments/cdk_api_observability_estate/assets/tigris-api/Dockerfile, behavioral/apigateway__cloudfront__ecs__elbv2__lambda__opensearch__redshift__stepfunctions/deployments/cdk_api_observability_estate/assets/tigris-client/Dockerfile
 - Sampled source files: behavioral/cloudformation__lambda__s3/deployments/sam_cli_build_deploy/src/app.py, behavioral/cloudformation__lambda__s3/deployments/sam_cli_parameters/src/app.py, behavioral/cloudformation__lambda__s3/deployments/sam_cli_sync/src/app.py, behavioral/cloudformation__s3/deployments/sam_cli_minimal/src/app.py
 - Git tree state: captured
-- Evidence fingerprint: 9b9bf205fcd85a6b776d23bd7d3f0b807b4a187fd7b48e5deedcda1c03e22981
+- Evidence fingerprint: 986e24ccbf2b7dbeca3e3ac3793ead18116dd8ef4bf503f5f588949e492d9668
 
 ## Unverified / unknown
 

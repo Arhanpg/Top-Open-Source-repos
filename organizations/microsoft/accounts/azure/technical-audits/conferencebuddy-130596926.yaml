@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:45:11+00:00'
+evidence_fingerprint: c7be9f9d1b229ea07977773723d8fed403b7e1cca993ef64ff2181c736e816dc
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ConferenceBuddy
+  repository_id: 130596926
+  url: https://github.com/Azure/ConferenceBuddy
+  description: Conference Buddy Sample Code
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:35:34Z'
+  stars: 59
+  readme_url: https://github.com/Azure/ConferenceBuddy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b3a168b1c0324b51947980e8005bd59dc3eb9f2c
+  manifest_paths: []
+  source_files_inspected:
+  - ConferenceBuddy/ConferenceBuddy.Bot/App_Start/WebApiConfig.cs
+  - ConferenceBuddy/ConferenceBuddy.Bot/Controllers/MessagesController.cs
+  - ConferenceBuddy/ConferenceBuddy.Bot/Dialogs/RootDialog.cs
+  - ConferenceBuddy/ConferenceBuddy.Bot/Global.asax.cs
+  repository_tree:
+    status: captured
+    sha: 16250e8d35f2d581f1f494171649693a54ddc9bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Conference Buddy is an end-to-end intelligent application that is infused with both conversational and
+    pre-built AI capabilities. Conference Buddy showcases a simple example of how AI can help facilitate more effective
+    Q&A experiences at conferences and presentations with large audiences.
+  why_used: Conference Buddy Sample Code
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ConferenceBuddy/ConferenceBuddy.Bot/App_Start/WebApiConfig.cs,
+    ConferenceBuddy/ConferenceBuddy.Bot/Controllers/MessagesController.cs, ConferenceBuddy/ConferenceBuddy.Bot/Dialogs/RootDialog.cs,
+    ConferenceBuddy/ConferenceBuddy.Bot/Global.asax.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ConferenceBuddy/blob/master/README.md
+  path: README.md
+  blob_sha: b3a168b1c0324b51947980e8005bd59dc3eb9f2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 80441
+    HTML: 454
+    ASP.NET: 123
+- type: Git tree
+  status: captured
+  sha: 16250e8d35f2d581f1f494171649693a54ddc9bd
+  truncated: false
+- type: source_file
+  path: ConferenceBuddy/ConferenceBuddy.Bot/App_Start/WebApiConfig.cs
+  blob_sha: 71e189e0b8f4f3eabba4aa2c24e6320ddde70cc0
+  retrieved: true
+- type: source_file
+  path: ConferenceBuddy/ConferenceBuddy.Bot/Controllers/MessagesController.cs
+  blob_sha: c3ed53684f6ed7393d4acad6a13bc2f0499da8b9
+  retrieved: true
+- type: source_file
+  path: ConferenceBuddy/ConferenceBuddy.Bot/Dialogs/RootDialog.cs
+  blob_sha: ba08a34e187193a753ad56f64de1021dacfdfa4f
+  retrieved: true
+- type: source_file
+  path: ConferenceBuddy/ConferenceBuddy.Bot/Global.asax.cs
+  blob_sha: 842290d30a9cec1b51c417c0657041b195119909
+  retrieved: true

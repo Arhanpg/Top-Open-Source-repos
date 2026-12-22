@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:52:21+00:00
+- Generated: 2026-12-22T20:45:03+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: src/index.ts, src/stale-prs.ts, .projenrc.ts
 - Git tree state: captured
-- Evidence fingerprint: c8db5e5c874c465b12d3c3fbcf3faddd94a35759a08f9ffc2254f75935ddc3d2
+- Evidence fingerprint: 5f3792461d6f69e0fddf400ed328e63c3bad3ea726d1bd6815a3bbf63a87a931
 
 ## Unverified / unknown
 

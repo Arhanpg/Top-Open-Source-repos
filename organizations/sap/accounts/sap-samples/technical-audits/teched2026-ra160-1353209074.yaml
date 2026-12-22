@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:54:00+00:00'
+evidence_fingerprint: 430cc7f4b8a1283f099731b8292f10a86d5661bb86aaaafa40f93dccf8b297f2
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2026-RA160
+  repository_id: 1353209074
+  url: https://github.com/SAP-samples/teched2026-RA160
+  description: Build business differentiation with SAP AI Core
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T15:37:26Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/teched2026-RA160/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 45fa5ea3df48786e7be021d428ed10b49f700bf3
+  manifest_paths:
+  - package.json
+  - mock-server/package.json
+  - java-app/agent/pom.xml
+  - js-app/agent/package.json
+  - js-app/webui/package.json
+  source_files_inspected:
+  - java-app/agent/src/main/java/com/sap/teched/demo/Application.java
+  - js-app/webui/src/app.ts
+  - js-app/webui/src/server.ts
+  - mock-server/src/app.ts
+  repository_tree:
+    status: captured
+    sha: 9d6c5f271435456c365d28be88a5c9946e87ee50
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the SAP TechEd 2026 session **RA160 – Build business differentiation
+    with SAP AI Core**.
+  why_used: Build business differentiation with SAP AI Core
+  core_features: []
+  technology_stack:
+    languages:
+    - PLpgSQL
+    - Java
+    - TypeScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@biomejs/biome'
+    - '@duckdb/node-api'
+    - '@hono/node-server'
+    - '@inquirer/prompts'
+    - '@langchain/core'
+    - '@langchain/langgraph-checkpoint'
+    - '@sap-ai-sdk/ai-api'
+    - '@sap-ai-sdk/core'
+    - '@sap-ai-sdk/langchain'
+    - '@sap-ai-sdk/rpt'
+    - '@sap-ai-sdk/tabpfn'
+    - '@sap-cloud-sdk/generator'
+    - '@sap-cloud-sdk/odata-v2'
+    - '@sap-cloud-sdk/resilience'
+    - '@sap-cloud-sdk/util'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - age-encryption
+    - bignumber.js
+    - core
+    - dompurify
+    - duckdb_jdbc
+    - financial-mock-agent
+    - hono
+    - jackson-databind
+    - langchain
+    - lombok
+    - markdownlint-cli2
+    - marked
+    - maven-compiler-plugin
+    - moment
+    - odata-core
+    - odata-generator-maven-plugin
+    - orchestration
+    - purchase-order-mock-server
+    - react
+    - react-dom
+    - sap-rpt
+    - sdk-modules-bom
+    - shiki
+    - spring-ai-bom
+    - spring-ai-client-chat
+    - spring-ai-commons
+    - spring-ai-model
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - teched2026-java-agent
+    - tinyexec
+    - tsx
+    - typescript
+    - undici
+    - vite
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java-app/agent/src/main/java/com/sap/teched/demo/Application.java,
+    js-app/webui/src/app.ts, js-app/webui/src/server.ts, mock-server/src/app.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2026-RA160/blob/main/README.md
+  path: README.md
+  blob_sha: 45fa5ea3df48786e7be021d428ed10b49f700bf3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1916fd58fea939385a116c8d8f93914529368aec
+  retrieved: true
+- type: manifest
+  path: mock-server/package.json
+  blob_sha: 9e9886d473c99a50111a4f9586e091fcf4ff1c70
+  retrieved: true
+- type: manifest
+  path: java-app/agent/pom.xml
+  blob_sha: 30c3d9303cb8187b84179af46a2694ec759d0abb
+  retrieved: true
+- type: manifest
+  path: js-app/agent/package.json
+  blob_sha: c0cf4223149a879cb07dbb41fd4b95f0934591ba
+  retrieved: true
+- type: manifest
+  path: js-app/webui/package.json
+  blob_sha: 4c5d3c100a499269cdb36756d9e6509a97bf6fa9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PLpgSQL: 6330933
+    Java: 1176267
+    TypeScript: 733057
+    CSS: 18191
+    HTML: 367
+- type: Git tree
+  status: captured
+  sha: 9d6c5f271435456c365d28be88a5c9946e87ee50
+  truncated: false
+- type: source_file
+  path: java-app/agent/src/main/java/com/sap/teched/demo/Application.java
+  blob_sha: 23091f7c2b39d7e503656e59393bd691f57a6c16
+  retrieved: true
+- type: source_file
+  path: js-app/webui/src/app.ts
+  blob_sha: b1439c248f4816d4060d4d9d3962682373548ac7
+  retrieved: true
+- type: source_file
+  path: js-app/webui/src/server.ts
+  blob_sha: 3311f2fbb0ec5421d770adcfa7081d70adfc25c7
+  retrieved: true
+- type: source_file
+  path: mock-server/src/app.ts
+  blob_sha: c3d1f6f5a8674de9717c247f3b9716eedcf949fe
+  retrieved: true

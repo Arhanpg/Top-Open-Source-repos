@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:30:26+00:00'
+evidence_fingerprint: e40c5658c62249a7cab14e90f6200186d1bc7c44d41ee22e8e3696d07fd78051
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-pstn-audio-voice-focus
+  repository_id: 447582519
+  url: https://github.com/aws-samples/amazon-chime-sdk-pstn-audio-voice-focus
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-18T17:18:10Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-pstn-audio-voice-focus/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 318bd0009374414221a7f7076fa0251f11c8c9e5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/chime-sdk-stack.ts
+  - lib/infrastructure-stack.ts
+  - lib/pstn-audio-voice-focus.ts
+  - src/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: daf5f1571ba3420bd8bb5c58f9c2bdca5a581fba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Chime SDK Public Switched Telephone Network (PSTN) Audio service makes it easy for developers
+    to build customized telephony applications using the agility and operational simplicity of serverless AWS Lambda
+    functions. You can use the PSTN Audio service to build conversational self-service applications to reduce call
+    resolution times and automate informational responses.
+  why_used: The Amazon Chime SDK Public Switched Telephone Network (PSTN) Audio service makes it easy for developers
+    to build customized telephony applications using the agility and operational simplicity of serverless AWS Lambda
+    functions. You can use the PSTN Audio service to build conversational self-service applications to reduce call
+    resolution times and automate informational responses.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/types'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-amazon-chime-resources
+    - constructs
+    - esbuild
+    - jest
+    - path
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/chime-sdk-stack.ts,
+    lib/infrastructure-stack.ts, lib/pstn-audio-voice-focus.ts, src/lambda_function.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-pstn-audio-voice-focus/blob/main/README.md
+  path: README.md
+  blob_sha: 318bd0009374414221a7f7076fa0251f11c8c9e5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 212ff0374a47e0aa7f6ecb528fe0dc4c9bfe921e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9905
+    TypeScript: 4584
+    JavaScript: 272
+    Shell: 30
+- type: Git tree
+  status: captured
+  sha: daf5f1571ba3420bd8bb5c58f9c2bdca5a581fba
+  truncated: false
+- type: source_file
+  path: lib/chime-sdk-stack.ts
+  blob_sha: 7a3af52468a529167ad723bf28e769b0e3308a5e
+  retrieved: true
+- type: source_file
+  path: lib/infrastructure-stack.ts
+  blob_sha: 7947ff01167f065dfbbbc49eb3efe1a0d66214a5
+  retrieved: true
+- type: source_file
+  path: lib/pstn-audio-voice-focus.ts
+  blob_sha: 0788a5ed511cb435fae1b0d970f97958c4384b92
+  retrieved: true
+- type: source_file
+  path: src/lambda_function.py
+  blob_sha: aa0e5973381d4a34237c6801cedc1b944117e3f8
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-22T09:41:46+00:00
+Updated: 2026-12-22T20:56:36+00:00
 
 ## Status counts
 
-- evidence_only: 401
+- evidence_only: 414
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -356,14 +356,27 @@ Updated: 2026-12-22T09:41:46+00:00
 | omnimatch-1005240168 | evidence_only | [omnimatch-1005240168.md](omnimatch-1005240168.md) | [omnimatch-1005240168.yaml](omnimatch-1005240168.yaml) |
 | on-off-screen-prosodic-alignment-489506676 | evidence_only | [on-off-screen-prosodic-alignment-489506676.md](on-off-screen-prosodic-alignment-489506676.md) | [on-off-screen-prosodic-alignment-489506676.yaml](on-off-screen-prosodic-alignment-489506676.yaml) |
 | ope-cluster-context-691491461 | evidence_only | [ope-cluster-context-691491461.md](ope-cluster-context-691491461.md) | [ope-cluster-context-691491461.yaml](ope-cluster-context-691491461.yaml) |
+| ope-learn-action-embeddings-636633766 | evidence_only | [ope-learn-action-embeddings-636633766.md](ope-learn-action-embeddings-636633766.md) | [ope-learn-action-embeddings-636633766.yaml](ope-learn-action-embeddings-636633766.yaml) |
+| operator-probconserv-762088330 | evidence_only | [operator-probconserv-762088330.md](operator-probconserv-762088330.md) | [operator-probconserv-762088330.yaml](operator-probconserv-762088330.yaml) |
+| owen-shapley-policy-optimization-1177277270 | evidence_only | [owen-shapley-policy-optimization-1177277270.md](owen-shapley-policy-optimization-1177277270.md) | [owen-shapley-policy-optimization-1177277270.yaml](owen-shapley-policy-optimization-1177277270.yaml) |
 | pae-904843912 | evidence_only | [pae-904843912.md](pae-904843912.md) | [pae-904843912.yaml](pae-904843912.yaml) |
+| page-link-path-based-gnn-explanation-635384475 | evidence_only | [page-link-path-based-gnn-explanation-635384475.md](page-link-path-based-gnn-explanation-635384475.md) | [page-link-path-based-gnn-explanation-635384475.yaml](page-link-path-based-gnn-explanation-635384475.yaml) |
+| panrep-310131923 | evidence_only | [panrep-310131923.md](panrep-310131923.md) | [panrep-310131923.yaml](panrep-310131923.yaml) |
+| papercode-coordinating-spot-and-contracts-1194577561 | evidence_only | [papercode-coordinating-spot-and-contracts-1194577561.md](papercode-coordinating-spot-and-contracts-1194577561.md) | [papercode-coordinating-spot-and-contracts-1194577561.yaml](papercode-coordinating-spot-and-contracts-1194577561.yaml) |
 | paraamr-793767614 | evidence_only | [paraamr-793767614.md](paraamr-793767614.md) | [paraamr-793767614.yaml](paraamr-793767614.yaml) |
+| patchcore-inspection-489023709 | evidence_only | [patchcore-inspection-489023709.md](patchcore-inspection-489023709.md) | [patchcore-inspection-489023709.yaml](patchcore-inspection-489023709.yaml) |
+| path-consistency-680345516 | evidence_only | [path-consistency-680345516.md](path-consistency-680345516.md) | [path-consistency-680345516.yaml](path-consistency-680345516.yaml) |
 | patientagentbench-1296717138 | evidence_only | [patientagentbench-1296717138.md](patientagentbench-1296717138.md) | [patientagentbench-1296717138.yaml](patientagentbench-1296717138.yaml) |
+| peft-design-spaces-585280534 | evidence_only | [peft-design-spaces-585280534.md](peft-design-spaces-585280534.md) | [peft-design-spaces-585280534.yaml](peft-design-spaces-585280534.yaml) |
 | personalens-993159995 | evidence_only | [personalens-993159995.md](personalens-993159995.md) | [personalens-993159995.yaml](personalens-993159995.yaml) |
+| personalization-editing-upqa-1109525747 | evidence_only | [personalization-editing-upqa-1109525747.md](personalization-editing-upqa-1109525747.md) | [personalization-editing-upqa-1109525747.yaml](personalization-editing-upqa-1109525747.yaml) |
 | personalized-chat-interaction-autocomplete-1127711101 | evidence_only | [personalized-chat-interaction-autocomplete-1127711101.md](personalized-chat-interaction-autocomplete-1127711101.md) | [personalized-chat-interaction-autocomplete-1127711101.yaml](personalized-chat-interaction-autocomplete-1127711101.yaml) |
+| petshop-root-cause-analysis-711793103 | evidence_only | [petshop-root-cause-analysis-711793103.md](petshop-root-cause-analysis-711793103.md) | [petshop-root-cause-analysis-711793103.yaml](petshop-root-cause-analysis-711793103.yaml) |
 | phrasesumm-short-phrase-summarization-692535200 | evidence_only | [phrasesumm-short-phrase-summarization-692535200.md](phrasesumm-short-phrase-summarization-692535200.md) | [phrasesumm-short-phrase-summarization-692535200.yaml](phrasesumm-short-phrase-summarization-692535200.yaml) |
 | piavae-1076567010 | evidence_only | [piavae-1076567010.md](piavae-1076567010.md) | [piavae-1076567010.yaml](piavae-1076567010.yaml) |
+| piperag-813827664 | evidence_only | [piperag-813827664.md](piperag-813827664.md) | [piperag-813827664.yaml](piperag-813827664.yaml) |
 | pixels-904462042 | evidence_only | [pixels-904462042.md](pixels-904462042.md) | [pixels-904462042.yaml](pixels-904462042.yaml) |
+| pizza-semantic-parsing-dataset-404113896 | evidence_only | [pizza-semantic-parsing-dataset-404113896.md](pizza-semantic-parsing-dataset-404113896.md) | [pizza-semantic-parsing-dataset-404113896.yaml](pizza-semantic-parsing-dataset-404113896.yaml) |
 | poly-migrationbench-1092004779 | evidence_only | [poly-migrationbench-1092004779.md](poly-migrationbench-1092004779.md) | [poly-migrationbench-1092004779.yaml](poly-migrationbench-1092004779.yaml) |
 | prefeval-917990175 | evidence_only | [prefeval-917990175.md](prefeval-917990175.md) | [prefeval-917990175.yaml](prefeval-917990175.yaml) |
 | prof-grpo-1237013498 | evidence_only | [prof-grpo-1237013498.md](prof-grpo-1237013498.md) | [prof-grpo-1237013498.yaml](prof-grpo-1237013498.yaml) |

@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:42:15+00:00'
+evidence_fingerprint: 512428d07381e195a6f3e3082d9e3617dc68241c78b6890ff89abf4d8898017f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/autoparse
+  repository_id: 3248531
+  url: https://github.com/google/autoparse
+  description: A dynamically generated parsing system using JSON Schema.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-08-06T14:03:51Z'
+  stars: 146
+  readme_url: https://github.com/google/autoparse/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2aedce67e865a97530e25b89855d1bba4218b0b5
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/autoparse.rb
+  - lib/autoparse/inflection.rb
+  - lib/autoparse/instance.rb
+  - lib/autoparse/version.rb
+  repository_tree:
+    status: captured
+    sha: 2d0f10337ea06d5f6623b1f42b38582caa97a777
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An implementation of the JSON Schema specification. Provides automatic parsing for a given JSON Schema.
+  why_used: A dynamically generated parsing system using JSON Schema.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/autoparse.rb,
+    lib/autoparse/inflection.rb, lib/autoparse/instance.rb, lib/autoparse/version.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/autoparse/blob/master/README.md
+  path: README.md
+  blob_sha: 2aedce67e865a97530e25b89855d1bba4218b0b5
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: b2930d8bc27fba3fa80adcd6c856b31c33f8a924
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 87292
+- type: Git tree
+  status: captured
+  sha: 2d0f10337ea06d5f6623b1f42b38582caa97a777
+  truncated: false
+- type: source_file
+  path: lib/autoparse.rb
+  blob_sha: 5e89d6ad6007b78a39b7cf67c02f200db9cdee62
+  retrieved: true
+- type: source_file
+  path: lib/autoparse/inflection.rb
+  blob_sha: 5aacd0f10cf7b5d418820051d4cf9315facc8f23
+  retrieved: true
+- type: source_file
+  path: lib/autoparse/instance.rb
+  blob_sha: 40f9194a302db304f392b5c9126c37dac1479ca1
+  retrieved: true
+- type: source_file
+  path: lib/autoparse/version.rb
+  blob_sha: 1f8ce0a0a57701bb78a2cb124da28690fd1ac971
+  retrieved: true

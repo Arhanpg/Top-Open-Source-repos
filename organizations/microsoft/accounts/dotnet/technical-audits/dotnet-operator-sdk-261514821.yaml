@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-17T19:37:10+00:00'
-evidence_fingerprint: 34b722ec49c376093822a0f116354df7244fa561c8ba16a280f658e9e046647b
+generated_at: '2026-12-22T20:41:19+00:00'
+evidence_fingerprint: 90d94f71437b7e6cf58249cdd5379b6b4b08b4d0d242075b95fad7fafa6c9c59
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T05:58:20Z'
-  stars: 376
+  pushed_at: '2026-12-19T23:02:58Z'
+  stars: 377
   readme_url: https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md
   readme_path: README.md
-  readme_sha: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
+  readme_sha: 01d65c596ec7a77e9594377e8dd26a6844e8cdaa
   manifest_paths:
   - .release/package.json
   - docs/package.json
@@ -29,7 +29,7 @@ repository_metadata:
   - src/KubeOps.Abstractions/Builder/KubeOpsGeneratedRegistrationsAttribute.cs
   repository_tree:
     status: captured
-    sha: e3c7a23171dc0103c3c0d3f8726710c44abc465c
+    sha: 2c963988af768d5b6954baebee869a1c775e91a6
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -91,15 +91,17 @@ analysis:
     - '@docusaurus/theme-mermaid'
     - '@docusaurus/types'
     - '@easyops-cn/docusaurus-search-local'
+    - '@fontsource/ibm-plex-mono'
+    - '@fontsource/ibm-plex-sans'
     - '@mdx-js/react'
     - '@semantic-release/commit-analyzer'
+    - '@semantic-release/core'
     - '@semantic-release/github'
     - '@semantic-release/release-notes-generator'
     - clsx
     - conventional-changelog-conventionalcommits
     - conventional-commits-parser
     - patch-package
-    - prism-react-renderer
     - react
     - react-dom
     - semantic-release
@@ -131,24 +133,24 @@ evidence_sources:
 - type: README
   url: https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md
   path: README.md
-  blob_sha: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
+  blob_sha: 01d65c596ec7a77e9594377e8dd26a6844e8cdaa
   retrieved: true
 - type: manifest
   path: .release/package.json
-  blob_sha: efce938e18e67a764607bb26e51ddf05d0b39dcc
+  blob_sha: 16dae6e44279fa9375d005c3169b1fb46430452b
   retrieved: true
 - type: manifest
   path: docs/package.json
-  blob_sha: 2c7468cad5a38c742cbddfdb3c26173b2f16cc52
+  blob_sha: 573f0880bc30432e22a69b4decb187a674c5f1c0
   retrieved: true
 - type: GitHub Languages API
   values:
     C#: 2014071
-    JavaScript: 5507
+    JavaScript: 5549
     Shell: 136
 - type: Git tree
   status: captured
-  sha: e3c7a23171dc0103c3c0d3f8726710c44abc465c
+  sha: 2c963988af768d5b6954baebee869a1c775e91a6
   truncated: false
 - type: source_file
   path: src/KubeOps.Abstractions/Builder/EntityLoggingScopeEnricherBuilderExtensions.cs

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:24:03+00:00
+- Generated: 2026-12-22T20:54:41+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, api_compatibility_tests/requirements.txt, api_compatibility_tests/setup.py, examples/requirements.txt, examples/setup.py
 - Sampled source files: api_compatibility_tests/src/awses_cli_api_compatibility_tests/__init__.py, src/aws_encryption_sdk_cli/__init__.py, src/aws_encryption_sdk_cli/compatability.py, src/aws_encryption_sdk_cli/exceptions.py
 - Git tree state: captured
-- Evidence fingerprint: 8ac148760947f886c4e4ee4801b134a898ebda9c82e0f561fd4b58306c3010fb
+- Evidence fingerprint: ab3ccf9946d2cb7cc769b761d694a0a754681355fec5dc2276a31ec5e8cbe144
 
 ## Unverified / unknown
 

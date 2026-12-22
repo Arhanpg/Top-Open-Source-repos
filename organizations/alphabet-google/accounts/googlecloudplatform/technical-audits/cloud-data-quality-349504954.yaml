@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:32:11+00:00'
+evidence_fingerprint: dc3bb89139dee461837ed932085f500559de07cd33a8e3e524ffeb0cd7ddc4d9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-data-quality
+  repository_id: 349504954
+  url: https://github.com/GoogleCloudPlatform/cloud-data-quality
+  description: Data Quality Engine for BigQuery
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T01:01:38Z'
+  stars: 282
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-data-quality/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 70caf7869da65141f5f437843d3619754a5fb109
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - clouddq/__main__.py
+  - clouddq/main.py
+  - clouddq/__init__.py
+  - clouddq/classes/__init__.py
+  repository_tree:
+    status: captured
+    sha: e9a811c4bd88076602864da856b1888fa8d88b6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CloudDQ is a cloud-native, declarative, and scalable Data Quality validation Command-Line Interface (CLI)
+    application for Google BigQuery. CloudDQ allows users to define and schedule custom Data Quality checks across
+    their BigQuery tables. Data Quality validation results will be available in another BigQuery table of their
+    choice. Users can then build dashboards or consume data quality outputs programmatically and monitor data quality
+    from the dashboards and data pipelines.
+  why_used: Data Quality Engine for BigQuery
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Starlark
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - PyYAML
+    - black
+    - click
+    - coloredlogs
+    - dbt-bigquery
+    - filelock
+    - flake8
+    - flakehell
+    - google-api-core
+    - google-api-python-client
+    - google-cloud
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-logging
+    - google-cloud-storage
+    - isort
+    - jinja2
+    - markupsafe
+    - mashumaro
+    - pyrate-limiter
+    - pytest
+    - pytest-cov
+    - pytest-xdist
+    - pytz
+    - pyupgrade
+    - pyyaml
+    - requests-oauth2
+    - setuptools
+    - sqlite-utils
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clouddq/__main__.py,
+    clouddq/main.py, clouddq/__init__.py, clouddq/classes/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-data-quality/blob/main/README.md
+  path: README.md
+  blob_sha: 70caf7869da65141f5f437843d3619754a5fb109
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 38ed69bc4fb130f5b85a953639aab749842119e7
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9e833c96cbcea11b398bc2ec357ee3775a1efc60
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7e95add4e8252dd6a7c9b2886898fb5b01277aca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 490167
+    Shell: 53341
+    Starlark: 18414
+    Makefile: 2497
+- type: Git tree
+  status: captured
+  sha: e9a811c4bd88076602864da856b1888fa8d88b6f
+  truncated: false
+- type: source_file
+  path: clouddq/__main__.py
+  blob_sha: e87f3f92aa2ba37be238c4077738485ad70afa99
+  retrieved: true
+- type: source_file
+  path: clouddq/main.py
+  blob_sha: 08b5f32aac4ef5e2b12942fe43e3f7048468de10
+  retrieved: true
+- type: source_file
+  path: clouddq/__init__.py
+  blob_sha: 6d6d1266c329fd60129d68b2a80179e0102633e0
+  retrieved: true
+- type: source_file
+  path: clouddq/classes/__init__.py
+  blob_sha: 6d6d1266c329fd60129d68b2a80179e0102633e0
+  retrieved: true

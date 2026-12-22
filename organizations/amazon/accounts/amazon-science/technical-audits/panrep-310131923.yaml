@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:38:31+00:00'
+evidence_fingerprint: aaeda7e86d95ae6f939f3e6f006c876d5d12ff199abbfeee9f619a81b93d0fdc
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/panrep
+  repository_id: 310131923
+  url: https://github.com/amazon-science/panrep
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-25T18:17:32Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/panrep/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e2216d38d4561a270c41cdcef3a07e6cc56b5e66
+  manifest_paths: []
+  source_files_inspected:
+  - data_handler/cancer_network/multimodal_cancer_network.py
+  - data_handler/imdb/imbd_data_loader.py
+  - data_handler/imdb/imdb_data_loader.py
+  repository_tree:
+    status: captured
+    sha: abb56e3bc97065217aac16265a82ed6b83a379f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PanRep is a GNN-based representation learning model that pre-trains universal node embeddings for heterogeneous
+    graph. More details of PanRep can be found in this paper.
+  why_used: PanRep is a GNN-based representation learning model that pre-trains universal node embeddings for heterogeneous
+    graph. More details of PanRep can be found in this paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data_handler/cancer_network/multimodal_cancer_network.py,
+    data_handler/drugbank/__init__.py, data_handler/imdb/imbd_data_loader.py, data_handler/imdb/imdb_data_loader.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/panrep/blob/main/README.md
+  path: README.md
+  blob_sha: e2216d38d4561a270c41cdcef3a07e6cc56b5e66
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 6759885
+    Python: 1066082
+- type: Git tree
+  status: captured
+  sha: abb56e3bc97065217aac16265a82ed6b83a379f6
+  truncated: false
+- type: source_file
+  path: data_handler/cancer_network/multimodal_cancer_network.py
+  blob_sha: 4b551a9badddcc718e49d86a6c002b396b55ea19
+  retrieved: true
+- type: source_file
+  path: data_handler/drugbank/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data_handler/imdb/imbd_data_loader.py
+  blob_sha: f851e5352ff0beaac052399fafb0265d96c98ced
+  retrieved: true
+- type: source_file
+  path: data_handler/imdb/imdb_data_loader.py
+  blob_sha: f851e5352ff0beaac052399fafb0265d96c98ced
+  retrieved: true

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:40:23+00:00'
+evidence_fingerprint: 9fce2aa37f23422ac609a2d92c926bb77d8a820f683a1c6e8c7942919ab6f9d8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-debug-proxy-common
+  repository_id: 142476196
+  url: https://github.com/GoogleCloudPlatform/cloud-debug-proxy-common
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-04-16T10:15:39Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-debug-proxy-common/blob/master/README.md
+  readme_path: README.md
+  readme_sha: df190e91aafcbf46ffb2b7b0552b37c5be74dd26
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/wrapper.ts
+  repository_tree:
+    status: captured
+    sha: c53e1485885547208caf6ea914d5c817d5c7b100
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an official Google product.** This library may be changed in backwards-incompatible ways
+    and is not subject to any SLA or deprecation policy.'
+  why_used: '**This is not an official Google product.** This library may be changed in backwards-incompatible ways
+    and is not subject to any SLA or deprecation policy.'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/mocha'
+    - '@types/nock'
+    - '@types/node'
+    - '@types/p-limit'
+    - assert-rejects
+    - codecov
+    - google-auth-library
+    - googleapis
+    - gts
+    - hard-rejection
+    - js-green-licenses
+    - mocha
+    - nock
+    - nyc
+    - p-limit
+    - source-map-support
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/wrapper.ts'
+  setup_and_usage:
+  - 'Sample Usage: Please check out some of the above Stackdriver Debugger proxies to see their'
+  - 'Sample Usage: actual implementations. A high-level summary of features is provided below:'
+  - 'Sample Usage: stackdriver = require(''cloud-debug-proxy-common'');'
+  - 'Sample Usage: class CustomDebugProxy {'
+  - 'Sample Usage: this.debugProxy = new stackdriver.DebugProxy({'
+  - 'Sample Usage: debuggerId: ''debuggerId'','
+  - 'Sample Usage: sourceDirectory: ''./'','
+  - 'Sample Usage: // Call this to initialize your proxy.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-debug-proxy-common/blob/master/README.md
+  path: README.md
+  blob_sha: df190e91aafcbf46ffb2b7b0552b37c5be74dd26
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b3bd33e8fb22dafa7c5c4ab922a919f04b7c3833
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 45258
+- type: Git tree
+  status: captured
+  sha: c53e1485885547208caf6ea914d5c817d5c7b100
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: db29557fa49bc5dce27bed8af3af099e6fe20603
+  retrieved: true
+- type: source_file
+  path: src/wrapper.ts
+  blob_sha: 8c056b8fbe2e66b15b93f734d3319c856c9fc963
+  retrieved: true

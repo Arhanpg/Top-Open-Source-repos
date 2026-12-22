@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:39:44+00:00'
+evidence_fingerprint: 5dc2952d6fecb0f8ba597349ab08425ad76e32cb88e9b01a40e2d16643d719ab
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-viz
+  repository_id: 434323932
+  url: https://github.com/NVIDIA/clara-viz
+  description: NVIDIA Clara Viz is a platform for visualization of 2D/3D medical imaging data
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T18:22:23Z'
+  stars: 87
+  readme_url: https://github.com/NVIDIA/clara-viz/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60e2483e6cd10b3e8b5010eaa1fc658caf498021
+  manifest_paths:
+  - CMakeLists.txt
+  - src/CMakeLists.txt
+  - thirdparty/CMakeLists.txt
+  - src/claraviz/CMakeLists.txt
+  - src/examples/CMakeLists.txt
+  - src/nvrpc/CMakeLists.txt
+  source_files_inspected:
+  - src/python/clara-viz-widgets/js/lib/index.js
+  - src/claraviz/core/Image.cpp
+  - src/claraviz/core/Image.h
+  - src/claraviz/core/RenderServerBase.cpp
+  repository_tree:
+    status: captured
+    sha: 994603b720eb09e2c4c2994c8e9bf334015db96a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Archived:** This repository is archived and no longer actively maintained. It is read-only, and
+    no new issues, pull requests, or releases are expected. The code remains available under the Apache-2.0 license.'
+  why_used: NVIDIA Clara Viz is a platform for visualization of 2D/3D medical imaging data
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - JavaScript
+    - Jupyter Notebook
+    - Python
+    - Cuda
+    - CMake
+    - HTML
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/python/clara-viz-widgets/js/lib/index.js,
+    src/claraviz/core/Image.cpp, src/claraviz/core/Image.h, src/claraviz/core/RenderServerBase.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues: On Windows, starting with Chrome version 91 (also with Microsoft Edge) the interactive Jupyter
+    widget is not working correctly. There is a delay in the interactive view after starting interaction. This is
+    an issue with the default (D3D11) rendering backend of the browser. To fix this open chrome://flags/#use-angle
+    and switch the backend to OpenGL.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-viz/blob/main/README.md
+  path: README.md
+  blob_sha: 60e2483e6cd10b3e8b5010eaa1fc658caf498021
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a09d811b399892f84c4516a3c36b67f2f5488004
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 56d69d29bc6a179293865415f8129b557e6c4e49
+  retrieved: true
+- type: manifest
+  path: thirdparty/CMakeLists.txt
+  blob_sha: 32ee53b3edf944a9b76a24019a006f9b1bcb08cf
+  retrieved: true
+- type: manifest
+  path: src/claraviz/CMakeLists.txt
+  blob_sha: 04710fc5541b9aaf6e04b35a06c422e60f61f176
+  retrieved: true
+- type: manifest
+  path: src/examples/CMakeLists.txt
+  blob_sha: 91346ac88c7add40695ad151b6967ca7deb03d7b
+  retrieved: true
+- type: manifest
+  path: src/nvrpc/CMakeLists.txt
+  blob_sha: 6f1f5889e171e6cd399f65c7801d818c4b2bc180
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 874643
+    C: 199092
+    JavaScript: 122032
+    Jupyter Notebook: 85084
+    Python: 53390
+    Cuda: 49067
+    CMake: 47049
+    HTML: 6014
+    Shell: 1528
+    CSS: 1362
+- type: Git tree
+  status: captured
+  sha: 994603b720eb09e2c4c2994c8e9bf334015db96a
+  truncated: false
+- type: source_file
+  path: src/python/clara-viz-widgets/js/lib/index.js
+  blob_sha: 7be238e59650a59dfd1922634f06d1772bf0272f
+  retrieved: true
+- type: source_file
+  path: src/claraviz/core/Image.cpp
+  blob_sha: 099a675eae94eefdd8209f13ea3ab2776223e995
+  retrieved: true
+- type: source_file
+  path: src/claraviz/core/Image.h
+  blob_sha: 44b2e4e0a7e6ab6d5ac510897251a07eb284e0aa
+  retrieved: true
+- type: source_file
+  path: src/claraviz/core/RenderServerBase.cpp
+  blob_sha: 176ff706f6207274ded167fe32f75446ba292959
+  retrieved: true

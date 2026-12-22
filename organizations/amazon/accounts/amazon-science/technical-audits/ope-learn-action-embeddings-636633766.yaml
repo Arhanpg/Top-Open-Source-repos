@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:30:11+00:00'
+evidence_fingerprint: 70083f0c7998e49756134c9c011186a6983d71872f743bd577f4d1a80637b383
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ope-learn-action-embeddings
+  repository_id: 636633766
+  url: https://github.com/amazon-science/ope-learn-action-embeddings
+  description: Learning Action Embeddings for Off-Policy Evaluation
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T20:33:44Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/ope-learn-action-embeddings/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7f1091eb483f54a27023112bec8a477afd365baf
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - cli.py
+  - entry_point.py
+  - experiments/ablation_hpo_experiment.py
+  repository_tree:
+    status: captured
+    sha: c4a09dfb55cc168119ecc62f7360e45546080d06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code for evaluating the methods proposed in Learning Action Embeddings for Off-Policy
+    Evaluation.
+  why_used: Learning Action Embeddings for Off-Policy Evaluation
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - click
+    - fsspec
+    - matplotlib
+    - numpy
+    - obp
+    - pandas
+    - protobuf
+    - pyarrow
+    - pytest
+    - pytest-cov
+    - s3fs
+    - sagemaker
+    - sagemaker-experiments
+    - scienceplots
+    - tqdm
+    - ujson
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli.py, entry_point.py,
+    experiments/__init__.py, experiments/ablation_hpo_experiment.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ope-learn-action-embeddings/blob/main/README.md
+  path: README.md
+  blob_sha: 7f1091eb483f54a27023112bec8a477afd365baf
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 15640a788c7ce97481498576e2ae7f392a9e8519
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91842
+    Jupyter Notebook: 41029
+- type: Git tree
+  status: captured
+  sha: c4a09dfb55cc168119ecc62f7360e45546080d06
+  truncated: false
+- type: source_file
+  path: cli.py
+  blob_sha: 79056e75fc3d3dde3025cba0e08a8cdab2a0dc3d
+  retrieved: true
+- type: source_file
+  path: entry_point.py
+  blob_sha: 7c9ff7023d26bf15d4fc7fd904f9b7c8091cc9da
+  retrieved: true
+- type: source_file
+  path: experiments/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: experiments/ablation_hpo_experiment.py
+  blob_sha: 34bcde6d3294e2cdb741b195480507b1a3473091
+  retrieved: true

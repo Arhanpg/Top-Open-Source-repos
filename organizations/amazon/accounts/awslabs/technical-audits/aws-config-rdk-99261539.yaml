@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:40:55+00:00'
+evidence_fingerprint: 9da34ee6a0573681ac5cd4eb0e6618db825dcc8f6b723405bf005c121b76fd5e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-config-rdk
+  repository_id: 99261539
+  url: https://github.com/awslabs/aws-config-rdk
+  description: 'The AWS Config Rules Development Kit helps developers set up, author and test custom Config rules.
+    It contains scripts to enable AWS Config, create a Config rule and test it with sample ConfigurationItems. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T20:22:32Z'
+  stars: 480
+  readme_url: https://github.com/awslabs/aws-config-rdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6d4682a5cf318800232c2e4b58e293b1bceb5ac3
+  manifest_paths:
+  - pyproject.toml
+  - docs/requirements.txt
+  - rdk/template/runtime/java8/build.gradle
+  source_files_inspected:
+  - rdk/cli.py
+  - rdk/template/runtime/java8/src/main/java/com/rdk/RuleCode.java
+  - rdk/template/runtime/java8/src/main/java/com/rdk/RuleUtil.java
+  - .github/get_config_supported_resources.py
+  repository_tree:
+    status: captured
+    sha: 69eca4b61ab519c4a91e7374fc6cabc78f2ed260
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Config Rules Development Kit
+  why_used: The AWS Config Rules Development Kit helps developers set up, author and test custom Config rules. It
+    contains scripts to enable AWS Config, create a Config rule and test it with sample ConfigurationItems.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - cffi
+    - cryptography
+    - jmespath
+    - platformdirs
+    - pycparser
+    - python-dateutil
+    - pyyaml
+    - s3transfer
+    - six
+    - urllib3
+    build_and_package_tools:
+    - Gradle build file
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rdk/cli.py, rdk/template/runtime/java8/src/main/java/com/rdk/RuleCode.java,
+    rdk/template/runtime/java8/src/main/java/com/rdk/RuleUtil.java, .github/get_config_supported_resources.py'
+  setup_and_usage:
+  - 'Getting Started: Requires Python 3.11 or greater and is installed via pip. Requires you to have an AWS account
+    and sufficient permissions to manage the Config service, and to create S3 Buckets, Roles, and Lambda Functions.
+    An AWS IAM Policy Document that describes the minimum necessary permissions can be found at policy/rdk-minimum-permissions.json.'
+  - 'Getting Started: Under the hood, rdk uses boto3 to make API calls to AWS, so you can set your credentials any
+    way that boto3 recognizes (options 3 through 8 here) or pass them in with the command-line parameters --profile,
+    --region, --access-key-id, or --secret-access-key'
+  - 'Getting Started: If you just want to use the RDK, go ahead and install it using pip.'
+  - 'Getting Started: pip install rdk rdklib # rdklib is highly-recommended for simplifying rule management.'
+  - 'Getting Started: Alternately, if you want to see the code and/or contribute you can clone the git repo, and
+    then from the repo directory use pip to install the package. Use the -e flag to generate symlinks so that any
+    edits you make will be reflected when you run the installed package.'
+  - 'Getting Started: To make sure rdk is installed correctly, running the package from the command line without
+    any arguments should display help information.'
+  - 'Getting Started: usage: rdk [-h] [-p PROFILE] [-k ACCESS_KEY_ID] [-s SECRET_ACCESS_KEY]'
+  - 'Getting Started: [-r REGION] [-f REGION_FILE] [--region-set REGION_SET]'
+  limitations:
+  - 'Security Considerations: By default, RDK creates Lambda functions with permissions which allow the AWS Config
+    service to use the lambda:InvokeFunction action. There are no additional conditions added to the permissions
+    to restrict which source accounts may invoke the function. That is, any Config rule can be configured with the
+    function ARN to invoke the function.'
+  - 'Security Considerations: In practice, this is not a large security risk:'
+  - 'Security Considerations: 1. The primary security risk is that the function may be invoked repeatedly, leading
+    to unwanted costs. The attacker would also incur costs for using the Config service. This risk can be further
+    mitigated by adding concurrency configuration to the function.'
+  - 'Security Considerations: 2. The secondary security risk is that the Lambda function may return evaluations
+    to the calling account that expose unwanted information. Depending on what information is included in the Evaluation
+    messages, this could give an attacker information about how a rule is evaluated. However, it will not reveal
+    information about resources in your accoun'
+  - 'Security Considerations: In any case, avoid publicizing your Lambda ARNs and don''t include sensitive information
+    in your Evaluation responses. You may also choose to use the aws:sourceAccount or aws:SourceOrgID condition
+    keys to restrict the Config rules that are allowed to invoke the Lambda function.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-config-rdk/blob/master/README.md
+  path: README.md
+  blob_sha: 6d4682a5cf318800232c2e4b58e293b1bceb5ac3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 540f8485be730db77d4bb41034aa3e2af2ee93c6
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: bcf17f54120ce940afa37162e273e25cd679da92
+  retrieved: true
+- type: manifest
+  path: rdk/template/runtime/java8/build.gradle
+  blob_sha: a3dd9ca1e648f4491ff1e5650f6771a9b8a66a3e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 242650
+    HCL: 18240
+    Java: 6788
+    Shell: 706
+- type: Git tree
+  status: captured
+  sha: 69eca4b61ab519c4a91e7374fc6cabc78f2ed260
+  truncated: false
+- type: source_file
+  path: rdk/cli.py
+  blob_sha: 63761be22f7587812b0f1062cb8628b043d8feec
+  retrieved: true
+- type: source_file
+  path: rdk/template/runtime/java8/src/main/java/com/rdk/RuleCode.java
+  blob_sha: 927e63eaa01d352ed74526d5a36a8d7268e82031
+  retrieved: true
+- type: source_file
+  path: rdk/template/runtime/java8/src/main/java/com/rdk/RuleUtil.java
+  blob_sha: da3d098bf258e217a3f8597c1a9ae595f90fd635
+  retrieved: true
+- type: source_file
+  path: .github/get_config_supported_resources.py
+  blob_sha: ed8bcd94e6ce6ad70d6d06822d990fded594be46
+  retrieved: true

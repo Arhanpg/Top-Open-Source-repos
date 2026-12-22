@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-22T09:41:34+00:00
+Updated: 2026-12-22T20:56:32+00:00
 
 ## Status counts
 
-- evidence_only: 280
+- evidence_only: 293
 
 ## Repository dossiers
 
@@ -285,6 +285,19 @@ Updated: 2026-12-22T09:41:34+00:00
 | cloud-native-503542728 | evidence_only | [cloud-native-503542728.md](cloud-native-503542728.md) | [cloud-native-503542728.yaml](cloud-native-503542728.yaml) |
 | cloudespipeline-84241801 | evidence_only | [cloudespipeline-84241801.md](cloudespipeline-84241801.md) | [cloudespipeline-84241801.yaml](cloudespipeline-84241801.yaml) |
 | cloudiothack-106712270 | evidence_only | [cloudiothack-106712270.md](cloudiothack-106712270.md) | [cloudiothack-106712270.yaml](cloudiothack-106712270.yaml) |
+| cloudshell-192577707 | evidence_only | [cloudshell-192577707.md](cloudshell-192577707.md) | [cloudshell-192577707.yaml](cloudshell-192577707.yaml) |
+| cognitive-recommendationsapi-dynamicsax2012r3-samples-74400794 | evidence_only | [cognitive-recommendationsapi-dynamicsax2012r3-samples-74400794.md](cognitive-recommendationsapi-dynamicsax2012r3-samples-74400794.md) | [cognitive-recommendationsapi-dynamicsax2012r3-samples-74400794.yaml](cognitive-recommendationsapi-dynamicsax2012r3-samples-74400794.yaml) |
+| commercial-marketplace-saas-accelerator-239046185 | evidence_only | [commercial-marketplace-saas-accelerator-239046185.md](commercial-marketplace-saas-accelerator-239046185.md) | [commercial-marketplace-saas-accelerator-239046185.yaml](commercial-marketplace-saas-accelerator-239046185.yaml) |
+| commercial-marketplace-saas-accelerator-offer-587953486 | evidence_only | [commercial-marketplace-saas-accelerator-offer-587953486.md](commercial-marketplace-saas-accelerator-offer-587953486.md) | [commercial-marketplace-saas-accelerator-offer-587953486.yaml](commercial-marketplace-saas-accelerator-offer-587953486.yaml) |
+| commercialconfidentialcompute-486700108 | evidence_only | [commercialconfidentialcompute-486700108.md](commercialconfidentialcompute-486700108.md) | [commercialconfidentialcompute-486700108.yaml](commercialconfidentialcompute-486700108.yaml) |
+| communication-275918692 | evidence_only | [communication-275918692.md](communication-275918692.md) | [communication-275918692.yaml](communication-275918692.yaml) |
+| community-policy-221338252 | evidence_only | [community-policy-221338252.md](community-policy-221338252.md) | [community-policy-221338252.yaml](community-policy-221338252.yaml) |
+| conferencebuddy-130596926 | evidence_only | [conferencebuddy-130596926.md](conferencebuddy-130596926.md) | [conferencebuddy-130596926.yaml](conferencebuddy-130596926.yaml) |
+| configforge-1264464944 | evidence_only | [configforge-1264464944.md](configforge-1264464944.md) | [configforge-1264464944.yaml](configforge-1264464944.yaml) |
+| connectors-281243816 | evidence_only | [connectors-281243816.md](connectors-281243816.md) | [connectors-281243816.yaml](connectors-281243816.yaml) |
+| connectors-net-lsp-1203140317 | evidence_only | [connectors-net-lsp-1203140317.md](connectors-net-lsp-1203140317.md) | [connectors-net-lsp-1203140317.yaml](connectors-net-lsp-1203140317.yaml) |
+| connectors-net-samples-1203298168 | evidence_only | [connectors-net-samples-1203298168.md](connectors-net-samples-1203298168.md) | [connectors-net-samples-1203298168.yaml](connectors-net-samples-1203298168.yaml) |
+| connectors-net-sdk-1186733416 | evidence_only | [connectors-net-sdk-1186733416.md](connectors-net-sdk-1186733416.md) | [connectors-net-sdk-1186733416.yaml](connectors-net-sdk-1186733416.yaml) |
 | convex-275003611 | evidence_only | [convex-275003611.md](convex-275003611.md) | [convex-275003611.yaml](convex-275003611.yaml) |
 | csapi-289801281 | evidence_only | [csapi-289801281.md](csapi-289801281.md) | [csapi-289801281.yaml](csapi-289801281.yaml) |
 | csu-blogs-470690681 | evidence_only | [csu-blogs-470690681.md](csu-blogs-470690681.md) | [csu-blogs-470690681.yaml](csu-blogs-470690681.yaml) |

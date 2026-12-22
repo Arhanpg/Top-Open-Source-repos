@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:50:55+00:00'
+evidence_fingerprint: 550fca474a6e9725f016ea9f08e7b47f80017891ea3e6077a6917ced124b71cd
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-container-images-toolkit
+  repository_id: 309745760
+  url: https://github.com/awslabs/aws-container-images-toolkit
+  description: A collection of tools to statically and dynamically identify public container images that are hosted
+    on Docker Hub.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-30T20:54:56Z'
+  stars: 70
+  readme_url: https://github.com/awslabs/aws-container-images-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bfaedd39b716c5e6aebadf67426eef5c8ec35e01
+  manifest_paths: []
+  source_files_inspected:
+  - codebuild/detect-images.sh
+  - ecs/detect-images.sh
+  - kubernetes/detect-images.sh
+  - source/detect-images.sh
+  repository_tree:
+    status: captured
+    sha: 595fa28408d9e21712be17494b23ae150b132a5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool allows you to scan repositories and container orchestrators for public container images hosted
+    in Docker Hub.
+  why_used: A collection of tools to statically and dynamically identify public container images that are hosted
+    on Docker Hub.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codebuild/detect-images.sh,
+    ecs/detect-images.sh, kubernetes/detect-images.sh, source/detect-images.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-container-images-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: bfaedd39b716c5e6aebadf67426eef5c8ec35e01
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 5925
+- type: Git tree
+  status: captured
+  sha: 595fa28408d9e21712be17494b23ae150b132a5b
+  truncated: false
+- type: source_file
+  path: codebuild/detect-images.sh
+  blob_sha: 861abc89bddeebc66b411d2ef0598a0268882cb8
+  retrieved: true
+- type: source_file
+  path: ecs/detect-images.sh
+  blob_sha: f62df27be38ebfdd3aaf04d5488c046a8fa023fc
+  retrieved: true
+- type: source_file
+  path: kubernetes/detect-images.sh
+  blob_sha: f48f4af5d249da14ab534f1067fa23d316f2901e
+  retrieved: true
+- type: source_file
+  path: source/detect-images.sh
+  blob_sha: 8f423e98cf220b95ea28dc1dfa9585d15e067846
+  retrieved: true

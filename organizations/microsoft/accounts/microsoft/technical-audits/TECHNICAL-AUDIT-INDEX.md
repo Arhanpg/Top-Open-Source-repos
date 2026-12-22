@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-22T09:41:27+00:00
+Updated: 2026-12-22T20:56:38+00:00
 
 ## Status counts
 
-- evidence_only: 277
+- evidence_only: 289
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -285,11 +285,23 @@ Updated: 2026-12-22T09:41:27+00:00
 | autonomousdrivingcookbook-112659144 | evidence_only | [autonomousdrivingcookbook-112659144.md](autonomousdrivingcookbook-112659144.md) | [autonomousdrivingcookbook-112659144.yaml](autonomousdrivingcookbook-112659144.yaml) |
 | autopodcaster-899614894 | evidence_only | [autopodcaster-899614894.md](autopodcaster-899614894.md) | [autopodcaster-899614894.yaml](autopodcaster-899614894.yaml) |
 | autorf-1188431127 | evidence_only | [autorf-1188431127.md](autorf-1188431127.md) | [autorf-1188431127.yaml](autorf-1188431127.yaml) |
+| autoruns-for-linux-924259147 | evidence_only | [autoruns-for-linux-924259147.md](autoruns-for-linux-924259147.md) | [autoruns-for-linux-924259147.yaml](autoruns-for-linux-924259147.yaml) |
 | autosaddler-1235183972 | evidence_only | [autosaddler-1235183972.md](autosaddler-1235183972.md) | [autosaddler-1235183972.yaml](autosaddler-1235183972.yaml) |
 | avgen-bench-1182515666 | evidence_only | [avgen-bench-1182515666.md](avgen-bench-1182515666.md) | [avgen-bench-1182515666.yaml](avgen-bench-1182515666.yaml) |
+| awaitadapters-56638866 | evidence_only | [awaitadapters-56638866.md](awaitadapters-56638866.md) | [awaitadapters-56638866.yaml](awaitadapters-56638866.yaml) |
 | ax2012armtemplates-129165785 | evidence_only | [ax2012armtemplates-129165785.md](ax2012armtemplates-129165785.md) | [ax2012armtemplates-129165785.yaml](ax2012armtemplates-129165785.yaml) |
 | az302-eisenzimmer-2-14-smcsts-755233501 | evidence_only | [az302-eisenzimmer-2-14-smcsts-755233501.md](az302-eisenzimmer-2-14-smcsts-755233501.md) | [az302-eisenzimmer-2-14-smcsts-755233501.yaml](az302-eisenzimmer-2-14-smcsts-755233501.yaml) |
 | azd-for-beginners-1053308572 | evidence_only | [azd-for-beginners-1053308572.md](azd-for-beginners-1053308572.md) | [azd-for-beginners-1053308572.yaml](azd-for-beginners-1053308572.yaml) |
+| azdetectsuite-591305533 | evidence_only | [azdetectsuite-591305533.md](azdetectsuite-591305533.md) | [azdetectsuite-591305533.yaml](azdetectsuite-591305533.yaml) |
+| azdevopsdemogenerator-891727122 | evidence_only | [azdevopsdemogenerator-891727122.md](azdevopsdemogenerator-891727122.md) | [azdevopsdemogenerator-891727122.yaml](azdevopsdemogenerator-891727122.yaml) |
+| azihsm-guest-1003294549 | evidence_only | [azihsm-guest-1003294549.md](azihsm-guest-1003294549.md) | [azihsm-guest-1003294549.yaml](azihsm-guest-1003294549.yaml) |
+| azstackhcisandbox-374703586 | evidence_only | [azstackhcisandbox-374703586.md](azstackhcisandbox-374703586.md) | [azstackhcisandbox-374703586.yaml](azstackhcisandbox-374703586.yaml) |
+| azure-advanced-threat-protection-181520845 | evidence_only | [azure-advanced-threat-protection-181520845.md](azure-advanced-threat-protection-181520845.md) | [azure-advanced-threat-protection-181520845.yaml](azure-advanced-threat-protection-181520845.yaml) |
+| azure-ai-apps-769361297 | evidence_only | [azure-ai-apps-769361297.md](azure-ai-apps-769361297.md) | [azure-ai-apps-769361297.yaml](azure-ai-apps-769361297.yaml) |
+| azure-ai-contents-generation-849157299 | evidence_only | [azure-ai-contents-generation-849157299.md](azure-ai-contents-generation-849157299.md) | [azure-ai-contents-generation-849157299.yaml](azure-ai-contents-generation-849157299.yaml) |
+| azure-analytics-and-ai-engagement-279688353 | evidence_only | [azure-analytics-and-ai-engagement-279688353.md](azure-analytics-and-ai-engagement-279688353.md) | [azure-analytics-and-ai-engagement-279688353.yaml](azure-analytics-and-ai-engagement-279688353.yaml) |
+| azure-boost-observability-1454297814 | evidence_only | [azure-boost-observability-1454297814.md](azure-boost-observability-1454297814.md) | [azure-boost-observability-1454297814.yaml](azure-boost-observability-1454297814.yaml) |
+| azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

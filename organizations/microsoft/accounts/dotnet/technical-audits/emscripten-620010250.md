@@ -6,7 +6,7 @@
 - Default branch: dotnet/main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-13T08:51:36+00:00
+- Generated: 2026-12-22T20:49:22+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Makefile, package.json, pyproject.toml, third_party/ply/setup.py, tools/websocket_to_posix_proxy/CMakeLists.txt, system/lib/libc/musl/Makefile
 - Sampled source files: tools/websocket_to_posix_proxy/src/main.cpp, src/audio_worklet.js, src/binaryDecode.js, src/build_as_worker.js
 - Git tree state: captured
-- Evidence fingerprint: 8f7ad0c66ca756f50eda838ce7a22ae26d8c971e4f874d768740a0aad9f39dfc
+- Evidence fingerprint: 3ef441a9bd1fbf7ea06069382c085e7e7b1023db09255ab28a4b6bcee5cb1516
 
 ## Unverified / unknown
 

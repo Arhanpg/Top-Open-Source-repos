@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:42:31+00:00'
+evidence_fingerprint: b1db156e8403aa4284559a8c7c5b23a0fe20352728647c5120f6d4e752c014f5
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/patchcore-inspection
+  repository_id: 489023709
+  url: https://github.com/amazon-science/patchcore-inspection
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-10T01:35:09Z'
+  stars: 1470
+  readme_url: https://github.com/amazon-science/patchcore-inspection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 16a73bd7079d2a3f3e4be65541abe803260596da
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/patchcore/backbones.py
+  - src/patchcore/common.py
+  repository_tree:
+    status: captured
+    sha: b46feebf0aabec1834a947f7f9d0a97573f5e369
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the implementation for PatchCore as proposed in Roth et al. (2021), .
+  why_used: This repository contains the implementation for PatchCore as proposed in Roth et al. (2021), .
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - faiss-cpu
+    - matplotlib
+    - pillow
+    - pretrainedmodels
+    - scikit-image
+    - scikit-learn
+    - scipy
+    - torch
+    - torchvision
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/patchcore/__init__.py,
+    src/patchcore/backbones.py, src/patchcore/common.py, src/patchcore/datasets/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/patchcore-inspection/blob/main/README.md
+  path: README.md
+  blob_sha: 16a73bd7079d2a3f3e4be65541abe803260596da
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 70c95312d993290f4d8bd233a9cb7c369f9ea28a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 18aaee859a9858eb3cbba09d57a5e56946d4c4e4
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 25c42dfeaeee68c9323cbbbc55f7b9be63a328a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 91646
+    Shell: 5909
+- type: Git tree
+  status: captured
+  sha: b46feebf0aabec1834a947f7f9d0a97573f5e369
+  truncated: false
+- type: source_file
+  path: src/patchcore/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/patchcore/backbones.py
+  blob_sha: 3bc9448fb4e0f33bbfd2aec48b6cb99c3693847a
+  retrieved: true
+- type: source_file
+  path: src/patchcore/common.py
+  blob_sha: eeb3c642a75577256a99a6a38b4e2c49a84c98ab
+  retrieved: true
+- type: source_file
+  path: src/patchcore/datasets/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

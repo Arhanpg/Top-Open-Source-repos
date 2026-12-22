@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-22T09:41:50+00:00
+Updated: 2026-12-22T20:56:29+00:00
 
 ## Status counts
 
-- evidence_only: 275
+- evidence_only: 285
 
 ## Repository dossiers
 
@@ -253,6 +253,16 @@ Updated: 2026-12-22T09:41:50+00:00
 | aws-codepipeline-jenkins-aws-codedeploy-linux-38643581 | evidence_only | [aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.md](aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.md) | [aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.yaml](aws-codepipeline-jenkins-aws-codedeploy-linux-38643581.yaml) |
 | aws-codepipeline-plugin-for-jenkins-38643321 | evidence_only | [aws-codepipeline-plugin-for-jenkins-38643321.md](aws-codepipeline-plugin-for-jenkins-38643321.md) | [aws-codepipeline-plugin-for-jenkins-38643321.yaml](aws-codepipeline-plugin-for-jenkins-38643321.yaml) |
 | aws-codeseeder-445552314 | evidence_only | [aws-codeseeder-445552314.md](aws-codeseeder-445552314.md) | [aws-codeseeder-445552314.yaml](aws-codeseeder-445552314.yaml) |
+| aws-codeservices-plugins-for-backstage-493886156 | evidence_only | [aws-codeservices-plugins-for-backstage-493886156.md](aws-codeservices-plugins-for-backstage-493886156.md) | [aws-codeservices-plugins-for-backstage-493886156.yaml](aws-codeservices-plugins-for-backstage-493886156.yaml) |
+| aws-config-engine-for-compliance-as-code-111024876 | evidence_only | [aws-config-engine-for-compliance-as-code-111024876.md](aws-config-engine-for-compliance-as-code-111024876.md) | [aws-config-engine-for-compliance-as-code-111024876.yaml](aws-config-engine-for-compliance-as-code-111024876.yaml) |
+| aws-config-rdk-99261539 | evidence_only | [aws-config-rdk-99261539.md](aws-config-rdk-99261539.md) | [aws-config-rdk-99261539.yaml](aws-config-rdk-99261539.yaml) |
+| aws-config-rdklib-234652938 | evidence_only | [aws-config-rdklib-234652938.md](aws-config-rdklib-234652938.md) | [aws-config-rdklib-234652938.yaml](aws-config-rdklib-234652938.yaml) |
+| aws-config-resource-schema-172770379 | evidence_only | [aws-config-resource-schema-172770379.md](aws-config-resource-schema-172770379.md) | [aws-config-resource-schema-172770379.yaml](aws-config-resource-schema-172770379.yaml) |
+| aws-config-rules-51314087 | evidence_only | [aws-config-rules-51314087.md](aws-config-rules-51314087.md) | [aws-config-rules-51314087.yaml](aws-config-rules-51314087.yaml) |
+| aws-config-to-elasticsearch-57235924 | evidence_only | [aws-config-to-elasticsearch-57235924.md](aws-config-to-elasticsearch-57235924.md) | [aws-config-to-elasticsearch-57235924.yaml](aws-config-to-elasticsearch-57235924.yaml) |
+| aws-container-images-toolkit-309745760 | evidence_only | [aws-container-images-toolkit-309745760.md](aws-container-images-toolkit-309745760.md) | [aws-container-images-toolkit-309745760.yaml](aws-container-images-toolkit-309745760.yaml) |
+| aws-cppwrapper-lattigo-344938133 | evidence_only | [aws-cppwrapper-lattigo-344938133.md](aws-cppwrapper-lattigo-344938133.md) | [aws-cppwrapper-lattigo-344938133.yaml](aws-cppwrapper-lattigo-344938133.yaml) |
+| aws-cross-account-cicd-git-actions-256329464 | evidence_only | [aws-cross-account-cicd-git-actions-256329464.md](aws-cross-account-cicd-git-actions-256329464.md) | [aws-cross-account-cicd-git-actions-256329464.yaml](aws-cross-account-cicd-git-actions-256329464.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

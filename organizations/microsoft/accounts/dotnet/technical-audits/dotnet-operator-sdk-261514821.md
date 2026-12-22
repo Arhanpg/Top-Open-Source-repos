@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:37:10+00:00
+- Generated: 2026-12-22T20:41:19+00:00
 
 ## Project purpose
 
@@ -39,7 +39,7 @@ KubeOps is a Kubernetes operator sdk in dotnet. Strongly inspired by kubebuilder
 
 - Languages: C#, JavaScript, Shell
 - Frameworks/libraries: Unknown / not established
-- Dependency names: @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/types, @easyops-cn/docusaurus-search-local, @mdx-js/react, @semantic-release/commit-analyzer, @semantic-release/github, @semantic-release/release-notes-generator, clsx, conventional-changelog-conventionalcommits, conventional-commits-parser, patch-package, prism-react-renderer, react, react-dom, semantic-release, semantic-release-net
+- Dependency names: @docusaurus/core, @docusaurus/faster, @docusaurus/module-type-aliases, @docusaurus/plugin-client-redirects, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/types, @easyops-cn/docusaurus-search-local, @fontsource/ibm-plex-mono, @fontsource/ibm-plex-sans, @mdx-js/react, @semantic-release/commit-analyzer, @semantic-release/core, @semantic-release/github, @semantic-release/release-notes-generator, clsx, conventional-changelog-conventionalcommits, conventional-commits-parser, patch-package, react, react-dom, semantic-release, semantic-release-net
 - Build/package tools: npm-compatible manifest
 - Runtimes: Unknown / not established
 - Databases/storage: Unknown / not established
@@ -68,11 +68,11 @@ No explicit limitations extracted; this does not mean none exist.
 ## Evidence and provenance
 
 - README: https://github.com/dotnet/dotnet-operator-sdk/blob/main/README.md
-- README SHA: c5078eb9cacfdda065e6d354ec878bdcf3adebfc
+- README SHA: 01d65c596ec7a77e9594377e8dd26a6844e8cdaa
 - Manifests: .release/package.json, docs/package.json
 - Sampled source files: src/KubeOps.Abstractions/Builder/EntityLoggingScopeEnricherBuilderExtensions.cs, src/KubeOps.Abstractions/Builder/FieldManagerName.cs, src/KubeOps.Abstractions/Builder/IOperatorBuilder.cs, src/KubeOps.Abstractions/Builder/KubeOpsGeneratedRegistrationsAttribute.cs
 - Git tree state: captured
-- Evidence fingerprint: 34b722ec49c376093822a0f116354df7244fa561c8ba16a280f658e9e046647b
+- Evidence fingerprint: 90d94f71437b7e6cf58249cdd5379b6b4b08b4d0d242075b95fad7fafa6c9c59
 
 ## Unverified / unknown
 

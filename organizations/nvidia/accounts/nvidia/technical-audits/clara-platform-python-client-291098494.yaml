@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:35:47+00:00'
+evidence_fingerprint: eaeb63127ca5caabfb92d1cea0ff2fd8405097586fd2f783f0135c6c990a7a9a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/clara-platform-python-client
+  repository_id: 291098494
+  url: https://github.com/NVIDIA/clara-platform-python-client
+  description: An intuitive Python 3 package to develop applications with NVIDIA Clara Deploy
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-12T13:27:59Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/clara-platform-python-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f58aca84ad2fed96b3ab056c03002c436e78a2d8
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - nvidia_clara/__init__.py
+  - nvidia_clara/base_client.py
+  - nvidia_clara/clara_client.py
+  - nvidia_clara/clara_types.py
+  repository_tree:
+    status: captured
+    sha: 85968c653625ababcdd5f6c2266a342f18607462
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An intuitive python 3 package to develop applications with NVIDIA Clara Deploy. Utilize the clients within
+    the **nvidia_clara** package to manage jobs, pipelines, payloads, and models. Each client has an associated
+    set of objects which are defined in seperate 'types' modules (also can be found in nvidia_clara). Look at the
+    examples below to learn more on each client to get started!
+  why_used: An intuitive Python 3 package to develop applications with NVIDIA Clara Deploy
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - grpcio
+    - protobuf
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvidia_clara/__init__.py,
+    nvidia_clara/base_client.py, nvidia_clara/clara_client.py, nvidia_clara/clara_types.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/clara-platform-python-client/blob/main/README.md
+  path: README.md
+  blob_sha: f58aca84ad2fed96b3ab056c03002c436e78a2d8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f532a96a957d900af623a0c9dde79af687659060
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e6effb67de81dc2d009e96ea9d5e90fae0ede15d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 607950
+- type: Git tree
+  status: captured
+  sha: 85968c653625ababcdd5f6c2266a342f18607462
+  truncated: false
+- type: source_file
+  path: nvidia_clara/__init__.py
+  blob_sha: 15ee078d2c689db5772adf7b2d120e1d0869d60b
+  retrieved: true
+- type: source_file
+  path: nvidia_clara/base_client.py
+  blob_sha: 3c02986ea3e7c4c77cfb6b716615bd19970c0f57
+  retrieved: true
+- type: source_file
+  path: nvidia_clara/clara_client.py
+  blob_sha: 5b3efb11effef0adb7bbaa8c67b2703654d687aa
+  retrieved: true
+- type: source_file
+  path: nvidia_clara/clara_types.py
+  blob_sha: f54e41d42c8edab602006162a4db9c8b7dcb1e96
+  retrieved: true

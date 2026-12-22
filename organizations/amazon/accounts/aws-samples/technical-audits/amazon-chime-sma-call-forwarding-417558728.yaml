@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:50:48+00:00'
+evidence_fingerprint: 0ccf29e12348a4b3de6bf1370f216b8fe08581129d8b6d1413d7daac0c190999
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sma-call-forwarding
+  repository_id: 417558728
+  url: https://github.com/aws-samples/amazon-chime-sma-call-forwarding
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-21T00:15:43Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-chime-sma-call-forwarding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d500e27e6ca7047f7b36f4e04421607bb04cb0f2
+  manifest_paths:
+  - package.json
+  - site/package.json
+  - utils/requirements.txt
+  source_files_inspected:
+  - site/src/App.js
+  - site/src/index.js
+  - src/index.ts
+  - lib/call-forwarding-with-sma-stack.ts
+  repository_tree:
+    status: captured
+    sha: a3fed8ac5d3b1f6675fbf466142d4eb4e5542505
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will build and configure several services within AWS so that you can forward calls using the
+    Amazon Chime SDK via the CallAndBridge action. A simple web app client hosted on CloudFront and protected by
+    Cognito can be used to manage the forwarding of numbers.
+  why_used: This demo will build and configure several services within AWS so that you can forward calls using the
+    Amazon Chime SDK via the CallAndBridge action. A simple web app client hosted on CloudFront and protected by
+    Cognito can be used to manage the forwarding of numbers.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - babel-loader
+    - boto3
+    - botocore
+    - cdk-amazon-chime-resources
+    - constructs
+    - css-loader
+    - esbuild
+    - eslint
+    - eslint-import-resolver-node
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - file-loader
+    - fs-extra
+    - html-loader
+    - html-webpack-plugin
+    - jest
+    - jest-junit
+    - npm-check-updates
+    - projen
+    - react
+    - react-dom
+    - react-phone-number-input
+    - react-select
+    - regenerator-runtime
+    - style-loader
+    - ts-jest
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/src/App.js, site/src/index.js,
+    src/index.ts, lib/call-forwarding-with-sma-stack.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sma-call-forwarding/blob/main/README.md
+  path: README.md
+  blob_sha: d500e27e6ca7047f7b36f4e04421607bb04cb0f2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 94a4c5c2a042775278f189ac2c72ff33a2a0e2a8
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: 9bb60da58014666c86eea823aabae849dc36bd73
+  retrieved: true
+- type: manifest
+  path: utils/requirements.txt
+  blob_sha: 842834806cd76790b0bc63b3ca57716afef08f19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 26766
+    Python: 20782
+    JavaScript: 19769
+    CSS: 930
+    HTML: 439
+- type: Git tree
+  status: captured
+  sha: a3fed8ac5d3b1f6675fbf466142d4eb4e5542505
+  truncated: false
+- type: source_file
+  path: site/src/App.js
+  blob_sha: cef2e5262424193b225e35af3ca012dfaec001c3
+  retrieved: true
+- type: source_file
+  path: site/src/index.js
+  blob_sha: f627976a7c5660552f38485408016d850df39ef2
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 0642a54b3c9372f8ab6ef8be7e00ef6514a273fa
+  retrieved: true
+- type: source_file
+  path: lib/call-forwarding-with-sma-stack.ts
+  blob_sha: 700a7504c32e07b57331516ed0c26140e1be823e
+  retrieved: true

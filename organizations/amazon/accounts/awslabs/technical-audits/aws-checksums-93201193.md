@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:57:36+00:00
+- Generated: 2026-12-22T20:32:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, tests/CMakeLists.txt, bin/benchmark/CMakeLists.txt
 - Sampled source files: bin/benchmark/main.c, .builder/actions/clang-tidy.py, format-check.py, include/aws/checksums/checksums.h
 - Git tree state: captured
-- Evidence fingerprint: cf5fabfd2b82e3c746c5f648164e709408870aa220be9f5927afc4aaf09e4db7
+- Evidence fingerprint: c9ae66f23b26987be6c95f531a31bfd43912b2bd4cb0515f445111b8ea564a83
 
 ## Unverified / unknown
 

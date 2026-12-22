@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:07:30+00:00
+- Generated: 2026-12-22T20:30:51+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: Pac
 - Manifests: CMakeLists.txt, Sources/CMakeLists.txt, cmake/modules/CMakeLists.txt, Sources/CSystem/CMakeLists.txt, Sources/CSystemStatFS/CMakeLists.txt, Sources/System/CMakeLists.txt
 - Sampled source files: Package.swift, Sources/CSystem/include/CSystemLinux.h, Sources/CSystem/include/CSystemShared.h, Sources/CSystem/include/CSystemWASI.h
 - Git tree state: captured
-- Evidence fingerprint: 0b8e01c91df8c302c0a6b3161036dfc8177232fe4286b68ff44a35e815a93655
+- Evidence fingerprint: 6cf50b5730e7066e18f29a14ceb0e50efd3f6a380bd1061187aa283fb015a211
 
 ## Unverified / unknown
 

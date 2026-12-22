@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:36:59+00:00'
+evidence_fingerprint: 2ad5bb205b0efc1b7de841f0d5a7cd882cda490921626b74c46f32fcd7f21c09
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-codeservices-plugins-for-backstage
+  repository_id: 493886156
+  url: https://github.com/awslabs/aws-codeservices-plugins-for-backstage
+  description: Backstage plugin for AWS Code Services integration
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-14T04:59:02Z'
+  stars: 34
+  readme_url: https://github.com/awslabs/aws-codeservices-plugins-for-backstage/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac6c0c664cc597eb36fe34707d46a0fd52f9f203
+  manifest_paths:
+  - package.json
+  - plugins/aws-codeservices-backend/package.json
+  - plugins/aws-codeservices/package.json
+  source_files_inspected:
+  - plugins/aws-codeservices-backend/src/api/index.ts
+  - plugins/aws-codeservices-backend/src/index.ts
+  - plugins/aws-codeservices/src/api/index.ts
+  - plugins/aws-codeservices/src/components/BuildStatus/index.ts
+  repository_tree:
+    status: captured
+    sha: ee3d4465de832fcc8721f10abe8e7262279c2302
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is no longer being maintained, the functionality is being migrated to a new project that
+    will allow us to better scale our efforts regarding Backstage plugins.
+  why_used: Backstage plugin for AWS Code Services integration
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-codebuild'
+    - '@aws-sdk/client-codedeploy'
+    - '@aws-sdk/client-codepipeline'
+    - '@aws-sdk/client-sts'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/util-arn-parser'
+    - '@backstage/backend-common'
+    - '@backstage/catalog-model'
+    - '@backstage/cli'
+    - '@backstage/config'
+    - '@backstage/core-app-api'
+    - '@backstage/core-components'
+    - '@backstage/core-plugin-api'
+    - '@backstage/dev-utils'
+    - '@backstage/errors'
+    - '@backstage/integration-aws-node'
+    - '@backstage/plugin-catalog-react'
+    - '@backstage/plugin-scaffolder-backend'
+    - '@backstage/test-utils'
+    - '@backstage/theme'
+    - '@material-ui/core'
+    - '@material-ui/icons'
+    - '@spotify/prettier-config'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/express'
+    - '@types/humanize-duration'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/supertest'
+    - cross-fetch
+    - express
+    - express-promise-router
+    - humanize-duration
+    - lerna
+    - moment
+    - msw
+    - node-fetch
+    - prettier
+    - react
+    - react-dom
+    - react-router
+    - react-router-dom
+    - react-use
+    - supertest
+    - winston
+    - yn
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/aws-codeservices-backend/src/api/index.ts,
+    plugins/aws-codeservices-backend/src/index.ts, plugins/aws-codeservices/src/api/index.ts, plugins/aws-codeservices/src/components/BuildStatus/index.ts'
+  setup_and_usage:
+  - 'Installation: See AWS Code Services plugins for Backstage installation guide.'
+  - 'Usage: For information about using the Code Services plugins, see the following documents:'
+  - 'Usage: - AWS Code Services plugins for Backstage reference'
+  limitations:
+  - 'Security: For information about contributing and reporting security issues, see CONTRIBUTING.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-codeservices-plugins-for-backstage/blob/main/README.md
+  path: README.md
+  blob_sha: ac6c0c664cc597eb36fe34707d46a0fd52f9f203
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c83c8b66f0d81842fc3f4f4089f2889e73094b02
+  retrieved: true
+- type: manifest
+  path: plugins/aws-codeservices-backend/package.json
+  blob_sha: f79a0de769dbff7534a22eab723a33d0ba7a6ec1
+  retrieved: true
+- type: manifest
+  path: plugins/aws-codeservices/package.json
+  blob_sha: 787d8ba0451f3da69da62a19a7042983e2a01076
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 137662
+    JavaScript: 2371
+- type: Git tree
+  status: captured
+  sha: ee3d4465de832fcc8721f10abe8e7262279c2302
+  truncated: false
+- type: source_file
+  path: plugins/aws-codeservices-backend/src/api/index.ts
+  blob_sha: 951d7fbe1834aafe2faac3360baff5b439555203
+  retrieved: true
+- type: source_file
+  path: plugins/aws-codeservices-backend/src/index.ts
+  blob_sha: 593581d2e3f14a505a5d7cf3818e8bfe8535e9d5
+  retrieved: true
+- type: source_file
+  path: plugins/aws-codeservices/src/api/index.ts
+  blob_sha: 6c48822309343b62d9e1758af6095f0c13e066a0
+  retrieved: true
+- type: source_file
+  path: plugins/aws-codeservices/src/components/BuildStatus/index.ts
+  blob_sha: 72d637305a47dfd1b8a3df255dc2973e2b2f27b6
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:32:41+00:00
+- Generated: 2026-12-22T20:42:40+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Cargo.toml, Makefile, conformance/Cargo.toml, examples/Cargo.toml, telemetry-exporter/Cargo.toml, conformance/conformance_ext/pyproject.toml
 - Sampled source files: conformance/callback/callback_basic/src/main.rs, conformance/callback/callback_failure/src/main.rs, conformance/callback/callback_heartbeat_success/src/main.rs, conformance/callback/callback_heartbeat_timeout/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: 54440c52f72e54ce1b663be220dccbf63b751713804e7540b4c2abc690ae7b02
+- Evidence fingerprint: ea6922e040b5e187f2c351d133f147691b34cba7821b8ad1c0d372502d323953
 
 ## Unverified / unknown
 

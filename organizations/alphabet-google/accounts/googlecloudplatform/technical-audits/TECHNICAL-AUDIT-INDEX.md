@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-22T09:41:33+00:00
+Updated: 2026-12-22T20:56:28+00:00
 
 ## Status counts
 
-- evidence_only: 292
+- evidence_only: 306
 - insufficient_evidence: 3
 
 ## Repository dossiers
@@ -282,6 +282,20 @@ Updated: 2026-12-22T09:41:33+00:00
 | cloud-code-vscode-165768566 | evidence_only | [cloud-code-vscode-165768566.md](cloud-code-vscode-165768566.md) | [cloud-code-vscode-165768566.yaml](cloud-code-vscode-165768566.yaml) |
 | cloud-composer-mssql-dataflow-bigquery-281690021 | evidence_only | [cloud-composer-mssql-dataflow-bigquery-281690021.md](cloud-composer-mssql-dataflow-bigquery-281690021.md) | [cloud-composer-mssql-dataflow-bigquery-281690021.yaml](cloud-composer-mssql-dataflow-bigquery-281690021.yaml) |
 | cloud-console-identity-platform-tutorials-379395293 | evidence_only | [cloud-console-identity-platform-tutorials-379395293.md](cloud-console-identity-platform-tutorials-379395293.md) | [cloud-console-identity-platform-tutorials-379395293.yaml](cloud-console-identity-platform-tutorials-379395293.yaml) |
+| cloud-cost-management-toolkit-1172707748 | evidence_only | [cloud-cost-management-toolkit-1172707748.md](cloud-cost-management-toolkit-1172707748.md) | [cloud-cost-management-toolkit-1172707748.yaml](cloud-cost-management-toolkit-1172707748.yaml) |
+| cloud-data-quality-349504954 | evidence_only | [cloud-data-quality-349504954.md](cloud-data-quality-349504954.md) | [cloud-data-quality-349504954.yaml](cloud-data-quality-349504954.yaml) |
+| cloud-dataplex-677089395 | evidence_only | [cloud-dataplex-677089395.md](cloud-dataplex-677089395.md) | [cloud-dataplex-677089395.yaml](cloud-dataplex-677089395.yaml) |
+| cloud-debug-java-46569593 | evidence_only | [cloud-debug-java-46569593.md](cloud-debug-java-46569593.md) | [cloud-debug-java-46569593.yaml](cloud-debug-java-46569593.yaml) |
+| cloud-debug-proxy-chrome-devtools-142476840 | evidence_only | [cloud-debug-proxy-chrome-devtools-142476840.md](cloud-debug-proxy-chrome-devtools-142476840.md) | [cloud-debug-proxy-chrome-devtools-142476840.yaml](cloud-debug-proxy-chrome-devtools-142476840.yaml) |
+| cloud-debug-proxy-common-142476196 | evidence_only | [cloud-debug-proxy-common-142476196.md](cloud-debug-proxy-common-142476196.md) | [cloud-debug-proxy-common-142476196.yaml](cloud-debug-proxy-common-142476196.yaml) |
+| cloud-debug-python-43570684 | evidence_only | [cloud-debug-python-43570684.md](cloud-debug-python-43570684.md) | [cloud-debug-python-43570684.yaml](cloud-debug-python-43570684.yaml) |
+| cloud-deploy-chatbot-425644385 | evidence_only | [cloud-deploy-chatbot-425644385.md](cloud-deploy-chatbot-425644385.md) | [cloud-deploy-chatbot-425644385.yaml](cloud-deploy-chatbot-425644385.yaml) |
+| cloud-deploy-samples-546285236 | evidence_only | [cloud-deploy-samples-546285236.md](cloud-deploy-samples-546285236.md) | [cloud-deploy-samples-546285236.yaml](cloud-deploy-samples-546285236.yaml) |
+| cloud-deploy-tutorials-401295522 | evidence_only | [cloud-deploy-tutorials-401295522.md](cloud-deploy-tutorials-401295522.md) | [cloud-deploy-tutorials-401295522.yaml](cloud-deploy-tutorials-401295522.yaml) |
+| cloud-derby-173824617 | evidence_only | [cloud-derby-173824617.md](cloud-derby-173824617.md) | [cloud-derby-173824617.yaml](cloud-derby-173824617.yaml) |
+| cloud-derby-training-images-173512638 | evidence_only | [cloud-derby-training-images-173512638.md](cloud-derby-training-images-173512638.md) | [cloud-derby-training-images-173512638.yaml](cloud-derby-training-images-173512638.yaml) |
+| cloud-diagnostics-common-nodejs-41556638 | evidence_only | [cloud-diagnostics-common-nodejs-41556638.md](cloud-diagnostics-common-nodejs-41556638.md) | [cloud-diagnostics-common-nodejs-41556638.yaml](cloud-diagnostics-common-nodejs-41556638.yaml) |
+| cloud-errors-nodejs-63088322 | evidence_only | [cloud-errors-nodejs-63088322.md](cloud-errors-nodejs-63088322.md) | [cloud-errors-nodejs-63088322.yaml](cloud-errors-nodejs-63088322.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:54:07+00:00'
+evidence_fingerprint: 57fce32ae1a4486c8ddbbd779b6d8f6063b01b5d91c0095c1d19d1ee1f4de1af
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/vConsole
+  repository_id: 57180853
+  url: https://github.com/Tencent/vConsole
+  description: A lightweight, extendable front-end developer tool for mobile web page.
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-27T04:53:58Z'
+  stars: 17548
+  readme_url: https://github.com/Tencent/vConsole/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 421605fa0672197149ccd7194204bb175fe7af44
+  manifest_paths:
+  - package.json
+  - dev/package.json
+  source_files_inspected:
+  - dev/script/index.ts
+  - src/component/recycleScroller/recycleManager.ts
+  - src/component/recycleScroller/resizeObserver.ts
+  - src/component/recycleScroller/scroll/friction.ts
+  repository_tree:
+    status: captured
+    sha: bc7f6cc47fd134a706169b9302ff10501b8962e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: English | 简体中文
+  why_used: A lightweight, extendable front-end developer tool for mobile web page.
+  core_features:
+  - name: 'Logs: console.log|info|error|...'
+    description: 'Logs: console.log|info|error|...'
+    evidence:
+    - README.md#Features
+  - name: 'Network: XMLHttpRequest, Fetch, sendBeacon'
+    description: 'Network: XMLHttpRequest, Fetch, sendBeacon'
+    evidence:
+    - README.md#Features
+  - name: 'Element: HTML elements tree'
+    description: 'Element: HTML elements tree'
+    evidence:
+    - README.md#Features
+  - name: 'Storage: Cookies, LocalStorage, SessionStorage'
+    description: 'Storage: Cookies, LocalStorage, SessionStorage'
+    evidence:
+    - README.md#Features
+  - name: Execute JS command manually
+    description: Execute JS command manually
+    evidence:
+    - README.md#Features
+  - name: Custom plugins
+    description: Custom plugins
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - Svelte
+    - HTML
+    - Less
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-transform-block-scoping'
+    - '@babel/plugin-transform-private-methods'
+    - '@babel/plugin-transform-runtime'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@babel/runtime'
+    - babel-loader
+    - copy-text-to-clipboard
+    - core-js
+    - css-loader
+    - jsdom
+    - less
+    - less-loader
+    - style-loader
+    - svelte
+    - svelte-loader
+    - svelte-preprocess
+    - ts-node
+    - typescript
+    - vconsole
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - webpack-merge
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev/script/index.ts,
+    src/component/recycleScroller/recycleManager.ts, src/component/recycleScroller/resizeObserver.ts, src/component/recycleScroller/scroll/friction.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/vConsole/blob/dev/README.md
+  path: README.md
+  blob_sha: 421605fa0672197149ccd7194204bb175fe7af44
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3422c0762869f686b6427fe7451fa0cf11c138aa
+  retrieved: true
+- type: manifest
+  path: dev/package.json
+  blob_sha: 9a4f8d01e6e0c56aab2897b10b98c4811e7f82e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 165046
+    Svelte: 76231
+    HTML: 63295
+    Less: 22258
+    JavaScript: 12709
+    CSS: 715
+- type: Git tree
+  status: captured
+  sha: bc7f6cc47fd134a706169b9302ff10501b8962e8
+  truncated: false
+- type: source_file
+  path: dev/script/index.ts
+  blob_sha: 05d4fffab9425272392538e9d76b081efca0fce0
+  retrieved: true
+- type: source_file
+  path: src/component/recycleScroller/recycleManager.ts
+  blob_sha: 368c0faf0c94bcf678a8171601342672695c566b
+  retrieved: true
+- type: source_file
+  path: src/component/recycleScroller/resizeObserver.ts
+  blob_sha: 93f129840bd811cf74b363ab413a297149515fa3
+  retrieved: true
+- type: source_file
+  path: src/component/recycleScroller/scroll/friction.ts
+  blob_sha: 6f3c15cf4803334fbf204d39f36d8c63411a6660
+  retrieved: true

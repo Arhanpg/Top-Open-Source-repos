@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:50:05+00:00
+- Generated: 2026-12-22T20:30:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, tests/CMakeLists.txt
 - Sampled source files: compiler/bdd-bytecoder.py, format-check.py, include/aws/sdkutils/aws_chunked_decoder.h, include/aws/sdkutils/aws_profile.h
 - Git tree state: captured
-- Evidence fingerprint: 9ddbcfa3dbf8b05ec41f0b2cf0b3924d9d02bb053e4567a274715b212b60ae96
+- Evidence fingerprint: 2bca043d488fa7584e1db803e6274e41ee39d9c5d51f5e24ecc6e1b0a10f1554
 
 ## Unverified / unknown
 

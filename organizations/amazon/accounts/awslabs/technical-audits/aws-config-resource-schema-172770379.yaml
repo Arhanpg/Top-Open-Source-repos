@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:44:54+00:00'
+evidence_fingerprint: 945768f1cb9d59f2db2f7099474204c9d0a973c12c1d08199061c59abf78407c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-config-resource-schema
+  repository_id: 172770379
+  url: https://github.com/awslabs/aws-config-resource-schema
+  description: AWS Config resource schema define the properties and types of AWS Config resource configuration items
+    (CIs). Resource CI schema are used by developers when performing advanced resource queries and when processing
+    CI data.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T15:55:51Z'
+  stars: 271
+  readme_url: https://github.com/awslabs/aws-config-resource-schema/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 02e83030103be7f41cb609ae5ab957cf4f6e1b0d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: c8c73b5618fc60b9b983f7d62fddcca764ae4ade
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Config resource property files define the properties and types of the AWS Config resource configuration
+    items (CIs) that are searchable using the SelectResources API. These files ease discovery of searchable properties
+    and allow API users to more accurately craft queries suited for specific resource types.
+  why_used: AWS Config resource schema define the properties and types of AWS Config resource configuration items
+    (CIs). Resource CI schema are used by developers when performing advanced resource queries and when processing
+    CI data.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Example Usage 1: Assume we want to search for all S3 buckets having tag key CostCenter, and tag value 12345
+    in region ap-northeast-1 with a name starting with quicksilver. To find the corresponding properties, first
+    open the resource properties file for the resource type AWS::S3::Bucket. Therein, find the relevant properties:'
+  - 'Example Usage 1: "awsRegion": "string",'
+  - 'Example Usage 1: "resourceName": "string",'
+  - 'Example Usage 1: "resourceType": "string",'
+  - 'Example Usage 1: "tags.tag": "string",'
+  - 'Example Usage 1: Then use them to craft the query:'
+  - 'Example Usage 1: SELECT resourceId WHERE resourceType=''AWS::S3::Bucket'' AND awsRegion=''ap-northeast-1''
+    AND resourceName LIKE ''quicksilver%'' AND tags.tag=''CostCenter=12345'''
+  - 'Example Usage 1: (Note that the tags.tag property is a concatenation of the tags.key and tags.value properties
+    and makes it possible to search using both tag key and value components simultaneously. For instance, if tags.key
+    has the value Stage and tags.value has the value Production, tags.tag will have the value Stage=Production (concatenated
+    with an = sign).)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-config-resource-schema/blob/master/README.md
+  path: README.md
+  blob_sha: 02e83030103be7f41cb609ae5ab957cf4f6e1b0d
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c8c73b5618fc60b9b983f7d62fddcca764ae4ade
+  truncated: false

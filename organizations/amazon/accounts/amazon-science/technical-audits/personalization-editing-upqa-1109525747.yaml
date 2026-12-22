@@ -1,0 +1,242 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:48:33+00:00'
+evidence_fingerprint: d4f238916970e2515e526f410cf3a651324f60d226161d13036c09faba5bea81
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/personalization-editing-upqa
+  repository_id: 1109525747
+  url: https://github.com/amazon-science/personalization-editing-upqa
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-21T18:30:33Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/personalization-editing-upqa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7c2f61998a83b165acc3e151b5c9a5a29a9f5a4
+  manifest_paths:
+  - requirements.txt
+  - code/PrefEval/requirements.txt
+  - code/easyeditor/models/melo/peft_egg/Makefile
+  - code/easyeditor/models/melo/peft_egg/pyproject.toml
+  - code/easyeditor/models/melo/peft_egg/setup.py
+  - code/easyeditor/models/melo/peft_egg/docs/Makefile
+  source_files_inspected:
+  - code/easyeditor/models/melo/peft_egg/src/peft/__init__.py
+  - code/easyeditor/models/melo/peft_egg/src/peft/import_utils.py
+  - code/easyeditor/models/melo/peft_egg/src/peft/mapping.py
+  - code/easyeditor/models/melo/peft_egg/src/peft/peft_model.py
+  repository_tree:
+    status: captured
+    sha: 62fae0f26a999fa3405a11e9564aa890b22cedb5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Repository Overview**: This repository contains the code and data for the paper *"Towards Effective
+    Model Editing for LLM Personalization"*'
+  why_used: '**Repository Overview**: This repository contains the code and data for the paper *"Towards Effective
+    Model Editing for LLM Personalization"*'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - MDX
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - attrs
+    - beautifulsoup4
+    - bitsandbytes
+    - boto3
+    - botocore
+    - bs4
+    - cachetools
+    - click
+    - cloudpickle
+    - datasets
+    - dill
+    - diskcache
+    - einops
+    - exceptiongroup
+    - fairscale
+    - fastapi
+    - filelock
+    - flair
+    - fonttools
+    - fsspec
+    - gguf
+    - grpcio
+    - grpcio-status
+    - h11
+    - higher
+    - httpcore
+    - httplib2
+    - httpx
+    - huggingface-hub
+    - huggingface_hub
+    - hydra-core
+    - idna
+    - importlib_metadata
+    - iopath
+    - joblib
+    - jsonschema
+    - jupyterlab
+    - kaleido
+    - kiwisolver
+    - lark
+    - matplotlib
+    - mpmath
+    - msgpack
+    - msgspec
+    - nest-asyncio
+    - networkx
+    - nltk
+    - numba
+    - numpy
+    - omegaconf
+    - openai
+    - opencv-python-headless
+    - outlines
+    - pandas
+    - peft
+    - pillow
+    - plotly
+    - prometheus-fastapi-instrumentator
+    - prometheus_client
+    - proto-plus
+    - protobuf
+    - psutil
+    - pycountry
+    - pydantic
+    - python-dateutil
+    - python-dotenv
+    - pytz
+    - ray
+    - regex
+    - requests
+    - safetensors
+    - scikit-learn
+    - scikit_learn
+    - scipy
+    - seaborn
+    - sentence_transformers
+    - sentencepiece
+    - six
+    - sniffio
+    - soupsieve
+    - spacy
+    - starlette
+    - tenacity
+    - threadpoolctl
+    - tiktoken
+    - timm
+    - tokenizers
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - triton
+    - typing_extensions
+    - tzdata
+    - uritemplate
+    - urllib3
+    - uvicorn
+    - uvloop
+    - watchfiles
+    - websockets
+    - xformers
+    - xxhash
+    - yarl
+    - zipp
+    - zstandard
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/easyeditor/models/melo/peft_egg/src/peft/__init__.py,
+    code/easyeditor/models/melo/peft_egg/src/peft/import_utils.py, code/easyeditor/models/melo/peft_egg/src/peft/mapping.py,
+    code/easyeditor/models/melo/peft_egg/src/peft/peft_model.py'
+  setup_and_usage:
+  - 'Installation: To set up the environment for running the code, follow these steps:'
+  - 'Installation: 1. Clone the repository'
+  - 'Installation: 2. Create a virtual environment and activate it:'
+  - 'Installation: conda create -n edit python=3.9 -y'
+  - 'Installation: 3. Install the required dependencies:'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/personalization-editing-upqa/blob/main/README.md
+  path: README.md
+  blob_sha: a7c2f61998a83b165acc3e151b5c9a5a29a9f5a4
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3ce90a99f12b8c7cc4dc17483b9009e30a9d2df4
+  retrieved: true
+- type: manifest
+  path: code/PrefEval/requirements.txt
+  blob_sha: f3c0b071cbd77e6876b6e6bff043014b4ffd75f0
+  retrieved: true
+- type: manifest
+  path: code/easyeditor/models/melo/peft_egg/Makefile
+  blob_sha: 3d6e4b07c201b5819abbe759a30c73cb3bf045ac
+  retrieved: true
+- type: manifest
+  path: code/easyeditor/models/melo/peft_egg/pyproject.toml
+  blob_sha: a72149d682c8f540bad7e0b8363f8073b5b01e39
+  retrieved: true
+- type: manifest
+  path: code/easyeditor/models/melo/peft_egg/setup.py
+  blob_sha: 04367808e996064fe2627f73b42b0bb9827280a8
+  retrieved: true
+- type: manifest
+  path: code/easyeditor/models/melo/peft_egg/docs/Makefile
+  blob_sha: 8879933e6cda150267451c9e7d07dd22b7b0d3f1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1358658
+    MDX: 145766
+    Shell: 7661
+    Makefile: 2017
+- type: Git tree
+  status: captured
+  sha: 62fae0f26a999fa3405a11e9564aa890b22cedb5
+  truncated: false
+- type: source_file
+  path: code/easyeditor/models/melo/peft_egg/src/peft/__init__.py
+  blob_sha: 4a3adefa9ec773b320cbb9c8cede835b97b8ab8d
+  retrieved: true
+- type: source_file
+  path: code/easyeditor/models/melo/peft_egg/src/peft/import_utils.py
+  blob_sha: 875e0e2c35e7672b6e10f9327dc331a4b8324590
+  retrieved: true
+- type: source_file
+  path: code/easyeditor/models/melo/peft_egg/src/peft/mapping.py
+  blob_sha: 8436c384db8680de60f53649bd49a1f4c61f90a8
+  retrieved: true
+- type: source_file
+  path: code/easyeditor/models/melo/peft_egg/src/peft/peft_model.py
+  blob_sha: bf5dfb19893dcc6163122c242293d5a8993f84d0
+  retrieved: true

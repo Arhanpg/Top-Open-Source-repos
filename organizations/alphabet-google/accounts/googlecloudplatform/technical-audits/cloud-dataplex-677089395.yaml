@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:34:20+00:00'
+evidence_fingerprint: 2ea6f2d5df02c3cd01b651e2bd47437f61782bfacd91ae0b53b7f60606e06ce8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-dataplex
+  repository_id: 677089395
+  url: https://github.com/GoogleCloudPlatform/cloud-dataplex
+  description: 'Cloud Dataplex: Samples and Utils'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T16:03:42Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-dataplex/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9821cfa124fc94e7ed30ff4e3808864d473572e6
+  manifest_paths:
+  - managed-connectivity/kc-connector/pyproject.toml
+  - managed-connectivity/sample-custom-connector/Dockerfile
+  - managed-connectivity/sample-custom-connector/requirements.txt
+  - managed-connectivity/community-contributed-connectors/aws-glue-connector/Dockerfile
+  - managed-connectivity/community-contributed-connectors/aws-glue-connector/requirements.txt
+  - managed-connectivity/community-contributed-connectors/databricks-connector/Dockerfile
+  source_files_inspected:
+  - managed-connectivity/kc-connector/kc_connector/core/cli.py
+  - clouddq-migration/main.py
+  - datascan/bulk-creation-scripts/dataquality/main.py
+  - datascan/bulk-creation-scripts/main.py
+  repository_tree:
+    status: captured
+    sha: 0f75ee28cf1cfed8c2a60cae382d98cf1a74da1a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code and documentation for use with Knowledge Catalog(f.k.a Dataplex).
+  why_used: 'Cloud Dataplex: Samples and Utils'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - acryl-datahub
+    - boto3
+    - google-auth
+    - google-cloud-dataplex
+    - google-cloud-secret-manager
+    - google-cloud-storage
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: managed-connectivity/kc-connector/kc_connector/core/cli.py,
+    clouddq-migration/main.py, datascan/bulk-creation-scripts/dataquality/main.py, datascan/bulk-creation-scripts/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-dataplex/blob/main/README.md
+  path: README.md
+  blob_sha: 9821cfa124fc94e7ed30ff4e3808864d473572e6
+  retrieved: true
+- type: manifest
+  path: managed-connectivity/kc-connector/pyproject.toml
+  blob_sha: b6abba01dcd3098b28344ca6bc3d3836b09c6103
+  retrieved: true
+- type: manifest
+  path: managed-connectivity/sample-custom-connector/Dockerfile
+  blob_sha: fecaafdd9bbac5c1e9a6d1b0c71e8943c9a58f6a
+  retrieved: true
+- type: manifest
+  path: managed-connectivity/sample-custom-connector/requirements.txt
+  blob_sha: 26721b4a5a47c6d2f363777c5f763aa8c8775184
+  retrieved: true
+- type: manifest
+  path: managed-connectivity/community-contributed-connectors/aws-glue-connector/Dockerfile
+  blob_sha: a687432a82c80e2b59953da713fc13393426a41c
+  retrieved: true
+- type: manifest
+  path: managed-connectivity/community-contributed-connectors/aws-glue-connector/requirements.txt
+  blob_sha: 2d7d4039b36f1a628c4dc3af6d36c2f8257aa77b
+  retrieved: true
+- type: manifest
+  path: managed-connectivity/community-contributed-connectors/databricks-connector/Dockerfile
+  blob_sha: 3558849e5588535722cc1c08580da5c242f998c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2806491
+    HCL: 23698
+    Shell: 17873
+    Dockerfile: 14445
+- type: Git tree
+  status: captured
+  sha: 0f75ee28cf1cfed8c2a60cae382d98cf1a74da1a
+  truncated: false
+- type: source_file
+  path: managed-connectivity/kc-connector/kc_connector/core/cli.py
+  blob_sha: 8dce73fbf923c2334c116a2fd16feb6c2e5cdf95
+  retrieved: true
+- type: source_file
+  path: clouddq-migration/main.py
+  blob_sha: 7fbbc54fd2d09d77fe9f940d8ef3b45b395bffa8
+  retrieved: true
+- type: source_file
+  path: datascan/bulk-creation-scripts/dataquality/main.py
+  blob_sha: ba5702f2a792a378b293ebb273556850b4f48898
+  retrieved: true
+- type: source_file
+  path: datascan/bulk-creation-scripts/main.py
+  blob_sha: 83617aef3702c7df42c0b5155de056356471b540
+  retrieved: true

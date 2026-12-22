@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:00:50+00:00
+- Generated: 2026-12-22T20:43:52+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, packages/common-css/package.json, packages/cx/package.json, packages/mcp/package.json, packages/styles/package.json, packages/theming-preview/package.json
 - Sampled source files: packages/configuration/src/index.ts, packages/doc-ui/src/index.ts, packages/mcp/src/index.ts, packages/storybook/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: fc84ece197e59b3c898fca82637982e75e356e292976db8d3ef264dee9d915dd
+- Evidence fingerprint: e602d2f7072511e4a5cbab2bd25b627bde6ff0c4dfe46a9f2b166bad0c4bc9e2
 
 ## Unverified / unknown
 

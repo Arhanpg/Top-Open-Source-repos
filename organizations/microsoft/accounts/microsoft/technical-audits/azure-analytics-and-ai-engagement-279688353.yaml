@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:53:28+00:00'
+evidence_fingerprint: 900a5c2923e84f196dc6a6e9d19cd53f8e4ded365c6cd2a39f67e692550cb709
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Analytics-and-AI-Engagement
+  repository_id: 279688353
+  url: https://github.com/microsoft/Azure-Analytics-and-AI-Engagement
+  description: Azure Analytics and AI Engagement
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T12:06:47Z'
+  stars: 179
+  readme_url: https://github.com/microsoft/Azure-Analytics-and-AI-Engagement/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b76058840a7856b3d4b295bc3c7cf1562ada332f
+  manifest_paths:
+  - Manufacturing/automation/artifacts/copyCV/requirements.txt
+  - Manufacturing/automation/artifacts/templates/requirements.txt
+  source_files_inspected:
+  - Manufacturing/automation/artifacts/amlnotebooks/config.py
+  - Manufacturing/automation/artifacts/copyCV/migrate_project.py
+  - Manufacturing/automation/artifacts/formrecognizer/create_model.py
+  repository_tree:
+    status: captured
+    sha: 71d3dd9ddd669d5d0c4746699b408264b3fc88ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: • Data & AI Industry Deployable Demos & Deployable PoC Accelerator
+  why_used: Azure Analytics and AI Engagement
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - PowerShell
+    - TSQL
+    - CSS
+    - Python
+    - ASL
+    frameworks_and_libraries: []
+    dependencies:
+    - DBUtils
+    - alphalens
+    - azure-ai-textanalytics
+    - azure-cognitiveservices-vision-customvision
+    - opencv-python
+    - ratelimit
+    - yahoofinancials
+    - yfinance
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Manufacturing/automation/artifacts/amlnotebooks/config.py,
+    Manufacturing/automation/artifacts/copyCV/migrate_project.py, Manufacturing/automation/artifacts/formrecognizer/create_model.py'
+  setup_and_usage:
+  - 'Getting Started: Deployable PoC Accelerators (DPoC) are packaged Industry Scenario Deployable Demos with ARM
+    templates (Containing a demo web application, Power BI reports, Synapse resources, AML Notebooks etc.) that
+    can be deployed in a customer’s subscription using the CAPE tool within a matter of few hours. Partners can
+    also deploy Deployable Demos in their own '
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Analytics-and-AI-Engagement/blob/main/README.md
+  path: README.md
+  blob_sha: b76058840a7856b3d4b295bc3c7cf1562ada332f
+  retrieved: true
+- type: manifest
+  path: Manufacturing/automation/artifacts/copyCV/requirements.txt
+  blob_sha: 8a659d345ce85e99cdfacf72b67cb4b5f73fa555
+  retrieved: true
+- type: manifest
+  path: Manufacturing/automation/artifacts/templates/requirements.txt
+  blob_sha: 4ae8fd763e2dd81ff0d0f5462794707add9074a9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 9218115
+    HTML: 1719329
+    PowerShell: 493058
+    TSQL: 87866
+    CSS: 16608
+    Python: 8860
+    ASL: 3781
+- type: Git tree
+  status: captured
+  sha: 71d3dd9ddd669d5d0c4746699b408264b3fc88ab
+  truncated: false
+- type: source_file
+  path: Manufacturing/automation/artifacts/amlnotebooks/config.py
+  blob_sha: fb360e2551d8431bca837f66a449462f8e55b047
+  retrieved: true
+- type: source_file
+  path: Manufacturing/automation/artifacts/copyCV/migrate_project.py
+  blob_sha: 5367a8d4f8cb6f6310ea1f6978b040151a8318a3
+  retrieved: true
+- type: source_file
+  path: Manufacturing/automation/artifacts/formrecognizer/create_model.py
+  blob_sha: e2bc76f914091074d0cc7119c71630e9ec1d70d1
+  retrieved: true

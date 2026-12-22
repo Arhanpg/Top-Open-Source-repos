@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T19:29:11+00:00
+- Generated: 2026-12-22T20:35:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/ubuntu/24.04/Dockerfile, src/ubuntu/26.04/Dockerfile, src/alpine/3.23/amd64/Dockerfile, src/alpine/3.23/helix/Dockerfile, src/alpine/3.24/amd64/Dockerfile, src/alpine/3.24/helix/Dockerfile
 - Sampled source files: src/azurelinux/4.0/net12.0/cross/openharmony/6.0/amd64/build-ohos.sh, src/ubuntu/22.04/helix/webassembly/amd64/setup-node-24.x.sh, src/ubuntu/24.04/helix/webassembly/amd64/setup-node-24.x.sh, src/ubuntu/26.04/helix/webassembly/amd64/setup-node-24.x.sh
 - Git tree state: captured
-- Evidence fingerprint: 2d2c3594d8ee1c7551cb55f3d5a71a56c4821d68ba175c2b98742024b7bd3e53
+- Evidence fingerprint: 45443a7931e4c3e4f2b5a4f1130bc1d82710f2d8de01ad1f97806b867767987e
 
 ## Unverified / unknown
 

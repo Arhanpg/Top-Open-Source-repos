@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:36:51+00:00'
+evidence_fingerprint: 208408cef3efbf36d8b5bb3cc57e9ff70c154f53944d81442261e1d543e6cffc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-pstn-provider
+  repository_id: 427664078
+  url: https://github.com/aws-samples/amazon-chime-sdk-pstn-provider
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-08T11:44:46Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-pstn-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 535874e06d208712f99e3654501ea88cdd002205
+  manifest_paths:
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - index.ts
+  repository_tree:
+    status: captured
+    sha: 3b5b5d1e48d17aa503210b98d5c8da226cf25c5e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This approach has been deprecated by a much more elegant and proper approach: a proper CDK construct
+    for Amazon Chime SDK resources.. Instead of this template, use a standard CDK repo and just ''yarn add cdk-chime-resources''
+    (or pip install cdk-chime-resources).'
+  why_used: 'This approach has been deprecated by a much more elegant and proper approach: a proper CDK construct
+    for Amazon Chime SDK resources.. Instead of this template, use a standard CDK repo and just ''yarn add cdk-chime-resources''
+    (or pip install cdk-chime-resources).'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-chime'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/types'
+    - '@types/aws-lambda'
+    - '@types/node'
+    - aws-sdk
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.ts'
+  setup_and_usage:
+  - 'Usage: Clone this repo parallel to the your Chime SDK Application folder. For example, if you were to build
+    the cannonical example'
+  - 'Usage: you would do the following:'
+  - 'Usage: git clone git@github.com:aws-samples/amazon-chime-sdk-pstn-cdk.git'
+  - 'Usage: git clone git@github.com:aws-samples/amazon-chime-sdk-pstn-provider.git'
+  - 'Usage: You should have a folder structure that looks something like this:'
+  - 'Usage: ├── amazon-chime-sdk-pstn-cdk'
+  - 'Usage: └── amazon-chime-sdk-pstn-provider'
+  - 'Usage: You do not need to edit ANYTHING in the CRP folder in order to use it. You just need to have it present.
+    All configuration and interaction with the CRP will be through'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-pstn-provider/blob/main/README.md
+  path: README.md
+  blob_sha: 535874e06d208712f99e3654501ea88cdd002205
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 862867c13631a4aeb671d562bc71736dcd34786b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5574d364175e097b5d4d8629514ef4d8a64eb5d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 27938
+    Makefile: 237
+- type: Git tree
+  status: captured
+  sha: 3b5b5d1e48d17aa503210b98d5c8da226cf25c5e
+  truncated: false
+- type: source_file
+  path: index.ts
+  blob_sha: 78cace9e046153be3e6296f9a96733d805df15f9
+  retrieved: true

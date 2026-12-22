@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:44:47+00:00'
+evidence_fingerprint: c51f4b332dfec7c3da770e3e581775fe51ea07e9e5d354097c2d9eaf278ab9e9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-visual-media-applications
+  repository_id: 918242955
+  url: https://github.com/aws-samples/amazon-chime-sdk-visual-media-applications
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-15T14:59:55Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-visual-media-applications/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8ae550cad83d560de4162cf3038714cc23595e8b
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/media-app-blog1-stack.ts
+  - src/lambda_place_chime_outbound_call/lambda_function.py
+  - src/lambda_process_pstn_audio_service_calls/lambda_function.py
+  - bin/media-app-blog1.ts
+  repository_tree:
+    status: captured
+    sha: 79c4c6fc9a702b4033dbb63b70be46255d58f7a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution demonstrates how combining AWS Step Functions and Amazon Chime SDK PSTN audio service streamlines
+    the development of reliable telephony applications through visual workflow design and managed error handling.
+    We provided a sample telephony application implementing six core business phone features, showcasing how the
+    solution effectively manages multiple conditional paths and edge cases like disconnections and invalid inputs.
+    The serverless architecture created enables seamless integration between the two services through JSON-based
+    communication, while providing automatic scaling and pay-per-use pricing. Together, these components create
+    a robust foundation for building sophisticated telephony applications that reduce maintenance costs and enhance
+    reliability.
+  why_used: This solution demonstrates how combining AWS Step Functions and Amazon Chime SDK PSTN audio service
+    streamlines the development of reliable telephony applications through visual workflow design and managed error
+    handling. We provided a sample telephony application implementing six core business phone features, showcasing
+    how the solution effectively manages multiple conditional paths and edge cases like disconnections and invalid
+    inputs. The serverless architecture created enables seamless integration between the two services through JSON-based
+    communication, while providing automatic scaling and pay-per-use pricing. Together, these components create
+    a robust foundation for building sophisticated telephony applications that reduce maintenance costs and enhance
+    reliability.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-amazon-chime-resources
+    - cdk-nag
+    - constructs
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/media-app-blog1-stack.ts,
+    src/lambda_place_chime_outbound_call/lambda_function.py, src/lambda_process_pstn_audio_service_calls/lambda_function.py,
+    bin/media-app-blog1.ts'
+  setup_and_usage:
+  - 'Getting Started: 1. **Clone the repository**'
+  - 'Getting Started: git clone https://github.com/aws-samples/amazon-chime-sdk-visual-media-applications'
+  - 'Getting Started: cd amazon-chime-sdk-visual-media-applications'
+  - 'Getting Started: 2. **Bootstrap the stack**'
+  limitations:
+  - 'Security: - Lambda functions run with least-privilege permissions'
+  - 'Security: - All resources use AWS IAM for access control'
+  - 'Security: - Communication between services occurs through secure AWS channels'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-visual-media-applications/blob/main/README.md
+  path: README.md
+  blob_sha: 8ae550cad83d560de4162cf3038714cc23595e8b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4603f9fca1be690e625ab1a62235ee8887e0354c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8944
+    TypeScript: 7938
+    JavaScript: 610
+- type: Git tree
+  status: captured
+  sha: 79c4c6fc9a702b4033dbb63b70be46255d58f7a3
+  truncated: false
+- type: source_file
+  path: lib/media-app-blog1-stack.ts
+  blob_sha: eb581e345f392968fd013d2883c209b5d904c7c1
+  retrieved: true
+- type: source_file
+  path: src/lambda_place_chime_outbound_call/lambda_function.py
+  blob_sha: f5bf75453beaa23e1060c63209a3f12040e895c7
+  retrieved: true
+- type: source_file
+  path: src/lambda_process_pstn_audio_service_calls/lambda_function.py
+  blob_sha: 7ee3c9bd23d95c6d4ec477f042f857be9929e982
+  retrieved: true
+- type: source_file
+  path: bin/media-app-blog1.ts
+  blob_sha: 301de2e8ade8304a44cd6d8a246ffc74ab0eda53
+  retrieved: true

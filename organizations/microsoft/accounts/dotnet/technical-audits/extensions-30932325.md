@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:55:18+00:00
+- Generated: 2026-12-22T20:53:20+00:00
 
 ## Project purpose
 
@@ -68,7 +68,7 @@ No setup information established.
 - Manifests: src/ProjectTemplates/Microsoft.Extensions.AI.Templates/package.json, src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/package.json, src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/package.json
 - Sampled source files: src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Common/index.ts, src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/Core/index.ts, src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/src/azure-devops-extension-api/index.ts, src/Libraries/Microsoft.Extensions.AI.Evaluation.Reporting/TypeScript/azure-devops-report/tasks/PublishAIEvaluationReport/index.js
 - Git tree state: captured
-- Evidence fingerprint: c75a86b69687aad6cf09dd9581d4c5d1c6d86158d7c1941e5a470378ebb59dcc
+- Evidence fingerprint: a19d83879bc2c7c96ab83ce702f27ca4803a8bc97e5bcf14dd5548cc3e6713e5
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-17T23:54:14+00:00
+- Generated: 2026-12-22T20:30:19+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pyproject.toml, e2e-fixtures/package.json, packages/aws-durable-execution-conformance-tests-otel/pyproject.toml, packages/aws-durable-execution-conformance-tests-telemetry/pyproject.toml, packages/aws-durable-execution-conformance-tests/pyproject.toml
 - Sampled source files: packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/app.py, packages/aws-durable-execution-conformance-tests/src/aws_durable_execution_conformance_tests/lmi/app.py, packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__about__.py, packages/aws-durable-execution-conformance-tests-otel/src/aws_durable_execution_conformance_tests_otel/__init__.py
 - Git tree state: captured
-- Evidence fingerprint: 19e432c76e5d4c04770d543eeac60c1683f2edf6c729e9ad2e0cdec6f012d976
+- Evidence fingerprint: 9c749ba1d912d680e6d301885371b1176765c05377cd1b6673221b4175714d98
 
 ## Unverified / unknown
 

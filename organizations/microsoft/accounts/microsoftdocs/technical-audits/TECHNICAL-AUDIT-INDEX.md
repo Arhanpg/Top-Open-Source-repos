@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-22T09:41:39+00:00
+Updated: 2026-12-22T20:56:31+00:00
 
 ## Status counts
 
-- evidence_only: 309
+- evidence_only: 322
 - insufficient_evidence: 10
 
 ## Repository dossiers
@@ -239,6 +239,19 @@ Updated: 2026-12-22T09:41:39+00:00
 | mslearn-build-ai-web-app-with-python-and-flask-234657647 | evidence_only | [mslearn-build-ai-web-app-with-python-and-flask-234657647.md](mslearn-build-ai-web-app-with-python-and-flask-234657647.md) | [mslearn-build-ai-web-app-with-python-and-flask-234657647.yaml](mslearn-build-ai-web-app-with-python-and-flask-234657647.yaml) |
 | mslearn-build-an-ai-powered-workplace-helper-app-730958863 | evidence_only | [mslearn-build-an-ai-powered-workplace-helper-app-730958863.md](mslearn-build-an-ai-powered-workplace-helper-app-730958863.md) | [mslearn-build-an-ai-powered-workplace-helper-app-730958863.yaml](mslearn-build-an-ai-powered-workplace-helper-app-730958863.yaml) |
 | mslearn-build-api-azure-functions-237487402 | evidence_only | [mslearn-build-api-azure-functions-237487402.md](mslearn-build-api-azure-functions-237487402.md) | [mslearn-build-api-azure-functions-237487402.yaml](mslearn-build-api-azure-functions-237487402.yaml) |
+| mslearn-build-app-solution-227804420 | evidence_only | [mslearn-build-app-solution-227804420.md](mslearn-build-app-solution-227804420.md) | [mslearn-build-app-solution-227804420.yaml](mslearn-build-app-solution-227804420.yaml) |
+| mslearn-build-azure-vm-templates-161226959 | evidence_only | [mslearn-build-azure-vm-templates-161226959.md](mslearn-build-azure-vm-templates-161226959.md) | [mslearn-build-azure-vm-templates-161226959.yaml](mslearn-build-azure-vm-templates-161226959.yaml) |
+| mslearn-build-chat-bot-with-azure-bot-service-149029319 | evidence_only | [mslearn-build-chat-bot-with-azure-bot-service-149029319.md](mslearn-build-chat-bot-with-azure-bot-service-149029319.md) | [mslearn-build-chat-bot-with-azure-bot-service-149029319.yaml](mslearn-build-chat-bot-with-azure-bot-service-149029319.yaml) |
+| mslearn-build-interactive-components-blazor-424736026 | evidence_only | [mslearn-build-interactive-components-blazor-424736026.md](mslearn-build-interactive-components-blazor-424736026.md) | [mslearn-build-interactive-components-blazor-424736026.yaml](mslearn-build-interactive-components-blazor-424736026.yaml) |
+| mslearn-build-ml-model-with-azure-stream-analytics-183660360 | evidence_only | [mslearn-build-ml-model-with-azure-stream-analytics-183660360.md](mslearn-build-ml-model-with-azure-stream-analytics-183660360.md) | [mslearn-build-ml-model-with-azure-stream-analytics-183660360.yaml](mslearn-build-ml-model-with-azure-stream-analytics-183660360.yaml) |
+| mslearn-build-node-cosmos-app-vscode-214952590 | evidence_only | [mslearn-build-node-cosmos-app-vscode-214952590.md](mslearn-build-node-cosmos-app-vscode-214952590.md) | [mslearn-build-node-cosmos-app-vscode-214952590.yaml](mslearn-build-node-cosmos-app-vscode-214952590.yaml) |
+| mslearn-build-pwa-and-push-new-models-ad-hoc-243604054 | evidence_only | [mslearn-build-pwa-and-push-new-models-ad-hoc-243604054.md](mslearn-build-pwa-and-push-new-models-ad-hoc-243604054.md) | [mslearn-build-pwa-and-push-new-models-ad-hoc-243604054.yaml](mslearn-build-pwa-and-push-new-models-ad-hoc-243604054.yaml) |
+| mslearn-business-continuity-474882256 | evidence_only | [mslearn-business-continuity-474882256.md](mslearn-business-continuity-474882256.md) | [mslearn-business-continuity-474882256.yaml](mslearn-business-continuity-474882256.yaml) |
+| mslearn-capture-application-logs-app-service-176582629 | evidence_only | [mslearn-capture-application-logs-app-service-176582629.md](mslearn-capture-application-logs-app-service-176582629.md) | [mslearn-capture-application-logs-app-service-176582629.yaml](mslearn-capture-application-logs-app-service-176582629.yaml) |
+| mslearn-challenge-project-create-mini-game-with-copilot-706884460 | evidence_only | [mslearn-challenge-project-create-mini-game-with-copilot-706884460.md](mslearn-challenge-project-create-mini-game-with-copilot-706884460.md) | [mslearn-challenge-project-create-mini-game-with-copilot-706884460.yaml](mslearn-challenge-project-create-mini-game-with-copilot-706884460.yaml) |
+| mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810 | evidence_only | [mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.md](mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.md) | [mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.yaml](mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.yaml) |
+| mslearn-choose-compute-provisioning-225654395 | evidence_only | [mslearn-choose-compute-provisioning-225654395.md](mslearn-choose-compute-provisioning-225654395.md) | [mslearn-choose-compute-provisioning-225654395.yaml](mslearn-choose-compute-provisioning-225654395.yaml) |
+| mslearn-classify-images-with-the-custom-vision-service-149640507 | evidence_only | [mslearn-classify-images-with-the-custom-vision-service-149640507.md](mslearn-classify-images-with-the-custom-vision-service-149640507.md) | [mslearn-classify-images-with-the-custom-vision-service-149640507.yaml](mslearn-classify-images-with-the-custom-vision-service-149640507.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |

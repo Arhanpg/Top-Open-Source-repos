@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:42:08+00:00'
+evidence_fingerprint: 4c095369d5eadf235e69b63c57bd568cc74286d95e0c3493bdfa90ee0710a58e
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/tlbs-map-vue
+  repository_id: 827093431
+  url: https://github.com/Tencent/tlbs-map-vue
+  description: 基于腾讯位置服务 JavaScript API 封装的 Vue 版地图组件库
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-25T07:42:41Z'
+  stars: 143
+  readme_url: https://github.com/Tencent/tlbs-map-vue/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8f9707b2245633887896c4782086732046ca73cd
+  manifest_paths:
+  - package.json
+  - vue2-playground/package.json
+  - vue2.7-playground/package.json
+  - vue3-playground/package.json
+  source_files_inspected:
+  - src/config/index.ts
+  - src/index.ts
+  - src/utils/index.ts
+  - src/arc.ts
+  repository_tree:
+    status: captured
+    sha: ec3d49b655c49ea21fee39b430aa5bc944b8bb6b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 基于 腾讯位置服务 JavaScript API 封装的 Vue 版地图组件库。
+  why_used: 基于腾讯位置服务 JavaScript API 封装的 Vue 版地图组件库
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitejs/plugin-vue'
+    - '@vitejs/plugin-vue2'
+    - '@vue/composition-api'
+    - '@vue/eslint-config-typescript'
+    - commitizen
+    - cz-conventional-changelog
+    - eslint
+    - eslint-config-tencent
+    - eslint-plugin-html
+    - eslint-plugin-vue
+    - fs-extra
+    - husky
+    - inquirer
+    - lint-staged
+    - lodash
+    - rimraf
+    - standard-version
+    - tmap-gl-types
+    - typescript
+    - vite
+    - vite-plugin-dts
+    - vite-plugin-vue2
+    - vitepress
+    - vitest
+    - vue
+    - vue-demi
+    - vue-template-compiler
+    - vue2
+    - vue2.7
+    - vue3
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/config/index.ts,
+    src/index.ts, src/utils/index.ts, src/arc.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/tlbs-map-vue/blob/master/README.md
+  path: README.md
+  blob_sha: 8f9707b2245633887896c4782086732046ca73cd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 565f00b63c2f170b3fd948f9a94fda454765a023
+  retrieved: true
+- type: manifest
+  path: vue2-playground/package.json
+  blob_sha: a5f896d1de4cde8265c28ffa7afb64508c33ee1c
+  retrieved: true
+- type: manifest
+  path: vue2.7-playground/package.json
+  blob_sha: a9a04af1df3a7fae42b64e61de72a768283696e2
+  retrieved: true
+- type: manifest
+  path: vue3-playground/package.json
+  blob_sha: 499943b79754301d728d834fdebcbc510d2da6dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 53859
+    JavaScript: 9733
+    HTML: 1822
+    Shell: 158
+- type: Git tree
+  status: captured
+  sha: ec3d49b655c49ea21fee39b430aa5bc944b8bb6b
+  truncated: false
+- type: source_file
+  path: src/config/index.ts
+  blob_sha: 2da85bc16c1a6369dc334e5efe7eebb70fe42284
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 83234d4145ce22f3c469a89069286084122caed7
+  retrieved: true
+- type: source_file
+  path: src/utils/index.ts
+  blob_sha: 3f01fff3ef936899d65b6ddd7e381c043dec03f7
+  retrieved: true
+- type: source_file
+  path: src/arc.ts
+  blob_sha: 1a9d1b3ef6ccc60d0a617d075f9f45963045f100
+  retrieved: true

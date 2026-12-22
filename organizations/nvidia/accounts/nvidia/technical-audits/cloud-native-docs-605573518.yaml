@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:43:44+00:00'
+evidence_fingerprint: c142665e9158005d05cc6a16124e7ebf43e3fd99898776115867933e58e71827
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cloud-native-docs
+  repository_id: 605573518
+  url: https://github.com/NVIDIA/cloud-native-docs
+  description: Documentation repository for NVIDIA Cloud Native Technologies
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T00:48:17Z'
+  stars: 43
+  readme_url: https://github.com/NVIDIA/cloud-native-docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d7a8b92d46c714a9f4c9b382c5db0dfe0c4ad9d2
+  manifest_paths:
+  - Makefile
+  - docker/Dockerfile
+  source_files_inspected:
+  - scripts/create_archive.sh
+  - tools/packman/bootstrap/install_package.py
+  - tools/packman/packmanconf.py
+  - tools/packman/python.sh
+  repository_tree:
+    status: captured
+    sha: 3e8c92594fd1ff465197fcf654571cf197c27d2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the documentation repository for software under the NVIDIA Cloud Native Technologies umbrella.
+    The tools allow users to build and run GPU accelerated containers with popular container runtimes such as Docker
+    and orchestration platforms such as Kubernetes.
+  why_used: Documentation repository for NVIDIA Cloud Native Technologies
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Batchfile
+    - Python
+    - Shell
+    - Dockerfile
+    - HTML
+    - CSS
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/create_archive.sh,
+    tools/packman/bootstrap/install_package.py, tools/packman/packmanconf.py, tools/packman/python.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cloud-native-docs/blob/main/README.md
+  path: README.md
+  blob_sha: d7a8b92d46c714a9f4c9b382c5db0dfe0c4ad9d2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: e4054d179ae4473725edd3bd104262ae550ea705
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 22110
+    Batchfile: 12902
+    Python: 10675
+    Shell: 7642
+    Dockerfile: 1032
+    HTML: 991
+    CSS: 692
+    Makefile: 634
+- type: Git tree
+  status: captured
+  sha: 3e8c92594fd1ff465197fcf654571cf197c27d2f
+  truncated: false
+- type: source_file
+  path: scripts/create_archive.sh
+  blob_sha: 7cc07abed9d0f7b133f35b3d59d8a2620f1dd061
+  retrieved: true
+- type: source_file
+  path: tools/packman/bootstrap/install_package.py
+  blob_sha: d62252d6cba362760b1a213a046794a5f6182b3b
+  retrieved: true
+- type: source_file
+  path: tools/packman/packmanconf.py
+  blob_sha: c4221bca7c5fbaa45c2877b68954563c201604e7
+  retrieved: true
+- type: source_file
+  path: tools/packman/python.sh
+  blob_sha: 74328bf0d48aee48e483018ce2837b9792e4015f
+  retrieved: true

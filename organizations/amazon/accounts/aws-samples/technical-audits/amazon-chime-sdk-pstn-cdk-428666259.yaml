@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:32:35+00:00'
+evidence_fingerprint: c23333cb179ef0e5f9ead047ad38d0322206a5d5e142a42f22507122c3b42a05
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sdk-pstn-cdk
+  repository_id: 428666259
+  url: https://github.com/aws-samples/amazon-chime-sdk-pstn-cdk
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-10T18:40:17Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-chime-sdk-pstn-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3defaa8c20504d886a75b85574dda6012f8e953c
+  manifest_paths:
+  - Makefile
+  - package.json
+  - src/Makefile
+  - src/layer/nodejs/package.json
+  source_files_inspected:
+  - src/index.js
+  - lib/chime_sdk_pstn_cdk-stack.ts
+  - bin/chime_sdk_pstn_cdk.js
+  - bin/chime_sdk_pstn_cdk.ts
+  repository_tree:
+    status: captured
+    sha: 2c67c20b26577ae6b7401e0b0dc6ec6f0ce7566b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This approach has been deprecated by a much more elegant and proper approach: a proper CDK construct
+    for Amazon Chime SDK resources.. Instead of this template, use a standard CDK repo and just ''yarn add cdk-chime-resources''
+    (or pip install cdk-chime-resources).'
+  why_used: 'This approach has been deprecated by a much more elegant and proper approach: a proper CDK construct
+    for Amazon Chime SDK resources.. Instead of this template, use a standard CDK repo and just ''yarn add cdk-chime-resources''
+    (or pip install cdk-chime-resources).'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-appsync'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-lambda-nodejs'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-s3-deployment'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/core'
+    - '@aws-cdk/custom-resources'
+    - '@aws-sdk/client-chime'
+    - '@aws-sdk/types'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-lambda
+    - aws-sdk
+    - esbuild
+    - jest
+    - jq
+    - path
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, lib/chime_sdk_pstn_cdk-stack.ts,
+    bin/chime_sdk_pstn_cdk.js, bin/chime_sdk_pstn_cdk.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sdk-pstn-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 3defaa8c20504d886a75b85574dda6012f8e953c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 40a50c22f2923af92f8f884f74b25c8000e29a28
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f9fba4f212a5d2d3a184150b61f4f473f3fc77ac
+  retrieved: true
+- type: manifest
+  path: src/Makefile
+  blob_sha: 3f2598f6c61aacedee592e0951ba4d2445a8c1d0
+  retrieved: true
+- type: manifest
+  path: src/layer/nodejs/package.json
+  blob_sha: 5593820418744738990844116a1a373cd41d619f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11127
+    JavaScript: 10564
+    Makefile: 2516
+    Shell: 13
+- type: Git tree
+  status: captured
+  sha: 2c67c20b26577ae6b7401e0b0dc6ec6f0ce7566b
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: a3db4acc3d6d5a1864f0f680dca667a2d44311ab
+  retrieved: true
+- type: source_file
+  path: lib/chime_sdk_pstn_cdk-stack.ts
+  blob_sha: 379ecc6cd4340ae84c0c13c56c83d868d0028d73
+  retrieved: true
+- type: source_file
+  path: bin/chime_sdk_pstn_cdk.js
+  blob_sha: c879795cddeabe3ea1604e3cef9ced3f43edccbc
+  retrieved: true
+- type: source_file
+  path: bin/chime_sdk_pstn_cdk.ts
+  blob_sha: bcfe869a963bc61963db7ac50f6406c6d1982fba
+  retrieved: true

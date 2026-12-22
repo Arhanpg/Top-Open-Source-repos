@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-22T20:38:55+00:00'
+evidence_fingerprint: f7c5a26d190c63c941335f3cbe28dc0240ccc64e77f8fe38c809e70f27cbfb0a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-config-engine-for-compliance-as-code
+  repository_id: 111024876
+  url: https://github.com/awslabs/aws-config-engine-for-compliance-as-code
+  description: Manage AWS Config Rules at scale in AWS multi-account and/or multi-region environment; with fully
+    configurable deployment (RuleSets) and analytics.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-12T20:31:58Z'
+  stars: 268
+  readme_url: https://github.com/awslabs/aws-config-engine-for-compliance-as-code/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 496bf7debe7f627cfbabef45632a42525028a40f
+  manifest_paths: []
+  source_files_inspected:
+  - rules/COMPLIANCE_RULESET_LATEST_INSTALLED/COMPLIANCE_RULESET_LATEST_INSTALLED.py
+  - rules/COMPLIANCE_RULESET_LATEST_INSTALLED/COMPLIANCE_RULESET_LATEST_INSTALLED_test.py
+  - rules/EBS_ENCRYPTED_VOLUMES_V2/EBS_ENCRYPTED_VOLUMES_V2.py
+  - rules/EBS_ENCRYPTED_VOLUMES_V2/EBS_ENCRYPTED_VOLUMES_V2_test.py
+  repository_tree:
+    status: captured
+    sha: 885a37a761ec9a6f7b6794e17f1c626c2b0c04e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This project is not maintained any more: please reachout to rdk-maintainers@amazon.com for any questions.**
+    **Please checkout branch Version2 for latest features which support a more complicated use cases and this version
+    will remain as a minimum vialbe product**'
+  why_used: Manage AWS Config Rules at scale in AWS multi-account and/or multi-region environment; with fully configurable
+    deployment (RuleSets) and analytics.
+  core_features:
+  - name: Analyze current situation and trends from the compliance account as all data are pushed in a Datalake.
+    description: Analyze current situation and trends from the compliance account as all data are pushed in a Datalake.
+    evidence:
+    - README.md#Key Features
+  - name: Use your favorite analytics tool (Amazon QuickSight, Tableau, Splunk, etc.) as the data is formatted to
+      be directly consumable.
+    description: Use your favorite analytics tool (Amazon QuickSight, Tableau, Splunk, etc.) as the data is formatted
+      to be directly consumable.
+    evidence:
+    - README.md#Key Features
+  - name: Classify your AWS accounts to deploy only relevant Config Rules depending of your classification (e.g.
+      application type, resilience, stage, sensitvity, etc.).
+    description: Classify your AWS accounts to deploy only relevant Config Rules depending of your classification
+      (e.g. application type, resilience, stage, sensitvity, etc.).
+    evidence:
+    - README.md#Key Features
+  - name: Ensure that the deployed Rules in each Account are always up-to-date.
+    description: Ensure that the deployed Rules in each Account are always up-to-date.
+    evidence:
+    - README.md#Key Features
+  - name: Store all historical data of all the changes by storing the compliance record in a centralized and durable
+      Amazon S3 bucket.
+    description: Store all historical data of all the changes by storing the compliance record in a centralized
+      and durable Amazon S3 bucket.
+    evidence:
+    - README.md#Key Features
+  - name: 'Deploy easily in 100s of accounts: by having a 1-step process for any new application account via AWS
+      CloudFormation.'
+    description: 'Deploy easily in 100s of accounts: by having a 1-step process for any new application account
+      via AWS CloudFormation.'
+    evidence:
+    - README.md#Key Features
+  - name: 'Protect the code base: by centralizing the code base of all the compliance-as-code rules in a dedicated
+      "Compliance Account".'
+    description: 'Protect the code base: by centralizing the code base of all the compliance-as-code rules in a
+      dedicated "Compliance Account".'
+    evidence:
+    - README.md#Key Features
+  - name: Make use of the AWS Config Rules Dashboard to display the details of compliance status of your AWS resources
+      by setting up Config Aggregator.
+    description: Make use of the AWS Config Rules Dashboard to display the details of compliance status of your
+      AWS resources by setting up Config Aggregator.
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rules/COMPLIANCE_RULESET_LATEST_INSTALLED/COMPLIANCE_RULESET_LATEST_INSTALLED.py,
+    rules/COMPLIANCE_RULESET_LATEST_INSTALLED/COMPLIANCE_RULESET_LATEST_INSTALLED_test.py, rules/EBS_ENCRYPTED_VOLUMES_V2/EBS_ENCRYPTED_VOLUMES_V2.py,
+    rules/EBS_ENCRYPTED_VOLUMES_V2/EBS_ENCRYPTED_VOLUMES_V2_test.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-config-engine-for-compliance-as-code/blob/master/README.md
+  path: README.md
+  blob_sha: 496bf7debe7f627cfbabef45632a42525028a40f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 238700
+    Shell: 2845
+- type: Git tree
+  status: captured
+  sha: 885a37a761ec9a6f7b6794e17f1c626c2b0c04e3
+  truncated: false
+- type: source_file
+  path: rules/COMPLIANCE_RULESET_LATEST_INSTALLED/COMPLIANCE_RULESET_LATEST_INSTALLED.py
+  blob_sha: 8faf9c86a2798a2bef4cbb20c5471a54a5036956
+  retrieved: true
+- type: source_file
+  path: rules/COMPLIANCE_RULESET_LATEST_INSTALLED/COMPLIANCE_RULESET_LATEST_INSTALLED_test.py
+  blob_sha: b96d06122e968f64db58e1ab3ea4af840ba430eb
+  retrieved: true
+- type: source_file
+  path: rules/EBS_ENCRYPTED_VOLUMES_V2/EBS_ENCRYPTED_VOLUMES_V2.py
+  blob_sha: bb6152c97520809685f1bb986899a285b6ec3d47
+  retrieved: true
+- type: source_file
+  path: rules/EBS_ENCRYPTED_VOLUMES_V2/EBS_ENCRYPTED_VOLUMES_V2_test.py
+  blob_sha: 894ba64cc3148158fcfc667ae54e65be66f85d3e
+  retrieved: true
