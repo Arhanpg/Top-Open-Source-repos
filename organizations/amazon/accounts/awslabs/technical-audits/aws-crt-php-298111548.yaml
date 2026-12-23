@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:11:47+00:00'
+evidence_fingerprint: 31363c7a60b7de23c0329af6749cc696c6905c69c838783790d61f57abbef893
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-php
+  repository_id: 298111548
+  url: https://github.com/awslabs/aws-crt-php
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T17:53:14Z'
+  stars: 427
+  readme_url: https://github.com/awslabs/aws-crt-php/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6cb323dbf6250278cc48af7ac338edb91648b38f
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - src/AWS/CRT/Auth/AwsCredentials.php
+  - src/AWS/CRT/Auth/CredentialsProvider.php
+  - src/AWS/CRT/Auth/Signable.php
+  - src/AWS/CRT/Auth/SignatureType.php
+  repository_tree:
+    status: captured
+    sha: 7898b2c86c150b1f765080e621450a8c78369ac7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The package has two different package published to composer and PECL.
+  why_used: The package has two different package published to composer and PECL.
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    - C
+    - Python
+    - Makefile
+    - M4
+    - JavaScript
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - phpunit/phpunit
+    - yoast/phpunit-polyfills
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AWS/CRT/Auth/AwsCredentials.php,
+    src/AWS/CRT/Auth/CredentialsProvider.php, src/AWS/CRT/Auth/Signable.php, src/AWS/CRT/Auth/SignatureType.php'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-php/blob/main/README.md
+  path: README.md
+  blob_sha: 6cb323dbf6250278cc48af7ac338edb91648b38f
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: 3a3bab714cd4ab96cfe552c941c2393911617781
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 129979
+    C: 66683
+    Python: 9556
+    Makefile: 3089
+    M4: 1196
+    JavaScript: 668
+    Batchfile: 598
+    Shell: 434
+- type: Git tree
+  status: captured
+  sha: 7898b2c86c150b1f765080e621450a8c78369ac7
+  truncated: false
+- type: source_file
+  path: src/AWS/CRT/Auth/AwsCredentials.php
+  blob_sha: 6f6acee2c9fcf407a46732d149cf4bd8d2e2ed5f
+  retrieved: true
+- type: source_file
+  path: src/AWS/CRT/Auth/CredentialsProvider.php
+  blob_sha: e9d35886751832f7ab8d118e69f55d5963068ffa
+  retrieved: true
+- type: source_file
+  path: src/AWS/CRT/Auth/Signable.php
+  blob_sha: 100b56ad56f06cac04f66bcc9043402e261a57d8
+  retrieved: true
+- type: source_file
+  path: src/AWS/CRT/Auth/SignatureType.php
+  blob_sha: 3d3b99f084af56d23bc5dc27e4c3c69bce970eae
+  retrieved: true

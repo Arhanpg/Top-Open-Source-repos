@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:32:32+00:00
+- Generated: 2026-12-23T09:11:31+00:00
 
 ## Project purpose
 
@@ -63,7 +63,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, samples/browser/pub_sub_mqtt5/package.json, samples/browser/react_sample/package.json, samples/node/pub_sub_electron_node/package.json, servicetests/tests/fleet_provisioning/package.json, servicetests/tests/jobs_execution/package.json
 - Sampled source files: lib/index.ts, samples/browser/pub_sub_mqtt5/index.ts, samples/node/greengrass/basic_discovery/index.ts, samples/node/greengrass/gg_ipc/artifacts/com.amazon.RpcTest/1.0.0/index.ts
 - Git tree state: captured
-- Evidence fingerprint: fa198b664475d383eb6c46836c5cb32eaa7eb101e2f525d3ccb32c577dacf7aa
+- Evidence fingerprint: 34ea4c348f0d47268c72da55b1c83a0a276eecb3a7c2bb559bcb631eab7f6ca4
 
 ## Unverified / unknown
 

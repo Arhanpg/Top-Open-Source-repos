@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:06:19+00:00'
+evidence_fingerprint: a7c734e9cb4ccb7dcc20672b776fa3368a0a8b9dff8c6952145b8ed6ee0ba93b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Databricks-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor
+  repository_id: 553776709
+  url: https://github.com/microsoft/Azure-Databricks-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-04T16:52:30Z'
+  stars: 14
+  readme_url: https://github.com/microsoft/Azure-Databricks-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9183d2cdc879fe07bd33bf5388b605bb58d5e0b5
+  manifest_paths: []
+  source_files_inspected:
+  - config/Data_Extract.py
+  - notebooks/01_Ingestion_Raw_to_Bronze.py
+  - notebooks/02_DE_Bronze_to_Silver.py
+  - notebooks/03_ML_Feature_Engineering.py
+  repository_tree:
+    status: captured
+    sha: 7d0a1d5e184e94147868cfcc31169d55f5a38ba6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: '--- page_type: sample languages: products: ---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config/Data_Extract.py,
+    notebooks/01_Ingestion_Raw_to_Bronze.py, notebooks/02_DE_Bronze_to_Silver.py, notebooks/03_ML_Feature_Engineering.py'
+  setup_and_usage:
+  - 'Getting Started: * **Don''t have an existing Azure Databricks Workspace:** Azure Databricks is a first-party
+    Azure solution. You can easily deploy a new Azure Databricks workspace using the Azure Portal by following these
+    instructions. Once the workspace is deployed you can continue with the Setup Guide'
+  - 'Getting Started: * **Have an existing Azure Databricks Workspace:** continue to the Setup Guide.'
+  limitations:
+  - 'Azure and Analytics Platform: The directions provided for this repository assume fundamental working knowledge
+    of Azure, Azure Databricks, and Power BI.'
+  - 'Azure and Analytics Platform: For additional training and support, please see:'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Databricks-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor/blob/main/README.md
+  path: README.md
+  blob_sha: 9183d2cdc879fe07bd33bf5388b605bb58d5e0b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56764
+- type: Git tree
+  status: captured
+  sha: 7d0a1d5e184e94147868cfcc31169d55f5a38ba6
+  truncated: false
+- type: source_file
+  path: config/Data_Extract.py
+  blob_sha: 0e72173b5f91a2864a0c318dd4cd0f0e753f3910
+  retrieved: true
+- type: source_file
+  path: notebooks/01_Ingestion_Raw_to_Bronze.py
+  blob_sha: 2ef528a635f66ecc7aa0d3c087147162a49d7f03
+  retrieved: true
+- type: source_file
+  path: notebooks/02_DE_Bronze_to_Silver.py
+  blob_sha: 7c77994b156379aab5c9589ebbbec620db3509ad
+  retrieved: true
+- type: source_file
+  path: notebooks/03_ML_Feature_Engineering.py
+  blob_sha: 3530147abe44a80dcf4b7148ae5ad70aa99a466a
+  retrieved: true

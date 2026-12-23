@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:05:15+00:00'
+evidence_fingerprint: 31059b4dbe1c63e9d192096ad80a4a67bdc40c021410754cc04879a0d0ed798e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-functions-intelligentcontent-nodejs
+  repository_id: 112387828
+  url: https://github.com/GoogleCloudPlatform/cloud-functions-intelligentcontent-nodejs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-21T05:09:27Z'
+  stars: 22
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-functions-intelligentcontent-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4f302658af7d0e13ff152f160fc0cf07ffc3c01e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  repository_tree:
+    status: captured
+    sha: 4df70d25226fb997046c599395ba7221d6577cb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code is an example reference implementation for the solution on the Google Cloud solutions site.
+  why_used: This code is an example reference implementation for the solution on the Google Cloud solutions site.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/nodejs-repo-tools'
+    - '@google-cloud/pubsub'
+    - '@google-cloud/storage'
+    - '@google-cloud/video-intelligence'
+    - '@google-cloud/vision'
+    - ava
+    - lint
+    - proxyquire
+    - safe-buffer
+    - sinon
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js'
+  setup_and_usage:
+  - 'Installation: 1. Follow the detailed steps in the Processing User-generated Content Using the Cloud Video Intelligence
+    and Cloud Vision APIs tutorial to configure and deploy the code'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-functions-intelligentcontent-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: 4f302658af7d0e13ff152f160fc0cf07ffc3c01e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b8879ff860c9a2d0f114af00b78755de055d8588
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 44608
+- type: Git tree
+  status: captured
+  sha: 4df70d25226fb997046c599395ba7221d6577cb7
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 524c19cb23145b6bec6b3c9c4f479172e2ad81bf
+  retrieved: true

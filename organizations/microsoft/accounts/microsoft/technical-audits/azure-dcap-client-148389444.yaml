@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:58:19+00:00'
+evidence_fingerprint: 076e90a72c8d7947ceac8c77f516eb2c47bee6318dfef4e4f81911d4a469855b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-DCAP-Client
+  repository_id: 148389444
+  url: https://github.com/microsoft/Azure-DCAP-Client
+  description: Interfaces between SGX SDKs and the Azure Attestation SGX Certification Cache.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T09:43:22Z'
+  stars: 66
+  readme_url: https://github.com/microsoft/Azure-DCAP-Client/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 40883e19ffa8f3b6f45067d13e6b72d9be1b681c
+  manifest_paths:
+  - .jenkins/Dockerfile
+  - src/Linux/CMakeLists.txt
+  source_files_inspected:
+  - src/UnitTest/main.cpp
+  - src/dcap_provider.cpp
+  - src/dcap_provider.h
+  - src/environment.h
+  repository_tree:
+    status: captured
+    sha: 19de94f3f78c7cbc52df320567cc3b516e7a3c35
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library serves as a quoting data provider plugin for the Intel SGX Data Center Attestation Primitives
+    (DCAP). Specifically, the Intel DCAP library will search out and load provider plugins, such as the Azure DCAP
+    Client. This provider plugin is then used to fetch certain data files, such as platform certificates, TCB structures,
+    and revocation lists.
+  why_used: Interfaces between SGX SDKs and the Azure Attestation SGX Certification Cache.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Groovy
+    - PowerShell
+    - Makefile
+    - Batchfile
+    - Shell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/UnitTest/main.cpp,
+    src/dcap_provider.cpp, src/dcap_provider.h, src/environment.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-DCAP-Client/blob/master/README.md
+  path: README.md
+  blob_sha: 40883e19ffa8f3b6f45067d13e6b72d9be1b681c
+  retrieved: true
+- type: manifest
+  path: .jenkins/Dockerfile
+  blob_sha: cb424e3a28788d95aafeaeb7d80ff6dae452cadf
+  retrieved: true
+- type: manifest
+  path: src/Linux/CMakeLists.txt
+  blob_sha: 85672532e0edd4d9a247d2b9dc6bffd6d73a040e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 229025
+    C: 17655
+    Groovy: 6834
+    PowerShell: 4169
+    Makefile: 2454
+    Batchfile: 1649
+    Shell: 880
+    CMake: 793
+    Dockerfile: 392
+- type: Git tree
+  status: captured
+  sha: 19de94f3f78c7cbc52df320567cc3b516e7a3c35
+  truncated: false
+- type: source_file
+  path: src/UnitTest/main.cpp
+  blob_sha: 55ec780eaad859cea2e965eaceab02dfb80e70d7
+  retrieved: true
+- type: source_file
+  path: src/dcap_provider.cpp
+  blob_sha: f13818af73f4a8f3e3b79716976ed3c879f90501
+  retrieved: true
+- type: source_file
+  path: src/dcap_provider.h
+  blob_sha: f56279108528889eebb58481c10973ee1c0e36d6
+  retrieved: true
+- type: source_file
+  path: src/environment.h
+  blob_sha: 29097b03a6052b11d2902edb9e8fa2f35c792c06
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-22T20:56:24+00:00
+Updated: 2026-12-23T09:23:45+00:00
 
 ## Status counts
 
-- evidence_only: 215
+- evidence_only: 228
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -110,9 +110,22 @@ Updated: 2026-12-22T20:56:24+00:00
 | cloudxr-arcore-252502368 | evidence_only | [cloudxr-arcore-252502368.md](cloudxr-arcore-252502368.md) | [cloudxr-arcore-252502368.yaml](cloudxr-arcore-252502368.yaml) |
 | cloudxr-framework-898579171 | evidence_only | [cloudxr-framework-898579171.md](cloudxr-framework-898579171.md) | [cloudxr-framework-898579171.yaml](cloudxr-framework-898579171.yaml) |
 | cloudxr-js-samples-1146442579 | evidence_only | [cloudxr-js-samples-1146442579.md](cloudxr-js-samples-1146442579.md) | [cloudxr-js-samples-1146442579.yaml](cloudxr-js-samples-1146442579.yaml) |
+| cloudxr-lovr-sample-1101537174 | evidence_only | [cloudxr-lovr-sample-1101537174.md](cloudxr-lovr-sample-1101537174.md) | [cloudxr-lovr-sample-1101537174.yaml](cloudxr-lovr-sample-1101537174.yaml) |
+| cluster-readiness-engine-1322918223 | evidence_only | [cluster-readiness-engine-1322918223.md](cluster-readiness-engine-1322918223.md) | [cluster-readiness-engine-1322918223.yaml](cluster-readiness-engine-1322918223.yaml) |
+| cnmem-38669733 | evidence_only | [cnmem-38669733.md](cnmem-38669733.md) | [cnmem-38669733.yaml](cnmem-38669733.yaml) |
+| cocoapi-156288865 | evidence_only | [cocoapi-156288865.md](cocoapi-156288865.md) | [cocoapi-156288865.yaml](cocoapi-156288865.yaml) |
 | comd-cuda-14217748 | evidence_only | [comd-cuda-14217748.md](comd-cuda-14217748.md) | [comd-cuda-14217748.yaml](comd-cuda-14217748.yaml) |
+| comfy-nv-video-prep-1170602651 | evidence_only | [comfy-nv-video-prep-1170602651.md](comfy-nv-video-prep-1170602651.md) | [comfy-nv-video-prep-1170602651.yaml](comfy-nv-video-prep-1170602651.yaml) |
 | compileiq-1228891212 | evidence_only | [compileiq-1228891212.md](compileiq-1228891212.md) | [compileiq-1228891212.yaml](compileiq-1228891212.yaml) |
+| compute-eval-959472680 | evidence_only | [compute-eval-959472680.md](compute-eval-959472680.md) | [compute-eval-959472680.yaml](compute-eval-959472680.yaml) |
+| compute-sanitizer-samples-174239463 | evidence_only | [compute-sanitizer-samples-174239463.md](compute-sanitizer-samples-174239463.md) | [compute-sanitizer-samples-174239463.yaml](compute-sanitizer-samples-174239463.yaml) |
+| confidential-computing-docs-1396427906 | evidence_only | [confidential-computing-docs-1396427906.md](confidential-computing-docs-1396427906.md) | [confidential-computing-docs-1396427906.yaml](confidential-computing-docs-1396427906.yaml) |
+| container-canary-470275149 | evidence_only | [container-canary-470275149.md](container-canary-470275149.md) | [container-canary-470275149.yaml](container-canary-470275149.yaml) |
+| container-config-221778712 | evidence_only | [container-config-221778712.md](container-config-221778712.md) | [container-config-221778712.yaml](container-config-221778712.yaml) |
+| context-aware-rag-960643015 | evidence_only | [context-aware-rag-960643015.md](context-aware-rag-960643015.md) | [context-aware-rag-960643015.yaml](context-aware-rag-960643015.yaml) |
 | contrastivelosses4vrd-176369298 | evidence_only | [contrastivelosses4vrd-176369298.md](contrastivelosses4vrd-176369298.md) | [contrastivelosses4vrd-176369298.yaml](contrastivelosses4vrd-176369298.yaml) |
+| cosmos-910176789 | evidence_only | [cosmos-910176789.md](cosmos-910176789.md) | [cosmos-910176789.yaml](cosmos-910176789.yaml) |
+| cosmos-curator-991653499 | evidence_only | [cosmos-curator-991653499.md](cosmos-curator-991653499.md) | [cosmos-curator-991653499.yaml](cosmos-curator-991653499.yaml) |
 | cosmos-tokenizer-881054702 | evidence_only | [cosmos-tokenizer-881054702.md](cosmos-tokenizer-881054702.md) | [cosmos-tokenizer-881054702.yaml](cosmos-tokenizer-881054702.yaml) |
 | cuda-fortran-2ed-874417210 | evidence_only | [cuda-fortran-2ed-874417210.md](cuda-fortran-2ed-874417210.md) | [cuda-fortran-2ed-874417210.yaml](cuda-fortran-2ed-874417210.yaml) |
 | cudalibrarysamples-185834676 | manual_reviewed | [cudalibrarysamples-185834676.md](cudalibrarysamples-185834676.md) | [cudalibrarysamples-185834676.yaml](cudalibrarysamples-185834676.yaml) |

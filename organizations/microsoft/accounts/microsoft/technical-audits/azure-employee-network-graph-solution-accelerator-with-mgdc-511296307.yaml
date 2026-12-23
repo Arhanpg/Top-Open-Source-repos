@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:16:15+00:00'
+evidence_fingerprint: 012abb7c1ca866c94444cc85af02b23599bbf3fa785c1dcd7ea5592375b683e2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Employee-Network-Graph-Solution-Accelerator-with-MGDC
+  repository_id: 511296307
+  url: https://github.com/microsoft/Azure-Employee-Network-Graph-Solution-Accelerator-with-MGDC
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-31T15:03:18Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/Azure-Employee-Network-Graph-Solution-Accelerator-with-MGDC/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0f7b9a4878f54851da78bfdbc1b1a6ffa22245ef
+  manifest_paths:
+  - Code/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e373cc4c450193d6ce1cff52f62053a53f13a003
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: '--- page_type: sample languages: products: ---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-textanalytics
+    - networkx
+    - nltk
+    - spacy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: Start by deploying the required resources to Azure. The button below will deploy Azure Synapse
+    Analytics, Azure Data Lake Storage, Azure Cosmos DB, Azure Language Service, Azure Key Vault and its related
+    resources:'
+  - 'Getting Started: > * Azure Cogntive Services require to accept the terms and conditions of Responsible AI when
+    they are first provisioned in an Azure subscription. If none of the Cognitive Services were provisioned previously
+    in the Azure subscription, it is necessary to create a temporary cognitive service (for example Language Service)
+    to accept the AI license te'
+  - 'Getting Started: > * We are deploying tier 0. If you are loading more data you will need to increase the tier
+    to match your data laod needs.'
+  - 'Getting Started: [](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FAzure-Employee-Network-Graph-Solution-Accelerator-with-MGDC%2Fmain%2FDeployment%2Fdeploy.json)'
+  - 'Getting Started: * Go to the Deployment guide to set up your Azure resources for this solution.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Employee-Network-Graph-Solution-Accelerator-with-MGDC/blob/main/README.md
+  path: README.md
+  blob_sha: 0f7b9a4878f54851da78bfdbc1b1a6ffa22245ef
+  retrieved: true
+- type: manifest
+  path: Code/requirements.txt
+  blob_sha: e600e596f182331fbd1cf374858fcb66c19323ee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 99037
+- type: Git tree
+  status: captured
+  sha: e373cc4c450193d6ce1cff52f62053a53f13a003
+  truncated: false

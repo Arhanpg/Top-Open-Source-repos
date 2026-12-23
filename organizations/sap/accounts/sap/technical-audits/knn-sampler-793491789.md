@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T00:03:33+00:00
+- Generated: 2026-12-23T09:18:39+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: pyproject.toml
 - Sampled source files: main.py, src/data_preparation/data_description.py
 - Git tree state: captured
-- Evidence fingerprint: 6fa9679c5dc665914c80add68b334dda5426f46aaad09d6217e4de1b1249f1e8
+- Evidence fingerprint: d9f6697cb22f80e6e8cecd1be368804067280736280ae9c0be4763b5aad784e4
 
 ## Unverified / unknown
 

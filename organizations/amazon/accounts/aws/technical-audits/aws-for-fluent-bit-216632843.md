@@ -6,7 +6,7 @@
 - Default branch: mainline
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:48:29+00:00
+- Generated: 2026-12-23T09:03:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: go.mod, Makefile, load_tests/pyproject.toml, load_tests/requirements.txt, integ/clean_cloudwatch/Dockerfile, integ/emf_logger/Dockerfile
 - Sampled source files: integ/test_init/integ_test/app.py, load_tests/create_testing_resources/ecs/app.py, load_tests/create_testing_resources/eks/app.py, load_tests/create_testing_resources/kinesis_s3_firehose/app.py
 - Git tree state: captured
-- Evidence fingerprint: b037e6f2d0ae5658aa9bfe1711658fe1b1545c00e37f41d3fd9953c1cc1475a3
+- Evidence fingerprint: ab7cd6d9daa47cf8390f2afa74e6c09f27b3195dbc3b33ec10a73a8e2f749743
 
 ## Unverified / unknown
 

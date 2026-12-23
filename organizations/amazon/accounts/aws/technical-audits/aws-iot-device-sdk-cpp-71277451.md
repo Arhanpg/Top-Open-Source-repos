@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:21:18+00:00
+- Generated: 2026-12-23T09:07:31+00:00
 
 ## Project purpose
 
@@ -64,7 +64,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: CMakeLists.txt, cli/CMakeLists.txt, samples/Discovery/CMakeLists.txt, samples/Jobs/CMakeLists.txt, samples/JobsAgent/CMakeLists.txt, samples/PubSub/CMakeLists.txt
 - Sampled source files: src/Action.cpp, src/ClientCore.cpp, src/ClientCoreState.cpp, src/discovery/Discovery.cpp
 - Git tree state: captured
-- Evidence fingerprint: 3c43734279dfff2bc344d14063496a8ea512f854f0a52bee7c944413c9176250
+- Evidence fingerprint: c86be6c9c0952b173e3f9744f7184fa475534abfbec3a59796879d9e18d4f460
 
 ## Unverified / unknown
 

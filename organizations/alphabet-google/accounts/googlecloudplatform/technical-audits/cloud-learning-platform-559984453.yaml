@@ -1,0 +1,204 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:19:12+00:00'
+evidence_fingerprint: a3341d88563505b59b3bc5f3b67243952f8b4f8eb6f5415ade51146563784e67
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-learning-platform
+  repository_id: 559984453
+  url: https://github.com/GoogleCloudPlatform/cloud-learning-platform
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-22T12:12:20Z'
+  stars: 43
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-learning-platform/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0403906d6e6d257fbf8dfbd3a2e3ba87645d8fbf
+  manifest_paths:
+  - common/Dockerfile
+  - common/requirements.txt
+  - common_ml/Dockerfile
+  - common_ml/requirements.txt
+  - e2e/requirements.txt
+  - e2e/setup.py
+  source_files_inspected:
+  - documentation/api_docs/src/components/HomepageFeatures/index.js
+  - experimental/youtube-classroom-mooc/edu-analytics-be/web/app/routers/index.js
+  - experimental/youtube-classroom-mooc/edu-analytics-ui/src/store/index.ts
+  - microservices/assessment_service/src/main.py
+  repository_tree:
+    status: captured
+    sha: 135bf875010d7dc00308d800e4e8adcb647ce0e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: numbering=true autoSave=true /vscode-markdown-toc-config -->
+  why_used: numbering=true autoSave=true /vscode-markdown-toc-config -->
+  core_features:
+  - name: '**Credential Pathway Service** - Offer pathways from existing credentials to higher-level credentials
+      that can be achieved in a given order in a given number of'
+    description: '**Credential Pathway Service** - Offer pathways from existing credentials to higher-level credentials
+      that can be achieved in a given order in a given number of steps'
+    evidence:
+    - README.md#1.4. Services Highlights
+  - name: '**Student Mastery Model** service using Deep Knowledge tracing or Item Repsonse Theory - Offer a variety
+      of methods of establishing student mastery of specific '
+    description: '**Student Mastery Model** service using Deep Knowledge tracing or Item Repsonse Theory - Offer
+      a variety of methods of establishing student mastery of specific skills'
+    evidence:
+    - README.md#1.4. Services Highlights
+  - name: '**Learning Record Store** - Takes data from any number of sources to track student progress for nudging
+      / research / reporting purposes'
+    description: '**Learning Record Store** - Takes data from any number of sources to track student progress for
+      nudging / research / reporting purposes'
+    evidence:
+    - README.md#1.4. Services Highlights
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Gherkin
+    - TypeScript
+    - HCL
+    - JavaScript
+    - Shell
+    - SCSS
+    - Dockerfile
+    - Julia
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - PyJWT
+    - absl-py
+    - behave
+    - editdistance
+    - fastapi
+    - firebase_admin
+    - fireo
+    - gcsfs
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - google-auth-oauthlib
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-logging
+    - google-cloud-pubsub
+    - google-cloud-secret-manager
+    - google-crc32c
+    - inflect
+    - jsonschema
+    - keybert
+    - kubernetes
+    - mock
+    - nltk
+    - oauth2client
+    - protobuf
+    - pylint
+    - pytest
+    - pytest-cov
+    - pytest-custom_exit_code
+    - pytest-mock
+    - pytz
+    - pyyaml
+    - redis
+    - regex
+    - requests
+    - retrying
+    - scikit-learn
+    - sentence-transformers
+    - ttl-cache
+    - unidecode
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: documentation/api_docs/src/components/HomepageFeatures/index.js,
+    experimental/youtube-classroom-mooc/edu-analytics-be/web/app/routers/index.js, experimental/youtube-classroom-mooc/edu-analytics-ui/src/store/index.ts,
+    microservices/assessment_service/src/main.py'
+  setup_and_usage:
+  - 'Installation: Please see docs/INSTALLATION.md for the full installation steps.'
+  limitations:
+  - 'Cloud Learning Platform: * 1.1. What is Cloud Learning Platform (“CLP”)'
+  - 'Cloud Learning Platform: * 1.3. High-level Architecture Overview'
+  - 'Cloud Learning Platform: * 1.4. Services Highlights'
+  - 'Cloud Learning Platform: * 1.5. Vision and Roadmap'
+  - 'Cloud Learning Platform: * 2.2. GCP Organizational policies'
+  - 'Cloud Learning Platform: * 2.3. GCP Foundation Setup - Terraform'
+  - 'Cloud Learning Platform: * 2.4. Deploying Kubernetes Microservices to GKE'
+  - 'Cloud Learning Platform: * 2.5. Deploying Microservices to CloudRun'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-learning-platform/blob/main/README.md
+  path: README.md
+  blob_sha: 0403906d6e6d257fbf8dfbd3a2e3ba87645d8fbf
+  retrieved: true
+- type: manifest
+  path: common/Dockerfile
+  blob_sha: 2f9cccfd55369322f8115661c41285c7bbd63a77
+  retrieved: true
+- type: manifest
+  path: common/requirements.txt
+  blob_sha: a4bbb2ab142d2dfbdf06dcc2b53edbe75289f1fe
+  retrieved: true
+- type: manifest
+  path: common_ml/Dockerfile
+  blob_sha: 752ae1fa7ca91cd15b032f9867e36158054dbd8e
+  retrieved: true
+- type: manifest
+  path: common_ml/requirements.txt
+  blob_sha: bef879b072cf7e49c07daafd3fe857cee2d284fb
+  retrieved: true
+- type: manifest
+  path: e2e/requirements.txt
+  blob_sha: 306ca01239a72e5d8d488c92292c5ac922b055db
+  retrieved: true
+- type: manifest
+  path: e2e/setup.py
+  blob_sha: 65e93666ffc4995b04ebb892a25c3471ff001a07
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6939082
+    HTML: 643577
+    Gherkin: 416263
+    TypeScript: 324395
+    HCL: 148276
+    JavaScript: 87334
+    Shell: 30062
+    SCSS: 24400
+    Dockerfile: 16652
+    Julia: 2690
+    CSS: 1637
+- type: Git tree
+  status: captured
+  sha: 135bf875010d7dc00308d800e4e8adcb647ce0e2
+  truncated: false
+- type: source_file
+  path: documentation/api_docs/src/components/HomepageFeatures/index.js
+  blob_sha: 78f410ba688844a6d5bee52924ea6650a526158e
+  retrieved: true
+- type: source_file
+  path: experimental/youtube-classroom-mooc/edu-analytics-be/web/app/routers/index.js
+  blob_sha: 0a521053fd252db04e5fd96d0696d4d3cfbbba1a
+  retrieved: true
+- type: source_file
+  path: experimental/youtube-classroom-mooc/edu-analytics-ui/src/store/index.ts
+  blob_sha: 7bc78a594038208d55a22d5ae5316d164d916f44
+  retrieved: true
+- type: source_file
+  path: microservices/assessment_service/src/main.py
+  blob_sha: 7b4bdee9544c78d913ea67a2c63eff7cb4f85335
+  retrieved: true

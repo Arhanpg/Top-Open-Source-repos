@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:58:59+00:00'
+evidence_fingerprint: 4abd5bdad4c2a5e7d3b7ce54d349b01b75949d0999ddb714425c67ddb34327a1
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/vectordatabase-sdk-cpp
+  repository_id: 891407865
+  url: https://github.com/Tencent/vectordatabase-sdk-cpp
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-04T11:26:21Z'
+  stars: 5
+  readme_url: https://github.com/Tencent/vectordatabase-sdk-cpp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0aa1340e238aa3fc492c68181d0c2c9d5407f86c
+  manifest_paths:
+  - CMakeLists.txt
+  - vectordatabase/tests/CMakeLists.txt
+  source_files_inspected:
+  - example/main.cpp
+  - vectordatabase/src/filter.cpp
+  - vectordatabase/src/helper.cpp
+  - vectordatabase/src/rpc_client.cpp
+  repository_tree:
+    status: captured
+    sha: 37e4d3db7a614cd885c7409bf402eda70be8849f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: C++ SDK for Tencent Cloud VectorDB.
+  why_used: C++ SDK for Tencent Cloud VectorDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/main.cpp,
+    vectordatabase/src/filter.cpp, vectordatabase/src/helper.cpp, vectordatabase/src/rpc_client.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/vectordatabase-sdk-cpp/blob/master/README.md
+  path: README.md
+  blob_sha: 0aa1340e238aa3fc492c68181d0c2c9d5407f86c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ddcc9ddb91571b2bce1bf8a54259da58ae323e72
+  retrieved: true
+- type: manifest
+  path: vectordatabase/tests/CMakeLists.txt
+  blob_sha: 0a8f180de09c1a5d671c9f110a00ef90774b812c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 108070
+    CMake: 997
+- type: Git tree
+  status: captured
+  sha: 37e4d3db7a614cd885c7409bf402eda70be8849f
+  truncated: false
+- type: source_file
+  path: example/main.cpp
+  blob_sha: 7ab73685ee0838b8f3ce14622c4bbe63c8e202f3
+  retrieved: true
+- type: source_file
+  path: vectordatabase/src/filter.cpp
+  blob_sha: 84e0958ca138f0fe168fe1453f2f7d1c2f114360
+  retrieved: true
+- type: source_file
+  path: vectordatabase/src/helper.cpp
+  blob_sha: e29a2e83f2fc202d997f2668e86e12e48e758db2
+  retrieved: true
+- type: source_file
+  path: vectordatabase/src/rpc_client.cpp
+  blob_sha: 19f85c6c60032e514c1673a98459560a032b1313
+  retrieved: true

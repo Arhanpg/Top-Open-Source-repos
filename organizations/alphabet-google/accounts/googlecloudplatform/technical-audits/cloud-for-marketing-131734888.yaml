@@ -1,0 +1,251 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:57:15+00:00'
+evidence_fingerprint: 6cec5bf237b625bf74d742113132a8ab1a105b8fd782e7bc27e4d34a10e4db4c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-for-marketing
+  repository_id: 131734888
+  url: https://github.com/GoogleCloudPlatform/cloud-for-marketing
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T09:28:07Z'
+  stars: 212
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-for-marketing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fc9814bfcae24e836e170d330547dcb6a4279a52
+  manifest_paths:
+  - marketing-analytics/activation/data-tasks-coordinator/package.json
+  - marketing-analytics/activation/gmp-googleads-connector/package.json
+  - marketing-analytics/activation/sheets-based-installer/package.json
+  - marketing-analytics/predicting/future-customer-value-segments/requirements.txt
+  - marketing-analytics/predicting/future-customer-value-segments/setup.py
+  - marketing-analytics/predicting/ml-data-windowing-pipeline/pom.xml
+  source_files_inspected:
+  - marketing-analytics/activation/common-libs/nodejs-common/src/apis/index.js
+  - marketing-analytics/activation/common-libs/nodejs-common/src/components/firestore/index.js
+  - marketing-analytics/activation/data-tasks-coordinator/src/tasks/index.js
+  - marketing-analytics/activation/data-tasks-coordinator/src/tasks/report/index.js
+  repository_tree:
+    status: captured
+    sha: 8cad808ff4ccac0d64a12481b43b6d4d623af21e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Gathers various non-official Google products gathered around the theme of running marketing workloads
+    using Google Cloud Platform's products.
+  why_used: Gathers various non-official Google products gathered around the theme of running marketing workloads
+    using Google Cloud Platform's products.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Java
+    - Python
+    - Shell
+    - Jupyter Notebook
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/bigquery-data-transfer'
+    - '@google-cloud/firestore'
+    - '@google-cloud/functions-framework'
+    - '@google-cloud/nodejs-common'
+    - '@google-cloud/notebooks'
+    - '@google-cloud/run'
+    - '@google-cloud/storage'
+    - annotated-types
+    - apache-beam
+    - async-timeout
+    - attrs
+    - auto-value
+    - autograd
+    - avro
+    - avro-compiler
+    - avro-ipc
+    - avro-maven-plugin
+    - avro-python3
+    - backports-tarfile
+    - beam-runners-apex
+    - beam-runners-direct-java
+    - beam-runners-flink_2.11
+    - beam-runners-gearpump
+    - beam-runners-google-cloud-dataflow-java
+    - beam-runners-spark
+    - beam-sdks-java-core
+    - beam-sdks-java-extensions-google-cloud-platform-core
+    - beam-sdks-java-io-google-cloud-platform
+    - beam-sdks-java-io-hadoop-file-system
+    - build
+    - cachetools
+    - certifi
+    - cffi
+    - chardet
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - commons-codec
+    - commons-collections4
+    - contourpy
+    - crcmod
+    - cryptography
+    - cycler
+    - deprecated
+    - dill
+    - dnspython
+    - docopt
+    - docstring-parser
+    - exec-maven-plugin
+    - fastavro
+    - fasteners
+    - fonttools
+    - fs-extra
+    - future
+    - glob
+    - google-ads-nodejs-client
+    - google-api-client
+    - google-api-core
+    - google-api-services-pubsub
+    - google-apitools
+    - google-auth
+    - google-auth-httplib2
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - google-cloud-bigtable
+    - google-cloud-core
+    - google-cloud-datastore
+    - google-cloud-dlp
+    - google-cloud-language
+    - google-cloud-pubsub
+    - google-cloud-pubsublite
+    - google-cloud-recommendations-ai
+    - google-cloud-resource-manager
+    - google-cloud-spanner
+    - google-cloud-storage
+    - google-cloud-videointelligence
+    - google-cloud-vision
+    - google-crc32c
+    - google-http-client
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpc-interceptor
+    - grpc-netty
+    - grpcio
+    - gts
+    - guava
+    - guava-jdk5
+    - hadoop-common
+    - hadoop-yarn-client
+    - hamcrest-core
+    - hamcrest-library
+    - httpclient
+    - jackson-module-scala_2.11
+    - jasmine
+    - joda-time
+    - jsdom
+    - json-logic-js
+    - jul-to-slf4j
+    - junit
+    - lodash
+    - luxon
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mldatawindowingpipeline
+    - mockito-core
+    - nanoid
+    - netty-handler
+    - open
+    - prettier
+    - slf4j-api
+    - slf4j-jdk14
+    - spark-streaming_2.11
+    - ssh2-sftp-client
+    - strip-bom-stream
+    - surefire-junit47
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: marketing-analytics/activation/common-libs/nodejs-common/src/apis/index.js,
+    marketing-analytics/activation/common-libs/nodejs-common/src/components/firestore/index.js, marketing-analytics/activation/data-tasks-coordinator/src/tasks/index.js,
+    marketing-analytics/activation/data-tasks-coordinator/src/tasks/report/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-for-marketing/blob/main/README.md
+  path: README.md
+  blob_sha: fc9814bfcae24e836e170d330547dcb6a4279a52
+  retrieved: true
+- type: manifest
+  path: marketing-analytics/activation/data-tasks-coordinator/package.json
+  blob_sha: e2a6ffe364c57944e4ce219c90fd25c8400804fd
+  retrieved: true
+- type: manifest
+  path: marketing-analytics/activation/gmp-googleads-connector/package.json
+  blob_sha: 426ca95b5799225c9b1e6eb84509ad5ccb609d3e
+  retrieved: true
+- type: manifest
+  path: marketing-analytics/activation/sheets-based-installer/package.json
+  blob_sha: 9c3a1ad3c08b0231861c59cd2b7a41618f0452c2
+  retrieved: true
+- type: manifest
+  path: marketing-analytics/predicting/future-customer-value-segments/requirements.txt
+  blob_sha: 5b0446b320ffbc2ef027c1bb5a8c6a7ea73270c0
+  retrieved: true
+- type: manifest
+  path: marketing-analytics/predicting/future-customer-value-segments/setup.py
+  blob_sha: 61c6f9733c11707c1c4a0955e98277f9816b7b0c
+  retrieved: true
+- type: manifest
+  path: marketing-analytics/predicting/ml-data-windowing-pipeline/pom.xml
+  blob_sha: 17fd654f9f556fecee25af4b1b8837188fb91d88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1437343
+    Java: 143761
+    Python: 136085
+    Shell: 128909
+    Jupyter Notebook: 46310
+    HTML: 41831
+    Dockerfile: 772
+- type: Git tree
+  status: captured
+  sha: 8cad808ff4ccac0d64a12481b43b6d4d623af21e
+  truncated: false
+- type: source_file
+  path: marketing-analytics/activation/common-libs/nodejs-common/src/apis/index.js
+  blob_sha: 9a0268e340a284bee1cd79c268570e3b8cc45b60
+  retrieved: true
+- type: source_file
+  path: marketing-analytics/activation/common-libs/nodejs-common/src/components/firestore/index.js
+  blob_sha: 452b52e4352024091fc2d883f34ae2bb1d33eea2
+  retrieved: true
+- type: source_file
+  path: marketing-analytics/activation/data-tasks-coordinator/src/tasks/index.js
+  blob_sha: 749b0907782601e63a142fbd20dfe3ae85e191aa
+  retrieved: true
+- type: source_file
+  path: marketing-analytics/activation/data-tasks-coordinator/src/tasks/report/index.js
+  blob_sha: 10979d8b19946065cdb66c029a2ac982059be913
+  retrieved: true

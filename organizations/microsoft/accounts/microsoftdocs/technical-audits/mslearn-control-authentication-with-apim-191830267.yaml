@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:18:23+00:00'
+evidence_fingerprint: 5e755c6517dd183351b5d1d5b8772be4fa1037345161515bec42c7f00c8eba21
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-control-authentication-with-apim
+  repository_id: 191830267
+  url: https://github.com/MicrosoftDocs/mslearn-control-authentication-with-apim
+  description: Sample code for MS Learn module
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-31T18:52:17Z'
+  stars: 13
+  readme_url: https://github.com/MicrosoftDocs/mslearn-control-authentication-with-apim/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - setup.sh
+  - WeatherData/Controllers/WeatherController.cs
+  - WeatherData/Models/Main.cs
+  - WeatherData/Models/WeatherEntry.cs
+  repository_tree:
+    status: captured
+    sha: 710be7089716236dffb5172480395ecdb2ad4ad2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for MS Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: setup.sh, WeatherData/Controllers/WeatherController.cs,
+    WeatherData/Models/Main.cs, WeatherData/Models/WeatherEntry.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-control-authentication-with-apim/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 5389
+    Shell: 1820
+- type: Git tree
+  status: captured
+  sha: 710be7089716236dffb5172480395ecdb2ad4ad2
+  truncated: false
+- type: source_file
+  path: setup.sh
+  blob_sha: 26d1fa33ba311c610a4c7e1b6a0225933218281d
+  retrieved: true
+- type: source_file
+  path: WeatherData/Controllers/WeatherController.cs
+  blob_sha: 2e2b441c2a2d061181072fe3c5497284c1ad626c
+  retrieved: true
+- type: source_file
+  path: WeatherData/Models/Main.cs
+  blob_sha: de6adb712e56763e2bec52a3150fac5f704fd614
+  retrieved: true
+- type: source_file
+  path: WeatherData/Models/WeatherEntry.cs
+  blob_sha: ab74230b7414df6c527a909642703ed3d25a664e
+  retrieved: true

@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:04:27+00:00'
+evidence_fingerprint: 0b81e8e812e9690f18ca0e6b34982bbdcfc89fed17403e6b6f1339341e920793
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-cloud-native-apps-react
+  repository_id: 366681927
+  url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps-react
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-05T23:20:27Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps-react/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - src/Dockerfile
+  - src/package.json
+  source_files_inspected:
+  - src/hooks/index.js
+  - src/pages/index.js
+  - src/hooks/useEventStream.js
+  - src/pages/_app.js
+  repository_tree:
+    status: captured
+    sha: 501dbd7b8e346219317dd62ff93cc20bbdfab69a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - next
+    - react
+    - react-dom
+    - socket.io-client
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/hooks/index.js,
+    src/pages/index.js, src/hooks/useEventStream.js, src/pages/_app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps-react/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 85ef5d33a0d20155a89484dc0c132610336082c1
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: 0cd0dc3b0b1d69df76fed50cc6da12c7a2bffd9c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1774
+    Dockerfile: 1292
+    CSS: 275
+    Shell: 268
+- type: Git tree
+  status: captured
+  sha: 501dbd7b8e346219317dd62ff93cc20bbdfab69a
+  truncated: false
+- type: source_file
+  path: src/hooks/index.js
+  blob_sha: ff45fd3e8ed24e1a6b6614b1808572eb8cd07a85
+  retrieved: true
+- type: source_file
+  path: src/pages/index.js
+  blob_sha: df347504d536f4477760b95a13dbd0eeb7c2d421
+  retrieved: true
+- type: source_file
+  path: src/hooks/useEventStream.js
+  blob_sha: e1315e3fba6b944b99f1ed47be47bfbb4d4e959b
+  retrieved: true
+- type: source_file
+  path: src/pages/_app.js
+  blob_sha: 1e1cec92425c8b3b8d5829ebd27f216915d5dc36
+  retrieved: true

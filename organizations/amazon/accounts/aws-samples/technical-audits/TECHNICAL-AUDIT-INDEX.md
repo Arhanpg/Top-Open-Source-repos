@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-22T20:56:37+00:00
+Updated: 2026-12-23T09:23:47+00:00
 
 ## Status counts
 
-- evidence_only: 327
+- evidence_only: 341
 
 ## Repository dossiers
 
@@ -255,6 +255,20 @@ Updated: 2026-12-22T20:56:37+00:00
 | amazon-chime-sma-call-forwarding-417558728 | evidence_only | [amazon-chime-sma-call-forwarding-417558728.md](amazon-chime-sma-call-forwarding-417558728.md) | [amazon-chime-sma-call-forwarding-417558728.yaml](amazon-chime-sma-call-forwarding-417558728.yaml) |
 | amazon-chime-sma-on-demand-recording-422286400 | evidence_only | [amazon-chime-sma-on-demand-recording-422286400.md](amazon-chime-sma-on-demand-recording-422286400.md) | [amazon-chime-sma-on-demand-recording-422286400.yaml](amazon-chime-sma-on-demand-recording-422286400.yaml) |
 | amazon-chime-sma-outbound-call-notifications-386503980 | evidence_only | [amazon-chime-sma-outbound-call-notifications-386503980.md](amazon-chime-sma-outbound-call-notifications-386503980.md) | [amazon-chime-sma-outbound-call-notifications-386503980.yaml](amazon-chime-sma-outbound-call-notifications-386503980.yaml) |
+| amazon-chime-sma-update-call-404849107 | evidence_only | [amazon-chime-sma-update-call-404849107.md](amazon-chime-sma-update-call-404849107.md) | [amazon-chime-sma-update-call-404849107.yaml](amazon-chime-sma-update-call-404849107.yaml) |
+| amazon-chime-voice-connector-automated-cdr-transformation-254450906 | evidence_only | [amazon-chime-voice-connector-automated-cdr-transformation-254450906.md](amazon-chime-voice-connector-automated-cdr-transformation-254450906.md) | [amazon-chime-voice-connector-automated-cdr-transformation-254450906.yaml](amazon-chime-voice-connector-automated-cdr-transformation-254450906.yaml) |
+| amazon-chime-voice-connector-automated-reports-301852976 | evidence_only | [amazon-chime-voice-connector-automated-reports-301852976.md](amazon-chime-voice-connector-automated-reports-301852976.md) | [amazon-chime-voice-connector-automated-reports-301852976.yaml](amazon-chime-voice-connector-automated-reports-301852976.yaml) |
+| amazon-chime-voice-connector-cloudwatch-dashboard-513766776 | evidence_only | [amazon-chime-voice-connector-cloudwatch-dashboard-513766776.md](amazon-chime-voice-connector-cloudwatch-dashboard-513766776.md) | [amazon-chime-voice-connector-cloudwatch-dashboard-513766776.yaml](amazon-chime-voice-connector-cloudwatch-dashboard-513766776.yaml) |
+| amazon-chime-voice-connector-for-sip-trunking-494255271 | evidence_only | [amazon-chime-voice-connector-for-sip-trunking-494255271.md](amazon-chime-voice-connector-for-sip-trunking-494255271.md) | [amazon-chime-voice-connector-for-sip-trunking-494255271.yaml](amazon-chime-voice-connector-for-sip-trunking-494255271.yaml) |
+| amazon-chime-voiceconnector-cdr-processing-488259679 | evidence_only | [amazon-chime-voiceconnector-cdr-processing-488259679.md](amazon-chime-voiceconnector-cdr-processing-488259679.md) | [amazon-chime-voiceconnector-cdr-processing-488259679.yaml](amazon-chime-voiceconnector-cdr-processing-488259679.yaml) |
+| amazon-cicd-concurrency-sample-application-305230035 | evidence_only | [amazon-cicd-concurrency-sample-application-305230035.md](amazon-cicd-concurrency-sample-application-305230035.md) | [amazon-cicd-concurrency-sample-application-305230035.yaml](amazon-cicd-concurrency-sample-application-305230035.yaml) |
+| amazon-cloud-directory-sample-110586602 | evidence_only | [amazon-cloud-directory-sample-110586602.md](amazon-cloud-directory-sample-110586602.md) | [amazon-cloud-directory-sample-110586602.yaml](amazon-cloud-directory-sample-110586602.yaml) |
+| amazon-cloudfront-access-logs-queries-157297379 | evidence_only | [amazon-cloudfront-access-logs-queries-157297379.md](amazon-cloudfront-access-logs-queries-157297379.md) | [amazon-cloudfront-access-logs-queries-157297379.yaml](amazon-cloudfront-access-logs-queries-157297379.yaml) |
+| amazon-cloudfront-cache-graphql-468169810 | evidence_only | [amazon-cloudfront-cache-graphql-468169810.md](amazon-cloudfront-cache-graphql-468169810.md) | [amazon-cloudfront-cache-graphql-468169810.yaml](amazon-cloudfront-cache-graphql-468169810.yaml) |
+| amazon-cloudfront-continuous-deployment-633193660 | evidence_only | [amazon-cloudfront-continuous-deployment-633193660.md](amazon-cloudfront-continuous-deployment-633193660.md) | [amazon-cloudfront-continuous-deployment-633193660.yaml](amazon-cloudfront-continuous-deployment-633193660.yaml) |
+| amazon-cloudfront-continuousdeployment-cicd-721255206 | evidence_only | [amazon-cloudfront-continuousdeployment-cicd-721255206.md](amazon-cloudfront-continuousdeployment-cicd-721255206.md) | [amazon-cloudfront-continuousdeployment-cicd-721255206.yaml](amazon-cloudfront-continuousdeployment-cicd-721255206.yaml) |
+| amazon-cloudfront-dynamic-content-timings-624321180 | evidence_only | [amazon-cloudfront-dynamic-content-timings-624321180.md](amazon-cloudfront-dynamic-content-timings-624321180.md) | [amazon-cloudfront-dynamic-content-timings-624321180.yaml](amazon-cloudfront-dynamic-content-timings-624321180.yaml) |
+| amazon-cloudfront-dynamic-websites-509641582 | evidence_only | [amazon-cloudfront-dynamic-websites-509641582.md](amazon-cloudfront-dynamic-websites-509641582.md) | [amazon-cloudfront-dynamic-websites-509641582.yaml](amazon-cloudfront-dynamic-websites-509641582.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

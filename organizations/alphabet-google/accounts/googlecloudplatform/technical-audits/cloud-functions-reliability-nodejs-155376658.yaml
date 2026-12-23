@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:07:15+00:00'
+evidence_fingerprint: 1509a2a2a63a1b88805bf7932f392e54c092e8b5a75ab190096c485e42210c52
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-functions-reliability-nodejs
+  repository_id: 155376658
+  url: https://github.com/GoogleCloudPlatform/cloud-functions-reliability-nodejs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-21T09:23:05Z'
+  stars: 18
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-functions-reliability-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ad80debed0b8275b9d468643ed046bd42a663999
+  manifest_paths:
+  - idempotency/package.json
+  - order-processing/package.json
+  - retries/package.json
+  source_files_inspected:
+  - idempotency/index.js
+  - order-processing/index.js
+  - retries/index.js
+  - retries/caller.js
+  repository_tree:
+    status: captured
+    sha: bbad7e15c2a891603dcf6141cb0e8be96f8967f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code samples that demonstrate how to improve the reliability of your Cloud
+    Functions:'
+  why_used: 'This repository contains code samples that demonstrate how to improve the reliability of your Cloud
+    Functions:'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/pubsub'
+    - '@sendgrid/mail'
+    - firebase-admin
+    - firebase-functions
+    - promise-retry
+    - random-item
+    - request
+    - request-promise
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: idempotency/index.js,
+    order-processing/index.js, retries/index.js, retries/caller.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-functions-reliability-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: ad80debed0b8275b9d468643ed046bd42a663999
+  retrieved: true
+- type: manifest
+  path: idempotency/package.json
+  blob_sha: 904b92084242e67293516171d3280deb090af95e
+  retrieved: true
+- type: manifest
+  path: order-processing/package.json
+  blob_sha: 2f2d8ecf0a77041703be451dd7fa9c462ebf84a8
+  retrieved: true
+- type: manifest
+  path: retries/package.json
+  blob_sha: 2286a7782bb895698274085323556356dc10d654
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 18557
+- type: Git tree
+  status: captured
+  sha: bbad7e15c2a891603dcf6141cb0e8be96f8967f6
+  truncated: false
+- type: source_file
+  path: idempotency/index.js
+  blob_sha: 77db7aa75d56fd22db969cf8f9d43d5dacad02af
+  retrieved: true
+- type: source_file
+  path: order-processing/index.js
+  blob_sha: 894b240625baf85f51d4a5df858c8c71a612f453
+  retrieved: true
+- type: source_file
+  path: retries/index.js
+  blob_sha: f4d2cc69e13cafde13fdf51164573e7261ff2f57
+  retrieved: true
+- type: source_file
+  path: retries/caller.js
+  blob_sha: 0b389df8c0530c002824091dfc6159b553c30311
+  retrieved: true

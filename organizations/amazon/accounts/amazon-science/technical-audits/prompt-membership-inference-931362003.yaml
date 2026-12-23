@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:19:19+00:00'
+evidence_fingerprint: d649d0a4146ca3c1814fc5ae991f42a6d22bd709f98d959728f289415f17dbb1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/prompt-membership-inference
+  repository_id: 931362003
+  url: https://github.com/amazon-science/prompt-membership-inference
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-18T01:27:56Z'
+  stars: 9
+  readme_url: https://github.com/amazon-science/prompt-membership-inference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b7a70a039414f20506fb8f6cf3b0e90ef7810df
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - __init__.py
+  - prompt_detective.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: be5d523940d86bd97bec21ec64d7d90fb9813baa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We introduce Prompt Detective, a method for verifying if a particular system prompt was used to produce
+    generations by a language model. Prompt Detective works by comparing two groups of text generations based on
+    their semantic embeddings, it performs a permutation test to assess the statistical significance of the difference
+    between the mean embeddings of the two groups.
+  why_used: We introduce Prompt Detective, a method for verifying if a particular system prompt was used to produce
+    generations by a language model. Prompt Detective works by comparing two groups of text generations based on
+    their semantic embeddings, it performs a permutation test to assess the statistical significance of the difference
+    between the mean embeddings of the two groups.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, prompt_detective.py,
+    setup.py'
+  setup_and_usage:
+  - 'Getting Started: To use Prompt Detective, install the package using pip. Make sure you use Python version 3.9.'
+  - 'Getting Started: cd prompt-membership-inference'
+  - 'Usage: Please, note that texts provided in group1 and group2 should be generated using similar task prompts'
+  - 'Usage: and listed in the same order. For example, group1[i] and group2[i] should be generations in response
+    to the same task prompt.'
+  - 'Usage: When using multiple generations per task prompts, they should be grouped together, for example if using
+    n generations per task prompts,'
+  - 'Usage: group1[n*i: n*(i+1)] and group2[n*i: n*(i+1)] should be generations in response to the same task prompt.'
+  - 'Usage: from prompt_detective import PromptDetective'
+  - 'Usage: from datasets import Dataset'
+  limitations:
+  - 'Limitations: While Prompt Detective can accurately detect when two sets of generations come from different
+    system prompts, there is'
+  - 'Limitations: still a possibility of errors. Additionally, the Prompt Detective can conclude that two system
+    prompts are similar only'
+  - 'Limitations: when generations come from the same language model.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/prompt-membership-inference/blob/main/README.md
+  path: README.md
+  blob_sha: 9b7a70a039414f20506fb8f6cf3b0e90ef7810df
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 750ee41c15086e39a773f11f33cc77d1918aab59
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6217
+- type: Git tree
+  status: captured
+  sha: be5d523940d86bd97bec21ec64d7d90fb9813baa
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 791178c8a108a70dce6f3f377a35051bf32d7f79
+  retrieved: true
+- type: source_file
+  path: prompt_detective.py
+  blob_sha: 839fab64f7067d4f8e50ac88f01b9c3ca6756495
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 750ee41c15086e39a773f11f33cc77d1918aab59
+  retrieved: true

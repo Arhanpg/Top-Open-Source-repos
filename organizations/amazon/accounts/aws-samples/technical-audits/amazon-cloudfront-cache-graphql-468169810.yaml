@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:15:35+00:00'
+evidence_fingerprint: 9d1a4ae9018b3d0b2698a899e1d969e9d71f018937b1fa0931cff3acd164edba
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-cache-graphql
+  repository_id: 468169810
+  url: https://github.com/aws-samples/amazon-cloudfront-cache-graphql
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T22:02:21Z'
+  stars: 28
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-cache-graphql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d9531988d563592d483d33a667c3ef58dddd516e
+  manifest_paths:
+  - package.json
+  - container/Dockerfile
+  - container/Gemfile
+  source_files_inspected:
+  - lib/amazon-cloudfront-cache-graphql-stack.ts
+  - bin/amazon-cloudfront-cache-graphql.ts
+  - container/app.rb
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 9e7c96071f52c0d97ff4d45cd6bb62b918826130
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CloudFront does not cache GraphQL queries. This is because GraphQL queries are internally HTTP
+    POST requests. However, for non-mutation queries, there are cases where you may want to cache them in edge.
+    In this repository, show you how to cache GraphQL query responses in Amazon CloudFront by converting the HTTP
+    method in Lambda@Edge.
+  why_used: Amazon CloudFront does not cache GraphQL queries. This is because GraphQL queries are internally HTTP
+    POST requests. However, for non-mutation queries, there are cases where you may want to cache them in edge.
+    In this repository, show you how to cache GraphQL query responses in Amazon CloudFront by converting the HTTP
+    method in Lambda@Edge.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Ruby
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/amazon-cloudfront-cache-graphql-stack.ts,
+    bin/amazon-cloudfront-cache-graphql.ts, container/app.rb, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-cache-graphql/blob/main/README.md
+  path: README.md
+  blob_sha: d9531988d563592d483d33a667c3ef58dddd516e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 618b616f28ef5cfab893c0b72dc2bb0e0b8ca396
+  retrieved: true
+- type: manifest
+  path: container/Dockerfile
+  blob_sha: 4ddb8a678d442f21b331508d3e0dd8f2c4aa3f4f
+  retrieved: true
+- type: manifest
+  path: container/Gemfile
+  blob_sha: 412241fb0c3b9703c07d09f757cd329488cbb277
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5788
+    TypeScript: 2492
+    Ruby: 633
+    JavaScript: 502
+    Dockerfile: 191
+- type: Git tree
+  status: captured
+  sha: 9e7c96071f52c0d97ff4d45cd6bb62b918826130
+  truncated: false
+- type: source_file
+  path: lib/amazon-cloudfront-cache-graphql-stack.ts
+  blob_sha: c8bc72092d418868fc912e0a63a7656627b798af
+  retrieved: true
+- type: source_file
+  path: bin/amazon-cloudfront-cache-graphql.ts
+  blob_sha: e79a97431d5e0fb368631409850051a69bf06b6b
+  retrieved: true
+- type: source_file
+  path: container/app.rb
+  blob_sha: 31dddc540e97fd31ee35105a25eaa7eddb9d980b
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:52:04+00:00
+- Generated: 2026-12-23T09:23:19+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: LambdaRuntimeDockerfiles/sample/Sample/Dockerfile, Libraries/test/TestExecutableServerlessApp/Dockerfile, Libraries/test/TestServerlessApp/Dockerfile, LambdaRuntimeDockerfiles/Images/net10/amd64/Dockerfile, LambdaRuntimeDockerfiles/Images/net10/arm64/Dockerfile, LambdaRuntimeDockerfiles/Images/net11/amd64/Dockerfile
 - Sampled source files: Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/CalculatorService.cs, Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/CalculatorService/ICalculatorService.cs, Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Functions.cs, Blueprints/BlueprintDefinitions/vs2022/AnnotationsFramework/template/src/BlueprintBaseName.1/Startup.cs
 - Git tree state: captured
-- Evidence fingerprint: 749beb5f72c1ba62d3054e5ffc50f6ab64a504a4abe1bd0ab8b120a268586fad
+- Evidence fingerprint: 0a05ca64fa049595c4e9198e2397b17f33debc98f7fa8ffb2dddbfb8f29fedcb
 
 ## Unverified / unknown
 

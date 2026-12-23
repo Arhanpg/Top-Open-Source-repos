@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:00:27+00:00'
+evidence_fingerprint: d41df8ff772e8f886f0cd941e96a8cce27da1d642a052c0981c3fa364e13deda
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-cloud-native-apps
+  repository_id: 378162916
+  url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-04T18:51:54Z'
+  stars: 8
+  readme_url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - m03u07/package.json
+  - m05u08/package.json
+  - m06u07/package.json
+  source_files_inspected:
+  - m06u07/src/index.js
+  - m03u07/server.js
+  - m05u08/pages/index.js
+  - m05u08/server.js
+  repository_tree:
+    status: captured
+    sha: ea6a3700b744eb26a8b33c2c16899d44de81621a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - TypeScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/cosmos'
+    - '@azure/msal-browser'
+    - '@azure/msal-react'
+    - '@prisma/client'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - body-parser
+    - bootstrap
+    - browserslist
+    - caniuse-lite
+    - jquery
+    - morgan
+    - next
+    - popper.js
+    - prisma
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-scripts
+    - tailwindcss
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: m06u07/src/index.js,
+    m03u07/server.js, m05u08/pages/index.js, m05u08/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: m03u07/package.json
+  blob_sha: 75435e67610e6ab5fecf46e931c2d70b9de550ba
+  retrieved: true
+- type: manifest
+  path: m05u08/package.json
+  blob_sha: 09e9c3762cae07bcd264fc529ed682eb7be9ae3d
+  retrieved: true
+- type: manifest
+  path: m06u07/package.json
+  blob_sha: e18290deecaa08b568adca04dbb1f9b6b651bab6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16297
+    HTML: 4055
+    TypeScript: 2731
+    CSS: 1046
+    Shell: 499
+- type: Git tree
+  status: captured
+  sha: ea6a3700b744eb26a8b33c2c16899d44de81621a
+  truncated: false
+- type: source_file
+  path: m06u07/src/index.js
+  blob_sha: ab122c4c6bf5f63c4c7ba00a174b5724629df976
+  retrieved: true
+- type: source_file
+  path: m03u07/server.js
+  blob_sha: 6dd58982f4e6a87f286785c2014e91cdc8bf0fe6
+  retrieved: true
+- type: source_file
+  path: m05u08/pages/index.js
+  blob_sha: 2efb2552754ca05d08d71bc94d82cdb3699fed91
+  retrieved: true
+- type: source_file
+  path: m05u08/server.js
+  blob_sha: 89382986bc30ff465afffdceb520817bdc993892
+  retrieved: true

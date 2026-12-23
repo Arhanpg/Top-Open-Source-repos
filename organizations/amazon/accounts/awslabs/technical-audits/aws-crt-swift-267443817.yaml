@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:19:43+00:00'
+evidence_fingerprint: 2b444e44c574ea2cd76792f25aabf56c9884507b72af153e21100995fa6faa71
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-swift
+  repository_id: 267443817
+  url: https://github.com/awslabs/aws-crt-swift
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T19:06:50Z'
+  stars: 21
+  readme_url: https://github.com/awslabs/aws-crt-swift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d7ad426cf4fbc2c8632db10b2226e6b41b1ecc6b
+  manifest_paths: []
+  source_files_inspected:
+  - .builder/actions/crt-ci-prep-xcodebuild.py
+  - .builder/actions/crt-ci-prep.py
+  - .builder/actions/localhost_test.py
+  - .builder/actions/xcode-tests.py
+  repository_tree:
+    status: captured
+    sha: 8418beec2f5ed906e1599f6259cabb26170c99f3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS CRT for Swift is currently in developer preview and is intended strictly for feedback purposes
+    only. Do not use this for production workloads.
+  why_used: The AWS CRT for Swift is currently in developer preview and is intended strictly for feedback purposes
+    only. Do not use this for production workloads.
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Python
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .builder/actions/crt-ci-prep-xcodebuild.py,
+    .builder/actions/crt-ci-prep.py, .builder/actions/localhost_test.py, .builder/actions/xcode-tests.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-swift/blob/main/README.md
+  path: README.md
+  blob_sha: d7ad426cf4fbc2c8632db10b2226e6b41b1ecc6b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 821678
+    Python: 8556
+    C: 3495
+    Shell: 682
+- type: Git tree
+  status: captured
+  sha: 8418beec2f5ed906e1599f6259cabb26170c99f3
+  truncated: false
+- type: source_file
+  path: .builder/actions/crt-ci-prep-xcodebuild.py
+  blob_sha: 61c338d36c4aa30399c25b17b699067aa5cb0d7a
+  retrieved: true
+- type: source_file
+  path: .builder/actions/crt-ci-prep.py
+  blob_sha: b74b58576669a4de2334afa68c83a41c920c84cf
+  retrieved: true
+- type: source_file
+  path: .builder/actions/localhost_test.py
+  blob_sha: b5eb1a2287d17e577d8b403993786019c2700c22
+  retrieved: true
+- type: source_file
+  path: .builder/actions/xcode-tests.py
+  blob_sha: 0861496440051c0e07c8fbfdd25570b82099e51f
+  retrieved: true

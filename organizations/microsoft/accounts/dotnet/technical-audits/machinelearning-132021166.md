@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:26:50+00:00
+- Generated: 2026-12-23T09:08:12+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/Native/CMakeLists.txt, docs/samples/Microsoft.ML.Samples.OneDal/requirements.txt, src/Native/CpuMathNative/CMakeLists.txt, src/Native/FastTreeNative/CMakeLists.txt, src/Native/LdaNative/CMakeLists.txt, src/Native/MatrixFactorizationNative/CMakeLists.txt
 - Sampled source files: src/Microsoft.Data.Analysis/ColumnArithmetic.OperationEnums.cs, src/Microsoft.Data.Analysis/Computations/Arithmetic.cs, src/Microsoft.Data.Analysis/Computations/Arithmetic.net8.cs, src/Microsoft.Data.Analysis/Computations/IArithmetic.cs
 - Git tree state: captured
-- Evidence fingerprint: 9892f174f923fdbfa64b3edbfcbcce7588d5e871c572cbb73a4315ae948271fb
+- Evidence fingerprint: fffe8fc8c44642e930f5929ad95525a99208faed33d0a00c2e2a0f8e7940376b
 
 ## Unverified / unknown
 

@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:12:03+00:00'
+evidence_fingerprint: 3c56bd8fbc275077197ed22c27e1bb56b8b63e762aec82def7cb5e472d07ac2b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DAICE_DatabricksSparkDevOps
+  repository_id: 223851515
+  url: https://github.com/Azure/DAICE_DatabricksSparkDevOps
+  description: A set of example build and release pipelines for deploying Python and Scala to Azure Databricks and
+    HDInsight
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-04T18:46:49Z'
+  stars: 14
+  readme_url: https://github.com/Azure/DAICE_DatabricksSparkDevOps/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7ea98484326091def3e23e509f6ba4ec125c7a78
+  manifest_paths:
+  - Python/SparkSimpleApp/requirements.txt
+  - Python/SparkSimpleApp/setup.py
+  - Scala/SparkSimpleApp/pom.xml
+  source_files_inspected:
+  - Python/SparkSimpleApp/main.py
+  - Python/SparkSimpleApp/sparksimpleapp/app.py
+  - Scala/SparkSimpleApp/src/main/scala/com/microsoft/spark/example/App.scala
+  - deployment.py
+  repository_tree:
+    status: captured
+    sha: db8df1442415ec92ef0dd7459375d2031645c6ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Assumptions:** 1. You have created one or more (Dev/QA and Prod) Databricks Workspaces. 1. You have
+    generated a Personal Access Token (PAT). 1. You have created at least one mount point called /mnt/jars to house
+    the jars or egg packages. 1. You are familiar with either Scala or Python.'
+  why_used: A set of example build and release pipelines for deploying Python and Scala to Azure Databricks and
+    HDInsight
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Scala
+    frameworks_and_libraries: []
+    dependencies:
+    - SparkSimpleApp
+    - maven-surefire-plugin
+    - pytest
+    - scala-library
+    - scala-maven-plugin
+    - scalatest-maven-plugin
+    - scalatest_${scala.compat.version}
+    - spark-sql_${scala.compat.version}
+    - spark-testing-base_2.11
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Python/SparkSimpleApp/main.py,
+    Python/SparkSimpleApp/sparksimpleapp/app.py, Scala/SparkSimpleApp/src/main/scala/com/microsoft/spark/example/App.scala,
+    deployment.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DAICE_DatabricksSparkDevOps/blob/master/README.md
+  path: README.md
+  blob_sha: 7ea98484326091def3e23e509f6ba4ec125c7a78
+  retrieved: true
+- type: manifest
+  path: Python/SparkSimpleApp/requirements.txt
+  blob_sha: 55b033e901cdda93a26ac64b418f260224260a39
+  retrieved: true
+- type: manifest
+  path: Python/SparkSimpleApp/setup.py
+  blob_sha: 5967f1c462e949a1d245c6f6f44c62cf92750b83
+  retrieved: true
+- type: manifest
+  path: Scala/SparkSimpleApp/pom.xml
+  blob_sha: 45bdd3802e808098f4c58154cee116e7c2227a2a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9908
+    Scala: 1392
+- type: Git tree
+  status: captured
+  sha: db8df1442415ec92ef0dd7459375d2031645c6ca
+  truncated: false
+- type: source_file
+  path: Python/SparkSimpleApp/main.py
+  blob_sha: f1b5026cd62808f2e14cebffa6e722919a1106b8
+  retrieved: true
+- type: source_file
+  path: Python/SparkSimpleApp/sparksimpleapp/app.py
+  blob_sha: eb6f02f4b9e491526f830ecb11fd7c534f899e1b
+  retrieved: true
+- type: source_file
+  path: Scala/SparkSimpleApp/src/main/scala/com/microsoft/spark/example/App.scala
+  blob_sha: 867fc3502d01ba99fc151d464a87f065a819b3b8
+  retrieved: true
+- type: source_file
+  path: deployment.py
+  blob_sha: a13becc417d74c6fe2bdeff8c5943c7e746f5218
+  retrieved: true

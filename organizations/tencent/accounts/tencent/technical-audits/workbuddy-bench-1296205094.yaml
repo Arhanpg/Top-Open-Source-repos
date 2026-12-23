@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:20:55+00:00'
+evidence_fingerprint: 15eb7f0447ee17ae9758130880c297a96ea64f5ffc49896a53c9b1360921c9a3
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/workbuddy-bench
+  repository_id: 1296205094
+  url: https://github.com/Tencent/workbuddy-bench
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T14:03:07Z'
+  stars: 504
+  readme_url: https://github.com/Tencent/workbuddy-bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08944c7ad16843d12e41915e0c727b06853b9b1d
+  manifest_paths:
+  - pyproject.toml
+  - configs/harnesses/claude-code/docker/Dockerfile
+  - configs/harnesses/codebuddy-code/docker/Dockerfile
+  source_files_inspected:
+  - src/workbuddy_bench/proxy/__main__.py
+  - src/workbuddy_bench/proxy/main.py
+  repository_tree:
+    status: captured
+    sha: 7e653237421a4b03e19124fccf1ce940706acc46
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: '---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - harbor
+    - httpx
+    - pydantic
+    - pyyaml
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/workbuddy_bench/proxy/__main__.py,
+    src/workbuddy_bench/proxy/main.py, src/workbuddy_bench/__init__.py, src/workbuddy_bench/agents/__init__.py'
+  setup_and_usage:
+  - 'Quick start: The easiest way to run WorkBuddy Bench is to let a coding agent drive the whole'
+  - 'Quick start: flow for you. This repo ships a **wbbench-run-setup skill** (under'
+  - 'Quick start: .agents/skills/, also linked at .claude/skills/) that takes'
+  - 'Quick start: you end-to-end — from an unconfigured checkout to a running, analyzed evaluation:'
+  - 'Quick start: datasets, environment, model config, .env credentials, the job file, launching'
+  - 'Quick start: the run, and finally the analysis report. Open the repo in a skill-aware agent'
+  - 'Quick start: (Claude Code, CodeBuddy Code, …), invoke the skill (e.g. /wbbench-run-setup) or'
+  - 'Quick start: simply ask it to *set up a WorkBuddy Bench run*, and it guides you one step at a'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/workbuddy-bench/blob/main/README.md
+  path: README.md
+  blob_sha: 08944c7ad16843d12e41915e0c727b06853b9b1d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 34d385a2d15b7f7b524e7fce3bdd8f5626a2fc68
+  retrieved: true
+- type: manifest
+  path: configs/harnesses/claude-code/docker/Dockerfile
+  blob_sha: 2cb0941a0188e83b376d4a42c4b713a825c5f511
+  retrieved: true
+- type: manifest
+  path: configs/harnesses/codebuddy-code/docker/Dockerfile
+  blob_sha: 58408b45c0a2e6bd9dcd4dd257caf0bf8344500b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 645924
+    Shell: 50552
+    Dockerfile: 3293
+- type: Git tree
+  status: captured
+  sha: 7e653237421a4b03e19124fccf1ce940706acc46
+  truncated: false
+- type: source_file
+  path: src/workbuddy_bench/proxy/__main__.py
+  blob_sha: cea4fd5ca674bd74fd54e79145b84365eaad3923
+  retrieved: true
+- type: source_file
+  path: src/workbuddy_bench/proxy/main.py
+  blob_sha: 465190edf09e9a41e011093177a32092e073bff8
+  retrieved: true
+- type: source_file
+  path: src/workbuddy_bench/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/workbuddy_bench/agents/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: insufficient_evidence
 - Confidence: low
-- Generated: 2026-12-19T08:19:58+00:00
+- Generated: 2026-12-23T09:21:59+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: msbuild-api-docs/snippets/cpp/VS_Snippets_Winforms/ClickOnceAPI/cpp/makefile
 - Sampled source files: msbuild-api-docs/snippets/cpp/VS_Snippets_Winforms/ClickOnceAPI/cpp/AssemblyInfo.cpp, msbuild-api-docs/snippets/cpp/VS_Snippets_Winforms/ClickOnceAPI/cpp/form1.cpp, msbuild-api-docs/snippets/csharp/Microsoft.Build.BuildEngine/BuildItem/Overview/Program.cs, msbuild-api-docs/snippets/csharp/Microsoft.Build.BuildEngine/BuildItem/Overview/Properties/AssemblyInfo.cs
 - Git tree state: captured
-- Evidence fingerprint: 2afbaf6131d8f34114c09af619686731b1ee87e82b7fa105f0722db54e966a66
+- Evidence fingerprint: 4eed72b87216dd3b37548bb74906171f78b461faa44306f69e758b3617686afc
 
 ## Unverified / unknown
 

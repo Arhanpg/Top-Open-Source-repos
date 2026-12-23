@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:11:07+00:00'
+evidence_fingerprint: 97efb0c752cd507d113fcf8c869ba8c5eedade3fbe1d6f87de243b56929f99d4
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bazel-common
+  repository_id: 123311177
+  url: https://github.com/google/bazel-common
+  description: Common functionality for some Google open-source libraries that are built with Bazel
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T20:29:01Z'
+  stars: 89
+  readme_url: https://github.com/google/bazel-common/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e5b5a64e603547ea3e68efe5f47a8c0e440a30be
+  manifest_paths: []
+  source_files_inspected:
+  - tools/jarjar/jarjar_runner.sh
+  - tools/jarjar/jarjar_validator.sh
+  repository_tree:
+    status: captured
+    sha: d115a54e2057a7d6b49baf3a95e60b42c2fb1b8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains assorted common functionality for Google's open-source libraries that are built
+    with [bazel]. It is an experimental project and none of the APIs/target names are fixed/guaranteed to remain.
+    You are welcome to use it and offer feedback at your own risk.
+  why_used: Common functionality for some Google open-source libraries that are built with Bazel
+  core_features: []
+  technology_stack:
+    languages:
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/jarjar/jarjar_runner.sh,
+    tools/jarjar/jarjar_validator.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bazel-common/blob/master/README.md
+  path: README.md
+  blob_sha: e5b5a64e603547ea3e68efe5f47a8c0e440a30be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Starlark: 32112
+    Shell: 2134
+- type: Git tree
+  status: captured
+  sha: d115a54e2057a7d6b49baf3a95e60b42c2fb1b8d
+  truncated: false
+- type: source_file
+  path: tools/jarjar/jarjar_runner.sh
+  blob_sha: 93e996fb402d7db85a6a4a4a7da1d508dbf52059
+  retrieved: true
+- type: source_file
+  path: tools/jarjar/jarjar_validator.sh
+  blob_sha: ca64f9d887b464102a6040ecc54c749f8756e20e
+  retrieved: true

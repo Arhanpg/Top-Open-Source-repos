@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:07:07+00:00'
+evidence_fingerprint: 5bc8a361f7b21a006aa8eacfcd6756c5f709b3dbc449130a48bffdf1432a71af
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/battery-historian
+  repository_id: 21052985
+  url: https://github.com/google/battery-historian
+  description: Battery Historian is a tool to analyze battery consumers using Android "bugreport" files.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-15T16:25:16Z'
+  stars: 5392
+  readme_url: https://github.com/google/battery-historian/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0a4e7edc3a784e557382522ed86fabcca41da8b9
+  manifest_paths: []
+  source_files_inspected:
+  - cmd/battery-historian/battery-historian.go
+  - cmd/checkin-delta/local_checkin_delta.go
+  - cmd/checkin-parse/local_checkin_parse.go
+  - cmd/history-parse/local_history_parse.go
+  repository_tree:
+    status: captured
+    sha: b4b52f3086ee7eae90d3031d2731b04b88e32230
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Battery Historian is a tool to inspect battery related information and events on an Android device running
+    Android 5.0 Lollipop (API level 21) and later, while the device was not plugged in. It allows application developers
+    to visualize system and application level events on a timeline with panning and zooming functionality, easily
+    see various aggregated statistics since the device was last fully charged, and select an application and inspect
+    the metrics that impact battery specific to the chosen application. It also allows an A/B comparison of two
+    bugreports, highlighting differences in key battery related metrics.
+  why_used: Battery Historian is a tool to analyze battery consumers using Android "bugreport" files.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - JavaScript
+    - Protocol Buffer
+    - HTML
+    - Python
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/battery-historian/battery-historian.go,
+    cmd/checkin-delta/local_checkin_delta.go, cmd/checkin-parse/local_checkin_parse.go, cmd/history-parse/local_history_parse.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/battery-historian/blob/master/README.md
+  path: README.md
+  blob_sha: 0a4e7edc3a784e557382522ed86fabcca41da8b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 907986
+    JavaScript: 732878
+    Protocol Buffer: 171911
+    HTML: 116544
+    Python: 59504
+    CSS: 16359
+    Shell: 1097
+- type: Git tree
+  status: captured
+  sha: b4b52f3086ee7eae90d3031d2731b04b88e32230
+  truncated: false
+- type: source_file
+  path: cmd/battery-historian/battery-historian.go
+  blob_sha: caa4266cc136f138ce03c92212ff68065b3a4359
+  retrieved: true
+- type: source_file
+  path: cmd/checkin-delta/local_checkin_delta.go
+  blob_sha: 7688678d20b883fd008d03b5cc351297d488c6d1
+  retrieved: true
+- type: source_file
+  path: cmd/checkin-parse/local_checkin_parse.go
+  blob_sha: 9040a8ef45f9861d16d8b0b7ed78d5e18f52d20f
+  retrieved: true
+- type: source_file
+  path: cmd/history-parse/local_history_parse.go
+  blob_sha: 0e61aeed9ef3303359c5af18a775ede28f88164e
+  retrieved: true

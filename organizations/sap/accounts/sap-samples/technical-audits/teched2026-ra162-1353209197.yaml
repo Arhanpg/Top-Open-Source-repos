@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:58:51+00:00'
+evidence_fingerprint: 9ee3db291748a23a5d3976918f8456607c96d0943c3e473753a77582fda007e3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2026-RA162
+  repository_id: 1353209197
+  url: https://github.com/SAP-samples/teched2026-RA162
+  description: 'SAP-RPT-1 hands on: Models, integration, and agentic use'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T10:06:28Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/teched2026-RA162/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ee824518f5941714b609a10a030f4796585bcbe
+  manifest_paths:
+  - exercises/requirements.txt
+  source_files_inspected:
+  - exercises/ex2/helpers.py
+  repository_tree:
+    status: captured
+    sha: cc717fede7262437148668ce5b62614e97a23bc1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '1. The LICENSE file: In most cases, the license for SAP sample projects is Apache 2.0.'
+  why_used: 'SAP-RPT-1 hands on: Models, integration, and agentic use'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - ipywidgets
+    - jupyterlab
+    - matplotlib
+    - nbformat
+    - numpy
+    - pandas
+    - pyarrow
+    - python-dotenv
+    - requests
+    - scikit-learn
+    - seaborn
+    - shap
+    - tabpfn-client
+    - tqdm
+    - xgboost
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exercises/ex2/helpers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2026-RA162/blob/main/README.md
+  path: README.md
+  blob_sha: 5ee824518f5941714b609a10a030f4796585bcbe
+  retrieved: true
+- type: manifest
+  path: exercises/requirements.txt
+  blob_sha: 33dbdf69515a8b4bfc9843c29d50af24c3170fc0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 404498
+    Python: 36291
+- type: Git tree
+  status: captured
+  sha: cc717fede7262437148668ce5b62614e97a23bc1
+  truncated: false
+- type: source_file
+  path: exercises/ex2/helpers.py
+  blob_sha: 37e7e64379f1b100618733d376b69e8a25cfd6c5
+  retrieved: true

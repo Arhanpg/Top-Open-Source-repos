@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:11:15+00:00'
+evidence_fingerprint: 1cd9b052390a38a322c10658e8e6a97293fe086fdb42a9eb6448b91683e99bcf
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-ids-demo
+  repository_id: 593408725
+  url: https://github.com/GoogleCloudPlatform/cloud-ids-demo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T14:56:27Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-ids-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce2815e78bd91292a4126ebef6617431f4f392f3
+  manifest_paths: []
+  source_files_inspected:
+  - cloud-ids/script/startup.sh
+  repository_tree:
+    status: captured
+    sha: 42cdbb647543ff60443490cffc98af3b7d94da27
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product. This code creates PoC demo environment for Cloud
+    IDS. This demo code is not built for production workload.
+  why_used: This is not an officially supported Google product. This code creates PoC demo environment for Cloud
+    IDS. This demo code is not built for production workload.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-ids/script/startup.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-ids-demo/blob/main/README.md
+  path: README.md
+  blob_sha: ce2815e78bd91292a4126ebef6617431f4f392f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 15091
+    Shell: 1202
+- type: Git tree
+  status: captured
+  sha: 42cdbb647543ff60443490cffc98af3b7d94da27
+  truncated: false
+- type: source_file
+  path: cloud-ids/script/startup.sh
+  blob_sha: 94e77292af2d0cab5862bad81fbe9525a73ec8bd
+  retrieved: true

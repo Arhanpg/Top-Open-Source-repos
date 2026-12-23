@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:59:47+00:00'
+evidence_fingerprint: 4394e062c43102dac59b383be3d7e4fb2077cfadd879affdaf7f90b8dd74bb7e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-builder
+  repository_id: 238576284
+  url: https://github.com/awslabs/aws-crt-builder
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T18:58:13Z'
+  stars: 16
+  readme_url: https://github.com/awslabs/aws-crt-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46e721ed6a80387b901ccddfbb6049296e6f2154
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - .github/actions/check-submodules/package.json
+  - .github/actions/release-tag/package.json
+  - .github/docker-images/al2-x64/Dockerfile
+  - .github/docker-images/al2012-x64/Dockerfile
+  source_files_inspected:
+  - .github/actions/check-submodules/index.js
+  - .github/actions/release-tag/index.js
+  - builder/__main__.py
+  - builder/main.py
+  repository_tree:
+    status: captured
+    sha: 277111daa997fc1a731febd254484d64cfa635ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a central repository for the build tool and docker images for the AWS Common Runtime Team
+  why_used: This is a central repository for the build tool and docker images for the AWS Common Runtime Team
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/core'
+    - '@actions/exec'
+    - '@vercel/ncc'
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/check-submodules/index.js,
+    .github/actions/release-tag/index.js, builder/__main__.py, builder/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-builder/blob/main/README.md
+  path: README.md
+  blob_sha: 46e721ed6a80387b901ccddfbb6049296e6f2154
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: setup.py
+  blob_sha: d237ebae9290bc6945dd538383b16da5db402c01
+  retrieved: true
+- type: manifest
+  path: .github/actions/check-submodules/package.json
+  blob_sha: 6abbfa6ff882b55b92c26a1ec317ef6bc7f2788f
+  retrieved: true
+- type: manifest
+  path: .github/actions/release-tag/package.json
+  blob_sha: ce01fa70bcdb6daf80a4b3c16588e47939920ef0
+  retrieved: true
+- type: manifest
+  path: .github/docker-images/al2-x64/Dockerfile
+  blob_sha: 78336cf6bcfb9aadc91a5774ffe9c5db3ea399d4
+  retrieved: true
+- type: manifest
+  path: .github/docker-images/al2012-x64/Dockerfile
+  blob_sha: e159ae11fa4b5b52f4635e3c73c96152095a1dd8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 272312
+- type: Git tree
+  status: captured
+  sha: 277111daa997fc1a731febd254484d64cfa635ee
+  truncated: false
+- type: source_file
+  path: .github/actions/check-submodules/index.js
+  blob_sha: 4c60debc8c41be720e4e4e8d14641c1ae50d1b54
+  retrieved: true
+- type: source_file
+  path: .github/actions/release-tag/index.js
+  blob_sha: 736b614180aa57e4fc5ea77c1f4cd009ef790790
+  retrieved: true
+- type: source_file
+  path: builder/__main__.py
+  blob_sha: 40e2b013f6163abe00d3e899d57628420c6673bd
+  retrieved: true
+- type: source_file
+  path: builder/main.py
+  blob_sha: 019c7eee9e3c2602b3e8dd06657f362386f3421d
+  retrieved: true

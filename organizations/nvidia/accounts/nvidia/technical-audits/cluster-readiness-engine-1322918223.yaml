@@ -1,0 +1,290 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:00:36+00:00'
+evidence_fingerprint: 10ed4360f0d3e05fa864d5ed01a2fa266f6d34ed0283e822b218954c8c7cc800
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cluster-readiness-engine
+  repository_id: 1322918223
+  url: https://github.com/NVIDIA/cluster-readiness-engine
+  description: NVIDIA Cluster Readiness Engine
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T18:52:59Z'
+  stars: 101
+  readme_url: https://github.com/NVIDIA/cluster-readiness-engine/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5c2c63b3f7a36912f2f9328e8cc6fb13433c3e43
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - fern/package.json
+  - images/cutlass-gemm/Dockerfile
+  - test/uat/mokka/gemm-stub/Dockerfile
+  source_files_inspected:
+  - cmd/manager/main.go
+  - cmd/nvcrectl/main.go
+  - cmd/integration/deadline_test.go
+  - cmd/integration/deletion_wait_test.go
+  repository_tree:
+    status: captured
+    sha: 2e8b6adf0f7cf5e945d344850a88552b46a28f41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'New GPU clusters often contain faulty nodes, and those faults surface only under real distributed load.
+    NVCRE is a Kubernetes controller that certifies GPU clusters before production workloads run on them. It runs
+    real training and communication workloads across topology-aware node groups, measures performance, detects hardware
+    failures, and reports every bad node with a reason. Quarantine is left to your platform: NVCRE never cordons,
+    taints, or otherwise modifies a node.'
+  why_used: NVIDIA Cluster Readiness Engine
+  core_features:
+  - name: A certification catalog with NCCL communication tests and multi-node training workloads
+    description: A certification catalog with NCCL communication tests and multi-node training workloads
+    evidence:
+    - README.md#Features
+  - name: Platform detection (AWS, GCP, Azure, OCI, Akamai, nscale, TogetherAI, Mistral, Forge, on-prem) and GPU
+      architecture detection (GB200, GB300, Vera Rubin NVL72, H
+    description: Platform detection (AWS, GCP, Azure, OCI, Akamai, nscale, TogetherAI, Mistral, Forge, on-prem)
+      and GPU architecture detection (GB200, GB300, Vera Rubin NVL72, H100, H200, B200, B300, A100, L40S, L40, RTX
+      PRO 6000 Blackwell)
+    evidence:
+    - README.md#Features
+  - name: AWS RTX PRO 6000 Blackwell (g7e.48xlarge) overlays for NCCL, EFA loopback, Nemotron 5 8B, and WorkloadRun,
+      with eight GPUs and four EFA devices per node (config
+    description: AWS RTX PRO 6000 Blackwell (g7e.48xlarge) overlays for NCCL, EFA loopback, Nemotron 5 8B, and WorkloadRun,
+      with eight GPUs and four EFA devices per node (configuration)
+    evidence:
+    - README.md#Features
+  - name: Goodput measurement parsed from training logs with configurable LogProfile patterns
+    description: Goodput measurement parsed from training logs with configurable LogProfile patterns
+    evidence:
+    - README.md#Features
+  - name: Per-bus bandwidth measurement parsed from NCCL logs
+    description: Per-bus bandwidth measurement parsed from NCCL logs
+    evidence:
+    - README.md#Features
+  - name: Catch which node broke during the test, not just that the test failed, with CEL expressions evaluated
+      against live node state
+    description: Catch which node broke during the test, not just that the test failed, with CEL expressions evaluated
+      against live node state
+    evidence:
+    - README.md#Features
+  - name: Per-node failure reporting with a reason for every failed node
+    description: Per-node failure reporting with a reason for every failed node
+    evidence:
+    - README.md#Features
+  - name: Topology-aware node grouping and adaptive fault isolation
+    description: Topology-aware node grouping and adaptive fault isolation
+    evidence:
+    - README.md#Features
+  - name: Checkpoint restart for training jobs
+    description: Checkpoint restart for training jobs
+    evidence:
+    - README.md#Features
+  - name: WorkloadRun, a single resource to run a training, NCCL, or custom workload
+    description: WorkloadRun, a single resource to run a training, NCCL, or custom workload
+    evidence:
+    - README.md#Features
+  - name: The nvcrectl CLI for setup, render, run, report, and cleanup
+    description: The nvcrectl CLI for setup, render, run, report, and cleanup
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    - Starlark
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - fern-api
+    - github.com/Masterminds/semver/v3
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/jsonschema-go
+    - github.com/google/pprof
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/kubeflow/trainer/v2
+    - github.com/kylelemons/godebug
+    - github.com/moby/spdystream
+    - github.com/modelcontextprotocol/go-sdk
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/segmentio/asm
+    - github.com/segmentio/encoding
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/x448/float16
+    - github.com/yosida95/uritemplate/v3
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace
+    - go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/trace
+    - go.opentelemetry.io/proto/otlp
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/apiserver
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/streaming
+    - k8s.io/utils
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/manager/main.go,
+    cmd/nvcrectl/main.go, cmd/integration/deadline_test.go, cmd/integration/deletion_wait_test.go'
+  setup_and_usage:
+  - 'Quickstart: For complete prerequisites, installation, a first run, and cleanup, see'
+  - 'Quickstart: Your first certification.'
+  - 'Quickstart: **0. Check the cluster**'
+  - 'Quickstart: NVCRE requires the NVIDIA GPU Operator and, with the default metrics settings,'
+  - 'Quickstart: the Prometheus Operator CRDs that serve monitoring.coreos.com/v1; GB200 and'
+  - 'Quickstart: GB300 catalog entries also require the NVIDIA DRA driver for ComputeDomain'
+  - 'Quickstart: resources. The diagnostics/dcgm-level4 category additionally requires the'
+  - 'Quickstart: standalone DCGM service, which the GPU Operator creates only when'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cluster-readiness-engine/blob/main/README.md
+  path: README.md
+  blob_sha: 5c2c63b3f7a36912f2f9328e8cc6fb13433c3e43
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e7b3ff0dafbb03ea22fdcc76fb6f2d2c780f40c6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: e3c4ab03cab8e885fc660c1c8d3df277afd4e421
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 96c69ab12f96cacee0843db90e34684fc090bb05
+  retrieved: true
+- type: manifest
+  path: fern/package.json
+  blob_sha: c6c69847389c263de6bbc7a496c8753a0e7a502e
+  retrieved: true
+- type: manifest
+  path: images/cutlass-gemm/Dockerfile
+  blob_sha: 78fac8189169b9efcb822c47cf23b25028733d32
+  retrieved: true
+- type: manifest
+  path: test/uat/mokka/gemm-stub/Dockerfile
+  blob_sha: bbd17c029bd8fcb212035af8d7bdd34e92152270
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 4481512
+    Shell: 112853
+    Makefile: 29927
+    Dockerfile: 16366
+    Starlark: 5031
+    Go Template: 3108
+- type: Git tree
+  status: captured
+  sha: 2e8b6adf0f7cf5e945d344850a88552b46a28f41
+  truncated: false
+- type: source_file
+  path: cmd/manager/main.go
+  blob_sha: 5e5284083a743d908d0537b84888227e254a75d3
+  retrieved: true
+- type: source_file
+  path: cmd/nvcrectl/main.go
+  blob_sha: f48df5375be73272f8b6d01708d88ad0f596d288
+  retrieved: true
+- type: source_file
+  path: cmd/integration/deadline_test.go
+  blob_sha: fd32f3630a3c8a9cb3371a04e54a4ede7e63d304
+  retrieved: true
+- type: source_file
+  path: cmd/integration/deletion_wait_test.go
+  blob_sha: b84f01b7f6643a97345fe9aad000be89981877b2
+  retrieved: true

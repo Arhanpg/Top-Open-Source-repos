@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:05:07+00:00'
+evidence_fingerprint: 5f35d9062459e18bb6eea525f1dd2ce539a7c530db0c1a2c33a6b6378c1ca1df
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/basis_universal
+  repository_id: 194317933
+  url: https://github.com/google/basis_universal
+  description: Basis Universal GPU Texture Codec - please make contributions upstream at BinomialLLC
+  default_branch: google-trunk
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-07T20:28:11Z'
+  stars: 11
+  readme_url: https://github.com/google/basis_universal/blob/google-trunk/README.md
+  readme_path: README.md
+  readme_sha: 205e249a9a4cff1934583ad1375e81c75d9a5042
+  manifest_paths:
+  - CMakeLists.txt
+  - khronos/CMakeLists.txt
+  - python/pyproject.toml
+  - webgl/encoder/CMakeLists.txt
+  - webgl/transcoder/CMakeLists.txt
+  source_files_inspected:
+  - .github/workflows/file_format.py
+  - all_builds.py
+  - basisu_tool_help.h
+  - bin/clean.sh
+  repository_tree:
+    status: captured
+    sha: af7d9061a3bb104678679c4c932600ad3a05d15f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is designed to mirror Binomial, LLC's basis\_universal repo. Please file all issues on,
+    and make all contributions to, the upstream repo.
+  why_used: Basis Universal GPU Texture Codec - please make contributions upstream at BinomialLLC
+  core_features:
+  - name: Windows x86/x64 using Visual Studio 2026, MSVC or clang
+    description: Windows x86/x64 using Visual Studio 2026, MSVC or clang
+    evidence:
+    - README.md#Other Features
+  - name: Windows ARM using Visual Studio 2022 ARM 17.13.0
+    description: Windows ARM using Visual Studio 2022 ARM 17.13.0
+    evidence:
+    - README.md#Other Features
+  - name: Ubuntu Linux 24.04.3 LTS (noble) with gcc 13.3.0 or clang 18.1.3
+    description: Ubuntu Linux 24.04.3 LTS (noble) with gcc 13.3.0 or clang 18.1.3
+    evidence:
+    - README.md#Other Features
+  - name: macOS (M1) with clang 16.0.0
+    description: macOS (M1) with clang 16.0.0
+    evidence:
+    - README.md#Other Features
+  - name: Arch Linux ARM, on a Pinebook Pro, with gcc 12.1.
+    description: Arch Linux ARM, on a Pinebook Pro, with gcc 12.1.
+    evidence:
+    - README.md#Other Features
+  - name: Ubuntu Linux 24.04 on RISC-V (Orange PI RV2)
+    description: Ubuntu Linux 24.04 on RISC-V (Orange PI RV2)
+    evidence:
+    - README.md#Other Features
+  - name: 'cmake: 3.28.3, emcc: 4.0.19'
+    description: 'cmake: 3.28.3, emcc: 4.0.19'
+    evidence:
+    - README.md#Other Features
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - HTML
+    - JavaScript
+    - CMake
+    - Shell
+    - GLSL
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - imageio
+    - numpy
+    - wasmtime
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/workflows/file_format.py,
+    all_builds.py, basisu_tool_help.h, bin/clean.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/basis_universal/blob/google-trunk/README.md
+  path: README.md
+  blob_sha: 205e249a9a4cff1934583ad1375e81c75d9a5042
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 23ccb14b005746aac87e8883a2b34e505e7f2d46
+  retrieved: true
+- type: manifest
+  path: khronos/CMakeLists.txt
+  blob_sha: 0f5af88e07f3edae70fad9ef4fbd7bbe40384b2e
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: e893c577fcbf5ea4586ab05e52c55b0c515d088f
+  retrieved: true
+- type: manifest
+  path: webgl/encoder/CMakeLists.txt
+  blob_sha: 8027b8ea995c247bc643505821ced905f43b576e
+  retrieved: true
+- type: manifest
+  path: webgl/transcoder/CMakeLists.txt
+  blob_sha: 159f87aee1b682db12d3a8a7910a99cc540b9ec4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 10070090
+    C: 3677362
+    Python: 192960
+    HTML: 178359
+    JavaScript: 119612
+    CMake: 45400
+    Shell: 5815
+    GLSL: 3313
+    Batchfile: 2584
+- type: Git tree
+  status: captured
+  sha: af7d9061a3bb104678679c4c932600ad3a05d15f
+  truncated: false
+- type: source_file
+  path: .github/workflows/file_format.py
+  blob_sha: 8f511529253a6033e0f82a328d0947cc57033571
+  retrieved: true
+- type: source_file
+  path: all_builds.py
+  blob_sha: 005c73e7ea5da97062528640e537d52b294bd8af
+  retrieved: true
+- type: source_file
+  path: basisu_tool_help.h
+  blob_sha: 486e1664652b85651514d36a209eeaabd59f1390
+  retrieved: true
+- type: source_file
+  path: bin/clean.sh
+  blob_sha: e8b0b96b722bcadf539fc412e91b3d1a44234e85
+  retrieved: true

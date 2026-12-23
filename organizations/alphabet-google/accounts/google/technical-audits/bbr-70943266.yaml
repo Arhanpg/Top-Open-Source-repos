@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:22:55+00:00'
+evidence_fingerprint: 71f22cfc724317c8c1857a3d6fc11d417b47c5ab589dd53305efec3c5683d1e8
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bbr
+  repository_id: 70943266
+  url: https://github.com/google/bbr
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-16T19:30:46Z'
+  stars: 5973
+  readme_url: https://github.com/google/bbr/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b6348b2d6a612778f6d4ebcb6d761c0c75fd67da
+  manifest_paths:
+  - Documentation/simulation/topologies/parking_lot/Makefile
+  - Documentation/startup/gain/simulation/Makefile
+  source_files_inspected:
+  - Documentation/simulation/topologies/parking_lot/parking_lot_sim.c
+  - Documentation/simulation/topologies/parking_lot/run.sh
+  - Documentation/startup/gain/simulation/startup.c
+  repository_tree:
+    status: captured
+    sha: 05bf9ebe1d62d1ab507ed3ca668476cdcf53ae9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This open source distribution contains documentation, scripts, and other materials related to the BBR
+    congestion control algorithm.
+  why_used: This open source distribution contains documentation, scripts, and other materials related to the BBR
+    congestion control algorithm.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Documentation/simulation/topologies/parking_lot/parking_lot_sim.c,
+    Documentation/simulation/topologies/parking_lot/run.sh, Documentation/startup/gain/simulation/startup.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bbr/blob/master/README.md
+  path: README.md
+  blob_sha: b6348b2d6a612778f6d4ebcb6d761c0c75fd67da
+  retrieved: true
+- type: manifest
+  path: Documentation/simulation/topologies/parking_lot/Makefile
+  blob_sha: 3c84abc3f03766d4150e8a3069c1026e5f526eb7
+  retrieved: true
+- type: manifest
+  path: Documentation/startup/gain/simulation/Makefile
+  blob_sha: 6569989615f7bc7b22dd3fc5b3ae53fe5c3eea47
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 05bf9ebe1d62d1ab507ed3ca668476cdcf53ae9b
+  truncated: false
+- type: source_file
+  path: Documentation/simulation/topologies/parking_lot/parking_lot_sim.c
+  blob_sha: 9efa1e9fb55daf78d403398c4688e55c4ff9aaa2
+  retrieved: true
+- type: source_file
+  path: Documentation/simulation/topologies/parking_lot/run.sh
+  blob_sha: 169ea0b2e8d04a3bbcc0e185225f1fc8d2be5029
+  retrieved: true
+- type: source_file
+  path: Documentation/startup/gain/simulation/startup.c
+  blob_sha: 66d99c9019ff336f56d5562b8e273e97fbd3448b
+  retrieved: true

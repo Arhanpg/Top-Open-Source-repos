@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:22:15+00:00'
+evidence_fingerprint: 20bad719f089941c54c3e33cdbbc4c4391e28cecc1aca37a161002eefe293ebd
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-copilot-codespaces-python
+  repository_id: 670782434
+  url: https://github.com/MicrosoftDocs/mslearn-copilot-codespaces-python
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-23T09:47:37Z'
+  stars: 23
+  readme_url: https://github.com/MicrosoftDocs/mslearn-copilot-codespaces-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5611890f9750960e48d5c774194dc6bd7274d4c7
+  manifest_paths:
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - webapp/main.py
+  repository_tree:
+    status: captured
+    sha: 05d59e9c406a01a011f6408c46bbe3b5cbd0a61a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Explore how you can modify a Python repository using code suggestions from GitHub Copilot to create an
+    interactive HTML form and an Application Programming Interface (API) endpoint. By working with this repository,
+    you'll quickly get hands-on with a Python web app that serves an HTTP API that generates a pseudo-random token,
+    commonly used in for identification.
+  why_used: Explore how you can modify a Python repository using code suggestions from GitHub Copilot to create
+    an interactive HTML form and an Application Programming Interface (API) endpoint. By working with this repository,
+    you'll quickly get hands-on with a Python web app that serves an HTTP API that generates a pseudo-random token,
+    commonly used in for identification.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - fastapi
+    - pydantic
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-copilot-codespaces-python/blob/main/README.md
+  path: README.md
+  blob_sha: 5611890f9750960e48d5c774194dc6bd7274d4c7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c964046e0634b7a634e2702aa0bbaf4b1e9a926f
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 2300915733356d14246542166a505a93992d4ed4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 1731
+    Python: 876
+    Dockerfile: 501
+- type: Git tree
+  status: captured
+  sha: 05d59e9c406a01a011f6408c46bbe3b5cbd0a61a
+  truncated: false
+- type: source_file
+  path: webapp/main.py
+  blob_sha: 5f40af87f22d2e1b81aaf865e7d4b8678e69ff99
+  retrieved: true

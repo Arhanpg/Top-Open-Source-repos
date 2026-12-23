@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T00:02:49+00:00
+- Generated: 2026-12-23T08:58:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Formula/dev-proxy-beta.rb, Formula/dev-proxy.rb
 - Git tree state: captured
-- Evidence fingerprint: 30021749c38ca38a3546e4b87d6bad6119db60d781d7ad5bd2e8aab5a4a048ec
+- Evidence fingerprint: 09c2171d5b502c3c9d6254c459d5d2d5c6eb018b02d24552c54604092d499f48
 
 ## Unverified / unknown
 

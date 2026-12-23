@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:07:47+00:00'
+evidence_fingerprint: 106ae4c4dee4ebf644c0367783aac357d59d6d14360b595a472d8898f35e7115
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-java
+  repository_id: 152624093
+  url: https://github.com/awslabs/aws-crt-java
+  description: Java bindings for the AWS Common Runtime
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T21:21:34Z'
+  stars: 76
+  readme_url: https://github.com/awslabs/aws-crt-java/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3240cbb2dcdd56089e469dda0166e59183ff5820
+  manifest_paths:
+  - build.gradle.kts
+  - CMakeLists.txt
+  - pom.xml
+  - android/build.gradle
+  - android/crt/build.gradle
+  - samples/CustomKeyOps/pom.xml
+  source_files_inspected:
+  - android/crt/src/main/java/software/amazon/awssdk/crt/android/CrtPlatformImpl.java
+  - android/crt/src/main/java/software/amazon/awssdk/crt/io/TlsAndroidPrivateKeyOperationHandler.java
+  - samples/CustomKeyOps/src/main/java/com/example/customkeyops/CustomKeyOps.java
+  - samples/mqtt5/src/main/java/com/example/mqtt5/Mqtt5Sample.java
+  repository_tree:
+    status: captured
+    sha: 7d0874120ff485f9d88d8acb2732ada056e456fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Java Bindings for the AWS Common Runtime
+  why_used: Java bindings for the AWS Common Runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C
+    - Shell
+    - Python
+    - CMake
+    - Batchfile
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-crt
+    - central-publishing-maven-plugin
+    - commons-cli
+    - customkeyops
+    - exec-maven-plugin
+    - graal-sdk
+    - junit
+    - junit-vintage-engine
+    - maven-antrun-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - native-maven-plugin
+    build_and_package_tools:
+    - Gradle build file
+    - Gradle Kotlin build file
+    - CMake configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android/crt/src/main/java/software/amazon/awssdk/crt/android/CrtPlatformImpl.java,
+    android/crt/src/main/java/software/amazon/awssdk/crt/io/TlsAndroidPrivateKeyOperationHandler.java, samples/CustomKeyOps/src/main/java/com/example/customkeyops/CustomKeyOps.java,
+    samples/mqtt5/src/main/java/com/example/mqtt5/Mqtt5Sample.java'
+  setup_and_usage: []
+  limitations:
+  - 'Platform-Specific JARs: The aws-crt JAR in Maven Central is a large "uber" jar that contains compiled C libraries
+    for many different platforms (Windows, Linux, etc). If size is an issue, you can pick a smaller platform-specific
+    JAR by setting the .'
+  - 'Platform-Specific JARs: Sample to use classifier from aws-crt:'
+  - 'Platform-Specific JARs: software.amazon.awssdk.crt'
+  - 'Platform-Specific JARs: software.amazon.awssdk.crt'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-java/blob/main/README.md
+  path: README.md
+  blob_sha: 3240cbb2dcdd56089e469dda0166e59183ff5820
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: c6d4b223a5bde32b3ede5a8a4dbbd4c954ce68b4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 699e248fcee34729f49e2e310c203f99924502ea
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: ec937afca8746cd282d10287d5caa691428b6517
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: fbe1e3acc2a06170f6aa9a5e9748f93bac4b84cc
+  retrieved: true
+- type: manifest
+  path: android/crt/build.gradle
+  blob_sha: 57c25deab04dff23f64ab50465662674b25ef14f
+  retrieved: true
+- type: manifest
+  path: samples/CustomKeyOps/pom.xml
+  blob_sha: 81a83c75ccd2614809aa5f4b31b04e6e3085e4d4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2165475
+    C: 1044419
+    Shell: 20128
+    Python: 15784
+    CMake: 11073
+    Batchfile: 2102
+    Kotlin: 582
+- type: Git tree
+  status: captured
+  sha: 7d0874120ff485f9d88d8acb2732ada056e456fe
+  truncated: false
+- type: source_file
+  path: android/crt/src/main/java/software/amazon/awssdk/crt/android/CrtPlatformImpl.java
+  blob_sha: 7d7cdcf83838e0969f0fe68fc7e60f0d883461f0
+  retrieved: true
+- type: source_file
+  path: android/crt/src/main/java/software/amazon/awssdk/crt/io/TlsAndroidPrivateKeyOperationHandler.java
+  blob_sha: 44d42198f4f3de6a8517e6cfe4cc08ebe8251c4e
+  retrieved: true
+- type: source_file
+  path: samples/CustomKeyOps/src/main/java/com/example/customkeyops/CustomKeyOps.java
+  blob_sha: f755c53e4b95f97065c80593a15c152affce793b
+  retrieved: true
+- type: source_file
+  path: samples/mqtt5/src/main/java/com/example/mqtt5/Mqtt5Sample.java
+  blob_sha: 22a256cd38225a8fc08956746c2d3e7870ef237b
+  retrieved: true

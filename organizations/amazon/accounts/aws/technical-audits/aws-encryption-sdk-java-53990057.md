@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:26:09+00:00
+- Generated: 2026-12-23T08:57:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: Java, Shell, Makefile
+- Languages: Java, Shell, Makefile, Python
 - Frameworks/libraries: Unknown / not established
 - Dependency names: TestAwsCryptographicMaterialProviders, aws-cryptographic-material-providers, aws-encryption-sdk-java, aws-java-sdk-kms, bcprov-jdk18on, bom, build-helper-maven-plugin, central-publishing-maven-plugin, commons-io, commons-lang3, fmt-maven-plugin, hamcrest-all, jacoco-maven-plugin, junit-jupiter-api, junit-vintage-engine, kms, maven-compiler-plugin, maven-gpg-plugin, maven-javadoc-plugin, maven-surefire-plugin, mockito-core, spotbugs-annotations, validate-consumer
 - Build/package tools: Gradle Kotlin build file, Maven project manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: pom.xml, test-server/Makefile, test-server/server/build.gradle.kts, codebuild/ci/validate-consumer/pom.xml
 - Sampled source files: codebuild/ci/validate-consumer/src/main/java/validate/EsdkSmokeTest.java, src/main/java/com/amazonaws/encryptionsdk/AwsCrypto.java, src/main/java/com/amazonaws/encryptionsdk/caching/CachingCryptoMaterialsManager.java, src/main/java/com/amazonaws/encryptionsdk/caching/CryptoMaterialsCache.java
 - Git tree state: captured
-- Evidence fingerprint: f6efc6d358e1ba5f7d9593172fed33b50096cb7ccd84dcf2f2ba003a5f165cf6
+- Evidence fingerprint: f770d459b42d57fd4bcce4c2356cef3258693bee42a70fc365e75f50069d4f9d
 
 ## Unverified / unknown
 

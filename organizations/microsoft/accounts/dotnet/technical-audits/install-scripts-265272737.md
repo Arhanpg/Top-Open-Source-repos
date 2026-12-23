@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:41:08+00:00
+- Generated: 2026-12-23T09:02:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/dotnet-install.sh, .github/skills/update-integration-tests/check-test-coverage.py, build.sh, eng/common/build.sh
 - Git tree state: captured
-- Evidence fingerprint: 69cf6b0476b77b7f51e8b0dd75f132dfd87e5b8e69a606e6a465ed705faa0996
+- Evidence fingerprint: f1ee1568be10c327ac40862149d8fb5e711b9032d4116bc253d31e675fc8f464
 
 ## Unverified / unknown
 

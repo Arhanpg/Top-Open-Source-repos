@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:00:19+00:00'
+evidence_fingerprint: 28a17fabe5d64c0529f3d5f9bd73b2843e04e81bbe31fb9aa6af214d584b05aa
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-DDP
+  repository_id: 20530626
+  url: https://github.com/microsoft/Azure-DDP
+  description: 'Framework to build general purpose distributed data platform in Azure Virtual Machines to support
+    various platforms like Hadoop, Cassandra and MongoDB.  '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:14:45Z'
+  stars: 21
+  readme_url: https://github.com/microsoft/Azure-DDP/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 860c495adc04340a10ba0ff42367e6366df64537
+  manifest_paths: []
+  source_files_inspected:
+  - bash/capturecloneimage.sh
+  - bash/centosconfig.sh
+  - bash/clouderainstall.sh
+  - bash/clouderainstall_2.sh
+  repository_tree:
+    status: captured
+    sha: 42d129ac345263defdd43db860c353d1a3a66d16
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure-DDP =========
+  why_used: Framework to build general purpose distributed data platform in Azure Virtual Machines to support various
+    platforms like Hadoop, Cassandra and MongoDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bash/capturecloneimage.sh,
+    bash/centosconfig.sh, bash/clouderainstall.sh, bash/clouderainstall_2.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-DDP/blob/master/README.md
+  path: README.md
+  blob_sha: 860c495adc04340a10ba0ff42367e6366df64537
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 64678
+    Shell: 36017
+- type: Git tree
+  status: captured
+  sha: 42d129ac345263defdd43db860c353d1a3a66d16
+  truncated: false
+- type: source_file
+  path: bash/capturecloneimage.sh
+  blob_sha: d5e12ae6c0c6981d61b7da88d95e868066c910f9
+  retrieved: true
+- type: source_file
+  path: bash/centosconfig.sh
+  blob_sha: cd5733ea1275b7030b8b667d2bb7db9366b9db33
+  retrieved: true
+- type: source_file
+  path: bash/clouderainstall.sh
+  blob_sha: 0b2336486dc6d0167590092d2b6dc551a6a0de53
+  retrieved: true
+- type: source_file
+  path: bash/clouderainstall_2.sh
+  blob_sha: 7401542560087f9b08e841e8019b71cd3a5c6634
+  retrieved: true

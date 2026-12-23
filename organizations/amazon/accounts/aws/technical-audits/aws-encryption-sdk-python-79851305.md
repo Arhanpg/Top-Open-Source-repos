@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:30:26+00:00
+- Generated: 2026-12-23T09:01:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, setup.py, decrypt_oracle/requirements.txt, decrypt_oracle/setup.py, performance_tests/requirements.txt, performance_tests/setup.py
 - Sampled source files: decrypt_oracle/src/aws_encryption_sdk_decrypt_oracle/app.py, decrypt_oracle/app.py, test-server/esdk_test_server/__main__.py, test-server/esdk_test_server/app.py
 - Git tree state: captured
-- Evidence fingerprint: beaeb172ca382addd294f60fe0306460d5b7b54505e29b2be8fd2e0d5251cd75
+- Evidence fingerprint: 29aabceb0de1d454ba47f609da133fcda25039776bcc9760057d80958cf57f9d
 
 ## Unverified / unknown
 

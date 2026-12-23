@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:05:39+00:00'
+evidence_fingerprint: 8bceb08fe31eafb1149a12fd50f2b360a68e58b811fb933ee90b8c5f4e705eb8
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-voice-connector-for-sip-trunking
+  repository_id: 494255271
+  url: https://github.com/aws-samples/amazon-chime-voice-connector-for-sip-trunking
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-26T05:09:31Z'
+  stars: 25
+  readme_url: https://github.com/aws-samples/amazon-chime-voice-connector-for-sip-trunking/blob/main/README.md
+  readme_path: README.md
+  readme_sha: df33ff007c7a88aaa125249ef40b8a3bee7bf4fd
+  manifest_paths:
+  - package.json
+  - src/resources/server/assets/site/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/resources/server/assets/site/src/App.js
+  - src/resources/server/assets/site/src/index.js
+  - src/server.ts
+  repository_tree:
+    status: captured
+    sha: 2862e716db6439c362f0e2a313705ef2a3cfd86f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will deploy and configure an Amazon Chime SDK Voice Connector and an Elastic Compute Cloud
+    (Amazon EC2) instance. This Amazon EC2 instance is deployed to run an Asterisk IP Private Branch Exchange (IPPBX)
+    which can be used to make and receive calls from the Public Switched Telephone Network (PSTN) using the SIP
+    Trunk feature of Amazon Chime SDK. In this demo, we'll be using an Asterisk IPPBX, but many other IPPBXs can
+    be used as described in the Configuration Guides. This Asterisk IPPBX will be configured to use a web client
+    phone that can be used to make and receive calls without installing a softphone.
+  why_used: This demo will deploy and configure an Amazon Chime SDK Voice Connector and an Elastic Compute Cloud
+    (Amazon EC2) instance. This Amazon EC2 instance is deployed to run an Asterisk IP Private Branch Exchange (IPPBX)
+    which can be used to make and receive calls from the Public Switched Telephone Network (PSTN) using the SIP
+    Trunk feature of Amazon Chime SDK. In this demo, we'll be using an Asterisk IPPBX, but many other IPPBXs can
+    be used as described in the Configuration Guides. This Asterisk IPPBX will be configured to use a web client
+    phone that can be used to make and receive calls without installing a softphone.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - babel-loader
+    - cdk-amazon-chime-resources
+    - constructs
+    - css-loader
+    - dotenv
+    - dotenv-webpack
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - html-webpack-plugin
+    - projen
+    - react
+    - react-dom
+    - react-phone-number-input
+    - sip.js
+    - style-loader
+    - ts-loader
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/resources/server/assets/site/src/App.js,
+    src/resources/server/assets/site/src/index.js, src/server.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-voice-connector-for-sip-trunking/blob/main/README.md
+  path: README.md
+  blob_sha: df33ff007c7a88aaa125249ef40b8a3bee7bf4fd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8cbf989972fa1b9033cc5db3d8129f33225f5b80
+  retrieved: true
+- type: manifest
+  path: src/resources/server/assets/site/package.json
+  blob_sha: 21934266deb55de968d385ae9c534da9c8ca2813
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 32847
+    JavaScript: 19628
+    Shell: 1648
+    HTML: 533
+    CSS: 372
+- type: Git tree
+  status: captured
+  sha: 2862e716db6439c362f0e2a313705ef2a3cfd86f
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 1466258e30137708088fc38a64227df919fece50
+  retrieved: true
+- type: source_file
+  path: src/resources/server/assets/site/src/App.js
+  blob_sha: 1f5c477d20988400c51e30a91779c9243f15c134
+  retrieved: true
+- type: source_file
+  path: src/resources/server/assets/site/src/index.js
+  blob_sha: c7169ea126a45d31b1d792df0504564ada7e058e
+  retrieved: true
+- type: source_file
+  path: src/server.ts
+  blob_sha: 5d3d200157488878a581eb4500dc4a07ccda3673
+  retrieved: true

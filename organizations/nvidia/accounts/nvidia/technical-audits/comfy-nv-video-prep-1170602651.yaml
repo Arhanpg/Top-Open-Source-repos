@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:06:35+00:00'
+evidence_fingerprint: 803a8146c6ce078929e745559617068da09c8709363ba188dbd90a05251654d1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/comfy_nv_video_prep
+  repository_id: 1170602651
+  url: https://github.com/NVIDIA/comfy_nv_video_prep
+  description: ComfyUI Node for easy video preparation making TTM use easy
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T17:53:20Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/comfy_nv_video_prep/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 228995f57d42bca6ca175c375ea16273a2f398a3
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - __init__.py
+  - _archived/nodes_image_utils_FULL.py
+  - _archived/nodes_preview_bridge_FULL.py
+  - _archived/nodes_wan_encode.py
+  repository_tree:
+    status: captured
+    sha: 3257400f809c2482901bf19d472a8d4016bf4178
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Video Preparation nodes for ComfyUI — a suite of interactive tools for cropping, mask editing,
+    segmentation, keyframe animation, and multi-layer compositing, designed for video generation pre-production
+    workflows.
+  why_used: ComfyUI Node for easy video preparation making TTM use easy
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - imageio
+    - imageio-ffmpeg
+    - numpy
+    - opencv-python
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, _archived/nodes_image_utils_FULL.py,
+    _archived/nodes_preview_bridge_FULL.py, _archived/nodes_wan_encode.py'
+  setup_and_usage:
+  - 'Usage: Load one of the example workflows from the workflows/ directory:'
+  - 'Usage: - example_basic.json — Basic interactive editor usage'
+  - 'Usage: - example_compose_animate.json — Multi-layer composition and animation'
+  - 'Usage: - example_with_wan.json — Integration with Wan video generation pipeline'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - **Do not file public issues for security reports.** Report to psirt@nvidia.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/comfy_nv_video_prep/blob/main/README.md
+  path: README.md
+  blob_sha: 228995f57d42bca6ca175c375ea16273a2f398a3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4085f9de97e45a7d4846363416650c7af41b8cb5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 215876
+    Python: 110389
+- type: Git tree
+  status: captured
+  sha: 3257400f809c2482901bf19d472a8d4016bf4178
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 3ece331e762fcc457cc6437edca16becc0946997
+  retrieved: true
+- type: source_file
+  path: _archived/nodes_image_utils_FULL.py
+  blob_sha: 143213f6eae4b6373b783e0b8a0f4e2397f3b5c4
+  retrieved: true
+- type: source_file
+  path: _archived/nodes_preview_bridge_FULL.py
+  blob_sha: baab92a46b600ba56bf4363c7ebad94bd2782797
+  retrieved: true
+- type: source_file
+  path: _archived/nodes_wan_encode.py
+  blob_sha: 485e29c31719cb0d738e6a2c97ad44d0300662bb
+  retrieved: true

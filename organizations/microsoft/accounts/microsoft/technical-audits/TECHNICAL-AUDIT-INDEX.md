@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-22T20:56:38+00:00
+Updated: 2026-12-23T09:23:40+00:00
 
 ## Status counts
 
-- evidence_only: 289
+- evidence_only: 302
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -301,6 +301,19 @@ Updated: 2026-12-22T20:56:38+00:00
 | azure-ai-contents-generation-849157299 | evidence_only | [azure-ai-contents-generation-849157299.md](azure-ai-contents-generation-849157299.md) | [azure-ai-contents-generation-849157299.yaml](azure-ai-contents-generation-849157299.yaml) |
 | azure-analytics-and-ai-engagement-279688353 | evidence_only | [azure-analytics-and-ai-engagement-279688353.md](azure-analytics-and-ai-engagement-279688353.md) | [azure-analytics-and-ai-engagement-279688353.yaml](azure-analytics-and-ai-engagement-279688353.yaml) |
 | azure-boost-observability-1454297814 | evidence_only | [azure-boost-observability-1454297814.md](azure-boost-observability-1454297814.md) | [azure-boost-observability-1454297814.yaml](azure-boost-observability-1454297814.yaml) |
+| azure-databases-community-content-932401794 | evidence_only | [azure-databases-community-content-932401794.md](azure-databases-community-content-932401794.md) | [azure-databases-community-content-932401794.yaml](azure-databases-community-content-932401794.yaml) |
+| azure-databricks-nyc-taxi-workshop-169444468 | evidence_only | [azure-databricks-nyc-taxi-workshop-169444468.md](azure-databricks-nyc-taxi-workshop-169444468.md) | [azure-databricks-nyc-taxi-workshop-169444468.yaml](azure-databricks-nyc-taxi-workshop-169444468.yaml) |
+| azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709 | evidence_only | [azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.md](azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.md) | [azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.yaml](azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.yaml) |
+| azure-datahub-solution-accelerator-for-government-recovery-programs-511297772 | evidence_only | [azure-datahub-solution-accelerator-for-government-recovery-programs-511297772.md](azure-datahub-solution-accelerator-for-government-recovery-programs-511297772.md) | [azure-datahub-solution-accelerator-for-government-recovery-programs-511297772.yaml](azure-datahub-solution-accelerator-for-government-recovery-programs-511297772.yaml) |
+| azure-dcap-client-148389444 | evidence_only | [azure-dcap-client-148389444.md](azure-dcap-client-148389444.md) | [azure-dcap-client-148389444.yaml](azure-dcap-client-148389444.yaml) |
+| azure-ddp-20530626 | evidence_only | [azure-ddp-20530626.md](azure-ddp-20530626.md) | [azure-ddp-20530626.yaml](azure-ddp-20530626.yaml) |
+| azure-dev-experience-developer-environment-options-704407710 | evidence_only | [azure-dev-experience-developer-environment-options-704407710.md](azure-dev-experience-developer-environment-options-704407710.md) | [azure-dev-experience-developer-environment-options-704407710.yaml](azure-dev-experience-developer-environment-options-704407710.yaml) |
+| azure-devops-yaml-for-unity-228942471 | evidence_only | [azure-devops-yaml-for-unity-228942471.md](azure-devops-yaml-for-unity-228942471.md) | [azure-devops-yaml-for-unity-228942471.yaml](azure-devops-yaml-for-unity-228942471.yaml) |
+| azure-edge-solutions-lab-545053107 | evidence_only | [azure-edge-solutions-lab-545053107.md](azure-edge-solutions-lab-545053107.md) | [azure-edge-solutions-lab-545053107.yaml](azure-edge-solutions-lab-545053107.yaml) |
+| azure-employee-network-graph-solution-accelerator-with-mgdc-511296307 | evidence_only | [azure-employee-network-graph-solution-accelerator-with-mgdc-511296307.md](azure-employee-network-graph-solution-accelerator-with-mgdc-511296307.md) | [azure-employee-network-graph-solution-accelerator-with-mgdc-511296307.yaml](azure-employee-network-graph-solution-accelerator-with-mgdc-511296307.yaml) |
+| azure-ilb-hairpin-201418167 | evidence_only | [azure-ilb-hairpin-201418167.md](azure-ilb-hairpin-201418167.md) | [azure-ilb-hairpin-201418167.yaml](azure-ilb-hairpin-201418167.yaml) |
+| azure-integration-reports-299838516 | evidence_only | [azure-integration-reports-299838516.md](azure-integration-reports-299838516.md) | [azure-integration-reports-299838516.yaml](azure-integration-reports-299838516.yaml) |
+| azure-invoice-process-automation-solution-accelerator-471533424 | evidence_only | [azure-invoice-process-automation-solution-accelerator-471533424.md](azure-invoice-process-automation-solution-accelerator-471533424.md) | [azure-invoice-process-automation-solution-accelerator-471533424.yaml](azure-invoice-process-automation-solution-accelerator-471533424.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

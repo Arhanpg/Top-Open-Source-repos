@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:57:47+00:00'
+evidence_fingerprint: 4bf737f46e2b7848500fb72d2f39dda4a096861ef9f3df82bf8f4a21fa50cdd9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cross-account-cicd-git-actions-prereq
+  repository_id: 256329247
+  url: https://github.com/awslabs/aws-cross-account-cicd-git-actions-prereq
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-12T22:50:43Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-cross-account-cicd-git-actions-prereq/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ca8bd64dd2a392942cc09b8fbe8f7f4e1429d7bd
+  manifest_paths:
+  - target-account/package.json
+  - tools-account/package.json
+  source_files_inspected:
+  - target-account/app.ts
+  - tools-account/app.ts
+  - target-account/src/cdk-stack.ts
+  - tools-account/src/cdk-stack.ts
+  repository_tree:
+    status: captured
+    sha: a16ebed72e20357641d1f21af2eb446929bd69f5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library is licensed under the MIT-0 License. See the LICENSE file.
+  why_used: This library is licensed under the MIT-0 License. See the LICENSE file.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-s3'
+    - '@aws-cdk/aws-secretsmanager'
+    - '@aws-cdk/core'
+    - '@types/node'
+    - aws-cdk
+    - rmdir-cli
+    - source-map-support
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: target-account/app.ts,
+    tools-account/app.ts, target-account/src/cdk-stack.ts, tools-account/src/cdk-stack.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cross-account-cicd-git-actions-prereq/blob/master/README.md
+  path: README.md
+  blob_sha: ca8bd64dd2a392942cc09b8fbe8f7f4e1429d7bd
+  retrieved: true
+- type: manifest
+  path: target-account/package.json
+  blob_sha: ce9151be119ea3541571d517411375910e4c8abe
+  retrieved: true
+- type: manifest
+  path: tools-account/package.json
+  blob_sha: 5ab8b1360689913d59b0b36702e4815193fea499
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9358
+    Shell: 2300
+    JavaScript: 2195
+- type: Git tree
+  status: captured
+  sha: a16ebed72e20357641d1f21af2eb446929bd69f5
+  truncated: false
+- type: source_file
+  path: target-account/app.ts
+  blob_sha: a68d2c203fd19825cd0fb1e21f0b732c164a53d1
+  retrieved: true
+- type: source_file
+  path: tools-account/app.ts
+  blob_sha: 6d5853fb36508b3ca0f7a7862791a9482063e7f9
+  retrieved: true
+- type: source_file
+  path: target-account/src/cdk-stack.ts
+  blob_sha: 7e1e4e29e0d72b75edae053ab12351b356a4d375
+  retrieved: true
+- type: source_file
+  path: tools-account/src/cdk-stack.ts
+  blob_sha: 307a1d1709cc7754ad9e68ea82ef8ff19ec02f63
+  retrieved: true

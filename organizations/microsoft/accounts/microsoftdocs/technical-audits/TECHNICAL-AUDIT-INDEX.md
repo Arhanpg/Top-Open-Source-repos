@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-22T20:56:31+00:00
+Updated: 2026-12-23T09:23:48+00:00
 
 ## Status counts
 
-- evidence_only: 322
+- evidence_only: 335
 - insufficient_evidence: 10
 
 ## Repository dossiers
@@ -252,6 +252,19 @@ Updated: 2026-12-22T20:56:31+00:00
 | mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810 | evidence_only | [mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.md](mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.md) | [mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.yaml](mslearn-challenge-project-create-mini-game-with-copilot-dotnet-927442810.yaml) |
 | mslearn-choose-compute-provisioning-225654395 | evidence_only | [mslearn-choose-compute-provisioning-225654395.md](mslearn-choose-compute-provisioning-225654395.md) | [mslearn-choose-compute-provisioning-225654395.yaml](mslearn-choose-compute-provisioning-225654395.yaml) |
 | mslearn-classify-images-with-the-custom-vision-service-149640507 | evidence_only | [mslearn-classify-images-with-the-custom-vision-service-149640507.md](mslearn-classify-images-with-the-custom-vision-service-149640507.md) | [mslearn-classify-images-with-the-custom-vision-service-149640507.yaml](mslearn-classify-images-with-the-custom-vision-service-149640507.yaml) |
+| mslearn-cloud-hybrid-connectivity-474885824 | evidence_only | [mslearn-cloud-hybrid-connectivity-474885824.md](mslearn-cloud-hybrid-connectivity-474885824.md) | [mslearn-cloud-hybrid-connectivity-474885824.yaml](mslearn-cloud-hybrid-connectivity-474885824.yaml) |
+| mslearn-cloud-native-apps-378162916 | evidence_only | [mslearn-cloud-native-apps-378162916.md](mslearn-cloud-native-apps-378162916.md) | [mslearn-cloud-native-apps-378162916.yaml](mslearn-cloud-native-apps-378162916.yaml) |
+| mslearn-cloud-native-apps-express-366682359 | evidence_only | [mslearn-cloud-native-apps-express-366682359.md](mslearn-cloud-native-apps-express-366682359.md) | [mslearn-cloud-native-apps-express-366682359.yaml](mslearn-cloud-native-apps-express-366682359.yaml) |
+| mslearn-cloud-native-apps-react-366681927 | evidence_only | [mslearn-cloud-native-apps-react-366681927.md](mslearn-cloud-native-apps-react-366681927.md) | [mslearn-cloud-native-apps-react-366681927.yaml](mslearn-cloud-native-apps-react-366681927.yaml) |
+| mslearn-collect-manipulate-data-python-nasa-645744406 | evidence_only | [mslearn-collect-manipulate-data-python-nasa-645744406.md](mslearn-collect-manipulate-data-python-nasa-645744406.md) | [mslearn-collect-manipulate-data-python-nasa-645744406.yaml](mslearn-collect-manipulate-data-python-nasa-645744406.yaml) |
+| mslearn-configure-iot-solution-management-diagnostics-security-320139570 | evidence_only | [mslearn-configure-iot-solution-management-diagnostics-security-320139570.md](mslearn-configure-iot-solution-management-diagnostics-security-320139570.md) | [mslearn-configure-iot-solution-management-diagnostics-security-320139570.yaml](mslearn-configure-iot-solution-management-diagnostics-security-320139570.yaml) |
+| mslearn-connect-app-to-azure-storage-316043198 | evidence_only | [mslearn-connect-app-to-azure-storage-316043198.md](mslearn-connect-app-to-azure-storage-316043198.md) | [mslearn-connect-app-to-azure-storage-316043198.yaml](mslearn-connect-app-to-azure-storage-316043198.yaml) |
+| mslearn-containerize-deploy-java-app-aks-425076796 | evidence_only | [mslearn-containerize-deploy-java-app-aks-425076796.md](mslearn-containerize-deploy-java-app-aks-425076796.md) | [mslearn-containerize-deploy-java-app-aks-425076796.yaml](mslearn-containerize-deploy-java-app-aks-425076796.yaml) |
+| mslearn-continuous-deploy-serverless-web-app-devops-222766748 | evidence_only | [mslearn-continuous-deploy-serverless-web-app-devops-222766748.md](mslearn-continuous-deploy-serverless-web-app-devops-222766748.md) | [mslearn-continuous-deploy-serverless-web-app-devops-222766748.yaml](mslearn-continuous-deploy-serverless-web-app-devops-222766748.yaml) |
+| mslearn-control-access-to-azure-storage-with-sas-224293240 | evidence_only | [mslearn-control-access-to-azure-storage-with-sas-224293240.md](mslearn-control-access-to-azure-storage-with-sas-224293240.md) | [mslearn-control-access-to-azure-storage-with-sas-224293240.yaml](mslearn-control-access-to-azure-storage-with-sas-224293240.yaml) |
+| mslearn-control-authentication-with-apim-191830267 | evidence_only | [mslearn-control-authentication-with-apim-191830267.md](mslearn-control-authentication-with-apim-191830267.md) | [mslearn-control-authentication-with-apim-191830267.yaml](mslearn-control-authentication-with-apim-191830267.yaml) |
+| mslearn-copilot-codespaces-javascript-670781595 | evidence_only | [mslearn-copilot-codespaces-javascript-670781595.md](mslearn-copilot-codespaces-javascript-670781595.md) | [mslearn-copilot-codespaces-javascript-670781595.yaml](mslearn-copilot-codespaces-javascript-670781595.yaml) |
+| mslearn-copilot-codespaces-python-670782434 | evidence_only | [mslearn-copilot-codespaces-python-670782434.md](mslearn-copilot-codespaces-python-670782434.md) | [mslearn-copilot-codespaces-python-670782434.yaml](mslearn-copilot-codespaces-python-670782434.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T08:55:36+00:00
+- Generated: 2026-12-23T09:17:51+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: lib/index.js, src/index.ts, lib/copy-issue-labels.d.ts, lib/copy-issue-labels.js
 - Git tree state: captured
-- Evidence fingerprint: 7f89cfce638d510ac78f8d85adb1e944c7738e54531105539ff6a0477d6c18bc
+- Evidence fingerprint: abe1e4377f112e7d9e16b14f88a14432c6ef871abca5bc1e7bb507fdcf82e740
 
 ## Unverified / unknown
 

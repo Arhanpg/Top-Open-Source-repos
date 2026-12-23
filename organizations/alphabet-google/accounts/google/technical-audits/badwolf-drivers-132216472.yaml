@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:59:07+00:00'
+evidence_fingerprint: 7f958c930721ad63db476785e34269a30282ccd510592d03c4dc30244808be2c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/badwolf-drivers
+  repository_id: 132216472
+  url: https://github.com/google/badwolf-drivers
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-12T15:07:09Z'
+  stars: 22
+  readme_url: https://github.com/google/badwolf-drivers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 24a3d1c83087d446398160c6ad549d33beb672ac
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - bw/main.go
+  - bwbolt/bolt.go
+  - bwbolt/bolt_test.go
+  repository_tree:
+    status: captured
+    sha: a83e1b94053308c1d3290753b65e0cbb3cc7f8b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BadWolf is a temporal graph store loosely modeled after the concepts introduced by the Resource Description
+    Framework (RDF). It presents a flexible storage abstraction, efficient query language, and data-interchange
+    model for representing a directed graph that accommodates the storage and linking of arbitrary objects without
+    the need for a rigid schema.
+  why_used: BadWolf is a temporal graph store loosely modeled after the concepts introduced by the Resource Description
+    Framework (RDF). It presents a flexible storage abstraction, efficient query language, and data-interchange
+    model for representing a directed graph that accommodates the storage and linking of arbitrary objects without
+    the need for a rigid schema.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/google/badwolf
+    - github.com/google/uuid
+    - github.com/mattn/go-runewidth
+    - github.com/pborman/uuid
+    - github.com/peterh/liner
+    - github.com/rivo/uniseg
+    - go.etcd.io/bbolt
+    - golang.org/x/sync
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bw/main.go, bwbolt/bolt.go,
+    bwbolt/bolt_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/badwolf-drivers/blob/master/README.md
+  path: README.md
+  blob_sha: 24a3d1c83087d446398160c6ad549d33beb672ac
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 1042cde5c1b9c3e44ac6a6a91948ccfa76d6562c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 38357
+- type: Git tree
+  status: captured
+  sha: a83e1b94053308c1d3290753b65e0cbb3cc7f8b7
+  truncated: false
+- type: source_file
+  path: bw/main.go
+  blob_sha: 1d7a921b713acd240ce182200c70387e9d47464c
+  retrieved: true
+- type: source_file
+  path: bwbolt/bolt.go
+  blob_sha: dfef0eb9a89b6927c8b77960350857cbc6cea2b7
+  retrieved: true
+- type: source_file
+  path: bwbolt/bolt_test.go
+  blob_sha: 59acfad2c245c4e8072cb5502c7e076b2a8efb0b
+  retrieved: true

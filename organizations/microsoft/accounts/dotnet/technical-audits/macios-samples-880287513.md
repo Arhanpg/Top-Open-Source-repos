@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:57:01+00:00
+- Generated: 2026-12-23T09:12:11+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: AlternateAppIcons/iOS/AppDelegate.cs, AlternateAppIcons/iOS/Main.cs, AlternateAppIcons/iOS/SceneDelegate.cs, AlternateAppIcons/tvOS/AppDelegate.cs
 - Git tree state: captured
-- Evidence fingerprint: 2ed74ddc4a905803700344c795766c3ef880c2d5e9d7246ac5a7ad330013c4fa
+- Evidence fingerprint: 5c3ac44cbb7031df49c609deb8cab2151f216eb25854f33f92de369282e64ef8
 
 ## Unverified / unknown
 

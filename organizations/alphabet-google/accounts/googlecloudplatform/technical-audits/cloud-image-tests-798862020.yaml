@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:13:15+00:00'
+evidence_fingerprint: 67e2adc60c2d15f6f2e648353dbc2638c07b7723f183d5918a9ebf03be7ff658
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-image-tests
+  repository_id: 798862020
+  url: https://github.com/GoogleCloudPlatform/cloud-image-tests
+  description: A testing framework and a set of test suites used for testing GCE Images.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T03:01:39Z'
+  stars: 18
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-image-tests/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 20804a233378415961a956b97040500dff1e9056
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - cmd/manager/main.go
+  - cmd/wrapper/main.go
+  - cmd/manager/genworkflow_test.sh
+  - cmd/manager/main_test.go
+  repository_tree:
+    status: captured
+    sha: 1af4335bf96198f560228cb8df608bc0e0ef0a63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Cloud Image Tests** are a testing framework and a set of test suites used for testing GCE Images.
+  why_used: A testing framework and a set of test suites used for testing GCE Images.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - PowerShell
+    - Shell
+    - Dockerfile
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/osconfig
+    - cloud.google.com/go/oslogin
+    - cloud.google.com/go/secretmanager
+    - cloud.google.com/go/storage
+    - github.com/GoogleCloudPlatform/compute-daisy
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/go-cmp
+    - github.com/google/go-configfs-tsm
+    - github.com/google/go-sev-guest
+    - github.com/google/go-tdx-guest
+    - github.com/google/logger
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/jstemmer/go-junit-report/v2
+    - github.com/planetscale/vtprotobuf
+    - github.com/spiffe/go-spiffe/v2
+    - github.com/xlzd/gotp
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/manager/main.go,
+    cmd/wrapper/main.go, cmd/manager/genworkflow_test.sh, cmd/manager/main_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-image-tests/blob/main/README.md
+  path: README.md
+  blob_sha: 20804a233378415961a956b97040500dff1e9056
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8e5d4eaaf2041891c8f9737fbae0b8aa965417ce
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 06fc00bba1048a32a8d90798ee6f1be896e4663d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1393902
+    PowerShell: 27002
+    Shell: 17286
+    Dockerfile: 991
+    Assembly: 847
+- type: Git tree
+  status: captured
+  sha: 1af4335bf96198f560228cb8df608bc0e0ef0a63
+  truncated: false
+- type: source_file
+  path: cmd/manager/main.go
+  blob_sha: 8017139c8939f4ec02b155954209d90c75e9fc61
+  retrieved: true
+- type: source_file
+  path: cmd/wrapper/main.go
+  blob_sha: f6df1c011fbbd04ebc5ea366fa68967a93c0516b
+  retrieved: true
+- type: source_file
+  path: cmd/manager/genworkflow_test.sh
+  blob_sha: f162fcbfa5f320e0e6e5de1e4b9baf9b301fe4fb
+  retrieved: true
+- type: source_file
+  path: cmd/manager/main_test.go
+  blob_sha: fbaec76c0e6c7a1ba0b1b59549c81164e58af570
+  retrieved: true

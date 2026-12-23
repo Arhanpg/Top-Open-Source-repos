@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:15:43+00:00'
+evidence_fingerprint: 58841923bbdaca2a1c11bde31471dfce124f41d3b0ce5d78fa0304c0f8006875
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-ruby
+  repository_id: 278698387
+  url: https://github.com/awslabs/aws-crt-ruby
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T01:32:46Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-crt-ruby/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5186dd03c14cdf668fcd8af6604e2b55013887d
+  manifest_paths:
+  - Gemfile
+  - docker-images/manylinux2014-aarch64-ruby/Dockerfile
+  - docker-images/manylinux2014-i686-ruby/Dockerfile
+  - docker-images/manylinux2014-x64-ruby/Dockerfile
+  source_files_inspected:
+  - gems/aws-crt/lib/aws-crt.rb
+  - gems/aws-crt/lib/aws-crt/auth/credentials.rb
+  - gems/aws-crt/lib/aws-crt/auth/signable.rb
+  - gems/aws-crt/lib/aws-crt/auth/signer.rb
+  repository_tree:
+    status: captured
+    sha: 806003c02208d6486cc6209d0ee7569ef30211ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Common Runtime (CRT) for Ruby provides Ruby bindings to native CRT libraries. It includes accelerated
+    CRC32, CRC32C, and CRC64NVME checksums, and AWS request signing with SigV4, SigV4a, and SigV4 for S3 Express.
+  why_used: The AWS Common Runtime (CRT) for Ruby provides Ruby bindings to native CRT libraries. It includes accelerated
+    CRC32, CRC32C, and CRC64NVME checksums, and AWS request signing with SigV4, SigV4a, and SigV4 for S3 Express.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gems/aws-crt/lib/aws-crt.rb,
+    gems/aws-crt/lib/aws-crt/auth/credentials.rb, gems/aws-crt/lib/aws-crt/auth/signable.rb, gems/aws-crt/lib/aws-crt/auth/signer.rb'
+  setup_and_usage:
+  - 'Installation: AWS CRT bindings are available from RubyGems as the aws-crt gem.'
+  - 'Installation: Install the gem directly:'
+  - 'Installation: Or add it to your Gemfile:'
+  - 'Installation: gem ''aws-crt'', ''~> 0'''
+  - 'Installation: When installed alongside the AWS SDK for Ruby, aws-crt provides native CRC32C and CRC64NVME checksum
+    implementations.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-ruby/blob/main/README.md
+  path: README.md
+  blob_sha: f5186dd03c14cdf668fcd8af6604e2b55013887d
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: c047e37c80234affb3feaa52f96d0b368be8363d
+  retrieved: true
+- type: manifest
+  path: docker-images/manylinux2014-aarch64-ruby/Dockerfile
+  blob_sha: 94519ef7d4a534dd6013ed137cb9e0295f206cf8
+  retrieved: true
+- type: manifest
+  path: docker-images/manylinux2014-i686-ruby/Dockerfile
+  blob_sha: 77d0bf0cd2f471f7d487413707cfcb8261e0baff
+  retrieved: true
+- type: manifest
+  path: docker-images/manylinux2014-x64-ruby/Dockerfile
+  blob_sha: 2e4dfc585ef5786ff1140040cf778c7cbaec5806
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 71458
+    Dockerfile: 6943
+    Shell: 4357
+- type: Git tree
+  status: captured
+  sha: 806003c02208d6486cc6209d0ee7569ef30211ea
+  truncated: false
+- type: source_file
+  path: gems/aws-crt/lib/aws-crt.rb
+  blob_sha: afef7d25820263772e899a5e2f35490d2452c99b
+  retrieved: true
+- type: source_file
+  path: gems/aws-crt/lib/aws-crt/auth/credentials.rb
+  blob_sha: 16d926d7b3cc4ccbdc2cf4d59aabc6d38983946d
+  retrieved: true
+- type: source_file
+  path: gems/aws-crt/lib/aws-crt/auth/signable.rb
+  blob_sha: fdc562369a149509a3586a86bceaf5270d7130c6
+  retrieved: true
+- type: source_file
+  path: gems/aws-crt/lib/aws-crt/auth/signer.rb
+  blob_sha: 0b946a073b324fe890c7fad9bf4c8aceb30cf308
+  retrieved: true

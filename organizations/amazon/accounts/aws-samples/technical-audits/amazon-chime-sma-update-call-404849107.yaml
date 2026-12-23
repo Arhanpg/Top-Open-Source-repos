@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:57:39+00:00'
+evidence_fingerprint: 64ca64d7b0e9229c355f9ff30a83e72c1060b64be40398d44ff580e6ed926085
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-chime-sma-update-call
+  repository_id: 404849107
+  url: https://github.com/aws-samples/amazon-chime-sma-update-call
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-12T02:43:50Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-chime-sma-update-call/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9431f776e4ffc221934d8524ba8ab8291d130ec0
+  manifest_paths:
+  - package.json
+  - site/package.json
+  - utils/requirements.txt
+  source_files_inspected:
+  - site/src/App.js
+  - site/src/index.js
+  - src/index.ts
+  - site/src/Config.js
+  repository_tree:
+    status: captured
+    sha: d3dfec43bfd77d58ed19bc47069306365f95827b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demo will build and configure several services within AWS so that you can create an SMA Phone Number
+    that is able to join to a Chime SDK Meeting. A separate client can be used to make changes to the meeting using
+    the UpdateSipMediaApplicationCall API.
+  why_used: This demo will build and configure several services within AWS so that you can create an SMA Phone Number
+    that is able to join to a Chime SDK Meeting. A separate client can be used to make changes to the meeting using
+    the UpdateSipMediaApplicationCall API.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@types/fs-extra'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-amplify
+    - aws-cdk
+    - aws-cdk-lib
+    - babel-loader
+    - boto3
+    - botocore
+    - cdk-amazon-chime-resources
+    - constructs
+    - css-loader
+    - esbuild
+    - eslint
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - file-loader
+    - fs-extra
+    - html-loader
+    - html-webpack-plugin
+    - projen
+    - react
+    - react-dom
+    - react-select
+    - style-loader
+    - ts-node
+    - typescript
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/src/App.js, site/src/index.js,
+    src/index.ts, site/src/Config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-chime-sma-update-call/blob/main/README.md
+  path: README.md
+  blob_sha: 9431f776e4ffc221934d8524ba8ab8291d130ec0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 96aecec9c9f33159f1757465d8881201b0079baa
+  retrieved: true
+- type: manifest
+  path: site/package.json
+  blob_sha: 7c5947ddacbe0d1e4dbbd33626b20470a1fc27b6
+  retrieved: true
+- type: manifest
+  path: utils/requirements.txt
+  blob_sha: 842834806cd76790b0bc63b3ca57716afef08f19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 27682
+    TypeScript: 15446
+    Python: 2018
+    CSS: 1972
+    HTML: 409
+- type: Git tree
+  status: captured
+  sha: d3dfec43bfd77d58ed19bc47069306365f95827b
+  truncated: false
+- type: source_file
+  path: site/src/App.js
+  blob_sha: b611b4e9f34ab43e6b11379a7839703f870441b6
+  retrieved: true
+- type: source_file
+  path: site/src/index.js
+  blob_sha: 31689f44be68d15bf6992341e99eaa60d52dfa7c
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: a46ed127ff5ccc5c54b500d33aaa06f2ee8af388
+  retrieved: true
+- type: source_file
+  path: site/src/Config.js
+  blob_sha: 20daff932e868fc09fde063f09f0651095b38df7
+  retrieved: true

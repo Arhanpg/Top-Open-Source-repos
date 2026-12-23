@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:23:35+00:00'
+evidence_fingerprint: 38b6b9f3bf84daeb72f75ecac1611c9beed440ab5bf55ac2c2b79b2dcb3bcaea
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crypto-tools-test-vector-framework
+  repository_id: 98933378
+  url: https://github.com/awslabs/aws-crypto-tools-test-vector-framework
+  description: Contains rules explaining how to use test vectors for the AWS Encryption SDK
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T18:07:45Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-crypto-tools-test-vector-framework/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7b85a036f7e1e80f081fc600ddc2d453b0705678
+  manifest_paths: []
+  source_files_inspected:
+  - ci/prettify.sh
+  - features/0002-keys-generate.py
+  - features/0003-awses-message-encryption-generate.py
+  - features/0006-awses-message-decryption-generation-generate.py
+  repository_tree:
+    status: captured
+    sha: 9862b1756270be198741b4b3c8c55c9af4d81733
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the AWS Crypto Tools test vector framework specification. The purpose of this
+    specification is to provide a common mechanism for defining the structure and properties of test vector manifests.
+    These manifests in turn provide information about how to either generate new test vectors or process existing
+    test vectors.
+  why_used: Contains rules explaining how to use test vectors for the AWS Encryption SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/prettify.sh, features/0002-keys-generate.py,
+    features/0003-awses-message-encryption-generate.py, features/0006-awses-message-decryption-generation-generate.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crypto-tools-test-vector-framework/blob/master/README.md
+  path: README.md
+  blob_sha: 7b85a036f7e1e80f081fc600ddc2d453b0705678
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27364
+    Shell: 272
+- type: Git tree
+  status: captured
+  sha: 9862b1756270be198741b4b3c8c55c9af4d81733
+  truncated: false
+- type: source_file
+  path: ci/prettify.sh
+  blob_sha: 8ecf6faec8b58d4f8a6d0cc54c734301fe0863ed
+  retrieved: true
+- type: source_file
+  path: features/0002-keys-generate.py
+  blob_sha: 29657cda9fa30ac0b53276eca0aee336d8ac1f5f
+  retrieved: true
+- type: source_file
+  path: features/0003-awses-message-encryption-generate.py
+  blob_sha: 2459fc8fe0dadde48535fdbd028911692729a72e
+  retrieved: true
+- type: source_file
+  path: features/0006-awses-message-decryption-generation-generate.py
+  blob_sha: 385e5c67f9d5b1ec5417033f0521221dfc56bb71
+  retrieved: true

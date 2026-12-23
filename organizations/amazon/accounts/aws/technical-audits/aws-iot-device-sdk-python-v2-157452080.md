@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:36:16+00:00
+- Generated: 2026-12-23T09:13:31+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: setup.py
 - Sampled source files: .builder/actions/crt-ci-test.py, awsiot/__init__.py, awsiot/_iot_metrics.py, awsiot/eventstreamrpc.py
 - Git tree state: captured
-- Evidence fingerprint: b6a099548043a777dc83775f48ead43d43bb689e1df2d65e400f5343fa101aed
+- Evidence fingerprint: 0b3f796109ab654cbe6c47e97a5e9adefa386c1199568bc29af307485d073360
 
 ## Unverified / unknown
 

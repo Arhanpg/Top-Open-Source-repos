@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:04:59+00:00'
+evidence_fingerprint: db64f6c0d36150310fdc9c2c7f2614fd9f470a9db371510187a1a302d912bb73
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/vectordatabase-sdk-python
+  repository_id: 682419570
+  url: https://github.com/Tencent/vectordatabase-sdk-python
+  description: Tencent VectorDB Python SDK
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-30T10:10:37Z'
+  stars: 39
+  readme_url: https://github.com/Tencent/vectordatabase-sdk-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 826945a4aa64b6a411b7c435decda5f946fd9913
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - tcvdb_text/requirements.txt
+  - tcvdb_text/setup.py
+  source_files_inspected:
+  - ai_db_example.py
+  - example.py
+  - exampleWithEmbedding.py
+  - package.sh
+  repository_tree:
+    status: captured
+    sha: 82561b2691f490784d57432f3122fd55792e1577
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Python SDK for Tencent Cloud VectorDB.
+  why_used: Tencent VectorDB Python SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cachetools
+    - cos-python-sdk-v5
+    - grpcio
+    - grpcio-tools
+    - jieba
+    - mmh3
+    - numpy
+    - requests
+    - tcvdb-text
+    - tqdm
+    - ujson
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ai_db_example.py,
+    example.py, exampleWithEmbedding.py, package.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/vectordatabase-sdk-python/blob/main/README.md
+  path: README.md
+  blob_sha: 826945a4aa64b6a411b7c435decda5f946fd9913
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: dc477b40282e4d6f2b6e3f98f91a342cb411c7aa
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4faf4be632c6d0b9753f2956009cb43af1051950
+  retrieved: true
+- type: manifest
+  path: tcvdb_text/requirements.txt
+  blob_sha: 206d49100d562ea63b0ca5b3ef1214272918dad8
+  retrieved: true
+- type: manifest
+  path: tcvdb_text/setup.py
+  blob_sha: 263eeb148acbba188dda69c7113eac661e500707
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 663389
+    Shell: 55
+- type: Git tree
+  status: captured
+  sha: 82561b2691f490784d57432f3122fd55792e1577
+  truncated: false
+- type: source_file
+  path: ai_db_example.py
+  blob_sha: 089ad4476e0e8e3cf7aab3a3eff5d57dd453ab20
+  retrieved: true
+- type: source_file
+  path: example.py
+  blob_sha: 6f9453f83e4982114e43efd8bedb0942280923e2
+  retrieved: true
+- type: source_file
+  path: exampleWithEmbedding.py
+  blob_sha: 484d730e69871bdee3df89915e5fc612315a5bf8
+  retrieved: true
+- type: source_file
+  path: package.sh
+  blob_sha: e66bdf7dbbf9b424123864886b5a89232a1334a8
+  retrieved: true

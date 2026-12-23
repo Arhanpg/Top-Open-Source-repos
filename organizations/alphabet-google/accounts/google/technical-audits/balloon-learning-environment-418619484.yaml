@@ -1,0 +1,201 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:01:07+00:00'
+evidence_fingerprint: 71b7fd052b84822f2e978061091c4f8166f422e7c1b82e2389eca3151b5ba7c7
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/balloon-learning-environment
+  repository_id: 418619484
+  url: https://github.com/google/balloon-learning-environment
+  description: The Balloon Learning Environment - flying stratospheric balloons with deep reinforcement learning.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-09T19:40:18Z'
+  stars: 132
+  readme_url: https://github.com/google/balloon-learning-environment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8586cd263b34622ccbba5f5851c48d7e4d032e8c
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - balloon_learning_environment/__init__.py
+  - balloon_learning_environment/acme_utils.py
+  - balloon_learning_environment/agents/__init__.py
+  - balloon_learning_environment/agents/acme_eval_agent.py
+  repository_tree:
+    status: captured
+    sha: 9b59c5ce1b57b8bd066fcee4b55c821893bc50fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[Docs][docs]'
+  why_used: The Balloon Learning Environment - flying stratospheric balloons with deep reinforcement learning.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - Keras-Preprocessing
+    - Markdown
+    - Pillow
+    - Werkzeug
+    - absl-py
+    - ale-py
+    - astunparse
+    - cached-property
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - chex
+    - clang
+    - cloudpickle
+    - cycler
+    - decorator
+    - dm-tree
+    - dopamine-rl
+    - flatbuffers
+    - flax
+    - future
+    - gast
+    - gin
+    - gin-config
+    - google-auth
+    - google-auth-oauthlib
+    - google-pasta
+    - grpcio
+    - gym
+    - h5py
+    - idna
+    - importlib-metadata
+    - importlib-resources
+    - jax
+    - jaxlib
+    - joblib
+    - keras
+    - kiwisolver
+    - libclang
+    - matplotlib
+    - msgpack
+    - myst-parser
+    - numpy
+    - oauthlib
+    - opencv-python
+    - opensimplex
+    - opt-einsum
+    - optax
+    - pandas
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pygame
+    - pyparsing
+    - python-dateutil
+    - pytz
+    - requests
+    - requests-oauthlib
+    - rsa
+    - s2sphere
+    - scikit-learn
+    - scipy
+    - six
+    - sklearn
+    - tensorboard
+    - tensorboard-data-server
+    - tensorboard-plugin-wit
+    - tensorflow
+    - tensorflow-estimator
+    - tensorflow-io-gcs-filesystem
+    - tensorflow-probability
+    - termcolor
+    - tf-slim
+    - tfp-nightly
+    - threadpoolctl
+    - toolz
+    - transitions
+    - typing-extensions
+    - urllib3
+    - wrapt
+    - zipp
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: balloon_learning_environment/__init__.py,
+    balloon_learning_environment/acme_utils.py, balloon_learning_environment/agents/__init__.py, balloon_learning_environment/agents/acme_eval_agent.py'
+  setup_and_usage:
+  - 'Getting Started: Note: The BLE requires python >= 3.7'
+  - 'Getting Started: The BLE can easily be installed with pip:'
+  - 'Getting Started: $ pip install --upgrade pip'
+  - 'Getting Started: $ pip install balloon_learning_environment'
+  - 'Getting Started: To install with the acme package:'
+  - 'Getting Started: $ pip install --upgrade pip'
+  - 'Getting Started: $ pip install balloon_learning_environment[acme]'
+  - 'Getting Started: Once the package has been installed, you can test it runs correctly by'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/balloon-learning-environment/blob/master/README.md
+  path: README.md
+  blob_sha: 8586cd263b34622ccbba5f5851c48d7e4d032e8c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 07de284aa5c45f56b69ca6f605edf72a14785b99
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 29841729594e44b95fcd1bb291809619a6dbfce2
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 7152b945bdf6b29c6ca0667ae86da8d9f2f7814b
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 30f341a014ce98ef6a83acbf1555972bbb3dc5fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 395948
+    Jupyter Notebook: 164596
+- type: Git tree
+  status: captured
+  sha: 9b59c5ce1b57b8bd066fcee4b55c821893bc50fb
+  truncated: false
+- type: source_file
+  path: balloon_learning_environment/__init__.py
+  blob_sha: 20d70ad5f7fff12c705518daa582082d6fd73fc2
+  retrieved: true
+- type: source_file
+  path: balloon_learning_environment/acme_utils.py
+  blob_sha: 284b71a9a42020a749d2ef1e1dcdc7fd49808ff2
+  retrieved: true
+- type: source_file
+  path: balloon_learning_environment/agents/__init__.py
+  blob_sha: 05cf7cd31baf1d7bf47fb3b51f24f025bfaa4f3a
+  retrieved: true
+- type: source_file
+  path: balloon_learning_environment/agents/acme_eval_agent.py
+  blob_sha: dcbfba94afd177d2dea96c115fca0a02919fadc4
+  retrieved: true

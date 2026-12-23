@@ -1,0 +1,230 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:20:31+00:00'
+evidence_fingerprint: c04bf2592dd0972cf05a7210957e88d3a20606963d160e046d5bace71d9874ba
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cosmos
+  repository_id: 910176789
+  url: https://github.com/NVIDIA/cosmos
+  description: NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to
+    build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T15:57:06Z'
+  stars: 12651
+  readme_url: https://github.com/NVIDIA/cosmos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 074db86ef33b6ff57fdad20433e2105b5676786b
+  manifest_paths:
+  - toolkit/pyproject.toml
+  - toolkit/examples/guide/pyproject.toml
+  - evaluation/cosmos3/reasoner/vlmevalkit/requirements.txt
+  - evaluation/cosmos3/reasoner/vlmevalkit/setup.py
+  - skills/cosmos3-inference-simulation-auto/scripts/wsm/pyproject.toml
+  - evaluation/cosmos3/reasoner/vlmevalkit/docs/en/Makefile
+  source_files_inspected:
+  - toolkit/src/cosmos_toolkit/__main__.py
+  - toolkit/src/cosmos_toolkit/cli.py
+  - skills/cosmos3-inference-simulation-auto/scripts/wsm/cosmos_auto/lidar/cli.py
+  - skills/cosmos3-inference-simulation-auto/scripts/wsm/cosmos_auto/wm/cli.py
+  repository_tree:
+    status: captured
+    sha: ad79498d09012698021025b933c5485a3e30575a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HERO ============================================================ -->
+  why_used: NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build
+    Physical AI for robots, autonomous vehicles, smart infrastructure, and more.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - JavaScript
+    - CSS
+    - HTML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - anls
+    - antlr4-python3-runtime
+    - apted
+    - bert_score
+    - boto3
+    - botocore
+    - cairosvg
+    - click
+    - colormath
+    - cosmos-toolkit
+    - datasets
+    - decord
+    - editdistance
+    - einops
+    - emoji
+    - eva-decord
+    - httpx
+    - hydra-core
+    - imageio
+    - immutabledict
+    - ipdb
+    - jieba
+    - json_repair
+    - langdetect
+    - latex2sympy2
+    - loguru
+    - lpips
+    - math-verify
+    - matplotlib
+    - minio
+    - moderngl
+    - mpire
+    - nest_asyncio
+    - nltk
+    - num2words
+    - numpy
+    - omegaconf
+    - openai
+    - opencv-python
+    - opencv-python-headless
+    - openpyxl
+    - packaging
+    - pandas
+    - physical-ai-av
+    - pillow
+    - portalocker
+    - protobuf
+    - pydantic
+    - pylatexenc
+    - python-box
+    - python-dotenv
+    - python-pycg
+    - pyyaml
+    - qwen-vl-utils
+    - rapidfuzz
+    - ray
+    - regex
+    - requests
+    - rich
+    - rouge
+    - s3fs
+    - safetensors
+    - scikit-learn
+    - scipy
+    - sentence_transformers
+    - sentencepiece
+    - setuptools
+    - shapely
+    - spacy
+    - sty
+    - syllapy
+    - tabulate
+    - termcolor
+    - tiktoken
+    - timeout-decorator
+    - timm
+    - torch
+    - torchmetrics
+    - torchvision
+    - tqdm
+    - transformers
+    - trimesh
+    - unicodedata2
+    - validators
+    - webdataset
+    - xlsxwriter
+    - zss
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: toolkit/src/cosmos_toolkit/__main__.py,
+    toolkit/src/cosmos_toolkit/cli.py, skills/cosmos3-inference-simulation-auto/scripts/wsm/cosmos_auto/lidar/cli.py,
+    skills/cosmos3-inference-simulation-auto/scripts/wsm/cosmos_auto/wm/cli.py'
+  setup_and_usage: []
+  limitations:
+  - 'Platform: | Project | Purpose |'
+  - 'Platform: | **Cosmos** | This repo |'
+  - 'Platform: | Cosmos Framework | Train, optimize, and deploy physical AI models, SFT · LoRA · distillation ·
+    RL post-training, for Cosmos and beyond |'
+  - 'Platform: | Cosmos Curator | Distributed data curation: processing, annotation, filtering, dedup |'
+  - 'Platform: | Cosmos Evaluator | Automated evaluation system for world generation & reasoning outputs |'
+  - 'Platform: Cosmos 3 runs on Diffusers, Transformers, vLLM, vLLM-Omni, SGLang, TensorRT-LLM, and NIM. Pick a
+    backend in the environment setup guide. To deploy, use Cosmos3 NIM, a prebuilt container for optimized serving,
+    or build your own from the open-source Cosmos3 NIM Recipe and customize it as needed.'
+  - 'Limitations & safety: Cosmos 3 can produce artifacts in long, high-resolution, or physically complex outputs
+    (temporal inconsistency, object morphing, implausible dynamics). Safety-critical applications need additional
+    validation and system-level safety analysis. Generation ships with guardrails on by default.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cosmos/blob/main/README.md
+  path: README.md
+  blob_sha: 074db86ef33b6ff57fdad20433e2105b5676786b
+  retrieved: true
+- type: manifest
+  path: toolkit/pyproject.toml
+  blob_sha: b6af1768b6fcd3a673cded49a7067769a6020b91
+  retrieved: true
+- type: manifest
+  path: toolkit/examples/guide/pyproject.toml
+  blob_sha: 94a05c1672b6ff5671dcd16af65169f73087b287
+  retrieved: true
+- type: manifest
+  path: evaluation/cosmos3/reasoner/vlmevalkit/requirements.txt
+  blob_sha: 05f92425d82109ab126514be260c973be9e0cab6
+  retrieved: true
+- type: manifest
+  path: evaluation/cosmos3/reasoner/vlmevalkit/setup.py
+  blob_sha: 253ef4cfdc6a82d47d369a213a067c8803dfbc59
+  retrieved: true
+- type: manifest
+  path: skills/cosmos3-inference-simulation-auto/scripts/wsm/pyproject.toml
+  blob_sha: 3f4ed25b0e59acab1f6a2df6727a1a19e9f2b064
+  retrieved: true
+- type: manifest
+  path: evaluation/cosmos3/reasoner/vlmevalkit/docs/en/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9014856
+    Jupyter Notebook: 298057
+    Shell: 95136
+    JavaScript: 44525
+    CSS: 9435
+    HTML: 6593
+    Makefile: 1268
+- type: Git tree
+  status: captured
+  sha: ad79498d09012698021025b933c5485a3e30575a
+  truncated: false
+- type: source_file
+  path: toolkit/src/cosmos_toolkit/__main__.py
+  blob_sha: f77d74175e6d325addbf174224959d2d7b8eefa8
+  retrieved: true
+- type: source_file
+  path: toolkit/src/cosmos_toolkit/cli.py
+  blob_sha: c40d6b40af99d15cc936351e8019ed15d4f8061b
+  retrieved: true
+- type: source_file
+  path: skills/cosmos3-inference-simulation-auto/scripts/wsm/cosmos_auto/lidar/cli.py
+  blob_sha: 7baf3fc167d53612c7b5422ba3b91291c6022a5b
+  retrieved: true
+- type: source_file
+  path: skills/cosmos3-inference-simulation-auto/scripts/wsm/cosmos_auto/wm/cli.py
+  blob_sha: 75a15e3205e98296fd29ee9789a523f170d91989
+  retrieved: true

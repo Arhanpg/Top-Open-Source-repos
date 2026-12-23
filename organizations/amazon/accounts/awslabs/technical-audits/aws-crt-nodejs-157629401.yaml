@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:09:47+00:00'
+evidence_fingerprint: d7f351776c48d665a7bfbff8398846e34f8bc93103a955455f90bb50d45e54fe
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-nodejs
+  repository_id: 157629401
+  url: https://github.com/awslabs/aws-crt-nodejs
+  description: NodeJS bindings for the AWS Common Runtime.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T19:16:06Z'
+  stars: 43
+  readme_url: https://github.com/awslabs/aws-crt-nodejs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0c9741b9b3d8331c7121816c4495c8330652cd68
+  manifest_paths:
+  - CMakeLists.txt
+  - package.json
+  - canary/mqtt5/package.json
+  - scripts/build_dependencies/package.json
+  - samples/browser/http/package.json
+  - samples/browser/pub_sub/package.json
+  source_files_inspected:
+  - lib/index.ts
+  - samples/browser/http/index.ts
+  - samples/browser/pub_sub/index.ts
+  - lib/browser.ts
+  repository_tree:
+    status: captured
+    sha: 73ad99f26153993dfcbaf6a174db43b2b21ae80f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NodeJS/Browser bindings for the AWS Common Runtime
+  why_used: NodeJS bindings for the AWS Common Runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C
+    - JavaScript
+    - Python
+    - Shell
+    - CMake
+    - HTML
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/util-utf8-browser'
+    - '@httptoolkit/websocket-stream'
+    - '@types/crypto-js'
+    - '@types/jest'
+    - '@types/jquery'
+    - '@types/node'
+    - '@types/prettier'
+    - '@types/puppeteer'
+    - '@types/uuid'
+    - '@types/ws'
+    - aws-crt
+    - aws-sdk
+    - axios
+    - buffer
+    - cmake-js
+    - crypto-js
+    - https-proxy-agent
+    - jest
+    - jest-puppeteer
+    - jest-runtime
+    - jquery
+    - node-polyfill-webpack-plugin
+    - process
+    - puppeteer
+    - source-map-loader
+    - tar
+    - ts-jest
+    - ts-loader
+    - typedoc
+    - typedoc-plugin-merge-modules
+    - typescript
+    - util
+    - uuid
+    - webpack
+    - webpack-cli
+    - weighted-random
+    - yargs
+    build_and_package_tools:
+    - CMake configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.ts, samples/browser/http/index.ts,
+    samples/browser/pub_sub/index.ts, lib/browser.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-nodejs/blob/main/README.md
+  path: README.md
+  blob_sha: 0c9741b9b3d8331c7121816c4495c8330652cd68
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: f291928b498855b61c3d610b3d03cda1e3711700
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3b4a23df651a2269a432e2d6fd1ecba2581b9274
+  retrieved: true
+- type: manifest
+  path: canary/mqtt5/package.json
+  blob_sha: 9a92b02cf5c704b9641219bddea07b7fed9a399f
+  retrieved: true
+- type: manifest
+  path: scripts/build_dependencies/package.json
+  blob_sha: 026b126f32742ddcaf41a08c79f24622351b421c
+  retrieved: true
+- type: manifest
+  path: samples/browser/http/package.json
+  blob_sha: b19bb898fcb2fb051bb7ddb049e94d90b0f5803c
+  retrieved: true
+- type: manifest
+  path: samples/browser/pub_sub/package.json
+  blob_sha: 21a551ee760246a3bc0429079c36a8fd8e0c4516
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1882809
+    C: 720253
+    JavaScript: 27954
+    Python: 10421
+    Shell: 5963
+    CMake: 4677
+    HTML: 524
+    Batchfile: 139
+- type: Git tree
+  status: captured
+  sha: 73ad99f26153993dfcbaf6a174db43b2b21ae80f
+  truncated: false
+- type: source_file
+  path: lib/index.ts
+  blob_sha: 8e1a0907eb33a154fe9aca22daa0e285983d5e9d
+  retrieved: true
+- type: source_file
+  path: samples/browser/http/index.ts
+  blob_sha: 133772157e72c317c326a7c55aadcaaf1ea0ad80
+  retrieved: true
+- type: source_file
+  path: samples/browser/pub_sub/index.ts
+  blob_sha: dddc408d0ccac46d503d36f034fa3781da3f363d
+  retrieved: true
+- type: source_file
+  path: lib/browser.ts
+  blob_sha: 2add273e3ede6adcdf7865a89427c838433eb06e
+  retrieved: true

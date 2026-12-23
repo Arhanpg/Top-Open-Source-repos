@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:23:10+00:00
+- Generated: 2026-12-23T09:09:31+00:00
 
 ## Project purpose
 
@@ -62,7 +62,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: CMakeLists.txt, commands/CMakeLists.txt, devicedefender/CMakeLists.txt, discovery/CMakeLists.txt, eventstream_rpc/CMakeLists.txt, greengrass_ipc/CMakeLists.txt
 - Sampled source files: samples/greengrass/basic_discovery/main.cpp, samples/greengrass/ipc/main.cpp, samples/mqtt/mqtt5_aws_websocket/main.cpp, samples/mqtt/mqtt5_custom_auth_signed/main.cpp
 - Git tree state: captured
-- Evidence fingerprint: 0a173f22c578c4a1194d938340f9907cdf612aa239e4b92705557423790cb88b
+- Evidence fingerprint: b0fe8cfd8714fdc00e894252c38c7c07ef0c9f2a31d200f4eabb01b16c96c056
 
 ## Unverified / unknown
 

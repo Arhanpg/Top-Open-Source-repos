@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:14:19+00:00'
+evidence_fingerprint: 26ba95fbc09af5560754a9a664237d3bd1850af26ca91ae83f89216cfa868b38
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Edge-Solutions-Lab
+  repository_id: 545053107
+  url: https://github.com/microsoft/Azure-Edge-Solutions-Lab
+  description: Edge AI end to end solution using AzSHCI, AKS, and ARC
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-17T20:07:58Z'
+  stars: 11
+  readme_url: https://github.com/microsoft/Azure-Edge-Solutions-Lab/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c17ef48875094b59437360a00280d798cf72bff7
+  manifest_paths:
+  - Edgezone-QSR Demo/Business Logic App/Dockerfile
+  - Edgezone-QSR Demo/Edge AI App/Dockerfile
+  - Edgezone-QSR Demo/Flask App/Dockerfile
+  - Edgezone-QSR Demo/Point of Sale App/Dockerfile
+  - Table-cleanliness-QSR-Demo/Edge AI App/Dockerfile
+  source_files_inspected:
+  - Edgezone-QSR Demo/Flask App/app.py
+  - Edgezone-QSR Demo/Business Logic App/business-logic-app.py
+  - Edgezone-QSR Demo/Edge AI App/common/bus_call.py
+  repository_tree:
+    status: captured
+    sha: 7eb6b22912b4b020a5527a1075f4f6472e36a640
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Azure Edge Solutions Lab GitHub Page.
+  why_used: Edge AI end to end solution using AzSHCI, AKS, and ARC
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Edgezone-QSR Demo/Flask
+    App/app.py, Edgezone-QSR Demo/Business Logic App/business-logic-app.py, Edgezone-QSR Demo/Edge AI App/common/__init__.py,
+    Edgezone-QSR Demo/Edge AI App/common/bus_call.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Edge-Solutions-Lab/blob/main/README.md
+  path: README.md
+  blob_sha: c17ef48875094b59437360a00280d798cf72bff7
+  retrieved: true
+- type: manifest
+  path: Edgezone-QSR Demo/Business Logic App/Dockerfile
+  blob_sha: a70a1935ad91e1f0e9de2a0b4a4e581fe6055b80
+  retrieved: true
+- type: manifest
+  path: Edgezone-QSR Demo/Edge AI App/Dockerfile
+  blob_sha: 1f602a22fc5d6854cee52a4c10b4af4ef32f1368
+  retrieved: true
+- type: manifest
+  path: Edgezone-QSR Demo/Flask App/Dockerfile
+  blob_sha: 08262629a3e0427d23ddc5fdebef9fa04fd65bf8
+  retrieved: true
+- type: manifest
+  path: Edgezone-QSR Demo/Point of Sale App/Dockerfile
+  blob_sha: adde82bd31566c40d866b66303a4c0bfcb4e7f8c
+  retrieved: true
+- type: manifest
+  path: Table-cleanliness-QSR-Demo/Edge AI App/Dockerfile
+  blob_sha: c406d80e3cd5e82ada705493d9beaa564e1a01c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 63393
+    HTML: 8950
+    Shell: 8580
+    Dockerfile: 5032
+- type: Git tree
+  status: captured
+  sha: 7eb6b22912b4b020a5527a1075f4f6472e36a640
+  truncated: false
+- type: source_file
+  path: Edgezone-QSR Demo/Flask App/app.py
+  blob_sha: 2d8638d8cca7a3911c5e64b1633c47ccd4c1c7dd
+  retrieved: true
+- type: source_file
+  path: Edgezone-QSR Demo/Business Logic App/business-logic-app.py
+  blob_sha: 70a1b989933eaccd760f67bb410d5d6eeb3b75a0
+  retrieved: true
+- type: source_file
+  path: Edgezone-QSR Demo/Edge AI App/common/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: Edgezone-QSR Demo/Edge AI App/common/bus_call.py
+  blob_sha: 37073c82cec2f30a8d63bda645b739e322bcb451
+  retrieved: true

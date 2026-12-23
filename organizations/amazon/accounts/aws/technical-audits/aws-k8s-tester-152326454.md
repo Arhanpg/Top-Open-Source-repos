@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:33:23+00:00
+- Generated: 2026-12-23T09:15:27+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile, test/images/efa/Dockerfile, test/images/neuron-inference/Dockerfile, test/images/neuron-training/Dockerfile
 - Sampled source files: cmd/kubetest2-eksapi-janitor/main.go, cmd/kubetest2-eksapi/main.go, cmd/kubetest2-eksctl/main.go, cmd/kubetest2-tester-ginkgo-v1/main.go
 - Git tree state: captured
-- Evidence fingerprint: 46b4872d50cb33bb37b03fee3d6b3681daa9ef2bd94dbcdf9b6c9ae40f821373
+- Evidence fingerprint: 1936bd694c2382bf3f4ba722c8b10d065ceb1fb70a3b72f01c30bbb0ff9e0fbf
 
 ## Unverified / unknown
 

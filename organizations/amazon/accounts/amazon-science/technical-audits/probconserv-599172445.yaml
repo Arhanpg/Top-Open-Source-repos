@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:13:23+00:00'
+evidence_fingerprint: 74de6d6eb68f68fc92a15f5ae0c5f0396cae38283d2b89db0beb6d737fed0ee1
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/probconserv
+  repository_id: 599172445
+  url: https://github.com/amazon-science/probconserv
+  description: Datasets and code for results presented in the ProbConserv paper
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-14T20:47:45Z'
+  stars: 55
+  readme_url: https://github.com/amazon-science/probconserv/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 838f5ab47460e228a9782bba1087610b1aaab4ae
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - deep_pdes/attentive_neural_process/anp.py
+  - deep_pdes/attentive_neural_process/module.py
+  - deep_pdes/attentive_neural_process/probconserv.py
+  repository_tree:
+    status: captured
+    sha: e62e3545a13e59406ccf69d37a693c6aca4ccd97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Derek Hansen, Danielle C. Maddix, Shima Alizadeh, Gaurav Gupta, Michael W. Mahoney \ **Learning Physical
+    Models that Can Respect Conservation Laws** \ Proceedings of the 40th International Conference on Machine Learning
+    (ICML), PMLR. 202:12469-12510, 2023.
+  why_used: Datasets and code for results presented in the ProbConserv paper
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - einops
+    - flake8
+    - hydra-core
+    - icontract
+    - joblib
+    - matplotlib
+    - mypy
+    - notebook
+    - numpy
+    - patchworklib
+    - plotnine
+    - pykalman
+    - pylint
+    - pytest
+    - pytest-cov
+    - pytorch-lightning
+    - qpsolvers
+    - scipy
+    - torch
+    - wemake-python-styleguide
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deep_pdes/__init__.py,
+    deep_pdes/attentive_neural_process/anp.py, deep_pdes/attentive_neural_process/module.py, deep_pdes/attentive_neural_process/probconserv.py'
+  setup_and_usage:
+  - 'Installation: This project uses poetry to manage dependencies.'
+  - 'Installation: From the root directory:'
+  - 'Installation: Some of the plots require certain LaTeX packages are present. On Ubuntu, these are'
+  - 'Installation: sudo apt install cm-super dvipng texlive-latex-extra texlive-fonts-recommended'
+  - 'Installation: You can then use poetry run followed by a command, or poetry shell to open a shell with the correct
+    virtual environment.'
+  - 'Installation: The code for this project is located in the deep_pdes folder. It consists of two libraries, attentive_neural_process
+    and datasets, that comprise the models and datasets respectively.'
+  - 'Installation: These libraries are imported by the scripts in experiments that configure and run the specific
+    case studies explored in the ProbConserv paper.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/probconserv/blob/main/README.md
+  path: README.md
+  blob_sha: 838f5ab47460e228a9782bba1087610b1aaab4ae
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: dac5ba81f1f78a57802527ac47b15afd66dd9ea7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 165770
+    Shell: 1533
+- type: Git tree
+  status: captured
+  sha: e62e3545a13e59406ccf69d37a693c6aca4ccd97
+  truncated: false
+- type: source_file
+  path: deep_pdes/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: deep_pdes/attentive_neural_process/anp.py
+  blob_sha: f8b120e755fb469fcef9167e763733447b051aa0
+  retrieved: true
+- type: source_file
+  path: deep_pdes/attentive_neural_process/module.py
+  blob_sha: e6e24774b7fa677e41e9be7c8fc40796e485d7b3
+  retrieved: true
+- type: source_file
+  path: deep_pdes/attentive_neural_process/probconserv.py
+  blob_sha: 9028f07e3c974691dfae63028a6547e5dbdedc29
+  retrieved: true

@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:17:35+00:00'
+evidence_fingerprint: 974e5898c3242e61762564a6c96e5f68ebf97a8e6fe02bebd5d8be4675f56c88
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-continuous-deployment
+  repository_id: 633193660
+  url: https://github.com/aws-samples/amazon-cloudfront-continuous-deployment
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-17T22:45:55Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-continuous-deployment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44350468bc020cb5fae2aaf90046c889ac291efc
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/app-stacks/cf-distribution-config.ts
+  - lib/app-stacks/cf-managed-policy-constants.ts
+  - lib/app-stacks/iam-policy-stack.ts
+  - lib/app-stacks/primary-distribution-stack.ts
+  repository_tree:
+    status: captured
+    sha: 2c38eb8f72c6bcb585f442d83a677a4b3458f8d0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Repository hosting sample AWS CDK Pipeline for deploying changes Amazon CloudFront Distribution using
+    CloudFront continuous deployment
+  why_used: Repository hosting sample AWS CDK Pipeline for deploying changes Amazon CloudFront Distribution using
+    CloudFront continuous deployment
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - eslint
+    - jest
+    - prettier
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/app-stacks/cf-distribution-config.ts,
+    lib/app-stacks/cf-managed-policy-constants.ts, lib/app-stacks/iam-policy-stack.ts, lib/app-stacks/primary-distribution-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-continuous-deployment/blob/main/README.md
+  path: README.md
+  blob_sha: 44350468bc020cb5fae2aaf90046c889ac291efc
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 658693f14d64d4cb46f2274ea5fa6199dac84220
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 32046
+    JavaScript: 1369
+    HTML: 1112
+- type: Git tree
+  status: captured
+  sha: 2c38eb8f72c6bcb585f442d83a677a4b3458f8d0
+  truncated: false
+- type: source_file
+  path: lib/app-stacks/cf-distribution-config.ts
+  blob_sha: 8f507959d9fbb695fa47f838f1e68eb4bcd25d73
+  retrieved: true
+- type: source_file
+  path: lib/app-stacks/cf-managed-policy-constants.ts
+  blob_sha: 9dc9b34fa2f79f7710d81bab406fae4018b12417
+  retrieved: true
+- type: source_file
+  path: lib/app-stacks/iam-policy-stack.ts
+  blob_sha: a115bc691ca8290f8af986b29c128271f43b6949
+  retrieved: true
+- type: source_file
+  path: lib/app-stacks/primary-distribution-stack.ts
+  blob_sha: 5ce518bac1e92b6c3b3a2c07d6f4f8d43fbb58f8
+  retrieved: true

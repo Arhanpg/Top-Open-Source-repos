@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:23:27+00:00'
+evidence_fingerprint: da9f10dbc35686d0c93e16939818efa95d14d2eb61d8c8e3755e44a8d2080d1b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-dynamic-websites
+  repository_id: 509641582
+  url: https://github.com/aws-samples/amazon-cloudfront-dynamic-websites
+  description: Sample AWS CloudFormation template to create CloudFront distribution for dynamic content websites
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-09T04:39:30Z'
+  stars: 10
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-dynamic-websites/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4111753ada365a2f8a6e94a2b6ab53db4505bb6a
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 46572201ebe89f948970ccd109f5a7fd58dca173
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CloudFront can be used for dynamic content delivery. These are sites with personalized and dynamic
+    web content that are not cacheable. Examples include blog, e-commerce, news, travel and retail web sites.
+  why_used: Sample AWS CloudFormation template to create CloudFront distribution for dynamic content websites
+  core_features:
+  - name: Enable Security headers response policy
+    description: Enable Security headers response policy
+    evidence:
+    - README.md#Security features
+  - name: Require HTTPS for all communications between viewers and CloudFront
+    description: Require HTTPS for all communications between viewers and CloudFront
+    evidence:
+    - README.md#Security features
+  - name: (Optional) Create AWS WAF Web ACL with common AWS Managed Rules enabled and associate with CloudFront
+      to provide layer 7 protection
+    description: (Optional) Create AWS WAF Web ACL with common AWS Managed Rules enabled and associate with CloudFront
+      to provide layer 7 protection
+    evidence:
+    - README.md#Security features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security features: The following security features are enabled'
+  - 'Security features: 1. Enable Security headers response policy'
+  - 'Security features: 1. Require HTTPS for all communications between viewers and CloudFront'
+  - 'Security features: 1. (Optional) Create AWS WAF Web ACL with common AWS Managed Rules enabled and associate
+    with CloudFront to provide layer 7 protection'
+  - 'Security features: In addition, the use of CloudFront provides layer 3 and layer 4 DDoS protection at the edge
+    network and ensures that only well-form HTTP/HTTPS requests are sent to origin.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-dynamic-websites/blob/main/README.md
+  path: README.md
+  blob_sha: 4111753ada365a2f8a6e94a2b6ab53db4505bb6a
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 46572201ebe89f948970ccd109f5a7fd58dca173
+  truncated: false

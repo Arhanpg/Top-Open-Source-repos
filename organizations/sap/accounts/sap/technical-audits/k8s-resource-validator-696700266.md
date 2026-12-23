@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T23:55:33+00:00
+- Generated: 2026-12-23T09:10:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: go.mod, Makefile
 - Sampled source files: cmd/sample.go, pkg/common/common_test.go, pkg/common/types.go, pkg/common/utils.go
 - Git tree state: captured
-- Evidence fingerprint: 4b1b9929f5a1a856cf67c15f4c5a5d689e63631a574dfd4ca823e3c7b14e7043
+- Evidence fingerprint: 0205862f44871dc3de8e6e94bd2b8742d86b17c5d3ff6ecae344bd3973604fb9
 
 ## Unverified / unknown
 

@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-22T20:56:29+00:00
+Updated: 2026-12-23T09:23:38+00:00
 
 ## Status counts
 
-- evidence_only: 285
+- evidence_only: 299
 
 ## Repository dossiers
 
@@ -263,6 +263,20 @@ Updated: 2026-12-22T20:56:29+00:00
 | aws-container-images-toolkit-309745760 | evidence_only | [aws-container-images-toolkit-309745760.md](aws-container-images-toolkit-309745760.md) | [aws-container-images-toolkit-309745760.yaml](aws-container-images-toolkit-309745760.yaml) |
 | aws-cppwrapper-lattigo-344938133 | evidence_only | [aws-cppwrapper-lattigo-344938133.md](aws-cppwrapper-lattigo-344938133.md) | [aws-cppwrapper-lattigo-344938133.yaml](aws-cppwrapper-lattigo-344938133.yaml) |
 | aws-cross-account-cicd-git-actions-256329464 | evidence_only | [aws-cross-account-cicd-git-actions-256329464.md](aws-cross-account-cicd-git-actions-256329464.md) | [aws-cross-account-cicd-git-actions-256329464.yaml](aws-cross-account-cicd-git-actions-256329464.yaml) |
+| aws-cross-account-cicd-git-actions-prereq-256329247 | evidence_only | [aws-cross-account-cicd-git-actions-prereq-256329247.md](aws-cross-account-cicd-git-actions-prereq-256329247.md) | [aws-cross-account-cicd-git-actions-prereq-256329247.yaml](aws-cross-account-cicd-git-actions-prereq-256329247.yaml) |
+| aws-crt-builder-238576284 | evidence_only | [aws-crt-builder-238576284.md](aws-crt-builder-238576284.md) | [aws-crt-builder-238576284.yaml](aws-crt-builder-238576284.yaml) |
+| aws-crt-cpp-157629873 | evidence_only | [aws-crt-cpp-157629873.md](aws-crt-cpp-157629873.md) | [aws-crt-cpp-157629873.yaml](aws-crt-cpp-157629873.yaml) |
+| aws-crt-dotnet-178296041 | evidence_only | [aws-crt-dotnet-178296041.md](aws-crt-dotnet-178296041.md) | [aws-crt-dotnet-178296041.yaml](aws-crt-dotnet-178296041.yaml) |
+| aws-crt-ffi-331772173 | evidence_only | [aws-crt-ffi-331772173.md](aws-crt-ffi-331772173.md) | [aws-crt-ffi-331772173.yaml](aws-crt-ffi-331772173.yaml) |
+| aws-crt-java-152624093 | evidence_only | [aws-crt-java-152624093.md](aws-crt-java-152624093.md) | [aws-crt-java-152624093.yaml](aws-crt-java-152624093.yaml) |
+| aws-crt-nodejs-157629401 | evidence_only | [aws-crt-nodejs-157629401.md](aws-crt-nodejs-157629401.md) | [aws-crt-nodejs-157629401.yaml](aws-crt-nodejs-157629401.yaml) |
+| aws-crt-php-298111548 | evidence_only | [aws-crt-php-298111548.md](aws-crt-php-298111548.md) | [aws-crt-php-298111548.yaml](aws-crt-php-298111548.yaml) |
+| aws-crt-python-152641609 | evidence_only | [aws-crt-python-152641609.md](aws-crt-python-152641609.md) | [aws-crt-python-152641609.yaml](aws-crt-python-152641609.yaml) |
+| aws-crt-ruby-278698387 | evidence_only | [aws-crt-ruby-278698387.md](aws-crt-ruby-278698387.md) | [aws-crt-ruby-278698387.yaml](aws-crt-ruby-278698387.yaml) |
+| aws-crt-s3-benchmarks-682687965 | evidence_only | [aws-crt-s3-benchmarks-682687965.md](aws-crt-s3-benchmarks-682687965.md) | [aws-crt-s3-benchmarks-682687965.yaml](aws-crt-s3-benchmarks-682687965.yaml) |
+| aws-crt-swift-267443817 | evidence_only | [aws-crt-swift-267443817.md](aws-crt-swift-267443817.md) | [aws-crt-swift-267443817.yaml](aws-crt-swift-267443817.yaml) |
+| aws-crypto-policy-compliance-checker-167049090 | evidence_only | [aws-crypto-policy-compliance-checker-167049090.md](aws-crypto-policy-compliance-checker-167049090.md) | [aws-crypto-policy-compliance-checker-167049090.yaml](aws-crypto-policy-compliance-checker-167049090.yaml) |
+| aws-crypto-tools-test-vector-framework-98933378 | evidence_only | [aws-crypto-tools-test-vector-framework-98933378.md](aws-crypto-tools-test-vector-framework-98933378.md) | [aws-crypto-tools-test-vector-framework-98933378.yaml](aws-crypto-tools-test-vector-framework-98933378.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

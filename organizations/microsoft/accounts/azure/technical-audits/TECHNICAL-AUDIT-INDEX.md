@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-22T20:56:32+00:00
+Updated: 2026-12-23T09:23:52+00:00
 
 ## Status counts
 
-- evidence_only: 293
+- evidence_only: 306
 
 ## Repository dossiers
 
@@ -298,8 +298,21 @@ Updated: 2026-12-22T20:56:32+00:00
 | connectors-net-lsp-1203140317 | evidence_only | [connectors-net-lsp-1203140317.md](connectors-net-lsp-1203140317.md) | [connectors-net-lsp-1203140317.yaml](connectors-net-lsp-1203140317.yaml) |
 | connectors-net-samples-1203298168 | evidence_only | [connectors-net-samples-1203298168.md](connectors-net-samples-1203298168.md) | [connectors-net-samples-1203298168.yaml](connectors-net-samples-1203298168.yaml) |
 | connectors-net-sdk-1186733416 | evidence_only | [connectors-net-sdk-1186733416.md](connectors-net-sdk-1186733416.md) | [connectors-net-sdk-1186733416.yaml](connectors-net-sdk-1186733416.yaml) |
+| connectors-nodejs-sdk-1205602893 | evidence_only | [connectors-nodejs-sdk-1205602893.md](connectors-nodejs-sdk-1205602893.md) | [connectors-nodejs-sdk-1205602893.yaml](connectors-nodejs-sdk-1205602893.yaml) |
 | convex-275003611 | evidence_only | [convex-275003611.md](convex-275003611.md) | [convex-275003611.yaml](convex-275003611.yaml) |
+| copilot-studio-and-azure-1070650681 | evidence_only | [copilot-studio-and-azure-1070650681.md](copilot-studio-and-azure-1070650681.md) | [copilot-studio-and-azure-1070650681.yaml](copilot-studio-and-azure-1070650681.yaml) |
+| cosmosdb-gbb-hackathon-131345035 | evidence_only | [cosmosdb-gbb-hackathon-131345035.md](cosmosdb-gbb-hackathon-131345035.md) | [cosmosdb-gbb-hackathon-131345035.yaml](cosmosdb-gbb-hackathon-131345035.yaml) |
+| cosmosdbshell-1185041630 | evidence_only | [cosmosdbshell-1185041630.md](cosmosdbshell-1185041630.md) | [cosmosdbshell-1185041630.yaml](cosmosdbshell-1185041630.yaml) |
+| costmanagement-to-kusto-677533457 | evidence_only | [costmanagement-to-kusto-677533457.md](costmanagement-to-kusto-677533457.md) | [costmanagement-to-kusto-677533457.yaml](costmanagement-to-kusto-677533457.yaml) |
 | csapi-289801281 | evidence_only | [csapi-289801281.md](csapi-289801281.md) | [csapi-289801281.yaml](csapi-289801281.yaml) |
 | csu-blogs-470690681 | evidence_only | [csu-blogs-470690681.md](csu-blogs-470690681.md) | [csu-blogs-470690681.yaml](csu-blogs-470690681.yaml) |
+| customerreviewdataanalyticstutorial-90825439 | evidence_only | [customerreviewdataanalyticstutorial-90825439.md](customerreviewdataanalyticstutorial-90825439.md) | [customerreviewdataanalyticstutorial-90825439.yaml](customerreviewdataanalyticstutorial-90825439.yaml) |
+| cyclecloud-140777290 | evidence_only | [cyclecloud-140777290.md](cyclecloud-140777290.md) | [cyclecloud-140777290.yaml](cyclecloud-140777290.yaml) |
+| daas-268822629 | evidence_only | [daas-268822629.md](daas-268822629.md) | [daas-268822629.yaml](daas-268822629.yaml) |
+| daice-databrickssparkdevops-223851515 | evidence_only | [daice-databrickssparkdevops-223851515.md](daice-databrickssparkdevops-223851515.md) | [daice-databrickssparkdevops-223851515.yaml](daice-databrickssparkdevops-223851515.yaml) |
+| daice-dateestatedevops-235112933 | evidence_only | [daice-dateestatedevops-235112933.md](daice-dateestatedevops-235112933.md) | [daice-dateestatedevops-235112933.yaml](daice-dateestatedevops-235112933.yaml) |
+| dataengineering-481325510 | evidence_only | [dataengineering-481325510.md](dataengineering-481325510.md) | [dataengineering-481325510.yaml](dataengineering-481325510.yaml) |
+| dataprotectionplatformgopluginsdk-516643893 | evidence_only | [dataprotectionplatformgopluginsdk-516643893.md](dataprotectionplatformgopluginsdk-516643893.md) | [dataprotectionplatformgopluginsdk-516643893.yaml](dataprotectionplatformgopluginsdk-516643893.yaml) |
+| dw-with-synapse-data-factory-power-bi-349459141 | evidence_only | [dw-with-synapse-data-factory-power-bi-349459141.md](dw-with-synapse-data-factory-power-bi-349459141.md) | [dw-with-synapse-data-factory-power-bi-349459141.yaml](dw-with-synapse-data-factory-power-bi-349459141.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

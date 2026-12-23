@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-22T20:56:26+00:00
+Updated: 2026-12-23T09:23:42+00:00
 
 ## Status counts
 
-- evidence_only: 308
+- evidence_only: 321
 - insufficient_evidence: 3
 - manual_reviewed: 7
 
@@ -304,10 +304,16 @@ Updated: 2026-12-22T20:56:26+00:00
 | vassonic-98978879 | evidence_only | [vassonic-98978879.md](vassonic-98978879.md) | [vassonic-98978879.yaml](vassonic-98978879.yaml) |
 | vcb-bench-1122193859 | evidence_only | [vcb-bench-1122193859.md](vcb-bench-1122193859.md) | [vcb-bench-1122193859.yaml](vcb-bench-1122193859.yaml) |
 | vconsole-57180853 | evidence_only | [vconsole-57180853.md](vconsole-57180853.md) | [vconsole-57180853.yaml](vconsole-57180853.yaml) |
+| vectordatabase-sdk-cpp-891407865 | evidence_only | [vectordatabase-sdk-cpp-891407865.md](vectordatabase-sdk-cpp-891407865.md) | [vectordatabase-sdk-cpp-891407865.yaml](vectordatabase-sdk-cpp-891407865.yaml) |
+| vectordatabase-sdk-go-728986143 | evidence_only | [vectordatabase-sdk-go-728986143.md](vectordatabase-sdk-go-728986143.md) | [vectordatabase-sdk-go-728986143.yaml](vectordatabase-sdk-go-728986143.yaml) |
+| vectordatabase-sdk-java-682419025 | evidence_only | [vectordatabase-sdk-java-682419025.md](vectordatabase-sdk-java-682419025.md) | [vectordatabase-sdk-java-682419025.yaml](vectordatabase-sdk-java-682419025.yaml) |
+| vectordatabase-sdk-python-682419570 | evidence_only | [vectordatabase-sdk-python-682419570.md](vectordatabase-sdk-python-682419570.md) | [vectordatabase-sdk-python-682419570.yaml](vectordatabase-sdk-python-682419570.yaml) |
 | versavit-1183125094 | evidence_only | [versavit-1183125094.md](versavit-1183125094.md) | [versavit-1183125094.yaml](versavit-1183125094.yaml) |
 | videoharness-rsi-1356020565 | evidence_only | [videoharness-rsi-1356020565.md](videoharness-rsi-1356020565.md) | [videoharness-rsi-1356020565.yaml](videoharness-rsi-1356020565.yaml) |
 | vita-848268736 | evidence_only | [vita-848268736.md](vita-848268736.md) | [vita-848268736.yaml](vita-848268736.yaml) |
 | vulngym-1224330181 | evidence_only | [vulngym-1224330181.md](vulngym-1224330181.md) | [vulngym-1224330181.yaml](vulngym-1224330181.yaml) |
+| wave-mcp-1313770200 | evidence_only | [wave-mcp-1313770200.md](wave-mcp-1313770200.md) | [wave-mcp-1313770200.yaml](wave-mcp-1313770200.yaml) |
+| wcdb-90961634 | evidence_only | [wcdb-90961634.md](wcdb-90961634.md) | [wcdb-90961634.yaml](wcdb-90961634.yaml) |
 | webaggregator-1066266856 | evidence_only | [webaggregator-1066266856.md](webaggregator-1066266856.md) | [webaggregator-1066266856.yaml](webaggregator-1066266856.yaml) |
 | websearchmcp-1090708603 | evidence_only | [websearchmcp-1090708603.md](websearchmcp-1090708603.md) | [websearchmcp-1090708603.yaml](websearchmcp-1090708603.yaml) |
 | webvibe-1483346228 | evidence_only | [webvibe-1483346228.md](webvibe-1483346228.md) | [webvibe-1483346228.yaml](webvibe-1483346228.yaml) |
@@ -322,11 +328,18 @@ Updated: 2026-12-22T20:56:26+00:00
 | wemm-embedding-1345606017 | evidence_only | [wemm-embedding-1345606017.md](wemm-embedding-1345606017.md) | [wemm-embedding-1345606017.yaml](wemm-embedding-1345606017.yaml) |
 | wemm-video-1460818178 | evidence_only | [wemm-video-1460818178.md](wemm-video-1460818178.md) | [wemm-video-1460818178.yaml](wemm-video-1460818178.yaml) |
 | wepocketmodel-1459950897 | evidence_only | [wepocketmodel-1459950897.md](wepocketmodel-1459950897.md) | [wepocketmodel-1459950897.yaml](wepocketmodel-1459950897.yaml) |
+| wepy-73681508 | evidence_only | [wepy-73681508.md](wepy-73681508.md) | [wepy-73681508.yaml](wepy-73681508.yaml) |
 | wesmartflow-1239638109 | evidence_only | [wesmartflow-1239638109.md](wesmartflow-1239638109.md) | [wesmartflow-1239638109.yaml](wesmartflow-1239638109.yaml) |
+| westore-35194773 | evidence_only | [westore-35194773.md](westore-35194773.md) | [westore-35194773.yaml](westore-35194773.yaml) |
 | wetest-assistant-58365721 | evidence_only | [wetest-assistant-58365721.md](wetest-assistant-58365721.md) | [wetest-assistant-58365721.yaml](wetest-assistant-58365721.yaml) |
+| weui-28167802 | evidence_only | [weui-28167802.md](weui-28167802.md) | [weui-28167802.yaml](weui-28167802.yaml) |
+| weui-js-73691059 | evidence_only | [weui-js-73691059.md](weui-js-73691059.md) | [weui-js-73691059.yaml](weui-js-73691059.yaml) |
+| weui-wxss-72815138 | evidence_only | [weui-wxss-72815138.md](weui-wxss-72815138.md) | [weui-wxss-72815138.yaml](weui-wxss-72815138.yaml) |
 | weviscut-1362146140 | evidence_only | [weviscut-1362146140.md](weviscut-1362146140.md) | [weviscut-1362146140.yaml](weviscut-1362146140.yaml) |
 | wevisdoc-1369493694 | evidence_only | [wevisdoc-1369493694.md](wevisdoc-1369493694.md) | [wevisdoc-1369493694.yaml](wevisdoc-1369493694.yaml) |
 | wevisforensics-1457502669 | evidence_only | [wevisforensics-1457502669.md](wevisforensics-1457502669.md) | [wevisforensics-1457502669.yaml](wevisforensics-1457502669.yaml) |
 | wevisone-vl-1429489373 | evidence_only | [wevisone-vl-1429489373.md](wevisone-vl-1429489373.md) | [wevisone-vl-1429489373.yaml](wevisone-vl-1429489373.yaml) |
 | wildspeech-bench-1007468410 | evidence_only | [wildspeech-bench-1007468410.md](wildspeech-bench-1007468410.md) | [wildspeech-bench-1007468410.yaml](wildspeech-bench-1007468410.yaml) |
+| workbuddy-bench-1296205094 | evidence_only | [workbuddy-bench-1296205094.md](workbuddy-bench-1296205094.md) | [workbuddy-bench-1296205094.yaml](workbuddy-bench-1296205094.yaml) |
+| workrally-1210261500 | evidence_only | [workrally-1210261500.md](workrally-1210261500.md) | [workrally-1210261500.yaml](workrally-1210261500.yaml) |
 | yolo-master-1123023877 | evidence_only | [yolo-master-1123023877.md](yolo-master-1123023877.md) | [yolo-master-1123023877.yaml](yolo-master-1123023877.yaml) |

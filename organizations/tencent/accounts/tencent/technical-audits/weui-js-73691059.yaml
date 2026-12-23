@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:18:55+00:00'
+evidence_fingerprint: ec82cdfb87dc55f150f777f76c5451b75417bcfbe7ce43fc5b6921252700b0b5
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/weui.js
+  repository_id: 73691059
+  url: https://github.com/Tencent/weui.js
+  description: A lightweight javascript library for WeUI.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-05T10:18:28Z'
+  stars: 3175
+  readme_url: https://github.com/Tencent/weui.js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: edaa9bdd4044382a676e1d55050728cd5743f6c5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - uploader-server/index.js
+  - __tests__/lib/assert.js
+  - src/actionSheet/actionSheet.js
+  - src/alert/alert.js
+  repository_tree:
+    status: captured
+    sha: bfd942fc7d793bfc32edfb86e5007d548d119a24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: weui.js =====
+  why_used: A lightweight javascript library for WeUI.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - babel-core
+    - babel-loader
+    - babel-plugin-add-module-exports
+    - babel-preset-es2015
+    - babel-preset-stage-3
+    - balajs
+    - css-loader
+    - element-closest
+    - eslint
+    - express
+    - fastclick
+    - formidable
+    - gh-pages
+    - gitbook-cli
+    - glob
+    - html-loader
+    - html-webpack-plugin
+    - jest-cli
+    - jsdoc-to-markdown
+    - less-loader
+    - mocha
+    - node-uuid
+    - object-assign
+    - open-browser-webpack-plugin
+    - postcss-loader
+    - rimraf
+    - style-loader
+    - webpack
+    - webpack-dev-server
+    - zepto
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: uploader-server/index.js,
+    __tests__/lib/assert.js, src/actionSheet/actionSheet.js, src/alert/alert.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/weui.js/blob/master/README.md
+  path: README.md
+  blob_sha: edaa9bdd4044382a676e1d55050728cd5743f6c5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: be35daba86ad837a19cb7fca98109ede6ef8b951
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 169618
+    HTML: 20111
+- type: Git tree
+  status: captured
+  sha: bfd942fc7d793bfc32edfb86e5007d548d119a24
+  truncated: false
+- type: source_file
+  path: uploader-server/index.js
+  blob_sha: f62527450610cd78cb7454cf4f9511c94e0c6782
+  retrieved: true
+- type: source_file
+  path: __tests__/lib/assert.js
+  blob_sha: 8ec60af1554336c7ad95940df834f30e5a481966
+  retrieved: true
+- type: source_file
+  path: src/actionSheet/actionSheet.js
+  blob_sha: 97faaa02071995be6008cda275be00026b2d7c45
+  retrieved: true
+- type: source_file
+  path: src/alert/alert.js
+  blob_sha: 68f5f5f5e8577108a9af0ce9a76c64191462afe7
+  retrieved: true

@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:08:35+00:00'
+evidence_fingerprint: 3b0e076ce669a0fa4c51f64fd1e4155942eb69a12bcbff04007fe159697dc629
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/compute-eval
+  repository_id: 959472680
+  url: https://github.com/NVIDIA/compute-eval
+  description: Evaluating Large Language Models for CUDA Code Generation ComputeEval is a framework designed to
+    generate and evaluate CUDA code from Large Language Models.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T21:47:08Z'
+  stars: 153
+  readme_url: https://github.com/NVIDIA/compute-eval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89a8fe68cbca6d711a34e88fb9b4a622872029dd
+  manifest_paths:
+  - pyproject.toml
+  - compute_eval/cuda_tools/Makefile
+  - docker/harbor-agent/Dockerfile
+  source_files_inspected:
+  - compute_eval/evaluation/cli.py
+  - compute_eval/generation/cli.py
+  - compute_eval/generation/main.py
+  - compute_eval/harbor/cli.py
+  repository_tree:
+    status: captured
+    sha: 356f58cb833f2db90c8d7f41cc945a5c5f3f5d71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A benchmark for evaluating LLM-generated CUDA code on **correctness** and **performance**.
+  why_used: Evaluating Large Language Models for CUDA Code Generation ComputeEval is a framework designed to generate
+    and evaluate CUDA code from Large Language Models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - Dockerfile
+    - Shell
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface_hub
+    - pydantic
+    - pyyaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compute_eval/evaluation/cli.py,
+    compute_eval/generation/cli.py, compute_eval/generation/main.py, compute_eval/harbor/cli.py'
+  setup_and_usage:
+  - 'Usage: **Note:** This repository executes machine-generated CUDA code.'
+  - 'Usage: While it''s unlikely that the code is malicious, it could still pose potential risks.'
+  - 'Usage: Therefore, all code execution requires the --mode flag to be set explicitly to podman or local.'
+  - 'Usage: We strongly recommend using Podman mode or a sandbox environment (e.g., a virtual machine) when running
+    generated code to minimize security risks.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/compute-eval/blob/main/README.md
+  path: README.md
+  blob_sha: 89a8fe68cbca6d711a34e88fb9b4a622872029dd
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c79c1bfa18ac8ee14c2deb08f2dfe9d82d63a128
+  retrieved: true
+- type: manifest
+  path: compute_eval/cuda_tools/Makefile
+  blob_sha: 4d479921e49aa650ef8de39b03696bb5755f04de
+  retrieved: true
+- type: manifest
+  path: docker/harbor-agent/Dockerfile
+  blob_sha: 36bc50d271d5bb08b6d4d2e767f6c74aed9c0172
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 430720
+    C++: 47551
+    Cuda: 9197
+    Dockerfile: 9103
+    Shell: 4613
+    Makefile: 1557
+    C: 1140
+- type: Git tree
+  status: captured
+  sha: 356f58cb833f2db90c8d7f41cc945a5c5f3f5d71
+  truncated: false
+- type: source_file
+  path: compute_eval/evaluation/cli.py
+  blob_sha: 4123834a9cb4075e4b079b8cacf865d8c872c032
+  retrieved: true
+- type: source_file
+  path: compute_eval/generation/cli.py
+  blob_sha: 070c1ba3b17d898b33151a6e253054508f3c6e03
+  retrieved: true
+- type: source_file
+  path: compute_eval/generation/main.py
+  blob_sha: 36fb559707942ff139cefaec9ee3745450ae4b31
+  retrieved: true
+- type: source_file
+  path: compute_eval/harbor/cli.py
+  blob_sha: 5c9bc7f73cdb5846e6fc52288f212e8372a0b501
+  retrieved: true

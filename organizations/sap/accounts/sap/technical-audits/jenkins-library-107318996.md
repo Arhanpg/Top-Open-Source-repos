@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:31:38+00:00
+- Generated: 2026-12-23T09:08:43+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Dockerfile, go.mod, pom.xml, integration/testdata/TestKarmaIntegration/package.json, pkg/piperutils/testdata/setup.py, test/resources/deploy/pom.xml
 - Sampled source files: integration/testdata/TestMavenIntegration/cloud-sdk-spring-archetype/application/src/main/java/mydemo/Application.java, pkg/documentation/generator/main.go, integration/testdata/TestGolangIntegration/golang-project2/main.go, integration/testdata/TestNpmIntegration/publishPrerelease/index.js
 - Git tree state: captured
-- Evidence fingerprint: eeedab1ea929713fb673c5405ccbf6c8c8b79f083934df6c21b4a98ab51c5342
+- Evidence fingerprint: a63b18a662e3bf44f951777f5774a079e14bda838165a9ccd945a3fd44451750
 
 ## Unverified / unknown
 

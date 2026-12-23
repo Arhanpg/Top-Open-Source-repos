@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:16:55+00:00'
+evidence_fingerprint: 0aba2e9c1207dbc4f1609283961f02e00621a54a0407a432387244b06306e102
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/weui-wxss
+  repository_id: 72815138
+  url: https://github.com/Tencent/weui-wxss
+  description: A UI library by WeChat official design team, includes the most useful widgets/modules.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-12T12:17:34Z'
+  stars: 15279
+  readme_url: https://github.com/Tencent/weui-wxss/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 91f2165cba66d9408bd36505ddb95920be856730
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app.js
+  - src/example/index.js
+  - dist-rpx-mode/app.js
+  - dist-rpx-mode/example/index.js
+  repository_tree:
+    status: captured
+    sha: 141c7147b9cdb1e5c8b66f0a6598677eb21a71ee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WeUI for 小程序 为微信小程序量身设计 =====
+  why_used: A UI library by WeChat official design team, includes the most useful widgets/modules.
+  core_features: []
+  technology_stack:
+    languages:
+    - Less
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - autoprefixer
+    - gulp
+    - gulp-cssnano
+    - gulp-header
+    - gulp-less
+    - gulp-postcss
+    - gulp-rename
+    - gulp-replace
+    - miniprogram-elder-transform
+    - postcss-discard-comments
+    - stylelint
+    - stylelint-config-standard
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app.js, src/example/index.js,
+    dist-rpx-mode/app.js, dist-rpx-mode/example/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/weui-wxss/blob/master/README.md
+  path: README.md
+  blob_sha: 91f2165cba66d9408bd36505ddb95920be856730
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9a2a291e60f074220715d59628367a762d9f18e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Less: 250690
+    JavaScript: 49986
+    HTML: 4921
+- type: Git tree
+  status: captured
+  sha: 141c7147b9cdb1e5c8b66f0a6598677eb21a71ee
+  truncated: false
+- type: source_file
+  path: src/app.js
+  blob_sha: 5fb537623c35f9314f2f36d437e5eb47bfa8dd00
+  retrieved: true
+- type: source_file
+  path: src/example/index.js
+  blob_sha: 01c157c83dc6773e81ff91fb957f0b7c1f548ba8
+  retrieved: true
+- type: source_file
+  path: dist-rpx-mode/app.js
+  blob_sha: 5fb537623c35f9314f2f36d437e5eb47bfa8dd00
+  retrieved: true
+- type: source_file
+  path: dist-rpx-mode/example/index.js
+  blob_sha: 01c157c83dc6773e81ff91fb957f0b7c1f548ba8
+  retrieved: true

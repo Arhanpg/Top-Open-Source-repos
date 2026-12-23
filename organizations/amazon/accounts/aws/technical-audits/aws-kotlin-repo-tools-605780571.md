@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:40:51+00:00
+- Generated: 2026-12-23T09:17:27+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: build.gradle.kts, build-plugins/build-support/build.gradle.kts, build-plugins/dokka-lazy-load/build.gradle.kts, build-plugins/dokka-markdown/build.gradle.kts, build-plugins/kmp-conventions/build.gradle.kts, build-plugins/smithy-build/build.gradle.kts
 - Sampled source files: build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/CodeStyle.kt, build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/dsl/MinorVersionStrategy.kt, build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/hll/KspConfig.kt, build-plugins/build-support/src/main/kotlin/aws/sdk/kotlin/gradle/publishing/JarReduction.kt
 - Git tree state: captured
-- Evidence fingerprint: 0afa4883fc3430011680859acbc6504744f9ec6f792ae3ab5c28860239b32ee1
+- Evidence fingerprint: b750ce63a8b20b618050f0bff86204dae06e1ebc8752c07162e28cffc4069ac9
 
 ## Unverified / unknown
 

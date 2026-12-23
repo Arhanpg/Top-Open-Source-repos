@@ -1,11 +1,11 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-22T20:56:28+00:00
+Updated: 2026-12-23T09:23:41+00:00
 
 ## Status counts
 
-- evidence_only: 306
-- insufficient_evidence: 3
+- evidence_only: 319
+- insufficient_evidence: 4
 
 ## Repository dossiers
 
@@ -296,6 +296,20 @@ Updated: 2026-12-22T20:56:28+00:00
 | cloud-derby-training-images-173512638 | evidence_only | [cloud-derby-training-images-173512638.md](cloud-derby-training-images-173512638.md) | [cloud-derby-training-images-173512638.yaml](cloud-derby-training-images-173512638.yaml) |
 | cloud-diagnostics-common-nodejs-41556638 | evidence_only | [cloud-diagnostics-common-nodejs-41556638.md](cloud-diagnostics-common-nodejs-41556638.md) | [cloud-diagnostics-common-nodejs-41556638.yaml](cloud-diagnostics-common-nodejs-41556638.yaml) |
 | cloud-errors-nodejs-63088322 | evidence_only | [cloud-errors-nodejs-63088322.md](cloud-errors-nodejs-63088322.md) | [cloud-errors-nodejs-63088322.yaml](cloud-errors-nodejs-63088322.yaml) |
+| cloud-for-marketing-131734888 | evidence_only | [cloud-for-marketing-131734888.md](cloud-for-marketing-131734888.md) | [cloud-for-marketing-131734888.yaml](cloud-for-marketing-131734888.yaml) |
+| cloud-foundation-fabric-184825074 | evidence_only | [cloud-foundation-fabric-184825074.md](cloud-foundation-fabric-184825074.md) | [cloud-foundation-fabric-184825074.yaml](cloud-foundation-fabric-184825074.yaml) |
+| cloud-foundation-toolkit-179173656 | evidence_only | [cloud-foundation-toolkit-179173656.md](cloud-foundation-toolkit-179173656.md) | [cloud-foundation-toolkit-179173656.yaml](cloud-foundation-toolkit-179173656.yaml) |
+| cloud-functions-gmail-nodejs-141645278 | evidence_only | [cloud-functions-gmail-nodejs-141645278.md](cloud-functions-gmail-nodejs-141645278.md) | [cloud-functions-gmail-nodejs-141645278.yaml](cloud-functions-gmail-nodejs-141645278.yaml) |
+| cloud-functions-intelligentcontent-nodejs-112387828 | evidence_only | [cloud-functions-intelligentcontent-nodejs-112387828.md](cloud-functions-intelligentcontent-nodejs-112387828.md) | [cloud-functions-intelligentcontent-nodejs-112387828.yaml](cloud-functions-intelligentcontent-nodejs-112387828.yaml) |
+| cloud-functions-reliability-nodejs-155376658 | evidence_only | [cloud-functions-reliability-nodejs-155376658.md](cloud-functions-reliability-nodejs-155376658.md) | [cloud-functions-reliability-nodejs-155376658.yaml](cloud-functions-reliability-nodejs-155376658.yaml) |
+| cloud-hackathons-600240016 | evidence_only | [cloud-hackathons-600240016.md](cloud-hackathons-600240016.md) | [cloud-hackathons-600240016.yaml](cloud-hackathons-600240016.yaml) |
+| cloud-ids-demo-593408725 | evidence_only | [cloud-ids-demo-593408725.md](cloud-ids-demo-593408725.md) | [cloud-ids-demo-593408725.yaml](cloud-ids-demo-593408725.yaml) |
+| cloud-image-tests-798862020 | evidence_only | [cloud-image-tests-798862020.md](cloud-image-tests-798862020.md) | [cloud-image-tests-798862020.yaml](cloud-image-tests-798862020.yaml) |
+| cloud-ingest-worker-95025867 | insufficient_evidence | [cloud-ingest-worker-95025867.md](cloud-ingest-worker-95025867.md) | [cloud-ingest-worker-95025867.yaml](cloud-ingest-worker-95025867.yaml) |
+| cloud-iot-stream-processing-dynamic-schema-414750774 | evidence_only | [cloud-iot-stream-processing-dynamic-schema-414750774.md](cloud-iot-stream-processing-dynamic-schema-414750774.md) | [cloud-iot-stream-processing-dynamic-schema-414750774.yaml](cloud-iot-stream-processing-dynamic-schema-414750774.yaml) |
+| cloud-learning-platform-559984453 | evidence_only | [cloud-learning-platform-559984453.md](cloud-learning-platform-559984453.md) | [cloud-learning-platform-559984453.yaml](cloud-learning-platform-559984453.yaml) |
+| cloud-logging-data-source-plugin-587762764 | evidence_only | [cloud-logging-data-source-plugin-587762764.md](cloud-logging-data-source-plugin-587762764.md) | [cloud-logging-data-source-plugin-587762764.yaml](cloud-logging-data-source-plugin-587762764.yaml) |
+| cloud-logging-log-creator-343596764 | evidence_only | [cloud-logging-log-creator-343596764.md](cloud-logging-log-creator-343596764.md) | [cloud-logging-log-creator-343596764.yaml](cloud-logging-log-creator-343596764.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

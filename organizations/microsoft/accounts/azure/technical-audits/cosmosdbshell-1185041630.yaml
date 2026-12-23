@@ -1,0 +1,200 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:04:03+00:00'
+evidence_fingerprint: 95dca98e413e1485168a1626bd6a221a3b102e91aa22d61c134e27244ddcac5e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/CosmosDBShell
+  repository_id: 1185041630
+  url: https://github.com/Azure/CosmosDBShell
+  description: Azure Cosmos DB Shell is a powerful command-line interface for Azure Cosmos DB that enables you to
+    interact with your databases using intuitive bash-like commands. It features optional MCP (Model Context Protocol)
+    server support for AI-powered automation.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T09:54:34Z'
+  stars: 6
+  readme_url: https://github.com/Azure/CosmosDBShell/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2787b9dd174314e4474b9ede6d3cf9b296ad89d7
+  manifest_paths:
+  - tests/cli-contracts/requirements.txt
+  source_files_inspected:
+  - CosmosDBShell.Analyzer/DirectConsoleOutputAnalyzer.cs
+  - CosmosDBShell.Analyzer/EmptyCatchClauseAnalyzer.cs
+  - CosmosDBShell.Analyzer/GlobalSuppressions.cs
+  - CosmosDBShell.Analyzer/WriteLineAnalyzer.cs
+  repository_tree:
+    status: captured
+    sha: 1dba3600ac73450cca36dfb3b8acb542d93e9941
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# Azure Cosmos DB Shell"
+  why_used: Azure Cosmos DB Shell is a powerful command-line interface for Azure Cosmos DB that enables you to interact
+    with your databases using intuitive bash-like commands. It features optional MCP (Model Context Protocol) server
+    support for AI-powered automation.
+  core_features:
+  - name: Connect via Entra ID, connection string, or Azure CLI/Developer tools
+    description: Connect via Entra ID, connection string, or Azure CLI/Developer tools
+    evidence:
+    - README.md#Features
+  - name: Navigate with ls and cd (Account -> Databases -> Containers -> Items)
+    description: Navigate with ls and cd (Account -> Databases -> Containers -> Items)
+    evidence:
+    - README.md#Features
+  - name: Inspect the current location with pwd
+    description: Inspect the current location with pwd
+    evidence:
+    - README.md#Features
+  - name: Inspect the connected identity with whoami, and probe data-plane access with can-i (both support --format
+      table/json/csv)
+    description: Inspect the connected identity with whoami, and probe data-plane access with can-i (both support
+      --format table/json/csv)
+    evidence:
+    - README.md#Features
+  - name: Diagnose environment and connectivity with read-only doctor checks, versioned JSON reports, and optional
+      query and ARM probes; use doctor who for known identity
+    description: Diagnose environment and connectivity with read-only doctor checks, versioned JSON reports, and
+      optional query and ARM probes; use doctor who for known identity and access context (troubleshooting)
+    evidence:
+    - README.md#Features
+  - name: 'Create, query, replace, patch, delete: mkdb, mkcon, mkitem, query, replace, patch, rm'
+    description: 'Create, query, replace, patch, delete: mkdb, mkcon, mkitem, query, replace, patch, rm'
+    evidence:
+    - README.md#Features
+  - name: 'Point-read typed, undefined, or hierarchical keys with print : 680 is numeric, ''"680"'' is a string,
+      ''{}'' is an undefined key, and ''[1001,{}]'' is hierarchical (d'
+    description: 'Point-read typed, undefined, or hierarchical keys with print : 680 is numeric, ''"680"'' is a
+      string, ''{}'' is an undefined key, and ''[1001,{}]'' is hierarchical (docs).'
+    evidence:
+    - README.md#Features
+  - name: Create databases and containers on serverless accounts with mkdb and mkcon without specifying --scale
+      or --ru (command details)
+    description: Create databases and containers on serverless accounts with mkdb and mkcon without specifying --scale
+      or --ru (command details)
+    evidence:
+    - README.md#Features
+  - name: 'Delete a single item safely with rm --key=id --partition-key= --etag= : point operations scoped to one
+      logical partition, with server-enforced ETag checks (docs'
+    description: 'Delete a single item safely with rm --key=id --partition-key= --etag= : point operations scoped
+      to one logical partition, with server-enforced ETag checks (docs)'
+    evidence:
+    - README.md#Features
+  - name: Inspect a query's execution plan and index usage with query " " --explain
+    description: Inspect a query's execution plan and index usage with query " " --explain
+    evidence:
+    - README.md#Features
+  - name: 'Atomic multi-operation transactions on a single partition key: batch'
+    description: 'Atomic multi-operation transactions on a single partition key: batch'
+    evidence:
+    - README.md#Features
+  - name: Non-transactional bulk writes across partitions, using the same operation JSON and run/begin/add/execute
+      workflow as batch, plus bulk patch --where and bulk del
+    description: Non-transactional bulk writes across partitions, using the same operation JSON and run/begin/add/execute
+      workflow as batch, plus bulk patch --where and bulk delete --where for query-driven migrations, bounded concurrency,
+      dry-run, saved plans, and integrity-checked resumable journals. Stateful jobs are capped at 10,000 operations
+      and 64 MiB of canonical JSON; use streamed bulk run for larger jobs. Journaled stateful jobs cannot be extended
+      after execution records outcomes. Use replace, not upser
+    evidence:
+    - README.md#Features
+  - name: 'Bulk roundtrip with import / export using JSON array files compatible with the Azure Databases extension
+      for VS Code, plus CSV import/export selected by a .csv '
+    description: Bulk roundtrip with import / export using JSON array files compatible with the Azure Databases
+      extension for VS Code, plus CSV import/export selected by a .csv file name (CSV import coerces values to strings;
+      --partition-key nests a CSV column under a nested partition key path). Import automatically detects single
+      JSON objects and sequences of JSON objects, including JSON Lines and multiple objects on one line. --format
+      controls the command-result presentation, not the file contents.
+    evidence:
+    - README.md#Features
+  - name: Manage container indexing policies with index (show, add, remove, set)
+    description: Manage container indexing policies with index (show, add, remove, set)
+    evidence:
+    - README.md#Features
+  - name: Inspect container/database/account configuration and usage statistics with info (partition key, throughput,
+      policies, indexing policy summary, document count, s
+    description: Inspect container/database/account configuration and usage statistics with info (partition key,
+      throughput, policies, indexing policy summary, document count, storage size, regions; --partitions and --detailed
+      for distribution analysis)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - Fluent
+    - Python
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - jsonschema
+    - psutil
+    - pytest
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CosmosDBShell.Analyzer/DirectConsoleOutputAnalyzer.cs,
+    CosmosDBShell.Analyzer/EmptyCatchClauseAnalyzer.cs, CosmosDBShell.Analyzer/GlobalSuppressions.cs, CosmosDBShell.Analyzer/WriteLineAnalyzer.cs'
+  setup_and_usage:
+  - 'Quick Start: **Requirements:** .NET SDK 10.0+.'
+  - 'Quick Start: The .NET runtime alone is not enough for the commands below. dotnet run and dotnet tool install
+    are SDK commands. To verify the SDK is installed, run dotnet --list-sdks.'
+  - 'Quick Start: In Linux containers without ICU, the shell also supports .NET globalization-invariant mode and
+    falls back to its bundled English messages.'
+  - 'Quick Start: dotnet run --project CosmosDBShell'
+  - 'Quick Start: connect "AccountEndpoint=...;AccountKey=..."'
+  - 'Quick Start: query "SELECT * FROM c"'
+  - 'Quick Start: Cosmos DB SDK requests identify the shell as CosmosDBShell/ in the user agent, using the version
+    reported by the version command.'
+  - 'Quick Start: Automatic emulator authentication and certificate-validation bypass apply only'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/CosmosDBShell/blob/main/README.md
+  path: README.md
+  blob_sha: 2787b9dd174314e4474b9ede6d3cf9b296ad89d7
+  retrieved: true
+- type: manifest
+  path: tests/cli-contracts/requirements.txt
+  blob_sha: f7f982e0255040d3519de5d33108b38d082b4e57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4339004
+    HTML: 225349
+    Fluent: 151629
+    Python: 76709
+    PowerShell: 4774
+    Shell: 831
+- type: Git tree
+  status: captured
+  sha: 1dba3600ac73450cca36dfb3b8acb542d93e9941
+  truncated: false
+- type: source_file
+  path: CosmosDBShell.Analyzer/DirectConsoleOutputAnalyzer.cs
+  blob_sha: c7729c93050ea7c6085bb59f7a5fdf82495cdcef
+  retrieved: true
+- type: source_file
+  path: CosmosDBShell.Analyzer/EmptyCatchClauseAnalyzer.cs
+  blob_sha: 295a6f0bf33ffbca79dedae3666e40bee3a8efbf
+  retrieved: true
+- type: source_file
+  path: CosmosDBShell.Analyzer/GlobalSuppressions.cs
+  blob_sha: db9f4d45291f93b0f4cef26ff4e17a1dcc47bb56
+  retrieved: true
+- type: source_file
+  path: CosmosDBShell.Analyzer/WriteLineAnalyzer.cs
+  blob_sha: 8ce9243446917dcf0256d9b157100abaf6344a6b
+  retrieved: true

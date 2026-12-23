@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:22:23+00:00'
+evidence_fingerprint: 102b1b939f0aa54f9e12c2776ae5d58c091da6331d6d1b355a79a791628c8417
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cosmos-curator
+  repository_id: 991653499
+  url: https://github.com/NVIDIA/cosmos-curator
+  description: Cosmos Curator is a toolkit for curating physical AI training data.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T23:48:45Z'
+  stars: 333
+  readme_url: https://github.com/NVIDIA/cosmos-curator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 94b23e239d8c7319ac2657169f8f0af3cda1680c
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - cosmos_curator/next/recipes/multimodal_split/setup.py
+  source_files_inspected:
+  - cosmos_curator/client/cli.py
+  - cosmos_curator/client/slurm_cli/managed_ray/cli.py
+  - cosmos_curator/pipelines/video/split_comparison/cli.py
+  - cosmos_curator/core/__init__.py
+  repository_tree:
+    status: captured
+    sha: 42203a0833554e0fd2fe2e24cecd105dd5df8538
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A toolkit for curating physical AI training data.
+  why_used: Cosmos Curator is a toolkit for curating physical AI training data.
+  core_features:
+  - name: '**Video Processing**: Efficient video splitting, annotation, filtering, deduplication, and dataset generation'
+    description: '**Video Processing**: Efficient video splitting, annotation, filtering, deduplication, and dataset
+      generation'
+    evidence:
+    - README.md#Features
+  - name: '**AI-Powered Analysis**: Advanced video analysis using multiple model families'
+    description: '**AI-Powered Analysis**: Advanced video analysis using multiple model families'
+    evidence:
+    - README.md#Features
+  - name: '**Distributed Computing**: Scalable processing with Ray Data; existing pipelines also use Cosmos-Xenna'
+    description: '**Distributed Computing**: Scalable processing with Ray Data; existing pipelines also use Cosmos-Xenna'
+    evidence:
+    - README.md#Features
+  - name: '**Cloud Integration**: Support for various platforms'
+    description: '**Cloud Integration**: Support for various platforms'
+    evidence:
+    - README.md#Features
+  - name: '**Pipeline System**: Modular and extensible pipeline architecture'
+    description: '**Pipeline System**: Modular and extensible pipeline architecture'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    - Go Template
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - attrs
+    - click
+    - fabric
+    - foxglove-schemas-protobuf
+    - huggingface_hub
+    - jinja2
+    - loguru
+    - mcap
+    - multidict
+    - ngcsdk
+    - numpy
+    - protobuf
+    - psutil
+    - pyarrow
+    - pydantic
+    - pyopenssl
+    - pyyaml
+    - requests
+    - rich
+    - tomli
+    - tqdm
+    - typer
+    - urllib3
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cosmos_curator/client/cli.py,
+    cosmos_curator/client/slurm_cli/managed_ray/cli.py, cosmos_curator/pipelines/video/split_comparison/cli.py,
+    cosmos_curator/core/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cosmos-curator/blob/main/README.md
+  path: README.md
+  blob_sha: 94b23e239d8c7319ac2657169f8f0af3cda1680c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 707ae0fb0137a84eb938f4862b4d11723749d249
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b84be5a89244ce7b5cc7dd76d71bee57b3fd7192
+  retrieved: true
+- type: manifest
+  path: cosmos_curator/next/recipes/multimodal_split/setup.py
+  blob_sha: 2f6d4a37038f1fff31c774cbf860d7aae3ecc3db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17038568
+    Shell: 79956
+    Jinja: 29560
+    Go Template: 12989
+    JavaScript: 8058
+    CSS: 4332
+    HTML: 481
+- type: Git tree
+  status: captured
+  sha: 42203a0833554e0fd2fe2e24cecd105dd5df8538
+  truncated: false
+- type: source_file
+  path: cosmos_curator/client/cli.py
+  blob_sha: 6b05b016b4be6ac4f5a4a6e7e0da0822e77763f2
+  retrieved: true
+- type: source_file
+  path: cosmos_curator/client/slurm_cli/managed_ray/cli.py
+  blob_sha: 1492155ec81f1c455f685008a832647101d32694
+  retrieved: true
+- type: source_file
+  path: cosmos_curator/pipelines/video/split_comparison/cli.py
+  blob_sha: 780f86d609bfa49cd3c7ba7f391f1b35bf86def6
+  retrieved: true
+- type: source_file
+  path: cosmos_curator/core/__init__.py
+  blob_sha: 143b135ed15b754ff723569d5c3297947cd96185
+  retrieved: true

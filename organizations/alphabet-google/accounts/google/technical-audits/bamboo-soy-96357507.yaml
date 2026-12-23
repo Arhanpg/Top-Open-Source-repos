@@ -1,0 +1,158 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:03:07+00:00'
+evidence_fingerprint: 2c995f330f89573579a29e5112e82c166e919773375183d3fa19856d95118fcc
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bamboo-soy
+  repository_id: 96357507
+  url: https://github.com/google/bamboo-soy
+  description: An intellij plugin supporting Closure Template language (Soy)
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-28T09:13:06Z'
+  stars: 47
+  readme_url: https://github.com/google/bamboo-soy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: deb17218b56fe28cbf79c7d45e43163d108fa4e2
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/google/bamboo/soy/commenting/SoyCommenter.java
+  - src/main/java/com/google/bamboo/soy/commenting/SoyMultiLangCommentProvider.java
+  - src/main/java/com/google/bamboo/soy/elements/AtElementSingle.java
+  - src/main/java/com/google/bamboo/soy/elements/AtInjectElement.java
+  repository_tree:
+    status: captured
+    sha: 75919dbce228483117f3e55f061d61ff52578c73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The smartest Intellij plugin for the Soy templating language.
+  why_used: An intellij plugin supporting Closure Template language (Soy)
+  core_features:
+  - name: Syntax highlighting with complete HTML support,
+    description: Syntax highlighting with complete HTML support,
+    evidence:
+    - README.md#Feature Summary
+  - name: References, go-to definition, find usage,
+    description: References, go-to definition, find usage,
+    evidence:
+    - README.md#Feature Summary
+  - name: Structure view,
+    description: Structure view,
+    evidence:
+    - README.md#Feature Summary
+  - name: Auto-formatting,
+    description: Auto-formatting,
+    evidence:
+    - README.md#Feature Summary
+  - name: Documentation lookup,
+    description: Documentation lookup,
+    evidence:
+    - README.md#Feature Summary
+  - name: YCM-style autocompletion (just press Ctrl - Space anywhere to get the suggestions)
+    description: YCM-style autocompletion (just press Ctrl - Space anywhere to get the suggestions)
+    evidence:
+    - README.md#Feature Summary
+  - name: Template and namespace identifiers,
+    description: Template and namespace identifiers,
+    evidence:
+    - README.md#Feature Summary
+  - name: Identifiers in scope,
+    description: Identifiers in scope,
+    evidence:
+    - README.md#Feature Summary
+  - name: Parameters and types,
+    description: Parameters and types,
+    evidence:
+    - README.md#Feature Summary
+  - name: Keywords and literals,
+    description: Keywords and literals,
+    evidence:
+    - README.md#Feature Summary
+  - name: Live templates (snippets) for xid, css, if-else, call, delcall, ...
+    description: Live templates (snippets) for xid, css, if-else, call, delcall, ...
+    evidence:
+    - README.md#Feature Summary
+  - name: Static analysis inspections for
+    description: Static analysis inspections for
+    evidence:
+    - README.md#Feature Summary
+  - name: Missing required or invalid parameters,
+    description: Missing required or invalid parameters,
+    evidence:
+    - README.md#Feature Summary
+  - name: Unused parameters or variables,
+    description: Unused parameters or variables,
+    evidence:
+    - README.md#Feature Summary
+  - name: Wrong usage of double quotes for Soy strings,
+    description: Wrong usage of double quotes for Soy strings,
+    evidence:
+    - README.md#Feature Summary
+  technology_stack:
+    languages:
+    - Java
+    - Closure Templates
+    - Lex
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/bamboo/soy/commenting/SoyCommenter.java,
+    src/main/java/com/google/bamboo/soy/commenting/SoyMultiLangCommentProvider.java, src/main/java/com/google/bamboo/soy/elements/AtElementSingle.java,
+    src/main/java/com/google/bamboo/soy/elements/AtInjectElement.java'
+  setup_and_usage:
+  - 'Installation: Install the plugin directly from your IDE or the'
+  - 'Installation: Jetbrains plugin repository.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bamboo-soy/blob/master/README.md
+  path: README.md
+  blob_sha: deb17218b56fe28cbf79c7d45e43163d108fa4e2
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: d0c3b05e3b65b3ec90dd6f644df538277e2584b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 347383
+    Closure Templates: 32426
+    Lex: 12512
+    Kotlin: 10292
+- type: Git tree
+  status: captured
+  sha: 75919dbce228483117f3e55f061d61ff52578c73
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/bamboo/soy/commenting/SoyCommenter.java
+  blob_sha: 6261ad086b386ff89902576ad8ca30921239d014
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/bamboo/soy/commenting/SoyMultiLangCommentProvider.java
+  blob_sha: 49f078bdfbfc4bd30083e14e171d58abb2436549
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/bamboo/soy/elements/AtElementSingle.java
+  blob_sha: ee05b60f8ed5829bbf112afa87da2f3fbc1d2822
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/bamboo/soy/elements/AtInjectElement.java
+  blob_sha: b862b64e8a81a48c2bcd3729887cc6065a576a3d
+  retrieved: true

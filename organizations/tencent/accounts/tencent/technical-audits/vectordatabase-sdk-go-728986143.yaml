@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:00:59+00:00'
+evidence_fingerprint: 6fedb346a104a3734d2dffb12b8394be8a701ec14127ee9939a33870e40a23eb
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/vectordatabase-sdk-go
+  repository_id: 728986143
+  url: https://github.com/Tencent/vectordatabase-sdk-go
+  description: Tencent VectorDB Golang SDK
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-07T03:43:28Z'
+  stars: 17
+  readme_url: https://github.com/Tencent/vectordatabase-sdk-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10f3eb3dac8b665ddbf7c28368fef9c643437e2a
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - example/add_and_drop_index/main.go
+  - example/ai_demo/main.go
+  - example/binary_demo/main.go
+  - example/collection_upload_file_demo/main.go
+  repository_tree:
+    status: captured
+    sha: e8b1c4fd9ba4447f8a1d9bb133645fed41688a29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Go 1.17 or higher
+  why_used: Tencent VectorDB Golang SDK
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/clbanning/mxj
+    - github.com/go-ego/gse
+    - github.com/golang/protobuf
+    - github.com/google/go-querystring
+    - github.com/json-iterator/go
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/mozillazg/go-httpheader
+    - github.com/pkg/errors
+    - github.com/spaolacci/murmur3
+    - github.com/tencentyun/cos-go-sdk-v5
+    - github.com/vcaesar/cedar
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/add_and_drop_index/main.go,
+    example/ai_demo/main.go, example/binary_demo/main.go, example/collection_upload_file_demo/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/vectordatabase-sdk-go/blob/main/README.md
+  path: README.md
+  blob_sha: 10f3eb3dac8b665ddbf7c28368fef9c643437e2a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c9d93e5b875f20829ec8aaf05c17bb747d95faaf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 690068
+- type: Git tree
+  status: captured
+  sha: e8b1c4fd9ba4447f8a1d9bb133645fed41688a29
+  truncated: false
+- type: source_file
+  path: example/add_and_drop_index/main.go
+  blob_sha: 7d9e33ea26ed996eb2068365297ab0db140c36bb
+  retrieved: true
+- type: source_file
+  path: example/ai_demo/main.go
+  blob_sha: cefa1f461fcf630be373e1e2bc1d196af45d60e6
+  retrieved: true
+- type: source_file
+  path: example/binary_demo/main.go
+  blob_sha: 3cbb61ac9970f63ab12ca0403dbfce965173dad7
+  retrieved: true
+- type: source_file
+  path: example/collection_upload_file_demo/main.go
+  blob_sha: 24d13f53c71aa0dcb91b476b30195e5acdfbeb36
+  retrieved: true

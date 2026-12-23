@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:09:16+00:00'
+evidence_fingerprint: 28922779978fdf79fd794d9b48309daf97355425e4b258db18fc0ee80547284a
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-hackathons
+  repository_id: 600240016
+  url: https://github.com/GoogleCloudPlatform/cloud-hackathons
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T08:19:38Z'
+  stars: 64
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-hackathons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e018ace54d12a3460d0584144660fd4472b5b438
+  manifest_paths:
+  - tools/Gemfile
+  - hacks/adk-ge/artifacts/Makefile
+  - hacks/adk-ge/resources/Makefile
+  - hacks/adk-intro/artifacts/Makefile
+  - hacks/adk-intro/resources/Makefile
+  - hacks/agent-runtime-ops/artifacts/Makefile
+  source_files_inspected:
+  - hacks/conv-agents-intro/artifacts/function/main.py
+  - hacks/genai-intro/artifacts/function/main.py
+  - hacks/media-on-gcp/artifacts/apps/dns-modifier/main.py
+  - hacks/media-on-gcp/artifacts/apps/team-name-vendor/main.py
+  repository_tree:
+    status: captured
+    sha: c3e485d245d4f3b927d8e8a10ba1739a2876e994
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '{% include feature_row %}'
+  why_used: '{% include feature_row %}'
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - CSS
+    - Makefile
+    - Shell
+    - Python
+    - HTML
+    - Dockerfile
+    - SCSS
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hacks/conv-agents-intro/artifacts/function/main.py,
+    hacks/genai-intro/artifacts/function/main.py, hacks/media-on-gcp/artifacts/apps/dns-modifier/main.py, hacks/media-on-gcp/artifacts/apps/team-name-vendor/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-hackathons/blob/main/README.md
+  path: README.md
+  blob_sha: e018ace54d12a3460d0584144660fd4472b5b438
+  retrieved: true
+- type: manifest
+  path: tools/Gemfile
+  blob_sha: 31066618e27a6bef7f0b7a7f8bae832dca348e9a
+  retrieved: true
+- type: manifest
+  path: hacks/adk-ge/artifacts/Makefile
+  blob_sha: 60ef7134788a7835b60ba52dae23f6b69bace0c1
+  retrieved: true
+- type: manifest
+  path: hacks/adk-ge/resources/Makefile
+  blob_sha: 726b6c70aac129e8bdefa4acbafe67b7faf1a614
+  retrieved: true
+- type: manifest
+  path: hacks/adk-intro/artifacts/Makefile
+  blob_sha: 7dfa1d4971b7e0f35c9ddbd3e0b6e34691257baf
+  retrieved: true
+- type: manifest
+  path: hacks/adk-intro/resources/Makefile
+  blob_sha: 726b6c70aac129e8bdefa4acbafe67b7faf1a614
+  retrieved: true
+- type: manifest
+  path: hacks/agent-runtime-ops/artifacts/Makefile
+  blob_sha: 344010ba06268fda58e3defdd69e354cf1b033f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 256049
+    CSS: 206728
+    Makefile: 30128
+    Shell: 26481
+    Python: 21779
+    HTML: 13345
+    Dockerfile: 1954
+    SCSS: 1191
+    Ruby: 286
+- type: Git tree
+  status: captured
+  sha: c3e485d245d4f3b927d8e8a10ba1739a2876e994
+  truncated: false
+- type: source_file
+  path: hacks/conv-agents-intro/artifacts/function/main.py
+  blob_sha: 75368fdc64a6fc0fe4e40594247e71d85a54e6a8
+  retrieved: true
+- type: source_file
+  path: hacks/genai-intro/artifacts/function/main.py
+  blob_sha: 007d5ff001e404fc0293be6604cac0696b09d89b
+  retrieved: true
+- type: source_file
+  path: hacks/media-on-gcp/artifacts/apps/dns-modifier/main.py
+  blob_sha: 0cb4662a9a825445e99a14a886fe733809bee79e
+  retrieved: true
+- type: source_file
+  path: hacks/media-on-gcp/artifacts/apps/team-name-vendor/main.py
+  blob_sha: edf9e9b9ed72d18fa0bc2a04383d16e61d1415f2
+  retrieved: true

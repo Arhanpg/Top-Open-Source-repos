@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:02:27+00:00'
+evidence_fingerprint: 7ce016bee253e7031963eb1e5daaf948c5f3ca5d52b9aba4d5f38b4543e64446
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-cloud-native-apps-express
+  repository_id: 366682359
+  url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps-express
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-19T10:39:09Z'
+  stars: 7
+  readme_url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps-express/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b40760a4ce7df2fd0633eb65702849766be921b9
+  manifest_paths:
+  - react/Dockerfile
+  - react/package.json
+  - src/Dockerfile
+  - src/package.json
+  source_files_inspected:
+  - src/index.js
+  - react/components/index.js
+  - react/hooks/index.js
+  - react/pages/index.js
+  repository_tree:
+    status: captured
+    sha: 541be5b26536df13efcefb2f7c3bb900b5f54bd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - classnames
+    - next
+    - nodemon
+    - react
+    - react-dom
+    - socket.io
+    - socket.io-client
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, react/components/index.js,
+    react/hooks/index.js, react/pages/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-cloud-native-apps-express/blob/main/README.md
+  path: README.md
+  blob_sha: b40760a4ce7df2fd0633eb65702849766be921b9
+  retrieved: true
+- type: manifest
+  path: react/Dockerfile
+  blob_sha: 85ef5d33a0d20155a89484dc0c132610336082c1
+  retrieved: true
+- type: manifest
+  path: react/package.json
+  blob_sha: 01ff94eef4a0a4ae51321b29f87c81458ce3374c
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 97d1fa4f93dca48f36c09d154786fc1419cddb81
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: 02525ab0d8751f21edfef78375cbfbcafbcbeeb1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 6205
+    Dockerfile: 1570
+    CSS: 1475
+- type: Git tree
+  status: captured
+  sha: 541be5b26536df13efcefb2f7c3bb900b5f54bd2
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: 89112cb233d88387db59f4684f75f72287e96094
+  retrieved: true
+- type: source_file
+  path: react/components/index.js
+  blob_sha: f7ad54817adabe96ae830207205f1ccadba91aba
+  retrieved: true
+- type: source_file
+  path: react/hooks/index.js
+  blob_sha: ff45fd3e8ed24e1a6b6614b1808572eb8cd07a85
+  retrieved: true
+- type: source_file
+  path: react/pages/index.js
+  blob_sha: c6b3d783aaa72583666227ec7d8febf02c82adbb
+  retrieved: true

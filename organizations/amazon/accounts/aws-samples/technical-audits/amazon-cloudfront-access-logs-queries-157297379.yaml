@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:13:39+00:00'
+evidence_fingerprint: 7076493c09dcb1bcbb012d1087b1d32be2a5d45b8f343069cc4a633a7c72347a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-access-logs-queries
+  repository_id: 157297379
+  url: https://github.com/aws-samples/amazon-cloudfront-access-logs-queries
+  description: Analyze your Amazon CloudFront Access Logs at Scale with Amazon Athena.
+  default_branch: mainline
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T08:58:35Z'
+  stars: 123
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-access-logs-queries/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 3f919eba32ea3b2ced7532def272d71ba2e28ffd
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 071720f0c4d8534550e6540ef077356894235d69
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a sample implementation for the concepts described in the AWS blog post _Analyze your Amazon
+    CloudFront access logs at scale_ using AWS CloudFormation, Amazon Athena, AWS Glue, AWS Lambda, and Amazon Simple
+    Storage Service (S3).
+  why_used: Analyze your Amazon CloudFront Access Logs at Scale with Amazon Athena.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-athena'
+    - '@aws-sdk/client-cloudformation'
+    - '@aws-sdk/client-glue'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-s3'
+    - '@types/jest'
+    - '@types/node'
+    - dotenv
+    - jest
+    - js-yaml
+    - ts-jest
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-access-logs-queries/blob/mainline/README.md
+  path: README.md
+  blob_sha: 3f919eba32ea3b2ced7532def272d71ba2e28ffd
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 637c58df97aac6c05ac6d98c9fa34e3845004e44
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11930
+    JavaScript: 5168
+    Python: 1274
+- type: Git tree
+  status: captured
+  sha: 071720f0c4d8534550e6540ef077356894235d69
+  truncated: false

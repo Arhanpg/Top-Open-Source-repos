@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-18T19:28:18+00:00
+- Generated: 2026-12-23T08:59:31+00:00
 
 ## Project purpose
 
@@ -22,7 +22,7 @@ No separately supported feature list extracted.
 
 ## Technology stack
 
-- Languages: TypeScript, JavaScript, HTML, Shell
+- Languages: TypeScript, JavaScript, Makefile, HTML, Shell
 - Frameworks/libraries: Unknown / not established
 - Dependency names: @aws-crypto/branch-keystore-node, @aws-crypto/cache-material, @aws-crypto/caching-materials-manager-browser, @aws-crypto/caching-materials-manager-node, @aws-crypto/client-browser, @aws-crypto/client-node, @aws-crypto/decrypt-browser, @aws-crypto/decrypt-node, @aws-crypto/encrypt-browser, @aws-crypto/encrypt-node, @aws-crypto/example-browser, @aws-crypto/example-node, @aws-crypto/hkdf-node, @aws-crypto/integration-browser, @aws-crypto/integration-node, @aws-crypto/integration-vectors, @aws-crypto/kdf-ctr-mode-node, @aws-crypto/kms-keyring, @aws-crypto/kms-keyring-browser, @aws-crypto/kms-keyring-node, @aws-crypto/material-management, @aws-crypto/material-management-browser, @aws-crypto/material-management-node, @aws-crypto/raw-aes-keyring-browser, @aws-crypto/raw-aes-keyring-node, @aws-crypto/raw-keyring, @aws-crypto/raw-rsa-keyring-browser, @aws-crypto/raw-rsa-keyring-node, @aws-crypto/serialize, @aws-crypto/web-crypto-backend, @aws-sdk/client-dynamodb, @aws-sdk/client-kms, @aws-sdk/credential-provider-node, @aws-sdk/util-base64, @aws-sdk/util-dynamodb, @jsdevtools/coverage-istanbul-loader, @types/bn.js, @types/chai, @types/chai-as-promised, @types/express, @types/from2, @types/lru-cache, @types/mocha, @types/node, @types/yazl, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, buffer, chai, chai-as-promised, eslint, eslint-config-prettier, express, from2, genversion, husky, karma, karma-chai, karma-chrome-launcher, karma-coverage, karma-mocha, karma-parallel, karma-webpack, lerna, lint-staged, lru-cache, mocha, npm-run-all, null-loader, nyc, prettier, rimraf, sinon, sion, source-map-support, ts-node, tslib, typescript, uuid, verdaccio, webpack, webpack-cli
 - Build/package tools: npm-compatible manifest
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json, stream_mem_stress_test/package.json, test-server/Makefile, test-server/package.json, modules/branch-keystore-node/package.json, modules/cache-material/package.json
 - Sampled source files: modules/branch-keystore-node/src/index.ts, modules/cache-material/src/index.ts, modules/caching-materials-manager-browser/src/index.ts, modules/caching-materials-manager-node/src/index.ts
 - Git tree state: captured
-- Evidence fingerprint: ec250b32f025542beacc347664302a0a478613226d13303ddedb167619fda42a
+- Evidence fingerprint: 44573c9ce660ff28679fc568bbc4dd268dc1c048f39c83f7c2cac6c83c02f4ce
 
 ## Unverified / unknown
 

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:05:47+00:00'
+evidence_fingerprint: 6da32241421e59fd8c57ab83192c9c005b9a40d6300684bd26c5f78d670308a7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-ffi
+  repository_id: 331772173
+  url: https://github.com/awslabs/aws-crt-ffi
+  description: Foreign function interface (FFI) for the AWS Common Runtime (CRT) libraries
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T18:06:15Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-crt-ffi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57ac821d28b0c809fe3847b5cee820867ec2a554
+  manifest_paths:
+  - CMakeLists.txt
+  - aws-crt-sys/Cargo.toml
+  source_files_inspected:
+  - aws-crt-sys/src/lib.rs
+  - src/api.h
+  - src/crc.c
+  - src/credentials.c
+  repository_tree:
+    status: captured
+    sha: c7dd852844e5d3fabec4f20979a88d53fd530b7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Foreign function interface (FFI) for the AWS Common Runtime (CRT) libraries.
+  why_used: Foreign function interface (FFI) for the AWS Common Runtime (CRT) libraries
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Rust
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - bindgen
+    - cmake
+    - once_cell
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-crt-sys/src/lib.rs,
+    src/api.h, src/crc.c, src/credentials.c'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-ffi/blob/main/README.md
+  path: README.md
+  blob_sha: 57ac821d28b0c809fe3847b5cee820867ec2a554
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a794bfe93991b458e42d3a7dcfdd8f7ac62650fa
+  retrieved: true
+- type: manifest
+  path: aws-crt-sys/Cargo.toml
+  blob_sha: 9b45ca62d87798411c4bb681f3a7b7b9e10d748f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 79472
+    Rust: 43118
+    CMake: 4312
+    Python: 1444
+- type: Git tree
+  status: captured
+  sha: c7dd852844e5d3fabec4f20979a88d53fd530b7d
+  truncated: false
+- type: source_file
+  path: aws-crt-sys/src/lib.rs
+  blob_sha: 1b767f343f642eb04f1abef215dc7da19e5fa95e
+  retrieved: true
+- type: source_file
+  path: src/api.h
+  blob_sha: e648da0492949eee9e6b33be7ce9a8d8c5932299
+  retrieved: true
+- type: source_file
+  path: src/crc.c
+  blob_sha: d60132b92fe6cf2a89a50ae925f72704c232ef54
+  retrieved: true
+- type: source_file
+  path: src/credentials.c
+  blob_sha: 959d938ca7457b673c0c5179baf3aa6d4822b4a0
+  retrieved: true

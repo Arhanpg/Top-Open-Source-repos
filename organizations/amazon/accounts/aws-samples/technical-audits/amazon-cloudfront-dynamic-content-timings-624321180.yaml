@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:21:35+00:00'
+evidence_fingerprint: cacaa3f207d013b7c5881292fd938d25fd6fac96bb0a5ff63be29c93e70abd19
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-dynamic-content-timings
+  repository_id: 624321180
+  url: https://github.com/aws-samples/amazon-cloudfront-dynamic-content-timings
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-06T08:21:05Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-dynamic-content-timings/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c082576aab3abd0763b26998b1632aa14dc0a3be
+  manifest_paths: []
+  source_files_inspected:
+  - timings.py
+  - userdata.sh
+  repository_tree:
+    status: captured
+    sha: 3b32c61be302f460158bd4a737739b922091c806
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample project provides a python script for CloudFront timings measurement. The script uses Pycurl
+    module and utilizes Curl write-out capabilities.
+  why_used: This sample project provides a python script for CloudFront timings measurement. The script uses Pycurl
+    module and utilizes Curl write-out capabilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: timings.py, userdata.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-dynamic-content-timings/blob/main/README.md
+  path: README.md
+  blob_sha: c082576aab3abd0763b26998b1632aa14dc0a3be
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 7148
+    Python: 5859
+    Shell: 186
+- type: Git tree
+  status: captured
+  sha: 3b32c61be302f460158bd4a737739b922091c806
+  truncated: false
+- type: source_file
+  path: timings.py
+  blob_sha: 5417dc0996c47ffbabd25bdee449fc1813047d73
+  retrieved: true
+- type: source_file
+  path: userdata.sh
+  blob_sha: 8dd051154745a63ea82cc6c0e5f9bf8f24b24271
+  retrieved: true

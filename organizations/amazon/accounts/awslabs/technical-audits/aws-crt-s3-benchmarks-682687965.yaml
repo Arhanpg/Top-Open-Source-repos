@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:17:43+00:00'
+evidence_fingerprint: 6ea94d2a6643e4afa7cee6570b23c77abd8089426cbc034cee76a26271c30434
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-s3-benchmarks
+  repository_id: 682687965
+  url: https://github.com/awslabs/aws-crt-s3-benchmarks
+  description: Benchmarking for multiple AWS S3 libraries.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T20:04:53Z'
+  stars: 16
+  readme_url: https://github.com/awslabs/aws-crt-s3-benchmarks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3daf51d6157205fbc3f22a0f4aa9b4208153ea1c
+  manifest_paths:
+  - scripts/requirements.txt
+  - runners/s3-benchrunner-c/CMakeLists.txt
+  - runners/s3-benchrunner-cpp/CMakeLists.txt
+  - runners/s3-benchrunner-java/pom.xml
+  - runners/s3-benchrunner-rust/Cargo.toml
+  source_files_inspected:
+  - runners/s3-benchrunner-java/src/main/java/com/example/s3benchrunner/Main.java
+  - runners/s3-benchrunner-rust/src/lib.rs
+  - runners/s3-benchrunner-rust/src/main.rs
+  - runners/s3-benchrunner-rust/src/telemetry/trace/mod.rs
+  repository_tree:
+    status: captured
+    sha: 166820a6e1ab12edddf9c0f151349cf82b58d220
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is for benchmarking different S3 workloads using various languages and S3 clients.
+  why_used: Benchmarking for multiple AWS S3 libraries.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Rust
+    - Java
+    - CMake
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - async-trait
+    - autopep8
+    - aws-cdk-lib
+    - aws-config
+    - aws-crt
+    - aws-sdk-s3
+    - aws-sdk-s3-transfer-manager
+    - awscrt
+    - boto3
+    - bytes
+    - chrono
+    - clap
+    - constructs
+    - fastrand
+    - formatter-maven-plugin
+    - futures-util
+    - gson
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - mypy
+    - opentelemetry
+    - opentelemetry-semantic-conventions
+    - opentelemetry-stdout
+    - opentelemetry_sdk
+    - ordered-float
+    - pandas
+    - plotly
+    - s3
+    - s3-benchrunner-java
+    - s3-transfer-manager
+    - serde
+    - serde_json
+    - thiserror
+    - tokio
+    - tracing
+    - tracing-opentelemetry
+    - tracing-subscriber
+    build_and_package_tools:
+    - Cargo manifest
+    - CMake configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runners/s3-benchrunner-java/src/main/java/com/example/s3benchrunner/Main.java,
+    runners/s3-benchrunner-rust/src/lib.rs, runners/s3-benchrunner-rust/src/main.rs, runners/s3-benchrunner-rust/src/telemetry/trace/mod.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-s3-benchmarks/blob/main/README.md
+  path: README.md
+  blob_sha: 3daf51d6157205fbc3f22a0f4aa9b4208153ea1c
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: 35de824d4de718f363a35b9f7d10bb2f789b70dc
+  retrieved: true
+- type: manifest
+  path: runners/s3-benchrunner-c/CMakeLists.txt
+  blob_sha: c3a87bce0ab09097457524be2bf38fcfada2ed6d
+  retrieved: true
+- type: manifest
+  path: runners/s3-benchrunner-cpp/CMakeLists.txt
+  blob_sha: 08140b3920c4f4247af2be9d75d1ce9e78c3e191
+  retrieved: true
+- type: manifest
+  path: runners/s3-benchrunner-java/pom.xml
+  blob_sha: c6234d67ca572b4659ee41734d2f077569476ecd
+  retrieved: true
+- type: manifest
+  path: runners/s3-benchrunner-rust/Cargo.toml
+  blob_sha: 5dc11c292c86ac84813c20d4b33838b63d63cc02
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 176788
+    C++: 51183
+    Rust: 44780
+    Java: 33961
+    CMake: 2713
+    Dockerfile: 681
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: 166820a6e1ab12edddf9c0f151349cf82b58d220
+  truncated: false
+- type: source_file
+  path: runners/s3-benchrunner-java/src/main/java/com/example/s3benchrunner/Main.java
+  blob_sha: b5bd69a849d47b5574c23f651857004d86b564ef
+  retrieved: true
+- type: source_file
+  path: runners/s3-benchrunner-rust/src/lib.rs
+  blob_sha: 2f1345191f069adc13ed7c8699488cde6bb49910
+  retrieved: true
+- type: source_file
+  path: runners/s3-benchrunner-rust/src/main.rs
+  blob_sha: d0e38619a1068404f9d2a41f89a4517d8f5bcd8c
+  retrieved: true
+- type: source_file
+  path: runners/s3-benchrunner-rust/src/telemetry/trace/mod.rs
+  blob_sha: 418c5c290471e36ca5c75054941e9fb0d74d4b88
+  retrieved: true

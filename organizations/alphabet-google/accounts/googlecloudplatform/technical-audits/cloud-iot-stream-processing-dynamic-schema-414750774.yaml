@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:17:11+00:00'
+evidence_fingerprint: 5d19c33b085893d46e57fe74382f8a3a1fef221650de55026897b4d48073cf26
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-iot-stream-processing-dynamic-schema
+  repository_id: 414750774
+  url: https://github.com/GoogleCloudPlatform/cloud-iot-stream-processing-dynamic-schema
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-28T22:24:56Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-iot-stream-processing-dynamic-schema/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4d874a3e79e16a70239b9e26c7ca77e911e209e3
+  manifest_paths:
+  - pom.xml
+  - device-simulator/requirements.txt
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/common/IoTCoreMessageInfo.java
+  - src/main/java/com/google/cloud/solutions/common/PubSubMessageWithMessageInfo.java
+  - src/main/java/com/google/cloud/solutions/common/TableRowWithMessageInfo.java
+  - src/main/java/com/google/cloud/solutions/common/UnParsedMessage.java
+  repository_tree:
+    status: captured
+    sha: 7d86e861f95837ea1a41533c58b6b18718b78663
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds source code for the reference implementation of the dynamic data processor explained
+    in [Dynamic Schema Mapping for IoT streaming ingestion](https://cloud.google.com/architecture/dynamic-schema-mapping-iot-streaming-ingestion#provision_the_processor)
+    reference guide.
+  why_used: This repository holds source code for the reference implementation of the dynamic data processor explained
+    in [Dynamic Schema Mapping for IoT streaming ingestion](https://cloud.google.com/architecture/dynamic-schema-mapping-iot-streaming-ingestion#provision_the_processor)
+    reference guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Python
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - ${flink.artifact.name}
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-runners-jet
+    - beam-runners-portability-java
+    - beam-runners-samza
+    - beam-runners-spark
+    - beam-runners-twister2
+    - beam-sdks-java-core
+    - beam-sdks-java-io-google-cloud-platform
+    - beam-sdks-java-io-hadoop-file-system
+    - cryptography
+    - exec-maven-plugin
+    - google-api-client
+    - google-api-services-bigquery
+    - google-api-services-cloudiot
+    - google-api-services-pubsub
+    - google-http-client
+    - grpc-netty
+    - guava-jdk5
+    - hadoop-common
+    - hamcrest-core
+    - hamcrest-library
+    - iot-stream-processing-with-dynmaic-schema
+    - jackson-module-scala_2.11
+    - joda-time
+    - jul-to-slf4j
+    - junit
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - nemo-compiler-frontend-beam
+    - netty-handler
+    - org.everit.json.schema
+    - paho-mqtt
+    - pyjwt
+    - slf4j-api
+    - slf4j-jdk14
+    - slf4j-log4j12
+    - spark-streaming_2.11
+    - surefire-junit47
+    build_and_package_tools:
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/common/IoTCoreMessageInfo.java,
+    src/main/java/com/google/cloud/solutions/common/PubSubMessageWithMessageInfo.java, src/main/java/com/google/cloud/solutions/common/TableRowWithMessageInfo.java,
+    src/main/java/com/google/cloud/solutions/common/UnParsedMessage.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-iot-stream-processing-dynamic-schema/blob/main/README.md
+  path: README.md
+  blob_sha: 4d874a3e79e16a70239b9e26c7ca77e911e209e3
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 3f2044d0c50a07c39dedaa4ef3a0e4f24c422bba
+  retrieved: true
+- type: manifest
+  path: device-simulator/requirements.txt
+  blob_sha: ccf15bdcd3c6f6a421e5d49b47a54a92a8963271
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 70189
+    Shell: 19350
+    Python: 11659
+    HCL: 4425
+- type: Git tree
+  status: captured
+  sha: 7d86e861f95837ea1a41533c58b6b18718b78663
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/common/IoTCoreMessageInfo.java
+  blob_sha: 2b92e469438cc6ca8fde735a3fb4f9897632c870
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/common/PubSubMessageWithMessageInfo.java
+  blob_sha: 509a5f686357e09208de53cf47df304c418e9749
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/common/TableRowWithMessageInfo.java
+  blob_sha: 32c695798f3b7bcf9e69f55fff57653709d93314
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/common/UnParsedMessage.java
+  blob_sha: 8ccbee7ea50209d9f69daa7c8d1bac94719ec3a4
+  retrieved: true

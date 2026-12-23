@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:57:23+00:00'
+evidence_fingerprint: f89ccac23b84be23a808f3c864d635f520e75b58a70b5ca8072f8a90538ff946
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/plan-guided-summarization
+  repository_id: 1041665557
+  url: https://github.com/amazon-science/plan-guided-summarization
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-20T22:30:54Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/plan-guided-summarization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 72846a5ab672111ef43fe89a19c1f9bdcf3855c2
+  manifest_paths:
+  - src/blueprint-qa-filter/requirements.txt
+  source_files_inspected:
+  - src/blueprint-qa-filter/blueprint_filters.py
+  - src/blueprint-qa-filter/download_qa_model.sh
+  - src/blueprint-qa-filter/generate_blueprint_qa_plans.py
+  - src/blueprint-qa-filter/qa_model.py
+  repository_tree:
+    status: captured
+    sha: d339efe33b8e5f2e0ede98cb0d88d1fdfd1b12de
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: conda create -n plan_guided_summ python=3.10
+  why_used: conda create -n plan_guided_summ python=3.10
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - gdown
+    - jsonlines
+    - spacy
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/blueprint-qa-filter/blueprint_filters.py,
+    src/blueprint-qa-filter/download_qa_model.sh, src/blueprint-qa-filter/generate_blueprint_qa_plans.py, src/blueprint-qa-filter/qa_model.py'
+  setup_and_usage:
+  - '🔧 Usage: See shell scripts in the scripts directory for commands to run different experiments.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/plan-guided-summarization/blob/main/README.md
+  path: README.md
+  blob_sha: 72846a5ab672111ef43fe89a19c1f9bdcf3855c2
+  retrieved: true
+- type: manifest
+  path: src/blueprint-qa-filter/requirements.txt
+  blob_sha: 6ce2077338218ccbfdc382a3fdb921def7c837fb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 134519
+    Shell: 58471
+    Jupyter Notebook: 46611
+- type: Git tree
+  status: captured
+  sha: d339efe33b8e5f2e0ede98cb0d88d1fdfd1b12de
+  truncated: false
+- type: source_file
+  path: src/blueprint-qa-filter/blueprint_filters.py
+  blob_sha: d04333879d6cc3135ae4db7cd976fc563230cb6c
+  retrieved: true
+- type: source_file
+  path: src/blueprint-qa-filter/download_qa_model.sh
+  blob_sha: ab45027d9d95450dc3e2445f4a8638ccab124c5a
+  retrieved: true
+- type: source_file
+  path: src/blueprint-qa-filter/generate_blueprint_qa_plans.py
+  blob_sha: 851488e22a22d4451eca5d8f3c254d3d9e43f81f
+  retrieved: true
+- type: source_file
+  path: src/blueprint-qa-filter/qa_model.py
+  blob_sha: 76322f0e087db7a910d72b928d1024d9e6db4075
+  retrieved: true

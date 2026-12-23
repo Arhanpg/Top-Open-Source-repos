@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:12:59+00:00'
+evidence_fingerprint: 47122bcd9ccdf346d39db1d9de3fb2f25774c426d6ae4b4e290ebde303e30cc0
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/westore
+  repository_id: 35194773
+  url: https://github.com/Tencent/westore
+  description: 小程序MVVM分层架构
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T06:47:00Z'
+  stars: 4281
+  readme_url: https://github.com/Tencent/westore/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cba138e4c5b9f56bcac0214c2ed7cd370d36cbac
+  manifest_paths:
+  - packages/westore-example-ts/package.json
+  - packages/westore-example/package.json
+  - packages/westore/package.json
+  - packages/westore-example-ts/miniprogram/package.json
+  source_files_inspected:
+  - packages/westore-example-ts/miniprogram/app.ts
+  - packages/westore-example-ts/miniprogram/miniprogram_npm/rfdc/index.js
+  - packages/westore-example-ts/miniprogram/miniprogram_npm/westore/index.js
+  - packages/westore-example-ts/miniprogram/pages/index/index.ts
+  repository_tree:
+    status: captured
+    sha: c07854d5c9826f191f3d0e7ee3b2cd0b7ba00ab9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Westore 架构和 MVP(Model-View-Presenter) 架构很相似:'
+  why_used: 小程序MVVM分层架构
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - jest
+    - miniprogram-api-typings
+    - rfdc
+    - westore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/westore-example-ts/miniprogram/app.ts,
+    packages/westore-example-ts/miniprogram/miniprogram_npm/rfdc/index.js, packages/westore-example-ts/miniprogram/miniprogram_npm/westore/index.js,
+    packages/westore-example-ts/miniprogram/pages/index/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/westore/blob/master/README.md
+  path: README.md
+  blob_sha: cba138e4c5b9f56bcac0214c2ed7cd370d36cbac
+  retrieved: true
+- type: manifest
+  path: packages/westore-example-ts/package.json
+  blob_sha: fb066a15bc113ae88421f3d787f01c6b0ef431b2
+  retrieved: true
+- type: manifest
+  path: packages/westore-example/package.json
+  blob_sha: d8393ba3bb00b0706af5a8a38772400f1d23a658
+  retrieved: true
+- type: manifest
+  path: packages/westore/package.json
+  blob_sha: 6350f63ca36fad494cad1b231cbaf89de9706627
+  retrieved: true
+- type: manifest
+  path: packages/westore-example-ts/miniprogram/package.json
+  blob_sha: d8393ba3bb00b0706af5a8a38772400f1d23a658
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 28290
+    TypeScript: 14486
+    SCSS: 6348
+- type: Git tree
+  status: captured
+  sha: c07854d5c9826f191f3d0e7ee3b2cd0b7ba00ab9
+  truncated: false
+- type: source_file
+  path: packages/westore-example-ts/miniprogram/app.ts
+  blob_sha: 9c0874579c8ecf0c69c7fb43ac958e31976c9294
+  retrieved: true
+- type: source_file
+  path: packages/westore-example-ts/miniprogram/miniprogram_npm/rfdc/index.js
+  blob_sha: 2f9bc3e8c5e4694eba538b0d2f7a989f4caee4b3
+  retrieved: true
+- type: source_file
+  path: packages/westore-example-ts/miniprogram/miniprogram_npm/westore/index.js
+  blob_sha: 861d329340bd4513835445042d0e6208a780682e
+  retrieved: true
+- type: source_file
+  path: packages/westore-example-ts/miniprogram/pages/index/index.ts
+  blob_sha: aeb2f07b55d00338eed0de80b5dcd9ebe05d545c
+  retrieved: true

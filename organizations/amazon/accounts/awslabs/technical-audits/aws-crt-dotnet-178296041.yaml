@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T09:03:47+00:00'
+evidence_fingerprint: d55a5cc19b748afc8b2f22e7c6b31af884ce1376c881483b886551648d8beb89
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-crt-dotnet
+  repository_id: 178296041
+  url: https://github.com/awslabs/aws-crt-dotnet
+  description: .NET bindings for the AWS Common Runtime
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T20:04:52Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/aws-crt-dotnet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d79649e1428b58c4a2f8b726c1b89fc7bbf1a9d5
+  manifest_paths:
+  - native/CMakeLists.txt
+  source_files_inspected:
+  - native/src/auth.c
+  - native/src/cal.c
+  - native/src/client_bootstrap.c
+  - native/src/crc.c
+  repository_tree:
+    status: captured
+    sha: 82a441b1bfa168186592ae3449a70e4765da6cba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: .NET bindings for the AWS Common Runtime
+  why_used: .NET bindings for the AWS Common Runtime
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C
+    - Batchfile
+    - Shell
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: native/src/auth.c,
+    native/src/cal.c, native/src/client_bootstrap.c, native/src/crc.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-crt-dotnet/blob/main/README.md
+  path: README.md
+  blob_sha: d79649e1428b58c4a2f8b726c1b89fc7bbf1a9d5
+  retrieved: true
+- type: manifest
+  path: native/CMakeLists.txt
+  blob_sha: c9588c5cd465d8416aa0ae653e44bf18a40a38ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 192787
+    C: 62242
+    Batchfile: 8060
+    Shell: 7582
+    CMake: 5761
+    Python: 4391
+- type: Git tree
+  status: captured
+  sha: 82a441b1bfa168186592ae3449a70e4765da6cba
+  truncated: false
+- type: source_file
+  path: native/src/auth.c
+  blob_sha: d4b0f6d38bf689aca657d2d3eaade31f049f3605
+  retrieved: true
+- type: source_file
+  path: native/src/cal.c
+  blob_sha: f39975c7855b720300f52f6c2d197cc4a035ffbd
+  retrieved: true
+- type: source_file
+  path: native/src/client_bootstrap.c
+  blob_sha: bbe55676872133736c549987b12f34ce2b95729a
+  retrieved: true
+- type: source_file
+  path: native/src/crc.c
+  blob_sha: 5c5d50c33f473f349d5432665f1de2359c93b23f
+  retrieved: true

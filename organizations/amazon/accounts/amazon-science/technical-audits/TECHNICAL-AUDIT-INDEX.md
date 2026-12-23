@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-22T20:56:36+00:00
+Updated: 2026-12-23T09:23:44+00:00
 
 ## Status counts
 
-- evidence_only: 414
+- evidence_only: 428
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -377,9 +377,23 @@ Updated: 2026-12-22T20:56:36+00:00
 | piperag-813827664 | evidence_only | [piperag-813827664.md](piperag-813827664.md) | [piperag-813827664.yaml](piperag-813827664.yaml) |
 | pixels-904462042 | evidence_only | [pixels-904462042.md](pixels-904462042.md) | [pixels-904462042.yaml](pixels-904462042.yaml) |
 | pizza-semantic-parsing-dataset-404113896 | evidence_only | [pizza-semantic-parsing-dataset-404113896.md](pizza-semantic-parsing-dataset-404113896.md) | [pizza-semantic-parsing-dataset-404113896.yaml](pizza-semantic-parsing-dataset-404113896.yaml) |
+| plan-guided-summarization-1041665557 | evidence_only | [plan-guided-summarization-1041665557.md](plan-guided-summarization-1041665557.md) | [plan-guided-summarization-1041665557.yaml](plan-guided-summarization-1041665557.yaml) |
+| pm-sql-1454400711 | evidence_only | [pm-sql-1454400711.md](pm-sql-1454400711.md) | [pm-sql-1454400711.yaml](pm-sql-1454400711.yaml) |
 | poly-migrationbench-1092004779 | evidence_only | [poly-migrationbench-1092004779.md](poly-migrationbench-1092004779.md) | [poly-migrationbench-1092004779.yaml](poly-migrationbench-1092004779.yaml) |
+| polygon-transformer-640047401 | evidence_only | [polygon-transformer-640047401.md](polygon-transformer-640047401.md) | [polygon-transformer-640047401.yaml](polygon-transformer-640047401.yaml) |
+| post-training-industry-specialized-small-reasoning-models-1084613149 | evidence_only | [post-training-industry-specialized-small-reasoning-models-1084613149.md](post-training-industry-specialized-small-reasoning-models-1084613149.md) | [post-training-industry-specialized-small-reasoning-models-1084613149.yaml](post-training-industry-specialized-small-reasoning-models-1084613149.yaml) |
+| precision-gnss-536779806 | evidence_only | [precision-gnss-536779806.md](precision-gnss-536779806.md) | [precision-gnss-536779806.yaml](precision-gnss-536779806.yaml) |
+| preference-driven-mt-814649531 | evidence_only | [preference-driven-mt-814649531.md](preference-driven-mt-814649531.md) | [preference-driven-mt-814649531.yaml](preference-driven-mt-814649531.yaml) |
 | prefeval-917990175 | evidence_only | [prefeval-917990175.md](prefeval-917990175.md) | [prefeval-917990175.yaml](prefeval-917990175.yaml) |
+| premise-engine-1424666572 | evidence_only | [premise-engine-1424666572.md](premise-engine-1424666572.md) | [premise-engine-1424666572.yaml](premise-engine-1424666572.yaml) |
+| prism-finetuned-719023955 | evidence_only | [prism-finetuned-719023955.md](prism-finetuned-719023955.md) | [prism-finetuned-719023955.yaml](prism-finetuned-719023955.yaml) |
+| probconserv-599172445 | evidence_only | [probconserv-599172445.md](probconserv-599172445.md) | [probconserv-599172445.yaml](probconserv-599172445.yaml) |
+| probharde2e-1174891103 | evidence_only | [probharde2e-1174891103.md](probharde2e-1174891103.md) | [probharde2e-1174891103.yaml](probharde2e-1174891103.yaml) |
 | prof-grpo-1237013498 | evidence_only | [prof-grpo-1237013498.md](prof-grpo-1237013498.md) | [prof-grpo-1237013498.yaml](prof-grpo-1237013498.yaml) |
+| progressive-coordinate-transforms-392215515 | evidence_only | [progressive-coordinate-transforms-392215515.md](progressive-coordinate-transforms-392215515.md) | [progressive-coordinate-transforms-392215515.yaml](progressive-coordinate-transforms-392215515.yaml) |
+| prompt-membership-inference-931362003 | evidence_only | [prompt-membership-inference-931362003.md](prompt-membership-inference-931362003.md) | [prompt-membership-inference-931362003.yaml](prompt-membership-inference-931362003.yaml) |
+| prompt-pretraining-617276726 | evidence_only | [prompt-pretraining-617276726.md](prompt-pretraining-617276726.md) | [prompt-pretraining-617276726.yaml](prompt-pretraining-617276726.yaml) |
+| proteno-357618723 | evidence_only | [proteno-357618723.md](proteno-357618723.md) | [proteno-357618723.yaml](proteno-357618723.yaml) |
 | proxsparse-1007335520 | evidence_only | [proxsparse-1007335520.md](proxsparse-1007335520.md) | [proxsparse-1007335520.yaml](proxsparse-1007335520.yaml) |
 | purpleaudit-1430085284 | evidence_only | [purpleaudit-1430085284.md](purpleaudit-1430085284.md) | [purpleaudit-1430085284.yaml](purpleaudit-1430085284.yaml) |
 | qa-vit-768593572 | evidence_only | [qa-vit-768593572.md](qa-vit-768593572.md) | [qa-vit-768593572.yaml](qa-vit-768593572.yaml) |

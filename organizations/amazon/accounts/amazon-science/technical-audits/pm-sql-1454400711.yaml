@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T08:59:23+00:00'
+evidence_fingerprint: 9ed5e3d7be053c24313225315d48465d8d6cd74e60fb6172d425a2a7d7049a38
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/pm-sql
+  repository_id: 1454400711
+  url: https://github.com/amazon-science/pm-sql
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T22:26:42Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/pm-sql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bfea55c2dc214ac6a711d6c101493359f970f06a
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - architecture/agent/agent.py
+  - architecture/agent/prompts.py
+  - architecture/agent/run_step4a.py
+  - architecture/agent/sql_tool.py
+  repository_tree:
+    status: captured
+    sha: 9a929e4c6c8b0c9a94a7bc63ad8a92e8e7d5e538
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: PM-SQL translates natural-language questions into SQL over process-mining event logs. Built up one component
+    at a time — a model upgrade, few-shot examples, an agent loop that validates SQL against the database, and domain
+    prompt content with a process-mining tool — it raises execution accuracy on the Text-2-SQL-4-PM benchmark from
+    a published **47.6%** to **79.4%**.
+  why_used: PM-SQL translates natural-language questions into SQL over process-mining event logs. Built up one component
+    at a time — a model upgrade, few-shot examples, an agent loop that validates SQL against the database, and domain
+    prompt content with a process-mining tool — it raises execution accuracy on the Text-2-SQL-4-PM benchmark from
+    a published **47.6%** to **79.4%**.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - botocore
+    - func_timeout
+    - networkx
+    - pm4py
+    - pysqlite3-binary
+    - sqlparse
+    - strands-agents
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: architecture/agent/agent.py,
+    architecture/agent/prompts.py, architecture/agent/run_step4a.py, architecture/agent/sql_tool.py'
+  setup_and_usage:
+  - 'Quick start: python3 -m venv .venv && source .venv/bin/activate # Python >= 3.12'
+  - 'Quick start: pip install -r requirements.txt'
+  - 'Quick start: ./setup_data.sh # fetch benchmark + event log'
+  - 'Quick start: python3 run.py --limit 4 --configs model_upgrade # smoke test, a few cents'
+  - 'Quick start: python3 run.py # full ladder (or: ./run.sh)'
+  - 'Quick start: A full run generates 1,655 questions per configuration: hours of wall time and'
+  - 'Quick start: real Bedrock cost. Start with --limit.'
+  - 'Quick start: configuration this run paper'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/pm-sql/blob/main/README.md
+  path: README.md
+  blob_sha: bfea55c2dc214ac6a711d6c101493359f970f06a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 54a4a08582eb47e3101a85a8fe9ad7591fc423d2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 280034
+    Shell: 1465
+- type: Git tree
+  status: captured
+  sha: 9a929e4c6c8b0c9a94a7bc63ad8a92e8e7d5e538
+  truncated: false
+- type: source_file
+  path: architecture/agent/agent.py
+  blob_sha: 09b4bce7f6117714b3d9cbf14016a10f2d22984a
+  retrieved: true
+- type: source_file
+  path: architecture/agent/prompts.py
+  blob_sha: c167c2841286c74537dee13c1e4d08ed60160e43
+  retrieved: true
+- type: source_file
+  path: architecture/agent/run_step4a.py
+  blob_sha: cebd7fc097c4e426ca694f6cd0a871454fa5bf68
+  retrieved: true
+- type: source_file
+  path: architecture/agent/sql_tool.py
+  blob_sha: 9b121b8c0e239038142b1b8d3f497553eff7ef94
+  retrieved: true
