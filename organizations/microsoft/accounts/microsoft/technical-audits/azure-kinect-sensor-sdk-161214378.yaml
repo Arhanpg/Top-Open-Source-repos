@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:07:31+00:00'
+evidence_fingerprint: 355d0a701bbb6a61c1d57140161b4ec6adfcec13ecb0329c05eeb6ed23444b22
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Kinect-Sensor-SDK
+  repository_id: 161214378
+  url: https://github.com/microsoft/Azure-Kinect-Sensor-SDK
+  description: A cross platform (Linux and Windows) user mode SDK to read data from your Azure Kinect device.
+  default_branch: develop
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-03T18:51:29Z'
+  stars: 1574
+  readme_url: https://github.com/microsoft/Azure-Kinect-Sensor-SDK/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: b2687fb569855bbda3e7d296922e0a61f34748f3
+  manifest_paths:
+  - CMakeLists.txt
+  - examples/CMakeLists.txt
+  - extern/CMakeLists.txt
+  - src/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - tools/CMakeLists.txt
+  source_files_inspected:
+  - tools/deversion/main.c
+  - tools/k4afastcapture_streaming/main.cpp
+  - tools/k4arecorder/main.cpp
+  - tools/k4aviewer/main.cpp
+  repository_tree:
+    status: captured
+    sha: 46c97ece4ba74f2be1b16f3e8ba18fa288d6a8b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Azure Kinect Sensor SDK! We hope you can use it to build many great applications and participate
+    in the project. Don't be shy to ask questions, and provide feedback. See Azure.com/Kinect for device info and
+    available documentation.
+  why_used: A cross platform (Linux and Windows) user mode SDK to read data from your Azure Kinect device.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - C#
+    - Python
+    - CMake
+    - PowerShell
+    - Shell
+    - HTML
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/deversion/main.c,
+    tools/k4afastcapture_streaming/main.cpp, tools/k4arecorder/main.cpp, tools/k4aviewer/main.cpp'
+  setup_and_usage:
+  - 'Installation: To use the SDK, please refer to the installation instructions in usage'
+  limitations:
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the'
+  - 'Reporting Security Issues: Microsoft Security Response Center (MSRC) at .'
+  - 'Reporting Security Issues: You should receive a response within 24 hours. If for some reason you do not, please
+    follow up via'
+  - 'Reporting Security Issues: email to ensure we received your original message. Further information, including
+    the'
+  - 'Reporting Security Issues: MSRC PGP key, can be found in the'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Kinect-Sensor-SDK/blob/develop/README.md
+  path: README.md
+  blob_sha: b2687fb569855bbda3e7d296922e0a61f34748f3
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4f002b5d599ab659f77a1bbaee134babeeba84c3
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 091cb0640d2ee5d5b14f7e7fd1bca655574c59ac
+  retrieved: true
+- type: manifest
+  path: extern/CMakeLists.txt
+  blob_sha: cb4f7b4c4674f054423e037d5ec39ab1b8af60d5
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 0115577e69f506bf8ca2da9843df0754697c097b
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 11ef0ab669e8f3e72e59d182d0a6cf54ebcdde90
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: b487993b030e0c6977cc0e0d279dc3ab92db7567
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1662296
+    C: 900992
+    C#: 429378
+    Python: 349473
+    CMake: 205182
+    PowerShell: 9249
+    Shell: 4599
+    HTML: 3954
+    CSS: 2388
+    Dockerfile: 399
+- type: Git tree
+  status: captured
+  sha: 46c97ece4ba74f2be1b16f3e8ba18fa288d6a8b5
+  truncated: false
+- type: source_file
+  path: tools/deversion/main.c
+  blob_sha: dbe3b8fae9b7b1d5c2565b6ce0cb8eb8ac29a61d
+  retrieved: true
+- type: source_file
+  path: tools/k4afastcapture_streaming/main.cpp
+  blob_sha: cda0835e3fa063090d597faefc5adb50660c434e
+  retrieved: true
+- type: source_file
+  path: tools/k4arecorder/main.cpp
+  blob_sha: 9bcb83d4b78333ac9bcb05bea06aa9a28e7c79b4
+  retrieved: true
+- type: source_file
+  path: tools/k4aviewer/main.cpp
+  blob_sha: 1522b688d4b1dd5fd86b6f0aaaf892b389e65808
+  retrieved: true

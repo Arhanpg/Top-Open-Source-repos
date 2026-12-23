@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:26:04+00:00'
+evidence_fingerprint: 9dc8786701335768fc5a93233e406b033fb25a15c8afe3b4eb920636e1c5f77d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-anthos-reference-web-app
+  repository_id: 255677237
+  url: https://github.com/GoogleCloudPlatform/cloud-run-anthos-reference-web-app
+  description: ' An opinionated set of best practices aimed at demonstrating a reference architecture for building
+    a web application on Google Cloud using Cloud Run for Anthos.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-22T15:11:40Z'
+  stars: 38
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-anthos-reference-web-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3f9a504918ba30447b083069af397dafcf83d92b
+  manifest_paths:
+  - makefile
+  - backend/go.mod
+  - istio-auth/go.mod
+  - webui/package.json
+  - backend/api-service/Dockerfile
+  - backend/user-service/Dockerfile
+  source_files_inspected:
+  - backend/user-service/src/index.ts
+  - webui/cypress/plugins/index.js
+  - webui/cypress/support/index.js
+  - backend/api-service/src/api_alert_service.go
+  repository_tree:
+    status: captured
+    sha: 6f9f06e6078c173aee17a631e3897c167a13509a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**English** | Español'
+  why_used: An opinionated set of best practices aimed at demonstrating a reference architecture for building a
+    web application on Google Cloud using Cloud Run for Anthos.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Go
+    - HTML
+    - Shell
+    - JavaScript
+    - Makefile
+    - SCSS
+    - Mustache
+    - Gherkin
+    - CSS
+    - Dockerfile
+    - JSONiq
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular-material-extensions/password-strength'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/fire'
+    - '@angular/flex-layout'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@cypress/webpack-preprocessor'
+    - '@types/cypress-cucumber-preprocessor'
+    - '@types/jasmine'
+    - '@types/node'
+    - cloud.google.com/go/firestore
+    - cloud.google.com/go/storage
+    - codecov
+    - codelyzer
+    - cypress
+    - cypress-cucumber-preprocessor
+    - firebase
+    - firebase-admin
+    - firebase.google.com/go
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - google.golang.org/api
+    - google.golang.org/grpc
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - material-design-icons
+    - moment
+    - ngx-auth-firebaseui
+    - npm-force-resolutions
+    - rxjs
+    - ts-loader
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - webpack
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/user-service/src/index.ts,
+    webui/cypress/plugins/index.js, webui/cypress/support/index.js, backend/api-service/src/api_alert_service.go'
+  setup_and_usage: []
+  limitations:
+  - 'Identity Platform for Auth and Firestore Setup: 1. [Enable Identity Platform][] for your project.'
+  - 'Identity Platform for Auth and Firestore Setup: * This will create an OAuth 2.0 Client ID that can be used
+    by the web application.'
+  - 'Identity Platform for Auth and Firestore Setup: * This additionally creates a Firebase project where Cloud
+    Firestore can be used.'
+  - 'Identity Platform for Auth and Firestore Setup: 1. Authorize your custom domain in Identity Platform.'
+  - 'Identity Platform for Auth and Firestore Setup: * In the GCP console, navigate to [Identity Platform > Settings][].'
+  - 'Identity Platform for Auth and Firestore Setup: * Click on the **Security** tab.'
+  - 'Identity Platform for Auth and Firestore Setup: * Add your custom domain under **Authorized Domains**.'
+  - 'Identity Platform for Auth and Firestore Setup: 1. Authorize your OAuth 2.0 Client ID to be usable by your
+    custom domain.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-anthos-reference-web-app/blob/main/README.md
+  path: README.md
+  blob_sha: 3f9a504918ba30447b083069af397dafcf83d92b
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: 1fc924044157d04580e76593b36be38f32fea4af
+  retrieved: true
+- type: manifest
+  path: backend/go.mod
+  blob_sha: 854bf277b5c7977aab13a42577e5d7e02fdb28a9
+  retrieved: true
+- type: manifest
+  path: istio-auth/go.mod
+  blob_sha: 211e6f0f844a665822bf15e883794a04a64d25c3
+  retrieved: true
+- type: manifest
+  path: webui/package.json
+  blob_sha: dd82873262d6883ca72616e98be161820f703d30
+  retrieved: true
+- type: manifest
+  path: backend/api-service/Dockerfile
+  blob_sha: 9728ae0c02bb97aef2ba4dc51502f09f9afb9e1f
+  retrieved: true
+- type: manifest
+  path: backend/user-service/Dockerfile
+  blob_sha: 9343e686f8487b4e0c04feae45815a1784f0224f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 118792
+    Go: 85435
+    HTML: 20421
+    Shell: 10657
+    JavaScript: 9743
+    Makefile: 7988
+    SCSS: 7529
+    Mustache: 6435
+    Gherkin: 5432
+    CSS: 2005
+    Dockerfile: 1803
+    JSONiq: 1121
+- type: Git tree
+  status: captured
+  sha: 6f9f06e6078c173aee17a631e3897c167a13509a
+  truncated: false
+- type: source_file
+  path: backend/user-service/src/index.ts
+  blob_sha: 8528a3ae265f4d78212eb82a521e2c4292a585cd
+  retrieved: true
+- type: source_file
+  path: webui/cypress/plugins/index.js
+  blob_sha: cabbb592395e12cf51dce162e63397b57198f5b3
+  retrieved: true
+- type: source_file
+  path: webui/cypress/support/index.js
+  blob_sha: 8883f9f3809aa5465ebdf6295b7509acb0f523ca
+  retrieved: true
+- type: source_file
+  path: backend/api-service/src/api_alert_service.go
+  blob_sha: 57c47a41a65a20d31a9e1dd7250fdfa519f7c6f6
+  retrieved: true

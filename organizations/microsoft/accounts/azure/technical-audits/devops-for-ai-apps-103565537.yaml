@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:18:04+00:00'
+evidence_fingerprint: e0d850a73ddd06b88d3e8eda96f9bca49aa3e1b055000f0e33b06a270607f342
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DevOps-For-AI-Apps
+  repository_id: 103565537
+  url: https://github.com/Azure/DevOps-For-AI-Apps
+  description: This repository contains code samples for building a continuous integration pipeline for an AI application
+    using Azure.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-31T18:49:01Z'
+  stars: 68
+  readme_url: https://github.com/Azure/DevOps-For-AI-Apps/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cf279cd23187385c33895662eb154354fd0630b4
+  manifest_paths:
+  - Makefile
+  - flaskwebapp/dockerfile
+  - flaskwebapp/requirements.txt
+  source_files_inspected:
+  - flaskwebapp/app.py
+  - downloadblob.sh
+  - flaskwebapp/driver.py
+  - flaskwebapp/kill_supervisor.py
+  repository_tree:
+    status: captured
+    sha: 7df9bd2e0594bc9a6fdbb0108e9a6d5021b332bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples showing how to build an AI application with DevOps in mind. For an AI
+    application, there are always two streams of work, Data Scientists building machine learning models and App
+    developers building the application and exposing it to end users to consume. test
+  why_used: This repository contains code samples for building a continuous integration pipeline for an AI application
+    using Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - MarkupSafe
+    - click
+    - configparser
+    - flask
+    - gunicorn
+    - json-logging-py
+    - olefile
+    - pillow
+    - pytest
+    - requests
+    - scipy
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: flaskwebapp/app.py,
+    downloadblob.sh, flaskwebapp/driver.py, flaskwebapp/kill_supervisor.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DevOps-For-AI-Apps/blob/master/README.md
+  path: README.md
+  blob_sha: cf279cd23187385c33895662eb154354fd0630b4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4faae0ebc429707826e9dfd749b95266dd903f4d
+  retrieved: true
+- type: manifest
+  path: flaskwebapp/dockerfile
+  blob_sha: ee92044225314a484376907265e690bf80d2fd12
+  retrieved: true
+- type: manifest
+  path: flaskwebapp/requirements.txt
+  blob_sha: 3a78804d39d31a6f7a8873da1df6bf6720f0dcbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 108935
+    Shell: 1792
+    Makefile: 829
+- type: Git tree
+  status: captured
+  sha: 7df9bd2e0594bc9a6fdbb0108e9a6d5021b332bc
+  truncated: false
+- type: source_file
+  path: flaskwebapp/app.py
+  blob_sha: a486d1308a2977d4a2aae5ef8c3c51a1700a9aa4
+  retrieved: true
+- type: source_file
+  path: downloadblob.sh
+  blob_sha: af749ba89474ad022c1048b4737feded4c7511a8
+  retrieved: true
+- type: source_file
+  path: flaskwebapp/driver.py
+  blob_sha: b80e120772332a46e785bf13c5cb5a5a17b6f1de
+  retrieved: true
+- type: source_file
+  path: flaskwebapp/kill_supervisor.py
+  blob_sha: c788c630e11d3147f53b64f84562d25f4c8e0376
+  retrieved: true

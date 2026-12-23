@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:07:06+00:00'
+evidence_fingerprint: 9c2d59afcb9b21b6b4911fa17527b46e5fb581eab1810247d45df2c8f9ed5a7e
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cv-unique-information
+  repository_id: 296484019
+  url: https://github.com/awslabs/aws-cv-unique-information
+  description: We define and estimate smooth unique information of samples with respect to classifier weights and
+    predictions. We compute these quantities for linearized neural networks.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-09T19:20:45Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-cv-unique-information/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d70a04945459d2f22990caa6af887427c89b009d
+  manifest_paths: []
+  source_files_inspected:
+  - sample_info/archive/total_gradient.py
+  - sample_info/methods/__init__.py
+  - sample_info/methods/base.py
+  - sample_info/methods/classifiers.py
+  repository_tree:
+    status: captured
+    sha: 9a3075936c9e40b6b1544b65fed7137d4f1d27ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The author implementation of smooth unique information proposed in the paper "Estimating informativeness
+    of samples with Smooth Unique Information" by Hrayr Harutyunyan, Alessandro Achille, Giovanni Paolini, Orchid
+    Majumder, Avinash Ravichandran, Rahul Bhotika, and Stefano Soatto. This work defines and estimates smooth unique
+    information of samples with respect to classifier weights and predictions. We compute these quantities for linearized
+    neural networks.
+  why_used: We define and estimate smooth unique information of samples with respect to classifier weights and predictions.
+    We compute these quantities for linearized neural networks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample_info/archive/total_gradient.py,
+    sample_info/methods/__init__.py, sample_info/methods/base.py, sample_info/methods/classifiers.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cv-unique-information/blob/master/README.md
+  path: README.md
+  blob_sha: d70a04945459d2f22990caa6af887427c89b009d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 224271
+- type: Git tree
+  status: captured
+  sha: 9a3075936c9e40b6b1544b65fed7137d4f1d27ea
+  truncated: false
+- type: source_file
+  path: sample_info/archive/total_gradient.py
+  blob_sha: 76ea67bdda4a85925aafc052851199cdbc63248a
+  retrieved: true
+- type: source_file
+  path: sample_info/methods/__init__.py
+  blob_sha: 494a13f56d937d144255cb6e274094750195f3aa
+  retrieved: true
+- type: source_file
+  path: sample_info/methods/base.py
+  blob_sha: ac3b9aacb963f6806991a3e22bdef79e3a74393a
+  retrieved: true
+- type: source_file
+  path: sample_info/methods/classifiers.py
+  blob_sha: b23b955a8ba50a78de8c4bb7994442a5bf7855c1
+  retrieved: true

@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:17:16+00:00'
+evidence_fingerprint: 1c8fc24f4dde520dcba72e582b6849bf10640e4c7287f5226473df6973334c3a
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/betosim
+  repository_id: 1421339033
+  url: https://github.com/google/betosim
+  description: Simulate multi-radio network environments with a single tool.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T01:22:16Z'
+  stars: 8
+  readme_url: https://github.com/google/betosim/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6d13c911cf56241beaa421db986011a3e5993f95
+  manifest_paths:
+  - src/Cargo.toml
+  - proto/grpcio-compiler/Cargo.toml
+  - proto/proto-cf/Cargo.toml
+  - src/actor-framework/Cargo.toml
+  - src/ap-actor/Cargo.toml
+  - src/ap/Cargo.toml
+  source_files_inspected:
+  - proto/grpcio-compiler/src/lib.rs
+  - proto/proto-cf/src/lib.rs
+  - proto/proto-cf/src/mod.rs
+  - src/actor-framework/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 09d12d5519a3e08bb1efb7ac7b7cc27d1edb1f67
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Netsim simulates wireless radios (Bluetooth, Wi-Fi, UWB, NFC, and cellular) for Android virtual devices
+    and host testing. The GitHub repository at is a one-way mirror of platform/tools/netsim (main) in the Android
+    source tree. See CONTRIBUTING.md before submitting patches.
+  why_used: Simulate multi-radio network environments with a single tool.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - Starlark
+    - Shell
+    - Gherkin
+    - C++
+    - Java
+    - Batchfile
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - actor-framework
+    - anyhow
+    - ap
+    - ap-actor
+    - async-trait
+    - boringssl-src
+    - bytes
+    - common
+    - cxx
+    - cxx-build
+    - derive-new
+    - futures
+    - grpcio
+    - mockall
+    - netsim-model
+    - netsim-packets
+    - netsim-testing
+    - parking_lot
+    - paste
+    - prost
+    - prost-build
+    - prost-types
+    - protobuf
+    - rand
+    - tempfile
+    - thiserror
+    - tokio
+    - tokio-stream
+    - tokio-util
+    - tracing
+    - tracing-subscriber
+    - zerocopy
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: proto/grpcio-compiler/src/lib.rs,
+    proto/proto-cf/src/lib.rs, proto/proto-cf/src/mod.rs, src/actor-framework/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/betosim/blob/main/README.md
+  path: README.md
+  blob_sha: 6d13c911cf56241beaa421db986011a3e5993f95
+  retrieved: true
+- type: manifest
+  path: src/Cargo.toml
+  blob_sha: 9b3dd88c412729605d18b1bc44df9ee1df29a5e8
+  retrieved: true
+- type: manifest
+  path: proto/grpcio-compiler/Cargo.toml
+  blob_sha: 31d56dfa74d643b6bd86214acb71a17b78c782c1
+  retrieved: true
+- type: manifest
+  path: proto/proto-cf/Cargo.toml
+  blob_sha: 3f61f6519e8b19af433463b6b4ef2b1b37aa0ce1
+  retrieved: true
+- type: manifest
+  path: src/actor-framework/Cargo.toml
+  blob_sha: e11c142e72bcea32449239dfb79002a09b43e88b
+  retrieved: true
+- type: manifest
+  path: src/ap-actor/Cargo.toml
+  blob_sha: 80392072242e89c2600725b586918185efc0392e
+  retrieved: true
+- type: manifest
+  path: src/ap/Cargo.toml
+  blob_sha: 186455de305b9d751576516bbc81447df78aaf2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 20817095
+    Python: 330484
+    Starlark: 161933
+    Shell: 72964
+    Gherkin: 23882
+    C++: 20810
+    Java: 10450
+    Batchfile: 2014
+    C: 676
+- type: Git tree
+  status: captured
+  sha: 09d12d5519a3e08bb1efb7ac7b7cc27d1edb1f67
+  truncated: false
+- type: source_file
+  path: proto/grpcio-compiler/src/lib.rs
+  blob_sha: df388ce8b24d25776bd6e4aa7941f6da7c52fcb8
+  retrieved: true
+- type: source_file
+  path: proto/proto-cf/src/lib.rs
+  blob_sha: 36ba24976be23ad649907401d4416848afdbeadd
+  retrieved: true
+- type: source_file
+  path: proto/proto-cf/src/mod.rs
+  blob_sha: 24738ddb1fbcb0030807f6ecf377224f4de49f54
+  retrieved: true
+- type: source_file
+  path: src/actor-framework/src/lib.rs
+  blob_sha: 4ca1b5b514af8baae7d85615781eafc146cbf916
+  retrieved: true

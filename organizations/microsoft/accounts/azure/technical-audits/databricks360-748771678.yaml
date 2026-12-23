@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:05:22+00:00'
+evidence_fingerprint: 7a8a0f9fa74e41ff1641375892988ca8e2dc337a8958f3729db2b79fe094e217
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Databricks360
+  repository_id: 748771678
+  url: https://github.com/Azure/Databricks360
+  description: Databricks Guidance
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-01T14:26:24Z'
+  stars: 18
+  readme_url: https://github.com/Azure/Databricks360/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad85a50a01e23a80baa55218163222dfcdf812df
+  manifest_paths: []
+  source_files_inspected:
+  - bundle_adb_360/src/b_historical/0_deleteAllHistorical.py
+  - bundle_adb_360/src/b_historical/1_createhistbronzeparquets.py
+  - bundle_adb_360/src/b_historical/2c_moveToSilverHist.py
+  - bundle_adb_360/src/b_historical/3c_loadSCD1DimensionsHist.py
+  repository_tree:
+    status: captured
+    sha: b9803f23e553ba15fae21d692bb5efe88ef5fbf5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This project is supporting the VBD ADB 360, which strives to be a 360 degree end to end solution of
+    Azure Databricks implementing a lakehouse on a medallion architecture, supported by Unity Catalog. The end to
+    end solution demonstrates the following concepts:'
+  why_used: Databricks Guidance
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bundle_adb_360/src/b_historical/0_deleteAllHistorical.py,
+    bundle_adb_360/src/b_historical/1_createhistbronzeparquets.py, bundle_adb_360/src/b_historical/2c_moveToSilverHist.py,
+    bundle_adb_360/src/b_historical/3c_loadSCD1DimensionsHist.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Databricks360/blob/main/README.md
+  path: README.md
+  blob_sha: ad85a50a01e23a80baa55218163222dfcdf812df
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 66725
+    Shell: 31211
+    Bicep: 27143
+- type: Git tree
+  status: captured
+  sha: b9803f23e553ba15fae21d692bb5efe88ef5fbf5
+  truncated: false
+- type: source_file
+  path: bundle_adb_360/src/b_historical/0_deleteAllHistorical.py
+  blob_sha: f45d9003a7d419334347d189f7b99ccbcdb5b0fd
+  retrieved: true
+- type: source_file
+  path: bundle_adb_360/src/b_historical/1_createhistbronzeparquets.py
+  blob_sha: ae1a0151885583e3bf5684f49c698182d3d4cedd
+  retrieved: true
+- type: source_file
+  path: bundle_adb_360/src/b_historical/2c_moveToSilverHist.py
+  blob_sha: 72a136e8be34e08f858492cbedcbf23f12ed5753
+  retrieved: true
+- type: source_file
+  path: bundle_adb_360/src/b_historical/3c_loadSCD1DimensionsHist.py
+  blob_sha: ce2dc388a2268056b641ccf8aa27b7307b5d6cdf
+  retrieved: true

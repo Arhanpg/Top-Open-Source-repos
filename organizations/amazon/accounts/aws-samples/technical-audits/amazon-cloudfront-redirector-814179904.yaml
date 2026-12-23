@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:19:32+00:00'
+evidence_fingerprint: 15e61c941467f119b2227e6e3c71b6926788be308df3ef4de0de21361b3a6642
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-redirector
+  repository_id: 814179904
+  url: https://github.com/aws-samples/amazon-cloudfront-redirector
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-15T15:27:00Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-redirector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1852d03b34653e51e1d22ad0b293bd9b1ce6b547
+  manifest_paths:
+  - package.json
+  - src/lambda-functions/llm-layer/requirements.txt
+  - src/lambda-functions/redirect-importer/package.json
+  - src/lambda-functions/kvs-layer/nodejs/kvs_utils/package.json
+  - src/lambda-functions/s3-layer/nodejs/s3_utils/package.json
+  source_files_inspected:
+  - src/cloudfront-functions/viewer-request/index.js
+  - src/lambda-functions/apache-importer/main.py
+  - lib/amazon-cloudfront-redirector-kvstore-stack.ts
+  - src/lambda-functions/apache-importer/example_rules_v3.py
+  repository_tree:
+    status: captured
+    sha: 0818695b50c4056b56eefb33960d5d4c8f30f1c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HTTP URL redirection is a widely used mechanism on web servers to redirect users to a different location
+    than the one originally requested. This mechanism fulfills a variety of use cases, such as supporting legacy
+    URLs, links, and bookmarks that have been discontinued due to business or infrastructure changes, or serving
+    users from an alternative location that offers tailored content and improved performance.
+  why_used: HTTP URL redirection is a widely used mechanism on web servers to redirect users to a different location
+    than the one originally requested. This mechanism fulfills a variety of use cases, such as supporting legacy
+    URLs, links, and bookmarks that have been discontinued due to business or infrastructure changes, or serving
+    users from an alternative location that offers tailored content and improved performance.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@aws-sdk/client-cloudfront-keyvaluestore'
+    - '@aws-sdk/signature-v4-crt'
+    - '@aws-sdk/signature-v4-multi-region'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - jest
+    - langchain
+    - pandas
+    - papaparse
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - urllib3
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cloudfront-functions/viewer-request/index.js,
+    src/lambda-functions/apache-importer/main.py, lib/amazon-cloudfront-redirector-kvstore-stack.ts, src/lambda-functions/apache-importer/example_rules_v3.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-redirector/blob/main/README.md
+  path: README.md
+  blob_sha: 1852d03b34653e51e1d22ad0b293bd9b1ce6b547
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 154b4fc4ea7201188093e69b324744c4730d66c9
+  retrieved: true
+- type: manifest
+  path: src/lambda-functions/llm-layer/requirements.txt
+  blob_sha: de444e01a70d8d7dc175c63655370b222d9fe740
+  retrieved: true
+- type: manifest
+  path: src/lambda-functions/redirect-importer/package.json
+  blob_sha: 1103e283342b9dfd0fd31cabdf32d8a21e85977d
+  retrieved: true
+- type: manifest
+  path: src/lambda-functions/kvs-layer/nodejs/kvs_utils/package.json
+  blob_sha: c06f370a462c4063761dcbae91bb44c3170b83dc
+  retrieved: true
+- type: manifest
+  path: src/lambda-functions/s3-layer/nodejs/s3_utils/package.json
+  blob_sha: c79fa7892184e9ad4236b0cc567912f5ac2cbecc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 25575
+    Python: 19404
+    TypeScript: 9694
+    Shell: 682
+- type: Git tree
+  status: captured
+  sha: 0818695b50c4056b56eefb33960d5d4c8f30f1c5
+  truncated: false
+- type: source_file
+  path: src/cloudfront-functions/viewer-request/index.js
+  blob_sha: 9df743507e704a2c12745ec1d4ad993715db2d10
+  retrieved: true
+- type: source_file
+  path: src/lambda-functions/apache-importer/main.py
+  blob_sha: 46a82f0f2d65fc2791bbbabe8276c0951afd9ec3
+  retrieved: true
+- type: source_file
+  path: lib/amazon-cloudfront-redirector-kvstore-stack.ts
+  blob_sha: 360573207cc60643e0ecef1e64cf7801dab3cb94
+  retrieved: true
+- type: source_file
+  path: src/lambda-functions/apache-importer/example_rules_v3.py
+  blob_sha: f5c2cbf1331cdef1c5bf6878af77979cebf7a0fa
+  retrieved: true

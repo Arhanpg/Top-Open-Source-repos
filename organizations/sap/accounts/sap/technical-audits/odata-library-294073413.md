@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:27:02+00:00
+- Generated: 2026-12-23T20:17:00+00:00
 
 ## Project purpose
 
@@ -54,7 +54,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: package.json
 - Sampled source files: index.js, @types/lib/agent/Agent.d.ts, @types/lib/agent/authentication.d.ts, @types/lib/agent/authentication/basic.d.ts
 - Git tree state: captured
-- Evidence fingerprint: 1260442e36b68d04d1f80fe35c2a44ac5ea040cfa3f2d8afac3bebf6a5f4c571
+- Evidence fingerprint: 3fe217a9c949506b9d081ce0e75f1bec6a58b1c7b3e7e1682089fbd12ab5d940
 
 ## Unverified / unknown
 

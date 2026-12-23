@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:14:59+00:00'
+evidence_fingerprint: d757cf4fb2bf6da9e162bcc3df1c20b4860cc2dc27e3c717b025b2504a4ca80a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Non-Fungible-Token-Solution-Accelerator
+  repository_id: 450604718
+  url: https://github.com/microsoft/Azure-Non-Fungible-Token-Solution-Accelerator
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-02T16:52:55Z'
+  stars: 33
+  readme_url: https://github.com/microsoft/Azure-Non-Fungible-Token-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1af56d04fb0797b99767dbfd6eed2141fa032bd8
+  manifest_paths:
+  - src/Solutions.TokenService.API/Dockerfile
+  source_files_inspected:
+  - src/Solutions.HTTP/HttpClient.cs
+  - src/Solutions.NFT.ConsoleApp/NFTSampleApp.cs
+  - src/Solutions.NFT.ConsoleApp/Program.cs
+  - src/Solutions.Security.Cosmos/ConnectionStringAccessor.cs
+  repository_tree:
+    status: captured
+    sha: 1617f57a8183d113f2cdef361e08b67b9d41c42c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: '--- page_type: sample languages: products: ---'
+  core_features:
+  - name: HTTP REST APIs for ERC 721 Token Functions (ERC 721 Token API)
+    description: HTTP REST APIs for ERC 721 Token Functions (ERC 721 Token API)
+    evidence:
+    - README.md#Features
+  - name: ERC 721 Token Smart Contract Deployment
+    description: ERC 721 Token Smart Contract Deployment
+    evidence:
+    - README.md#Features
+  - name: TTF Token Definition nFmbtg -(Non Fingible, Burnable, Transferrable, Delegatable) Token operations
+    description: TTF Token Definition nFmbtg -(Non Fingible, Burnable, Transferrable, Delegatable) Token operations
+    evidence:
+    - README.md#Features
+  - name: HTTP REST APIs for DApp Configurational and Operational Functions (Token Service Management API)
+    description: HTTP REST APIs for DApp Configurational and Operational Functions (Token Service Management API)
+    evidence:
+    - README.md#Features
+  - name: Manage Extenal Account with Private Key
+    description: Manage Extenal Account with Private Key
+    evidence:
+    - README.md#Features
+  - name: Manage Blockchain RPC Transaction Node
+    description: Manage Blockchain RPC Transaction Node
+    evidence:
+    - README.md#Features
+  - name: Manage Consortium Party
+    description: Manage Consortium Party
+    evidence:
+    - README.md#Features
+  - name: Supports User's Key Management and External Transaction Signing
+    description: Supports User's Key Management and External Transaction Signing
+    evidence:
+    - README.md#Features
+  - name: Automatically load User's Private Key and External Sign and Submit Transaction
+    description: Automatically load User's Private Key and External Sign and Submit Transaction
+    evidence:
+    - README.md#Features
+  - name: Logging every Token Transactions
+    description: Logging every Token Transactions
+    evidence:
+    - README.md#Features
+  - name: Indexing every Token Transactions in Cosmos DB
+    description: Indexing every Token Transactions in Cosmos DB
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C#
+    - Solidity
+    - Bicep
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Solutions.HTTP/HttpClient.cs,
+    src/Solutions.NFT.ConsoleApp/NFTSampleApp.cs, src/Solutions.NFT.ConsoleApp/Program.cs, src/Solutions.Security.Cosmos/ConnectionStringAccessor.cs'
+  setup_and_usage:
+  - 'Getting Started: Clone/download this repo onto your computer and then proceed through the steps below. After
+    completion of all steps, you will have a working end-to-end solution:'
+  limitations:
+  - 'Security: Microsoft takes the security of our software products and services seriously, which includes all
+    source code repositories managed through our GitHub organizations, which include Microsoft, Azure, DotNet, AspNet,
+    Xamarin, and our GitHub organizations.'
+  - 'Security: If you believe you have found a security vulnerability in any Microsoft-owned repository that meets
+    Microsoft''s Microsoft''s definition of a security vulnerability) of a security vulnerability, please report
+    it to us as described below.'
+  - 'Reporting Security Issues: **Please do not report security vulnerabilities through public GitHub issues or
+    any other public forumn.**'
+  - 'Reporting Security Issues: Instead, please report them to the Microsoft Security Response Center (MSRC) at
+    https://msrc.microsoft.com/create-report.'
+  - 'Reporting Security Issues: If you prefer to submit without logging in, send email to secure@microsoft.com.
+    If possible, encrypt your message with our PGP key; please download it from the the Microsoft Security Response
+    Center PGP Key page.'
+  - 'Reporting Security Issues: You should receive a response within 24 hours. If for some reason you do not, please
+    follow up via email to ensure we received your original message. Additional information can be found at microsoft.com/msrc.'
+  - 'Reporting Security Issues: Please include the requested information listed below (as much as you can provide)
+    to help us better understand the nature and scope of the possible issue:'
+  - 'Reporting Security Issues: * Type of issue (e.g. buffer overflow, SQL injection, cross-site scripting, etc.)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Non-Fungible-Token-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 1af56d04fb0797b99767dbfd6eed2141fa032bd8
+  retrieved: true
+- type: manifest
+  path: src/Solutions.TokenService.API/Dockerfile
+  blob_sha: 9ae7952f87dd2c94affac826c95695ebb214f4b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 279614
+    Solidity: 59886
+    Bicep: 25753
+    PowerShell: 7982
+    Dockerfile: 1658
+- type: Git tree
+  status: captured
+  sha: 1617f57a8183d113f2cdef361e08b67b9d41c42c
+  truncated: false
+- type: source_file
+  path: src/Solutions.HTTP/HttpClient.cs
+  blob_sha: 7359a1b8c6af94c7800354712e2da4f8235a3dea
+  retrieved: true
+- type: source_file
+  path: src/Solutions.NFT.ConsoleApp/NFTSampleApp.cs
+  blob_sha: 0de18a9d507cf7f2d212915dbdf3b123a2b3ca5f
+  retrieved: true
+- type: source_file
+  path: src/Solutions.NFT.ConsoleApp/Program.cs
+  blob_sha: db27630611159b798be79275e17d6b4ead524094
+  retrieved: true
+- type: source_file
+  path: src/Solutions.Security.Cosmos/ConnectionStringAccessor.cs
+  blob_sha: c65e4a83f9b6b1a8a0722f54684cd15342a85d3b
+  retrieved: true

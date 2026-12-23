@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:24:37+00:00'
+evidence_fingerprint: f92d3bce169d1fd7530288530f13fb2ca8402e9039985f3160d876f4dd30b44c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-nitro-enclaves-sdk-c
+  repository_id: 283988920
+  url: https://github.com/aws/aws-nitro-enclaves-sdk-c
+  description: This repo provides a C API for AWS Nitro Enclaves, including a KMS SDK that integrates it with attestation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T16:48:54Z'
+  stars: 119
+  readme_url: https://github.com/aws/aws-nitro-enclaves-sdk-c/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ecae9a81602ac120908d9accd57060569225f4da
+  manifest_paths:
+  - CMakeLists.txt
+  - bin/kmstool-enclave-cli/CMakeLists.txt
+  - bin/kmstool-enclave/CMakeLists.txt
+  - bin/kmstool-instance/CMakeLists.txt
+  - tests/kmstool-enclaves/CMakeLists.txt
+  - tests/kmstool-enclaves-cli/test-enclave/Dockerfile
+  source_files_inspected:
+  - bin/kmstool-enclave-cli/main.c
+  - bin/kmstool-enclave/main.c
+  - bin/kmstool-instance/main.c
+  - bin/kmstool-enclave-cli/build.sh
+  repository_tree:
+    status: captured
+    sha: 319ef2edcf4ca886bc509d378430280058de34db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is licensed under the Apache-2.0 License.
+  why_used: This repo provides a C API for AWS Nitro Enclaves, including a KMS SDK that integrates it with attestation.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - CMake
+    - Shell
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/kmstool-enclave-cli/main.c,
+    bin/kmstool-enclave/main.c, bin/kmstool-instance/main.c, bin/kmstool-enclave-cli/build.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security issue notifications: If you discover a potential security issue in the Nitro Enclaves SDK for C, we
+    ask that you notify AWS'
+  - 'Security issue notifications: vulnerability reporting page.'
+  - 'Security issue notifications: Please do **not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-nitro-enclaves-sdk-c/blob/main/README.md
+  path: README.md
+  blob_sha: ecae9a81602ac120908d9accd57060569225f4da
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e5656e12cbfd6f77925288c99bc5d744c13f4f8f
+  retrieved: true
+- type: manifest
+  path: bin/kmstool-enclave-cli/CMakeLists.txt
+  blob_sha: fdb7fd0a434c8e90a47c45640f50095022aeeaca
+  retrieved: true
+- type: manifest
+  path: bin/kmstool-enclave/CMakeLists.txt
+  blob_sha: 53c600a33b0a7de8af05ed005f7107bed9766a40
+  retrieved: true
+- type: manifest
+  path: bin/kmstool-instance/CMakeLists.txt
+  blob_sha: d7cf8e78e0a9b722ff2a73e1b986ed8e8343e1c5
+  retrieved: true
+- type: manifest
+  path: tests/kmstool-enclaves/CMakeLists.txt
+  blob_sha: 02878c9fb7b6cbf09d12034f8b11d5d72b582f43
+  retrieved: true
+- type: manifest
+  path: tests/kmstool-enclaves-cli/test-enclave/Dockerfile
+  blob_sha: 30653c744a2ad7c2b1ce634a267781221938cc48
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 374105
+    CMake: 15700
+    Shell: 13714
+    PowerShell: 8286
+    Dockerfile: 335
+- type: Git tree
+  status: captured
+  sha: 319ef2edcf4ca886bc509d378430280058de34db
+  truncated: false
+- type: source_file
+  path: bin/kmstool-enclave-cli/main.c
+  blob_sha: 78e52e8d7e3efe13847bc926a7ad14e634a63a20
+  retrieved: true
+- type: source_file
+  path: bin/kmstool-enclave/main.c
+  blob_sha: e4de2b9f9b216141b1ddd8e6090e8229bf819c3c
+  retrieved: true
+- type: source_file
+  path: bin/kmstool-instance/main.c
+  blob_sha: af52fdd10e7150f416f4f92e8926d6156daf2fab
+  retrieved: true
+- type: source_file
+  path: bin/kmstool-enclave-cli/build.sh
+  blob_sha: eac82ab0b33c781a4661e2f947361db0e40fe87d
+  retrieved: true

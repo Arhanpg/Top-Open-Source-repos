@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:04:26+00:00'
+evidence_fingerprint: a0b4ecf2061adcb60f72a36c80e08a4a756867073fdcc1f633889a59feca7354
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/workrally-for-dsh
+  repository_id: 1495782857
+  url: https://github.com/Tencent/workrally-for-dsh
+  description: workrally-for-dsh 是 WorkRally 的 DeepSeek Harness（DSH）插件，npm 包名为 dsh-workrally。装好后，DSH 里的 Agent 可以直接调用
+    WorkRally 生图、生视频、整理画布；插件同时带来一组创作技能，以及一个能看任务进度、成果和灵感模板的创作台。
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T05:13:40Z'
+  stars: 33
+  readme_url: https://github.com/Tencent/workrally-for-dsh/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0bcee6ebe95a7d2cc1b89786ce2c7d8c12a214a8
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/client/index.js
+  - src/index.js
+  - src/account.js
+  - src/catalog.js
+  repository_tree:
+    status: captured
+    sha: 949e85fbbec2eecbb40bc3f617fb663a6e58f02b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WorkRally × DeepSeek Harness — 面向 AI Agent 的一站式 AIGC 漫剧 / 短片创作插件
+  why_used: workrally-for-dsh 是 WorkRally 的 DeepSeek Harness（DSH）插件，npm 包名为 dsh-workrally。装好后，DSH 里的 Agent 可以直接调用
+    WorkRally 生图、生视频、整理画布；插件同时带来一组创作技能，以及一个能看任务进度、成果和灵感模板的创作台。
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Less
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@deepseek-ai/dsh-client-ui-primitives'
+    - '@eslint/js'
+    - esbuild
+    - eslint
+    - eslint-plugin-react-hooks
+    - globals
+    - less
+    - prettier
+    - react
+    - react-dom
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client/index.js,
+    src/index.js, src/account.js, src/catalog.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/workrally-for-dsh/blob/main/README.md
+  path: README.md
+  blob_sha: 0bcee6ebe95a7d2cc1b89786ce2c7d8c12a214a8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 15c1968de7e2c149834e59fdd7a781e65fc4220d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 700869
+    Python: 108131
+    Less: 103103
+    HTML: 2943
+- type: Git tree
+  status: captured
+  sha: 949e85fbbec2eecbb40bc3f617fb663a6e58f02b
+  truncated: false
+- type: source_file
+  path: src/client/index.js
+  blob_sha: 4617c6334931853fcf82ecf45512af3a4b8cc57e
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 3cb51e859db1594444b5d06c1c5fdc49f427a5b1
+  retrieved: true
+- type: source_file
+  path: src/account.js
+  blob_sha: 11aa48e2aecc81c45a5c3d28855fa345e45cd078
+  retrieved: true
+- type: source_file
+  path: src/catalog.js
+  blob_sha: 4a5d21c353650dbe629db85d7b8bd2b4d4bf6e39
+  retrieved: true

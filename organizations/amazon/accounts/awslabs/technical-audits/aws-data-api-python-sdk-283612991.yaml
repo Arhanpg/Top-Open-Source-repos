@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:12:44+00:00'
+evidence_fingerprint: ff5591d33e319739ddfe4eb744cf9249126c5b757a2a8c0eb1f16089d72cdfe0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-data-api-python-sdk
+  repository_id: 283612991
+  url: https://github.com/awslabs/aws-data-api-python-sdk
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-05T22:17:23Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-data-api-python-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d7477d06f6dad85c84a1ab95852a9f8c9de6c206
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/bin/import-api-dependencies.sh
+  - src/data_api_client.py
+  - src/exceptions.py
+  repository_tree:
+    status: captured
+    sha: 8318789409ed1595fcb93524a2933ec831600ccf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains a python SDK for AWS Data API's. Data API's give you the ability to create a new
+    back end web service to handle core business data, without any coding or servers to manage. The Python SDK gives
+    you a client that can create and interact with Data API's using a model similar to the AWS boto3 Python SDK.
+  why_used: This project contains a python SDK for AWS Data API's. Data API's give you the ability to create a new
+    back end web service to handle core business data, without any coding or servers to manage. The Python SDK gives
+    you a client that can create and interact with Data API's using a model similar to the AWS boto3 Python SDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - requests-aws4auth
+    - shortuuid
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bin/import-api-dependencies.sh,
+    src/data_api_client.py, src/exceptions.py, src/lib/__init__.py'
+  setup_and_usage:
+  - 'Installation: The AWS Data API Python client is distributed only through Github due to an issue with Pypi name
+    squatting. This project is in no way affiliated with the Pypi project aws-data-api-python-sdk. To install:'
+  - 'Installation: git clone aws-data-api-python-sdk'
+  - 'Installation: cd aws-data-api-python-sdk'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: * boto3: The AWS Python SDK which is used for automating credential management.'
+  - 'Installation: * requests-aws4auth: Helper module that performs sigv4 signing of the requests you make to AWS
+    Data API''s'
+  - 'Installation: * shortuuid: Helper module to generate short, unique addresses'
+  - 'Installation: to check that it''s installed correctly:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-data-api-python-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: d7477d06f6dad85c84a1ab95852a9f8c9de6c206
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3b83e5762246e7068d8d81d37bdad905508d44c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 52036
+    Shell: 161
+- type: Git tree
+  status: captured
+  sha: 8318789409ed1595fcb93524a2933ec831600ccf
+  truncated: false
+- type: source_file
+  path: src/bin/import-api-dependencies.sh
+  blob_sha: a66962b98b869b79cabde84c28eb38fedc8751e0
+  retrieved: true
+- type: source_file
+  path: src/data_api_client.py
+  blob_sha: 3eaec6ae573e1986f19db443be6f9aef0d7e7454
+  retrieved: true
+- type: source_file
+  path: src/exceptions.py
+  blob_sha: bac1ae5e889e511ed873d000b01c2139fa382495
+  retrieved: true
+- type: source_file
+  path: src/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

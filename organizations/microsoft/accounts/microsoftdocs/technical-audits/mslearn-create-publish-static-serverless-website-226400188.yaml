@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:27:07+00:00'
+evidence_fingerprint: 41cbf135450ecc821fbfed55d57cd56cf8bf252827f7ea3f984aeaa69cbfe49e
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-create-publish-static-serverless-website
+  repository_id: 226400188
+  url: https://github.com/MicrosoftDocs/mslearn-create-publish-static-serverless-website
+  description: MS Learn sample code repo
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-12T03:04:30Z'
+  stars: 6
+  readme_url: https://github.com/MicrosoftDocs/mslearn-create-publish-static-serverless-website/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 54ed470b0bd98714eff2b4ae5d20917bbed46205
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/pages/index.js
+  - gatsby-config.js
+  repository_tree:
+    status: captured
+    sha: 69a634a438797d21a675b82e5d6220b1edc62903
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: description: "Add 150 character max description" urlFragment:
+    "update-this-to-unique-url-stub" ---'
+  why_used: MS Learn sample code repo
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - gatsby
+    - prettier
+    - react
+    - react-dom
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/pages/index.js,
+    gatsby-config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-create-publish-static-serverless-website/blob/master/README.md
+  path: README.md
+  blob_sha: 54ed470b0bd98714eff2b4ae5d20917bbed46205
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: b342ca7cd57cb2aefd20a9eaba5f15660f240528
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 234
+- type: Git tree
+  status: captured
+  sha: 69a634a438797d21a675b82e5d6220b1edc62903
+  truncated: false
+- type: source_file
+  path: src/pages/index.js
+  blob_sha: 92b25c10168f8649f8fb1f210e2630d4b8ab2536
+  retrieved: true
+- type: source_file
+  path: gatsby-config.js
+  blob_sha: 823925db4c73770f10c1ef13465570749947881b
+  retrieved: true

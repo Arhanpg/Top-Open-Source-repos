@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:06:26+00:00'
+evidence_fingerprint: 92eb681be264e28b339d36391a65deb5727338ce38431045a84675a6561d068f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/belief-localization
+  repository_id: 579841680
+  url: https://github.com/google/belief-localization
+  description: This repository includes code for the paper "Does Localization Inform Editing? Surprising Differences
+    in Where Knowledge Is Stored vs. Can Be Injected in Language Models."
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-09T21:19:53Z'
+  stars: 62
+  readme_url: https://github.com/google/belief-localization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c421534dbe8973e8ef79bbb2a15771a670d328c6
+  manifest_paths:
+  - third_party/requirements.txt
+  - third_party/baselines/mend/requirements.txt
+  - third_party/baselines/kn/knowledge_neurons/requirements.txt
+  - third_party/baselines/kn/knowledge_neurons/setup.py
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: c474908608e735ea62371cbb60e2e77300de278b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository includes code for the paper Does Localization Inform Editing? Surprising Differences
+    in Causality-Based Localization vs. Knowledge Editing in Language Models. It is built on top of code from the
+    MEMIT repository here.
+  why_used: This repository includes code for the paper "Does Localization Inform Editing? Surprising Differences
+    in Where Knowledge Is Stored vs. Can Be Injected in Language Models."
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - allennlp
+    - click
+    - datasets
+    - einops
+    - higher
+    - hydra-core
+    - jsonlines
+    - matplotlib
+    - numpy
+    - python-dotenv
+    - seaborn
+    - spacy
+    - tensorboard
+    - tokenizers
+    - torch
+    - transformers
+    - unidecode
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: For needed packages, first create a virtual environment via python3 -m venv env and activate
+    it (source env/bin/activate).'
+  - 'Installation: Then, install an appropriate version of torch for your system. Next, install the remaining requirements:'
+  - 'Installation: pip install -r requirements.txt'
+  - 'Installation: python -c "import nltk; nltk.download(''punkt'')"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/belief-localization/blob/main/README.md
+  path: README.md
+  blob_sha: c421534dbe8973e8ef79bbb2a15771a670d328c6
+  retrieved: true
+- type: manifest
+  path: third_party/requirements.txt
+  blob_sha: 97d7fd5404b5490fd74383a683e9fb87b12e30dd
+  retrieved: true
+- type: manifest
+  path: third_party/baselines/mend/requirements.txt
+  blob_sha: 56ca83597d820d43484c0b3580150d0831bf6ca2
+  retrieved: true
+- type: manifest
+  path: third_party/baselines/kn/knowledge_neurons/requirements.txt
+  blob_sha: 24e7deb8627165522075626a7bab62b39c6b994d
+  retrieved: true
+- type: manifest
+  path: third_party/baselines/kn/knowledge_neurons/setup.py
+  blob_sha: 6c9cf564ea89e8a9647d7d6a8dfe6a50885ad08b
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c474908608e735ea62371cbb60e2e77300de278b
+  truncated: false

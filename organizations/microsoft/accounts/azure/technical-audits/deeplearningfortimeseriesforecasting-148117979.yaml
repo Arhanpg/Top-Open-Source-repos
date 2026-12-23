@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:11:00+00:00'
+evidence_fingerprint: 104c6e86c52432cdbb6f2d99974f15c37f281efe66222dc46e2ca714c33ce855
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DeepLearningForTimeSeriesForecasting
+  repository_id: 148117979
+  url: https://github.com/Azure/DeepLearningForTimeSeriesForecasting
+  description: A tutorial demonstrating how to implement deep learning models for time series forecasting
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-13T18:01:31Z'
+  stars: 685
+  readme_url: https://github.com/Azure/DeepLearningForTimeSeriesForecasting/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7ca1afb652f028b3d33f0b11e6c445750d94356d
+  manifest_paths:
+  - Requirements.txt
+  source_files_inspected:
+  - common/extract_data.py
+  - common/utils.py
+  - hyperparameter_tuning/CNN/CNN.py
+  repository_tree:
+    status: captured
+    sha: ddb6765594604f1ea5e40bf532e36e8dc5f0cec2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'A collection of examples for using DNNs for time series forecasting with Keras. The examples include:'
+  why_used: A tutorial demonstrating how to implement deep learning models for time series forecasting
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - keras
+    - matplotlib
+    - numpy
+    - pandas
+    - pyramid-arima
+    - scikit-learn
+    - statsmodels
+    - tensorflow
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/__init__.py,
+    common/extract_data.py, common/utils.py, hyperparameter_tuning/CNN/CNN.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DeepLearningForTimeSeriesForecasting/blob/master/README.md
+  path: README.md
+  blob_sha: 7ca1afb652f028b3d33f0b11e6c445750d94356d
+  retrieved: true
+- type: manifest
+  path: Requirements.txt
+  blob_sha: ec2646acf12cbec0bff114b7126c8684c8caaac9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 9728139
+    Python: 51849
+- type: Git tree
+  status: captured
+  sha: ddb6765594604f1ea5e40bf532e36e8dc5f0cec2
+  truncated: false
+- type: source_file
+  path: common/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: common/extract_data.py
+  blob_sha: 04636cd0185ae989dd601d33864e84c04de0ff21
+  retrieved: true
+- type: source_file
+  path: common/utils.py
+  blob_sha: 43bff23f78d2134fde6af30f1bf7f28a70958038
+  retrieved: true
+- type: source_file
+  path: hyperparameter_tuning/CNN/CNN.py
+  blob_sha: 333965c9005553575fdfbc8de5dfc1fd5ff7858c
+  retrieved: true

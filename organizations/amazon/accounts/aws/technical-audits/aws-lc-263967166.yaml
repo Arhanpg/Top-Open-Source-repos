@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-19T19:02:57+00:00'
-evidence_fingerprint: 9502c73fe10097208f4922f1ea0c83b0083e5a4f591306fc0ac906f1b199d45b
+generated_at: '2026-12-23T20:12:29+00:00'
+evidence_fingerprint: ea840fc29787f92b05aad0093cc1e5410435e465151079e841160df1d160d35e
 repository_metadata:
   company: Amazon
   account: aws
@@ -15,11 +15,11 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-12T04:12:48Z'
-  stars: 896
+  pushed_at: '2026-12-19T00:51:50Z'
+  stars: 906
   readme_url: https://github.com/aws/aws-lc/blob/main/README.md
   readme_path: README.md
-  readme_sha: 1f3281601770c3ec1988ad75a96507613ffd7581
+  readme_sha: 6fe7be1c8e464905ab9f9d1a5e50a68d1189d471
   manifest_paths:
   - CMakeLists.txt
   - go.mod
@@ -34,7 +34,7 @@ repository_metadata:
   - util/fipstools/integrity_tool/main.go
   repository_tree:
     status: captured
-    sha: 6be4a689d8e12e4710a58805dbe07683205e1e17
+    sha: 63936f08d6597bb08b5518a3e456f170221b132a
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -103,11 +103,11 @@ evidence_sources:
 - type: README
   url: https://github.com/aws/aws-lc/blob/main/README.md
   path: README.md
-  blob_sha: 1f3281601770c3ec1988ad75a96507613ffd7581
+  blob_sha: 6fe7be1c8e464905ab9f9d1a5e50a68d1189d471
   retrieved: true
 - type: manifest
   path: CMakeLists.txt
-  blob_sha: 4cd715d2a74cef10925521470e0eac90d8072fe4
+  blob_sha: 44b7849bac558e5823a9f741f91fd949cf9109f8
   retrieved: true
 - type: manifest
   path: go.mod
@@ -131,14 +131,14 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    Assembly: 15138474
-    C: 9583899
-    C++: 8593268
-    Perl: 2580516
-    Go: 2009276
-    Shell: 500130
-    Python: 417506
-    CMake: 254222
+    Assembly: 15149747
+    C: 9746581
+    C++: 8840465
+    Perl: 2582971
+    Go: 2009852
+    Shell: 503152
+    Python: 423789
+    CMake: 255099
     Dockerfile: 71697
     Rust: 14320
     Raku: 13635
@@ -151,7 +151,7 @@ evidence_sources:
     Linker Script: 1068
 - type: Git tree
   status: captured
-  sha: 6be4a689d8e12e4710a58805dbe07683205e1e17
+  sha: 63936f08d6597bb08b5518a3e456f170221b132a
   truncated: false
 - type: source_file
   path: util/asm_dev/armv8/p256/src/main.c

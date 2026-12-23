@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:23:48+00:00'
+evidence_fingerprint: caf5b1a39405cf00dd5bbc35f2cf8d1e305b39538c61e057938c35bd58bee6c5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuCascade
+  repository_id: 1117016814
+  url: https://github.com/NVIDIA/cuCascade
+  description: GPU Memory Reservation Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T14:30:39Z'
+  stars: 69
+  readme_url: https://github.com/NVIDIA/cuCascade/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9e870721a0b4b748c624d62e8edec171fd2b1f0
+  manifest_paths:
+  - CMakeLists.txt
+  - benchmark/CMakeLists.txt
+  - test/CMakeLists.txt
+  - src/cuda/CMakeLists.txt
+  - src/cudf/CMakeLists.txt
+  - src/data/CMakeLists.txt
+  source_files_inspected:
+  - src/cuda/device_copy_batch.cpp
+  - src/cuda/event.cpp
+  - src/cudf/bandwidth_profiler.cpp
+  - src/cudf/builtin_row_range_readers.cpp
+  repository_tree:
+    status: captured
+    sha: 4f969fe938d4410489cc7847371b367927a33a29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A high-performance GPU memory management library for data-intensive applications requiring intelligent
+    tiered memory allocation across GPU, host, and disk storage.
+  why_used: GPU Memory Reservation Library
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Python
+    - Shell
+    - Jupyter Notebook
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cuda/device_copy_batch.cpp,
+    src/cuda/event.cpp, src/cudf/bandwidth_profiler.cpp, src/cudf/builtin_row_range_readers.cpp'
+  setup_and_usage:
+  - 'Usage: using namespace cucascade::memory;'
+  - 'Usage: // 1. Discover hardware topology'
+  - 'Usage: topology_discovery discovery;'
+  - 'Usage: [[maybe_unused]] bool discovered = discovery.discover();'
+  - 'Usage: auto const& topology = discovery.get_topology();'
+  - 'Usage: if (topology.gpus.empty()) {'
+  - 'Usage: throw std::runtime_error("No GPUs discovered");'
+  - 'Usage: // 2. Configure the memory reservation manager'
+  limitations:
+  - 'Security: - Vulnerability disclosure: SECURITY.md'
+  - 'Security: - Do not file public issues for security reports.'
+  - 'Security: - Report vulnerabilities via: https://www.nvidia.com/object/submit-security-vulnerability.html'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuCascade/blob/main/README.md
+  path: README.md
+  blob_sha: c9e870721a0b4b748c624d62e8edec171fd2b1f0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 8ecde63b5a5dbfd0cd1025adb91216462dd875c2
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: 3893f1f3a2652526d8bf8b76e4605ba056fc696b
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: dea0d97778f502bc39c23ca1d7430ce9b875ace2
+  retrieved: true
+- type: manifest
+  path: src/cuda/CMakeLists.txt
+  blob_sha: 972a9fe0e5760fc128a4374e222523f301965d5a
+  retrieved: true
+- type: manifest
+  path: src/cudf/CMakeLists.txt
+  blob_sha: 9d16ff9d301db839b89da7b19f88f0b297db8a4c
+  retrieved: true
+- type: manifest
+  path: src/data/CMakeLists.txt
+  blob_sha: c79b72d97d1525874da4a301240100f6d84f6b62
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5219407
+    CMake: 152069
+    Python: 82653
+    Shell: 73639
+    Jupyter Notebook: 13917
+    Cuda: 11467
+- type: Git tree
+  status: captured
+  sha: 4f969fe938d4410489cc7847371b367927a33a29
+  truncated: false
+- type: source_file
+  path: src/cuda/device_copy_batch.cpp
+  blob_sha: 4f666beb421ef0499db03fc842c4a05b1c4569c3
+  retrieved: true
+- type: source_file
+  path: src/cuda/event.cpp
+  blob_sha: 4ec652e94615d06fe8655962bf0dde824522cb7e
+  retrieved: true
+- type: source_file
+  path: src/cudf/bandwidth_profiler.cpp
+  blob_sha: 4d688a14d92953248ffdf54959205e2deeda4df2
+  retrieved: true
+- type: source_file
+  path: src/cudf/builtin_row_range_readers.cpp
+  blob_sha: 487d666b937212cc14a9e077b392089f04831a66
+  retrieved: true

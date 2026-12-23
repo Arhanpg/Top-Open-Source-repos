@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:07:47+00:00'
+evidence_fingerprint: 8c45c5a6b1de0139211900978eb4849c3feaf3a956c6aef6b542898569b54596
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cosmos-framework
+  repository_id: 1243757086
+  url: https://github.com/NVIDIA/cosmos-framework
+  description: NVIDIA Physical AI Training Framework
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T16:24:51Z'
+  stars: 704
+  readme_url: https://github.com/NVIDIA/cosmos-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7799bcc4904b3a2c50946b6d22be9a860eaa8c93
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - nim/Dockerfile
+  - nim/Makefile
+  - nim/pyproject.toml
+  - nim/engine-base/Dockerfile
+  source_files_inspected:
+  - .agents/skills/cosmos3-failuregen-yam-bimanual/assets/failuregen/src/failuregen/cli.py
+  - cosmos_framework/evaluation/tokenizer/visual/offline/__main__.py
+  - cosmos_framework/evaluation/tokenizer/visual/vision/__main__.py
+  - cosmos_framework/evaluation/tokenizer/visual/vision/cli.py
+  repository_tree:
+    status: captured
+    sha: f353043f5a8b0409a4f31d63209653efc7e9adb7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🤗 Cosmos 3
+  why_used: NVIDIA Physical AI Training Framework
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    - Cuda
+    - Dockerfile
+    - C
+    - Jinja
+    - Makefile
+    - Just
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - av
+    - boto3
+    - cattrs
+    - diffusers
+    - einops
+    - hydra-core
+    - imageio
+    - imageio-ffmpeg
+    - iopath
+    - loguru
+    - msgpack
+    - ngcsdk
+    - nvidia-cudnn-frontend
+    - nvidia-ml-py
+    - obstore
+    - omegaconf
+    - pyarrow
+    - pydantic
+    - pydantic-settings
+    - pyyaml
+    - qwen-vl-utils
+    - requests
+    - scipy
+    - soundfile
+    - termcolor
+    - transformers
+    - tyro
+    - uv
+    - websockets
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .agents/skills/cosmos3-failuregen-yam-bimanual/assets/failuregen/src/failuregen/cli.py,
+    cosmos_framework/evaluation/tokenizer/visual/offline/__main__.py, cosmos_framework/evaluation/tokenizer/visual/vision/__main__.py,
+    cosmos_framework/evaluation/tokenizer/visual/vision/cli.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cosmos-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 7799bcc4904b3a2c50946b6d22be9a860eaa8c93
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 0ec304252c149a21e62814291bd08680eb6454e8
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8b91836e7cfb57985378c81a2f68d09b2f40fbc1
+  retrieved: true
+- type: manifest
+  path: nim/Dockerfile
+  blob_sha: 1a4ffc85675671468ae2093bc2aeb1b674058aff
+  retrieved: true
+- type: manifest
+  path: nim/Makefile
+  blob_sha: c745e6f238f1fd4bb5f2fcb94ce3db10d2451888
+  retrieved: true
+- type: manifest
+  path: nim/pyproject.toml
+  blob_sha: d080fccd9b200bab4339597227b3acdf5dbfb438
+  retrieved: true
+- type: manifest
+  path: nim/engine-base/Dockerfile
+  blob_sha: 7aac67df9388bd419b6ab15dbd1d9c450df75e7e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 52155672
+    C++: 705221
+    Shell: 217420
+    Cuda: 164676
+    Dockerfile: 80816
+    C: 20033
+    Jinja: 13557
+    Makefile: 7105
+    Just: 6850
+    CSS: 1640
+- type: Git tree
+  status: captured
+  sha: f353043f5a8b0409a4f31d63209653efc7e9adb7
+  truncated: false
+- type: source_file
+  path: .agents/skills/cosmos3-failuregen-yam-bimanual/assets/failuregen/src/failuregen/cli.py
+  blob_sha: 055589c6251020c8f76b9f6d30596ee293f3c13e
+  retrieved: true
+- type: source_file
+  path: cosmos_framework/evaluation/tokenizer/visual/offline/__main__.py
+  blob_sha: a72b11edebd04e30b73fc88e0971d9cc0d322264
+  retrieved: true
+- type: source_file
+  path: cosmos_framework/evaluation/tokenizer/visual/vision/__main__.py
+  blob_sha: 957ebbccc6bbd0de2c4b9e07b8da9c538070b69f
+  retrieved: true
+- type: source_file
+  path: cosmos_framework/evaluation/tokenizer/visual/vision/cli.py
+  blob_sha: ea916037988c291a22461ecf8fed3c10cb572aa4
+  retrieved: true

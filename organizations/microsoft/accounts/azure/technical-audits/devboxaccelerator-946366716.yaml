@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:16:19+00:00'
+evidence_fingerprint: ad219390e58ad1c381bffdf49f05b4caaa88a4bd228c64d4e0be8b4e6ff2a728
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DevBoxAccelerator
+  repository_id: 946366716
+  url: https://github.com/Azure/DevBoxAccelerator
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-05T13:59:14Z'
+  stars: 32
+  readme_url: https://github.com/Azure/DevBoxAccelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff5acebd06df97823e8c8328117fa6e2e03e4750
+  manifest_paths: []
+  source_files_inspected:
+  - src/dev-center/deploy.sh
+  - src/dev-project/deploy.sh
+  repository_tree:
+    status: captured
+    sha: 1ab7812d1b60aa0ed4c59be94ac2ed7255b7f4e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this accelerator is to provide a starting point for customers looking to use Microsoft
+    Dev Center to improve developer productivity in Azure.
+  why_used: The purpose of this accelerator is to provide a starting point for customers looking to use Microsoft
+    Dev Center to improve developer productivity in Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dev-center/deploy.sh,
+    src/dev-project/deploy.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DevBoxAccelerator/blob/main/README.md
+  path: README.md
+  blob_sha: ff5acebd06df97823e8c8328117fa6e2e03e4750
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 10949
+    PowerShell: 7226
+    Shell: 3495
+- type: Git tree
+  status: captured
+  sha: 1ab7812d1b60aa0ed4c59be94ac2ed7255b7f4e8
+  truncated: false
+- type: source_file
+  path: src/dev-center/deploy.sh
+  blob_sha: 37390b0ac5646339840c02d7e959ec5b5b3cb734
+  retrieved: true
+- type: source_file
+  path: src/dev-project/deploy.sh
+  blob_sha: f06228e642f0cc68ad28d532b5d4d0fb2583e8c8
+  retrieved: true

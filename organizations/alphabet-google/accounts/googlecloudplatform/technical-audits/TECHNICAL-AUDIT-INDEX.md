@@ -1,11 +1,11 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-23T09:23:41+00:00
+Updated: 2026-12-23T20:29:11+00:00
 
 ## Status counts
 
-- evidence_only: 319
-- insufficient_evidence: 4
+- evidence_only: 333
+- insufficient_evidence: 5
 
 ## Repository dossiers
 
@@ -310,6 +310,21 @@ Updated: 2026-12-23T09:23:41+00:00
 | cloud-learning-platform-559984453 | evidence_only | [cloud-learning-platform-559984453.md](cloud-learning-platform-559984453.md) | [cloud-learning-platform-559984453.yaml](cloud-learning-platform-559984453.yaml) |
 | cloud-logging-data-source-plugin-587762764 | evidence_only | [cloud-logging-data-source-plugin-587762764.md](cloud-logging-data-source-plugin-587762764.md) | [cloud-logging-data-source-plugin-587762764.yaml](cloud-logging-data-source-plugin-587762764.yaml) |
 | cloud-logging-log-creator-343596764 | evidence_only | [cloud-logging-log-creator-343596764.md](cloud-logging-log-creator-343596764.md) | [cloud-logging-log-creator-343596764.yaml](cloud-logging-log-creator-343596764.yaml) |
+| cloud-networking-solutions-1206411367 | evidence_only | [cloud-networking-solutions-1206411367.md](cloud-networking-solutions-1206411367.md) | [cloud-networking-solutions-1206411367.yaml](cloud-networking-solutions-1206411367.yaml) |
+| cloud-opensource-java-134450682 | evidence_only | [cloud-opensource-java-134450682.md](cloud-opensource-java-134450682.md) | [cloud-opensource-java-134450682.yaml](cloud-opensource-java-134450682.yaml) |
+| cloud-opensource-python-134450865 | evidence_only | [cloud-opensource-python-134450865.md](cloud-opensource-python-134450865.md) | [cloud-opensource-python-134450865.yaml](cloud-opensource-python-134450865.yaml) |
+| cloud-ops-sandbox-175488071 | evidence_only | [cloud-ops-sandbox-175488071.md](cloud-ops-sandbox-175488071.md) | [cloud-ops-sandbox-175488071.yaml](cloud-ops-sandbox-175488071.yaml) |
+| cloud-profiler-java-139651931 | evidence_only | [cloud-profiler-java-139651931.md](cloud-profiler-java-139651931.md) | [cloud-profiler-java-139651931.yaml](cloud-profiler-java-139651931.yaml) |
+| cloud-profiler-python-174040691 | evidence_only | [cloud-profiler-python-174040691.md](cloud-profiler-python-174040691.md) | [cloud-profiler-python-174040691.yaml](cloud-profiler-python-174040691.yaml) |
+| cloud-provider-gdc-1345454813 | evidence_only | [cloud-provider-gdc-1345454813.md](cloud-provider-gdc-1345454813.md) | [cloud-provider-gdc-1345454813.yaml](cloud-provider-gdc-1345454813.yaml) |
+| cloud-provider-gdch-1345449408 | insufficient_evidence | [cloud-provider-gdch-1345449408.md](cloud-provider-gdch-1345449408.md) | [cloud-provider-gdch-1345449408.yaml](cloud-provider-gdch-1345449408.yaml) |
+| cloud-pubsub-logging-python-32949637 | evidence_only | [cloud-pubsub-logging-python-32949637.md](cloud-pubsub-logging-python-32949637.md) | [cloud-pubsub-logging-python-32949637.yaml](cloud-pubsub-logging-python-32949637.yaml) |
+| cloud-pubsub-mqtt-proxy-41064801 | evidence_only | [cloud-pubsub-mqtt-proxy-41064801.md](cloud-pubsub-mqtt-proxy-41064801.md) | [cloud-pubsub-mqtt-proxy-41064801.yaml](cloud-pubsub-mqtt-proxy-41064801.yaml) |
+| cloud-pubsub-samples-python-21053045 | evidence_only | [cloud-pubsub-samples-python-21053045.md](cloud-pubsub-samples-python-21053045.md) | [cloud-pubsub-samples-python-21053045.yaml](cloud-pubsub-samples-python-21053045.yaml) |
+| cloud-pubsub-sendmail-354472382 | evidence_only | [cloud-pubsub-sendmail-354472382.md](cloud-pubsub-sendmail-354472382.md) | [cloud-pubsub-sendmail-354472382.yaml](cloud-pubsub-sendmail-354472382.yaml) |
+| cloud-release-chat-bot-925334451 | evidence_only | [cloud-release-chat-bot-925334451.md](cloud-release-chat-bot-925334451.md) | [cloud-release-chat-bot-925334451.yaml](cloud-release-chat-bot-925334451.yaml) |
+| cloud-run-anthos-reference-web-app-255677237 | evidence_only | [cloud-run-anthos-reference-web-app-255677237.md](cloud-run-anthos-reference-web-app-255677237.md) | [cloud-run-anthos-reference-web-app-255677237.yaml](cloud-run-anthos-reference-web-app-255677237.yaml) |
+| cloud-run-button-186705695 | evidence_only | [cloud-run-button-186705695.md](cloud-run-button-186705695.md) | [cloud-run-button-186705695.yaml](cloud-run-button-186705695.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-23T09:23:52+00:00
+Updated: 2026-12-23T20:29:16+00:00
 
 ## Status counts
 
-- evidence_only: 306
+- evidence_only: 321
 
 ## Repository dossiers
 
@@ -311,8 +311,23 @@ Updated: 2026-12-23T09:23:52+00:00
 | daas-268822629 | evidence_only | [daas-268822629.md](daas-268822629.md) | [daas-268822629.yaml](daas-268822629.yaml) |
 | daice-databrickssparkdevops-223851515 | evidence_only | [daice-databrickssparkdevops-223851515.md](daice-databrickssparkdevops-223851515.md) | [daice-databrickssparkdevops-223851515.yaml](daice-databrickssparkdevops-223851515.yaml) |
 | daice-dateestatedevops-235112933 | evidence_only | [daice-dateestatedevops-235112933.md](daice-dateestatedevops-235112933.md) | [daice-dateestatedevops-235112933.yaml](daice-dateestatedevops-235112933.yaml) |
+| databricks360-748771678 | evidence_only | [databricks360-748771678.md](databricks360-748771678.md) | [databricks360-748771678.yaml](databricks360-748771678.yaml) |
 | dataengineering-481325510 | evidence_only | [dataengineering-481325510.md](dataengineering-481325510.md) | [dataengineering-481325510.yaml](dataengineering-481325510.yaml) |
 | dataprotectionplatformgopluginsdk-516643893 | evidence_only | [dataprotectionplatformgopluginsdk-516643893.md](dataprotectionplatformgopluginsdk-516643893.md) | [dataprotectionplatformgopluginsdk-516643893.yaml](dataprotectionplatformgopluginsdk-516643893.yaml) |
+| datasciencevm-88892308 | evidence_only | [datasciencevm-88892308.md](datasciencevm-88892308.md) | [datasciencevm-88892308.yaml](datasciencevm-88892308.yaml) |
+| datatypechannels-asb-349558852 | evidence_only | [datatypechannels-asb-349558852.md](datatypechannels-asb-349558852.md) | [datatypechannels-asb-349558852.yaml](datatypechannels-asb-349558852.yaml) |
+| decisiontreeexplorer-117061934 | evidence_only | [decisiontreeexplorer-117061934.md](decisiontreeexplorer-117061934.md) | [decisiontreeexplorer-117061934.yaml](decisiontreeexplorer-117061934.yaml) |
+| deeplearningfortimeseriesforecasting-148117979 | evidence_only | [deeplearningfortimeseriesforecasting-148117979.md](deeplearningfortimeseriesforecasting-148117979.md) | [deeplearningfortimeseriesforecasting-148117979.yaml](deeplearningfortimeseriesforecasting-148117979.yaml) |
+| deeplearningmodeldeployment-127761049 | evidence_only | [deeplearningmodeldeployment-127761049.md](deeplearningmodeldeployment-127761049.md) | [deeplearningmodeldeployment-127761049.yaml](deeplearningmodeldeployment-127761049.yaml) |
+| deploying-apache-guacamole-on-azure-500563837 | evidence_only | [deploying-apache-guacamole-on-azure-500563837.md](deploying-apache-guacamole-on-azure-500563837.md) | [deploying-apache-guacamole-on-azure-500563837.yaml](deploying-apache-guacamole-on-azure-500563837.yaml) |
+| devboxaccelerator-946366716 | evidence_only | [devboxaccelerator-946366716.md](devboxaccelerator-946366716.md) | [devboxaccelerator-946366716.yaml](devboxaccelerator-946366716.yaml) |
+| devops-for-ai-apps-103565537 | evidence_only | [devops-for-ai-apps-103565537.md](devops-for-ai-apps-103565537.md) | [devops-for-ai-apps-103565537.yaml](devops-for-ai-apps-103565537.yaml) |
+| devops-landing-zone-1068271008 | evidence_only | [devops-landing-zone-1068271008.md](devops-landing-zone-1068271008.md) | [devops-landing-zone-1068271008.yaml](devops-landing-zone-1068271008.yaml) |
+| devops-self-hosted-460776109 | evidence_only | [devops-self-hosted-460776109.md](devops-self-hosted-460776109.md) | [devops-self-hosted-460776109.yaml](devops-self-hosted-460776109.yaml) |
+| digitaltwins-helper-library-152121494 | evidence_only | [digitaltwins-helper-library-152121494.md](digitaltwins-helper-library-152121494.md) | [digitaltwins-helper-library-152121494.yaml](digitaltwins-helper-library-152121494.yaml) |
+| diskinfo-212919756 | evidence_only | [diskinfo-212919756.md](diskinfo-212919756.md) | [diskinfo-212919756.yaml](diskinfo-212919756.yaml) |
+| distributeddeeplearning-143636599 | evidence_only | [distributeddeeplearning-143636599.md](distributeddeeplearning-143636599.md) | [distributeddeeplearning-143636599.yaml](distributeddeeplearning-143636599.yaml) |
+| dotnetty-35290377 | evidence_only | [dotnetty-35290377.md](dotnetty-35290377.md) | [dotnetty-35290377.yaml](dotnetty-35290377.yaml) |
 | dw-with-synapse-data-factory-power-bi-349459141 | evidence_only | [dw-with-synapse-data-factory-power-bi-349459141.md](dw-with-synapse-data-factory-power-bi-349459141.md) | [dw-with-synapse-data-factory-power-bi-349459141.yaml](dw-with-synapse-data-factory-power-bi-349459141.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:09:38+00:00'
+evidence_fingerprint: 7ed317a3af6a491c530e2d4adbc7ffb76e8287ad80b940b05179beaeadf05933
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cper-decoder
+  repository_id: 788536362
+  url: https://github.com/NVIDIA/cper-decoder
+  description: Converts CPERs to JSON
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-17T04:19:31Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/cper-decoder/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: c533387e9a7b9821ebac2f770652f6a7ea1c32a0
+  manifest_paths: []
+  source_files_inspected:
+  - main.cpp
+  - cper.h
+  repository_tree:
+    status: captured
+    sha: fcc6c8e601d32a2c3ad36ef0787be5f399610613
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The link below provides the latest changes and updates to this project.
+  why_used: Converts CPERs to JSON
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.cpp, cper.h'
+  setup_and_usage:
+  - 'Getting Started: The link below provides the latest changes and updates to this project.'
+  - 'Getting Started: https://confluence.nvidia.com/display/SPS/Grace+ARM+CPU+Common+Platform+Error+Record+Decoder'
+  - 'Getting Started: The functions used and its description provided in the main.cpp file'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cper-decoder/blob/develop/README.md
+  path: README.md
+  blob_sha: c533387e9a7b9821ebac2f770652f6a7ea1c32a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 52793
+    Meson: 280
+- type: Git tree
+  status: captured
+  sha: fcc6c8e601d32a2c3ad36ef0787be5f399610613
+  truncated: false
+- type: source_file
+  path: main.cpp
+  blob_sha: 2f860f84c0765c4318128e692521d3ec7d8d2e02
+  retrieved: true
+- type: source_file
+  path: cper.h
+  blob_sha: f3deb47e389a2ae32270bdf79b946858130f0609
+  retrieved: true

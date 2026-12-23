@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:10:03+00:00'
+evidence_fingerprint: 15f6d766b4c2a8c26654789404b37d06e84b989d3f0a48ba4e6c7f4f701784e6
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/xLua
+  repository_id: 75811015
+  url: https://github.com/Tencent/xLua
+  description: xLua is a lua programming solution for  C# ( Unity, .Net, Mono) , it supports android, ios, windows,
+    linux, osx, etc.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-21T07:14:15Z'
+  stars: 10250
+  readme_url: https://github.com/Tencent/xLua/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9d1a00e233b1586bfd5e3da6f7e2dd26aa4917ec
+  manifest_paths:
+  - build/CMakeLists.txt
+  - build/lua-5.1.5/Makefile
+  - build/lua-5.3.3/CMakeLists.txt
+  - build/lua-5.3.3/Makefile
+  - build/lua-5.3.4/Makefile
+  - build/lua-5.3.5/Makefile
+  source_files_inspected:
+  - Assets/XLua/Src/CodeEmit.cs
+  - Assets/XLua/Src/CopyByValue.cs
+  - Assets/XLua/Src/DelegateBridge.cs
+  - Assets/XLua/Src/Editor/Generator.cs
+  repository_tree:
+    status: captured
+    sha: 1ea73b4e2ea8c75ddd508d72766d97311df2f898
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: (English Documents Available)
+  why_used: xLua is a lua programming solution for  C# ( Unity, .Net, Mono) , it supports android, ios, windows,
+    linux, osx, etc.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - HTML
+    - Lua
+    - C#
+    - CMake
+    - Makefile
+    - Batchfile
+    - Roff
+    - CSS
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Assets/XLua/Src/CodeEmit.cs,
+    Assets/XLua/Src/CopyByValue.cs, Assets/XLua/Src/DelegateBridge.cs, Assets/XLua/Src/Editor/Generator.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/xLua/blob/master/README.md
+  path: README.md
+  blob_sha: 9d1a00e233b1586bfd5e3da6f7e2dd26aa4917ec
+  retrieved: true
+- type: manifest
+  path: build/CMakeLists.txt
+  blob_sha: 04890ee3681956e2191e73da62c9df2530e5f01d
+  retrieved: true
+- type: manifest
+  path: build/lua-5.1.5/Makefile
+  blob_sha: 209a1324418c25c7b0abc766fe6bd338df5b203f
+  retrieved: true
+- type: manifest
+  path: build/lua-5.3.3/CMakeLists.txt
+  blob_sha: 385363a860849b767b28df6f0db4cd7c8f1792e8
+  retrieved: true
+- type: manifest
+  path: build/lua-5.3.3/Makefile
+  blob_sha: c795dd7930ad3359c8f2813063de779b134d1fcf
+  retrieved: true
+- type: manifest
+  path: build/lua-5.3.4/Makefile
+  blob_sha: 119110d2f01054adddec43ea75dba1a744e7e5f8
+  retrieved: true
+- type: manifest
+  path: build/lua-5.3.5/Makefile
+  blob_sha: 119110d2f01054adddec43ea75dba1a744e7e5f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 9223318
+    HTML: 2269226
+    Lua: 1201727
+    C#: 915487
+    CMake: 196094
+    Makefile: 111221
+    Batchfile: 62524
+    Roff: 33763
+    CSS: 28881
+    C++: 14876
+    Shell: 14202
+- type: Git tree
+  status: captured
+  sha: 1ea73b4e2ea8c75ddd508d72766d97311df2f898
+  truncated: false
+- type: source_file
+  path: Assets/XLua/Src/CodeEmit.cs
+  blob_sha: 87051865fc66a30e58d176f7aa06298fea7c06b9
+  retrieved: true
+- type: source_file
+  path: Assets/XLua/Src/CopyByValue.cs
+  blob_sha: 037fa0134cc7dec11ce0ef18cf847dbfeb90c46a
+  retrieved: true
+- type: source_file
+  path: Assets/XLua/Src/DelegateBridge.cs
+  blob_sha: c0e8eb0b1e81f8a9086e3a9f87f31b2d0d137340
+  retrieved: true
+- type: source_file
+  path: Assets/XLua/Src/Editor/Generator.cs
+  blob_sha: b20fa1d15696a6fef806412a91dabf71cd7e5caa
+  retrieved: true

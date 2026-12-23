@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:27:16+00:00'
+evidence_fingerprint: 9fc3f2b0819912d5bb74d4c446db85206cba628ff18bf0f9a42c845320bb72ba
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuDecomp
+  repository_id: 505909511
+  url: https://github.com/NVIDIA/cuDecomp
+  description: An Adaptive Pencil Decomposition Library for NVIDIA GPUs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T22:52:29Z'
+  stars: 90
+  readme_url: https://github.com/NVIDIA/cuDecomp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bfb56a107140dcecc060a23fb809940dd4c49c77
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - benchmark/CMakeLists.txt
+  - docs/Makefile
+  - docs/requirements.txt
+  - python/CMakeLists.txt
+  source_files_inspected:
+  - src/autotune.cc
+  - src/cuda_wrap.cc
+  - src/cudecomp_kernels_cpu.cc
+  - src/graph.cc
+  repository_tree:
+    status: captured
+    sha: 1f96f0f66163bd75ae9d67f7d28e027178def853
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An Adaptive Pencil Decomposition Library for NVIDIA GPUs
+  why_used: An Adaptive Pencil Decomposition Library for NVIDIA GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Fortran
+    - Python
+    - CMake
+    - C
+    - Cuda
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - breathe
+    - mpi4py
+    - numpy
+    - six
+    - sphinx
+    - sphinx-fortran
+    - sphinx-tabs
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/autotune.cc, src/cuda_wrap.cc,
+    src/cudecomp_kernels_cpu.cc, src/graph.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuDecomp/blob/main/README.md
+  path: README.md
+  blob_sha: bfb56a107140dcecc060a23fb809940dd4c49c77
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: df3bf9095069d0c8697c1106ca371b575fa43477
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c8e9d7689fbb26f558498e0f7b61233a3516212e
+  retrieved: true
+- type: manifest
+  path: benchmark/CMakeLists.txt
+  blob_sha: 3b297971fd4f64526a584d7ffa351210a30f3632
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: efbc2fbd285dc85fdaaf6bc0217ee1d3199dc8fd
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 517273f2b24b305ac32cd5d7e4ea4bbb27dc5b1c
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: 160127311c5ada6d0defa81f52b24da21a12a6a7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 709184
+    Fortran: 82986
+    Python: 76825
+    CMake: 54076
+    C: 48740
+    Cuda: 45391
+    Shell: 7985
+- type: Git tree
+  status: captured
+  sha: 1f96f0f66163bd75ae9d67f7d28e027178def853
+  truncated: false
+- type: source_file
+  path: src/autotune.cc
+  blob_sha: ace3b82070361f547de9072ce9269ae8e2bd949e
+  retrieved: true
+- type: source_file
+  path: src/cuda_wrap.cc
+  blob_sha: 25da7b225b4e01776f5f4f3b048a6c4a2e827582
+  retrieved: true
+- type: source_file
+  path: src/cudecomp_kernels_cpu.cc
+  blob_sha: 378bb6351ef078d6a3ca6fac0511fad30edee97f
+  retrieved: true
+- type: source_file
+  path: src/graph.cc
+  blob_sha: 4eec19d214c606e12373045d4a89dad331cdd05e
+  retrieved: true

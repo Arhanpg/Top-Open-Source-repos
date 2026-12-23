@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:02:57+00:00'
+evidence_fingerprint: 99abc1bc73344e8dd230b453217481f196f5a4ba1c59d73be0f9ab975047e33b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/pylang
+  repository_id: 1318597515
+  url: https://github.com/amazon-science/pylang
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T01:31:52Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/pylang/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 992d7b8918ea81d81d5e2304dd2e56ad8c4f46db
+  manifest_paths: []
+  source_files_inspected:
+  - evaluate.py
+  - interpreter.py
+  repository_tree:
+    status: captured
+    sha: fc78f6fa910b32c2954746756c1594cb1e4a417b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Evaluation code and benchmark for the paper **Syntax Without Semantics: Teaching LLMs to Code in an
+    Unseen Language** (COLM 2026).'
+  why_used: 'Evaluation code and benchmark for the paper **Syntax Without Semantics: Teaching LLMs to Code in an
+    Unseen Language** (COLM 2026).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluate.py, interpreter.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project we ask that you notify AWS/Amazon Security
+    via our vulnerability reporting page. Please do **not** create a public github issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/pylang/blob/main/README.md
+  path: README.md
+  blob_sha: 992d7b8918ea81d81d5e2304dd2e56ad8c4f46db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46415
+- type: Git tree
+  status: captured
+  sha: fc78f6fa910b32c2954746756c1594cb1e4a417b
+  truncated: false
+- type: source_file
+  path: evaluate.py
+  blob_sha: 9e819e8fe21c28e2adf1f55f947a5bb57d755665
+  retrieved: true
+- type: source_file
+  path: interpreter.py
+  blob_sha: 95df5f3f53299ee024f17885d6c63b95011f299e
+  retrieved: true

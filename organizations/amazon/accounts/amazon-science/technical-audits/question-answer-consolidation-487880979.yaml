@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:12:19+00:00'
+evidence_fingerprint: 89ef4a5ce4fcf028cb3a61089ddd0094dc7e79c017eb46c16ad1b040a9f1397e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/question-answer-consolidation
+  repository_id: 487880979
+  url: https://github.com/amazon-science/question-answer-consolidation
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-12T02:29:34Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/question-answer-consolidation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 154f26e787a1a7dd0fa1d8dece7f4c644ee3fda7
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - evaluation.py
+  - loader.py
+  - model.py
+  repository_tree:
+    status: captured
+    sha: ac79fc4df17beb1cea495c0a11703a5aa07535e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for NAACL 2022 paper Answer Consolidation: Formulation and Benchmarking.'
+  why_used: 'Code for NAACL 2022 paper Answer Consolidation: Formulation and Benchmarking.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, evaluation.py,
+    loader.py, model.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/question-answer-consolidation/blob/main/README.md
+  path: README.md
+  blob_sha: 154f26e787a1a7dd0fa1d8dece7f4c644ee3fda7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11335
+- type: Git tree
+  status: captured
+  sha: ac79fc4df17beb1cea495c0a11703a5aa07535e5
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: b743d2e3128a5af298117bb92cea51b04f1b1d12
+  retrieved: true
+- type: source_file
+  path: evaluation.py
+  blob_sha: 9935ac5ee97de4f7ea74cb46e63f85becd207a22
+  retrieved: true
+- type: source_file
+  path: loader.py
+  blob_sha: 368cc7c8dfb0a66172172ef47366cca23e16006f
+  retrieved: true
+- type: source_file
+  path: model.py
+  blob_sha: eca14f8a3ac99c36762e0ab92dd7db093501bd19
+  retrieved: true

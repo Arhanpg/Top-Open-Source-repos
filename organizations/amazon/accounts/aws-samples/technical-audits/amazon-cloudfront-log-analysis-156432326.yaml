@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:10:44+00:00'
+evidence_fingerprint: e0382ea30e2b73d2d23f240abe4e4993180a33e861ab07f5626ae0bf0cdc5c42
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-log-analysis
+  repository_id: 156432326
+  url: https://github.com/aws-samples/amazon-cloudfront-log-analysis
+  description: Analyze & Visualize Amazon CloudFront and Lambda@Edge Logs to Improve Customer Experience on your
+    website.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-11-29T00:07:00Z'
+  stars: 53
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-log-analysis/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 009f39554789b876ff3c2f83bf64b38a82cbe7f8
+  manifest_paths: []
+  source_files_inspected:
+  - lab1-serveless-cloudfront-log-analysis/originRequest-Lambda/index.js
+  - lab1-serveless-cloudfront-log-analysis/viewerRequest-Lambda/index.js
+  - lab1-serveless-cloudfront-log-analysis/lelogconverter.py
+  - lab1-serveless-cloudfront-log-analysis/log-combiner-glue-script.py
+  repository_tree:
+    status: captured
+    sha: e4d54978ae7a268a813abe4b906ffc414004e401
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Nowadays, web servers are often fronted by a global content delivery network, such as Amazon CloudFront,
+    to accelerate delivery of websites, APIs, media content, and other web assets. In this hands-on-workshop, learn
+    to improve website availability, optimize content based on devices, browser and user demographics, identify
+    and analyze CDN usage patterns, and perform end-to-end debugging by correlating logs from various points in
+    a request-response pipeline. Build an end-to-end serverless solution to analyze Amazon CloudFront logs using
+    AWS Glue and Amazon Athena, generate visualization to derive deeper insights using Amazon QuickSight, and correlate
+    with other logs such Lambda@Edge logs, ALB logs to provide finer debugging experiences. You will also learn
+    how to use the popular ELK(Elasticsearch,Logstash,Kibana) solution for geospatial visualization of CloudFront
+    logs. Discuss how you ca
+  why_used: Analyze & Visualize Amazon CloudFront and Lambda@Edge Logs to Improve Customer Experience on your website.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lab1-serveless-cloudfront-log-analysis/originRequest-Lambda/index.js,
+    lab1-serveless-cloudfront-log-analysis/viewerRequest-Lambda/index.js, lab1-serveless-cloudfront-log-analysis/lelogconverter.py,
+    lab1-serveless-cloudfront-log-analysis/log-combiner-glue-script.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-log-analysis/blob/master/README.md
+  path: README.md
+  blob_sha: 009f39554789b876ff3c2f83bf64b38a82cbe7f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13414
+    JavaScript: 7400
+- type: Git tree
+  status: captured
+  sha: e4d54978ae7a268a813abe4b906ffc414004e401
+  truncated: false
+- type: source_file
+  path: lab1-serveless-cloudfront-log-analysis/originRequest-Lambda/index.js
+  blob_sha: a908ad50481ed092922922a8c15275793b5f6d80
+  retrieved: true
+- type: source_file
+  path: lab1-serveless-cloudfront-log-analysis/viewerRequest-Lambda/index.js
+  blob_sha: a16b5d3595dd7af6403abbbe95b86b2dd76130f4
+  retrieved: true
+- type: source_file
+  path: lab1-serveless-cloudfront-log-analysis/lelogconverter.py
+  blob_sha: 09a14e0c1afb07408b0bb45781cdc436f0d829c2
+  retrieved: true
+- type: source_file
+  path: lab1-serveless-cloudfront-log-analysis/log-combiner-glue-script.py
+  blob_sha: 8e062469c6f8ba483ab69cc3835ee6c156d980c2
+  retrieved: true

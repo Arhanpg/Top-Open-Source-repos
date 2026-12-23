@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:24:27+00:00'
+evidence_fingerprint: c33e707c2b4eceb6d64a95f0b2810aa22571b4e81f35539bf096a57442d485b7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/refinesumm
+  repository_id: 861842106
+  url: https://github.com/amazon-science/refinesumm
+  description: 'REFINESUMM: Self-Refining MLLM for Generating a Multimodal Summarization Dataset. ACL 2024'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-01T18:33:39Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/refinesumm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 013aa8fad3b4ee12758a99713c63c5bc3b7dedcd
+  manifest_paths: []
+  source_files_inspected:
+  - update_data_from_wikiweb2m.py
+  repository_tree:
+    status: captured
+    sha: c1bb47b3325417012779ddb7617a4c72d7c20c1f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **REFINESUMMM** dataset is a comprehensive benchmark designed for training and evaluating Vision-Language
+    models aimed at **image-text multimodal summarization**. This dataset includes triplets of text, related image
+    and summaries based on sections of Wikipedia articles and their accompanying images. These summaries are created
+    automatically by a multimodal LLM, specifically **LLaVA-v1.6-Mistral-7B**, which has been *self-refined* for
+    this task. Given an article and a related image, the goal of the task is to get a concise summary that coherently
+    integrates and faithfully reflects the information from both the article and the image.
+  why_used: 'REFINESUMM: Self-Refining MLLM for Generating a Multimodal Summarization Dataset. ACL 2024'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: update_data_from_wikiweb2m.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/refinesumm/blob/main/README.md
+  path: README.md
+  blob_sha: 013aa8fad3b4ee12758a99713c63c5bc3b7dedcd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4348
+- type: Git tree
+  status: captured
+  sha: c1bb47b3325417012779ddb7617a4c72d7c20c1f
+  truncated: false
+- type: source_file
+  path: update_data_from_wikiweb2m.py
+  blob_sha: 6bd830dd5ff2de6643aa56c7f8a9f8bdf5cca928
+  retrieved: true

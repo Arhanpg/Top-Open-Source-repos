@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:24:52+00:00'
+evidence_fingerprint: 55a4807ae01cfb81588672d2251c018d5ec0fd10c4137e0599c10585d6f7cd3c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-deployment-framework
+  repository_id: 171725612
+  url: https://github.com/awslabs/aws-deployment-framework
+  description: The AWS Deployment Framework (ADF) is an extensive and flexible framework to manage and deploy resources
+    across multiple AWS accounts and regions based on AWS Organizations.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T08:23:37Z'
+  stars: 703
+  readme_url: https://github.com/awslabs/aws-deployment-framework/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f274ffa09fb124cb7434ea3c817b3aa68a887e4f
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - samples/sample-cdk-app/package.json
+  - samples/sample-ec2-java-app-codedeploy/pom.xml
+  - samples/sample-fargate-node-app/Dockerfile
+  - samples/sample-fargate-node-app/package.json
+  source_files_inspected:
+  - samples/sample-ec2-java-app-codedeploy/src/main/java/hello/Application.java
+  - samples/sample-python-cdk-app/src/lambda/sample_fn/app.py
+  - src/lambda_codebase/account/main.py
+  - src/lambda_codebase/cross_region_bucket/main.py
+  repository_tree:
+    status: captured
+    sha: 22560e27e6b9931ac32f720ead0442bd10887df8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Deployment Framework *(ADF)* is an extensive and flexible framework to manage and deploy resources
+    across multiple AWS accounts and regions within an AWS Organization.
+  why_used: The AWS Deployment Framework (ADF) is an extensive and flexible framework to manage and deploy resources
+    across multiple AWS accounts and regions based on AWS Organizations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    - Jinja
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - ${project.artifactId}
+    - '@types/node'
+    - astroid
+    - aws-cdk-lib
+    - aws-sam-cli
+    - boto3
+    - botocore
+    - constructs
+    - ejs
+    - express
+    - gs-spring-boot
+    - maven-dependency-plugin
+    - pyyaml
+    - schema
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/sample-ec2-java-app-codedeploy/src/main/java/hello/Application.java,
+    samples/sample-python-cdk-app/src/lambda/sample_fn/app.py, src/lambda_codebase/account/main.py, src/lambda_codebase/cross_region_bucket/main.py'
+  setup_and_usage:
+  - 'Quick Start: - Refer to the Installation Guide for'
+  - 'Quick Start: - Refer to the Admin Guide on guidance how-to manage and'
+  - 'Quick Start: - Refer to the User Guide for using ADF to generate'
+  - 'Quick Start: and manage pipelines.'
+  - 'Quick Start: - Refer to the Technical Guide if you want to learn'
+  - 'Quick Start: more about the inner workings of ADF. For example in case you want to'
+  - 'Quick Start: contribute or build on top of ADF.'
+  - 'Quick Start: - Refer to the Samples Guide for a detailed walk'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-deployment-framework/blob/master/README.md
+  path: README.md
+  blob_sha: f274ffa09fb124cb7434ea3c817b3aa68a887e4f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7c14f48f9533246bb9e42dd55c1533abf2eff961
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 982e376eaef4837d2f7d362e59f8debcba103e5c
+  retrieved: true
+- type: manifest
+  path: samples/sample-cdk-app/package.json
+  blob_sha: 25ca3a6734720f3c275c7b9b998180f7187c6aae
+  retrieved: true
+- type: manifest
+  path: samples/sample-ec2-java-app-codedeploy/pom.xml
+  blob_sha: 00aff2d74729f0e16ea8b7ff117b438ef5b6cc71
+  retrieved: true
+- type: manifest
+  path: samples/sample-fargate-node-app/Dockerfile
+  blob_sha: 59cddd091289424402f253b642cb8c066aabb315
+  retrieved: true
+- type: manifest
+  path: samples/sample-fargate-node-app/package.json
+  blob_sha: 4f07cc6b68aef5601efe870981c32c0b26b8f1cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 965903
+    Makefile: 21658
+    Shell: 14107
+    Jinja: 2056
+    Dockerfile: 2002
+    JavaScript: 174
+- type: Git tree
+  status: captured
+  sha: 22560e27e6b9931ac32f720ead0442bd10887df8
+  truncated: false
+- type: source_file
+  path: samples/sample-ec2-java-app-codedeploy/src/main/java/hello/Application.java
+  blob_sha: 2b00894e0735c7feb3c05a88a5ffb58efb54e276
+  retrieved: true
+- type: source_file
+  path: samples/sample-python-cdk-app/src/lambda/sample_fn/app.py
+  blob_sha: ecc9b05a3465346faef3fec5db7f6663aa6fc3cc
+  retrieved: true
+- type: source_file
+  path: src/lambda_codebase/account/main.py
+  blob_sha: ddefb15c804fc420003849767c32549ad7fd1258
+  retrieved: true
+- type: source_file
+  path: src/lambda_codebase/cross_region_bucket/main.py
+  blob_sha: 72d4785ebe3cae10742d33a6a8e6f6e9c6117db1
+  retrieved: true

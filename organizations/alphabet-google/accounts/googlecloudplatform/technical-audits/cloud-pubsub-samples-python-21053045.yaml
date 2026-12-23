@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:20:52+00:00'
+evidence_fingerprint: c40bc821e656936ee744c1dee0131738302a9ea47ca3f2bcdb34e34d33e42409
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-pubsub-samples-python
+  repository_id: 21053045
+  url: https://github.com/GoogleCloudPlatform/cloud-pubsub-samples-python
+  description: Cloud Pub/Sub sample applications with Python
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-07-13T20:57:15Z'
+  stars: 72
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-pubsub-samples-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: baae4117387ca9286e5f46ee35e5690892755b0f
+  manifest_paths:
+  - appengine-push/requirements.txt
+  - cmdline-pull/requirements.txt
+  - grpc/requirements.txt
+  source_files_inspected:
+  - appengine-push/main.py
+  - appengine-push/appengine_config.py
+  - appengine-push/constants.py
+  - appengine-push/js/pubsub.js
+  repository_tree:
+    status: captured
+    sha: 68ec90165800aee6f4a59a934ad50fcec1c56901
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains several samples for Cloud Pub/Sub service with Python.
+  why_used: Cloud Pub/Sub sample applications with Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-python-client
+    - grpc-google-pubsub-v1
+    - pycrypto
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: appengine-push/main.py,
+    appengine-push/appengine_config.py, appengine-push/constants.py, appengine-push/js/pubsub.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-pubsub-samples-python/blob/master/README.md
+  path: README.md
+  blob_sha: baae4117387ca9286e5f46ee35e5690892755b0f
+  retrieved: true
+- type: manifest
+  path: appengine-push/requirements.txt
+  blob_sha: d8055e00cd9a7ef7302e2b9277f81488302550c5
+  retrieved: true
+- type: manifest
+  path: cmdline-pull/requirements.txt
+  blob_sha: 54e8bd331bdc4af93e27223e8e462840f8166a06
+  retrieved: true
+- type: manifest
+  path: grpc/requirements.txt
+  blob_sha: 7aed59fd833759802387b33231a8affee9f5a827
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 45809
+    JavaScript: 2305
+    HTML: 1479
+- type: Git tree
+  status: captured
+  sha: 68ec90165800aee6f4a59a934ad50fcec1c56901
+  truncated: false
+- type: source_file
+  path: appengine-push/main.py
+  blob_sha: d1c1056988083b84788acf6e79b64c02c77d768c
+  retrieved: true
+- type: source_file
+  path: appengine-push/appengine_config.py
+  blob_sha: d3339ffe41998104c94e844ad14078ad9b4d71f7
+  retrieved: true
+- type: source_file
+  path: appengine-push/constants.py
+  blob_sha: a4c218ba196b62475a5be5059e3b438c1b5603a0
+  retrieved: true
+- type: source_file
+  path: appengine-push/js/pubsub.js
+  blob_sha: 273440301c4a58f2223b5f518abdfea10aff66b2
+  retrieved: true

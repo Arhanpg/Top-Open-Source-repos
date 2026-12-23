@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:08:03+00:00'
+evidence_fingerprint: 16f1a7cca9fd84a37adf4ee1c8808a4abc4f0a1abd924f2cdf0eb0896a26a99a
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2026-XP260
+  repository_id: 1353210228
+  url: https://github.com/SAP-samples/teched2026-XP260
+  description: 'Deploy, review, break, fix: Govern cloud transports with agility and AI'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T10:11:50Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/teched2026-XP260/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a5187edd2e93c36ed6b20d3b211f197815ce3a26
+  manifest_paths:
+  - bookshop-app/package.json
+  source_files_inspected:
+  - bookshop-app/index.js
+  - bookshop-app/server.js
+  - bookshop-app/app/admin-books/webapp/Component.js
+  - bookshop-app/db/init.js
+  repository_tree:
+    status: captured
+    sha: a47fa765ddb88c4db7da1492e029bceb8e9aeb0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the material for the SAP TechEd 2026 session XP260 - Deploy, review, break,
+    fix: Govern cloud transports with agility and AI.'
+  why_used: 'Deploy, review, break, fix: Govern cloud transports with agility and AI'
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js-community/odata-v2-adapter'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/ux-specification'
+    - '@sap/xssec'
+    - axios
+    - cf-nodejs-logging-support
+    - chai
+    - chai-as-promised
+    - chai-subset
+    - express
+    - passport
+    - semver
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bookshop-app/index.js,
+    bookshop-app/server.js, bookshop-app/app/admin-books/webapp/Component.js, bookshop-app/db/init.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2026-XP260/blob/main/README.md
+  path: README.md
+  blob_sha: a5187edd2e93c36ed6b20d3b211f197815ce3a26
+  retrieved: true
+- type: manifest
+  path: bookshop-app/package.json
+  blob_sha: 0ec05856dc2cd9efaaff9be91e2be659e9bde4b4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 9911
+    JavaScript: 6084
+    HTML: 4516
+- type: Git tree
+  status: captured
+  sha: a47fa765ddb88c4db7da1492e029bceb8e9aeb0b
+  truncated: false
+- type: source_file
+  path: bookshop-app/index.js
+  blob_sha: a637df4d78da86d027d0a00eaa3ffb97e34518d0
+  retrieved: true
+- type: source_file
+  path: bookshop-app/server.js
+  blob_sha: 199ab934b50f3d01a40363c67cee8978aef4135d
+  retrieved: true
+- type: source_file
+  path: bookshop-app/app/admin-books/webapp/Component.js
+  blob_sha: d4bc7328d9551d28fc173a2c2af8058ba1f44edc
+  retrieved: true
+- type: source_file
+  path: bookshop-app/db/init.js
+  blob_sha: 0db736cac39f80585a6733abd25109ed688b4672
+  retrieved: true

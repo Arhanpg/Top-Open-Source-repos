@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:20:43+00:00'
+evidence_fingerprint: ad88bdc1cac069c86dcd089257e57fbed8a3bdd1dc5021e61ea085ffa095129f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bgpr
+  repository_id: 1274451080
+  url: https://github.com/google/bgpr
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-19T14:55:14Z'
+  stars: 1
+  readme_url: https://github.com/google/bgpr/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1771d8459216a7a1a20066c678bb9eb1c8c697d3
+  manifest_paths: []
+  source_files_inspected:
+  - apalache-files.sh
+  - BgpGrProcess.py
+  repository_tree:
+    status: captured
+    sha: 757cd2a230b834f8fe0f1f5654ea5b58aedfb7c3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  why_used: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  core_features: []
+  technology_stack:
+    languages:
+    - TLA
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apalache-files.sh,
+    BgpGrProcess.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bgpr/blob/main/README.md
+  path: README.md
+  blob_sha: 1771d8459216a7a1a20066c678bb9eb1c8c697d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TLA: 70730
+    Python: 4632
+    Shell: 870
+- type: Git tree
+  status: captured
+  sha: 757cd2a230b834f8fe0f1f5654ea5b58aedfb7c3
+  truncated: false
+- type: source_file
+  path: apalache-files.sh
+  blob_sha: b96567202a2c0a04f52987b84475d0e621fbcb74
+  retrieved: true
+- type: source_file
+  path: BgpGrProcess.py
+  blob_sha: 053a433e14c794f06bfc2a337015c17198994823
+  retrieved: true

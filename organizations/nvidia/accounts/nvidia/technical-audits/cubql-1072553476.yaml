@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:22:04+00:00'
+evidence_fingerprint: 8091d8328bfbc551bac7a4b01e7020d138d015becae82024ea8d49f6d87deaa1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuBQL
+  repository_id: 1072553476
+  url: https://github.com/NVIDIA/cuBQL
+  description: A CUDA BVH Build And Query Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T16:19:59Z'
+  stars: 97
+  readme_url: https://github.com/NVIDIA/cuBQL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1ff09ff210b95b146c01b1b2b962b9046164602f
+  manifest_paths:
+  - CMakeLists.txt
+  - cuBQL/CMakeLists.txt
+  - samples/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - samples/common/CMakeLists.txt
+  - samples/s01_closestPoint_points_cpu/CMakeLists.txt
+  source_files_inspected:
+  - .github/action-scripts/install_cuda_ubuntu.sh
+  - cuBQL/builder/cpu.h
+  - cuBQL/builder/cpu/instantiate_builders.cpp
+  - cuBQL/builder/cpu/spatialMedian.h
+  repository_tree:
+    status: captured
+    sha: 175e232d0b1628133254c726f8d215b426999613
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Build Status:'
+  why_used: A CUDA BVH Build And Query Library
+  core_features:
+  - name: 'Abstract BVH Type layer: defines the basic (GPU friendly) type(s)'
+    description: 'Abstract BVH Type layer: defines the basic (GPU friendly) type(s)'
+    evidence:
+    - README.md#cuBQL Functionality - Overview
+  - name: 'BVH builders layer: provides a set of primarily GPU-side (but also'
+    description: 'BVH builders layer: provides a set of primarily GPU-side (but also'
+    evidence:
+    - README.md#cuBQL Functionality - Overview
+  - name: 'BVH Traversal Templates layer: though different types of geometric'
+    description: 'BVH Traversal Templates layer: though different types of geometric'
+    evidence:
+    - README.md#cuBQL Functionality - Overview
+  - name: Various (specific) Geometric Queries, realized with the underlying
+    description: Various (specific) Geometric Queries, realized with the underlying
+    evidence:
+    - README.md#cuBQL Functionality - Overview
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/action-scripts/install_cuda_ubuntu.sh,
+    cuBQL/builder/cpu.h, cuBQL/builder/cpu/instantiate_builders.cpp, cuBQL/builder/cpu/spatialMedian.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuBQL/blob/main/README.md
+  path: README.md
+  blob_sha: 1ff09ff210b95b146c01b1b2b962b9046164602f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 00a630bd5e41eac14cd37a4a15a0818756fa9ed7
+  retrieved: true
+- type: manifest
+  path: cuBQL/CMakeLists.txt
+  blob_sha: 5c48af9b2cc35e0b0b9a7449d6ad888b0ac85e10
+  retrieved: true
+- type: manifest
+  path: samples/CMakeLists.txt
+  blob_sha: d161a161cc40c5cb66f66c4fd97b7ab90f6d34f3
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: cbee3b5835bad8b28e168572e6e91a2342a5e261
+  retrieved: true
+- type: manifest
+  path: samples/common/CMakeLists.txt
+  blob_sha: 3d9885e083f210bcc1442191ba9dd56fe8b8532c
+  retrieved: true
+- type: manifest
+  path: samples/s01_closestPoint_points_cpu/CMakeLists.txt
+  blob_sha: 691f7a415da4b324718c6a100dd1cb103857d887
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 590254
+    Cuda: 81240
+    CMake: 17125
+    Python: 8298
+- type: Git tree
+  status: captured
+  sha: 175e232d0b1628133254c726f8d215b426999613
+  truncated: false
+- type: source_file
+  path: .github/action-scripts/install_cuda_ubuntu.sh
+  blob_sha: 7dcb39631a08bf931e45813d4ab1a876790f54b2
+  retrieved: true
+- type: source_file
+  path: cuBQL/builder/cpu.h
+  blob_sha: bdf447db6a4928dd5d60568df4f1cd5103ccf380
+  retrieved: true
+- type: source_file
+  path: cuBQL/builder/cpu/instantiate_builders.cpp
+  blob_sha: 405c88b5ae092ecb075cbd5d99909060993dc49b
+  retrieved: true
+- type: source_file
+  path: cuBQL/builder/cpu/spatialMedian.h
+  blob_sha: 122cd58a09bc18c54fe3d77fad6059cf617e048d
+  retrieved: true

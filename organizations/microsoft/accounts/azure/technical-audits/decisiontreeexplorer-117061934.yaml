@@ -1,0 +1,66 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:09:05+00:00'
+evidence_fingerprint: 2824c1e7c6be1acb3f72e1a07442af57b7dc57389b726ecf8eb27b63df2af77e
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DecisionTreeExplorer
+  repository_id: 117061934
+  url: https://github.com/Azure/DecisionTreeExplorer
+  description: Simple Shiny App for visualizing simplicity/performance tradeoffs in decision trees
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-28T19:35:39Z'
+  stars: 10
+  readme_url: https://github.com/Azure/DecisionTreeExplorer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3f2b79e9ab4c010285dac80be7ce87796f155246
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: bb57c8c8d5a36ccb6c4b6ec9f00035456ad1401a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This single-page Shiny app is intended to help people learn (and teach) about fundamentals of data science,
+    and (hopefully) to make it easier for subject matter experts to participate in the initial rounds of the modeling
+    process. The basic idea is to interactively visualize the effects of simplification (pruning) on the performance
+    of decision trees, so that you can try to discover simple rules that describe or predict the realtionships between
+    inputs and outcomes in the data. For more details see the Powerpoint presentation.
+  why_used: Simple Shiny App for visualizing simplicity/performance tradeoffs in decision trees
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DecisionTreeExplorer/blob/master/README.md
+  path: README.md
+  blob_sha: 3f2b79e9ab4c010285dac80be7ce87796f155246
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 5322
+- type: Git tree
+  status: captured
+  sha: bb57c8c8d5a36ccb6c4b6ec9f00035456ad1401a
+  truncated: false

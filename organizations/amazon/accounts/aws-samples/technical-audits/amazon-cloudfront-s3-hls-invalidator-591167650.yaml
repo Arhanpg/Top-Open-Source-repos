@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:21:16+00:00'
+evidence_fingerprint: a91ec69f4f4c42ef953467e2a6caf6ab3cc9fae9a733b90d652cabad2c22ce31
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-s3-hls-invalidator
+  repository_id: 591167650
+  url: https://github.com/aws-samples/amazon-cloudfront-s3-hls-invalidator
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-22T05:22:28Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-s3-hls-invalidator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4692a38c290572a3f1f7ab234f0a5e58d8bee2f5
+  manifest_paths:
+  - detect_stale_m3u8/requirements.txt
+  - m3u8Parse/requirements.txt
+  - tests/requirements.txt
+  source_files_inspected:
+  - detect_stale_m3u8/app.py
+  - m3u8Parse/python/iso8601/__init__.py
+  - m3u8Parse/python/iso8601/iso8601.py
+  repository_tree:
+    status: captured
+    sha: de3cad40554795518c0a7586a1b280ba5c5e239f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: When an encoder fails to upload an update to the media playlist, its often times preferable to have this
+    object return a 404 when it is considered stale. A stale playlist contains only segments that are behind the
+    live edge and thus may require a playback switch to a different quality tier or media path altogether. By returning
+    a 404, the client playback device is able to make a switching decision in an attempt to continue playback rather
+    than getting stuck on the stale playlist.
+  why_used: When an encoder fails to upload an update to the media playlist, its often times preferable to have
+    this object return a 404 when it is considered stale. A stale playlist contains only segments that are behind
+    the live edge and thus may require a playback switch to a different quality tier or media path altogether. By
+    returning a 404, the client playback device is able to make a switching decision in an attempt to continue playback
+    rather than getting stuck on the stale playlist.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - iso8601
+    - m3u8
+    - pytest
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: detect_stale_m3u8/app.py,
+    detect_stale_m3u8/__init__.py, m3u8Parse/python/iso8601/__init__.py, m3u8Parse/python/iso8601/iso8601.py'
+  setup_and_usage:
+  - 'This project is intended for education purposes only and not for production usage.: A redundant Live streaming
+    architecture with AWS Elemental MediaLive standard channel, provides two pipelines of media processing and two
+    identical outputs. In this example, each output is HLS format to a separate S3 bucket, using the Redundant HLS
+    manifests (https://docs.aws.amazon.com/medialive/latest/ug/hls-redundant-manifests.html) feature. Alt'
+  - 'This project is intended for education purposes only and not for production usage.: For either modes, any failure
+    to update manifest and segments will result in the live stream going “stale” whereby Players will receive 200
+    HTTP code responses from the origin, but typically play the last few segments of Video/Audio and then stop.
+    This code will detect stale variant playlists to force 404 HTTP error codes to the downstream Amazon C'
+  - 'This project is intended for education purposes only and not for production usage.: This SAM application deploys
+    the following services:'
+  - 'This project is intended for education purposes only and not for production usage.: 1. Amazon S3 bucket - for
+    Live encoder to post media and manifests'
+  - 'This project is intended for education purposes only and not for production usage.: 1. AWS Lambda - to run
+    python code that checks for stale HLS playlists'
+  - 'This project is intended for education purposes only and not for production usage.: 1. Amazon CloudFront -
+    distribution to stream to 3rd party HLS players'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-s3-hls-invalidator/blob/main/README.md
+  path: README.md
+  blob_sha: 4692a38c290572a3f1f7ab234f0a5e58d8bee2f5
+  retrieved: true
+- type: manifest
+  path: detect_stale_m3u8/requirements.txt
+  blob_sha: 663bd1f6a2ae02f29df59fb4963c17934034f731
+  retrieved: true
+- type: manifest
+  path: m3u8Parse/requirements.txt
+  blob_sha: f1c7da4dfb201ccef13d16a81a037e60cc0cd682
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: b9cf27ab27aa99738b65f6f2b28c24572cc74a28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 99017
+- type: Git tree
+  status: captured
+  sha: de3cad40554795518c0a7586a1b280ba5c5e239f
+  truncated: false
+- type: source_file
+  path: detect_stale_m3u8/app.py
+  blob_sha: 30ddfb4d3362aa0c7f518cb477190382a373960f
+  retrieved: true
+- type: source_file
+  path: detect_stale_m3u8/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: m3u8Parse/python/iso8601/__init__.py
+  blob_sha: 5667a2cfb38d415b79168f0755f476a14ae1e96b
+  retrieved: true
+- type: source_file
+  path: m3u8Parse/python/iso8601/iso8601.py
+  blob_sha: 2a82894816a1b078b84b974a6576bfc1fcf25e08
+  retrieved: true

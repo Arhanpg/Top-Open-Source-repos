@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:27:48+00:00'
+evidence_fingerprint: 9ac161f86d7aa4fd712f68db641d55c8fe43bff0cd97e9132d3a8c90ee849be7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-button
+  repository_id: 186705695
+  url: https://github.com/GoogleCloudPlatform/cloud-run-button
+  description: Let anyone deploy your GitHub repos to Google Cloud Run with a single click
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T17:45:38Z'
+  stars: 552
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-button/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4df7d574b923491cd1e149772aabdfe3386f4675
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - tests/requirements.txt
+  - cmd/redirector/Dockerfile
+  - cmd/redirector/go.mod
+  - tests/empty-appjson/Dockerfile
+  source_files_inspected:
+  - cmd/cloudshell_open/main.go
+  - cmd/instrumentless_test/main.go
+  - cmd/redirector/main.go
+  - cmd/cloudshell_open/api.go
+  repository_tree:
+    status: captured
+    sha: c915a0ebe4aa48273756aa3beb19bc43f4a62020
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: If you have a public repository, you can add this button to your README.md and let anyone deploy your
+    application to [Google Cloud Run][run] with a single click.
+  why_used: Let anyone deploy your GitHub repos to Google Cloud Run with a single click
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Dockerfile
+    - Hack
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - cloud.google.com/go
+    - cloud.google.com/go/artifactregistry
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - github.com/AlecAivazis/survey/v2
+    - github.com/briandowns/spinner
+    - github.com/cespare/xxhash/v2
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/kballard/go-shellquote
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mgutz/ansi
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google-api-python-client
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/cloudshell_open/main.go,
+    cmd/instrumentless_test/main.go, cmd/redirector/main.go, cmd/cloudshell_open/api.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-button/blob/master/README.md
+  path: README.md
+  blob_sha: 4df7d574b923491cd1e149772aabdfe3386f4675
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: cb13bcdf6190fbbbb806f22c45480eecf569345d
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4746e21aca378e0186d6e076c70fcae39e65e98e
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: d7266abc46d2fbd5d42c150c91900f29aa88acc9
+  retrieved: true
+- type: manifest
+  path: cmd/redirector/Dockerfile
+  blob_sha: b92009c0d93c8bde32b524aed23a8459fc5397b6
+  retrieved: true
+- type: manifest
+  path: cmd/redirector/go.mod
+  blob_sha: d9004b30c4b4b068a98c00d67a8944fb742ae9fd
+  retrieved: true
+- type: manifest
+  path: tests/empty-appjson/Dockerfile
+  blob_sha: 032816275f53af69f8b11e93cf31589bf1439548
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 97793
+    Python: 7726
+    Shell: 3765
+    Dockerfile: 1338
+    Hack: 26
+    HTML: 13
+- type: Git tree
+  status: captured
+  sha: c915a0ebe4aa48273756aa3beb19bc43f4a62020
+  truncated: false
+- type: source_file
+  path: cmd/cloudshell_open/main.go
+  blob_sha: 4e290475e14f674d68fdebb2338e1c4b0c8ce578
+  retrieved: true
+- type: source_file
+  path: cmd/instrumentless_test/main.go
+  blob_sha: 21061e44bdf63a7ea623b6d8001e9102c4ee6a10
+  retrieved: true
+- type: source_file
+  path: cmd/redirector/main.go
+  blob_sha: c693e4a0781c4e6d315369d7caf4f9ec9ce02286
+  retrieved: true
+- type: source_file
+  path: cmd/cloudshell_open/api.go
+  blob_sha: 358bf33cfd8787f673fc85d4aaeb30d23176db63
+  retrieved: true

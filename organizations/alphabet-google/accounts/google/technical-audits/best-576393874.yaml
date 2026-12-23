@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:13:55+00:00'
+evidence_fingerprint: ac521515c75397d39c682a3b9592f0539832eb5584cbbffea6fbaf5d2caceae3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/best
+  repository_id: 576393874
+  url: https://github.com/google/best
+  description: 'Bam Error Stats Tool (best): analysis of error types in aligned reads.'
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-14T16:09:16Z'
+  stars: 142
+  readme_url: https://github.com/google/best/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac552ea1fa0974fc9cd69abc6fbafe20eaf8f5aa
+  manifest_paths:
+  - Cargo.toml
+  source_files_inspected:
+  - src/main.rs
+  - src/bed.rs
+  - src/intervals.rs
+  - src/stats.rs
+  repository_tree:
+    status: captured
+    sha: c80ebe61a4ab339c8232019a2858187fafe5a8bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Bam Error Stats Tool (best): analysis of error types in aligned reads.'
+  why_used: 'Bam Error Stats Tool (best): analysis of error types in aligned reads.'
+  core_features:
+  - name: Collect overall and per alignment stats
+    description: Collect overall and per alignment stats
+    evidence:
+    - README.md#Features
+  - name: Distribution of indel lengths
+    description: Distribution of indel lengths
+    evidence:
+    - README.md#Features
+  - name: Yield at different empirical Q-value thresholds
+    description: Yield at different empirical Q-value thresholds
+    evidence:
+    - README.md#Features
+  - name: Bin per read stats to easily examine the distribution of errors for certain
+    description: Bin per read stats to easily examine the distribution of errors for certain
+    evidence:
+    - README.md#Features
+  - name: Stats for regions specified by intervals (BED file, homopolymer regions,
+    description: Stats for regions specified by intervals (BED file, homopolymer regions,
+    evidence:
+    - README.md#Features
+  - name: Stats for quality scores vs empirical Q-values
+    description: Stats for quality scores vs empirical Q-values
+    evidence:
+    - README.md#Features
+  - name: Multithreading for speed
+    description: Multithreading for speed
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - clap
+    - flate2
+    - fxhash
+    - noodles
+    - ordered-float
+    - rayon
+    - rust-lapper
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.rs, src/bed.rs,
+    src/intervals.rs, src/stats.rs'
+  setup_and_usage:
+  - 'Usage: The best Usage Guide gives an overview of how to use best.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/best/blob/main/README.md
+  path: README.md
+  blob_sha: ac552ea1fa0974fc9cd69abc6fbafe20eaf8f5aa
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: d0bcba137ad6f5f7f90d7b3f61446ae3e62445cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 57647
+    Shell: 5224
+- type: Git tree
+  status: captured
+  sha: c80ebe61a4ab339c8232019a2858187fafe5a8bd
+  truncated: false
+- type: source_file
+  path: src/main.rs
+  blob_sha: e89227f9ce60436f3d37bf800e75e7fd7fcaf8a5
+  retrieved: true
+- type: source_file
+  path: src/bed.rs
+  blob_sha: 0d8f103b36ca365bc98db3db58fd76390cc563f5
+  retrieved: true
+- type: source_file
+  path: src/intervals.rs
+  blob_sha: 349fc2f483597903010e39239bde1eb9e4b3a822
+  retrieved: true
+- type: source_file
+  path: src/stats.rs
+  blob_sha: 1e76664d00ec68cc1db5c6c1b0bf227b9b4df6c3
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-23T09:23:40+00:00
+Updated: 2026-12-23T20:29:22+00:00
 
 ## Status counts
 
-- evidence_only: 302
+- evidence_only: 317
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -314,6 +314,21 @@ Updated: 2026-12-23T09:23:40+00:00
 | azure-ilb-hairpin-201418167 | evidence_only | [azure-ilb-hairpin-201418167.md](azure-ilb-hairpin-201418167.md) | [azure-ilb-hairpin-201418167.yaml](azure-ilb-hairpin-201418167.yaml) |
 | azure-integration-reports-299838516 | evidence_only | [azure-integration-reports-299838516.md](azure-integration-reports-299838516.md) | [azure-integration-reports-299838516.yaml](azure-integration-reports-299838516.yaml) |
 | azure-invoice-process-automation-solution-accelerator-471533424 | evidence_only | [azure-invoice-process-automation-solution-accelerator-471533424.md](azure-invoice-process-automation-solution-accelerator-471533424.md) | [azure-invoice-process-automation-solution-accelerator-471533424.yaml](azure-invoice-process-automation-solution-accelerator-471533424.yaml) |
+| azure-key-vault-plugin-gmsa-468128093 | evidence_only | [azure-key-vault-plugin-gmsa-468128093.md](azure-key-vault-plugin-gmsa-468128093.md) | [azure-key-vault-plugin-gmsa-468128093.yaml](azure-key-vault-plugin-gmsa-468128093.yaml) |
+| azure-kinect-samples-173036508 | evidence_only | [azure-kinect-samples-173036508.md](azure-kinect-samples-173036508.md) | [azure-kinect-samples-173036508.yaml](azure-kinect-samples-173036508.yaml) |
+| azure-kinect-sensor-sdk-161214378 | evidence_only | [azure-kinect-sensor-sdk-161214378.md](azure-kinect-sensor-sdk-161214378.md) | [azure-kinect-sensor-sdk-161214378.yaml](azure-kinect-sensor-sdk-161214378.yaml) |
+| azure-lab-services-retirement-scripts-1100145458 | evidence_only | [azure-lab-services-retirement-scripts-1100145458.md](azure-lab-services-retirement-scripts-1100145458.md) | [azure-lab-services-retirement-scripts-1100145458.yaml](azure-lab-services-retirement-scripts-1100145458.yaml) |
+| azure-ledger-explorer-982333346 | evidence_only | [azure-ledger-explorer-982333346.md](azure-ledger-explorer-982333346.md) | [azure-ledger-explorer-982333346.yaml](azure-ledger-explorer-982333346.yaml) |
+| azure-managed-instance-link-346371476 | evidence_only | [azure-managed-instance-link-346371476.md](azure-managed-instance-link-346371476.md) | [azure-managed-instance-link-346371476.yaml](azure-managed-instance-link-346371476.yaml) |
+| azure-non-fungible-token-solution-accelerator-450604718 | evidence_only | [azure-non-fungible-token-solution-accelerator-450604718.md](azure-non-fungible-token-solution-accelerator-450604718.md) | [azure-non-fungible-token-solution-accelerator-450604718.yaml](azure-non-fungible-token-solution-accelerator-450604718.yaml) |
+| azure-odspmarketplace-292538246 | evidence_only | [azure-odspmarketplace-292538246.md](azure-odspmarketplace-292538246.md) | [azure-odspmarketplace-292538246.yaml](azure-odspmarketplace-292538246.yaml) |
+| azure-paas-chefclient-32487472 | evidence_only | [azure-paas-chefclient-32487472.md](azure-paas-chefclient-32487472.md) | [azure-paas-chefclient-32487472.yaml](azure-paas-chefclient-32487472.yaml) |
+| azure-pdf-form-processing-automation-solution-accelerator-545082493 | evidence_only | [azure-pdf-form-processing-automation-solution-accelerator-545082493.md](azure-pdf-form-processing-automation-solution-accelerator-545082493.md) | [azure-pdf-form-processing-automation-solution-accelerator-545082493.yaml](azure-pdf-form-processing-automation-solution-accelerator-545082493.yaml) |
+| azure-percept-devkit-private-preview-375522481 | evidence_only | [azure-percept-devkit-private-preview-375522481.md](azure-percept-devkit-private-preview-375522481.md) | [azure-percept-devkit-private-preview-375522481.yaml](azure-percept-devkit-private-preview-375522481.yaml) |
+| azure-percept-reference-solutions-342363149 | evidence_only | [azure-percept-reference-solutions-342363149.md](azure-percept-reference-solutions-342363149.md) | [azure-percept-reference-solutions-342363149.yaml](azure-percept-reference-solutions-342363149.yaml) |
+| azure-proactive-resiliency-library-v2-dev-tools-844618771 | evidence_only | [azure-proactive-resiliency-library-v2-dev-tools-844618771.md](azure-proactive-resiliency-library-v2-dev-tools-844618771.md) | [azure-proactive-resiliency-library-v2-dev-tools-844618771.yaml](azure-proactive-resiliency-library-v2-dev-tools-844618771.yaml) |
+| azure-pyday-259151603 | evidence_only | [azure-pyday-259151603.md](azure-pyday-259151603.md) | [azure-pyday-259151603.yaml](azure-pyday-259151603.yaml) |
+| azure-raci-toolkit-218823383 | evidence_only | [azure-raci-toolkit-218823383.md](azure-raci-toolkit-218823383.md) | [azure-raci-toolkit-218823383.yaml](azure-raci-toolkit-218823383.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

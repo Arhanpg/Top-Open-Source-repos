@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:19:07+00:00'
+evidence_fingerprint: 0095c883d33efb8a837cf3f2b5d83f16e83f753c6b85c981ac7918567cd6ef8d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-pubsub-mqtt-proxy
+  repository_id: 41064801
+  url: https://github.com/GoogleCloudPlatform/cloud-pubsub-mqtt-proxy
+  description: A proxy between Cloud Pub/Sub and MQTT
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-26T13:58:12Z'
+  stars: 31
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-pubsub-mqtt-proxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 882352f3f5f7629e48a37eb5eb8d1ec4994fa59e
+  manifest_paths:
+  - mqtt_cloud_pubsub_proxy/pom.xml
+  source_files_inspected:
+  - mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudPubsub.java
+  - mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudPullMessageTask.java
+  - mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudRenewMessageTask.java
+  - mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/RetryHttpInitializerWrapper.java
+  repository_tree:
+    status: captured
+    sha: 7bf62e4402a8714b42f0b21a88562f1cd0cc595d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is archived, and no further development is expected. If you need a solution to integrate
+    a MQTT broker with Cloud Pub/Sub, refer to https://github.com/GoogleCloudPlatform/mqtt-cloud-pubsub-connector
+  why_used: A proxy between Cloud Pub/Sub and MQTT
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - checkstyle
+    - google-api-services-pubsub
+    - guava
+    - junit
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - moquette-broker
+    - mqtt-cloud-pubsub-proxy
+    - org.eclipse.paho.client.mqttv3
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudPubsub.java,
+    mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudPullMessageTask.java, mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudRenewMessageTask.java,
+    mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/RetryHttpInitializerWrapper.java'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: 1. Wildcard subscriptions are not supported in this version.'
+  - 'Known Issues: 2. Clients may receive certain messages that were published before they subscribed.'
+  - 'Known Issues: 3. The proxy server only supports QoS 1. Each message will be delivered at least once.'
+  - 'Known Issues: It is possible to receive duplicate messages.'
+  - 'Known Issues: 4. Advanced MQTT features, namely retainable messages and last will messages,'
+  - 'Known Issues: are not supported for the multiple server setup.'
+  - 'Known Issues: [2]:https://github.com/andsel/moquette'
+  - 'Known Issues: [3]:https://eclipse.org/paho/clients/java/'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-pubsub-mqtt-proxy/blob/master/README.md
+  path: README.md
+  blob_sha: 882352f3f5f7629e48a37eb5eb8d1ec4994fa59e
+  retrieved: true
+- type: manifest
+  path: mqtt_cloud_pubsub_proxy/pom.xml
+  blob_sha: cc3880a5297895cba910e25e6ccb1010aa302411
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 92353
+- type: Git tree
+  status: captured
+  sha: 7bf62e4402a8714b42f0b21a88562f1cd0cc595d
+  truncated: false
+- type: source_file
+  path: mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudPubsub.java
+  blob_sha: 3666b552579d893b64d5e5ce148c007254fa585d
+  retrieved: true
+- type: source_file
+  path: mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudPullMessageTask.java
+  blob_sha: 5e42518d07db28a1ef3831567efb490b8a2171f7
+  retrieved: true
+- type: source_file
+  path: mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/GcloudRenewMessageTask.java
+  blob_sha: a8236f9d9caec05779aa5742c0b3c80ddd2fac7b
+  retrieved: true
+- type: source_file
+  path: mqtt_cloud_pubsub_proxy/src/main/java/com/google/cloud/pubsub/proxy/gcloud/RetryHttpInitializerWrapper.java
+  blob_sha: 69b56d22ebbf0fe97d355d9032855333bee7a964
+  retrieved: true

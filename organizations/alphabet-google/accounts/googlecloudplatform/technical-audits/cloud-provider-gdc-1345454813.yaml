@@ -1,0 +1,208 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:14:04+00:00'
+evidence_fingerprint: 6d81d113920909b74f777e8d5fe4c6b36914c633235a29e3b69595353fabb915
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-provider-gdc
+  repository_id: 1345454813
+  url: https://github.com/GoogleCloudPlatform/cloud-provider-gdc
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T00:51:04Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-provider-gdc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c209cc43d32ea394094422093ff4fd60d4a333d7
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - cmd/gdch-cloud-controller-manager/main.go
+  - integration/cmd/token-helper/main.go
+  - gdc/pkg/auth/config.go
+  - gdc/pkg/auth/jwt.go
+  repository_tree:
+    status: captured
+    sha: 9461ea4adb86e819f885c8c6bfd06a6d04f21616
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository implements the cloud provider interface for Google Distributed Cloud (GDC). It provides
+    components for Kubernetes clusters running on GDC.
+  why_used: This repository implements the cloud provider interface for Google Distributed Cloud (GDC). It provides
+    components for Kubernetes clusters running on GDC.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - dario.cat/mergo
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/NYTimes/gziphandler
+    - github.com/antlr4-go/antlr/v4
+    - github.com/asaskevich/govalidator
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/containerd/containerd
+    - github.com/containerd/errdefs
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/conventionalcommit/commitlint
+    - github.com/conventionalcommit/syntax
+    - github.com/coreos/go-semver
+    - github.com/coreos/go-systemd/v22
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/gobwas/glob
+    - github.com/gogo/protobuf
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/protobuf
+    - github.com/google/btree
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/googlecloudplatform/google-distributed-cloud-apis
+    - github.com/gosuri/uitable
+    - github.com/gregjones/httpcache
+    - github.com/grpc-ecosystem/go-grpc-prometheus
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/huandu/xstrings
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmoiron/sqlx
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/kylelemons/godebug
+    - github.com/lann/builder
+    - github.com/lann/ps
+    - github.com/lib/pq
+    - github.com/liggitt/tabwriter
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/reflectwalk
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/peterbourgon/diskv
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/gdch-cloud-controller-manager/main.go,
+    integration/cmd/token-helper/main.go, gdc/pkg/auth/config.go, gdc/pkg/auth/jwt.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-provider-gdc/blob/main/README.md
+  path: README.md
+  blob_sha: c209cc43d32ea394094422093ff4fd60d4a333d7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f7f3692478eda63816232ce7ba612ce5d942545e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9e4f70a138be1f959486de478de54a5c80ef48e7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a2e7403674cfcb1e4860bcc498a8028529c4de4e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 439304
+    Shell: 84108
+    Makefile: 4246
+    Dockerfile: 1191
+- type: Git tree
+  status: captured
+  sha: 9461ea4adb86e819f885c8c6bfd06a6d04f21616
+  truncated: false
+- type: source_file
+  path: cmd/gdch-cloud-controller-manager/main.go
+  blob_sha: 0c694f54b1c0667b615d8886a963b8e5e7cebfe5
+  retrieved: true
+- type: source_file
+  path: integration/cmd/token-helper/main.go
+  blob_sha: 4d73fb6d97b1004a3f3108956981f4b3a1654a5c
+  retrieved: true
+- type: source_file
+  path: gdc/pkg/auth/config.go
+  blob_sha: e40dea45d981577efa72a5d8154f55e3818333d3
+  retrieved: true
+- type: source_file
+  path: gdc/pkg/auth/jwt.go
+  blob_sha: 6f8932928e6f9e71fb44fa66fcab08401d081cb2
+  retrieved: true

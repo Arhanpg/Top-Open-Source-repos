@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:26:27+00:00'
+evidence_fingerprint: 7ebf8045785561b0a0c7b05c69ab9d40875d35f8b85d1f05a8690c4ac38f62f9
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-secure-static-site
+  repository_id: 262669099
+  url: https://github.com/aws-samples/amazon-cloudfront-secure-static-site
+  description: Create a secure static website with CloudFront for your registered domain.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T17:05:10Z'
+  stars: 414
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-secure-static-site/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3b4b058924906fedbb1b3d61a1619a65d2d6d0b4
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - source/witch/witch.js
+  repository_tree:
+    status: captured
+    sha: f73c16d5357a7f4c63622b3fc837bd9a4bc9a954
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Looking for a simple, managed static hosting solution? Consider using AWS Amplify to deploy
+    and manage your static site. Learn more about AWS Amplify.'
+  why_used: Create a secure static website with CloudFront for your registered domain.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Makefile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/witch/witch.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-secure-static-site/blob/master/README.md
+  path: README.md
+  blob_sha: 3b4b058924906fedbb1b3d61a1619a65d2d6d0b4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: febc438239f54f0df07f7dce058a55a2d8d3340d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2844
+    HTML: 1480
+    Makefile: 1007
+    CSS: 631
+- type: Git tree
+  status: captured
+  sha: f73c16d5357a7f4c63622b3fc837bd9a4bc9a954
+  truncated: false
+- type: source_file
+  path: source/witch/witch.js
+  blob_sha: a655e9d6d0f2518dae5c15c567400abefb2dba65
+  retrieved: true

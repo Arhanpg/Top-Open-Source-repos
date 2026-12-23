@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:33:37+00:00
+- Generated: 2026-12-23T20:21:08+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ No setup information established.
 - Manifests: Cargo.toml, Makefile, driver-bindings/Cargo.toml, eif_loader/Cargo.toml, enclave_build/Cargo.toml, tools/Dockerfile
 - Sampled source files: driver-bindings/src/lib.rs, eif_loader/src/lib.rs, enclave_build/src/lib.rs, enclave_build/src/main.rs
 - Git tree state: captured
-- Evidence fingerprint: f8fcc9bd875b54ea94f401f582c5c75485da6296fb5e37a7f0595fd209d66f22
+- Evidence fingerprint: 22f0d3a0e259ccbe6dd7b24907442e1dee371984da7088637286b39c336b1197
 
 ## Unverified / unknown
 

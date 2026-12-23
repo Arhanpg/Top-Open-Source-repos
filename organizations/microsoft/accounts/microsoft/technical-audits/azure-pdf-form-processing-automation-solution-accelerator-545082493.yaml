@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:18:20+00:00'
+evidence_fingerprint: f3607855eec3e0280959934c1ab4b27dd76cd9d95336ea68fc7fcac761e939a9
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-PDF-Form-Processing-Automation-Solution-Accelerator
+  repository_id: 545082493
+  url: https://github.com/microsoft/Azure-PDF-Form-Processing-Automation-Solution-Accelerator
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-14T14:07:10Z'
+  stars: 27
+  readme_url: https://github.com/microsoft/Azure-PDF-Form-Processing-Automation-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f25869bb0bb6d3d0528d1d1ed25ef52e07aa72f7
+  manifest_paths:
+  - Deployment/Code/requirements.txt
+  source_files_inspected:
+  - Deployment/Code/RecognizeFile/__init__.py
+  - Deployment/Code/SplitFile/__init__.py
+  repository_tree:
+    status: captured
+    sha: 5086b215bc35db92e964e01998290ba3bc2a9142
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: '--- page_type: sample languages: products: ---'
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyPDF2
+    - azure-ai-formrecognizer
+    - azure-functions
+    - azure-identity
+    - azure-storage-blob
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Deployment/Code/RecognizeFile/__init__.py,
+    Deployment/Code/SplitFile/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: Get started by deploying the solution accelerator to a specified resource group in your own
+    subscription. Go to the Deployment Guide to set up your Azure environment, create necessary Azure resources,
+    and test the solution.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-PDF-Form-Processing-Automation-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: f25869bb0bb6d3d0528d1d1ed25ef52e07aa72f7
+  retrieved: true
+- type: manifest
+  path: Deployment/Code/requirements.txt
+  blob_sha: 2eddfd2a99a09a190ea6fa0d2af3cccdffbebdea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 61898
+    PowerShell: 15062
+    Python: 14928
+- type: Git tree
+  status: captured
+  sha: 5086b215bc35db92e964e01998290ba3bc2a9142
+  truncated: false
+- type: source_file
+  path: Deployment/Code/RecognizeFile/__init__.py
+  blob_sha: d1f737d09b0456da444d6536ab70b532b29704c3
+  retrieved: true
+- type: source_file
+  path: Deployment/Code/SplitFile/__init__.py
+  blob_sha: d8d7e2572633e91bbf97f355493616cdfe03b80a
+  retrieved: true

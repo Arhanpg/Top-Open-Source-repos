@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-23T09:23:51+00:00
+Updated: 2026-12-23T20:29:12+00:00
 
 ## Status counts
 
-- evidence_only: 251
+- evidence_only: 255
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -265,6 +265,10 @@ Updated: 2026-12-23T09:23:51+00:00
 | aws-nitro-enclaves-k8s-device-plugin-559877828 | evidence_only | [aws-nitro-enclaves-k8s-device-plugin-559877828.md](aws-nitro-enclaves-k8s-device-plugin-559877828.md) | [aws-nitro-enclaves-k8s-device-plugin-559877828.yaml](aws-nitro-enclaves-k8s-device-plugin-559877828.yaml) |
 | aws-nitro-enclaves-nsm-api-288457755 | evidence_only | [aws-nitro-enclaves-nsm-api-288457755.md](aws-nitro-enclaves-nsm-api-288457755.md) | [aws-nitro-enclaves-nsm-api-288457755.yaml](aws-nitro-enclaves-nsm-api-288457755.yaml) |
 | aws-nitro-enclaves-samples-305778023 | evidence_only | [aws-nitro-enclaves-samples-305778023.md](aws-nitro-enclaves-samples-305778023.md) | [aws-nitro-enclaves-samples-305778023.yaml](aws-nitro-enclaves-samples-305778023.yaml) |
+| aws-nitro-enclaves-sdk-bootstrap-310128508 | evidence_only | [aws-nitro-enclaves-sdk-bootstrap-310128508.md](aws-nitro-enclaves-sdk-bootstrap-310128508.md) | [aws-nitro-enclaves-sdk-bootstrap-310128508.yaml](aws-nitro-enclaves-sdk-bootstrap-310128508.yaml) |
+| aws-nitro-enclaves-sdk-c-283988920 | evidence_only | [aws-nitro-enclaves-sdk-c-283988920.md](aws-nitro-enclaves-sdk-c-283988920.md) | [aws-nitro-enclaves-sdk-c-283988920.yaml](aws-nitro-enclaves-sdk-c-283988920.yaml) |
+| aws-nitro-enclaves-with-k8s-557743700 | evidence_only | [aws-nitro-enclaves-with-k8s-557743700.md](aws-nitro-enclaves-with-k8s-557743700.md) | [aws-nitro-enclaves-with-k8s-557743700.yaml](aws-nitro-enclaves-with-k8s-557743700.yaml) |
+| aws-node-termination-handler-216631734 | evidence_only | [aws-node-termination-handler-216631734.md](aws-node-termination-handler-216631734.md) | [aws-node-termination-handler-216631734.yaml](aws-node-termination-handler-216631734.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

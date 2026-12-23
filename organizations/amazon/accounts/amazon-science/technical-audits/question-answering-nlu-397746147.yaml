@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:14:11+00:00'
+evidence_fingerprint: 3030f8e24f02c5dcd8f853305e30edf7fa4115eccefca73273834ed73c4fd270
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/question-answering-nlu
+  repository_id: 397746147
+  url: https://github.com/amazon-science/question-answering-nlu
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-28T21:36:40Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/question-answering-nlu/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02925b67cac65a5d0fbdd52e393423d0f3b91213
+  manifest_paths: []
+  source_files_inspected:
+  - atis.py
+  - calculate_pr.py
+  repository_tree:
+    status: captured
+    sha: 6c77d61131497d275f7f2d6d652beb9e0425cb2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Question Answering NLU (QANLU) is an approach that maps the NLU task into question answering, leveraging
+    pre-trained question-answering models to perform well on few-shot settings. Instead of training an intent classifier
+    or a slot tagger, for example, we can ask the model intent- and slot-related questions in natural language:'
+  why_used: 'Question Answering NLU (QANLU) is an approach that maps the NLU task into question answering, leveraging
+    pre-trained question-answering models to perform well on few-shot settings. Instead of training an intent classifier
+    or a slot tagger, for example, we can ask the model intent- and slot-related questions in natural language:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: atis.py, calculate_pr.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/question-answering-nlu/blob/main/README.md
+  path: README.md
+  blob_sha: 02925b67cac65a5d0fbdd52e393423d0f3b91213
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15394
+- type: Git tree
+  status: captured
+  sha: 6c77d61131497d275f7f2d6d652beb9e0425cb2f
+  truncated: false
+- type: source_file
+  path: atis.py
+  blob_sha: 44e3c4e91a53115b7bd5e37ee7739a1c9375674c
+  retrieved: true
+- type: source_file
+  path: calculate_pr.py
+  blob_sha: d9eebc1b483daf4e3c4ff3c83771ad4b2a8356fe
+  retrieved: true

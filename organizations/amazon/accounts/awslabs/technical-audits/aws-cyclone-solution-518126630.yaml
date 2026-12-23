@@ -1,0 +1,222 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:08:59+00:00'
+evidence_fingerprint: 69d2aa6991300b586798c45905a3fbfb41fc1699ba29934ed65841d16ad45cbe
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cyclone-solution
+  repository_id: 518126630
+  url: https://github.com/awslabs/aws-cyclone-solution
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-17T07:33:31Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/aws-cyclone-solution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 553937699d01ea4dbf8acbb25fa06667c257f14d
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - cyclone-cli/requirements.txt
+  - cyclone-cli/setup.py
+  - example-image-build/Dockerfile
+  - cyclone-manager-ui/web/package.json
+  source_files_inspected:
+  - cyclone-manager-ui/app/__main__.py
+  - app.py
+  repository_tree:
+    status: captured
+    sha: ee673f6808ac0119b072a7e99b4276f7c0ee40e0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS-Cyclone-Solution is a cloud-native HPC job scheduler and resource orchestrator built for AWS customers
+    that require large compute capacity and high scheduling throughput. Customers can deploy compute clusters that
+    span across all AWS regions and their on-premise compute from a single control plane. They can submit jobs at
+    high throughput to increase resource utilization and enable massive scale, even for short running jobs.
+  why_used: AWS-Cyclone-Solution is a cloud-native HPC job scheduler and resource orchestrator built for AWS customers
+    that require large compute capacity and high scheduling throughput. Customers can deploy compute clusters that
+    span across all AWS regions and their on-premise compute from a single control plane. They can submit jobs at
+    high throughput to increase resource utilization and enable massive scale, even for short running jobs.
+  core_features:
+  - name: Deploy compute clusters that span all AWS regions and configure region weights for your queues
+    description: Deploy compute clusters that span all AWS regions and configure region weights for your queues
+    evidence:
+    - README.md#Capabilities & Performance
+  - name: Use automatic region weight setting so jobs are automatically routed to regions with capacity or lower
+      cost
+    description: Use automatic region weight setting so jobs are automatically routed to regions with capacity or
+      lower cost
+    evidence:
+    - README.md#Capabilities & Performance
+  - name: Leverage on-premise compute capacity with hybrid clusters
+    description: Leverage on-premise compute capacity with hybrid clusters
+    evidence:
+    - README.md#Capabilities & Performance
+  - name: Schedule jobs at up to 12 000 transactions per second with default account limits and get up to 100 000
+      TPS by raising limits
+    description: Schedule jobs at up to 12 000 transactions per second with default account limits and get up to
+      100 000 TPS by raising limits
+    evidence:
+    - README.md#Capabilities & Performance
+  - name: API is built to mimic both AWS Batch & IBM LSF proving a familiar user interface for users of both
+    description: API is built to mimic both AWS Batch & IBM LSF proving a familiar user interface for users of both
+    evidence:
+    - README.md#Capabilities & Performance
+  - name: Solution provides a service like experience for resource creation and configuration via CLI
+    description: Solution provides a service like experience for resource creation and configuration via CLI
+    evidence:
+    - README.md#Capabilities & Performance
+  - name: Run containers on AWS Batch or instances on EC2
+    description: Run containers on AWS Batch or instances on EC2
+    evidence:
+    - README.md#Capabilities & Performance
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HTML
+    - Shell
+    - Dockerfile
+    - CSS
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/material'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@types/jasmine'
+    - aiohttp
+    - aws-cdk-lib
+    - aws-cdk.aws-batch-alpha
+    - awscli
+    - bootstrap
+    - bootstrap-icons
+    - boto3
+    - botocore
+    - cdk-ecr-deployment
+    - click
+    - constructs
+    - gql
+    - jasmine-core
+    - jsii
+    - jsonpickle
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - psutil
+    - py-cpuinfo
+    - requests
+    - rxjs
+    - tslib
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cyclone-manager-ui/app/__main__.py,
+    app.py, cyclone-manager-ui/app/__init__.py, cyclone-manager-ui/app/batch/__init__.py'
+  setup_and_usage:
+  - 'GETTING STARTED USING CLI:: All create resource commands have a guided walk-through to create resources and
+    you can typically click through the default values to create an example deployment able to run jobs you submit
+    using "qsub ...". Each CLI grouping and command also provides a --help section for more details.'
+  - 'GETTING STARTED USING CLI:: 1. Start by creating a new host with the "hyper hosts create-host" command.'
+  - 'GETTING STARTED USING CLI:: Use "hosts create-host --help" for more details. It is common to hit limits'
+  - 'GETTING STARTED USING CLI:: for Elastic IPs and/or VPCs so importing a vpc can be easier. Once your host has
+    been created the CLI will automatically load the API credentials and you can start interacting with host to
+    configure resources. If you have multiple hosts created, use "hosts list-hosts" and "hosts'
+  - 'GETTING STARTED USING CLI:: select-host " to switch between them.'
+  - 'GETTING STARTED USING CLI:: 2. When you have created a new host you need to initiate your main region'
+  - 'GETTING STARTED USING CLI:: first with "hyper regions init-main-region". Check deployment status of main region
+    with "hyper regions list-regions". It is recommended to wait for the main region to be initiated before adding
+    additional hub regions.'
+  - 'GETTING STARTED USING CLI:: 3. You can also take some time to explore the CLI groupings and commands within
+    each such as "hyper regions", "hyper clusters" & "hyper queues". All provide a list, add, update and delete
+    command for each resource type. When you add a new resource use the list resource command to view deployment
+    status and any error logs. If you need to update a sp'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cyclone-solution/blob/main/README.md
+  path: README.md
+  blob_sha: 553937699d01ea4dbf8acbb25fa06667c257f14d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6bbd33b0a4bdf1384ecf57ad609c62efc70f32a2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9c1debcd932935c9de0be05a87b1531745c3eed9
+  retrieved: true
+- type: manifest
+  path: cyclone-cli/requirements.txt
+  blob_sha: e5caf7e8c784715bf5e4304a203997bd1740aa44
+  retrieved: true
+- type: manifest
+  path: cyclone-cli/setup.py
+  blob_sha: 86a2132cd2e42c24c60005759a578ec953f75985
+  retrieved: true
+- type: manifest
+  path: example-image-build/Dockerfile
+  blob_sha: 767afca9d5a490d75c4fa635c4b0dd548fa39a40
+  retrieved: true
+- type: manifest
+  path: cyclone-manager-ui/web/package.json
+  blob_sha: 5270fc4ea882b9ac7f4b215f444624b1cfbc8bfa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 432328
+    TypeScript: 26650
+    HTML: 24693
+    Shell: 12498
+    Dockerfile: 2912
+    CSS: 2072
+    Batchfile: 435
+- type: Git tree
+  status: captured
+  sha: ee673f6808ac0119b072a7e99b4276f7c0ee40e0
+  truncated: false
+- type: source_file
+  path: cyclone-manager-ui/app/__main__.py
+  blob_sha: b0860a4bae9c6b5ae93c0580971445ee539c97df
+  retrieved: true
+- type: source_file
+  path: app.py
+  blob_sha: 6c91fb3d40b9336a58b0e3143f0905462c1669dd
+  retrieved: true
+- type: source_file
+  path: cyclone-manager-ui/app/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: cyclone-manager-ui/app/batch/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

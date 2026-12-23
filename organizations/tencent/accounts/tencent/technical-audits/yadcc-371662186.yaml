@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:11:56+00:00'
+evidence_fingerprint: 78c7a48e50f7d2d0e79c1ff48c6c00c82c8d764cb3a80f86f2d3f2219a825b3b
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/yadcc
+  repository_id: 371662186
+  url: https://github.com/Tencent/yadcc
+  description: Yet Another Distributed C++ Compiler. yadcc是一套腾讯广告自研的分布式编译系统，用于支撑腾讯广告的日常开发及流水线。相对于已有的同类解决方案，我们针对实际的工业生产环境做了性能、可靠性、易用性等方面优化。
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-25T02:35:45Z'
+  stars: 404
+  readme_url: https://github.com/Tencent/yadcc/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c470d0a4080c8cc8473ca001ff81b18748d32d1f
+  manifest_paths: []
+  source_files_inspected:
+  - yadcc/cache/bloom_filter_generator.cc
+  - yadcc/cache/bloom_filter_generator.h
+  - yadcc/cache/bloom_filter_generator_test.cc
+  - yadcc/cache/cache_engine.cc
+  repository_tree:
+    status: captured
+    sha: 4f4f3b056849a9650338a89c8d87f30fdb34e3ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Yadcc是一套腾讯广告自研的工业级C++分布式编译系统。目前在我们1700+核的集群中每天编译300,0000+个目标文件，产出约3~5TB，已经持续稳定运营 8 个月。
+  why_used: Yet Another Distributed C++ Compiler. yadcc是一套腾讯广告自研的分布式编译系统，用于支撑腾讯广告的日常开发及流水线。相对于已有的同类解决方案，我们针对实际的工业生产环境做了性能、可靠性、易用性等方面优化。
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: yadcc/cache/bloom_filter_generator.cc,
+    yadcc/cache/bloom_filter_generator.h, yadcc/cache/bloom_filter_generator_test.cc, yadcc/cache/cache_engine.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/yadcc/blob/master/README.md
+  path: README.md
+  blob_sha: c470d0a4080c8cc8473ca001ff81b18748d32d1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 610065
+    Starlark: 40483
+    C: 3726
+    Shell: 177
+- type: Git tree
+  status: captured
+  sha: 4f4f3b056849a9650338a89c8d87f30fdb34e3ff
+  truncated: false
+- type: source_file
+  path: yadcc/cache/bloom_filter_generator.cc
+  blob_sha: afa935618eda2eef2b6d8e6a6ac600ce69ac6d11
+  retrieved: true
+- type: source_file
+  path: yadcc/cache/bloom_filter_generator.h
+  blob_sha: 719bca371f692e3d7099e5b1725dae4e4af85226
+  retrieved: true
+- type: source_file
+  path: yadcc/cache/bloom_filter_generator_test.cc
+  blob_sha: 36560995290b841d9fd514e0f253d92234e92d8a
+  retrieved: true
+- type: source_file
+  path: yadcc/cache/cache_engine.cc
+  blob_sha: cd18ea3fd7d99513dc81f8a212c3b9d991805fc5
+  retrieved: true

@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:02:51+00:00'
+evidence_fingerprint: b7ad3555b7159abe3b4cc4facaedaecd1bf2863e5aa4f99b3ba2a95144ee5f52
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-networking-solutions
+  repository_id: 1206411367
+  url: https://github.com/GoogleCloudPlatform/cloud-networking-solutions
+  description: Validated blueprints, reference architectures, and Terraform configurations for Google Cloud Networking
+    solutions.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T03:29:51Z'
+  stars: 20
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-networking-solutions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ea11df5af1469af4ebe2bfda3965771f1027982
+  manifest_paths:
+  - codelabs/agw-multiproject/pyproject.toml
+  - codelabs/agw-cuj-arun-egress-emcp/agent-datacommons/pyproject.toml
+  - codelabs/agw-cuj-arun-egress-gmcp/agent-dj/pyproject.toml
+  - codelabs/agw-cuj-arun-egress-vpc/agent-weather/pyproject.toml
+  - codelabs/agw-cuj-arun-ingress-modar/agent-crm/pyproject.toml
+  - codelabs/agw-multiproject/burger_a2a_service/Dockerfile
+  source_files_inspected:
+  - codelabs/agw-common/v1/agent-adk/app/server.py
+  - codelabs/agw-cuj-arun-egress-vpc/mcp-weather/server/server.py
+  - demos/agent-gateway/src/corporate-email/main.py
+  - demos/agent-gateway/src/income-verification-api/main.py
+  repository_tree:
+    status: captured
+    sha: dae9424f870746b5bf1e8e5637aa1c0673d01ee6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains supporting code artifacts for Cloud Network Solutions reference architectures, samples
+    and demos.
+  why_used: Validated blueprints, reference architectures, and Terraform configurations for Google Cloud Networking
+    solutions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Go
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloudpickle
+    - google-adk
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-storage
+    - google-genai
+    - opentelemetry-instrumentation-fastapi
+    - opentelemetry-instrumentation-google-genai
+    - opentelemetry-instrumentation-grpc
+    - opentelemetry-instrumentation-httpx
+    - pydantic
+    - python-dotenv
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codelabs/agw-common/v1/agent-adk/app/server.py,
+    codelabs/agw-cuj-arun-egress-vpc/mcp-weather/server/server.py, demos/agent-gateway/src/corporate-email/main.py,
+    demos/agent-gateway/src/income-verification-api/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-networking-solutions/blob/main/README.md
+  path: README.md
+  blob_sha: 9ea11df5af1469af4ebe2bfda3965771f1027982
+  retrieved: true
+- type: manifest
+  path: codelabs/agw-multiproject/pyproject.toml
+  blob_sha: 9112fbb3fa5d28c83c1c1204d254ab67b5846477
+  retrieved: true
+- type: manifest
+  path: codelabs/agw-cuj-arun-egress-emcp/agent-datacommons/pyproject.toml
+  blob_sha: becd25d587594f0e83468e1d654542d4f0f7d20f
+  retrieved: true
+- type: manifest
+  path: codelabs/agw-cuj-arun-egress-gmcp/agent-dj/pyproject.toml
+  blob_sha: f7a30b2507dda781b753fab3bca18ba67c0bc07d
+  retrieved: true
+- type: manifest
+  path: codelabs/agw-cuj-arun-egress-vpc/agent-weather/pyproject.toml
+  blob_sha: 78100857e69be422b0450df3a0068e442cd57370
+  retrieved: true
+- type: manifest
+  path: codelabs/agw-cuj-arun-ingress-modar/agent-crm/pyproject.toml
+  blob_sha: c59bf7b491d1fb46ac245d01a057e8d6289a3398
+  retrieved: true
+- type: manifest
+  path: codelabs/agw-multiproject/burger_a2a_service/Dockerfile
+  blob_sha: 0b35bb44a314673f0b6538b4c257dea45dbff895
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 525868
+    HCL: 439751
+    Shell: 43122
+    Go: 22278
+    Go Template: 15119
+    Dockerfile: 9473
+- type: Git tree
+  status: captured
+  sha: dae9424f870746b5bf1e8e5637aa1c0673d01ee6
+  truncated: false
+- type: source_file
+  path: codelabs/agw-common/v1/agent-adk/app/server.py
+  blob_sha: 08561257ba50b1de7d6e2bcd87e62ec24cb9c9b3
+  retrieved: true
+- type: source_file
+  path: codelabs/agw-cuj-arun-egress-vpc/mcp-weather/server/server.py
+  blob_sha: fa1a5babe18816497afb94d64791e3d5d4495b30
+  retrieved: true
+- type: source_file
+  path: demos/agent-gateway/src/corporate-email/main.py
+  blob_sha: cd7ead7de940e5e5f4bbc2bab3afae124d2b53c4
+  retrieved: true
+- type: source_file
+  path: demos/agent-gateway/src/income-verification-api/main.py
+  blob_sha: 4dc6de64c27b04e21900b615a1602dd70964891f
+  retrieved: true

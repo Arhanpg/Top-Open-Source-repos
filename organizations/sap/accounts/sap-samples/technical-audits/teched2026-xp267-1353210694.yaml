@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:20:36+00:00'
+evidence_fingerprint: 7fcdc18dfd1e6adbc65c2d63018a6704b1b148345381ced1c8e4bf4be8287d24
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/teched2026-XP267
+  repository_id: 1353210694
+  url: https://github.com/SAP-samples/teched2026-XP267
+  description: Enrich your agents with context
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-12T21:56:46Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/teched2026-XP267/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 85357ab4933b1ce4a52e5bc01dc658d2a5b7bc89
+  manifest_paths: []
+  source_files_inspected:
+  - data/crm-synth-data/generate.py
+  - data/mes_synthetic_data/regen_scrap_signal.py
+  - data/otif-synth-data/generate.py
+  - data/upload_bronze.sh
+  repository_tree:
+    status: captured
+    sha: c01285c9d7ab3c8d14bf56a83879e7d565ab57c5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for the SAP TechEd 2026 session XP267 - Enrich your agents with
+    context.
+  why_used: Enrich your agents with context
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/crm-synth-data/generate.py,
+    data/mes_synthetic_data/regen_scrap_signal.py, data/otif-synth-data/generate.py, data/upload_bronze.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/teched2026-XP267/blob/main/README.md
+  path: README.md
+  blob_sha: 85357ab4933b1ce4a52e5bc01dc658d2a5b7bc89
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 54561
+    Python: 47877
+    Shell: 2477
+- type: Git tree
+  status: captured
+  sha: c01285c9d7ab3c8d14bf56a83879e7d565ab57c5
+  truncated: false
+- type: source_file
+  path: data/crm-synth-data/generate.py
+  blob_sha: 1042784df06436d8ea7820c78c3979f6047fd8a8
+  retrieved: true
+- type: source_file
+  path: data/mes_synthetic_data/regen_scrap_signal.py
+  blob_sha: c797f4198bdc8f3345cdd83b6a1d86e063a641aa
+  retrieved: true
+- type: source_file
+  path: data/otif-synth-data/generate.py
+  blob_sha: 414c1caa899f6c6b9ee4628524849b2458bafbdd
+  retrieved: true
+- type: source_file
+  path: data/upload_bronze.sh
+  blob_sha: 32a9c3390399a605044afe2e192fba195a97ec40
+  retrieved: true

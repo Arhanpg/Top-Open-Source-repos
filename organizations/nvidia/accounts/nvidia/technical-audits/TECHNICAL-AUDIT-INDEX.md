@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-23T09:23:45+00:00
+Updated: 2026-12-23T20:29:13+00:00
 
 ## Status counts
 
-- evidence_only: 228
+- evidence_only: 243
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -126,9 +126,24 @@ Updated: 2026-12-23T09:23:45+00:00
 | contrastivelosses4vrd-176369298 | evidence_only | [contrastivelosses4vrd-176369298.md](contrastivelosses4vrd-176369298.md) | [contrastivelosses4vrd-176369298.yaml](contrastivelosses4vrd-176369298.yaml) |
 | cosmos-910176789 | evidence_only | [cosmos-910176789.md](cosmos-910176789.md) | [cosmos-910176789.yaml](cosmos-910176789.yaml) |
 | cosmos-curator-991653499 | evidence_only | [cosmos-curator-991653499.md](cosmos-curator-991653499.md) | [cosmos-curator-991653499.yaml](cosmos-curator-991653499.yaml) |
+| cosmos-data-factory-1238157601 | evidence_only | [cosmos-data-factory-1238157601.md](cosmos-data-factory-1238157601.md) | [cosmos-data-factory-1238157601.yaml](cosmos-data-factory-1238157601.yaml) |
+| cosmos-evaluator-1174761198 | evidence_only | [cosmos-evaluator-1174761198.md](cosmos-evaluator-1174761198.md) | [cosmos-evaluator-1174761198.yaml](cosmos-evaluator-1174761198.yaml) |
+| cosmos-framework-1243757086 | evidence_only | [cosmos-framework-1243757086.md](cosmos-framework-1243757086.md) | [cosmos-framework-1243757086.yaml](cosmos-framework-1243757086.yaml) |
 | cosmos-tokenizer-881054702 | evidence_only | [cosmos-tokenizer-881054702.md](cosmos-tokenizer-881054702.md) | [cosmos-tokenizer-881054702.yaml](cosmos-tokenizer-881054702.yaml) |
+| cper-decoder-788536362 | evidence_only | [cper-decoder-788536362.md](cper-decoder-788536362.md) | [cper-decoder-788536362.yaml](cper-decoder-788536362.yaml) |
+| cper-dump-1023654704 | evidence_only | [cper-dump-1023654704.md](cper-dump-1023654704.md) | [cper-dump-1023654704.yaml](cper-dump-1023654704.yaml) |
+| cper-logger-846153862 | evidence_only | [cper-logger-846153862.md](cper-logger-846153862.md) | [cper-logger-846153862.yaml](cper-logger-846153862.yaml) |
+| cpu-code-locality-tool-748290073 | evidence_only | [cpu-code-locality-tool-748290073.md](cpu-code-locality-tool-748290073.md) | [cpu-code-locality-tool-748290073.yaml](cpu-code-locality-tool-748290073.yaml) |
+| cpu-microcode-31082266 | evidence_only | [cpu-microcode-31082266.md](cpu-microcode-31082266.md) | [cpu-microcode-31082266.yaml](cpu-microcode-31082266.yaml) |
+| cstruct-64020277 | evidence_only | [cstruct-64020277.md](cstruct-64020277.md) | [cstruct-64020277.yaml](cstruct-64020277.yaml) |
+| cswp-1223949681 | evidence_only | [cswp-1223949681.md](cswp-1223949681.md) | [cswp-1223949681.yaml](cswp-1223949681.yaml) |
+| cubql-1072553476 | evidence_only | [cubql-1072553476.md](cubql-1072553476.md) | [cubql-1072553476.yaml](cubql-1072553476.yaml) |
+| cucascade-1117016814 | evidence_only | [cucascade-1117016814.md](cucascade-1117016814.md) | [cucascade-1117016814.yaml](cucascade-1117016814.yaml) |
+| cucollections-226973898 | evidence_only | [cucollections-226973898.md](cucollections-226973898.md) | [cucollections-226973898.yaml](cucollections-226973898.yaml) |
 | cuda-fortran-2ed-874417210 | evidence_only | [cuda-fortran-2ed-874417210.md](cuda-fortran-2ed-874417210.md) | [cuda-fortran-2ed-874417210.yaml](cuda-fortran-2ed-874417210.yaml) |
 | cudalibrarysamples-185834676 | manual_reviewed | [cudalibrarysamples-185834676.md](cudalibrarysamples-185834676.md) | [cudalibrarysamples-185834676.yaml](cudalibrarysamples-185834676.yaml) |
+| cudecomp-505909511 | evidence_only | [cudecomp-505909511.md](cudecomp-505909511.md) | [cudecomp-505909511.yaml](cudecomp-505909511.yaml) |
+| cuembed-903033902 | evidence_only | [cuembed-903033902.md](cuembed-903033902.md) | [cuembed-903033902.yaml](cuembed-903033902.yaml) |
 | dali-135768037 | manual_reviewed | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
 | dali-deps-348020227 | evidence_only | [dali-deps-348020227.md](dali-deps-348020227.md) | [dali-deps-348020227.yaml](dali-deps-348020227.yaml) |
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |

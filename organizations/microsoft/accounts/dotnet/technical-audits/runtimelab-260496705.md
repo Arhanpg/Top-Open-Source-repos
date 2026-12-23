@@ -6,7 +6,7 @@
 - Default branch: docs
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:01:36+00:00
+- Generated: 2026-12-23T20:21:39+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: none
 - Git tree state: captured
-- Evidence fingerprint: 9493e721a812fcce20aefd72d2d5f44dc3419587b29e3fc5f160a325aa4dab55
+- Evidence fingerprint: 20ad7dd9b984def07a7da688f044cd292a7f1e4ba9dd7c343eca83e1ac85d26a
 
 ## Unverified / unknown
 

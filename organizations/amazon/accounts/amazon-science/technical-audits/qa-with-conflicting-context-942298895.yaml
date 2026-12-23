@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:06:42+00:00'
+evidence_fingerprint: b936fdca90824327b42c96c6a05a8032a81a5cecbf0389edf6565329d6d95cf3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/qa-with-conflicting-context
+  repository_id: 942298895
+  url: https://github.com/amazon-science/qa-with-conflicting-context
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-03T23:17:33Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/qa-with-conflicting-context/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 243fa3e19acabc0622946b995a4cd1b86ed087dc
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/evaluation/evaluate_conflictqa.py
+  - src/finetuning/get_conflictqa_training_data_phi3.py
+  - src/finetuning/save_for_tgi.py
+  - src/finetuning/train.sh
+  repository_tree:
+    status: captured
+    sha: 9f35d1c9515486a0eba232c666f1f494c51ec613
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the data and the sources used in the following paper. Please consider citing
+    it if you use this repository.
+  why_used: This repository contains the data and the sources used in the following paper. Please consider citing
+    it if you use this repository.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - arrow
+    - multiprocess
+    - numpy
+    - pandas
+    - peft
+    - text-generation
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/evaluation/evaluate_conflictqa.py,
+    src/finetuning/get_conflictqa_training_data_phi3.py, src/finetuning/save_for_tgi.py, src/finetuning/train.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/qa-with-conflicting-context/blob/main/README.md
+  path: README.md
+  blob_sha: 243fa3e19acabc0622946b995a4cd1b86ed087dc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 75e30ab80fb6f2ec95c4b49b232c4afdec1bde4a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12226
+    Shell: 1051
+- type: Git tree
+  status: captured
+  sha: 9f35d1c9515486a0eba232c666f1f494c51ec613
+  truncated: false
+- type: source_file
+  path: src/evaluation/evaluate_conflictqa.py
+  blob_sha: ad64b13b3e9d089bb922f68b21a37bc44318a980
+  retrieved: true
+- type: source_file
+  path: src/finetuning/get_conflictqa_training_data_phi3.py
+  blob_sha: 2ee4c79e25ba00a8dc6affc27ad22b95212de0f6
+  retrieved: true
+- type: source_file
+  path: src/finetuning/save_for_tgi.py
+  blob_sha: a6e954ad1e660edd58b4b44a598538697e00faf4
+  retrieved: true
+- type: source_file
+  path: src/finetuning/train.sh
+  blob_sha: b8649d972061d38f904473befcf16c49be504d1b
+  retrieved: true

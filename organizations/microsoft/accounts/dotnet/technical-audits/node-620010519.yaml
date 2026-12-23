@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-19T08:31:14+00:00'
-evidence_fingerprint: faf70391ee7dec90e532782a1c96d5d1d4730c340c7846d41a5905c2f8b4bb6b
+generated_at: '2026-12-23T20:05:32+00:00'
+evidence_fingerprint: 6f6d0162b83923d72416f18aa24196d796247001fce24385e48b621c62376839
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,11 +14,11 @@ repository_metadata:
   archived: false
   fork: true
   disabled: false
-  pushed_at: '2026-12-10T13:25:26Z'
+  pushed_at: '2026-12-16T22:36:51Z'
   stars: 8
   readme_url: https://github.com/dotnet/node/blob/dotnet/main/README.md
   readme_path: README.md
-  readme_sha: d90887e0f5d8ba106b48c77d2374acb8a363b0be
+  readme_sha: d14fba943dd01f62d562c42712378eb1158d9bbc
   manifest_paths:
   - Makefile
   - pyproject.toml
@@ -33,7 +33,7 @@ repository_metadata:
   - deps/undici/src/lib/api/index.js
   repository_tree:
     status: captured
-    sha: 95dcbf9f90bc5a60b30a1089e97543837e2537f0
+    sha: 1004021c5ebb8892adb999b8fa97917564e8d82f
     truncated: false
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -47,8 +47,8 @@ analysis:
     - Python
     - C
     - Shell
-    - HTML
     - PowerShell
+    - HTML
     - Makefile
     - Batchfile
     - Perl
@@ -110,11 +110,11 @@ evidence_sources:
 - type: README
   url: https://github.com/dotnet/node/blob/dotnet/main/README.md
   path: README.md
-  blob_sha: d90887e0f5d8ba106b48c77d2374acb8a363b0be
+  blob_sha: d14fba943dd01f62d562c42712378eb1158d9bbc
   retrieved: true
 - type: manifest
   path: Makefile
-  blob_sha: e21a0d5bf2f87578d51349b168e4107da2968af8
+  blob_sha: 5aa95a8aa05bdddcf28e958d25f666e7467316f7
   retrieved: true
 - type: manifest
   path: pyproject.toml
@@ -130,11 +130,11 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: deps/corepack/package.json
-  blob_sha: 170b48449fc71c2d68c0b3576289a5623ec1b6ea
+  blob_sha: f456c175830c0fba9845e18b7c8e110358bd5225
   retrieved: true
 - type: manifest
   path: deps/llhttp/CMakeLists.txt
-  blob_sha: e4629bf1cd2a4143e935ef47edd33ed31bde740e
+  blob_sha: d4ac070192bbe996058a1fdd83e87c5e5b3d5f04
   retrieved: true
 - type: GitHub Languages API
   values:
@@ -142,9 +142,9 @@ evidence_sources:
     C++: 6887796
     Python: 2648577
     C: 644596
-    Shell: 288286
+    Shell: 297115
+    PowerShell: 168078
     HTML: 163390
-    PowerShell: 163027
     Makefile: 80148
     Batchfile: 50933
     Perl: 16641
@@ -156,7 +156,7 @@ evidence_sources:
     Assembly: 575
 - type: Git tree
   status: captured
-  sha: 95dcbf9f90bc5a60b30a1089e97543837e2537f0
+  sha: 1004021c5ebb8892adb999b8fa97917564e8d82f
   truncated: false
 - type: source_file
   path: deps/npm/lib/commands/stage/index.js

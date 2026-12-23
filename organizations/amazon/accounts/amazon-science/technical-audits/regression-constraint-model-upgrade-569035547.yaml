@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:26:12+00:00'
+evidence_fingerprint: ebcd3388abfa99c57d33cdcce3b447b862e02ef3f6266a80e7dc5e11caf99476
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/regression-constraint-model-upgrade
+  repository_id: 569035547
+  url: https://github.com/amazon-science/regression-constraint-model-upgrade
+  description: Regression Constraint Model Upgrade
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-08T20:26:18Z'
+  stars: 10
+  readme_url: https://github.com/amazon-science/regression-constraint-model-upgrade/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 893fed587dbe34f7fa704ed7f21496cb62c6b213
+  manifest_paths:
+  - ConstrainedUpgrade/requirements.txt
+  source_files_inspected:
+  - nlp/methods/main.py
+  - ConstrainedUpgrade/analysis/utils.py
+  - ConstrainedUpgrade/datasets/__init__.py
+  repository_tree:
+    status: captured
+    sha: bc91128d8e52be734d3aea626dc85acf71fd1c21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The inconsistency in the behaviour of different versions of an AI module may bringsignificant instability
+    to the overall system. While an improved module usuallyreduces the average number of errors, it always introduces
+    new ones when compared to its predecessor. This phenomenon is known as **regression**.
+  why_used: Regression Constraint Model Upgrade
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - cifar2png
+    - clip
+    - dominate
+    - timm
+    - torch
+    - torchmetrics
+    - torchvision
+    - visdom
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nlp/methods/main.py,
+    ConstrainedUpgrade/analysis/__init__.py, ConstrainedUpgrade/analysis/utils.py, ConstrainedUpgrade/datasets/__init__.py'
+  setup_and_usage:
+  - 'Installation: - Install Anaconda (with python3.7)'
+  - 'Installation: - Install the dependencies with pip install -r ConstrainedUpgrade/requirements.txt'
+  - 'Installation: - Download the ImageNet dataset from http://www.image-net.org/'
+  - 'Installation: - Then, and move validation images to labeled subfolders, using this shell script.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/regression-constraint-model-upgrade/blob/main/README.md
+  path: README.md
+  blob_sha: 893fed587dbe34f7fa704ed7f21496cb62c6b213
+  retrieved: true
+- type: manifest
+  path: ConstrainedUpgrade/requirements.txt
+  blob_sha: 80ea18cc1ba29ae8d733e397963d4fe8400beb6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 349619
+- type: Git tree
+  status: captured
+  sha: bc91128d8e52be734d3aea626dc85acf71fd1c21
+  truncated: false
+- type: source_file
+  path: nlp/methods/main.py
+  blob_sha: 98c53355baeaf8cf04c084985a4abbad1253ef73
+  retrieved: true
+- type: source_file
+  path: ConstrainedUpgrade/analysis/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: ConstrainedUpgrade/analysis/utils.py
+  blob_sha: 99bf077d105c510cf961eb65bb4155da53ddf4de
+  retrieved: true
+- type: source_file
+  path: ConstrainedUpgrade/datasets/__init__.py
+  blob_sha: be8846e5730e460c561102ff56f775bc4cbbde1a
+  retrieved: true

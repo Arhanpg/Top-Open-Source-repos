@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:03:30+00:00'
+evidence_fingerprint: f1baddfc1d9d018fe4331eeba5d33a20b2f5d5dfdca7315bbc258a11c5f2c69c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DataScienceVM
+  repository_id: 88892308
+  url: https://github.com/Azure/DataScienceVM
+  description: Tools and Docs on the Azure Data Science Virtual Machine (http://aka.ms/dsvm)
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-13T19:55:55Z'
+  stars: 182
+  readme_url: https://github.com/Azure/DataScienceVM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c9d3ebdc9c10278db560fdedd11f04bda3e981c
+  manifest_paths: []
+  source_files_inspected:
+  - Extensions/BigDL/InstallBigDL.sh
+  - Extensions/fastaiv1/fastaiLinux.sh
+  - Extensions/General/create-user-and-updatecntk.sh
+  - Extensions/General/mountazurefiles.sh
+  repository_tree:
+    status: captured
+    sha: 8e124fd0228f10df09b82f6efdf2fe12226bce5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Data Science Virtual Machine (DSVM) is a customized VM image on Microsoft’s Azure cloud built specifically
+    for doing data science. It has many popular data science and other tools pre-installed and pre-configured to
+    jump-start building intelligent applications for advanced analytics. It is available for Windows Server 2019
+    and Ubuntu 18.04 LTS.
+  why_used: Tools and Docs on the Azure Data Science Virtual Machine (http://aka.ms/dsvm)
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Extensions/BigDL/InstallBigDL.sh,
+    Extensions/fastaiv1/fastaiLinux.sh, Extensions/General/create-user-and-updatecntk.sh, Extensions/General/mountazurefiles.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DataScienceVM/blob/main/README.md
+  path: README.md
+  blob_sha: 3c9d3ebdc9c10278db560fdedd11f04bda3e981c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2041909
+    HTML: 1274313
+    Python: 24654
+    Shell: 11734
+    PowerShell: 2587
+- type: Git tree
+  status: captured
+  sha: 8e124fd0228f10df09b82f6efdf2fe12226bce5c
+  truncated: false
+- type: source_file
+  path: Extensions/BigDL/InstallBigDL.sh
+  blob_sha: 87426db53b634c40e40c883dda768fd1b05b1525
+  retrieved: true
+- type: source_file
+  path: Extensions/fastaiv1/fastaiLinux.sh
+  blob_sha: 3b14f77cb7651a71d4fc110421d27c56b4e9c0b0
+  retrieved: true
+- type: source_file
+  path: Extensions/General/create-user-and-updatecntk.sh
+  blob_sha: 785556bf67ac4d428e309a5d1967ee724a580a15
+  retrieved: true
+- type: source_file
+  path: Extensions/General/mountazurefiles.sh
+  blob_sha: 1cddfc02564e288fc05304590e764d17368bbf5f
+  retrieved: true

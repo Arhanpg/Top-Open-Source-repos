@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:14:36+00:00'
+evidence_fingerprint: ba8e858766147e1347d30654d945e1ee881bfd6368a2e684240258352a1d6af5
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-data-api-ux
+  repository_id: 283613094
+  url: https://github.com/awslabs/aws-data-api-ux
+  description: This project contains a simple web interface for AWS Data API. Data API's give you the ability to
+    create a back end web service to handle core business data, without any coding or servers to manage.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T19:22:47Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-data-api-ux/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b69fcb08869ec8c7d43ba9dbbc4112a9641efc0c
+  manifest_paths:
+  - Dockerfile
+  - angular/package.json
+  source_files_inspected:
+  - angular/src/app/app-guards/security.guard.spec.ts
+  - angular/src/app/app-guards/security.guard.ts
+  - angular/src/app/app-interceptors/security.interceptor.ts
+  - angular/src/app/app-models/identity.ts
+  repository_tree:
+    status: captured
+    sha: 2ae6ccff7b66ea4164794235902092946b5c87dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository has been archived, and no additional maintenance, development, bug fixes, or security
+    fixes should be expected. No issues or pull requests will be addressed on this repository going forward. This
+    repository remains visible for historical reference, but we do not support or recommend usage of the contents
+    of this repository. If you fork this repository, please be mindful to respect the licensing and copyright attribution
+    of its contents, as archiving the repository does not change the ownership or permissions of the contents.**'
+  why_used: This project contains a simple web interface for AWS Data API. Data API's give you the ability to create
+    a back end web service to handle core business data, without any coding or servers to manage.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    - JavaScript
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/material'
+    - '@angular/material-moment-adapter'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@fortawesome/fontawesome-free'
+    - '@ngx-translate/core'
+    - '@ngx-translate/http-loader'
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/node'
+    - ang-jsoneditor
+    - codelyzer
+    - colors.css
+    - core-js
+    - jasmine-core
+    - jasmine-spec-reporter
+    - jquery
+    - jsoneditor
+    - karma
+    - karma-chrome-launcher
+    - karma-cli
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - moment
+    - postcss
+    - protractor
+    - rxjs
+    - rxjs-compat
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - uikit
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: angular/src/app/app-guards/security.guard.spec.ts,
+    angular/src/app/app-guards/security.guard.ts, angular/src/app/app-interceptors/security.interceptor.ts, angular/src/app/app-models/identity.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-data-api-ux/blob/master/README.md
+  path: README.md
+  blob_sha: b69fcb08869ec8c7d43ba9dbbc4112a9641efc0c
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: c38072a428382bd33547ae99db9c5291a927cc95
+  retrieved: true
+- type: manifest
+  path: angular/package.json
+  blob_sha: 8733c88c2b899f5c5178944aab7e41e8656e8ade
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 51607
+    HTML: 31190
+    SCSS: 21735
+    JavaScript: 1684
+    Dockerfile: 460
+- type: Git tree
+  status: captured
+  sha: 2ae6ccff7b66ea4164794235902092946b5c87dd
+  truncated: false
+- type: source_file
+  path: angular/src/app/app-guards/security.guard.spec.ts
+  blob_sha: a6233195a6db72c388561e787b7ac7387d015ddd
+  retrieved: true
+- type: source_file
+  path: angular/src/app/app-guards/security.guard.ts
+  blob_sha: 9be79bfd69ea3bb263ca89ec6f0546e6d9da55a4
+  retrieved: true
+- type: source_file
+  path: angular/src/app/app-interceptors/security.interceptor.ts
+  blob_sha: 25e7c90a641aa2afff40feb60bdc430f94376298
+  retrieved: true
+- type: source_file
+  path: angular/src/app/app-models/identity.ts
+  blob_sha: 2844539097abeab77dc8154fc4365ac84fbf5271
+  retrieved: true

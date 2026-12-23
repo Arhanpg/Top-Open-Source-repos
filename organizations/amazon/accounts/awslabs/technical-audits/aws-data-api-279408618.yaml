@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:10:52+00:00'
+evidence_fingerprint: dbebaae6c748c014ac144ba0a1a11372442a9505cbcc7291216cdc7c3895a0d3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-data-api
+  repository_id: 279408618
+  url: https://github.com/awslabs/aws-data-api
+  description: AWS Data API's offer you the ability to replace traditional database back ends for your applications
+    with simple HTTP API's. They offer the speed, scalability, reliability, and security of a sophisticated NOSQL
+    platform, but with zero coding and no servers to manage.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-13T17:28:33Z'
+  stars: 105
+  readme_url: https://github.com/awslabs/aws-data-api/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 52caffe09c9e4f415353e55a6f30d2ee76941166
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - bin/distribute-glue-export.sh
+  - chalicelib/api_metadata.py
+  - chalicelib/aws_data_api.py
+  repository_tree:
+    status: captured
+    sha: 0fa838c8242732943e3da2504f89e5310fb99cfc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Data API's offer you the ability to replace traditional database back ends for your applications
+    with simple HTTP API's. They offer the speed, scalability, reliability, and security of a sophisticated NOSQL
+    platform, but with zero coding and no servers to manage. In seconds, you can create a new Data API Namespace
+    that includes your data model, natural language search, and sophisticated data lineage tracking which is presented
+    to your application as an HTTPS REST API.
+  why_used: AWS Data API's offer you the ability to replace traditional database back ends for your applications
+    with simple HTTP API's. They offer the speed, scalability, reliability, and security of a sophisticated NOSQL
+    platform, but with zero coding and no servers to manage.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - SPARQLWrapper
+    - aws-xray-sdk
+    - boto3
+    - chalice
+    - elasticsearch
+    - fastjsonschema
+    - formencode
+    - gremlinpython
+    - pystache
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, bin/distribute-glue-export.sh,
+    chalicelib/api_metadata.py, chalicelib/aws_data_api.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-data-api/blob/master/README.md
+  path: README.md
+  blob_sha: 52caffe09c9e4f415353e55a6f30d2ee76941166
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f15168c8b7a9c41d3f3f1b7e3961f2e8b5f16bb4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 197999
+    Shell: 244
+- type: Git tree
+  status: captured
+  sha: 0fa838c8242732943e3da2504f89e5310fb99cfc
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 3864e958b77e59489f447f5c97718fa186bc7102
+  retrieved: true
+- type: source_file
+  path: bin/distribute-glue-export.sh
+  blob_sha: 9cb74e57eea9bc4fe7295027a8407ce973f1b22b
+  retrieved: true
+- type: source_file
+  path: chalicelib/api_metadata.py
+  blob_sha: 6cb26e879e2df57415243ed2dc249c1bb4613498
+  retrieved: true
+- type: source_file
+  path: chalicelib/aws_data_api.py
+  blob_sha: 1571ae5ae92387dd2627dd76c40db6ffa8e704ed
+  retrieved: true

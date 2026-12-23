@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:26:05+00:00
+- Generated: 2026-12-23T20:09:46+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: application_management/Patcher_Uninstall.sh, source/Patcher/AppDelegate.swift, source/Patcher/Classes/MTApplicationInstallationMonitor.swift, source/Patcher/Classes/MTButtonTitleTransformer.swift
 - Git tree state: captured
-- Evidence fingerprint: 5686935c8d7c5a977c8032afc0509595afff9115066a5668a4f9d3c0f1d4d78a
+- Evidence fingerprint: 517e7c5c6b5b7100a2f65d052fac95077b135ac52dcaf8102e062b8c498378c9
 
 ## Unverified / unknown
 

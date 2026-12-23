@@ -6,7 +6,7 @@
 - Default branch: dev
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:19:17+00:00
+- Generated: 2026-12-23T20:28:35+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: Sample/AIStream/Server/GroupAccessor.cs, Sample/AIStream/Server/GroupHistoryStore.cs, Sample/AIStream/Server/Hubs/GroupChatHub.cs, Sample/AIStream/Server/OpenAIExtensions.cs
 - Git tree state: captured
-- Evidence fingerprint: ffcc9caad13fd03a334111e12b199fd3df9ee1398232cc9ab331736a4ae7a9a7
+- Evidence fingerprint: 861dcfc6e90bd6b5fdb04707397f495dfe12f2158fdcd991feba196c75d6a314
 
 ## Unverified / unknown
 

@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:21:47+00:00'
+evidence_fingerprint: 8e6c2130e5154eee2e9729e252c7496695bb37bd883ce2ed79032e9b9a15df40
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Percept-Devkit-Private-Preview
+  repository_id: 375522481
+  url: https://github.com/microsoft/Azure-Percept-Devkit-Private-Preview
+  description: Repository for Azure Percept Dev Kit private preview safety documentation.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-25T17:54:16Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/Azure-Percept-Devkit-Private-Preview/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 065c3f043cabc3c095e950572fb0d194afb11c2d
+  manifest_paths: []
+  source_files_inspected:
+  - tools/Manufacturing-Provisioning-Tool-Sample-Script/aed-mfgtool-azuredeviceprovision.devkit.sh
+  - tools/SoftAP-access-info-tool/scz-tool-wifisoftap-accessinfo.devkit.sh
+  repository_tree:
+    status: captured
+    sha: 9260c8b78ff5373ca4313f0a75951113266c4106
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds assets that support the Azure Percept private preview dev kit. The private preview
+    dev kit is an early version of the Azure Percept DK (buy one here) that was distributed to members of the Azure
+    Percept (or Project Santa Cruz) Private Preview Program. Although the program is now closed, those with a private
+    preview dev kit can use this repository to get access to the safety manuals and tools.
+  why_used: Repository for Azure Percept Dev Kit private preview safety documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/Manufacturing-Provisioning-Tool-Sample-Script/aed-mfgtool-azuredeviceprovision.devkit.sh,
+    tools/SoftAP-access-info-tool/scz-tool-wifisoftap-accessinfo.devkit.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Percept-Devkit-Private-Preview/blob/main/README.md
+  path: README.md
+  blob_sha: 065c3f043cabc3c095e950572fb0d194afb11c2d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 25852
+- type: Git tree
+  status: captured
+  sha: 9260c8b78ff5373ca4313f0a75951113266c4106
+  truncated: false
+- type: source_file
+  path: tools/Manufacturing-Provisioning-Tool-Sample-Script/aed-mfgtool-azuredeviceprovision.devkit.sh
+  blob_sha: 12fbdffbfa071c5abbc195973120d4da784ed01f
+  retrieved: true
+- type: source_file
+  path: tools/SoftAP-access-info-tool/scz-tool-wifisoftap-accessinfo.devkit.sh
+  blob_sha: 062ebac6c170a369955e5da1782a5540f6a32e77
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:22:21+00:00
+- Generated: 2026-12-23T20:07:54+00:00
 
 ## Project purpose
 
@@ -51,7 +51,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: application_management/Privileges2_Uninstall.sh, source/Icon Dummy/main.m, source/Privileges/AppDelegate.h, source/Privileges/AppDelegate.m
 - Git tree state: captured
-- Evidence fingerprint: c368119ef1473783de2019b91f2c63d4875a1aa90d20f188e0de11a724efc905
+- Evidence fingerprint: c02afd39a772558f3c6b13faaeec3b14a97b27a2984c97d6b45bbcb3515e064f
 
 ## Unverified / unknown
 

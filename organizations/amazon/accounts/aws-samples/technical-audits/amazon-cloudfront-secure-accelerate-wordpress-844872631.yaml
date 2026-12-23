@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:24:44+00:00'
+evidence_fingerprint: 2059bf506c6474aadd8eb31d6b80e6145fd62f919ba8492b59c9f7e5c1cbf318
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-secure-accelerate-wordpress
+  repository_id: 844872631
+  url: https://github.com/aws-samples/amazon-cloudfront-secure-accelerate-wordpress
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-27T07:16:21Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-secure-accelerate-wordpress/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce139d5e051467e807b1a6d07cc2e9f597c7e21c
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - wordpress_cloudfront/certificate_stack.py
+  - wordpress_cloudfront/cff_redirect_auth.js
+  repository_tree:
+    status: captured
+    sha: 7b9a8ede9d84f1c53c43cde6e5d2bc3cba861d9e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The purpose of this repository is to secure and accelerate an existing WordPress website by leveraging
+    AWS Edge Services : Amazon CloudFront, Amazon CloudFront Functions and AWS WAF (Web Application Firewall).'
+  why_used: 'The purpose of this repository is to secure and accelerate an existing WordPress website by leveraging
+    AWS Edge Services : Amazon CloudFront, Amazon CloudFront Functions and AWS WAF (Web Application Firewall).'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - XlsxWriter
+    - attrs
+    - aws-cdk-lib
+    - boto3
+    - botocore
+    - cattrs
+    - certifi
+    - charset-normalizer
+    - constructs
+    - distlib
+    - docutils
+    - exceptiongroup
+    - filelock
+    - idna
+    - jmespath
+    - jsii
+    - lxml
+    - packaging
+    - pipenv
+    - platformdirs
+    - protobuf
+    - publication
+    - python-dateutil
+    - python-pptx
+    - requests
+    - s3transfer
+    - six
+    - tk
+    - typeguard
+    - typing_extensions
+    - urllib3
+    - virtualenv
+    - virtualenv-clone
+    - websocket-client
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, wordpress_cloudfront/__init__.py,
+    wordpress_cloudfront/certificate_stack.py, wordpress_cloudfront/cff_redirect_auth.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-secure-accelerate-wordpress/blob/main/README.md
+  path: README.md
+  blob_sha: ce139d5e051467e807b1a6d07cc2e9f597c7e21c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 98aa9ccfcc1f45c65b3c6a29b638e55540f74e48
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 49231
+    JavaScript: 974
+- type: Git tree
+  status: captured
+  sha: 7b9a8ede9d84f1c53c43cde6e5d2bc3cba861d9e
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: fd0f8cbc7924babc2fdea69a832b83a722a71018
+  retrieved: true
+- type: source_file
+  path: wordpress_cloudfront/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: wordpress_cloudfront/certificate_stack.py
+  blob_sha: 77f28edb33ed5b8d40e927a481505e2ae3ea902d
+  retrieved: true
+- type: source_file
+  path: wordpress_cloudfront/cff_redirect_auth.js
+  blob_sha: cdacb1088deb50856528600fdcbdf616c3000593
+  retrieved: true

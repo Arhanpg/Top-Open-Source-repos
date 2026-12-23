@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:05:14+00:00'
+evidence_fingerprint: 6625dfd069cfa7bdaf00d952e1abc26a334c621a77062edf93c619b7d7d8a2b8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-cv-task2vec
+  repository_id: 263487494
+  url: https://github.com/awslabs/aws-cv-task2vec
+  description: 'Official code for the paper "Task2Vec: Task Embedding for Meta-Learning" (https://arxiv.org/abs/1902.03545,
+    ICCV 2019)'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-13T20:29:52Z'
+  stars: 126
+  readme_url: https://github.com/awslabs/aws-cv-task2vec/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bd63c4932287239318a0bf4675fe7bf0c9082482
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - dataset/__init__.py
+  - dataset/cifar.py
+  - dataset/cub.py
+  repository_tree:
+    status: captured
+    sha: 696034e080ba45e2224ff4b05b389b18cc2bd803
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is an implementation of the Task2Vec method described in the paper Task2Vec: Task Embedding for
+    Meta-Learning.'
+  why_used: 'Official code for the paper "Task2Vec: Task Embedding for Meta-Learning" (https://arxiv.org/abs/1902.03545,
+    ICCV 2019)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - fastcluster
+    - hydra-core
+    - matplotlib
+    - numpy
+    - omegaconf
+    - pandas
+    - scipy
+    - seaborn
+    - sklearn
+    - torch
+    - torchvision
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, dataset/__init__.py,
+    dataset/cifar.py, dataset/cub.py'
+  setup_and_usage:
+  - 'Quick start: To compute and embedding using task2vec, you just need to provide a dataset and a probe network,
+    for example:'
+  - 'Quick start: from task2vec import Task2Vec'
+  - 'Quick start: from models import get_model'
+  - 'Quick start: from datasets import get_dataset'
+  - 'Quick start: dataset = get_dataset(''cifar10'')'
+  - 'Quick start: probe_network = get_model(''resnet34'', pretrained=True, num_classes=10)'
+  - 'Quick start: embedding = Task2Vec(probe_network).embed(dataset)'
+  - 'Quick start: Task2Vec uses the diagonal of the Fisher Information Matrix to compute an embedding of the task.
+    In this implementation'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-cv-task2vec/blob/master/README.md
+  path: README.md
+  blob_sha: bd63c4932287239318a0bf4675fe7bf0c9082482
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f104a978fcdbf3806c76b572ee62622ba4d57372
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 135875
+    Jupyter Notebook: 16661
+    Shell: 2479
+- type: Git tree
+  status: captured
+  sha: 696034e080ba45e2224ff4b05b389b18cc2bd803
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 2d0d5134de4e5ccd95a03ba35feb14cf6ab06c67
+  retrieved: true
+- type: source_file
+  path: dataset/__init__.py
+  blob_sha: 7834127ffbd3f326b0c2c34526b1621d61780096
+  retrieved: true
+- type: source_file
+  path: dataset/cifar.py
+  blob_sha: eadcbbc0d1961b749ac7c6d9f529e6bc36b8220c
+  retrieved: true
+- type: source_file
+  path: dataset/cub.py
+  blob_sha: 8971cea272bd3e45c34f2c09c73d7faa93b02445
+  retrieved: true

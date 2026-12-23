@@ -1,11 +1,11 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-23T09:23:48+00:00
+Updated: 2026-12-23T20:29:09+00:00
 
 ## Status counts
 
-- evidence_only: 335
-- insufficient_evidence: 10
+- evidence_only: 349
+- insufficient_evidence: 11
 
 ## Repository dossiers
 
@@ -265,6 +265,21 @@ Updated: 2026-12-23T09:23:48+00:00
 | mslearn-control-authentication-with-apim-191830267 | evidence_only | [mslearn-control-authentication-with-apim-191830267.md](mslearn-control-authentication-with-apim-191830267.md) | [mslearn-control-authentication-with-apim-191830267.yaml](mslearn-control-authentication-with-apim-191830267.yaml) |
 | mslearn-copilot-codespaces-javascript-670781595 | evidence_only | [mslearn-copilot-codespaces-javascript-670781595.md](mslearn-copilot-codespaces-javascript-670781595.md) | [mslearn-copilot-codespaces-javascript-670781595.yaml](mslearn-copilot-codespaces-javascript-670781595.yaml) |
 | mslearn-copilot-codespaces-python-670782434 | evidence_only | [mslearn-copilot-codespaces-python-670782434.md](mslearn-copilot-codespaces-python-670782434.md) | [mslearn-copilot-codespaces-python-670782434.yaml](mslearn-copilot-codespaces-python-670782434.yaml) |
+| mslearn-copilot-plugins-716477685 | evidence_only | [mslearn-copilot-plugins-716477685.md](mslearn-copilot-plugins-716477685.md) | [mslearn-copilot-plugins-716477685.yaml](mslearn-copilot-plugins-716477685.yaml) |
+| mslearn-copy-move-blobs-from-containers-or-storage-accounts-184939897 | evidence_only | [mslearn-copy-move-blobs-from-containers-or-storage-accounts-184939897.md](mslearn-copy-move-blobs-from-containers-or-storage-accounts-184939897.md) | [mslearn-copy-move-blobs-from-containers-or-storage-accounts-184939897.yaml](mslearn-copy-move-blobs-from-containers-or-storage-accounts-184939897.yaml) |
+| mslearn-cosmos-java-sql-292912677 | evidence_only | [mslearn-cosmos-java-sql-292912677.md](mslearn-cosmos-java-sql-292912677.md) | [mslearn-cosmos-java-sql-292912677.yaml](mslearn-cosmos-java-sql-292912677.yaml) |
+| mslearn-cosmosdb-modules-central-363218810 | evidence_only | [mslearn-cosmosdb-modules-central-363218810.md](mslearn-cosmosdb-modules-central-363218810.md) | [mslearn-cosmosdb-modules-central-363218810.yaml](mslearn-cosmosdb-modules-central-363218810.yaml) |
+| mslearn-create-an-app-to-run-parallel-compute-jobs-in-azure-batch-185649816 | evidence_only | [mslearn-create-an-app-to-run-parallel-compute-jobs-in-azure-batch-185649816.md](mslearn-create-an-app-to-run-parallel-compute-jobs-in-azure-batch-185649816.md) | [mslearn-create-an-app-to-run-parallel-compute-jobs-in-azure-batch-185649816.yaml](mslearn-create-an-app-to-run-parallel-compute-jobs-in-azure-batch-185649816.yaml) |
+| mslearn-create-batch-account-353832249 | evidence_only | [mslearn-create-batch-account-353832249.md](mslearn-create-batch-account-353832249.md) | [mslearn-create-batch-account-353832249.yaml](mslearn-create-batch-account-353832249.yaml) |
+| mslearn-create-cdn-static-resources-blob-storage-175291825 | evidence_only | [mslearn-create-cdn-static-resources-blob-storage-175291825.md](mslearn-create-cdn-static-resources-blob-storage-175291825.md) | [mslearn-create-cdn-static-resources-blob-storage-175291825.yaml](mslearn-create-cdn-static-resources-blob-storage-175291825.yaml) |
+| mslearn-create-connect-postgreshyperscale-318556474 | insufficient_evidence | [mslearn-create-connect-postgreshyperscale-318556474.md](mslearn-create-connect-postgreshyperscale-318556474.md) | [mslearn-create-connect-postgreshyperscale-318556474.yaml](mslearn-create-connect-postgreshyperscale-318556474.yaml) |
+| mslearn-create-connect-postgresql-318554954 | evidence_only | [mslearn-create-connect-postgresql-318554954.md](mslearn-create-connect-postgresql-318554954.md) | [mslearn-create-connect-postgresql-318554954.yaml](mslearn-create-connect-postgresql-318554954.yaml) |
+| mslearn-create-data-pipelines-using-databricks-delta-169459652 | evidence_only | [mslearn-create-data-pipelines-using-databricks-delta-169459652.md](mslearn-create-data-pipelines-using-databricks-delta-169459652.md) | [mslearn-create-data-pipelines-using-databricks-delta-169459652.yaml](mslearn-create-data-pipelines-using-databricks-delta-169459652.yaml) |
+| mslearn-create-data-visualizations-using-azure-databricks-and-power-bi-169460142 | evidence_only | [mslearn-create-data-visualizations-using-azure-databricks-and-power-bi-169460142.md](mslearn-create-data-visualizations-using-azure-databricks-and-power-bi-169460142.md) | [mslearn-create-data-visualizations-using-azure-databricks-and-power-bi-169460142.yaml](mslearn-create-data-visualizations-using-azure-databricks-and-power-bi-169460142.yaml) |
+| mslearn-create-ml-models-356999937 | evidence_only | [mslearn-create-ml-models-356999937.md](mslearn-create-ml-models-356999937.md) | [mslearn-create-ml-models-356999937.yaml](mslearn-create-ml-models-356999937.yaml) |
+| mslearn-create-neural-network-with-dsvm-149903226 | evidence_only | [mslearn-create-neural-network-with-dsvm-149903226.md](mslearn-create-neural-network-with-dsvm-149903226.md) | [mslearn-create-neural-network-with-dsvm-149903226.yaml](mslearn-create-neural-network-with-dsvm-149903226.yaml) |
+| mslearn-create-publish-static-serverless-website-226400188 | evidence_only | [mslearn-create-publish-static-serverless-website-226400188.md](mslearn-create-publish-static-serverless-website-226400188.md) | [mslearn-create-publish-static-serverless-website-226400188.yaml](mslearn-create-publish-static-serverless-website-226400188.yaml) |
+| mslearn-create-razor-pages-aspnet-core-635525317 | evidence_only | [mslearn-create-razor-pages-aspnet-core-635525317.md](mslearn-create-razor-pages-aspnet-core-635525317.md) | [mslearn-create-razor-pages-aspnet-core-635525317.yaml](mslearn-create-razor-pages-aspnet-core-635525317.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |

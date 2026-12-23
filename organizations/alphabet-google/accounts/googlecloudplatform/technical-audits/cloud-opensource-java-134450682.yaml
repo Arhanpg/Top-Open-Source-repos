@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:04:42+00:00'
+evidence_fingerprint: a269afaa4d909d9c2d8992348b0af56abd9fc01a87b5499943a658709e5a4519
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-opensource-java
+  repository_id: 134450682
+  url: https://github.com/GoogleCloudPlatform/cloud-opensource-java
+  description: Tools for detecting and avoiding linkage errors in GCP open source projects
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T12:22:33Z'
+  stars: 165
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-opensource-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a4c78f000d1191fcb3b7c030777ba5fd7d38f385
+  manifest_paths:
+  - pom.xml
+  - boms/pom.xml
+  - dependencies/pom.xml
+  - docs/Gemfile
+  - enforcer-rules/pom.xml
+  - gradle-plugin/build.gradle
+  source_files_inspected:
+  - dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AbstractMethodProblem.java
+  - dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AccessModifier.java
+  - dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AnnotatedClassPath.java
+  - dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/ClassDumper.java
+  repository_tree:
+    status: captured
+    sha: d0c269602ffb381503a3aadc10e5588fc7ec232d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project explores common infrastructure and best practices for open source Java projects for the
+    Google Cloud Platform (GCP).
+  why_used: Tools for detecting and avoiding linkage errors in GCP open source projects
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    - Shell
+    - HCL
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aether-util
+    - bcel
+    - cloud-tools-opensource-boms
+    - commons-cli
+    - dependencies
+    - dependencies-parent
+    - enforcer-api
+    - enforcer-rules
+    - error_prone_core
+    - exec-maven-plugin
+    - guava
+    - guava-testlib
+    - httpclient
+    - isorelax
+    - jacoco-maven-plugin
+    - javac
+    - jcl-over-slf4j
+    - jing
+    - junit
+    - license-maven-plugin
+    - linkage-checker-enforcer-rules
+    - maven
+    - maven-compat
+    - maven-compiler-plugin
+    - maven-core
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-invoker-plugin
+    - maven-javadoc-plugin
+    - maven-resolver-api
+    - maven-resolver-connector-basic
+    - maven-resolver-provider
+    - maven-resolver-transport-file
+    - maven-resolver-transport-http
+    - maven-shared-utils
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - sisu-maven-plugin
+    - truth
+    - truth-java8-extension
+    build_and_package_tools:
+    - Gradle build file
+    - Bundler manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AbstractMethodProblem.java,
+    dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AccessModifier.java, dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AnnotatedClassPath.java,
+    dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/ClassDumper.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-opensource-java/blob/master/README.md
+  path: README.md
+  blob_sha: a4c78f000d1191fcb3b7c030777ba5fd7d38f385
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 0c9c44655824f8c65b8b117c9119ea472d820540
+  retrieved: true
+- type: manifest
+  path: boms/pom.xml
+  blob_sha: 5aa20037baa9a27a5cc194bff1b3fc724e97357b
+  retrieved: true
+- type: manifest
+  path: dependencies/pom.xml
+  blob_sha: 803925a8fa50c7e9a20777040efc29c46b0c1a36
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 37f5eaa42e5044a403727c7b15108bc41df2a0ca
+  retrieved: true
+- type: manifest
+  path: enforcer-rules/pom.xml
+  blob_sha: 09cec500f0e943f907e0f4248ab095e3b48047ae
+  retrieved: true
+- type: manifest
+  path: gradle-plugin/build.gradle
+  blob_sha: 2528c01082efda607da8f2e6e308402d1ba12dc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 138340
+    Groovy: 25536
+    Shell: 17712
+    HCL: 9333
+    PowerShell: 3563
+    Batchfile: 317
+- type: Git tree
+  status: captured
+  sha: d0c269602ffb381503a3aadc10e5588fc7ec232d
+  truncated: false
+- type: source_file
+  path: dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AbstractMethodProblem.java
+  blob_sha: 3779400c0471d2007edfed8df926b9c47fbe0329
+  retrieved: true
+- type: source_file
+  path: dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AccessModifier.java
+  blob_sha: ee674c5a541e92175767bca39867117b331bd41a
+  retrieved: true
+- type: source_file
+  path: dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/AnnotatedClassPath.java
+  blob_sha: f651001284fa7d4d74b3d0888165ffd11dfa0d0b
+  retrieved: true
+- type: source_file
+  path: dependencies/src/main/java/com/google/cloud/tools/opensource/classpath/ClassDumper.java
+  blob_sha: 82115b7e0368d6e4189b7847bf99d88893846e6c
+  retrieved: true

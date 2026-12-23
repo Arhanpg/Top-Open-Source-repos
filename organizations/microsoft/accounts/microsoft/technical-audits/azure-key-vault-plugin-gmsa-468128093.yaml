@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:03:46+00:00'
+evidence_fingerprint: 0dae24a0d89da53484634037015e72fede3958e051e815f4cecd983b24fc04c2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Key-Vault-Plugin-gMSA
+  repository_id: 468128093
+  url: https://github.com/microsoft/Azure-Key-Vault-Plugin-gMSA
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-18T17:12:19Z'
+  stars: 7
+  readme_url: https://github.com/microsoft/Azure-Key-Vault-Plugin-gMSA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3455cd4984ea4e0f500c1452d42a6bad81f1e80d
+  manifest_paths: []
+  source_files_inspected:
+  - src/CCGAKVPlugin.Tests/CCGAKVPlugin.Tests.cpp
+  - src/CCGAKVPlugin.Tests/pch.cpp
+  - src/CCGAKVPlugin.Tests/pch.h
+  - src/CCGAKVPlugin/CCGAKVPlugin.cpp
+  repository_tree:
+    status: captured
+    sha: d1c21b02caf0b737c93179dc930a6765d7a1b0b7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Container Credential Guard Azure Key Vault Plugin (CCGAKV Plugin) retrieves group managed service
+    account (gMSA) credentials stored in Azure Key Vault to facilitate the domain-join process.
+  why_used: The Container Credential Guard Azure Key Vault Plugin (CCGAKV Plugin) retrieves group managed service
+    account (gMSA) credentials stored in Azure Key Vault to facilitate the domain-join process.
+  core_features: []
+  technology_stack:
+    languages:
+    - Smarty
+    - C++
+    - Roff
+    - PowerShell
+    - C
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/CCGAKVPlugin.Tests/CCGAKVPlugin.Tests.cpp,
+    src/CCGAKVPlugin.Tests/pch.cpp, src/CCGAKVPlugin.Tests/pch.h, src/CCGAKVPlugin/CCGAKVPlugin.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Key-Vault-Plugin-gMSA/blob/main/README.md
+  path: README.md
+  blob_sha: 3455cd4984ea4e0f500c1452d42a6bad81f1e80d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Smarty: 134673
+    C++: 66043
+    Roff: 32316
+    PowerShell: 7021
+    C: 1378
+    Batchfile: 1362
+- type: Git tree
+  status: captured
+  sha: d1c21b02caf0b737c93179dc930a6765d7a1b0b7
+  truncated: false
+- type: source_file
+  path: src/CCGAKVPlugin.Tests/CCGAKVPlugin.Tests.cpp
+  blob_sha: ec2feeac693041b5b7113e8d8b52342b6743589a
+  retrieved: true
+- type: source_file
+  path: src/CCGAKVPlugin.Tests/pch.cpp
+  blob_sha: 64b7eef6d6b9aa96524c78e21aab9e3e6cde71d0
+  retrieved: true
+- type: source_file
+  path: src/CCGAKVPlugin.Tests/pch.h
+  blob_sha: 6cf69b02300525832cb8c4903f7eaf2756510cb7
+  retrieved: true
+- type: source_file
+  path: src/CCGAKVPlugin/CCGAKVPlugin.cpp
+  blob_sha: 1c78048564d94ee009424028542b7700156ad746
+  retrieved: true

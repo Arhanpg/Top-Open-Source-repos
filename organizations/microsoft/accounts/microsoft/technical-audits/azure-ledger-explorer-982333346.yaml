@@ -1,0 +1,203 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:11:16+00:00'
+evidence_fingerprint: 815143f88180cb3ff1a427af42ef9e68161b285cf43bb2f7fd8d7d1266a1ec7c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Ledger-Explorer
+  repository_id: 982333346
+  url: https://github.com/microsoft/Azure-Ledger-Explorer
+  description: 'CCF Ledger Explorer: Upload and analyze ledger files with ease.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T17:08:01Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/Azure-Ledger-Explorer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3dc70ec319c13fbd5beb9db94a70671fdcebfce2
+  manifest_paths:
+  - package.json
+  - packages/ccf-database/package.json
+  - packages/ledger-parser/package.json
+  - packages/scitt-wasm/package.json
+  source_files_inspected:
+  - packages/ccf-database/src/index.ts
+  - packages/ledger-parser/src/index.ts
+  - src/components/chat/index.ts
+  - src/components/governance/index.ts
+  repository_tree:
+    status: captured
+    sha: 01a889d661ba62015aeb926642f7a8f3b8f54847
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A TypeScript/React application for exploring and analyzing CCF (Confidential Consortium Framework) ledger
+    data with querying capabilities.
+  why_used: 'CCF Ledger Explorer: Upload and analyze ledger files with ease.'
+  core_features:
+  - name: '**Ledger File Parsing**: Import and parse CCF ledger files with full transaction details'
+    description: '**Ledger File Parsing**: Import and parse CCF ledger files with full transaction details'
+    evidence:
+    - README.md#Features
+  - name: '**Transaction Visualization**: Browse transactions with detailed information and search capabilities'
+    description: '**Transaction Visualization**: Browse transactions with detailed information and search capabilities'
+    evidence:
+    - README.md#Features
+  - name: '**Governance Timeline**: Dedicated /governance view that groups member, node, service, proposal, and
+      constitution events by sequence number with filter chips an'
+    description: '**Governance Timeline**: Dedicated /governance view that groups member, node, service, proposal,
+      and constitution events by sequence number with filter chips and drill-down'
+    evidence:
+    - README.md#Features
+  - name: '**Azure Integration**: Direct import from Azure File Shares using SAS tokens'
+    description: '**Azure Integration**: Direct import from Azure File Shares using SAS tokens'
+    evidence:
+    - README.md#Features
+  - name: '**Persistent Storage**: Client-side SQLite database with OPFS VFS'
+    description: '**Persistent Storage**: Client-side SQLite database with OPFS VFS'
+    evidence:
+    - README.md#Features
+  - name: '**Progressive Web App**: Install to your device, work offline, and get automatic updates'
+    description: '**Progressive Web App**: Install to your device, work offline, and get automatic updates'
+    evidence:
+    - README.md#Features
+  - name: '**Clean UI**: Built with FluentUI React components and responsive design'
+    description: '**Clean UI**: Built with FluentUI React components and responsive design'
+    evidence:
+    - README.md#Features
+  - name: '**State Management**: Efficient data handling with TanStack Query and optimistic updates'
+    description: '**State Management**: Efficient data handling with TanStack Query and optimistic updates'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - PowerShell
+    - HTML
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure-rest/confidential-ledger'
+    - '@azure/storage-file-share'
+    - '@eslint/js'
+    - '@fluentui/react-components'
+    - '@fluentui/react-icons'
+    - '@microsoft/applicationinsights-react-js'
+    - '@microsoft/applicationinsights-web'
+    - '@microsoft/ccf-database'
+    - '@microsoft/ccf-ledger-parser'
+    - '@microsoft/scitt-wasm'
+    - '@monaco-editor/react'
+    - '@playwright/test'
+    - '@sqlite.org/sqlite-wasm'
+    - '@tanstack/react-query'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/jsrsasign'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router-dom'
+    - '@vitejs/plugin-react'
+    - buffer
+    - cbor2
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - globals
+    - js-base64
+    - jsdom
+    - jsrsasign
+    - react
+    - react-dom
+    - react-markdown
+    - react-router-dom
+    - remark-gfm
+    - rimraf
+    - sharp
+    - typescript
+    - typescript-eslint
+    - vite
+    - vite-plugin-pwa
+    - vitest
+    - workbox-window
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/ccf-database/src/index.ts,
+    packages/ledger-parser/src/index.ts, src/components/chat/index.ts, src/components/governance/index.ts'
+  setup_and_usage:
+  - 'Usage: 1. Upload ledger files:'
+  - 'Usage: - Option 1: drag and drop CCF ledger files that you already obtained, find sample files in the e2e tests
+    folder'
+  - 'Usage: - Option 2: backup CCF ledger to Azure File Share and provide a SAS token in the import dialog'
+  - 'Usage: - Option 3: download files from a known Microsoft''s Signing Transparency ledger, i.e. provide a known
+    domain name in the import dialog.'
+  - 'Usage: - Option 4: click **Load sample ledger** on the welcome screen to import a small bundled sample (public/samples/ledger_1-14.committed)
+    and explore the app immediately'
+  - 'Usage: 2. Verify ledger integrity after importing the files'
+  - 'Usage: 3. Explore transactions, key-value operations, and statistics. Find specific transactions and analyze
+    patterns.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Ledger-Explorer/blob/main/README.md
+  path: README.md
+  blob_sha: 3dc70ec319c13fbd5beb9db94a70671fdcebfce2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 00aa219437a691c82811da85940f57ef41f51958
+  retrieved: true
+- type: manifest
+  path: packages/ccf-database/package.json
+  blob_sha: b96b30fe2b645fa5d16d254353f4c02e5fcc5ca6
+  retrieved: true
+- type: manifest
+  path: packages/ledger-parser/package.json
+  blob_sha: 71bc292c9df88dc804a7b0eb08072369c56af990
+  retrieved: true
+- type: manifest
+  path: packages/scitt-wasm/package.json
+  blob_sha: 0b7a8d2855d4e1f82193abd49543b096b51e34d1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1407702
+    JavaScript: 12357
+    PowerShell: 8409
+    HTML: 2374
+    Bicep: 1503
+- type: Git tree
+  status: captured
+  sha: 01a889d661ba62015aeb926642f7a8f3b8f54847
+  truncated: false
+- type: source_file
+  path: packages/ccf-database/src/index.ts
+  blob_sha: d10c1b2dde9d98cf1f1766564168919a8046e058
+  retrieved: true
+- type: source_file
+  path: packages/ledger-parser/src/index.ts
+  blob_sha: 0ef823660442cdb70df6815a8cf940e0ba96d123
+  retrieved: true
+- type: source_file
+  path: src/components/chat/index.ts
+  blob_sha: e042042e0cad363ac8a72a307ab9128790b0e1ab
+  retrieved: true
+- type: source_file
+  path: src/components/governance/index.ts
+  blob_sha: 3e905b9b52b35ac2624f2a4f0d4d879572aa2421
+  retrieved: true

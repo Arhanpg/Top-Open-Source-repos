@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:18:36+00:00'
+evidence_fingerprint: 10ec972346ad1e833424b60bc0f922b6cf323054a8eadc2ea4d1700142b91bc6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cstruct
+  repository_id: 64020277
+  url: https://github.com/NVIDIA/cstruct
+  description: null
+  default_branch: development
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-04T01:52:06Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA/cstruct/blob/development/README.md
+  readme_path: README.md
+  readme_sha: d9937e1092de95e9539ec867a148a784e6019d62
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - api.go
+  - api_test.go
+  - recursive.go
+  repository_tree:
+    status: captured
+    sha: 215c65398260bfffb0d7930b590d5fba7bbfe2b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Go package implementing cstruct-style pack/unpack
+  why_used: Go package implementing cstruct-style pack/unpack
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api.go, api_test.go,
+    recursive.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cstruct/blob/development/README.md
+  path: README.md
+  blob_sha: d9937e1092de95e9539ec867a148a784e6019d62
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 2bbc4aaab259af1ebaf608264376446dae3859b1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c2f24b950ce6dfcaa93faf87f572de8cb755e6e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 24936
+    Makefile: 520
+- type: Git tree
+  status: captured
+  sha: 215c65398260bfffb0d7930b590d5fba7bbfe2b2
+  truncated: false
+- type: source_file
+  path: api.go
+  blob_sha: 5ed20bafb64193f401d45f6072e6ec110ed3e4aa
+  retrieved: true
+- type: source_file
+  path: api_test.go
+  blob_sha: ecd1e5d2d0689a958b180bc4f7967c162d59d4ae
+  retrieved: true
+- type: source_file
+  path: recursive.go
+  blob_sha: cfc6167866342256f9d52e3759b224379176d7aa
+  retrieved: true

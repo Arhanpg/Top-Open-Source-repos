@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-23T09:23:44+00:00
+Updated: 2026-12-23T20:29:19+00:00
 
 ## Status counts
 
-- evidence_only: 428
+- evidence_only: 443
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -396,18 +396,33 @@ Updated: 2026-12-23T09:23:44+00:00
 | proteno-357618723 | evidence_only | [proteno-357618723.md](proteno-357618723.md) | [proteno-357618723.yaml](proteno-357618723.yaml) |
 | proxsparse-1007335520 | evidence_only | [proxsparse-1007335520.md](proxsparse-1007335520.md) | [proxsparse-1007335520.yaml](proxsparse-1007335520.yaml) |
 | purpleaudit-1430085284 | evidence_only | [purpleaudit-1430085284.md](purpleaudit-1430085284.md) | [purpleaudit-1430085284.yaml](purpleaudit-1430085284.yaml) |
+| pylang-1318597515 | evidence_only | [pylang-1318597515.md](pylang-1318597515.md) | [pylang-1318597515.yaml](pylang-1318597515.yaml) |
+| qa-dataset-converter-300599567 | evidence_only | [qa-dataset-converter-300599567.md](qa-dataset-converter-300599567.md) | [qa-dataset-converter-300599567.yaml](qa-dataset-converter-300599567.yaml) |
 | qa-vit-768593572 | evidence_only | [qa-vit-768593572.md](qa-vit-768593572.md) | [qa-vit-768593572.yaml](qa-vit-768593572.yaml) |
+| qa-with-conflicting-context-942298895 | evidence_only | [qa-with-conflicting-context-942298895.md](qa-with-conflicting-context-942298895.md) | [qa-with-conflicting-context-942298895.yaml](qa-with-conflicting-context-942298895.yaml) |
 | qasp-1021594993 | evidence_only | [qasp-1021594993.md](qasp-1021594993.md) | [qasp-1021594993.yaml](qasp-1021594993.yaml) |
 | qualityflow-1046451534 | evidence_only | [qualityflow-1046451534.md](qualityflow-1046451534.md) | [qualityflow-1046451534.yaml](qualityflow-1046451534.yaml) |
+| quantile-aggregation-508619970 | evidence_only | [quantile-aggregation-508619970.md](quantile-aggregation-508619970.md) | [quantile-aggregation-508619970.yaml](quantile-aggregation-508619970.yaml) |
+| quantile-mia-780585031 | evidence_only | [quantile-mia-780585031.md](quantile-mia-780585031.md) | [quantile-mia-780585031.yaml](quantile-mia-780585031.yaml) |
 | query-conditioned-nli-997640109 | evidence_only | [query-conditioned-nli-997640109.md](query-conditioned-nli-997640109.md) | [query-conditioned-nli-997640109.yaml](query-conditioned-nli-997640109.yaml) |
+| question-answer-consolidation-487880979 | evidence_only | [question-answer-consolidation-487880979.md](question-answer-consolidation-487880979.md) | [question-answer-consolidation-487880979.yaml](question-answer-consolidation-487880979.yaml) |
+| question-answering-nlu-397746147 | evidence_only | [question-answering-nlu-397746147.md](question-answering-nlu-397746147.md) | [question-answering-nlu-397746147.yaml](question-answering-nlu-397746147.yaml) |
 | quivela4-809784879 | evidence_only | [quivela4-809784879.md](quivela4-809784879.md) | [quivela4-809784879.yaml](quivela4-809784879.yaml) |
 | quorum-1348145050 | evidence_only | [quorum-1348145050.md](quorum-1348145050.md) | [quorum-1348145050.yaml](quorum-1348145050.yaml) |
 | ragchecker-819435778 | evidence_only | [ragchecker-819435778.md](ragchecker-819435778.md) | [ragchecker-819435778.yaml](ragchecker-819435778.yaml) |
 | ragferee-1086533907 | evidence_only | [ragferee-1086533907.md](ragferee-1086533907.md) | [ragferee-1086533907.yaml](ragferee-1086533907.yaml) |
+| random-tma-610276252 | evidence_only | [random-tma-610276252.md](random-tma-610276252.md) | [random-tma-610276252.yaml](random-tma-610276252.yaml) |
 | rcawithmissingstructuralknowledgecode-1100738128 | evidence_only | [rcawithmissingstructuralknowledgecode-1100738128.md](rcawithmissingstructuralknowledgecode-1100738128.md) | [rcawithmissingstructuralknowledgecode-1100738128.yaml](rcawithmissingstructuralknowledgecode-1100738128.yaml) |
+| read-up-352475351 | evidence_only | [read-up-352475351.md](read-up-352475351.md) | [read-up-352475351.yaml](read-up-352475351.yaml) |
+| real-world-noisy-benchmarks-for-natural-language-understanding-366477571 | evidence_only | [real-world-noisy-benchmarks-for-natural-language-understanding-366477571.md](real-world-noisy-benchmarks-for-natural-language-understanding-366477571.md) | [real-world-noisy-benchmarks-for-natural-language-understanding-366477571.yaml](real-world-noisy-benchmarks-for-natural-language-understanding-366477571.yaml) |
 | recarena-1230606170 | evidence_only | [recarena-1230606170.md](recarena-1230606170.md) | [recarena-1230606170.yaml](recarena-1230606170.yaml) |
+| recode-580168242 | evidence_only | [recode-580168242.md](recode-580168242.md) | [recode-580168242.yaml](recode-580168242.yaml) |
+| redset-827390864 | evidence_only | [redset-827390864.md](redset-827390864.md) | [redset-827390864.yaml](redset-827390864.yaml) |
 | refchecker-727181772 | evidence_only | [refchecker-727181772.md](refchecker-727181772.md) | [refchecker-727181772.yaml](refchecker-727181772.yaml) |
 | refined-488248659 | evidence_only | [refined-488248659.md](refined-488248659.md) | [refined-488248659.yaml](refined-488248659.yaml) |
+| refinesumm-861842106 | evidence_only | [refinesumm-861842106.md](refinesumm-861842106.md) | [refinesumm-861842106.yaml](refinesumm-861842106.yaml) |
+| regression-constraint-model-upgrade-569035547 | evidence_only | [regression-constraint-model-upgrade-569035547.md](regression-constraint-model-upgrade-569035547.md) | [regression-constraint-model-upgrade-569035547.yaml](regression-constraint-model-upgrade-569035547.yaml) |
+| relaxed-adaptive-projection-373234369 | evidence_only | [relaxed-adaptive-projection-373234369.md](relaxed-adaptive-projection-373234369.md) | [relaxed-adaptive-projection-373234369.yaml](relaxed-adaptive-projection-373234369.yaml) |
 | repoformer-804013901 | evidence_only | [repoformer-804013901.md](repoformer-804013901.md) | [repoformer-804013901.yaml](repoformer-804013901.yaml) |
 | safesearch-1089841221 | evidence_only | [safesearch-1089841221.md](safesearch-1089841221.md) | [safesearch-1089841221.yaml](safesearch-1089841221.yaml) |
 | sage-1121966728 | evidence_only | [sage-1121966728.md](sage-1121966728.md) | [sage-1121966728.yaml](sage-1121966728.yaml) |

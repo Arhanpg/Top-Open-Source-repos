@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:59:44+00:00
+- Generated: 2026-12-23T20:19:56+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/Microsoft.NET.HostModel.TestData/MachO/src/main.c, src/System.Formats.Tar.TestData/GenerateTarFiles.sh, src/System.IO.Compression.TestData/DeflateTestData/fields.c, src/System.IO.Compression.TestData/DeflateTestData/WebFiles/angular.min.js
 - Git tree state: captured
-- Evidence fingerprint: cb609ec6ba8d9facdea179288c9d430bc14df92c9e05891113936324eaea5aae
+- Evidence fingerprint: f085d8bb4430e6a043ec26f72078ff419c8364f8592777ff761d54f9794e6370
 
 ## Unverified / unknown
 

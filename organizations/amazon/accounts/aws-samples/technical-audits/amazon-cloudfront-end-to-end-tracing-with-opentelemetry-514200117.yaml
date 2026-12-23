@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:03:14+00:00'
+evidence_fingerprint: 70ecdf1aebc126f9385d50d373e9baad7fea2aef7f08bbbce2875ec1e2ada83a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-end-to-end-tracing-with-opentelemetry
+  repository_id: 514200117
+  url: https://github.com/aws-samples/amazon-cloudfront-end-to-end-tracing-with-opentelemetry
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-19T04:33:25Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-end-to-end-tracing-with-opentelemetry/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76dc0462365f7d6ed82c737078a8b3e5debf4848
+  manifest_paths:
+  - prepare-application-docker-images/Makefile
+  - prepare-application-docker-images/demo-app/build.gradle
+  - prepare-application-docker-images/demo-app/Dockerfile
+  source_files_inspected:
+  - prepare-application-docker-images/demo-app/src/main/java/com/example/demo/DemoApplication.java
+  - prepare-application-docker-images/demo-app/src/main/java/com/example/demo/MainController.java
+  - provisioning-infrastructure/cf-tracing-processor.js
+  - provisioning-infrastructure/cf-tracing-request.js
+  repository_tree:
+    status: captured
+    sha: 73892ba07bda9995c73fae2b1d52b071b9e1e616
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the associated repository for the AWS blog on how to setup an end-to-end tracing with OpenTelemetry
+    that starts from Amazon CloudFront. An end-to-end tracing, or E2E tracing is a great tool to have in order to
+    identify problems in a modern, distributed architecture. Although a tracing starts from Amazon CloudFront technically
+    does not qualify as a true end-to-end tracing since it does not consider the things happen in the client, you
+    can expand the concepts covered in the blog post and setup your own E2E tracing starting from your clients.
+  why_used: This is the associated repository for the AWS blog on how to setup an end-to-end tracing with OpenTelemetry
+    that starts from Amazon CloudFront. An end-to-end tracing, or E2E tracing is a great tool to have in order to
+    identify problems in a modern, distributed architecture. Although a tracing starts from Amazon CloudFront technically
+    does not qualify as a true end-to-end tracing since it does not consider the things happen in the client, you
+    can expand the concepts covered in the blog post and setup your own E2E tracing starting from your clients.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - JavaScript
+    - Smarty
+    - Java
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: prepare-application-docker-images/demo-app/src/main/java/com/example/demo/DemoApplication.java,
+    prepare-application-docker-images/demo-app/src/main/java/com/example/demo/MainController.java, provisioning-infrastructure/cf-tracing-processor.js,
+    provisioning-infrastructure/cf-tracing-request.js'
+  setup_and_usage:
+  - 'Installation: In this section, we explain steps to install the presented architecture in your AWS account.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-end-to-end-tracing-with-opentelemetry/blob/main/README.md
+  path: README.md
+  blob_sha: 76dc0462365f7d6ed82c737078a8b3e5debf4848
+  retrieved: true
+- type: manifest
+  path: prepare-application-docker-images/Makefile
+  blob_sha: 074b3dbeb76963592455ab27f7dec03cd764a030
+  retrieved: true
+- type: manifest
+  path: prepare-application-docker-images/demo-app/build.gradle
+  blob_sha: ebb5c88dccff32ec2dd862f96f0d995630420940
+  retrieved: true
+- type: manifest
+  path: prepare-application-docker-images/demo-app/Dockerfile
+  blob_sha: 6ef45f5990c7042cafc9b06cb4871501927e4661
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 52764
+    JavaScript: 5497
+    Smarty: 4934
+    Java: 801
+    Dockerfile: 708
+    Makefile: 97
+- type: Git tree
+  status: captured
+  sha: 73892ba07bda9995c73fae2b1d52b071b9e1e616
+  truncated: false
+- type: source_file
+  path: prepare-application-docker-images/demo-app/src/main/java/com/example/demo/DemoApplication.java
+  blob_sha: 64b538a17c85e17dd488f17c9cffb3d629f84013
+  retrieved: true
+- type: source_file
+  path: prepare-application-docker-images/demo-app/src/main/java/com/example/demo/MainController.java
+  blob_sha: 65f2e486663156cdaa1daae99833b066a67f2d87
+  retrieved: true
+- type: source_file
+  path: provisioning-infrastructure/cf-tracing-processor.js
+  blob_sha: a777f66bef25c967adca682e66a6c3ca5e8b9aff
+  retrieved: true
+- type: source_file
+  path: provisioning-infrastructure/cf-tracing-request.js
+  blob_sha: 14dc1545d8f958b73632b12c35d6f573af2b8c19
+  retrieved: true

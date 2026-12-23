@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:07:38+00:00'
+evidence_fingerprint: 466b48d5ec452f90c0a522cd8a5a00954bab09dd97e091bf4e9b3691ef2b6ae4
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-cosmos-java-sql
+  repository_id: 292912677
+  url: https://github.com/MicrosoftDocs/mslearn-cosmos-java-sql
+  description: MSLearn sample code
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-15T10:39:39Z'
+  stars: 6
+  readme_url: https://github.com/MicrosoftDocs/mslearn-cosmos-java-sql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7763d9502dc3251459f9c613ac038ab47d0287a2
+  manifest_paths:
+  - java_lab/pom.xml
+  - spring_lab/pom.xml
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 6623e95924be1c3a2556c4d786046966cf4070ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In Build a Java app for Azure Cosmos DB, you will build a Java console application to create, update,
+    and delete user records, query your data, and perform stored procedures using Java.
+  why_used: MSLearn sample code
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-cosmos
+    - azure-spring-data-cosmos
+    - azure-spring-data-cosmos-java-sql-api-samples
+    - commons-lang3
+    - exec-maven-plugin
+    - log4j-api
+    - log4j-slf4j-impl
+    - lombok
+    - maven-compiler-plugin
+    - maven-eclipse-plugin
+    - mslearnbasicapp
+    - slf4j-jdk14
+    - slf4j-simple
+    - spring-beans
+    - spring-boot-dependencies
+    - spring-boot-maven-plugin
+    - spring-boot-starter-test
+    - spring-context
+    - spring-core
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: - npm install [package name]'
+  - 'Quickstart: (Add steps to get up and running quickly)'
+  - 'Quickstart: 1. git clone [repository clone url]'
+  - 'Quickstart: 2. cd [respository name]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-cosmos-java-sql/blob/main/README.md
+  path: README.md
+  blob_sha: 7763d9502dc3251459f9c613ac038ab47d0287a2
+  retrieved: true
+- type: manifest
+  path: java_lab/pom.xml
+  blob_sha: 279a7cf1dc4d14589ad84ba2bf547bfb3fde7510
+  retrieved: true
+- type: manifest
+  path: spring_lab/pom.xml
+  blob_sha: ae092d82aeb30769f038b903047b01a8c66e872b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 17491
+- type: Git tree
+  status: captured
+  sha: 6623e95924be1c3a2556c4d786046966cf4070ad
+  truncated: false

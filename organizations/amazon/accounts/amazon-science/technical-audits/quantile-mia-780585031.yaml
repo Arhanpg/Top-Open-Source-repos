@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:10:28+00:00'
+evidence_fingerprint: 416273831995d0f8cc3f09918ad8c8b7c8f2e47cd7454b1d8010f37f514b5751
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/quantile-mia
+  repository_id: 780585031
+  url: https://github.com/amazon-science/quantile-mia
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-04T16:05:25Z'
+  stars: 16
+  readme_url: https://github.com/amazon-science/quantile-mia/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b28ec6ea3bf112b363a07096e5280a5dfedfb096
+  manifest_paths:
+  - image_QMIA/requirements.txt
+  source_files_inspected:
+  - image_QMIA/analysis_utils.py
+  - image_QMIA/cifar_architectures.py
+  - image_QMIA/cifar_resnets.py
+  - image_QMIA/data_utils.py
+  repository_tree:
+    status: captured
+    sha: f661d7199761956ed55f645a6e65da548f154550
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CONTRIBUTING for more information.
+  why_used: See CONTRIBUTING for more information.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - pip
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: image_QMIA/analysis_utils.py,
+    image_QMIA/cifar_architectures.py, image_QMIA/cifar_resnets.py, image_QMIA/data_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/quantile-mia/blob/main/README.md
+  path: README.md
+  blob_sha: b28ec6ea3bf112b363a07096e5280a5dfedfb096
+  retrieved: true
+- type: manifest
+  path: image_QMIA/requirements.txt
+  blob_sha: 951162671e6e96b709b19921bc3791b64a840654
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 145423
+    Shell: 2568
+- type: Git tree
+  status: captured
+  sha: f661d7199761956ed55f645a6e65da548f154550
+  truncated: false
+- type: source_file
+  path: image_QMIA/analysis_utils.py
+  blob_sha: 4ead54aa8970a5b779c7089a9d5bcdc94d354939
+  retrieved: true
+- type: source_file
+  path: image_QMIA/cifar_architectures.py
+  blob_sha: 3c1c5a954dcff0d0a845db36d0a38a96b9b6405b
+  retrieved: true
+- type: source_file
+  path: image_QMIA/cifar_resnets.py
+  blob_sha: 07c7f3feb1db1440e35cf701db7406b3b1b90211
+  retrieved: true
+- type: source_file
+  path: image_QMIA/data_utils.py
+  blob_sha: 7a51129ae4731ff9eaad3817d65779b412ca9f1f
+  retrieved: true

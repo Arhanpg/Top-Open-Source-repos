@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-23T09:23:37+00:00
+Updated: 2026-12-23T20:29:17+00:00
 
 ## Status counts
 
-- evidence_only: 326
-- insufficient_evidence: 8
+- evidence_only: 340
+- insufficient_evidence: 9
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -267,8 +267,23 @@ Updated: 2026-12-23T09:23:37+00:00
 | bband-adaband-343877233 | evidence_only | [bband-adaband-343877233.md](bband-adaband-343877233.md) | [bband-adaband-343877233.yaml](bband-adaband-343877233.yaml) |
 | bbcpu-105869704 | evidence_only | [bbcpu-105869704.md](bbcpu-105869704.md) | [bbcpu-105869704.yaml](bbcpu-105869704.yaml) |
 | bbr-70943266 | evidence_only | [bbr-70943266.md](bbr-70943266.md) | [bbr-70943266.yaml](bbr-70943266.yaml) |
+| beacon-platform-28145591 | evidence_only | [beacon-platform-28145591.md](beacon-platform-28145591.md) | [beacon-platform-28145591.yaml](beacon-platform-28145591.yaml) |
+| beautiful-audio-editor-71420941 | evidence_only | [beautiful-audio-editor-71420941.md](beautiful-audio-editor-71420941.md) | [beautiful-audio-editor-71420941.yaml](beautiful-audio-editor-71420941.yaml) |
 | begin-dataset-372906577 | manual_reviewed | [begin-dataset-372906577.md](begin-dataset-372906577.md) | [begin-dataset-372906577.yaml](begin-dataset-372906577.yaml) |
+| belief-localization-579841680 | evidence_only | [belief-localization-579841680.md](belief-localization-579841680.md) | [belief-localization-579841680.yaml](belief-localization-579841680.yaml) |
+| benchmark-15122806 | evidence_only | [benchmark-15122806.md](benchmark-15122806.md) | [benchmark-15122806.yaml](benchmark-15122806.yaml) |
+| berrydb-95025549 | evidence_only | [berrydb-95025549.md](berrydb-95025549.md) | [berrydb-95025549.yaml](berrydb-95025549.yaml) |
+| bespoke-1124873439 | evidence_only | [bespoke-1124873439.md](bespoke-1124873439.md) | [bespoke-1124873439.yaml](bespoke-1124873439.yaml) |
+| best-576393874 | evidence_only | [best-576393874.md](best-576393874.md) | [best-576393874.yaml](best-576393874.yaml) |
+| beta-binomial-fitting-12769396 | insufficient_evidence | [beta-binomial-fitting-12769396.md](beta-binomial-fitting-12769396.md) | [beta-binomial-fitting-12769396.yaml](beta-binomial-fitting-12769396.yaml) |
+| betosim-1421339033 | evidence_only | [betosim-1421339033.md](betosim-1421339033.md) | [betosim-1421339033.yaml](betosim-1421339033.yaml) |
+| bevy-skybox-cubemap-411426289 | evidence_only | [bevy-skybox-cubemap-411426289.md](bevy-skybox-cubemap-411426289.md) | [bevy-skybox-cubemap-411426289.yaml](bevy-skybox-cubemap-411426289.yaml) |
+| bgpr-1274451080 | evidence_only | [bgpr-1274451080.md](bgpr-1274451080.md) | [bgpr-1274451080.yaml](bgpr-1274451080.yaml) |
+| bgu-71180034 | evidence_only | [bgu-71180034.md](bgu-71180034.md) | [bgu-71180034.yaml](bgu-71180034.yaml) |
+| bi-tempered-loss-199515847 | evidence_only | [bi-tempered-loss-199515847.md](bi-tempered-loss-199515847.md) | [bi-tempered-loss-199515847.yaml](bi-tempered-loss-199515847.yaml) |
 | big-bench-330044683 | manual_reviewed | [big-bench-330044683.md](big-bench-330044683.md) | [big-bench-330044683.yaml](big-bench-330044683.yaml) |
+| bigframes-667598363 | evidence_only | [bigframes-667598363.md](bigframes-667598363.md) | [bigframes-667598363.yaml](bigframes-667598363.yaml) |
+| bigspicy-490461583 | evidence_only | [bigspicy-490461583.md](bigspicy-490461583.md) | [bigspicy-490461583.yaml](bigspicy-490461583.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |
 | callbuilder-33280870 | evidence_only | [callbuilder-33280870.md](callbuilder-33280870.md) | [callbuilder-33280870.yaml](callbuilder-33280870.yaml) |
 | causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |

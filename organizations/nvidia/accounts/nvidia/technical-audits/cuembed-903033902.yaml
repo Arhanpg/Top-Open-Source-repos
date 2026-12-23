@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:29:00+00:00'
+evidence_fingerprint: 0f418f940dd6872f635b79f0bac74b9075d70396ddcf8561ca32353633f350b9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuEmbed
+  repository_id: 903033902
+  url: https://github.com/NVIDIA/cuEmbed
+  description: CUDA Embedding Lookup Kernel Library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T22:29:23Z'
+  stars: 51
+  readme_url: https://github.com/NVIDIA/cuEmbed/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a611d4f014d814c0a38857040f33d163d015534b
+  manifest_paths:
+  - CMakeLists.txt
+  - benchmarks/CMakeLists.txt
+  - pytorch/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - utils/CMakeLists.txt
+  source_files_inspected:
+  - utils/src/datagen.cpp
+  - benchmarks/sweep_parameters.sh
+  - pytorch/cuembed_pyt.py
+  - utils/include/datagen.h
+  repository_tree:
+    status: captured
+    sha: 6ca0a2998c629acbfc5c9fd721e33ce8ad56ce61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cuEmbed is an open-source, header-only CUDA kernel library that accelerates embedding lookup. It aims
+    to achieve high memory bandwidth utilization by maximizing loads in flight when accessing embedding rows. It
+    makes extensive use of C++ templates and compile-time specialization to support a variety of embedding lookup
+    configurations using only a small number of kernels optimized for memory-level parallelism. All of this is intended
+    to make it easy for developers to achieve high performance on embedding lookups in their CUDA programs.
+  why_used: CUDA Embedding Lookup Kernel Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: utils/src/datagen.cpp,
+    benchmarks/sweep_parameters.sh, pytorch/cuembed_pyt.py, utils/include/datagen.h'
+  setup_and_usage:
+  - 'Example usage: Forward Propagation: The following example from utils/src/embedding_allocation.cu covers the
+    basic usage of the host API for running forward propagation:'
+  - 'Example usage: Forward Propagation: void RunForward(const utils::AllocationOptions& options,'
+  - 'Example usage: Forward Propagation: const thrust::device_vector & embedding,'
+  - 'Example usage: Forward Propagation: const thrust::device_vector & indices,'
+  - 'Example usage: Forward Propagation: const thrust::device_vector & offsets,'
+  - 'Example usage: Forward Propagation: const thrust::device_vector & weights,'
+  - 'Example usage: Forward Propagation: thrust::device_vector * result) {'
+  - 'Example usage: Forward Propagation: const int* offsets_ptr = nullptr;'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuEmbed/blob/main/README.md
+  path: README.md
+  blob_sha: a611d4f014d814c0a38857040f33d163d015534b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: df13b6004717b78f03cb8253c92f3c0e80c8f03c
+  retrieved: true
+- type: manifest
+  path: benchmarks/CMakeLists.txt
+  blob_sha: 455f9a7c166537572935a58ceee407f81cd2a7ba
+  retrieved: true
+- type: manifest
+  path: pytorch/CMakeLists.txt
+  blob_sha: 706b6dce7464ab02bac3dfadd7e663bde00197eb
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 765b75bdee81a020148d8b27940df7477e062835
+  retrieved: true
+- type: manifest
+  path: utils/CMakeLists.txt
+  blob_sha: 20e85a22cb8965116e8b2df8798e3a6aadb60682
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 419827
+    C++: 38485
+    Python: 37542
+    CMake: 6804
+    Shell: 1218
+- type: Git tree
+  status: captured
+  sha: 6ca0a2998c629acbfc5c9fd721e33ce8ad56ce61
+  truncated: false
+- type: source_file
+  path: utils/src/datagen.cpp
+  blob_sha: cac4fc8c4af24f834cd5c7f0cdc45214584ce12b
+  retrieved: true
+- type: source_file
+  path: benchmarks/sweep_parameters.sh
+  blob_sha: 92428ea1d591bf3fd10c4e2f23d82f263bbcd963
+  retrieved: true
+- type: source_file
+  path: pytorch/cuembed_pyt.py
+  blob_sha: 3c72db0a15b43a772037b0a9471910273328d84b
+  retrieved: true
+- type: source_file
+  path: utils/include/datagen.h
+  blob_sha: d347f9fb29920df876c4ae88e1452235c00591de
+  retrieved: true

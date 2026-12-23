@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T14:33:56+00:00
+- Generated: 2026-12-23T20:09:15+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: requirements.txt, src/benchmarks/gc/env/CMakeLists.txt
 - Sampled source files: src/benchmarks/gc/env/get_host_info.cpp, src/benchmarks/gc/env/is_in_job.c, src/benchmarks/gc/env/make_memory_load.c, src/benchmarks/gc/env/run_in_job.c
 - Git tree state: captured
-- Evidence fingerprint: 6c2d38aed7bc89aeec56ce369465c000181c2fd615e3a6fa6d9a72ec86b3c05e
+- Evidence fingerprint: 4a38a474c17bd0c08663f3fef8ea4de7a0473e8ef99105639b170fbcfb97a59d
 
 ## Unverified / unknown
 

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:55:57+00:00
+- Generated: 2026-12-23T20:16:28+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: src/VisualStudioCode/package/package.json
 - Sampled source files: src/Analyzers.CodeFixes/CodeFixes/WhitespaceTriviaCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddBracesToIfElseCodeFixProvider.cs, src/Analyzers.CodeFixes/CSharp/CodeFixes/AddExceptionToDocumentationCommentCodeFixProvider.cs
 - Git tree state: captured
-- Evidence fingerprint: 62195226f0cf199530e5f58afa7f45f0fa96553e60db50e9ff606ed41cd8d37f
+- Evidence fingerprint: 0a7b77338a109302ea58e9106bb4876e279dcee2725240274d03f3f8e2ad8f52
 
 ## Unverified / unknown
 

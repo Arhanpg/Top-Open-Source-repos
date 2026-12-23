@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:11:31+00:00'
+evidence_fingerprint: 22ed8d55c5968bffb456d46f13f85b239b33469068233dac03582547ffe00de0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cper-dump
+  repository_id: 1023654704
+  url: https://github.com/NVIDIA/cper-dump
+  description: Cper-dump kernel module uses a specific DSM call to dump the CPERs stored in the R/W Flash of Grace
+    CPU.
+  default_branch: main
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-21T21:48:49Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA/cper-dump/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5ec44bd6d455c21936c294a936a35aa7065d7f26
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - cper_dump.c
+  repository_tree:
+    status: captured
+    sha: afc36354ad66892ae6df3754c30ba3c5919e6db4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kernel module to read CPERs stored in the R/W Flash of Grace CPU
+  why_used: Cper-dump kernel module uses a specific DSM call to dump the CPERs stored in the R/W Flash of Grace
+    CPU.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cper_dump.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cper-dump/blob/main/README.md
+  path: README.md
+  blob_sha: 5ec44bd6d455c21936c294a936a35aa7065d7f26
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 13f75fa057b72d783879fcfba8ced988814da630
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 5389
+    Makefile: 288
+- type: Git tree
+  status: captured
+  sha: afc36354ad66892ae6df3754c30ba3c5919e6db4
+  truncated: false
+- type: source_file
+  path: cper_dump.c
+  blob_sha: f3c6ec1763ab3cd645178eabc85fbfbbe4490f71
+  retrieved: true

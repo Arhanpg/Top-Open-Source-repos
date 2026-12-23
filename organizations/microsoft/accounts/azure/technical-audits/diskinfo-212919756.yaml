@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:24:59+00:00'
+evidence_fingerprint: ee9e7cc003a1b76756e1575f5ef51d9ae406fb534cff1e26241fd1d362c60323
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DiskInfo
+  repository_id: 212919756
+  url: https://github.com/Azure/DiskInfo
+  description: Storage device telemetry data collection tool
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-30T17:08:00Z'
+  stars: 12
+  readme_url: https://github.com/Azure/DiskInfo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ca3b284fac935b58a013d263332c9cf38e2da4dd
+  manifest_paths: []
+  source_files_inspected:
+  - src/ata.py
+  - src/classify.py
+  - src/constants.py
+  - src/datahandle.py
+  repository_tree:
+    status: captured
+    sha: f9e87490f86e4bc0c1687607694a19ab5a834586
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Storage device telemetry data collection tool
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ata.py, src/classify.py,
+    src/constants.py, src/datahandle.py'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: The tool is currently only compatible with Windows. It relies on WMI infrastructure with WMIC
+    or PowerShell front end for discovering disk on the current machine. It only understands how to collect telemetry
+    for NVMe and ATA storage devices.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DiskInfo/blob/master/README.md
+  path: README.md
+  blob_sha: ca3b284fac935b58a013d263332c9cf38e2da4dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 57066
+- type: Git tree
+  status: captured
+  sha: f9e87490f86e4bc0c1687607694a19ab5a834586
+  truncated: false
+- type: source_file
+  path: src/ata.py
+  blob_sha: 690219464b0b68b6dceca783c1401549ef86a589
+  retrieved: true
+- type: source_file
+  path: src/classify.py
+  blob_sha: ed8d411654a8445d6afa6b1cf23404f3afcf5697
+  retrieved: true
+- type: source_file
+  path: src/constants.py
+  blob_sha: e3581473080a234dea7334be7815d0de52545efa
+  retrieved: true
+- type: source_file
+  path: src/datahandle.py
+  blob_sha: 8afdf9ca230a3fe206a103c4a3a4c2d0a8795486
+  retrieved: true

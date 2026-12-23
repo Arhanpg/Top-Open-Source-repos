@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:09:21+00:00'
+evidence_fingerprint: a6cc365f743f6e74e61279c57afc9be2723ba3cd2c886515213e5c2b4bd17890
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Lab-Services-Retirement-Scripts
+  repository_id: 1100145458
+  url: https://github.com/microsoft/Azure-Lab-Services-Retirement-Scripts
+  description: This repository provides a set of automation scripts to help Azure Lab Services customers efficiently
+    prepare for and complete their service retirement workflows. The scripts are designed to streamline bulk cleanup,
+    resource validation, and deprovisioning tasks, reducing manual effort and simplifying the overall offboarding
+    process.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-12T16:09:18Z'
+  stars: 1
+  readme_url: https://github.com/microsoft/Azure-Lab-Services-Retirement-Scripts/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4c8142ab41d2b0bacf10b746ec5a2173cc254bd5
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 07249077285133393deae8439a907bbc0fb94063
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a set of automation scripts to help Azure Lab Services customers efficiently
+    prepare for and complete their service retirement workflows. The scripts are designed to streamline bulk cleanup,
+    resource validation, and deprovisioning tasks, reducing manual effort and simplifying the overall offboarding
+    process.
+  why_used: This repository provides a set of automation scripts to help Azure Lab Services customers efficiently
+    prepare for and complete their service retirement workflows. The scripts are designed to streamline bulk cleanup,
+    resource validation, and deprovisioning tasks, reducing manual effort and simplifying the overall offboarding
+    process.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - '1. Get-AzLabServicesUsage.ps1: **Purpose**: Comprehensive reporting on Azure Lab Services usage across all
+    labs.'
+  - '1. Get-AzLabServicesUsage.ps1: - Reports VM utilization metrics (percentage of VMs assigned)'
+  - '1. Get-AzLabServicesUsage.ps1: - Measures user engagement (percentage of active users)'
+  - '1. Get-AzLabServicesUsage.ps1: - Provides detailed lab configuration information'
+  - '1. Get-AzLabServicesUsage.ps1: - Multiple detail levels for different reporting needs'
+  - '1. Get-AzLabServicesUsage.ps1: - -DetailLevel: Controls report detail level (1-4, default: 4)'
+  - '1. Get-AzLabServicesUsage.ps1: - Level 1: Basic labs overview with assigned VMs info'
+  - '1. Get-AzLabServicesUsage.ps1: - Level 2: Adds user quota summaries'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Lab-Services-Retirement-Scripts/blob/main/README.md
+  path: README.md
+  blob_sha: 4c8142ab41d2b0bacf10b746ec5a2173cc254bd5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 124378
+- type: Git tree
+  status: captured
+  sha: 07249077285133393deae8439a907bbc0fb94063
+  truncated: false

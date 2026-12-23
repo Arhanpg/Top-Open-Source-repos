@@ -1,0 +1,263 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:28:04+00:00'
+evidence_fingerprint: bfb51d7a398efbd160f86461d6ed60963e0d88e7cc3b2b5bb9914923379ee47b
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-node-termination-handler
+  repository_id: 216631734
+  url: https://github.com/aws/aws-node-termination-handler
+  description: Gracefully handle EC2 instance shutdown within Kubernetes
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T22:30:28Z'
+  stars: 1771
+  readme_url: https://github.com/aws/aws-node-termination-handler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 92f7a0f3cd68c340031322deb89e0a9103009a4f
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - test/webhook-test-proxy/Dockerfile
+  source_files_inspected:
+  - cmd/node-termination-handler.go
+  - pkg/config/config.go
+  - pkg/config/config_internal_test.go
+  - pkg/config/config_test.go
+  repository_tree:
+    status: captured
+    sha: 844c7e80ec2d295f0f86f9937773ed384971694f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project ensures that the Kubernetes control plane responds appropriately to events that can cause
+    your EC2 instance to become unavailable, such as EC2 maintenance events, EC2 Spot interruptions, ASG Scale-In,
+    ASG AZ Rebalance, and EC2 Instance Termination via the API or Console. If not handled, your application code
+    may not stop gracefully, take longer to recover full availability, or accidentally schedule work to nodes that
+    are going down.
+  why_used: Gracefully handle EC2 instance shutdown within Kubernetes
+  core_features:
+  - name: Helm installation and event configuration support
+    description: Helm installation and event configuration support
+    evidence:
+    - README.md#Major Features
+  - name: Webhook feature to send shutdown or restart notification messages
+    description: Webhook feature to send shutdown or restart notification messages
+    evidence:
+    - README.md#Major Features
+  - name: Unit & integration tests
+    description: Unit & integration tests
+    evidence:
+    - README.md#Major Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Mustache
+    - Makefile
+    - PowerShell
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-ansiterm
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/aws/aws-sdk-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/exponent-io/jsonpath
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-logr/zerologr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/huandu/xstrings
+    - github.com/imdario/mergo
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/liggitt/tabwriter
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/reflectwalk
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/peterbourgon/diskv
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rs/zerolog
+    - github.com/russross/blackfriday/v2
+    - github.com/shopspring/decimal
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/runtime
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/exporters/prometheus
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/cli-runtime
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/kubectl
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/kustomize/api
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/node-termination-handler.go,
+    pkg/config/config.go, pkg/config/config_internal_test.go, pkg/config/config_test.go'
+  setup_and_usage:
+  - 'Installation and Configuration: The aws-node-termination-handler can operate in two different modes: IMDS Processor
+    and Queue Processor. The enableSqsTerminationDraining helm configuration key or the ENABLE_SQS_TERMINATION_DRAINING
+    environment variable are used to enable the Queue Processor mode of operation. If enableSqsTerminationDraining
+    is set to true, then IMDS paths will NO'
+  - 'Installation and Configuration: IMDS Processor Mode allows for a fine-grained configuration of IMDS paths that
+    are monitored. There are currently 3 paths supported that can be enabled or disabled by using the following
+    helm configuration keys:'
+  - 'Installation and Configuration: - enableSpotInterruptionDraining'
+  - 'Installation and Configuration: - enableRebalanceMonitoring'
+  - 'Installation and Configuration: - enableScheduledEventDraining'
+  - 'Installation and Configuration: By default, IMDS mode will only Cordon in response to a Rebalance Recommendation
+    event (all other events are Cordoned and Drained). Cordon is the default for a rebalance event because it''s
+    not known if an ASG is being utilized and if that ASG is configured to replace the instance on a rebalance event.
+    If you are using an ASG w/ rebalance recommenda'
+  - 'Installation and Configuration: Rebalance Recommendation is an early indicator to notify the Spot Instances
+    that they can be interrupted soon. Node Termination Handler supports AZ Rebalance Recommendation only in Queue
+    Processor mode using ASG Lifecycle Hooks. For AZ rebalances the instances are just terminated, using Lifecycle
+    Hooks and EventBridge rule for EC2 Instance-terminat'
+  - 'Installation and Configuration: The enableSqsTerminationDraining must be set to false for these configuration
+    values to be considered.'
+  limitations:
+  - 'Kubernetes Compatibility: | NTH Release | K8s v1.32 | K8s v1.31 | K8s v1.30 | K8s v1.29 | K8s v1.28 | K8s v1.27
+    | K8s v1.26 | K8s v1.25 |'
+  - 'Kubernetes Compatibility: | :-----------------------------------------------------------------------------------:
+    | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |'
+  - 'Kubernetes Compatibility: | v1.25.7 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.6 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.5 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.4 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.3 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  - 'Kubernetes Compatibility: | v1.25.2 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-node-termination-handler/blob/main/README.md
+  path: README.md
+  blob_sha: 92f7a0f3cd68c340031322deb89e0a9103009a4f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4f6a7310936812a79b817955adcdc4dbef52bb71
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 857bb744696eccb9244706fd6ce065e7fbc9056b
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d6a3cb1b3166be072eef8eccaac878468ab8a3b8
+  retrieved: true
+- type: manifest
+  path: test/webhook-test-proxy/Dockerfile
+  blob_sha: 8b5ed07d0cbff2516bef1d5832a7e4c781b39645
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 414928
+    Shell: 262213
+    Mustache: 9224
+    Makefile: 7654
+    PowerShell: 4239
+    Dockerfile: 1643
+    Go Template: 118
+- type: Git tree
+  status: captured
+  sha: 844c7e80ec2d295f0f86f9937773ed384971694f
+  truncated: false
+- type: source_file
+  path: cmd/node-termination-handler.go
+  blob_sha: 36465219dac42b45c523655f6593074cefdc781b
+  retrieved: true
+- type: source_file
+  path: pkg/config/config.go
+  blob_sha: bf6788f7de3665b4eb75e0e64df5a31e732b934f
+  retrieved: true
+- type: source_file
+  path: pkg/config/config_internal_test.go
+  blob_sha: ed9dd8f3eb686167206bb80d8660ccd2966bdd97
+  retrieved: true
+- type: source_file
+  path: pkg/config/config_test.go
+  blob_sha: a3a4786e63a7909f98fb84b790a2648429fceba4
+  retrieved: true

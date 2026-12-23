@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:49:49+00:00
+- Generated: 2026-12-23T20:06:50+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: Makefile, setup.py
 - Sampled source files: awslambdaric/__main__.py, awslambdaric/__init__.py, awslambdaric/bootstrap.py, awslambdaric/lambda_config.py
 - Git tree state: captured
-- Evidence fingerprint: 9baf45186a887599d6ecf05b056cacb4e420989b2717eb9db9861efba9085ea7
+- Evidence fingerprint: dc2eba19e6924b17c00317e851d5a031cfefcb031c53c0401aaef4e914cd8732
 
 ## Unverified / unknown
 

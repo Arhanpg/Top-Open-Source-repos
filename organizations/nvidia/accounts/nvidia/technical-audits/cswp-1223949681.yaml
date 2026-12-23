@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:20:21+00:00'
+evidence_fingerprint: 79089858dc3fa2b121d22be369e684aab7b5f7ac670b3b1bbdd8e9dd5262031c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cswp
+  repository_id: 1223949681
+  url: https://github.com/NVIDIA/cswp
+  description: This repository contains Nvidia's implementation of the client side of the CoreSight Wire Protocol
+    specification 1.0
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T20:30:17Z'
+  stars: 1
+  readme_url: https://github.com/NVIDIA/cswp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e5f9c7995c3e3d746de62120f2cff85dd70ab0b4
+  manifest_paths:
+  - CMakeLists.txt
+  - client/CMakeLists.txt
+  - client_utility/CMakeLists.txt
+  - tests/CMakeLists.txt
+  - client/cdebug/CMakeLists.txt
+  - client/cstrace/CMakeLists.txt
+  source_files_inspected:
+  - client_utility/main.cpp
+  - client/cdebug/cdebug_c_wrapper.cpp
+  - client/cdebug/cswp_buffer.c
+  - client/cdebug/cswp_client.c
+  repository_tree:
+    status: captured
+    sha: 1a90805f0cdd45bc4a1f062df8fbeba9465fa4df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains Nvidia's implementation of the client side of the CoreSight Wire Protocol specification.
+  why_used: This repository contains Nvidia's implementation of the client side of the CoreSight Wire Protocol specification
+    1.0
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client_utility/main.cpp,
+    client/cdebug/cdebug_c_wrapper.cpp, client/cdebug/cswp_buffer.c, client/cdebug/cswp_client.c'
+  setup_and_usage:
+  - 'Getting Started: You will need cmake version 3.31.3'
+  - 'Getting Started: cmake .. -DCMAKE_INSTALL_PREFIX='
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cswp/blob/main/README.md
+  path: README.md
+  blob_sha: e5f9c7995c3e3d746de62120f2cff85dd70ab0b4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 6d51a040addff6faaf48a5a52d8da475f05c32cd
+  retrieved: true
+- type: manifest
+  path: client/CMakeLists.txt
+  blob_sha: 0be0d69d79dcf98ea0a49a44c7e00bcbac9ae8e3
+  retrieved: true
+- type: manifest
+  path: client_utility/CMakeLists.txt
+  blob_sha: 222e6bcbaf59e9977b32c53aefd4347eab06d56d
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 7b2510d9d7643b474fb4274bc4449fcfa6ebed59
+  retrieved: true
+- type: manifest
+  path: client/cdebug/CMakeLists.txt
+  blob_sha: 4051d0f9637aa4fddc7a6966641a25ca633f6fed
+  retrieved: true
+- type: manifest
+  path: client/cstrace/CMakeLists.txt
+  blob_sha: 68fc18bc540f4932ca00a581f5bff0eb8d7e7f7f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 295786
+    C: 136552
+    Shell: 23229
+    CMake: 10806
+- type: Git tree
+  status: captured
+  sha: 1a90805f0cdd45bc4a1f062df8fbeba9465fa4df
+  truncated: false
+- type: source_file
+  path: client_utility/main.cpp
+  blob_sha: 41250f821c302d60ad8910ec8c5b4790f1287906
+  retrieved: true
+- type: source_file
+  path: client/cdebug/cdebug_c_wrapper.cpp
+  blob_sha: 3ee11b990da5eb46be4372ec0f7e004191883573
+  retrieved: true
+- type: source_file
+  path: client/cdebug/cswp_buffer.c
+  blob_sha: c392f44c9fef7c216b0ec55476cc7f3dac441f03
+  retrieved: true
+- type: source_file
+  path: client/cdebug/cswp_client.c
+  blob_sha: 72c083901f1ce45de8c849e4f76628744c35fdbf
+  retrieved: true

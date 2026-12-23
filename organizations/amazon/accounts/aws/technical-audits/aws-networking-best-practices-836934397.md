@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:29:57+00:00
+- Generated: 2026-12-23T20:19:24+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No setup information established.
 - Manifests: requirements.txt
 - Sampled source files: scripts/generate-changelog.sh, scripts/setup.sh, scripts/update_cspell_dictionary.py, scripts/validate-pr.sh
 - Git tree state: captured
-- Evidence fingerprint: 9244ce45790078c0ccf3e7d077abb8847d1db9394bb00db3ef8f37e84adbc3f5
+- Evidence fingerprint: ac2d282b7b64a84cebea276e9d0e830fb991c033a5a69a6a443eda8f9e4a09bb
 
 ## Unverified / unknown
 

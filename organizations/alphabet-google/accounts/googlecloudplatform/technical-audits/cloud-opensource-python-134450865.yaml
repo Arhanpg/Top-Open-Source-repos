@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:06:35+00:00'
+evidence_fingerprint: a5a053153bf8dd6f19fd5e78fee1f7eba99ca8dd1b90457deda7f07d32dfc06b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-opensource-python
+  repository_id: 134450865
+  url: https://github.com/GoogleCloudPlatform/cloud-opensource-python
+  description: Dependency Management Toolkit for Google Cloud Python Projects
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-02T23:04:22Z'
+  stars: 44
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-opensource-python/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 7cf2221929da002895b1419f6862aa5c64bc0861
+  manifest_paths:
+  - badge_server/Dockerfile
+  - badge_server/requirements.txt
+  - cloud_build/Dockerfile
+  - compatibility_lib/requirements.txt
+  - compatibility_lib/setup.py
+  - compatibility_server/Dockerfile
+  source_files_inspected:
+  - badge_server/main.py
+  - compatibility_lib/compatibility_lib/testpkgs/added_args/0.1.0/main.py
+  - compatibility_lib/compatibility_lib/testpkgs/added_args/0.2.0/main.py
+  - compatibility_lib/compatibility_lib/testpkgs/added_func/0.1.0/main.py
+  repository_tree:
+    status: captured
+    sha: aa5186379f53b05b7ce580a512bc425fb6317dfe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE: this repository is no longer being maintained**'
+  why_used: Dependency Management Toolkit for Google Cloud Python Projects
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - CSS
+    - JavaScript
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - compatibility_lib
+    - google-cloud-datastore
+    - grpcio
+    - pexpect
+    - pybadges
+    - pymysql
+    - redis
+    - requests
+    - retrying
+    - wrapt
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: badge_server/main.py,
+    compatibility_lib/compatibility_lib/testpkgs/added_args/0.1.0/main.py, compatibility_lib/compatibility_lib/testpkgs/added_args/0.2.0/main.py,
+    compatibility_lib/compatibility_lib/testpkgs/added_func/0.1.0/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-opensource-python/blob/master/README.rst
+  path: README.rst
+  blob_sha: 7cf2221929da002895b1419f6862aa5c64bc0861
+  retrieved: true
+- type: manifest
+  path: badge_server/Dockerfile
+  blob_sha: 13666f5062739f123df9e51933ddd4ddbe38641d
+  retrieved: true
+- type: manifest
+  path: badge_server/requirements.txt
+  blob_sha: 9b228cd334136a8373b2e75fae1e0e23721e4180
+  retrieved: true
+- type: manifest
+  path: cloud_build/Dockerfile
+  blob_sha: 7ba1872348c94bcd96b92d501ffa75cd7cf43771
+  retrieved: true
+- type: manifest
+  path: compatibility_lib/requirements.txt
+  blob_sha: d36e991480cbba9d5cf73ddfa27d455ae1946423
+  retrieved: true
+- type: manifest
+  path: compatibility_lib/setup.py
+  blob_sha: 030867e69e79df070b98f8918858a057d0d02300
+  retrieved: true
+- type: manifest
+  path: compatibility_server/Dockerfile
+  blob_sha: 12ef6f912705bec6f86066f121f34436ef92194c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 400736
+    HTML: 58562
+    CSS: 33245
+    JavaScript: 4919
+    Dockerfile: 3146
+    Shell: 2798
+- type: Git tree
+  status: captured
+  sha: aa5186379f53b05b7ce580a512bc425fb6317dfe
+  truncated: false
+- type: source_file
+  path: badge_server/main.py
+  blob_sha: f9125df3482774fdd34ff28f4079bb570da249fe
+  retrieved: true
+- type: source_file
+  path: compatibility_lib/compatibility_lib/testpkgs/added_args/0.1.0/main.py
+  blob_sha: b31946d33c867ba5fb4f4d84f6ffac3c81466818
+  retrieved: true
+- type: source_file
+  path: compatibility_lib/compatibility_lib/testpkgs/added_args/0.2.0/main.py
+  blob_sha: 117f193e99cd5da6a5eae10f9c5b826fae8f47f1
+  retrieved: true
+- type: source_file
+  path: compatibility_lib/compatibility_lib/testpkgs/added_func/0.1.0/main.py
+  blob_sha: 3a1982b515e92b4139e608d96976e3f4c3282c45
+  retrieved: true

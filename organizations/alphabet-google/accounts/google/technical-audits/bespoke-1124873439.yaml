@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:12:04+00:00'
+evidence_fingerprint: df4e7b8cb775331499ebcc47500318cfb925db92434376652cfdd35a8cd3d750
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bespoke
+  repository_id: 1124873439
+  url: https://github.com/google/bespoke
+  description: Spaced repetition specialized for language learning
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T06:46:03Z'
+  stars: 12
+  readme_url: https://github.com/google/bespoke/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c44a7c3e756e2b91d098f538dc7d3908204e25f
+  manifest_paths:
+  - pyproject.toml
+  - android/build.gradle.kts
+  - android/app/build.gradle.kts
+  source_files_inspected:
+  - android/app/src/main/java/com/google/bespoke/audio/AudioPlayer.kt
+  - android/app/src/main/java/com/google/bespoke/audio/ExoAudioPlayer.kt
+  - android/app/src/main/java/com/google/bespoke/BespokeApplication.kt
+  - android/app/src/main/java/com/google/bespoke/data/CrashLogger.kt
+  repository_tree:
+    status: captured
+    sha: 39cd28b957d79f44dbe81e937b9f529d11be32a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bespoke is a language learning tool that helps you both memorize and apply vocabulary in context. Powered
+    by spaced repetition, users are shown sentences that connect words that need practice.
+  why_used: Spaced repetition specialized for language learning
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies:
+    - aiofiles
+    - google-genai
+    - httpx
+    - litellm
+    - nicegui
+    - numpy
+    - packaging
+    - pydantic
+    - ruff
+    - tenacity
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: android/app/src/main/java/com/google/bespoke/audio/AudioPlayer.kt,
+    android/app/src/main/java/com/google/bespoke/audio/ExoAudioPlayer.kt, android/app/src/main/java/com/google/bespoke/BespokeApplication.kt,
+    android/app/src/main/java/com/google/bespoke/data/CrashLogger.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bespoke/blob/main/README.md
+  path: README.md
+  blob_sha: 3c44a7c3e756e2b91d098f538dc7d3908204e25f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 924e8359c9fa81b8ca305b7990e1dfdcb27ca621
+  retrieved: true
+- type: manifest
+  path: android/build.gradle.kts
+  blob_sha: 94da9e1c881f7595788c6c7f905dd1b2c3f0667d
+  retrieved: true
+- type: manifest
+  path: android/app/build.gradle.kts
+  blob_sha: b6e233a843345d01b1ee578eed7886f4a2298afb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 338810
+    Kotlin: 261785
+- type: Git tree
+  status: captured
+  sha: 39cd28b957d79f44dbe81e937b9f529d11be32a0
+  truncated: false
+- type: source_file
+  path: android/app/src/main/java/com/google/bespoke/audio/AudioPlayer.kt
+  blob_sha: 9959eb77eb1c3315e87e6665864aafd0b7120b75
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/google/bespoke/audio/ExoAudioPlayer.kt
+  blob_sha: 10d809772062586307b36b8d1383436af4bd0fbe
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/google/bespoke/BespokeApplication.kt
+  blob_sha: dcd508f6e0d7bb5414a29d8d213fdebcd6c9689a
+  retrieved: true
+- type: source_file
+  path: android/app/src/main/java/com/google/bespoke/data/CrashLogger.kt
+  blob_sha: 00ed2250e04c021c2612e75852dd0e445473c3c9
+  retrieved: true

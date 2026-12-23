@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:27:40+00:00'
+evidence_fingerprint: b2db9fa252cac76b5776231a75aa7f008cc1a8bb306a2cb0206828cfb540cdef
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bigspicy
+  repository_id: 490461583
+  url: https://github.com/google/bigspicy
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T00:15:59Z'
+  stars: 39
+  readme_url: https://github.com/google/bigspicy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f4917f288782373ec9ffece59800a1337e1f9f2a
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - example_inputs/fp_multiplier/Makefile
+  source_files_inspected:
+  - bigspicy.py
+  - circuit.py
+  - circuit_writer.py
+  - design.py
+  repository_tree:
+    status: captured
+    sha: 90df1edf16c8adde36b8a7dc93927c6d52f408a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: bigspicy is a tool for merging circuit descriptions (netlists), generating Spice decks modeling those
+    circuits, generating Spice tests to measure those models, and analyzing the results of running Spice on those
+    tests.
+  why_used: bigspicy is a tool for merging circuit descriptions (netlists), generating Spice decks modeling those
+    circuits, generating Spice tests to measure those models, and analyzing the results of running Spice on those
+    tests.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Verilog
+    - Makefile
+    - SourcePawn
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - protobuf
+    - pyverilog
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bigspicy.py, circuit.py,
+    circuit_writer.py, design.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bigspicy/blob/main/README.md
+  path: README.md
+  blob_sha: f4917f288782373ec9ffece59800a1337e1f9f2a
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 7175727a830455232a25cd4a264c83801064c8ec
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 22d6975c816151684c17463d3e159e9cf8359f35
+  retrieved: true
+- type: manifest
+  path: example_inputs/fp_multiplier/Makefile
+  blob_sha: b50e6aacc9c17be092fb960cb6d5a0b2a23b5404
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 212942
+    Verilog: 57121
+    Makefile: 3195
+    SourcePawn: 180
+- type: Git tree
+  status: captured
+  sha: 90df1edf16c8adde36b8a7dc93927c6d52f408a1
+  truncated: false
+- type: source_file
+  path: bigspicy.py
+  blob_sha: 927bbaed79e0b8d3f5260c2889eeb9c38bc6bdc6
+  retrieved: true
+- type: source_file
+  path: circuit.py
+  blob_sha: 66a9e12ff092e07c2c5871c59b978a5589e7c198
+  retrieved: true
+- type: source_file
+  path: circuit_writer.py
+  blob_sha: 4f9a26f9d57ce55174ebf5e4b1d4585085324b14
+  retrieved: true
+- type: source_file
+  path: design.py
+  blob_sha: b52cd3bba33009316c2dcbf7afa5a4e3b4361444
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-23T09:23:47+00:00
+Updated: 2026-12-23T20:29:20+00:00
 
 ## Status counts
 
-- evidence_only: 341
+- evidence_only: 356
 
 ## Repository dossiers
 
@@ -269,6 +269,21 @@ Updated: 2026-12-23T09:23:47+00:00
 | amazon-cloudfront-continuousdeployment-cicd-721255206 | evidence_only | [amazon-cloudfront-continuousdeployment-cicd-721255206.md](amazon-cloudfront-continuousdeployment-cicd-721255206.md) | [amazon-cloudfront-continuousdeployment-cicd-721255206.yaml](amazon-cloudfront-continuousdeployment-cicd-721255206.yaml) |
 | amazon-cloudfront-dynamic-content-timings-624321180 | evidence_only | [amazon-cloudfront-dynamic-content-timings-624321180.md](amazon-cloudfront-dynamic-content-timings-624321180.md) | [amazon-cloudfront-dynamic-content-timings-624321180.yaml](amazon-cloudfront-dynamic-content-timings-624321180.yaml) |
 | amazon-cloudfront-dynamic-websites-509641582 | evidence_only | [amazon-cloudfront-dynamic-websites-509641582.md](amazon-cloudfront-dynamic-websites-509641582.md) | [amazon-cloudfront-dynamic-websites-509641582.yaml](amazon-cloudfront-dynamic-websites-509641582.yaml) |
+| amazon-cloudfront-end-to-end-tracing-with-opentelemetry-514200117 | evidence_only | [amazon-cloudfront-end-to-end-tracing-with-opentelemetry-514200117.md](amazon-cloudfront-end-to-end-tracing-with-opentelemetry-514200117.md) | [amazon-cloudfront-end-to-end-tracing-with-opentelemetry-514200117.yaml](amazon-cloudfront-end-to-end-tracing-with-opentelemetry-514200117.yaml) |
+| amazon-cloudfront-functions-306156265 | evidence_only | [amazon-cloudfront-functions-306156265.md](amazon-cloudfront-functions-306156265.md) | [amazon-cloudfront-functions-306156265.yaml](amazon-cloudfront-functions-306156265.yaml) |
+| amazon-cloudfront-functions-testing-tool-452923559 | evidence_only | [amazon-cloudfront-functions-testing-tool-452923559.md](amazon-cloudfront-functions-testing-tool-452923559.md) | [amazon-cloudfront-functions-testing-tool-452923559.yaml](amazon-cloudfront-functions-testing-tool-452923559.yaml) |
+| amazon-cloudfront-keygroup-signed-url-sample-579048985 | evidence_only | [amazon-cloudfront-keygroup-signed-url-sample-579048985.md](amazon-cloudfront-keygroup-signed-url-sample-579048985.md) | [amazon-cloudfront-keygroup-signed-url-sample-579048985.yaml](amazon-cloudfront-keygroup-signed-url-sample-579048985.yaml) |
+| amazon-cloudfront-log-analysis-156432326 | evidence_only | [amazon-cloudfront-log-analysis-156432326.md](amazon-cloudfront-log-analysis-156432326.md) | [amazon-cloudfront-log-analysis-156432326.yaml](amazon-cloudfront-log-analysis-156432326.yaml) |
+| amazon-cloudfront-multi-function-packager-520567024 | evidence_only | [amazon-cloudfront-multi-function-packager-520567024.md](amazon-cloudfront-multi-function-packager-520567024.md) | [amazon-cloudfront-multi-function-packager-520567024.yaml](amazon-cloudfront-multi-function-packager-520567024.yaml) |
+| amazon-cloudfront-performance-monitoring-598192056 | evidence_only | [amazon-cloudfront-performance-monitoring-598192056.md](amazon-cloudfront-performance-monitoring-598192056.md) | [amazon-cloudfront-performance-monitoring-598192056.yaml](amazon-cloudfront-performance-monitoring-598192056.yaml) |
+| amazon-cloudfront-pixel-tracking-691794380 | evidence_only | [amazon-cloudfront-pixel-tracking-691794380.md](amazon-cloudfront-pixel-tracking-691794380.md) | [amazon-cloudfront-pixel-tracking-691794380.yaml](amazon-cloudfront-pixel-tracking-691794380.yaml) |
+| amazon-cloudfront-protecting-hls-manifest-with-signed-url-438077083 | evidence_only | [amazon-cloudfront-protecting-hls-manifest-with-signed-url-438077083.md](amazon-cloudfront-protecting-hls-manifest-with-signed-url-438077083.md) | [amazon-cloudfront-protecting-hls-manifest-with-signed-url-438077083.yaml](amazon-cloudfront-protecting-hls-manifest-with-signed-url-438077083.yaml) |
+| amazon-cloudfront-redirector-814179904 | evidence_only | [amazon-cloudfront-redirector-814179904.md](amazon-cloudfront-redirector-814179904.md) | [amazon-cloudfront-redirector-814179904.yaml](amazon-cloudfront-redirector-814179904.yaml) |
+| amazon-cloudfront-s3-hls-invalidator-591167650 | evidence_only | [amazon-cloudfront-s3-hls-invalidator-591167650.md](amazon-cloudfront-s3-hls-invalidator-591167650.md) | [amazon-cloudfront-s3-hls-invalidator-591167650.yaml](amazon-cloudfront-s3-hls-invalidator-591167650.yaml) |
+| amazon-cloudfront-secure-accelerate-drupal-515629099 | evidence_only | [amazon-cloudfront-secure-accelerate-drupal-515629099.md](amazon-cloudfront-secure-accelerate-drupal-515629099.md) | [amazon-cloudfront-secure-accelerate-drupal-515629099.yaml](amazon-cloudfront-secure-accelerate-drupal-515629099.yaml) |
+| amazon-cloudfront-secure-accelerate-wordpress-844872631 | evidence_only | [amazon-cloudfront-secure-accelerate-wordpress-844872631.md](amazon-cloudfront-secure-accelerate-wordpress-844872631.md) | [amazon-cloudfront-secure-accelerate-wordpress-844872631.yaml](amazon-cloudfront-secure-accelerate-wordpress-844872631.yaml) |
+| amazon-cloudfront-secure-static-site-262669099 | evidence_only | [amazon-cloudfront-secure-static-site-262669099.md](amazon-cloudfront-secure-static-site-262669099.md) | [amazon-cloudfront-secure-static-site-262669099.yaml](amazon-cloudfront-secure-static-site-262669099.yaml) |
+| amazon-cloudfront-signed-urls-using-lambda-secretsmanager-328009425 | evidence_only | [amazon-cloudfront-signed-urls-using-lambda-secretsmanager-328009425.md](amazon-cloudfront-signed-urls-using-lambda-secretsmanager-328009425.md) | [amazon-cloudfront-signed-urls-using-lambda-secretsmanager-328009425.yaml](amazon-cloudfront-signed-urls-using-lambda-secretsmanager-328009425.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:24:20+00:00'
+evidence_fingerprint: d0e430e0cf9d941f52f773aaf23a0d8051c70a9af34991c5934205c5926f6ff0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-release-chat-bot
+  repository_id: 925334451
+  url: https://github.com/GoogleCloudPlatform/cloud-release-chat-bot
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-23T14:45:10Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-release-chat-bot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c5c187099bc096ff4d32341757370a3a8fad95e
+  manifest_paths:
+  - chat-client/requirements.txt
+  - check-blogs/requirements.txt
+  - check-github/requirements.txt
+  - check-release-notes/requirements.txt
+  - check-youtube/requirements.txt
+  source_files_inspected:
+  - chat-client/main.py
+  - check-blogs/main.py
+  - check-github/main.py
+  - check-release-notes/main.py
+  repository_tree:
+    status: captured
+    sha: 4fefa974fe19174be0f09866b1111ebe9aff8e4e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project implements a chat bot that delivers Google Cloud release notes to users via a chat interface.
+    It leverages four Cloud Run functions, Pub/Sub, and Firestore for a scalable and efficient architecture.
+  why_used: This project implements a chat bot that delivers Google Cloud release notes to users via a chat interface.
+    It leverages four Cloud Run functions, Pub/Sub, and Firestore for a scalable and efficient architecture.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    frameworks_and_libraries: []
+    dependencies:
+    - beautifulsoup4
+    - flask
+    - functions-framework
+    - google-apps-chat
+    - google-cloud-firestore
+    - google-cloud-pubsub
+    - google-genai
+    - lxml
+    - markdownify
+    - pytz
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: chat-client/main.py,
+    check-blogs/main.py, check-github/main.py, check-release-notes/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-release-chat-bot/blob/main/README.md
+  path: README.md
+  blob_sha: 1c5c187099bc096ff4d32341757370a3a8fad95e
+  retrieved: true
+- type: manifest
+  path: chat-client/requirements.txt
+  blob_sha: 4b3c1a8438cd119d0940ba2ad00164c546300dae
+  retrieved: true
+- type: manifest
+  path: check-blogs/requirements.txt
+  blob_sha: 484fbb89d512d989f019eac83aaacfd29cd64770
+  retrieved: true
+- type: manifest
+  path: check-github/requirements.txt
+  blob_sha: 8054905e947b8c11025d77b7e7d6b635b4b29b17
+  retrieved: true
+- type: manifest
+  path: check-release-notes/requirements.txt
+  blob_sha: e33cf2dcd9be0e507e23acde5839100bf0ed8d82
+  retrieved: true
+- type: manifest
+  path: check-youtube/requirements.txt
+  blob_sha: 8054905e947b8c11025d77b7e7d6b635b4b29b17
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 134319
+    HCL: 16146
+- type: Git tree
+  status: captured
+  sha: 4fefa974fe19174be0f09866b1111ebe9aff8e4e
+  truncated: false
+- type: source_file
+  path: chat-client/main.py
+  blob_sha: 5f8d5842609f26a2195b08610350247fee71da12
+  retrieved: true
+- type: source_file
+  path: check-blogs/main.py
+  blob_sha: daea7454aa32ddb47874200e658063c9ea88ba55
+  retrieved: true
+- type: source_file
+  path: check-github/main.py
+  blob_sha: 20f6b8e251c3a12fc81334231aabb9833f157b95
+  retrieved: true
+- type: source_file
+  path: check-release-notes/main.py
+  blob_sha: 03ccbad573d6ca36f2a388e5ca056bb57b7260e5
+  retrieved: true

@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:22:51+00:00'
+evidence_fingerprint: bcb908f075071615bfd20b185dc26836488eb4615d8dae5ffaf13ced091e1e53
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-nitro-enclaves-sdk-bootstrap
+  repository_id: 310128508
+  url: https://github.com/aws/aws-nitro-enclaves-sdk-bootstrap
+  description: This project builds the kernel, nsm driver and bootstrap process for AWS Nitro Enclaves.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-24T10:30:59Z'
+  stars: 26
+  readme_url: https://github.com/aws/aws-nitro-enclaves-sdk-bootstrap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 18346ce3c21f28e4b2bd6948c1ddad869a228126
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - init/init.c
+  repository_tree:
+    status: captured
+    sha: c906b6ef918d7be5e7d0ca6544efb715770add20
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project builds the kernel, nsm driver and bootstrap process for AWS Nitro Enclaves.
+  why_used: This project builds the kernel, nsm driver and bootstrap process for AWS Nitro Enclaves.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Nix
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: init/init.c'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-nitro-enclaves-sdk-bootstrap/blob/main/README.md
+  path: README.md
+  blob_sha: 18346ce3c21f28e4b2bd6948c1ddad869a228126
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f1d59c133e8edbe75c1f189366f1ab6bf6d8a632
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 12812
+    Nix: 5060
+    Dockerfile: 301
+- type: Git tree
+  status: captured
+  sha: c906b6ef918d7be5e7d0ca6544efb715770add20
+  truncated: false
+- type: source_file
+  path: init/init.c
+  blob_sha: dfef5c1ccafb83421b5d189315a00aef15db0882
+  retrieved: true

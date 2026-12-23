@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:10:21+00:00'
+evidence_fingerprint: 170e97df52e156b885c232cab76d026c4364ef578e83026838a84545dff36212
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-profiler-java
+  repository_id: 139651931
+  url: https://github.com/GoogleCloudPlatform/cloud-profiler-java
+  description: Cloud Profiler Java agent is a tool that continuously gathers CPU usage information from Java applications
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T17:21:02Z'
+  stars: 33
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-profiler-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f348a4c4e35949434e2bc11887a821a0e14a989d
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - third_party/googleapis/Makefile
+  - third_party/googleapis/.kokoro/Dockerfile
+  source_files_inspected:
+  - src/clock.h
+  - src/cloud_env.cc
+  - src/cloud_env.h
+  - src/entry.cc
+  repository_tree:
+    status: captured
+    sha: 1f77a01f3d2bd3760a6afbee4983687bf14890eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains source code for the Google Cloud Profiler Java agent.
+  why_used: Cloud Profiler Java agent is a tool that continuously gathers CPU usage information from Java applications
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - Dockerfile
+    - Shell
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/clock.h, src/cloud_env.cc,
+    src/cloud_env.h, src/entry.cc'
+  setup_and_usage:
+  - 'Installation: Most users should install the pre-built agent:'
+  - 'Installation: wget -q -O- https://storage.googleapis.com/cloud-profiler/java/latest/profiler_java_agent.tar.gz
+    \'
+  - 'Installation: | sudo tar xzv -C /opt/cprof'
+  - 'Installation: Google Cloud Profiler Java profiling doc'
+  - 'Installation: for detailed and most up-to-date guide on installing and using the agent.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-profiler-java/blob/master/README.md
+  path: README.md
+  blob_sha: f348a4c4e35949434e2bc11887a821a0e14a989d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 6adb6e2d4c342fd1d7ccbfe9eb0eb1c67b4171aa
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 539826650eee44e4d08ad17ac3c8c222116767a5
+  retrieved: true
+- type: manifest
+  path: third_party/googleapis/Makefile
+  blob_sha: 26801adac71dcc2e64ffdc4e0fb9c612f62e93db
+  retrieved: true
+- type: manifest
+  path: third_party/googleapis/.kokoro/Dockerfile
+  blob_sha: 85519d68d4d1fd551831a47095081f4479e44fa2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 161761
+    Makefile: 10883
+    Dockerfile: 7367
+    Shell: 4161
+    Linker Script: 499
+- type: Git tree
+  status: captured
+  sha: 1f77a01f3d2bd3760a6afbee4983687bf14890eb
+  truncated: false
+- type: source_file
+  path: src/clock.h
+  blob_sha: 2937d5468d53cf97bba208266c6bf4cd578e5091
+  retrieved: true
+- type: source_file
+  path: src/cloud_env.cc
+  blob_sha: db692e7952ffe5d9784a3c202dfc66a08e203b55
+  retrieved: true
+- type: source_file
+  path: src/cloud_env.h
+  blob_sha: cbefaf904f960fb9a0a75f14f66f315764723b2c
+  retrieved: true
+- type: source_file
+  path: src/entry.cc
+  blob_sha: 09d5581498b0414e5fe17a8047240dc453413d33
+  retrieved: true

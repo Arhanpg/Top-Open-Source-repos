@@ -1,0 +1,214 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:03:22+00:00'
+evidence_fingerprint: d09d58bded7e8c2eb7c0cde9d92386055873fd0decae4e36796d1d39f5a0f2a4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-customer-churn-pipeline
+  repository_id: 364745255
+  url: https://github.com/awslabs/aws-customer-churn-pipeline
+  description: An End to End Customer Churn Prediction solution using AWS services.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-18T01:40:01Z'
+  stars: 41
+  readme_url: https://github.com/awslabs/aws-customer-churn-pipeline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c038103ba3d759e7c12f151c1bd994aa68eaffd
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - delete_resources.sh
+  - notebook/coxph/create_kernel.sh
+  - scripts/coxph_evaluation.py
+  - scripts/coxph_preprocessing.py
+  repository_tree:
+    status: captured
+    sha: 510387c1d9ebfac0d7777a511a6d6e812cfce519
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _A production-focused End to End churn prediction pipeline on AWS_
+  why_used: An End to End Customer Churn Prediction solution using AWS services.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Amazon-DenseClus
+    - Pillow
+    - PyMySQL
+    - PyNaCl
+    - PyYAML
+    - appdirs
+    - asn1crypto
+    - astroid
+    - attrs
+    - awswrangler
+    - bcrypt
+    - beautifulsoup4
+    - black
+    - boto3
+    - botocore
+    - certifi
+    - cffi
+    - chardet
+    - click
+    - cloudpickle
+    - cryptography
+    - cycler
+    - distlib
+    - distro
+    - docker
+    - docker-compose
+    - dockerpty
+    - docopt
+    - et-xmlfile
+    - filelock
+    - flake8
+    - google-pasta
+    - idna
+    - importlib-metadata
+    - iniconfig
+    - isort
+    - jmespath
+    - joblib
+    - jsonschema
+    - kiwisolver
+    - lazy-object-proxy
+    - llvmlite
+    - lxml
+    - matplotlib
+    - mccabe
+    - mypy
+    - mypy-extensions
+    - numba
+    - numpy
+    - openpyxl
+    - packaging
+    - pandas
+    - paramiko
+    - pathspec
+    - pep517
+    - pg8000
+    - pip-tools
+    - pluggy
+    - protobuf
+    - protobuf3-to-dict
+    - py
+    - pyarrow
+    - pycodestyle
+    - pycparser
+    - pyflakes
+    - pyinstrument
+    - pyinstrument-cext
+    - pylint
+    - pyparsing
+    - pyrsistent
+    - pytest
+    - python-dateutil
+    - python-dotenv
+    - pytz
+    - redshift-connector
+    - regex
+    - requests
+    - s3transfer
+    - sagemaker
+    - scikit-learn
+    - scipy
+    - scramp
+    - shap
+    - six
+    - sklearn-pandas
+    - slicer
+    - smdebug
+    - smdebug-rulesconfig
+    - soupsieve
+    - stepfunctions
+    - texttable
+    - threadpoolctl
+    - toml
+    - tox
+    - tox-gh-actions
+    - tqdm
+    - typed-ast
+    - typing-extensions
+    - urllib3
+    - virtualenv
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: delete_resources.sh,
+    notebook/coxph/create_kernel.sh, scripts/coxph_evaluation.py, scripts/coxph_preprocessing.py'
+  setup_and_usage:
+  - 'Getting Started: 1. **Step 1** - Modify default Parameters'
+  - 'Getting Started: Update the .env file in the main directory.'
+  - 'Getting Started: To run with Cox proportional hazard modeling instead of binary logloss set COXPH to "positive".'
+  - 'Getting Started: S3_BUCKET_NAME="{YOU_BUCKET_NAME}"'
+  - 'Getting Started: REGION="{YOUR_REGION}"'
+  - 'Getting Started: STACK_NAME="{YOUR_STACK_NAME}"'
+  - 'Getting Started: COXPH="{negative|positive}"'
+  - 'Getting Started: 2. **Step 2** - Deploy the infrastructure'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-customer-churn-pipeline/blob/main/README.md
+  path: README.md
+  blob_sha: 3c038103ba3d759e7c12f151c1bd994aa68eaffd
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 254a47c0ebff37c6edb32c5fdf8b6ee4d08a9377
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 492520b2211a033505e1de4083a3156c8c326d01
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3b25854bff0e820998aa38f43fbf01a8b3bff709
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 669751
+    Python: 29193
+    Shell: 4110
+    Makefile: 1749
+- type: Git tree
+  status: captured
+  sha: 510387c1d9ebfac0d7777a511a6d6e812cfce519
+  truncated: false
+- type: source_file
+  path: delete_resources.sh
+  blob_sha: 4cd0b01f79d5112f83882de74ff8e8c5dbc76978
+  retrieved: true
+- type: source_file
+  path: notebook/coxph/create_kernel.sh
+  blob_sha: 4af67ce3512108a9ddd0c786fe224b56442951db
+  retrieved: true
+- type: source_file
+  path: scripts/coxph_evaluation.py
+  blob_sha: f0c6c90339bfc474463c3e20a8d04b7d93de5cb5
+  retrieved: true
+- type: source_file
+  path: scripts/coxph_preprocessing.py
+  blob_sha: 4e456b1d41b0b58772650066f4f204cfb17e7b3f
+  retrieved: true

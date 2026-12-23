@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:57:20+00:00
+- Generated: 2026-12-23T20:08:43+00:00
 
 ## Project purpose
 
@@ -57,7 +57,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: lam
 - Manifests: Cargo.toml, Makefile, lambda-events/Cargo.toml, lambda-extension/Cargo.toml, lambda-http/Cargo.toml, lambda-integration-tests/Cargo.toml
 - Sampled source files: lambda-events/src/custom_serde/mod.rs, lambda-events/src/encodings/mod.rs, lambda-events/src/event/activemq/mod.rs, lambda-events/src/event/alb/mod.rs
 - Git tree state: captured
-- Evidence fingerprint: b6d9120c31efeacf85fddf44e4f5f7debee0fdb62f4e07537f181e56e8769405
+- Evidence fingerprint: 45851edb9b0c1d271226639e2c4a7ac26aec0fe3b7a5b6523880fef97bd50ed0
 
 ## Unverified / unknown
 

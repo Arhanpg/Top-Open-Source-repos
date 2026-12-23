@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:22:35+00:00'
+evidence_fingerprint: 9bba280bd57b29fe077006b8bfaba321c7becead1f9f94aecc5788042b0ffdb0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-pubsub-sendmail
+  repository_id: 354472382
+  url: https://github.com/GoogleCloudPlatform/cloud-pubsub-sendmail
+  description: pubsub_sendmail - Send emails from Google Cloud Pub/Sub events using a Google Cloud Function
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-24T20:49:58Z'
+  stars: 55
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-pubsub-sendmail/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5a22f9cece73f47695f19ccf9a09fbd93c0a097
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - deploy-pubsub-sendmail.sh
+  repository_tree:
+    status: captured
+    sha: fdd443cba813b2e749987c4a288e9d6bd4745f3c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: pubsub_sendmail is a Google Cloud Function that can be triggered by a Google Cloud Pub/Sub which then
+    sends an email using Python smtplib to the desired recipient. You can also have the email come from a static
+    IP address by using a VPC Access Connector along with Cloud NAT.
+  why_used: pubsub_sendmail - Send emails from Google Cloud Pub/Sub events using a Google Cloud Function
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - click
+    - flask
+    - google-cloud-error-reporting
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, deploy-pubsub-sendmail.sh'
+  setup_and_usage:
+  - 'Installation: Here are the high level steps that are needed to deploy pubsub_sendmail. This will be expanded
+    over time.'
+  - 'Installation: 1. Identify the following information regarding the mail server. The mail server provider may
+    not have all of this information up front but gather what you can.'
+  - 'Installation: >Note: Google Cloud does not allow egress on port 25. If you are told to use this port, there
+    is often an alternative, typically 587.'
+  - 'Installation: * Encryption mode (Forced, Opportunistic, none)?'
+  - 'Installation: * Do you need to register an IP address with the mail server or the network firewall protecting
+    it?'
+  - 'Installation: * Does the server need to do a DNS lookup on the hostname provided during initialization (EHLO,
+    HELO)?'
+  - 'Installation: 2. Identify the additional Google Cloud information.'
+  - 'Installation: * In which region do you want to deploy the function?'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-pubsub-sendmail/blob/main/README.md
+  path: README.md
+  blob_sha: c5a22f9cece73f47695f19ccf9a09fbd93c0a097
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 348e8a535c3f778a0ccfb2a8b9baf1c1e059bb29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4294
+    Shell: 3697
+- type: Git tree
+  status: captured
+  sha: fdd443cba813b2e749987c4a288e9d6bd4745f3c
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: be84ea3a2d7b64e1d0cc049c651908610e1336d4
+  retrieved: true
+- type: source_file
+  path: deploy-pubsub-sendmail.sh
+  blob_sha: f23ceb07d25edb0ff17b68f01cd2f97ffc793005
+  retrieved: true

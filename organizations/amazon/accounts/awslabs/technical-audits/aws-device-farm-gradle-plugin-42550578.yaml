@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:28:20+00:00'
+evidence_fingerprint: fa5df94a578e01b4962a45131fd4dd75706560916cfa8a8056f5b0b7aa508c51
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-device-farm-gradle-plugin
+  repository_id: 42550578
+  url: https://github.com/awslabs/aws-device-farm-gradle-plugin
+  description: 'Gradle plugin for AWS Device Farm. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-20T21:11:43Z'
+  stars: 61
+  readme_url: https://github.com/awslabs/aws-device-farm-gradle-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 087f76aef35893cee189800aa8cda45bad3df769
+  manifest_paths:
+  - aws-devicefarm-gradle-plugin/build.gradle
+  source_files_inspected:
+  - aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmClientFactory.java
+  - aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmException.java
+  - aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmServer.java
+  - aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmUploader.java
+  repository_tree:
+    status: captured
+    sha: c11be38fd58c60ad651e6c117d9ebd05b7a8c88d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Device Farm Gradle Plugin ------------------------------
+  why_used: Gradle plugin for AWS Device Farm.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Groovy
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmClientFactory.java,
+    aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmException.java, aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmServer.java,
+    aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmUploader.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-device-farm-gradle-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 087f76aef35893cee189800aa8cda45bad3df769
+  retrieved: true
+- type: manifest
+  path: aws-devicefarm-gradle-plugin/build.gradle
+  blob_sha: 12fef8f4021a2de913a1cf99384d00a108a0ba6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 31036
+    Groovy: 22248
+- type: Git tree
+  status: captured
+  sha: c11be38fd58c60ad651e6c117d9ebd05b7a8c88d
+  truncated: false
+- type: source_file
+  path: aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmClientFactory.java
+  blob_sha: e080887ba77a932d35539e08ef06e64214b1c586
+  retrieved: true
+- type: source_file
+  path: aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmException.java
+  blob_sha: c379e416dd3500787b1e76946ea2789ba1c65f8e
+  retrieved: true
+- type: source_file
+  path: aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmServer.java
+  blob_sha: e2c681e63b6886d5cf42d5d3c37566a6b4c43ae2
+  retrieved: true
+- type: source_file
+  path: aws-devicefarm-gradle-plugin/src/main/groovy/com.amazonaws.devicefarm/DeviceFarmUploader.java
+  blob_sha: 20b9672d642bf46e014c6c0e383b240984644d83
+  retrieved: true

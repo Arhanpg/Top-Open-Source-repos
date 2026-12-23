@@ -1,7 +1,7 @@
 schema_version: '1.0'
 audit_status: evidence_only
-generated_at: '2026-12-19T18:57:54+00:00'
-evidence_fingerprint: 0fcbd0664fab06ea22f8d71f87b74ff91c776fe902fb73866840e16363cbf490
+generated_at: '2026-12-23T20:18:14+00:00'
+evidence_fingerprint: 3f23582bbe23f03281d48a52d1e50465a033e7a1bdaeb3b88a2714825a11cb5e
 repository_metadata:
   company: Microsoft
   account: dotnet
@@ -14,8 +14,8 @@ repository_metadata:
   archived: false
   fork: false
   disabled: false
-  pushed_at: '2026-12-13T14:39:32Z'
-  stars: 18497
+  pushed_at: '2026-12-20T04:04:54Z'
+  stars: 18515
   readme_url: https://github.com/dotnet/runtime/blob/main/README.md
   readme_path: README.md
   readme_sha: 286ef22a1813b5e4aa368e3f504ee5cf09942b13
@@ -33,7 +33,7 @@ repository_metadata:
   - src/mono/mono/unit-tests/main.c
   repository_tree:
     status: captured
-    sha: 15bc4878acb77efda9db6359cff68bdd7aa8269a
+    sha: 9a4ecfb3aa2d5336ed8ee0c9419273963db23940
     truncated: true
   source_code_review: Selected source files only; not exhaustive.
 analysis:
@@ -49,19 +49,19 @@ analysis:
     - C
     - Visual Basic .NET
     - Assembly
+    - CMake
     - Python
     - Shell
-    - CMake
     - Roff
     - XSLT
     - TypeScript
-    - PowerShell
     - Swift
-    - Batchfile
     - JavaScript
+    - Batchfile
     - Objective-C
     - Gnuplot
     - ANTLR
+    - PowerShell
     - F#
     - HTML
     - Perl
@@ -139,7 +139,7 @@ evidence_sources:
   retrieved: true
 - type: manifest
   path: src/coreclr/CMakeLists.txt
-  blob_sha: 2b475e85093be93d873003a301e9c3465094430d
+  blob_sha: 3b7ec8623beeb8b15a18313819893208c44df9f9
   retrieved: true
 - type: manifest
   path: src/native/package.json
@@ -147,27 +147,27 @@ evidence_sources:
   retrieved: true
 - type: GitHub Languages API
   values:
-    C#: 447747697
-    C++: 49804242
-    IL Assembly: 43829032
-    C: 38851173
+    C#: 448501669
+    C++: 49921725
+    IL Assembly: 43842335
+    C: 38854173
     Visual Basic .NET: 2206194
-    Assembly: 1565687
-    Python: 902402
-    Shell: 834024
-    CMake: 761194
+    Assembly: 1565734
+    CMake: 741866
+    Python: 729556
+    Shell: 676717
     Roff: 652653
     XSLT: 496437
-    TypeScript: 465663
-    PowerShell: 263736
+    TypeScript: 479144
     Swift: 240109
-    Batchfile: 157798
-    JavaScript: 147720
-    Objective-C: 137590
+    JavaScript: 169915
+    Batchfile: 156513
+    Objective-C: 138701
     Gnuplot: 137573
     ANTLR: 120945
+    PowerShell: 113544
     F#: 99733
-    HTML: 62647
+    HTML: 63012
     Perl: 31646
     Java: 20109
     Dockerfile: 19592
@@ -180,7 +180,7 @@ evidence_sources:
     CSS: 29
 - type: Git tree
   status: captured
-  sha: 15bc4878acb77efda9db6359cff68bdd7aa8269a
+  sha: 9a4ecfb3aa2d5336ed8ee0c9419273963db23940
   truncated: true
 - type: source_file
   path: src/coreclr/debug/createdump/main.cpp

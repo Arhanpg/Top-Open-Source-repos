@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:21:24+00:00'
+evidence_fingerprint: fc04349486847de7d6592eaf43a4a72af8cf6a9261c8108d71acf8dece3a2b36
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-ddk
+  repository_id: 460169290
+  url: https://github.com/awslabs/aws-ddk
+  description: An open source development framework to help you build data workflows and modern data architecture
+    on AWS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-09T19:32:05Z'
+  stars: 267
+  readme_url: https://github.com/awslabs/aws-ddk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8205f1271a625dddce11a0fa6e8c51c8eb89e80f
+  manifest_paths:
+  - package.json
+  - docs/Gemfile
+  - test/mwaa/requirements.txt
+  source_files_inspected:
+  - src/base/index.ts
+  - src/cicd/index.ts
+  - src/config/index.ts
+  - src/core/index.ts
+  repository_tree:
+    status: captured
+    sha: 55acddc1d71d626179b67101021cf60deea7a174
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **This repository has been archived and is no longer maintained.** > > This project is
+    no longer actively developed or supported. The repository has been made read-only for historical reference.'
+  why_used: An open source development framework to help you build data workflows and modern data architecture on
+    AWS.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-glue-alpha'
+    - '@aws-cdk/aws-kinesisfirehose-alpha'
+    - '@aws-cdk/aws-kinesisfirehose-destinations-alpha'
+    - '@aws-cdk/integ-tests-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - commit-and-tag-version
+    - constructs
+    - deepmerge
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - prettier
+    - projen
+    - ts-jest
+    - ts-node
+    - typescript
+    - yaml
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/base/index.ts,
+    src/cicd/index.ts, src/config/index.ts, src/core/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-ddk/blob/main/README.md
+  path: README.md
+  blob_sha: 8205f1271a625dddce11a0fa6e8c51c8eb89e80f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: afd035bd22e9756811e69a654e1263ecc814602b
+  retrieved: true
+- type: manifest
+  path: docs/Gemfile
+  blob_sha: 90f507224a0ee1f5e3ca18cc7bb636bbab6b238a
+  retrieved: true
+- type: manifest
+  path: test/mwaa/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    TypeScript: 300565
+    JavaScript: 2057
+    Python: 297
+- type: Git tree
+  status: captured
+  sha: 55acddc1d71d626179b67101021cf60deea7a174
+  truncated: false
+- type: source_file
+  path: src/base/index.ts
+  blob_sha: dc9eefda7cd6d028dc1ccf6493079b5529629144
+  retrieved: true
+- type: source_file
+  path: src/cicd/index.ts
+  blob_sha: ec44d1f5a59c1cc4f18853f423898cdd5874b04c
+  retrieved: true
+- type: source_file
+  path: src/config/index.ts
+  blob_sha: 2a508ef50239aff0970041c83977f15ed68d22a9
+  retrieved: true
+- type: source_file
+  path: src/core/index.ts
+  blob_sha: 547e87dea9f561143a3f1b35b63f21fee9c18fa8
+  retrieved: true

@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:23:32+00:00'
+evidence_fingerprint: 36fe6a9685e3d97bcd94766c5f31ffd47f8ead4d46bfede07a158352373fbe69
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Percept-Reference-Solutions
+  repository_id: 342363149
+  url: https://github.com/microsoft/Azure-Percept-Reference-Solutions
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-02T17:16:22Z'
+  stars: 25
+  readme_url: https://github.com/microsoft/Azure-Percept-Reference-Solutions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77c9367eea21f682f31baa0e79ab4fb607577631
+  manifest_paths:
+  - voice-control-inventory-management/azure-functions/requirements.txt
+  - hand-hygiene-compliance-with-azure-percept/modules/evaluatemodule/requirements.txt
+  - people-counting-with-azure-percept-vision/modules/CountModule/requirements.txt
+  - samples/image-capture-with-ocr/modules/CustomModule/requirements.txt
+  source_files_inspected:
+  - hand-hygiene-compliance-with-azure-percept/modules/evaluatemodule/main.py
+  - people-counting-with-azure-percept-vision/modules/CountModule/main.py
+  - samples/image-capture-with-ocr/modules/CustomModule/main.py
+  - voice-control-inventory-management/azure-functions/__init__.py
+  repository_tree:
+    status: captured
+    sha: 4185eb301816c2a60b507cd31947bc44ccf97b0f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the GitHub repo for the Azure Percept reference solutions.
+  why_used: Welcome to the GitHub repo for the Azure Percept reference solutions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-cognitiveservices-vision-computervision
+    - azure-functions
+    - azure-iot-device
+    - pillow
+    - pyodbc
+    - python-kasa
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hand-hygiene-compliance-with-azure-percept/modules/evaluatemodule/main.py,
+    people-counting-with-azure-percept-vision/modules/CountModule/main.py, samples/image-capture-with-ocr/modules/CustomModule/main.py,
+    voice-control-inventory-management/azure-functions/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Percept-Reference-Solutions/blob/main/README.md
+  path: README.md
+  blob_sha: 77c9367eea21f682f31baa0e79ab4fb607577631
+  retrieved: true
+- type: manifest
+  path: voice-control-inventory-management/azure-functions/requirements.txt
+  blob_sha: 39c552df0f7d4748a4c91880d0e3d7a4bf23e4b8
+  retrieved: true
+- type: manifest
+  path: hand-hygiene-compliance-with-azure-percept/modules/evaluatemodule/requirements.txt
+  blob_sha: 4c7cdabe6dff7b9ed80bb3e7bb28cd989f98cb48
+  retrieved: true
+- type: manifest
+  path: people-counting-with-azure-percept-vision/modules/CountModule/requirements.txt
+  blob_sha: ed511e33589012a77cbd25f627e4bfc96706e181
+  retrieved: true
+- type: manifest
+  path: samples/image-capture-with-ocr/modules/CustomModule/requirements.txt
+  blob_sha: 8ca007f33c36b57912bab8f493167907baeffa24
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12243
+- type: Git tree
+  status: captured
+  sha: 4185eb301816c2a60b507cd31947bc44ccf97b0f
+  truncated: false
+- type: source_file
+  path: hand-hygiene-compliance-with-azure-percept/modules/evaluatemodule/main.py
+  blob_sha: de031fe330fd62dacc0c29ce85aed0794b106a7c
+  retrieved: true
+- type: source_file
+  path: people-counting-with-azure-percept-vision/modules/CountModule/main.py
+  blob_sha: 02d2f06f60273a552b75b408af961efe4ce5bbe8
+  retrieved: true
+- type: source_file
+  path: samples/image-capture-with-ocr/modules/CustomModule/main.py
+  blob_sha: 8d131f35eeef7cbd684fddcd8070cffa63c1a325
+  retrieved: true
+- type: source_file
+  path: voice-control-inventory-management/azure-functions/__init__.py
+  blob_sha: 1368a01a558d0297d04a29fb9e7e11a0703398fa
+  retrieved: true

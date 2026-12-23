@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:14:28+00:00'
+evidence_fingerprint: 2f84a4860b6c27d80129378ea889d3994b412969184332b2a914ceacc168ec85
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-performance-monitoring
+  repository_id: 598192056
+  url: https://github.com/aws-samples/amazon-cloudfront-performance-monitoring
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-10T02:15:37Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-performance-monitoring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ec01f24ccbadec08fe66ae980b186d3d268852ea
+  manifest_paths:
+  - cdk/package.json
+  - web-vitals/package.json
+  source_files_inspected:
+  - web-vitals/src/index.ts
+  - cdk/lib/cdk-stack.ts
+  - cdk/lib/cw-rum-construct.ts
+  - web-vitals/src/attribution.ts
+  repository_tree:
+    status: captured
+    sha: 063e991fd6212aef2720212dad175093cd724ab7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. monitor metrics like Cache Hit Ratio, Time to First Byte, Time to Last Byte, Page Load time, TCP/TLS
+    connect time
+  why_used: 1. monitor metrics like Cache Hit Ratio, Time to First Byte, Time to Last Byte, Page Load time, TCP/TLS
+    connect time
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Nunjucks
+    - HTML
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-grafana'
+    - '@aws-solutions-constructs/aws-eventbridge-stepfunctions'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@rollup/plugin-replace'
+    - '@types/babel__traverse'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@wdio/cli'
+    - '@wdio/local-runner'
+    - '@wdio/mocha-framework'
+    - '@wdio/selenium-standalone-service'
+    - '@wdio/spec-reporter'
+    - aws-cdk
+    - aws-cdk-lib
+    - body-parser
+    - cdk-nag
+    - chromedriver
+    - constructs
+    - eslint
+    - eslint-config-google
+    - express
+    - fs-extra
+    - husky
+    - jest
+    - npm-run-all
+    - nunjucks
+    - rollup
+    - rollup-plugin-babel
+    - rollup-plugin-terser
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    - wdio-chromedriver-service
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web-vitals/src/index.ts,
+    cdk/lib/cdk-stack.ts, cdk/lib/cw-rum-construct.ts, web-vitals/src/attribution.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-performance-monitoring/blob/main/README.md
+  path: README.md
+  blob_sha: ec01f24ccbadec08fe66ae980b186d3d268852ea
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: d87a2c3296d80774362f8b8955c2671714334782
+  retrieved: true
+- type: manifest
+  path: web-vitals/package.json
+  blob_sha: cb8e16d720b4addfde61279bd8ab613833b134d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 150221
+    JavaScript: 131507
+    Nunjucks: 19113
+    HTML: 2183
+    Shell: 1247
+    CSS: 37
+- type: Git tree
+  status: captured
+  sha: 063e991fd6212aef2720212dad175093cd724ab7
+  truncated: false
+- type: source_file
+  path: web-vitals/src/index.ts
+  blob_sha: 3818ddbecea752ef1a99d4bf15efda9bc521014d
+  retrieved: true
+- type: source_file
+  path: cdk/lib/cdk-stack.ts
+  blob_sha: d6dde741bc977347ae1c0e4fc0dfe452f65523ca
+  retrieved: true
+- type: source_file
+  path: cdk/lib/cw-rum-construct.ts
+  blob_sha: ff968f132cac8b769eeba80d224b1a928365e951
+  retrieved: true
+- type: source_file
+  path: web-vitals/src/attribution.ts
+  blob_sha: 967697fa9a0e3c4d6048d780a9a5b458405613b5
+  retrieved: true

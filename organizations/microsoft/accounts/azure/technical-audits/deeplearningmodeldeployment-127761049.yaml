@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:12:51+00:00'
+evidence_fingerprint: 0321ef2d446fd5b5ed5a9e39608bc54b0142d45c9b1e3b4ee7a9ed4ec1acbf00
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DeepLearningModelDeployment
+  repository_id: 127761049
+  url: https://github.com/Azure/DeepLearningModelDeployment
+  description: This repo aims to showcase how to deploy deep learning models.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-06-26T18:46:36Z'
+  stars: 8
+  readme_url: https://github.com/Azure/DeepLearningModelDeployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 72e207f9d97cf9d59151b003d8c5f24fed8017bc
+  manifest_paths: []
+  source_files_inspected:
+  - common/params.py
+  - common/utils.py
+  repository_tree:
+    status: captured
+    sha: 0f946189779d9c5725170a3e4921fe0efb708cec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'It is often a non-trivial task to deploy machine learning (ML) models. In this post, we show two types
+    of model deployments: model deployment on a Kubernetes cluster; and model deployment on Azure IoT Edge.'
+  why_used: This repo aims to showcase how to deploy deep learning models.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/__init__.py,
+    common/params.py, common/utils.py'
+  setup_and_usage:
+  - 'Getting Started: Source code and full documentation are available in following notebooks. You are suggested
+    to use run them in a sequential order.'
+  - 'Getting Started: - Keras_TF_CNN_DeployModel.ipynb'
+  - 'Getting Started: - Keras_TF_CNN_DeployModel_IoTEdge.ipynb'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DeepLearningModelDeployment/blob/master/README.md
+  path: README.md
+  blob_sha: 72e207f9d97cf9d59151b003d8c5f24fed8017bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 80736
+    Python: 15048
+- type: Git tree
+  status: captured
+  sha: 0f946189779d9c5725170a3e4921fe0efb708cec
+  truncated: false
+- type: source_file
+  path: common/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: common/params.py
+  blob_sha: 7b611b74318d754713ad25578b82af7b2a4f4a7d
+  retrieved: true
+- type: source_file
+  path: common/utils.py
+  blob_sha: 5151d1aab11e283c03ff253a3fa08b740ce54881
+  retrieved: true

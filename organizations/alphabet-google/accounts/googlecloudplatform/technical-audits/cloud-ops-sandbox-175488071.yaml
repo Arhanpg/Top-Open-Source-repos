@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:08:26+00:00'
+evidence_fingerprint: 9377f6ce5fe49f97b8d5b89b2df6719516314f5c76ea5159defd843e550f4722
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-ops-sandbox
+  repository_id: 175488071
+  url: https://github.com/GoogleCloudPlatform/cloud-ops-sandbox
+  description: Cloud Operations Sandbox is an open source collection of tools that helps practitioners to learn
+    O11y and R9y practices from Google and apply them using Cloud Operations suite of tools.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-02T19:49:34Z'
+  stars: 405
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-ops-sandbox/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d5de7f6c7da68d3afdfe78652497c5a8f800d04
+  manifest_paths: []
+  source_files_inspected:
+  - provisioning/terraform/scripts/install_asm.sh
+  repository_tree:
+    status: captured
+    sha: 3173a5cca85b4e05690faac4f21778d41cde55c4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **The project was discontinued on August 2024.** > > If you are looking for sample application
+    to try Observability in Google Cloud > consider using Cymbal Shop with its Cloud Ops component > or OpenTelemetry
+    demo.'
+  why_used: Cloud Operations Sandbox is an open source collection of tools that helps practitioners to learn O11y
+    and R9y practices from Google and apply them using Cloud Operations suite of tools.
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: provisioning/terraform/scripts/install_asm.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-ops-sandbox/blob/main/README.md
+  path: README.md
+  blob_sha: 9d5de7f6c7da68d3afdfe78652497c5a8f800d04
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 34445
+    Shell: 19351
+- type: Git tree
+  status: captured
+  sha: 3173a5cca85b4e05690faac4f21778d41cde55c4
+  truncated: false
+- type: source_file
+  path: provisioning/terraform/scripts/install_asm.sh
+  blob_sha: 63381b70f5512aff88f0adef995c22e6fd8f8f45
+  retrieved: true

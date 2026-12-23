@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:16:13+00:00'
+evidence_fingerprint: 1a9c833dd8c51dbdaea12f07426780e3fc801f8dbce08bc014928f766445f538
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-data-exchange-publisher-coordinator
+  repository_id: 298060191
+  url: https://github.com/awslabs/aws-data-exchange-publisher-coordinator
+  description: AWS Data Exchange Publisher Coordinator
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-01T15:06:55Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-data-exchange-publisher-coordinator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b448ac2721366b0302424f75ddce36f40e854a01
+  manifest_paths:
+  - source/CheckJobStatusFunction/requirements.txt
+  - source/CreateAndStartImportJobFunction/requirements.txt
+  - source/CreateRevisionAndPrepareJobMapInputFunction/requirements.txt
+  - source/FinalizeAndUpdateCatalogFunction/requirements.txt
+  - source/PrepareRevisionMapInputFunction/requirements.txt
+  - source/SolutionHelper/requirements.txt
+  source_files_inspected:
+  - source/CheckJobStatusFunction/app.py
+  - source/CreateAndStartImportJobFunction/app.py
+  - source/CreateRevisionAndPrepareJobMapInputFunction/app.py
+  - source/FinalizeAndUpdateCatalogFunction/app.py
+  repository_tree:
+    status: captured
+    sha: e16757d71f56b611795f547ab6ac6d3518c77dc0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS Solution has been archived and is no longer maintained by AWS. To discover other solutions,
+    please visit the AWS Solutions Library.
+  why_used: AWS Data Exchange Publisher Coordinator
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - datetime
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/CheckJobStatusFunction/app.py,
+    source/CreateAndStartImportJobFunction/app.py, source/CreateRevisionAndPrepareJobMapInputFunction/app.py, source/FinalizeAndUpdateCatalogFunction/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-data-exchange-publisher-coordinator/blob/master/README.md
+  path: README.md
+  blob_sha: b448ac2721366b0302424f75ddce36f40e854a01
+  retrieved: true
+- type: manifest
+  path: source/CheckJobStatusFunction/requirements.txt
+  blob_sha: e02fd87162596bdc27a3a472eea2229bc0d80e54
+  retrieved: true
+- type: manifest
+  path: source/CreateAndStartImportJobFunction/requirements.txt
+  blob_sha: a5edf99f0275ac1ec68207f247511783c098639d
+  retrieved: true
+- type: manifest
+  path: source/CreateRevisionAndPrepareJobMapInputFunction/requirements.txt
+  blob_sha: 90f7cd3ce8849ac0ce3e910e60641796de53745c
+  retrieved: true
+- type: manifest
+  path: source/FinalizeAndUpdateCatalogFunction/requirements.txt
+  blob_sha: 0ffcff99389a0a109d9c19c7a42ce56a6b11127d
+  retrieved: true
+- type: manifest
+  path: source/PrepareRevisionMapInputFunction/requirements.txt
+  blob_sha: b0998d2b214aca934f1ea10b1fc745ccd59d7a92
+  retrieved: true
+- type: manifest
+  path: source/SolutionHelper/requirements.txt
+  blob_sha: 087f95b83077d769ab3dab7758a39ae607e7d8cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 34057
+    Shell: 7560
+- type: Git tree
+  status: captured
+  sha: e16757d71f56b611795f547ab6ac6d3518c77dc0
+  truncated: false
+- type: source_file
+  path: source/CheckJobStatusFunction/app.py
+  blob_sha: 1e6761b89226f7838ac03f71dcac6bf3e026b549
+  retrieved: true
+- type: source_file
+  path: source/CreateAndStartImportJobFunction/app.py
+  blob_sha: 0ff37d4effebcb838cdd866b2ba33b4237c13681
+  retrieved: true
+- type: source_file
+  path: source/CreateRevisionAndPrepareJobMapInputFunction/app.py
+  blob_sha: 953d9833aae536b198a75239ff04387b45c7357b
+  retrieved: true
+- type: source_file
+  path: source/FinalizeAndUpdateCatalogFunction/app.py
+  blob_sha: fed9f2b7f80f52cb9e4f6e6f6c7ca21adeddc397
+  retrieved: true

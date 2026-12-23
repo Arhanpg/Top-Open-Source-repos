@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:03:54+00:00'
+evidence_fingerprint: 6104427723ac6038e12e1472cf4229676fba0ae454bea4889d20baa16d189a7b
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-copilot-plugins
+  repository_id: 716477685
+  url: https://github.com/MicrosoftDocs/mslearn-copilot-plugins
+  description: Sample plugins that use OpenAI schema for Microsoft Copilot
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-19T13:26:33Z'
+  stars: 16
+  readme_url: https://github.com/MicrosoftDocs/mslearn-copilot-plugins/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32e9af7db08772674e44ab513c71be4f2d6cb1d2
+  manifest_paths:
+  - contoso-real-estate-incomplete/package.json
+  - contoso-real-estate/package.json
+  source_files_inspected:
+  - contoso-real-estate-incomplete/server.js
+  - contoso-real-estate/server.js
+  - contoso-real-estate-incomplete/get-listings.js
+  - contoso-real-estate/get-listings.js
+  repository_tree:
+    status: captured
+    sha: a122bb4964e4ec93d31904dfd6d17c3f17668983
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample plugins that use OpenAI schema for Microsoft Copilot. The plugins in
+    this repository are used in the Plugins for Microsoft Copilot documentation.
+  why_used: Sample plugins that use OpenAI schema for Microsoft Copilot
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - cors
+    - express
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contoso-real-estate-incomplete/server.js,
+    contoso-real-estate/server.js, contoso-real-estate-incomplete/get-listings.js, contoso-real-estate/get-listings.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-copilot-plugins/blob/main/README.md
+  path: README.md
+  blob_sha: 32e9af7db08772674e44ab513c71be4f2d6cb1d2
+  retrieved: true
+- type: manifest
+  path: contoso-real-estate-incomplete/package.json
+  blob_sha: de167a210f000742f3adad90526f20d2b60bdead
+  retrieved: true
+- type: manifest
+  path: contoso-real-estate/package.json
+  blob_sha: aa417fb30d1d193b6e26fc5b22cbb7a86a51c624
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 2730
+- type: Git tree
+  status: captured
+  sha: a122bb4964e4ec93d31904dfd6d17c3f17668983
+  truncated: false
+- type: source_file
+  path: contoso-real-estate-incomplete/server.js
+  blob_sha: 81acba7b4bfa1141ab22f7963d50b3b20d004823
+  retrieved: true
+- type: source_file
+  path: contoso-real-estate/server.js
+  blob_sha: 32f7d10a0973b0eb6091d24037f53d9a3ae37fd4
+  retrieved: true
+- type: source_file
+  path: contoso-real-estate-incomplete/get-listings.js
+  blob_sha: 641ade477367cd4d20f6bf04f976b86e7e3d9377
+  retrieved: true
+- type: source_file
+  path: contoso-real-estate/get-listings.js
+  blob_sha: 0b66f4f9610a507d1208bf5aef763d2d519cfa11
+  retrieved: true

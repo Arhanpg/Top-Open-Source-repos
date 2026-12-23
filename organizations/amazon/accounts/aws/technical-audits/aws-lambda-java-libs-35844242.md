@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:44:13+00:00
+- Generated: 2026-12-23T20:03:07+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: aws-lambda-java-core/pom.xml, aws-lambda-java-events-sdk-transformer/pom.xml, aws-lambda-java-events/pom.xml, aws-lambda-java-log4j2/pom.xml, aws-lambda-java-runtime-interface-client/Makefile, aws-lambda-java-runtime-interface-client/pom.xml
 - Sampled source files: aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Client.java, aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/ClientContext.java, aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/CognitoIdentity.java, aws-lambda-java-core/src/main/java/com/amazonaws/services/lambda/runtime/Context.java
 - Git tree state: captured
-- Evidence fingerprint: 64eb8782d2e09312390c3c814d0e4e76167c672ecdac5edcd1f0d0b3c28a25ac
+- Evidence fingerprint: 518b942915783140c5ed88e295e122cbe7fa3d9497b73bee78ba3a4276f77d7b
 
 ## Unverified / unknown
 

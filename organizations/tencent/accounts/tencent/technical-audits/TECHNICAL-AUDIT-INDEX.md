@@ -1,10 +1,10 @@
 # Technical audits — tencent
 
-Updated: 2026-12-23T09:23:42+00:00
+Updated: 2026-12-23T20:29:14+00:00
 
 ## Status counts
 
-- evidence_only: 321
+- evidence_only: 327
 - insufficient_evidence: 3
 - manual_reviewed: 7
 
@@ -342,4 +342,10 @@ Updated: 2026-12-23T09:23:42+00:00
 | wildspeech-bench-1007468410 | evidence_only | [wildspeech-bench-1007468410.md](wildspeech-bench-1007468410.md) | [wildspeech-bench-1007468410.yaml](wildspeech-bench-1007468410.yaml) |
 | workbuddy-bench-1296205094 | evidence_only | [workbuddy-bench-1296205094.md](workbuddy-bench-1296205094.md) | [workbuddy-bench-1296205094.yaml](workbuddy-bench-1296205094.yaml) |
 | workrally-1210261500 | evidence_only | [workrally-1210261500.md](workrally-1210261500.md) | [workrally-1210261500.yaml](workrally-1210261500.yaml) |
+| workrally-for-dsh-1495782857 | evidence_only | [workrally-for-dsh-1495782857.md](workrally-for-dsh-1495782857.md) | [workrally-for-dsh-1495782857.yaml](workrally-for-dsh-1495782857.yaml) |
+| wujie-508576019 | evidence_only | [wujie-508576019.md](wujie-508576019.md) | [wujie-508576019.yaml](wujie-508576019.yaml) |
+| wwsearch-221425374 | evidence_only | [wwsearch-221425374.md](wwsearch-221425374.md) | [wwsearch-221425374.yaml](wwsearch-221425374.yaml) |
+| xlua-75811015 | evidence_only | [xlua-75811015.md](xlua-75811015.md) | [xlua-75811015.yaml](xlua-75811015.yaml) |
+| yadcc-371662186 | evidence_only | [yadcc-371662186.md](yadcc-371662186.md) | [yadcc-371662186.yaml](yadcc-371662186.yaml) |
 | yolo-master-1123023877 | evidence_only | [yolo-master-1123023877.md](yolo-master-1123023877.md) | [yolo-master-1123023877.yaml](yolo-master-1123023877.yaml) |
+| yuanbao-openclaw-plugin-1224330218 | evidence_only | [yuanbao-openclaw-plugin-1224330218.md](yuanbao-openclaw-plugin-1224330218.md) | [yuanbao-openclaw-plugin-1224330218.yaml](yuanbao-openclaw-plugin-1224330218.yaml) |

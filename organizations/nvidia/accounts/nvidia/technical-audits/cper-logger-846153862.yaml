@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:13:23+00:00'
+evidence_fingerprint: c6ebc308dc77e5fb03e3f457acdc854f73c4943a5b073147a35a38308d592016
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cper-logger
+  repository_id: 846153862
+  url: https://github.com/NVIDIA/cper-logger
+  description: Daemon for managing CPER logs produced from processor complexes
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T12:53:53Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/cper-logger/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: e2e3ee340e207235200e86d1b4742f99b0097377
+  manifest_paths: []
+  source_files_inspected:
+  - src/cper.cpp
+  - src/cper.hpp
+  - src/cper_entry.cpp
+  - src/cper_entry.hpp
+  repository_tree:
+    status: captured
+    sha: 728780cdee16fd6d26f8b2d21a6223b72048a73f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this application is to provide a template for writing new openbmc applications. When using
+    this template, the author should fill this section with some small details about what the app is for, how it
+    should be used, and how one configures it into the build.
+  why_used: Daemon for managing CPER logs produced from processor complexes
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    - Meson
+    - BitBake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cper.cpp, src/cper.hpp,
+    src/cper_entry.cpp, src/cper_entry.hpp'
+  setup_and_usage:
+  - 'Usage: To use this application, take template-app_git.bb, and put it into an'
+  - 'Usage: appropriate meta layer (generally meta-machine_name), and rename to your'
+  - 'Usage: application name in the form of'
+  - 'Usage: Update the SRC_URI in the bb file to the latest commit from this repo.'
+  - 'Usage: Open $BBPATH/conf/local.conf and add'
+  - 'Usage: IMAGE_INSTALL:append = "my-app-name"'
+  - 'Usage: Then run bitbake, and your application will be included.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cper-logger/blob/develop/README.md
+  path: README.md
+  blob_sha: e2e3ee340e207235200e86d1b4742f99b0097377
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 65678
+    Python: 39890
+    C: 36381
+    Meson: 6351
+    BitBake: 915
+- type: Git tree
+  status: captured
+  sha: 728780cdee16fd6d26f8b2d21a6223b72048a73f
+  truncated: false
+- type: source_file
+  path: src/cper.cpp
+  blob_sha: 46f5ea1867f0d7ed7978989009a927a1b9c168e8
+  retrieved: true
+- type: source_file
+  path: src/cper.hpp
+  blob_sha: 4c4b5396f688b0f2f79b4c478aa844c4a50c4aee
+  retrieved: true
+- type: source_file
+  path: src/cper_entry.cpp
+  blob_sha: bc5b800ba8434a14ec2682f72381c0e87d282449
+  retrieved: true
+- type: source_file
+  path: src/cper_entry.hpp
+  blob_sha: 9006760abddbfbd0c39ec24b1c051b90dc0f3a67
+  retrieved: true

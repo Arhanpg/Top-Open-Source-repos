@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:13:48+00:00'
+evidence_fingerprint: 15f63a9af058b093c577b064f8bd01eac16aaf382c18a2cc6d356f64419c7efa
+repository_metadata:
+  company: Tencent
+  account: Tencent
+  full_name: Tencent/yuanbao-openclaw-plugin
+  repository_id: 1224330218
+  url: https://github.com/Tencent/yuanbao-openclaw-plugin
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-29T07:30:45Z'
+  stars: 7
+  readme_url: https://github.com/Tencent/yuanbao-openclaw-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0a6b43b0905e1fc7764ab53d71f89471014c180
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/access/ws/index.ts
+  - src/business/actions/index.ts
+  - src/business/commands/command-sync/index.ts
+  - src/business/commands/log-upload/index.ts
+  repository_tree:
+    status: captured
+    sha: c925d357a494c59fefb4971492a517613a826521
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- summary: "Yuanbao bot overview, features, and configuration" read_when: title: Yuanbao ---'
+  why_used: '--- summary: "Yuanbao bot overview, features, and configuration" read_when: title: Yuanbao ---'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/ws'
+    - cos-nodejs-sdk-v5
+    - openclaw
+    - protobufjs
+    - ws
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/access/ws/index.ts,
+    src/business/actions/index.ts, src/business/commands/command-sync/index.ts, src/business/commands/log-upload/index.ts'
+  setup_and_usage:
+  - 'Quick start: > **Requires OpenClaw 2026.4.10 or above.** Run openclaw --version to check. Upgrade with openclaw
+    update.'
+  - 'Quick start: openclaw channels add --channel yuanbao --token "appKey:appSecret"'
+  - 'Quick start: The --token value uses colon-separated appKey:appSecret format. You can obtain these from the
+    Yuanbao app by creating a robot in your application settings.'
+  - 'Quick start: openclaw gateway restart'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Tencent/yuanbao-openclaw-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: c0a6b43b0905e1fc7764ab53d71f89471014c180
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9120b1d4d5e4f948bca5608104e5890f3f917eee
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 527389
+- type: Git tree
+  status: captured
+  sha: c925d357a494c59fefb4971492a517613a826521
+  truncated: false
+- type: source_file
+  path: src/access/ws/index.ts
+  blob_sha: a943c5f19f81ab973644ec2e4789e04855de2636
+  retrieved: true
+- type: source_file
+  path: src/business/actions/index.ts
+  blob_sha: dc96694bae44c052bb1e9c5adca4ef3b5087f64c
+  retrieved: true
+- type: source_file
+  path: src/business/commands/command-sync/index.ts
+  blob_sha: eae448dbc256395f045bb16fd4f6bb3a5694bc34
+  retrieved: true
+- type: source_file
+  path: src/business/commands/log-upload/index.ts
+  blob_sha: 526beba4b3698a25464bb77f5330bdec40751d13
+  retrieved: true

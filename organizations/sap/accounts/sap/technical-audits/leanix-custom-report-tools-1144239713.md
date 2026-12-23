@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T08:14:54+00:00
+- Generated: 2026-12-23T20:04:10+00:00
 
 ## Project purpose
 
@@ -60,7 +60,7 @@ No setup information established.
 - Manifests: package.json, packages/core/package.json, packages/create-custom-report/package.json, packages/vite-plugin/package.json, packages/create-custom-report/templates/react-ts/package.json
 - Sampled source files: packages/core/src/index.ts, packages/create-custom-report/src/index.ts, packages/vite-plugin/src/index.ts, packages/core/src/auth.ts
 - Git tree state: captured
-- Evidence fingerprint: 98d491e799a35b66674287928f0921ad02f9202d8830bcd5d4f7c42c6ae55a99
+- Evidence fingerprint: 2e1fb046d6fb8c177aa63c5dd32008463c52c96b7c0998d7680d126316d57ed6
 
 ## Unverified / unknown
 

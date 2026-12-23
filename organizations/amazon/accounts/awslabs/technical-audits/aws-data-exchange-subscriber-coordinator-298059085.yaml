@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:17:56+00:00'
+evidence_fingerprint: de05df7588a0cf32396ab1b573aacdf6765fb1894fdec685dfcd8fee24eb02f0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-data-exchange-subscriber-coordinator
+  repository_id: 298059085
+  url: https://github.com/awslabs/aws-data-exchange-subscriber-coordinator
+  description: AWS Data Exchange Subscriber Coordinator
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-08T00:06:23Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-data-exchange-subscriber-coordinator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 808545abdf8b3fa787b0b4c070667f8d32b9617b
+  manifest_paths:
+  - source/CheckJobStatusFunction/requirements.txt
+  - source/SolutionHelper/requirements.txt
+  - source/SubscribeRevisionFunction/requirements.txt
+  source_files_inspected:
+  - source/CheckJobStatusFunction/app.py
+  - source/SolutionHelper/app.py
+  - source/SubscribeRevisionFunction/app.py
+  - deployment/build-s3-dist.sh
+  repository_tree:
+    status: captured
+    sha: ccb4914b2fa51b6e8f1cbda850c9b5fa958ba80f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Solution for coordinating the subscription steps to receive a dataset revision into S3 from AWS Data
+    Exchange when the publisher publishes a new revision. The solution will then initate an existing downstream
+    Lambda function once all the S3 assets are copied into the specified bucket.
+  why_used: AWS Data Exchange Subscriber Coordinator
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - datetime
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/CheckJobStatusFunction/app.py,
+    source/SolutionHelper/app.py, source/SubscribeRevisionFunction/app.py, deployment/build-s3-dist.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-data-exchange-subscriber-coordinator/blob/master/README.md
+  path: README.md
+  blob_sha: 808545abdf8b3fa787b0b4c070667f8d32b9617b
+  retrieved: true
+- type: manifest
+  path: source/CheckJobStatusFunction/requirements.txt
+  blob_sha: 2018b1a383a70fc7523eef4b0eff298af0f4f311
+  retrieved: true
+- type: manifest
+  path: source/SolutionHelper/requirements.txt
+  blob_sha: 9689ba6c24af4b25e1adf6ac952153c790efa0cb
+  retrieved: true
+- type: manifest
+  path: source/SubscribeRevisionFunction/requirements.txt
+  blob_sha: 85da789e029f841d2fe7799d5298570c0a5296b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11100
+    Shell: 3660
+- type: Git tree
+  status: captured
+  sha: ccb4914b2fa51b6e8f1cbda850c9b5fa958ba80f
+  truncated: false
+- type: source_file
+  path: source/CheckJobStatusFunction/app.py
+  blob_sha: d9d5a440ef548b60fb7ae4c6167556f088fd7731
+  retrieved: true
+- type: source_file
+  path: source/SolutionHelper/app.py
+  blob_sha: feca0608a05a207aaa1720fc186c87f584a7a0ac
+  retrieved: true
+- type: source_file
+  path: source/SubscribeRevisionFunction/app.py
+  blob_sha: ca7a557ba9916c2e65d986918a9b06fb2bba2818
+  retrieved: true
+- type: source_file
+  path: deployment/build-s3-dist.sh
+  blob_sha: 3c99cee729d65a890ba15361daab59c91df8a0ff
+  retrieved: true

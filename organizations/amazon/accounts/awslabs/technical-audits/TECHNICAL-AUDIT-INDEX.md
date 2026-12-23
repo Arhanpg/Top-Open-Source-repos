@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-23T09:23:38+00:00
+Updated: 2026-12-23T20:29:21+00:00
 
 ## Status counts
 
-- evidence_only: 299
+- evidence_only: 314
 
 ## Repository dossiers
 
@@ -277,6 +277,21 @@ Updated: 2026-12-23T09:23:38+00:00
 | aws-crt-swift-267443817 | evidence_only | [aws-crt-swift-267443817.md](aws-crt-swift-267443817.md) | [aws-crt-swift-267443817.yaml](aws-crt-swift-267443817.yaml) |
 | aws-crypto-policy-compliance-checker-167049090 | evidence_only | [aws-crypto-policy-compliance-checker-167049090.md](aws-crypto-policy-compliance-checker-167049090.md) | [aws-crypto-policy-compliance-checker-167049090.yaml](aws-crypto-policy-compliance-checker-167049090.yaml) |
 | aws-crypto-tools-test-vector-framework-98933378 | evidence_only | [aws-crypto-tools-test-vector-framework-98933378.md](aws-crypto-tools-test-vector-framework-98933378.md) | [aws-crypto-tools-test-vector-framework-98933378.yaml](aws-crypto-tools-test-vector-framework-98933378.yaml) |
+| aws-customer-churn-pipeline-364745255 | evidence_only | [aws-customer-churn-pipeline-364745255.md](aws-customer-churn-pipeline-364745255.md) | [aws-customer-churn-pipeline-364745255.yaml](aws-customer-churn-pipeline-364745255.yaml) |
+| aws-cv-task2vec-263487494 | evidence_only | [aws-cv-task2vec-263487494.md](aws-cv-task2vec-263487494.md) | [aws-cv-task2vec-263487494.yaml](aws-cv-task2vec-263487494.yaml) |
+| aws-cv-unique-information-296484019 | evidence_only | [aws-cv-unique-information-296484019.md](aws-cv-unique-information-296484019.md) | [aws-cv-unique-information-296484019.yaml](aws-cv-unique-information-296484019.yaml) |
+| aws-cyclone-solution-518126630 | evidence_only | [aws-cyclone-solution-518126630.md](aws-cyclone-solution-518126630.md) | [aws-cyclone-solution-518126630.yaml](aws-cyclone-solution-518126630.yaml) |
+| aws-data-api-279408618 | evidence_only | [aws-data-api-279408618.md](aws-data-api-279408618.md) | [aws-data-api-279408618.yaml](aws-data-api-279408618.yaml) |
+| aws-data-api-python-sdk-283612991 | evidence_only | [aws-data-api-python-sdk-283612991.md](aws-data-api-python-sdk-283612991.md) | [aws-data-api-python-sdk-283612991.yaml](aws-data-api-python-sdk-283612991.yaml) |
+| aws-data-api-ux-283613094 | evidence_only | [aws-data-api-ux-283613094.md](aws-data-api-ux-283613094.md) | [aws-data-api-ux-283613094.yaml](aws-data-api-ux-283613094.yaml) |
+| aws-data-exchange-publisher-coordinator-298060191 | evidence_only | [aws-data-exchange-publisher-coordinator-298060191.md](aws-data-exchange-publisher-coordinator-298060191.md) | [aws-data-exchange-publisher-coordinator-298060191.yaml](aws-data-exchange-publisher-coordinator-298060191.yaml) |
+| aws-data-exchange-subscriber-coordinator-298059085 | evidence_only | [aws-data-exchange-subscriber-coordinator-298059085.md](aws-data-exchange-subscriber-coordinator-298059085.md) | [aws-data-exchange-subscriber-coordinator-298059085.yaml](aws-data-exchange-subscriber-coordinator-298059085.yaml) |
+| aws-dataset-ingestion-metrics-collection-framework-370457371 | evidence_only | [aws-dataset-ingestion-metrics-collection-framework-370457371.md](aws-dataset-ingestion-metrics-collection-framework-370457371.md) | [aws-dataset-ingestion-metrics-collection-framework-370457371.yaml](aws-dataset-ingestion-metrics-collection-framework-370457371.yaml) |
+| aws-ddk-460169290 | evidence_only | [aws-ddk-460169290.md](aws-ddk-460169290.md) | [aws-ddk-460169290.yaml](aws-ddk-460169290.yaml) |
+| aws-delivlib-sample-105809370 | evidence_only | [aws-delivlib-sample-105809370.md](aws-delivlib-sample-105809370.md) | [aws-delivlib-sample-105809370.yaml](aws-delivlib-sample-105809370.yaml) |
+| aws-deployment-framework-171725612 | evidence_only | [aws-deployment-framework-171725612.md](aws-deployment-framework-171725612.md) | [aws-deployment-framework-171725612.yaml](aws-deployment-framework-171725612.yaml) |
+| aws-detailed-billing-parser-47135562 | evidence_only | [aws-detailed-billing-parser-47135562.md](aws-detailed-billing-parser-47135562.md) | [aws-detailed-billing-parser-47135562.yaml](aws-detailed-billing-parser-47135562.yaml) |
+| aws-device-farm-gradle-plugin-42550578 | evidence_only | [aws-device-farm-gradle-plugin-42550578.md](aws-device-farm-gradle-plugin-42550578.md) | [aws-device-farm-gradle-plugin-42550578.yaml](aws-device-farm-gradle-plugin-42550578.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

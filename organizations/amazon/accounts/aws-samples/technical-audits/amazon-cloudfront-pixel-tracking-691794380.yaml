@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:16:03+00:00'
+evidence_fingerprint: 52ec7f1e30ee0aa6f6ba97a2d70de76514a06495fa9e96aadb5422eb85df0bab
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-pixel-tracking
+  repository_id: 691794380
+  url: https://github.com/aws-samples/amazon-cloudfront-pixel-tracking
+  description: Sample application for pixel tracking using edge services on AWS
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-02T21:12:06Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-pixel-tracking/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2905406b3dc2a89b161953153a41c9798ccdc61a
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/cloudfront-pixel-tracking-stack.ts
+  - bin/amazon-cloudfront-pixel-tracking.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 522c86fcc560fd4e832de9dbf53896f589ab1191
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution builds an edge solution using Amazon CloudFront with real-time logs. When a HTTP request
+    is made to serve a 1x1 transparent pixel HTML tag, fields are logged such as c-ip, timestamp, cs-uri-query,
+    etc.. Real-time logs integrates with Kinesis Data Streams which is then delivered to Kinesis Data Firehose to
+    store in S3 for future processing.
+  why_used: Sample application for pixel tracking using edge services on AWS
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-glue-alpha'
+    - '@aws-cdk/aws-kinesisfirehose-alpha'
+    - '@aws-cdk/aws-kinesisfirehose-destinations-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/cloudfront-pixel-tracking-stack.ts,
+    bin/amazon-cloudfront-pixel-tracking.ts, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-pixel-tracking/blob/main/README.md
+  path: README.md
+  blob_sha: 2905406b3dc2a89b161953153a41c9798ccdc61a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 66ec5d9b5d8a637c9b157b22ad88b2846bcc82ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9904
+    HTML: 411
+    JavaScript: 400
+- type: Git tree
+  status: captured
+  sha: 522c86fcc560fd4e832de9dbf53896f589ab1191
+  truncated: false
+- type: source_file
+  path: lib/cloudfront-pixel-tracking-stack.ts
+  blob_sha: e22bcc352e9515a115ac650e015237cd7ae13d99
+  retrieved: true
+- type: source_file
+  path: bin/amazon-cloudfront-pixel-tracking.ts
+  blob_sha: b8ae591fd2baf1903265cf6a1176a8cccd80f8e9
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

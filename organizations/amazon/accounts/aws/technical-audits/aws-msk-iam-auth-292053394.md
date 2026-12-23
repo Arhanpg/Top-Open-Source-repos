@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:15:01+00:00
+- Generated: 2026-12-23T20:15:55+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: build.gradle
 - Sampled source files: src/main/java/software/amazon/msk/auth/iam/IAMClientCallbackHandler.java, src/main/java/software/amazon/msk/auth/iam/IAMLoginModule.java, src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerLoginCallbackHandler.java, src/main/java/software/amazon/msk/auth/iam/IAMOAuthBearerToken.java
 - Git tree state: captured
-- Evidence fingerprint: f123b0583f8508e8bf93238b17d4969754bfe810293c5b71c4353c4e32512e20
+- Evidence fingerprint: a8430aa3797891e45fbffeb253335f06a75803a895c509f40a3aa96271a381c5
 
 ## Unverified / unknown
 

@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:05:39+00:00'
+evidence_fingerprint: cbdcdab017e29e6b4027c2cab5e222ff7b873b3935d20f1a862445daafb6212e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Kinect-Samples
+  repository_id: 173036508
+  url: https://github.com/microsoft/Azure-Kinect-Samples
+  description: Samples for Azure Kinect
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:34:50Z'
+  stars: 631
+  readme_url: https://github.com/microsoft/Azure-Kinect-Samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e278f64ccef32662500fd070c2fe40119adc4bde
+  manifest_paths:
+  - CMakeLists.txt
+  - body-tracking-samples/CMakeLists.txt
+  - opencv-kinfu-samples/CMakeLists.txt
+  - body-tracking-samples/camera_space_transform_sample/CMakeLists.txt
+  - body-tracking-samples/extern/CMakeLists.txt
+  - body-tracking-samples/floor_detector_sample/CMakeLists.txt
+  source_files_inspected:
+  - body-tracking-samples/camera_space_transform_sample/main.cpp
+  - body-tracking-samples/floor_detector_sample/main.cpp
+  - body-tracking-samples/jump_analysis_sample/main.cpp
+  - body-tracking-samples/offline_processor/main.cpp
+  repository_tree:
+    status: captured
+    sha: f11caf09b8d54dd21f6c5f92472c67011e40fa07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This GitHub repository contains code samples that demonstrate how to use Microsoft's Azure Kinect DK
+    Sensor and Body Tracking SDKs.
+  why_used: Samples for Azure Kinect
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - C#
+    - CMake
+    - Batchfile
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: body-tracking-samples/camera_space_transform_sample/main.cpp,
+    body-tracking-samples/floor_detector_sample/main.cpp, body-tracking-samples/jump_analysis_sample/main.cpp, body-tracking-samples/offline_processor/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Kinect-Samples/blob/master/README.md
+  path: README.md
+  blob_sha: e278f64ccef32662500fd070c2fe40119adc4bde
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c9f2304a68c737328f22edcdebf48469fb00532b
+  retrieved: true
+- type: manifest
+  path: body-tracking-samples/CMakeLists.txt
+  blob_sha: d307c45785d32413faca1dcddb41b0528ee1a0c3
+  retrieved: true
+- type: manifest
+  path: opencv-kinfu-samples/CMakeLists.txt
+  blob_sha: 81b6519cd3b138c353f509982127f3fa6ad2eaef
+  retrieved: true
+- type: manifest
+  path: body-tracking-samples/camera_space_transform_sample/CMakeLists.txt
+  blob_sha: 703b25ea91181764ef4fbd8559bfa18feeb1cb71
+  retrieved: true
+- type: manifest
+  path: body-tracking-samples/extern/CMakeLists.txt
+  blob_sha: 615c63e6825fee433ddbe482580985b4556c4237
+  retrieved: true
+- type: manifest
+  path: body-tracking-samples/floor_detector_sample/CMakeLists.txt
+  blob_sha: add4591189d05d4b317988d163740758e462e40b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 283627
+    C++: 258794
+    C#: 152250
+    CMake: 45054
+    Batchfile: 2947
+    Python: 2087
+- type: Git tree
+  status: captured
+  sha: f11caf09b8d54dd21f6c5f92472c67011e40fa07
+  truncated: false
+- type: source_file
+  path: body-tracking-samples/camera_space_transform_sample/main.cpp
+  blob_sha: 6ae9cec8912529cec0705fc3d0a07c606c42c62a
+  retrieved: true
+- type: source_file
+  path: body-tracking-samples/floor_detector_sample/main.cpp
+  blob_sha: abebef78d1e2fdd52c20739f648e342549280a85
+  retrieved: true
+- type: source_file
+  path: body-tracking-samples/jump_analysis_sample/main.cpp
+  blob_sha: 4d795f459a0a29b9e2658e98ce37b3d97e32ce25
+  retrieved: true
+- type: source_file
+  path: body-tracking-samples/offline_processor/main.cpp
+  blob_sha: 7e54b4e0b66938b6c005845799866c90b30f8cd5
+  retrieved: true

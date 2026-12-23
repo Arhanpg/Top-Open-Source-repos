@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T19:05:20+00:00
+- Generated: 2026-12-23T20:23:23+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: none
 - Sampled source files: src/Microsoft.DotNet.ScenarioTests.Common/ExecuteHelper.cs, src/Microsoft.DotNet.ScenarioTests.Common/OperatingSystemFinder.cs, src/Microsoft.DotNet.ScenarioTests.Common/ProcessHangDiagnostics.cs, src/Microsoft.DotNet.ScenarioTests.Common/Program.cs
 - Git tree state: captured
-- Evidence fingerprint: 8dd764e3306821ac5f91b31159e9d8599bfc2bb4dbbb0a575eefc6c9d5bf41fe
+- Evidence fingerprint: 987d91193189cdc795da883f73ce244000da1604c38bea51c8bda2580eae692c
 
 ## Unverified / unknown
 

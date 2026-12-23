@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:08:34+00:00'
+evidence_fingerprint: 53aa39cdda53e330a0c33099ace967899254d6ff809340d1fde81241349f0ba7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/quantile-aggregation
+  repository_id: 508619970
+  url: https://github.com/amazon-science/quantile-aggregation
+  description: Code for Flexible Model Aggregation for Quantile Regression
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-12T08:37:20Z'
+  stars: 17
+  readme_url: https://github.com/amazon-science/quantile-aggregation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c59904110d4b1156f55336e23c616c9f06fc64a
+  manifest_paths: []
+  source_files_inspected:
+  - data/data_loader.py
+  - data/download_openml.py
+  - data/process_data.py
+  - merge_nested_data.py
+  repository_tree:
+    status: captured
+    sha: 2b787fa71dc373cd96d211f156b919205daa06b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Flexible Model Aggregation for Quantile Regression ============================================= Quantile
+    regression is a fundamental problem in statistical learning motivated by the need to quantify uncertainty in
+    predictions, or to model a diverse population without being overly reductive. For instance, epidemiological
+    forecasts, cost estimates, and revenue predictions all benefit from being able to quantify the range of possible
+    values accurately. As such, many models have been developed for this problem over many years of research in
+    econometrics, statistics, and machine learning.
+  why_used: Code for Flexible Model Aggregation for Quantile Regression
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/data_loader.py,
+    data/download_openml.py, data/process_data.py, merge_nested_data.py'
+  setup_and_usage:
+  - 'Getting Started: Run the following commands in the specified order:'
+  - 'Getting Started: 1) python -u nested_base_quantile_models.py --DATA_PATH ~/mydata/ --data_loc ~/rawdata/ --task-id
+    yacht -seed 1'
+  - 'Getting Started: 2) python -u merge_nested_data.py --DATA_PATH ~/mydata/ --task-id yacht --seed 1'
+  - 'Getting Started: 3) python -u nested_aggr_quantile_models.py --DATA_PATH ~/mydata/ --task-id yacht --seed 1
+    --RESULT_PATH ~/myresult/'
+  - 'Getting Started: The code works on both GPU and CPU machines.'
+  - 'Getting Started: In order to run this code, you will need to install pytorch, lightgbm, numpy, openml, scikit_learn,scipy,
+    autogluon, statsmodels, etc.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/quantile-aggregation/blob/main/README.md
+  path: README.md
+  blob_sha: 3c59904110d4b1156f55336e23c616c9f06fc64a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 142816
+- type: Git tree
+  status: captured
+  sha: 2b787fa71dc373cd96d211f156b919205daa06b1
+  truncated: false
+- type: source_file
+  path: data/data_loader.py
+  blob_sha: 3ffed165cdcfa708acd39dc3197a1ab418e73575
+  retrieved: true
+- type: source_file
+  path: data/download_openml.py
+  blob_sha: ada18abc25761746f18994627086426819399a05
+  retrieved: true
+- type: source_file
+  path: data/process_data.py
+  blob_sha: 4b4fb9d91f7a16b78982a4209e4b2a6ca0bf80ec
+  retrieved: true
+- type: source_file
+  path: merge_nested_data.py
+  blob_sha: e7277b0f204b8df66f73c82392d2964861de1cc9
+  retrieved: true

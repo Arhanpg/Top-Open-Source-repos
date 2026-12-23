@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:28:28+00:00'
+evidence_fingerprint: 6fa52198e90f049c9378b584749cd77b8155d748ba5183912f175b1ea69a16ed
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/DotNetty
+  repository_id: 35290377
+  url: https://github.com/Azure/DotNetty
+  description: DotNetty project – a port of netty, event-driven asynchronous network application framework
+  default_branch: dev
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-12T23:42:59Z'
+  stars: 4252
+  readme_url: https://github.com/Azure/DotNetty/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: defa18602ed519bfcf7fbf9564924a43b2579df3
+  manifest_paths: []
+  source_files_inspected:
+  - src/DotNetty.Buffers/AbstractByteBuffer.cs
+  - src/DotNetty.Buffers/AbstractByteBufferAllocator.cs
+  - src/DotNetty.Buffers/AbstractDerivedByteBuffer.cs
+  - src/DotNetty.Buffers/AbstractPooledDerivedByteBuffer.cs
+  repository_tree:
+    status: captured
+    sha: 41722e1505dee46db9b3167157d4637dbd6b18e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DotNetty is a port of Netty, asynchronous event-driven network application framework for rapid development
+    of maintainable high performance protocol servers & clients.
+  why_used: DotNetty project – a port of netty, event-driven asynchronous network application framework
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/DotNetty.Buffers/AbstractByteBuffer.cs,
+    src/DotNetty.Buffers/AbstractByteBufferAllocator.cs, src/DotNetty.Buffers/AbstractDerivedByteBuffer.cs, src/DotNetty.Buffers/AbstractPooledDerivedByteBuffer.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/DotNetty/blob/dev/README.md
+  path: README.md
+  blob_sha: defa18602ed519bfcf7fbf9564924a43b2579df3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4835574
+    PowerShell: 6566
+    Shell: 4693
+- type: Git tree
+  status: captured
+  sha: 41722e1505dee46db9b3167157d4637dbd6b18e3
+  truncated: false
+- type: source_file
+  path: src/DotNetty.Buffers/AbstractByteBuffer.cs
+  blob_sha: 8c9e42f1d37a7def812ad863b2ee71da0e8fe269
+  retrieved: true
+- type: source_file
+  path: src/DotNetty.Buffers/AbstractByteBufferAllocator.cs
+  blob_sha: 8f858bd8f1966eae8e720e30286040f3adbe5876
+  retrieved: true
+- type: source_file
+  path: src/DotNetty.Buffers/AbstractDerivedByteBuffer.cs
+  blob_sha: 804c86b2fe9a05eb105876fe30127ba12d524f1c
+  retrieved: true
+- type: source_file
+  path: src/DotNetty.Buffers/AbstractPooledDerivedByteBuffer.cs
+  blob_sha: 2544bb83b15c36c23ef5ff4ffac7c9f9f5eb0d63
+  retrieved: true

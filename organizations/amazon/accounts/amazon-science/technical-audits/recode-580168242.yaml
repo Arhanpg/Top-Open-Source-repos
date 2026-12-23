@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-23T20:21:01+00:00'
+evidence_fingerprint: 60c1bb0de79e7b35fcd84e79b4985934d770575593b10699eaccc9c5eb0d3d94
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/recode
+  repository_id: 580168242
+  url: https://github.com/amazon-science/recode
+  description: 'Releasing code for "ReCode: Robustness Evaluation of Code Generation Models"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-20T16:13:07Z'
+  stars: 58
+  readme_url: https://github.com/amazon-science/recode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abeea6fdd0f79ba4fed76feb7b463d110946d4c4
+  manifest_paths:
+  - nlaugmenter/requirements.txt
+  - nlaugmenter/filters/code_mixing/requirements.txt
+  - nlaugmenter/filters/lang/requirements.txt
+  - nlaugmenter/filters/polarity/requirements.txt
+  - nlaugmenter/filters/soundex/requirements.txt
+  - nlaugmenter/filters/toxicity/requirements.txt
+  source_files_inspected:
+  - evaluate-public-models/evaluate_model.py
+  - evaluate-public-models/run_eval_models.sh
+  repository_tree:
+    status: captured
+    sha: 6cd758e75cb2218c82e79effbd0de3a8cfde6738
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the repo for ReCode (arXiv), providing a comprehensive evaluation for the practical robustness
+    of code generation models like CodeGEN, Incoder, GPT-J. In specific, this benchmark provides over 30 different
+    general perturbations on docstrings, function names, and codes. The perturbations are carefully selected and
+    implemented such that the perturbed datasets are naturally and semantically close to the original non-perturbed
+    datasets. All the perturbations are well implemented with automatic generation, providing easy usage and customization.
+    With these perturbations available in our benchmark, the user can get to know a comprehensive analysis of model
+    robustness performance.
+  why_used: 'Releasing code for "ReCode: Robustness Evaluation of Code Generation Models"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - detoxify
+    - ftlid
+    - jellyfish
+    - langid
+    - lemminflect
+    - matplotlib
+    - nltk
+    - sacremoses
+    - spacy
+    - spacytextblob
+    - torchtext
+    - tqdm
+    - tree_sitter
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluate-public-models/__init__.py,
+    evaluate-public-models/evaluate_model.py, evaluate-public-models/run_eval_models.sh, evaluate-public-models/utils/__init__.py'
+  setup_and_usage:
+  - 'Installation: We are using python 3.8, cuda 11.6. Anaconda would be recommended. Please run the following commands
+    for installation.'
+  - 'Installation: conda deactivate; conda env remove --name ReCode'
+  - 'Installation: conda create --name ReCode python=3.8'
+  - 'Installation: conda activate ReCode'
+  - 'Installation: Installing huggingface for model inference'
+  - 'Installation: pip install transformers==4.21.1'
+  - 'Installation: pip install -U torch==1.11.0+cu113 -f https://download.pytorch.org/whl/torch_stable.html'
+  - 'Installation: Installing humaneval. Need to enable humaneval by uncommenting out execution line exec(check_program,
+    exec_globals) in execution.py.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/recode/blob/main/README.md
+  path: README.md
+  blob_sha: abeea6fdd0f79ba4fed76feb7b463d110946d4c4
+  retrieved: true
+- type: manifest
+  path: nlaugmenter/requirements.txt
+  blob_sha: 00732c193b2dd2564e77fe5feff120dbf1dda7b5
+  retrieved: true
+- type: manifest
+  path: nlaugmenter/filters/code_mixing/requirements.txt
+  blob_sha: 8a716ad4f78326730ca8bcaab9c6a5768c884e9f
+  retrieved: true
+- type: manifest
+  path: nlaugmenter/filters/lang/requirements.txt
+  blob_sha: 5d5cfc2d99d6d9a78744d6d13f707d03f890e53f
+  retrieved: true
+- type: manifest
+  path: nlaugmenter/filters/polarity/requirements.txt
+  blob_sha: 88c873737aca3b4c97a2de4c1b191588e8c2d4b0
+  retrieved: true
+- type: manifest
+  path: nlaugmenter/filters/soundex/requirements.txt
+  blob_sha: ba009ef688919f1ac7fefa41726c70e6e867145c
+  retrieved: true
+- type: manifest
+  path: nlaugmenter/filters/toxicity/requirements.txt
+  blob_sha: 4475f77b2b969e0dc43574b89de2720cd53f1cc7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 627972
+    Shell: 2483
+- type: Git tree
+  status: captured
+  sha: 6cd758e75cb2218c82e79effbd0de3a8cfde6738
+  truncated: false
+- type: source_file
+  path: evaluate-public-models/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: evaluate-public-models/evaluate_model.py
+  blob_sha: 145f758ea1bbe8fc9738aa77d6bb341e5ced289d
+  retrieved: true
+- type: source_file
+  path: evaluate-public-models/run_eval_models.sh
+  blob_sha: 04317c97e1af2d276ae2add8cebdae7b1569ea8f
+  retrieved: true
+- type: source_file
+  path: evaluate-public-models/utils/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
