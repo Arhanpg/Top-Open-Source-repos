@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-23T20:29:11+00:00
+Updated: 2026-12-24T01:00:35+00:00
 
 ## Status counts
 
-- evidence_only: 333
+- evidence_only: 349
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -325,6 +325,22 @@ Updated: 2026-12-23T20:29:11+00:00
 | cloud-release-chat-bot-925334451 | evidence_only | [cloud-release-chat-bot-925334451.md](cloud-release-chat-bot-925334451.md) | [cloud-release-chat-bot-925334451.yaml](cloud-release-chat-bot-925334451.yaml) |
 | cloud-run-anthos-reference-web-app-255677237 | evidence_only | [cloud-run-anthos-reference-web-app-255677237.md](cloud-run-anthos-reference-web-app-255677237.md) | [cloud-run-anthos-reference-web-app-255677237.yaml](cloud-run-anthos-reference-web-app-255677237.yaml) |
 | cloud-run-button-186705695 | evidence_only | [cloud-run-button-186705695.md](cloud-run-button-186705695.md) | [cloud-run-button-186705695.yaml](cloud-run-button-186705695.yaml) |
+| cloud-run-external-metrics-autoscaling-1101498519 | evidence_only | [cloud-run-external-metrics-autoscaling-1101498519.md](cloud-run-external-metrics-autoscaling-1101498519.md) | [cloud-run-external-metrics-autoscaling-1101498519.yaml](cloud-run-external-metrics-autoscaling-1101498519.yaml) |
+| cloud-run-hello-196080549 | evidence_only | [cloud-run-hello-196080549.md](cloud-run-hello-196080549.md) | [cloud-run-hello-196080549.yaml](cloud-run-hello-196080549.yaml) |
+| cloud-run-helloworld-python-305207726 | evidence_only | [cloud-run-helloworld-python-305207726.md](cloud-run-helloworld-python-305207726.md) | [cloud-run-helloworld-python-305207726.yaml](cloud-run-helloworld-python-305207726.yaml) |
+| cloud-run-kafka-scaler-964046800 | evidence_only | [cloud-run-kafka-scaler-964046800.md](cloud-run-kafka-scaler-964046800.md) | [cloud-run-kafka-scaler-964046800.yaml](cloud-run-kafka-scaler-964046800.yaml) |
+| cloud-run-mcp-979049639 | evidence_only | [cloud-run-mcp-979049639.md](cloud-run-mcp-979049639.md) | [cloud-run-mcp-979049639.yaml](cloud-run-mcp-979049639.yaml) |
+| cloud-run-mesh-402574544 | evidence_only | [cloud-run-mesh-402574544.md](cloud-run-mesh-402574544.md) | [cloud-run-mesh-402574544.yaml](cloud-run-mesh-402574544.yaml) |
+| cloud-run-microservice-template-go-373916447 | evidence_only | [cloud-run-microservice-template-go-373916447.md](cloud-run-microservice-template-go-373916447.md) | [cloud-run-microservice-template-go-373916447.yaml](cloud-run-microservice-template-go-373916447.yaml) |
+| cloud-run-microservice-template-java-354123026 | evidence_only | [cloud-run-microservice-template-java-354123026.md](cloud-run-microservice-template-java-354123026.md) | [cloud-run-microservice-template-java-354123026.yaml](cloud-run-microservice-template-java-354123026.yaml) |
+| cloud-run-microservice-template-nodejs-346142715 | evidence_only | [cloud-run-microservice-template-nodejs-346142715.md](cloud-run-microservice-template-nodejs-346142715.md) | [cloud-run-microservice-template-nodejs-346142715.yaml](cloud-run-microservice-template-nodejs-346142715.yaml) |
+| cloud-run-microservice-template-python-352854477 | evidence_only | [cloud-run-microservice-template-python-352854477.md](cloud-run-microservice-template-python-352854477.md) | [cloud-run-microservice-template-python-352854477.yaml](cloud-run-microservice-template-python-352854477.yaml) |
+| cloud-run-proxy-327782102 | evidence_only | [cloud-run-proxy-327782102.md](cloud-run-proxy-327782102.md) | [cloud-run-proxy-327782102.yaml](cloud-run-proxy-327782102.yaml) |
+| cloud-run-pubsub-pull-980805327 | evidence_only | [cloud-run-pubsub-pull-980805327.md](cloud-run-pubsub-pull-980805327.md) | [cloud-run-pubsub-pull-980805327.yaml](cloud-run-pubsub-pull-980805327.yaml) |
+| cloud-run-release-manager-276131727 | evidence_only | [cloud-run-release-manager-276131727.md](cloud-run-release-manager-276131727.md) | [cloud-run-release-manager-276131727.yaml](cloud-run-release-manager-276131727.yaml) |
+| cloud-run-samples-189295422 | evidence_only | [cloud-run-samples-189295422.md](cloud-run-samples-189295422.md) | [cloud-run-samples-189295422.yaml](cloud-run-samples-189295422.yaml) |
+| cloud-samples-tools-863690223 | evidence_only | [cloud-samples-tools-863690223.md](cloud-samples-tools-863690223.md) | [cloud-samples-tools-863690223.yaml](cloud-samples-tools-863690223.yaml) |
+| cloud-sdk-docker-17276380 | evidence_only | [cloud-sdk-docker-17276380.md](cloud-sdk-docker-17276380.md) | [cloud-sdk-docker-17276380.yaml](cloud-sdk-docker-17276380.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

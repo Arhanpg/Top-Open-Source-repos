@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-23T20:29:13+00:00
+Updated: 2026-12-24T01:00:37+00:00
 
 ## Status counts
 
-- evidence_only: 243
+- evidence_only: 258
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -137,13 +137,28 @@ Updated: 2026-12-23T20:29:13+00:00
 | cpu-microcode-31082266 | evidence_only | [cpu-microcode-31082266.md](cpu-microcode-31082266.md) | [cpu-microcode-31082266.yaml](cpu-microcode-31082266.yaml) |
 | cstruct-64020277 | evidence_only | [cstruct-64020277.md](cstruct-64020277.md) | [cstruct-64020277.yaml](cstruct-64020277.yaml) |
 | cswp-1223949681 | evidence_only | [cswp-1223949681.md](cswp-1223949681.md) | [cswp-1223949681.yaml](cswp-1223949681.yaml) |
+| cu-hpc-hmmer-1457273245 | evidence_only | [cu-hpc-hmmer-1457273245.md](cu-hpc-hmmer-1457273245.md) | [cu-hpc-hmmer-1457273245.yaml](cu-hpc-hmmer-1457273245.yaml) |
+| cub-8225159 | evidence_only | [cub-8225159.md](cub-8225159.md) | [cub-8225159.yaml](cub-8225159.yaml) |
 | cubql-1072553476 | evidence_only | [cubql-1072553476.md](cubql-1072553476.md) | [cubql-1072553476.yaml](cubql-1072553476.yaml) |
 | cucascade-1117016814 | evidence_only | [cucascade-1117016814.md](cucascade-1117016814.md) | [cucascade-1117016814.yaml](cucascade-1117016814.yaml) |
 | cucollections-226973898 | evidence_only | [cucollections-226973898.md](cucollections-226973898.md) | [cucollections-226973898.yaml](cucollections-226973898.yaml) |
+| cuda-checkpoint-788109695 | evidence_only | [cuda-checkpoint-788109695.md](cuda-checkpoint-788109695.md) | [cuda-checkpoint-788109695.yaml](cuda-checkpoint-788109695.yaml) |
+| cuda-cpp-grammar-350910963 | evidence_only | [cuda-cpp-grammar-350910963.md](cuda-cpp-grammar-350910963.md) | [cuda-cpp-grammar-350910963.yaml](cuda-cpp-grammar-350910963.yaml) |
 | cuda-fortran-2ed-874417210 | evidence_only | [cuda-fortran-2ed-874417210.md](cuda-fortran-2ed-874417210.md) | [cuda-fortran-2ed-874417210.yaml](cuda-fortran-2ed-874417210.yaml) |
+| cuda-gdb-9460563 | evidence_only | [cuda-gdb-9460563.md](cuda-gdb-9460563.md) | [cuda-gdb-9460563.yaml](cuda-gdb-9460563.yaml) |
+| cuda-profiler-97487619 | evidence_only | [cuda-profiler-97487619.md](cuda-profiler-97487619.md) | [cuda-profiler-97487619.yaml](cuda-profiler-97487619.yaml) |
+| cuda-python-381173759 | evidence_only | [cuda-python-381173759.md](cuda-python-381173759.md) | [cuda-python-381173759.yaml](cuda-python-381173759.yaml) |
+| cuda-q-academic-826972051 | evidence_only | [cuda-q-academic-826972051.md](cuda-q-academic-826972051.md) | [cuda-q-academic-826972051.yaml](cuda-q-academic-826972051.yaml) |
+| cuda-quantum-614026597 | evidence_only | [cuda-quantum-614026597.md](cuda-quantum-614026597.md) | [cuda-quantum-614026597.yaml](cuda-quantum-614026597.yaml) |
 | cudalibrarysamples-185834676 | manual_reviewed | [cudalibrarysamples-185834676.md](cudalibrarysamples-185834676.md) | [cudalibrarysamples-185834676.yaml](cudalibrarysamples-185834676.yaml) |
 | cudecomp-505909511 | evidence_only | [cudecomp-505909511.md](cudecomp-505909511.md) | [cudecomp-505909511.yaml](cudecomp-505909511.yaml) |
 | cuembed-903033902 | evidence_only | [cuembed-903033902.md](cuembed-903033902.md) | [cuembed-903033902.yaml](cuembed-903033902.yaml) |
+| cuequivariance-876809949 | evidence_only | [cuequivariance-876809949.md](cuequivariance-876809949.md) | [cuequivariance-876809949.yaml](cuequivariance-876809949.yaml) |
+| cuphoton-1328163587 | evidence_only | [cuphoton-1328163587.md](cuphoton-1328163587.md) | [cuphoton-1328163587.yaml](cuphoton-1328163587.yaml) |
+| cupotential-1427652401 | evidence_only | [cupotential-1427652401.md](cupotential-1427652401.md) | [cupotential-1427652401.yaml](cupotential-1427652401.yaml) |
+| cupqc-1144624126 | evidence_only | [cupqc-1144624126.md](cupqc-1144624126.md) | [cupqc-1144624126.yaml](cupqc-1144624126.yaml) |
+| cuquantum-435003852 | evidence_only | [cuquantum-435003852.md](cuquantum-435003852.md) | [cuquantum-435003852.yaml](cuquantum-435003852.yaml) |
+| curf-1465810423 | evidence_only | [curf-1465810423.md](curf-1465810423.md) | [curf-1465810423.yaml](curf-1465810423.yaml) |
 | dali-135768037 | manual_reviewed | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
 | dali-deps-348020227 | evidence_only | [dali-deps-348020227.md](dali-deps-348020227.md) | [dali-deps-348020227.yaml](dali-deps-348020227.yaml) |
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |

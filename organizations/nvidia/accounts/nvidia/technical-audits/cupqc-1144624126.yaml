@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:36:44+00:00'
+evidence_fingerprint: f258c382ed9fdf6b59c6a54d3542b7f82bbd468930491eb84095408e74855c40
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuPQC
+  repository_id: 1144624126
+  url: https://github.com/NVIDIA/cuPQC
+  description: 'cuPQC SDK Developer Hub: samples, integration guides, and technical/release blogs'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T22:33:15Z'
+  stars: 20
+  readme_url: https://github.com/NVIDIA/cuPQC/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e388d84d7045dc7322ce5be6d3d9f0954a514195
+  manifest_paths:
+  - applications/merkle_proof_poseidon2_bb/Makefile
+  - examples/bigint/Makefile
+  - examples/hash/Makefile
+  - examples/ntt/Makefile
+  - examples/public_key/Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3445ae11a8eea4b59af03d184f068d428beee7e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains examples demonstrating the capabilities of NVIDIA cuPQC SDK.
+  why_used: 'cuPQC SDK Developer Hub: samples, integration guides, and technical/release blogs'
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuPQC/blob/main/README.md
+  path: README.md
+  blob_sha: e388d84d7045dc7322ce5be6d3d9f0954a514195
+  retrieved: true
+- type: manifest
+  path: applications/merkle_proof_poseidon2_bb/Makefile
+  blob_sha: f08721fe79fc7da1935428e364d75633ea02b66f
+  retrieved: true
+- type: manifest
+  path: examples/bigint/Makefile
+  blob_sha: 25c18b949b7f5a3405c3d239a5d64acee9a7efad
+  retrieved: true
+- type: manifest
+  path: examples/hash/Makefile
+  blob_sha: ee0da96b38d0dc0870ab9543b4cbc44910e0abfb
+  retrieved: true
+- type: manifest
+  path: examples/ntt/Makefile
+  blob_sha: dc6142edd2b7e44e3130513cba49e08d1846e550
+  retrieved: true
+- type: manifest
+  path: examples/public_key/Makefile
+  blob_sha: 5c6083bb75670dc16b0edbdcdd698115b663ab21
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 17213
+    Makefile: 931
+- type: Git tree
+  status: captured
+  sha: 3445ae11a8eea4b59af03d184f068d428beee7e7
+  truncated: false

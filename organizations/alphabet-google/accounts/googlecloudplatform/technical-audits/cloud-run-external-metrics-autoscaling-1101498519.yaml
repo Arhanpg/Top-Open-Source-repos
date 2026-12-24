@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:33:48+00:00'
+evidence_fingerprint: 9d2de039d9c4ca9c0c10692d6f0a724ed04fc1d07007a8413f27a6c31ba77868
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-external-metrics-autoscaling
+  repository_id: 1101498519
+  url: https://github.com/GoogleCloudPlatform/cloud-run-external-metrics-autoscaling
+  description: Cloud Run External Metrics Autoscaling (CREMA) leverages KEDA to provide autoscaling for Cloud Run
+    services and worker pools based on external metrics (such as Kafka lag, Pub/Sub queue depth, or Prometheus)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T19:06:13Z'
+  stars: 58
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-external-metrics-autoscaling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77cf0265f2765d05085bab8ffaa6afa3741a06ae
+  manifest_paths:
+  - Dockerfile
+  - metric-provider/go.mod
+  source_files_inspected:
+  - metric-provider/main.go
+  - metric-provider/server/server.go
+  - metric-provider/server/server_test.go
+  - metric-provider/api/crema_config.go
+  repository_tree:
+    status: captured
+    sha: f60571fd40ef01140daed5203eafff62988059d7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Cloud Run External Metrics Autoscaling (CREMA) project leverages KEDA to provide autoscaling for
+    Cloud Run services and worker pools. This guide will walk you through the deployment of Cloud Run's pre-built
+    CREMA container image.
+  why_used: Cloud Run External Metrics Autoscaling (CREMA) leverages KEDA to provide autoscaling for Cloud Run services
+    and worker pools based on external metrics (such as Kafka lag, Pub/Sub queue depth, or Prometheus)
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/parametermanager
+    - cloud.google.com/go/secretmanager
+    - cloud.google.com/go/spanner
+    - cloud.google.com/go/storage
+    - dario.cat/mergo
+    - filippo.io/edwards25519
+    - github.com/Azure/azure-amqp-common-go/v4
+    - github.com/Azure/azure-kusto-go/azkustodata
+    - github.com/Azure/azure-sdk-for-go/sdk/azcore
+    - github.com/Azure/azure-sdk-for-go/sdk/azidentity
+    - github.com/Azure/azure-sdk-for-go/sdk/internal
+    - github.com/Azure/azure-sdk-for-go/sdk/messaging/azeventhubs/v2
+    - github.com/Azure/azure-sdk-for-go/sdk/messaging/azservicebus
+    - github.com/Azure/azure-sdk-for-go/sdk/monitor/azquery
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azblob
+    - github.com/Azure/azure-sdk-for-go/sdk/storage/azqueue/v2
+    - github.com/Azure/go-amqp
+    - github.com/AzureAD/microsoft-authentication-library-for-go
+    - github.com/ClickHouse/ch-go
+    - github.com/ClickHouse/clickhouse-go/v2
+    - github.com/DataDog/datadog-api-client-go/v2
+    - github.com/DataDog/zstd
+    - github.com/GoogleCloudPlatform/grpc-gcp-go/grpcgcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/Huawei/gophercloud
+    - github.com/IBM/sarama
+    - github.com/InfluxCommunity/influxdb3-go/v2
+    - github.com/Masterminds/semver/v3
+    - github.com/andybalholm/brotli
+    - github.com/apache/arrow-go/v18
+    - github.com/apache/cassandra-gocql-driver/v2
+    - github.com/apapsch/go-jsonmerge/v2
+    - github.com/arangodb/go-driver/v2
+    - github.com/arangodb/go-velocypack
+    - github.com/aws/aws-msk-iam-sasl-signer-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/amp
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatch
+    - github.com/aws/aws-sdk-go-v2/service/dynamodb
+    - github.com/aws/aws-sdk-go-v2/service/dynamodbstreams
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/kinesis
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sqs
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beanstalkd/go-beanstalk
+    - github.com/beorn7/perks
+    - github.com/bradleyfalzon/ghinstallation/v2
+    - github.com/cenkalti/backoff/v5
+    - github.com/cespare/xxhash/v2
+    - github.com/clipperhouse/uax29/v2
+    - github.com/cncf/xds/go
+    - github.com/coreos/go-semver
+    - github.com/coreos/go-systemd/v22
+    - github.com/davecgh/go-spew
+    - github.com/dchest/siphash
+    - github.com/dennwc/varint
+    - github.com/dysnix/predictkube-libs
+    - github.com/dysnix/predictkube-proto
+    - github.com/eapache/go-resiliency
+    - github.com/elastic/elastic-transport-go/v8
+    - github.com/elastic/go-elasticsearch/v9
+    - github.com/emicklei/go-restful/v3
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/evanphx/json-patch/v5
+    - github.com/expr-lang/expr
+    - github.com/facebookgo/clock
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/gabriel-vasile/mimetype
+    - github.com/go-faster/city
+    - github.com/go-faster/errors
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-kivik/kivik/v4
+    - github.com/go-logr/logr
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: metric-provider/main.go,
+    metric-provider/server/server.go, metric-provider/server/server_test.go, metric-provider/api/crema_config.go'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: This project currently depends on **KEDA v2.21**. The included table lists various KEDA scalers
+    and their compatibility for use with Cloud Run.'
+  - 'Compatibility: | Scalers | Cloud Run Compatible | Notes |'
+  - 'Compatibility: |:------------------------------------------------------------------------------------------|:---------------------|:------------------------------|'
+  - 'Compatibility: | Apache Kafka | Verified | |'
+  - 'Compatibility: | Cron | Verified | |'
+  - 'Compatibility: | GCP Pub/Sub | Verified | |'
+  - 'Compatibility: | GCP Stackdriver | Verified | |'
+  - 'Compatibility: | Github Runner Scaler | Verified | |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-external-metrics-autoscaling/blob/main/README.md
+  path: README.md
+  blob_sha: 77cf0265f2765d05085bab8ffaa6afa3741a06ae
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b5a78484341fa638ac8a5cab89208ef824fcf00b
+  retrieved: true
+- type: manifest
+  path: metric-provider/go.mod
+  blob_sha: 6fd0202bcb5233813dc8f907581a83b36fc5e49e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 341100
+    HCL: 7202
+    Dockerfile: 1366
+- type: Git tree
+  status: captured
+  sha: f60571fd40ef01140daed5203eafff62988059d7
+  truncated: false
+- type: source_file
+  path: metric-provider/main.go
+  blob_sha: de57bc12cd4092fd9c2304c94b16ed05d1315309
+  retrieved: true
+- type: source_file
+  path: metric-provider/server/server.go
+  blob_sha: 81b444580229a94d22ced579af9082000ac7ffc0
+  retrieved: true
+- type: source_file
+  path: metric-provider/server/server_test.go
+  blob_sha: 418b33d6cfb94eba1791f67e93a95ed94e360c47
+  retrieved: true
+- type: source_file
+  path: metric-provider/api/crema_config.go
+  blob_sha: 181ab94fb6d03a14b3c0f7fd28ffe94313b145e4
+  retrieved: true

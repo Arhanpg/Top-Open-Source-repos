@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:37:40+00:00'
+evidence_fingerprint: 8d9430e4f8746ab36be20beec3e6560abd6f0aa87c59cb1e1885e0659b42f037
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudfront-with-s3-multi-region-access-points
+  repository_id: 480385870
+  url: https://github.com/aws-samples/amazon-cloudfront-with-s3-multi-region-access-points
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-11T14:22:53Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-cloudfront-with-s3-multi-region-access-points/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 213c17a85da8f7cb6566dc03715e009431bea4c5
+  manifest_paths:
+  - lambda/requirements.txt
+  source_files_inspected:
+  - lambda/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 5c712a4bd2c3b94ab93c75386927d9e547e1b7d3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Many AWS customers are looking to optimize the performance of their applications which will deliver best
+    possible experience to their end-users. Furthermore, architect the applications for disaster events, which is
+    one of the biggest challenges they can face. In this post, you will learn how to use Amazon S3 Multi-Region
+    Access Points with Amazon CloudFront to serve your web applications, static assets, or any objects stored in
+    your Amazon Simple Storage Service (Amazon S3) in a Multi-Region Active-Active setup that provides latency-based
+    routing so that content is delivered with the lowest network latency.
+  why_used: Many AWS customers are looking to optimize the performance of their applications which will deliver
+    best possible experience to their end-users. Furthermore, architect the applications for disaster events, which
+    is one of the biggest challenges they can face. In this post, you will learn how to use Amazon S3 Multi-Region
+    Access Points with Amazon CloudFront to serve your web applications, static assets, or any objects stored in
+    your Amazon Simple Storage Service (Amazon S3) in a Multi-Region Active-Active setup that provides latency-based
+    routing so that content is delivered with the lowest network latency.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - awscrt
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/lambda_function.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudfront-with-s3-multi-region-access-points/blob/main/README.md
+  path: README.md
+  blob_sha: 213c17a85da8f7cb6566dc03715e009431bea4c5
+  retrieved: true
+- type: manifest
+  path: lambda/requirements.txt
+  blob_sha: 7bf27a8101cdac46f77e36de56858364258cef39
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3559
+- type: Git tree
+  status: captured
+  sha: 5c712a4bd2c3b94ab93c75386927d9e547e1b7d3
+  truncated: false
+- type: source_file
+  path: lambda/lambda_function.py
+  blob_sha: b67f0cc2df6a5c3f3765dac0cc4962e24585033f
+  retrieved: true

@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:45:32+00:00'
+evidence_fingerprint: f2eb2049ffdf3e31c791bc11320fc6929a2cdab91721ba00e82649d0b92b892d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cu_hpc_hmmer
+  repository_id: 1457273245
+  url: https://github.com/NVIDIA/cu_hpc_hmmer
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T00:41:35Z'
+  stars: 4
+  readme_url: https://github.com/NVIDIA/cu_hpc_hmmer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42a86b2aa2c9ddbec5888c48216503d1ce53026e
+  manifest_paths:
+  - impl_cuda/Makefile
+  source_files_inspected:
+  - cu_hpc_hmmsearch.c
+  - cu_hpc_utils.c
+  - cu_hpc_utils.h
+  - hpc_globals.h
+  repository_tree:
+    status: captured
+    sha: e4d3c1eb0e610727d036aaf1d3affc2dcfdcd629
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This page contains parallel implementations of the hmmsearch and jackhmmer tools distributed with the
+    hmmer suite (http://hmmer.org/). The codes take advantage of OpenMP and CUDA to parallelize the computations
+    on multi-core CPUs and the filtering pipeline on multiple GPUs connected to the same machine.
+  why_used: This page contains parallel implementations of the hmmsearch and jackhmmer tools distributed with the
+    hmmer suite (http://hmmer.org/). The codes take advantage of OpenMP and CUDA to parallelize the computations
+    on multi-core CPUs and the filtering pipeline on multiple GPUs connected to the same machine.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Cuda
+    - Shell
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cu_hpc_hmmsearch.c,
+    cu_hpc_utils.c, cu_hpc_utils.h, hpc_globals.h'
+  setup_and_usage:
+  - 'Usage: In addition to the hmmsearch/jackhmmer options, cu_hpc_hmmsearch and'
+  - 'Usage: cu_hpc_jackhmmer also accept the following options.'
+  - 'Usage: Sets the number of OpenMP threads to use (must be >= 1). If this option'
+  - 'Usage: is not specified, the number of threads is read from the env var OMP_NUM_THREADS,'
+  - 'Usage: If the number of OpenMP threads specified is less than NUM_GPUS*NUM_STREAMS'
+  - 'Usage: (see below) then it is automatically increased to NUM_GPUS*NUM_STREAMS.'
+  - 'Usage: --seq_buffer BUF_SIZE'
+  - 'Usage: Sets the size of the sequence buffer (must be >= 1).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cu_hpc_hmmer/blob/main/README.md
+  path: README.md
+  blob_sha: 42a86b2aa2c9ddbec5888c48216503d1ce53026e
+  retrieved: true
+- type: manifest
+  path: impl_cuda/Makefile
+  blob_sha: c69aa47d4d9a81e5d38ea4c9e4ec63978e797e25
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 321201
+    Cuda: 211091
+    Shell: 34331
+    Python: 14766
+    Makefile: 1340
+- type: Git tree
+  status: captured
+  sha: e4d3c1eb0e610727d036aaf1d3affc2dcfdcd629
+  truncated: false
+- type: source_file
+  path: cu_hpc_hmmsearch.c
+  blob_sha: e74311b9f735213b57cf32ef28fe0e7433cda418
+  retrieved: true
+- type: source_file
+  path: cu_hpc_utils.c
+  blob_sha: 6eee6cd42bc4654794b998d1e40fa3fa0d2e9c3a
+  retrieved: true
+- type: source_file
+  path: cu_hpc_utils.h
+  blob_sha: fe83593052452d55e2852aa2952b798265cbe2d8
+  retrieved: true
+- type: source_file
+  path: hpc_globals.h
+  blob_sha: 942e4793f0cb4d06bddb71cbe16c67c9d9213c10
+  retrieved: true

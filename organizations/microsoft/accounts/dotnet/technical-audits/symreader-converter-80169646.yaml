@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:50:18+00:00'
+evidence_fingerprint: 684da67efdd7b7418207f30e0941945910b5a63f0b9b9826232e10f9d0020a7f
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/symreader-converter
+  repository_id: 80169646
+  url: https://github.com/dotnet/symreader-converter
+  description: Converts between Windows PDB and Portable PDB formats.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T05:01:27Z'
+  stars: 71
+  readme_url: https://github.com/dotnet/symreader-converter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8e72578f19e32336bfbe4b7ea4972148e59c8f6c
+  manifest_paths: []
+  source_files_inspected:
+  - src/Common/NullableAttributes.cs
+  - src/Common/PdbGuids.cs
+  - src/Microsoft.DiaSymReader.Converter.Tests/MetadataUtilitiesTests.cs
+  - src/Microsoft.DiaSymReader.Converter.Tests/PdbConverterPortableToWindowsTests.cs
+  repository_tree:
+    status: captured
+    sha: 12329bec985633d5c105a7c9822c61bdb25ee732
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Converts between Windows PDB and Portable PDB formats.
+  why_used: Converts between Windows PDB and Portable PDB formats.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - Batchfile
+    - Visual Basic .NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Common/NullableAttributes.cs,
+    src/Common/PdbGuids.cs, src/Microsoft.DiaSymReader.Converter.Tests/MetadataUtilitiesTests.cs, src/Microsoft.DiaSymReader.Converter.Tests/PdbConverterPortableToWindowsTests.cs'
+  setup_and_usage:
+  - 'Usage: The converter is available as a command line tool as well as a library. Both are distributed as NuGet
+    packages.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/symreader-converter/blob/main/README.md
+  path: README.md
+  blob_sha: 8e72578f19e32336bfbe4b7ea4972148e59c8f6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 722588
+    Shell: 152061
+    PowerShell: 147391
+    Python: 17004
+    CMake: 15510
+    Batchfile: 5729
+    Visual Basic .NET: 1978
+- type: Git tree
+  status: captured
+  sha: 12329bec985633d5c105a7c9822c61bdb25ee732
+  truncated: false
+- type: source_file
+  path: src/Common/NullableAttributes.cs
+  blob_sha: c92cd18407ecfa4159529d2d8c164734cf5189b3
+  retrieved: true
+- type: source_file
+  path: src/Common/PdbGuids.cs
+  blob_sha: 48f43c3f699b02ba6248dc35ed0a83b6bfeff6c6
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.Converter.Tests/MetadataUtilitiesTests.cs
+  blob_sha: b38bc7f6960151e211cc59fc8b14fa184a795e04
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.Converter.Tests/PdbConverterPortableToWindowsTests.cs
+  blob_sha: e7b909ca0cb7759a4e6dd13bacefbbd01b53a149
+  retrieved: true

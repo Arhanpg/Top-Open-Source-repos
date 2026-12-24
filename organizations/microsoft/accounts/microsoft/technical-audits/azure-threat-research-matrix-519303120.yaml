@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:59:06+00:00'
+evidence_fingerprint: a64ea9575edf73427c144b0fd766748247ffef7c0447c490e47468de7e1d73fe
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Threat-Research-Matrix
+  repository_id: 519303120
+  url: https://github.com/microsoft/Azure-Threat-Research-Matrix
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T15:54:42Z'
+  stars: 87
+  readme_url: https://github.com/microsoft/Azure-Threat-Research-Matrix/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d1cbfaa27381805e7e8fc9065de3d1423cd774c5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - site/assets/javascripts/lunr/min/lunr.ar.min.js
+  - site/assets/javascripts/lunr/min/lunr.da.min.js
+  - site/assets/javascripts/lunr/min/lunr.de.min.js
+  - site/assets/javascripts/lunr/min/lunr.du.min.js
+  repository_tree:
+    status: captured
+    sha: f77a7835bf7fbb35b02c556a32aa5fcb895fc085
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: View the Azure Threat Research Matrix https://aka.ms/ATRM
+  why_used: View the Azure Threat Research Matrix https://aka.ms/ATRM
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - babel
+    - backrefs
+    - certifi
+    - charset-normalizer
+    - click
+    - colorama
+    - ghp-import
+    - idna
+    - jinja2
+    - markdown
+    - markupsafe
+    - mergedeep
+    - mkdocs
+    - mkdocs-get-deps
+    - mkdocs-material
+    - mkdocs-material-extensions
+    - packaging
+    - paginate
+    - pathspec
+    - platformdirs
+    - pygments
+    - pymdown-extensions
+    - python-dateutil
+    - pyyaml
+    - pyyaml-env-tag
+    - requests
+    - tzdata
+    - urllib3
+    - watchdog
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: site/assets/javascripts/lunr/min/lunr.ar.min.js,
+    site/assets/javascripts/lunr/min/lunr.da.min.js, site/assets/javascripts/lunr/min/lunr.de.min.js, site/assets/javascripts/lunr/min/lunr.du.min.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Threat-Research-Matrix/blob/main/README.md
+  path: README.md
+  blob_sha: d1cbfaa27381805e7e8fc9065de3d1423cd774c5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 204e3cd178dd71fd0512d43474db9210b12fe130
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 5344304
+    JavaScript: 22878
+- type: Git tree
+  status: captured
+  sha: f77a7835bf7fbb35b02c556a32aa5fcb895fc085
+  truncated: false
+- type: source_file
+  path: site/assets/javascripts/lunr/min/lunr.ar.min.js
+  blob_sha: 248ddc5d14dacf55710a5fe83af517a3483d60ce
+  retrieved: true
+- type: source_file
+  path: site/assets/javascripts/lunr/min/lunr.da.min.js
+  blob_sha: b9d8509865dd5eb9f23b3fa7ad77e0e6fc888b6d
+  retrieved: true
+- type: source_file
+  path: site/assets/javascripts/lunr/min/lunr.de.min.js
+  blob_sha: f3b5c108c9eebfe8a207e9fad1dc3ab571aa0d5c
+  retrieved: true
+- type: source_file
+  path: site/assets/javascripts/lunr/min/lunr.du.min.js
+  blob_sha: 49a0f3f0ac1786344ef7edbb969356f1b2ee8d48
+  retrieved: true

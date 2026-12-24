@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:55:06+00:00'
+evidence_fingerprint: f9192b50d2a97b58578df6935b503b0e94bcd1a0d10ba35accdb283e5b55045a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-log-centralizer
+  repository_id: 159241245
+  url: https://github.com/aws-samples/amazon-cloudwatch-log-centralizer
+  description: Centralized logging infrastructure for multiple AWS accounts using CloudFormation and Python
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-08-08T21:19:10Z'
+  stars: 50
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-log-centralizer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b278a26e8fdb7898f8563ac7db7c92c3cb73a3ac
+  manifest_paths: []
+  source_files_inspected:
+  - python/CentralLogging.py
+  - python/init_account_central_logging.py
+  - python/lambda.py
+  repository_tree:
+    status: captured
+    sha: ec8b7481e81874c6fae9f392d5f99e43e39d9983
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Centralized logging infrastructure for multiple AWS accounts using CloudFormation and Python
+  why_used: Centralized logging infrastructure for multiple AWS accounts using CloudFormation and Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/CentralLogging.py,
+    python/init_account_central_logging.py, python/lambda.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-log-centralizer/blob/master/README.md
+  path: README.md
+  blob_sha: b278a26e8fdb7898f8563ac7db7c92c3cb73a3ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5935
+- type: Git tree
+  status: captured
+  sha: ec8b7481e81874c6fae9f392d5f99e43e39d9983
+  truncated: false
+- type: source_file
+  path: python/CentralLogging.py
+  blob_sha: a79506c07bb75b995b6145e8018b3fde7b1746a8
+  retrieved: true
+- type: source_file
+  path: python/init_account_central_logging.py
+  blob_sha: 49dbffa2475a13871f6ffb63ab46cad8009e2c56
+  retrieved: true
+- type: source_file
+  path: python/lambda.py
+  blob_sha: 97cc41e1d210f0ee1fe7513bbdc6217967786fa5
+  retrieved: true

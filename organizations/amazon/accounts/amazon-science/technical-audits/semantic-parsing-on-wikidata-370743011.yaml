@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:54:50+00:00'
+evidence_fingerprint: 97033db2de922bb47debed67b7ae429801ea351876cb39bef4d5e7f4341d1f68
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/semantic-parsing-on-wikidata
+  repository_id: 370743011
+  url: https://github.com/amazon-science/semantic-parsing-on-wikidata
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-03T11:19:32Z'
+  stars: 10
+  readme_url: https://github.com/amazon-science/semantic-parsing-on-wikidata/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 66d4eee4bbae22f84a22c38dfc90a1507f173854
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/wd_semantic_parsing/__init__.py
+  - src/wd_semantic_parsing/datasets/__init__.py
+  - src/wd_semantic_parsing/datasets/lcquad2.py
+  - src/wd_semantic_parsing/datasets/utils.py
+  repository_tree:
+    status: captured
+    sha: 3a7a0ab1df2659786942ac6c71bdecf1fafeaa86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This software package provides utilities to support semantic parsing tasks targeting Wikidata.
+  why_used: This software package provides utilities to support semantic parsing tasks targeting Wikidata.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - rdflib
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/wd_semantic_parsing/__init__.py,
+    src/wd_semantic_parsing/datasets/__init__.py, src/wd_semantic_parsing/datasets/lcquad2.py, src/wd_semantic_parsing/datasets/utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/semantic-parsing-on-wikidata/blob/main/README.md
+  path: README.md
+  blob_sha: 66d4eee4bbae22f84a22c38dfc90a1507f173854
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f4555155474931bfd1194db3acf9f00b37783cbb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56462
+- type: Git tree
+  status: captured
+  sha: 3a7a0ab1df2659786942ac6c71bdecf1fafeaa86
+  truncated: false
+- type: source_file
+  path: src/wd_semantic_parsing/__init__.py
+  blob_sha: 1a684783fd04b196f1d1b9867bc821e21c337789
+  retrieved: true
+- type: source_file
+  path: src/wd_semantic_parsing/datasets/__init__.py
+  blob_sha: e0669637d75e391c005e7387d3c19fb6f7de6940
+  retrieved: true
+- type: source_file
+  path: src/wd_semantic_parsing/datasets/lcquad2.py
+  blob_sha: bc38144454ad797c155ad46bafe8dd185e7209af
+  retrieved: true
+- type: source_file
+  path: src/wd_semantic_parsing/datasets/utils.py
+  blob_sha: 70c79e24e2813c26709b7c481b59a4e4dc37c4dc
+  retrieved: true

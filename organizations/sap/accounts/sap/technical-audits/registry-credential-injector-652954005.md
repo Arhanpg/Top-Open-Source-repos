@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:40:09+00:00
+- Generated: 2026-12-24T00:59:31+00:00
 
 ## Project purpose
 
@@ -50,7 +50,7 @@ No explicit limitations extracted; this does not mean none exist.
 - Manifests: Dockerfile, go.mod, Makefile
 - Sampled source files: cmd/webhook/main.go, cmd/webhook/config.go, .local/getcerts.sh, hack/tools.go
 - Git tree state: captured
-- Evidence fingerprint: a125feb9a23f4193822217c4fea241772a75919064f726d9b636d768cfd07da9
+- Evidence fingerprint: 142b17a62e5f4677a4d7e18592b95b78bc641e1cbbb401c7312a20fd8ca5429c
 
 ## Unverified / unknown
 

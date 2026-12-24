@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:56:19+00:00'
+evidence_fingerprint: 01c378a693981bc30d8d14f54ca8cd46a23b4d0e1ed4aa07eb40d170c71171fa
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/blockly-android
+  repository_id: 51319176
+  url: https://github.com/google/blockly-android
+  description: Blockly for Android
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-07-25T13:23:11Z'
+  stars: 681
+  readme_url: https://github.com/google/blockly-android/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 33ed32f9bf4b6456e75db0fad47e9c7ce4dd1fe4
+  manifest_paths:
+  - build.gradle
+  - blocklydemo/build.gradle
+  - blocklylib-core/build.gradle
+  - blocklylib-vertical/build.gradle
+  - blocklytest/build.gradle
+  source_files_inspected:
+  - blocklydemo/src/main/assets/sample_sections/generators.js
+  - blocklydemo/src/main/assets/turtle/generators.js
+  - blocklydemo/src/main/assets/turtle/turtle.js
+  - blocklydemo/src/main/java/com/google/blockly/android/demo/DartActivity.java
+  repository_tree:
+    status: captured
+    sha: 34d3d6b8fd1cbced0cb0a21b75b45729ddd5ded8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The blockly-android project is _no longer actively developed_ by the Google Blockly team. We will
+    continue to review and accept pull requests. If you are looking to create a new Blockly-based app, we recommend
+    using the web version in a WebView. We have also create an Android Studio demonstration project that does exactly
+    this.**'
+  why_used: Blockly for Android
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blocklydemo/src/main/assets/sample_sections/generators.js,
+    blocklydemo/src/main/assets/turtle/generators.js, blocklydemo/src/main/assets/turtle/turtle.js, blocklydemo/src/main/java/com/google/blockly/android/demo/DartActivity.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/blockly-android/blob/develop/README.md
+  path: README.md
+  blob_sha: 33ed32f9bf4b6456e75db0fad47e9c7ce4dd1fe4
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 0fe6cda9fc0e52bada5e19aa4fb73eb66816d20f
+  retrieved: true
+- type: manifest
+  path: blocklydemo/build.gradle
+  blob_sha: dbf261512ea4c3fbd63cec3537f93ec5d403f4ec
+  retrieved: true
+- type: manifest
+  path: blocklylib-core/build.gradle
+  blob_sha: 0bffcc5aa3223f115d7455857de701a49ff445ba
+  retrieved: true
+- type: manifest
+  path: blocklylib-vertical/build.gradle
+  blob_sha: 56e5a18fd39fa9385a6da35de5fccbe84ce7e83b
+  retrieved: true
+- type: manifest
+  path: blocklytest/build.gradle
+  blob_sha: 281e9c67ed48cca01049ddedaf73bfa457e1a992
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1650291
+    JavaScript: 21633
+    HTML: 4027
+- type: Git tree
+  status: captured
+  sha: 34d3d6b8fd1cbced0cb0a21b75b45729ddd5ded8
+  truncated: false
+- type: source_file
+  path: blocklydemo/src/main/assets/sample_sections/generators.js
+  blob_sha: 3f9a96d613fe9b1185adba63b37b1572e3373ce2
+  retrieved: true
+- type: source_file
+  path: blocklydemo/src/main/assets/turtle/generators.js
+  blob_sha: 9e06f81b770242dc4cfe2da58791d7334a2e099f
+  retrieved: true
+- type: source_file
+  path: blocklydemo/src/main/assets/turtle/turtle.js
+  blob_sha: 928f4587223f2954cbde6a30cfc7b1032119bf77
+  retrieved: true
+- type: source_file
+  path: blocklydemo/src/main/java/com/google/blockly/android/demo/DartActivity.java
+  blob_sha: 350524b82e33b30f1d70bb790426809c67c64188
+  retrieved: true

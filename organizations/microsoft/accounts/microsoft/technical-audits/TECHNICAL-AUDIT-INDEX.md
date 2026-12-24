@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-23T20:29:22+00:00
+Updated: 2026-12-24T01:00:33+00:00
 
 ## Status counts
 
-- evidence_only: 317
+- evidence_only: 332
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -329,6 +329,21 @@ Updated: 2026-12-23T20:29:22+00:00
 | azure-proactive-resiliency-library-v2-dev-tools-844618771 | evidence_only | [azure-proactive-resiliency-library-v2-dev-tools-844618771.md](azure-proactive-resiliency-library-v2-dev-tools-844618771.md) | [azure-proactive-resiliency-library-v2-dev-tools-844618771.yaml](azure-proactive-resiliency-library-v2-dev-tools-844618771.yaml) |
 | azure-pyday-259151603 | evidence_only | [azure-pyday-259151603.md](azure-pyday-259151603.md) | [azure-pyday-259151603.yaml](azure-pyday-259151603.yaml) |
 | azure-raci-toolkit-218823383 | evidence_only | [azure-raci-toolkit-218823383.md](azure-raci-toolkit-218823383.md) | [azure-raci-toolkit-218823383.yaml](azure-raci-toolkit-218823383.yaml) |
+| azure-secure-enclave-for-research-506008773 | evidence_only | [azure-secure-enclave-for-research-506008773.md](azure-secure-enclave-for-research-506008773.md) | [azure-secure-enclave-for-research-506008773.yaml](azure-secure-enclave-for-research-506008773.yaml) |
+| azure-security-center-95923448 | evidence_only | [azure-security-center-95923448.md](azure-security-center-95923448.md) | [azure-security-center-95923448.yaml](azure-security-center-95923448.yaml) |
+| azure-services-explorer-41831791 | evidence_only | [azure-services-explorer-41831791.md](azure-services-explorer-41831791.md) | [azure-services-explorer-41831791.yaml](azure-services-explorer-41831791.yaml) |
+| azure-social-media-analytics-solution-accelerator-475121876 | evidence_only | [azure-social-media-analytics-solution-accelerator-475121876.md](azure-social-media-analytics-solution-accelerator-475121876.md) | [azure-social-media-analytics-solution-accelerator-475121876.yaml](azure-social-media-analytics-solution-accelerator-475121876.yaml) |
+| azure-solution-accelerator-customer-complaint-management-360993615 | evidence_only | [azure-solution-accelerator-customer-complaint-management-360993615.md](azure-solution-accelerator-customer-complaint-management-360993615.md) | [azure-solution-accelerator-customer-complaint-management-360993615.yaml](azure-solution-accelerator-customer-complaint-management-360993615.yaml) |
+| azure-solution-accelerator-to-automate-covid-19-vaccination-proof-and-test-verification-forms-458288969 | evidence_only | [azure-solution-accelerator-to-automate-covid-19-vaccination-proof-and-test-verification-forms-458288969.md](azure-solution-accelerator-to-automate-covid-19-vaccination-proof-and-test-verification-forms-458288969.md) | [azure-solution-accelerator-to-automate-covid-19-vaccination-proof-and-test-verification-forms-458288969.yaml](azure-solution-accelerator-to-automate-covid-19-vaccination-proof-and-test-verification-forms-458288969.yaml) |
+| azure-sql-db-auditing-oms-integration-67602721 | evidence_only | [azure-sql-db-auditing-oms-integration-67602721.md](azure-sql-db-auditing-oms-integration-67602721.md) | [azure-sql-db-auditing-oms-integration-67602721.yaml](azure-sql-db-auditing-oms-integration-67602721.yaml) |
+| azure-synapse-connectivity-checker-657059846 | evidence_only | [azure-synapse-connectivity-checker-657059846.md](azure-synapse-connectivity-checker-657059846.md) | [azure-synapse-connectivity-checker-657059846.yaml](azure-synapse-connectivity-checker-657059846.yaml) |
+| azure-synapse-content-recommendations-solution-accelerator-350441648 | evidence_only | [azure-synapse-content-recommendations-solution-accelerator-350441648.md](azure-synapse-content-recommendations-solution-accelerator-350441648.md) | [azure-synapse-content-recommendations-solution-accelerator-350441648.yaml](azure-synapse-content-recommendations-solution-accelerator-350441648.yaml) |
+| azure-synapse-customer-insights-customer360-solution-accelerator-414768387 | evidence_only | [azure-synapse-customer-insights-customer360-solution-accelerator-414768387.md](azure-synapse-customer-insights-customer360-solution-accelerator-414768387.md) | [azure-synapse-customer-insights-customer360-solution-accelerator-414768387.yaml](azure-synapse-customer-insights-customer360-solution-accelerator-414768387.yaml) |
+| azure-synapse-retail-recommender-solution-accelerator-335742239 | evidence_only | [azure-synapse-retail-recommender-solution-accelerator-335742239.md](azure-synapse-retail-recommender-solution-accelerator-335742239.md) | [azure-synapse-retail-recommender-solution-accelerator-335742239.yaml](azure-synapse-retail-recommender-solution-accelerator-335742239.yaml) |
+| azure-synapse-solution-accelerator-commodity-price-prediction-352786061 | evidence_only | [azure-synapse-solution-accelerator-commodity-price-prediction-352786061.md](azure-synapse-solution-accelerator-commodity-price-prediction-352786061.md) | [azure-synapse-solution-accelerator-commodity-price-prediction-352786061.yaml](azure-synapse-solution-accelerator-commodity-price-prediction-352786061.yaml) |
+| azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281 | evidence_only | [azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.md](azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.md) | [azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.yaml](azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.yaml) |
+| azure-synapse-solution-accelerator-part-comparator-362613165 | evidence_only | [azure-synapse-solution-accelerator-part-comparator-362613165.md](azure-synapse-solution-accelerator-part-comparator-362613165.md) | [azure-synapse-solution-accelerator-part-comparator-362613165.yaml](azure-synapse-solution-accelerator-part-comparator-362613165.yaml) |
+| azure-threat-research-matrix-519303120 | evidence_only | [azure-threat-research-matrix-519303120.md](azure-threat-research-matrix-519303120.md) | [azure-threat-research-matrix-519303120.yaml](azure-threat-research-matrix-519303120.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

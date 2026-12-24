@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:59:24+00:00'
+evidence_fingerprint: 8523ee73c9d3dd76faef0da85dd5ebdf31942645998625afda5cf92fe057fb9b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-quantum
+  repository_id: 614026597
+  url: https://github.com/NVIDIA/cuda-quantum
+  description: C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical
+    workflows
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T22:05:17Z'
+  stars: 1229
+  readme_url: https://github.com/NVIDIA/cuda-quantum/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce78ed1884a6d57ef727e9bf442c8877cdf51716
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - requirements.txt
+  - cmake/CMakeLists.txt
+  - cudaq/CMakeLists.txt
+  - docs/CMakeLists.txt
+  source_files_inspected:
+  - .github/actions/matrix-outputs-read/merge/index.js
+  - .github/actions/matrix-outputs-write/prepare/index.js
+  - unittests/main.cpp
+  - cudaq/lib/Frontend/nvqpp/ASTBridge.cpp
+  repository_tree:
+    status: captured
+    sha: 6fbf065d9eb797f7553e429eb316fddb3c06a3ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: src="https://developer.nvidia.com/sites/default/files/akamai/nvidia-cuquantum-icon.svg" />
+  why_used: C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical workflows
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - MLIR
+    - C
+    - CMake
+    - LLVM TableGen
+    - Shell
+    - Dockerfile
+    - Cuda
+    - Roff
+    - Standard ML
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - jupyterlab
+    - notebook
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/actions/matrix-outputs-read/merge/index.js,
+    .github/actions/matrix-outputs-write/prepare/index.js, unittests/main.cpp, cudaq/lib/Frontend/nvqpp/ASTBridge.cpp'
+  setup_and_usage:
+  - 'Getting Started: To learn more about how to work with CUDA-Q, please take a look at the [CUDA-Q'
+  - 'Getting Started: Documentation][cuda_quantum_docs]. The page also contains [installation'
+  - 'Getting Started: instructions][official_install] for officially released packages.'
+  - 'Getting Started: If you would like to install the latest iteration under development in this'
+  - 'Getting Started: repository and/or add your own modifications, take a look at the [latest'
+  - 'Getting Started: packages][github_packages] deployed on the GitHub Container Registry. For more'
+  - 'Getting Started: information about building CUDA-Q from source, see [these'
+  - 'Getting Started: instructions](./Building.md).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-quantum/blob/main/README.md
+  path: README.md
+  blob_sha: ce78ed1884a6d57ef727e9bf442c8877cdf51716
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 9de0929c52669260b09e12d035bd977c6cf0af8c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: aedc7fe21e05a61042b703ef3343caa7181e1349
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 84d7ae69f168f7283727fbc8cc68c4f0ea54a23f
+  retrieved: true
+- type: manifest
+  path: cmake/CMakeLists.txt
+  blob_sha: 3116dac995728b52494879c5104c0a9c7624f9c7
+  retrieved: true
+- type: manifest
+  path: cudaq/CMakeLists.txt
+  blob_sha: d2fb568aeed9a367e5cc7c1090dd4b3e906d9d43
+  retrieved: true
+- type: manifest
+  path: docs/CMakeLists.txt
+  blob_sha: 79380673d9f9aaf0b7e64f82ee3482a62deac4fa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 17852227
+    Python: 7792744
+    MLIR: 1099740
+    C: 808710
+    CMake: 751246
+    LLVM TableGen: 586697
+    Shell: 545015
+    Dockerfile: 138670
+    Cuda: 102924
+    Roff: 66687
+    Standard ML: 10334
+    Makefile: 891
+- type: Git tree
+  status: captured
+  sha: 6fbf065d9eb797f7553e429eb316fddb3c06a3ca
+  truncated: false
+- type: source_file
+  path: .github/actions/matrix-outputs-read/merge/index.js
+  blob_sha: 7650b0327503ab8a5edff54e7a4438261a778c40
+  retrieved: true
+- type: source_file
+  path: .github/actions/matrix-outputs-write/prepare/index.js
+  blob_sha: 5ff3ba0747c326c8e4af91d9eb83a8207c19533c
+  retrieved: true
+- type: source_file
+  path: unittests/main.cpp
+  blob_sha: 3704949480a33ee0c90d987d63a3a64cb57cd419
+  retrieved: true
+- type: source_file
+  path: cudaq/lib/Frontend/nvqpp/ASTBridge.cpp
+  blob_sha: de7b1f8af975adb06a5f469333720ef3ccdb7b74
+  retrieved: true

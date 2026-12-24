@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:42:51+00:00'
+evidence_fingerprint: 25174a9575393e11f035103ee2f5f2e13823791d1454c6456dc7b9702f4e52fe
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-parallelcluster-cookbook
+  repository_id: 36883937
+  url: https://github.com/aws/aws-parallelcluster-cookbook
+  description: The Chef cookbook used to build and bootstrap AWS ParallelCluster
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T15:58:12Z'
+  stars: 115
+  readme_url: https://github.com/aws/aws-parallelcluster-cookbook/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 87693f9208526aa15d76219c998b0e5f578909af
+  manifest_paths:
+  - Gemfile
+  - .devcontainer/Dockerfile
+  - cookbooks/iptables/Gemfile
+  - test/unit/requirements.txt
+  - cookbooks/aws-parallelcluster-platform/files/cookbook_virtualenv/requirements.txt
+  - cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pyproject.toml
+  source_files_inspected:
+  - cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/cli.py
+  - cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/__init__.py
+  - cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/constants.py
+  - cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/context_builder.py
+  repository_tree:
+    status: captured
+    sha: 951ad637dbe9df9aedd2cfef232af82be801daba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS ParallelCluster Cookbook ============================
+  why_used: The Chef cookbook used to build and bootstrap AWS ParallelCluster
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - Python
+    - Shell
+    - HTML
+    - Perl
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - assertpy
+    - boto3
+    - click
+    - jinja2
+    - jsonschema
+    - mock
+    - pytest
+    - pytest-cov
+    - pytest-datadir
+    - pytest-mock
+    - pyyaml
+    - requests
+    - retrying
+    - supervisor
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/cli.py,
+    cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/__init__.py, cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/constants.py,
+    cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/context_builder.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-parallelcluster-cookbook/blob/develop/README.md
+  path: README.md
+  blob_sha: 87693f9208526aa15d76219c998b0e5f578909af
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 7b08149e7def9dd9c9c8fdcaa9a707314a790995
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 38bcfedfc45f5dfbc99f6123772803b7cc1cf1b5
+  retrieved: true
+- type: manifest
+  path: cookbooks/iptables/Gemfile
+  blob_sha: 7938c74fc2161a6db003cb5b4f26e1acb55cd221
+  retrieved: true
+- type: manifest
+  path: test/unit/requirements.txt
+  blob_sha: 78b5242122cd2208951c67eccd9bd8edea736642
+  retrieved: true
+- type: manifest
+  path: cookbooks/aws-parallelcluster-platform/files/cookbook_virtualenv/requirements.txt
+  blob_sha: ae6051fdcf9c826843a8672da4b5679c4908a19c
+  retrieved: true
+- type: manifest
+  path: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pyproject.toml
+  blob_sha: 65a7fb75906eeae6f456646ec255f9ea1a22faf3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 1841854
+    Python: 1407618
+    Shell: 144612
+    HTML: 91324
+    Perl: 24905
+    Dockerfile: 1230
+- type: Git tree
+  status: captured
+  sha: 951ad637dbe9df9aedd2cfef232af82be801daba
+  truncated: false
+- type: source_file
+  path: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/cli.py
+  blob_sha: 2c078a30d0d321d4a9b5dc7f1835a6158a47614f
+  retrieved: true
+- type: source_file
+  path: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/__init__.py
+  blob_sha: 00c05074ba32f7ecd3f95fe71b87ae33d374105a
+  retrieved: true
+- type: source_file
+  path: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/constants.py
+  blob_sha: cf8dca1707b5bf8d2d758f35e712e1b28d3d5044
+  retrieved: true
+- type: source_file
+  path: cookbooks/aws-parallelcluster-platform/files/pcluster-diag/pcluster_diag/core/context_builder.py
+  blob_sha: b54077754dd85f36a738a9bddbbd166b51ae7ebd
+  retrieved: true

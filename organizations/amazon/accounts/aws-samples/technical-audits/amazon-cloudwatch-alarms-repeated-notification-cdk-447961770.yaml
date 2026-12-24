@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:44:42+00:00'
+evidence_fingerprint: 47ce1457e5cf574476d10d04d6f70f81a1e50e59e7f82a78b803e1607dce54a2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-alarms-repeated-notification-cdk
+  repository_id: 447961770
+  url: https://github.com/aws-samples/amazon-cloudwatch-alarms-repeated-notification-cdk
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-15T23:53:57Z'
+  stars: 11
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-alarms-repeated-notification-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 89fb3eb62d4ff31504085f1afb0246d4e7b2cff7
+  manifest_paths:
+  - package.json
+  - lib/src/check_alarm_status_lambda/requirements.txt
+  source_files_inspected:
+  - lib/repeated_cloud_watch_alarm-stack.ts
+  - lib/src/check_alarm_status_lambda/index.py
+  - bin/repeated_cloud_watch_alarm.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: d57fa47d2986e887880846a6b0fbb0785f9ccd90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CloudWatch Alarms is natively integrated with Amazon CloudWatch metrics. Many AWS services send
+    metrics to CloudWatch, and AWS also offers many approaches that let you emit your applications’ metrics as custom
+    metrics. CloudWatch Alarms let you monitor the metrics changes when crossing a static threshold or falling out
+    of an anomaly detection band. Furthermore, it lets you monitor the calculated result of multiple alarms. Then,
+    CloudWatch Alarms automatically initiate actions when its state changes between OK, ALARM, and INSUFFICIENT_DATA.
+  why_used: Amazon CloudWatch Alarms is natively integrated with Amazon CloudWatch metrics. Many AWS services send
+    metrics to CloudWatch, and AWS also offers many approaches that let you emit your applications’ metrics as custom
+    metrics. CloudWatch Alarms let you monitor the metrics changes when crossing a static threshold or falling out
+    of an anomaly detection band. Furthermore, it lets you monitor the calculated result of multiple alarms. Then,
+    CloudWatch Alarms automatically initiate actions when its state changes between OK, ALARM, and INSUFFICIENT_DATA.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-events'
+    - '@aws-cdk/aws-events-targets'
+    - '@aws-cdk/aws-iam'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/aws-lambda-python'
+    - '@aws-cdk/aws-logs'
+    - '@aws-cdk/aws-resourcegroups'
+    - '@aws-cdk/aws-sns'
+    - '@aws-cdk/aws-sns-subscriptions'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/aws-stepfunctions'
+    - '@aws-cdk/aws-stepfunctions-tasks'
+    - '@aws-cdk/core'
+    - '@types/node'
+    - aws-cdk
+    - boto3
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/repeated_cloud_watch_alarm-stack.ts,
+    lib/src/check_alarm_status_lambda/index.py, bin/repeated_cloud_watch_alarm.ts, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-alarms-repeated-notification-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 89fb3eb62d4ff31504085f1afb0246d4e7b2cff7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 589cc7565e9b3c632512503a75be02e29f3e7a2b
+  retrieved: true
+- type: manifest
+  path: lib/src/check_alarm_status_lambda/requirements.txt
+  blob_sha: b7c2ebf25f7b71c317920fbfc5c29fff0e805025
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4948
+    Python: 4490
+    JavaScript: 402
+- type: Git tree
+  status: captured
+  sha: d57fa47d2986e887880846a6b0fbb0785f9ccd90
+  truncated: false
+- type: source_file
+  path: lib/repeated_cloud_watch_alarm-stack.ts
+  blob_sha: 4278da0a922e6a5ea70dda3420e60c7389145027
+  retrieved: true
+- type: source_file
+  path: lib/src/check_alarm_status_lambda/index.py
+  blob_sha: 26c29596771a8218f905b9f4b7eb7e717a4df9e2
+  retrieved: true
+- type: source_file
+  path: bin/repeated_cloud_watch_alarm.ts
+  blob_sha: 055d78b7139fc5bad0315dba0e041c288b9b8bb8
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

@@ -1,0 +1,174 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:41:07+00:00'
+evidence_fingerprint: 7bf4d3271828260d62176eea9642f3a91fde50f38b83a21c336d7eab01fdb39f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-parallelcluster
+  repository_id: 19718034
+  url: https://github.com/aws/aws-parallelcluster
+  description: AWS ParallelCluster is an AWS supported Open Source cluster management tool to deploy and manage
+    HPC clusters in the AWS cloud.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T15:57:14Z'
+  stars: 885
+  readme_url: https://github.com/aws/aws-parallelcluster/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 24ba68cb73de465b5e4c238f895d3d167ef5d413
+  manifest_paths:
+  - api/build.gradle
+  - cli/requirements.txt
+  - cli/setup.py
+  - api/client/requirements.txt
+  - api/tests/Dockerfile
+  - cli/tests/requirements.txt
+  source_files_inspected:
+  - cloudformation/external-slurmdbd/app.py
+  - api/client/src/git_push.sh
+  - api/client/src/pcluster_client/__init__.py
+  - api/client/src/pcluster_client/api/__init__.py
+  repository_tree:
+    status: captured
+    sha: ccdb8589dde6887b228bc7a95629f0d6093ea6b8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS ParallelCluster - HPC for the Cloud =======================================
+  why_used: AWS ParallelCluster is an AWS supported Open Source cluster management tool to deploy and manage HPC
+    clusters in the AWS cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Smithy
+    - Dockerfile
+    - Ruby
+    - Jinja
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - assertpy
+    - aws-cdk.aws-batch
+    - aws-cdk.aws-cloudformation
+    - aws-cdk.aws-codebuild
+    - aws-cdk.aws-dynamodb
+    - aws-cdk.aws-ec2
+    - aws-cdk.aws-efs
+    - aws-cdk.aws-events
+    - aws-cdk.aws-fsx
+    - aws-cdk.aws-iam
+    - aws-cdk.aws-imagebuilder
+    - aws-cdk.aws-logs
+    - aws-cdk.aws-route53
+    - aws-cdk.aws-sqs
+    - aws-cdk.aws-ssm
+    - aws-cdk.core
+    - aws-lambda-powertools
+    - aws-xray-sdk
+    - aws_cdk.aws-cloudwatch
+    - aws_cdk.aws-lambda
+    - boto3
+    - botocore
+    - click
+    - connexion
+    - constructs
+    - flask
+    - freezegun
+    - jinja2
+    - jmespath
+    - marshmallow
+    - munch
+    - packaging
+    - pytest
+    - pytest-cov
+    - pytest-datadir
+    - pytest-html
+    - pytest-mock
+    - pytest-xdist
+    - python-dateutil
+    - recordclass
+    - six
+    - tabulate
+    - werkzeug
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloudformation/external-slurmdbd/app.py,
+    api/client/src/git_push.sh, api/client/src/pcluster_client/__init__.py, api/client/src/pcluster_client/api/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-parallelcluster/blob/develop/README.md
+  path: README.md
+  blob_sha: 24ba68cb73de465b5e4c238f895d3d167ef5d413
+  retrieved: true
+- type: manifest
+  path: api/build.gradle
+  blob_sha: c98d982b8dd89bf92bcb1aee538ef273d77e4fc1
+  retrieved: true
+- type: manifest
+  path: cli/requirements.txt
+  blob_sha: 88966fe99655bcd019d8696c15cd4bdc773e3d86
+  retrieved: true
+- type: manifest
+  path: cli/setup.py
+  blob_sha: d2216f849297d26441f602d965e5b6ee38477195
+  retrieved: true
+- type: manifest
+  path: api/client/requirements.txt
+  blob_sha: 1cf72fefa49d72f77b5ad7d25631f12fbe80fb20
+  retrieved: true
+- type: manifest
+  path: api/tests/Dockerfile
+  blob_sha: fbd250f7c06065ccb9ff66aecbd04a99ec065434
+  retrieved: true
+- type: manifest
+  path: cli/tests/requirements.txt
+  blob_sha: 08717f55ca21191fdc9c05d8d9f53c4dd5d44cea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6918961
+    Shell: 236605
+    Smithy: 47095
+    Dockerfile: 5361
+    Ruby: 4952
+    Jinja: 3748
+    C: 2947
+- type: Git tree
+  status: captured
+  sha: ccdb8589dde6887b228bc7a95629f0d6093ea6b8
+  truncated: false
+- type: source_file
+  path: cloudformation/external-slurmdbd/app.py
+  blob_sha: 609ed85f2a935cbe209d40193181e74ceb4fce54
+  retrieved: true
+- type: source_file
+  path: api/client/src/git_push.sh
+  blob_sha: f53a75d4fabe760cce49eddfd62fcc702938ea90
+  retrieved: true
+- type: source_file
+  path: api/client/src/pcluster_client/__init__.py
+  blob_sha: 7b87f0ccdd6bf6e0d2c68f4516288b6b6064f3d1
+  retrieved: true
+- type: source_file
+  path: api/client/src/pcluster_client/api/__init__.py
+  blob_sha: 68de517bb9817be73574cfdd574808f9765f0fe2
+  retrieved: true

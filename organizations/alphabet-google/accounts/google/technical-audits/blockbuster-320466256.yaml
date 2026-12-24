@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:54:35+00:00'
+evidence_fingerprint: d9a76e17997b87ebed9047cd6ad3e520b8eab71ce9c69e9c23a0fe75d280cb09
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/blockbuster
+  repository_id: 320466256
+  url: https://github.com/google/blockbuster
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-29T12:36:17Z'
+  stars: 5
+  readme_url: https://github.com/google/blockbuster/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 07b1b5bd3238c963e28d43c0e9b89bc6046a9f90
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/dags/__init__.py
+  - src/dags/blockbuster_predictions_and_activation.py
+  - src/dags/blockbuster_training_analyze.py
+  - src/dags/blockbuster_training_prepare_source.py
+  repository_tree:
+    status: captured
+    sha: e25cc0a46a798249f17aee0e58257666b479bf41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> ## WARNING: This project is no longer under active development and further improvements are by customers
+    and their partners.'
+  why_used: '> ## WARNING: This project is no longer under active development and further improvements are by customers
+    and their partners.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - cached_property
+    - frozendict
+    - google-api-python-client
+    - googleads
+    - immutabledict
+    - pandas
+    - pandas-gbq
+    - tenacity
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dags/__init__.py,
+    src/dags/blockbuster_predictions_and_activation.py, src/dags/blockbuster_training_analyze.py, src/dags/blockbuster_training_prepare_source.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/blockbuster/blob/main/README.md
+  path: README.md
+  blob_sha: 07b1b5bd3238c963e28d43c0e9b89bc6046a9f90
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 33393ffe831452d1bd2d10dbd31cc151676671dd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 478466
+    Shell: 4595
+    Jinja: 3542
+- type: Git tree
+  status: captured
+  sha: e25cc0a46a798249f17aee0e58257666b479bf41
+  truncated: false
+- type: source_file
+  path: src/dags/__init__.py
+  blob_sha: d001377bda9141f93c687ec20dcec5e4a5b9c4e2
+  retrieved: true
+- type: source_file
+  path: src/dags/blockbuster_predictions_and_activation.py
+  blob_sha: fad89b9d08cf75425395e6916d62b762de5f7d28
+  retrieved: true
+- type: source_file
+  path: src/dags/blockbuster_training_analyze.py
+  blob_sha: ad6c6bf7702cd61c7b9d752b70c7e10ff3bc9072
+  retrieved: true
+- type: source_file
+  path: src/dags/blockbuster_training_prepare_source.py
+  blob_sha: 70241b768f4bc0f399503ad00f02a5aff779fa50
+  retrieved: true

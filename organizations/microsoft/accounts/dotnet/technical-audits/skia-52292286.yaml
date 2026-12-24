@@ -1,0 +1,169 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:34:39+00:00'
+evidence_fingerprint: d8b75cfd341bcc2afe3c0041d1d4c69e74dbc19869bcc03a2a58e043c21ed992
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/skia
+  repository_id: 52292286
+  url: https://github.com/dotnet/skia
+  description: Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.
+  default_branch: skiasharp
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-19T19:14:15Z'
+  stars: 89
+  readme_url: https://github.com/dotnet/skia/blob/skiasharp/README
+  readme_path: README
+  readme_sha: b28fb27e8314be5ef560198903720cf05b07f509
+  manifest_paths:
+  - package.json
+  - bazel/Makefile
+  - demos.skia.org/Makefile
+  - third_party/go.mod
+  - bazel/rbe/Makefile
+  - experimental/lowp-basic/CMakeLists.txt
+  source_files_inspected:
+  - bazel/external/icu4x/src/lib.rs
+  - bazel/external/vello/src/lib.rs
+  - src/sksl/lex/Main.cpp
+  - bazel/exporter_tool/main.go
+  repository_tree:
+    status: captured
+    sha: 6eaf70ce568357a6a6394e6426d25c5d9d81de29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.
+  why_used: Skia is a complete 2D graphic library for drawing Text, Geometries, and Images.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - GLSL
+    - Pawn
+    - C
+    - Python
+    - Starlark
+    - JavaScript
+    - Go
+    - HLSL
+    - WGSL
+    - Objective-C++
+    - HTML
+    - Metal
+    - Rust
+    - Objective-C
+    - Shell
+    - Java
+    - NASL
+    - TypeScript
+    - Dockerfile
+    - Makefile
+    - CSS
+    - Lex
+    - PowerShell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-firefox-launcher
+    - karma-jasmine
+    build_and_package_tools:
+    - CMake configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bazel/external/icu4x/src/lib.rs,
+    bazel/external/vello/src/lib.rs, src/sksl/lex/Main.cpp, bazel/exporter_tool/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/skia/blob/skiasharp/README
+  path: README
+  blob_sha: b28fb27e8314be5ef560198903720cf05b07f509
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 276474154c8221ff3c73d8b2609ba30d2a332650
+  retrieved: true
+- type: manifest
+  path: bazel/Makefile
+  blob_sha: 791e04b2bc70059181dfb2b576688fcf1f5e58aa
+  retrieved: true
+- type: manifest
+  path: demos.skia.org/Makefile
+  blob_sha: 51499cd6a309daca2530f730e5962d02c437eb79
+  retrieved: true
+- type: manifest
+  path: third_party/go.mod
+  blob_sha: bc594e0c8b94327f6f0e3e988a5860079d8fc3cb
+  retrieved: true
+- type: manifest
+  path: bazel/rbe/Makefile
+  blob_sha: 99aa8c689daae1873c35d98aa09c85027a6b7d2d
+  retrieved: true
+- type: manifest
+  path: experimental/lowp-basic/CMakeLists.txt
+  blob_sha: e12c413586a1f62edcb3cd28c555a6830ca332ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 50506019
+    GLSL: 3503758
+    Pawn: 1277245
+    C: 1040266
+    Python: 908726
+    Starlark: 781677
+    JavaScript: 774213
+    Go: 699463
+    HLSL: 660216
+    WGSL: 655002
+    Objective-C++: 616286
+    HTML: 524267
+    Metal: 467972
+    Rust: 394129
+    Objective-C: 169200
+    Shell: 124260
+    Java: 81187
+    NASL: 71756
+    TypeScript: 51491
+    Dockerfile: 27966
+    Makefile: 19076
+    CSS: 9916
+    Lex: 3505
+    PowerShell: 1360
+    CMake: 206
+- type: Git tree
+  status: captured
+  sha: 6eaf70ce568357a6a6394e6426d25c5d9d81de29
+  truncated: false
+- type: source_file
+  path: bazel/external/icu4x/src/lib.rs
+  blob_sha: 2f716968dab70133cfb550fc55882f12d9af035f
+  retrieved: true
+- type: source_file
+  path: bazel/external/vello/src/lib.rs
+  blob_sha: 32106661bed74a67c053079d4c63e9b0ebb40298
+  retrieved: true
+- type: source_file
+  path: src/sksl/lex/Main.cpp
+  blob_sha: e094a77ab6aa4897ca59c528b7376c3f3347c455
+  retrieved: true
+- type: source_file
+  path: bazel/exporter_tool/main.go
+  blob_sha: 4796a429a11b1e75310f3f4ec63cf523654fb575
+  retrieved: true

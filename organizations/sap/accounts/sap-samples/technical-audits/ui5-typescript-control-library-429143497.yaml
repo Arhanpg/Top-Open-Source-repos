@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:52:42+00:00'
+evidence_fingerprint: 4eab8a481478977233532bd420ecb2abf131b27342f56efd6ad2f5b0185ea240
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-typescript-control-library
+  repository_id: 429143497
+  url: https://github.com/SAP-samples/ui5-typescript-control-library
+  description: This repository demonstrates how to develop UI5 control libraries in TypeScript.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T15:42:36Z'
+  stars: 17
+  readme_url: https://github.com/SAP-samples/ui5-typescript-control-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3d0fdf080c4bbed27f409256223d457315cf967
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/Example.gen.d.ts
+  - src/Example.ts
+  - src/ExampleRenderer.ts
+  - src/library.ts
+  repository_tree:
+    status: captured
+    sha: 124fed024cbe79be351a837a0a0630cc5613808a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository demonstrates and explains how to develop UI5 control libraries in TypeScript.
+  why_used: This repository demonstrates how to develop UI5 control libraries in TypeScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Less
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@prettier/plugin-xml'
+    - '@types/openui5'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@ui5/cli'
+    - '@ui5/ts-interface-generator'
+    - eslint
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-ui5
+    - karma-ui5-transpile
+    - lockfile-lint
+    - npm-run-all
+    - prettier
+    - prettier-plugin-properties
+    - rimraf
+    - typescript
+    - ui5-middleware-livereload
+    - ui5-tooling-transpile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Example.gen.d.ts,
+    src/Example.ts, src/ExampleRenderer.ts, src/library.ts'
+  setup_and_usage:
+  - 'Installation / Setup: git clone https://github.com/SAP-samples/ui5-typescript-control-library.git'
+  - 'Installation / Setup: cd ui5-typescript-control-library'
+  - 'Installation / Setup: npm ci installs exactly the dependency versions (and integrity hashes) pinned in the
+    committed package-lock.json. Use npm install only when you intend to change dependencies, and commit the updated
+    lockfile.'
+  - 'Usage: Start the control sample page:'
+  - 'Usage: This opens the example control sample page in a browser window which triggers several things at once
+    whenever any code is changed:'
+  - 'Usage: * A re-generation of the TypeScript interfaces for the controls (so TypeScript knows all the generated
+    control methods)'
+  - 'Usage: * A reload of the page displayed in the browser (and implicit transpilation of TypeScript to JavaScript
+    code)'
+  - 'Usage: This is the mode in which you can best develop the controls within this library when doing changes to
+    the control metadata or creating new controls.'
+  limitations:
+  - 'Known Issues: There are limitations, including:'
+  - 'Known Issues: * The project uses private APIs in the testing area, e.g. resources/sap/ui/test/starter/createSuite.js.
+    This is because the underlying template does so and only some of the private API usages have been removed so
+    far.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-typescript-control-library/blob/main/README.md
+  path: README.md
+  blob_sha: c3d0fdf080c4bbed27f409256223d457315cf967
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6c327bbbbfe66570ac4c6e2bac9a2cd7688f4034
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 6447
+    Less: 2014
+    HTML: 959
+    JavaScript: 932
+- type: Git tree
+  status: captured
+  sha: 124fed024cbe79be351a837a0a0630cc5613808a
+  truncated: false
+- type: source_file
+  path: src/Example.gen.d.ts
+  blob_sha: 80f4707e178cfea5c28c3d54dcebcde01b47f46f
+  retrieved: true
+- type: source_file
+  path: src/Example.ts
+  blob_sha: 1ffff9f99cdda45d3985e372ff9d61b9a6a58335
+  retrieved: true
+- type: source_file
+  path: src/ExampleRenderer.ts
+  blob_sha: 91d73f6430ec5f19d22c47d23b530b71e44ff0ef
+  retrieved: true
+- type: source_file
+  path: src/library.ts
+  blob_sha: b5fb7a831b5b60823d57df5742278385c3417f48
+  retrieved: true

@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:41:21+00:00'
+evidence_fingerprint: 8f03b271c879ca96bc5591ac4fb6f4601ce6587676213d3d89e1f03d2c1e6017
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-dynamodb-storage-monitor
+  repository_id: 128967245
+  url: https://github.com/awslabs/aws-dynamodb-storage-monitor
+  description: A Python code (Lambda function) which will help to get storage info all DynamoDB tables in a region
+    and publish that metrics in CloudWatch periodically. A cloudFormation template - Since DynamoDb do not have
+    any storage metrics - this CF template will help customer to trigger the Lambda code (Python code) in every
+    6 hours to push storage utilization info to cloudWatch
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-05T01:53:40Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/aws-dynamodb-storage-monitor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 02dbc9d25785a1325cfa842b4e608292b719318b
+  manifest_paths: []
+  source_files_inspected:
+  - ddbstoragemon.py
+  repository_tree:
+    status: captured
+    sha: a4c3190ea4ba783f1e9b3a170de579474476d336
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Python code (Lambda function) which will help to get storage info all DynamoDB tables in a region and
+    publish that metrics in CloudWatch periodically. A cloudFormation template - Since DynamoDb do not have any
+    storage metrics - this CF template will help customer to trigger the Lambda code (Python code) in every 6 hours
+    to push storage utilization info to cloudWatch
+  why_used: A Python code (Lambda function) which will help to get storage info all DynamoDB tables in a region
+    and publish that metrics in CloudWatch periodically. A cloudFormation template - Since DynamoDb do not have
+    any storage metrics - this CF template will help customer to trigger the Lambda code (Python code) in every
+    6 hours to push storage utilization info to cloudWatch
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ddbstoragemon.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-dynamodb-storage-monitor/blob/master/README.md
+  path: README.md
+  blob_sha: 02dbc9d25785a1325cfa842b4e608292b719318b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3406
+- type: Git tree
+  status: captured
+  sha: a4c3190ea4ba783f1e9b3a170de579474476d336
+  truncated: false
+- type: source_file
+  path: ddbstoragemon.py
+  blob_sha: 638018970cd50b5766af5ec240b0ba52f0d25c38
+  retrieved: true

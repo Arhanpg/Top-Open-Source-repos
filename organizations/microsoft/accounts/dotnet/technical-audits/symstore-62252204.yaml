@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:53:46+00:00'
+evidence_fingerprint: 6b3d20f1acc673af39e9fad69896af41baf12ea913e6fffa887fd695909a039d
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/symstore
+  repository_id: 62252204
+  url: https://github.com/dotnet/symstore
+  description: Implements API for retrieval of symbols and other debug artifacts from symbol store.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-23T16:25:23Z'
+  stars: 145
+  readme_url: https://github.com/dotnet/symstore/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 66af3efc521fa34137bf315d9dd558ac983c3752
+  manifest_paths: []
+  source_files_inspected:
+  - src/dotnet-symbol/Program.cs
+  - src/dotnet-symbol/Properties/Resources.Designer.cs
+  - src/dotnet-symbol/Tracer.cs
+  - src/Microsoft.FileFormats.UnitTests/AddressSpace.cs
+  repository_tree:
+    status: captured
+    sha: 5348943a8e9001debe45a232c85d487ec89422dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Has been moved to diagnostics repo. The specs have been moved to documentation/symbols and the code to
+    src/Microsoft.SymbolStore and src/Microsoft.FileFormats
+  why_used: Implements API for retrieval of symbols and other debug artifacts from symbol store.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/dotnet-symbol/Program.cs,
+    src/dotnet-symbol/Properties/Resources.Designer.cs, src/dotnet-symbol/Tracer.cs, src/Microsoft.FileFormats.UnitTests/AddressSpace.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/symstore/blob/main/README.md
+  path: README.md
+  blob_sha: 66af3efc521fa34137bf315d9dd558ac983c3752
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 455162
+    PowerShell: 174327
+    Shell: 123402
+    CMake: 15129
+    Batchfile: 979
+- type: Git tree
+  status: captured
+  sha: 5348943a8e9001debe45a232c85d487ec89422dc
+  truncated: false
+- type: source_file
+  path: src/dotnet-symbol/Program.cs
+  blob_sha: af38c029115df3f6a3e60776fd35ccec863b0b0c
+  retrieved: true
+- type: source_file
+  path: src/dotnet-symbol/Properties/Resources.Designer.cs
+  blob_sha: 5a9e6f7aa32699c2d9ad12ad9ef46050f60a503a
+  retrieved: true
+- type: source_file
+  path: src/dotnet-symbol/Tracer.cs
+  blob_sha: d85e6f70e2c49ff62f3432312c492fbe6b428e68
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.FileFormats.UnitTests/AddressSpace.cs
+  blob_sha: 472a4c11c4d7a6a606a96cef75ac57ebb7d9762f
+  retrieved: true

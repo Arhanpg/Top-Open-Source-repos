@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-23T20:29:12+00:00
+Updated: 2026-12-24T01:00:26+00:00
 
 ## Status counts
 
-- evidence_only: 255
+- evidence_only: 271
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -269,6 +269,22 @@ Updated: 2026-12-23T20:29:12+00:00
 | aws-nitro-enclaves-sdk-c-283988920 | evidence_only | [aws-nitro-enclaves-sdk-c-283988920.md](aws-nitro-enclaves-sdk-c-283988920.md) | [aws-nitro-enclaves-sdk-c-283988920.yaml](aws-nitro-enclaves-sdk-c-283988920.yaml) |
 | aws-nitro-enclaves-with-k8s-557743700 | evidence_only | [aws-nitro-enclaves-with-k8s-557743700.md](aws-nitro-enclaves-with-k8s-557743700.md) | [aws-nitro-enclaves-with-k8s-557743700.yaml](aws-nitro-enclaves-with-k8s-557743700.yaml) |
 | aws-node-termination-handler-216631734 | evidence_only | [aws-node-termination-handler-216631734.md](aws-node-termination-handler-216631734.md) | [aws-node-termination-handler-216631734.yaml](aws-node-termination-handler-216631734.yaml) |
+| aws-northstar-296167549 | evidence_only | [aws-northstar-296167549.md](aws-northstar-296167549.md) | [aws-northstar-296167549.yaml](aws-northstar-296167549.yaml) |
+| aws-ofi-nccl-151767322 | evidence_only | [aws-ofi-nccl-151767322.md](aws-ofi-nccl-151767322.md) | [aws-ofi-nccl-151767322.yaml](aws-ofi-nccl-151767322.yaml) |
+| aws-ops-wheel-110152936 | evidence_only | [aws-ops-wheel-110152936.md](aws-ops-wheel-110152936.md) | [aws-ops-wheel-110152936.yaml](aws-ops-wheel-110152936.yaml) |
+| aws-panorama-cli-314346485 | evidence_only | [aws-panorama-cli-314346485.md](aws-panorama-cli-314346485.md) | [aws-panorama-cli-314346485.yaml](aws-panorama-cli-314346485.yaml) |
+| aws-parallelcluster-19718034 | evidence_only | [aws-parallelcluster-19718034.md](aws-parallelcluster-19718034.md) | [aws-parallelcluster-19718034.yaml](aws-parallelcluster-19718034.yaml) |
+| aws-parallelcluster-cookbook-36883937 | evidence_only | [aws-parallelcluster-cookbook-36883937.md](aws-parallelcluster-cookbook-36883937.md) | [aws-parallelcluster-cookbook-36883937.yaml](aws-parallelcluster-cookbook-36883937.yaml) |
+| aws-parallelcluster-node-52402635 | evidence_only | [aws-parallelcluster-node-52402635.md](aws-parallelcluster-node-52402635.md) | [aws-parallelcluster-node-52402635.yaml](aws-parallelcluster-node-52402635.yaml) |
+| aws-parallelcluster-ui-591120656 | evidence_only | [aws-parallelcluster-ui-591120656.md](aws-parallelcluster-ui-591120656.md) | [aws-parallelcluster-ui-591120656.yaml](aws-parallelcluster-ui-591120656.yaml) |
+| aws-pdk-462964826 | evidence_only | [aws-pdk-462964826.md](aws-pdk-462964826.md) | [aws-pdk-462964826.yaml](aws-pdk-462964826.yaml) |
+| aws-pgsql-odbc-675671251 | evidence_only | [aws-pgsql-odbc-675671251.md](aws-pgsql-odbc-675671251.md) | [aws-pgsql-odbc-675671251.yaml](aws-pgsql-odbc-675671251.yaml) |
+| aws-php-sns-message-validator-36331048 | evidence_only | [aws-php-sns-message-validator-36331048.md](aws-php-sns-message-validator-36331048.md) | [aws-php-sns-message-validator-36331048.yaml](aws-php-sns-message-validator-36331048.yaml) |
+| aws-proton-public-roadmap-312980606 | evidence_only | [aws-proton-public-roadmap-312980606.md](aws-proton-public-roadmap-312980606.md) | [aws-proton-public-roadmap-312980606.yaml](aws-proton-public-roadmap-312980606.yaml) |
+| aws-rds-odbc-878049675 | evidence_only | [aws-rds-odbc-878049675.md](aws-rds-odbc-878049675.md) | [aws-rds-odbc-878049675.yaml](aws-rds-odbc-878049675.yaml) |
+| aws-record-rails-135116888 | evidence_only | [aws-record-rails-135116888.md](aws-record-rails-135116888.md) | [aws-record-rails-135116888.yaml](aws-record-rails-135116888.yaml) |
+| aws-record-ruby-38135511 | evidence_only | [aws-record-ruby-38135511.md](aws-record-ruby-38135511.md) | [aws-record-ruby-38135511.yaml](aws-record-ruby-38135511.yaml) |
+| aws-refcocog-adv-223479441 | evidence_only | [aws-refcocog-adv-223479441.md](aws-refcocog-adv-223479441.md) | [aws-refcocog-adv-223479441.yaml](aws-refcocog-adv-223479441.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

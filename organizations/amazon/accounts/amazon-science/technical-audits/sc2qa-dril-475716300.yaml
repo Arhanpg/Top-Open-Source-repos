@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:46:10+00:00'
+evidence_fingerprint: acf5683ad0943a45af49b216ffd48837b0c7574c6d600e1d51a3edb36b444314
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/sc2qa-dril
+  repository_id: 475716300
+  url: https://github.com/amazon-science/sc2qa-dril
+  description: Code for Generating Self-Contained and Summary-Centric Question Answer Pairs via Differentiable Reward
+    Imitation Learning, EMNLP 2021
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-26T02:32:56Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/sc2qa-dril/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cee76037993869e87876d5009ff5dfa11beb3338
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - CommonCrawl_Question_Mining/collect_qa.sh
+  - CommonCrawl_Question_Mining/collect_qa_step1.py
+  - CommonCrawl_Question_Mining/collect_qa_step1.sh
+  - CommonCrawl_Question_Mining/collect_qa_step2.py
+  repository_tree:
+    status: captured
+    sha: f4dcffe3bfae42508e01f26c0c378d07333b9cd8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains code for our EMNLP 2021 paper: Generating Self-Contained and Summary-Centric
+    Question Answer Pairs via Differentiable Reward Imitation Learning. Li Zhou, Kevin Small, Yong Zhang, Sandeep
+    Atluri.'
+  why_used: Code for Generating Self-Contained and Summary-Centric Question Answer Pairs via Differentiable Reward
+    Imitation Learning, EMNLP 2021
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - newspaper3k
+    - nltk
+    - rouge-score
+    - sacrebleu
+    - spacy
+    - torch
+    - transformers
+    - warcio
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CommonCrawl_Question_Mining/collect_qa.sh,
+    CommonCrawl_Question_Mining/collect_qa_step1.py, CommonCrawl_Question_Mining/collect_qa_step1.sh, CommonCrawl_Question_Mining/collect_qa_step2.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/sc2qa-dril/blob/main/README.md
+  path: README.md
+  blob_sha: cee76037993869e87876d5009ff5dfa11beb3338
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d3c30901f064ed3256b546693a6cef124d33d7e2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 558917
+    Shell: 13082
+- type: Git tree
+  status: captured
+  sha: f4dcffe3bfae42508e01f26c0c378d07333b9cd8
+  truncated: false
+- type: source_file
+  path: CommonCrawl_Question_Mining/collect_qa.sh
+  blob_sha: a51c4135f49e78b9c5429a88d1ad8cf54913ea77
+  retrieved: true
+- type: source_file
+  path: CommonCrawl_Question_Mining/collect_qa_step1.py
+  blob_sha: b9cee3ea4ff17a021f3c96cdd3191376307d3d55
+  retrieved: true
+- type: source_file
+  path: CommonCrawl_Question_Mining/collect_qa_step1.sh
+  blob_sha: 4f548dc1e6babca4eb6d74844dd7309e2c548284
+  retrieved: true
+- type: source_file
+  path: CommonCrawl_Question_Mining/collect_qa_step2.py
+  blob_sha: 9d861ac9b6bc6ac846c033fa5e94880c0d06c1b1
+  retrieved: true

@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:48:57+00:00'
+evidence_fingerprint: 0aad24504aa4ea7853e178327acad320195e1523a8bfdde570cd56f85c24d640
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-checkpoint
+  repository_id: 788109695
+  url: https://github.com/NVIDIA/cuda-checkpoint
+  description: CUDA checkpoint and restore utility
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T18:10:26Z'
+  stars: 518
+  readme_url: https://github.com/NVIDIA/cuda-checkpoint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a5f1bc326e24721d20905c423462160e64674387
+  manifest_paths: []
+  source_files_inspected:
+  - src/example.sh
+  - src/r570-features.c
+  - src/r580-migration-api.c
+  - src/r580-migration-cli.c
+  repository_tree:
+    status: captured
+    sha: 2b396552c0abc2e065719627f930440ad9a25d74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Checkpoint and restore functionality for CUDA is exposed through a command-line utiity called cuda-checkpoint
+    which is available in the bin directory of this repo. This utility can be used to transparently checkpoint and
+    restore CUDA state within a running Linux process, and can be combined with CRIU (described below) to fully
+    checkpoint CUDA applications.
+  why_used: CUDA checkpoint and restore utility
+  core_features:
+  - name: cuIpcGetMemHandle-based CUDA IPC support
+    description: cuIpcGetMemHandle-based CUDA IPC support
+    evidence:
+    - README.md#610 Features
+  - name: by launching the application with cuda-checkpoint --launch-job directly or
+    description: by launching the application with cuda-checkpoint --launch-job directly or
+    evidence:
+    - README.md#610 Features
+  - name: by copying the file created by cuda-checkpoint and pointing CUDA_CHECKPOINT_JOB_FILE to that copy.
+    description: by copying the file created by cuda-checkpoint and pointing CUDA_CHECKPOINT_JOB_FILE to that copy.
+    evidence:
+    - README.md#610 Features
+  - name: Support for ARM CPUs
+    description: Support for ARM CPUs
+    evidence:
+    - README.md#595 Features
+  - name: GPU migration
+    description: GPU migration
+    evidence:
+    - README.md#580 Features
+  - name: Container partial passthrough support (also present in some 575 drivers)
+    description: Container partial passthrough support (also present in some 575 drivers)
+    evidence:
+    - README.md#580 Features
+  - name: integration with CRIU 4.0 or higher, providing process tree support
+    description: integration with CRIU 4.0 or higher, providing process tree support
+    evidence:
+    - README.md#570 Features
+  - name: CUDA Driver interfaces at feature parity with the cuda-checkpoint utility
+    description: CUDA Driver interfaces at feature parity with the cuda-checkpoint utility
+    evidence:
+    - README.md#570 Features
+  - name: a separate lock command which can take a timeout to avoid deadlocks
+    description: a separate lock command which can take a timeout to avoid deadlocks
+    evidence:
+    - README.md#570 Features
+  - name: does not support UVM memory or IPC memory created with cuMemExportToShareableHandle(),
+    description: does not support UVM memory or IPC memory created with cuMemExportToShareableHandle(),
+    evidence:
+    - README.md#Functionality
+  - name: waits for already-submitted CUDA work to finish before completing a checkpoint,
+    description: waits for already-submitted CUDA work to finish before completing a checkpoint,
+    evidence:
+    - README.md#Functionality
+  - name: does not attempt to keep the process in a good state if an error (such as the presence of a UVM allocation)
+      is encountered during checkpoint or restore.
+    description: does not attempt to keep the process in a good state if an error (such as the presence of a UVM
+      allocation) is encountered during checkpoint or restore.
+    evidence:
+    - README.md#Functionality
+  technology_stack:
+    languages:
+    - C
+    - Cuda
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/example.sh, src/r570-features.c,
+    src/r580-migration-api.c, src/r580-migration-cli.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-checkpoint/blob/main/README.md
+  path: README.md
+  blob_sha: a5f1bc326e24721d20905c423462160e64674387
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 29560
+    Cuda: 1467
+    Shell: 1404
+- type: Git tree
+  status: captured
+  sha: 2b396552c0abc2e065719627f930440ad9a25d74
+  truncated: false
+- type: source_file
+  path: src/example.sh
+  blob_sha: bada24ad576a0ffd19aef2bbdebccd1e85c4c909
+  retrieved: true
+- type: source_file
+  path: src/r570-features.c
+  blob_sha: 236ee672451171d41167bf3c310b2574d7e63fa8
+  retrieved: true
+- type: source_file
+  path: src/r580-migration-api.c
+  blob_sha: febd11ba4f6d771ab09a2e0a738946bf2ab563e0
+  retrieved: true
+- type: source_file
+  path: src/r580-migration-cli.c
+  blob_sha: b000bad676c03e72d47791343b38bc311ce5dbf1
+  retrieved: true

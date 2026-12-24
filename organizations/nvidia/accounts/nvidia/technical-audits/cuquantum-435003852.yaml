@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:42:03+00:00'
+evidence_fingerprint: 621a40330da1ef52aadba848079d065ec0e44dde4a724bfaa3d9a078d32496f1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuQuantum
+  repository_id: 435003852
+  url: https://github.com/NVIDIA/cuQuantum
+  description: Home for cuQuantum Python & NVIDIA cuQuantum SDK C++ samples
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T21:21:20Z'
+  stars: 514
+  readme_url: https://github.com/NVIDIA/cuQuantum/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b01d875e50fc9db98a48d96452ca49f86d9d8f2
+  manifest_paths:
+  - benchmarks/setup.py
+  - python/pyproject.toml
+  - python/setup.py
+  - python/extensions/setup.py
+  - python/tests/requirements.txt
+  - samples/cudensitymat/CMakeLists.txt
+  source_files_inspected:
+  - benchmarks/nv_quantum_benchmarks/__main__.py
+  - python/cuquantum/__main__.py
+  - benchmarks/nv_quantum_benchmarks/__init__.py
+  - benchmarks/nv_quantum_benchmarks/_utils.py
+  repository_tree:
+    status: captured
+    sha: 5a50440da08cd3c4b32403cb2c5ed37b2f9f8083
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: src="https://developer.nvidia.com/sites/default/files/akamai/nvidia-cuquantum-icon.svg" />
+  why_used: Home for cuQuantum Python & NVIDIA cuQuantum SDK C++ samples
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Cython
+    - C++
+    - C
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - cffi
+    - cirq-core
+    - deltakit-stim
+    - jsonschema
+    - mpi4py
+    - nbconvert
+    - nbformat
+    - nccl4py
+    - networkx
+    - opt_einsum
+    - pylatexenc
+    - pytest
+    - pytest-xdist
+    - qiskit
+    - qiskit-aer
+    - setuptools
+    - stim
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/nv_quantum_benchmarks/__main__.py,
+    python/cuquantum/__main__.py, benchmarks/nv_quantum_benchmarks/__init__.py, benchmarks/nv_quantum_benchmarks/_utils.py'
+  setup_and_usage:
+  - 'Installation: The instructions for how to build and install these files are given in both the subfolders and'
+  - 'Installation: the cuQuantum documentation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuQuantum/blob/main/README.md
+  path: README.md
+  blob_sha: 3b01d875e50fc9db98a48d96452ca49f86d9d8f2
+  retrieved: true
+- type: manifest
+  path: benchmarks/setup.py
+  blob_sha: 671cf86280819073a6f8662b40068e226fd18663
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: ac555dde4cd12f66aeb6f8d913453c50f0369444
+  retrieved: true
+- type: manifest
+  path: python/setup.py
+  blob_sha: e3d920fe4babb40eca29d2a55ded74c6cd55a865
+  retrieved: true
+- type: manifest
+  path: python/extensions/setup.py
+  blob_sha: 67d09ca16572b05f37443fda9f1b21470fe95014
+  retrieved: true
+- type: manifest
+  path: python/tests/requirements.txt
+  blob_sha: 4d370478060606b788f3d732d5448db1514ca4a0
+  retrieved: true
+- type: manifest
+  path: samples/cudensitymat/CMakeLists.txt
+  blob_sha: 655b7a641a43d3fd608692beef6fc4360f7c0d0f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4030639
+    Jupyter Notebook: 3820627
+    Cython: 2105200
+    C++: 398910
+    C: 9063
+    Shell: 4369
+    CMake: 3579
+- type: Git tree
+  status: captured
+  sha: 5a50440da08cd3c4b32403cb2c5ed37b2f9f8083
+  truncated: false
+- type: source_file
+  path: benchmarks/nv_quantum_benchmarks/__main__.py
+  blob_sha: 1e5660fe964b7b8ba35f0337d9df4ef7b7932599
+  retrieved: true
+- type: source_file
+  path: python/cuquantum/__main__.py
+  blob_sha: 440fc4376a694be152d0615c1072ce1e7483b6ea
+  retrieved: true
+- type: source_file
+  path: benchmarks/nv_quantum_benchmarks/__init__.py
+  blob_sha: 6c5ef57e6a6672161c647f9cdb09bf5458b3f060
+  retrieved: true
+- type: source_file
+  path: benchmarks/nv_quantum_benchmarks/_utils.py
+  blob_sha: e8626df65a8283d7b993610e9a938c7558447100
+  retrieved: true

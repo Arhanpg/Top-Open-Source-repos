@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:40:35+00:00'
+evidence_fingerprint: 5eda6b3a5f8461950289a1475d85f6614288a327ccf37f04ed149e04731b750b
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-advanced-exercises-codejam
+  repository_id: 913776979
+  url: https://github.com/SAP-samples/ui5-advanced-exercises-codejam
+  description: Material for SAP CodeJam events about UI5. Step-by-step guide explaining how to build a frontend
+    web application using UI5. Including advanced exercises.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T11:37:49Z'
+  stars: 13
+  readme_url: https://github.com/SAP-samples/ui5-advanced-exercises-codejam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b946da446537d8056524bf4851101e343feef54
+  manifest_paths:
+  - application/package.json
+  - application/server/package.json
+  - application/uimodule/package.json
+  source_files_inspected:
+  - application/server/srv/cat-service.js
+  - _image-server/deploy.sh
+  - application/uimodule/webapp/Component.ts
+  - application/uimodule/webapp/ext/control/Supermarket.gen.d.ts
+  repository_tree:
+    status: captured
+    sha: bbbaffdb6c7d488d446fd0b00a9e342fb4b4ef45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the material for SAP CodeJam events on advanced UI5 topics. Please note that
+    there is also a more beginner-friendly SAP CodeJam on UI5 available: ui5-exercises-codejam'
+  why_used: Material for SAP CodeJam events about UI5. Step-by-step guide explaining how to build a frontend web
+    application using UI5. Including advanced exercises.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CAP CDS
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@openui5/types'
+    - '@sap-ux/eslint-plugin-fiori-tools'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/ux-ui5-tooling'
+    - '@sap/xssec'
+    - '@sapui5/types'
+    - '@ui5/cli'
+    - '@ui5/linter'
+    - '@ui5/ts-interface-generator'
+    - '@wdio/cli'
+    - '@wdio/local-runner'
+    - '@wdio/mocha-framework'
+    - '@wdio/spec-reporter'
+    - cds-plugin-ui5
+    - eslint
+    - gsap
+    - mbt
+    - three
+    - ts-node
+    - typescript
+    - ui5-task-zipper
+    - ui5-test-runner
+    - ui5-tooling-modules
+    - ui5-tooling-transpile
+    - uimodule
+    - wdio-ui5-service
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application/server/srv/cat-service.js,
+    _image-server/deploy.sh, application/uimodule/webapp/Component.ts, application/uimodule/webapp/ext/control/Supermarket.gen.d.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-advanced-exercises-codejam/blob/main/README.md
+  path: README.md
+  blob_sha: 2b946da446537d8056524bf4851101e343feef54
+  retrieved: true
+- type: manifest
+  path: application/package.json
+  blob_sha: 55c767f20ed8f1cddf49c8a55dd629171a5403f3
+  retrieved: true
+- type: manifest
+  path: application/server/package.json
+  blob_sha: 4b6bba4493be0c7c965d38f53a975e5b40ac61e3
+  retrieved: true
+- type: manifest
+  path: application/uimodule/package.json
+  blob_sha: 75980ddf52d7c81515077b3dfc2324541e66be09
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 29423
+    HTML: 1897
+    CAP CDS: 1293
+    JavaScript: 639
+    CSS: 189
+    Shell: 130
+- type: Git tree
+  status: captured
+  sha: bbbaffdb6c7d488d446fd0b00a9e342fb4b4ef45
+  truncated: false
+- type: source_file
+  path: application/server/srv/cat-service.js
+  blob_sha: 7907bc32eb96eaa1cd292a1db38a76b688c8d991
+  retrieved: true
+- type: source_file
+  path: _image-server/deploy.sh
+  blob_sha: 68ed17eda21ecf92babd27c02b429bb983d6bc3c
+  retrieved: true
+- type: source_file
+  path: application/uimodule/webapp/Component.ts
+  blob_sha: e854f274aff265615bb6c2272212bb0b0948beb0
+  retrieved: true
+- type: source_file
+  path: application/uimodule/webapp/ext/control/Supermarket.gen.d.ts
+  blob_sha: 91d62d1039a5758461fcfa02f7ede68dbdb2f503
+  retrieved: true

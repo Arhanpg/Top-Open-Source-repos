@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:59:46+00:00'
+evidence_fingerprint: aad6eb44edf42c97f5ff206145f6463c6362f000c1267b406b53038676739ab3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/blockly-experimental
+  repository_id: 195140173
+  url: https://github.com/google/blockly-experimental
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-30T23:27:09Z'
+  stars: 8
+  readme_url: https://github.com/google/blockly-experimental/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4da256739e27bcfd043f5d1e71cbe1701279c360
+  manifest_paths: []
+  source_files_inspected:
+  - accessible/app.component.js
+  - accessible/audio.service.js
+  - accessible/block-connection.service.js
+  - accessible/block-options-modal.component.js
+  repository_tree:
+    status: captured
+    sha: b991c7e0c626dfffeda6e803c7ea97bf46856ef5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google's Blockly is a web-based, visual programming editor. Users can drag blocks together to build programs.
+    All code is free and open source.
+  why_used: Google's Blockly is a web-based, visual programming editor. Users can drag blocks together to build
+    programs. All code is free and open source.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: accessible/app.component.js,
+    accessible/audio.service.js, accessible/block-connection.service.js, accessible/block-options-modal.component.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/blockly-experimental/blob/master/README.md
+  path: README.md
+  blob_sha: 4da256739e27bcfd043f5d1e71cbe1701279c360
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 141322
+    Python: 21576
+    CSS: 1629
+- type: Git tree
+  status: captured
+  sha: b991c7e0c626dfffeda6e803c7ea97bf46856ef5
+  truncated: false
+- type: source_file
+  path: accessible/app.component.js
+  blob_sha: c31fd4259bb3b71f318508950788015ad2580ac1
+  retrieved: true
+- type: source_file
+  path: accessible/audio.service.js
+  blob_sha: 4f7eb4f0866db84c2c7147a7084760466e02ebe6
+  retrieved: true
+- type: source_file
+  path: accessible/block-connection.service.js
+  blob_sha: d2c5cd8665a5496ab382e8fbf35244e5c259ee84
+  retrieved: true
+- type: source_file
+  path: accessible/block-options-modal.component.js
+  blob_sha: 6ac7975b5de7c728838622ffa40e75548c80c063
+  retrieved: true

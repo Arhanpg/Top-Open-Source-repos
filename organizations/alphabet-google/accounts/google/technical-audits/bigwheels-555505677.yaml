@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:33:42+00:00'
+evidence_fingerprint: 7dd58560bd165821bc3547576a11fca616ddf9ee47d06fa473ff2914d974a81c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bigwheels
+  repository_id: 555505677
+  url: https://github.com/google/bigwheels
+  description: BigWheels is a cross-platform, API agnostic framework to build graphics applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-14T13:29:44Z'
+  stars: 106
+  readme_url: https://github.com/google/bigwheels/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce55b1163c4adbe95b14b268c18b0d3d30ffbfc0
+  manifest_paths:
+  - build.gradle
+  - CMakeLists.txt
+  - assets/CMakeLists.txt
+  - benchmarks/CMakeLists.txt
+  - projects/CMakeLists.txt
+  - src/CMakeLists.txt
+  source_files_inspected:
+  - src/android/main.cpp
+  - benchmarks/compute_operations/main.cpp
+  - benchmarks/draw_call/main.cpp
+  - benchmarks/foveation/main.cpp
+  repository_tree:
+    status: captured
+    sha: 0e39f20d74e08feefb3f25dba6a4b5834a99ea49
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: BigWheels is a cross-platform, API agnostic framework to build graphics applications.
+  why_used: BigWheels is a cross-platform, API agnostic framework to build graphics applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - HLSL
+    - C
+    - CMake
+    - Python
+    - GLSL
+    - Shell
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/android/main.cpp,
+    benchmarks/compute_operations/main.cpp, benchmarks/draw_call/main.cpp, benchmarks/foveation/main.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bigwheels/blob/main/README.md
+  path: README.md
+  blob_sha: ce55b1163c4adbe95b14b268c18b0d3d30ffbfc0
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: f5c2bc9bcce9fb9fe8acb77ffee593a45f361977
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 21cbe2c8e6cd0f0e24212191fde725c839b9fb9d
+  retrieved: true
+- type: manifest
+  path: assets/CMakeLists.txt
+  blob_sha: dce8593d609b1fd24297c6ad783e8991b9c54ad1
+  retrieved: true
+- type: manifest
+  path: benchmarks/CMakeLists.txt
+  blob_sha: 2328356a11067217d786719c62dc47381613ff20
+  retrieved: true
+- type: manifest
+  path: projects/CMakeLists.txt
+  blob_sha: 4c9c4aefdf77d21bbaae4948d5ac168344379b7d
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 93e40624cfaf199141590cfef9ab34283dd9be41
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4257488
+    HLSL: 265084
+    C: 220630
+    CMake: 119966
+    Python: 34003
+    GLSL: 3407
+    Shell: 904
+    Java: 847
+- type: Git tree
+  status: captured
+  sha: 0e39f20d74e08feefb3f25dba6a4b5834a99ea49
+  truncated: false
+- type: source_file
+  path: src/android/main.cpp
+  blob_sha: 12d8a9e363f7ef5af0bb97a16ca5de6398036c30
+  retrieved: true
+- type: source_file
+  path: benchmarks/compute_operations/main.cpp
+  blob_sha: b995203d080a2132a219bc404efb129caeacaa48
+  retrieved: true
+- type: source_file
+  path: benchmarks/draw_call/main.cpp
+  blob_sha: 960e84c30e0cb9658f64116b6eb3e6c17eccdc20
+  retrieved: true
+- type: source_file
+  path: benchmarks/foveation/main.cpp
+  blob_sha: dab32a388df08f9ebbd37f14b5f9de9c7234f762
+  retrieved: true

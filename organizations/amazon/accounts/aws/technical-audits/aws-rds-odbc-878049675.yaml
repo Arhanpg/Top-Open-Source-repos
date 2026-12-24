@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:54:59+00:00'
+evidence_fingerprint: ebac8278078d7a605c53c61ae34674e54ad9384d55f5c3e82b4781678d30b873
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-rds-odbc
+  repository_id: 878049675
+  url: https://github.com/aws/aws-rds-odbc
+  description: The Amazon Web Services (AWS) RDS Library for ODBC drivers allow the Amazon Web Services (AWS) ODBC
+    drivers to take advantage of AWS RDS functionality inside an Amazon Aurora database (DB) cluster.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-17T01:07:54Z'
+  stars: 1
+  readme_url: https://github.com/aws/aws-rds-odbc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8af21eb4489463143a557fe742c5e98e86d509bf
+  manifest_paths:
+  - CMakeLists.txt
+  - test/unit_test/CMakeLists.txt
+  source_files_inspected:
+  - src/authentication/adfs/adfs.cc
+  - src/authentication/adfs/adfs.h
+  - src/authentication/authentication_provider.cc
+  - src/authentication/authentication_provider.h
+  repository_tree:
+    status: captured
+    sha: 53ab4af6a3bcb632390ddae05662c23bcbf46bc6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon Web Services (AWS) RDS Library for ODBC drivers allow the Amazon Web Services (AWS) ODBC drivers
+    to take advantage of AWS RDS functionality inside an Amazon Aurora database (DB) cluster.
+  why_used: The Amazon Web Services (AWS) RDS Library for ODBC drivers allow the Amazon Web Services (AWS) ODBC
+    drivers to take advantage of AWS RDS functionality inside an Amazon Aurora database (DB) cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/authentication/adfs/adfs.cc,
+    src/authentication/adfs/adfs.h, src/authentication/authentication_provider.cc, src/authentication/authentication_provider.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-rds-odbc/blob/main/README.md
+  path: README.md
+  blob_sha: 8af21eb4489463143a557fe742c5e98e86d509bf
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ca2cff0438f9a3ef734f771ffe92aa69d06e7a70
+  retrieved: true
+- type: manifest
+  path: test/unit_test/CMakeLists.txt
+  blob_sha: f4d084feff902b4a2fb420001e3d38c68d9ffc81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 346702
+    CMake: 11798
+    C: 8463
+    PowerShell: 1796
+    Shell: 1416
+- type: Git tree
+  status: captured
+  sha: 53ab4af6a3bcb632390ddae05662c23bcbf46bc6
+  truncated: false
+- type: source_file
+  path: src/authentication/adfs/adfs.cc
+  blob_sha: 97384efc36a24b003c4f6720a8a6648df0329ee4
+  retrieved: true
+- type: source_file
+  path: src/authentication/adfs/adfs.h
+  blob_sha: c34c3fb509d0e5fed7f8663a2c1df0a47d8d55fb
+  retrieved: true
+- type: source_file
+  path: src/authentication/authentication_provider.cc
+  blob_sha: 1809fb0aeec42543965ad3076a78418e5b6fb5e4
+  retrieved: true
+- type: source_file
+  path: src/authentication/authentication_provider.h
+  blob_sha: 6c898fe7d25ede1de7b7ec1e6162150d7823f92b
+  retrieved: true

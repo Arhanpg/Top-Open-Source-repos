@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:44:18+00:00'
+evidence_fingerprint: 847598b0eda6ec4aaeb4fc78f3264d50ce91bc709ce67698e0cb9bda2a0b1419
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-microservice-template-go
+  repository_id: 373916447
+  url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-go
+  description: A template repository for a Cloud Run microservice, written in Go.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-02T04:25:03Z'
+  stars: 77
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17e89acc9aeddef87bdd59bd4cf5e569ad346b31
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - common.sh
+  - handler.go
+  - handler_test.go
+  repository_tree:
+    status: captured
+    sha: 68f5ef9c6fdae20f72ec7812d8844707ce44125c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A template repository for a Cloud Run microservice, written in Go.
+  why_used: A template repository for a Cloud Run microservice, written in Go.
+  core_features:
+  - name: '**gorilla/mux**: A request router and dispatcher'
+    description: '**gorilla/mux**: A request router and dispatcher'
+    evidence:
+    - README.md#Features
+  - name: '**Buildpack support** Tooling to build production-ready container images from source code and without
+      a Dockerfile'
+    description: '**Buildpack support** Tooling to build production-ready container images from source code and
+      without a Dockerfile'
+    evidence:
+    - README.md#Features
+  - name: '**Dockerfile**: Container build instructions'
+    description: '**Dockerfile**: Container build instructions'
+    evidence:
+    - README.md#Features
+  - name: '**SIGTERM handler**: Catch termination signal for cleanup before Cloud Run stops the container'
+    description: '**SIGTERM handler**: Catch termination signal for cleanup before Cloud Run stops the container'
+    evidence:
+    - README.md#Features
+  - name: '**Service metadata**: Access service metadata, project Id and region, at runtime'
+    description: '**Service metadata**: Access service metadata, project Id and region, at runtime'
+    evidence:
+    - README.md#Features
+  - name: '**Structured logging w/ Log Correlation** JSON formatted logger, parsable by Cloud Logging, with automatic
+      correlation of container logs to a request log.'
+    description: '**Structured logging w/ Log Correlation** JSON formatted logger, parsable by Cloud Logging, with
+      automatic correlation of container logs to a request log.'
+    evidence:
+    - README.md#Features
+  - name: '**Unit and System tests** Basic unit and system tests setup for the microservice'
+    description: '**Unit and System tests** Basic unit and system tests setup for the microservice'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/longrunning
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang/groupcache
+    - github.com/google/s2a-go
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/gorilla/mux
+    - go.opencensus.io
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, common.sh,
+    handler.go, handler_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-go/blob/main/README.md
+  path: README.md
+  blob_sha: 17e89acc9aeddef87bdd59bd4cf5e569ad346b31
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: e368a8d8053f8d688ad9b0783586ab8fe1146ae8
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3447171862c86c11d32bebdee9dbabd46e7cd904
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 8712
+    Shell: 2062
+    Dockerfile: 1640
+- type: Git tree
+  status: captured
+  sha: 68f5ef9c6fdae20f72ec7812d8844707ce44125c
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: dfd27a709d95156d0676a2332ade3db41d3066e0
+  retrieved: true
+- type: source_file
+  path: common.sh
+  blob_sha: 0f0c9596088a3a28ff7a64f77325931b119937ef
+  retrieved: true
+- type: source_file
+  path: handler.go
+  blob_sha: c2531aabafd65f9a8e1286203fe243e68ddfd278
+  retrieved: true
+- type: source_file
+  path: handler_test.go
+  blob_sha: 87c9e954dae5f79b75be6f2b2cdc1bfb6f6b9c2e
+  retrieved: true

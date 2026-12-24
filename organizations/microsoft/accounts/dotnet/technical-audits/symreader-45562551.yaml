@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:48:34+00:00'
+evidence_fingerprint: a723b905c1ba98e14327738789a6d1ca45e97e037122ed5ae520af12c9c7bd01
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/symreader
+  repository_id: 45562551
+  url: https://github.com/dotnet/symreader
+  description: Managed definitions for COM interfaces exposed by DiaSymReader APIs
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T20:21:10Z'
+  stars: 55
+  readme_url: https://github.com/dotnet/symreader/blob/main/README.md
+  readme_path: README.md
+  readme_sha: beaedf8613272efa54f446aadcba6872a0cf716b
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.DiaSymReader.Native.Tests/SymUnmanagedFactoryNativeTests.cs
+  - src/Microsoft.DiaSymReader.Tests/ComMemoryStreamTests.cs
+  - src/Microsoft.DiaSymReader.Tests/DocumentExtensionsTests.cs
+  - src/Microsoft.DiaSymReader.Tests/InteropUtilitiesTests.cs
+  repository_tree:
+    status: captured
+    sha: f34782654d955db0b5c1f92c31b499306916e1e0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Provides managed definitions for COM interfaces exposed by DiaSymReader APIs (ISymUnmanagedReader, ISymUnmanagedBinder,
+    etc.) for reading Windows and Portable PDBs.
+  why_used: Managed definitions for COM interfaces exposed by DiaSymReader APIs
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DiaSymReader.Native.Tests/SymUnmanagedFactoryNativeTests.cs,
+    src/Microsoft.DiaSymReader.Tests/ComMemoryStreamTests.cs, src/Microsoft.DiaSymReader.Tests/DocumentExtensionsTests.cs,
+    src/Microsoft.DiaSymReader.Tests/InteropUtilitiesTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/symreader/blob/main/README.md
+  path: README.md
+  blob_sha: beaedf8613272efa54f446aadcba6872a0cf716b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 341956
+    Shell: 156764
+    PowerShell: 148862
+    Python: 17130
+    CMake: 14295
+    Batchfile: 1118
+- type: Git tree
+  status: captured
+  sha: f34782654d955db0b5c1f92c31b499306916e1e0
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DiaSymReader.Native.Tests/SymUnmanagedFactoryNativeTests.cs
+  blob_sha: ff9b43c3146bbc67d433d2c29aac94e406aa722d
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.Tests/ComMemoryStreamTests.cs
+  blob_sha: ae801b36a8cabaea48c641bacbc2b4d5ed6e2246
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.Tests/DocumentExtensionsTests.cs
+  blob_sha: fc8a41cf79431a37bd21b9cee2069079162586bb
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.Tests/InteropUtilitiesTests.cs
+  blob_sha: 541dec3c63d5a4e2681a9e9966971d179b5ad3ea
+  retrieved: true

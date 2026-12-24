@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:35:25+00:00'
+evidence_fingerprint: 23edad9c8b41ee171d7c6ca29f452a797525aaddeb1ebdf437a32c169c9bd2f4
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bindiff
+  repository_id: 694009642
+  url: https://github.com/google/bindiff
+  description: Quickly find differences and similarities in disassembled code
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T17:19:08Z'
+  stars: 3272
+  readme_url: https://github.com/google/bindiff/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50a88546db4598ee21f156a986f20c53547c5298
+  manifest_paths:
+  - CMakeLists.txt
+  - ida/CMakeLists.txt
+  - java/build.gradle
+  - tools/CMakeLists.txt
+  - java/ui/build.gradle
+  - java/zylib/build.gradle
+  source_files_inspected:
+  - java/ui/src/main/java/com/google/security/zynamics/bindiff/BinDiff.java
+  - java/ui/src/main/java/com/google/security/zynamics/bindiff/config/BinDiffConfig.java
+  - java/ui/src/main/java/com/google/security/zynamics/bindiff/config/Config.java
+  - java/ui/src/main/java/com/google/security/zynamics/bindiff/config/DebugConfigItem.java
+  repository_tree:
+    status: captured
+    sha: 94f0f69df379b4d8ee67c4956069bb0fd9d9b0e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Copyright 2011-2026 Google LLC.
+  why_used: Quickly find differences and similarities in disassembled code
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - C++
+    - Shell
+    - CMake
+    - Batchfile
+    - C
+    - Rich Text Format
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java/ui/src/main/java/com/google/security/zynamics/bindiff/BinDiff.java,
+    java/ui/src/main/java/com/google/security/zynamics/bindiff/config/BinDiffConfig.java, java/ui/src/main/java/com/google/security/zynamics/bindiff/config/Config.java,
+    java/ui/src/main/java/com/google/security/zynamics/bindiff/config/DebugConfigItem.java'
+  setup_and_usage:
+  - 'Quickstart: If you want to just get started using BinDiff, download prebuilt installation'
+  - 'Quickstart: Note: BinDiff relies on a separate disassembler. Out of the box, it ships with'
+  - 'Quickstart: support for IDA Pro, Binary Ninja and Ghidra. The disassemblers page lists the supported configurations.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bindiff/blob/main/README.md
+  path: README.md
+  blob_sha: 50a88546db4598ee21f156a986f20c53547c5298
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 31924e946eecf470bb2ca9f1775829a4f2313827
+  retrieved: true
+- type: manifest
+  path: ida/CMakeLists.txt
+  blob_sha: dc4572d0088b42673ffb1fe8547d783dcfad5bdd
+  retrieved: true
+- type: manifest
+  path: java/build.gradle
+  blob_sha: d7b20de0dc99db7f9f16c6ce3183f12e85b3d3f0
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: dc44f752ddef02f7504bf365c00baca01525ed4c
+  retrieved: true
+- type: manifest
+  path: java/ui/build.gradle
+  blob_sha: 336fc3b369e97897541104103fce377aacc76d91
+  retrieved: true
+- type: manifest
+  path: java/zylib/build.gradle
+  blob_sha: bba0e6c80020289df018dc0c94637511342f0e72
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 4142876
+    C++: 1651354
+    Shell: 22041
+    CMake: 17121
+    Batchfile: 4474
+    C: 1415
+    Rich Text Format: 1179
+    Makefile: 634
+- type: Git tree
+  status: captured
+  sha: 94f0f69df379b4d8ee67c4956069bb0fd9d9b0e8
+  truncated: false
+- type: source_file
+  path: java/ui/src/main/java/com/google/security/zynamics/bindiff/BinDiff.java
+  blob_sha: 03bca8150530ca3dee238aa4580bbe6bd3751ff1
+  retrieved: true
+- type: source_file
+  path: java/ui/src/main/java/com/google/security/zynamics/bindiff/config/BinDiffConfig.java
+  blob_sha: e5f84dc5e67e8c31ed4e4945c7f1171cdb34487c
+  retrieved: true
+- type: source_file
+  path: java/ui/src/main/java/com/google/security/zynamics/bindiff/config/Config.java
+  blob_sha: 478ae3579afad704752a2a93d0332dd1a5c07d13
+  retrieved: true
+- type: source_file
+  path: java/ui/src/main/java/com/google/security/zynamics/bindiff/config/DebugConfigItem.java
+  blob_sha: 4834037d7c5e638ef806294ca1566b58fed7b9f4
+  retrieved: true

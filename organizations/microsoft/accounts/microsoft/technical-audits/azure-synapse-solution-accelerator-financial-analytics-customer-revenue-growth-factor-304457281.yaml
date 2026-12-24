@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:57:21+00:00'
+evidence_fingerprint: 7bb19e270b79505865bbb00fe6ea84bdae9cc5b34ea1fd4796f00ff0bb4d91ea
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Synapse-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor
+  repository_id: 304457281
+  url: https://github.com/microsoft/Azure-Synapse-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor
+  description: This accelerator was built to provide developers with all of the resources needed to build a solution
+    to identify the top factors for revenue growth from an e-commerce platform using Azure Synapse Analytics and
+    Azure Machine Learning.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-23T17:17:46Z'
+  stars: 30
+  readme_url: https://github.com/microsoft/Azure-Synapse-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9875815730e9c2d631045e8e4d6a76e3e59382cd
+  manifest_paths:
+  - Analytics_Deployment/synapse-workspace/cluster_config/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 5650f6f7bc7a9940c80ab30b018ffa6c4dd683b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: This accelerator was built to provide developers with all of the resources needed to build a solution
+    to identify the top factors for revenue growth from an e-commerce platform using Azure Synapse Analytics and
+    Azure Machine Learning.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-storage-blob
+    - azureml-interpret
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: Start by deploying the resources needed for this solution:'
+  - 'Getting Started: [](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FAzure-Synapse-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor%2Fmain%2FResource_Deployment%2Fazuredeploy.json)'
+  - 'Getting Started: 1. Clone this repository and navigate to the root of the directory'
+  - 'Getting Started: 2. Go to Deployment guide for the steps you need to take to deploy this solution'
+  limitations:
+  - 'Azure and Analytics Platform: The directions provided for this repository assume fundemental working knowledge
+    of Azure, Azure Synapse Analytics, Azure Machine Learning Services, and Power BI.'
+  - 'Azure and Analytics Platform: For additional training and support, please see:'
+  - 'Azure and Analytics Platform: 1. Azure Synapse Analytics'
+  - 'Azure and Analytics Platform: 2. Azure Machine Learning Services'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Synapse-Solution-Accelerator-Financial-Analytics-Customer-Revenue-Growth-Factor/blob/main/README.md
+  path: README.md
+  blob_sha: 9875815730e9c2d631045e8e4d6a76e3e59382cd
+  retrieved: true
+- type: manifest
+  path: Analytics_Deployment/synapse-workspace/cluster_config/requirements.txt
+  blob_sha: a8d82538ae368345cf79382c96349e1473242ae6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 158699
+- type: Git tree
+  status: captured
+  sha: 5650f6f7bc7a9940c80ab30b018ffa6c4dd683b3
+  truncated: false

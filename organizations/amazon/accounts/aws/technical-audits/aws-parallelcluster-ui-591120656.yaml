@@ -1,0 +1,189 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:46:19+00:00'
+evidence_fingerprint: f0f4daf4d524937ba8d36cbacaae1b4d95db31af2d32052ffac465d109e220e0
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-parallelcluster-ui
+  repository_id: 591120656
+  url: https://github.com/aws/aws-parallelcluster-ui
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T08:24:25Z'
+  stars: 34
+  readme_url: https://github.com/aws/aws-parallelcluster-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 402b46fef15f15a8d2e181248377aa5ac8b867e5
+  manifest_paths:
+  - requirements.txt
+  - e2e/package.json
+  - frontend/Dockerfile
+  - frontend/package.json
+  - infrastructure/test/requirements.txt
+  source_files_inspected:
+  - frontend/src/app-config/index.ts
+  - frontend/src/i18n/index.ts
+  - app.py
+  - frontend/src/__tests__/ActivateCostMonitoring.test.ts
+  repository_tree:
+    status: captured
+    sha: bba990b5e0367e0f0f939c6bb3c7ffc2c72acc6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS ParallelCluster UI ================================ This project is a front-end for AWS ParallelCluster
+  why_used: AWS ParallelCluster UI ================================ This project is a front-end for AWS ParallelCluster
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - Shell
+    - JavaScript
+    - Ruby
+    - HTML
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cloudscape-design/components'
+    - '@cloudscape-design/design-tokens'
+    - '@cloudscape-design/global-styles'
+    - '@cloudscape-design/jest-preset'
+    - '@playwright/test'
+    - '@reduxjs/toolkit'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/node'
+    - axios
+    - blinker
+    - boto3
+    - botocore
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloud-radar
+    - cryptography
+    - eslint
+    - eslint-config-next
+    - eslint-config-prettier
+    - flask
+    - flask-cors
+    - husky
+    - i18next
+    - idna
+    - itsdangerous
+    - jest
+    - jest-environment-jsdom
+    - jest-mock-extended
+    - jinja2
+    - jmespath
+    - js-yaml
+    - lint-staged
+    - lodash
+    - markupsafe
+    - marshmallow
+    - next
+    - packaging
+    - prettier
+    - pycparser
+    - pyjwt
+    - pytest
+    - python-dateutil
+    - pyyaml
+    - react
+    - react-dom
+    - react-i18next
+    - react-query
+    - react-redux
+    - react-router-dom
+    - requests
+    - s3transfer
+    - six
+    - timezone-mock
+    - typescript
+    - urllib3
+    - web-vitals
+    - werkzeug
+    - ws
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/src/app-config/index.ts,
+    frontend/src/i18n/index.ts, app.py, frontend/src/__tests__/ActivateCostMonitoring.test.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See Security Issue Notifications for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-parallelcluster-ui/blob/main/README.md
+  path: README.md
+  blob_sha: 402b46fef15f15a8d2e181248377aa5ac8b867e5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a889a7acd3a5c9bb9cc75d020b9ba4caceb561e6
+  retrieved: true
+- type: manifest
+  path: e2e/package.json
+  blob_sha: 34376fb30ad85fcf27987eca212e1e1b75ef0a5e
+  retrieved: true
+- type: manifest
+  path: frontend/Dockerfile
+  blob_sha: 8b22f1b65cbe6307596f66d007309ed0a1afc27d
+  retrieved: true
+- type: manifest
+  path: frontend/package.json
+  blob_sha: 8abadb3bd1f45a6b9198cf6c3554cbd6d77172fd
+  retrieved: true
+- type: manifest
+  path: infrastructure/test/requirements.txt
+  blob_sha: 8e95a15f0443efe14364dcb0033a85b9b99bc4a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 876830
+    Python: 169284
+    Shell: 29533
+    JavaScript: 5177
+    Ruby: 2016
+    HTML: 902
+    Dockerfile: 415
+    CSS: 168
+- type: Git tree
+  status: captured
+  sha: bba990b5e0367e0f0f939c6bb3c7ffc2c72acc6e
+  truncated: false
+- type: source_file
+  path: frontend/src/app-config/index.ts
+  blob_sha: d7a753a76b7fd1d20db369441e0dc81c788019bf
+  retrieved: true
+- type: source_file
+  path: frontend/src/i18n/index.ts
+  blob_sha: ead47bac0899e3e731b9750f52cc56776eb975a8
+  retrieved: true
+- type: source_file
+  path: app.py
+  blob_sha: 3c075ccb85e1be99c572e0ac9d71967bfd74cac0
+  retrieved: true
+- type: source_file
+  path: frontend/src/__tests__/ActivateCostMonitoring.test.ts
+  blob_sha: 1055120f0b561ab2d4bcb2e2351ccd4dc9d61263
+  retrieved: true

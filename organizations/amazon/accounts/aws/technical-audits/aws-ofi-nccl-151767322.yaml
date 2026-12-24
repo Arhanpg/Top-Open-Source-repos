@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:35:49+00:00'
+evidence_fingerprint: 887ef88000f6423b011dc25ab9f2b132aa169d72f9cd987ed78595f6795dd923
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-ofi-nccl
+  repository_id: 151767322
+  url: https://github.com/aws/aws-ofi-nccl
+  description: This is a plugin which lets EC2 developers use libfabric as network provider while running NCCL applications.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T18:38:03Z'
+  stars: 244
+  readme_url: https://github.com/aws/aws-ofi-nccl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: aadb2be7c50ca8a69f2b128ab022184624ddd8d2
+  manifest_paths:
+  - contrib/python/pyproject.toml
+  - contrib/python/requirements.txt
+  - 3rd-party/efa-gda/CUDA/Makefile
+  - contrib/scripts/topology_aware/requirements.txt
+  source_files_inspected:
+  - contrib/python/ofi_nccl/tuner/cli/main.py
+  - src/cm/nccl_ofi_cm.cpp
+  - src/cm/nccl_ofi_cm_reqs.cpp
+  - src/cm/nccl_ofi_cm_resources.cpp
+  repository_tree:
+    status: captured
+    sha: 62ba0da15728daa43b419ff09315c4bfd22edf0a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS OFI NCCL is a plug-in which enables EC2 developers to use libfabric as a network provider while running
+    NVIDIA's NCCL based applications.
+  why_used: This is a plugin which lets EC2 developers use libfabric as network provider while running NCCL applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - M4
+    - Cuda
+    - Makefile
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Pygments
+    - boto3
+    - click
+    - markdown-it-py
+    - mdurl
+    - numpy
+    - pandas
+    - python-dateutil
+    - rich
+    - shellingham
+    - six
+    - typer
+    - typing_extensions
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contrib/python/ofi_nccl/tuner/cli/main.py,
+    src/cm/nccl_ofi_cm.cpp, src/cm/nccl_ofi_cm_reqs.cpp, src/cm/nccl_ofi_cm_resources.cpp'
+  setup_and_usage:
+  - 'Getting Started: The best way to build the plugin is to start with the latest [release'
+  - 'Getting Started: package](https://github.com/aws/aws-ofi-nccl/releases). The plugin'
+  - 'Getting Started: developers highly discourage customers from building directly from the'
+  - 'Getting Started: HEAD of a GitHub branch, as releases go through more extensive testing'
+  - 'Getting Started: than the pre-commit testing on git branches. More information about installing'
+  - 'Getting Started: the plugin from a released tarball can be found in INSTALL.md.'
+  - 'Getting Started: Version numbers that end in -aws have only been tested on Amazon Web'
+  - 'Getting Started: Services Elastic Compute Cloud (EC2) instances and the Elastic Fabric'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-ofi-nccl/blob/master/README.md
+  path: README.md
+  blob_sha: aadb2be7c50ca8a69f2b128ab022184624ddd8d2
+  retrieved: true
+- type: manifest
+  path: contrib/python/pyproject.toml
+  blob_sha: ac6b6225a90a2882563f34e28bca4db1ac6d2333
+  retrieved: true
+- type: manifest
+  path: contrib/python/requirements.txt
+  blob_sha: b77b79e30cc9efb2f424dbdbdf9bd11b31ac77d8
+  retrieved: true
+- type: manifest
+  path: 3rd-party/efa-gda/CUDA/Makefile
+  blob_sha: 6e1bdd608c7a62038ba420a756c9cba147700ba0
+  retrieved: true
+- type: manifest
+  path: contrib/scripts/topology_aware/requirements.txt
+  blob_sha: 742edccfda723635ef4c37e3afa0593855f2a9bd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1734572
+    C: 121394
+    M4: 87395
+    Cuda: 29284
+    Makefile: 21377
+    Python: 15525
+    Shell: 9594
+- type: Git tree
+  status: captured
+  sha: 62ba0da15728daa43b419ff09315c4bfd22edf0a
+  truncated: false
+- type: source_file
+  path: contrib/python/ofi_nccl/tuner/cli/main.py
+  blob_sha: 47400595b810732fca1b5608b8ee8f1d9deecd08
+  retrieved: true
+- type: source_file
+  path: src/cm/nccl_ofi_cm.cpp
+  blob_sha: e6a747d4c6e28a142cbabf01f42533d73f286d6f
+  retrieved: true
+- type: source_file
+  path: src/cm/nccl_ofi_cm_reqs.cpp
+  blob_sha: d0ea49046208919c970caac7c44eccec027e695d
+  retrieved: true
+- type: source_file
+  path: src/cm/nccl_ofi_cm_resources.cpp
+  blob_sha: 713e23105ce83ef9160be12864464a3ce77e4929
+  retrieved: true

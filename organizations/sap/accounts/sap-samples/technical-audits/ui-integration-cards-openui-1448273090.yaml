@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:38:52+00:00'
+evidence_fingerprint: a6e0fc2754f208071e8b3ecc6b0a6a24ce3626e89b87defa6f31b8a332784f18
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui-integration-cards-openui
+  repository_id: 1448273090
+  url: https://github.com/SAP-samples/ui-integration-cards-openui
+  description: Render SAP UI Integration Cards inside the OpenUI generative-UI protocol as a catalog component.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T12:50:09Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/ui-integration-cards-openui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44b40b686df6b69b5cb04eec179a2a47e9c5da16
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/App.tsx
+  - src/main.tsx
+  - src/simulated-agent.ts
+  - src/spec.ts
+  repository_tree:
+    status: captured
+    sha: 9cf7f434ff12c619ae5f6da6b2ce8b0fbd9f9287
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demonstrates SAP UI Integration Cards rendered inside **@openuidev/react-lang** (OpenUI) as a library
+    component, composed alongside native components (Stack, Heading, Note).
+  why_used: Render SAP UI Integration Cards inside the OpenUI generative-UI protocol as a catalog component.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@openuidev/lang-core'
+    - '@openuidev/react-lang'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - oxlint
+    - react
+    - react-dom
+    - typescript
+    - vite
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.tsx, src/main.tsx,
+    src/simulated-agent.ts, src/spec.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui-integration-cards-openui/blob/main/README.md
+  path: README.md
+  blob_sha: 44b40b686df6b69b5cb04eec179a2a47e9c5da16
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 3f8a080641c7ebdb68e342011aec8215cca53d83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 22367
+    HTML: 655
+    CSS: 112
+- type: Git tree
+  status: captured
+  sha: 9cf7f434ff12c619ae5f6da6b2ce8b0fbd9f9287
+  truncated: false
+- type: source_file
+  path: src/App.tsx
+  blob_sha: e9bfa4397294f842d37628dcc69f66fb149d73ae
+  retrieved: true
+- type: source_file
+  path: src/main.tsx
+  blob_sha: bef5202a32cbd0632c43de40f6e908532903fd42
+  retrieved: true
+- type: source_file
+  path: src/simulated-agent.ts
+  blob_sha: 9577b0cdce7cce01f608c40e4ace13ff7a6a8707
+  retrieved: true
+- type: source_file
+  path: src/spec.ts
+  blob_sha: 602d384a17f8a839f8072d85ee82e083315cdbb3
+  retrieved: true

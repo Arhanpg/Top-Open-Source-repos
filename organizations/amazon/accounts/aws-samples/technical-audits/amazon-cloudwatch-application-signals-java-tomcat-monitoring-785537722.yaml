@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:46:25+00:00'
+evidence_fingerprint: ce3b014734a9ec2f2403fd71da6020c53c6873457b0ab8f82573b4485680233f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-application-signals-java-tomcat-monitoring
+  repository_id: 785537722
+  url: https://github.com/aws-samples/amazon-cloudwatch-application-signals-java-tomcat-monitoring
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-08T17:00:56Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-application-signals-java-tomcat-monitoring/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f72b292d6dae9c9743b9241de8aab93748d96cd0
+  manifest_paths: []
+  source_files_inspected:
+  - get_requirements.sh
+  repository_tree:
+    status: captured
+    sha: c5dd8ec0e3157c33f7228b60fab3846384b5366b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a script for AWS Knowledge Center Blog demonstrating a AWS CloudWatch Application
+    Signals setup for Java applications running in EC2. The script get_requirements.sh clones the Spring Framework
+    Petclinic Repository, installs Cloudwatch Agent and deploys the Sample PetClinic Application as WAR file in
+    Tomcat server.
+  why_used: This repository contains a script for AWS Knowledge Center Blog demonstrating a AWS CloudWatch Application
+    Signals setup for Java applications running in EC2. The script get_requirements.sh clones the Spring Framework
+    Petclinic Repository, installs Cloudwatch Agent and deploys the Sample PetClinic Application as WAR file in
+    Tomcat server.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: get_requirements.sh'
+  setup_and_usage:
+  - 'Usage: You need a EC2 instance as shared in Blog and can use below commands to clone the script.'
+  - 'Usage: git clone https://github.com/aws-samples/amazon-cloudwatch-application-signals-java-tomcat-monitoring'
+  - 'Usage: sudo chmod +x get_requirements.sh'
+  - 'Usage: sudo ./get_requirements.sh $TOMCAT_VER $MAVEN_VER'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-application-signals-java-tomcat-monitoring/blob/main/README.md
+  path: README.md
+  blob_sha: f72b292d6dae9c9743b9241de8aab93748d96cd0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6376
+- type: Git tree
+  status: captured
+  sha: c5dd8ec0e3157c33f7228b60fab3846384b5366b
+  truncated: false
+- type: source_file
+  path: get_requirements.sh
+  blob_sha: 142269023940079b0469d9bc6c03e0f70c84d590
+  retrieved: true

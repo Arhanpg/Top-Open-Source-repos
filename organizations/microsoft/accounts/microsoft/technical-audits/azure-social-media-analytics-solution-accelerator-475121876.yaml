@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:41:45+00:00'
+evidence_fingerprint: 48b2aa38fb90751cdb21fd7c615162159bcc373c8c26cc9fb6225ffeb338c8a2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Social-Media-Analytics-Solution-Accelerator
+  repository_id: 475121876
+  url: https://github.com/microsoft/Azure-Social-Media-Analytics-Solution-Accelerator
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-13T22:03:41Z'
+  stars: 31
+  readme_url: https://github.com/microsoft/Azure-Social-Media-Analytics-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5bacdde92e98725a3ebd91cc427ba5a048e37b4c
+  manifest_paths:
+  - Code/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 5cd5e9e25399002585da57bce377df5cec637bde
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Monitoring social media has become important for companies and organizations around the world. It is
+    an essential tool for innovation and marketing. Its benefits range from the ability to get instant feedback
+    on products and services, allowing better relations with end users and customers, providing a means to increase
+    user satisfaction very quickly, and keeping up with the competition.
+  why_used: Monitoring social media has become important for companies and organizations around the world. It is
+    an essential tool for innovation and marketing. Its benefits range from the ability to get instant feedback
+    on products and services, allowing better relations with end users and customers, providing a means to increase
+    user satisfaction very quickly, and keeping up with the competition.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-textanalytics
+    - azure-core
+    - azure-cosmos
+    - azure-keyvault-secrets
+    - feedparser
+    - msrest
+    - tweepy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Social-Media-Analytics-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 5bacdde92e98725a3ebd91cc427ba5a048e37b4c
+  retrieved: true
+- type: manifest
+  path: Code/requirements.txt
+  blob_sha: d3270bd2afd8c51008a0ec60de4543fee8507211
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 68979
+- type: Git tree
+  status: captured
+  sha: 5cd5e9e25399002585da57bce377df5cec637bde
+  truncated: false

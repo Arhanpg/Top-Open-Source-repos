@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:19:49+00:00
+- Generated: 2026-12-24T00:43:55+00:00
 
 ## Project purpose
 
@@ -53,7 +53,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: .gi
 - Manifests: test-resources/maven/pom.xml, test-resources/npm/package.json, test-resources/python/pyproject.toml, .github/actions/core/package.json, .github/actions/core/dist/package.json
 - Sampled source files: .github/actions/core/src/index.ts, .github/actions/core/__mocks__/@actions/core.ts, .github/actions/core/jest.config.js, .github/actions/core/src/git/git.test.ts
 - Git tree state: captured
-- Evidence fingerprint: 4e549e8bf8d91ab9fc0a8bec1db82c1b0f60fd222f747f02eac8eeac0c6bcab4
+- Evidence fingerprint: 5bb49ebc627cb5fe7b9cffe3e26268515a8d6fa67c344eb6f8cd676b8e2ea25c
 
 ## Unverified / unknown
 

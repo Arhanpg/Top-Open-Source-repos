@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:56:50+00:00'
+evidence_fingerprint: 4ca93160d3643c546404f17653354a7c0a39348e0e210ea7c1d061e0747b3e68
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-monitor-for-sap-hana
+  repository_id: 297255735
+  url: https://github.com/aws-samples/amazon-cloudwatch-monitor-for-sap-hana
+  description: Amazon CloudWatch Monitoring for SAP HANA
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-09T15:39:00Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-monitor-for-sap-hana/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f0e464d9948209c12651585730e057390e79170d
+  manifest_paths:
+  - code/package.json
+  source_files_inspected:
+  - code/app.js
+  - code/config.js
+  - code/connect.js
+  - code/dataprovider_sql.js
+  repository_tree:
+    status: captured
+    sha: 20fa3b84c674e4b6f9d3a2bf7451480b9200aca7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CloudWatch Monitoring for SAP HANA powered by AWS Lambda.
+  why_used: Amazon CloudWatch Monitoring for SAP HANA
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-secrets-manager'
+    - '@sap/hana-client'
+    - aws-embedded-metrics
+    - chai
+    - debug
+    - mocha
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/app.js, code/config.js,
+    code/connect.js, code/dataprovider_sql.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-monitor-for-sap-hana/blob/master/README.md
+  path: README.md
+  blob_sha: f0e464d9948209c12651585730e057390e79170d
+  retrieved: true
+- type: manifest
+  path: code/package.json
+  blob_sha: 48c0c31e8a449d382ac3355a379c18b2a661b37b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 13695
+    Shell: 2260
+- type: Git tree
+  status: captured
+  sha: 20fa3b84c674e4b6f9d3a2bf7451480b9200aca7
+  truncated: false
+- type: source_file
+  path: code/app.js
+  blob_sha: 50a2d62cbaad8472a18558b3a3b7cacd10c76736
+  retrieved: true
+- type: source_file
+  path: code/config.js
+  blob_sha: da38bb97c1e285ffe9993b1bf435557036fd5687
+  retrieved: true
+- type: source_file
+  path: code/connect.js
+  blob_sha: 3ce668c385897e381abd924494f7a4c8aa3ab0ed
+  retrieved: true
+- type: source_file
+  path: code/dataprovider_sql.js
+  blob_sha: 5434b53dc84dce3592fac415218699c732597320
+  retrieved: true

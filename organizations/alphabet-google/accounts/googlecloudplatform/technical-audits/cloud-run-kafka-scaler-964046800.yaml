@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:39:06+00:00'
+evidence_fingerprint: cb5b3ab1944295607cb05a996fd2d473fa4fd3ca70c3734127e8ed88658e0cce
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-kafka-scaler
+  repository_id: 964046800
+  url: https://github.com/GoogleCloudPlatform/cloud-run-kafka-scaler
+  description: Buildable container image for horizontally scaling Kafka consumers running on Cloud Run
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T18:38:49Z'
+  stars: 45
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-kafka-scaler/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c367e444a469d1eb3ca15cd55e26d3c4bf3f32f8
+  manifest_paths:
+  - Dockerfile
+  - examples/Dockerfile
+  source_files_inspected:
+  - src/main/java/com/google/cloud/run/kafkascaler/clients/CloudMonitoringClientWrapper.java
+  - src/main/java/com/google/cloud/run/kafkascaler/clients/CloudRunClientWrapper.java
+  - src/main/java/com/google/cloud/run/kafkascaler/clients/CloudRunMetadataClient.java
+  - src/main/java/com/google/cloud/run/kafkascaler/clients/CloudTasksClientWrapper.java
+  repository_tree:
+    status: captured
+    sha: bd8478a0667e60545484674f3942e5042c6383bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > > **This project is no longer actively developed or maintained.** > > Please check out
+    cloud-run-external-metrics-autoscaling if you''d like to scale your Kafka consumers running on GCP Cloud Run.'
+  why_used: Buildable container image for horizontally scaling Kafka consumers running on Cloud Run
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Starlark
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/run/kafkascaler/clients/CloudMonitoringClientWrapper.java,
+    src/main/java/com/google/cloud/run/kafkascaler/clients/CloudRunClientWrapper.java, src/main/java/com/google/cloud/run/kafkascaler/clients/CloudRunMetadataClient.java,
+    src/main/java/com/google/cloud/run/kafkascaler/clients/CloudTasksClientWrapper.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-kafka-scaler/blob/main/README.md
+  path: README.md
+  blob_sha: c367e444a469d1eb3ca15cd55e26d3c4bf3f32f8
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 36e3d997e6e67522563230057b4ec4aa59c7d772
+  retrieved: true
+- type: manifest
+  path: examples/Dockerfile
+  blob_sha: 2d8093ff62a8d23c183873346e7e23c51428d6b6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 329094
+    Starlark: 24854
+    HCL: 21418
+    Shell: 10915
+    Dockerfile: 872
+- type: Git tree
+  status: captured
+  sha: bd8478a0667e60545484674f3942e5042c6383bc
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/run/kafkascaler/clients/CloudMonitoringClientWrapper.java
+  blob_sha: b574b9db80a08d9dde77aeb778a47391b8c14406
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/run/kafkascaler/clients/CloudRunClientWrapper.java
+  blob_sha: 083cb28cf715e6bba7f074a21b144a89f45cec37
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/run/kafkascaler/clients/CloudRunMetadataClient.java
+  blob_sha: af0a92b10361e19b9f2d905ebd5e9bfebd06d2fa
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/run/kafkascaler/clients/CloudTasksClientWrapper.java
+  blob_sha: 229bef6fd791673f8d31e475a41bad683d597436
+  retrieved: true

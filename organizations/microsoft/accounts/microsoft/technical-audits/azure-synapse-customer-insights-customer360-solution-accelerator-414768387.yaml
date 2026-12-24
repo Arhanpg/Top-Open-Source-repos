@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:50:25+00:00'
+evidence_fingerprint: 439bcc32b40514b5a7f63bf0613382d69e517e37289b912b8a59cbdba8972c65
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Synapse-Customer-Insights-Customer360-Solution-Accelerator
+  repository_id: 414768387
+  url: https://github.com/microsoft/Azure-Synapse-Customer-Insights-Customer360-Solution-Accelerator
+  description: Solution accelerator to help developers build an end-to-end Customer 360 solution using Azure Synapse
+    Analytics and Dynamics 360 Customer Insights
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-08T17:38:37Z'
+  stars: 33
+  readme_url: https://github.com/microsoft/Azure-Synapse-Customer-Insights-Customer360-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d18cd24cfef6422a49fbb413ac71fb473813f581
+  manifest_paths: []
+  source_files_inspected:
+  - Code/AMLNotebooks/scripts/pipeline_library.py
+  - Code/AMLNotebooks/scripts/score.py
+  repository_tree:
+    status: captured
+    sha: 16024f946622d7d1cd8942995588cf07140302fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: Solution accelerator to help developers build an end-to-end Customer 360 solution using Azure Synapse
+    Analytics and Dynamics 360 Customer Insights
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Code/AMLNotebooks/scripts/pipeline_library.py,
+    Code/AMLNotebooks/scripts/score.py'
+  setup_and_usage:
+  - 'Getting Started: Start by deploying the required resources to Azure. The button below will deploy Azure Synapse
+    Analytics, Azure Machine Learning and its related resources:'
+  - 'Getting Started: [](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FAzure-Synapse-Customer-Insights-Customer360-Solution-Accelerator%2Fmain%2FDeployment%2Fdeploy.json)'
+  - 'Getting Started: > **Note**: This deployment assumes that there is no interference from Azure policies set
+    by your organization. Please adjust the arm template as needed.'
+  - 'Getting Started: * Go to the Deployment guide to set up Azure and Customer Insights environments.'
+  - 'Getting Started: * After following the deployment guide, you can see the customer 360 profiles with the two
+    options below:'
+  - 'Getting Started: * Customer Insights environment'
+  - 'Getting Started: * Power BI Dashboard you configured in the CI Step 11'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Synapse-Customer-Insights-Customer360-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: d18cd24cfef6422a49fbb413ac71fb473813f581
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 118455
+    Python: 13168
+- type: Git tree
+  status: captured
+  sha: 16024f946622d7d1cd8942995588cf07140302fa
+  truncated: false
+- type: source_file
+  path: Code/AMLNotebooks/scripts/pipeline_library.py
+  blob_sha: 970661fa9c808944ad0fca5506a9540cb9d9d495
+  retrieved: true
+- type: source_file
+  path: Code/AMLNotebooks/scripts/score.py
+  blob_sha: 9d134d556646a588474f1c7f4611bf9d38fa14f0
+  retrieved: true

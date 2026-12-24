@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:44:11+00:00'
+evidence_fingerprint: d14598f656eb707131ffd9e63803d3a8f251c4aae608c31edd20a36e75ee4b73
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/birdview
+  repository_id: 1411159098
+  url: https://github.com/google/birdview
+  description: 'Archived: development has moved to github.com/Sajmani/birdview'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T03:10:48Z'
+  stars: 1
+  readme_url: https://github.com/google/birdview/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77da615738309cb28f30c493a2a07d378322cc8f
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - cmd/birdview-boundaries/main.go
+  - cmd/birdview-gbifdownload/main.go
+  - cmd/birdview-gbifmap/main.go
+  - cmd/birdview-ingest/main.go
+  repository_tree:
+    status: captured
+    sha: e66fcb7e2f5e4c290dba53694b40b0657b24c4f0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **This repository is archived. Development has moved to > github.com/Sajmani/birdview**, where issues
+    and pull > requests are welcome. The site is unchanged at birdview.site.'
+  why_used: 'Archived: development has moved to github.com/Sajmani/birdview'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    - CSS
+    - JavaScript
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/birdview-boundaries/main.go,
+    cmd/birdview-gbifdownload/main.go, cmd/birdview-gbifmap/main.go, cmd/birdview-ingest/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Eligibility for the [Google Open Source Software Vulnerability Rewards'
+  - 'Security: Program](https://bughunters.google.com/open-source-security) is determined by the [Google Open'
+  - 'Security: Source Software Vulnerability Reward Program'
+  - 'Security: Rules](https://bughunters.google.com/about/rules/open-source/google-open-source-software-vulnerability-reward-program-rules).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/birdview/blob/main/README.md
+  path: README.md
+  blob_sha: 77da615738309cb28f30c493a2a07d378322cc8f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a0f537ad69011ad8ec11e3330109987a888f2b10
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: f770dba1f9bd19be3eb3555c501a11398ad5cd89
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1368922
+    HTML: 44790
+    CSS: 30790
+    JavaScript: 12152
+    Python: 7246
+    Dockerfile: 3594
+    Shell: 1784
+- type: Git tree
+  status: captured
+  sha: e66fcb7e2f5e4c290dba53694b40b0657b24c4f0
+  truncated: false
+- type: source_file
+  path: cmd/birdview-boundaries/main.go
+  blob_sha: d76958d0dce562c746ac77a64f1d4e16d31609a4
+  retrieved: true
+- type: source_file
+  path: cmd/birdview-gbifdownload/main.go
+  blob_sha: abf9e8243262cc0300fffc40a22d7f9b644aa2df
+  retrieved: true
+- type: source_file
+  path: cmd/birdview-gbifmap/main.go
+  blob_sha: 984860757a98f5923d3f1bb380b940610a092d75
+  retrieved: true
+- type: source_file
+  path: cmd/birdview-ingest/main.go
+  blob_sha: fa43196407fb71eaff07fa13153b48f289d821bf
+  retrieved: true

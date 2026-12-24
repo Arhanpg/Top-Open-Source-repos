@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:55:56+00:00'
+evidence_fingerprint: ebef9c69879962069e18b6644bfc0c83e28b31e16fe278c43e92be22bab406d1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-python
+  repository_id: 381173759
+  url: https://github.com/NVIDIA/cuda-python
+  description: 'CUDA Python: Performance meets Productivity'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T04:09:12Z'
+  stars: 3441
+  readme_url: https://github.com/NVIDIA/cuda-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 889c2fb31cf3efc3797363dede0123f758615f53
+  manifest_paths:
+  - ci/pyproject.toml
+  - cuda_bindings_12/pyproject.toml
+  - cuda_bindings_12/setup.py
+  - cuda_bindings_13/pyproject.toml
+  - cuda_bindings_13/setup.py
+  - cuda_core/pyproject.toml
+  source_files_inspected:
+  - benchmarks/cuda_bindings/runner/main.py
+  - cuda_core/cuda/core/__init__.py
+  - cuda_core/cuda/core/_bindings_floor.py
+  - cuda_core/cuda/core/_cpp/rt/api.hpp
+  repository_tree:
+    status: captured
+    sha: a6e2bd48630585662fd5e877e21e45c42b85be41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'CUDA Python is the home for accessing NVIDIA’s CUDA platform from Python. It consists of multiple components:'
+  why_used: 'CUDA Python: Performance meets Productivity'
+  core_features: []
+  technology_stack:
+    languages:
+    - Cython
+    - Python
+    - C++
+    - Shell
+    - PowerShell
+    - Standard ML
+    - C
+    - Mermaid
+    - JavaScript
+    - Makefile
+    - CMake
+    - HTML
+    - Batchfile
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies:
+    - PyGithub
+    - PyYAML
+    - cuda-pathfinder
+    - numpy
+    - packaging
+    - setuptools-scm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmarks/cuda_bindings/runner/main.py,
+    cuda_core/cuda/core/__init__.py, cuda_core/cuda/core/_bindings_floor.py, cuda_core/cuda/core/_cpp/rt/api.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-python/blob/main/README.md
+  path: README.md
+  blob_sha: 889c2fb31cf3efc3797363dede0123f758615f53
+  retrieved: true
+- type: manifest
+  path: ci/pyproject.toml
+  blob_sha: a267eada844f61fd9beef54849162327616001f5
+  retrieved: true
+- type: manifest
+  path: cuda_bindings_12/pyproject.toml
+  blob_sha: 8052dc5b642f3858fff28e64b7ce992e927a88ed
+  retrieved: true
+- type: manifest
+  path: cuda_bindings_12/setup.py
+  blob_sha: ac3282e71eed610da52d2a18b98ee7f102caa8a0
+  retrieved: true
+- type: manifest
+  path: cuda_bindings_13/pyproject.toml
+  blob_sha: af43f31273f8315e722561be8c7a1a683955665f
+  retrieved: true
+- type: manifest
+  path: cuda_bindings_13/setup.py
+  blob_sha: 9012b679401f6024591220235f61441073a7581a
+  retrieved: true
+- type: manifest
+  path: cuda_core/pyproject.toml
+  blob_sha: bbffca5caf2a9a677a15796842287c8ebdeb04ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cython: 24237748
+    Python: 5119313
+    C++: 338967
+    Shell: 91444
+    PowerShell: 18860
+    Standard ML: 7141
+    C: 4818
+    Mermaid: 4604
+    JavaScript: 4335
+    Makefile: 4138
+    CMake: 3009
+    HTML: 2583
+    Batchfile: 1822
+    Cuda: 529
+- type: Git tree
+  status: captured
+  sha: a6e2bd48630585662fd5e877e21e45c42b85be41
+  truncated: false
+- type: source_file
+  path: benchmarks/cuda_bindings/runner/main.py
+  blob_sha: eb2bcdacaf09d91935cec3ec1ff1c0562aea7e98
+  retrieved: true
+- type: source_file
+  path: cuda_core/cuda/core/__init__.py
+  blob_sha: d218c7bd007d8d021b05b99801178075e52fd8ff
+  retrieved: true
+- type: source_file
+  path: cuda_core/cuda/core/_bindings_floor.py
+  blob_sha: afee9b6d3ba7215e962a4aea86d1c6c71d245351
+  retrieved: true
+- type: source_file
+  path: cuda_core/cuda/core/_cpp/rt/api.hpp
+  blob_sha: bd9f729398ed20c99446674d41f2637d220db519
+  retrieved: true

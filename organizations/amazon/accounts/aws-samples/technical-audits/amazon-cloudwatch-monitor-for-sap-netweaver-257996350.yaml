@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T01:00:19+00:00'
+evidence_fingerprint: dcf5be6d8f7c92c0fc9d377f876b3841c5e04503ed154175aceadddcbacdc4fc
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-monitor-for-sap-netweaver
+  repository_id: 257996350
+  url: https://github.com/aws-samples/amazon-cloudwatch-monitor-for-sap-netweaver
+  description: A sample solution for SAP NetWeaver ABAP Monitoring leveraging Amazon CloudWatch and AWS Lambda
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-23T13:07:51Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-monitor-for-sap-netweaver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 104c84706bd7c02967ee3f768a31c98da14ce546
+  manifest_paths:
+  - code/build.gradle
+  source_files_inspected:
+  - code/src/main/java/Config.java
+  - code/src/main/java/Connection.java
+  - code/src/main/java/DataProviderDummy.java
+  - code/src/main/java/DataProviderSM37.java
+  repository_tree:
+    status: captured
+    sha: f45fd44f9b06f0e9cd2cdc3a9eba4de726d773ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution helps you monitor SAP NetWeaver ABAP-based environments via Amazon CloudWatch.
+  why_used: A sample solution for SAP NetWeaver ABAP Monitoring leveraging Amazon CloudWatch and AWS Lambda
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: code/src/main/java/Config.java,
+    code/src/main/java/Connection.java, code/src/main/java/DataProviderDummy.java, code/src/main/java/DataProviderSM37.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-monitor-for-sap-netweaver/blob/master/README.md
+  path: README.md
+  blob_sha: 104c84706bd7c02967ee3f768a31c98da14ce546
+  retrieved: true
+- type: manifest
+  path: code/build.gradle
+  blob_sha: 39b9b4c19fc0a6eab5112d28bbf24a13dea6eab5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 67078
+    Shell: 2207
+- type: Git tree
+  status: captured
+  sha: f45fd44f9b06f0e9cd2cdc3a9eba4de726d773ad
+  truncated: false
+- type: source_file
+  path: code/src/main/java/Config.java
+  blob_sha: 9a3b075ab75e474e81bf1117dad11b7a9bf4f296
+  retrieved: true
+- type: source_file
+  path: code/src/main/java/Connection.java
+  blob_sha: 7fb00a507d366db07cd20edf40a10aceb7b86670
+  retrieved: true
+- type: source_file
+  path: code/src/main/java/DataProviderDummy.java
+  blob_sha: 58fe0ca4cbfead6fd274b003b19d01719320766f
+  retrieved: true
+- type: source_file
+  path: code/src/main/java/DataProviderSM37.java
+  blob_sha: dce71d6fb165f71bbb09310e4ffcbadcc737eccf
+  retrieved: true

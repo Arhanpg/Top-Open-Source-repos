@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T01:00:02+00:00'
+evidence_fingerprint: 684325244409675c20c40f080b4265849734994ebee740d5de20e974155242ba
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/semimtr-text-recognition
+  repository_id: 515459560
+  url: https://github.com/amazon-science/semimtr-text-recognition
+  description: Multimodal Semi-Supervised Learning for Text Recognition (SemiMTR)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-12T11:11:27Z'
+  stars: 83
+  readme_url: https://github.com/amazon-science/semimtr-text-recognition/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 31801e047efc839694acc670f4c7378e86be148c
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - main.py
+  - demo.py
+  repository_tree:
+    status: captured
+    sha: 1fb12bf4023e396914605005bec034abda27e94c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The official code implementation of SemiMTR Paper
+  why_used: Multimodal Semi-Supervised Learning for Text Recognition (SemiMTR)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - LMDB
+    - Pillow
+    - editdistance
+    - fastai
+    - imgaug
+    - opencv-python
+    - tensorboardX
+    - torch
+    - torchvision
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, demo.py,
+    semimtr/__init__.py, semimtr/callbacks/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: Run Demo with Pretrained Model'
+  - 'Getting Started: href="https://colab.research.google.com/github/amazon-research/semimtr-text-recognition/blob/master/notebook_demo.ipynb"
+    target="_parent">'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/semimtr-text-recognition/blob/main/README.md
+  path: README.md
+  blob_sha: 31801e047efc839694acc670f4c7378e86be148c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0431543c76937af5383ffdf7a858fd560a63826f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 35474a91cce7963f13b3397128b478f647a648b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 183104
+    Jupyter Notebook: 14698
+- type: Git tree
+  status: captured
+  sha: 1fb12bf4023e396914605005bec034abda27e94c
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 700ced3f18c175073a56407028a78408a00e5d7e
+  retrieved: true
+- type: source_file
+  path: demo.py
+  blob_sha: e69a73dce376726947b4f34dac449e6df3e7ea83
+  retrieved: true
+- type: source_file
+  path: semimtr/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: semimtr/callbacks/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

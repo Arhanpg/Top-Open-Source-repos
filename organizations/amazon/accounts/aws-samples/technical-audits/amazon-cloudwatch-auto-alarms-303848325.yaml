@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:48:09+00:00'
+evidence_fingerprint: 47add8d1a79258275e82a42a8144c31deedab40fe4944e4fbce8dfd29722468f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-auto-alarms
+  repository_id: 303848325
+  url: https://github.com/aws-samples/amazon-cloudwatch-auto-alarms
+  description: Automatically create and configure Amazon CloudWatch alarms for EC2 instances, RDS, and AWS Lambda
+    using tags for standard and custom CloudWatch Metrics.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-29T22:03:49Z'
+  stars: 109
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-auto-alarms/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b9d6756721724e5f44456505f081795ed7cbac17
+  manifest_paths: []
+  source_files_inspected:
+  - src/actions.py
+  - src/cw_auto_alarms.py
+  - userdata_linux_advanced.sh
+  - userdata_linux_basic.sh
+  repository_tree:
+    status: captured
+    sha: 00f98c72878094c4a335b9b5e848c6a5c2bdb028
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The CloudWatchAutoAlarms AWS Lambda function enables you to quickly and automatically create a standard
+    set of CloudWatch alarms for your Amazon EC2 instances or AWS Lambda functions using tags. It prevents errors
+    that may occur by manually creating alarms, reduces the time required to deploy alarms, and reduces the skills
+    gap required in order to create and manage alarms. It can be especially useful during a large migration to AWS
+    where many resources may be migrated into your AWS account at once.
+  why_used: Automatically create and configure Amazon CloudWatch alarms for EC2 instances, RDS, and AWS Lambda using
+    tags for standard and custom CloudWatch Metrics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/actions.py, src/cw_auto_alarms.py,
+    userdata_linux_advanced.sh, userdata_linux_basic.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-auto-alarms/blob/main/README.md
+  path: README.md
+  blob_sha: b9d6756721724e5f44456505f081795ed7cbac17
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53371
+    Shell: 6345
+- type: Git tree
+  status: captured
+  sha: 00f98c72878094c4a335b9b5e848c6a5c2bdb028
+  truncated: false
+- type: source_file
+  path: src/actions.py
+  blob_sha: ca1e730968cf90e65fbb5cda1e74d0e676225f6f
+  retrieved: true
+- type: source_file
+  path: src/cw_auto_alarms.py
+  blob_sha: 418028538d7426b1d98feff0e7758a0384aef6fd
+  retrieved: true
+- type: source_file
+  path: userdata_linux_advanced.sh
+  blob_sha: ceed195a8003b55a9a9dd9cb8349811314f9d9af
+  retrieved: true
+- type: source_file
+  path: userdata_linux_basic.sh
+  blob_sha: cab7f5e96da2320c1dc12044ea4c4d29fdf60655
+  retrieved: true

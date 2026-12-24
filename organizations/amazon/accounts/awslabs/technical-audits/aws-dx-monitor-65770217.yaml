@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:39:38+00:00'
+evidence_fingerprint: 63c21ccda28b3a20c9e424c1a28a3af1e1e5f339ed4921c095016cf094ca71d7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-dx-monitor
+  repository_id: 65770217
+  url: https://github.com/awslabs/aws-dx-monitor
+  description: Simple AWS Direct Connect monitoring with Amazon CloudWatch.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-22T15:31:15Z'
+  stars: 61
+  readme_url: https://github.com/awslabs/aws-dx-monitor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bde02505526843229e752f3ca3587057da9e0d33
+  manifest_paths:
+  - monitor/requirements.txt
+  source_files_inspected:
+  - monitor/app.py
+  - package.py
+  repository_tree:
+    status: captured
+    sha: fcdeebb399dd86b7144d9a88c6dc52c1b38d12de
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***aws-dx-monitor*** monitors AWS Direct Connect runtime configuration items with Amazon CloudWatch.
+    The system is driven by Amazon CloudWatch Events and AWS Lambda.'
+  why_used: Simple AWS Direct Connect monitoring with Amazon CloudWatch.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - enum34
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: monitor/app.py, __init__.py,
+    monitor/__init__.py, package.py'
+  setup_and_usage:
+  - 'Installation: Use the following steps to build and deploy the system. It is'
+  - 'Installation: strongly suggested that you review the security policies prior to'
+  - 'Installation: deploying to your environment.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-dx-monitor/blob/master/README.md
+  path: README.md
+  blob_sha: bde02505526843229e752f3ca3587057da9e0d33
+  retrieved: true
+- type: manifest
+  path: monitor/requirements.txt
+  blob_sha: ba8685e7171fe517fa5c49a7a28617c58f53f41f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8019
+- type: Git tree
+  status: captured
+  sha: fcdeebb399dd86b7144d9a88c6dc52c1b38d12de
+  truncated: false
+- type: source_file
+  path: monitor/app.py
+  blob_sha: 7930fdcdc9d5e9a59276e31c2ddcb3c2c5794ce6
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: monitor/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: package.py
+  blob_sha: 6ff20a3899711306bebbbfff153a32d1dff9737f
+  retrieved: true

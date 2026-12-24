@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:43:29+00:00'
+evidence_fingerprint: cdb5e2afd338cb68df537d46f8b1b0cf5a076683f757fc4e64aaf1169a4838ef
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Solution-Accelerator-Customer-Complaint-Management
+  repository_id: 360993615
+  url: https://github.com/microsoft/Azure-Solution-Accelerator-Customer-Complaint-Management
+  description: Solution accelerator for Customer Complaint Management
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-18T20:12:52Z'
+  stars: 12
+  readme_url: https://github.com/microsoft/Azure-Solution-Accelerator-Customer-Complaint-Management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2a9d6295037fe9dcd0a348d30ceedce2390dac06
+  manifest_paths:
+  - Deployment/Function/requirements.txt
+  source_files_inspected:
+  - Deployment/Function/__init__.py
+  repository_tree:
+    status: captured
+    sha: 7256d2ed3d345c079aedb6c896850f522984665f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: Solution accelerator for Customer Complaint Management
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-cosmos
+    - azure-functions
+    - datetime
+    - pyodbc
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Deployment/Function/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: Start by deploying the required resources to Azure. The button below will deploy Azure Synapse
+    Analytics, Azure Machine Learning and its related resources:'
+  - 'Getting Started: [](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fmicrosoft%2FAzure-Solution-Accelerator-Customer-Complaint-Management%2Fmain%2FDeployment%2Fdeploy.json)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Solution-Accelerator-Customer-Complaint-Management/blob/main/README.md
+  path: README.md
+  blob_sha: 2a9d6295037fe9dcd0a348d30ceedce2390dac06
+  retrieved: true
+- type: manifest
+  path: Deployment/Function/requirements.txt
+  blob_sha: 2bde4b656b4136a581cbabf3e5f0b83e4a88787e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 34290
+    Python: 6065
+- type: Git tree
+  status: captured
+  sha: 7256d2ed3d345c079aedb6c896850f522984665f
+  truncated: false
+- type: source_file
+  path: Deployment/Function/__init__.py
+  blob_sha: 835ee1b2d5596cbb15c7cc153106be623c659725
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:32:49+00:00
+- Generated: 2026-12-24T00:52:34+00:00
 
 ## Project purpose
 
@@ -67,7 +67,7 @@ No setup information established.
 - Manifests: none
 - Sampled source files: src/zdr_ui/zdrjoule.wapa.control_-ratingindicatordrjoule.js, src/zdr_ui/zdrjoule.wapa.controller_-app.controller.js, src/zdr_ui/zdrjoule.wapa.controller_-drjoulemain.controller.js, src/zdr_ui/zdrjoule.wapa.controller_-main.controller.js
 - Git tree state: captured
-- Evidence fingerprint: 587af53293bc06f2c351ebdcb69d16514d7a9b5344ebe36a8937ddb3da552170
+- Evidence fingerprint: b9ab168cc2ad409c23d8cb05eb3471d1e568694214bae7dd3e3064c43436ab14
 
 ## Unverified / unknown
 

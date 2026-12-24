@@ -1,0 +1,237 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:52:28+00:00'
+evidence_fingerprint: 8d83d859de105508e480b0e7ffe0ff8afe0ec5780df022144337420a2a60c888
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-gdb
+  repository_id: 9460563
+  url: https://github.com/NVIDIA/cuda-gdb
+  description: CUDA GDB
+  default_branch: nvidia-gdb-16.3
+  license_spdx: GPL-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T02:29:48Z'
+  stars: 258
+  readme_url: https://github.com/NVIDIA/cuda-gdb/blob/nvidia-gdb-16.3/README
+  readme_path: README
+  readme_sha: 43f4034ea5bc4a667268de205dd68f7a3368cc63
+  manifest_paths:
+  - gdb/pyproject.toml
+  - zlib/CMakeLists.txt
+  - gdb/features/Makefile
+  - gdb/syscalls/Makefile
+  - zlib/nintendods/Makefile
+  - zlib/contrib/blast/Makefile
+  source_files_inspected:
+  - gdb/python/lib/gdb/dap/server.py
+  - gdb/main.c
+  - gdb/testsuite/gdb.base/main.c
+  - gdb/testsuite/gdb.dwarf2/main.c
+  repository_tree:
+    status: captured
+    sha: 1b065cec821bd61e95bd008e17f08af604d086bc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: README for CUDA-GDB release
+  why_used: CUDA GDB
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Makefile
+    - Assembly
+    - C++
+    - DTrace
+    - D
+    - Roff
+    - Scheme
+    - M4
+    - Lex
+    - Shell
+    - Perl
+    - Yacc
+    - Python
+    - TeX
+    - Ada
+    - R
+    - Scala
+    - Common Lisp
+    - RPC
+    - Linker Script
+    - Tcl
+    - Fortran
+    - Raku
+    - GAP
+    - GDB
+    - DIGITAL Command Language
+    - C#
+    - Pascal
+    - Emacs Lisp
+    - CWeb
+    - HTML
+    - Rust
+    - Java
+    - BitBake
+    - sed
+    - Awk
+    - E
+    - MATLAB
+    - CMake
+    - NASL
+    - Pawn
+    - XSLT
+    - GDScript
+    - Go
+    - Eiffel
+    - Objective-C
+    - Batchfile
+    - SAS
+    - PHP
+    - Terra
+    - Module Management System
+    - Euphoria
+    - RenderScript
+    - ZenScript
+    - KCL
+    - Wolfram Language
+    - Rebol
+    - Elixir
+    - PicoLisp
+    - Rez
+    - D2
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gdb/python/lib/gdb/dap/server.py,
+    gdb/main.c, gdb/testsuite/gdb.base/main.c, gdb/testsuite/gdb.dwarf2/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-gdb/blob/nvidia-gdb-16.3/README
+  path: README
+  blob_sha: 43f4034ea5bc4a667268de205dd68f7a3368cc63
+  retrieved: true
+- type: manifest
+  path: gdb/pyproject.toml
+  blob_sha: 4469f1cd61df19e54faf547f4a2ebb1d72258a7f
+  retrieved: true
+- type: manifest
+  path: zlib/CMakeLists.txt
+  blob_sha: e6fbb37d105f6d43d0de199f363e0978a8cd2cd8
+  retrieved: true
+- type: manifest
+  path: gdb/features/Makefile
+  blob_sha: 7c10f203faae1483c0c8078be0c4b86e7c6e4142
+  retrieved: true
+- type: manifest
+  path: gdb/syscalls/Makefile
+  blob_sha: 0c31f07bcce43a0437c95328d8ef708b4c89ecd5
+  retrieved: true
+- type: manifest
+  path: zlib/nintendods/Makefile
+  blob_sha: 21337d01ab2fe20743682125994666e20af6b7e7
+  retrieved: true
+- type: manifest
+  path: zlib/contrib/blast/Makefile
+  blob_sha: 9be80bafe050eed57029ef2e690f36677a3003c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 127299229
+    Makefile: 64029661
+    Assembly: 38348633
+    C++: 14469731
+    DTrace: 12223900
+    D: 4836908
+    Roff: 2940562
+    Scheme: 2166397
+    M4: 1761496
+    Lex: 1424474
+    Shell: 1304568
+    Perl: 903117
+    Yacc: 843884
+    Python: 804741
+    TeX: 697704
+    Ada: 664882
+    R: 567211
+    Scala: 490433
+    Common Lisp: 326870
+    RPC: 184506
+    Linker Script: 154452
+    Tcl: 146752
+    Fortran: 146014
+    Raku: 86904
+    GAP: 73426
+    GDB: 66268
+    DIGITAL Command Language: 56345
+    C#: 55627
+    Pascal: 48866
+    Emacs Lisp: 40627
+    CWeb: 35645
+    HTML: 29824
+    Rust: 27127
+    Java: 21047
+    BitBake: 18182
+    sed: 9695
+    Awk: 9679
+    E: 8796
+    MATLAB: 8432
+    CMake: 8099
+    NASL: 7472
+    Pawn: 7153
+    XSLT: 6309
+    GDScript: 3679
+    Go: 3291
+    Eiffel: 2661
+    Objective-C: 2376
+    Batchfile: 2065
+    SAS: 1847
+    PHP: 1793
+    Terra: 1761
+    Module Management System: 1545
+    Euphoria: 1205
+    RenderScript: 542
+    ZenScript: 325
+    KCL: 316
+    Wolfram Language: 295
+    Rebol: 211
+    Elixir: 142
+    PicoLisp: 130
+    Rez: 54
+    D2: 10
+- type: Git tree
+  status: captured
+  sha: 1b065cec821bd61e95bd008e17f08af604d086bc
+  truncated: false
+- type: source_file
+  path: gdb/python/lib/gdb/dap/server.py
+  blob_sha: 6f3af732286b3260d90366882313265e35552fcc
+  retrieved: true
+- type: source_file
+  path: gdb/main.c
+  blob_sha: 547cc772a0a1c2017b86ccabc09eb5ddcd3b9398
+  retrieved: true
+- type: source_file
+  path: gdb/testsuite/gdb.base/main.c
+  blob_sha: 7b7b92a96397d8c1cd2f15d97f324ffd277a4c32
+  retrieved: true
+- type: source_file
+  path: gdb/testsuite/gdb.dwarf2/main.c
+  blob_sha: 70399d45ddd778933d83f7f4a5853c2bedac24d9
+  retrieved: true

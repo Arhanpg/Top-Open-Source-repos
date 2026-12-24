@@ -6,7 +6,7 @@
 - Default branch: master
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T23:23:33+00:00
+- Generated: 2026-12-24T00:45:40+00:00
 
 ## Project purpose
 
@@ -56,7 +56,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: pyo
 - Manifests: Makefile, requirements.txt, setup.py, docs/Makefile
 - Sampled source files: pyodata/__init__.py, pyodata/client.py, pyodata/exceptions.py
 - Git tree state: captured
-- Evidence fingerprint: eab01db86164d28b028d73bb093fc5c24d9d1f6709e33bf6425d55fc80d1d674
+- Evidence fingerprint: 71cbe1f9c6cb1c12499629e87c02a70e4074a3ad8da64427b06bd5e44f5124b3
 
 ## Unverified / unknown
 

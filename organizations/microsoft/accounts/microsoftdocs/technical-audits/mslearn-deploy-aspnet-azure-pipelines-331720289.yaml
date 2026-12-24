@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:48:49+00:00'
+evidence_fingerprint: 8d23511dccdaadc55c918c4528af166d1e4dc288d81443faa4ae75da27b25226
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-deploy-aspnet-azure-pipelines
+  repository_id: 331720289
+  url: https://github.com/MicrosoftDocs/mslearn-deploy-aspnet-azure-pipelines
+  description: MSLearn sample code
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-22T15:36:27Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-deploy-aspnet-azure-pipelines/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08d17d79f0c3bfc0a6dc74479ca4b9a928f09a5d
+  manifest_paths: []
+  source_files_inspected:
+  - DotNetAppSqlDb/App_Start/BundleConfig.cs
+  - DotNetAppSqlDb/App_Start/FilterConfig.cs
+  - DotNetAppSqlDb/App_Start/RouteConfig.cs
+  - DotNetAppSqlDb/Controllers/TodosController.cs
+  repository_tree:
+    status: captured
+    sha: c0a9f254fe621c16cd95e9ff480e9e368ff5bb62
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- topic: ASP.NET and SQL Database sample for Azure App Service languages: products: ---'
+  why_used: MSLearn sample code
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - C#
+    - CSS
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DotNetAppSqlDb/App_Start/BundleConfig.cs,
+    DotNetAppSqlDb/App_Start/FilterConfig.cs, DotNetAppSqlDb/App_Start/RouteConfig.cs, DotNetAppSqlDb/Controllers/TodosController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-deploy-aspnet-azure-pipelines/blob/main/README.md
+  path: README.md
+  blob_sha: 08d17d79f0c3bfc0a6dc74479ca4b9a928f09a5d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 12532
+    JavaScript: 10318
+    C#: 9326
+    CSS: 513
+    ASP.NET: 105
+- type: Git tree
+  status: captured
+  sha: c0a9f254fe621c16cd95e9ff480e9e368ff5bb62
+  truncated: false
+- type: source_file
+  path: DotNetAppSqlDb/App_Start/BundleConfig.cs
+  blob_sha: dd2d4c30b7eb783be8d5393f7b6f0cfc240d0c0f
+  retrieved: true
+- type: source_file
+  path: DotNetAppSqlDb/App_Start/FilterConfig.cs
+  blob_sha: 10fc8e25dc61fbf2e6bfd38b2ccce41dce7be76c
+  retrieved: true
+- type: source_file
+  path: DotNetAppSqlDb/App_Start/RouteConfig.cs
+  blob_sha: 339d0aac0effde5f6379ac7b8258beb7335c62ab
+  retrieved: true
+- type: source_file
+  path: DotNetAppSqlDb/Controllers/TodosController.cs
+  blob_sha: c682a996dfd99806d769a703e01698dd1f3755fc
+  retrieved: true

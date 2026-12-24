@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:44:50+00:00'
+evidence_fingerprint: 037bd9213d4c624bfb4be40935ceab3ef502c4c6c1229551a323ca0b73dd5d6a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-ec2rescue-linux
+  repository_id: 95912417
+  url: https://github.com/awslabs/aws-ec2rescue-linux
+  description: Amazon Web Services Elastic Compute Cloud (EC2) Rescue for Linux is a python-based tool that allows
+    for the automatic diagnosis of common problems found on EC2 Linux instances.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T23:31:21Z'
+  stars: 190
+  readme_url: https://github.com/awslabs/aws-ec2rescue-linux/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 97857686d3e7f38a6ec9923dbd16b1a1d2ce894c
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  source_files_inspected:
+  - lib/python3/certifi/__main__.py
+  - ec2rlcore/main.py
+  - lib/boto3/__init__.py
+  - lib/boto3/compat.py
+  repository_tree:
+    status: captured
+    sha: 69b9aaa39bfbbc16864b2e6ef2e77c56db6ebbd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Elastic Compute Cloud (EC2) Rescue for Linux (ec2rl) is a framework for executing diagnostic and
+    troubleshooting modules to analyze and remediate issues on Linux instances on AWS.
+  why_used: Amazon Web Services Elastic Compute Cloud (EC2) Rescue for Linux is a python-based tool that allows
+    for the automatic diagnosis of common problems found on EC2 Linux instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/python3/certifi/__main__.py,
+    ec2rlcore/main.py, lib/boto3/__init__.py, lib/boto3/compat.py'
+  setup_and_usage:
+  - 'Installation: No ec2rl specific installation required. Unpack the tarball and run the tool.'
+  - 'Usage: ec2rl: A framework for executing diagnostic and troubleshooting'
+  - 'Usage: modules for analyzing issues on Linux instances on AWS.'
+  - 'Usage: ec2rl [subcommand] [parameters]'
+  - 'Usage: The following are the accepted subcommands:'
+  - 'Usage: menu-config - use a text-based menu system to create a configuration file, configuration.cfg'
+  - 'Usage: save-config - use the provided arguments to create a configuration file, configuration.cfg'
+  - 'Usage: run - executes modules'
+  limitations:
+  - 'What are the limitations of the bundled build?: SSL and curses functionality may not work depending upon the
+    versions of these libraries on the system. This impacts three subcommands:'
+  - 'What are the limitations of the bundled build?: 1. The "menu-config" subcommand may not function.'
+  - 'What are the limitations of the bundled build?: 2. The "upload" subcommand may not function.'
+  - 'What are the limitations of the bundled build?: 3. The "version-check" subcommand may not function.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-ec2rescue-linux/blob/develop/README.md
+  path: README.md
+  blob_sha: 97857686d3e7f38a6ec9923dbd16b1a1d2ce894c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d735cf28217af53af5539e5bf33ad9bcfa768f93
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 625f16d10b4573ce8702108c076e2d2b39991e28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6730546
+    Shell: 5834
+    Makefile: 4418
+    C: 701
+- type: Git tree
+  status: captured
+  sha: 69b9aaa39bfbbc16864b2e6ef2e77c56db6ebbd2
+  truncated: false
+- type: source_file
+  path: lib/python3/certifi/__main__.py
+  blob_sha: 8945b5da857f4a7dec2b84f1225f012f6098418c
+  retrieved: true
+- type: source_file
+  path: ec2rlcore/main.py
+  blob_sha: 58e9a989acb49a89d1b8bd6848e338634b67cc10
+  retrieved: true
+- type: source_file
+  path: lib/boto3/__init__.py
+  blob_sha: bd7118be6af7415a1a121b4b8b00e4214620aaef
+  retrieved: true
+- type: source_file
+  path: lib/boto3/compat.py
+  blob_sha: 4a2621943873c3202b949b62a414d552f4d74978
+  retrieved: true

@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:37:16+00:00'
+evidence_fingerprint: 2258ae89fdca1f7716e314d19f7113e625ab2fea87db6812e0530a54f285aa4b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-helloworld-python
+  repository_id: 305207726
+  url: https://github.com/GoogleCloudPlatform/cloud-run-helloworld-python
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-29T22:01:22Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-helloworld-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f2780c7f6532c1dc4345f7ea562c15eef0313370
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - app.py
+  repository_tree:
+    status: captured
+    sha: 4e1e767f9c1db06b61f4ad6bbf5569e22b79d95e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ⚠️ For a more complete example of a Python microservice, please use GoogleCloudPlatform/cloud-run-microservice-template-python
+  why_used: ⚠️ For a more complete example of a Python microservice, please use GoogleCloudPlatform/cloud-run-microservice-template-python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-helloworld-python/blob/main/README.md
+  path: README.md
+  blob_sha: f2780c7f6532c1dc4345f7ea562c15eef0313370
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8cecf43cd6b8e849512183eafb821a6398c8b305
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 882
+    Dockerfile: 673
+- type: Git tree
+  status: captured
+  sha: 4e1e767f9c1db06b61f4ad6bbf5569e22b79d95e
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 4e68b45a199efc4aca1cf4b862cefd783d205f9b
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:40:57+00:00'
+evidence_fingerprint: 2ce67ab3802e4b4fdba833295de21da1329693a8048a689cad5e2c28aced7a58
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/rmir
+  repository_id: 1226624907
+  url: https://github.com/amazon-science/rmir
+  description: 'Code for the paper RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal Image Retrieval.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-12T09:57:08Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/rmir/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b48e7d447dd7ce757b6d9c20e5563dcef33837b7
+  manifest_paths: []
+  source_files_inspected:
+  - batch_gen_qwen3_text_embeddings.py
+  - batch_gen_siglip2_img_embeddings.py
+  - curate_train_test_and_retrieval_pool_datasets.py
+  - high_quality_queries_curation.py
+  repository_tree:
+    status: captured
+    sha: 10d6c26da3c6ac032c2e6bb99fbd1730f6111087
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This package hosts the code for a pipeline to generate a dataset of multimodal queries requiring reasoning.
+    The pipeline is described as part of our paper **RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal
+    Image Retrieval** (CVPR 2026).'
+  why_used: 'Code for the paper RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal Image Retrieval.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: batch_gen_qwen3_text_embeddings.py,
+    batch_gen_siglip2_img_embeddings.py, curate_train_test_and_retrieval_pool_datasets.py, high_quality_queries_curation.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/rmir/blob/main/README.md
+  path: README.md
+  blob_sha: b48e7d447dd7ce757b6d9c20e5563dcef33837b7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 126055
+    Jupyter Notebook: 46354
+- type: Git tree
+  status: captured
+  sha: 10d6c26da3c6ac032c2e6bb99fbd1730f6111087
+  truncated: false
+- type: source_file
+  path: batch_gen_qwen3_text_embeddings.py
+  blob_sha: 1d819a70e28c9fce33347c20b50f229978bf32a6
+  retrieved: true
+- type: source_file
+  path: batch_gen_siglip2_img_embeddings.py
+  blob_sha: da57f7a026cab574f0ead70999fd6595fbcc73ef
+  retrieved: true
+- type: source_file
+  path: curate_train_test_and_retrieval_pool_datasets.py
+  blob_sha: 82636b197206a6d4644ec5209b957563f3a0a12d
+  retrieved: true
+- type: source_file
+  path: high_quality_queries_curation.py
+  blob_sha: df5c9a80de7af7d3d233f0139fc2697d3848745b
+  retrieved: true

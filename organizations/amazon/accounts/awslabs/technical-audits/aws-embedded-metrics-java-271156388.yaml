@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:56:59+00:00'
+evidence_fingerprint: 5e80fd0648cb589c127b6ff7fa8132306c8235f5ce14f6bfbc52b3737bc85044
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-embedded-metrics-java
+  repository_id: 271156388
+  url: https://github.com/awslabs/aws-embedded-metrics-java
+  description: Amazon CloudWatch Embedded Metric Format Client Library
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T21:03:38Z'
+  stars: 49
+  readme_url: https://github.com/awslabs/aws-embedded-metrics-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8342e39c4622eee0df95a0f131aa9701432b61c3
+  manifest_paths:
+  - build.gradle
+  - canarytests/agent/build.gradle
+  - canarytests/agent/Dockerfile
+  - examples/agent/build.gradle
+  - examples/ecs-firelens/build.gradle
+  - examples/ecs-firelens/Dockerfile
+  source_files_inspected:
+  - canarytests/agent/src/main/java/emf/canary/CanaryTestApp.java
+  - canarytests/agent/src/main/java/emf/canary/ECSRunnable.java
+  - src/integration-test/java/software/amazon/cloudwatchlogs/emf/EMFIntegrationTestHelper.java
+  - src/integration-test/java/software/amazon/cloudwatchlogs/emf/MetricsLoggerIntegrationTest.java
+  repository_tree:
+    status: captured
+    sha: 65d26e497daf77abaaf9e4a831ceeb9bf05c8517
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate CloudWatch metrics embedded within structured log events. The embedded metrics will be extracted
+    so that you can visualize and alarm on them for real-time incident detection. This allows you to monitor aggregated
+    values while preserving the detailed log event context that generates them.
+  why_used: Amazon CloudWatch Embedded Metric Format Client Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: canarytests/agent/src/main/java/emf/canary/CanaryTestApp.java,
+    canarytests/agent/src/main/java/emf/canary/ECSRunnable.java, src/integration-test/java/software/amazon/cloudwatchlogs/emf/EMFIntegrationTestHelper.java,
+    src/integration-test/java/software/amazon/cloudwatchlogs/emf/MetricsLoggerIntegrationTest.java'
+  setup_and_usage:
+  - 'Usage: To use a metric logger, you need to manually create and flush the logger.'
+  - 'Usage: import software.amazon.cloudwatchlogs.emf.logger.MetricsLogger;'
+  - 'Usage: import software.amazon.cloudwatchlogs.emf.model.DimensionSet;'
+  - 'Usage: import software.amazon.cloudwatchlogs.emf.model.Unit;'
+  - 'Usage: public static void main(String[] args) {'
+  - 'Usage: MetricsLogger metrics = new MetricsLogger();'
+  - 'Usage: metrics.putDimensions(DimensionSet.of("Service", "Aggregator"));'
+  - 'Usage: metrics.putMetric("ProcessingLatency", 100, Unit.MILLISECONDS, StorageResolution.STANDARD);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-embedded-metrics-java/blob/master/README.md
+  path: README.md
+  blob_sha: 8342e39c4622eee0df95a0f131aa9701432b61c3
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 42d5f7bfb1913c3facfd651800f63c3107183e12
+  retrieved: true
+- type: manifest
+  path: canarytests/agent/build.gradle
+  blob_sha: 23634d016a7d21e8aa5adf377e791c3edfc74881
+  retrieved: true
+- type: manifest
+  path: canarytests/agent/Dockerfile
+  blob_sha: ac7ed28b6750aee5ef9a7da411afcbb5b847991a
+  retrieved: true
+- type: manifest
+  path: examples/agent/build.gradle
+  blob_sha: 961c91909bc080137097400b4d2b5bdf001a9034
+  retrieved: true
+- type: manifest
+  path: examples/ecs-firelens/build.gradle
+  blob_sha: 6558862625777b1f52c7460b54bc22fdb4878832
+  retrieved: true
+- type: manifest
+  path: examples/ecs-firelens/Dockerfile
+  blob_sha: 3bb7eba2a9760838dd5fb7299e89ba2872ad947b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 332405
+    Shell: 5439
+    Dockerfile: 1071
+- type: Git tree
+  status: captured
+  sha: 65d26e497daf77abaaf9e4a831ceeb9bf05c8517
+  truncated: false
+- type: source_file
+  path: canarytests/agent/src/main/java/emf/canary/CanaryTestApp.java
+  blob_sha: a0fab4a3e56b1071001b190d41cc63011d8c45a6
+  retrieved: true
+- type: source_file
+  path: canarytests/agent/src/main/java/emf/canary/ECSRunnable.java
+  blob_sha: d0e2a8bd515bd517c9d83ee8519f0d7d2289894c
+  retrieved: true
+- type: source_file
+  path: src/integration-test/java/software/amazon/cloudwatchlogs/emf/EMFIntegrationTestHelper.java
+  blob_sha: 4ad9ad2e2e2889fb3f62cd40213650e76ae956a5
+  retrieved: true
+- type: source_file
+  path: src/integration-test/java/software/amazon/cloudwatchlogs/emf/MetricsLoggerIntegrationTest.java
+  blob_sha: 658e08b85f06dba25c7ecea5cddfe4d3613dbbf0
+  retrieved: true

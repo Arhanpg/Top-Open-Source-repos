@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:50:02+00:00'
+evidence_fingerprint: 5a374f206699cbd3981b7dcda895009d97c456ea3487bc0c1f44f60da45938ce
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-elasticache-cluster-client-libmemcached
+  repository_id: 39878289
+  url: https://github.com/awslabs/aws-elasticache-cluster-client-libmemcached
+  description: Libmemcached library support for Amazon ElastiCache Memcached Cluster for PHP. The client is available
+    at https://github.com/awslabs/aws-elasticache-cluster-client-memcached-for-php.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-24T17:50:07Z'
+  stars: 26
+  readme_url: https://github.com/awslabs/aws-elasticache-cluster-client-libmemcached/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7ecae62bd69a05bd353045b555e5422300023747
+  manifest_paths: []
+  source_files_inspected:
+  - clients/client_options.h
+  - clients/execute.cc
+  - clients/execute.h
+  - clients/generator.cc
+  repository_tree:
+    status: captured
+    sha: c409fbdb1cb3bcc8549eca417219a271d4e5cf45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Libmemcached library support for Amazon ElastiCache Memcached Cluster client for PHP. The client is available
+    at https://github.com/awslabs/aws-elasticache-cluster-client-memcached-for-php
+  why_used: Libmemcached library support for Amazon ElastiCache Memcached Cluster for PHP. The client is available
+    at https://github.com/awslabs/aws-elasticache-cluster-client-memcached-for-php.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    - C
+    - Shell
+    - M4
+    - Yacc
+    - Lex
+    - DTrace
+    - GDB
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clients/client_options.h,
+    clients/execute.cc, clients/execute.h, clients/generator.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-elasticache-cluster-client-libmemcached/blob/master/README.md
+  path: README.md
+  blob_sha: 7ecae62bd69a05bd353045b555e5422300023747
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2025817
+    Makefile: 1147445
+    C: 961177
+    Shell: 332989
+    M4: 158860
+    Yacc: 14373
+    Lex: 8963
+    DTrace: 987
+    GDB: 154
+- type: Git tree
+  status: captured
+  sha: c409fbdb1cb3bcc8549eca417219a271d4e5cf45
+  truncated: false
+- type: source_file
+  path: clients/client_options.h
+  blob_sha: 112fe6062f136c19af0ba733e46f1876be98ee0b
+  retrieved: true
+- type: source_file
+  path: clients/execute.cc
+  blob_sha: 47319778e868b7b51efff6b40dffd9acdae552fa
+  retrieved: true
+- type: source_file
+  path: clients/execute.h
+  blob_sha: ebf92f628db56ffe4873f9aaddc7e7f5387b44f3
+  retrieved: true
+- type: source_file
+  path: clients/generator.cc
+  blob_sha: 1f40daedbc6fd21a1b70fac8c6433d1c892d5ded
+  retrieved: true

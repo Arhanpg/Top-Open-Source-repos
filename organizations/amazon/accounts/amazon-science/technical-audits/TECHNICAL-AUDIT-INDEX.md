@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-23T20:29:19+00:00
+Updated: 2026-12-24T01:00:21+00:00
 
 ## Status counts
 
-- evidence_only: 443
+- evidence_only: 459
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -423,12 +423,28 @@ Updated: 2026-12-23T20:29:19+00:00
 | refinesumm-861842106 | evidence_only | [refinesumm-861842106.md](refinesumm-861842106.md) | [refinesumm-861842106.yaml](refinesumm-861842106.yaml) |
 | regression-constraint-model-upgrade-569035547 | evidence_only | [regression-constraint-model-upgrade-569035547.md](regression-constraint-model-upgrade-569035547.md) | [regression-constraint-model-upgrade-569035547.yaml](regression-constraint-model-upgrade-569035547.yaml) |
 | relaxed-adaptive-projection-373234369 | evidence_only | [relaxed-adaptive-projection-373234369.md](relaxed-adaptive-projection-373234369.md) | [relaxed-adaptive-projection-373234369.yaml](relaxed-adaptive-projection-373234369.yaml) |
+| replay-based-recurrent-rl-508605620 | evidence_only | [replay-based-recurrent-rl-508605620.md](replay-based-recurrent-rl-508605620.md) | [replay-based-recurrent-rl-508605620.yaml](replay-based-recurrent-rl-508605620.yaml) |
 | repoformer-804013901 | evidence_only | [repoformer-804013901.md](repoformer-804013901.md) | [repoformer-804013901.yaml](repoformer-804013901.yaml) |
+| reskill-1258876319 | evidence_only | [reskill-1258876319.md](reskill-1258876319.md) | [reskill-1258876319.yaml](reskill-1258876319.yaml) |
+| resource-constrained-naturalized-semantic-parsing-492992747 | evidence_only | [resource-constrained-naturalized-semantic-parsing-492992747.md](resource-constrained-naturalized-semantic-parsing-492992747.md) | [resource-constrained-naturalized-semantic-parsing-492992747.yaml](resource-constrained-naturalized-semantic-parsing-492992747.yaml) |
+| rethinking-minimax-fairness-647733760 | evidence_only | [rethinking-minimax-fairness-647733760.md](rethinking-minimax-fairness-647733760.md) | [rethinking-minimax-fairness-647733760.yaml](rethinking-minimax-fairness-647733760.yaml) |
+| rmir-1226624907 | evidence_only | [rmir-1226624907.md](rmir-1226624907.md) | [rmir-1226624907.yaml](rmir-1226624907.yaml) |
+| robust-tableqa-641445738 | evidence_only | [robust-tableqa-641445738.md](robust-tableqa-641445738.md) | [robust-tableqa-641445738.yaml](robust-tableqa-641445738.yaml) |
 | safesearch-1089841221 | evidence_only | [safesearch-1089841221.md](safesearch-1089841221.md) | [safesearch-1089841221.yaml](safesearch-1089841221.yaml) |
 | sage-1121966728 | evidence_only | [sage-1121966728.md](sage-1121966728.md) | [sage-1121966728.yaml](sage-1121966728.yaml) |
+| sample-reduction-with-typicality-701886827 | evidence_only | [sample-reduction-with-typicality-701886827.md](sample-reduction-with-typicality-701886827.md) | [sample-reduction-with-typicality-701886827.yaml](sample-reduction-with-typicality-701886827.yaml) |
+| sc2qa-dril-475716300 | evidence_only | [sc2qa-dril-475716300.md](sc2qa-dril-475716300.md) | [sc2qa-dril-475716300.yaml](sc2qa-dril-475716300.yaml) |
+| sccl-371785167 | evidence_only | [sccl-371785167.md](sccl-371785167.md) | [sccl-371785167.yaml](sccl-371785167.yaml) |
 | self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546 | evidence_only | [self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.md](self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.md) | [self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.yaml](self-aligned-reward-towards-effective-and-efficient-reasoners-1130723546.yaml) |
 | self-evolving-agents-double-ratchet-1315639054 | evidence_only | [self-evolving-agents-double-ratchet-1315639054.md](self-evolving-agents-double-ratchet-1315639054.md) | [self-evolving-agents-double-ratchet-1315639054.yaml](self-evolving-agents-double-ratchet-1315639054.yaml) |
 | self-evolving-agents-ratchet-1315637424 | evidence_only | [self-evolving-agents-ratchet-1315637424.md](self-evolving-agents-ratchet-1315637424.md) | [self-evolving-agents-ratchet-1315637424.yaml](self-evolving-agents-ratchet-1315637424.yaml) |
+| self-supervised-amodal-video-object-segmentation-583902834 | evidence_only | [self-supervised-amodal-video-object-segmentation-583902834.md](self-supervised-amodal-video-object-segmentation-583902834.md) | [self-supervised-amodal-video-object-segmentation-583902834.yaml](self-supervised-amodal-video-object-segmentation-583902834.yaml) |
+| self-supervised-maclr-515779388 | evidence_only | [self-supervised-maclr-515779388.md](self-supervised-maclr-515779388.md) | [self-supervised-maclr-515779388.yaml](self-supervised-maclr-515779388.yaml) |
+| semantic-parsing-as-abstractive-qa-521063232 | evidence_only | [semantic-parsing-as-abstractive-qa-521063232.md](semantic-parsing-as-abstractive-qa-521063232.md) | [semantic-parsing-as-abstractive-qa-521063232.yaml](semantic-parsing-as-abstractive-qa-521063232.yaml) |
+| semantic-parsing-on-wikidata-370743011 | evidence_only | [semantic-parsing-on-wikidata-370743011.md](semantic-parsing-on-wikidata-370743011.md) | [semantic-parsing-on-wikidata-370743011.yaml](semantic-parsing-on-wikidata-370743011.yaml) |
+| semantic-volume-1094530547 | evidence_only | [semantic-volume-1094530547.md](semantic-volume-1094530547.md) | [semantic-volume-1094530547.yaml](semantic-volume-1094530547.yaml) |
+| semi-vit-581421914 | evidence_only | [semi-vit-581421914.md](semi-vit-581421914.md) | [semi-vit-581421914.yaml](semi-vit-581421914.yaml) |
+| semimtr-text-recognition-515459560 | evidence_only | [semimtr-text-recognition-515459560.md](semimtr-text-recognition-515459560.md) | [semimtr-text-recognition-515459560.yaml](semimtr-text-recognition-515459560.yaml) |
 | sentsr-bench-1271929479 | evidence_only | [sentsr-bench-1271929479.md](sentsr-bench-1271929479.md) | [sentsr-bench-1271929479.yaml](sentsr-bench-1271929479.yaml) |
 | setlexsem-challenge-866766181 | evidence_only | [setlexsem-challenge-866766181.md](setlexsem-challenge-866766181.md) | [setlexsem-challenge-866766181.yaml](setlexsem-challenge-866766181.yaml) |
 | sigext-883253356 | evidence_only | [sigext-883253356.md](sigext-883253356.md) | [sigext-883253356.yaml](sigext-883253356.yaml) |

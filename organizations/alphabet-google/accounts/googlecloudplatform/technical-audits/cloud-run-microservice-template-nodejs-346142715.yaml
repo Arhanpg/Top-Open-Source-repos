@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:47:46+00:00'
+evidence_fingerprint: 1cae83d469ac7db5634b2ac6af3322c8e94b07c9cfc64dab2abb93fa30d1e500
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-microservice-template-nodejs
+  repository_id: 346142715
+  url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-nodejs
+  description: Microservice template for Cloud Run
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-23T10:28:03Z'
+  stars: 109
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-nodejs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b6e902998e13d5cf3696a958c8cd77ff6378a777
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  source_files_inspected:
+  - app.js
+  - index.js
+  - eslint.config.js
+  - utils/logging.js
+  repository_tree:
+    status: captured
+    sha: 46285eafe60959bedbcc7ec67e5b429564eff275
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A template repository for a Cloud Run microservice, written in Node.js.
+  why_used: Microservice template for Cloud Run
+  core_features:
+  - name: '**Express**: Web server framework'
+    description: '**Express**: Web server framework'
+    evidence:
+    - README.md#Features
+  - name: '**Buildpack support** Tooling to build production-ready container images from source code and without
+      a Dockerfile'
+    description: '**Buildpack support** Tooling to build production-ready container images from source code and
+      without a Dockerfile'
+    evidence:
+    - README.md#Features
+  - name: '**Dockerfile**: Container build instructions, if needed to replace buildpack for custom build'
+    description: '**Dockerfile**: Container build instructions, if needed to replace buildpack for custom build'
+    evidence:
+    - README.md#Features
+  - name: '**SIGTERM handler**: Catch termination signal for cleanup before Cloud Run stops the container'
+    description: '**SIGTERM handler**: Catch termination signal for cleanup before Cloud Run stops the container'
+    evidence:
+    - README.md#Features
+  - name: '**Service metadata**: Access service metadata, project Id and region, at runtime'
+    description: '**Service metadata**: Access service metadata, project Id and region, at runtime'
+    evidence:
+    - README.md#Features
+  - name: '**Local development utilities**: Auto-restart with changes and prettify logs'
+    description: '**Local development utilities**: Auto-restart with changes and prettify logs'
+    evidence:
+    - README.md#Features
+  - name: '**Structured logging w/ Log Correlation** JSON formatted logger, parsable by Cloud Logging, with automatic
+      correlation of container logs to a request log.'
+    description: '**Structured logging w/ Log Correlation** JSON formatted logger, parsable by Cloud Logging, with
+      automatic correlation of container logs to a request log.'
+    evidence:
+    - README.md#Features
+  - name: '**Unit and System tests** Basic unit and system tests setup for the microservice'
+    description: '**Unit and System tests** Basic unit and system tests setup for the microservice'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Dockerfile
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - eslint
+    - eslint-config-google
+    - express
+    - gcp-metadata
+    - google-auth-library
+    - got
+    - mocha
+    - nodemon
+    - pino
+    - pino-http
+    - supertest
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.js, index.js,
+    eslint.config.js, utils/logging.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-nodejs/blob/main/README.md
+  path: README.md
+  blob_sha: b6e902998e13d5cf3696a958c8cd77ff6378a777
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: db6728db71e74ce45747ac3a20f70e8b7334e60d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 51c891e409e27473230d16bb2f75752cc9021c03
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9516
+    Shell: 1525
+    Dockerfile: 1166
+    Procfile: 152
+- type: Git tree
+  status: captured
+  sha: 46285eafe60959bedbcc7ec67e5b429564eff275
+  truncated: false
+- type: source_file
+  path: app.js
+  blob_sha: 111665e51c9c32688013508f420a215ba8ecb283
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: d27a2bd1a9b3b38021cad92afb3eda3a164fb018
+  retrieved: true
+- type: source_file
+  path: eslint.config.js
+  blob_sha: 277c7043cab31febe7830af050784b687c9e387f
+  retrieved: true
+- type: source_file
+  path: utils/logging.js
+  blob_sha: 1b220f524ca6ddb47d6b4603c89be83bdcbcad6d
+  retrieved: true

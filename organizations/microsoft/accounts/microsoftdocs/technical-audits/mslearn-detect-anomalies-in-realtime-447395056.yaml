@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:57:30+00:00'
+evidence_fingerprint: dfcbe0049665134b759ef45152ecf7d513ed1c24fa8d0193b4072d5bce992ebf
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-detect-anomalies-in-realtime
+  repository_id: 447395056
+  url: https://github.com/MicrosoftDocs/mslearn-detect-anomalies-in-realtime
+  description: Sample for a Microsoft Learn module to identify abnormal data patterns in real-time using anomaly
+    detector
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-30T16:34:46Z'
+  stars: 1
+  readme_url: https://github.com/MicrosoftDocs/mslearn-detect-anomalies-in-realtime/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - helper/__init__.py
+  - helper/plotdata.py
+  - setup.sh
+  repository_tree:
+    status: captured
+    sha: f1e0d8487c1bd51ad04e9f8262615c8cd384c0ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Sample for a Microsoft Learn module to identify abnormal data patterns in real-time using anomaly detector
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-anomalydetector
+    - azure-core
+    - azure-iot-device
+    - azure-storage-blob
+    - bokeh
+    - ipywidgets
+    - numpy
+    - pandas
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: helper/__init__.py,
+    helper/plotdata.py, setup.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-detect-anomalies-in-realtime/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f63b1848ce6258c781f4ad5d10d8f2e4c9f9b4f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10932
+    Shell: 6099
+- type: Git tree
+  status: captured
+  sha: f1e0d8487c1bd51ad04e9f8262615c8cd384c0ab
+  truncated: false
+- type: source_file
+  path: helper/__init__.py
+  blob_sha: 8a22b4d801a8628e7fd3daf80170d6f632b862c6
+  retrieved: true
+- type: source_file
+  path: helper/plotdata.py
+  blob_sha: 28d01c701d370f19c32b59e1e00a3c22f0fd055a
+  retrieved: true
+- type: source_file
+  path: setup.sh
+  blob_sha: fb25a190b79e0ee06889e30422164660c4e165ed
+  retrieved: true

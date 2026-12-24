@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:51:29+00:00'
+evidence_fingerprint: 55e9d08fe849d54c03a8bd23662c74246bd9e890e3c5400f9825c7fc30fc84c9
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-php-sns-message-validator
+  repository_id: 36331048
+  url: https://github.com/aws/aws-php-sns-message-validator
+  description: Amazon SNS message validation for PHP
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T20:15:55Z'
+  stars: 217
+  readme_url: https://github.com/aws/aws-php-sns-message-validator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 5f6c56d83b8dd91845c6fc41e8eb509dddc99ea9
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - src/Exception/InvalidSnsMessageException.php
+  - src/Message.php
+  - src/MessageValidator.php
+  repository_tree:
+    status: captured
+    sha: 0638d1ded032ad3d4873dc2dd948611692b4ff06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **Amazon SNS Message Validator for PHP** library allows you to validate that incoming HTTP(S) POST
+    messages are valid Amazon SNS notifications. This library is standalone and does not depend on the AWS SDK for
+    PHP or Guzzle; however, it does require PHP 8.1+ and that the OpenSSL PHP extension is installed.
+  why_used: Amazon SNS message validation for PHP
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    frameworks_and_libraries: []
+    dependencies:
+    - ext-openssl
+    - guzzlehttp/psr7
+    - phpunit/phpunit
+    - psr/http-message
+    - squizlabs/php_codesniffer
+    - yoast/phpunit-polyfills
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Exception/InvalidSnsMessageException.php,
+    src/Message.php, src/MessageValidator.php'
+  setup_and_usage:
+  - 'Basic Usage: To validate a message, you can instantiate a Message object from the POST'
+  - 'Basic Usage: data using the Message::fromRawPostData. This reads the raw POST data from'
+  - 'Basic Usage: the [php://input stream][php-input], decodes the JSON data, and validates'
+  - 'Basic Usage: the message''s type and structure.'
+  - 'Basic Usage: Next, you must create an instance of MessageValidator, and then use either'
+  - 'Basic Usage: the isValid() or validate(), methods to validate the message. The'
+  - 'Basic Usage: message validator checks the SigningCertURL, SignatureVersion, and'
+  - 'Basic Usage: Signature to make sure they are valid and consistent with the message data.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-php-sns-message-validator/blob/master/README.md
+  path: README.md
+  blob_sha: 5f6c56d83b8dd91845c6fc41e8eb509dddc99ea9
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: f26dfb1312735c70817049b5d15b34403300f21f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 56102
+- type: Git tree
+  status: captured
+  sha: 0638d1ded032ad3d4873dc2dd948611692b4ff06
+  truncated: false
+- type: source_file
+  path: src/Exception/InvalidSnsMessageException.php
+  blob_sha: 289c13bb5853440bc9bf6b47bb400070a5c7f500
+  retrieved: true
+- type: source_file
+  path: src/Message.php
+  blob_sha: 76dab58ab008d273d019e7501820ffd04862f629
+  retrieved: true
+- type: source_file
+  path: src/MessageValidator.php
+  blob_sha: b8cb04b11f169d57bb11a56f1fa33802a0b17b95
+  retrieved: true

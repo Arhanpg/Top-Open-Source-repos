@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:44:26+00:00'
+evidence_fingerprint: c19f62edc16ad428e3ee6f4876e48825ca13dbe1f61474cf498c47db23e416f0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/sample-reduction-with-typicality
+  repository_id: 701886827
+  url: https://github.com/amazon-science/sample-reduction-with-typicality
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-14T23:12:26Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/sample-reduction-with-typicality/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d2c60d9cc8a17e0eb0d01fa4e7813ddd9aec0da8
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/sample_reduction_with_typicality/__init__.py
+  - src/sample_reduction_with_typicality/sample_reduction_with_typicality.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: e401329c380752f5b60bfac3b470a724e4664435
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package implements the algorithm describes in this paper. This paper introduces typicality for information
+    retrieval (TIR) for down-sampling training data with high dimensional feature space. High dimensionality and
+    data size are often blockers to fitting complex machine learning models in various domains. TIR allows for an
+    efficient and explainable model training without compromising model performance. We leverage the notion of typicality,
+    which is an empirically derived quantity that resembles probability. We use prototypes, which are the local
+    peaks of the typicality as well as of the data density in a pre-processing step, as a way to extract most information
+    from the training data. We apply the proposed approach for three different models on simulated data as well
+    as real industry data sets. Our results indicate that the downsampled dataset, obtained by our method, retains
+    infor
+  why_used: This package implements the algorithm describes in this paper. This paper introduces typicality for
+    information retrieval (TIR) for down-sampling training data with high dimensional feature space. High dimensionality
+    and data size are often blockers to fitting complex machine learning models in various domains. TIR allows for
+    an efficient and explainable model training without compromising model performance. We leverage the notion of
+    typicality, which is an empirically derived quantity that resembles probability. We use prototypes, which are
+    the local peaks of the typicality as well as of the data density in a pre-processing step, as a way to extract
+    most information from the training data. We apply the proposed approach for three different models on simulated
+    data as well as real industry data sets. Our results indicate that the downsampled dataset, obtained by our
+    method, retains infor
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/sample_reduction_with_typicality/__init__.py,
+    src/sample_reduction_with_typicality/sample_reduction_with_typicality.py, setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/sample-reduction-with-typicality/blob/main/README.md
+  path: README.md
+  blob_sha: d2c60d9cc8a17e0eb0d01fa4e7813ddd9aec0da8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8b3b5eb03febe10eb051cbc5d596c669426e43a8
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 5195fcb2fbd019aaaa903f21f00662daf1cb4370
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 23691
+- type: Git tree
+  status: captured
+  sha: e401329c380752f5b60bfac3b470a724e4664435
+  truncated: false
+- type: source_file
+  path: src/sample_reduction_with_typicality/__init__.py
+  blob_sha: 93218ffd65ae25ef18860d4d415e1fd1e80ffaca
+  retrieved: true
+- type: source_file
+  path: src/sample_reduction_with_typicality/sample_reduction_with_typicality.py
+  blob_sha: c42936b407f26ed1aef03bbc9e5c9c21ba88e1d8
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: 5195fcb2fbd019aaaa903f21f00662daf1cb4370
+  retrieved: true

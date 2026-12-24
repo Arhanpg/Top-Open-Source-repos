@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:34:21+00:00'
+evidence_fingerprint: 99e39489e1ac62f6976e4264e020f5da5f5b70c20b66c1cc41dda6d17a0635ad
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-device-farm-jenkins-plugin
+  repository_id: 38289041
+  url: https://github.com/awslabs/aws-device-farm-jenkins-plugin
+  description: 'Jenkins plugin for AWS Device Farm. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-16T22:56:40Z'
+  stars: 87
+  readme_url: https://github.com/awslabs/aws-device-farm-jenkins-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c91ee22c15c68b36605317143269f474020ae6c0
+  manifest_paths:
+  - Makefile
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarm.java
+  - src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmException.java
+  - src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmGraph.java
+  - src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmListViewColumn.java
+  repository_tree:
+    status: captured
+    sha: 626af3c0dc98a213bdbf78fa62dfd4d0a8a68b45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Device Farm Jenkins Plugin ------------------------------
+  why_used: Jenkins plugin for AWS Device Farm.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - CSS
+    - HTML
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-device-farm
+    - aws-java-sdk
+    - aws-java-sdk-kinesisvideo
+    - commons-codec
+    - httpcore
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - junit
+    - maven-javadoc-plugin
+    - plugin
+    - scm-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarm.java,
+    src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmException.java, src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmGraph.java,
+    src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmListViewColumn.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-device-farm-jenkins-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: c91ee22c15c68b36605317143269f474020ae6c0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1698d3dddb267f9675ddb3889cb2a5f0a024adf7
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 5531bb56860a22eaa37dbca9cb0e4c656ef81328
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 221013
+    CSS: 23699
+    HTML: 3781
+    JavaScript: 1956
+    Makefile: 281
+- type: Git tree
+  status: captured
+  sha: 626af3c0dc98a213bdbf78fa62dfd4d0a8a68b45
+  truncated: false
+- type: source_file
+  path: src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarm.java
+  blob_sha: 378a6546cca1422c69f6b0d65021ba4144915495
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmException.java
+  blob_sha: 6265af719f79ddf70cf197337b2c8645fdf34b10
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmGraph.java
+  blob_sha: 5c9fb9995636088caf287d0fce9c37f645d6b788
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/jenkinsci/plugins/awsdevicefarm/AWSDeviceFarmListViewColumn.java
+  blob_sha: ae16b0e390f2276d9df6e78f8e299c7a4e08726a
+  retrieved: true

@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:42:18+00:00'
+evidence_fingerprint: 62d44cc5161c77cb009bc901b3f0c4a6c2c6849758230b4faae179e404cf45f7
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-cap-event-app
+  repository_id: 303769820
+  url: https://github.com/SAP-samples/ui5-cap-event-app
+  description: Showcase of SAP Cloud Application Programming Model and OData V4 with draft mode in a freestyle SAPUI5
+    app and an SAP Fiori elements app.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T11:52:00Z'
+  stars: 104
+  readme_url: https://github.com/SAP-samples/ui5-cap-event-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5a56dd32fa804fedbf9dcb8804e9a66b868b026
+  manifest_paths:
+  - package.json
+  - packages/server/package.json
+  - packages/ui-admin/package.json
+  - packages/ui-form/package.json
+  source_files_inspected:
+  - packages/server/server.js
+  - packages/server/srv/eventregistration-service.js
+  - packages/ui-admin/webapp/Component.js
+  - packages/ui-form/webapp/Component.js
+  repository_tree:
+    status: captured
+    sha: 38a3a1db0877266f4b937d1baab36772a97c569c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Showcase of two UI5 user interfaces, one built with freestyle SAPUI5 (or rather OpenUI5), the other using
+    SAP Fiori elements, with a CAP backend, using OData V4 with Draft mode.
+  why_used: Showcase of SAP Cloud Application Programming Model and OData V4 with draft mode in a freestyle SAPUI5
+    app and an SAP Fiori elements app.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CAP CDS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@ui5/cli'
+    - cds-plugin-ui5
+    - cpy-cli
+    - express
+    - lockfile-lint
+    - mkdirp
+    - passport
+    - rimraf
+    - ui5-cap-event-app-server
+    - ui5-cap-event-app-ui-admin
+    - ui5-cap-event-app-ui-form
+    - ui5-middleware-cap
+    - ui5-middleware-livereload
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/server/server.js,
+    packages/server/srv/eventregistration-service.js, packages/ui-admin/webapp/Component.js, packages/ui-form/webapp/Component.js'
+  setup_and_usage:
+  - 'Download and Installation: 1. Clone the project.'
+  - 'Download and Installation: git clone https://github.com/SAP-samples/ui5-cap-event-app'
+  - 'Download and Installation: 2. Use npm to install the dependencies.'
+  limitations:
+  - 'Limitations: The local database uses in-memory mode. Data will be re-initialized after each restart.'
+  - 'Limitations: The sample does not cover deployment of the app, where additional considerations e.g. regarding
+    database and authentication are needed.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-cap-event-app/blob/main/README.md
+  path: README.md
+  blob_sha: f5a56dd32fa804fedbf9dcb8804e9a66b868b026
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7a4d18accc95d1bb349a9d22ba4e54fdc62d366a
+  retrieved: true
+- type: manifest
+  path: packages/server/package.json
+  blob_sha: df9165994b346f5330fc2df7246e6d5d39d58001
+  retrieved: true
+- type: manifest
+  path: packages/ui-admin/package.json
+  blob_sha: 194e9f8d322a2c06b525e9c7db82f8475a75cd86
+  retrieved: true
+- type: manifest
+  path: packages/ui-form/package.json
+  blob_sha: 82e77baa95c102efc1e55be86d2d9e2c2732afc2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 14318
+    HTML: 6732
+    CAP CDS: 4061
+- type: Git tree
+  status: captured
+  sha: 38a3a1db0877266f4b937d1baab36772a97c569c
+  truncated: false
+- type: source_file
+  path: packages/server/server.js
+  blob_sha: c615423cad97acb7800b1f80dd4cf246a99f4f5e
+  retrieved: true
+- type: source_file
+  path: packages/server/srv/eventregistration-service.js
+  blob_sha: d2e4a101e9151fc22916a40a51cc407e13511f97
+  retrieved: true
+- type: source_file
+  path: packages/ui-admin/webapp/Component.js
+  blob_sha: edcffa08a773955df7b357d1afa2b71053d0bb82
+  retrieved: true
+- type: source_file
+  path: packages/ui-form/webapp/Component.js
+  blob_sha: 2f676b00865199b2411a341dfe9ec01acf785293
+  retrieved: true

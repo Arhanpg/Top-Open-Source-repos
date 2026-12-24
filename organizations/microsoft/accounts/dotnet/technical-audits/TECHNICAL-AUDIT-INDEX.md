@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-23T20:29:15+00:00
+Updated: 2026-12-24T01:00:39+00:00
 
 ## Status counts
 
-- evidence_only: 240
+- evidence_only: 249
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -232,6 +232,7 @@ Updated: 2026-12-23T20:29:15+00:00
 | sign-67908016 | evidence_only | [sign-67908016.md](sign-67908016.md) | [sign-67908016.yaml](sign-67908016.yaml) |
 | signalr-client-swift-885214938 | evidence_only | [signalr-client-swift-885214938.md](signalr-client-swift-885214938.md) | [signalr-client-swift-885214938.yaml](signalr-client-swift-885214938.yaml) |
 | silk-net-191232240 | evidence_only | [silk-net-191232240.md](silk-net-191232240.md) | [silk-net-191232240.yaml](silk-net-191232240.yaml) |
+| skia-52292286 | evidence_only | [skia-52292286.md](skia-52292286.md) | [skia-52292286.yaml](skia-52292286.yaml) |
 | skiasharp-52293126 | evidence_only | [skiasharp-52293126.md](skiasharp-52293126.md) | [skiasharp-52293126.yaml](skiasharp-52293126.yaml) |
 | skiasharp-api-docs-175654027 | evidence_only | [skiasharp-api-docs-175654027.md](skiasharp-api-docs-175654027.md) | [skiasharp-api-docs-175654027.yaml](skiasharp-api-docs-175654027.yaml) |
 | skills-1149257427 | evidence_only | [skills-1149257427.md](skills-1149257427.md) | [skills-1149257427.yaml](skills-1149257427.yaml) |
@@ -247,7 +248,15 @@ Updated: 2026-12-23T20:29:15+00:00
 | spark-182849051 | evidence_only | [spark-182849051.md](spark-182849051.md) | [spark-182849051.yaml](spark-182849051.yaml) |
 | sqlclient-173170791 | evidence_only | [sqlclient-173170791.md](sqlclient-173170791.md) | [sqlclient-173170791.yaml](sqlclient-173170791.yaml) |
 | standard-67071145 | evidence_only | [standard-67071145.md](standard-67071145.md) | [standard-67071145.yaml](standard-67071145.yaml) |
+| summer-of-code-118639340 | evidence_only | [summer-of-code-118639340.md](summer-of-code-118639340.md) | [summer-of-code-118639340.yaml](summer-of-code-118639340.yaml) |
+| symreader-45562551 | evidence_only | [symreader-45562551.md](symreader-45562551.md) | [symreader-45562551.yaml](symreader-45562551.yaml) |
+| symreader-converter-80169646 | evidence_only | [symreader-converter-80169646.md](symreader-converter-80169646.md) | [symreader-converter-80169646.yaml](symreader-converter-80169646.yaml) |
+| symreader-portable-55531619 | evidence_only | [symreader-portable-55531619.md](symreader-portable-55531619.md) | [symreader-portable-55531619.yaml](symreader-portable-55531619.yaml) |
+| symstore-62252204 | evidence_only | [symstore-62252204.md](symstore-62252204.md) | [symstore-62252204.yaml](symstore-62252204.yaml) |
 | syndicationfeedreaderwriter-102564329 | evidence_only | [syndicationfeedreaderwriter-102564329.md](syndicationfeedreaderwriter-102564329.md) | [syndicationfeedreaderwriter-102564329.yaml](syndicationfeedreaderwriter-102564329.yaml) |
+| systemweb-adapters-485544891 | evidence_only | [systemweb-adapters-485544891.md](systemweb-adapters-485544891.md) | [systemweb-adapters-485544891.yaml](systemweb-adapters-485544891.yaml) |
+| templates-121448052 | evidence_only | [templates-121448052.md](templates-121448052.md) | [templates-121448052.yaml](templates-121448052.yaml) |
+| templating-62173688 | evidence_only | [templating-62173688.md](templating-62173688.md) | [templating-62173688.yaml](templating-62173688.yaml) |
 | torchsharp-152770407 | evidence_only | [torchsharp-152770407.md](torchsharp-152770407.md) | [torchsharp-152770407.yaml](torchsharp-152770407.yaml) |
 | torchsharpexamples-414263802 | evidence_only | [torchsharpexamples-414263802.md](torchsharpexamples-414263802.md) | [torchsharpexamples-414263802.yaml](torchsharpexamples-414263802.yaml) |
 | watsontcp-72965948 | evidence_only | [watsontcp-72965948.md](watsontcp-72965948.md) | [watsontcp-72965948.yaml](watsontcp-72965948.yaml) |

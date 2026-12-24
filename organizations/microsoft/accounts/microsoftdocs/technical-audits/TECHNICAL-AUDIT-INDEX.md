@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-23T20:29:09+00:00
+Updated: 2026-12-24T01:00:38+00:00
 
 ## Status counts
 
-- evidence_only: 349
+- evidence_only: 364
 - insufficient_evidence: 11
 
 ## Repository dossiers
@@ -280,7 +280,22 @@ Updated: 2026-12-23T20:29:09+00:00
 | mslearn-create-neural-network-with-dsvm-149903226 | evidence_only | [mslearn-create-neural-network-with-dsvm-149903226.md](mslearn-create-neural-network-with-dsvm-149903226.md) | [mslearn-create-neural-network-with-dsvm-149903226.yaml](mslearn-create-neural-network-with-dsvm-149903226.yaml) |
 | mslearn-create-publish-static-serverless-website-226400188 | evidence_only | [mslearn-create-publish-static-serverless-website-226400188.md](mslearn-create-publish-static-serverless-website-226400188.md) | [mslearn-create-publish-static-serverless-website-226400188.yaml](mslearn-create-publish-static-serverless-website-226400188.yaml) |
 | mslearn-create-razor-pages-aspnet-core-635525317 | evidence_only | [mslearn-create-razor-pages-aspnet-core-635525317.md](mslearn-create-razor-pages-aspnet-core-635525317.md) | [mslearn-create-razor-pages-aspnet-core-635525317.yaml](mslearn-create-razor-pages-aspnet-core-635525317.yaml) |
+| mslearn-create-voice-activated-webxr-app-381158555 | evidence_only | [mslearn-create-voice-activated-webxr-app-381158555.md](mslearn-create-voice-activated-webxr-app-381158555.md) | [mslearn-create-voice-activated-webxr-app-381158555.yaml](mslearn-create-voice-activated-webxr-app-381158555.yaml) |
+| mslearn-csharp-null-safety-452396598 | evidence_only | [mslearn-csharp-null-safety-452396598.md](mslearn-csharp-null-safety-452396598.md) | [mslearn-csharp-null-safety-452396598.yaml](mslearn-csharp-null-safety-452396598.yaml) |
 | mslearn-csharpfirstapplication-197829465 | evidence_only | [mslearn-csharpfirstapplication-197829465.md](mslearn-csharpfirstapplication-197829465.md) | [mslearn-csharpfirstapplication-197829465.yaml](mslearn-csharpfirstapplication-197829465.yaml) |
+| mslearn-cv-classify-bird-species-260298687 | evidence_only | [mslearn-cv-classify-bird-species-260298687.md](mslearn-cv-classify-bird-species-260298687.md) | [mslearn-cv-classify-bird-species-260298687.yaml](mslearn-cv-classify-bird-species-260298687.yaml) |
+| mslearn-data-anomaly-detection-using-azure-iot-hub-224523321 | evidence_only | [mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.md](mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.md) | [mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.yaml](mslearn-data-anomaly-detection-using-azure-iot-hub-224523321.yaml) |
+| mslearn-data-ingestion-with-azure-data-factory-169457727 | evidence_only | [mslearn-data-ingestion-with-azure-data-factory-169457727.md](mslearn-data-ingestion-with-azure-data-factory-169457727.md) | [mslearn-data-ingestion-with-azure-data-factory-169457727.yaml](mslearn-data-ingestion-with-azure-data-factory-169457727.yaml) |
+| mslearn-data-wrangling-shell-319390588 | evidence_only | [mslearn-data-wrangling-shell-319390588.md](mslearn-data-wrangling-shell-319390588.md) | [mslearn-data-wrangling-shell-319390588.yaml](mslearn-data-wrangling-shell-319390588.yaml) |
+| mslearn-dax-power-bi-278436284 | evidence_only | [mslearn-dax-power-bi-278436284.md](mslearn-dax-power-bi-278436284.md) | [mslearn-dax-power-bi-278436284.yaml](mslearn-dax-power-bi-278436284.yaml) |
+| mslearn-deep-learning-165762705 | evidence_only | [mslearn-deep-learning-165762705.md](mslearn-deep-learning-165762705.md) | [mslearn-deep-learning-165762705.yaml](mslearn-deep-learning-165762705.yaml) |
+| mslearn-deploy-aspnet-azure-pipelines-331720289 | evidence_only | [mslearn-deploy-aspnet-azure-pipelines-331720289.md](mslearn-deploy-aspnet-azure-pipelines-331720289.md) | [mslearn-deploy-aspnet-azure-pipelines-331720289.yaml](mslearn-deploy-aspnet-azure-pipelines-331720289.yaml) |
+| mslearn-deploy-run-container-app-service-178045532 | evidence_only | [mslearn-deploy-run-container-app-service-178045532.md](mslearn-deploy-run-container-app-service-178045532.md) | [mslearn-deploy-run-container-app-service-178045532.yaml](mslearn-deploy-run-container-app-service-178045532.yaml) |
+| mslearn-deploy-vms-from-vhd-templates-230981473 | evidence_only | [mslearn-deploy-vms-from-vhd-templates-230981473.md](mslearn-deploy-vms-from-vhd-templates-230981473.md) | [mslearn-deploy-vms-from-vhd-templates-230981473.yaml](mslearn-deploy-vms-from-vhd-templates-230981473.yaml) |
+| mslearn-deploy-web-apps-slots-340225335 | evidence_only | [mslearn-deploy-web-apps-slots-340225335.md](mslearn-deploy-web-apps-slots-340225335.md) | [mslearn-deploy-web-apps-slots-340225335.yaml](mslearn-deploy-web-apps-slots-340225335.yaml) |
+| mslearn-deployspringbatch-in-azure-function-523292800 | evidence_only | [mslearn-deployspringbatch-in-azure-function-523292800.md](mslearn-deployspringbatch-in-azure-function-523292800.md) | [mslearn-deployspringbatch-in-azure-function-523292800.yaml](mslearn-deployspringbatch-in-azure-function-523292800.yaml) |
+| mslearn-detect-anomalies-in-realtime-447395056 | evidence_only | [mslearn-detect-anomalies-in-realtime-447395056.md](mslearn-detect-anomalies-in-realtime-447395056.md) | [mslearn-detect-anomalies-in-realtime-447395056.yaml](mslearn-detect-anomalies-in-realtime-447395056.yaml) |
+| mslearn-develop-app-that-queries-azure-sql-194128812 | evidence_only | [mslearn-develop-app-that-queries-azure-sql-194128812.md](mslearn-develop-app-that-queries-azure-sql-194128812.md) | [mslearn-develop-app-that-queries-azure-sql-194128812.yaml](mslearn-develop-app-that-queries-azure-sql-194128812.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |

@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:52:02+00:00'
+evidence_fingerprint: 6517fa98ac49d430d01874e0df75251c6de9bb9880b00b2aff16f0bd2eaeeee5
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/symreader-portable
+  repository_id: 55531619
+  url: https://github.com/dotnet/symreader-portable
+  description: Reader of Portable PDBs format that implements DiaSymReader interfaces (ISymUnmanagedReader, ISymUnmanagedBinder,
+    etc.).
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T05:01:27Z'
+  stars: 90
+  readme_url: https://github.com/dotnet/symreader-portable/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eac0365f8e6c93b8bc524a580bd3134e178d7ff2
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.DiaSymReader.PortablePdb.NativeTests/SymReaderTests.cpp
+  - src/Microsoft.DiaSymReader.PortablePdb.Tests/EmbeddedSourceTests.cs
+  - src/Microsoft.DiaSymReader.PortablePdb.Tests/EncTests.cs
+  - src/Microsoft.DiaSymReader.PortablePdb.Tests/MethodMapTests.cs
+  repository_tree:
+    status: captured
+    sha: 35bf0a5425c75b29415761f70dc786fc20175968
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Reader of Portable PDBs format that implements DiaSymReader interfaces (ISymUnmanagedReader, ISymUnmanagedBinder,
+    etc.).
+  why_used: Reader of Portable PDBs format that implements DiaSymReader interfaces (ISymUnmanagedReader, ISymUnmanagedBinder,
+    etc.).
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - Batchfile
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DiaSymReader.PortablePdb.NativeTests/SymReaderTests.cpp,
+    src/Microsoft.DiaSymReader.PortablePdb.Tests/EmbeddedSourceTests.cs, src/Microsoft.DiaSymReader.PortablePdb.Tests/EncTests.cs,
+    src/Microsoft.DiaSymReader.PortablePdb.Tests/MethodMapTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/symreader-portable/blob/main/README.md
+  path: README.md
+  blob_sha: eac0365f8e6c93b8bc524a580bd3134e178d7ff2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 463339
+    Shell: 146215
+    PowerShell: 135061
+    Python: 16705
+    CMake: 15494
+    Batchfile: 3121
+    C++: 1446
+- type: Git tree
+  status: captured
+  sha: 35bf0a5425c75b29415761f70dc786fc20175968
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DiaSymReader.PortablePdb.NativeTests/SymReaderTests.cpp
+  blob_sha: 525209a8de611f5a474168c621c911a78b2b6cad
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.PortablePdb.Tests/EmbeddedSourceTests.cs
+  blob_sha: 33855966b2ae79a2f264eb95863cffadc00ead63
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.PortablePdb.Tests/EncTests.cs
+  blob_sha: c812ad2132057e5ecfed399b0a1681e5b17a2c18
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DiaSymReader.PortablePdb.Tests/MethodMapTests.cs
+  blob_sha: 00f84d65909bd78803153165963f8e99e74485e0
+  retrieved: true

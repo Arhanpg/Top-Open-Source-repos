@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:40:20+00:00'
+evidence_fingerprint: 503cf9e831367df85c8fc9df56147a4044e588e0f2579a4382947033433e508b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuPotential
+  repository_id: 1427652401
+  url: https://github.com/NVIDIA/cuPotential
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-15T03:36:44Z'
+  stars: 201
+  readme_url: https://github.com/NVIDIA/cuPotential/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eeecb6c509bd115cb15e200a3211569291297c3b
+  manifest_paths:
+  - Dockerfile
+  - plugins/openmm/CMakeLists.txt
+  - plugins/openmm/pyproject.toml
+  - plugins/openmm/setup.py
+  - plugins/openmm/cpp/CMakeLists.txt
+  - plugins/openmm/samples/Dockerfile
+  source_files_inspected:
+  - ci/lib/__init__.py
+  - ci/lib/compile_timing.py
+  - ci/lib/console.py
+  - ci/lib/proc.py
+  repository_tree:
+    status: captured
+    sha: ec986429244dd98ce8a559f4ac2f97210422a35f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cuPotential is a CUDA-X library for efficient computation of molecular interactions found in standard
+    forcefields for molecular dynamics. Its OpenMM plugin provides nonbonded forces, an integrator, and a barostat
+    backed by the cuPotential runtime.
+  why_used: cuPotential is a CUDA-X library for efficient computation of molecular interactions found in standard
+    forcefields for molecular dynamics. Its OpenMM plugin provides nonbonded forces, an integrator, and a barostat
+    backed by the cuPotential runtime.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - C
+    - SWIG
+    - Shell
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/lib/__init__.py,
+    ci/lib/compile_timing.py, ci/lib/console.py, ci/lib/proc.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuPotential/blob/main/README.md
+  path: README.md
+  blob_sha: eeecb6c509bd115cb15e200a3211569291297c3b
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4934dea7b52e59ffef6798d29bc3ee6797ef8320
+  retrieved: true
+- type: manifest
+  path: plugins/openmm/CMakeLists.txt
+  blob_sha: 7428c6c9db862c40e5e4df9b9ab3fb165173f875
+  retrieved: true
+- type: manifest
+  path: plugins/openmm/pyproject.toml
+  blob_sha: 654328028209cb295dac51870a5cfa053f121e53
+  retrieved: true
+- type: manifest
+  path: plugins/openmm/setup.py
+  blob_sha: ba8287533ab9243a30cbe5e4265d828b78498594
+  retrieved: true
+- type: manifest
+  path: plugins/openmm/cpp/CMakeLists.txt
+  blob_sha: d1a82991d2f0ca4d9a531b904a8d84f623712f30
+  retrieved: true
+- type: manifest
+  path: plugins/openmm/samples/Dockerfile
+  blob_sha: dcbd8a2a1ca4a0f946724fc79bc9599fd72afec4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1277230
+    C++: 372208
+    Cuda: 308339
+    C: 100238
+    SWIG: 29336
+    Shell: 28348
+    CMake: 20005
+    Dockerfile: 6806
+- type: Git tree
+  status: captured
+  sha: ec986429244dd98ce8a559f4ac2f97210422a35f
+  truncated: false
+- type: source_file
+  path: ci/lib/__init__.py
+  blob_sha: c245d3c2a333476c4db1f38c3d9a60c3bb6faabe
+  retrieved: true
+- type: source_file
+  path: ci/lib/compile_timing.py
+  blob_sha: db4fcb6180ee2e9ba010145f31630f410d51011e
+  retrieved: true
+- type: source_file
+  path: ci/lib/console.py
+  blob_sha: 8581366c7b1b9bd22e44ed46b232a252b8c58ff9
+  retrieved: true
+- type: source_file
+  path: ci/lib/proc.py
+  blob_sha: f13a0a2289dc57bbc483d01164e9a6641daafa56
+  retrieved: true

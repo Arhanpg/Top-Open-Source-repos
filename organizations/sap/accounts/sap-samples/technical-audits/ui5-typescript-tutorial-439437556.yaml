@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:56:12+00:00'
+evidence_fingerprint: cdd7909a753c3fa336d1ac4613cbb42b7c7f17b120fd8c750c561938043a06dd
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-typescript-tutorial
+  repository_id: 439437556
+  url: https://github.com/SAP-samples/ui5-typescript-tutorial
+  description: Tutorial for building UI5 applications with TypeScript.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T11:07:54Z'
+  stars: 109
+  readme_url: https://github.com/SAP-samples/ui5-typescript-tutorial/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 09e29ffb1b6591afbcef5dbef48f2dfdf902bf44
+  manifest_paths:
+  - generator/package.json
+  - exercises/ex1/com.myorg.myapp/package.json
+  - exercises/ex2/com.myorg.myapp/package.json
+  - exercises/ex3/com.myorg.myapp/package.json
+  - exercises/ex4/com.myorg.myapp/package.json
+  - exercises/ex5/com.myorg.myapp/package.json
+  source_files_inspected:
+  - generator/generators/app/index.js
+  - generator/generators/app/templates/webapp/Component.ts
+  - generator/generators/app/templates/webapp/controller/App.controller.ts
+  - generator/generators/app/templates/webapp/controller/BaseController.ts
+  repository_tree:
+    status: captured
+    sha: 091ed00b67b96f22e18832de756bb62e9ead96af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Updated 2023 tutorial for writing UI5 apps in TypeScript, with the tooling updated 12/2026. A 100-minute
+    video walkthrough of this tutorial (recorded in 2023, so some tool versions and outputs differ) can be found
+    on YouTube.
+  why_used: Tutorial for building UI5 applications with TypeScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@openui5/types'
+    - '@prettier/plugin-xml'
+    - '@ui5/cli'
+    - '@ui5/linter'
+    - '@ui5/ts-interface-generator'
+    - '@yeoman/adapter'
+    - '@yeoman/types'
+    - babel-plugin-istanbul
+    - chalk
+    - eslint
+    - eslint-plugin-jsdoc
+    - glob
+    - globals
+    - husky
+    - js-yaml
+    - lint-staged
+    - mem-fs
+    - nominatim-client
+    - nyc
+    - package-json
+    - prettier
+    - prettier-plugin-properties
+    - pretty-quick
+    - puppeteer
+    - rimraf
+    - semver
+    - typescript
+    - typescript-eslint
+    - ui5-middleware-livereload
+    - ui5-test-runner
+    - ui5-tooling-modules
+    - ui5-tooling-transpile
+    - upath
+    - yeoman-environment
+    - yeoman-generator
+    - yeoman-test
+    - yosay
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generator/generators/app/index.js,
+    generator/generators/app/templates/webapp/Component.ts, generator/generators/app/templates/webapp/controller/App.controller.ts,
+    generator/generators/app/templates/webapp/controller/BaseController.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-typescript-tutorial/blob/main/README.md
+  path: README.md
+  blob_sha: 09e29ffb1b6591afbcef5dbef48f2dfdf902bf44
+  retrieved: true
+- type: manifest
+  path: generator/package.json
+  blob_sha: 0ff6378631839559766fc8d314448b59c2630f30
+  retrieved: true
+- type: manifest
+  path: exercises/ex1/com.myorg.myapp/package.json
+  blob_sha: c89f41fd2536a80aeaa6bea44623730adcf023a7
+  retrieved: true
+- type: manifest
+  path: exercises/ex2/com.myorg.myapp/package.json
+  blob_sha: c89f41fd2536a80aeaa6bea44623730adcf023a7
+  retrieved: true
+- type: manifest
+  path: exercises/ex3/com.myorg.myapp/package.json
+  blob_sha: c89f41fd2536a80aeaa6bea44623730adcf023a7
+  retrieved: true
+- type: manifest
+  path: exercises/ex4/com.myorg.myapp/package.json
+  blob_sha: f23254fd83126dbe4a9085ca65c0be64adb9edaf
+  retrieved: true
+- type: manifest
+  path: exercises/ex5/com.myorg.myapp/package.json
+  blob_sha: fcc5aef9ee985649d61efbc6c44af6082fb34069
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 71702
+    HTML: 17017
+    JavaScript: 16054
+- type: Git tree
+  status: captured
+  sha: 091ed00b67b96f22e18832de756bb62e9ead96af
+  truncated: false
+- type: source_file
+  path: generator/generators/app/index.js
+  blob_sha: f60b3fb3a687a882bec1522293a40b78a9066fa5
+  retrieved: true
+- type: source_file
+  path: generator/generators/app/templates/webapp/Component.ts
+  blob_sha: 715390e4f2aaf61e1aa9a781644ae9d802062197
+  retrieved: true
+- type: source_file
+  path: generator/generators/app/templates/webapp/controller/App.controller.ts
+  blob_sha: b63f0e6910aa54b0aff4376f9bda5eac58a7b7a9
+  retrieved: true
+- type: source_file
+  path: generator/generators/app/templates/webapp/controller/BaseController.ts
+  blob_sha: 977d3f57ac83548e6365bf650e668ab14a7a9685
+  retrieved: true

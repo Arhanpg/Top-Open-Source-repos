@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:54:09+00:00'
+evidence_fingerprint: 5a0a6528d20d92548ce33a38935862986f864ec467be28a345386d0e76421615
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-profiler
+  repository_id: 97487619
+  url: https://github.com/NVIDIA/cuda-profiler
+  description: Tools and extensions for CUDA profiling
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-01-27T16:40:59Z'
+  stars: 68
+  readme_url: https://github.com/NVIDIA/cuda-profiler/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b691cc3e4d16de3ecfc4fca1cc3d55b560179563
+  manifest_paths:
+  - nvtx_pmpi_wrappers/Makefile
+  - nvtx_pmpi_wrappers/wrap/examples/CMakeLists.txt
+  source_files_inspected:
+  - nvtx_pmpi_wrappers/wrap/wrap.py
+  repository_tree:
+    status: captured
+    sha: e2ba6feba12b3172c4ba457b74ff83be4f09f9ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Tools and extensions for CUDA profiling
+  why_used: Tools and extensions for CUDA profiling
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    - Perl
+    - CWeb
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvtx_pmpi_wrappers/wrap/wrap.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-profiler/blob/master/README.md
+  path: README.md
+  blob_sha: b691cc3e4d16de3ecfc4fca1cc3d55b560179563
+  retrieved: true
+- type: manifest
+  path: nvtx_pmpi_wrappers/Makefile
+  blob_sha: 9e5690cee87f1085fea11cf0668106e0d7ee8bcf
+  retrieved: true
+- type: manifest
+  path: nvtx_pmpi_wrappers/wrap/examples/CMakeLists.txt
+  blob_sha: b2351495b2c9037d66a5733a07b02f257be76768
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53099
+    C++: 8365
+    CMake: 3654
+    Perl: 3380
+    CWeb: 3320
+    Makefile: 315
+- type: Git tree
+  status: captured
+  sha: e2ba6feba12b3172c4ba457b74ff83be4f09f9ab
+  truncated: false
+- type: source_file
+  path: nvtx_pmpi_wrappers/wrap/wrap.py
+  blob_sha: 8435f28564490ad5131545edd162307584ddd767
+  retrieved: true

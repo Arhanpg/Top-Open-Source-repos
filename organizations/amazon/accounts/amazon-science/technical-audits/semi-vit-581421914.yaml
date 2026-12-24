@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:58:18+00:00'
+evidence_fingerprint: a1f16cdbfa3761817f4af04f58b4ec0b7f884e7176bb6b439ed1cc737d8378a3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/semi-vit
+  repository_id: 581421914
+  url: https://github.com/amazon-science/semi-vit
+  description: PyTorch implementation of Semi-supervised Vision Transformers
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-23T06:52:27Z'
+  stars: 63
+  readme_url: https://github.com/amazon-science/semi-vit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abeef292c626aa7372189cc07d21da87b8f30a3f
+  manifest_paths: []
+  source_files_inspected:
+  - engine_convnext.py
+  - engine_finetune.py
+  - engine_semi.py
+  - main_conv.py
+  repository_tree:
+    status: captured
+    sha: 12760d9edbc248175b2ccf5a086924ad24b873c8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a PyTorch implementation of the paper Semi-ViT. It is a state-of-the-art semi-supervised learning
+    of vision transformers.
+  why_used: PyTorch implementation of Semi-supervised Vision Transformers
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: engine_convnext.py,
+    engine_finetune.py, engine_semi.py, main_conv.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/semi-vit/blob/main/README.md
+  path: README.md
+  blob_sha: abeef292c626aa7372189cc07d21da87b8f30a3f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 185287
+- type: Git tree
+  status: captured
+  sha: 12760d9edbc248175b2ccf5a086924ad24b873c8
+  truncated: false
+- type: source_file
+  path: engine_convnext.py
+  blob_sha: be3ffa3aa547fec9078c6d55373eb58bb6213a59
+  retrieved: true
+- type: source_file
+  path: engine_finetune.py
+  blob_sha: 1fc5a4676c0555b94e96ea463e2cca55856847ab
+  retrieved: true
+- type: source_file
+  path: engine_semi.py
+  blob_sha: 5d2f4e96172492628e77724243f48c304b74af24
+  retrieved: true
+- type: source_file
+  path: main_conv.py
+  blob_sha: 43ff4099063714e470a08a63d47a447fb795a8d5
+  retrieved: true

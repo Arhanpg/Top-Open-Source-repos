@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-23T20:29:16+00:00
+Updated: 2026-12-24T01:00:25+00:00
 
 ## Status counts
 
-- evidence_only: 321
+- evidence_only: 336
 
 ## Repository dossiers
 
@@ -328,6 +328,21 @@ Updated: 2026-12-23T20:29:16+00:00
 | diskinfo-212919756 | evidence_only | [diskinfo-212919756.md](diskinfo-212919756.md) | [diskinfo-212919756.yaml](diskinfo-212919756.yaml) |
 | distributeddeeplearning-143636599 | evidence_only | [distributeddeeplearning-143636599.md](distributeddeeplearning-143636599.md) | [distributeddeeplearning-143636599.yaml](distributeddeeplearning-143636599.yaml) |
 | dotnetty-35290377 | evidence_only | [dotnetty-35290377.md](dotnetty-35290377.md) | [dotnetty-35290377.yaml](dotnetty-35290377.yaml) |
+| durable-task-scheduler-954853423 | evidence_only | [durable-task-scheduler-954853423.md](durable-task-scheduler-954853423.md) | [durable-task-scheduler-954853423.yaml](durable-task-scheduler-954853423.yaml) |
 | dw-with-synapse-data-factory-power-bi-349459141 | evidence_only | [dw-with-synapse-data-factory-power-bi-349459141.md](dw-with-synapse-data-factory-power-bi-349459141.md) | [dw-with-synapse-data-factory-power-bi-349459141.yaml](dw-with-synapse-data-factory-power-bi-349459141.yaml) |
+| easyauthfork8s-222041455 | evidence_only | [easyauthfork8s-222041455.md](easyauthfork8s-222041455.md) | [easyauthfork8s-222041455.yaml](easyauthfork8s-222041455.yaml) |
+| edgeactionssamples-952259319 | evidence_only | [edgeactionssamples-952259319.md](edgeactionssamples-952259319.md) | [edgeactionssamples-952259319.yaml](edgeactionssamples-952259319.yaml) |
+| embarrassingly-parallel-image-classification-80523562 | evidence_only | [embarrassingly-parallel-image-classification-80523562.md](embarrassingly-parallel-image-classification-80523562.md) | [embarrassingly-parallel-image-classification-80523562.yaml](embarrassingly-parallel-image-classification-80523562.yaml) |
+| enterprise-scale-264303818 | evidence_only | [enterprise-scale-264303818.md](enterprise-scale-264303818.md) | [enterprise-scale-264303818.yaml](enterprise-scale-264303818.yaml) |
+| enterprise-scale-for-aks-378068827 | evidence_only | [enterprise-scale-for-aks-378068827.md](enterprise-scale-for-aks-378068827.md) | [enterprise-scale-for-aks-378068827.yaml](enterprise-scale-for-aks-378068827.yaml) |
+| enterprise-scale-for-avs-397969312 | evidence_only | [enterprise-scale-for-avs-397969312.md](enterprise-scale-for-avs-397969312.md) | [enterprise-scale-for-avs-397969312.yaml](enterprise-scale-for-avs-397969312.yaml) |
+| eol-873796454 | evidence_only | [eol-873796454.md](eol-873796454.md) | [eol-873796454.yaml](eol-873796454.yaml) |
+| feathr-501752098 | evidence_only | [feathr-501752098.md](feathr-501752098.md) | [feathr-501752098.yaml](feathr-501752098.yaml) |
+| federalavd-935422769 | evidence_only | [federalavd-935422769.md](federalavd-935422769.md) | [federalavd-935422769.yaml](federalavd-935422769.yaml) |
+| fta-apacsentinel-387679286 | evidence_only | [fta-apacsentinel-387679286.md](fta-apacsentinel-387679286.md) | [fta-apacsentinel-387679286.yaml](fta-apacsentinel-387679286.yaml) |
+| fta-secops-tools-guides-702635841 | evidence_only | [fta-secops-tools-guides-702635841.md](fta-secops-tools-guides-702635841.md) | [fta-secops-tools-guides-702635841.yaml](fta-secops-tools-guides-702635841.yaml) |
+| fta-welcomekits-739064807 | evidence_only | [fta-welcomekits-739064807.md](fta-welcomekits-739064807.md) | [fta-welcomekits-739064807.yaml](fta-welcomekits-739064807.yaml) |
+| ftalive-sessions-414105191 | evidence_only | [ftalive-sessions-414105191.md](ftalive-sessions-414105191.md) | [ftalive-sessions-414105191.yaml](ftalive-sessions-414105191.yaml) |
+| fxt-176344354 | evidence_only | [fxt-176344354.md](fxt-176344354.md) | [fxt-176344354.yaml](fxt-176344354.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

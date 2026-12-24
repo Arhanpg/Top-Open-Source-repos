@@ -1,0 +1,237 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:48:03+00:00'
+evidence_fingerprint: a7ab182689ad024b0715234da8079deab69f7ded4cbb67df230b06ab9b8d4845
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-pdk
+  repository_id: 462964826
+  url: https://github.com/aws/aws-pdk
+  description: The AWS PDK provides building blocks for common patterns together with development tools to manage
+    and build your projects.
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-11T03:01:57Z'
+  stars: 450
+  readme_url: https://github.com/aws/aws-pdk/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: f8ea328af4e8099eeebcd2189ea9d149fda155f8
+  manifest_paths:
+  - package.json
+  - docker/Dockerfile
+  - docs/package.json
+  - internal/smithy-async-transformer/pom.xml
+  - packages/aws-arch/package.json
+  - packages/cdk-graph-plugin-diagram/package.json
+  source_files_inspected:
+  - packages/aws-arch/src/index.ts
+  - packages/aws-arch/src/internal/assets/index.ts
+  - packages/aws-arch/src/internal/index.ts
+  - packages/aws-arch/src/internal/pricing-manifest/index.ts
+  repository_tree:
+    status: captured
+    sha: d0d84854ab5ac0c8ad93da26fc72791cd27b9214
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **The AWS PDK is no longer supported. We recommend migrating to the Nx Plugin for AWS
+    (GitHub).** > > The Nx Plugin for AWS shares the same core goals as the PDK, but takes a different approach,
+    which is more compatible with AI coding assistants. Customer feedback indicated that the PDK abstracted away
+    too much detail and that its learning curve was too steep. As a library, it also placed its maintainers in the
+    critical path: when a project required a setting the library did not expose, the only options were workarounds,
+    duplicating library code, or waiting for the library to be extended. > > Rather than a library you depend on
+    at runtime, the Nx Plugin for AWS generates code directly into your repository. You own that code from the moment
+    it is generated, there is no runtime dependency on the plugin, and any change the generators did not anticipate
+    is an ordinary code e'
+  why_used: The AWS PDK provides building blocks for common patterns together with development tools to manage and
+    build your projects.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - EJS
+    - Mustache
+    - Dockerfile
+    - Java
+    - JavaScript
+    - Shell
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-cognito-identitypool-alpha'
+    - '@aws-cdk/cfnspec'
+    - '@aws/aws-arch'
+    - '@aws/cdk-graph'
+    - '@aws/monorepo'
+    - '@aws/pdk'
+    - '@aws/pipeline'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@jsii/spec'
+    - '@mrgrain/jsii-struct-builder'
+    - '@nrwl/devkit'
+    - '@pnpm/types'
+    - '@types/fs-extra'
+    - '@types/he'
+    - '@types/jest'
+    - '@types/jest-image-snapshot'
+    - '@types/lodash'
+    - '@types/lodash.clonedeep'
+    - '@types/lodash.startcase'
+    - '@types/lodash.uniqby'
+    - '@types/lodash.words'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/sharp'
+    - '@types/to-px'
+    - '@types/traverse'
+    - '@types/unzipper'
+    - '@types/xml-flow'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdk-nag
+    - chalk
+    - commitizen
+    - constructs
+    - cz-conventional-changelog
+    - downlevel-dts
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-header
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - execa
+    - fast-xml-parser
+    - fs-extra
+    - got
+    - he
+    - husky
+    - jest
+    - jest-image-snapshot
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - lerna
+    - lodash
+    - lodash.clonedeep
+    - lodash.startcase
+    - lodash.uniqby
+    - lodash.words
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - node-fetch
+    - npm-check-updates
+    - nx
+    - nx-cloud
+    - prettier
+    - projen
+    - sharp
+    - smithy-async-transformer
+    - smithy-aws-traits
+    - smithy-build
+    - smithy-model
+    - svgson
+    - syncpack
+    - to-px
+    - traverse
+    - tree-cli
+    - ts-graphviz
+    - ts-jest
+    - ts-node
+    - tsx
+    - typescript
+    - unzipper
+    - word-wrap
+    - xml-flow
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/aws-arch/src/index.ts,
+    packages/aws-arch/src/internal/assets/index.ts, packages/aws-arch/src/internal/index.ts, packages/aws-arch/src/internal/pricing-manifest/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-pdk/blob/mainline/README.md
+  path: README.md
+  blob_sha: f8ea328af4e8099eeebcd2189ea9d149fda155f8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 80945607125bd2e92c818e5c4fbaa7797747fbef
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 006282af88753cad536b379adc5824f03a91961b
+  retrieved: true
+- type: manifest
+  path: docs/package.json
+  blob_sha: f57d6c403cebcda1bf42d173e458b8034570a3dd
+  retrieved: true
+- type: manifest
+  path: internal/smithy-async-transformer/pom.xml
+  blob_sha: 099dbc08ce249d85b639df142011a9b49b08caba
+  retrieved: true
+- type: manifest
+  path: packages/aws-arch/package.json
+  blob_sha: 408358b9ece6487e9bd3de5fac1b7cffed9f9b39
+  retrieved: true
+- type: manifest
+  path: packages/cdk-graph-plugin-diagram/package.json
+  blob_sha: 9fdd5e493ec9394ffecad8163ce93e7716b18564
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1554434
+    EJS: 582525
+    Mustache: 146790
+    Dockerfile: 8404
+    Java: 4752
+    JavaScript: 3890
+    Shell: 3375
+    Python: 2689
+    HTML: 13
+- type: Git tree
+  status: captured
+  sha: d0d84854ab5ac0c8ad93da26fc72791cd27b9214
+  truncated: false
+- type: source_file
+  path: packages/aws-arch/src/index.ts
+  blob_sha: a619ecef8bdfbd276b105a6affbf1de12bccf79d
+  retrieved: true
+- type: source_file
+  path: packages/aws-arch/src/internal/assets/index.ts
+  blob_sha: 624a051d2ee6aaf3698d9fd9a60f5d474e06731f
+  retrieved: true
+- type: source_file
+  path: packages/aws-arch/src/internal/index.ts
+  blob_sha: 3db8384a55df172fccbfb7cbba35d529bfe28843
+  retrieved: true
+- type: source_file
+  path: packages/aws-arch/src/internal/pricing-manifest/index.ts
+  blob_sha: 2d0f719b3e6b4f41097422717b6e2eff8392d7a9
+  retrieved: true

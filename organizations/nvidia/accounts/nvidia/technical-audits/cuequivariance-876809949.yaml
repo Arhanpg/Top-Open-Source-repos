@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:35:01+00:00'
+evidence_fingerprint: 2fbeaa1af1961d468cd62a1a3d0bc05f4b69ec76ee9a6fff0de5966458b176a1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuEquivariance
+  repository_id: 876809949
+  url: https://github.com/NVIDIA/cuEquivariance
+  description: cuEquivariance is a math library that is a collective of low-level primitives and tensor ops to accelerate
+    widely-used models, like DiffDock, MACE, Allegro and NEQUIP, based on equivariant neural networks. Also includes
+    kernels for accelerated structure prediction.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T22:53:49Z'
+  stars: 461
+  readme_url: https://github.com/NVIDIA/cuEquivariance/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 63d17ad1abb7753fdeb4df570bd07ce940a25363
+  manifest_paths:
+  - cuequivariance/pyproject.toml
+  - cuequivariance_jax/pyproject.toml
+  - cuequivariance_torch/pyproject.toml
+  - docs/requirements.txt
+  - skills/cuequivariance-jax/scripts/requirements.txt
+  - skills/cuequivariance-torch/scripts/requirements.txt
+  source_files_inspected:
+  - cuequivariance/cuequivariance/__main__.py
+  - cuequivariance_jax/cuequivariance_jax/__main__.py
+  - cuequivariance_torch/cuequivariance_torch/__main__.py
+  - .github/evals/cueq_challenges.py
+  repository_tree:
+    status: captured
+    sha: 2fa3bd3900bd38a27f0952450315181d3dac2164
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cuEquivariance is an NVIDIA Python library designed to facilitate the construction of high-performance
+    geometric neural networks using segmented polynomials and triangular operations. cuEquivariance provides a comprehensive
+    API for describing segmented polynomials made out of segmented tensor products and optimized CUDA kernels for
+    their execution. Additionally, cuEquivariance offers bindings for both PyTorch and JAX, ensuring broad compatibility
+    and ease of integration.
+  why_used: cuEquivariance is a math library that is a collective of low-level primitives and tensor ops to accelerate
+    widely-used models, like DiffDock, MACE, Allegro and NEQUIP, based on equivariant neural networks. Also includes
+    kernels for accelerated structure prediction.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Standard ML
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - autodocsumm
+    - cuequivariance
+    - cuequivariance-jax
+    - cuequivariance-torch
+    - e3nn
+    - einops
+    - flax
+    - graphviz
+    - ipykernel
+    - jax
+    - jupyter-sphinx
+    - matplotlib
+    - myst-parser
+    - networkx
+    - numpy
+    - nvidia-sphinx-theme
+    - opt_einsum
+    - packaging
+    - scipy
+    - sphinx
+    - sphinx-design
+    - sympy
+    - torch
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cuequivariance/cuequivariance/__main__.py,
+    cuequivariance_jax/cuequivariance_jax/__main__.py, cuequivariance_torch/cuequivariance_torch/__main__.py, .github/evals/cueq_challenges.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuEquivariance/blob/main/README.md
+  path: README.md
+  blob_sha: 63d17ad1abb7753fdeb4df570bd07ce940a25363
+  retrieved: true
+- type: manifest
+  path: cuequivariance/pyproject.toml
+  blob_sha: af96334177b3c4417bbdb34a5cecba47486db1fa
+  retrieved: true
+- type: manifest
+  path: cuequivariance_jax/pyproject.toml
+  blob_sha: 663e41f8fc21a0baa1a4e1067e039752b3012d41
+  retrieved: true
+- type: manifest
+  path: cuequivariance_torch/pyproject.toml
+  blob_sha: f58b5d3666914354dff6f888054fc9806177d16b
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 3af7deb9db9fccdb90aaf8137d48431e6bf327a5
+  retrieved: true
+- type: manifest
+  path: skills/cuequivariance-jax/scripts/requirements.txt
+  blob_sha: 5ec8d5394f2b408a46ccadb5aac18296db3c6b3a
+  retrieved: true
+- type: manifest
+  path: skills/cuequivariance-torch/scripts/requirements.txt
+  blob_sha: 90de0a329bf074a61835663bce4b9ee41aa33b45
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1327641
+    Standard ML: 21155
+    Shell: 3070
+    Dockerfile: 648
+- type: Git tree
+  status: captured
+  sha: 2fa3bd3900bd38a27f0952450315181d3dac2164
+  truncated: false
+- type: source_file
+  path: cuequivariance/cuequivariance/__main__.py
+  blob_sha: 83e8da60c2254959f9c9367079458a910b61eb88
+  retrieved: true
+- type: source_file
+  path: cuequivariance_jax/cuequivariance_jax/__main__.py
+  blob_sha: b458579108acce9a99a961796157e58f84e7adda
+  retrieved: true
+- type: source_file
+  path: cuequivariance_torch/cuequivariance_torch/__main__.py
+  blob_sha: 094f969c35a2746274f7b8b92747c414f920abcf
+  retrieved: true
+- type: source_file
+  path: .github/evals/cueq_challenges.py
+  blob_sha: 79137c3d982b1188bc7d4c4eb1648e11ff48c728
+  retrieved: true

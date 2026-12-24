@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:49:38+00:00'
+evidence_fingerprint: d3e80547fd0d1552c9ef4fc0c7b0d05f46966f65930cd04322882c54fb8795d3
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/self-supervised-amodal-video-object-segmentation
+  repository_id: 583902834
+  url: https://github.com/amazon-science/self-supervised-amodal-video-object-segmentation
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-21T19:57:01Z'
+  stars: 19
+  readme_url: https://github.com/amazon-science/self-supervised-amodal-video-object-segmentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 68d4f1a70f8dec40b73106b0c1faada0eb278096
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - FishBowl/main.py
+  - Kins_Car/main.py
+  - FishBowl/FishBowl_dataset/dataloader.py
+  - FishBowl/FishBowl_dataset/dataset.py
+  repository_tree:
+    status: captured
+    sha: 84c102106ab021df6cb4f6ced4bfb842729339cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official implementation of the NeurIPS'22 paper Self-supervised Amodal Video Object Segmentation
+    . The code was implemented by Jian Yao, Yuxin Hong and Jianxiong Gao during their internship at the AWS Shanghai
+    AI Lab.
+  why_used: This is the official implementation of the NeurIPS'22 paper Self-supervised Amodal Video Object Segmentation
+    . The code was implemented by Jian Yao, Yuxin Hong and Jianxiong Gao during their internship at the AWS Shanghai
+    AI Lab.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - Babel
+    - Bottleneck
+    - Cython
+    - Flask
+    - Flask-Cors
+    - HeapDict
+    - Jinja2
+    - Markdown
+    - MarkupSafe
+    - Pillow
+    - PySocks
+    - PyWavelets
+    - PyYAML
+    - Pygments
+    - QDarkStyle
+    - QtAwesome
+    - QtPy
+    - Rtree
+    - SQLAlchemy
+    - SecretStorage
+    - Send2Trash
+    - Sphinx
+    - Werkzeug
+    - XlsxWriter
+    - absl-py
+    - aiobotocore
+    - aiohttp
+    - aioitertools
+    - alabaster
+    - anaconda-client
+    - anaconda-project
+    - anyio
+    - appdirs
+    - argh
+    - argon2-cffi
+    - asn1crypto
+    - astroid
+    - astropy
+    - async-generator
+    - async-timeout
+    - atomicwrites
+    - attrs
+    - autopep8
+    - autovizwidget
+    - backcall
+    - backports.shutil-get-terminal-size
+    - beautifulsoup4
+    - bitarray
+    - bkcharts
+    - black
+    - bleach
+    - blis
+    - bokeh
+    - boto
+    - boto3
+    - botocore
+    - brotlipy
+    - cachetools
+    - catalogue
+    - certifi
+    - cffi
+    - channelnorm-cuda
+    - chardet
+    - click
+    - cloudpickle
+    - clyent
+    - colorama
+    - contextlib2
+    - correlation-cuda
+    - cryptography
+    - cvbase
+    - cycler
+    - cymem
+    - cytoolz
+    - dask
+    - decorator
+    - defusedxml
+    - diff-match-patch
+    - dill
+    - distributed
+    - docopt
+    - docutils
+    - entrypoints
+    - environment-kernels
+    - et-xmlfile
+    - fastai
+    - fastcache
+    - fastprogress
+    - filelock
+    - flake8
+    - fsspec
+    - future
+    - gevent
+    - glob2
+    - gmpy2
+    - google-auth
+    - google-auth-oauthlib
+    - google-pasta
+    - greenlet
+    - grpcio
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: FishBowl/main.py,
+    Kins_Car/main.py, FishBowl/FishBowl_dataset/dataloader.py, FishBowl/FishBowl_dataset/dataset.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/self-supervised-amodal-video-object-segmentation/blob/main/README.md
+  path: README.md
+  blob_sha: 68d4f1a70f8dec40b73106b0c1faada0eb278096
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a52f96d181c74aed668ed16b430ec26c10b081ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 119631
+    Jupyter Notebook: 67712
+- type: Git tree
+  status: captured
+  sha: 84c102106ab021df6cb4f6ced4bfb842729339cc
+  truncated: false
+- type: source_file
+  path: FishBowl/main.py
+  blob_sha: 1b3acf87ec0be33013a2367ece7fb68456c4040d
+  retrieved: true
+- type: source_file
+  path: Kins_Car/main.py
+  blob_sha: 251e5ae3abe58dff5073982066a0f7881bf1ff4a
+  retrieved: true
+- type: source_file
+  path: FishBowl/FishBowl_dataset/dataloader.py
+  blob_sha: 38baac9180e549504650447b3de2f72a191006dc
+  retrieved: true
+- type: source_file
+  path: FishBowl/FishBowl_dataset/dataset.py
+  blob_sha: d7b451b5b2d62d6acb6814416a20a55ce1fec210
+  retrieved: true

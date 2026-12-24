@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-23T20:29:23+00:00
+Updated: 2026-12-24T01:00:31+00:00
 
 ## Status counts
 
-- evidence_only: 345
+- evidence_only: 360
 
 ## Repository dossiers
 
@@ -355,3 +355,18 @@ Updated: 2026-12-23T20:29:23+00:00
 | teched2026-xp268-1353210766 | evidence_only | [teched2026-xp268-1353210766.md](teched2026-xp268-1353210766.md) | [teched2026-xp268-1353210766.yaml](teched2026-xp268-1353210766.yaml) |
 | teched2026-xp269-1353210868 | evidence_only | [teched2026-xp269-1353210868.md](teched2026-xp269-1353210868.md) | [teched2026-xp269-1353210868.yaml](teched2026-xp269-1353210868.yaml) |
 | teched2026-xp270-1353210944 | evidence_only | [teched2026-xp270-1353210944.md](teched2026-xp270-1353210944.md) | [teched2026-xp270-1353210944.yaml](teched2026-xp270-1353210944.yaml) |
+| ui-integration-cards-a2ui-1448276346 | evidence_only | [ui-integration-cards-a2ui-1448276346.md](ui-integration-cards-a2ui-1448276346.md) | [ui-integration-cards-a2ui-1448276346.yaml](ui-integration-cards-a2ui-1448276346.yaml) |
+| ui-integration-cards-json-render-1448278157 | evidence_only | [ui-integration-cards-json-render-1448278157.md](ui-integration-cards-json-render-1448278157.md) | [ui-integration-cards-json-render-1448278157.yaml](ui-integration-cards-json-render-1448278157.yaml) |
+| ui-integration-cards-openui-1448273090 | evidence_only | [ui-integration-cards-openui-1448273090.md](ui-integration-cards-openui-1448273090.md) | [ui-integration-cards-openui-1448273090.yaml](ui-integration-cards-openui-1448273090.yaml) |
+| ui5-advanced-exercises-codejam-913776979 | evidence_only | [ui5-advanced-exercises-codejam-913776979.md](ui5-advanced-exercises-codejam-913776979.md) | [ui5-advanced-exercises-codejam-913776979.yaml](ui5-advanced-exercises-codejam-913776979.yaml) |
+| ui5-cap-event-app-303769820 | evidence_only | [ui5-cap-event-app-303769820.md](ui5-cap-event-app-303769820.md) | [ui5-cap-event-app-303769820.yaml](ui5-cap-event-app-303769820.yaml) |
+| ui5-deployments-560944489 | evidence_only | [ui5-deployments-560944489.md](ui5-deployments-560944489.md) | [ui5-deployments-560944489.yaml](ui5-deployments-560944489.yaml) |
+| ui5-exercises-codejam-483650493 | evidence_only | [ui5-exercises-codejam-483650493.md](ui5-exercises-codejam-483650493.md) | [ui5-exercises-codejam-483650493.yaml](ui5-exercises-codejam-483650493.yaml) |
+| ui5-joule-frontend-actions-1077409337 | evidence_only | [ui5-joule-frontend-actions-1077409337.md](ui5-joule-frontend-actions-1077409337.md) | [ui5-joule-frontend-actions-1077409337.yaml](ui5-joule-frontend-actions-1077409337.yaml) |
+| ui5-mdc-json-tutorial-698188049 | evidence_only | [ui5-mdc-json-tutorial-698188049.md](ui5-mdc-json-tutorial-698188049.md) | [ui5-mdc-json-tutorial-698188049.yaml](ui5-mdc-json-tutorial-698188049.yaml) |
+| ui5-p13n-tutorial-793595400 | evidence_only | [ui5-p13n-tutorial-793595400.md](ui5-p13n-tutorial-793595400.md) | [ui5-p13n-tutorial-793595400.yaml](ui5-p13n-tutorial-793595400.yaml) |
+| ui5-typescript-control-library-429143497 | evidence_only | [ui5-typescript-control-library-429143497.md](ui5-typescript-control-library-429143497.md) | [ui5-typescript-control-library-429143497.yaml](ui5-typescript-control-library-429143497.yaml) |
+| ui5-typescript-helloworld-373610201 | evidence_only | [ui5-typescript-helloworld-373610201.md](ui5-typescript-helloworld-373610201.md) | [ui5-typescript-helloworld-373610201.yaml](ui5-typescript-helloworld-373610201.yaml) |
+| ui5-typescript-tutorial-439437556 | evidence_only | [ui5-typescript-tutorial-439437556.md](ui5-typescript-tutorial-439437556.md) | [ui5-typescript-tutorial-439437556.yaml](ui5-typescript-tutorial-439437556.yaml) |
+| ui5-webcomponents-ngx-sample-605287279 | evidence_only | [ui5-webcomponents-ngx-sample-605287279.md](ui5-webcomponents-ngx-sample-605287279.md) | [ui5-webcomponents-ngx-sample-605287279.yaml](ui5-webcomponents-ngx-sample-605287279.yaml) |
+| ui5con-2025-theming-workshop-1009437914 | evidence_only | [ui5con-2025-theming-workshop-1009437914.md](ui5con-2025-theming-workshop-1009437914.md) | [ui5con-2025-theming-workshop-1009437914.yaml](ui5con-2025-theming-workshop-1009437914.yaml) |

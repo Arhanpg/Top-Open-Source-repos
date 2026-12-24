@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:57:54+00:00'
+evidence_fingerprint: 20590f40bd630ce03626cc1b7f970980032d8943af461708807992f0bd14c3ec
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-webcomponents-ngx-sample
+  repository_id: 605287279
+  url: https://github.com/SAP-samples/ui5-webcomponents-ngx-sample
+  description: Sample application to demonstrate UI5 Web Components for Angular powered by Fundamental Library Styles.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-09T13:38:33Z'
+  stars: 10
+  readme_url: https://github.com/SAP-samples/ui5-webcomponents-ngx-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9d13b8dae2b49a42e1230fc013fc5e22d57ceaf5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app/app-routing.module.ts
+  - src/app/app.component.spec.ts
+  - src/app/app.component.ts
+  - src/app/app.module.ts
+  repository_tree:
+    status: captured
+    sha: fd32de38e37d3fa99ef56f9ea671d9572f80b3ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: -->
+  why_used: Sample application to demonstrate UI5 Web Components for Angular powered by Fundamental Library Styles.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular/animations'
+    - '@angular/build'
+    - '@angular/cdk'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@fundamental-ngx/cdk'
+    - '@fundamental-ngx/core'
+    - '@fundamental-ngx/i18n'
+    - '@fundamental-ngx/ui5-webcomponents'
+    - '@fundamental-ngx/ui5-webcomponents-base'
+    - '@fundamental-ngx/ui5-webcomponents-fiori'
+    - '@fundamental-styles/common-css'
+    - '@sap-theming/theming-base-content'
+    - '@types/jasmine'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - angular-cli-ghpages
+    - fast-deep-equal
+    - fundamental-styles
+    - jasmine-core
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - rxjs
+    - tslib
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app/app-routing.module.ts,
+    src/app/app.component.spec.ts, src/app/app.component.ts, src/app/app.module.ts'
+  setup_and_usage:
+  - 'Download and Installation: Run npm install for package installation.'
+  - 'Download and Installation: Run ng serve or npm start for a dev server.'
+  - 'Download and Installation: Navigate to http://localhost:4200. The application will automatically reload if
+    you change any of the source files.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-webcomponents-ngx-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 9d13b8dae2b49a42e1230fc013fc5e22d57ceaf5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5e6ed9bea07411b9269d1ac0e7d9bfdf5e0eef7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 28630
+    HTML: 22479
+    SCSS: 10200
+- type: Git tree
+  status: captured
+  sha: fd32de38e37d3fa99ef56f9ea671d9572f80b3ab
+  truncated: false
+- type: source_file
+  path: src/app/app-routing.module.ts
+  blob_sha: 02972627f8df364102ce4ede71c8bd5f3660e1d8
+  retrieved: true
+- type: source_file
+  path: src/app/app.component.spec.ts
+  blob_sha: 3a74791bfaaa8a2e1ad18d7a5154b8cbb6a65ab8
+  retrieved: true
+- type: source_file
+  path: src/app/app.component.ts
+  blob_sha: 81dc21ea9431aa01816733c982d4e0af66e5173a
+  retrieved: true
+- type: source_file
+  path: src/app/app.module.ts
+  blob_sha: 141144f02ddcab9f8982eafd4731727c9810b481
+  retrieved: true

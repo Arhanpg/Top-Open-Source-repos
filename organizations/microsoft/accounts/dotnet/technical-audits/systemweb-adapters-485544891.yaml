@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:55:30+00:00'
+evidence_fingerprint: c805ece90ec705a598b1b4d40848238135ba9b27e9de87edb1e80162717c3dcb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/systemweb-adapters
+  repository_id: 485544891
+  url: https://github.com/dotnet/systemweb-adapters
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T05:01:41Z'
+  stars: 383
+  readme_url: https://github.com/dotnet/systemweb-adapters/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 922bd6105aab0427d473aadc57808eb6779c616d
+  manifest_paths: []
+  source_files_inspected:
+  - samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthFramework/Scripts/modernizr/src/Modernizr.min.js
+  - samples/AuthRemoteIdentity/AuthRemoteIdentityCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  repository_tree:
+    status: captured
+    sha: 0d45fd84365ac9f030b01dc290e053c161ad2ceb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project provides a collection of adapters that help migrating from System.Web.dll based ASP.NET
+    projects to ASP.NET Core projects. The adapters currently include:'
+  why_used: 'This project provides a collection of adapters that help migrating from System.Web.dll based ASP.NET
+    projects to ASP.NET Core projects. The adapters currently include:'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - Python
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js,
+    samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthFramework/Scripts/modernizr/src/Modernizr.min.js, samples/AuthRemoteIdentity/AuthRemoteIdentityCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Limitations: Below are some of the limitations of the APIs in the adapters. These are usually due to
+    building off of types used in ASP.NET Core that cannot fully implement the shape of the API in ASP.NET Framework.
+    In the future, analyzers may be used to flag usage to recommend better patterns.'
+  - 'Known Limitations: - A number of APIs in System.Web.HttpContext are exposed as NameValueCollection instances.
+    In order to reduce copying, many of these are implemented on ASP.NET Core using the core containers. This makes
+    it so that for many of these collections, Get(int) (and any API that requires that such as .Keys or .GetEnumerator())
+    are unavailable as most of th'
+  - 'Reporting security issues and bugs: Security issues and bugs should be reported privately, via email, to the
+    Microsoft Security Response Center (MSRC) secure@microsoft.com. You should receive a response within 24 hours.
+    If for some reason you do not, please follow up via email to ensure we received your original message. Further
+    information, including the MSRC PGP key, can be found i'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/systemweb-adapters/blob/main/README.md
+  path: README.md
+  blob_sha: 922bd6105aab0427d473aadc57808eb6779c616d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1340223
+    PowerShell: 182675
+    Shell: 152585
+    Python: 17004
+    CMake: 15510
+    Batchfile: 1988
+- type: Git tree
+  status: captured
+  sha: 0d45fd84365ac9f030b01dc290e053c161ad2ceb
+  truncated: false
+- type: source_file
+  path: samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 553d427471b0fcada5b8b675e32701fd9276b79b
+  retrieved: true
+- type: source_file
+  path: samples/AuthRemoteFormsAuth/AuthRemoteFormsAuthFramework/Scripts/modernizr/src/Modernizr.min.js
+  blob_sha: f257a1728c91dd3508dffc29d64f3cb3a66244f9
+  retrieved: true
+- type: source_file
+  path: samples/AuthRemoteIdentity/AuthRemoteIdentityCore/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true

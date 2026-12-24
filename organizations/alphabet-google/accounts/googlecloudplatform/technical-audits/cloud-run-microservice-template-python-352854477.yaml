@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:49:30+00:00'
+evidence_fingerprint: d225040323a9405e2288a2d07f046aef84042dc393732cc4f153e23f345a6508
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-microservice-template-python
+  repository_id: 352854477
+  url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-python
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-06T22:32:42Z'
+  stars: 115
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c2fb6a0bd5da1d039a2cca75bd15a468c9ecf1ca
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - tasks.py
+  - utils/logging.py
+  - utils/metadata.py
+  repository_tree:
+    status: captured
+    sha: ff986c215905c8129eaea8931ae0f7299e00d6cf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A template repository for a Cloud Run microservice, written in Python
+  why_used: A template repository for a Cloud Run microservice, written in Python
+  core_features:
+  - name: '**Flask**: Web server framework'
+    description: '**Flask**: Web server framework'
+    evidence:
+    - README.md#Features
+  - name: '**Buildpack support** Tooling to build production-ready container images from source code and without
+      a Dockerfile'
+    description: '**Buildpack support** Tooling to build production-ready container images from source code and
+      without a Dockerfile'
+    evidence:
+    - README.md#Features
+  - name: '**Dockerfile**: Container build instructions, if needed to replace buildpack for custom build'
+    description: '**Dockerfile**: Container build instructions, if needed to replace buildpack for custom build'
+    evidence:
+    - README.md#Features
+  - name: '**SIGTERM handler**: Catch termination signal for cleanup before Cloud Run stops the container'
+    description: '**SIGTERM handler**: Catch termination signal for cleanup before Cloud Run stops the container'
+    evidence:
+    - README.md#Features
+  - name: '**Service metadata**: Access service metadata, project ID and region, at runtime'
+    description: '**Service metadata**: Access service metadata, project ID and region, at runtime'
+    evidence:
+    - README.md#Features
+  - name: '**Local development utilities**: Auto-restart with changes and prettify logs'
+    description: '**Local development utilities**: Auto-restart with changes and prettify logs'
+    evidence:
+    - README.md#Features
+  - name: '**Structured logging w/ Log Correlation** JSON formatted logger, parsable by Cloud Logging, with automatic
+      correlation of container logs to a request log.'
+    description: '**Structured logging w/ Log Correlation** JSON formatted logger, parsable by Cloud Logging, with
+      automatic correlation of container logs to a request log.'
+    evidence:
+    - README.md#Features
+  - name: '**Unit and System tests**: Basic unit and system tests setup for the microservice'
+    description: '**Unit and System tests**: Basic unit and system tests setup for the microservice'
+    evidence:
+    - README.md#Features
+  - name: '**Task definition and execution**: Uses invoke to execute defined tasks in tasks.py.'
+    description: '**Task definition and execution**: Uses invoke to execute defined tasks in tasks.py.'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-auth
+    - gunicorn
+    - requests
+    - structlog
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, tasks.py,
+    utils/logging.py, utils/metadata.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-microservice-template-python/blob/main/README.md
+  path: README.md
+  blob_sha: c2fb6a0bd5da1d039a2cca75bd15a468c9ecf1ca
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 1ebbecdf109b62b8b8ef9320bf51cb7836ed3cf5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: eb79b9408334a5d1814994f579963fac7764e571
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13698
+    Shell: 2101
+    Dockerfile: 1531
+    Procfile: 71
+- type: Git tree
+  status: captured
+  sha: ff986c215905c8129eaea8931ae0f7299e00d6cf
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 01013b6661fd9723714449d9ea91a106ff750e57
+  retrieved: true
+- type: source_file
+  path: tasks.py
+  blob_sha: 030963e0fdcf5f9f0d62031db6aeb63d197433bb
+  retrieved: true
+- type: source_file
+  path: utils/logging.py
+  blob_sha: 0faeb61da4294ab8037ea6916a3388764eb89a6f
+  retrieved: true
+- type: source_file
+  path: utils/metadata.py
+  blob_sha: 9d07501e4eaf2c0e5852ea0d2ee508d9339aa4cb
+  retrieved: true

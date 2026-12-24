@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:43:47+00:00'
+evidence_fingerprint: edb6e62b53238723f967088fe93003e6d3bdb86bb08d50dc703b7053db89e18b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuRF
+  repository_id: 1465810423
+  url: https://github.com/NVIDIA/cuRF
+  description: cuRF is a CUDA library and simulator for radar signal processing and data generation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T16:53:00Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/cuRF/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b8f61ee1929d6a98ac224d361392ab656f8647c
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - container/Dockerfile
+  - tests/CMakeLists.txt
+  - cmake/cccl_probe/CMakeLists.txt
+  - container/smoke/CMakeLists.txt
+  source_files_inspected:
+  - tools/curf_bake_scatterers/main.cpp
+  - tools/curf_run/main.cpp
+  - include/curf/core/allocator.hpp
+  - include/curf/core/completion.hpp
+  repository_tree:
+    status: captured
+    sha: ded8b73c1f8e87e62ee6e76b446c6eedc067d42c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: cuRF is a CUDA library and simulator for radar signal processing and data generation.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Python
+    - C
+    - CMake
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/curf_bake_scatterers/main.cpp,
+    tools/curf_run/main.cpp, include/curf/core/allocator.hpp, include/curf/core/completion.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuRF/blob/main/README.md
+  path: README.md
+  blob_sha: 2b8f61ee1929d6a98ac224d361392ab656f8647c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 4a6241db1aeb70b5b3841d2110809efd6a469494
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f0071d60c7d8836dabf4723100222193728a2d5f
+  retrieved: true
+- type: manifest
+  path: container/Dockerfile
+  blob_sha: 08fafe6b0c83bc44cc8b024e134efe7c05a3a436
+  retrieved: true
+- type: manifest
+  path: tests/CMakeLists.txt
+  blob_sha: 724bfb01f9a8cbf656cf6a9a1ef7a66368d67dce
+  retrieved: true
+- type: manifest
+  path: cmake/cccl_probe/CMakeLists.txt
+  blob_sha: 01e75d2cc8dbdafccf0890e753aa9bfc845ba42a
+  retrieved: true
+- type: manifest
+  path: container/smoke/CMakeLists.txt
+  blob_sha: 79eba273fea09dbdb2643630c5bef603b9b1f5ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 16383803
+    Cuda: 3924439
+    Python: 1915783
+    C: 701712
+    CMake: 569599
+    Shell: 15279
+    Dockerfile: 4519
+- type: Git tree
+  status: captured
+  sha: ded8b73c1f8e87e62ee6e76b446c6eedc067d42c
+  truncated: false
+- type: source_file
+  path: tools/curf_bake_scatterers/main.cpp
+  blob_sha: 5e339b3c3a498fb841c385d71fa45e4628f4b0dd
+  retrieved: true
+- type: source_file
+  path: tools/curf_run/main.cpp
+  blob_sha: 67232eac26acfae55b2d8c2e20d39b58593552fb
+  retrieved: true
+- type: source_file
+  path: include/curf/core/allocator.hpp
+  blob_sha: aac8f96928c4e4b299d544e406925cc082a4a03d
+  retrieved: true
+- type: source_file
+  path: include/curf/core/completion.hpp
+  blob_sha: 4d9ba7ef704b103f2fce3172effb538df6b5c16a
+  retrieved: true

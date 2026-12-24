@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:41:29+00:00'
+evidence_fingerprint: b44a5c6eafc7035f1cfb84f9f426be938f8ab7492c6c692a95dbee1aea3c9917
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Embarrassingly-Parallel-Image-Classification
+  repository_id: 80523562
+  url: https://github.com/Azure/Embarrassingly-Parallel-Image-Classification
+  description: Walkthrough demonstrating how trained DNNs (CNTK and TensorFlow) can be applied to massive image
+    sets in ADLS using PySpark on Azure HDInsight clusters
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-09-06T19:46:19Z'
+  stars: 44
+  readme_url: https://github.com/Azure/Embarrassingly-Parallel-Image-Classification/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 89a5bda8f0e9f26e1d7ac01e806e589206236ca9
+  manifest_paths: []
+  source_files_inspected:
+  - cntk/retrain.py
+  - scoring/script_action.sh
+  - tf/deployment/__init__.py
+  - tf/deployment/model_deploy.py
+  repository_tree:
+    status: captured
+    sha: 3c3a0f8f4b6a871189bc96491dd039e24b8ff6f7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Deep neural networks (DNNs) are extraordinarily versatile artificial intelligence models that have achieved
+    widespread use over the last five years. These neural networks excel at automated feature creation and processing
+    of complex data types like images, audio, and free-form text. Common business use cases for DNNs include:'
+  why_used: Walkthrough demonstrating how trained DNNs (CNTK and TensorFlow) can be applied to massive image sets
+    in ADLS using PySpark on Azure HDInsight clusters
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cntk/retrain.py, scoring/script_action.sh,
+    tf/deployment/__init__.py, tf/deployment/model_deploy.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Embarrassingly-Parallel-Image-Classification/blob/master/README.md
+  path: README.md
+  blob_sha: 89a5bda8f0e9f26e1d7ac01e806e589206236ca9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 180566
+    Jupyter Notebook: 100486
+    Shell: 912
+- type: Git tree
+  status: captured
+  sha: 3c3a0f8f4b6a871189bc96491dd039e24b8ff6f7
+  truncated: false
+- type: source_file
+  path: cntk/retrain.py
+  blob_sha: e09d922ea5c49c5c268cd4b2c1f0e69bff6f5212
+  retrieved: true
+- type: source_file
+  path: scoring/script_action.sh
+  blob_sha: 7850c64c78d3f65200a89e17fe62d8fd8bff839f
+  retrieved: true
+- type: source_file
+  path: tf/deployment/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: tf/deployment/model_deploy.py
+  blob_sha: 54fa45963d1fda582672c897b1037b420e904898
+  retrieved: true

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:37:00+00:00'
+evidence_fingerprint: 73544d6d4b82464ba5e44dac4d24bac2bcbaf806f759769929e4b8d894732792
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui-integration-cards-json-render
+  repository_id: 1448278157
+  url: https://github.com/SAP-samples/ui-integration-cards-json-render
+  description: Render SAP UI Integration Cards inside Vercel's JSON-Renderer generative-UI protocol as a catalog
+    component.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T12:52:16Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/ui-integration-cards-json-render/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d41f738ea1bb27de6cf26855ad1080102afaa9e9
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/App.tsx
+  - src/catalog.tsx
+  - src/main.tsx
+  - src/simulated-agent.ts
+  repository_tree:
+    status: captured
+    sha: de313c1532cdbb0bf846dd31aabf9d0807f3cd10
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demonstrates SAP UI Integration Cards rendered inside **@json-render/react** as a single catalog component,
+    composed alongside native layout components (Stack, Heading, Note).
+  why_used: Render SAP UI Integration Cards inside Vercel's JSON-Renderer generative-UI protocol as a catalog component.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@json-render/core'
+    - '@json-render/react'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - oxlint
+    - react
+    - react-dom
+    - typescript
+    - vite
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.tsx, src/catalog.tsx,
+    src/main.tsx, src/simulated-agent.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui-integration-cards-json-render/blob/main/README.md
+  path: README.md
+  blob_sha: d41f738ea1bb27de6cf26855ad1080102afaa9e9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9d959f8503b76006dd63c14176939d7a6482e32a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 11730
+    HTML: 674
+    CSS: 645
+- type: Git tree
+  status: captured
+  sha: de313c1532cdbb0bf846dd31aabf9d0807f3cd10
+  truncated: false
+- type: source_file
+  path: src/App.tsx
+  blob_sha: 2a0f3387670966804525db012daa80da9fbdbe87
+  retrieved: true
+- type: source_file
+  path: src/catalog.tsx
+  blob_sha: 294bb8d323ce0a856c98b02d641ab39d53e38b12
+  retrieved: true
+- type: source_file
+  path: src/main.tsx
+  blob_sha: eff7ccc677608297138b2a1a799344089325c99c
+  retrieved: true
+- type: source_file
+  path: src/simulated-agent.ts
+  blob_sha: efb964bc780c4c90443892bca7b3b515ed7f0a05
+  retrieved: true

@@ -6,7 +6,7 @@
 - Default branch: main
 - Audit status: evidence_only
 - Confidence: medium
-- Generated: 2026-12-19T18:58:24+00:00
+- Generated: 2026-12-24T00:35:08+00:00
 
 ## Project purpose
 
@@ -52,7 +52,7 @@ Architecture is not interpreted in evidence-only mode. Sampled source files: src
 - Manifests: build.gradle.kts
 - Sampled source files: src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundAlertHelper.java, src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundBaseCheck.java, src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundCsrfCheck.java, src/main/java/org/zaproxy/zap/extension/foxhound/alerts/FoxhoundStoredXssCheck.java
 - Git tree state: captured
-- Evidence fingerprint: df1cf18eb03e36bd925752206a8d40ca717ad5a0b138deabf100b927a181dd3a
+- Evidence fingerprint: f2eb20736c5cf3b6e66330816a98bf654716e78ff5f28c531111f428212d5dfa
 
 ## Unverified / unknown
 

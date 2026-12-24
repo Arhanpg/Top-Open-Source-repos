@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:40:50+00:00'
+evidence_fingerprint: 4beff21577bd6afe115b222bd41a5664f68d026d54f9dbf723cfb821f3b0073d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-mcp
+  repository_id: 979049639
+  url: https://github.com/GoogleCloudPlatform/cloud-run-mcp
+  description: MCP server to deploy apps to Cloud Run
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T03:04:15Z'
+  stars: 643
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-mcp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 67299c28a42cff2c65ea07ae3cefaa145dee1429
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - example-sources-to-deploy/golang/Dockerfile
+  - example-sources-to-deploy/golang/go.mod
+  - example-sources-to-deploy/java/pom.xml
+  - example-sources-to-deploy/nodejs/package.json
+  source_files_inspected:
+  - example-sources-to-deploy/golang/main.go
+  - example-sources-to-deploy/nodejs/index.js
+  - example-sources-to-deploy/python/pip-project/main.py
+  - example-sources-to-deploy/python/pyproject-project/main.py
+  repository_tree:
+    status: captured
+    sha: 831e60b86df68d7454d1f6b78e2c8f33d07edb5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Enable MCP-compatible AI agents to deploy apps to Cloud Run.
+  why_used: MCP server to deploy apps to Cloud Run
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - Go
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@dotenvx/dotenvx'
+    - '@google-cloud/artifact-registry'
+    - '@google-cloud/billing'
+    - '@google-cloud/cloudbuild'
+    - '@google-cloud/logging'
+    - '@google-cloud/resource-manager'
+    - '@google-cloud/run'
+    - '@google-cloud/secret-manager'
+    - '@google-cloud/service-usage'
+    - '@google-cloud/storage'
+    - '@modelcontextprotocol/sdk'
+    - archiver
+    - c8
+    - esmock
+    - express
+    - google-proto-files
+    - googleapis
+    - helloworld
+    - js-yaml
+    - prettier
+    - spring-boot-maven-plugin
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - zod
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example-sources-to-deploy/golang/main.go,
+    example-sources-to-deploy/nodejs/index.js, example-sources-to-deploy/python/pip-project/main.py, example-sources-to-deploy/python/pyproject-project/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-mcp/blob/main/README.md
+  path: README.md
+  blob_sha: 67299c28a42cff2c65ea07ae3cefaa145dee1429
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: bd64e8a6be8f12f11af5cf7c50e63279988db7d7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 1cbf969f720a297d501057ffb7ff2a1f547c471b
+  retrieved: true
+- type: manifest
+  path: example-sources-to-deploy/golang/Dockerfile
+  blob_sha: 06376ec1910cfe0ad2660468f1b3e87b0f0e50ae
+  retrieved: true
+- type: manifest
+  path: example-sources-to-deploy/golang/go.mod
+  blob_sha: 10004a3daec0fc5d473f8e975bb5a3078b458571
+  retrieved: true
+- type: manifest
+  path: example-sources-to-deploy/java/pom.xml
+  blob_sha: 18592cc15d8f0554d7d8b315811ab06e8f6230a4
+  retrieved: true
+- type: manifest
+  path: example-sources-to-deploy/nodejs/package.json
+  blob_sha: 014d0b010675774ae105ef31c0bb5d43d9caf9f0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 470985
+    Dockerfile: 1812
+    Go: 1204
+    Java: 557
+    Python: 456
+- type: Git tree
+  status: captured
+  sha: 831e60b86df68d7454d1f6b78e2c8f33d07edb5c
+  truncated: false
+- type: source_file
+  path: example-sources-to-deploy/golang/main.go
+  blob_sha: 2239dec39069e5e5562de924917a3a7c0273b378
+  retrieved: true
+- type: source_file
+  path: example-sources-to-deploy/nodejs/index.js
+  blob_sha: beb76be045669f208d897861aa2e224ddf0c6764
+  retrieved: true
+- type: source_file
+  path: example-sources-to-deploy/python/pip-project/main.py
+  blob_sha: 08c6a367af01821205bdec222371ae6cc34eabe8
+  retrieved: true
+- type: source_file
+  path: example-sources-to-deploy/python/pyproject-project/main.py
+  blob_sha: 315dc73a34f97dbff15ceb5dd411c0446aae9646
+  retrieved: true

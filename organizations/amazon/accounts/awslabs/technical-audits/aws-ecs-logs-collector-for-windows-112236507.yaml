@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:46:33+00:00'
+evidence_fingerprint: dc86f3c0c1e9e2ee5ed98fa475f2cf4e17f97540d33e97797823cdad6f359336
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-ecs-logs-collector-for-windows
+  repository_id: 112236507
+  url: https://github.com/awslabs/aws-ecs-logs-collector-for-windows
+  description: The script will be used to collect general os logs as well as Docker and ecs-agent logs, it also
+    support to enable debug mode for docker and ecs-agent in Windows 2016.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-27T18:53:43Z'
+  stars: 15
+  readme_url: https://github.com/awslabs/aws-ecs-logs-collector-for-windows/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 680a4e93493c4715fcf3467d22f1a53016a67052
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7adacf3f16de3768806f6b0e757244fe327a9a0a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project was created to collect Amazon ECS log files and OS logs for troubleshooting Amazon ECS on
+    Windows customer support cases.
+  why_used: The script will be used to collect general os logs as well as Docker and ecs-agent logs, it also support
+    to enable debug mode for docker and ecs-agent in Windows 2016.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Run this script as an elevated user:'
+  - 'Usage: Invoke-WebRequest -OutFile ecs-logs-collector.ps1 https://raw.githubusercontent.com/awslabs/aws-ecs-logs-collector-for-windows/refs/heads/master/ecs-logs-collector.ps1'
+  - 'Usage: .\ecs-logs-collector.ps1'
+  - 'Usage: The script can be used in normal(Brief) or debug mode.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-ecs-logs-collector-for-windows/blob/master/README.md
+  path: README.md
+  blob_sha: 680a4e93493c4715fcf3467d22f1a53016a67052
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 16911
+- type: Git tree
+  status: captured
+  sha: 7adacf3f16de3768806f6b0e757244fe327a9a0a
+  truncated: false

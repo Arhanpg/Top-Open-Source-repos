@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:34:44+00:00'
+evidence_fingerprint: 841b111aeda24b8e7723692e4fd1bd6239422e154a7f604fae94a1f0d5652c25
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-SQL-DB-auditing-OMS-integration
+  repository_id: 67602721
+  url: https://github.com/microsoft/Azure-SQL-DB-auditing-OMS-integration
+  description: A sync application that utilizes OMS public APIs to push SQL audit logs into OMS for advanced log
+    consumption and analysis capabilities.
+  default_branch: master
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-17T11:23:52Z'
+  stars: 22
+  readme_url: https://github.com/microsoft/Azure-SQL-DB-auditing-OMS-integration/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2f16429fccac0b8e9bf54400776c868d2c5c140d
+  manifest_paths: []
+  source_files_inspected:
+  - src/XEL2OMS/HttpException.cs
+  - src/XEL2OMS/OmsIngestionApi.cs
+  - src/XEL2OMS/Program.cs
+  - src/XEL2OMS/Properties/AssemblyInfo.cs
+  repository_tree:
+    status: captured
+    sha: 36bcbf5325b312944ec63aca54ece41b6ac46fad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: OMS and Event Hubs have been added as built-in auditing targets alongside Blob storage. This new capability
+    can reduce your auditing costs and is much more reliable than using the sync application. For further information
+    and instructions please visit https://docs.microsoft.com/azure/sql-database/sql-database-auditing#subheading-2
+  why_used: A sync application that utilizes OMS public APIs to push SQL audit logs into OMS for advanced log consumption
+    and analysis capabilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/XEL2OMS/HttpException.cs,
+    src/XEL2OMS/OmsIngestionApi.cs, src/XEL2OMS/Program.cs, src/XEL2OMS/Properties/AssemblyInfo.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-SQL-DB-auditing-OMS-integration/blob/master/README.md
+  path: README.md
+  blob_sha: 2f16429fccac0b8e9bf54400776c868d2c5c140d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 45431
+    Batchfile: 1810
+- type: Git tree
+  status: captured
+  sha: 36bcbf5325b312944ec63aca54ece41b6ac46fad
+  truncated: false
+- type: source_file
+  path: src/XEL2OMS/HttpException.cs
+  blob_sha: a067d3edfa6ab7fe1d77a11c951c1f753a0c6566
+  retrieved: true
+- type: source_file
+  path: src/XEL2OMS/OmsIngestionApi.cs
+  blob_sha: faa648753faab0f107149120b21ae873b0b60875
+  retrieved: true
+- type: source_file
+  path: src/XEL2OMS/Program.cs
+  blob_sha: 77159a3fd55189039c4c2bbcf2464259371dfe0c
+  retrieved: true
+- type: source_file
+  path: src/XEL2OMS/Properties/AssemblyInfo.cs
+  blob_sha: ecac731b26023ed2f221841311223a1c14d6134d
+  retrieved: true

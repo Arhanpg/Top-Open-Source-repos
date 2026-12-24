@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:52:11+00:00'
+evidence_fingerprint: c116bed45f79e6ec1ba78a65b1570ed4d261e04213438e25fde4608ef0e75695
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator
+  repository_id: 335742239
+  url: https://github.com/microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator
+  description: This Solution Accelerator is an end-to-end example on how to enable personalized customer experiences
+    for retail scenarios by leveraging Azure Synapse Analytics, Azure Cosmos DB, Azure Machine Learning Services,
+    Azure Data Lake Storage
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-09T11:05:14Z'
+  stars: 44
+  readme_url: https://github.com/microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 32ef9b6708cc176332c6f90e686047d39f50c91c
+  manifest_paths:
+  - Application_Frontend_Deployment/contoso-retail/package.json
+  - Analytics_Deployment/amls/model_deployment/requirements.txt
+  - Analytics_Deployment/synapse-workspace/cluster_config/requirements.txt
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.Retail.NextGen.ProductManagement.Host/Dockerfile
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.Retail.NextGen.PurchaseHistory.Host/Dockerfile
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.Retail.NextGen.RecommendationByItem.Host/Dockerfile
+  source_files_inspected:
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/BusinessTransactionRepository.cs
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/CosmosSqlEntityCollectionBase.cs
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/ModelBase/GenericSpecification.cs
+  - Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/ModelBase/IEntityModel.cs
+  repository_tree:
+    status: captured
+    sha: bf63de4654ebfa45f18f85415e6f4611668e2fad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: ---'
+  why_used: This Solution Accelerator is an end-to-end example on how to enable personalized customer experiences
+    for retail scenarios by leveraging Azure Synapse Analytics, Azure Cosmos DB, Azure Machine Learning Services,
+    Azure Data Lake Storage
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Jupyter Notebook
+    - C#
+    - CSS
+    - Python
+    - PowerShell
+    - SCSS
+    - Dockerfile
+    - HTML
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/event-hubs'
+    - '@fluentui/react'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-router'
+    - '@types/react-router-dom'
+    - azure-storage-file-datalake
+    - azureml-core
+    - node-sass
+    - react
+    - react-dom
+    - react-router
+    - react-router-dom
+    - react-scripts
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/BusinessTransactionRepository.cs,
+    Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/CosmosSqlEntityCollectionBase.cs,
+    Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/ModelBase/GenericSpecification.cs,
+    Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/ModelBase/IEntityModel.cs'
+  setup_and_usage:
+  - 'Getting Started and Process Overview: 1. Clone this repository and navigate to the root of the directory'
+  - 'Getting Started and Process Overview: 2. Go to Deployment guide for the steps you need to take to deploy this
+    solution'
+  - 'Getting Started and Process Overview: The architecture diagram below details what you will be building for
+    this Solution Accelerator:'
+  limitations:
+  - 'Azure and Analytics Platform: The directions provided for this repository assume fundemental working knowledge
+    of Azure Cosmos DB, Azure Machine Learning Service, Azure Kubernetes Service.'
+  - 'Azure and Analytics Platform: For additional training and support, please see:'
+  - 'Azure and Analytics Platform: 1. Azure Synapse Analytics'
+  - 'Azure and Analytics Platform: 3. Azure Kubernetes Services'
+  - 'Azure and Analytics Platform: 4. Azure Machine Learning Services'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure-Synapse-Retail-Recommender-Solution-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 32ef9b6708cc176332c6f90e686047d39f50c91c
+  retrieved: true
+- type: manifest
+  path: Application_Frontend_Deployment/contoso-retail/package.json
+  blob_sha: 0d455f7627b859eab6db896169730eeb28098b32
+  retrieved: true
+- type: manifest
+  path: Analytics_Deployment/amls/model_deployment/requirements.txt
+  blob_sha: 23a801105aabcde3531fbbf24d8daeec5f0ec002
+  retrieved: true
+- type: manifest
+  path: Analytics_Deployment/synapse-workspace/cluster_config/requirements.txt
+  blob_sha: f5556a667223886debb068a5e72507ab660311ef
+  retrieved: true
+- type: manifest
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.Retail.NextGen.ProductManagement.Host/Dockerfile
+  blob_sha: 101db8f5902049f2750ba3e1f3d152f0544d3c25
+  retrieved: true
+- type: manifest
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.Retail.NextGen.PurchaseHistory.Host/Dockerfile
+  blob_sha: cb01d44c16d6c10fb5d5e5d8d44e1448216b3372
+  retrieved: true
+- type: manifest
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.Retail.NextGen.RecommendationByItem.Host/Dockerfile
+  blob_sha: 9b0e120d4e7c81a36c09b921e4798d5f6d00fd1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 109138
+    Jupyter Notebook: 76488
+    C#: 71674
+    CSS: 21701
+    Python: 16196
+    PowerShell: 14309
+    SCSS: 7078
+    Dockerfile: 6660
+    HTML: 3238
+    Batchfile: 685
+- type: Git tree
+  status: captured
+  sha: bf63de4654ebfa45f18f85415e6f4611668e2fad
+  truncated: false
+- type: source_file
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/BusinessTransactionRepository.cs
+  blob_sha: 68ace480fc8d550349f3cb7c3485ae6dd69510ec
+  retrieved: true
+- type: source_file
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/CosmosSqlEntityCollectionBase.cs
+  blob_sha: abf24dbe1cc02fe2021696ebfe1e30eaba8debc3
+  retrieved: true
+- type: source_file
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/ModelBase/GenericSpecification.cs
+  blob_sha: 15051c8af67504f8ba23140104e2de9451ff0eb1
+  retrieved: true
+- type: source_file
+  path: Application_Backend_Deployment/Contoso.Retail.NextGen/src/Contoso.DataAccess.CosmosDB.Sql/ModelBase/IEntityModel.cs
+  blob_sha: 7517b63274ce15e1158575198ce6373f6186a739
+  retrieved: true

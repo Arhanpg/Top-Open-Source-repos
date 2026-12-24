@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:39:29+00:00'
+evidence_fingerprint: 95385267aed95648fd6344bf6b4b9ec220d8ddec219eb2f07de6a0dd402402c3
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-agent-to-archive-logs
+  repository_id: 334224274
+  url: https://github.com/aws-samples/amazon-cloudwatch-agent-to-archive-logs
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-06-04T11:51:35Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-agent-to-archive-logs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a490205e18c926d4693272823bf628bc0cfbc749
+  manifest_paths: []
+  source_files_inspected:
+  - templates/userData.sh
+  repository_tree:
+    status: captured
+    sha: 7ba70e46fbba508f0b5b90b4e0a9faa8dd20e633
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This demonstration has the purpose to present how we can use Amazon CloudWatch Agent to collect logs
+    from an Apache Web Server and save it in a S3 Bucket using Amazon CloudWatch Logs Subscription with Kinesis
+    Firehose Delivery Stream. Also we have created a lifecycle configuration rule for the S3 bucket to transition
+    objects to Glacier in order to optimize some storage costs.
+  why_used: This demonstration has the purpose to present how we can use Amazon CloudWatch Agent to collect logs
+    from an Apache Web Server and save it in a S3 Bucket using Amazon CloudWatch Logs Subscription with Kinesis
+    Firehose Delivery Stream. Also we have created a lifecycle configuration rule for the S3 bucket to transition
+    objects to Glacier in order to optimize some storage costs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: templates/userData.sh'
+  setup_and_usage:
+  - 'Getting Started: The following command will create all needed stack for this demonstration. So you don''t need
+    to create anything manually.'
+  - 'Getting Started: aws cloudformation create-stack \'
+  - 'Getting Started: --stack-name amazon-cloudwatch-agent-log-archiving \'
+  - 'Getting Started: --template-body file://templates/template.yaml \'
+  - 'Getting Started: --parameters ParameterKey=SSHKey,ParameterValue= \'
+  - 'Getting Started: ParameterKey=BucketName,ParameterValue= \'
+  - 'Getting Started: --capabilities CAPABILITY_NAMED_IAM'
+  - 'Getting Started: **Values to be replaced:**'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-agent-to-archive-logs/blob/main/README.md
+  path: README.md
+  blob_sha: a490205e18c926d4693272823bf628bc0cfbc749
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 960
+- type: Git tree
+  status: captured
+  sha: 7ba70e46fbba508f0b5b90b4e0a9faa8dd20e633
+  truncated: false
+- type: source_file
+  path: templates/userData.sh
+  blob_sha: 5ff1735f60cbce1506d317bb755805bcd9582701
+  retrieved: true

@@ -1,0 +1,143 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:42:35+00:00'
+evidence_fingerprint: a4ffe5ea7c07830a0cb3c66a2bd82783e107a73a1e7aa78126f2714b43c51344
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-run-mesh
+  repository_id: 402574544
+  url: https://github.com/GoogleCloudPlatform/cloud-run-mesh
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-02T00:09:45Z'
+  stars: 35
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-run-mesh/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f82d7a28fb812ccdcd15e12395490e8ec8feb635
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - samples/distroless/Dockerfile
+  - samples/fortio/Dockerfile
+  - samples/fortio/Makefile
+  - tools/builder/Dockerfile
+  source_files_inspected:
+  - cmd/hbone/hbone.go
+  - cmd/hgate/hgate.go
+  - cmd/krun/krun-debug.go
+  - cmd/krun/krun.go
+  repository_tree:
+    status: captured
+    sha: 203c54b53bb0428ad0eae4cb78648f4b902bab07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> Cloud Run ASM is an experimental feature which isn''t officially supported. We **do not** recommend
+    using this feature in production at this stage.'
+  why_used: '> Cloud Run ASM is an experimental feature which isn''t officially supported. We **do not** recommend
+    using this feature in production at this stage.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - github.com/creack/pty
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/uuid
+    - github.com/json-iterator/go
+    - github.com/pkg/sftp
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/text
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/hbone/hbone.go,
+    cmd/hgate/hgate.go, cmd/krun/krun-debug.go, cmd/krun/krun.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-run-mesh/blob/main/README.md
+  path: README.md
+  blob_sha: f82d7a28fb812ccdcd15e12395490e8ec8feb635
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9bc7d9e071ff859e65a992694f747adace6a84b6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 05b6099e0d95544b80d2bae91b6405aa435cd1c8
+  retrieved: true
+- type: manifest
+  path: samples/distroless/Dockerfile
+  blob_sha: a091cf403bd755ed1b3daec656c9519cdc7f185c
+  retrieved: true
+- type: manifest
+  path: samples/fortio/Dockerfile
+  blob_sha: 613713990276eb8f47a152a40e658953916b47ec
+  retrieved: true
+- type: manifest
+  path: samples/fortio/Makefile
+  blob_sha: 90ed4b734410815d5ad7ab91af4d335d95e8a46e
+  retrieved: true
+- type: manifest
+  path: tools/builder/Dockerfile
+  blob_sha: 1fb15034a14ec17f18c4dd1d8fa9a45167877167
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 225382
+    Makefile: 24472
+    Shell: 20364
+    Dockerfile: 1417
+- type: Git tree
+  status: captured
+  sha: 203c54b53bb0428ad0eae4cb78648f4b902bab07
+  truncated: false
+- type: source_file
+  path: cmd/hbone/hbone.go
+  blob_sha: 644e83cb225e9b3dc785fea13597dfa01f5088e2
+  retrieved: true
+- type: source_file
+  path: cmd/hgate/hgate.go
+  blob_sha: 69e84754abd80fbdc11ecb4b6ac1c14a33668ed0
+  retrieved: true
+- type: source_file
+  path: cmd/krun/krun-debug.go
+  blob_sha: 5faec676eaa3223963b2ce4e709eeef09d38d9ef
+  retrieved: true
+- type: source_file
+  path: cmd/krun/krun.go
+  blob_sha: ee362cf04afa2bb7f5abe5f52e1b0f2f4af996ea
+  retrieved: true

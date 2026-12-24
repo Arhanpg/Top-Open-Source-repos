@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:38:30+00:00'
+evidence_fingerprint: c7b829b5ac20d43090242c344dcc14b6e26c0513144e408b9bf2b6fb86ce0e01
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuPhoton
+  repository_id: 1328163587
+  url: https://github.com/NVIDIA/cuPhoton
+  description: CUDA-accelerated Python tools for astronomical imaging, radio interferometry, and X-ray trace analysis.
+    Align and subtract FITS images, reconstruct scenes from multiple exposures, fit and score transient candidates,
+    correlate time series, and monitor results in live dashboards.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T00:53:25Z'
+  stars: 38
+  readme_url: https://github.com/NVIDIA/cuPhoton/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 00b27234da28ff2ee3e519d99c8c7146d6eadb58
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  - dev/pyproject.toml
+  - dev/workflow-lint/package.json
+  - examples/model-alerts/requirements.txt
+  source_files_inspected:
+  - dev/src/cuphoton_dev/__main__.py
+  - dev/src/cuphoton_dev/cli.py
+  - src/cuphoton/__main__.py
+  - src/cuphoton/core/cli/app.py
+  repository_tree:
+    status: captured
+    sha: cdce669a5cb3b5f3c16e7a7a662c6c22fd3ce34c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cuPhoton is a collection of GPU-accelerated reference workflows for astronomical imaging, signal correlation
+    and X-ray trace analysis. Research teams can run, inspect, and adapt these implementations to their own instruments
+    and data products. The curated Python exports and structured run artifacts provide integration points for those
+    workflows.
+  why_used: CUDA-accelerated Python tools for astronomical imaging, radio interferometry, and X-ray trace analysis.
+    Align and subtract FITS images, reconstruct scenes from multiple exposures, fit and score transient candidates,
+    correlate time series, and monitor results in live dashboards.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - Standard ML
+    - JavaScript
+    - Cython
+    - CSS
+    - Shell
+    - HTML
+    - Makefile
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/workflow-parser'
+    - PyYAML
+    - astropy
+    - beautifulsoup4
+    - bokeh
+    - cuphoton
+    - h5py
+    - ipykernel
+    - matplotlib
+    - nbclient
+    - nbformat
+    - numpy
+    - pyarrow
+    - scipy
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dev/src/cuphoton_dev/__main__.py,
+    dev/src/cuphoton_dev/cli.py, src/cuphoton/__main__.py, src/cuphoton/core/cli/app.py'
+  setup_and_usage:
+  - 'Installation profiles: The base install contains the shared CPU data and scientific stack. Optional'
+  - 'Installation profiles: extras add the runtime and development dependencies for each workflow.'
+  - 'Installation profiles: CPython 3.12 through 3.14 is supported on Linux, including the experimental'
+  - 'Installation profiles: cuTile backend. Dragon currently requires Python 3.12 or 3.13 because its'
+  - 'Installation profiles: upstream release has no Python 3.14 wheel.'
+  - 'Installation profiles: | dev | Tests, formatting, linting, and build tools |'
+  - 'Installation profiles: | catalog | Pandas and NumExpr for xScan catalog and registry ingestion |'
+  - 'Installation profiles: | ximage | PyTorch, photometry, Pydantic configuration, and Zarr bundles |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuPhoton/blob/main/README.md
+  path: README.md
+  blob_sha: 00b27234da28ff2ee3e519d99c8c7146d6eadb58
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9e67a4ca83b38e2f66b6092394538c10f33efbb3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2ea81e9101be1e2f5e7415eeb9f4c7cd0a1a9d42
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b08ee09915e2228731ffd4e54aff7d77b2210baf
+  retrieved: true
+- type: manifest
+  path: dev/pyproject.toml
+  blob_sha: 4f26d8c07cb4127f040e91d2dc5c301e7181095b
+  retrieved: true
+- type: manifest
+  path: dev/workflow-lint/package.json
+  blob_sha: ac42c53c47bf2ae8c9be266627002fd027627bc4
+  retrieved: true
+- type: manifest
+  path: examples/model-alerts/requirements.txt
+  blob_sha: a2024a599cf881be5bb3f50c933ebe15a06f884e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11066123
+    C++: 480779
+    Cuda: 386099
+    Standard ML: 47038
+    JavaScript: 31666
+    Cython: 27024
+    CSS: 10692
+    Shell: 9917
+    HTML: 6735
+    Makefile: 4343
+    CMake: 4232
+- type: Git tree
+  status: captured
+  sha: cdce669a5cb3b5f3c16e7a7a662c6c22fd3ce34c
+  truncated: false
+- type: source_file
+  path: dev/src/cuphoton_dev/__main__.py
+  blob_sha: 5b9d0903dd4f9fdea489440463d36cebbd030132
+  retrieved: true
+- type: source_file
+  path: dev/src/cuphoton_dev/cli.py
+  blob_sha: fbc709bef4b9c45a9f97713eaf92bfbfc251d874
+  retrieved: true
+- type: source_file
+  path: src/cuphoton/__main__.py
+  blob_sha: f2becc2b81fca969e9319dfe101207cda60fa7a6
+  retrieved: true
+- type: source_file
+  path: src/cuphoton/core/cli/app.py
+  blob_sha: 8f859de970e1108eb341cc99563d246874280070
+  retrieved: true

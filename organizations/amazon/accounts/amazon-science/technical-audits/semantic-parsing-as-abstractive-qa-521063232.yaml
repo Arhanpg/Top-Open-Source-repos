@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:53:06+00:00'
+evidence_fingerprint: c7069f1cd4d293150df488ff5d95545cfd31a6da264b3b5cd58cb428ca478254
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/semantic-parsing-as-abstractive-qa
+  repository_id: 521063232
+  url: https://github.com/amazon-science/semantic-parsing-as-abstractive-qa
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-04T03:16:24Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/semantic-parsing-as-abstractive-qa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5bc7d67cf683cfa669be026d38d6d35af4abdcf6
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/construct_tree_and_compare.py
+  - scripts/top_to_msp_mt.py
+  - scripts/top_to_msp_st.py
+  - scripts/top_to_qa_mt.py
+  repository_tree:
+    status: captured
+    sha: 1cf47c10a0c363d643154f7bef2a87ffd3e8d279
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains two abstractive question answering datasets that are reduced from task-oriented
+    parsing (TOP) datasets. They are used in the semantic parsing as abstractive question answering work. We also
+    provide the related data processing scripts.
+  why_used: This repository contains two abstractive question answering datasets that are reduced from task-oriented
+    parsing (TOP) datasets. They are used in the semantic parsing as abstractive question answering work. We also
+    provide the related data processing scripts.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/construct_tree_and_compare.py,
+    scripts/top_to_msp_mt.py, scripts/top_to_msp_st.py, scripts/top_to_qa_mt.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/semantic-parsing-as-abstractive-qa/blob/main/README.md
+  path: README.md
+  blob_sha: 5bc7d67cf683cfa669be026d38d6d35af4abdcf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60759
+- type: Git tree
+  status: captured
+  sha: 1cf47c10a0c363d643154f7bef2a87ffd3e8d279
+  truncated: false
+- type: source_file
+  path: scripts/construct_tree_and_compare.py
+  blob_sha: 696b6ff8f4bb8d1e81c81792e7c9208618b62ab4
+  retrieved: true
+- type: source_file
+  path: scripts/top_to_msp_mt.py
+  blob_sha: 29bc4b8e97f18124f606843c978dd9fd74493a49
+  retrieved: true
+- type: source_file
+  path: scripts/top_to_msp_st.py
+  blob_sha: b88cd83362d72e1d11e3271518d254d5a7ff9a5a
+  retrieved: true
+- type: source_file
+  path: scripts/top_to_qa_mt.py
+  blob_sha: 91d07f282da22bf374017d95d81d8667434ee50d
+  retrieved: true

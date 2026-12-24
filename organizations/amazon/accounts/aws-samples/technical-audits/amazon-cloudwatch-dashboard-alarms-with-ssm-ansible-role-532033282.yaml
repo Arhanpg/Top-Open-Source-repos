@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:51:37+00:00'
+evidence_fingerprint: 75f30c85da304d6b2121401d13ea5bc3dd458597995f77cd1574b05a16820ae5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role
+  repository_id: 532033282
+  url: https://github.com/aws-samples/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-15T22:28:38Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eabc17008638e74db8582a0c58c72e5fa2ed3f0b
+  manifest_paths: []
+  source_files_inspected:
+  - roles/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role/files/create_dashboard_template.sh
+  repository_tree:
+    status: captured
+    sha: 8fed38ec3c818cf9855ce98924140eaebdd3a665
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is used to create the cloudwatch agent on the ec2 servers, create alarms for metrics
+    like CPU utilization, Memory Utilization, Disk Utilization etc. and also used for creating the dashboard per
+    instance for monitoring.
+  why_used: This repository is used to create the cloudwatch agent on the ec2 servers, create alarms for metrics
+    like CPU utilization, Memory Utilization, Disk Utilization etc. and also used for creating the dashboard per
+    instance for monitoring.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: roles/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role/files/create_dashboard_template.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role/blob/main/README.md
+  path: README.md
+  blob_sha: eabc17008638e74db8582a0c58c72e5fa2ed3f0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 11948
+- type: Git tree
+  status: captured
+  sha: 8fed38ec3c818cf9855ce98924140eaebdd3a665
+  truncated: false
+- type: source_file
+  path: roles/amazon-cloudwatch-dashboard-alarms-with-ssm-ansible-role/files/create_dashboard_template.sh
+  blob_sha: 3d52be2b94ecb7bcd806532564f0d824d36b1e08
+  retrieved: true

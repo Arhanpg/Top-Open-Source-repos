@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:45:46+00:00'
+evidence_fingerprint: d8f3261e876c3c313c60f7d3b6ce29e69f04e4420fd260c781c3cc355d123b87
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-exercises-codejam
+  repository_id: 483650493
+  url: https://github.com/SAP-samples/ui5-exercises-codejam
+  description: Material for SAP CodeJam events about UI5. Step-by-step guide explaining how to build a frontend
+    web application using UI5.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-03T09:35:59Z'
+  stars: 74
+  readme_url: https://github.com/SAP-samples/ui5-exercises-codejam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0a2513c58515eeb468d235e7bab300a7fba77080
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  - .devcontainer/arm64/Dockerfile
+  - bookshop/finished-webapp/package.json
+  source_files_inspected:
+  - bookshop/finished-webapp/webapp/Component.js
+  - bookshop/finished-webapp/webapp/controller/App.controller.js
+  - bookshop/finished-webapp/webapp/localService/mockserver.js
+  - bookshop/finished-webapp/webapp/model/formatter.js
+  repository_tree:
+    status: captured
+    sha: cf4f3f6ec7c51485f91f04c0591f2241aee509a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the material for SAP CodeJam events on UI5.
+  why_used: Material for SAP CodeJam events about UI5. Step-by-step guide explaining how to build a frontend web
+    application using UI5.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Dockerfile
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bookshop/finished-webapp/webapp/Component.js,
+    bookshop/finished-webapp/webapp/controller/App.controller.js, bookshop/finished-webapp/webapp/localService/mockserver.js,
+    bookshop/finished-webapp/webapp/model/formatter.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-exercises-codejam/blob/main/README.md
+  path: README.md
+  blob_sha: 0a2513c58515eeb468d235e7bab300a7fba77080
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: bdde24dfcbd261abf79b1e4167b367111242942b
+  retrieved: true
+- type: manifest
+  path: .devcontainer/arm64/Dockerfile
+  blob_sha: 39c566f9598f8e625901d93a9778a676770d793a
+  retrieved: true
+- type: manifest
+  path: bookshop/finished-webapp/package.json
+  blob_sha: 55c1fb527d2a61da9c998817334502bcf5206241
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 5341
+    Dockerfile: 1760
+    HTML: 1312
+    CSS: 33
+- type: Git tree
+  status: captured
+  sha: cf4f3f6ec7c51485f91f04c0591f2241aee509a7
+  truncated: false
+- type: source_file
+  path: bookshop/finished-webapp/webapp/Component.js
+  blob_sha: 01e0b394c9306eaa6cf571e88b85bd090336d99b
+  retrieved: true
+- type: source_file
+  path: bookshop/finished-webapp/webapp/controller/App.controller.js
+  blob_sha: 5f51b0e7b6aa8b74c0915f45d3b12fb230de0457
+  retrieved: true
+- type: source_file
+  path: bookshop/finished-webapp/webapp/localService/mockserver.js
+  blob_sha: 82f16bc014147b579b40c26537fef39040c3ac23
+  retrieved: true
+- type: source_file
+  path: bookshop/finished-webapp/webapp/model/formatter.js
+  blob_sha: 470ba591406888f7e9fe1473c501ff88d9295cde
+  retrieved: true

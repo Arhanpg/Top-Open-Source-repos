@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:42:42+00:00'
+evidence_fingerprint: b8567b0c9c87b8b8e17ee02abf8431cb5a9550574f337c52f80bd77efa39a128
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/robust-tableqa
+  repository_id: 641445738
+  url: https://github.com/amazon-science/robust-tableqa
+  description: 'Two approaches for robust TableQA: 1) ITR is a general-purpose retrieval-based approach for handling
+    long tables in TableQA transformer models. 2) LI-RAGE is a robust framework for open-domain TableQA which addresses
+    several limitations. (ACL 2023)'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-21T11:08:44Z'
+  stars: 42
+  readme_url: https://github.com/amazon-science/robust-tableqa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98087171fc6a32915c6bd92668ca16f9b3e6d859
+  manifest_paths:
+  - src/ColBERT/setup.py
+  - src/ColBERT/docs/Makefile
+  source_files_inspected:
+  - src/main.py
+  - src/ColBERT/baleen/condenser/condense.py
+  - src/ColBERT/baleen/condenser/model.py
+  - src/ColBERT/baleen/condenser/tokenization.py
+  repository_tree:
+    status: captured
+    sha: 1cb4b846167ffce4b8a72be03f816fbcd04b18c7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for training and evaluation the transformer-based robust Table QA models introduced in the following
+    ACL 2023 papers:'
+  why_used: 'Two approaches for robust TableQA: 1) ITR is a general-purpose retrieval-based approach for handling
+    long tables in TableQA transformer models. 2) LI-RAGE is a robust framework for open-domain TableQA which addresses
+    several limitations. (ACL 2023)'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jsonnet
+    - JavaScript
+    - HTML
+    - CSS
+    - C++
+    - Jupyter Notebook
+    - Cuda
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/ColBERT/baleen/condenser/condense.py,
+    src/ColBERT/baleen/condenser/model.py, src/ColBERT/baleen/condenser/tokenization.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/robust-tableqa/blob/main/README.md
+  path: README.md
+  blob_sha: 98087171fc6a32915c6bd92668ca16f9b3e6d859
+  retrieved: true
+- type: manifest
+  path: src/ColBERT/setup.py
+  blob_sha: 7df5e69f635108820e992301d9387053a20cc49d
+  retrieved: true
+- type: manifest
+  path: src/ColBERT/docs/Makefile
+  blob_sha: 3bf8e292bb58f8d3d1bbc4d88c98577a2b5fc305
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1011045
+    Jsonnet: 132662
+    JavaScript: 47324
+    HTML: 38484
+    CSS: 29672
+    C++: 20025
+    Jupyter Notebook: 7850
+    Cuda: 4540
+    Batchfile: 799
+    Makefile: 635
+- type: Git tree
+  status: captured
+  sha: 1cb4b846167ffce4b8a72be03f816fbcd04b18c7
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: df77a684e3cf9960cf855e61853aad4110b9ec77
+  retrieved: true
+- type: source_file
+  path: src/ColBERT/baleen/condenser/condense.py
+  blob_sha: 27ac302fb4863424cbfd3a234aeea4e7433fb5ab
+  retrieved: true
+- type: source_file
+  path: src/ColBERT/baleen/condenser/model.py
+  blob_sha: 07307db89fff4dea8b9b507f0e2c076485e77293
+  retrieved: true
+- type: source_file
+  path: src/ColBERT/baleen/condenser/tokenization.py
+  blob_sha: a92e793e70589d41039fe25295a02321359a58ac
+  retrieved: true

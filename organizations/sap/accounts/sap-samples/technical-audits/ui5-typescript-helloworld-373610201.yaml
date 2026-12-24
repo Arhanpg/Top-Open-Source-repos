@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:54:26+00:00'
+evidence_fingerprint: ec05643fa7033eaab3ad07f8c4e18c9e671e1d01888361f139ae3dbd6a903ef3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-typescript-helloworld
+  repository_id: 373610201
+  url: https://github.com/SAP-samples/ui5-typescript-helloworld
+  description: Showcase of a TypeScript setup for developing UI5 applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T08:51:21Z'
+  stars: 80
+  readme_url: https://github.com/SAP-samples/ui5-typescript-helloworld/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7494330bf19fd5b282bf1ac9c972cce455a92f57
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.ts
+  - webapp/controller/App.controller.ts
+  repository_tree:
+    status: captured
+    sha: 799047f128f0b60e336f69e4ef12aec07f08abcb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The main resource in this repository is the detailed step-by-step guide, which explains how the TypeScript
+    setup is created from scratch and how all the bits and pieces fit together.**'
+  why_used: Showcase of a TypeScript setup for developing UI5 applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@openui5/types'
+    - '@types/qunit'
+    - '@ui5/cli'
+    - '@ui5/linter'
+    - babel-plugin-istanbul
+    - eslint
+    - globals
+    - lockfile-lint
+    - typescript
+    - typescript-eslint
+    - ui5-middleware-livereload
+    - ui5-middleware-simpleproxy
+    - ui5-test-runner
+    - ui5-tooling-transpile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.ts,
+    webapp/controller/App.controller.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - At this time, the used eslint rules are not verified to be optimal or to be in sync with UI5
+    recommendations.'
+  - 'Limitations: - In the future there might be further improvements to how tests are written and configured.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-typescript-helloworld/blob/main/README.md
+  path: README.md
+  blob_sha: 7494330bf19fd5b282bf1ac9c972cce455a92f57
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 985d21054a1fcb26c34edf310ca911f4fb24817e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 5723
+    HTML: 1422
+    JavaScript: 467
+- type: Git tree
+  status: captured
+  sha: 799047f128f0b60e336f69e4ef12aec07f08abcb
+  truncated: false
+- type: source_file
+  path: webapp/Component.ts
+  blob_sha: d1ac3c5a7c054d3dc50594acc4dbb505d69e4653
+  retrieved: true
+- type: source_file
+  path: webapp/controller/App.controller.ts
+  blob_sha: 3f7d61c56610c5075823d7af113fe0192854adbf
+  retrieved: true

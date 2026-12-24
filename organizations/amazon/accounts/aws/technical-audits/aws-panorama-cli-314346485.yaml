@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:39:22+00:00'
+evidence_fingerprint: 145d5679c16c2ccf61456da4e6ecdb0225eae8e1acfb116b93c8b38e0ff7d0b1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-panorama-cli
+  repository_id: 314346485
+  url: https://github.com/aws/aws-panorama-cli
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-30T02:19:35Z'
+  stars: 12
+  readme_url: https://github.com/aws/aws-panorama-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 23e8cdff8006a2ca801e3bf6f2500f3a490e7b1f
+  manifest_paths:
+  - setup.py
+  - panoramacli/resources/Dockerfile
+  - panoramacli/resources/package_skeleton/Dockerfile
+  - panoramacli/resources/package_skeleton/package.json
+  - panoramacli/resources/video_from_file_package/package.json
+  source_files_inspected:
+  - install.sh
+  - panoramacli/__init__.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: a3a530b1094c940d8b988f1a9b3ae6041aa1c9ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this package is to provide a CLI tool to facilitate Panorama developer creating a local
+    application as well as being able to upload the application to the cloud using the CLI.
+  why_used: The purpose of this package is to provide a CLI tool to facilitate Panorama developer creating a local
+    application as well as being able to upload the application to the cloud using the CLI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: install.sh, panoramacli/__init__.py,
+    panoramacli/resources/__init__.py, setup.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-panorama-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 23e8cdff8006a2ca801e3bf6f2500f3a490e7b1f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 04e767247e04a494d0c9cf5a025f1d2ab806acfa
+  retrieved: true
+- type: manifest
+  path: panoramacli/resources/Dockerfile
+  blob_sha: 8fed775ee14e150678a0fbbe40370852b06bc2d8
+  retrieved: true
+- type: manifest
+  path: panoramacli/resources/package_skeleton/Dockerfile
+  blob_sha: 8fed775ee14e150678a0fbbe40370852b06bc2d8
+  retrieved: true
+- type: manifest
+  path: panoramacli/resources/package_skeleton/package.json
+  blob_sha: c4ff88aed603171da376dfd161ab57c89c170061
+  retrieved: true
+- type: manifest
+  path: panoramacli/resources/video_from_file_package/package.json
+  blob_sha: 6e0f89b5dd1b44616a46498579b66efe72443815
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 52449
+    Dockerfile: 628
+    Shell: 34
+- type: Git tree
+  status: captured
+  sha: a3a530b1094c940d8b988f1a9b3ae6041aa1c9ea
+  truncated: false
+- type: source_file
+  path: install.sh
+  blob_sha: 56f6fcc54e8b814a64205c0eae0b8f186df67570
+  retrieved: true
+- type: source_file
+  path: panoramacli/__init__.py
+  blob_sha: 6ebd335c55874f8dc2eb1b54573b16ac94a63fbf
+  retrieved: true
+- type: source_file
+  path: panoramacli/resources/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: setup.py
+  blob_sha: 04e767247e04a494d0c9cf5a025f1d2ab806acfa
+  retrieved: true

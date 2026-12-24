@@ -1,0 +1,246 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:37:33+00:00'
+evidence_fingerprint: 9b7d7a7e0fb33c9d343486cc93f56544fcf255a3e4acf58a56f23c1f25a896eb
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-ops-wheel
+  repository_id: 110152936
+  url: https://github.com/aws/aws-ops-wheel
+  description: The AWS Ops Wheel is a randomizer that biases for options that haven’t come up recently; you can
+    also outright cheat and specify the next result to be generated.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-23T19:16:46Z'
+  stars: 353
+  readme_url: https://github.com/aws/aws-ops-wheel/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 82d8021da9c54945647d1c2210cf9156e08ed93f
+  manifest_paths:
+  - requirements.txt
+  - ui-v2/package.json
+  - ui/package.json
+  - api-v2/integration-tests/requirements.txt
+  source_files_inspected:
+  - ui-v2/src/auth_storage.jsx
+  - ui-v2/src/components/app.jsx
+  - ui-v2/src/components/confirmation_modal.jsx
+  - ui-v2/src/components/deployment_admin_navigation.jsx
+  repository_tree:
+    status: captured
+    sha: 95277d1e4d6aabd02a899fbeebfb96ddf8abd4cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Ops Wheel is a tool that simulates a random selection from a group of participants that weights
+    away from participants recently chosen. For any group, the selection can also be rigged to suggest a particular
+    participant that will be selected in a blatantly obvious (and sometimes hilarious) way. **Version 2.0** introduces
+    multi-tenant architecture, advanced user management, and enterprise-grade security features.
+  why_used: The AWS Ops Wheel is a randomizer that biases for options that haven’t come up recently; you can also
+    outright cheat and specify the next result to be generated.
+  core_features:
+  - name: '**Modular CloudFormation**: Nested stacks for better organization'
+    description: '**Modular CloudFormation**: Nested stacks for better organization'
+    evidence:
+    - README.md#V2 Deployment Features
+  - name: '**Content-Hash Layers**: Efficient Lambda layer caching and versioning'
+    description: '**Content-Hash Layers**: Efficient Lambda layer caching and versioning'
+    evidence:
+    - README.md#V2 Deployment Features
+  - name: '**Security Validation**: Pre-deployment security checks'
+    description: '**Security Validation**: Pre-deployment security checks'
+    evidence:
+    - README.md#V2 Deployment Features
+  - name: '**CloudFront Integration**: Global CDN deployment with cache invalidation'
+    description: '**CloudFront Integration**: Global CDN deployment with cache invalidation'
+    evidence:
+    - README.md#V2 Deployment Features
+  - name: '**Multi-Environment**: Support for dev/staging/prod workflows'
+    description: '**Multi-Environment**: Support for dev/staging/prod workflows'
+    evidence:
+    - README.md#V2 Deployment Features
+  - name: '**Automated Cleanup**: Old resources and layer management'
+    description: '**Automated Cleanup**: Old resources and layer management'
+    evidence:
+    - README.md#V2 Deployment Features
+  technology_stack:
+    languages:
+    - HTML
+    - Python
+    - JavaScript
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/core'
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/preset-env'
+    - '@babel/preset-flow'
+    - '@babel/preset-react'
+    - '@babel/preset-typescript'
+    - '@babel/register'
+    - ajv-keywords
+    - amazon-cognito-identity-js
+    - awscli
+    - babel-loader
+    - babel-plugin-istanbul
+    - bootstrap
+    - boto3
+    - botocore
+    - canvas
+    - chai
+    - chai-enzyme
+    - cheerio
+    - colorama
+    - core-js
+    - css-loader
+    - deep-extend
+    - enzyme
+    - enzyme-adapter-react-16
+    - es6-promise
+    - extend
+    - file-loader
+    - flow-bin
+    - flow-typed
+    - font-awesome
+    - glob-parent
+    - history
+    - html-loader
+    - html-webpack-plugin
+    - ignore-styles
+    - isomorphic-fetch
+    - jsdom
+    - jsdom-global
+    - just-extend
+    - lodash
+    - mini-css-extract-plugin
+    - minimist
+    - mocha
+    - moment
+    - moment-timezone
+    - moto
+    - nock
+    - node-fetch
+    - nth-check
+    - nyc
+    - pixi.js
+    - pyaml
+    - pytest
+    - pytest-cov
+    - pytest-html
+    - pytest-xdist
+    - python-dateutil
+    - python-dotenv
+    - randomatic
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-redux
+    - react-redux-fetch
+    - react-router
+    - react-router-bootstrap
+    - react-router-dom
+    - redux
+    - redux-logger
+    - redux-thunk
+    - requests
+    - sinon
+    - source-map-loader
+    - sshpk
+    - ssri
+    - style-loader
+    - url
+    - url-parse
+    - urllib3
+    - validate.js
+    - webpack
+    - webpack-cli
+    - webpack-dev-server
+    - y18n
+    - yargs-parser
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ui-v2/src/auth_storage.jsx,
+    ui-v2/src/components/app.jsx, ui-v2/src/components/confirmation_modal.jsx, ui-v2/src/components/deployment_admin_navigation.jsx'
+  setup_and_usage:
+  - 'Quick Start (Recommended V2): Deploy the enhanced multi-tenant version with advanced features:'
+  - 'Quick Start (Recommended V2): **Option 1: V2 Deployment (Recommended)**'
+  - 'Quick Start (Recommended V2): ./deploy-v2.sh --suffix dev --admin-email your@email.com'
+  - 'Quick Start (Recommended V2): **Option 2: Legacy V1 Deployment**'
+  - 'Quick Start (Recommended V2): ./deploy.sh --email your@email.com --suffix dev'
+  limitations:
+  - 'Deployment Admin Operations (Platform Management): ***Notes:*** Deployment Admins have cross-group platform
+    oversight'
+  - 'Deployment Admin Operations (Platform Management): - **List all wheel groups**: View every organization with
+    statistics and activity metrics'
+  - 'Deployment Admin Operations (Platform Management): - See user counts, wheel counts, creation dates, and last
+    activity'
+  - 'Deployment Admin Operations (Platform Management): - System-wide usage analytics and health monitoring'
+  - 'Deployment Admin Operations (Platform Management): - **Delete wheel groups**: Permanently remove entire organizations
+    (emergency use)'
+  - 'Deployment Admin Operations (Platform Management): - Deletes ALL associated wheels, participants, users, and
+    data'
+  - 'Deployment Admin Operations (Platform Management): - Removes users from both DynamoDB and Cognito'
+  - 'Deployment Admin Operations (Platform Management): - Complete cleanup with no recovery option'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-ops-wheel/blob/master/README.md
+  path: README.md
+  blob_sha: 82d8021da9c54945647d1c2210cf9156e08ed93f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a0535ae4c286422ea24a5099d4806fcb03c507bf
+  retrieved: true
+- type: manifest
+  path: ui-v2/package.json
+  blob_sha: 172ae1894aa322bb86c3d425181c7df223ccdca6
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: c32d89ead30942ed66e909d1db8a5ddeefe94af7
+  retrieved: true
+- type: manifest
+  path: api-v2/integration-tests/requirements.txt
+  blob_sha: 39edd60cecb996df561fe2e1555dd5015f159328
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 1473330
+    Python: 1196212
+    JavaScript: 424541
+    Shell: 97401
+    CSS: 32192
+- type: Git tree
+  status: captured
+  sha: 95277d1e4d6aabd02a899fbeebfb96ddf8abd4cb
+  truncated: false
+- type: source_file
+  path: ui-v2/src/auth_storage.jsx
+  blob_sha: 5c778727d1c4a765c6a813d69498044e11a297fe
+  retrieved: true
+- type: source_file
+  path: ui-v2/src/components/app.jsx
+  blob_sha: 7f164727d565eb293cd88e0249a009f10845a297
+  retrieved: true
+- type: source_file
+  path: ui-v2/src/components/confirmation_modal.jsx
+  blob_sha: 557654fb76b8da14631d6e86b33f794a2856838c
+  retrieved: true
+- type: source_file
+  path: ui-v2/src/components/deployment_admin_navigation.jsx
+  blob_sha: 1186f98c9c40c6e84264858d0cbb7fde04982673
+  retrieved: true

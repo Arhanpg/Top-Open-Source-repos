@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:44:02+00:00'
+evidence_fingerprint: c75717a750766fea5ae7828ec0dffa557afdbc12e7d3f082cefc6cc66f33a04d
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-deployments
+  repository_id: 560944489
+  url: https://github.com/SAP-samples/ui5-deployments
+  description: Showcases a simple UI5 freestyle application and its deployment options to SAP BTP, Cloud Foundry
+    Environment
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-04T14:03:08Z'
+  stars: 28
+  readme_url: https://github.com/SAP-samples/ui5-deployments/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57e761e132f30307b5f5dd5eae2fd872e86e68a6
+  manifest_paths:
+  - package.json
+  - approuter/package.json
+  - html5module/package.json
+  source_files_inspected:
+  - html5module/webapp/Component.js
+  - html5module/webapp/controller/Main.controller.js
+  - html5module/webapp/model/Service.js
+  repository_tree:
+    status: captured
+    sha: e2def4c234eb32106116085ed4aa12a1829267a2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo aims to showcase a simple UI5 freestyle application that can be deployed to SAP BTP, Cloud
+    Foundry Environment with:'
+  why_used: Showcases a simple UI5 freestyle application and its deployment options to SAP BTP, Cloud Foundry Environment
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/approuter'
+    - '@sap/ui5-builder-webide-extension'
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    - '@ui5/fs'
+    - '@ui5/logger'
+    - mbt
+    - ui5-task-zipper
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: html5module/webapp/Component.js,
+    html5module/webapp/controller/Main.controller.js, html5module/webapp/model/Service.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-deployments/blob/main/README.md
+  path: README.md
+  blob_sha: 57e761e132f30307b5f5dd5eae2fd872e86e68a6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 52c4556794eb367ddc225b5a5a286c371ab2fed2
+  retrieved: true
+- type: manifest
+  path: approuter/package.json
+  blob_sha: 0df1627497a7b936ddc5c53fc33f4f34b874dd5d
+  retrieved: true
+- type: manifest
+  path: html5module/package.json
+  blob_sha: 66d131b81575ec3c3a79c870735afb402e565f5e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1633
+    HTML: 786
+    CSS: 35
+- type: Git tree
+  status: captured
+  sha: e2def4c234eb32106116085ed4aa12a1829267a2
+  truncated: false
+- type: source_file
+  path: html5module/webapp/Component.js
+  blob_sha: b340cb2a812f1f8c2a3021d50d323359fe8a8931
+  retrieved: true
+- type: source_file
+  path: html5module/webapp/controller/Main.controller.js
+  blob_sha: 30993782760366b7b0829777248bb53ba8d2313c
+  retrieved: true
+- type: source_file
+  path: html5module/webapp/model/Service.js
+  blob_sha: d8a0b0e9798cd27e8188e7d413bdb5cd8a57c1ec
+  retrieved: true

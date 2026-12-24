@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:35:16+00:00'
+evidence_fingerprint: 96a661c9efe15a7627476c001a53067837eb49deaed6c504d69936424173dba3
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui-integration-cards-a2ui
+  repository_id: 1448276346
+  url: https://github.com/SAP-samples/ui-integration-cards-a2ui
+  description: Render SAP UI Integration Cards inside the A2UI generative-UI protocol as a catalog component.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T12:54:39Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/ui-integration-cards-a2ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6b3a563ebc354756325fe248b465e2a436bb329e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/agentLogContext.tsx
+  - src/App.tsx
+  - src/injectStateKeys.ts
+  - src/main.tsx
+  repository_tree:
+    status: captured
+    sha: 40060ff821c70804b8ba39a2f5ed23edc6556805
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Demonstrates SAP UI Integration Cards rendered inside **@a2ui/react** as a custom catalog component,
+    composed alongside A2UI's built-in layout components (Column, Text).
+  why_used: Render SAP UI Integration Cards inside the A2UI generative-UI protocol as a catalog component.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2ui/react'
+    - '@a2ui/web_core'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - oxlint
+    - react
+    - react-dom
+    - typescript
+    - vite
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/agentLogContext.tsx,
+    src/App.tsx, src/injectStateKeys.ts, src/main.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui-integration-cards-a2ui/blob/main/README.md
+  path: README.md
+  blob_sha: 6b3a563ebc354756325fe248b465e2a436bb329e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: acbd933943fb0b7bac9949e4d7a33c3bca54246b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 17196
+    HTML: 653
+    CSS: 112
+- type: Git tree
+  status: captured
+  sha: 40060ff821c70804b8ba39a2f5ed23edc6556805
+  truncated: false
+- type: source_file
+  path: src/agentLogContext.tsx
+  blob_sha: e72ada27ce1be7da076867d6f44876c104dd425c
+  retrieved: true
+- type: source_file
+  path: src/App.tsx
+  blob_sha: 99dd1680b6d5aef651662d6167355fc28dc6ec7f
+  retrieved: true
+- type: source_file
+  path: src/injectStateKeys.ts
+  blob_sha: cc83976ca314012f3f3a5e0605af590c6b9403d6
+  retrieved: true
+- type: source_file
+  path: src/main.tsx
+  blob_sha: bef5202a32cbd0632c43de40f6e908532903fd42
+  retrieved: true

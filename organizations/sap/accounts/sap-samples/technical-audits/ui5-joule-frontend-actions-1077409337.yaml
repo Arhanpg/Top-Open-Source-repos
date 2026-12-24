@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T00:47:30+00:00'
+evidence_fingerprint: b8beb5350db3b814e0f36a52f81844ffd187775cb942e84eb103f01fd7fb729d
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5-joule-frontend-actions
+  repository_id: 1077409337
+  url: https://github.com/SAP-samples/ui5-joule-frontend-actions
+  description: This repository demonstrates how to provide SAP Joule frontend actions in UI5 applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T15:05:37Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/ui5-joule-frontend-actions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c579328b8da41c3d24703408edfc2f1813cc0d84
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.js
+  - webapp/controller/Main.controller.js
+  repository_tree:
+    status: captured
+    sha: d1d076b3d61d08f4d85bbb5ed9f2d348214ebb92
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample UI5 application demonstrates how frontend actions can be defined for the AI assistant SAP
+    Joule. Frontend actions allow for direct interaction between Joule and the client-side application UI.
+  why_used: This repository demonstrates how to provide SAP Joule frontend actions in UI5 applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ui5/cli'
+    - lockfile-lint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.js,
+    webapp/controller/Main.controller.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: No known code issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5-joule-frontend-actions/blob/main/README.md
+  path: README.md
+  blob_sha: c579328b8da41c3d24703408edfc2f1813cc0d84
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 223ca35892f8779e797361678312b4adb20bd757
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 6835
+    JavaScript: 3792
+- type: Git tree
+  status: captured
+  sha: d1d076b3d61d08f4d85bbb5ed9f2d348214ebb92
+  truncated: false
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: c3ca9801d6235ef0f2ebcc207fab60d8a39dd680
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Main.controller.js
+  blob_sha: a4238519797d01bc4ebcbdbac34d5585360ccbc3
+  retrieved: true

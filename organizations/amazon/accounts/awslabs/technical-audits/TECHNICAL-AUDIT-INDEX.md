@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-23T20:29:21+00:00
+Updated: 2026-12-24T01:00:41+00:00
 
 ## Status counts
 
-- evidence_only: 314
+- evidence_only: 329
 
 ## Repository dossiers
 
@@ -292,6 +292,21 @@ Updated: 2026-12-23T20:29:21+00:00
 | aws-deployment-framework-171725612 | evidence_only | [aws-deployment-framework-171725612.md](aws-deployment-framework-171725612.md) | [aws-deployment-framework-171725612.yaml](aws-deployment-framework-171725612.yaml) |
 | aws-detailed-billing-parser-47135562 | evidence_only | [aws-detailed-billing-parser-47135562.md](aws-detailed-billing-parser-47135562.md) | [aws-detailed-billing-parser-47135562.yaml](aws-detailed-billing-parser-47135562.yaml) |
 | aws-device-farm-gradle-plugin-42550578 | evidence_only | [aws-device-farm-gradle-plugin-42550578.md](aws-device-farm-gradle-plugin-42550578.md) | [aws-device-farm-gradle-plugin-42550578.yaml](aws-device-farm-gradle-plugin-42550578.yaml) |
+| aws-device-farm-jenkins-plugin-38289041 | evidence_only | [aws-device-farm-jenkins-plugin-38289041.md](aws-device-farm-jenkins-plugin-38289041.md) | [aws-device-farm-jenkins-plugin-38289041.yaml](aws-device-farm-jenkins-plugin-38289041.yaml) |
+| aws-devops-essential-128467248 | evidence_only | [aws-devops-essential-128467248.md](aws-devops-essential-128467248.md) | [aws-devops-essential-128467248.yaml](aws-devops-essential-128467248.yaml) |
+| aws-discovery-utils-98671954 | evidence_only | [aws-discovery-utils-98671954.md](aws-discovery-utils-98671954.md) | [aws-discovery-utils-98671954.yaml](aws-discovery-utils-98671954.yaml) |
+| aws-dx-monitor-65770217 | evidence_only | [aws-dx-monitor-65770217.md](aws-dx-monitor-65770217.md) | [aws-dx-monitor-65770217.yaml](aws-dx-monitor-65770217.yaml) |
+| aws-dynamodb-storage-monitor-128967245 | evidence_only | [aws-dynamodb-storage-monitor-128967245.md](aws-dynamodb-storage-monitor-128967245.md) | [aws-dynamodb-storage-monitor-128967245.yaml](aws-dynamodb-storage-monitor-128967245.yaml) |
+| aws-dynasync-661100667 | evidence_only | [aws-dynasync-661100667.md](aws-dynasync-661100667.md) | [aws-dynasync-661100667.yaml](aws-dynasync-661100667.yaml) |
+| aws-ec2rescue-linux-95912417 | evidence_only | [aws-ec2rescue-linux-95912417.md](aws-ec2rescue-linux-95912417.md) | [aws-ec2rescue-linux-95912417.yaml](aws-ec2rescue-linux-95912417.yaml) |
+| aws-ecs-logs-collector-for-windows-112236507 | evidence_only | [aws-ecs-logs-collector-for-windows-112236507.md](aws-ecs-logs-collector-for-windows-112236507.md) | [aws-ecs-logs-collector-for-windows-112236507.yaml](aws-ecs-logs-collector-for-windows-112236507.yaml) |
+| aws-eks-cluster-controller-158604122 | evidence_only | [aws-eks-cluster-controller-158604122.md](aws-eks-cluster-controller-158604122.md) | [aws-eks-cluster-controller-158604122.yaml](aws-eks-cluster-controller-158604122.yaml) |
+| aws-elasticache-cluster-client-libmemcached-39878289 | evidence_only | [aws-elasticache-cluster-client-libmemcached-39878289.md](aws-elasticache-cluster-client-libmemcached-39878289.md) | [aws-elasticache-cluster-client-libmemcached-39878289.yaml](aws-elasticache-cluster-client-libmemcached-39878289.yaml) |
+| aws-elasticache-cluster-client-memcached-for-java-6915445 | evidence_only | [aws-elasticache-cluster-client-memcached-for-java-6915445.md](aws-elasticache-cluster-client-memcached-for-java-6915445.md) | [aws-elasticache-cluster-client-memcached-for-java-6915445.yaml](aws-elasticache-cluster-client-memcached-for-java-6915445.yaml) |
+| aws-elasticache-cluster-client-memcached-for-php-39858563 | evidence_only | [aws-elasticache-cluster-client-memcached-for-php-39858563.md](aws-elasticache-cluster-client-memcached-for-php-39858563.md) | [aws-elasticache-cluster-client-memcached-for-php-39858563.yaml](aws-elasticache-cluster-client-memcached-for-php-39858563.yaml) |
+| aws-embedded-metrics-dotnet-311696445 | evidence_only | [aws-embedded-metrics-dotnet-311696445.md](aws-embedded-metrics-dotnet-311696445.md) | [aws-embedded-metrics-dotnet-311696445.yaml](aws-embedded-metrics-dotnet-311696445.yaml) |
+| aws-embedded-metrics-java-271156388 | evidence_only | [aws-embedded-metrics-java-271156388.md](aws-embedded-metrics-java-271156388.md) | [aws-embedded-metrics-java-271156388.yaml](aws-embedded-metrics-java-271156388.yaml) |
+| aws-embedded-metrics-node-213964650 | evidence_only | [aws-embedded-metrics-node-213964650.md](aws-embedded-metrics-node-213964650.md) | [aws-embedded-metrics-node-213964650.yaml](aws-embedded-metrics-node-213964650.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |
