@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:13:07+00:00'
+evidence_fingerprint: f79d7c91ddc55298d071aa582104e0cab4a5153b574049139531c99c8cf63294
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sam-cli-app-templates
+  repository_id: 211362544
+  url: https://github.com/aws/aws-sam-cli-app-templates
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T01:03:07Z'
+  stars: 529
+  readme_url: https://github.com/aws/aws-sam-cli-app-templates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 401e9c275f9f7abbe38c60ce7d54b26b0532fff4
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - nodejs/cw-event/{{cookiecutter.project_name}}/package.json
+  - nodejs/response-streaming/{{cookiecutter.project_name}}/package.json
+  - nodejs/s3/{{cookiecutter.project_name}}/package.json
+  - nodejs/scratch/{{cookiecutter.project_name}}/package.json
+  source_files_inspected:
+  - al2/rust/hello-ddb/{{ cookiecutter.project_slug }}/rust_app/src/main.rs
+  - al2/rust/hello/{{ cookiecutter.project_slug }}/rust_app/src/main.rs
+  - al2023/rust/hello/{{ cookiecutter.project_slug }}/rust_app/src/main.rs
+  - nodejs/response-streaming/{{cookiecutter.project_name}}/src/index.js
+  repository_tree:
+    status: captured
+    sha: 52e40604661d4f38d0ba00c24cdda5e8f209ed7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the application templates used in the AWS SAM CLI for sam init calls.
+  why_used: This repository contains the application templates used in the AWS SAM CLI for sam init calls.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - C#
+    - JavaScript
+    - Dockerfile
+    - Go
+    - Ruby
+    - TypeScript
+    - Rust
+    - PowerShell
+    - Vue
+    - Makefile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/util-stream-node'
+    - aws-sdk-client-mock
+    - jest
+    - parameterized
+    - pytest
+    - pytest-rerunfailures
+    - pytest-xdist
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: al2/rust/hello-ddb/{{
+    cookiecutter.project_slug }}/rust_app/src/main.rs, al2/rust/hello/{{ cookiecutter.project_slug }}/rust_app/src/main.rs,
+    al2023/rust/hello/{{ cookiecutter.project_slug }}/rust_app/src/main.rs, nodejs/response-streaming/{{cookiecutter.project_name}}/src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sam-cli-app-templates/blob/master/README.md
+  path: README.md
+  blob_sha: 401e9c275f9f7abbe38c60ce7d54b26b0532fff4
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1ec03fe37b6b5c5f55aae1601df0695cc7bd83cb
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d670a7b01b583040999452bc0f945c70d72636c3
+  retrieved: true
+- type: manifest
+  path: nodejs/cw-event/{{cookiecutter.project_name}}/package.json
+  blob_sha: 64d1cf5eb3daa7e2d4ffaa02eb422aae0df38479
+  retrieved: true
+- type: manifest
+  path: nodejs/response-streaming/{{cookiecutter.project_name}}/package.json
+  blob_sha: e8ce5fb9976bbacda01eb7c54d350c814c08ac49
+  retrieved: true
+- type: manifest
+  path: nodejs/s3/{{cookiecutter.project_name}}/package.json
+  blob_sha: 52d84b4e0f4e8675a3917f9618f512892051a6b8
+  retrieved: true
+- type: manifest
+  path: nodejs/scratch/{{cookiecutter.project_name}}/package.json
+  blob_sha: 64d1cf5eb3daa7e2d4ffaa02eb422aae0df38479
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 838012
+    Java: 503006
+    C#: 149005
+    JavaScript: 47573
+    Dockerfile: 31791
+    Go: 23232
+    Ruby: 21052
+    TypeScript: 14747
+    Rust: 8379
+    PowerShell: 4939
+    Vue: 4123
+    Makefile: 4108
+    Shell: 2554
+    HTML: 611
+- type: Git tree
+  status: captured
+  sha: 52e40604661d4f38d0ba00c24cdda5e8f209ed7d
+  truncated: false
+- type: source_file
+  path: al2/rust/hello-ddb/{{ cookiecutter.project_slug }}/rust_app/src/main.rs
+  blob_sha: ebf1de09afb6d6ce22bf18c9726ea9f51c977203
+  retrieved: true
+- type: source_file
+  path: al2/rust/hello/{{ cookiecutter.project_slug }}/rust_app/src/main.rs
+  blob_sha: 9c54f6a441073b8c9fac152c3553c48972563ed9
+  retrieved: true
+- type: source_file
+  path: al2023/rust/hello/{{ cookiecutter.project_slug }}/rust_app/src/main.rs
+  blob_sha: 9c54f6a441073b8c9fac152c3553c48972563ed9
+  retrieved: true
+- type: source_file
+  path: nodejs/response-streaming/{{cookiecutter.project_name}}/src/index.js
+  blob_sha: 71ae27051c613b685bc367e5ed9e9950aea3c2d5
+  retrieved: true

@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:17:37+00:00'
+evidence_fingerprint: 1d050fb1c99a5e97f55cda3ab5db53044856c9c7893db746b88731fbb7c53e5e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sap-autopkg
+  repository_id: 598305924
+  url: https://github.com/SAP/sap-autopkg
+  description: AutoPkg automates packaging and software distribution on macOS. These AutoPkg recipes and processors
+    are made with ❤️ by the Mac CoE at SAP.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-29T20:31:19Z'
+  stars: 3
+  readme_url: https://github.com/SAP/sap-autopkg/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e82a5c85da2c4d62a9d4d35b38f9eebc88b9ddac
+  manifest_paths: []
+  source_files_inspected:
+  - Processors/SAPIconExtractor.py
+  - Processors/Sleep.py
+  repository_tree:
+    status: captured
+    sha: 24c55f5b1fa8c5ed21276dc7a030c024b1ba8faf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AutoPkg automates packaging and software distribution on macOS. These AutoPkg recipes and processors
+    are made with ❤️ by the Mac CoE at SAP.
+  why_used: AutoPkg automates packaging and software distribution on macOS. These AutoPkg recipes and processors
+    are made with ❤️ by the Mac CoE at SAP.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Processors/SAPIconExtractor.py,
+    Processors/Sleep.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Found a security-related issue or vulnerability and want to notify us?'
+  - 'Security: Please contact us at: macatsap-opensource-security@sap.com'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sap-autopkg/blob/main/README.md
+  path: README.md
+  blob_sha: e82a5c85da2c4d62a9d4d35b38f9eebc88b9ddac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11017
+- type: Git tree
+  status: captured
+  sha: 24c55f5b1fa8c5ed21276dc7a030c024b1ba8faf
+  truncated: false
+- type: source_file
+  path: Processors/SAPIconExtractor.py
+  blob_sha: dc1d0c533041bb15cfb2ba6ee201d18e2fa20df5
+  retrieved: true
+- type: source_file
+  path: Processors/Sleep.py
+  blob_sha: f7a5de6882dc7c6a1f57e486944cb3a58a9540e3
+  retrieved: true

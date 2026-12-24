@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:26:10+00:00'
+evidence_fingerprint: 3a0faf93bb2f6ebce366faa9696d1d25943ee954ebfa4d780a5c76f8b1d1587d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sap-customer-data-cloud-accelerator
+  repository_id: 666067269
+  url: https://github.com/SAP/sap-customer-data-cloud-accelerator
+  description: The SAP Customer Data Cloud accelerator is a local development environment for SAP CDC. Enables the
+    use of all modern tools, including modern JavaScript and real source control. Provides code separation, enabling
+    best practices, unit tests and quality checks
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-13T14:54:12Z'
+  stars: 11
+  readme_url: https://github.com/SAP/sap-customer-data-cloud-accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7a567914d79cd0453757ea38fb293f140128c3f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - cdc-accelerator/core/index.js
+  - cdc-accelerator/core/__tests__/accelerator.common.test.js
+  - cdc-accelerator/core/__tests__/accelerator.test.js
+  - cdc-accelerator/core/__tests__/cli.test.js
+  repository_tree:
+    status: captured
+    sha: ffd64520d9fa0b993331b348088a872106f84c2c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SAP Customer Data Cloud accelerator is local development environment for SAP Customer Data Cloud.
+  why_used: The SAP Customer Data Cloud accelerator is a local development environment for SAP CDC. Enables the
+    use of all modern tools, including modern JavaScript and real source control. Provides code separation, enabling
+    best practices, unit tests and quality checks
+  core_features:
+  - name: 'Web SDK: WebSdk (Example Code)'
+    description: 'Web SDK: WebSdk (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  - name: 'Web ScreenSets: WebScreenSets (Example Code)'
+    description: 'Web ScreenSets: WebScreenSets (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  - name: 'E-mail Templates: EmailTemplates (Example Code)'
+    description: 'E-mail Templates: EmailTemplates (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  - name: 'SMS Templates: SmsTemplates (Example Code)'
+    description: 'SMS Templates: SmsTemplates (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  - name: 'Policies: Policies (Example Code)'
+    description: 'Policies: Policies (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  - name: 'Schema: Schema (Example Code)'
+    description: 'Schema: Schema (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  - name: 'Permission Groups: PermissionGroups (Example Code)'
+    description: 'Permission Groups: PermissionGroups (Example Code)'
+    evidence:
+    - README.md#Feature Configuration
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - SCSS
+    - Less
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@sap_oss/automated-usage-tracking-tool'
+    - axios
+    - babel-cli
+    - babel-plugin-transform-import-meta
+    - babel-preset-env
+    - commander
+    - cross-env
+    - cypress
+    - cypress-iframe
+    - cypress-real-events
+    - cypress-wait-until
+    - dotenv
+    - jest
+    - jest-environment-jsdom
+    - jest-location-mock
+    - jszip
+    - light-server
+    - mustache
+    - prettier
+    - start-server-and-test
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdc-accelerator/core/index.js,
+    cdc-accelerator/core/__tests__/accelerator.common.test.js, cdc-accelerator/core/__tests__/accelerator.test.js,
+    cdc-accelerator/core/__tests__/cli.test.js'
+  setup_and_usage:
+  - 'Getting Started: To get started it is necessary to have **git** and **node.js** installed on the local machine.'
+  - '2.2 AOA Usage Tracking Credentials: The accelerator automatically reports usage to the Automation Operations
+    & Analytics (AOA) platform after each successful deploy. To enable this, add your AOA credentials to the .env
+    file:'
+  - '2.2 AOA Usage Tracking Credentials: AOA_CLIENT_ID="your_aoa_client_id"'
+  - '2.2 AOA Usage Tracking Credentials: AOA_CLIENT_SECRET="your_aoa_client_secret"'
+  - '2.2 AOA Usage Tracking Credentials: Credentials can be requested by contacting a tool contribuitor. If these
+    variables are not set, tracking is silently skipped and the deploy is unaffected.'
+  - '2.2 AOA Usage Tracking Credentials: > Optionally, AOA_TOKEN_URL and AOA_API_URL can be set to override the
+    default production endpoints (e.g. for testing).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sap-customer-data-cloud-accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: a7a567914d79cd0453757ea38fb293f140128c3f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 69b7e6c8e08819462705fcb8643b5246d9789985
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 572359
+    HTML: 342345
+    SCSS: 248425
+    Less: 238518
+    CSS: 232875
+- type: Git tree
+  status: captured
+  sha: ffd64520d9fa0b993331b348088a872106f84c2c
+  truncated: false
+- type: source_file
+  path: cdc-accelerator/core/index.js
+  blob_sha: e8f165b6fa6d0f384c0ee93f172b6b5c3622ce8b
+  retrieved: true
+- type: source_file
+  path: cdc-accelerator/core/__tests__/accelerator.common.test.js
+  blob_sha: f850f6167eaffd9b1a699d610fca0a5078133dce
+  retrieved: true
+- type: source_file
+  path: cdc-accelerator/core/__tests__/accelerator.test.js
+  blob_sha: b1ca1765bf8c89064e783ec5989946547b870640
+  retrieved: true
+- type: source_file
+  path: cdc-accelerator/core/__tests__/cli.test.js
+  blob_sha: 355da640c4039b0d0dba67d53f43427e2830b381
+  retrieved: true

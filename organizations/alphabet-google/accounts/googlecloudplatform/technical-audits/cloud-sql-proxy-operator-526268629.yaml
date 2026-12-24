@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:26:26+00:00'
+evidence_fingerprint: f4d5ae1ee3f7abd414d5ca9beb475792cb4bbaa31f17fa381819b396c91d433d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-sql-proxy-operator
+  repository_id: 526268629
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-proxy-operator
+  description: A Kubernetes Operator to automatically configure secure connections to Cloud SQL
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T03:33:09Z'
+  stars: 121
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-sql-proxy-operator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56e0159714ec79c3cb26f3e777cf052d1788d28d
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - main.go
+  - build.sh
+  - infra/run.sh
+  - internal/api/v1/authproxyworkload_test.go
+  repository_tree:
+    status: captured
+    sha: 2edd785cd7fb9e82a24a30011bbfa9ed560458ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud SQL Proxy Operator is an open-source Kubernetes operator that automates most of the intricate steps
+    needed to connect a workload in a kubernetes cluster to Cloud SQL databases.
+  why_used: A Kubernetes Operator to automatically configure secure connections to Cloud SQL
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - HCL
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/cloudsqlconn
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/core/json
+    - github.com/go-openapi/go-yaml
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/json-iterator/go
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pandatix/go-abnf
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/pflag
+    - github.com/x448/float16
+    - go.uber.org/multierr
+    - go.uber.org/zap
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, build.sh,
+    infra/run.sh, internal/api/v1/authproxyworkload_test.go'
+  setup_and_usage:
+  - 'Installation: Check for the latest version on the [releases page][latest-release] and use the'
+  - 'Installation: following instructions.'
+  - 'Installation: [latest-release]: https://github.com/GoogleCloudPlatform/cloud-sql-proxy-operator/releases/latest'
+  - 'Installation: Confirm that kubectl can connect to your kubernetes cluster.'
+  - 'Installation: Install cert-manager using helm. Note that you need to use this particular'
+  - 'Installation: version with these specific cli arguments to make cert-manager work on'
+  - 'Installation: helm repo add jetstack https://charts.jetstack.io'
+  - 'Installation: cert-manager jetstack/cert-manager \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-proxy-operator/blob/main/README.md
+  path: README.md
+  blob_sha: 56e0159714ec79c3cb26f3e777cf052d1788d28d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: b0f0ab7918d8776e036f3bd277ca17caf4c7d3d0
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8fdec5b42bde39b1ecc502f6f05e41937f72f3ab
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1fc623f59a91a38877b6b63110d2e265c76dc391
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 310330
+    Shell: 31010
+    HCL: 28003
+    Makefile: 23533
+    Dockerfile: 1134
+- type: Git tree
+  status: captured
+  sha: 2edd785cd7fb9e82a24a30011bbfa9ed560458ec
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 57f340c8c93a7a123e3a17e28fa02904d2b2ad67
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: a416e8aee6dd9bd94dfac60b7c4526fe69c9aea2
+  retrieved: true
+- type: source_file
+  path: infra/run.sh
+  blob_sha: 18c453b97790217617ca7549b8679ad505886839
+  retrieved: true
+- type: source_file
+  path: internal/api/v1/authproxyworkload_test.go
+  blob_sha: 12ff49f10dbc85184e1d4d9afd8748ff3d2804f4
+  retrieved: true

@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:17:46+00:00'
+evidence_fingerprint: 5c9beabd464cd76fed80cab978b8c9944d2a355f3ecc392148e93af90d74802e
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/xsa-cap-migration
+  repository_id: 676944887
+  url: https://github.com/SAP-samples/xsa-cap-migration
+  description: A sample application that demonstrates the migration of XSA-based application to SAP Cloud Application
+    Programming model and Hana Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-26T05:53:36Z'
+  stars: 10
+  readme_url: https://github.com/SAP-samples/xsa-cap-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 448b2b1d5a2932f040a6c1dbb9c57b0f1262e07b
+  manifest_paths:
+  - migration-script/package.json
+  - examples/hdbcds/db/package.json
+  - examples/hdbtable/db/package.json
+  source_files_inspected:
+  - migration-script/index.js
+  - migration-script/renameStrategy/cdsStrategy.js
+  - migration-script/renameStrategy/charReplacementSingleQuoteStrategy.js
+  - migration-script/renameStrategy/charReplacementStrategy.js
+  repository_tree:
+    status: captured
+    sha: e58f69fbfaad5f23afc669fcaccf49239d4dd736
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SAP HANA Interactive Education or SHINE is a demo application that includes the following features:'
+  why_used: A sample application that demonstrates the migration of XSA-based application to SAP Cloud Application
+    Programming model and Hana Cloud.
+  core_features:
+  - name: Convert Calculated field to regular field and use the @sql.append annotation above the field to add the
+      calculation as below example
+    description: Convert Calculated field to regular field and use the @sql.append annotation above the field to
+      add the calculation as below example
+    evidence:
+    - 'README.md#1.2.2: Remove or Modify the Unsupported database features:'
+  - name: Based on the advanced odata annotations, convert it to the CAP structure.
+    description: Based on the advanced odata annotations, convert it to the CAP structure.
+    evidence:
+    - 'README.md#1.2.2: Remove or Modify the Unsupported database features:'
+  - name: We can use @cds.persistence.udf for User-Defined Functions in the Calculation view.
+    description: We can use @cds.persistence.udf for User-Defined Functions in the Calculation view.
+    evidence:
+    - 'README.md#1.2.2: Remove or Modify the Unsupported database features:'
+  - name: 'We can use the @cds.persistence.exists and @cds.persistence.calcview to expose the Calculation views.
+      Eg: datamodel.cds'
+    description: 'We can use the @cds.persistence.exists and @cds.persistence.calcview to expose the Calculation
+      views. Eg: datamodel.cds'
+    evidence:
+    - 'README.md#1.2.2: Remove or Modify the Unsupported database features:'
+  - name: Modify the using statements in the cds files to point to the correct definitions.
+    description: Modify the using statements in the cds files to point to the correct definitions.
+    evidence:
+    - 'README.md#1.2.2: Remove or Modify the Unsupported database features:'
+  technology_stack:
+    languages:
+    - JavaScript
+    - XSLT
+    - Smarty
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/cds'
+    - '@sap/hdi-deploy'
+    - child_process
+    - fs
+    - fs-extra
+    - glob
+    - path
+    - readline
+    - saxon-js
+    - shelljs
+    - xslt3
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: migration-script/index.js,
+    migration-script/renameStrategy/cdsStrategy.js, migration-script/renameStrategy/charReplacementSingleQuoteStrategy.js,
+    migration-script/renameStrategy/charReplacementStrategy.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: - Part of XSJS Javascript code can be reused in CAP but it''s not the recommended approach as
+    there are Sync/Async problems for Node.js > 16 and the xsjs module is not supported for Node.js > 14'
+  - 'Known Issues: - There is No Option to select the specific containers to migrate so it will migrate all the
+    containers in the given space.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/xsa-cap-migration/blob/main/README.md
+  path: README.md
+  blob_sha: 448b2b1d5a2932f040a6c1dbb9c57b0f1262e07b
+  retrieved: true
+- type: manifest
+  path: migration-script/package.json
+  blob_sha: 1355445211bdcaa071cabecb420391f71651af71
+  retrieved: true
+- type: manifest
+  path: examples/hdbcds/db/package.json
+  blob_sha: 2c74622c8dcadb0d1ccadfffa5c5fa22b2a74dd7
+  retrieved: true
+- type: manifest
+  path: examples/hdbtable/db/package.json
+  blob_sha: 2c74622c8dcadb0d1ccadfffa5c5fa22b2a74dd7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 72619
+    XSLT: 13190
+    Smarty: 1060
+- type: Git tree
+  status: captured
+  sha: e58f69fbfaad5f23afc669fcaccf49239d4dd736
+  truncated: false
+- type: source_file
+  path: migration-script/index.js
+  blob_sha: d70fc4a1d3ee40b56eda655fe78efbd8aca368a8
+  retrieved: true
+- type: source_file
+  path: migration-script/renameStrategy/cdsStrategy.js
+  blob_sha: ade5e438f7c7d14e28243eb066d7148620d530e2
+  retrieved: true
+- type: source_file
+  path: migration-script/renameStrategy/charReplacementSingleQuoteStrategy.js
+  blob_sha: 864f5f14aeb48b1232e04af6ffc00edad45ecb3c
+  retrieved: true
+- type: source_file
+  path: migration-script/renameStrategy/charReplacementStrategy.js
+  blob_sha: 4f288e2725b26fa1ab17f4074bfc021b403aa301
+  retrieved: true

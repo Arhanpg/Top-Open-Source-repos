@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-24T01:00:33+00:00
+Updated: 2026-12-24T09:28:44+00:00
 
 ## Status counts
 
-- evidence_only: 332
+- evidence_only: 347
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -301,6 +301,7 @@ Updated: 2026-12-24T01:00:33+00:00
 | azure-ai-contents-generation-849157299 | evidence_only | [azure-ai-contents-generation-849157299.md](azure-ai-contents-generation-849157299.md) | [azure-ai-contents-generation-849157299.yaml](azure-ai-contents-generation-849157299.yaml) |
 | azure-analytics-and-ai-engagement-279688353 | evidence_only | [azure-analytics-and-ai-engagement-279688353.md](azure-analytics-and-ai-engagement-279688353.md) | [azure-analytics-and-ai-engagement-279688353.yaml](azure-analytics-and-ai-engagement-279688353.yaml) |
 | azure-boost-observability-1454297814 | evidence_only | [azure-boost-observability-1454297814.md](azure-boost-observability-1454297814.md) | [azure-boost-observability-1454297814.yaml](azure-boost-observability-1454297814.yaml) |
+| azure-data-wrappers-93679871 | evidence_only | [azure-data-wrappers-93679871.md](azure-data-wrappers-93679871.md) | [azure-data-wrappers-93679871.yaml](azure-data-wrappers-93679871.yaml) |
 | azure-databases-community-content-932401794 | evidence_only | [azure-databases-community-content-932401794.md](azure-databases-community-content-932401794.md) | [azure-databases-community-content-932401794.yaml](azure-databases-community-content-932401794.yaml) |
 | azure-databricks-nyc-taxi-workshop-169444468 | evidence_only | [azure-databricks-nyc-taxi-workshop-169444468.md](azure-databricks-nyc-taxi-workshop-169444468.md) | [azure-databricks-nyc-taxi-workshop-169444468.yaml](azure-databricks-nyc-taxi-workshop-169444468.yaml) |
 | azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709 | evidence_only | [azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.md](azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.md) | [azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.yaml](azure-databricks-solution-accelerator-financial-analytics-customer-revenue-growth-factor-553776709.yaml) |
@@ -344,6 +345,20 @@ Updated: 2026-12-24T01:00:33+00:00
 | azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281 | evidence_only | [azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.md](azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.md) | [azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.yaml](azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.yaml) |
 | azure-synapse-solution-accelerator-part-comparator-362613165 | evidence_only | [azure-synapse-solution-accelerator-part-comparator-362613165.md](azure-synapse-solution-accelerator-part-comparator-362613165.md) | [azure-synapse-solution-accelerator-part-comparator-362613165.yaml](azure-synapse-solution-accelerator-part-comparator-362613165.yaml) |
 | azure-threat-research-matrix-519303120 | evidence_only | [azure-threat-research-matrix-519303120.md](azure-threat-research-matrix-519303120.md) | [azure-threat-research-matrix-519303120.yaml](azure-threat-research-matrix-519303120.yaml) |
+| azure-toolkit-for-intellij-41832066 | evidence_only | [azure-toolkit-for-intellij-41832066.md](azure-toolkit-for-intellij-41832066.md) | [azure-toolkit-for-intellij-41832066.yaml](azure-toolkit-for-intellij-41832066.yaml) |
+| azure-trusted-launch-vms-private-preview-738886254 | evidence_only | [azure-trusted-launch-vms-private-preview-738886254.md](azure-trusted-launch-vms-private-preview-738886254.md) | [azure-trusted-launch-vms-private-preview-738886254.yaml](azure-trusted-launch-vms-private-preview-738886254.yaml) |
+| azuread-to-msgraph-502857651 | evidence_only | [azuread-to-msgraph-502857651.md](azuread-to-msgraph-502857651.md) | [azuread-to-msgraph-502857651.yaml](azuread-to-msgraph-502857651.yaml) |
+| azureaddsc-234561040 | evidence_only | [azureaddsc-234561040.md](azureaddsc-234561040.md) | [azureaddsc-234561040.yaml](azureaddsc-234561040.yaml) |
+| azureadgraphapps-389698401 | evidence_only | [azureadgraphapps-389698401.md](azureadgraphapps-389698401.md) | [azureadgraphapps-389698401.yaml](azureadgraphapps-389698401.yaml) |
+| azureadtoolkit-343214390 | evidence_only | [azureadtoolkit-343214390.md](azureadtoolkit-343214390.md) | [azureadtoolkit-343214390.yaml](azureadtoolkit-343214390.yaml) |
+| azureaispeechtoolkit-851957416 | evidence_only | [azureaispeechtoolkit-851957416.md](azureaispeechtoolkit-851957416.md) | [azureaispeechtoolkit-851957416.yaml](azureaispeechtoolkit-851957416.yaml) |
+| azureappformicrosoftteams-240465407 | evidence_only | [azureappformicrosoftteams-240465407.md](azureappformicrosoftteams-240465407.md) | [azureappformicrosoftteams-240465407.yaml](azureappformicrosoftteams-240465407.yaml) |
+| azureappsworkshop-168469505 | evidence_only | [azureappsworkshop-168469505.md](azureappsworkshop-168469505.md) | [azureappsworkshop-168469505.yaml](azureappsworkshop-168469505.yaml) |
+| azurearcscvmmtsg-862340069 | evidence_only | [azurearcscvmmtsg-862340069.md](azurearcscvmmtsg-862340069.md) | [azurearcscvmmtsg-862340069.yaml](azurearcscvmmtsg-862340069.yaml) |
+| azureautomanage-337880141 | evidence_only | [azureautomanage-337880141.md](azureautomanage-337880141.md) | [azureautomanage-337880141.yaml](azureautomanage-337880141.yaml) |
+| azureautomaticgradingengine-399831762 | evidence_only | [azureautomaticgradingengine-399831762.md](azureautomaticgradingengine-399831762.md) | [azureautomaticgradingengine-399831762.yaml](azureautomaticgradingengine-399831762.yaml) |
+| azureautomaticgradingengine-assignments-417116843 | evidence_only | [azureautomaticgradingengine-assignments-417116843.md](azureautomaticgradingengine-assignments-417116843.md) | [azureautomaticgradingengine-assignments-417116843.yaml](azureautomaticgradingengine-assignments-417116843.yaml) |
+| azureautomation-account-modules-update-163810792 | evidence_only | [azureautomation-account-modules-update-163810792.md](azureautomation-account-modules-update-163810792.md) | [azureautomation-account-modules-update-163810792.yaml](azureautomation-account-modules-update-163810792.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

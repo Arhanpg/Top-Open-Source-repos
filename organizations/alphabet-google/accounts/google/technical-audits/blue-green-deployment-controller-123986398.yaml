@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:07:31+00:00'
+evidence_fingerprint: cdfc7e5279148e9bf674712324df47cdee19d9c01cde4203716b79a532f5fa48
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/blue-green-deployment-controller
+  repository_id: 123986398
+  url: https://github.com/google/blue-green-deployment-controller
+  description: A basic blue-green deployment custom controller
+  default_branch: kubebuilder
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-05T20:41:23Z'
+  stars: 53
+  readme_url: https://github.com/google/blue-green-deployment-controller/blob/kubebuilder/README.md
+  readme_path: README.md
+  readme_sha: 98937482e6f469e5d3b8f6a995b9cd3e1cf2aff4
+  manifest_paths:
+  - vendor/google.golang.org/grpc/Makefile
+  - vendor/gopkg.in/mgo.v2/Makefile
+  - vendor/gopkg.in/yaml.v2/go.mod
+  - vendor/bitbucket.org/ww/goautoneg/Makefile
+  - vendor/cloud.google.com/go/firestore/Makefile
+  - vendor/cloud.google.com/go/rpcreplay/Makefile
+  source_files_inspected:
+  - cmd/controller-manager/main.go
+  - pkg/apis/controller/doc.go
+  - pkg/apis/controller/v1alpha1/bluegreendeployment_types.go
+  - pkg/apis/controller/v1alpha1/bluegreendeployment_types_test.go
+  repository_tree:
+    status: captured
+    sha: 18ed96ff780cb7c256989865b67c0e114c5cf62e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an official Google product**'
+  why_used: A basic blue-green deployment custom controller
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/controller-manager/main.go,
+    pkg/apis/controller/doc.go, pkg/apis/controller/v1alpha1/bluegreendeployment_types.go, pkg/apis/controller/v1alpha1/bluegreendeployment_types_test.go'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * When a ReplicaSet is deleted manually, the controller will not respawn it and this will break
+    the mechanism.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/blue-green-deployment-controller/blob/kubebuilder/README.md
+  path: README.md
+  blob_sha: 98937482e6f469e5d3b8f6a995b9cd3e1cf2aff4
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/grpc/Makefile
+  blob_sha: c44534376afd4456098107efbbd80fa583bf7eb5
+  retrieved: true
+- type: manifest
+  path: vendor/gopkg.in/mgo.v2/Makefile
+  blob_sha: d1027d4509026b80af67fb71e0c8ab921ce955e7
+  retrieved: true
+- type: manifest
+  path: vendor/gopkg.in/yaml.v2/go.mod
+  blob_sha: 1934e876945021c3ac47d0aab161477e43ae35a4
+  retrieved: true
+- type: manifest
+  path: vendor/bitbucket.org/ww/goautoneg/Makefile
+  blob_sha: e33ee17303671cec7644a623648642b4f08dc6bd
+  retrieved: true
+- type: manifest
+  path: vendor/cloud.google.com/go/firestore/Makefile
+  blob_sha: b1f9ff79ab28651f72707518920ff1317a9197e7
+  retrieved: true
+- type: manifest
+  path: vendor/cloud.google.com/go/rpcreplay/Makefile
+  blob_sha: f41293fc389086f37317c5e2232d5c25b1e1ffbc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 76399
+- type: Git tree
+  status: captured
+  sha: 18ed96ff780cb7c256989865b67c0e114c5cf62e
+  truncated: false
+- type: source_file
+  path: cmd/controller-manager/main.go
+  blob_sha: b901c1c0132662aa4867b757a9d06b482478b72e
+  retrieved: true
+- type: source_file
+  path: pkg/apis/controller/doc.go
+  blob_sha: 3e3eff5e443673656f9cd0772602bf33cce53729
+  retrieved: true
+- type: source_file
+  path: pkg/apis/controller/v1alpha1/bluegreendeployment_types.go
+  blob_sha: fba7a8eec3395c90c9cf16945b5bcd84610bd7b4
+  retrieved: true
+- type: source_file
+  path: pkg/apis/controller/v1alpha1/bluegreendeployment_types_test.go
+  blob_sha: df5348f8b1a395957f5e773f55862f63d3163992
+  retrieved: true

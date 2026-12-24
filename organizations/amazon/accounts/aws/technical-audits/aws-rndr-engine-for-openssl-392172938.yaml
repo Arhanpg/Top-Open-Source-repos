@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:04:26+00:00'
+evidence_fingerprint: 0c14d7d51f4b45ef18dac662e984b8fa68d431c0eb77dbeaa2a40bd2882d37ca
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-rndr-engine-for-openssl
+  repository_id: 392172938
+  url: https://github.com/aws/aws-rndr-engine-for-openssl
+  description: A Random Number Generation Engine for OpenSSL making use of the Arm instruction RNDR.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-03T20:33:42Z'
+  stars: 3
+  readme_url: https://github.com/aws/aws-rndr-engine-for-openssl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb5d450983224fa782a347e91a927ed720ed78c3
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - arm_arch.h
+  - armcap.c
+  - eng_rndr.c
+  - rndr_sanitytest.c
+  repository_tree:
+    status: captured
+    sha: e9d54568e6c5d5622aa5c25c4f46b00f338efc3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Random Number Generation Engine for OpenSSL making use of the Arm instruction RNDR.
+  why_used: A Random Number Generation Engine for OpenSSL making use of the Arm instruction RNDR.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Perl
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arm_arch.h, armcap.c,
+    eng_rndr.c, rndr_sanitytest.c'
+  setup_and_usage:
+  - 'Installation: Installation may require root privileges. To install, run:'
+  - 'Installation: Set export OPENSSL_ENGINES=INSTALLATION_DIR environment variable in shell'
+  - 'Installation: startup files. This will allow openssl to find the RNDR engine.'
+  - 'Installation: If using OpenSSL 1.0.2, the engine will be called eng_rndr. If using OpenSSL'
+  - 'Installation: 1.1.1 or above the engine will be called libeng_rndr.'
+  - 'Installation: Verify installation works'
+  - 'Installation: openssl engine -t -c libeng_rndr'
+  - 'Installation: (rndr) Arm RNDR engine'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-rndr-engine-for-openssl/blob/main/README.md
+  path: README.md
+  blob_sha: bb5d450983224fa782a347e91a927ed720ed78c3
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 50cdbc6ad9c978f284a786b24093bf943215d20c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 11168
+    Perl: 7520
+    CMake: 1314
+- type: Git tree
+  status: captured
+  sha: e9d54568e6c5d5622aa5c25c4f46b00f338efc3a
+  truncated: false
+- type: source_file
+  path: arm_arch.h
+  blob_sha: 95150684f8ca65000b2b876f20aa1d653706563c
+  retrieved: true
+- type: source_file
+  path: armcap.c
+  blob_sha: 103c384f0cef4c5d66e6fb3985d654f3e3784d9d
+  retrieved: true
+- type: source_file
+  path: eng_rndr.c
+  blob_sha: 66450042e75cee670cd6c833b3d9f0ebbb52b5d4
+  retrieved: true
+- type: source_file
+  path: rndr_sanitytest.c
+  blob_sha: 5214f34d9853343ebeb3c83df9e197bf088f28e2
+  retrieved: true

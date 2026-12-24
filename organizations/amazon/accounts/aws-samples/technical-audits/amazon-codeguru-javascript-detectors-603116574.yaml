@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:25:14+00:00'
+evidence_fingerprint: c3585a4f89f9b5e54c9c4c7f9d50c33ad901264adc2da4f03f30c69393a22579
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-javascript-detectors
+  repository_id: 603116574
+  url: https://github.com/aws-samples/amazon-codeguru-javascript-detectors
+  description: JavaScript code examples for Amazon CodeGuru Reviewer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-21T23:25:12Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-codeguru-javascript-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5315e3e28d0456638be7b21921a247e584f9043
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/javascript/detectors/code_injection/code_injection.js
+  - src/javascript/detectors/cross_site_request_forgery/cross_site_request_forgery.js
+  - src/javascript/detectors/cross_site_scripting/cross_site_scripting.js
+  - src/javascript/detectors/cryptographic_key_generator/cryptographic_key_generator.js
+  repository_tree:
+    status: captured
+    sha: 1aaf1eacaac4cc268aa2f7729b82da75ae08412d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru Reviewer is an AWS service that uses program analysis and machine learning to detect
+    potential defects that are difficult for developers to find and offers suggestions for improvement.
+  why_used: JavaScript code examples for Amazon CodeGuru Reviewer
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/javascript/detectors/code_injection/code_injection.js,
+    src/javascript/detectors/cross_site_request_forgery/cross_site_request_forgery.js, src/javascript/detectors/cross_site_scripting/cross_site_scripting.js,
+    src/javascript/detectors/cryptographic_key_generator/cryptographic_key_generator.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-javascript-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: c5315e3e28d0456638be7b21921a247e584f9043
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 777c364c73f3ab006da669c4859f3084a00f22a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 44623
+- type: Git tree
+  status: captured
+  sha: 1aaf1eacaac4cc268aa2f7729b82da75ae08412d
+  truncated: false
+- type: source_file
+  path: src/javascript/detectors/code_injection/code_injection.js
+  blob_sha: 5230f0e4131e8aa7fb45ff148921dea46136698f
+  retrieved: true
+- type: source_file
+  path: src/javascript/detectors/cross_site_request_forgery/cross_site_request_forgery.js
+  blob_sha: b1fbd1f66d251e15ed4a0d6026a4415810e21293
+  retrieved: true
+- type: source_file
+  path: src/javascript/detectors/cross_site_scripting/cross_site_scripting.js
+  blob_sha: ef0a782f30d96f16af71e691a2c8238ad5d154a5
+  retrieved: true
+- type: source_file
+  path: src/javascript/detectors/cryptographic_key_generator/cryptographic_key_generator.js
+  blob_sha: 8c7b72dd0108662ad2f0604a7b6ee29bb8b61152
+  retrieved: true

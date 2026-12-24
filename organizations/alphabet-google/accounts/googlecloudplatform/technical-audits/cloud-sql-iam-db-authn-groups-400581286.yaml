@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:16:18+00:00'
+evidence_fingerprint: 12d6a0b9ce4c5a5b85e7b1c58cdc1a6ac6d5e3872258a401f9da2306109e9ad0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-sql-iam-db-authn-groups
+  repository_id: 400581286
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-iam-db-authn-groups
+  description: Example of how to enable Cloud SQL IAM Database Authentication for Groups
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-18T06:36:48Z'
+  stars: 35
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-sql-iam-db-authn-groups/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eec95ddd2b97c850042b9dedbf8b784caa68be44
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - app.py
+  - iam_groups_authn/__init__.py
+  - iam_groups_authn/iam_admin.py
+  - iam_groups_authn/mysql.py
+  repository_tree:
+    status: captured
+    sha: f38e121d68d84308f1f7b3ee788104114cf396e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud SQL for MySQL 8.0+ has support for [Group IAM Authentication][group-iam-auth]. We recommend all
+    MySQL 8.0+ customers use this feature instead of the workaround here.
+  why_used: Example of how to enable Cloud SQL IAM Database Authentication for Groups
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyMySQL
+    - SQLAlchemy
+    - aiohttp
+    - cloud-sql-python-connector
+    - google-auth
+    - google-cloud-logging
+    - hypercorn
+    - pg8000
+    - quart
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, iam_groups_authn/__init__.py,
+    iam_groups_authn/iam_admin.py, iam_groups_authn/mysql.py'
+  setup_and_usage:
+  - 'Installation: To run this example app successfully, please clone this repository to an environment that thas
+    the Google Cloud SDK installed and initialized. (Install and initialize the Cloud SDK)'
+  - 'Installation: git clone https://github.com/GoogleCloudPlatform/cloud-sql-iam-db-authn-groups'
+  - 'Installation: Step into the code directory.'
+  - 'Installation: cd cloud-sql-iam-db-authn-groups'
+  - 'Installation: Make sure the desired Google Cloud project is set. (Creating a project)'
+  - 'Installation: Replace the following values:'
+  - 'Installation: - PROJECT_ID: The Google Cloud project ID.'
+  - 'Installation: gcloud config set project'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-iam-db-authn-groups/blob/main/README.md
+  path: README.md
+  blob_sha: eec95ddd2b97c850042b9dedbf8b784caa68be44
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: f80488f7043f879aaa2e18eafb829dcece1ec483
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 87528fc072a23de24a007bf2f0d6d6706d076a49
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 868b6ff642f95c7caf53922a5f1098b505a3a986
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 85056
+    Shell: 12380
+    Dockerfile: 1141
+- type: Git tree
+  status: captured
+  sha: f38e121d68d84308f1f7b3ee788104114cf396e2
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: bc99633884af5d9c448a4344c5888d06dc8bc35e
+  retrieved: true
+- type: source_file
+  path: iam_groups_authn/__init__.py
+  blob_sha: 4fbd93bb2ca4d982f578388ee47499e8a421f50e
+  retrieved: true
+- type: source_file
+  path: iam_groups_authn/iam_admin.py
+  blob_sha: 5a4d269036f4f7649dbd845b0f15bd9def7d8a5e
+  retrieved: true
+- type: source_file
+  path: iam_groups_authn/mysql.py
+  blob_sha: 8c4d5baf5de254b064aec1f320e31c37d1710655
+  retrieved: true

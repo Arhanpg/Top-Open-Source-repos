@@ -1,10 +1,10 @@
 # Technical audits — sap-samples
 
-Updated: 2026-12-24T01:00:31+00:00
+Updated: 2026-12-24T09:28:51+00:00
 
 ## Status counts
 
-- evidence_only: 360
+- evidence_only: 373
 
 ## Repository dossiers
 
@@ -370,3 +370,16 @@ Updated: 2026-12-24T01:00:31+00:00
 | ui5-typescript-tutorial-439437556 | evidence_only | [ui5-typescript-tutorial-439437556.md](ui5-typescript-tutorial-439437556.md) | [ui5-typescript-tutorial-439437556.yaml](ui5-typescript-tutorial-439437556.yaml) |
 | ui5-webcomponents-ngx-sample-605287279 | evidence_only | [ui5-webcomponents-ngx-sample-605287279.md](ui5-webcomponents-ngx-sample-605287279.md) | [ui5-webcomponents-ngx-sample-605287279.yaml](ui5-webcomponents-ngx-sample-605287279.yaml) |
 | ui5con-2025-theming-workshop-1009437914 | evidence_only | [ui5con-2025-theming-workshop-1009437914.md](ui5con-2025-theming-workshop-1009437914.md) | [ui5con-2025-theming-workshop-1009437914.yaml](ui5con-2025-theming-workshop-1009437914.yaml) |
+| ui5con-2026-a11y-hands-on-1288148581 | evidence_only | [ui5con-2026-a11y-hands-on-1288148581.md](ui5con-2026-a11y-hands-on-1288148581.md) | [ui5con-2026-a11y-hands-on-1288148581.yaml](ui5con-2026-a11y-hands-on-1288148581.yaml) |
+| ui5con-2026-chrome-built-in-ai-1295718571 | evidence_only | [ui5con-2026-chrome-built-in-ai-1295718571.md](ui5con-2026-chrome-built-in-ai-1295718571.md) | [ui5con-2026-chrome-built-in-ai-1295718571.yaml](ui5con-2026-chrome-built-in-ai-1295718571.yaml) |
+| ui5con-2026-fiori-building-blocks-1135466567 | evidence_only | [ui5con-2026-fiori-building-blocks-1135466567.md](ui5con-2026-fiori-building-blocks-1135466567.md) | [ui5con-2026-fiori-building-blocks-1135466567.yaml](ui5con-2026-fiori-building-blocks-1135466567.yaml) |
+| ui5con-2026-ui5-linter-workshop-1296459753 | evidence_only | [ui5con-2026-ui5-linter-workshop-1296459753.md](ui5con-2026-ui5-linter-workshop-1296459753.md) | [ui5con-2026-ui5-linter-workshop-1296459753.yaml](ui5con-2026-ui5-linter-workshop-1296459753.yaml) |
+| utilities-customer-self-service-agent-utilities-demo-ui-1235267742 | evidence_only | [utilities-customer-self-service-agent-utilities-demo-ui-1235267742.md](utilities-customer-self-service-agent-utilities-demo-ui-1235267742.md) | [utilities-customer-self-service-agent-utilities-demo-ui-1235267742.yaml](utilities-customer-self-service-agent-utilities-demo-ui-1235267742.yaml) |
+| uxc-integration-991306199 | evidence_only | [uxc-integration-991306199.md](uxc-integration-991306199.md) | [uxc-integration-991306199.yaml](uxc-integration-991306199.yaml) |
+| wdf2025-fiori-innov-day-building-blocks-1109852580 | evidence_only | [wdf2025-fiori-innov-day-building-blocks-1109852580.md](wdf2025-fiori-innov-day-building-blocks-1109852580.md) | [wdf2025-fiori-innov-day-building-blocks-1109852580.yaml](wdf2025-fiori-innov-day-building-blocks-1109852580.yaml) |
+| workzone-content-package-templates-305844816 | evidence_only | [workzone-content-package-templates-305844816.md](workzone-content-package-templates-305844816.md) | [workzone-content-package-templates-305844816.yaml](workzone-content-package-templates-305844816.yaml) |
+| xsa-cap-migration-676944887 | evidence_only | [xsa-cap-migration-676944887.md](xsa-cap-migration-676944887.md) | [xsa-cap-migration-676944887.yaml](xsa-cap-migration-676944887.yaml) |
+| xsa-cap-migration-using-basextn-873446508 | evidence_only | [xsa-cap-migration-using-basextn-873446508.md](xsa-cap-migration-using-basextn-873446508.md) | [xsa-cap-migration-using-basextn-873446508.yaml](xsa-cap-migration-using-basextn-873446508.yaml) |
+| xsc-cap-migration-822545205 | evidence_only | [xsc-cap-migration-822545205.md](xsc-cap-migration-822545205.md) | [xsc-cap-migration-822545205.yaml](xsc-cap-migration-822545205.yaml) |
+| xsc-to-native-hana-cloud-1054692985 | evidence_only | [xsc-to-native-hana-cloud-1054692985.md](xsc-to-native-hana-cloud-1054692985.md) | [xsc-to-native-hana-cloud-1054692985.yaml](xsc-to-native-hana-cloud-1054692985.yaml) |
+| xsc-xsa-migration-883128735 | evidence_only | [xsc-xsa-migration-883128735.md](xsc-xsa-migration-883128735.md) | [xsc-xsa-migration-883128735.yaml](xsc-xsa-migration-883128735.yaml) |

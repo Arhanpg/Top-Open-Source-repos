@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-24T01:00:35+00:00
+Updated: 2026-12-24T09:28:47+00:00
 
 ## Status counts
 
-- evidence_only: 349
+- evidence_only: 365
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -341,6 +341,22 @@ Updated: 2026-12-24T01:00:35+00:00
 | cloud-run-samples-189295422 | evidence_only | [cloud-run-samples-189295422.md](cloud-run-samples-189295422.md) | [cloud-run-samples-189295422.yaml](cloud-run-samples-189295422.yaml) |
 | cloud-samples-tools-863690223 | evidence_only | [cloud-samples-tools-863690223.md](cloud-samples-tools-863690223.md) | [cloud-samples-tools-863690223.yaml](cloud-samples-tools-863690223.yaml) |
 | cloud-sdk-docker-17276380 | evidence_only | [cloud-sdk-docker-17276380.md](cloud-sdk-docker-17276380.md) | [cloud-sdk-docker-17276380.yaml](cloud-sdk-docker-17276380.yaml) |
+| cloud-self-test-kit-84361542 | evidence_only | [cloud-self-test-kit-84361542.md](cloud-self-test-kit-84361542.md) | [cloud-self-test-kit-84361542.yaml](cloud-self-test-kit-84361542.yaml) |
+| cloud-shell-tutorials-118158038 | evidence_only | [cloud-shell-tutorials-118158038.md](cloud-shell-tutorials-118158038.md) | [cloud-shell-tutorials-118158038.yaml](cloud-shell-tutorials-118158038.yaml) |
+| cloud-solutions-719860106 | evidence_only | [cloud-solutions-719860106.md](cloud-solutions-719860106.md) | [cloud-solutions-719860106.yaml](cloud-solutions-719860106.yaml) |
+| cloud-spanner-emulator-251420886 | evidence_only | [cloud-spanner-emulator-251420886.md](cloud-spanner-emulator-251420886.md) | [cloud-spanner-emulator-251420886.yaml](cloud-spanner-emulator-251420886.yaml) |
+| cloud-spanner-r2dbc-182842409 | evidence_only | [cloud-spanner-r2dbc-182842409.md](cloud-spanner-r2dbc-182842409.md) | [cloud-spanner-r2dbc-182842409.yaml](cloud-spanner-r2dbc-182842409.yaml) |
+| cloud-spanner-samples-368747049 | evidence_only | [cloud-spanner-samples-368747049.md](cloud-spanner-samples-368747049.md) | [cloud-spanner-samples-368747049.yaml](cloud-spanner-samples-368747049.yaml) |
+| cloud-sql-active-directory-diagnosis-tool-619900149 | evidence_only | [cloud-sql-active-directory-diagnosis-tool-619900149.md](cloud-sql-active-directory-diagnosis-tool-619900149.md) | [cloud-sql-active-directory-diagnosis-tool-619900149.yaml](cloud-sql-active-directory-diagnosis-tool-619900149.yaml) |
+| cloud-sql-go-connector-292606346 | evidence_only | [cloud-sql-go-connector-292606346.md](cloud-sql-go-connector-292606346.md) | [cloud-sql-go-connector-292606346.yaml](cloud-sql-go-connector-292606346.yaml) |
+| cloud-sql-iam-db-authn-groups-400581286 | evidence_only | [cloud-sql-iam-db-authn-groups-400581286.md](cloud-sql-iam-db-authn-groups-400581286.md) | [cloud-sql-iam-db-authn-groups-400581286.yaml](cloud-sql-iam-db-authn-groups-400581286.yaml) |
+| cloud-sql-jdbc-socket-factory-54581770 | evidence_only | [cloud-sql-jdbc-socket-factory-54581770.md](cloud-sql-jdbc-socket-factory-54581770.md) | [cloud-sql-jdbc-socket-factory-54581770.yaml](cloud-sql-jdbc-socket-factory-54581770.yaml) |
+| cloud-sql-mysql-plugin-1055656164 | evidence_only | [cloud-sql-mysql-plugin-1055656164.md](cloud-sql-mysql-plugin-1055656164.md) | [cloud-sql-mysql-plugin-1055656164.yaml](cloud-sql-mysql-plugin-1055656164.yaml) |
+| cloud-sql-nodejs-connector-585696002 | evidence_only | [cloud-sql-nodejs-connector-585696002.md](cloud-sql-nodejs-connector-585696002.md) | [cloud-sql-nodejs-connector-585696002.yaml](cloud-sql-nodejs-connector-585696002.yaml) |
+| cloud-sql-postgresql-plugin-1055655102 | evidence_only | [cloud-sql-postgresql-plugin-1055655102.md](cloud-sql-postgresql-plugin-1055655102.md) | [cloud-sql-postgresql-plugin-1055655102.yaml](cloud-sql-postgresql-plugin-1055655102.yaml) |
+| cloud-sql-proxy-43526067 | evidence_only | [cloud-sql-proxy-43526067.md](cloud-sql-proxy-43526067.md) | [cloud-sql-proxy-43526067.yaml](cloud-sql-proxy-43526067.yaml) |
+| cloud-sql-proxy-operator-526268629 | evidence_only | [cloud-sql-proxy-operator-526268629.md](cloud-sql-proxy-operator-526268629.md) | [cloud-sql-proxy-operator-526268629.yaml](cloud-sql-proxy-operator-526268629.yaml) |
+| cloud-sql-python-connector-193736469 | evidence_only | [cloud-sql-python-connector-193736469.md](cloud-sql-python-connector-193736469.md) | [cloud-sql-python-connector-193736469.yaml](cloud-sql-python-connector-193736469.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |

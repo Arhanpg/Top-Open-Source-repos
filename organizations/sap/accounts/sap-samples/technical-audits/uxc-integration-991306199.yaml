@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:12:34+00:00'
+evidence_fingerprint: 28a4aab42d90e57a9ac316fdd8bf2a6c76873572a636bab75b19006486d25397
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/uxc-integration
+  repository_id: 991306199
+  url: https://github.com/SAP-samples/uxc-integration
+  description: This example illustrates the integration of UI5 Web Components into SAPUI5 applications.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T12:04:17Z'
+  stars: 7
+  readme_url: https://github.com/SAP-samples/uxc-integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4ceaa980ed772aa774fd0af6d509b5226ac3fa75
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - scripts/generate-version-info.js
+  - webapp/Component.ts
+  - webapp/controller/App.controller.ts
+  - webapp/controller/BaseController.ts
+  repository_tree:
+    status: captured
+    sha: 635749d690f7dd240b4f6ec360cda4c969682960
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This sample project demonstrates the seamless integration of UI5 Web Components into the OpenUI5 framework.
+    The goal is to showcase how modern UI5 Web Components can be used alongside classic OpenUI5 controls within
+    a single application, enabling developers to take advantage of the latest UI technologies without sacrificing
+    compatibility or productivity.
+  why_used: This example illustrates the integration of UI5 Web Components into SAPUI5 applications.
+  core_features:
+  - name: 'Side Navigation: An organized layout presenting a clear hierarchical structure.'
+    description: 'Side Navigation: An organized layout presenting a clear hierarchical structure.'
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: 'Shell Bar: Incorporates all required elements, such as:'
+    description: 'Shell Bar: Incorporates all required elements, such as:'
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: Side Navigation access
+    description: Side Navigation access
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: Branding element
+    description: Branding element
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: Shell action help
+    description: Shell action help
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: User profile with access to the user menu
+    description: User profile with access to the user menu
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: Optional components like notifications or settings
+    description: Optional components like notifications or settings
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: 'Shell Search: Provides search functionality fully aligned with SAP''s usability guidelines.'
+    description: 'Shell Search: Provides search functionality fully aligned with SAP''s usability guidelines.'
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: 'User Settings: Offers personalization options for users to tailor their experience, such as theming and
+      language preferences.'
+    description: 'User Settings: Offers personalization options for users to tailor their experience, such as theming
+      and language preferences.'
+    evidence:
+    - README.md#Key features illustrated in this example include
+  - name: 'Notification Experience: Delivers real-time alerts and updates, complete with badge indicators and intuitive
+      interaction patterns.'
+    description: 'Notification Experience: Delivers real-time alerts and updates, complete with badge indicators
+      and intuitive interaction patterns.'
+    evidence:
+    - README.md#Key features illustrated in this example include
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@openui5/types'
+    - '@ui5/cli'
+    - '@ui5/linter'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - eslint
+    - globals
+    - rimraf
+    - ts-node
+    - typescript
+    - typescript-eslint
+    - ui5-middleware-livereload
+    - ui5-test-runner
+    - ui5-tooling-modules
+    - ui5-tooling-transpile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/generate-version-info.js,
+    webapp/Component.ts, webapp/controller/App.controller.ts, webapp/controller/BaseController.ts'
+  setup_and_usage:
+  - 'Download and Installation: 1. Clone the project:'
+  - 'Download and Installation: git clone https://github.com/SAP-samples/uxc-integration.git'
+  - 'Download and Installation: (or download from https://github.com/SAP-samples/uxc-integration/archive/main.zip)'
+  - 'Download and Installation: 2. Use npm (or any other package manager) to install the dependencies:'
+  limitations:
+  - 'Known Issues: No known issues at this time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/uxc-integration/blob/main/README.md
+  path: README.md
+  blob_sha: 4ceaa980ed772aa774fd0af6d509b5226ac3fa75
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0aa5fe09c04e8089327a99055a87b895bbe89bfd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 14972
+    JavaScript: 3007
+    HTML: 1314
+    CSS: 366
+- type: Git tree
+  status: captured
+  sha: 635749d690f7dd240b4f6ec360cda4c969682960
+  truncated: false
+- type: source_file
+  path: scripts/generate-version-info.js
+  blob_sha: e23958ea98d3e9de97777165538d3afd20314c1e
+  retrieved: true
+- type: source_file
+  path: webapp/Component.ts
+  blob_sha: 65edb286c9051f7925df1914e96289c100dad13c
+  retrieved: true
+- type: source_file
+  path: webapp/controller/App.controller.ts
+  blob_sha: b8c791239147d15e2191b255f00dbdf51e7f5983
+  retrieved: true
+- type: source_file
+  path: webapp/controller/BaseController.ts
+  blob_sha: 75cccfba92c1ecb1e6fd31e848d67ed2ca316ec9
+  retrieved: true

@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:06:02+00:00'
+evidence_fingerprint: 56242bba04a85b488d574170c2a61919b26ef9ec17e78f69d067abe91b53de8e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/serializeEM
+  repository_id: 934950363
+  url: https://github.com/amazon-science/serializeEM
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-18T01:29:53Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/serializeEM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae4cab2e0cb1404cc94027916ec0a5e6efdae8e7
+  manifest_paths:
+  - ditto/requirements.txt
+  - llm2vec/setup.py
+  - llm2vec/docs/Gemfile
+  source_files_inspected:
+  - simple-hhea/feature_perprocessing/longterm/main.py
+  - simple-hhea/feature_perprocessing/RDGCN-master/main.py
+  - akg_llmer/__init__.py
+  - akg_llmer/llm_er_inf.py
+  repository_tree:
+    status: captured
+    sha: e5f4a43741339f87e6edb014e0fc1acd3d518217
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Codebase for generalized entity resolution (KG) with (large) language models: (1) effect of entity serialization
+    for pre-trained LM (Ditto) and large models (Mistral-7B, Llama3-8B); (2) random walk-based representation for
+    KG entities (Highly Heterogeneous Knowledge Graph Datasets) with LLM2vec.'
+  why_used: 'Codebase for generalized entity resolution (KG) with (large) language models: (1) effect of entity
+    serialization for pre-trained LM (Ditto) and large models (Mistral-7B, Llama3-8B); (2) random walk-based representation
+    for KG entities (Highly Heterogeneous Knowledge Graph Datasets) with LLM2vec.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    - C++
+    - HTML
+    - SCSS
+    - Shell
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - gensim
+    - jsonlines
+    - nltk
+    - numpy
+    - regex
+    - scipy
+    - sentencepiece
+    - sklearn
+    - spacy
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Bundler manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: simple-hhea/feature_perprocessing/longterm/main.py,
+    simple-hhea/feature_perprocessing/RDGCN-master/main.py, akg_llmer/__init__.py, akg_llmer/llm_er_inf.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/serializeEM/blob/main/README.md
+  path: README.md
+  blob_sha: ae4cab2e0cb1404cc94027916ec0a5e6efdae8e7
+  retrieved: true
+- type: manifest
+  path: ditto/requirements.txt
+  blob_sha: 8e7f9e778454d25381e3b71b13069ad2f788f245
+  retrieved: true
+- type: manifest
+  path: llm2vec/setup.py
+  blob_sha: 37113f067e70ba9f79cf295a993c75757f29ebce
+  retrieved: true
+- type: manifest
+  path: llm2vec/docs/Gemfile
+  blob_sha: ed975929f85e407430eabd3b99e6f1ebf87686ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 413641
+    C: 21979
+    C++: 18364
+    HTML: 6862
+    SCSS: 4124
+    Shell: 1656
+    Ruby: 376
+- type: Git tree
+  status: captured
+  sha: e5f4a43741339f87e6edb014e0fc1acd3d518217
+  truncated: false
+- type: source_file
+  path: simple-hhea/feature_perprocessing/longterm/main.py
+  blob_sha: 266bedb81383a39d8231ca0e9329e2695d23d540
+  retrieved: true
+- type: source_file
+  path: simple-hhea/feature_perprocessing/RDGCN-master/main.py
+  blob_sha: c40e4f255293ef629609160291d47f645fe989a0
+  retrieved: true
+- type: source_file
+  path: akg_llmer/__init__.py
+  blob_sha: e31e85dcb571ef7b3eafd58ce7d21bbab5d1e076
+  retrieved: true
+- type: source_file
+  path: akg_llmer/llm_er_inf.py
+  blob_sha: 5f8d4add3b0cfbebe5ca7853b418c7441f4ebf5b
+  retrieved: true

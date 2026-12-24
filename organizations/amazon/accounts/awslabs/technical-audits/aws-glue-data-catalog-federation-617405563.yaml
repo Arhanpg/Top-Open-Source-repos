@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:26:58+00:00'
+evidence_fingerprint: bcf637b0cf5fa8d810f3218da719e4e4e6bb211c548a27e14f2c824ed951d07f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-data-catalog-federation
+  repository_id: 617405563
+  url: https://github.com/awslabs/aws-glue-data-catalog-federation
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T21:29:20Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/aws-glue-data-catalog-federation/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dfee6b1909df94500580d35d7a530fc6b435ad4e
+  manifest_paths:
+  - hive-metastore/glue-catalog-federation-api/build.gradle.kts
+  - hive-metastore/lambda-function/build.gradle.kts
+  source_files_inspected:
+  - hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/AccessDeniedException.java
+  - hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/Actions.java
+  - hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/BatchGetDatabaseErrorEntry.java
+  - hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/BatchGetDatabaseErrorListCopier.java
+  repository_tree:
+    status: captured
+    sha: 0d0c318bf1df5677b280cfc6ed75b9b81489487e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Glue Data Catalog federation enables you to link your external metastores to AWS Glue Data Catalog.
+    This eliminates the need to migrate your metastore into the AWS Glue Data Catalog in order to leverage other
+    AWS services, such as AWS Lake Formation, Amazon Athena, Amazon Redshift & Amazon EMR.
+  why_used: AWS Glue Data Catalog federation enables you to link your external metastores to AWS Glue Data Catalog.
+    This eliminates the need to migrate your metastore into the AWS Glue Data Catalog in order to leverage other
+    AWS services, such as AWS Lake Formation, Amazon Athena, Amazon Redshift & Amazon EMR.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/AccessDeniedException.java,
+    hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/Actions.java,
+    hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/BatchGetDatabaseErrorEntry.java,
+    hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/BatchGetDatabaseErrorListCopier.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-data-catalog-federation/blob/master/README.md
+  path: README.md
+  blob_sha: dfee6b1909df94500580d35d7a530fc6b435ad4e
+  retrieved: true
+- type: manifest
+  path: hive-metastore/glue-catalog-federation-api/build.gradle.kts
+  blob_sha: 4d73029881b595ed815c3cda3e066a74ce281fd6
+  retrieved: true
+- type: manifest
+  path: hive-metastore/lambda-function/build.gradle.kts
+  blob_sha: c2aa03b0c22201cfdc1a75995dd899873de7508a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 936378
+- type: Git tree
+  status: captured
+  sha: 0d0c318bf1df5677b280cfc6ed75b9b81489487e
+  truncated: false
+- type: source_file
+  path: hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/AccessDeniedException.java
+  blob_sha: 99e3e1e86a55485bd92182e7a66960f67068041e
+  retrieved: true
+- type: source_file
+  path: hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/Actions.java
+  blob_sha: 4e87466f038617d20d212dcb95eb0a5b5ef5c01e
+  retrieved: true
+- type: source_file
+  path: hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/BatchGetDatabaseErrorEntry.java
+  blob_sha: bc79fe52b4b591cfa30eaee3e205dd41e5ab84e3
+  retrieved: true
+- type: source_file
+  path: hive-metastore/glue-catalog-federation-api/src/main/java/software/amazon/awssdk/services/gluecatalogfederation/model/BatchGetDatabaseErrorListCopier.java
+  blob_sha: b62e72479bcf7bb1e69cc223f14c6e95bc7d852f
+  retrieved: true

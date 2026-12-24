@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:02:58+00:00'
+evidence_fingerprint: 22723d3058ea98a38c17f26d65e6844d211be3b5181a4681a5be60a9c9d31ba7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-embedded-metrics-python
+  repository_id: 217385309
+  url: https://github.com/awslabs/aws-embedded-metrics-python
+  description: Amazon CloudWatch Embedded Metric Format Client Library
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T21:37:11Z'
+  stars: 232
+  readme_url: https://github.com/awslabs/aws-embedded-metrics-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 408e34ebfa5852195107bb67bb552923a77ab93d
+  manifest_paths:
+  - setup.py
+  - examples/ec2/metadata-endpoint/Dockerfile
+  - tests/canary/agent/Dockerfile
+  - tests/integ/agent/Dockerfile
+  source_files_inspected:
+  - aws_embedded_metrics/__init__.py
+  - aws_embedded_metrics/config/__init__.py
+  - aws_embedded_metrics/config/configuration.py
+  - aws_embedded_metrics/config/environment_configuration_provider.py
+  repository_tree:
+    status: captured
+    sha: 6df2d237fa660e7c9dccc53efc4fc2b887f68918
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Generate CloudWatch Metrics embedded within structured log events. The embedded metrics will be extracted
+    so you can visualize and alarm on them for real-time incident detection. This allows you to monitor aggregated
+    values while preserving the detailed event context that generated them.
+  why_used: Amazon CloudWatch Embedded Metric Format Client Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_embedded_metrics/__init__.py,
+    aws_embedded_metrics/config/__init__.py, aws_embedded_metrics/config/configuration.py, aws_embedded_metrics/config/environment_configuration_provider.py'
+  setup_and_usage:
+  - 'Installation: pip3 install aws-embedded-metrics'
+  - 'Usage: To get a metric logger, you can decorate your function with a metric_scope:'
+  - 'Usage: from aws_embedded_metrics import metric_scope'
+  - 'Usage: from aws_embedded_metrics.storage_resolution import StorageResolution'
+  - 'Usage: def my_handler(metrics):'
+  - 'Usage: metrics.put_dimensions({"Foo": "Bar"})'
+  - 'Usage: metrics.put_metric("ProcessingLatency", 100, "Milliseconds", StorageResolution.STANDARD)'
+  - 'Usage: metrics.put_metric("Memory.HeapUsed", 1600424.0, "Bytes", StorageResolution.HIGH)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-embedded-metrics-python/blob/master/README.md
+  path: README.md
+  blob_sha: 408e34ebfa5852195107bb67bb552923a77ab93d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: ac0f878e0f579231a40727f833dce231e2b51d87
+  retrieved: true
+- type: manifest
+  path: examples/ec2/metadata-endpoint/Dockerfile
+  blob_sha: 23a4073ca3d020cbc1d7853082809f3ddb8e6d9c
+  retrieved: true
+- type: manifest
+  path: tests/canary/agent/Dockerfile
+  blob_sha: 36d12b0dca80f527bbfd865ca212914845d0eade
+  retrieved: true
+- type: manifest
+  path: tests/integ/agent/Dockerfile
+  blob_sha: e636cd7dd539799e31881d4e0d10d3a484b00aef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 149515
+    Shell: 6170
+    Dockerfile: 1093
+- type: Git tree
+  status: captured
+  sha: 6df2d237fa660e7c9dccc53efc4fc2b887f68918
+  truncated: false
+- type: source_file
+  path: aws_embedded_metrics/__init__.py
+  blob_sha: e35aa8195be0d03d47c46194c8732261f297419d
+  retrieved: true
+- type: source_file
+  path: aws_embedded_metrics/config/__init__.py
+  blob_sha: 70d1660863ef38691173e249b542c4ffc7c77f11
+  retrieved: true
+- type: source_file
+  path: aws_embedded_metrics/config/configuration.py
+  blob_sha: c2d52e59d1324717e8b90eccec5cf27f26c16d8a
+  retrieved: true
+- type: source_file
+  path: aws_embedded_metrics/config/environment_configuration_provider.py
+  blob_sha: 219105acfd30ed91db131eb7cc1b50999f4567fa
+  retrieved: true

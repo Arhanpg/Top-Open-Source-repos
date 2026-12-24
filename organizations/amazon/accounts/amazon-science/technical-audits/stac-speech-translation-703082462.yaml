@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:23:14+00:00'
+evidence_fingerprint: f5c263f0fa81a62508f3a2784dbadbfaf4e476bdce72d3a68b7d7532ecc50613
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/stac-speech-translation
+  repository_id: 703082462
+  url: https://github.com/amazon-science/stac-speech-translation
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-06T16:37:01Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/stac-speech-translation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b265180944437e141ac2cb5aa535a0d7fd90f06d
+  manifest_paths: []
+  source_files_inspected:
+  - ablations/run_m_and_l_size.sh
+  - datasets/common_voice_13/common_voice_prepare.py
+  - datasets/common_voice_13/get_data.sh
+  - datasets/common_voice_13/prepare_cv.py
+  repository_tree:
+    status: captured
+    sha: a51970d6d87c6977bcdb23ef48c05d8500219f2d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the EMNLP 2023 paper [End-to-End Single-Channel Speaker-Turn Aware
+    Conversational Speech Translation](https://arxiv.org/abs/2311.00697) by Juan Zuluaga-Gomez, Zhaocheng Huang,
+    Xing Niu, Rohit Paturi, Sundararajan Srinavasan, Prashant Mathur, Brian Thompson, and Marcello Federico.
+  why_used: This repository contains the code for the EMNLP 2023 paper [End-to-End Single-Channel Speaker-Turn Aware
+    Conversational Speech Translation](https://arxiv.org/abs/2311.00697) by Juan Zuluaga-Gomez, Zhaocheng Huang,
+    Xing Niu, Rohit Paturi, Sundararajan Srinavasan, Prashant Mathur, Brian Thompson, and Marcello Federico.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ablations/run_m_and_l_size.sh,
+    datasets/common_voice_13/common_voice_prepare.py, datasets/common_voice_13/get_data.sh, datasets/common_voice_13/prepare_cv.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/stac-speech-translation/blob/main/README.md
+  path: README.md
+  blob_sha: b265180944437e141ac2cb5aa535a0d7fd90f06d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 347477
+    Shell: 61409
+- type: Git tree
+  status: captured
+  sha: a51970d6d87c6977bcdb23ef48c05d8500219f2d
+  truncated: false
+- type: source_file
+  path: ablations/run_m_and_l_size.sh
+  blob_sha: 70aa32f5ac93376e8fcc4f2add10e39c646b0aa2
+  retrieved: true
+- type: source_file
+  path: datasets/common_voice_13/common_voice_prepare.py
+  blob_sha: e35712ff9ea383038e55af71c5500f6e0b35783a
+  retrieved: true
+- type: source_file
+  path: datasets/common_voice_13/get_data.sh
+  blob_sha: c96e153c8f7c38e950c306dec5a82b27545ec1ba
+  retrieved: true
+- type: source_file
+  path: datasets/common_voice_13/prepare_cv.py
+  blob_sha: 3e22a56b6fb94d1e3540318835512cd4e1068c21
+  retrieved: true

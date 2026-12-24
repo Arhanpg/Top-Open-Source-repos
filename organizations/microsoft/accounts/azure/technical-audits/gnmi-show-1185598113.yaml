@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:15:13+00:00'
+evidence_fingerprint: 910faa908ef121f13ad16aa8e97d04a072c46453bef9008d7c62839a0c2a8536
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/GNMI-SHOW
+  repository_id: 1185598113
+  url: https://github.com/Azure/GNMI-SHOW
+  description: null
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-22T20:52:06Z'
+  stars: 0
+  readme_url: https://github.com/Azure/GNMI-SHOW/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a777297de030e1024a4fb4d0325eebeae7323738
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - gnmi_show/cli.py
+  - gnmi_show/__init__.py
+  - gnmi_show/azure_api.py
+  - gnmi_show/formatter.py
+  repository_tree:
+    status: captured
+    sha: 10ad7e1659ca4abcc35d6e0690dbfba72ef74d37
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: End-to-end CLI tool for querying Azure-managed SONiC switches. Reads show commands from a file, retrieves
+    data via the Azure REST API, and formats the output as familiar CLI tables using the pure-Python gnmi_cli_lib
+    formatter (pulled in as a git submodule).
+  why_used: End-to-end CLI tool for querying Azure-managed SONiC switches. Reads show commands from a file, retrieves
+    data via the Azure REST API, and formats the output as familiar CLI tables using the pure-Python gnmi_cli_lib
+    formatter (pulled in as a git submodule).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gnmi_show/cli.py,
+    gnmi_show/__init__.py, gnmi_show/azure_api.py, gnmi_show/formatter.py'
+  setup_and_usage:
+  - 'Usage: Create a file with one show command per line (e.g., cli-input.txt):'
+  - 'Usage: show interfaces status'
+  - 'Usage: show reboot-cause history'
+  - 'Usage: show_cli -f cli-input.txt -n \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/GNMI-SHOW/blob/master/README.md
+  path: README.md
+  blob_sha: a777297de030e1024a4fb4d0325eebeae7323738
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 89204eab7df345a036c5521e4e892ace4552b3e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18408
+    Makefile: 1857
+    Shell: 417
+- type: Git tree
+  status: captured
+  sha: 10ad7e1659ca4abcc35d6e0690dbfba72ef74d37
+  truncated: false
+- type: source_file
+  path: gnmi_show/cli.py
+  blob_sha: 9ca99d777953d019460fbc4ca98707625e9222f6
+  retrieved: true
+- type: source_file
+  path: gnmi_show/__init__.py
+  blob_sha: dc9bc9efcbf9ba56d6d73d4aa5f86712587b2a9b
+  retrieved: true
+- type: source_file
+  path: gnmi_show/azure_api.py
+  blob_sha: a70be502823753f1b1639f7e6da3f9968060cdac
+  retrieved: true
+- type: source_file
+  path: gnmi_show/formatter.py
+  blob_sha: 322258938e06b9d89964a06edad7e8b49e34f0d9
+  retrieved: true

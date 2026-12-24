@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:04:10+00:00'
+evidence_fingerprint: 38e6e267707a885ce82e8aa1142d6994cd890f693da350151550533ad536901e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-shell-tutorials
+  repository_id: 118158038
+  url: https://github.com/GoogleCloudPlatform/cloud-shell-tutorials
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-09T22:27:10Z'
+  stars: 147
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-shell-tutorials/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 07adac37899c3bfa7a4c77abc6e014b13b80e824
+  manifest_paths:
+  - ml/cloud-video-shotchange/requirements.txt
+  source_files_inspected:
+  - ml/cloud-nl-text-classification/classify-text.py
+  - ml/cloud-tts-intro/tts_decode.py
+  - ml/cloud-video-shotchange/shotchange.py
+  repository_tree:
+    status: captured
+    sha: 6d7bf8bf39d0909cc2ad4a946c0626a1978eb314
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Cloud Shell is a hosted development environment managing resources hosted on Google Cloud Platform.
+  why_used: Google Cloud Shell is a hosted development environment managing resources hosted on Google Cloud Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-videointelligence
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ml/cloud-nl-text-classification/classify-text.py,
+    ml/cloud-tts-intro/tts_decode.py, ml/cloud-video-shotchange/shotchange.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-shell-tutorials/blob/master/README.md
+  path: README.md
+  blob_sha: 07adac37899c3bfa7a4c77abc6e014b13b80e824
+  retrieved: true
+- type: manifest
+  path: ml/cloud-video-shotchange/requirements.txt
+  blob_sha: 85b51a6dc89ac2a862ae478fb2758d9b1adab8fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5997
+    HTML: 197
+- type: Git tree
+  status: captured
+  sha: 6d7bf8bf39d0909cc2ad4a946c0626a1978eb314
+  truncated: false
+- type: source_file
+  path: ml/cloud-nl-text-classification/classify-text.py
+  blob_sha: b49b7eec6951f546ddd3b993b5d2d8877d250ef8
+  retrieved: true
+- type: source_file
+  path: ml/cloud-tts-intro/tts_decode.py
+  blob_sha: 007700a9b3ef7d806bc40c4d6eb5df4ad8943bfc
+  retrieved: true
+- type: source_file
+  path: ml/cloud-video-shotchange/shotchange.py
+  blob_sha: d3cd1e65bb3cc25e6945c12a78878ec2787aff10
+  retrieved: true

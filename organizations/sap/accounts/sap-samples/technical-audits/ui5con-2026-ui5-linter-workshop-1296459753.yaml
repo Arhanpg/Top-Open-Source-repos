@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:09:05+00:00'
+evidence_fingerprint: d8e6c52b9c2242faca6cd6e6a9e5805dc98dd31260cdaee93d1b7f301d2ee903
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5con-2026-ui5-linter-workshop
+  repository_id: 1296459753
+  url: https://github.com/SAP-samples/ui5con-2026-ui5-linter-workshop
+  description: Project for the UI5 linter Hands-On at UI5con 2026 https://openui5.org/ui5con/.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-20T08:49:39Z'
+  stars: 8
+  readme_url: https://github.com/SAP-samples/ui5con-2026-ui5-linter-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8d295d6d5a30b10ddc1dec591fb55422d49d74d9
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.js
+  - webapp/controller/App.controller.js
+  - webapp/util/Helper.js
+  repository_tree:
+    status: captured
+    sha: b854e85a6143ec37d50c4a964cb45c2031bf23dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **UI5con 2026 Germany Hands-on Workshop:** UI5 Linter in Action: Integrating It Into Your Development
+    Process'
+  why_used: Project for the UI5 linter Hands-On at UI5con 2026 https://openui5.org/ui5con/.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@ui5/cli'
+    - '@ui5/linter'
+    - '@ui5/middleware-code-coverage'
+    - eslint
+    - globals
+    - local-web-server
+    - rimraf
+    - ui5-test-runner
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.js,
+    webapp/controller/App.controller.js, webapp/util/Helper.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5con-2026-ui5-linter-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: 8d295d6d5a30b10ddc1dec591fb55422d49d74d9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a30ebd7537956e24a41f9d5eeba260136b951088
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9731
+    HTML: 2056
+    CSS: 119
+- type: Git tree
+  status: captured
+  sha: b854e85a6143ec37d50c4a964cb45c2031bf23dd
+  truncated: false
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: c863082d3941e4ebb9a5b47689dfe24b2e1c5f99
+  retrieved: true
+- type: source_file
+  path: webapp/controller/App.controller.js
+  blob_sha: 198efbfeaddf23fc1312f2e1ea8db2f9941f2c0f
+  retrieved: true
+- type: source_file
+  path: webapp/util/Helper.js
+  blob_sha: 37d07bca990f60bf0e00208111ab87ff7c800e98
+  retrieved: true

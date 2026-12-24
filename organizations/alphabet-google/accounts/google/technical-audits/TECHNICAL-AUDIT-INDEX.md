@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-24T01:00:28+00:00
+Updated: 2026-12-24T09:28:46+00:00
 
 ## Status counts
 
-- evidence_only: 356
+- evidence_only: 372
 - insufficient_evidence: 9
 - manual_reviewed: 8
 
@@ -300,6 +300,22 @@ Updated: 2026-12-24T01:00:28+00:00
 | blockly-android-51319176 | evidence_only | [blockly-android-51319176.md](blockly-android-51319176.md) | [blockly-android-51319176.yaml](blockly-android-51319176.yaml) |
 | blockly-devtools-92536592 | evidence_only | [blockly-devtools-92536592.md](blockly-devtools-92536592.md) | [blockly-devtools-92536592.yaml](blockly-devtools-92536592.yaml) |
 | blockly-experimental-195140173 | evidence_only | [blockly-experimental-195140173.md](blockly-experimental-195140173.md) | [blockly-experimental-195140173.yaml](blockly-experimental-195140173.yaml) |
+| blockly-ios-51319376 | evidence_only | [blockly-ios-51319376.md](blockly-ios-51319376.md) | [blockly-ios-51319376.yaml](blockly-ios-51319376.yaml) |
+| blockly-repo-51110115 | evidence_only | [blockly-repo-51110115.md](blockly-repo-51110115.md) | [blockly-repo-51110115.yaml](blockly-repo-51110115.yaml) |
+| blockly-tools-51319811 | evidence_only | [blockly-tools-51319811.md](blockly-tools-51319811.md) | [blockly-tools-51319811.yaml](blockly-tools-51319811.yaml) |
+| blue-green-deployment-controller-123986398 | evidence_only | [blue-green-deployment-controller-123986398.md](blue-green-deployment-controller-123986398.md) | [blue-green-deployment-controller-123986398.yaml](blue-green-deployment-controller-123986398.yaml) |
+| blueprint-31678940 | evidence_only | [blueprint-31678940.md](blueprint-31678940.md) | [blueprint-31678940.yaml](blueprint-31678940.yaml) |
+| bluesky-watchface-60193677 | evidence_only | [bluesky-watchface-60193677.md](bluesky-watchface-60193677.md) | [bluesky-watchface-60193677.yaml](bluesky-watchface-60193677.yaml) |
+| bluetooth-cs-algorithm-1352923479 | evidence_only | [bluetooth-cs-algorithm-1352923479.md](bluetooth-cs-algorithm-1352923479.md) | [bluetooth-cs-algorithm-1352923479.yaml](bluetooth-cs-algorithm-1352923479.yaml) |
+| bocado-27935901 | evidence_only | [bocado-27935901.md](bocado-27935901.md) | [bocado-27935901.yaml](bocado-27935901.yaml) |
+| bongo-156628027 | evidence_only | [bongo-156628027.md](bongo-156628027.md) | [bongo-156628027.yaml](bongo-156628027.yaml) |
+| bookbot-navigation-184648589 | evidence_only | [bookbot-navigation-184648589.md](bookbot-navigation-184648589.md) | [bookbot-navigation-184648589.yaml](bookbot-navigation-184648589.yaml) |
+| boringssl-53174933 | evidence_only | [boringssl-53174933.md](boringssl-53174933.md) | [boringssl-53174933.yaml](boringssl-53174933.yaml) |
+| bottery-108880625 | evidence_only | [bottery-108880625.md](bottery-108880625.md) | [bottery-108880625.yaml](bottery-108880625.yaml) |
+| bottlerocket-115644064 | evidence_only | [bottlerocket-115644064.md](bottlerocket-115644064.md) | [bottlerocket-115644064.yaml](bottlerocket-115644064.yaml) |
+| boundedwait-203637661 | evidence_only | [boundedwait-203637661.md](boundedwait-203637661.md) | [boundedwait-203637661.yaml](boundedwait-203637661.yaml) |
+| box2d-dart-30675805 | evidence_only | [box2d-dart-30675805.md](box2d-dart-30675805.md) | [box2d-dart-30675805.yaml](box2d-dart-30675805.yaml) |
+| brailleback-49032296 | evidence_only | [brailleback-49032296.md](brailleback-49032296.md) | [brailleback-49032296.yaml](brailleback-49032296.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |
 | callbuilder-33280870 | evidence_only | [callbuilder-33280870.md](callbuilder-33280870.md) | [callbuilder-33280870.yaml](callbuilder-33280870.yaml) |
 | causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |

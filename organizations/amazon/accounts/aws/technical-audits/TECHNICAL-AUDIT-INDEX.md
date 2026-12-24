@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-24T01:00:26+00:00
+Updated: 2026-12-24T09:28:48+00:00
 
 ## Status counts
 
-- evidence_only: 271
+- evidence_only: 287
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -285,6 +285,22 @@ Updated: 2026-12-24T01:00:26+00:00
 | aws-record-rails-135116888 | evidence_only | [aws-record-rails-135116888.md](aws-record-rails-135116888.md) | [aws-record-rails-135116888.yaml](aws-record-rails-135116888.yaml) |
 | aws-record-ruby-38135511 | evidence_only | [aws-record-ruby-38135511.md](aws-record-ruby-38135511.md) | [aws-record-ruby-38135511.yaml](aws-record-ruby-38135511.yaml) |
 | aws-refcocog-adv-223479441 | evidence_only | [aws-refcocog-adv-223479441.md](aws-refcocog-adv-223479441.md) | [aws-refcocog-adv-223479441.yaml](aws-refcocog-adv-223479441.yaml) |
+| aws-rfdk-274453874 | evidence_only | [aws-rfdk-274453874.md](aws-rfdk-274453874.md) | [aws-rfdk-274453874.yaml](aws-rfdk-274453874.yaml) |
+| aws-rndr-engine-for-openssl-392172938 | evidence_only | [aws-rndr-engine-for-openssl-392172938.md](aws-rndr-engine-for-openssl-392172938.md) | [aws-rndr-engine-for-openssl-392172938.yaml](aws-rndr-engine-for-openssl-392172938.yaml) |
+| aws-s3-accessgrants-plugin-java-v1-707277226 | evidence_only | [aws-s3-accessgrants-plugin-java-v1-707277226.md](aws-s3-accessgrants-plugin-java-v1-707277226.md) | [aws-s3-accessgrants-plugin-java-v1-707277226.yaml](aws-s3-accessgrants-plugin-java-v1-707277226.yaml) |
+| aws-s3-accessgrants-plugin-java-v2-700448350 | evidence_only | [aws-s3-accessgrants-plugin-java-v2-700448350.md](aws-s3-accessgrants-plugin-java-v2-700448350.md) | [aws-s3-accessgrants-plugin-java-v2-700448350.yaml](aws-s3-accessgrants-plugin-java-v2-700448350.yaml) |
+| aws-sam-build-images-346499819 | evidence_only | [aws-sam-build-images-346499819.md](aws-sam-build-images-346499819.md) | [aws-sam-build-images-346499819.yaml](aws-sam-build-images-346499819.yaml) |
+| aws-sam-cli-92205085 | evidence_only | [aws-sam-cli-92205085.md](aws-sam-cli-92205085.md) | [aws-sam-cli-92205085.yaml](aws-sam-cli-92205085.yaml) |
+| aws-sam-cli-app-templates-211362544 | evidence_only | [aws-sam-cli-app-templates-211362544.md](aws-sam-cli-app-templates-211362544.md) | [aws-sam-cli-app-templates-211362544.yaml](aws-sam-cli-app-templates-211362544.yaml) |
+| aws-sam-cli-pipeline-init-templates-348782832 | evidence_only | [aws-sam-cli-pipeline-init-templates-348782832.md](aws-sam-cli-pipeline-init-templates-348782832.md) | [aws-sam-cli-pipeline-init-templates-348782832.yaml](aws-sam-cli-pipeline-init-templates-348782832.yaml) |
+| aws-sdk-304741763 | evidence_only | [aws-sdk-304741763.md](aws-sdk-304741763.md) | [aws-sdk-304741763.yaml](aws-sdk-304741763.yaml) |
+| aws-sdk-cpp-35440404 | evidence_only | [aws-sdk-cpp-35440404.md](aws-sdk-cpp-35440404.md) | [aws-sdk-cpp-35440404.yaml](aws-sdk-cpp-35440404.yaml) |
+| aws-sdk-go-27576132 | evidence_only | [aws-sdk-go-27576132.md](aws-sdk-go-27576132.md) | [aws-sdk-go-27576132.yaml](aws-sdk-go-27576132.yaml) |
+| aws-sdk-go-v2-96004375 | evidence_only | [aws-sdk-go-v2-96004375.md](aws-sdk-go-v2-96004375.md) | [aws-sdk-go-v2-96004375.yaml](aws-sdk-go-v2-96004375.yaml) |
+| aws-sdk-java-574877 | evidence_only | [aws-sdk-java-574877.md](aws-sdk-java-574877.md) | [aws-sdk-java-574877.yaml](aws-sdk-java-574877.yaml) |
+| aws-sdk-java-archetype-17760003 | evidence_only | [aws-sdk-java-archetype-17760003.md](aws-sdk-java-archetype-17760003.md) | [aws-sdk-java-archetype-17760003.yaml](aws-sdk-java-archetype-17760003.yaml) |
+| aws-sdk-java-v2-95247959 | evidence_only | [aws-sdk-java-v2-95247959.md](aws-sdk-java-v2-95247959.md) | [aws-sdk-java-v2-95247959.yaml](aws-sdk-java-v2-95247959.yaml) |
+| aws-sdk-js-5694513 | evidence_only | [aws-sdk-js-5694513.md](aws-sdk-js-5694513.md) | [aws-sdk-js-5694513.yaml](aws-sdk-js-5694513.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

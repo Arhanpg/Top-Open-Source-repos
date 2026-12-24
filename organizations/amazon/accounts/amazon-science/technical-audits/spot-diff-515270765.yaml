@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:19:53+00:00'
+evidence_fingerprint: a06ab73ddd6bc08cad48d3595936fe599542dfd5bf2924bdaa82368c1c09ae46
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/spot-diff
+  repository_id: 515270765
+  url: https://github.com/amazon-science/spot-diff
+  description: Project for <SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation>
+    (ECCV 2022)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-22T19:54:30Z'
+  stars: 281
+  readme_url: https://github.com/amazon-science/spot-diff/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac656d6626ae75a96d57311b811fb43f58a60400
+  manifest_paths: []
+  source_files_inspected:
+  - utils/id2class.py
+  - utils/metrics.py
+  - utils/prepare_data.py
+  repository_tree:
+    status: captured
+    sha: c32a640d2fd70767b30b0342e0aa89c5f8fa2505
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Yang Zou, Jongheon Jeong, Latha Pemula, Dongqing Zhang, Onkar Dabeer.
+  why_used: Project for <SPot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation>
+    (ECCV 2022)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: utils/id2class.py,
+    utils/metrics.py, utils/prepare_data.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/spot-diff/blob/main/README.md
+  path: README.md
+  blob_sha: ac656d6626ae75a96d57311b811fb43f58a60400
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11761
+- type: Git tree
+  status: captured
+  sha: c32a640d2fd70767b30b0342e0aa89c5f8fa2505
+  truncated: false
+- type: source_file
+  path: utils/id2class.py
+  blob_sha: 9b4f9fb28bfd84bab5af35ebf412497594375389
+  retrieved: true
+- type: source_file
+  path: utils/metrics.py
+  blob_sha: 2995dfd9d71b886779d9f1d2316f35824b3a0d5b
+  retrieved: true
+- type: source_file
+  path: utils/prepare_data.py
+  blob_sha: 3627dcae7fc80eed767a6ad80da2acfb7e8c2f85
+  retrieved: true

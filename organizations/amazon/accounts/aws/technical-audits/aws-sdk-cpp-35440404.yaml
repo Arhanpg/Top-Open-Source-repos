@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:18:19+00:00'
+evidence_fingerprint: 56a8ec4d659d0bce8262fa721047b7502127610327291587d32854712e87554d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-cpp
+  repository_id: 35440404
+  url: https://github.com/aws/aws-sdk-cpp
+  description: AWS SDK for C++
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T21:58:30Z'
+  stars: 2213
+  readme_url: https://github.com/aws/aws-sdk-cpp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 065fe548a7def9073c76362b94b007d44f148300
+  manifest_paths:
+  - CMakeLists.txt
+  - generated/smoke-tests/acm/CMakeLists.txt
+  - generated/smoke-tests/apigateway/CMakeLists.txt
+  - generated/smoke-tests/application-autoscaling/CMakeLists.txt
+  - generated/smoke-tests/appstream/CMakeLists.txt
+  - generated/smoke-tests/athena/CMakeLists.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: b74c4db58c81a0dad3670c1ef15b9556463ae833
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS SDK for C++ provides a modern C++ (version C++ 11 or later) interface for Amazon Web Services
+    (AWS). It is meant to be performant and fully functioning with low- and high-level SDKs, while minimizing dependencies
+    and providing platform portability (Windows, OSX, Linux, and mobile).
+  why_used: AWS SDK for C++
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Java
+    - C
+    - Python
+    - Shell
+    - Dockerfile
+    - PowerShell
+    - Smithy
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-cpp/blob/main/README.md
+  path: README.md
+  blob_sha: 065fe548a7def9073c76362b94b007d44f148300
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 63aac896235cf0c15189117abc2551ee0ad6a774
+  retrieved: true
+- type: manifest
+  path: generated/smoke-tests/acm/CMakeLists.txt
+  blob_sha: 7880502b409ed242465253fe3aacc42b0e373f30
+  retrieved: true
+- type: manifest
+  path: generated/smoke-tests/apigateway/CMakeLists.txt
+  blob_sha: d97905c91e3b4e8467fcaea5b05795df7a249cfd
+  retrieved: true
+- type: manifest
+  path: generated/smoke-tests/application-autoscaling/CMakeLists.txt
+  blob_sha: 04820b0886bb0163963a121bb6d132c7d4789800
+  retrieved: true
+- type: manifest
+  path: generated/smoke-tests/appstream/CMakeLists.txt
+  blob_sha: 357f7976d4a459986c4f0dbb6f6a71909768f914
+  retrieved: true
+- type: manifest
+  path: generated/smoke-tests/athena/CMakeLists.txt
+  blob_sha: 68b5c957c4ed54025883ffb5fd15080f71e759c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 646709151
+    CMake: 2045781
+    Java: 1972917
+    C: 1095911
+    Python: 189063
+    Shell: 26857
+    Dockerfile: 11688
+    PowerShell: 2849
+    Smithy: 2064
+- type: Git tree
+  status: captured
+  sha: b74c4db58c81a0dad3670c1ef15b9556463ae833
+  truncated: true

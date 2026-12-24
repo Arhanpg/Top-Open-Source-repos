@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:13:30+00:00'
+evidence_fingerprint: 523ba43f554c9e6b5105f19a31429ac4b353ac00096ee8268199555843d1e1bd
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/GNMI-CLI-Converter
+  repository_id: 1149399698
+  url: https://github.com/Azure/GNMI-CLI-Converter
+  description: This lib convert GNMI JSON output convert to CLI format
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T17:35:48Z'
+  stars: 0
+  readme_url: https://github.com/Azure/GNMI-CLI-Converter/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 901d2dfdeb3618c143345b8907015ea95c242eb7
+  manifest_paths:
+  - python/gnmi_cli_lib/pyproject.toml
+  - python/gnmi_cli_lib/requirements.txt
+  - rust/gnmi_cli_lib/Cargo.toml
+  source_files_inspected:
+  - rust/gnmi_cli_lib/src/common/mod.rs
+  - rust/gnmi_cli_lib/src/formatters/mod.rs
+  - rust/gnmi_cli_lib/src/lib.rs
+  - rust/gnmi_cli_lib/src/main.rs
+  repository_tree:
+    status: captured
+    sha: 25aa153560881cbf86a718cd145ac95d9e5de760
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A library that converts gNMI JSON telemetry responses into the human-readable tabular output used by
+    SONiC network switch CLI show commands.
+  why_used: This lib convert GNMI JSON output convert to CLI format
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - clap
+    - comfy-table
+    - criterion
+    - lazy_static
+    - natsort
+    - once_cell
+    - pretty_assertions
+    - pytest
+    - pytest-cov
+    - regex
+    - serde
+    - serde_json
+    - tabulate
+    - tempfile
+    - thiserror
+    build_and_package_tools:
+    - Cargo manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/gnmi_cli_lib/src/common/mod.rs,
+    rust/gnmi_cli_lib/src/formatters/mod.rs, rust/gnmi_cli_lib/src/lib.rs, rust/gnmi_cli_lib/src/main.rs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for Microsoft''s security reporting policy.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/GNMI-CLI-Converter/blob/master/README.md
+  path: README.md
+  blob_sha: 901d2dfdeb3618c143345b8907015ea95c242eb7
+  retrieved: true
+- type: manifest
+  path: python/gnmi_cli_lib/pyproject.toml
+  blob_sha: 16f4c5a0c3fb93d758512c1346b373b88c1f0e04
+  retrieved: true
+- type: manifest
+  path: python/gnmi_cli_lib/requirements.txt
+  blob_sha: ec177d83924974d836b38babc8ed71ebc38cac9a
+  retrieved: true
+- type: manifest
+  path: rust/gnmi_cli_lib/Cargo.toml
+  blob_sha: e93e84d3f80b331e484faeef97385de06aad4ee4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1578580
+    Rust: 1497993
+- type: Git tree
+  status: captured
+  sha: 25aa153560881cbf86a718cd145ac95d9e5de760
+  truncated: false
+- type: source_file
+  path: rust/gnmi_cli_lib/src/common/mod.rs
+  blob_sha: 1267a3ae0e46f3aa75732de2224d205eaf7a5fb6
+  retrieved: true
+- type: source_file
+  path: rust/gnmi_cli_lib/src/formatters/mod.rs
+  blob_sha: afa6159893d13cfccaf0383de492f4c958a6169d
+  retrieved: true
+- type: source_file
+  path: rust/gnmi_cli_lib/src/lib.rs
+  blob_sha: f434ec6484372c571506ceaa76aa3ddd2470d3e8
+  retrieved: true
+- type: source_file
+  path: rust/gnmi_cli_lib/src/main.rs
+  blob_sha: c3d560de73a01157c38734e5c5771b83f1322927
+  retrieved: true

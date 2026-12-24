@@ -1,0 +1,217 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:07:39+00:00'
+evidence_fingerprint: bf790f00ea07df4d3a149f96294e914a8ce417f1d0bf61301afba1ed4293f375
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-spanner-emulator
+  repository_id: 251420886
+  url: https://github.com/GoogleCloudPlatform/cloud-spanner-emulator
+  description: An open source emulator for Cloud Spanner.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T04:26:23Z'
+  stars: 335
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-spanner-emulator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cca2a7e16774ac39d40b2b2498997bbf7f5ba6d6
+  manifest_paths:
+  - go.mod
+  - requirements.txt
+  - third_party/spanner_pg/src/Makefile
+  - third_party/spanner_pg/src/backend/Makefile
+  - third_party/spanner_pg/src/bin/Makefile
+  - third_party/spanner_pg/src/common/Makefile
+  source_files_inspected:
+  - frontend/server/environment.h
+  - frontend/server/handler.cc
+  - frontend/server/handler.h
+  - frontend/server/handler_test.cc
+  repository_tree:
+    status: captured
+    sha: 1cf723caf9911ea52907a03ef54bd4ec603ed925
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud Spanner Emulator provides application developers with a locally-running, _emulated_ instance of
+    Cloud Spanner to enable local development and testing.
+  why_used: An open source emulator for Cloud Spanner.
+  core_features:
+  - name: DDL schema changes
+    description: DDL schema changes
+    evidence:
+    - README.md#Features and Limitations
+  - name: Full SQL/DML query execution (limitations noted below)
+    description: Full SQL/DML query execution (limitations noted below)
+    evidence:
+    - README.md#Features and Limitations
+  - name: Graph Algorithms (Graph Algorithms are supported in the emulator for parsing and query validation, but
+      they will always return an empty result set)
+    description: Graph Algorithms (Graph Algorithms are supported in the emulator for parsing and query validation,
+      but they will always return an empty result set)
+    evidence:
+    - README.md#Features and Limitations
+  - name: DML sequence numbers
+    description: DML sequence numbers
+    evidence:
+    - README.md#Features and Limitations
+  - name: Non-SQL read and write methods
+    description: Non-SQL read and write methods
+    evidence:
+    - README.md#Features and Limitations
+  - name: Instance and Database admin APIs including long running operations
+    description: Instance and Database admin APIs including long running operations
+    evidence:
+    - README.md#Features and Limitations
+  - name: Reads with stale timestamps
+    description: Reads with stale timestamps
+    evidence:
+    - README.md#Features and Limitations
+  - name: Secondary indexes
+    description: Secondary indexes
+    evidence:
+    - README.md#Features and Limitations
+  - name: Commit timestamps
+    description: Commit timestamps
+    evidence:
+    - README.md#Features and Limitations
+  - name: Information schema
+    description: Information schema
+    evidence:
+    - README.md#Features and Limitations
+  - name: Partitioned Read, Partitioned Query and Partitioned DML APIs
+    description: Partitioned Read, Partitioned Query and Partitioned DML APIs
+    evidence:
+    - README.md#Features and Limitations
+  - name: Generated columns
+    description: Generated columns
+    evidence:
+    - README.md#Features and Limitations
+  - name: Generated primary keys
+    description: Generated primary keys
+    evidence:
+    - README.md#Features and Limitations
+  - name: Check constraint
+    description: Check constraint
+    evidence:
+    - README.md#Features and Limitations
+  - name: Dataflow templates
+    description: Dataflow templates
+    evidence:
+    - README.md#Features and Limitations
+  technology_stack:
+    languages:
+    - C++
+    - Starlark
+    - Python
+    - Shell
+    - Go
+    - C
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - MarkupSafe
+    - PortPicker
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/spanner
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/server/environment.h,
+    frontend/server/handler.cc, frontend/server/handler.h, frontend/server/handler_test.cc'
+  setup_and_usage:
+  - 'Quickstart: There are multiple ways to invoke the emulator.'
+  limitations:
+  - 'Features and Limitations: Notable supported features:'
+  - 'Features and Limitations: - Full SQL/DML query execution (limitations noted below)'
+  - 'Features and Limitations: - Graph Algorithms (Graph Algorithms are supported in the emulator for parsing and
+    query validation, but they will always return an empty result set)'
+  - 'Features and Limitations: - DML sequence numbers'
+  - 'Features and Limitations: - Non-SQL read and write methods'
+  - 'Features and Limitations: - Instance and Database admin APIs including long running operations'
+  - 'Features and Limitations: - Reads with stale timestamps'
+  - 'Features and Limitations: - Partitioned Read, Partitioned Query and Partitioned DML APIs'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-spanner-emulator/blob/master/README.md
+  path: README.md
+  blob_sha: cca2a7e16774ac39d40b2b2498997bbf7f5ba6d6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 36fc290cdd839b6c8216c5ed737fab0aa7e69414
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f7cab31baa6154a3d4ffe99ddc3ba0c905b49b37
+  retrieved: true
+- type: manifest
+  path: third_party/spanner_pg/src/Makefile
+  blob_sha: 94649c36c7a46db1a4920c9b73704aa108960e91
+  retrieved: true
+- type: manifest
+  path: third_party/spanner_pg/src/backend/Makefile
+  blob_sha: 82cae98a44a1fedc52d31f8e41b8b4b344a6a558
+  retrieved: true
+- type: manifest
+  path: third_party/spanner_pg/src/bin/Makefile
+  blob_sha: 373077bf52b2e5d34f8a72a5d87939bc70333444
+  retrieved: true
+- type: manifest
+  path: third_party/spanner_pg/src/common/Makefile
+  blob_sha: 113029bf7b91519746144f3a4d4a31a23c664714
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 8743892
+    Starlark: 318089
+    Python: 42383
+    Shell: 24270
+    Go: 15810
+    C: 2504
+    Dockerfile: 2388
+    Batchfile: 930
+- type: Git tree
+  status: captured
+  sha: 1cf723caf9911ea52907a03ef54bd4ec603ed925
+  truncated: false
+- type: source_file
+  path: frontend/server/environment.h
+  blob_sha: f7cee77be8dfa0fe1ed8ba0b9d190d89cade0f42
+  retrieved: true
+- type: source_file
+  path: frontend/server/handler.cc
+  blob_sha: 9920230b32d1e9af55ebcbb0055deac395595867
+  retrieved: true
+- type: source_file
+  path: frontend/server/handler.h
+  blob_sha: 2735a01f9f129f928b1acca861396b69e6337ac5
+  retrieved: true
+- type: source_file
+  path: frontend/server/handler_test.cc
+  blob_sha: 410acabef72ff883164dc7ffff97cf2b55df06fa
+  retrieved: true

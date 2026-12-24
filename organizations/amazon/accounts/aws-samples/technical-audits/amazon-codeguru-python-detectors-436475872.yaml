@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:26:50+00:00'
+evidence_fingerprint: 0a022b31fa1c5e8419c502916b8774ad5938b735fcc45676b285e228f1528e9d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-python-detectors
+  repository_id: 436475872
+  url: https://github.com/aws-samples/amazon-codeguru-python-detectors
+  description: Python code examples for Amazon CodeGuru Reviewer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-01T22:52:11Z'
+  stars: 24
+  readme_url: https://github.com/aws-samples/amazon-codeguru-python-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2382ae4c328409eff9a2301c3861d6c6199002dc
+  manifest_paths: []
+  source_files_inspected:
+  - src/python/detectors/api_logging_disabled_cdk/api_logging_disabled_cdk_compliant.py
+  - src/python/detectors/api_logging_disabled_cdk/api_logging_disabled_cdk_noncompliant.py
+  - src/python/detectors/aws_insecure_transmission_cdk/aws_insecure_transmission_cdk_compliant.py
+  - src/python/detectors/aws_insecure_transmission_cdk/aws_insecure_transmission_cdk_noncompliant.py
+  repository_tree:
+    status: captured
+    sha: c7158e79d21f5212e01cb86cf9fb7b366fe04586
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru Reviewer is an AWS service that uses program analysis and machine learning to detect
+    potential defects that are difficult for developers to find and offers suggestions for improvement.
+  why_used: Python code examples for Amazon CodeGuru Reviewer
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/python/detectors/api_logging_disabled_cdk/api_logging_disabled_cdk_compliant.py,
+    src/python/detectors/api_logging_disabled_cdk/api_logging_disabled_cdk_noncompliant.py, src/python/detectors/aws_insecure_transmission_cdk/aws_insecure_transmission_cdk_compliant.py,
+    src/python/detectors/aws_insecure_transmission_cdk/aws_insecure_transmission_cdk_noncompliant.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-python-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 2382ae4c328409eff9a2301c3861d6c6199002dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 99336
+- type: Git tree
+  status: captured
+  sha: c7158e79d21f5212e01cb86cf9fb7b366fe04586
+  truncated: false
+- type: source_file
+  path: src/python/detectors/api_logging_disabled_cdk/api_logging_disabled_cdk_compliant.py
+  blob_sha: 82c802b9cc2f2d747ba8d552bbf5269ea3c30211
+  retrieved: true
+- type: source_file
+  path: src/python/detectors/api_logging_disabled_cdk/api_logging_disabled_cdk_noncompliant.py
+  blob_sha: ddc6e13c37a71f7121da745e812b45b46d8e6a65
+  retrieved: true
+- type: source_file
+  path: src/python/detectors/aws_insecure_transmission_cdk/aws_insecure_transmission_cdk_compliant.py
+  blob_sha: bfefadc80481c0bf22d3aeaebb39bc4b032a19ff
+  retrieved: true
+- type: source_file
+  path: src/python/detectors/aws_insecure_transmission_cdk/aws_insecure_transmission_cdk_noncompliant.py
+  blob_sha: d43a2f16c0aa2739abd9f6d3429fa08a326a0b67
+  retrieved: true

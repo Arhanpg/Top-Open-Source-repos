@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:02:34+00:00'
+evidence_fingerprint: 02fd19abed0070e629aaec4edb432a3504d52eae5fabee58b689094bd5e3eb6e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/sentence-representations
+  repository_id: 438371742
+  url: https://github.com/amazon-science/sentence-representations
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-07-11T15:10:59Z'
+  stars: 79
+  readme_url: https://github.com/amazon-science/sentence-representations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a29d065bb2ffc87df7a359c71aa1445126abe11d
+  manifest_paths:
+  - DownstreamEval/SentEval/setup.py
+  source_files_inspected:
+  - PairSupCon/main.py
+  - VaSCL/main.py
+  - DownstreamEval/clustering/clustering_eval.py
+  - DownstreamEval/clustering/dataloader.py
+  repository_tree:
+    status: captured
+    sha: b207cf9b855e74919bbc7b3c69c2788b7b32d5c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This framework provides implementations of our models developed for sentence representation learning.
+    The following publications are implemented in this repo,
+  why_used: This framework provides implementations of our models developed for sentence representation learning.
+    The following publications are implemented in this repo,
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PairSupCon/main.py,
+    VaSCL/main.py, DownstreamEval/clustering/clustering_eval.py, DownstreamEval/clustering/dataloader.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/sentence-representations/blob/main/README.md
+  path: README.md
+  blob_sha: a29d065bb2ffc87df7a359c71aa1445126abe11d
+  retrieved: true
+- type: manifest
+  path: DownstreamEval/SentEval/setup.py
+  blob_sha: d039656ba868f789432388ad8410d2b777d23054
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 162891
+    Shell: 1852
+- type: Git tree
+  status: captured
+  sha: b207cf9b855e74919bbc7b3c69c2788b7b32d5c0
+  truncated: false
+- type: source_file
+  path: PairSupCon/main.py
+  blob_sha: 23c14eeb38970ff5355a99c164b92639e81faabe
+  retrieved: true
+- type: source_file
+  path: VaSCL/main.py
+  blob_sha: ee992df296caa95c7378763f27719b21c9466a28
+  retrieved: true
+- type: source_file
+  path: DownstreamEval/clustering/clustering_eval.py
+  blob_sha: 011a32d45b817f63d5727d42b0cc5fcf31db5dbb
+  retrieved: true
+- type: source_file
+  path: DownstreamEval/clustering/dataloader.py
+  blob_sha: 83d1c6566985e30e30e021b9c78f97ef581e1934
+  retrieved: true

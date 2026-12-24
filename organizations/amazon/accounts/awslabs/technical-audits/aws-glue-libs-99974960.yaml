@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:28:34+00:00'
+evidence_fingerprint: a5346ac0552ee783df724986533392241046dad75ea0be09f8312760d3ccfc6d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-libs
+  repository_id: 99974960
+  url: https://github.com/awslabs/aws-glue-libs
+  description: AWS Glue Libraries are additions and enhancements to Spark for ETL operations.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T17:40:04Z'
+  stars: 701
+  readme_url: https://github.com/awslabs/aws-glue-libs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8a6aba0a19062904489e9e010c483c20f4e4e23b
+  manifest_paths:
+  - pom.xml
+  - pyproject.toml
+  - setup.py
+  source_files_inspected:
+  - awsglue/__init__.py
+  - awsglue/context.py
+  - awsglue/data_sink.py
+  - awsglue/data_source.py
+  repository_tree:
+    status: captured
+    sha: c934d27bfbeeb938716199f90d79ae610512bd97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository supports python libraries for local development of glue pyspark batch jobs. Glue streaming
+    is supported in the separate repository aws-glue-streaming-libs.
+  why_used: AWS Glue Libraries are additions and enhancements to Spark for ETL operations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - AWSGlueETL
+    - AWSGlueETLPython
+    - maven-enforcer-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awsglue/__init__.py,
+    awsglue/context.py, awsglue/data_sink.py, awsglue/data_source.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-libs/blob/main/README.md
+  path: README.md
+  blob_sha: 8a6aba0a19062904489e9e010c483c20f4e4e23b
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 61d9aafc66f4c29935539f611a9e722efd40ca7d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: e400945ae41bdd11aa0e1601fc086284b2f132e2
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c5d1ab49c40016238a3bfc49a9927251fd94f4b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 223170
+    Shell: 1404
+- type: Git tree
+  status: captured
+  sha: c934d27bfbeeb938716199f90d79ae610512bd97
+  truncated: false
+- type: source_file
+  path: awsglue/__init__.py
+  blob_sha: 02e8b0a9595f11ed8b66df445223ffa1ce6e60c2
+  retrieved: true
+- type: source_file
+  path: awsglue/context.py
+  blob_sha: e5eef8d5d15ede242fa7197ff97f1dd48269afa7
+  retrieved: true
+- type: source_file
+  path: awsglue/data_sink.py
+  blob_sha: 841da511ce24b34bb0fb6d58ec3984b88230d940
+  retrieved: true
+- type: source_file
+  path: awsglue/data_source.py
+  blob_sha: 86afccb8c9b2d53c0fc13ef7d0c4b9715e3db777
+  retrieved: true

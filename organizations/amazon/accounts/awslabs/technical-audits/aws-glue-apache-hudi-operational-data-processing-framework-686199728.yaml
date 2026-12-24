@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:20:17+00:00'
+evidence_fingerprint: d12c42618b44dc34585a4c54233233ce5209d67a20bf3cb754aad96d60738ce2
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-apache-hudi-operational-data-processing-framework
+  repository_id: 686199728
+  url: https://github.com/awslabs/aws-glue-apache-hudi-operational-data-processing-framework
+  description: Operational Data Processing Framework developed using AWS Glue and Apache Hudi. This framework is
+    suitable for Data Lake and Modern Data Platform implementations on the AWS Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-06T16:51:44Z'
+  stars: 23
+  readme_url: https://github.com/awslabs/aws-glue-apache-hudi-operational-data-processing-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 73c97751fac18b10058fa482f4c7750730228c96
+  manifest_paths: []
+  source_files_inspected:
+  - demo/src/load_nyc_taxi_data_to_rds_mysql.py
+  - demo/src/load_ops_table_configs_to_ddb.py
+  - file_manager/src/odpf_file_manager.py
+  - file_processor/src/odpf_batch_generator_lambda.py
+  repository_tree:
+    status: captured
+    sha: 7d1ea99337a57e75b1d70f20a5349a020896bec8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The Operational Data Processing Framework (ODP Framework) contains three components: 1/ File Manager,
+    2/ File Processor, and 3/ Configuration Manager. Each component runs independently to solve a portion of the
+    operational data processing use case. The source code is organized in three folders – one for each component
+    and if you customize and adopt this framework for your use cases, we recommend you to promote these components
+    to three separate code repositories in your version control system. You can consider the following repository
+    names:'
+  why_used: Operational Data Processing Framework developed using AWS Glue and Apache Hudi. This framework is suitable
+    for Data Lake and Modern Data Platform implementations on the AWS Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/src/load_nyc_taxi_data_to_rds_mysql.py,
+    demo/src/load_ops_table_configs_to_ddb.py, file_manager/src/odpf_file_manager.py, file_processor/src/odpf_batch_generator_lambda.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-apache-hudi-operational-data-processing-framework/blob/main/README.md
+  path: README.md
+  blob_sha: 73c97751fac18b10058fa482f4c7750730228c96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39404
+- type: Git tree
+  status: captured
+  sha: 7d1ea99337a57e75b1d70f20a5349a020896bec8
+  truncated: false
+- type: source_file
+  path: demo/src/load_nyc_taxi_data_to_rds_mysql.py
+  blob_sha: 573f7e633567404612ae8cd64fc12e9a81e87b73
+  retrieved: true
+- type: source_file
+  path: demo/src/load_ops_table_configs_to_ddb.py
+  blob_sha: 5bacd1c9e309a4c81c2c7b8d07e07121ad058187
+  retrieved: true
+- type: source_file
+  path: file_manager/src/odpf_file_manager.py
+  blob_sha: eb1a90d3faf5554008e6c23cd463813d9c342d89
+  retrieved: true
+- type: source_file
+  path: file_processor/src/odpf_batch_generator_lambda.py
+  blob_sha: 83353fe5d9020608914815158675dc5f68591bc3
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-24T01:00:23+00:00
+Updated: 2026-12-24T09:28:55+00:00
 
 ## Status counts
 
-- evidence_only: 372
+- evidence_only: 388
 
 ## Repository dossiers
 
@@ -300,6 +300,22 @@ Updated: 2026-12-24T01:00:23+00:00
 | amazon-cloudwatch-monitor-for-sap-hana-297255735 | evidence_only | [amazon-cloudwatch-monitor-for-sap-hana-297255735.md](amazon-cloudwatch-monitor-for-sap-hana-297255735.md) | [amazon-cloudwatch-monitor-for-sap-hana-297255735.yaml](amazon-cloudwatch-monitor-for-sap-hana-297255735.yaml) |
 | amazon-cloudwatch-monitor-for-sap-highavailability-329729233 | evidence_only | [amazon-cloudwatch-monitor-for-sap-highavailability-329729233.md](amazon-cloudwatch-monitor-for-sap-highavailability-329729233.md) | [amazon-cloudwatch-monitor-for-sap-highavailability-329729233.yaml](amazon-cloudwatch-monitor-for-sap-highavailability-329729233.yaml) |
 | amazon-cloudwatch-monitor-for-sap-netweaver-257996350 | evidence_only | [amazon-cloudwatch-monitor-for-sap-netweaver-257996350.md](amazon-cloudwatch-monitor-for-sap-netweaver-257996350.md) | [amazon-cloudwatch-monitor-for-sap-netweaver-257996350.yaml](amazon-cloudwatch-monitor-for-sap-netweaver-257996350.yaml) |
+| amazon-cloudwatch-monitoring-data-ingestion-tasks-526230799 | evidence_only | [amazon-cloudwatch-monitoring-data-ingestion-tasks-526230799.md](amazon-cloudwatch-monitoring-data-ingestion-tasks-526230799.md) | [amazon-cloudwatch-monitoring-data-ingestion-tasks-526230799.yaml](amazon-cloudwatch-monitoring-data-ingestion-tasks-526230799.yaml) |
+| amazon-cloudwatch-monitoring-for-couchbase-363155141 | evidence_only | [amazon-cloudwatch-monitoring-for-couchbase-363155141.md](amazon-cloudwatch-monitoring-for-couchbase-363155141.md) | [amazon-cloudwatch-monitoring-for-couchbase-363155141.yaml](amazon-cloudwatch-monitoring-for-couchbase-363155141.yaml) |
+| amazon-cloudwatch-percentiles-high-volume-data-monitoring-151158081 | evidence_only | [amazon-cloudwatch-percentiles-high-volume-data-monitoring-151158081.md](amazon-cloudwatch-percentiles-high-volume-data-monitoring-151158081.md) | [amazon-cloudwatch-percentiles-high-volume-data-monitoring-151158081.yaml](amazon-cloudwatch-percentiles-high-volume-data-monitoring-151158081.yaml) |
+| amazon-cloudwatch-prometheus-metrics-sample-262087033 | evidence_only | [amazon-cloudwatch-prometheus-metrics-sample-262087033.md](amazon-cloudwatch-prometheus-metrics-sample-262087033.md) | [amazon-cloudwatch-prometheus-metrics-sample-262087033.yaml](amazon-cloudwatch-prometheus-metrics-sample-262087033.yaml) |
+| amazon-cloudwatch-retention-period-setter-463195936 | evidence_only | [amazon-cloudwatch-retention-period-setter-463195936.md](amazon-cloudwatch-retention-period-setter-463195936.md) | [amazon-cloudwatch-retention-period-setter-463195936.yaml](amazon-cloudwatch-retention-period-setter-463195936.yaml) |
+| amazon-cloudwatch-snmp-monitoring-with-logstash-404083766 | evidence_only | [amazon-cloudwatch-snmp-monitoring-with-logstash-404083766.md](amazon-cloudwatch-snmp-monitoring-with-logstash-404083766.md) | [amazon-cloudwatch-snmp-monitoring-with-logstash-404083766.yaml](amazon-cloudwatch-snmp-monitoring-with-logstash-404083766.yaml) |
+| amazon-cloudwatch-synthetics-page-performance-314686474 | evidence_only | [amazon-cloudwatch-synthetics-page-performance-314686474.md](amazon-cloudwatch-synthetics-page-performance-314686474.md) | [amazon-cloudwatch-synthetics-page-performance-314686474.yaml](amazon-cloudwatch-synthetics-page-performance-314686474.yaml) |
+| amazon-codeguru-cloudformation-detectors-713510439 | evidence_only | [amazon-codeguru-cloudformation-detectors-713510439.md](amazon-codeguru-cloudformation-detectors-713510439.md) | [amazon-codeguru-cloudformation-detectors-713510439.yaml](amazon-codeguru-cloudformation-detectors-713510439.yaml) |
+| amazon-codeguru-csharp-detectors-709717129 | evidence_only | [amazon-codeguru-csharp-detectors-709717129.md](amazon-codeguru-csharp-detectors-709717129.md) | [amazon-codeguru-csharp-detectors-709717129.yaml](amazon-codeguru-csharp-detectors-709717129.yaml) |
+| amazon-codeguru-detectors-710925503 | evidence_only | [amazon-codeguru-detectors-710925503.md](amazon-codeguru-detectors-710925503.md) | [amazon-codeguru-detectors-710925503.yaml](amazon-codeguru-detectors-710925503.yaml) |
+| amazon-codeguru-golang-detectors-730836219 | evidence_only | [amazon-codeguru-golang-detectors-730836219.md](amazon-codeguru-golang-detectors-730836219.md) | [amazon-codeguru-golang-detectors-730836219.yaml](amazon-codeguru-golang-detectors-730836219.yaml) |
+| amazon-codeguru-iac-detectors-710928242 | evidence_only | [amazon-codeguru-iac-detectors-710928242.md](amazon-codeguru-iac-detectors-710928242.md) | [amazon-codeguru-iac-detectors-710928242.yaml](amazon-codeguru-iac-detectors-710928242.yaml) |
+| amazon-codeguru-java-detectors-436473736 | evidence_only | [amazon-codeguru-java-detectors-436473736.md](amazon-codeguru-java-detectors-436473736.md) | [amazon-codeguru-java-detectors-436473736.yaml](amazon-codeguru-java-detectors-436473736.yaml) |
+| amazon-codeguru-javascript-detectors-603116574 | evidence_only | [amazon-codeguru-javascript-detectors-603116574.md](amazon-codeguru-javascript-detectors-603116574.md) | [amazon-codeguru-javascript-detectors-603116574.yaml](amazon-codeguru-javascript-detectors-603116574.yaml) |
+| amazon-codeguru-python-detectors-436475872 | evidence_only | [amazon-codeguru-python-detectors-436475872.md](amazon-codeguru-python-detectors-436475872.md) | [amazon-codeguru-python-detectors-436475872.yaml](amazon-codeguru-python-detectors-436475872.yaml) |
+| amazon-codeguru-reviewer-github-actions-shift-left-example-516379123 | evidence_only | [amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.md](amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.md) | [amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.yaml](amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:23:05+00:00'
+evidence_fingerprint: 58d5fa6ca84f4cba66007992f9920700b424d90861862f891fe273d0d011150c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-sql-postgresql-plugin
+  repository_id: 1055655102
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-postgresql-plugin
+  description: Skills for Cloud SQL for PostgreSQL
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-09T22:18:45Z'
+  stars: 42
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-sql-postgresql-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abd28553d07caa56b57a20a1bbabc4596a436173
+  manifest_paths: []
+  source_files_inspected:
+  - .github/scripts/generate_skills.sh
+  - evals/substitute_env.py
+  repository_tree:
+    status: captured
+    sha: 7abd0b64c98069d35da43749d974b4bd4fb7349a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > Currently in beta (pre-v1.0), and may see breaking changes until the first stable release
+    (v1.0).'
+  why_used: Skills for Cloud SQL for PostgreSQL
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/generate_skills.sh,
+    evals/substitute_env.py'
+  setup_and_usage:
+  - 'Installation & Usage: To start interacting with your database, install the extension for your preferred AI
+    agent, then launch the agent and use natural language to ask questions or perform tasks.'
+  - 'Installation & Usage: For the latest version, check the [releases page][releases].'
+  - 'Installation & Usage: [releases]: https://github.com/GoogleCloudPlatform/cloud-sql-postgresql-plugin/releases'
+  - 'Installation & Usage: You can use either of these two agents for Antigravity:'
+  - 'Installation & Usage: - Antigravity CLI version **v1.6.0** or higher'
+  - 'Installation & Usage: - Antigravity 2.0 version **v2.0.0** or higher.'
+  - 'Installation & Usage: 💡 Tip — Migrating from Gemini CLI?'
+  - 'Installation & Usage: If you previously installed this extension with gemini extensions install , you can convert
+    it to an Antigravity plugin instead of reinstalling from scratch:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-postgresql-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: abd28553d07caa56b57a20a1bbabc4596a436173
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 848
+- type: Git tree
+  status: captured
+  sha: 7abd0b64c98069d35da43749d974b4bd4fb7349a
+  truncated: false
+- type: source_file
+  path: .github/scripts/generate_skills.sh
+  blob_sha: 8b179169cec036c73f18f8b360158eff93bae189
+  retrieved: true
+- type: source_file
+  path: evals/substitute_env.py
+  blob_sha: f04200be934c9eac33badce7af1c118c82b60b1d
+  retrieved: true

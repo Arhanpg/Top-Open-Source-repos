@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-24T01:00:41+00:00
+Updated: 2026-12-24T09:28:53+00:00
 
 ## Status counts
 
-- evidence_only: 329
+- evidence_only: 345
 
 ## Repository dossiers
 
@@ -307,6 +307,22 @@ Updated: 2026-12-24T01:00:41+00:00
 | aws-embedded-metrics-dotnet-311696445 | evidence_only | [aws-embedded-metrics-dotnet-311696445.md](aws-embedded-metrics-dotnet-311696445.md) | [aws-embedded-metrics-dotnet-311696445.yaml](aws-embedded-metrics-dotnet-311696445.yaml) |
 | aws-embedded-metrics-java-271156388 | evidence_only | [aws-embedded-metrics-java-271156388.md](aws-embedded-metrics-java-271156388.md) | [aws-embedded-metrics-java-271156388.yaml](aws-embedded-metrics-java-271156388.yaml) |
 | aws-embedded-metrics-node-213964650 | evidence_only | [aws-embedded-metrics-node-213964650.md](aws-embedded-metrics-node-213964650.md) | [aws-embedded-metrics-node-213964650.yaml](aws-embedded-metrics-node-213964650.yaml) |
+| aws-embedded-metrics-python-217385309 | evidence_only | [aws-embedded-metrics-python-217385309.md](aws-embedded-metrics-python-217385309.md) | [aws-embedded-metrics-python-217385309.yaml](aws-embedded-metrics-python-217385309.yaml) |
+| aws-emr-launch-273089382 | evidence_only | [aws-emr-launch-273089382.md](aws-emr-launch-273089382.md) | [aws-emr-launch-273089382.yaml](aws-emr-launch-273089382.yaml) |
+| aws-encryption-sdk-specification-185669865 | evidence_only | [aws-encryption-sdk-specification-185669865.md](aws-encryption-sdk-specification-185669865.md) | [aws-encryption-sdk-specification-185669865.yaml](aws-encryption-sdk-specification-185669865.yaml) |
+| aws-encryption-sdk-test-vectors-98933308 | evidence_only | [aws-encryption-sdk-test-vectors-98933308.md](aws-encryption-sdk-test-vectors-98933308.md) | [aws-encryption-sdk-test-vectors-98933308.yaml](aws-encryption-sdk-test-vectors-98933308.yaml) |
+| aws-event-bucket-throttle-189490400 | evidence_only | [aws-event-bucket-throttle-189490400.md](aws-event-bucket-throttle-189490400.md) | [aws-event-bucket-throttle-189490400.yaml](aws-event-bucket-throttle-189490400.yaml) |
+| aws-eventstream-java-109161816 | evidence_only | [aws-eventstream-java-109161816.md](aws-eventstream-java-109161816.md) | [aws-eventstream-java-109161816.yaml](aws-eventstream-java-109161816.yaml) |
+| aws-fleet-predictive-maintenance-277903313 | evidence_only | [aws-fleet-predictive-maintenance-277903313.md](aws-fleet-predictive-maintenance-277903313.md) | [aws-fleet-predictive-maintenance-277903313.yaml](aws-fleet-predictive-maintenance-277903313.yaml) |
+| aws-fluent-plugin-kinesis-18643403 | evidence_only | [aws-fluent-plugin-kinesis-18643403.md](aws-fluent-plugin-kinesis-18643403.md) | [aws-fluent-plugin-kinesis-18643403.yaml](aws-fluent-plugin-kinesis-18643403.yaml) |
+| aws-for-wordpress-113921817 | evidence_only | [aws-for-wordpress-113921817.md](aws-for-wordpress-113921817.md) | [aws-for-wordpress-113921817.yaml](aws-for-wordpress-113921817.yaml) |
+| aws-fpga-app-notes-103178833 | evidence_only | [aws-fpga-app-notes-103178833.md](aws-fpga-app-notes-103178833.md) | [aws-fpga-app-notes-103178833.yaml](aws-fpga-app-notes-103178833.yaml) |
+| aws-glue-apache-hudi-operational-data-processing-framework-686199728 | evidence_only | [aws-glue-apache-hudi-operational-data-processing-framework-686199728.md](aws-glue-apache-hudi-operational-data-processing-framework-686199728.md) | [aws-glue-apache-hudi-operational-data-processing-framework-686199728.yaml](aws-glue-apache-hudi-operational-data-processing-framework-686199728.yaml) |
+| aws-glue-blueprint-libs-278230252 | evidence_only | [aws-glue-blueprint-libs-278230252.md](aws-glue-blueprint-libs-278230252.md) | [aws-glue-blueprint-libs-278230252.yaml](aws-glue-blueprint-libs-278230252.yaml) |
+| aws-glue-catalog-sync-agent-for-hive-154894759 | evidence_only | [aws-glue-catalog-sync-agent-for-hive-154894759.md](aws-glue-catalog-sync-agent-for-hive-154894759.md) | [aws-glue-catalog-sync-agent-for-hive-154894759.yaml](aws-glue-catalog-sync-agent-for-hive-154894759.yaml) |
+| aws-glue-data-catalog-client-for-apache-hive-metastore-165758293 | evidence_only | [aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.md](aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.md) | [aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.yaml](aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.yaml) |
+| aws-glue-data-catalog-federation-617405563 | evidence_only | [aws-glue-data-catalog-federation-617405563.md](aws-glue-data-catalog-federation-617405563.md) | [aws-glue-data-catalog-federation-617405563.yaml](aws-glue-data-catalog-federation-617405563.yaml) |
+| aws-glue-libs-99974960 | evidence_only | [aws-glue-libs-99974960.md](aws-glue-libs-99974960.md) | [aws-glue-libs-99974960.yaml](aws-glue-libs-99974960.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

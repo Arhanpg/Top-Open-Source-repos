@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:17:54+00:00'
+evidence_fingerprint: 496e85023b6848fe9d22eb1f6fc0f297447323a82ee4251f8971587baf9170e1
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bookbot-navigation
+  repository_id: 184648589
+  url: https://github.com/google/bookbot-navigation
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-28T17:11:39Z'
+  stars: 11
+  readme_url: https://github.com/google/bookbot-navigation/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 43a4bd1ae4c26baf371d0bd3780dcedf425909e5
+  manifest_paths:
+  - bookbot_base_simulator/CMakeLists.txt
+  - path_converter/CMakeLists.txt
+  - planning_msgs/CMakeLists.txt
+  - primitive_planner/CMakeLists.txt
+  - primitive_velocity_planner/CMakeLists.txt
+  - ros_utilities/CMakeLists.txt
+  source_files_inspected:
+  - bookbot_base_simulator/src/bookbot_base_simulator.cpp
+  - bookbot_base_simulator/src/bookbot_base_simulator_node.cpp
+  - bookbot_base_simulator/src/robot_motion_model.cpp
+  - path_converter/src/path_converter_node.cpp
+  repository_tree:
+    status: captured
+    sha: 0103aa606dd2d24d7b896e1789f5f09741eef6df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This collection of ROS packages represents a simple motion planning stack for a library book delivery
+    robot. This planning stack consists of three primary planning nodes: 1. primitive_planner is a path planner
+    that performs an A* search through a tree of motion primitives. 2. primitive_velocity_planner is a velocity
+    profile planner that plans an optimal velocity profile for a specified path. This node also performs an A* search
+    through a tree of velocity profile primitives. 3. trajectory_following_controller is a simple trajectory following
+    controller that uses pure pursuit to compute control commands that keep the robot following its planned trajectory.'
+  why_used: 'This collection of ROS packages represents a simple motion planning stack for a library book delivery
+    robot. This planning stack consists of three primary planning nodes: 1. primitive_planner is a path planner
+    that performs an A* search through a tree of motion primitives. 2. primitive_velocity_planner is a velocity
+    profile planner that plans an optimal velocity profile for a specified path. This node also performs an A* search
+    through a tree of velocity profile primitives. 3. trajectory_following_controller is a simple trajectory following
+    controller that uses pure pursuit to compute control commands that keep the robot following its planned trajectory.'
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bookbot_base_simulator/src/bookbot_base_simulator.cpp,
+    bookbot_base_simulator/src/bookbot_base_simulator_node.cpp, bookbot_base_simulator/src/robot_motion_model.cpp,
+    path_converter/src/path_converter_node.cpp'
+  setup_and_usage:
+  - 'Basic Usage: To try out the bookbot navigation planner:'
+  - 'Basic Usage: 1. Compile the packages in a ROS workspace (and resource the setup.bash for the workspace to ensure
+    rviz can find the waypoint tool)'
+  - 'Basic Usage: 2. Load the primitive_velocity_planner/rviz/planner.rviz config in rviz'
+  - 'Basic Usage: 3. Run the planning stack in simulation with a static example obstacle grid:'
+  - 'Basic Usage: roslaunch primitive_velocity_planner test_primitive_velocity_planner.launch'
+  - 'Basic Usage: 4. Set new waypoints by clicking on the waypoint tool (or using w as a hotkey) and then shift-click
+    to append a new waypoint or ctrl-click to replace the existing set of waypoints.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bookbot-navigation/blob/master/README.md
+  path: README.md
+  blob_sha: 43a4bd1ae4c26baf371d0bd3780dcedf425909e5
+  retrieved: true
+- type: manifest
+  path: bookbot_base_simulator/CMakeLists.txt
+  blob_sha: c11409e7df1d1248e4da0b7e9428655df14acd04
+  retrieved: true
+- type: manifest
+  path: path_converter/CMakeLists.txt
+  blob_sha: 36c725720b81befb17c95faffb280d7652a4542c
+  retrieved: true
+- type: manifest
+  path: planning_msgs/CMakeLists.txt
+  blob_sha: 85eadf0e3f6d2c136993f587c0e12c5c40841ba9
+  retrieved: true
+- type: manifest
+  path: primitive_planner/CMakeLists.txt
+  blob_sha: af6c2223fe09ec52d8929d6181fc891d7501412a
+  retrieved: true
+- type: manifest
+  path: primitive_velocity_planner/CMakeLists.txt
+  blob_sha: 0e332502756bfa7b292bc7fb5ce76816e56b8620
+  retrieved: true
+- type: manifest
+  path: ros_utilities/CMakeLists.txt
+  blob_sha: e34aa1f8cdacc753520119d946382349e59dbf43
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 312090
+    CMake: 9730
+    Shell: 8074
+- type: Git tree
+  status: captured
+  sha: 0103aa606dd2d24d7b896e1789f5f09741eef6df
+  truncated: false
+- type: source_file
+  path: bookbot_base_simulator/src/bookbot_base_simulator.cpp
+  blob_sha: 7e37a6106d4ad9e51bfccf5ba0a75c9590e80afd
+  retrieved: true
+- type: source_file
+  path: bookbot_base_simulator/src/bookbot_base_simulator_node.cpp
+  blob_sha: e26f9070e9c330bd5deb37f4db75ef866d386ff6
+  retrieved: true
+- type: source_file
+  path: bookbot_base_simulator/src/robot_motion_model.cpp
+  blob_sha: 8b9cc917f25f3e77401432fcf458307be90ea73a
+  retrieved: true
+- type: source_file
+  path: path_converter/src/path_converter_node.cpp
+  blob_sha: 664fe9679a050c6cd4c9ee1dd92916fd4a04a352
+  retrieved: true

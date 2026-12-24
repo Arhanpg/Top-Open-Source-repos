@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:18:10+00:00'
+evidence_fingerprint: a2eac0feb8eca63c4e0dcbd3751cc79dfbf3060d02209631dc70393ac9e59e16
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/span-mt-metaeval
+  repository_id: 1164632075
+  url: https://github.com/amazon-science/span-mt-metaeval
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-23T16:25:08Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/span-mt-metaeval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54f6469be8c8fd173565425e359eb152d4c6a033
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/mt_evaluation/__init__.py
+  - src/mt_evaluation/autoevals/__init__.py
+  - src/mt_evaluation/autoevals/autoeval.py
+  - src/mt_evaluation/autoevals/factory.py
+  repository_tree:
+    status: captured
+    sha: 3c0dfc93df540cee67b01aa6eb50665e7e9e9c29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A toolkit for evaluating the quality of automatic machine translation metrics using WMT Metrics Shared
+    Task benchmarks. This framework enables researchers to run LLM-based evaluation of translations and measure
+    how well these automatic evaluators correlate with human MQM annotations.
+  why_used: A toolkit for evaluating the quality of automatic machine translation metrics using WMT Metrics Shared
+    Task benchmarks. This framework enables researchers to run LLM-based evaluation of translations and measure
+    how well these automatic evaluators correlate with human MQM annotations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aioboto3
+    - aiobotocore
+    - boto3
+    - botocore
+    - json-repair
+    - matplotlib
+    - pyyaml
+    - scipy
+    - tabulate
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/mt_evaluation/__init__.py,
+    src/mt_evaluation/autoevals/__init__.py, src/mt_evaluation/autoevals/autoeval.py, src/mt_evaluation/autoevals/factory.py'
+  setup_and_usage:
+  - '⚠️ Security & Usage Disclaimer: See CONTRIBUTING for more information.'
+  - '⚠️ Security & Usage Disclaimer: This framework is intended **solely for personal research and experimentation
+    purposes**'
+  - '⚠️ Security & Usage Disclaimer: using **non-sensitive, public data** in isolated, trusted environments.'
+  - '⚠️ Security & Usage Disclaimer: **This package does NOT implement the security controls required for:**'
+  - '⚠️ Security & Usage Disclaimer: - Processing confidential, proprietary, or personally identifiable data'
+  - '⚠️ Security & Usage Disclaimer: - Production or customer-facing environments'
+  - '⚠️ Security & Usage Disclaimer: - Multi-tenant or shared environments requiring enterprise-grade security controls'
+  - '⚠️ Security & Usage Disclaimer: Users are responsible for managing their own AWS credentials, infrastructure
+    security,'
+  limitations:
+  - '⚠️ Security & Usage Disclaimer: See CONTRIBUTING for more information.'
+  - '⚠️ Security & Usage Disclaimer: This framework is intended **solely for personal research and experimentation
+    purposes**'
+  - '⚠️ Security & Usage Disclaimer: using **non-sensitive, public data** in isolated, trusted environments.'
+  - '⚠️ Security & Usage Disclaimer: **This package does NOT implement the security controls required for:**'
+  - '⚠️ Security & Usage Disclaimer: - Processing confidential, proprietary, or personally identifiable data'
+  - '⚠️ Security & Usage Disclaimer: - Production or customer-facing environments'
+  - '⚠️ Security & Usage Disclaimer: - Multi-tenant or shared environments requiring enterprise-grade security controls'
+  - '⚠️ Security & Usage Disclaimer: Users are responsible for managing their own AWS credentials, infrastructure
+    security,'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/span-mt-metaeval/blob/main/README.md
+  path: README.md
+  blob_sha: 54f6469be8c8fd173565425e359eb152d4c6a033
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 36cd1b6b841427bd5f8151bc1d89b845b76ccc7f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 696827
+- type: Git tree
+  status: captured
+  sha: 3c0dfc93df540cee67b01aa6eb50665e7e9e9c29
+  truncated: false
+- type: source_file
+  path: src/mt_evaluation/__init__.py
+  blob_sha: e0e5b624a5bf36e5b8dc7c34db2fd0201a80fc4d
+  retrieved: true
+- type: source_file
+  path: src/mt_evaluation/autoevals/__init__.py
+  blob_sha: 03122f3b154c8383a57aeb425a057d59b3479f3b
+  retrieved: true
+- type: source_file
+  path: src/mt_evaluation/autoevals/autoeval.py
+  blob_sha: b1a85b5dbe9cc984e42d1a07953b0d8506144cb5
+  retrieved: true
+- type: source_file
+  path: src/mt_evaluation/autoevals/factory.py
+  blob_sha: 782bc3d44bf73201892350942142513ca6c9b1af
+  retrieved: true

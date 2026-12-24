@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:03:30+00:00'
+evidence_fingerprint: 055e97e6490b3e06163fc4253a3339da6d5a708592ffc2350b5966365997bdd8
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-developer-tools-power-platform
+  repository_id: 193780390
+  url: https://github.com/MicrosoftDocs/mslearn-developer-tools-power-platform
+  description: 'Microsoft Learn: Downloads for Power Platform and Dynamics 365 Learn modules.'
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-21T09:45:20Z'
+  stars: 378
+  readme_url: https://github.com/MicrosoftDocs/mslearn-developer-tools-power-platform/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0f25167b54c3b5603d42ee578183da34e4a9bd33
+  manifest_paths:
+  - manufacturing-cloud/manage/purge-data-script/requirements.txt
+  source_files_inspected:
+  - manufacturing-cloud/configure/data-mapping-sample-python/create_config.py
+  - manufacturing-cloud/configure/data-mapping-sample-python/transform.py
+  - manufacturing-cloud/configure/mqtt/wrap.js
+  - manufacturing-cloud/manage/purge-data-script/mds-cleanup-script.py
+  repository_tree:
+    status: captured
+    sha: 0c4e0d41db157a6ef335789cd84dde9d5b3681a3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains the solution packages for the exercises in the **Use developer tools to extend
+    the Power Platform** Microsoft Learn module.
+  why_used: 'Microsoft Learn: Downloads for Power Platform and Dynamics 365 Learn modules.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C#
+    - PowerShell
+    - Jupyter Notebook
+    - Bicep
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - async-timeout
+    - azure-common
+    - azure-core
+    - azure-cosmos
+    - azure-data-tables
+    - azure-identity
+    - azure-kusto-data
+    - azure-kusto-ingest
+    - azure-mgmt-containerservice
+    - azure-mgmt-core
+    - azure-mgmt-cosmosdb
+    - azure-mgmt-web
+    - redis
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: manufacturing-cloud/configure/data-mapping-sample-python/create_config.py,
+    manufacturing-cloud/configure/data-mapping-sample-python/transform.py, manufacturing-cloud/configure/mqtt/wrap.js,
+    manufacturing-cloud/manage/purge-data-script/mds-cleanup-script.py'
+  setup_and_usage: []
+  limitations:
+  - 'Microsoft Learn: Use developer tools to extend the Power Platform: This project contains the solution packages
+    for the exercises in the **Use developer tools to extend the Power Platform** Microsoft Learn module.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-developer-tools-power-platform/blob/master/README.md
+  path: README.md
+  blob_sha: 0f25167b54c3b5603d42ee578183da34e4a9bd33
+  retrieved: true
+- type: manifest
+  path: manufacturing-cloud/manage/purge-data-script/requirements.txt
+  blob_sha: 575522d3ec546867467b2ea9f4e151f34e6367eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71600
+    C#: 32307
+    PowerShell: 16588
+    Jupyter Notebook: 8686
+    Bicep: 7589
+    JavaScript: 141
+- type: Git tree
+  status: captured
+  sha: 0c4e0d41db157a6ef335789cd84dde9d5b3681a3
+  truncated: false
+- type: source_file
+  path: manufacturing-cloud/configure/data-mapping-sample-python/create_config.py
+  blob_sha: e59ba6cab8e96dae4e914152a808e24052c3bd67
+  retrieved: true
+- type: source_file
+  path: manufacturing-cloud/configure/data-mapping-sample-python/transform.py
+  blob_sha: f7e65fc2ca35ac413a197b922103b71161d28a39
+  retrieved: true
+- type: source_file
+  path: manufacturing-cloud/configure/mqtt/wrap.js
+  blob_sha: 8e08b34b5b7e0377ccba00efb36867b0eba142f9
+  retrieved: true
+- type: source_file
+  path: manufacturing-cloud/manage/purge-data-script/mds-cleanup-script.py
+  blob_sha: 20c272e41b22f7924ddd09eaf7c40b09efb371e5
+  retrieved: true

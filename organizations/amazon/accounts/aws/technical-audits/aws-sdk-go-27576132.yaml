@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:20:02+00:00'
+evidence_fingerprint: a05447f86f0348876243476e4bbc5ee6ad989acdfd8ee27cf4c8b28d648d4375
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-go
+  repository_id: 27576132
+  url: https://github.com/aws/aws-sdk-go
+  description: 'This SDK has reached end-of-support. The AWS SDK for Go v2 is available here: https://github.com/aws/aws-sdk-go-v2'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-31T16:06:20Z'
+  stars: 8656
+  readme_url: https://github.com/aws/aws-sdk-go/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54d51fd596897aab9e6087a3ff0771eb0559bc28
+  manifest_paths:
+  - go.mod
+  - Makefile
+  source_files_inspected:
+  - awstesting/cmd/bucket_cleanup/main.go
+  - awstesting/integration/performance/s3DownloadManager/main.go
+  - awstesting/integration/performance/s3GetObject/main.go
+  - awstesting/integration/performance/s3UploadManager/main.go
+  repository_tree:
+    status: captured
+    sha: 13dcf503f525672e767d48ea314b5d78aab7469b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We previously announced our end-of-support plan for AWS SDK for Go (v1).
+  why_used: 'This SDK has reached end-of-support. The AWS SDK for Go v2 is available here: https://github.com/aws/aws-sdk-go-v2'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    - Roff
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awstesting/cmd/bucket_cleanup/main.go,
+    awstesting/integration/performance/s3DownloadManager/main.go, awstesting/integration/performance/s3GetObject/main.go,
+    awstesting/integration/performance/s3UploadManager/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-go/blob/main/README.md
+  path: README.md
+  blob_sha: 54d51fd596897aab9e6087a3ff0771eb0559bc28
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: d5adace2c12c066c7e86f6c64ad614dd61431ea6
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c1b9fa484f9dbc840cfb20fd4e9039c8e467eba5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 3476071
+    Makefile: 6128
+    Roff: 1330
+- type: Git tree
+  status: captured
+  sha: 13dcf503f525672e767d48ea314b5d78aab7469b
+  truncated: false
+- type: source_file
+  path: awstesting/cmd/bucket_cleanup/main.go
+  blob_sha: 466de8868f247f1c942c1db762517a6be54e201b
+  retrieved: true
+- type: source_file
+  path: awstesting/integration/performance/s3DownloadManager/main.go
+  blob_sha: 42ef1f23651d7b6b105671a8f49198afa6f19a0a
+  retrieved: true
+- type: source_file
+  path: awstesting/integration/performance/s3GetObject/main.go
+  blob_sha: 6034364c3502bddbf53c41b04e4a0e96301a90f9
+  retrieved: true
+- type: source_file
+  path: awstesting/integration/performance/s3UploadManager/main.go
+  blob_sha: e3e3cf99b2f125419ea2d1d85d4258ab07125c78
+  retrieved: true

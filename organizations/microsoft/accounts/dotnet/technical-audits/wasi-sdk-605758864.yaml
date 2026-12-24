@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:27:14+00:00'
+evidence_fingerprint: 0cc3beb8d3e1aedd2ad484d365a6513a76e32769fd2f0fa45397c66cacbfabf7
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/wasi-sdk
+  repository_id: 605758864
+  url: https://github.com/dotnet/wasi-sdk
+  description: WASI-enabled WebAssembly C/C++ toolchain
+  default_branch: dotnet/main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-16T11:12:10Z'
+  stars: 4
+  readme_url: https://github.com/dotnet/wasi-sdk/blob/dotnet/main/README.md
+  readme_path: README.md
+  readme_sha: 6e6ecbfea10ea57b48d3a3de03b926f8049ef4ec
+  manifest_paths:
+  - Makefile
+  - src/config/Makefile
+  source_files_inspected:
+  - src/config/testsuite/config-guess.sh
+  - src/config/testsuite/config-sub.sh
+  - build.sh
+  - deb_from_installation.sh
+  repository_tree:
+    status: captured
+    sha: a67b05fc8fa80e788c4d82063dbc5df04d3953f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Download SDK packages here.
+  why_used: WASI-enabled WebAssembly C/C++ toolchain
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - Perl
+    - C
+    - Makefile
+    - Roff
+    - Batchfile
+    - C++
+    - Logos
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/config/testsuite/config-guess.sh,
+    src/config/testsuite/config-sub.sh, build.sh, deb_from_installation.sh'
+  setup_and_usage:
+  - 'Quick Start: Download SDK packages here.'
+  limitations:
+  - 'Notable Limitations: This repository does not yet support C++ exceptions. C++ code is'
+  - 'Notable Limitations: supported only with -fno-exceptions for now. Similarly, there is not'
+  - 'Notable Limitations: yet support for setjmp/longjmp. Work on support for [exception handling]'
+  - 'Notable Limitations: is underway at the language level which will support both of these'
+  - 'Notable Limitations: [exception handling]: https://github.com/WebAssembly/exception-handling/'
+  - 'Notable Limitations: This repository does not yet support [threads]. Specifically, WASI does'
+  - 'Notable Limitations: not yet have an API for creating and managing threads yet, and WASI libc'
+  - 'Notable Limitations: does not yet have pthread support.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/wasi-sdk/blob/dotnet/main/README.md
+  path: README.md
+  blob_sha: 6e6ecbfea10ea57b48d3a3de03b926f8049ef4ec
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 761ccbb8e013dadea7b709fa99a7b8d4a08051c1
+  retrieved: true
+- type: manifest
+  path: src/config/Makefile
+  blob_sha: c5dee5557dd66dad1b04019a55e5ccdbc2d12081
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 179466
+    PowerShell: 155243
+    Python: 21828
+    CMake: 17566
+    Perl: 16560
+    C: 13164
+    Makefile: 8355
+    Roff: 2612
+    Batchfile: 832
+    C++: 722
+    Logos: 71
+- type: Git tree
+  status: captured
+  sha: a67b05fc8fa80e788c4d82063dbc5df04d3953f6
+  truncated: false
+- type: source_file
+  path: src/config/testsuite/config-guess.sh
+  blob_sha: 836a92df5206d568df69b629dc49b014bcc81989
+  retrieved: true
+- type: source_file
+  path: src/config/testsuite/config-sub.sh
+  blob_sha: e0f8ccbc2c13402afa112c56a49f9cbcbf4f6d07
+  retrieved: true
+- type: source_file
+  path: build.sh
+  blob_sha: 1467a1daab9e81ea7721ba0b20bfadabeb92a069
+  retrieved: true
+- type: source_file
+  path: deb_from_installation.sh
+  blob_sha: 053de421c47a1dada31b3693d11a751ab95edbd3
+  retrieved: true

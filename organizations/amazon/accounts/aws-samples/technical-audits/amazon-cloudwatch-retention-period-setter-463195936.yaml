@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:09:45+00:00'
+evidence_fingerprint: e9da907e4732c753e2715cbda57f166a4764ff6375334cdd372e004ff3ce4510
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-retention-period-setter
+  repository_id: 463195936
+  url: https://github.com/aws-samples/amazon-cloudwatch-retention-period-setter
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T17:30:26Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-retention-period-setter/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f10540cf1a8ce3c0bcbbfaf5a114cb2c23bdc684
+  manifest_paths: []
+  source_files_inspected:
+  - CloudWatchLogGroupRetentionSetter.py
+  repository_tree:
+    status: captured
+    sha: 367c3a7c03c2ee921d319cc605c484ce7a37ef19
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: One pillar of our six Well-Architected Framework Pillars is Cost Optimization. The cost optimization
+    pillar focuses on avoiding unnecessary costs. By default, all the logs stored in *Amazon CloudWatch* log groups
+    are kept indefinitely and their retention period is set to Never Expire which might result in excessive costs.
+  why_used: One pillar of our six Well-Architected Framework Pillars is Cost Optimization. The cost optimization
+    pillar focuses on avoiding unnecessary costs. By default, all the logs stored in *Amazon CloudWatch* log groups
+    are kept indefinitely and their retention period is set to Never Expire which might result in excessive costs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CloudWatchLogGroupRetentionSetter.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-retention-period-setter/blob/main/README.md
+  path: README.md
+  blob_sha: f10540cf1a8ce3c0bcbbfaf5a114cb2c23bdc684
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4303
+- type: Git tree
+  status: captured
+  sha: 367c3a7c03c2ee921d319cc605c484ce7a37ef19
+  truncated: false
+- type: source_file
+  path: CloudWatchLogGroupRetentionSetter.py
+  blob_sha: eff1e9024e270ea66c139a07446dbf5b1a17b237
+  retrieved: true

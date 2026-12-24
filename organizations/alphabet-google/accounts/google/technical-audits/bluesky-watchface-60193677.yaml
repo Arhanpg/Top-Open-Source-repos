@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:10:58+00:00'
+evidence_fingerprint: 61170f8c7502b4d4b8e6b7aadd1bcba0f11319965e7741ac5669d495c16dd228
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bluesky-watchface
+  repository_id: 60193677
+  url: https://github.com/google/bluesky-watchface
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-07-24T15:14:12Z'
+  stars: 11
+  readme_url: https://github.com/google/bluesky-watchface/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6893a7f844b3a6979e999fafe103c8293f39ffda
+  manifest_paths:
+  - android/build.gradle
+  source_files_inspected:
+  - pebble/src/main.c
+  - android/src/androidTest/java/ca/joshuatacoma/bluesky/MainActivityTest.java
+  - android/src/main/java/ca/joshuatacoma/bluesky/BlueSkyConstants.java
+  - android/src/main/java/ca/joshuatacoma/bluesky/CalendarBridge.java
+  repository_tree:
+    status: captured
+    sha: 6aa0a775d45440b3b5f5e53d88c083735e1e0fce
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Blue Sky is a watchface that shows the Sun as an hour hand against the blue sky. Calendar events are
+    displayed as buildings in a city's skyline around a 12 or 24 hour face. Shorter events resemble tall towers
+    while longer events look more like wide warehouses. While Pebble's built in timeline feature makes it easy to
+    find out more about these events, a companion app is required to get the same information into the watch face
+    itself. Only Android is supported.
+  why_used: Blue Sky is a watchface that shows the Sun as an hour hand against the blue sky. Calendar events are
+    displayed as buildings in a city's skyline around a 12 or 24 hour face. Shorter events resemble tall towers
+    while longer events look more like wide warehouses. While Pebble's built in timeline feature makes it easy to
+    find out more about these events, a companion app is required to get the same information into the watch face
+    itself. Only Android is supported.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Java
+    - Objective-C
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pebble/src/main.c,
+    android/src/androidTest/java/ca/joshuatacoma/bluesky/MainActivityTest.java, android/src/main/java/ca/joshuatacoma/bluesky/BlueSkyConstants.java,
+    android/src/main/java/ca/joshuatacoma/bluesky/CalendarBridge.java'
+  setup_and_usage:
+  - 'Installation: Since this app is not yet available in the [Pebble Appstore][], it can only be'
+  - 'Installation: installed using developer tools.'
+  - 'Installation: Install the watchface:'
+  - 'Installation: 1. Install the [Pebble SDK][].'
+  - 'Installation: 2. Learn how to tell the command line tools where your watch is: [Pebble'
+  - 'Installation: 3. cd bluesky-watchface/pebble'
+  - 'Installation: [Pebble Appstore]: https://apps.getpebble.com'
+  - 'Installation: [Pebble SDK]: https://developer.getpebble.com/sdk'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bluesky-watchface/blob/master/README.md
+  path: README.md
+  blob_sha: 6893a7f844b3a6979e999fafe103c8293f39ffda
+  retrieved: true
+- type: manifest
+  path: android/build.gradle
+  blob_sha: 49d83216cb94535195ab501215abde61a4dc0283
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 47335
+    Java: 24393
+    Objective-C: 1880
+    Python: 1561
+- type: Git tree
+  status: captured
+  sha: 6aa0a775d45440b3b5f5e53d88c083735e1e0fce
+  truncated: false
+- type: source_file
+  path: pebble/src/main.c
+  blob_sha: 31f8f6014aedda1d2998d3b428c2edaf75269a87
+  retrieved: true
+- type: source_file
+  path: android/src/androidTest/java/ca/joshuatacoma/bluesky/MainActivityTest.java
+  blob_sha: 2198c0c89e512e19183abff7570ebfc76015f01c
+  retrieved: true
+- type: source_file
+  path: android/src/main/java/ca/joshuatacoma/bluesky/BlueSkyConstants.java
+  blob_sha: 8be34344780ecbbbdfe093fb1f2f3fcb11d3e322
+  retrieved: true
+- type: source_file
+  path: android/src/main/java/ca/joshuatacoma/bluesky/CalendarBridge.java
+  blob_sha: 3626a5757bea45962bed2cb0ab81ff132f4f76d1
+  retrieved: true

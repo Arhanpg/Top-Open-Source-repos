@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:16:42+00:00'
+evidence_fingerprint: 77fa39d60fd6172c16c33988c5571cadff3e0d6b2bc796fcc8666ea611edc318
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-csharp-detectors
+  repository_id: 709717129
+  url: https://github.com/aws-samples/amazon-codeguru-csharp-detectors
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-09T18:11:31Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-codeguru-csharp-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ec02a4f18ca90d46adc819bf66fd6755053d386
+  manifest_paths: []
+  source_files_inspected:
+  - src/csharp/detectors/code-injection/CodeInjection.cs
+  - src/csharp/detectors/cross-site-request-forgery/CrossSiteRequestForgery.cs
+  - src/csharp/detectors/cross-site-scripting/CrossSiteScripting.cs
+  - src/csharp/detectors/hardcoded-credentials/HardcodedCredentials.cs
+  repository_tree:
+    status: captured
+    sha: 9fa4f4075ff23df8ad5549dcac7c7f0b5c6c725e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru, see the Amazon CodeGuru User Guide.
+  why_used: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru, see the Amazon CodeGuru User Guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/csharp/detectors/code-injection/CodeInjection.cs,
+    src/csharp/detectors/cross-site-request-forgery/CrossSiteRequestForgery.cs, src/csharp/detectors/cross-site-scripting/CrossSiteScripting.cs,
+    src/csharp/detectors/hardcoded-credentials/HardcodedCredentials.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-csharp-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 9ec02a4f18ca90d46adc819bf66fd6755053d386
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 28583
+- type: Git tree
+  status: captured
+  sha: 9fa4f4075ff23df8ad5549dcac7c7f0b5c6c725e
+  truncated: false
+- type: source_file
+  path: src/csharp/detectors/code-injection/CodeInjection.cs
+  blob_sha: 5210780c8156e49e70b3ed51782de28a63dd3cb1
+  retrieved: true
+- type: source_file
+  path: src/csharp/detectors/cross-site-request-forgery/CrossSiteRequestForgery.cs
+  blob_sha: 1dbc693b3a5805ddefb5beb3b28c1e4630fce9c9
+  retrieved: true
+- type: source_file
+  path: src/csharp/detectors/cross-site-scripting/CrossSiteScripting.cs
+  blob_sha: 7b558c8bb76ec8f92f3b5c0ecd54cd587823e232
+  retrieved: true
+- type: source_file
+  path: src/csharp/detectors/hardcoded-credentials/HardcodedCredentials.cs
+  blob_sha: 8fcac41404d861afc47eda19c21b6162bc47b0a1
+  retrieved: true

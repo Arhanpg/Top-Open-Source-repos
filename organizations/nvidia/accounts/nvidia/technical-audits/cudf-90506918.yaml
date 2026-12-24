@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:15:47+00:00'
+evidence_fingerprint: 8e32fd06fe21395befd77e95ebdd9b6769655d418315f17b42913e081db38ad2
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudf
+  repository_id: 90506918
+  url: https://github.com/NVIDIA/cudf
+  description: 'cuDF - GPU DataFrame Library '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T20:11:59Z'
+  stars: 9835
+  readme_url: https://github.com/NVIDIA/cudf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d60cce44f3e02ef1dcc485244adf3a7ca2fb9a74
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - java/pom.xml
+  - cpp/benchmarks/CMakeLists.txt
+  - cpp/libcudf_streaming/CMakeLists.txt
+  source_files_inspected:
+  - python/cudf_polars/quent/analyzer/src/analyzer/mod.rs
+  - python/cudf_polars/quent/analyzer/src/lib.rs
+  - python/cudf_polars/quent/bridge/src/lib.rs
+  - python/cudf_polars/quent/browser/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: de37dc4b3547ef83c1a99b98c5c8ff0de8163acc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA cuDF (pronounced "KOO-dee-eff") is an Apache 2.0 licensed, GPU-accelerated DataFrame library for
+    tabular data processing. The cuDF library is one part of the [NVIDIA CUDA-X](https://developer.nvidia.com/cuda/cuda-x-libraries)
+    suite of GPU Accelerated libraries.
+  why_used: cuDF - GPU DataFrame Library
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - Java
+    - Cython
+    - Shell
+    - CMake
+    - Rust
+    - Standard ML
+    - C
+    - HTML
+    - Dockerfile
+    - Jupyter Notebook
+    - jq
+    frameworks_and_libraries: []
+    dependencies:
+    - arrow-vector
+    - build-helper-maven-plugin
+    - cudf
+    - cudf-packaged
+    - exec-maven-plugin
+    - gmavenplus-plugin
+    - groovy
+    - groovy-ant
+    - hadoop-client-api
+    - hadoop-common
+    - hadoop-hdfs-client
+    - hive-storage-api
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - junit-platform-surefire-provider
+    - jython-standalone
+    - maven-antrun-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - netty-buffer
+    - netty-common
+    - orc-core
+    - parquet-avro
+    - slf4j-api
+    - slf4j-log4j12
+    - slf4j-reload4j
+    - slf4j-simple
+    - surefire-logger-api
+    - zstd-jni
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/cudf_polars/quent/analyzer/src/analyzer/mod.rs,
+    python/cudf_polars/quent/analyzer/src/lib.rs, python/cudf_polars/quent/bridge/src/lib.rs, python/cudf_polars/quent/browser/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudf/blob/main/README.md
+  path: README.md
+  blob_sha: d60cce44f3e02ef1dcc485244adf3a7ca2fb9a74
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9660eea5185d405b9a1cdaf3b7a831ca4227e704
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 23dd9931c97cc8f8b0cf280bb04f80a57ab8331d
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: b391cc72cfc2bc5c6dce37633fff498b454e810f
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: ea6d17f26325d6bed2ed2c25b1f36c0a49c47436
+  retrieved: true
+- type: manifest
+  path: cpp/benchmarks/CMakeLists.txt
+  blob_sha: 48b2ef0bb2a1c47404ac27453452df9bff9eec0c
+  retrieved: true
+- type: manifest
+  path: cpp/libcudf_streaming/CMakeLists.txt
+  blob_sha: e340fe6d9787ebf6fb5d09e32990de72c1833f0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 19275754
+    Python: 15762179
+    Cuda: 9249062
+    Java: 3538628
+    Cython: 1562666
+    Shell: 274558
+    CMake: 236674
+    Rust: 179764
+    Standard ML: 21810
+    C: 5905
+    HTML: 2065
+    Dockerfile: 1788
+    Jupyter Notebook: 1371
+    jq: 656
+- type: Git tree
+  status: captured
+  sha: de37dc4b3547ef83c1a99b98c5c8ff0de8163acc
+  truncated: false
+- type: source_file
+  path: python/cudf_polars/quent/analyzer/src/analyzer/mod.rs
+  blob_sha: fa6618af441407e3105be838a0bcc1799b86d050
+  retrieved: true
+- type: source_file
+  path: python/cudf_polars/quent/analyzer/src/lib.rs
+  blob_sha: 2c61f0b267defb7762849f3b06278afdb2f3f591
+  retrieved: true
+- type: source_file
+  path: python/cudf_polars/quent/bridge/src/lib.rs
+  blob_sha: 0c0e957ac008c44c42475e960c678fc65cc2a3c5
+  retrieved: true
+- type: source_file
+  path: python/cudf_polars/quent/browser/src/lib.rs
+  blob_sha: 9c1aa773eddcc52c44a65c34219bbc0eb52cd299
+  retrieved: true

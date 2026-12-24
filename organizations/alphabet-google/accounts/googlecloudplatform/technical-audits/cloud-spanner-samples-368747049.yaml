@@ -1,0 +1,172 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:11:06+00:00'
+evidence_fingerprint: 8c28f5d5cf9dcc238db4d2083120d4a4c2e0075a6549c4cb3ded0a792020c9c0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-spanner-samples
+  repository_id: 368747049
+  url: https://github.com/GoogleCloudPlatform/cloud-spanner-samples
+  description: 'Sample apps and notebooks for Cloud Spanner on Google Cloud '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-16T19:00:44Z'
+  stars: 38
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-spanner-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 939b35666f956e703f483ea1079c0d4fef7926b7
+  manifest_paths:
+  - banking/pom.xml
+  - finance/pom.xml
+  - iam-access-graph/Dockerfile
+  - iam-access-graph/requirements.txt
+  - orders-streaming-analytics/pyproject.toml
+  - spanner-adk-agents/requirements.txt
+  source_files_inspected:
+  - orders-streaming-analytics/src/java-tpch-stream-generator/src/main/java/com/google/tpch/Main.java
+  - adk-knowledge-graph/adk-comic-generator/spanner-comics/spanner_comics/__main__.py
+  - adk-knowledge-graph/knowledge-graph-loader/main.py
+  - iam-access-graph/main.py
+  repository_tree:
+    status: captured
+    sha: 170850d944111c9ce3403da6b399c4d85f18fca8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains notebooks and sample apps that demonstrate how to use, develop, and manage
+    Spanner on Google Cloud. For additional samples by programming language, refer to the following repositories:'
+  why_used: Sample apps and notebooks for Cloud Spanner on Google Cloud
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Java
+    - TypeScript
+    - HTML
+    - Shell
+    - HCL
+    - C#
+    - CSS
+    - Go
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - annotations-api
+    - checker-qual
+    - commons-cli
+    - finapp
+    - fmt-maven-plugin
+    - google-adk
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-bigqueryconnection
+    - google-cloud-core-bom
+    - google-cloud-spanner
+    - google-genai
+    - grpc-bom
+    - gunicorn
+    - jcommander
+    - junit
+    - jupyterlab
+    - libraries-bom
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-failsafe-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - maven-surefire-plugin
+    - onlinebanking
+    - opencsv
+    - os-maven-plugin
+    - protobuf-maven-plugin
+    - slf4j-nop
+    - truth
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: orders-streaming-analytics/src/java-tpch-stream-generator/src/main/java/com/google/tpch/Main.java,
+    adk-knowledge-graph/adk-comic-generator/spanner-comics/spanner_comics/__main__.py, adk-knowledge-graph/knowledge-graph-loader/main.py,
+    iam-access-graph/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-spanner-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 939b35666f956e703f483ea1079c0d4fef7926b7
+  retrieved: true
+- type: manifest
+  path: banking/pom.xml
+  blob_sha: c3bfc366dc3cbaec6efb65ce657990d8d4b3e3b7
+  retrieved: true
+- type: manifest
+  path: finance/pom.xml
+  blob_sha: 7e6758b6ab36a7ecf1454023e0ae319fbcd70136
+  retrieved: true
+- type: manifest
+  path: iam-access-graph/Dockerfile
+  blob_sha: 0b704fcd1c24e3f061ece42c8c13a7433dbc66ff
+  retrieved: true
+- type: manifest
+  path: iam-access-graph/requirements.txt
+  blob_sha: d85cd301894dcbb1991728e8d5be11aaef907676
+  retrieved: true
+- type: manifest
+  path: orders-streaming-analytics/pyproject.toml
+  blob_sha: 6a55380af622a736e453109d0a62fab2e545ccc6
+  retrieved: true
+- type: manifest
+  path: spanner-adk-agents/requirements.txt
+  blob_sha: b7b7483f25f2b9e85a6404cf727ee3bbc79108ca
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 864447
+    Python: 182493
+    Java: 162415
+    TypeScript: 24981
+    HTML: 24208
+    Shell: 20342
+    HCL: 10683
+    C#: 5842
+    CSS: 5662
+    Go: 5027
+    Dockerfile: 4517
+    Makefile: 1271
+- type: Git tree
+  status: captured
+  sha: 170850d944111c9ce3403da6b399c4d85f18fca8
+  truncated: false
+- type: source_file
+  path: orders-streaming-analytics/src/java-tpch-stream-generator/src/main/java/com/google/tpch/Main.java
+  blob_sha: bffa849a1e8e334e9dcfb2e63437e3fa32655cc6
+  retrieved: true
+- type: source_file
+  path: adk-knowledge-graph/adk-comic-generator/spanner-comics/spanner_comics/__main__.py
+  blob_sha: d5b46f0ed4b3e4071d0e1a8bd6f90e2778561a7e
+  retrieved: true
+- type: source_file
+  path: adk-knowledge-graph/knowledge-graph-loader/main.py
+  blob_sha: 2aaae6520b97f16d520e3c9cdd54fb740098ec62
+  retrieved: true
+- type: source_file
+  path: iam-access-graph/main.py
+  blob_sha: 708a050f5cf69cb5d38dc24566e746c2e5893a2a
+  retrieved: true

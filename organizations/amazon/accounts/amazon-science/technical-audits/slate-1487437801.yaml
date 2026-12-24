@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:11:14+00:00'
+evidence_fingerprint: f6afea56093a6f51c95704581772b92c078da5d80d524d6c8e3d6afa77f477aa
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/slate
+  repository_id: 1487437801
+  url: https://github.com/amazon-science/slate
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T19:21:05Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/slate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1a874e88668bbb7c2989e4bf63f082d932147fce
+  manifest_paths:
+  - pyproject.toml
+  - experiments/model_comparison/requirements.txt
+  source_files_inspected:
+  - src/slate/__init__.py
+  - src/slate/benchmark.py
+  - src/slate/data_loader.py
+  - src/slate/matching.py
+  repository_tree:
+    status: captured
+    sha: 5a3b2792b5f870ff072263cdb8931c05fdcd8ff8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Keywords:** tool use, LLM agents, API selection, long-horizon planning, compounding errors, benchmark,
+    deterministic evaluation, e-commerce, decision models'
+  why_used: '**Keywords:** tool use, LLM agents, API selection, long-horizon planning, compounding errors, benchmark,
+    deterministic evaluation, e-commerce, decision models'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - huggingface_hub
+    - jevify
+    - numpy
+    - peft
+    - pydantic
+    - safetensors
+    - strands-decider
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/slate/__init__.py,
+    src/slate/benchmark.py, src/slate/data_loader.py, src/slate/matching.py'
+  setup_and_usage:
+  - 'Quick start: git clone https://github.com/amazon-science/slate.git && cd slate'
+  - 'Quick start: pip install -e . # the harness has no third-party dependencies'
+  - 'Quick start: from slate.benchmark import build_task_specs, score_selections'
+  - 'Quick start: specs = build_task_specs(json.load(open("data/slate/slate_dataset.json")))'
+  - 'Quick start: spec = specs[0] # task 1: a birthday gift order'
+  - 'Quick start: picks = {step.sid: step.tool for step in spec.substeps} # one tool (or None) per substep'
+  - 'Quick start: print(score_selections(spec, picks)) # the reference picks: success = True'
+  - 'Quick start: Replace picks with your agent''s choices to score it. score_selections supplies the reference
+    arguments for a'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/slate/blob/main/README.md
+  path: README.md
+  blob_sha: 1a874e88668bbb7c2989e4bf63f082d932147fce
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 05546e928e6e61774a13a9ddeba49639e900ebd3
+  retrieved: true
+- type: manifest
+  path: experiments/model_comparison/requirements.txt
+  blob_sha: 89142e404129c73fd4838b0b1f5dcde9a4cadcfc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 85478
+    Shell: 1024
+- type: Git tree
+  status: captured
+  sha: 5a3b2792b5f870ff072263cdb8931c05fdcd8ff8
+  truncated: false
+- type: source_file
+  path: src/slate/__init__.py
+  blob_sha: 14cc3a0fabe04f83910a739d486b8d8e1731eafc
+  retrieved: true
+- type: source_file
+  path: src/slate/benchmark.py
+  blob_sha: 87629e41d346c1b54dd09f9effe569127537e822
+  retrieved: true
+- type: source_file
+  path: src/slate/data_loader.py
+  blob_sha: ad759272b0877fbf7130cf4b81f9e1f85bbfb1a4
+  retrieved: true
+- type: source_file
+  path: src/slate/matching.py
+  blob_sha: 6be5e24b2940997474cb6cd3900eb8cbb5e9b3be
+  retrieved: true

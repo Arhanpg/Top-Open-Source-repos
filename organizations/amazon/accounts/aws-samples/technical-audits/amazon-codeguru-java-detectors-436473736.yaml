@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:23:30+00:00'
+evidence_fingerprint: 802a8c7bbf4283c869b86b98e9a31e597279cb276ccab437bd3ce65f2040e829
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-java-detectors
+  repository_id: 436473736
+  url: https://github.com/aws-samples/amazon-codeguru-java-detectors
+  description: Java code examples for Amazon CodeGuru Reviewer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-14T15:29:16Z'
+  stars: 25
+  readme_url: https://github.com/aws-samples/amazon-codeguru-java-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 973268fc9256e3786f27b68b5a4a63c8bc61bd55
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/java/detectors/amazon_s3_auto_paginated_with_prefix/AmazonS3AutoPaginatedWithPrefix.java
+  - src/java/detectors/amazon_s3_transfer_manager_shutdown/AmazonS3TransferManagerShutdown.java
+  - src/java/detectors/amazon_sqs_change_message_visibility_check_status/AmazonSqsChangeMessageVisibilityCheckStatus.java
+  - src/java/detectors/amazon_sqs_enable_long_polling/AmazonSqsEnableLongPollingCompliant.java
+  repository_tree:
+    status: captured
+    sha: a2f8c51e899ff1800760657e4d1aca600fde78d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru Reviewer is an AWS service that uses program analysis and machine learning to detect
+    potential defects that are difficult for developers to find and offers suggestions for improvement.
+  why_used: Java code examples for Amazon CodeGuru Reviewer
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/java/detectors/amazon_s3_auto_paginated_with_prefix/AmazonS3AutoPaginatedWithPrefix.java,
+    src/java/detectors/amazon_s3_transfer_manager_shutdown/AmazonS3TransferManagerShutdown.java, src/java/detectors/amazon_sqs_change_message_visibility_check_status/AmazonSqsChangeMessageVisibilityCheckStatus.java,
+    src/java/detectors/amazon_sqs_enable_long_polling/AmazonSqsEnableLongPollingCompliant.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-java-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 973268fc9256e3786f27b68b5a4a63c8bc61bd55
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 237dc67fec6bde1d58e80d80f332633c5104a23c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 163668
+- type: Git tree
+  status: captured
+  sha: a2f8c51e899ff1800760657e4d1aca600fde78d9
+  truncated: false
+- type: source_file
+  path: src/java/detectors/amazon_s3_auto_paginated_with_prefix/AmazonS3AutoPaginatedWithPrefix.java
+  blob_sha: a4beca0f04e1944e9a623f625ea00feb33417650
+  retrieved: true
+- type: source_file
+  path: src/java/detectors/amazon_s3_transfer_manager_shutdown/AmazonS3TransferManagerShutdown.java
+  blob_sha: 23f7fd6a3f77af0cec56de85b91d55974887bfcb
+  retrieved: true
+- type: source_file
+  path: src/java/detectors/amazon_sqs_change_message_visibility_check_status/AmazonSqsChangeMessageVisibilityCheckStatus.java
+  blob_sha: d41c83d05427adf012016b801212eede7ac44454
+  retrieved: true
+- type: source_file
+  path: src/java/detectors/amazon_sqs_enable_long_polling/AmazonSqsEnableLongPollingCompliant.java
+  blob_sha: a3493aa19eea5bc6f193cc600c26f603dc097608
+  retrieved: true

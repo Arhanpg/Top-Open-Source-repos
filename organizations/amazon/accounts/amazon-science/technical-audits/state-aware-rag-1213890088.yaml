@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:24:58+00:00'
+evidence_fingerprint: 70a559a322995cd10c97f073a020f428f2632d206e6d46ee9b6a9fce11bb302f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/state-aware-rag
+  repository_id: 1213890088
+  url: https://github.com/amazon-science/state-aware-rag
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-30T19:55:22Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/state-aware-rag/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8caa7dffc0c34a2450becc3e8b38d9a1ba5908e6
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - evaluate.py
+  - finetune/rl/state_aware/custom_dataset.py
+  - finetune/rl/state_aware/get_model.py
+  - finetune/rl/state_aware/stage_aware_loop.py
+  repository_tree:
+    status: captured
+    sha: 27e61d75e2749e871d628039c3b2cfcc1f2ddda2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: State-Aware RAG =================================
+  why_used: State-Aware RAG =================================
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anytree
+    - colorama
+    - datasets
+    - hydra-core
+    - litellm
+    - numpy
+    - omegaconf
+    - openai
+    - pebble
+    - pydantic
+    - ray
+    - requests
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluate.py, finetune/rl/state_aware/custom_dataset.py,
+    finetune/rl/state_aware/get_model.py, finetune/rl/state_aware/stage_aware_loop.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/state-aware-rag/blob/main/README.md
+  path: README.md
+  blob_sha: 8caa7dffc0c34a2450becc3e8b38d9a1ba5908e6
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 61eeca4095cc25ea8803775df0d73ae7fd1ae124
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 436683
+    Shell: 25831
+- type: Git tree
+  status: captured
+  sha: 27e61d75e2749e871d628039c3b2cfcc1f2ddda2
+  truncated: false
+- type: source_file
+  path: evaluate.py
+  blob_sha: e2845abc46d92d479fd4bfae27efa63dfc6d51f7
+  retrieved: true
+- type: source_file
+  path: finetune/rl/state_aware/custom_dataset.py
+  blob_sha: ccd521b7573b111613ea987293c19e59de80a744
+  retrieved: true
+- type: source_file
+  path: finetune/rl/state_aware/get_model.py
+  blob_sha: 6f369adb793b8b62d30a9cb7635a23a3aeb2bba5
+  retrieved: true
+- type: source_file
+  path: finetune/rl/state_aware/stage_aware_loop.py
+  blob_sha: 6ee532a2b67ddc6f6c13e26f43160647e4f80237
+  retrieved: true

@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:11:38+00:00'
+evidence_fingerprint: 8a148ba06eb9e69eac1f0f87749cca3c1836c045a060f6034aee0e6b54aecef4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-eventstream-java
+  repository_id: 109161816
+  url: https://github.com/awslabs/aws-eventstream-java
+  description: A Java implementation of EventStream encoding, an extensible binary datagram encoding.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-18T16:04:21Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-eventstream-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a43053dc2104ba7344c1bbcb691c477d47e89360
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/amazon/eventstream/Checksums.java
+  - src/main/java/software/amazon/eventstream/Header.java
+  - src/main/java/software/amazon/eventstream/HeaderType.java
+  - src/main/java/software/amazon/eventstream/HeaderValue.java
+  repository_tree:
+    status: captured
+    sha: 942a31bf5c8ac79fe5ecd840302c863c28282ee7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS EventStream for Java
+  why_used: A Java implementation of EventStream encoding, an extensible binary datagram encoding.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - eventstream
+    - hamcrest-all
+    - junit-jupiter-engine
+    - junit-platform-surefire-provider
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - nexus-staging-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/amazon/eventstream/Checksums.java,
+    src/main/java/software/amazon/eventstream/Header.java, src/main/java/software/amazon/eventstream/HeaderType.java,
+    src/main/java/software/amazon/eventstream/HeaderValue.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-eventstream-java/blob/master/README.md
+  path: README.md
+  blob_sha: a43053dc2104ba7344c1bbcb691c477d47e89360
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: dff60e2b674d812ef24695f9496f239e9b2535a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 62579
+- type: Git tree
+  status: captured
+  sha: 942a31bf5c8ac79fe5ecd840302c863c28282ee7
+  truncated: false
+- type: source_file
+  path: src/main/java/software/amazon/eventstream/Checksums.java
+  blob_sha: 0e79ec03b66704a14d59efbf295f10a45d0f476a
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/eventstream/Header.java
+  blob_sha: c53e286f60b0b638f22fbe977412cf02542a9942
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/eventstream/HeaderType.java
+  blob_sha: 65e452b43a9816f858d7a56047dcc35f8c02960b
+  retrieved: true
+- type: source_file
+  path: src/main/java/software/amazon/eventstream/HeaderValue.java
+  blob_sha: 30b502991b2b853dac70673c3b534e50bb73cff6
+  retrieved: true

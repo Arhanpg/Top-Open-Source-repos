@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:28:19+00:00'
+evidence_fingerprint: 868aaa3acbb36b88ed3709552c4cbc8331529210fb0210374b441aa4e6c9311f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-js
+  repository_id: 5694513
+  url: https://github.com/aws/aws-sdk-js
+  description: 'AWS SDK for JavaScript v2 (End-of-Life as of 09/08/2025). The AWS SDK for JavaScript v3 in the browser
+    and Node.js is available here: https://github.com/aws/aws-sdk-js-v3'
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-09T19:22:54Z'
+  stars: 7597
+  readme_url: https://github.com/aws/aws-sdk-js/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6425bf8ab991c487cc16276458311fc2a1ae72c0
+  manifest_paths:
+  - Gemfile
+  - package.json
+  - doc-src/parsejs/Gemfile
+  - doc-src/yard-js/Gemfile
+  source_files_inspected:
+  - lib/publisher/index.js
+  - lib/shared-ini/index.js
+  - doc-src/templates/default/fulldoc/html/js/app.js
+  - index.js
+  repository_tree:
+    status: captured
+    sha: 59192807a69dc0ae849e483e27fece7bb4b2f609
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS SDK for JavaScript v2 has reached [end-of-support][v2-end-of-support] on **September 8, 2025**.
+    It will no longer receive updates or releases. Previously published versions are available on npm at [aws-sdk][],
+    and source code remains on GitHub at [aws/aws-sdk-js][].
+  why_used: 'AWS SDK for JavaScript v2 (End-of-Life as of 09/08/2025). The AWS SDK for JavaScript v3 in the browser
+    and Node.js is available here: https://github.com/aws/aws-sdk-js-v3'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Ruby
+    - Gherkin
+    - HTML
+    - TypeScript
+    - CSS
+    - CoffeeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - browserify
+    - buffer
+    - chai
+    - codecov
+    - coffeeify
+    - coffeescript
+    - cucumber
+    - eslint
+    - events
+    - hash-test-vectors
+    - ieee754
+    - insert-module-globals
+    - istanbul
+    - jasmine
+    - jasmine-core
+    - jmespath
+    - json-loader
+    - karma
+    - karma-chrome-launcher
+    - karma-jasmine
+    - mocha
+    - querystring
+    - repl.history
+    - sax
+    - semver
+    - typescript
+    - uglify-js
+    - url
+    - util
+    - uuid
+    - webpack
+    - xml2js
+    build_and_package_tools:
+    - Bundler manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/publisher/index.js,
+    lib/shared-ini/index.js, doc-src/templates/default/fulldoc/html/js/app.js, index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-js/blob/master/README.md
+  path: README.md
+  blob_sha: 6425bf8ab991c487cc16276458311fc2a1ae72c0
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 978a81dbd222639e40726c0a477352c93d945517
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cc07b3f8864aac6a54dcee1cc40a78a4d2100c55
+  retrieved: true
+- type: manifest
+  path: doc-src/parsejs/Gemfile
+  blob_sha: dc7022ccb8438bca34534adca193df4672b76b85
+  retrieved: true
+- type: manifest
+  path: doc-src/yard-js/Gemfile
+  blob_sha: bed899229d31f5b97200fbc51df221ab79cf4561
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1908203
+    Ruby: 342549
+    Gherkin: 48410
+    HTML: 32728
+    TypeScript: 21579
+    CSS: 7343
+    CoffeeScript: 5343
+- type: Git tree
+  status: captured
+  sha: 59192807a69dc0ae849e483e27fece7bb4b2f609
+  truncated: false
+- type: source_file
+  path: lib/publisher/index.js
+  blob_sha: f40ccf03b83ca6d08169912ec33268ed89cdf250
+  retrieved: true
+- type: source_file
+  path: lib/shared-ini/index.js
+  blob_sha: 98972915f0ca02ee8caa883bba4743c324aa6359
+  retrieved: true
+- type: source_file
+  path: doc-src/templates/default/fulldoc/html/js/app.js
+  blob_sha: 132ca3c23108c7fd998553f1b05145cd533d854d
+  retrieved: true
+- type: source_file
+  path: index.js
+  blob_sha: fd230f07db6348f7a95b6b1f062cf6e258bca3db
+  retrieved: true

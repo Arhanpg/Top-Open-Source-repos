@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:21:58+00:00'
+evidence_fingerprint: a739b9c82c2757764f4aa855bf1528ce546ba41ac8bb0739c88175b4dbb5cf65
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-blueprint-libs
+  repository_id: 278230252
+  url: https://github.com/awslabs/aws-glue-blueprint-libs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-08T22:29:58Z'
+  stars: 69
+  readme_url: https://github.com/awslabs/aws-glue-blueprint-libs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9920becf87b5e21bc924bf15cad6bf36db19799d
+  manifest_paths: []
+  source_files_inspected:
+  - awsglue/blueprint/base_resource.py
+  - awsglue/blueprint/crawler.py
+  - awsglue/blueprint/job.py
+  - awsglue/blueprint/workflow.py
+  repository_tree:
+    status: captured
+    sha: 1cbc27f70e0261d4b921235e3eca8a738cebaf71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a Python library to build and test AWS Glue Custom Blueprints locally. It also
+    provides sample blueprints addressing common use-cases in ETL.
+  why_used: This repository provides a Python library to build and test AWS Glue Custom Blueprints locally. It also
+    provides sample blueprints addressing common use-cases in ETL.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awsglue/blueprint/base_resource.py,
+    awsglue/blueprint/crawler.py, awsglue/blueprint/job.py, awsglue/blueprint/workflow.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-blueprint-libs/blob/master/README.md
+  path: README.md
+  blob_sha: 9920becf87b5e21bc924bf15cad6bf36db19799d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 18676
+- type: Git tree
+  status: captured
+  sha: 1cbc27f70e0261d4b921235e3eca8a738cebaf71
+  truncated: false
+- type: source_file
+  path: awsglue/blueprint/base_resource.py
+  blob_sha: 075533cb7cbb5a97330c936bb317f590b5ba91d9
+  retrieved: true
+- type: source_file
+  path: awsglue/blueprint/crawler.py
+  blob_sha: f6e5710757a6b14fecc1c679edbd0d0a39ee79bb
+  retrieved: true
+- type: source_file
+  path: awsglue/blueprint/job.py
+  blob_sha: 9af9f37edd3e56e1e2a0627d1616890dce338c4d
+  retrieved: true
+- type: source_file
+  path: awsglue/blueprint/workflow.py
+  blob_sha: 9b0ee27b3f5f8bc1e5c8922a65b44d9051005b78
+  retrieved: true

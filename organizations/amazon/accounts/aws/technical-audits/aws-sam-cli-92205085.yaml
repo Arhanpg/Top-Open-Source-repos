@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:11:23+00:00'
+evidence_fingerprint: 27bf512dbab8927eb3efe077a2a988bec309d8ad80e4278d59ff8c7bd3b9ebbf
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sam-cli
+  repository_id: 92205085
+  url: https://github.com/aws/aws-sam-cli
+  description: CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T09:38:49Z'
+  stars: 6737
+  readme_url: https://github.com/aws/aws-sam-cli/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: f1f1f1c7c95ebafeca97111be38e41d6a506458c
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  - tests/end_to_end/testdata/esbuild-datadog-integration/package.json
+  - tests/integration/testdata/buildcmd/Gemfile
+  - tests/integration/testdata/invoke/Dockerfile
+  source_files_inspected:
+  - samcli/lib/init/templates/cookiecutter-aws-sam-hello-golang/{{cookiecutter.project_name}}/hello-world/main.go
+  - samcli/lib/init/templates/cookiecutter-aws-sam-hello-nodejs/{{cookiecutter.project_name}}/hello-world/app.js
+  - samcli/lib/init/templates/cookiecutter-aws-sam-hello-python/{{cookiecutter.project_name}}/hello_world/app.py
+  - samcli/__main__.py
+  repository_tree:
+    status: captured
+    sha: 8531020968b40b5ea2f55fae9b1747473f15f0ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Installation | Blogs | Videos | AWS Docs | Roadmap | Try It Out
+  why_used: CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Java
+    - Ruby
+    - Makefile
+    - PowerShell
+    - C#
+    - Go
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyYAML
+    - aws-sam-translator
+    - aws_lambda_builders
+    - boto3
+    - boto3-stubs
+    - cfn-lint
+    - chevron
+    - click
+    - cookiecutter
+    - dateparser
+    - docker
+    - esbuild
+    - jmespath
+    - jsonschema
+    - pyopenssl
+    - python-dotenv
+    - regex
+    - requests
+    - rich
+    - ruamel_yaml
+    - tomlkit
+    - typing_extensions
+    - tzlocal
+    - watchdog
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samcli/lib/init/templates/cookiecutter-aws-sam-hello-golang/{{cookiecutter.project_name}}/hello-world/main.go,
+    samcli/lib/init/templates/cookiecutter-aws-sam-hello-nodejs/{{cookiecutter.project_name}}/hello-world/app.js,
+    samcli/lib/init/templates/cookiecutter-aws-sam-hello-python/{{cookiecutter.project_name}}/hello_world/app.py,
+    samcli/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sam-cli/blob/develop/README.md
+  path: README.md
+  blob_sha: f1f1f1c7c95ebafeca97111be38e41d6a506458c
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 88ab0294b3de7210de28c19c9bfcf401d0b7200e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2a359ea26a52b9c90ab33be23422851a892df390
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 652971e297274ed8bb77a3b851490d24cd9c62fd
+  retrieved: true
+- type: manifest
+  path: tests/end_to_end/testdata/esbuild-datadog-integration/package.json
+  blob_sha: 8a10aa75a1d0faaf9003c05f811e5f3cd66bd9b8
+  retrieved: true
+- type: manifest
+  path: tests/integration/testdata/buildcmd/Gemfile
+  blob_sha: 2eb4d3b8f23d097ae4f736cb2f99253fd3a1009b
+  retrieved: true
+- type: manifest
+  path: tests/integration/testdata/invoke/Dockerfile
+  blob_sha: 2691e956828de31daf7d1cae874735924dc3a31c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12007901
+    Shell: 40644
+    Java: 5720
+    Ruby: 4157
+    Makefile: 4098
+    PowerShell: 3854
+    C#: 3589
+    Go: 2653
+    JavaScript: 1697
+- type: Git tree
+  status: captured
+  sha: 8531020968b40b5ea2f55fae9b1747473f15f0ff
+  truncated: false
+- type: source_file
+  path: samcli/lib/init/templates/cookiecutter-aws-sam-hello-golang/{{cookiecutter.project_name}}/hello-world/main.go
+  blob_sha: 8c105bd0acdca3f36158ced70a881118888fb4c2
+  retrieved: true
+- type: source_file
+  path: samcli/lib/init/templates/cookiecutter-aws-sam-hello-nodejs/{{cookiecutter.project_name}}/hello-world/app.js
+  blob_sha: 695d1b567847e5c39eebe8cecd4e4ec0750cbe45
+  retrieved: true
+- type: source_file
+  path: samcli/lib/init/templates/cookiecutter-aws-sam-hello-python/{{cookiecutter.project_name}}/hello_world/app.py
+  blob_sha: 139af7d44e2a6d4259b1c772f3b10c707c1e4ef8
+  retrieved: true
+- type: source_file
+  path: samcli/__main__.py
+  blob_sha: eea6ff71312cdacf317124eacacdee14aae56e1b
+  retrieved: true

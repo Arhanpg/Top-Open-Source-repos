@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:12:18+00:00'
+evidence_fingerprint: 9fa9f1131f409b642636f964bec8a20b76f7134b34e3ba61931b7115e14babc9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudaq-pulse
+  repository_id: 1416004384
+  url: https://github.com/NVIDIA/cudaq-pulse
+  description: Pulse-level quantum control programs in Python, compiled with MLIR
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T03:35:17Z'
+  stars: 27
+  readme_url: https://github.com/NVIDIA/cudaq-pulse/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3929867eef5443347ec0596edf5b75cdd1e13655
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - .github/perf-gate/Dockerfile
+  - core/mlir/CMakeLists.txt
+  - core/runtime/CMakeLists.txt
+  - core/walk/CMakeLists.txt
+  source_files_inspected:
+  - core/frontend/cudaq_pulse/__main__.py
+  - core/frontend/cudaq_pulse/__init__.py
+  - core/frontend/cudaq_pulse/_acquire_offsets.py
+  - core/frontend/cudaq_pulse/_break_errors.py
+  repository_tree:
+    status: captured
+    sha: fc3b0d118aadefcf184435b0cf19202799500708
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'alt="CUDA-Q Pulse: a Python pulse kernel above a timeline of drive, readout and GPU lanes. As the kernel
+    describes it, a readout result goes to a decoder on a GPU over NVQLink within a latency budget, and the answer
+    conditions the next drive pulse. What Runs Today says which parts of this run." width="100%">'
+  why_used: Pulse-level quantum control programs in Python, compiled with MLIR
+  core_features:
+  - name: '**Real-time control:** measure-and-react, feedback and calls to classical'
+    description: '**Real-time control:** measure-and-react, feedback and calls to classical'
+    evidence:
+    - README.md#Highlights and Key Features
+  - name: '**QEC at scale:** syndrome-extraction cycles compile in milliseconds; one'
+    description: '**QEC at scale:** syndrome-extraction cycles compile in milliseconds; one'
+    evidence:
+    - README.md#Highlights and Key Features
+  - name: '**Composable QPUs:** a QPU is described as data: its qudits, lines,'
+    description: '**Composable QPUs:** a QPU is described as data: its qudits, lines,'
+    evidence:
+    - README.md#Highlights and Key Features
+  - name: '**Hardware portability:** the same compiled program exports to controller'
+    description: '**Hardware portability:** the same compiled program exports to controller'
+    evidence:
+    - README.md#Highlights and Key Features
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - MLIR
+    - LLVM TableGen
+    - CMake
+    - Shell
+    - C
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/frontend/cudaq_pulse/__main__.py,
+    core/frontend/cudaq_pulse/__init__.py, core/frontend/cudaq_pulse/_acquire_offsets.py, core/frontend/cudaq_pulse/_break_errors.py'
+  setup_and_usage:
+  - 'Run the test suite against your installation: The tests live in this repository, not in the wheel. They import
+    whichever'
+  - 'Run the test suite against your installation: cudaq_pulse is installed, so they check exactly what you installed:'
+  - 'Run the test suite against your installation: git clone https://github.com/NVIDIA/cudaq-pulse.git'
+  - 'Run the test suite against your installation: pip install --group test # pytest, hypothesis, lit (pip 25.1+)'
+  - 'Run the test suite against your installation: pytest tests -m "not gpu" # any installation'
+  - 'Run the test suite against your installation: pytest tests # GPU installations: also runs the GPU suite'
+  - 'Run the test suite against your installation: Selecting the GPU tests on an installation that cannot run them
+    stops pytest'
+  - 'Run the test suite against your installation: immediately with the reason, instead of skipping them.'
+  limitations:
+  - 'Security: Report security vulnerabilities to NVIDIA as described in'
+  - 'Security: SECURITY.md, not through GitHub issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudaq-pulse/blob/main/README.md
+  path: README.md
+  blob_sha: 3929867eef5443347ec0596edf5b75cdd1e13655
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1820949a2e736c735596314a78ca2ded23a5c063
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a202aebdb226d2fa3639fe58a1ab9a4a2428d999
+  retrieved: true
+- type: manifest
+  path: .github/perf-gate/Dockerfile
+  blob_sha: 8b94fa7bb894ea2af0307f51f2e184a49e17711e
+  retrieved: true
+- type: manifest
+  path: core/mlir/CMakeLists.txt
+  blob_sha: 0dad95994e2c62507ca5c7debed3fceac222a503
+  retrieved: true
+- type: manifest
+  path: core/runtime/CMakeLists.txt
+  blob_sha: 16bce5248d6404e571ffc9e9e78c441720419621
+  retrieved: true
+- type: manifest
+  path: core/walk/CMakeLists.txt
+  blob_sha: d7893d6daa006d67b2432e1e8ce0d361e4f297a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 15707513
+    C++: 3631680
+    MLIR: 1293245
+    LLVM TableGen: 160310
+    CMake: 76076
+    Shell: 27040
+    C: 7394
+    JavaScript: 4730
+- type: Git tree
+  status: captured
+  sha: fc3b0d118aadefcf184435b0cf19202799500708
+  truncated: false
+- type: source_file
+  path: core/frontend/cudaq_pulse/__main__.py
+  blob_sha: 1a0e30f49190b0eb06c9013ac7410af1f7c66aa1
+  retrieved: true
+- type: source_file
+  path: core/frontend/cudaq_pulse/__init__.py
+  blob_sha: 0f418e72669972507d1c0a1e902740df12a28e84
+  retrieved: true
+- type: source_file
+  path: core/frontend/cudaq_pulse/_acquire_offsets.py
+  blob_sha: 6797dd11a165f3fa6af4b33be783c07e367dac72
+  retrieved: true
+- type: source_file
+  path: core/frontend/cudaq_pulse/_break_errors.py
+  blob_sha: ee6eb91e05cfc398caa1dd195ed892330f690d92
+  retrieved: true

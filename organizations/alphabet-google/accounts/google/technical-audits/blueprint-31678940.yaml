@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:09:14+00:00'
+evidence_fingerprint: 2d0fdaa2f9722023a417295ceed344eb4f8dd64aa15f7bfda4b8f25897380a43
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/blueprint
+  repository_id: 31678940
+  url: https://github.com/google/blueprint
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-28T23:25:25Z'
+  stars: 351
+  readme_url: https://github.com/google/blueprint/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 961bc64bd6a67e5c2414f35ce4bec5b55d3b80d4
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - bootstrap/minibp/main.go
+  - microfactory/main/main.go
+  - .gofmt.sh
+  - bootstrap/bootstrap.go
+  repository_tree:
+    status: captured
+    sha: 91258aaaa7ae5267fd7babb93e541b1c65a535ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Blueprint Build System ======================
+  why_used: Blueprint Build System ======================
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bootstrap/minibp/main.go,
+    microfactory/main/main.go, .gofmt.sh, bootstrap/bootstrap.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/blueprint/blob/master/README.md
+  path: README.md
+  blob_sha: 961bc64bd6a67e5c2414f35ce4bec5b55d3b80d4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: fe96d454277d18fc76eca9136b1c62d5de2d1b81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 811936
+    Shell: 14388
+- type: Git tree
+  status: captured
+  sha: 91258aaaa7ae5267fd7babb93e541b1c65a535ac
+  truncated: false
+- type: source_file
+  path: bootstrap/minibp/main.go
+  blob_sha: 165f058592df22236732f1a91678d416dd98ef3b
+  retrieved: true
+- type: source_file
+  path: microfactory/main/main.go
+  blob_sha: f639963f22524489fc36627e00b1d327a6f71400
+  retrieved: true
+- type: source_file
+  path: .gofmt.sh
+  blob_sha: 3aa9374e8922683cc1aa3bb5777cd1fe3b16c221
+  retrieved: true
+- type: source_file
+  path: bootstrap/bootstrap.go
+  blob_sha: d5befd95c1668b888d58b0f82a89431f93abc13a
+  retrieved: true

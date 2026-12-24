@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:14:49+00:00'
+evidence_fingerprint: fdec9d28fef8fe141a55398d5533cf6b693c6ec4c84e7a7c994c34ed3965c990
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sam-cli-pipeline-init-templates
+  repository_id: 348782832
+  url: https://github.com/aws/aws-sam-cli-pipeline-init-templates
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-09T14:48:39Z'
+  stars: 48
+  readme_url: https://github.com/aws/aws-sam-cli-pipeline-init-templates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 65a0f290e408289739d5575102556072999b317b
+  manifest_paths: []
+  source_files_inspected:
+  - AWS-CodePipeline/sam-monorepo-pipeline-template/{{cookiecutter.outputDir}}/pipeline/assume-role.sh
+  - AWS-CodePipeline/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh
+  - Bitbucket-Pipelines/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh
+  - Gitlab/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh
+  repository_tree:
+    status: captured
+    sha: 309f51fb21fab446e68fedcba763516fa2f13b0f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the pipeline init templates used in the AWS SAM CLI for sam pipeline commands.
+  why_used: This repository contains the pipeline init templates used in the AWS SAM CLI for sam pipeline commands.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AWS-CodePipeline/sam-monorepo-pipeline-template/{{cookiecutter.outputDir}}/pipeline/assume-role.sh,
+    AWS-CodePipeline/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh, Bitbucket-Pipelines/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh,
+    Gitlab/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh'
+  setup_and_usage:
+  - 'Getting Started: To get started with SAM-based pipelines, use the SAM CLI.'
+  - 'Getting Started: * Introducing AWS SAM Pipelines'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sam-cli-pipeline-init-templates/blob/main/README.md
+  path: README.md
+  blob_sha: 65a0f290e408289739d5575102556072999b317b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 4458
+    Python: 4277
+- type: Git tree
+  status: captured
+  sha: 309f51fb21fab446e68fedcba763516fa2f13b0f
+  truncated: false
+- type: source_file
+  path: AWS-CodePipeline/sam-monorepo-pipeline-template/{{cookiecutter.outputDir}}/pipeline/assume-role.sh
+  blob_sha: 135a37ca1cf44329ff555966c1c1f841ff616288
+  retrieved: true
+- type: source_file
+  path: AWS-CodePipeline/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh
+  blob_sha: 5f8be1809bc7f06718eadafee70612e06dd07228
+  retrieved: true
+- type: source_file
+  path: Bitbucket-Pipelines/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh
+  blob_sha: 45c1eebd8228326b602190745acdb3bba1178080
+  retrieved: true
+- type: source_file
+  path: Gitlab/two-stage-pipeline-template/{{cookiecutter.outputDir}}/assume-role.sh
+  blob_sha: 6191d92abf522e6948a9439e40bc4f609cf45a83
+  retrieved: true

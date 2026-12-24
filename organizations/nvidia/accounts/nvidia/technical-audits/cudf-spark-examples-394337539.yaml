@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:20:55+00:00'
+evidence_fingerprint: 8b7615547c4b4d907b28c6f679f1f7114134dfb2719b1d1d54e5e11240974841
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudf-spark-examples
+  repository_id: 394337539
+  url: https://github.com/NVIDIA/cudf-spark-examples
+  description: A repo for all spark examples using Rapids Accelerator including ETL, ML/DL, etc.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T06:22:18Z'
+  stars: 175
+  readme_url: https://github.com/NVIDIA/cudf-spark-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b1dc3cac3d347ac72c346df67b635cf5fba3726
+  manifest_paths:
+  - dockerfile/Dockerfile
+  - examples/XGBoost-Examples/pom.xml
+  - examples/spark-connect-gpu/client/Dockerfile
+  - examples/spark-connect-gpu/client/requirements.txt
+  - examples/UDF-Examples/RAPIDS-accelerated-UDFs/Dockerfile
+  - examples/UDF-Examples/RAPIDS-accelerated-UDFs/pom.xml
+  source_files_inspected:
+  - scripts/encoding/python/com/nvidia/spark/encoding/main.py
+  - scripts/encoding/python/main.py
+  - scripts/building/python_build.sh
+  - scripts/csp-startup-scripts/emr/cgroup-bootstrap-action-emr6.sh
+  repository_tree:
+    status: captured
+    sha: fd234f576ca91d6db4d1432420a44d78f916898a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the NVIDIA cuDF plugin for Apache Spark examples repo. The cuDF plugin accelerates Spark applications
+    with no code changes. You can download the latest version of the cuDF plugin here. This repo contains examples
+    and applications that showcases the performance and benefits of using the cuDF plugin in data processing and
+    machine learning pipelines. There are broadly five categories of examples in this repo: 1. SQL/Dataframe 2.
+    Spark XGBoost 3. Machine Learning/Deep Learning 4. cuDF plugin UDF 5. Databricks Tools demo notebooks'
+  why_used: A repo for all spark examples using Rapids Accelerator including ETL, ML/DL, etc.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-rat-plugin
+    - exec-maven-plugin
+    - jupyterlab
+    - matplotlib
+    - maven-antrun-plugin
+    - maven-assembly-plugin
+    - maven-dependency-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - maven-scala-plugin
+    - pyspark-client
+    - rapids-4-spark-udf-examples_2.12
+    - rapids-4-spark_${scala.binary.version}
+    - sample_xgboost_examples
+    - scala-library
+    - scala-maven-plugin
+    - scalatest-maven-plugin
+    - scalatest_${scala.binary.version}
+    - spark-hive_${scala.binary.version}
+    - spark-mllib_${scala.binary.version}
+    - spark-sql_${scala.binary.version}
+    - xgboost4j-spark-gpu_${scala.binary.version}
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/encoding/python/com/nvidia/spark/encoding/main.py,
+    scripts/encoding/python/main.py, scripts/building/python_build.sh, scripts/csp-startup-scripts/emr/cgroup-bootstrap-action-emr6.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudf-spark-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 1b1dc3cac3d347ac72c346df67b635cf5fba3726
+  retrieved: true
+- type: manifest
+  path: dockerfile/Dockerfile
+  blob_sha: 384788d7db61227ea73f1dcf9b5b3b2b656b9d23
+  retrieved: true
+- type: manifest
+  path: examples/XGBoost-Examples/pom.xml
+  blob_sha: c78ad218aad117ff674d23c0f93d8e8a713faa1c
+  retrieved: true
+- type: manifest
+  path: examples/spark-connect-gpu/client/Dockerfile
+  blob_sha: c5ce3c8bca9c71bb130d736030f834d255bfa4f8
+  retrieved: true
+- type: manifest
+  path: examples/spark-connect-gpu/client/requirements.txt
+  blob_sha: 922dbf8bc6437c51eb49bc315738730931358c11
+  retrieved: true
+- type: manifest
+  path: examples/UDF-Examples/RAPIDS-accelerated-UDFs/Dockerfile
+  blob_sha: 701713eed11447a13cd927c1375ff31f6e67b2b1
+  retrieved: true
+- type: manifest
+  path: examples/UDF-Examples/RAPIDS-accelerated-UDFs/pom.xml
+  blob_sha: 16dee06b68de291b8ca9d9e695f12ef391c68de6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 103300
+    Python: 22729
+    Shell: 5630
+    Dockerfile: 2788
+- type: Git tree
+  status: captured
+  sha: fd234f576ca91d6db4d1432420a44d78f916898a
+  truncated: false
+- type: source_file
+  path: scripts/encoding/python/com/nvidia/spark/encoding/main.py
+  blob_sha: 6953c49f4ea45d6d257b15380710aead9453d25e
+  retrieved: true
+- type: source_file
+  path: scripts/encoding/python/main.py
+  blob_sha: c0cb2cc50aa4c40b316b86e68d2e4e5c838d19f5
+  retrieved: true
+- type: source_file
+  path: scripts/building/python_build.sh
+  blob_sha: 946dfd570481effeba8fc303e9d5240e71769166
+  retrieved: true
+- type: source_file
+  path: scripts/csp-startup-scripts/emr/cgroup-bootstrap-action-emr6.sh
+  blob_sha: 22b369fc8e44ea18b9ed5ce6e40b63c34f2f3033
+  retrieved: true

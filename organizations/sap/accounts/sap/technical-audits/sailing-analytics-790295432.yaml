@@ -1,0 +1,182 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:14:12+00:00'
+evidence_fingerprint: 82d163c5e4e4fee5afb64924fa3493c34841458f5671f81feab57dee682e3dab
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sailing-analytics
+  repository_id: 790295432
+  url: https://github.com/SAP/sailing-analytics
+  description: The Sailing Analytics, formerly known as the "SAP Sailing Analytics," are a solution for portraying
+    and analyzing sailing regattas, support training scenarios, and power the vast archive at https://sapsailing.com.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T02:00:55Z'
+  stars: 39
+  readme_url: https://github.com/SAP/sailing-analytics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 17846090f92babf516632f32541f7cba0cdb683a
+  manifest_paths:
+  - build.gradle
+  - Gemfile
+  - pom.xml
+  - db/package.json
+  - docker/Dockerfile
+  - install-android-sdk/pom.xml
+  source_files_inspected:
+  - java/com.tractrac.clientmodule/src/com/tractrac/subscription/app/tracapi/Main.java
+  - configuration/aws-automation/lib/build-config.sh
+  - configuration/aws-automation/lib/functions_app.sh
+  - configuration/aws-automation/lib/functions_ec2.sh
+  repository_tree:
+    status: captured
+    sha: 17d96fdb9d34aca5d43340e229dcbdbce32696a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: You're looking at the "downstream" repository whose "upstream" lives as Eclipse Azimuth Sailing Analytics.
+    For any usual development activity, issue reporting, or pull requests, please refer to the upstream project.
+    This downstream repository only contains SAP-specific branding, naming, or interfacing with other SAP technology
+    such as a HANA Cloud data extractor.
+  why_used: The Sailing Analytics, formerly known as the "SAP Sailing Analytics," are a solution for portraying
+    and analyzing sailing regattas, support training scenarios, and power the vast archive at https://sapsailing.com.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - HTML
+    - Objective-C
+    - Shell
+    - Swift
+    - CSS
+    - Python
+    - Go
+    - Jupyter Notebook
+    - Mustache
+    - Ruby
+    - C
+    - Go Template
+    - Ada
+    - Makefile
+    - R
+    - Dockerfile
+    - Vim Script
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap/hdi-deploy'
+    - android
+    - android-maven-plugin
+    - android-sdk-linux
+    - build-tools-linux
+    - install-android-sdk
+    - maven-antrun-plugin
+    - maven-dependency-plugin
+    - platform-tools-linux
+    - workspace
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Bundler manifest
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java/com.tractrac.clientmodule/src/com/tractrac/subscription/app/tracapi/Main.java,
+    configuration/aws-automation/lib/build-config.sh, configuration/aws-automation/lib/functions_app.sh, configuration/aws-automation/lib/functions_ec2.sh'
+  setup_and_usage:
+  - 'Quick Start with Docker Compose: To run the latest release build (currently available for linux/amd64 and linux/arm64
+    architectures), try this:'
+  - 'Quick Start with Docker Compose: wget "https://github.com/SAP/sailing-analytics/raw/refs/heads/main/docker/docker-compose.yml"'
+  - 'Quick Start with Docker Compose: Based on the docker/docker-compose.yml definition you should end up with three
+    running Docker containers:'
+  - 'Quick Start with Docker Compose: - a MongoDB server, listening on default port 27017'
+  - 'Quick Start with Docker Compose: - a RabbitMQ server, listening on default port'
+  - 'Quick Start with Docker Compose: - a Sailing Analytics server, listening for HTTP requests on port 8888 and
+    for telnet connections to the OSGi console on port 14888'
+  - 'Quick Start with Docker Compose: Try a request to http://127.0.0.1:8888/index.html or http://127.0.0.1:8888/gwt/status
+    to see if things worked. The default login to your local administration console at http://127.0.0.1:8888/gwt/AdminConsole.html
+    uses the user name admin with password admin.'
+  - 'Quick Start with Docker Compose: To use Java 25, use the docker-compose-25.yml file instead:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sailing-analytics/blob/main/README.md
+  path: README.md
+  blob_sha: 17846090f92babf516632f32541f7cba0cdb683a
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 1d65b102cff3f4f82db0c8bde2a28510485f6fe8
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: c512ae4baa1d86e33defa2030e62662e87ca9885
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 85bc9190207ebce9d35c7cf6225e5dae3366f340
+  retrieved: true
+- type: manifest
+  path: db/package.json
+  blob_sha: f0c747303bff1337ee24645628445fc774bb8dea
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 04bb8174e7560f2944b2f2c0d6992a65c28bf055
+  retrieved: true
+- type: manifest
+  path: install-android-sdk/pom.xml
+  blob_sha: a7fa84f4d44f1b287c2da3ab619d6d8088050be3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 45372157
+    JavaScript: 9362628
+    HTML: 1718634
+    Objective-C: 1301114
+    Shell: 777748
+    Swift: 385871
+    CSS: 262356
+    Python: 117279
+    Go: 94974
+    Jupyter Notebook: 60828
+    Mustache: 28546
+    Ruby: 19398
+    C: 15092
+    Go Template: 12573
+    Ada: 3808
+    Makefile: 2898
+    R: 2226
+    Dockerfile: 1239
+    Vim Script: 13
+- type: Git tree
+  status: captured
+  sha: 17d96fdb9d34aca5d43340e229dcbdbce32696a0
+  truncated: false
+- type: source_file
+  path: java/com.tractrac.clientmodule/src/com/tractrac/subscription/app/tracapi/Main.java
+  blob_sha: 09db1fc08bbb7d9ab22b82f40d5198af6f036dcb
+  retrieved: true
+- type: source_file
+  path: configuration/aws-automation/lib/build-config.sh
+  blob_sha: 03bb2c3b2d2b38e1eddb4586bad82f826158100e
+  retrieved: true
+- type: source_file
+  path: configuration/aws-automation/lib/functions_app.sh
+  blob_sha: 6c8c15d42bbfeaef9d2f78fe2bf56f7d8ed805ce
+  retrieved: true
+- type: source_file
+  path: configuration/aws-automation/lib/functions_ec2.sh
+  blob_sha: 1f23049c26447e660fe765eebc3b346691043bc6
+  retrieved: true

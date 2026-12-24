@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:21:44+00:00'
+evidence_fingerprint: f4ef91cb7e81f4ca1f912f62e938bec1daacb9189c7efa7e2c83ad60710f92e4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-go-v2
+  repository_id: 96004375
+  url: https://github.com/aws/aws-sdk-go-v2
+  description: 'AWS SDK for the Go programming language. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T20:07:29Z'
+  stars: 3700
+  readme_url: https://github.com/aws/aws-sdk-go-v2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2d231a51654765714dfa2023aa04e17c3a281805
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - codegen/build.gradle.kts
+  - codegen/go.mod
+  - config/go.mod
+  - credentials/go.mod
+  source_files_inspected:
+  - internal/codegen/cmd/defaultsconfig/main.go
+  - internal/codegen/cmd/defaultsmode/main.go
+  - internal/repotools/cmd/docextractor/main.go
+  - internal/repotools/cmd/eachmodule/main.go
+  repository_tree:
+    status: captured
+    sha: cb8bbc48687de5823af6b458b4e4efa034871d3e
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-sdk-go-v2 is the v2 AWS SDK for the Go programming language.
+  why_used: AWS SDK for the Go programming language.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Smithy
+    - Java
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: internal/codegen/cmd/defaultsconfig/main.go,
+    internal/codegen/cmd/defaultsmode/main.go, internal/repotools/cmd/docextractor/main.go, internal/repotools/cmd/eachmodule/main.go'
+  setup_and_usage:
+  - 'Getting started: To get started working with the SDK setup your project for Go modules, and retrieve the SDK
+    dependencies with go get.'
+  - 'Getting started: This example shows how you can use the v2 SDK to make an API request using the SDK''s [Amazon
+    DynamoDB] client.'
+  limitations:
+  - 'Go version support policy: The v2 SDK follows the upstream release policy'
+  - 'Go version support policy: with an additional six months of support for the most recently deprecated'
+  - 'Go version support policy: **AWS reserves the right to drop support for unsupported Go versions earlier to'
+  - 'Go version support policy: address critical security issues.**'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-go-v2/blob/main/README.md
+  path: README.md
+  blob_sha: 2d231a51654765714dfa2023aa04e17c3a281805
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3e8e810f0de5dbdcc14122c42e16f2018f896e9e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f622da3e60b9b3a086b377837b2088bb57ba6062
+  retrieved: true
+- type: manifest
+  path: codegen/build.gradle.kts
+  blob_sha: 7c2aee5499a0ba3fec259081f1f4030afebc248b
+  retrieved: true
+- type: manifest
+  path: codegen/go.mod
+  blob_sha: e554d467480651251ca70ea5cf2f2e64f3fe7821
+  retrieved: true
+- type: manifest
+  path: config/go.mod
+  blob_sha: 35680fc24e08455ac718a130c3ad58139b1c201a
+  retrieved: true
+- type: manifest
+  path: credentials/go.mod
+  blob_sha: 041c4bfe846d9c33d273657ab02160b893a51d3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 4141488
+    Smithy: 1842383
+    Java: 671134
+    Makefile: 22606
+    Shell: 4184
+- type: Git tree
+  status: captured
+  sha: cb8bbc48687de5823af6b458b4e4efa034871d3e
+  truncated: true
+- type: source_file
+  path: internal/codegen/cmd/defaultsconfig/main.go
+  blob_sha: 0299bda0489b56af53d7e8a70ca9629c2801412a
+  retrieved: true
+- type: source_file
+  path: internal/codegen/cmd/defaultsmode/main.go
+  blob_sha: 0bc5c5e138deac2698ae7af08d4717fd1b90c7ad
+  retrieved: true
+- type: source_file
+  path: internal/repotools/cmd/docextractor/main.go
+  blob_sha: e888ec446a9f2348ff90bf32480b7bd6d4aca9d9
+  retrieved: true
+- type: source_file
+  path: internal/repotools/cmd/eachmodule/main.go
+  blob_sha: b2ec5889911187ebd7d94fe19843b0c8c88157ef
+  retrieved: true

@@ -1,0 +1,74 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:22:49+00:00'
+evidence_fingerprint: 0351533e785b01d909b09612957c1287e79702c16492cc8f8044e7606a79b47f
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/xsc-to-native-hana-cloud
+  repository_id: 1054692985
+  url: https://github.com/SAP-samples/xsc-to-native-hana-cloud
+  description: The SAP HANA application migration assistant demonstrates the migration of XSC application database
+    artefacts to SAP Native Database Application with SAP HANA Cloud as a database
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T09:13:11Z'
+  stars: 1
+  readme_url: https://github.com/SAP-samples/xsc-to-native-hana-cloud/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c86859af7188367a28282c3e39eaec69f5861dc
+  manifest_paths: []
+  source_files_inspected:
+  - postMigChanges-HanaNative.js
+  repository_tree:
+    status: captured
+    sha: c1465d74f9ce2fc97e3d2d0710b9367257953b86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SAP HANA Application Migration Extension enables users to migrate XS Classic applications packaged
+    either as a Delivery Unit or as a Package into SAP HANA Native applications, targeting SAP HANA Cloud as the
+    database.
+  why_used: The SAP HANA application migration assistant demonstrates the migration of XSC application database
+    artefacts to SAP Native Database Application with SAP HANA Cloud as a database
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: postMigChanges-HanaNative.js'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues in SAP HANA Application Migration: - Some artifacts which are currently not supported in the SAP
+    HANA Application Migration Extension require manual remodeling before deployment. You can find detailed information
+    on manually migrating these artifacts in the following link.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/xsc-to-native-hana-cloud/blob/main/README.md
+  path: README.md
+  blob_sha: 1c86859af7188367a28282c3e39eaec69f5861dc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 13117
+- type: Git tree
+  status: captured
+  sha: c1465d74f9ce2fc97e3d2d0710b9367257953b86
+  truncated: false
+- type: source_file
+  path: postMigChanges-HanaNative.js
+  blob_sha: 56f46647c17b95d6fbac588a1e3ad5398e1cda48
+  retrieved: true

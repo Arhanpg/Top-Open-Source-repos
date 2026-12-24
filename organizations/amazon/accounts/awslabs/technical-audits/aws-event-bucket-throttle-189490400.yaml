@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:09:53+00:00'
+evidence_fingerprint: 7c94d009975cf4849592aa772050451ebb7ad005f728bbc913e5598861d4c81b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-event-bucket-throttle
+  repository_id: 189490400
+  url: https://github.com/awslabs/aws-event-bucket-throttle
+  description: Token bucket that throttles based on key
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-27T06:45:17Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-event-bucket-throttle/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c174951276fae146c03f1e85eeb212206a4d663e
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/__tests__/eventBucketThrottle.test.ts
+  - src/eventBucketThrottle.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: d2293a8602368f08589731dc8ed0a7f4a536a11e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A basic token bucket that throttles based on key. Not only does it have a total bucket size, but also
+    contains "child" buckets to prevent a single event from overwhelming the bucket.
+  why_used: Token bucket that throttles based on key
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/preset-env'
+    - '@babel/preset-typescript'
+    - '@types/node'
+    - jest
+    - lodash
+    - node-notifier
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__tests__/eventBucketThrottle.test.ts,
+    src/eventBucketThrottle.ts, jest.config.js'
+  setup_and_usage:
+  - 'Installation: npm install event-bucket-throttle'
+  - 'Usage: const eventBucket = new EventTokenBucket({'
+  - 'Usage: if (eventBucket.take("page.click")) {'
+  - 'Usage: // Logic continues if event bucket hasn''t been exhausted'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-event-bucket-throttle/blob/master/README.md
+  path: README.md
+  blob_sha: c174951276fae146c03f1e85eeb212206a4d663e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bfb14d97ddb292008e2f91533c180d0f53f9ee56
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9301
+    JavaScript: 6113
+- type: Git tree
+  status: captured
+  sha: d2293a8602368f08589731dc8ed0a7f4a536a11e
+  truncated: false
+- type: source_file
+  path: src/__tests__/eventBucketThrottle.test.ts
+  blob_sha: 098bb3ce634c73b50e7b957ba8fcae3a1d13a146
+  retrieved: true
+- type: source_file
+  path: src/eventBucketThrottle.ts
+  blob_sha: 5a11eb1e06913b27aec154443293067c3bd22434
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 5ba4e8e6ffc18373cf25dddfebcac4d0277c14f7
+  retrieved: true

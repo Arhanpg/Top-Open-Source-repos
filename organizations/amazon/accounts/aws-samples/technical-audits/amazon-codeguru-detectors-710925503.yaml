@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:18:26+00:00'
+evidence_fingerprint: d486f25abad7c98201c4e338220afbd3243ea97888daa4da86d0306526e9f9b1
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-detectors
+  repository_id: 710925503
+  url: https://github.com/aws-samples/amazon-codeguru-detectors
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-16T18:48:23Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-codeguru-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1b61c6feb1daca3df9c629cb9bf2dcd84141cd67
+  manifest_paths: []
+  source_files_inspected:
+  - c/src/detectors/bitwise-operator-on-signed-operand/compliant.c
+  - c/src/detectors/bitwise-operator-on-signed-operand/non-compliant.c
+  - c/src/detectors/deadlock-and-lock-inconsistency/compliant.c
+  - c/src/detectors/deadlock-and-lock-inconsistency/non-compliant.c
+  repository_tree:
+    status: captured
+    sha: bc5e9fbe29233e6c43f5bfe20f52091fddfaabd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru, see the Amazon CodeGuru User Guide.
+  why_used: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru, see the Amazon CodeGuru User Guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - JavaScript
+    - TypeScript
+    - HCL
+    - C
+    - C++
+    - Go
+    - Scala
+    - C#
+    - Kotlin
+    - Shell
+    - Ruby
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: c/src/detectors/bitwise-operator-on-signed-operand/compliant.c,
+    c/src/detectors/bitwise-operator-on-signed-operand/non-compliant.c, c/src/detectors/deadlock-and-lock-inconsistency/compliant.c,
+    c/src/detectors/deadlock-and-lock-inconsistency/non-compliant.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 1b61c6feb1daca3df9c629cb9bf2dcd84141cd67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 159591
+    Python: 131205
+    JavaScript: 89702
+    TypeScript: 83306
+    HCL: 68608
+    C: 50557
+    C++: 39653
+    Go: 39327
+    Scala: 39315
+    C#: 28824
+    Kotlin: 24799
+    Shell: 19436
+    Ruby: 15528
+    PHP: 10236
+- type: Git tree
+  status: captured
+  sha: bc5e9fbe29233e6c43f5bfe20f52091fddfaabd7
+  truncated: false
+- type: source_file
+  path: c/src/detectors/bitwise-operator-on-signed-operand/compliant.c
+  blob_sha: d3157513b956227558b39803a65659c3f246bd52
+  retrieved: true
+- type: source_file
+  path: c/src/detectors/bitwise-operator-on-signed-operand/non-compliant.c
+  blob_sha: f36250ee964fbdd932c9c2d92c2c282283e419dd
+  retrieved: true
+- type: source_file
+  path: c/src/detectors/deadlock-and-lock-inconsistency/compliant.c
+  blob_sha: 6a0064e67e4befd8266d36b9e4ab0d472015a2d5
+  retrieved: true
+- type: source_file
+  path: c/src/detectors/deadlock-and-lock-inconsistency/non-compliant.c
+  blob_sha: c8b529154ea3a00cf1df3821ebb8ebff96c039e0
+  retrieved: true

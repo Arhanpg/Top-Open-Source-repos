@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:22:42+00:00'
+evidence_fingerprint: 6f1e96cf8fdaee83961353e5ecec233adf1fa2bf07749fa9f1f0f24416552842
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sap-commerce-cloud-open-payment-framework-sdk
+  repository_id: 1033197955
+  url: https://github.com/SAP/sap-commerce-cloud-open-payment-framework-sdk
+  description: Development of custom addon(s) on the SAP Commerce Accelerator storefront that can be shipped/delivered
+    to customers in a standalone mode so that implementation partners/customers can apply these addons to their
+    existing storefront application with minimal customization/configurations to replace the legacy payment integration
+    approach and use th...
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-26T08:08:23Z'
+  stars: 2
+  readme_url: https://github.com/SAP/sap-commerce-cloud-open-payment-framework-sdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4182dc8af8d436f102a03b132fd70d03a2386476
+  manifest_paths: []
+  source_files_inspected:
+  - core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/constants/OpfacceleratoraddonWebConstants.java
+  - core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OpfacceleratoraddonControllerConstants.java
+  - core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OPFApplePayController.java
+  - core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OPFCartController.java
+  repository_tree:
+    status: captured
+    sha: a5350872f4ccc43587c1eadcb389b03d37212340
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Development of custom addon(s) on the SAP Commerce Accelerator storefront that can be shipped/delivered
+    to customers in a standalone mode so that implementation partners/customers can apply these addons to their
+    existing storefront application with minimal customization/configurations to replace the legacy payment integration
+    approach and use the OPF based payment providers. The addon shall be delivered with the integration capabilities
+    to all OPF APIs that are necessary for the end-end payment flow. Customers need to perform an implementation
+    of the addon on their storefronts which shall mostly be **configuration and testing effort** to replace the
+    existing payment flows via custom developments. A new checkout flow has been introduced for the OPF integration
+    such that A/B testing shall be possible to validate the new OPF integration in terms of payment authorization/capture
+    and order pl
+  why_used: Development of custom addon(s) on the SAP Commerce Accelerator storefront that can be shipped/delivered
+    to customers in a standalone mode so that implementation partners/customers can apply these addons to their
+    existing storefront application with minimal customization/configurations to replace the legacy payment integration
+    approach and use th...
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/constants/OpfacceleratoraddonWebConstants.java,
+    core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OpfacceleratoraddonControllerConstants.java,
+    core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OPFApplePayController.java,
+    core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OPFCartController.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sap-commerce-cloud-open-payment-framework-sdk/blob/main/README.md
+  path: README.md
+  blob_sha: 4182dc8af8d436f102a03b132fd70d03a2386476
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 349807
+    JavaScript: 118785
+    CSS: 3713
+- type: Git tree
+  status: captured
+  sha: a5350872f4ccc43587c1eadcb389b03d37212340
+  truncated: false
+- type: source_file
+  path: core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/constants/OpfacceleratoraddonWebConstants.java
+  blob_sha: f11d299e582fec93d5e2a188271801589f17bcc3
+  retrieved: true
+- type: source_file
+  path: core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OpfacceleratoraddonControllerConstants.java
+  blob_sha: 82b2d20b5e16165f85f1e480443ccec777014ed0
+  retrieved: true
+- type: source_file
+  path: core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OPFApplePayController.java
+  blob_sha: 9fd906bd251a47fd5f442ca22774809bc4c4f10a
+  retrieved: true
+- type: source_file
+  path: core-customize/hybris/bin/custom/opfacceleratoraddon/acceleratoraddon/web/src/de/hybris/platform/opfacceleratoraddon/controllers/OPFCartController.java
+  blob_sha: d586988cf3d155608a96b4337df22d58b3ab6143
+  retrieved: true

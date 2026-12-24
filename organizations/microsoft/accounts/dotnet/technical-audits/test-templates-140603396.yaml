@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:03:13+00:00'
+evidence_fingerprint: 507a3b95b4de7b2237397e72c969835ba009c750feb13b7c612616a3047312ab
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/test-templates
+  repository_id: 140603396
+  url: https://github.com/dotnet/test-templates
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-29T10:35:51Z'
+  stars: 52
+  readme_url: https://github.com/dotnet/test-templates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d910c9d2efccc491b77e204d018e970cae9fb8bb
+  manifest_paths: []
+  source_files_inspected:
+  - build.sh
+  - eng/common/build.sh
+  - eng/common/cibuild.sh
+  - eng/common/cross/build-android-rootfs.sh
+  repository_tree:
+    status: captured
+    sha: 9014ee86be38027937d78b9249acca97cc978f8d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The test templates (MSTest, NUnit, xUnit for C#, F#, and VB) have been moved to dotnet/sdk under template_feed/.
+    See dotnet/sdk#44417 for the migration PR.
+  why_used: The test templates (MSTest, NUnit, xUnit for C#, F#, and VB) have been moved to dotnet/sdk under template_feed/.
+    See dotnet/sdk#44417 for the migration PR.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rich Text Format
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - C#
+    - Batchfile
+    - Visual Basic .NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, eng/common/build.sh,
+    eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/test-templates/blob/main/README.md
+  path: README.md
+  blob_sha: d910c9d2efccc491b77e204d018e970cae9fb8bb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rich Text Format: 281028
+    Shell: 145335
+    PowerShell: 136153
+    Python: 16705
+    CMake: 15494
+    C#: 7283
+    Batchfile: 860
+    Visual Basic .NET: 750
+- type: Git tree
+  status: captured
+  sha: 9014ee86be38027937d78b9249acca97cc978f8d
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: f3e19c865e782aa21fa619da4fa4ccc39a1ec7f5
+  retrieved: true
+- type: source_file
+  path: eng/common/build.sh
+  blob_sha: 74605d2effd5783765e595072bb0ebd2b3681234
+  retrieved: true
+- type: source_file
+  path: eng/common/cibuild.sh
+  blob_sha: 66e3b0ac61c365f8670fbd6acafdd09f6783b051
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-android-rootfs.sh
+  blob_sha: fbd8d80848a6ce28721615baa1321cccefd0d12e
+  retrieved: true

@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:07:22+00:00'
+evidence_fingerprint: 366b1442e71e40fd0b6aefb0336018f7284b0fe0c8897b579e3ce218571ca150
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5con-2026-fiori-building-blocks
+  repository_id: 1135466567
+  url: https://github.com/SAP-samples/ui5con-2026-fiori-building-blocks
+  description: Hands-on | Flexibility at scale with SAP Fiori elements V4 and building blocks
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T13:42:19Z'
+  stars: 3
+  readme_url: https://github.com/SAP-samples/ui5con-2026-fiori-building-blocks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a9f2283ce9198f97d53ccd9e7764eb6ad3593ec
+  manifest_paths:
+  - package.json
+  - db/package.json
+  source_files_inspected:
+  - app/.karma/karma-cap-middleware.js
+  - app/.karma/karma.conf.js
+  - eslint.config.js
+  - srv/travel-service.ts
+  repository_tree:
+    status: captured
+    sha: 3a83b50bf875c75b0ba11eb681849f8eb41b59e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This hands-on session guides you through building a flexible travel dashboard and object-centric UX
+    by combining SAP Fiori elements templates, building blocks (tables, filter bar), extensions (custom sections,
+    controller extensions), and freestyle SAPUI5. You start from a proven CAP back end based on the SFLIGHT sample
+    service (adapted from the public repository: cap-sflight). That repository is well worth exploring separately
+    for deeper CAP patterns (service definitions, draft handling, data model evolution, analytical queries etc.).'
+  why_used: Hands-on | Flexibility at scale with SAP Fiori elements V4 and building blocks
+  core_features: []
+  technology_stack:
+    languages:
+    - CAP CDS
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cap-js/cds-test'
+    - '@cap-js/cds-typer'
+    - '@cap-js/cds-types'
+    - '@cap-js/hana'
+    - '@cap-js/sqlite'
+    - '@sap/cds'
+    - '@sap/cds-dk'
+    - '@sap/hdi-deploy'
+    - '@sap/ux-specification'
+    - '@sap/xssec'
+    - '@types/jest'
+    - cds-plugin-ui5
+    - cross-spawn
+    - eslint
+    - express
+    - http-proxy
+    - jest
+    - qunit
+    - ts-jest
+    - tsx
+    - typescript-eslint
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/.karma/karma-cap-middleware.js,
+    app/.karma/karma.conf.js, eslint.config.js, srv/travel-service.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5con-2026-fiori-building-blocks/blob/main/README.md
+  path: README.md
+  blob_sha: 7a9f2283ce9198f97d53ccd9e7764eb6ad3593ec
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6f5babc2b5fdeb5258dc8f2710a05cddf10ec4d3
+  retrieved: true
+- type: manifest
+  path: db/package.json
+  blob_sha: 20ce56cefca636639f1e30cdf58855ae04788fc5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CAP CDS: 26979
+    TypeScript: 14770
+    JavaScript: 4247
+- type: Git tree
+  status: captured
+  sha: 3a83b50bf875c75b0ba11eb681849f8eb41b59e2
+  truncated: false
+- type: source_file
+  path: app/.karma/karma-cap-middleware.js
+  blob_sha: 2fc464b267a41fd580c7a3a7f458220cfade74b7
+  retrieved: true
+- type: source_file
+  path: app/.karma/karma.conf.js
+  blob_sha: a8fdc4bee74d9761301145e7a22876a7d1543692
+  retrieved: true
+- type: source_file
+  path: eslint.config.js
+  blob_sha: 320675ed5a2bf478f48e8480534f52b2aa9a1eb5
+  retrieved: true
+- type: source_file
+  path: srv/travel-service.ts
+  blob_sha: c551cf881c2b2c25af2eaa1c72e9d1faee05d89c
+  retrieved: true

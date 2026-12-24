@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:03:07+00:00'
+evidence_fingerprint: 8fcbbb95067f6121a9da299aed37f57f9ed622ebcb2ac277977ba9d9a3d8c29c
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Fishy-Business
+  repository_id: 141528661
+  url: https://github.com/Azure/Fishy-Business
+  description: Fishial Recognition
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-09T05:44:24Z'
+  stars: 33
+  readme_url: https://github.com/Azure/Fishy-Business/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 915151dbb88064b64f1b494641e009441fcc7b3e
+  manifest_paths:
+  - Containers/CreateMetadata/Container/Dockerfile
+  - Containers/CreateMetadata/Container/Makefile
+  - Containers/CreateMetadata/Container/requirements.txt
+  - Containers/CreateMetadata/Container/setup.py
+  - Containers/FrameReduction/Container/Dockerfile
+  - Containers/FrameReduction/Container/Makefile
+  source_files_inspected:
+  - Containers/FrameReduction/Container/src/analyze_frames.py
+  - Containers/FrameReduction/Container/src/common.py
+  repository_tree:
+    status: captured
+    sha: a2b5f336b15050a2a1698561c91ce64deff5167b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Easily create custom computer vision models to detect and mask objects in your images and video for counting,
+    movement, shape, and proportions.
+  why_used: Fishial Recognition
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Makefile
+    - C
+    - Dockerfile
+    - Cuda
+    - Batchfile
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - opencv-python-headless
+    - pandas
+    - pillow
+    - python-dotenv
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Containers/CreateMetadata/Container/src/__init__.py,
+    Containers/FrameReduction/Container/src/__init__.py, Containers/FrameReduction/Container/src/analyze_frames.py,
+    Containers/FrameReduction/Container/src/common.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Fishy-Business/blob/master/README.md
+  path: README.md
+  blob_sha: 915151dbb88064b64f1b494641e009441fcc7b3e
+  retrieved: true
+- type: manifest
+  path: Containers/CreateMetadata/Container/Dockerfile
+  blob_sha: 9eef3182a89a0286ea2e657e05d3136f727daa78
+  retrieved: true
+- type: manifest
+  path: Containers/CreateMetadata/Container/Makefile
+  blob_sha: 0ff39668373a287032a4e7ab6e6eb6c6cc552129
+  retrieved: true
+- type: manifest
+  path: Containers/CreateMetadata/Container/requirements.txt
+  blob_sha: 282052928cc3202eb7ca0df33b75fa1fa875b262
+  retrieved: true
+- type: manifest
+  path: Containers/CreateMetadata/Container/setup.py
+  blob_sha: 88d29ec7aa9656fe9d9b6b8597562dc7c9bdcbbd
+  retrieved: true
+- type: manifest
+  path: Containers/FrameReduction/Container/Dockerfile
+  blob_sha: bcf7298016449219b4c153268e8fa0f31b4e328c
+  retrieved: true
+- type: manifest
+  path: Containers/FrameReduction/Container/Makefile
+  blob_sha: 0ff39668373a287032a4e7ab6e6eb6c6cc552129
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 87173721
+    Python: 545246
+    Makefile: 40171
+    C: 38306
+    Dockerfile: 36038
+    Cuda: 22258
+    Batchfile: 20512
+    PowerShell: 3547
+    Shell: 3534
+- type: Git tree
+  status: captured
+  sha: a2b5f336b15050a2a1698561c91ce64deff5167b
+  truncated: false
+- type: source_file
+  path: Containers/CreateMetadata/Container/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: Containers/FrameReduction/Container/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: Containers/FrameReduction/Container/src/analyze_frames.py
+  blob_sha: 03ab4b871f8f4ed9a8da69bb2a0b7abe797cd0d4
+  retrieved: true
+- type: source_file
+  path: Containers/FrameReduction/Container/src/common.py
+  blob_sha: c13f080efa7d99ba78d2824065b7e232f85a06b7
+  retrieved: true

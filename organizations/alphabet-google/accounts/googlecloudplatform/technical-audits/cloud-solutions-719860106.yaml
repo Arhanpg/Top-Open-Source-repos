@@ -1,0 +1,275 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:05:55+00:00'
+evidence_fingerprint: 95ca7c80afd0776c46f400007f475297fbc1ed7a104cfb8f9244a6b2c116894c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-solutions
+  repository_id: 719860106
+  url: https://github.com/GoogleCloudPlatform/cloud-solutions
+  description: Mono repo for open-sourcing Cloud Solutions Architects projects
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T02:18:25Z'
+  stars: 142
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-solutions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 03245c55d43021cd725f105eb02d0a73b3cec9e1
+  manifest_paths:
+  - docs/requirements.txt
+  - projects/dataflow-bigquery-change-data-capture/build.gradle
+  - projects/dataflow-gcs-to-alloydb/Dockerfile
+  - projects/dataflow-gcs-to-alloydb/requirements.txt
+  - projects/gecx-ticketing-creation/Dockerfile
+  - projects/k8s-hybrid-neg-controller/go.mod
+  source_files_inspected:
+  - projects/aegis-streaming-demo/hud/backend/src/main.py
+  - projects/aegis-streaming-demo/hud/frontend/src/types/index.ts
+  - projects/aegis-streaming-demo/telemetry-simulator/src/main.py
+  - projects/agentic-security-log-analytics/app/main.py
+  repository_tree:
+    status: captured
+    sha: a34679d16fa30d11c6772765c54e0d86a018c58c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains open source projects that combine multiple Google Cloud services to solve common
+    technical challenges in areas such as application modernization, data analytics, and security.
+  why_used: Mono repo for open-sourcing Cloud Solutions Architects projects
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - HCL
+    - HTML
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Java
+    - PLSQL
+    - Go
+    - Dockerfile
+    - C#
+    - SCSS
+    - PowerShell
+    - Makefile
+    - CSS
+    - LookML
+    - Smarty
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - apache-beam
+    - asn1crypto
+    - astunparse
+    - attrs
+    - babel
+    - backrefs
+    - beartype
+    - beautifulsoup4
+    - bracex
+    - cachetools
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloud-sql-python-connector
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - colorama
+    - crcmod
+    - cryptography
+    - distro
+    - dnspython
+    - docstring-parser
+    - editorconfig
+    - fastavro
+    - ghp-import
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/gofuzz
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/hashicorp/hcl
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/magiconair/properties
+    - github.com/mailru/easyjson
+    - github.com/mitchellh/mapstructure
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/pelletier/go-toml/v2
+    - github.com/pkg/errors
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/sagikazarmark/locafero
+    - github.com/sagikazarmark/slog-shim
+    - github.com/sourcegraph/conc
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - github.com/x448/float16
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.uber.org/multierr
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - gomodules.xyz/jsonpatch/v2
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - gopkg.in/ini.v1
+    - gopkg.in/yaml.v3
+    - griffelib
+    - idna
+    - importlib-metadata
+    - jinja2
+    - jsbeautifier
+    - k8s.io/api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: projects/aegis-streaming-demo/hud/backend/src/main.py,
+    projects/aegis-streaming-demo/hud/frontend/src/types/index.ts, projects/aegis-streaming-demo/telemetry-simulator/src/main.py,
+    projects/agentic-security-log-analytics/app/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-solutions/blob/main/README.md
+  path: README.md
+  blob_sha: 03245c55d43021cd725f105eb02d0a73b3cec9e1
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 7148371de3c3e899a5a3917f2d1a7a1217bbcdfe
+  retrieved: true
+- type: manifest
+  path: projects/dataflow-bigquery-change-data-capture/build.gradle
+  blob_sha: a9ab8db366b6d190b3d6202b3b7e3b250deb43c7
+  retrieved: true
+- type: manifest
+  path: projects/dataflow-gcs-to-alloydb/Dockerfile
+  blob_sha: 108cdfdc656cb1bade6c7a62e4bf6ced8248f8c2
+  retrieved: true
+- type: manifest
+  path: projects/dataflow-gcs-to-alloydb/requirements.txt
+  blob_sha: 396967548a597d19856959e4be00bfd849792fd9
+  retrieved: true
+- type: manifest
+  path: projects/gecx-ticketing-creation/Dockerfile
+  blob_sha: 51b81b429537aba792f287aab7fde7eb74433531
+  retrieved: true
+- type: manifest
+  path: projects/k8s-hybrid-neg-controller/go.mod
+  blob_sha: 8d279f88926fe577abd3c043c3e0bb41ad83afa3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6914314
+    Jupyter Notebook: 2938911
+    HCL: 943153
+    HTML: 502788
+    TypeScript: 449044
+    Shell: 419435
+    JavaScript: 232722
+    Java: 182187
+    PLSQL: 120246
+    Go: 105264
+    Dockerfile: 80102
+    C#: 39095
+    SCSS: 27745
+    PowerShell: 23766
+    Makefile: 19865
+    CSS: 9465
+    LookML: 7847
+    Smarty: 7692
+    Batchfile: 1339
+- type: Git tree
+  status: captured
+  sha: a34679d16fa30d11c6772765c54e0d86a018c58c
+  truncated: false
+- type: source_file
+  path: projects/aegis-streaming-demo/hud/backend/src/main.py
+  blob_sha: dc4de2046b7e45d6e701ace29827bc2b2ff2cad3
+  retrieved: true
+- type: source_file
+  path: projects/aegis-streaming-demo/hud/frontend/src/types/index.ts
+  blob_sha: f7903e0cf15e9e96e3675acf5be4918cbebb548d
+  retrieved: true
+- type: source_file
+  path: projects/aegis-streaming-demo/telemetry-simulator/src/main.py
+  blob_sha: 4d95bb3551daf70afe7093491284f55baefbd0b8
+  retrieved: true
+- type: source_file
+  path: projects/agentic-security-log-analytics/app/main.py
+  blob_sha: 691f7b638446d3e74e3897309f83f153c63a162c
+  retrieved: true

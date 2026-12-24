@@ -1,0 +1,220 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:24:50+00:00'
+evidence_fingerprint: 5c0973839069031355ac148e94eb9ccafb72e12eb13f73ea5dfb90da9db58657
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-sql-proxy
+  repository_id: 43526067
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-proxy
+  description: A utility for connecting securely to your Cloud SQL instances
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T23:01:57Z'
+  stars: 1448
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-sql-proxy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b44db5b9c5bd22bc77ede14a74d8188819eae31e
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - examples/multi-container/ruby/Dockerfile
+  - examples/multi-container/ruby/Gemfile
+  source_files_inspected:
+  - main.go
+  - cmd/config_test.go
+  - cmd/errors.go
+  - cmd/gendocs/gen_cloud-sql-proxy_docs.go
+  repository_tree:
+    status: captured
+    sha: 5680090cec0acf4f94b9ff866ead8504b92b87b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!WARNING] > **Go versions 1.25.2 and 1.24.8 are NOT compatible with Cloud Auth Proxy.** > > An update
+    to the Go version 1.25.2 and Go 1.24.8 breaks SAN verificaton. This is because Cloud SQL includes a trailing
+    dot in the DNS name within the certificate''s Subject Alternative Name (SAN), which the above Go versions reject
+    as a malformed DNS name. > > For more details, please see the related Go issue: crypto/x509: quadratic complexity
+    when checking name constraints .'
+  why_used: A utility for connecting securely to your Cloud SQL instances
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/cloudsqlconn
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/sql
+    - cloud.google.com/go/trace
+    - contrib.go.opencensus.io/exporter/prometheus
+    - contrib.go.opencensus.io/exporter/stackdriver
+    - filippo.io/edwards25519
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/census-instrumentation/opencensus-proto
+    - github.com/cespare/xxhash/v2
+    - github.com/coreos/go-systemd/v22
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-sql-driver/mysql
+    - github.com/go-viper/mapstructure/v2
+    - github.com/golang-sql/civil
+    - github.com/golang-sql/sqlexp
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/hanwen/go-fuse/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/microsoft/go-mssqldb
+    - github.com/munnerz/goautoneg
+    - github.com/pandatix/go-abnf
+    - github.com/pelletier/go-toml/v2
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/prometheus/statsd_exporter
+    - github.com/russross/blackfriday/v2
+    - github.com/sagikazarmark/locafero
+    - github.com/shopspring/decimal
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/subosito/gotenv
+    - go.opencensus.io
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/natefinch/lumberjack.v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/config_test.go,
+    cmd/errors.go, cmd/gendocs/gen_cloud-sql-proxy_docs.go'
+  setup_and_usage:
+  - 'Installation: Check for the latest version on the [releases page][releases] and use the'
+  - 'Installation: following instructions for your OS and CPU architecture.'
+  - 'Installation: > Starting with version v2.17.1, Windows binaries provided on the'
+  - 'Installation: > [releases page][releases] are signed with Google LLC certificates.'
+  - 'Usage: The following examples all reference an INSTANCE_CONNECTION_NAME, which takes'
+  - 'Usage: the form: myproject:myregion:myinstance.'
+  - 'Usage: To find your Cloud SQL instance''s INSTANCE_CONNECTION_NAME, visit the detail'
+  - 'Usage: page of your Cloud SQL instance in the console, or use gcloud with:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-proxy/blob/main/README.md
+  path: README.md
+  blob_sha: b44db5b9c5bd22bc77ede14a74d8188819eae31e
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 4a67dddf7816b8eecc479e6a4562c345ccca7c20
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 6f1b5f4c72901a71fb1b11a17afac9920d854da5
+  retrieved: true
+- type: manifest
+  path: examples/multi-container/ruby/Dockerfile
+  blob_sha: a69f8e830b49a66ac8e3de6a504b7d4f59500cbe
+  retrieved: true
+- type: manifest
+  path: examples/multi-container/ruby/Gemfile
+  blob_sha: e1ff8e1e937c3347c95387205f9783212dc9113a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 302084
+    Shell: 10952
+    Dockerfile: 1370
+    Batchfile: 592
+- type: Git tree
+  status: captured
+  sha: 5680090cec0acf4f94b9ff866ead8504b92b87b4
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 4a73ee881e81cbf42d1672b9e6162470aa0981e1
+  retrieved: true
+- type: source_file
+  path: cmd/config_test.go
+  blob_sha: f5e029c40e195c2051c2f052d942cb2ddbadf319
+  retrieved: true
+- type: source_file
+  path: cmd/errors.go
+  blob_sha: fd383fecd149a8c9877e42b9f73bf384846b3a92
+  retrieved: true
+- type: source_file
+  path: cmd/gendocs/gen_cloud-sql-proxy_docs.go
+  blob_sha: 0e8a09c99b33f6627bf5b7a675f2c395263018f2
+  retrieved: true

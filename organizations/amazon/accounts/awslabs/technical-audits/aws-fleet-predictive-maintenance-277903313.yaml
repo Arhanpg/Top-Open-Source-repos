@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:13:22+00:00'
+evidence_fingerprint: 9d6cd1eac682536925905a08980e8da0908d2ba0e17fdb08dafb9236ff93fe1c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-fleet-predictive-maintenance
+  repository_id: 277903313
+  url: https://github.com/awslabs/aws-fleet-predictive-maintenance
+  description: Predictive Maintenance for Vehicle Fleets
+  default_branch: mainline
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-22T18:37:08Z'
+  stars: 76
+  readme_url: https://github.com/awslabs/aws-fleet-predictive-maintenance/blob/mainline/README.md
+  readme_path: README.md
+  readme_sha: 692cc401b8c2eefd447b952a51fcd5af1ba3d1f9
+  manifest_paths:
+  - sagemaker/requirements.txt
+  - sagemaker/source/dl_utils/requirements.txt
+  source_files_inspected:
+  - sagemaker/scripts/data_preprocessing.py
+  - sagemaker/source/config/__init__.py
+  - sagemaker/source/dataset/__init__.py
+  - sagemaker/source/dataset/dataset_generator.py
+  repository_tree:
+    status: captured
+    sha: 6af36a6384c551b4ad2db43e99ebf103ebbe2e91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS predictive maintenance solution for automotive fleets applies deep learning techniques to common
+    areas that drive vehicle failures, unplanned downtime and repair costs. It serves as an initial building block
+    for you to get to a proof-of-concept in a short period of time. This solution contains data preparation and
+    visualization functionaility within Amazon SageMaker and allows you to train and optimize the hyperparameters
+    of deep learning models for your dataset. You can use your own data or try the solution with a synthetic data
+    set as part of this solution. This version processes vehicle sensor data over time. A subsequent version will
+    process maintenance record data.
+  why_used: Predictive Maintenance for Vehicle Fleets
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - torch
+    - torchvision
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sagemaker/scripts/data_preprocessing.py,
+    sagemaker/source/config/__init__.py, sagemaker/source/dataset/__init__.py, sagemaker/source/dataset/dataset_generator.py'
+  setup_and_usage:
+  - 'Getting Started: To run this JumpStart 1P Solution and have the infrastructure deploy to your AWS account you
+    will need to create an active SageMaker Studio instance (see Onboard to Amazon SageMaker Studio). When your
+    Studio instance is *Ready*, use the instructions in SageMaker JumpStart to 1-Click Launch the solution.'
+  - 'Getting Started: The solution artifacts are included in this GitHub repository for reference. Note: Solutions
+    are available in most regions including us-west-2, and us-east-1.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-fleet-predictive-maintenance/blob/mainline/README.md
+  path: README.md
+  blob_sha: 692cc401b8c2eefd447b952a51fcd5af1ba3d1f9
+  retrieved: true
+- type: manifest
+  path: sagemaker/requirements.txt
+  blob_sha: ac988bdf8417d99a3c45236479862b18684c79f5
+  retrieved: true
+- type: manifest
+  path: sagemaker/source/dl_utils/requirements.txt
+  blob_sha: 24ce15ab7ead32f98c7ac3edcd34bb2010ff4326
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 33296
+    Python: 32983
+- type: Git tree
+  status: captured
+  sha: 6af36a6384c551b4ad2db43e99ebf103ebbe2e91
+  truncated: false
+- type: source_file
+  path: sagemaker/scripts/data_preprocessing.py
+  blob_sha: 398a29d767150b0608da6529470e3c7c4571498a
+  retrieved: true
+- type: source_file
+  path: sagemaker/source/config/__init__.py
+  blob_sha: 365b03cc8a2aef6e0295f76efd5275023653644e
+  retrieved: true
+- type: source_file
+  path: sagemaker/source/dataset/__init__.py
+  blob_sha: eed71eec46802258cec1ffb37071d2b8f423eb96
+  retrieved: true
+- type: source_file
+  path: sagemaker/source/dataset/dataset_generator.py
+  blob_sha: 971e8080e561b83c36db3bf6ffc78749b7db1be3
+  retrieved: true

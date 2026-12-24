@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:10:10+00:00'
+evidence_fingerprint: 4f9ae6b507590234ffd35f1e21cd975d8d2903015bfb798c4ac2f30f5797bbc4
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/try-convert
+  repository_id: 209180058
+  url: https://github.com/dotnet/try-convert
+  description: Helping .NET developers port their projects to .NET Core!
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-17T05:13:32Z'
+  stars: 1160
+  readme_url: https://github.com/dotnet/try-convert/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50dbe96c7e22c4783dc681236e3f0248a024d2d7
+  manifest_paths: []
+  source_files_inspected:
+  - src/MSBuild.Abstractions/BaselineProject.cs
+  - src/MSBuild.Abstractions/Extensions.cs
+  - src/MSBuild.Abstractions/MSBuildConversionWorkspace.cs
+  - src/MSBuild.Abstractions/MSBuildConversionWorkspaceFinder.cs
+  repository_tree:
+    status: captured
+    sha: 3b5f06e1e81c3054aeb58340e38c9c4157316b92
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple tool that will help in migrating .NET Framework projects to .NET Core.
+  why_used: Helping .NET developers port their projects to .NET Core!
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - CMake
+    - F#
+    - Visual Basic .NET
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/MSBuild.Abstractions/BaselineProject.cs,
+    src/MSBuild.Abstractions/Extensions.cs, src/MSBuild.Abstractions/MSBuildConversionWorkspace.cs, src/MSBuild.Abstractions/MSBuildConversionWorkspaceFinder.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Support policy: **This tool is not supported in any way.** Nobody will be on the hook for fixing any issues
+    with it, nor is anyone who builds this tool obliged to add any requested features.'
+  - 'Support policy: This is an open source project built by members of the .NET team in their spare time. Although
+    we''ll strive to fix issues and add features if people ask for them, the default answer to any issue filed will
+    be, "we''ll review a pull request that implements this".'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/try-convert/blob/main/README.md
+  path: README.md
+  blob_sha: 50dbe96c7e22c4783dc681236e3f0248a024d2d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 264283
+    PowerShell: 159943
+    Shell: 93069
+    CMake: 10443
+    F#: 5075
+    Visual Basic .NET: 725
+    Batchfile: 650
+- type: Git tree
+  status: captured
+  sha: 3b5f06e1e81c3054aeb58340e38c9c4157316b92
+  truncated: false
+- type: source_file
+  path: src/MSBuild.Abstractions/BaselineProject.cs
+  blob_sha: 49f25693cccd9a39288af22a0f89b12f56361819
+  retrieved: true
+- type: source_file
+  path: src/MSBuild.Abstractions/Extensions.cs
+  blob_sha: 37bce8ed9f6fe32898ffed53129143426b71e08e
+  retrieved: true
+- type: source_file
+  path: src/MSBuild.Abstractions/MSBuildConversionWorkspace.cs
+  blob_sha: f9b8c14b2cade045c0387d0c540575771dc7f628
+  retrieved: true
+- type: source_file
+  path: src/MSBuild.Abstractions/MSBuildConversionWorkspaceFinder.cs
+  blob_sha: 64dd66b7e5d077123378a90c5f55297f0d71fb47
+  retrieved: true

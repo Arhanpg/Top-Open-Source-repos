@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:26:03+00:00'
+evidence_fingerprint: 8e9d1b0020dc8050dca90968fb002df0c6c33d700ecaef51e3a5994aff785825
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudnn-frontend
+  repository_id: 331998392
+  url: https://github.com/NVIDIA/cudnn-frontend
+  description: cuDNN Frontend is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection
+    of high-performance open-source kernels.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T13:59:38Z'
+  stars: 1029
+  readme_url: https://github.com/NVIDIA/cudnn-frontend/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 886f7ce3a742a6719daf49872f4437fe85f54f9b
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - aot/CMakeLists.txt
+  - python/CMakeLists.txt
+  source_files_inspected:
+  - aot/attention/src/aot_attention.cpp
+  - aot/attention/src/assert_guard.h
+  - aot/attention/src/decode_q8_q4.h
+  - aot/attention/src/runtime_shim.cpp
+  repository_tree:
+    status: captured
+    sha: 3b11bd30065b891a87afa74f22fd9d74de439d4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**cuDNN Frontend** is NVIDIA''s modern, open-source entry point to the cuDNN library and a growing collection
+    of high-performance open-source kernels — scaled dot-product attention (**SDPA / Flash Attention**), grouped
+    GEMM fusions for **Mixture-of-Experts (MoE)** training, fused normalization + activation, and more.'
+  why_used: cuDNN Frontend is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection
+    of high-performance open-source kernels.
+  core_features:
+  - name: '**Unified Graph API:** Create reusable, persistent cudnn_frontend::graph::Graph objects to describe complex
+      subgraphs.'
+    description: '**Unified Graph API:** Create reusable, persistent cudnn_frontend::graph::Graph objects to describe
+      complex subgraphs.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Ease of Use:** Simplified C++ and Python bindings (via nanobind) that abstract away the boilerplate
+      of the backend API.'
+    description: '**Ease of Use:** Simplified C++ and Python bindings (via nanobind) that abstract away the boilerplate
+      of the backend API.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Performance:** Built-in autotuning and support for the latest NVIDIA GPU architectures.'
+    description: '**Performance:** Built-in autotuning and support for the latest NVIDIA GPU architectures.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - Lean
+    - C
+    - CMake
+    - Standard ML
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-tvm-ffi
+    - black
+    - clang-format
+    - cuda-python
+    - jupyter
+    - looseversion
+    - nanobind
+    - numpy
+    - nvidia-cutlass-dsl
+    - pytest
+    - pytest-xdist
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aot/attention/src/aot_attention.cpp,
+    aot/attention/src/assert_guard.h, aot/attention/src/decode_q8_q4.h, aot/attention/src/runtime_shim.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudnn-frontend/blob/develop/README.md
+  path: README.md
+  blob_sha: 886f7ce3a742a6719daf49872f4437fe85f54f9b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 457b3ed40e0fc2523d179794d361583e6d00dc89
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1a4029d824e7807eb48475c1df60c65b5a3ad004
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6391a966415a070df73300f50e2d7dca6970f14b
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 01346646a65f477dc4baa9919932c869864629dc
+  retrieved: true
+- type: manifest
+  path: aot/CMakeLists.txt
+  blob_sha: c3d9219908376bfe7eb94e0ac4d2d8159025f944
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: cb476ba84f5ed8c255f5716608a597fe313f6f6c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 104228549
+    Cuda: 91523448
+    C++: 3500638
+    Lean: 1469172
+    C: 87074
+    CMake: 22417
+    Standard ML: 10082
+    Dockerfile: 3960
+    Shell: 2434
+- type: Git tree
+  status: captured
+  sha: 3b11bd30065b891a87afa74f22fd9d74de439d4c
+  truncated: false
+- type: source_file
+  path: aot/attention/src/aot_attention.cpp
+  blob_sha: 39ff08240aed83493397ed4b83a2865f5a19b47e
+  retrieved: true
+- type: source_file
+  path: aot/attention/src/assert_guard.h
+  blob_sha: 113e14a78a83f2a0eced61a1b671ef4454e9da0f
+  retrieved: true
+- type: source_file
+  path: aot/attention/src/decode_q8_q4.h
+  blob_sha: 2fa24f15a863ea52f6d4b5ffc926c7a0a22967f0
+  retrieved: true
+- type: source_file
+  path: aot/attention/src/runtime_shim.cpp
+  blob_sha: 5fef7b68f95969abb13ff317ecd30f3dbaf7b772
+  retrieved: true

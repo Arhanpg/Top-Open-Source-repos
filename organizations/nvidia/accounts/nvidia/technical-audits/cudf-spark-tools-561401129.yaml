@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:24:18+00:00'
+evidence_fingerprint: 0fa7a35a2dc0524615635ada199be723ba0de0ebc35c2abf56f914fb2342c3d4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudf-spark-tools
+  repository_id: 561401129
+  url: https://github.com/NVIDIA/cudf-spark-tools
+  description: User tools for Spark RAPIDS
+  default_branch: dev
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T08:47:09Z'
+  stars: 74
+  readme_url: https://github.com/NVIDIA/cudf-spark-tools/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: ee7244450a01551a58588d119afe68cf38eddc5e
+  manifest_paths:
+  - core/pom.xml
+  - user_tools/pyproject.toml
+  source_files_inspected:
+  - core/src/main/scala/com/nvidia/spark/rapids/SparkRapidsBuildInfoEvent.scala
+  - core/src/main/scala/com/nvidia/spark/rapids/ThreadFactoryBuilder.scala
+  - core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AggRawMetricsResult.scala
+  - core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AppAnalysisBase.scala
+  repository_tree:
+    status: captured
+    sha: c5c30724a7e88ff687161e37b0293df7cd6c29dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides tools for the NVIDIA cuDF plugin for Apache Spark.
+  why_used: User tools for Spark RAPIDS
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Python
+    - Shell
+    - Gherkin
+    - jq
+    - MAXScript
+    frameworks_and_libraries: []
+    dependencies:
+    - adlfs
+    - azure-storage-blob
+    - certifi
+    - chevron
+    - fastcore
+    - fastprogress
+    - fire
+    - importlib-resources
+    - jproperties
+    - maven-enforcer-plugin
+    - numpy
+    - optuna
+    - optuna-integration
+    - packaging
+    - pandas
+    - progress
+    - psutil
+    - pyYAML
+    - pyaml-env
+    - pyarrow
+    - pydantic
+    - pygments
+    - pylint-pydantic
+    - pyspark
+    - rapids-4-spark-tools_2.12
+    - requests
+    - scala-maven-plugin
+    - scikit-learn
+    - shap
+    - spark-connect_${scala.binary.version}
+    - tabulate
+    - urllib3
+    - xgboost
+    - zstandard
+    build_and_package_tools:
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: core/src/main/scala/com/nvidia/spark/rapids/SparkRapidsBuildInfoEvent.scala,
+    core/src/main/scala/com/nvidia/spark/rapids/ThreadFactoryBuilder.scala, core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AggRawMetricsResult.scala,
+    core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AppAnalysisBase.scala'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudf-spark-tools/blob/dev/README.md
+  path: README.md
+  blob_sha: ee7244450a01551a58588d119afe68cf38eddc5e
+  retrieved: true
+- type: manifest
+  path: core/pom.xml
+  blob_sha: 695d2f137b652311443a5c84c230b0122079fe24
+  retrieved: true
+- type: manifest
+  path: user_tools/pyproject.toml
+  blob_sha: 17a1f458376d9e8048a735201f48b8115499c581
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 3488218
+    Python: 1544417
+    Shell: 36784
+    Gherkin: 14092
+    jq: 6797
+    MAXScript: 3726
+- type: Git tree
+  status: captured
+  sha: c5c30724a7e88ff687161e37b0293df7cd6c29dd
+  truncated: false
+- type: source_file
+  path: core/src/main/scala/com/nvidia/spark/rapids/SparkRapidsBuildInfoEvent.scala
+  blob_sha: 69189b79e059faf22d83c864e4429e77dea5bd8d
+  retrieved: true
+- type: source_file
+  path: core/src/main/scala/com/nvidia/spark/rapids/ThreadFactoryBuilder.scala
+  blob_sha: d61dd5a9c900ce94e9e07b967ce3c4912e0b39a3
+  retrieved: true
+- type: source_file
+  path: core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AggRawMetricsResult.scala
+  blob_sha: f5f33924e208e73a1d92d8be80e019567a3f4216
+  retrieved: true
+- type: source_file
+  path: core/src/main/scala/com/nvidia/spark/rapids/tool/analysis/AppAnalysisBase.scala
+  blob_sha: 9697f99c42e1549485d413a43f7c3dc49d791b4b
+  retrieved: true

@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:21:09+00:00'
+evidence_fingerprint: f5179d97fbcee042ca74796829f591931f75de1a39f7c4d0f48aa9471c09acae
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/xsc-cap-migration
+  repository_id: 822545205
+  url: https://github.com/SAP-samples/xsc-cap-migration
+  description: The SAP HANA application migration assistant demonstrates the migration of XSC application database
+    artefacts to SAP Cloud Application Programming model with SAP HANA Cloud as a database
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T07:04:25Z'
+  stars: 5
+  readme_url: https://github.com/SAP-samples/xsc-cap-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 663c54a8f78b7013ab51641afcbc2ea01e70565b
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 1bae22d91709eefc58967f9040e8d60191b20edc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SAP HANA Application Migration extension enables users to migrate XS Classic applications packaged
+    either as a Delivery Unit or as a Package into SAP Cloud Application Programming Model (CAP) projects, targeting
+    SAP HANA Cloud as the database.
+  why_used: The SAP HANA application migration assistant demonstrates the migration of XSC application database
+    artefacts to SAP Cloud Application Programming model with SAP HANA Cloud as a database
+  core_features:
+  - name: Creating proxy cds for cross container schema
+    description: Creating proxy cds for cross container schema
+    evidence:
+    - README.md#Unsupported Features
+  - name: Following Artifacts are not currently supported '.hdbreptask'.
+    description: Following Artifacts are not currently supported '.hdbreptask'.
+    evidence:
+    - README.md#Unsupported Features
+  - name: For Virtual table, refer VirtualTable.md
+    description: For Virtual table, refer VirtualTable.md
+    evidence:
+    - README.md#Unsupported Features
+  - name: 'If the source files have any errors, the migration of the Delivery Unit or Package by the SAP HANA Application
+      Migration will fail. For example: If the javascri'
+    description: 'If the source files have any errors, the migration of the Delivery Unit or Package by the SAP
+      HANA Application Migration will fail. For example: If the javascript files have unknown characters like NUL,
+      the migration will fail with errors. Please check the output logs for the error messages.'
+    evidence:
+    - README.md#Unsupported Features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Choose Your Development Platform: The SAP HANA Application Migration extension supports two development platforms:'
+  - 'Known Issues in SAP HANA Application Migration: - Some artifacts which are currently not supported in the SAP
+    HANA Application Migration require manual remodeling before deployment. You can find detailed information on
+    manually migrating these artifacts in the following link.'
+  - 'Known Issues in SAP HANA Application Migration: - *Entity Imports:* Namespaces in .hdbcds may break using statements'
+  - 'Known Issues in SAP HANA Application Migration: - *Role Definitions:* xsprivileges are not automatically mapped
+    to @requires or security roles'
+  - 'Known Issues in SAP HANA Application Migration: - *Custom SQL Logic:* Complex logic in procedures or views
+    and cases where table is an input, may need manual refactoring'
+  - 'Known Issues in SAP HANA Application Migration: - *Shared Services:* Same entity exposed across multiple services.
+    CAP requires disambiguation'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/xsc-cap-migration/blob/main/README.md
+  path: README.md
+  blob_sha: 663c54a8f78b7013ab51641afcbc2ea01e70565b
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 1bae22d91709eefc58967f9040e8d60191b20edc
+  truncated: false

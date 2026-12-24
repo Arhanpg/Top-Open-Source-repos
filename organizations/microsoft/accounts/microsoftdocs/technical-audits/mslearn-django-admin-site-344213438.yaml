@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:08:42+00:00'
+evidence_fingerprint: 15d796fe4167df4cb4ee4aef108d2dfd591a9bf1fbf542d5170e0cc9db3a52a1
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-django-admin-site
+  repository_id: 344213438
+  url: https://github.com/MicrosoftDocs/mslearn-django-admin-site
+  description: Code repo for learn/django/3-admin-site module
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-30T19:58:27Z'
+  stars: 4
+  readme_url: https://github.com/MicrosoftDocs/mslearn-django-admin-site/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - solution/requirements.txt
+  - starter/requirements.txt
+  source_files_inspected:
+  - solution/dog_shelters/admin.py
+  - solution/dog_shelters/apps.py
+  - solution/dog_shelters/migrations/0001_initial.py
+  repository_tree:
+    status: captured
+    sha: 3616ad5c0492d385f993811ae696fd27effc9392
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Code repo for learn/django/3-admin-site module
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - autopep8
+    - django
+    - pylint
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solution/dog_shelters/__init__.py,
+    solution/dog_shelters/admin.py, solution/dog_shelters/apps.py, solution/dog_shelters/migrations/0001_initial.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-django-admin-site/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: solution/requirements.txt
+  blob_sha: 81d454302ae47de6d7d140c6895c07763cf70a81
+  retrieved: true
+- type: manifest
+  path: starter/requirements.txt
+  blob_sha: 81d454302ae47de6d7d140c6895c07763cf70a81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 16320
+- type: Git tree
+  status: captured
+  sha: 3616ad5c0492d385f993811ae696fd27effc9392
+  truncated: false
+- type: source_file
+  path: solution/dog_shelters/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: solution/dog_shelters/admin.py
+  blob_sha: 2ab7b37cddd66dd281334288dcff20b983ecc663
+  retrieved: true
+- type: source_file
+  path: solution/dog_shelters/apps.py
+  blob_sha: 525c2939546e21376368109969dd7c55694aeb72
+  retrieved: true
+- type: source_file
+  path: solution/dog_shelters/migrations/0001_initial.py
+  blob_sha: dd8f7f1c6f495189765052ddb662f17ba2cf6c7f
+  retrieved: true

@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:02:18+00:00'
+evidence_fingerprint: 6e4d5e517581274cb27d08752cd57e0ea520faef8e2b4b7230c162afa8da2208
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/blockly-ios
+  repository_id: 51319376
+  url: https://github.com/google/blockly-ios
+  description: Blockly for iOS
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-04T21:00:37Z'
+  stars: 409
+  readme_url: https://github.com/google/blockly-ios/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 42b897186839a71b47a483ec66d3218c246fd845
+  manifest_paths: []
+  source_files_inspected:
+  - Resources/Non-Localized/CodeGenerator/code_generator_bridge.js
+  - Resources/Non-Localized/CodeGenerator/code_generator_mutators.js
+  - Samples/BlocklyCodeLab-Starter/BlocklyCodeLabStarter/Resources/Non-Localized/blockly_web/javascript_compressed.js
+  - Samples/BlocklyCodeLab-Starter/BlocklyCodeLabStarter/Resources/Non-Localized/blockly_web/msg/js/en.js
+  repository_tree:
+    status: captured
+    sha: 2b139f8d6f7a17341efcc9c675d831a99363b60d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**The blockly-ios project is _no longer actively developed_ by the Google Blockly team. If you are looking
+    to create a new Blockly-based app, we recommend using the web version in a WebView. We have also create an XCode
+    demonstration project that does exactly this.**'
+  why_used: Blockly for iOS
+  core_features:
+  - name: All major features available in Blockly for [Web][2] and [Android][3]
+    description: All major features available in Blockly for [Web][2] and [Android][3]
+    evidence:
+    - README.md#Features
+  - name: Multi-touch support (currently only on iOS)
+    description: Multi-touch support (currently only on iOS)
+    evidence:
+    - README.md#Features
+  - name: Block animations (currently only on iOS)
+    description: Block animations (currently only on iOS)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Swift
+    - JavaScript
+    - Objective-C
+    - Python
+    - Ruby
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Resources/Non-Localized/CodeGenerator/code_generator_bridge.js,
+    Resources/Non-Localized/CodeGenerator/code_generator_mutators.js, Samples/BlocklyCodeLab-Starter/BlocklyCodeLabStarter/Resources/Non-Localized/blockly_web/javascript_compressed.js,
+    Samples/BlocklyCodeLab-Starter/BlocklyCodeLabStarter/Resources/Non-Localized/blockly_web/msg/js/en.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/blockly-ios/blob/develop/README.md
+  path: README.md
+  blob_sha: 42b897186839a71b47a483ec66d3218c246fd845
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1455622
+    JavaScript: 45983
+    Objective-C: 16765
+    Python: 10047
+    Ruby: 2972
+    C: 104
+- type: Git tree
+  status: captured
+  sha: 2b139f8d6f7a17341efcc9c675d831a99363b60d
+  truncated: false
+- type: source_file
+  path: Resources/Non-Localized/CodeGenerator/code_generator_bridge.js
+  blob_sha: 23c646a38e8bf2a773a68827a932b879dd8dd0a8
+  retrieved: true
+- type: source_file
+  path: Resources/Non-Localized/CodeGenerator/code_generator_mutators.js
+  blob_sha: 07bb484ec09c9d56d52bf1960a0795f6e11c679b
+  retrieved: true
+- type: source_file
+  path: Samples/BlocklyCodeLab-Starter/BlocklyCodeLabStarter/Resources/Non-Localized/blockly_web/javascript_compressed.js
+  blob_sha: 027f2df19c17cd1f9d96b583cd7579c64d0051e2
+  retrieved: true
+- type: source_file
+  path: Samples/BlocklyCodeLab-Starter/BlocklyCodeLabStarter/Resources/Non-Localized/blockly_web/msg/js/en.js
+  blob_sha: 1f0849fe0cc2ad52570b7e099e2cec9611320cf4
+  retrieved: true

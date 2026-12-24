@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:14:42+00:00'
+evidence_fingerprint: 868c757d4fb7e2952b580c14b7f4fad5a483c20888fd31e7ac9176d8fd4e4c21
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/snakes_and_ladders_adapting_the_surface_code_to_defects
+  repository_id: 902555474
+  url: https://github.com/amazon-science/snakes_and_ladders_adapting_the_surface_code_to_defects
+  description: Tools to build STIM circuits for the rotated surface code in presence of non-operational qubits and
+    gates.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-31T22:38:35Z'
+  stars: 4
+  readme_url: https://github.com/amazon-science/snakes_and_ladders_adapting_the_surface_code_to_defects/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d184458babe06cf315bbfa27fc3b29c83ff81070
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - defects_module/__init__.py
+  - defects_module/base.py
+  - defects_module/code_library.py
+  - defects_module/defect_strategies/__init__.py
+  repository_tree:
+    status: captured
+    sha: e1ec2f29df33e5eb40ba5196c196f7fa1251ea63
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This package provides tools to adapt surface code patches to the presence of non-operational qubits
+    and gates. Based on a list of defective components, the code will define stabilizers, build stim circuits, and
+    simulate them to get logical error rates. We used these tools to generate the code patches for the manuscript
+    Snakes and Ladders: Adapting the surface code to defects''''.'
+  why_used: Tools to build STIM circuits for the rotated surface code in presence of non-operational qubits and
+    gates.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - deprecated
+    - ipython
+    - nbformat
+    - networkx
+    - numpy
+    - pandas
+    - plotly
+    - pymatching
+    - qiskit
+    - qiskit-aer
+    - shapely
+    - sinter
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: defects_module/__init__.py,
+    defects_module/base.py, defects_module/code_library.py, defects_module/defect_strategies/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: This repo won’t be updated in order to reproduce results as they appear in the paper.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/snakes_and_ladders_adapting_the_surface_code_to_defects/blob/main/README.md
+  path: README.md
+  blob_sha: d184458babe06cf315bbfa27fc3b29c83ff81070
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b1c2cd8b585c264c075d37302e30557269ff6aa4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 929844
+    Python: 340694
+- type: Git tree
+  status: captured
+  sha: e1ec2f29df33e5eb40ba5196c196f7fa1251ea63
+  truncated: false
+- type: source_file
+  path: defects_module/__init__.py
+  blob_sha: fae54905ce3fcbc910b7792a11503543bcd19980
+  retrieved: true
+- type: source_file
+  path: defects_module/base.py
+  blob_sha: 79930827fc6b183c9ab22124f2cd8a9141cc1d61
+  retrieved: true
+- type: source_file
+  path: defects_module/code_library.py
+  blob_sha: b09195eda29b6bfcbb6e71e6460a624c3b5cd3b3
+  retrieved: true
+- type: source_file
+  path: defects_module/defect_strategies/__init__.py
+  blob_sha: 2025ac21ca1343807b783866c9fe0538270991d2
+  retrieved: true

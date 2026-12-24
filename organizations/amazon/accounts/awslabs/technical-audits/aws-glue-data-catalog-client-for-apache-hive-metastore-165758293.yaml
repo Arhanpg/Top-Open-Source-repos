@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:25:22+00:00'
+evidence_fingerprint: 49da87d87bf08eb4eac2c355d7d1e0b5b38693dbca9eeac5064d14f1ddeda01a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-data-catalog-client-for-apache-hive-metastore
+  repository_id: 165758293
+  url: https://github.com/awslabs/aws-glue-data-catalog-client-for-apache-hive-metastore
+  description: The AWS Glue Data Catalog is a fully managed, Apache Hive Metastore compatible, metadata repository.
+    Customers can use the Data Catalog as a central repository to store structural and operational metadata for
+    their data.  AWS Glue provides out-of-box integration with Amazon EMR that enables customers to use the AWS
+    Glue Data Catalog as an external Hive Metastore.  This is an open-source implementation of the Apache Hive Metastore
+    client on Amazon EMR clusters that uses the AWS Glue Data Catalog as an external Hive Metastore. It serves as
+    a reference implementation for building a Hive Metastore-compatible client that connects to the AWS Glue Data
+    Catalog. It may be ported to other Hive Metastore-compatible platforms such as other Hadoop and Apache Spark
+    distributions
+  default_branch: branch-3.4.0
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-18T15:24:19Z'
+  stars: 230
+  readme_url: https://github.com/awslabs/aws-glue-data-catalog-client-for-apache-hive-metastore/blob/branch-3.4.0/README.md
+  readme_path: README.md
+  readme_sha: fd897a90cd5e3a00ac2ce6a1774f9b32bbcc8f86
+  manifest_paths:
+  - pom.xml
+  - aws-glue-datacatalog-client-common/pom.xml
+  - aws-glue-datacatalog-hive3-client/pom.xml
+  - aws-glue-datacatalog-spark-client/pom.xml
+  - shims/pom.xml
+  - shims/common/pom.xml
+  source_files_inspected:
+  - aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/BaseCatalogToHiveConverter.java
+  - aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/CatalogToHiveConverter.java
+  - aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/CatalogToHiveConverterFactory.java
+  - aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/ConverterUtils.java
+  repository_tree:
+    status: captured
+    sha: 4552ae59e62f2daae6af3d8b21ea1fd27c436b06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Glue Data Catalog is a fully managed, Apache Hive Metastore compatible, metadata repository.
+    Customers can use the Data Catalog as a central repository to store structural and operational metadata for
+    their data.
+  why_used: The AWS Glue Data Catalog is a fully managed, Apache Hive Metastore compatible, metadata repository.
+    Customers can use the Data Catalog as a central repository to store structural and operational metadata for
+    their data.  AWS Glue provides out-of-box integration with Amazon EMR that enables customers to use the AWS
+    Glue Data Catalog as an external Hive Metastore.  This is an open-source implementation of the Apache Hive Metastore
+    client on Amazon EMR clusters that uses the AWS Glue Data Catalog as an external Hive Metastore. It serves as
+    a reference implementation for building a Hive Metastore-compatible client that connects to the AWS Glue Data
+    Catalog. It may be ported to other Hive Metastore-compatible platforms such as other Hadoop and Apache Spark
+    distributions
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-glue-datacatalog-client-common
+    - aws-glue-datacatalog-hive-client
+    - aws-glue-datacatalog-hive3-client
+    - aws-glue-datacatalog-spark-client
+    - aws-java-sdk-core
+    - aws-java-sdk-glue
+    - guava
+    - hadoop-common
+    - hadoop-mapreduce-client-core
+    - hamcrest-library
+    - hive-exec
+    - hive-metastore
+    - httpclient
+    - junit
+    - maven-assembly-plugin
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-eclipse-plugin
+    - maven-jar-plugin
+    - maven-project-info-reports-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - powermock-api-mockito
+    - powermock-module-junit4
+    - shims
+    - shims-common
+    - shims-loader
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/BaseCatalogToHiveConverter.java,
+    aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/CatalogToHiveConverter.java,
+    aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/CatalogToHiveConverterFactory.java,
+    aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/ConverterUtils.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-data-catalog-client-for-apache-hive-metastore/blob/branch-3.4.0/README.md
+  path: README.md
+  blob_sha: fd897a90cd5e3a00ac2ce6a1774f9b32bbcc8f86
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 40e0bab9e7c3382fcb52b16d05ac00d3d573a05e
+  retrieved: true
+- type: manifest
+  path: aws-glue-datacatalog-client-common/pom.xml
+  blob_sha: 8abdfdfc2e126ae1a5f42ce28af2308266ff5ddf
+  retrieved: true
+- type: manifest
+  path: aws-glue-datacatalog-hive3-client/pom.xml
+  blob_sha: db493d7fa915147960715df90151c366448c0c75
+  retrieved: true
+- type: manifest
+  path: aws-glue-datacatalog-spark-client/pom.xml
+  blob_sha: 24b1116f1984d06c50418343862284f6130f7d35
+  retrieved: true
+- type: manifest
+  path: shims/pom.xml
+  blob_sha: c8f37ea4e7f9ee2a7dc9fac5e56ee6c47976a0db
+  retrieved: true
+- type: manifest
+  path: shims/common/pom.xml
+  blob_sha: 9c310ec6ce98d520c68de8e6e0d27c39d816eb9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 891785
+- type: Git tree
+  status: captured
+  sha: 4552ae59e62f2daae6af3d8b21ea1fd27c436b06
+  truncated: false
+- type: source_file
+  path: aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/BaseCatalogToHiveConverter.java
+  blob_sha: a2d7da3bcc78a03a51049a9128dc0b9f4347512d
+  retrieved: true
+- type: source_file
+  path: aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/CatalogToHiveConverter.java
+  blob_sha: 8359417097f733fe3f5b38975df6db437f231a5e
+  retrieved: true
+- type: source_file
+  path: aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/CatalogToHiveConverterFactory.java
+  blob_sha: 59b49af58f4f46ddf303514ac6ad6eacba33cc74
+  retrieved: true
+- type: source_file
+  path: aws-glue-datacatalog-client-common/src/main/java/com/amazonaws/glue/catalog/converters/ConverterUtils.java
+  blob_sha: 47ba3c1567115b010b1675960f4da532d57ca15c
+  retrieved: true

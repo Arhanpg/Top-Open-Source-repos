@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-24T01:00:25+00:00
+Updated: 2026-12-24T09:28:52+00:00
 
 ## Status counts
 
-- evidence_only: 336
+- evidence_only: 352
 
 ## Repository dossiers
 
@@ -339,10 +339,26 @@ Updated: 2026-12-24T01:00:25+00:00
 | eol-873796454 | evidence_only | [eol-873796454.md](eol-873796454.md) | [eol-873796454.yaml](eol-873796454.yaml) |
 | feathr-501752098 | evidence_only | [feathr-501752098.md](feathr-501752098.md) | [feathr-501752098.yaml](feathr-501752098.yaml) |
 | federalavd-935422769 | evidence_only | [federalavd-935422769.md](federalavd-935422769.md) | [federalavd-935422769.yaml](federalavd-935422769.yaml) |
+| fishy-business-141528661 | evidence_only | [fishy-business-141528661.md](fishy-business-141528661.md) | [fishy-business-141528661.yaml](fishy-business-141528661.yaml) |
+| fleet-prse-150329138 | evidence_only | [fleet-prse-150329138.md](fleet-prse-150329138.md) | [fleet-prse-150329138.yaml](fleet-prse-150329138.yaml) |
+| forms-recognizer-benchmarking-592151896 | evidence_only | [forms-recognizer-benchmarking-592151896.md](forms-recognizer-benchmarking-592151896.md) | [forms-recognizer-benchmarking-592151896.yaml](forms-recognizer-benchmarking-592151896.yaml) |
+| forresterdemo-364090146 | evidence_only | [forresterdemo-364090146.md](forresterdemo-364090146.md) | [forresterdemo-364090146.yaml](forresterdemo-364090146.yaml) |
 | fta-apacsentinel-387679286 | evidence_only | [fta-apacsentinel-387679286.md](fta-apacsentinel-387679286.md) | [fta-apacsentinel-387679286.yaml](fta-apacsentinel-387679286.yaml) |
 | fta-secops-tools-guides-702635841 | evidence_only | [fta-secops-tools-guides-702635841.md](fta-secops-tools-guides-702635841.md) | [fta-secops-tools-guides-702635841.yaml](fta-secops-tools-guides-702635841.yaml) |
 | fta-welcomekits-739064807 | evidence_only | [fta-welcomekits-739064807.md](fta-welcomekits-739064807.md) | [fta-welcomekits-739064807.yaml](fta-welcomekits-739064807.yaml) |
 | ftalive-sessions-414105191 | evidence_only | [ftalive-sessions-414105191.md](ftalive-sessions-414105191.md) | [ftalive-sessions-414105191.yaml](ftalive-sessions-414105191.yaml) |
 | fxt-176344354 | evidence_only | [fxt-176344354.md](fxt-176344354.md) | [fxt-176344354.yaml](fxt-176344354.yaml) |
+| gatewayv2-848887149 | evidence_only | [gatewayv2-848887149.md](gatewayv2-848887149.md) | [gatewayv2-848887149.yaml](gatewayv2-848887149.yaml) |
+| gbb-oss-114055008 | evidence_only | [gbb-oss-114055008.md](gbb-oss-114055008.md) | [gbb-oss-114055008.yaml](gbb-oss-114055008.yaml) |
+| gbb-sec-114032798 | evidence_only | [gbb-sec-114032798.md](gbb-sec-114032798.md) | [gbb-sec-114032798.yaml](gbb-sec-114032798.yaml) |
+| genaiops-848890517 | evidence_only | [genaiops-848890517.md](genaiops-848890517.md) | [genaiops-848890517.yaml](genaiops-848890517.yaml) |
+| genaiops-project-template-848891603 | evidence_only | [genaiops-project-template-848891603.md](genaiops-project-template-848891603.md) | [genaiops-project-template-848891603.yaml](genaiops-project-template-848891603.yaml) |
 | github-194899508 | evidence_only | [github-194899508.md](github-194899508.md) | [github-194899508.yaml](github-194899508.yaml) |
+| gnmi-cli-converter-1149399698 | evidence_only | [gnmi-cli-converter-1149399698.md](gnmi-cli-converter-1149399698.md) | [gnmi-cli-converter-1149399698.yaml](gnmi-cli-converter-1149399698.yaml) |
+| gnmi-show-1185598113 | evidence_only | [gnmi-show-1185598113.md](gnmi-show-1185598113.md) | [gnmi-show-1185598113.yaml](gnmi-show-1185598113.yaml) |
+| gps-ai-solution-accelerators-867808953 | evidence_only | [gps-ai-solution-accelerators-867808953.md](gps-ai-solution-accelerators-867808953.md) | [gps-ai-solution-accelerators-867808953.yaml](gps-ai-solution-accelerators-867808953.yaml) |
+| guest-configuration-extension-136389118 | evidence_only | [guest-configuration-extension-136389118.md](guest-configuration-extension-136389118.md) | [guest-configuration-extension-136389118.yaml](guest-configuration-extension-136389118.yaml) |
+| guestconfiguration-162737999 | evidence_only | [guestconfiguration-162737999.md](guestconfiguration-162737999.md) | [guestconfiguration-162737999.yaml](guestconfiguration-162737999.yaml) |
+| guestproxyagent-769353745 | evidence_only | [guestproxyagent-769353745.md](guestproxyagent-769353745.md) | [guestproxyagent-769353745.yaml](guestproxyagent-769353745.yaml) |
+| guidance-observability-472395744 | evidence_only | [guidance-observability-472395744.md](guidance-observability-472395744.md) | [guidance-observability-472395744.yaml](guidance-observability-472395744.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

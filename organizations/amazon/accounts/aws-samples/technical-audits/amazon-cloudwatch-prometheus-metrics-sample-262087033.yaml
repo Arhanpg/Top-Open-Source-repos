@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:08:02+00:00'
+evidence_fingerprint: 6ffc99154debbbbaa7804f817ee3b7f54f80f58721981dde7fca80af4f2bb843
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-prometheus-metrics-sample
+  repository_id: 262087033
+  url: https://github.com/aws-samples/amazon-cloudwatch-prometheus-metrics-sample
+  description: Sample code demonstrating Prometheus metrics ingestion into Amazon CloudWatch
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-03-04T19:08:42Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-prometheus-metrics-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c9e9433bfbe586fa3e1198d1282953957427d714
+  manifest_paths:
+  - PrometheusDemo/Dockerfile
+  source_files_inspected:
+  - PrometheusDemo/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - PrometheusDemo/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - PrometheusDemo/Controllers/HomeController.cs
+  - PrometheusDemo/Controllers/ProductsController.cs
+  repository_tree:
+    status: captured
+    sha: 07dfd296c6a9c6f2ea6470eb02c7fb1390e38af7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The repo contains a sample ASP.NET Core application exposing Prometheus metrics and configuration to
+    show case custom Prometheus metric ingestion into CloudWatch.
+  why_used: Sample code demonstrating Prometheus metrics ingestion into Amazon CloudWatch
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: PrometheusDemo/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    PrometheusDemo/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, PrometheusDemo/Controllers/HomeController.cs,
+    PrometheusDemo/Controllers/ProductsController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-prometheus-metrics-sample/blob/master/README.md
+  path: README.md
+  blob_sha: c9e9433bfbe586fa3e1198d1282953957427d714
+  retrieved: true
+- type: manifest
+  path: PrometheusDemo/Dockerfile
+  blob_sha: a315821669cf355feda8cd8eebd294f9ec4bc331
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4862
+    HTML: 3839
+    CSS: 1346
+    Dockerfile: 514
+    JavaScript: 226
+- type: Git tree
+  status: captured
+  sha: 07dfd296c6a9c6f2ea6470eb02c7fb1390e38af7
+  truncated: false
+- type: source_file
+  path: PrometheusDemo/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: PrometheusDemo/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 57e8b2e475d66846218245e26c6b7d2744d14c72
+  retrieved: true
+- type: source_file
+  path: PrometheusDemo/Controllers/HomeController.cs
+  blob_sha: 7d4065fd94b9054508fcb0c9a8c4eba8a77a5ef3
+  retrieved: true
+- type: source_file
+  path: PrometheusDemo/Controllers/ProductsController.cs
+  blob_sha: a40e807fa185238f99dbeccaf96635f5b4af777c
+  retrieved: true

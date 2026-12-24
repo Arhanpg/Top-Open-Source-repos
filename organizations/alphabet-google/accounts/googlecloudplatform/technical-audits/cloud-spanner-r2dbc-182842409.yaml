@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:09:22+00:00'
+evidence_fingerprint: d824b6ce9faf9a81c04c126464b4988e870b3b88fb05d1d22f561a1891fb2170
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-spanner-r2dbc
+  repository_id: 182842409
+  url: https://github.com/GoogleCloudPlatform/cloud-spanner-r2dbc
+  description: R2DBC driver for Google Cloud Spanner
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T07:38:23Z'
+  stars: 60
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-spanner-r2dbc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fea7ef1480d94ab0c3a145d7a52e42f855e35964
+  manifest_paths:
+  - pom.xml
+  - cloud-spanner-r2dbc-samples/pom.xml
+  - cloud-spanner-r2dbc/pom.xml
+  - cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/pom.xml
+  source_files_inspected:
+  - cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/src/main/java/com/example/BookExampleApp.java
+  - cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/src/main/java/com/example/SampleApplication.java
+  - cloud-spanner-r2dbc/src/main/java/com/google/cloud/spanner/r2dbc/api/SpannerConnection.java
+  - cloud-spanner-r2dbc/src/main/java/com/google/cloud/spanner/r2dbc/BindingFailureException.java
+  repository_tree:
+    status: captured
+    sha: 679051a54c95a46fa3e256a792433e31fde9b473
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project contains:'
+  why_used: R2DBC driver for Google Cloud Spanner
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - assertj-core
+    - checkstyle
+    - cloud-spanner-r2dbc
+    - cloud-spanner-r2dbc-parent
+    - cloud-spanner-r2dbc-sample
+    - cloud-spanner-r2dbc-samples
+    - commons-io
+    - commons-lang3
+    - exec-maven-plugin
+    - gax-grpc
+    - google-cloud-spanner
+    - jacoco-maven-plugin
+    - junit-bom
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - libraries-bom
+    - maven-checkstyle-plugin
+    - maven-deploy-plugin
+    - maven-failsafe-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - native-maven-plugin
+    - nexus-staging-maven-plugin
+    - r2dbc-spi
+    - r2dbc-spi-test
+    - reactive-streams-tck
+    - reactor-bom
+    - reactor-core
+    - reactor-extra
+    - reactor-test
+    - slf4j-api
+    - slf4j-simple
+    - surefire-junit-platform
+    - surefire-testng
+    - testng
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/src/main/java/com/example/BookExampleApp.java,
+    cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/src/main/java/com/example/SampleApplication.java, cloud-spanner-r2dbc/src/main/java/com/google/cloud/spanner/r2dbc/api/SpannerConnection.java,
+    cloud-spanner-r2dbc/src/main/java/com/google/cloud/spanner/r2dbc/BindingFailureException.java'
+  setup_and_usage:
+  - 'Usage: After setting up the dependency and authentication, you can begin directly using the driver.'
+  - 'Usage: The rest of this documentation will show examples of directly using the driver.'
+  - 'Usage: In a real application, you should use one of R2DBC''s user-friendly client APIs instead.'
+  - 'Usage: To start using Cloud Spanner R2DBC driver, configure the R2DBC connection factory either programmatically,
+    as shown below, or with a URL.'
+  - 'Usage: import static com.google.cloud.spanner.r2dbc.SpannerConnectionFactoryProvider.PROJECT;'
+  - 'Usage: import static com.google.cloud.spanner.r2dbc.SpannerConnectionFactoryProvider.INSTANCE;'
+  - 'Usage: ConnectionFactory connectionFactory ='
+  - 'Usage: ConnectionFactories.get(ConnectionFactoryOptions.builder()'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-spanner-r2dbc/blob/main/README.md
+  path: README.md
+  blob_sha: fea7ef1480d94ab0c3a145d7a52e42f855e35964
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: e6e2fb86e7497a23215890e781fd7538989e009b
+  retrieved: true
+- type: manifest
+  path: cloud-spanner-r2dbc-samples/pom.xml
+  blob_sha: b1f5646f1984b7dc831b363dc380391fa06b87f4
+  retrieved: true
+- type: manifest
+  path: cloud-spanner-r2dbc/pom.xml
+  blob_sha: 89a69d07f40960e70c51a93de76797e18a301702
+  retrieved: true
+- type: manifest
+  path: cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/pom.xml
+  blob_sha: 0793800abfc7d0ae41afd3dedd4fd12383c70c7c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 390065
+    Shell: 7068
+- type: Git tree
+  status: captured
+  sha: 679051a54c95a46fa3e256a792433e31fde9b473
+  truncated: false
+- type: source_file
+  path: cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/src/main/java/com/example/BookExampleApp.java
+  blob_sha: 1bdbac4d2efae159b37ee28ea34a20471784eddb
+  retrieved: true
+- type: source_file
+  path: cloud-spanner-r2dbc-samples/cloud-spanner-r2dbc-sample/src/main/java/com/example/SampleApplication.java
+  blob_sha: 6f1bc8bb1a2f4d112738f6efae390307251af1f5
+  retrieved: true
+- type: source_file
+  path: cloud-spanner-r2dbc/src/main/java/com/google/cloud/spanner/r2dbc/api/SpannerConnection.java
+  blob_sha: 70fe369a1cdb86ccf5517bbc69b698d2b7099263
+  retrieved: true
+- type: source_file
+  path: cloud-spanner-r2dbc/src/main/java/com/google/cloud/spanner/r2dbc/BindingFailureException.java
+  blob_sha: 4a4796fb5d247ad6cc439ea15cb8a2eb37f06582
+  retrieved: true

@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:11:54+00:00'
+evidence_fingerprint: 642fdd07d53cf04fcf52124536ff399ae97c24eed38c1461f2f2dd945a4111db
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/try-samples
+  repository_id: 192004719
+  url: https://github.com/dotnet/try-samples
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-05T06:35:09Z'
+  stars: 1154
+  readme_url: https://github.com/dotnet/try-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7404488e3226ac6d06b92cd7946f97131435f6b7
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - 101-linq-samples/src/AggregateOperators.cs
+  - 101-linq-samples/src/Conversions.cs
+  - 101-linq-samples/src/DataSources/Customers.cs
+  - 101-linq-samples/src/DataSources/Products.cs
+  repository_tree:
+    status: captured
+    sha: 3667deefe3b874eb67f50982dc5fff0f22edb8e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains samples and tutorials that run using the dotnet try global tool.
+  why_used: This repository contains samples and tutorials that run using the dotnet try global tool.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Jupyter Notebook
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 101-linq-samples/src/AggregateOperators.cs,
+    101-linq-samples/src/Conversions.cs, 101-linq-samples/src/DataSources/Customers.cs, 101-linq-samples/src/DataSources/Products.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/try-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 7404488e3226ac6d06b92cd7946f97131435f6b7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: a23c6fff0235a114fb69835e119f2b22a7d1b793
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 295103
+    Jupyter Notebook: 59315
+    Dockerfile: 2474
+    Batchfile: 54
+- type: Git tree
+  status: captured
+  sha: 3667deefe3b874eb67f50982dc5fff0f22edb8e5
+  truncated: false
+- type: source_file
+  path: 101-linq-samples/src/AggregateOperators.cs
+  blob_sha: 1028b53d200a876ff51603e8fd0d6108fe2199b5
+  retrieved: true
+- type: source_file
+  path: 101-linq-samples/src/Conversions.cs
+  blob_sha: e1b3e30e2767ae073976c7c8b7b2083982465a30
+  retrieved: true
+- type: source_file
+  path: 101-linq-samples/src/DataSources/Customers.cs
+  blob_sha: 87e73187dbc6dc84ddeb17d2b1f8f11b1b0f9e32
+  retrieved: true
+- type: source_file
+  path: 101-linq-samples/src/DataSources/Products.cs
+  blob_sha: 5069bcb32f2b20c5f35248ae23de6848ca1c1428
+  retrieved: true

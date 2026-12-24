@@ -1,0 +1,151 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:28:27+00:00'
+evidence_fingerprint: e5e51dff467f506d859ddd16b07871624ee33c1b06387ced41d26974fcd0f689
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-reviewer-github-actions-shift-left-example
+  repository_id: 516379123
+  url: https://github.com/aws-samples/amazon-codeguru-reviewer-github-actions-shift-left-example
+  description: This is a repository that contains a technical deep dive demo for the Amazon CodeGuru Reviewer with
+    GitHub Actions, and Amazon CodeGuru Profiler with Java and Python on AWS Lambda and AWS Fargate.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-26T03:06:53Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-codeguru-reviewer-github-actions-shift-left-example/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9b84b5667feb5b6516404b33e8329a149b55cfdb
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - infrastructure/package.json
+  - services/Makefile
+  - services/bookworm-thumbnail-generator-service/build.gradle
+  - services/bookworm-thumbnail-generator-service/Dockerfile
+  source_files_inspected:
+  - services/bookworm-upload-cover/main.py
+  - infrastructure/lib/infrastructure-app-stack.ts
+  - infrastructure/lib/infrastructure-ide-stack.ts
+  - infrastructure/lib/infrastructure-shared-stack.ts
+  repository_tree:
+    status: captured
+    sha: b4bb6178128f3cc94b7b32f357c5564c33338474
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a repository that contains a technical deep dive demo for the *Amazon CodeGuru Reviewer* and
+    *Profiler* used during a talk titled *"Build your path towards the next gen DevOps by applying AI/ML services"*
+    in *AWS Summit Berlin 2022*, and also in the *BuildOn.AWS* article titled: *"Shift Left! A story on how to avoid
+    security issues by using the cloud services"*.'
+  why_used: This is a repository that contains a technical deep dive demo for the Amazon CodeGuru Reviewer with
+    GitHub Actions, and Amazon CodeGuru Profiler with Java and Python on AWS Lambda and AWS Fargate.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Java
+    - JavaScript
+    - Python
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-cloud9-alpha'
+    - '@types/js-yaml'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-mfa
+    - cdk-iam-floyd
+    - constructs
+    - eslint
+    - eslint-plugin-import
+    - eslint-plugin-node
+    - eslint-plugin-promise
+    - js-yaml
+    - source-map-support
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: services/bookworm-upload-cover/main.py,
+    infrastructure/lib/infrastructure-app-stack.ts, infrastructure/lib/infrastructure-ide-stack.ts, infrastructure/lib/infrastructure-shared-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-reviewer-github-actions-shift-left-example/blob/main/README.md
+  path: README.md
+  blob_sha: 9b84b5667feb5b6516404b33e8329a149b55cfdb
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fb2e319a3da3ffce0862e48b019ab53cb8c9e0de
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 16a6d405263b373c9f8bd64ba59ec520f7d47059
+  retrieved: true
+- type: manifest
+  path: infrastructure/package.json
+  blob_sha: 8dd422a65c6df9ea10d29e4d6095dcb739aeed5f
+  retrieved: true
+- type: manifest
+  path: services/Makefile
+  blob_sha: 76486ef72bc62a0527ebb0a220733f009c28be5e
+  retrieved: true
+- type: manifest
+  path: services/bookworm-thumbnail-generator-service/build.gradle
+  blob_sha: a09b186250958b0988609ca096e4bfc94ed9c464
+  retrieved: true
+- type: manifest
+  path: services/bookworm-thumbnail-generator-service/Dockerfile
+  blob_sha: bc518a8d2ae71958fe2e58652ca27f7d5342cc0a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 15057
+    Java: 9042
+    JavaScript: 2861
+    Python: 2772
+    Makefile: 1529
+    Dockerfile: 829
+- type: Git tree
+  status: captured
+  sha: b4bb6178128f3cc94b7b32f357c5564c33338474
+  truncated: false
+- type: source_file
+  path: services/bookworm-upload-cover/main.py
+  blob_sha: 3e3e754b491e546e58115671dcef15b41223d23a
+  retrieved: true
+- type: source_file
+  path: infrastructure/lib/infrastructure-app-stack.ts
+  blob_sha: 4e1bdccc079e9bd4bdee4d9da6a869186ec5e044
+  retrieved: true
+- type: source_file
+  path: infrastructure/lib/infrastructure-ide-stack.ts
+  blob_sha: 2dcc5b59e4223e5d24a486faf72b71e9d7d63607
+  retrieved: true
+- type: source_file
+  path: infrastructure/lib/infrastructure-shared-stack.ts
+  blob_sha: bed41a281a21e3f0b462b59e5d32c7059b8e1dd4
+  retrieved: true

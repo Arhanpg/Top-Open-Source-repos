@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-24T01:00:29+00:00
+Updated: 2026-12-24T09:28:54+00:00
 
 ## Status counts
 
-- evidence_only: 208
+- evidence_only: 223
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -226,6 +226,21 @@ Updated: 2026-12-24T01:00:29+00:00
 | redis-operator-cop-649561978 | evidence_only | [redis-operator-cop-649561978.md](redis-operator-cop-649561978.md) | [redis-operator-cop-649561978.yaml](redis-operator-cop-649561978.yaml) |
 | redis-operator-helm-649562083 | evidence_only | [redis-operator-helm-649562083.md](redis-operator-helm-649562083.md) | [redis-operator-helm-649562083.yaml](redis-operator-helm-649562083.yaml) |
 | registry-credential-injector-652954005 | evidence_only | [registry-credential-injector-652954005.md](registry-credential-injector-652954005.md) | [registry-credential-injector-652954005.yaml](registry-credential-injector-652954005.yaml) |
+| registry-credential-injector-cop-652954040 | evidence_only | [registry-credential-injector-cop-652954040.md](registry-credential-injector-cop-652954040.md) | [registry-credential-injector-cop-652954040.yaml](registry-credential-injector-cop-652954040.yaml) |
+| registry-credential-injector-helm-652954018 | evidence_only | [registry-credential-injector-helm-652954018.md](registry-credential-injector-helm-652954018.md) | [registry-credential-injector-helm-652954018.yaml](registry-credential-injector-helm-652954018.yaml) |
+| remote-work-processor-601353292 | evidence_only | [remote-work-processor-601353292.md](remote-work-processor-601353292.md) | [remote-work-processor-601353292.yaml](remote-work-processor-601353292.yaml) |
+| replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045 | evidence_only | [replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.md](replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.md) | [replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.yaml](replicationpackage-2025-icseseip-llm-generated-flakiness-1140641045.yaml) |
+| repository-template-358247590 | evidence_only | [repository-template-358247590.md](repository-template-358247590.md) | [repository-template-358247590.yaml](repository-template-358247590.yaml) |
+| risk-explorer-for-software-supply-chains-470753808 | evidence_only | [risk-explorer-for-software-supply-chains-470753808.md](risk-explorer-for-software-supply-chains-470753808.md) | [risk-explorer-for-software-supply-chains-470753808.yaml](risk-explorer-for-software-supply-chains-470753808.yaml) |
+| sailing-analytics-790295432 | evidence_only | [sailing-analytics-790295432.md](sailing-analytics-790295432.md) | [sailing-analytics-790295432.yaml](sailing-analytics-790295432.yaml) |
+| sailing-analytics-sail-insight-811787609 | evidence_only | [sailing-analytics-sail-insight-811787609.md](sailing-analytics-sail-insight-811787609.md) | [sailing-analytics-sail-insight-811787609.yaml](sailing-analytics-sail-insight-811787609.yaml) |
+| sap-autopkg-598305924 | evidence_only | [sap-autopkg-598305924.md](sap-autopkg-598305924.md) | [sap-autopkg-598305924.yaml](sap-autopkg-598305924.yaml) |
+| sap-btp-service-operator-333437150 | evidence_only | [sap-btp-service-operator-333437150.md](sap-btp-service-operator-333437150.md) | [sap-btp-service-operator-333437150.yaml](sap-btp-service-operator-333437150.yaml) |
+| sap-build-forms-extension-1150784414 | evidence_only | [sap-build-forms-extension-1150784414.md](sap-build-forms-extension-1150784414.md) | [sap-build-forms-extension-1150784414.yaml](sap-build-forms-extension-1150784414.yaml) |
+| sap-commerce-cloud-open-payment-framework-sdk-1033197955 | evidence_only | [sap-commerce-cloud-open-payment-framework-sdk-1033197955.md](sap-commerce-cloud-open-payment-framework-sdk-1033197955.md) | [sap-commerce-cloud-open-payment-framework-sdk-1033197955.yaml](sap-commerce-cloud-open-payment-framework-sdk-1033197955.yaml) |
+| sap-commerce-db-sync-561598599 | evidence_only | [sap-commerce-db-sync-561598599.md](sap-commerce-db-sync-561598599.md) | [sap-commerce-db-sync-561598599.yaml](sap-commerce-db-sync-561598599.yaml) |
+| sap-customer-data-cloud-accelerator-666067269 | evidence_only | [sap-customer-data-cloud-accelerator-666067269.md](sap-customer-data-cloud-accelerator-666067269.md) | [sap-customer-data-cloud-accelerator-666067269.yaml](sap-customer-data-cloud-accelerator-666067269.yaml) |
+| sap-customer-data-cloud-toolkit-665582164 | evidence_only | [sap-customer-data-cloud-toolkit-665582164.md](sap-customer-data-cloud-toolkit-665582164.md) | [sap-customer-data-cloud-toolkit-665582164.yaml](sap-customer-data-cloud-toolkit-665582164.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

@@ -1,0 +1,184 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:17:31+00:00'
+evidence_fingerprint: 40ac329563500663176ecbd3a7e12f5fab9666c2577c7b4ca29ac7889146fd31
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudf-spark
+  repository_id: 264043501
+  url: https://github.com/NVIDIA/cudf-spark
+  description: NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T01:52:35Z'
+  stars: 1025
+  readme_url: https://github.com/NVIDIA/cudf-spark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9251267fa3bf701bbaafb237252479ebb8b11ab5
+  manifest_paths:
+  - pom.xml
+  - aggregator/pom.xml
+  - api_validation/pom.xml
+  - datagen/pom.xml
+  - dist/pom.xml
+  - iceberg-common/pom.xml
+  source_files_inspected:
+  - api_validation/src/main/scala/com/nvidia/spark/rapids/api/ApiValidation.scala
+  - delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuCheckDeltaInvariant.scala
+  - delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuDeltaCatalogBase.scala
+  - delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuDeltaInvariantCheckerExec.scala
+  repository_tree:
+    status: captured
+    sha: 7be44863a5ac7264d40200ab3f3ba1e82d9fb6ad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'NOTE: For the latest stable README.md ensure you are on the main branch.'
+  why_used: NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - Scala
+    - Python
+    - Java
+    - Shell
+    - Groovy
+    - C++
+    - Cuda
+    - CMake
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - ${cudf-spark-jni.artifactId}
+    - ${cudf-spark-private.artifactId}
+    - ${project.artifactId}
+    - ${rapids.delta.artifactId1}_${scala.binary.version}
+    - ${rapids.delta.artifactId2}_${scala.binary.version}
+    - ${rapids.delta.artifactId3}_${scala.binary.version}
+    - ${rapids.iceberg.artifactId2}_${scala.binary.version}
+    - ${rapids.iceberg.artifactId}_${scala.binary.version}
+    - apache-rat-plugin
+    - commons-compress
+    - cudf-spark-aggregator_${scala.binary.version}
+    - cudf-spark-aggregator_2.12
+    - cudf-spark-api-validation_2.12
+    - cudf-spark-iceberg-common_${scala.binary.version}
+    - cudf-spark-iceberg-common_2.12
+    - cudf-spark-parent_2.12
+    - cudf-spark-shim-deps-parent_2.12
+    - cudf-spark-shuffle_${scala.binary.version}
+    - cudf-spark-sql-plugin-api_${scala.binary.version}
+    - cudf-spark-sql_${scala.binary.version}
+    - cudf-spark-udf_${scala.binary.version}
+    - cudf-spark_${scala.binary.version}
+    - cudf-spark_2.12
+    - datagen_2.12
+    - exec-maven-plugin
+    - extra-enforcer-rules
+    - h2
+    - iceberg-spark-runtime-${iceberg.artifact.suffix}_${scala.binary.version}
+    - jacoco-maven-plugin
+    - javassist
+    - jcl-over-slf4j
+    - jucx
+    - jul-to-slf4j
+    - maven-antrun-plugin
+    - maven-clean-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - scala-library
+    - scala-maven-plugin
+    - scalatest_${scala.binary.version}
+    - scopt_${scala.binary.version}
+    - spark-hive_${scala.binary.version}
+    - spark-tags_${scala.binary.version}
+    - zstd-jni
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_validation/src/main/scala/com/nvidia/spark/rapids/api/ApiValidation.scala,
+    delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuCheckDeltaInvariant.scala,
+    delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuDeltaCatalogBase.scala,
+    delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuDeltaInvariantCheckerExec.scala'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: The SQL plugin tries to produce results that are bit for bit identical with Apache Spark.'
+  - 'Compatibility: Operator compatibility is documented here'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudf-spark/blob/main/README.md
+  path: README.md
+  blob_sha: 9251267fa3bf701bbaafb237252479ebb8b11ab5
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 187a0c56ea109f23d867dbfd557604f85af38eaf
+  retrieved: true
+- type: manifest
+  path: aggregator/pom.xml
+  blob_sha: f32c57fbe01db1993a703542f5995354a823c1f4
+  retrieved: true
+- type: manifest
+  path: api_validation/pom.xml
+  blob_sha: 0fa0a5b5acecdae76400d72f1a81992666a17799
+  retrieved: true
+- type: manifest
+  path: datagen/pom.xml
+  blob_sha: c55502c1418ee359810a1e63cbb658ec8e6ad02e
+  retrieved: true
+- type: manifest
+  path: dist/pom.xml
+  blob_sha: d88d4344ccafd5082e03d8169b8841275893c4ba
+  retrieved: true
+- type: manifest
+  path: iceberg-common/pom.xml
+  blob_sha: 833f512dce2abdee03f9f7adbbdd3a5b50018786
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Scala: 18386476
+    Python: 5349926
+    Java: 597877
+    Shell: 271121
+    Groovy: 56414
+    C++: 11624
+    Cuda: 7165
+    CMake: 4408
+    Dockerfile: 2832
+- type: Git tree
+  status: captured
+  sha: 7be44863a5ac7264d40200ab3f3ba1e82d9fb6ad
+  truncated: false
+- type: source_file
+  path: api_validation/src/main/scala/com/nvidia/spark/rapids/api/ApiValidation.scala
+  blob_sha: 5821c6e18ace2adb638fc0e8902ea08687c9dee3
+  retrieved: true
+- type: source_file
+  path: delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuCheckDeltaInvariant.scala
+  blob_sha: f7d5a9f402ba7e763e01edd022481497a8f3f3b2
+  retrieved: true
+- type: source_file
+  path: delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuDeltaCatalogBase.scala
+  blob_sha: 8a8f912f5a968d49b02d5338f9bd70d57111ca27
+  retrieved: true
+- type: source_file
+  path: delta-lake/common/src/main/databricks/scala/com/databricks/sql/transaction/tahoe/rapids/GpuDeltaInvariantCheckerExec.scala
+  blob_sha: e091806472b275e57279e57bbaae1a9fdfcfec86
+  retrieved: true

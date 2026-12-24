@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:08:27+00:00'
+evidence_fingerprint: 0b44ea23a1ff1fdd8ec756d223eaf29f515419f6e5954ce4dcd0792c0ade18d2
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/try
+  repository_id: 104407534
+  url: https://github.com/dotnet/try
+  description: Try .NET provides developers and content authors with tools to create interactive experiences.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-03T01:28:29Z'
+  stars: 2998
+  readme_url: https://github.com/dotnet/try/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7c3860353d444d07ca0a6b527ddd896cab1bd8d4
+  manifest_paths:
+  - Dockerfile
+  - src/microsoft-learn-mock/package.json
+  - src/microsoft-trydotnet-editor/package.json
+  - src/microsoft-trydotnet-styles/package.json
+  - src/microsoft-trydotnet/package.json
+  source_files_inspected:
+  - src/microsoft-learn-mock/src/index.ts
+  - src/microsoft-trydotnet-editor/src/index.ts
+  - src/microsoft-trydotnet/src/index.ts
+  - src/microsoft-learn-mock/rollup.config.js
+  repository_tree:
+    status: captured
+    sha: b6172004434f76e8e6737a4a90e19dbdf83c7460
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'When we launched in 2017, GitHub Codespaces didn''t exist yet, C# Dev Kit was years away, and AI-powered
+    coding wasn''t on the horizon. Try .NET gave developers something they needed: the ability to experiment with
+    C# directly in their browser, no setup required.'
+  why_used: Try .NET provides developers and content authors with tools to create interactive experiences.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - PowerShell
+    - Shell
+    - Jupyter Notebook
+    - CMake
+    - HTML
+    - SCSS
+    - JavaScript
+    - CSS
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@mdi/font'
+    - '@microsoft/polyglot-notebooks'
+    - '@rollup/plugin-commonjs'
+    - '@rollup/plugin-node-resolve'
+    - '@testdeck/mocha'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/chai-subset'
+    - '@types/jsdom'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/tmp'
+    - '@types/uuid'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - chai
+    - chai-as-promised
+    - css-loader
+    - es6-promise
+    - eslint
+    - eslint-plugin-deprecation
+    - file-loader
+    - fstream
+    - github-markdown-css
+    - html-webpack-plugin
+    - http-server
+    - jsdom
+    - lodash
+    - mkdirp
+    - mocha
+    - mocha-multi-reporters
+    - mocha-trx-reporter
+    - monaco-editor
+    - monaco-editor-webpack-plugin
+    - requirejs
+    - rollup
+    - rollup-plugin-typescript2
+    - rxjs
+    - sass
+    - source-map-loader
+    - source-map-support
+    - style-loader
+    - tar
+    - tmp
+    - ts-loader
+    - ts-mocha
+    - ts-node
+    - tslint
+    - typescript
+    - uglify-js
+    - uuid
+    - webpack
+    - webpack-cli
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/microsoft-learn-mock/src/index.ts,
+    src/microsoft-trydotnet-editor/src/index.ts, src/microsoft-trydotnet/src/index.ts, src/microsoft-learn-mock/rollup.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/try/blob/main/README.md
+  path: README.md
+  blob_sha: 7c3860353d444d07ca0a6b527ddd896cab1bd8d4
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 88adbf475e7059ac3cd9fed345df6b3bf27e0d5c
+  retrieved: true
+- type: manifest
+  path: src/microsoft-learn-mock/package.json
+  blob_sha: 3e24d7572c0ae63ce1ad18161863d35e581c5307
+  retrieved: true
+- type: manifest
+  path: src/microsoft-trydotnet-editor/package.json
+  blob_sha: a1a8983432b5ebf50a90e83e1b08a079662ac1b8
+  retrieved: true
+- type: manifest
+  path: src/microsoft-trydotnet-styles/package.json
+  blob_sha: 2ee387e402c856fb93ffe3e7fdd239520c03045b
+  retrieved: true
+- type: manifest
+  path: src/microsoft-trydotnet/package.json
+  blob_sha: cbf7950eaee03f2837ae23b026285c635e512c5e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 259576
+    C#: 214818
+    PowerShell: 174308
+    Shell: 124214
+    Jupyter Notebook: 56449
+    CMake: 14054
+    HTML: 7551
+    SCSS: 6949
+    JavaScript: 5862
+    CSS: 4347
+    Dockerfile: 1252
+    Batchfile: 1098
+- type: Git tree
+  status: captured
+  sha: b6172004434f76e8e6737a4a90e19dbdf83c7460
+  truncated: false
+- type: source_file
+  path: src/microsoft-learn-mock/src/index.ts
+  blob_sha: 06ca2e39aa9beee3eeab8679fe72448d022df108
+  retrieved: true
+- type: source_file
+  path: src/microsoft-trydotnet-editor/src/index.ts
+  blob_sha: f55021e44e8ed2febb89f2696578af9a5d2bbb52
+  retrieved: true
+- type: source_file
+  path: src/microsoft-trydotnet/src/index.ts
+  blob_sha: 772fe1019fea7d1b102c9a0807ef8c83f6b881fb
+  retrieved: true
+- type: source_file
+  path: src/microsoft-learn-mock/rollup.config.js
+  blob_sha: 550813c3fd0c95e33cfdbd77b03d9237afe89496
+  retrieved: true

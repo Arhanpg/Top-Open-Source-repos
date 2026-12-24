@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-24T01:00:21+00:00
+Updated: 2026-12-24T09:28:50+00:00
 
 ## Status counts
 
-- evidence_only: 459
+- evidence_only: 475
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -445,14 +445,30 @@ Updated: 2026-12-24T01:00:21+00:00
 | semantic-volume-1094530547 | evidence_only | [semantic-volume-1094530547.md](semantic-volume-1094530547.md) | [semantic-volume-1094530547.yaml](semantic-volume-1094530547.yaml) |
 | semi-vit-581421914 | evidence_only | [semi-vit-581421914.md](semi-vit-581421914.md) | [semi-vit-581421914.yaml](semi-vit-581421914.yaml) |
 | semimtr-text-recognition-515459560 | evidence_only | [semimtr-text-recognition-515459560.md](semimtr-text-recognition-515459560.md) | [semimtr-text-recognition-515459560.yaml](semimtr-text-recognition-515459560.yaml) |
+| sentence-representations-438371742 | evidence_only | [sentence-representations-438371742.md](sentence-representations-438371742.md) | [sentence-representations-438371742.yaml](sentence-representations-438371742.yaml) |
 | sentsr-bench-1271929479 | evidence_only | [sentsr-bench-1271929479.md](sentsr-bench-1271929479.md) | [sentsr-bench-1271929479.yaml](sentsr-bench-1271929479.yaml) |
+| sequential-recommendation-using-similarity-864907741 | evidence_only | [sequential-recommendation-using-similarity-864907741.md](sequential-recommendation-using-similarity-864907741.md) | [sequential-recommendation-using-similarity-864907741.yaml](sequential-recommendation-using-similarity-864907741.yaml) |
+| serializeem-934950363 | evidence_only | [serializeem-934950363.md](serializeem-934950363.md) | [serializeem-934950363.yaml](serializeem-934950363.yaml) |
 | setlexsem-challenge-866766181 | evidence_only | [setlexsem-challenge-866766181.md](setlexsem-challenge-866766181.md) | [setlexsem-challenge-866766181.yaml](setlexsem-challenge-866766181.yaml) |
+| siam-mot-369039418 | evidence_only | [siam-mot-369039418.md](siam-mot-369039418.md) | [siam-mot-369039418.yaml](siam-mot-369039418.yaml) |
 | sigext-883253356 | evidence_only | [sigext-883253356.md](sigext-883253356.md) | [sigext-883253356.yaml](sigext-883253356.yaml) |
+| slang-llm-benchmark-779061118 | evidence_only | [slang-llm-benchmark-779061118.md](slang-llm-benchmark-779061118.md) | [slang-llm-benchmark-779061118.yaml](slang-llm-benchmark-779061118.yaml) |
+| slate-1487437801 | evidence_only | [slate-1487437801.md](slate-1487437801.md) | [slate-1487437801.yaml](slate-1487437801.yaml) |
+| small-baseline-camera-tracking-472445975 | evidence_only | [small-baseline-camera-tracking-472445975.md](small-baseline-camera-tracking-472445975.md) | [small-baseline-camera-tracking-472445975.yaml](small-baseline-camera-tracking-472445975.yaml) |
+| snakes-and-ladders-adapting-the-surface-code-to-defects-902555474 | evidence_only | [snakes-and-ladders-adapting-the-surface-code-to-defects-902555474.md](snakes-and-ladders-adapting-the-surface-code-to-defects-902555474.md) | [snakes-and-ladders-adapting-the-surface-code-to-defects-902555474.yaml](snakes-and-ladders-adapting-the-surface-code-to-defects-902555474.yaml) |
 | sop-bench-1147520119 | evidence_only | [sop-bench-1147520119.md](sop-bench-1147520119.md) | [sop-bench-1147520119.yaml](sop-bench-1147520119.yaml) |
+| sp-cil-533575184 | evidence_only | [sp-cil-533575184.md](sp-cil-533575184.md) | [sp-cil-533575184.yaml](sp-cil-533575184.yaml) |
+| span-mt-metaeval-1164632075 | evidence_only | [span-mt-metaeval-1164632075.md](span-mt-metaeval-1164632075.md) | [span-mt-metaeval-1164632075.yaml](span-mt-metaeval-1164632075.yaml) |
 | speechworthyllms-938441530 | evidence_only | [speechworthyllms-938441530.md](speechworthyllms-938441530.md) | [speechworthyllms-938441530.yaml](speechworthyllms-938441530.yaml) |
 | spherical-diffusion-policy-1011952980 | evidence_only | [spherical-diffusion-policy-1011952980.md](spherical-diffusion-policy-1011952980.md) | [spherical-diffusion-policy-1011952980.yaml](spherical-diffusion-policy-1011952980.yaml) |
 | spider-1380180426 | evidence_only | [spider-1380180426.md](spider-1380180426.md) | [spider-1380180426.yaml](spider-1380180426.yaml) |
+| spot-diff-515270765 | evidence_only | [spot-diff-515270765.md](spot-diff-515270765.md) | [spot-diff-515270765.yaml](spot-diff-515270765.yaml) |
+| ssepy-826973043 | evidence_only | [ssepy-826973043.md](ssepy-826973043.md) | [ssepy-826973043.yaml](ssepy-826973043.yaml) |
+| stac-speech-translation-703082462 | evidence_only | [stac-speech-translation-703082462.md](stac-speech-translation-703082462.md) | [stac-speech-translation-703082462.yaml](stac-speech-translation-703082462.yaml) |
 | staminabench-1270532980 | evidence_only | [staminabench-1270532980.md](staminabench-1270532980.md) | [staminabench-1270532980.yaml](staminabench-1270532980.yaml) |
+| state-aware-rag-1213890088 | evidence_only | [state-aware-rag-1213890088.md](state-aware-rag-1213890088.md) | [state-aware-rag-1213890088.yaml](state-aware-rag-1213890088.yaml) |
+| statistical-byte-pair-encoding-387626231 | evidence_only | [statistical-byte-pair-encoding-387626231.md](statistical-byte-pair-encoding-387626231.md) | [statistical-byte-pair-encoding-387626231.yaml](statistical-byte-pair-encoding-387626231.yaml) |
+| sted-1104290024 | evidence_only | [sted-1104290024.md](sted-1104290024.md) | [sted-1104290024.yaml](sted-1104290024.yaml) |
 | structrl-1396077713 | evidence_only | [structrl-1396077713.md](structrl-1396077713.md) | [structrl-1396077713.yaml](structrl-1396077713.yaml) |
 | swan-1230099901 | evidence_only | [swan-1230099901.md](swan-1230099901.md) | [swan-1230099901.yaml](swan-1230099901.yaml) |
 | swe-polybench-958230624 | evidence_only | [swe-polybench-958230624.md](swe-polybench-958230624.md) | [swe-polybench-958230624.yaml](swe-polybench-958230624.yaml) |

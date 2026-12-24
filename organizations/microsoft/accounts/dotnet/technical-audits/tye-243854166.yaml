@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:15:23+00:00'
+evidence_fingerprint: 383512042033ab32d2a46744ca54ea040e7a4faaffc7cab379a85250b9097615
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/tye
+  repository_id: 243854166
+  url: https://github.com/dotnet/tye
+  description: Tye is a tool that makes developing, testing, and deploying microservices and distributed applications
+    easier. Project Tye includes a local orchestrator to make developing microservices easier and the ability to
+    deploy microservices to Kubernetes with minimal configuration.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-20T21:09:49Z'
+  stars: 5183
+  readme_url: https://github.com/dotnet/tye/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fa9af9f388a64d2f2f1dd004435416a5800bd6f
+  manifest_paths:
+  - src/tye-diag-agent/Dockerfile
+  - samples/apps-with-core-angular/MoviesApp/Dockerfile
+  - samples/apps-with-core-angular/MoviesApp/package.json
+  - samples/azure-functions/typescript/HttpExample/package.json
+  - samples/azure-functions/voting/worker-function/Dockerfile
+  - samples/dapr/service-invocation/UppercaseService/Dockerfile
+  source_files_inspected:
+  - samples/azure-functions/typescript/HttpExample/HttpExample/index.ts
+  - samples/apps-with-core-angular/MoviesApp/e2e/src/app.e2e-spec.ts
+  - samples/apps-with-core-angular/MoviesApp/e2e/src/app.po.ts
+  - samples/apps-with-core-angular/MoviesApp/src/app/app-routing.module.ts
+  repository_tree:
+    status: captured
+    sha: 394a760f21f355503d404dc198c3fc943dcd663a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Tye is a developer tool that makes developing, testing, and deploying microservices and distributed applications
+    easier. Project Tye includes a local orchestrator to make developing microservices easier and the ability to
+    deploy microservices to Kubernetes with minimal configuration.
+  why_used: Tye is a tool that makes developing, testing, and deploying microservices and distributed applications
+    easier. Project Tye includes a local orchestrator to make developing microservices easier and the ability to
+    deploy microservices to Kubernetes with minimal configuration.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Shell
+    - HTML
+    - CMake
+    - CSS
+    - Batchfile
+    - Mustache
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@angular-devkit/build-angular'
+    - '@angular/animations'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/router'
+    - '@azure/functions'
+    - '@types/jasmine'
+    - '@types/jasminewd2'
+    - '@types/node'
+    - codelyzer
+    - jasmine-core
+    - jasmine-spec-reporter
+    - karma
+    - karma-chrome-launcher
+    - karma-coverage-istanbul-reporter
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - npm-run-all
+    - protractor
+    - rxjs
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    - zone.js
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/azure-functions/typescript/HttpExample/HttpExample/index.ts,
+    samples/apps-with-core-angular/MoviesApp/e2e/src/app.e2e-spec.ts, samples/apps-with-core-angular/MoviesApp/e2e/src/app.po.ts,
+    samples/apps-with-core-angular/MoviesApp/src/app/app-routing.module.ts'
+  setup_and_usage:
+  - 'Getting Started: See the getting started instructions and tutorials here.'
+  limitations:
+  - 'Reporting security issues and bugs: Tye is an experimental project, and as such we expect all users to take
+    responsibility for evaluating the security of their own applications.'
+  - 'Reporting security issues and bugs: Security issues and bugs should be reported privately, via email, to the
+    Microsoft Security Response Center (MSRC) secure@microsoft.com. You should receive a response within 24 hours.
+    If for some reason you do not, please follow up via email to ensure we received your original message. Further
+    information, including the MSRC PGP key, can be found i'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/tye/blob/main/README.md
+  path: README.md
+  blob_sha: 3fa9af9f388a64d2f2f1dd004435416a5800bd6f
+  retrieved: true
+- type: manifest
+  path: src/tye-diag-agent/Dockerfile
+  blob_sha: 3b380499f56d4af042d3f92cf0784f077dc7b547
+  retrieved: true
+- type: manifest
+  path: samples/apps-with-core-angular/MoviesApp/Dockerfile
+  blob_sha: 09289fef0972b759ce4ae2e926ae79d5e4ae5321
+  retrieved: true
+- type: manifest
+  path: samples/apps-with-core-angular/MoviesApp/package.json
+  blob_sha: f529e1601bf5623944fc7491b2d80d36282ba4bf
+  retrieved: true
+- type: manifest
+  path: samples/azure-functions/typescript/HttpExample/package.json
+  blob_sha: f765ff86fb4b6c92402efa7ccc9fb34ed57d125e
+  retrieved: true
+- type: manifest
+  path: samples/azure-functions/voting/worker-function/Dockerfile
+  blob_sha: 818db6d8799336cf64da5a95c411428ea56cb52d
+  retrieved: true
+- type: manifest
+  path: samples/dapr/service-invocation/UppercaseService/Dockerfile
+  blob_sha: 9ed622c8cfe26fc347d0abc1cb2aa1ea2172cfd4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1344805
+    PowerShell: 176130
+    Shell: 119654
+    HTML: 29526
+    CMake: 14556
+    CSS: 11477
+    Batchfile: 2060
+    Mustache: 1427
+    Dockerfile: 1075
+    JavaScript: 664
+- type: Git tree
+  status: captured
+  sha: 394a760f21f355503d404dc198c3fc943dcd663a
+  truncated: false
+- type: source_file
+  path: samples/azure-functions/typescript/HttpExample/HttpExample/index.ts
+  blob_sha: 3f7c92ddf0f811770a89bef397d016ebe982d4af
+  retrieved: true
+- type: source_file
+  path: samples/apps-with-core-angular/MoviesApp/e2e/src/app.e2e-spec.ts
+  blob_sha: 55fc24f4d2ebed929c78e60f85de21d0953dce8a
+  retrieved: true
+- type: source_file
+  path: samples/apps-with-core-angular/MoviesApp/e2e/src/app.po.ts
+  blob_sha: b68475e0fc0ce9d312147f19f0867a7aed41bcbc
+  retrieved: true
+- type: source_file
+  path: samples/apps-with-core-angular/MoviesApp/src/app/app-routing.module.ts
+  blob_sha: 06c734263e1716e120bbb2771845eca1ae74c055
+  retrieved: true

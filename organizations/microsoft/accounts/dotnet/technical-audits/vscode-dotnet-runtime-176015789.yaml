@@ -1,0 +1,176 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:25:38+00:00'
+evidence_fingerprint: 3ad3665a064b76be7a0a3b07d569172a1425be08f6eab143980107f054e52a0d
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/vscode-dotnet-runtime
+  repository_id: 176015789
+  url: https://github.com/dotnet/vscode-dotnet-runtime
+  description: VSCode Extension for Installing .NET via VS Code
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T19:38:44Z'
+  stars: 216
+  readme_url: https://github.com/dotnet/vscode-dotnet-runtime/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 438daee2d45cce824de8c9adfe674a0c87b2bc7d
+  manifest_paths:
+  - package.json
+  - sample/package.json
+  - vscode-dotnet-runtime-extension/package.json
+  - vscode-dotnet-runtime-library/package.json
+  - vscode-dotnet-sdk-extension/package.json
+  source_files_inspected:
+  - vscode-dotnet-runtime-library/src/index.ts
+  - sample/src/extension.ts
+  - vscode-dotnet-runtime-extension/src/DotnetCoreAcquisitionId.ts
+  - vscode-dotnet-runtime-extension/src/ErrorMessageUtilities.ts
+  repository_tree:
+    status: captured
+    sha: b9b72894a468d915e528e61dea9c56c3e6646580
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains two VS Code extensions, vscode-dotnet-runtime and vscode-dotnet-sdk. The vscode-dotnet-runtime
+    can be used to install the .NET runtime and is meant to be leveraged by other extensions which depend on the
+    runtime. The vscode-dotnet-sdk is a special install for internal features and not designed to be used by other
+    extensions because it will conflict with existing SDK installations on the users machine.
+  why_used: VSCode Extension for Installing .NET via VS Code
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - PowerShell
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/compat'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/lodash'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/shelljs'
+    - '@types/source-map-support'
+    - '@types/vscode'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vscode/extension-telemetry'
+    - '@vscode/sudo-prompt'
+    - '@vscode/test-electron'
+    - '@vscode/vsce'
+    - axios
+    - axios-cache-interceptor
+    - axios-retry
+    - chai
+    - chai-as-promised
+    - copy-webpack-plugin
+    - copyfiles
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-jsdoc
+    - get-proxy-settings
+    - globals
+    - https-proxy-agent
+    - lodash
+    - mocha
+    - node-cache
+    - open
+    - rimraf
+    - run-script-os
+    - semver
+    - shelljs
+    - source-map-support
+    - ts-loader
+    - tslib
+    - tslint
+    - typescript
+    - typescript-eslint
+    - vscode-dotnet-runtime
+    - vscode-dotnet-runtime-library
+    - vscode-dotnet-sdk
+    - webpack
+    - webpack-cli
+    - webpack-permissions-plugin
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: vscode-dotnet-runtime-library/src/index.ts,
+    sample/src/extension.ts, vscode-dotnet-runtime-extension/src/DotnetCoreAcquisitionId.ts, vscode-dotnet-runtime-extension/src/ErrorMessageUtilities.ts'
+  setup_and_usage:
+  - '.NET Runtime and SDK Installation Tools: This repo contains two VS Code extensions, vscode-dotnet-runtime and
+    vscode-dotnet-sdk. The vscode-dotnet-runtime can be used to install the .NET runtime and is meant to be leveraged
+    by other extensions which depend on the runtime. The vscode-dotnet-sdk is a special install for internal features
+    and not designed to be used by other extensions becau'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/vscode-dotnet-runtime/blob/main/README.md
+  path: README.md
+  blob_sha: 438daee2d45cce824de8c9adfe674a0c87b2bc7d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cab04a68af4c56b6366b68791ae9282a95e47def
+  retrieved: true
+- type: manifest
+  path: sample/package.json
+  blob_sha: 9c42ace3f1c310bbf513766dfbd2b1b85445bd43
+  retrieved: true
+- type: manifest
+  path: vscode-dotnet-runtime-extension/package.json
+  blob_sha: d3f59b7bfb3fe106df401bb64a16e68db859442b
+  retrieved: true
+- type: manifest
+  path: vscode-dotnet-runtime-library/package.json
+  blob_sha: 194c5494454bc581fba72d0ef09add7606110f1e
+  retrieved: true
+- type: manifest
+  path: vscode-dotnet-sdk-extension/package.json
+  blob_sha: 6befb7736eb047a74e5dfed650d8288c2a539eb9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1353278
+    JavaScript: 20910
+    Shell: 14518
+    PowerShell: 12231
+    Python: 4799
+    Batchfile: 521
+- type: Git tree
+  status: captured
+  sha: b9b72894a468d915e528e61dea9c56c3e6646580
+  truncated: false
+- type: source_file
+  path: vscode-dotnet-runtime-library/src/index.ts
+  blob_sha: 08222f8023a758e4c7196d2bacfe7829be5b0de0
+  retrieved: true
+- type: source_file
+  path: sample/src/extension.ts
+  blob_sha: 2573b3e0d2ae2c60756ad0faf729a4e80face82a
+  retrieved: true
+- type: source_file
+  path: vscode-dotnet-runtime-extension/src/DotnetCoreAcquisitionId.ts
+  blob_sha: 442eaa0121428d3f3432489fe0b14aa0db6c7cea
+  retrieved: true
+- type: source_file
+  path: vscode-dotnet-runtime-extension/src/ErrorMessageUtilities.ts
+  blob_sha: aff3d4483a5d93795468b7ee9ad64a7691296767
+  retrieved: true

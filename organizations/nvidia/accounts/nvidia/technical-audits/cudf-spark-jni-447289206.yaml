@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:22:34+00:00'
+evidence_fingerprint: 015a0d1777abada5ea29281af805741f5645630e42bd2046df3db3fa93ef6d53
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudf-spark-jni
+  repository_id: 447289206
+  url: https://github.com/NVIDIA/cudf-spark-jni
+  description: NVIDIA cuDF plugin JNI For Apache Spark
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T04:11:36Z'
+  stars: 65
+  readme_url: https://github.com/NVIDIA/cudf-spark-jni/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6d5af12f75d5da3c0074bdab414a5ab1d643bd1a
+  manifest_paths:
+  - pom.xml
+  - ci/Dockerfile
+  - cpp/lib/CMakeLists.txt
+  - .github/workflows/action-helper/Dockerfile
+  - cpp/lib/tests/CMakeLists.txt
+  - src/main/cpp/CMakeLists.txt
+  source_files_inspected:
+  - cpp/lib/include/cudf_spark/case_when.hpp
+  - cpp/lib/include/cudf_spark/decimal_utils.hpp
+  - cpp/lib/include/cudf_spark/exception_with_row_index.hpp
+  - cpp/lib/include/cudf_spark/exception_with_row_index_utilities.hpp
+  repository_tree:
+    status: captured
+    sha: 723fede6536e70ed49f4967ccf44ef5149671ba4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains native support code for the NVIDIA cuDF plugin for Apache Spark.
+  why_used: NVIDIA cuDF plugin JNI For Apache Spark
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Java
+    - C++
+    - Shell
+    - CMake
+    - Groovy
+    - Python
+    - Dockerfile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - arrow-vector
+    - build-helper-maven-plugin
+    - cudf-spark-jni
+    - exec-maven-plugin
+    - guava
+    - hadoop-client-api
+    - hadoop-client-runtime
+    - hilbert-curve
+    - iceberg-core
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - junit-platform-surefire-provider
+    - jython-standalone
+    - maven-antrun-plugin
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mockito-core
+    - parquet-avro
+    - slf4j-api
+    - slf4j-simple
+    - surefire-logger-api
+    - zstd-jni
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/lib/include/cudf_spark/case_when.hpp,
+    cpp/lib/include/cudf_spark/decimal_utils.hpp, cpp/lib/include/cudf_spark/exception_with_row_index.hpp, cpp/lib/include/cudf_spark/exception_with_row_index_utilities.hpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudf-spark-jni/blob/main/README.md
+  path: README.md
+  blob_sha: 6d5af12f75d5da3c0074bdab414a5ab1d643bd1a
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 33aa6d13eb396ba1fe9b776abba1b00e5e43f66d
+  retrieved: true
+- type: manifest
+  path: ci/Dockerfile
+  blob_sha: 72dfa111efbcc7cfe19a6f33500804df51aff3b6
+  retrieved: true
+- type: manifest
+  path: cpp/lib/CMakeLists.txt
+  blob_sha: db2deb790ee1d4aa9e0b9bdc8e14d6b54fb24b4e
+  retrieved: true
+- type: manifest
+  path: .github/workflows/action-helper/Dockerfile
+  blob_sha: e68e09204b0c5010c7c0262097907559bd9ddca8
+  retrieved: true
+- type: manifest
+  path: cpp/lib/tests/CMakeLists.txt
+  blob_sha: c26872cc93d4db0ef11dc1061fea7ce76e42a37a
+  retrieved: true
+- type: manifest
+  path: src/main/cpp/CMakeLists.txt
+  blob_sha: 4b5d450b197b223faf5c2c0856b64b3fd543066e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 2326733
+    Java: 2115648
+    C++: 1862947
+    Shell: 72960
+    CMake: 60674
+    Groovy: 16454
+    Python: 12559
+    Dockerfile: 3812
+    PowerShell: 652
+- type: Git tree
+  status: captured
+  sha: 723fede6536e70ed49f4967ccf44ef5149671ba4
+  truncated: false
+- type: source_file
+  path: cpp/lib/include/cudf_spark/case_when.hpp
+  blob_sha: c54bcaaf513d0abf946cbb916605099fdd4dd20e
+  retrieved: true
+- type: source_file
+  path: cpp/lib/include/cudf_spark/decimal_utils.hpp
+  blob_sha: de6d54e6828512b83e051f2918b46ccc81b57adb
+  retrieved: true
+- type: source_file
+  path: cpp/lib/include/cudf_spark/exception_with_row_index.hpp
+  blob_sha: 5ae9097919bdf958b8cd0a1859e8b443306ec432
+  retrieved: true
+- type: source_file
+  path: cpp/lib/include/cudf_spark/exception_with_row_index_utilities.hpp
+  blob_sha: 15395447b1b2579c8f9dd3561a82d6570a6ac660
+  retrieved: true

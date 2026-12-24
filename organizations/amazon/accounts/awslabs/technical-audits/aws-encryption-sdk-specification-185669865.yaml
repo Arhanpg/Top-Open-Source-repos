@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:06:25+00:00'
+evidence_fingerprint: 8fa1a0a6fe0ce409e05f4e14ed1e2038f2b3347b53beec053d0c477eeae3275d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-encryption-sdk-specification
+  repository_id: 185669865
+  url: https://github.com/awslabs/aws-encryption-sdk-specification
+  description: AWS Encryption SDK Specification
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T23:33:37Z'
+  stars: 37
+  readme_url: https://github.com/awslabs/aws-encryption-sdk-specification/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d30b7ba52d46c4d459981127b3ffd0ef4d28e91f
+  manifest_paths: []
+  source_files_inspected:
+  - ci/prettify.sh
+  - util/extract.js
+  - util/report.js
+  - util/specification_extract.sh
+  repository_tree:
+    status: captured
+    sha: dd6aeec9956efefff1dd34a7c73f92d3540b0679
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[//]: # "Copyright Amazon.com Inc. or its affiliates. All Rights Reserved." [//]: # "SPDX-License-Identifier:
+    CC-BY-SA-4.0"'
+  why_used: AWS Encryption SDK Specification
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ci/prettify.sh, util/extract.js,
+    util/report.js, util/specification_extract.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-encryption-sdk-specification/blob/master/README.md
+  path: README.md
+  blob_sha: d30b7ba52d46c4d459981127b3ffd0ef4d28e91f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 9276
+    JavaScript: 8091
+    Shell: 739
+- type: Git tree
+  status: captured
+  sha: dd6aeec9956efefff1dd34a7c73f92d3540b0679
+  truncated: false
+- type: source_file
+  path: ci/prettify.sh
+  blob_sha: e2088410760a6a0212a0152d98b5728c92772340
+  retrieved: true
+- type: source_file
+  path: util/extract.js
+  blob_sha: 161b12ea5791c78f160a6587459800eaeee31ec8
+  retrieved: true
+- type: source_file
+  path: util/report.js
+  blob_sha: b1b26f029fb6bf582e5033253aa9c3a65e7b64cf
+  retrieved: true
+- type: source_file
+  path: util/specification_extract.sh
+  blob_sha: da879c568c4813fbb51fa328bc625172a9dcf799
+  retrieved: true

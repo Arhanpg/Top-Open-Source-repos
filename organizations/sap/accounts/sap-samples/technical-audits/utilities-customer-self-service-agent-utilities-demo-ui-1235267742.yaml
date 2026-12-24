@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:10:50+00:00'
+evidence_fingerprint: 15026abb1d9f74ada16fc0b90cafe2a09a0cf9a06301edffd51ecb9446b22d73
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/utilities-customer-self-service-agent-utilities-demo-ui
+  repository_id: 1235267742
+  url: https://github.com/SAP-samples/utilities-customer-self-service-agent-utilities-demo-ui
+  description: A UI5 demo application for testing and learning how to consume the Utilities Customer Self-Service
+    Agent API for a non-productive setup.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-01T10:01:12Z'
+  stars: 0
+  readme_url: https://github.com/SAP-samples/utilities-customer-self-service-agent-utilities-demo-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eb7f25e21c2f516badd0411f6ddf418ad4b1817d
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - auth-backend/Dockerfile
+  - auth-backend/package.json
+  - webapp/test/mock/testCase/package.json
+  source_files_inspected:
+  - auth-backend/server.js
+  - webapp/Component.js
+  - webapp/control/ChatMessageItem.js
+  - webapp/control/FileUploader.js
+  repository_tree:
+    status: captured
+    sha: b4426b7f8fcdb601497657ef380de7368b672e37
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A SAPUI5 reference application for integrating with the Utilities Customer Self-Service Agent API. This
+    project is intended for non-productive use only, serving as a starting point for testing and learning how to
+    consume the API.
+  why_used: A UI5 demo application for testing and learning how to consume the Utilities Customer Self-Service Agent
+    API for a non-productive setup.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cucumber/cucumber'
+    - '@sap-ux/ui5-middleware-fe-mockserver'
+    - '@sap/html5-app-deployer'
+    - '@sap/ux-ui5-tooling'
+    - '@ui5/cli'
+    - axios
+    - cross-env
+    - express
+    - fs-extra
+    - http-proxy-middleware
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: auth-backend/server.js,
+    webapp/Component.js, webapp/control/ChatMessageItem.js, webapp/control/FileUploader.js'
+  setup_and_usage:
+  - 'Installation: Install the project dependencies:'
+  limitations:
+  - 'Known Issues: No known issues at this time.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/utilities-customer-self-service-agent-utilities-demo-ui/blob/main/README.md
+  path: README.md
+  blob_sha: eb7f25e21c2f516badd0411f6ddf418ad4b1817d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d1655951be654ad2c9f29dc0af4073f328824f51
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fe68859e8181497802404f64eb7b662e7bbf10f0
+  retrieved: true
+- type: manifest
+  path: auth-backend/Dockerfile
+  blob_sha: 4291a7ace9376e698576271c4a235839c2146703
+  retrieved: true
+- type: manifest
+  path: auth-backend/package.json
+  blob_sha: f0347f25c48fb7a37dace33d6261771be129e774
+  retrieved: true
+- type: manifest
+  path: webapp/test/mock/testCase/package.json
+  blob_sha: 1c66e41799e188283299a23aac700d5643cfc74a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 254016
+    CSS: 19237
+    HTML: 7315
+    Dockerfile: 792
+- type: Git tree
+  status: captured
+  sha: b4426b7f8fcdb601497657ef380de7368b672e37
+  truncated: false
+- type: source_file
+  path: auth-backend/server.js
+  blob_sha: 5806749cfcdd923405cc002ec67f2cf0ece3c74c
+  retrieved: true
+- type: source_file
+  path: webapp/Component.js
+  blob_sha: c85c68a652c9b7e6bc3e989ab1856e0ec26e2435
+  retrieved: true
+- type: source_file
+  path: webapp/control/ChatMessageItem.js
+  blob_sha: fa495bfafded3810eb4c6ed38f4e2cdd68a6f182
+  retrieved: true
+- type: source_file
+  path: webapp/control/FileUploader.js
+  blob_sha: 1c7a752360708afc38d7bc39c32fd748f45c1d9e
+  retrieved: true

@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:08:50+00:00'
+evidence_fingerprint: 63436a067a15cfb490d1e3b0cde9bc889aa1df48fe6c636d13da918fc4bfe988
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-tile
+  repository_id: 1090473997
+  url: https://github.com/NVIDIA/cuda-tile
+  description: CUDA Tile IR is an MLIR-based intermediate representation and compiler infrastructure for CUDA kernel
+    optimization, focusing on tile-based computation patterns and optimizations targeting NVIDIA tensor core units.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T18:39:20Z'
+  stars: 1071
+  readme_url: https://github.com/NVIDIA/cuda-tile/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d4c06c78bd8017e34ccaa101d2ab3e1270221765
+  manifest_paths:
+  - CMakeLists.txt
+  - include/CMakeLists.txt
+  - lib/CMakeLists.txt
+  - python/CMakeLists.txt
+  - test/CMakeLists.txt
+  - tools/CMakeLists.txt
+  source_files_inspected:
+  - lib/Bytecode/Analysis/MinVersionAnalyzer.cpp
+  - lib/Bytecode/BytecodeEnums.h
+  - lib/Bytecode/Common/BytecodeVerification.cpp
+  - lib/Bytecode/Common/CommandLineOptions.cpp
+  repository_tree:
+    status: captured
+    sha: fef2b7cac012efaa3cae13116b26224b024b2c3e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CUDA Tile IR is an MLIR-based intermediate representation and compiler infrastructure for CUDA kernel
+    optimization, focusing on tile-based computation patterns and optimizations targeting NVIDIA tensor core units.
+    The project provides a comprehensive ecosystem for expressing and optimizing tiled computations for NVIDIA GPUs,
+    simplifying the development of high-performance CUDA kernels through abstractions for common tiling patterns,
+    memory hierarchy management, and GPU-specific optimizations.
+  why_used: CUDA Tile IR is an MLIR-based intermediate representation and compiler infrastructure for CUDA kernel
+    optimization, focusing on tile-based computation patterns and optimizations targeting NVIDIA tensor core units.
+  core_features: []
+  technology_stack:
+    languages:
+    - MLIR
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/Bytecode/Analysis/MinVersionAnalyzer.cpp,
+    lib/Bytecode/BytecodeEnums.h, lib/Bytecode/Common/BytecodeVerification.cpp, lib/Bytecode/Common/CommandLineOptions.cpp'
+  setup_and_usage:
+  - 'Quick Start: For a quick start, use the following commands from the top of the repository to'
+  - 'Quick Start: configure and build a release version of CUDA Tile with Python bindings enabled.'
+  - 'Quick Start: MLIR/LLVM sources will be automatically downloaded from'
+  - 'Quick Start: https://github.com/llvm/llvm-project:'
+  limitations:
+  - 'Keeping Compatibility with LLVM: CUDA Tile IR requires LLVM at specific compatible commits. As upstream LLVM'
+  - 'Keeping Compatibility with LLVM: evolves, breaking changes may require fixes in CUDA Tile IR. We plan to release'
+  - 'Keeping Compatibility with LLVM: an independent fix for each LLVM breaking commit under a new version tag'
+  - 'Keeping Compatibility with LLVM: (e.g., v13.1.1, v13.1.3), creating compatibility intervals with LLVM.'
+  - 'Keeping Compatibility with LLVM: For example, the following CUDA Tile IR releases:'
+  - 'Keeping Compatibility with LLVM: v13.1.0: [Release] CUDA Tile IR 13.1 - Initial open-source release (LLVM 81b576e66)'
+  - 'Keeping Compatibility with LLVM: v13.1.1: [LLVM-FIX] Breaking commit cfbb4cc3121 - 2025-10-31'
+  - 'Keeping Compatibility with LLVM: v13.1.3: [LLVM-FIX] Breaking commit 3d7018c70 - 2025-12-19'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-tile/blob/main/README.md
+  path: README.md
+  blob_sha: d4c06c78bd8017e34ccaa101d2ab3e1270221765
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a2ffb6adaf4c9f002849466e8289e1ad7744c4f3
+  retrieved: true
+- type: manifest
+  path: include/CMakeLists.txt
+  blob_sha: 58255bfe2d43fa0a535d1c74e0f28b396767b593
+  retrieved: true
+- type: manifest
+  path: lib/CMakeLists.txt
+  blob_sha: 3dc7afd56d6e6af8c956c9e164d9f9ef2ad6bc18
+  retrieved: true
+- type: manifest
+  path: python/CMakeLists.txt
+  blob_sha: df56645289830b66a352fc74abb7cfd45bc03b42
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: 9938213bcd8f865893211e09f311271402dbeb53
+  retrieved: true
+- type: manifest
+  path: tools/CMakeLists.txt
+  blob_sha: 64377d94724ef92ff0c865d97b196cd113fe6d72
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    MLIR: 1650686
+    C++: 1461492
+    Python: 270575
+    CMake: 47421
+    Shell: 9579
+    C: 993
+- type: Git tree
+  status: captured
+  sha: fef2b7cac012efaa3cae13116b26224b024b2c3e
+  truncated: false
+- type: source_file
+  path: lib/Bytecode/Analysis/MinVersionAnalyzer.cpp
+  blob_sha: c3fa167a9cfec6a2c0f652ed48a4065201d8d43f
+  retrieved: true
+- type: source_file
+  path: lib/Bytecode/BytecodeEnums.h
+  blob_sha: 3a5dbeb503a8565b268a3a399d2e98fcced6042c
+  retrieved: true
+- type: source_file
+  path: lib/Bytecode/Common/BytecodeVerification.cpp
+  blob_sha: a30e4f6bf54e7c1cd9fdc594bdca9e593ae12554
+  retrieved: true
+- type: source_file
+  path: lib/Bytecode/Common/CommandLineOptions.cpp
+  blob_sha: 26a29703600b336323c03ccc82649d48124ee8d3
+  retrieved: true

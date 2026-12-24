@@ -1,0 +1,179 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:27:46+00:00'
+evidence_fingerprint: 76589e77271c4bbaf0b457883b229480e746a09c3ef40504f07a0e6999f9aaca
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sap-customer-data-cloud-toolkit
+  repository_id: 665582164
+  url: https://github.com/SAP/sap-customer-data-cloud-toolkit
+  description: SAP Customer Data Cloud toolkit, adds new functionalities and improves existing ones in the SAP Customer
+    Data Cloud product.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-17T16:22:17Z'
+  stars: 8
+  readme_url: https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f8e0f127090d8e696a1653c26f786d64a7fb63ee
+  manifest_paths:
+  - package.json
+  - __mocks__/package.json
+  source_files_inspected:
+  - src/App.js
+  - src/index.js
+  - src/inject/index.js
+  - cypress/plugins/index.js
+  repository_tree:
+    status: captured
+    sha: 46ee3768ea521d288f4549085979a37ee2a4fb76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Browser Extension was created to extend the existing functionality of the SAP Customer Data Cloud
+    Console.
+  why_used: SAP Customer Data Cloud toolkit, adds new functionalities and improves existing ones in the SAP Customer
+    Data Cloud product.
+  core_features:
+  - name: Site Deployer
+    description: Site Deployer
+    evidence:
+    - 'README.md#Features:'
+  - name: Import/Export email templates
+    description: Import/Export email templates
+    evidence:
+    - 'README.md#Features:'
+  - name: Import/Export SMS templates
+    description: Import/Export SMS templates
+    evidence:
+    - 'README.md#Features:'
+  - name: Copy Configuration extended
+    description: Copy Configuration extended
+    evidence:
+    - 'README.md#Features:'
+  - name: Site Deployer with Copy Configuration Extended
+    description: Site Deployer with Copy Configuration Extended
+    evidence:
+    - 'README.md#Features:'
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@babel/plugin-proposal-class-properties'
+    - '@babel/plugin-proposal-private-property-in-object'
+    - '@babel/runtime'
+    - '@bahmutov/cypress-code-coverage'
+    - '@cypress/browserify-preprocessor'
+    - '@cypress/code-coverage'
+    - '@cypress/instrument-cra'
+    - '@cypress/xvfb'
+    - '@octokit/rest'
+    - '@reduxjs/toolkit'
+    - '@sap_oss/automated-usage-tracking-tool'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@ui5/webcomponents'
+    - '@ui5/webcomponents-fiori'
+    - '@ui5/webcomponents-icons'
+    - '@ui5/webcomponents-react'
+    - '@webcomponents/custom-elements'
+    - axios
+    - babel-plugin-istanbul
+    - babel-plugin-transform-class-properties
+    - concurrently
+    - crypto-js
+    - cypress
+    - cypress-browser-extension-plugin
+    - cypress-file-upload
+    - cypress-jest-coverage-merge
+    - cypress-real-events
+    - cypress-wait-until
+    - fast-xml-parser
+    - i18next
+    - identity-obj-proxy
+    - istanbul
+    - istanbul-merge
+    - js-base64
+    - js-cookie
+    - jszip
+    - lodash
+    - nyc
+    - os
+    - prettier
+    - react
+    - react-dom
+    - react-i18next
+    - react-jss
+    - react-redux
+    - react-scripts
+    - redux
+    - redux-mock-store
+    - redux-thunk
+    - release-it
+    - sass
+    - start-server-and-test
+    - wait-on
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, src/index.js,
+    src/inject/index.js, cypress/plugins/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sap-customer-data-cloud-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: f8e0f127090d8e696a1653c26f786d64a7fb63ee
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0bceea0f7cda1196aa9c597b65c22d616041c45c
+  retrieved: true
+- type: manifest
+  path: __mocks__/package.json
+  blob_sha: ba7189a7e3aef0c3f856c477dd68403475a6593c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 1548097
+    CSS: 983907
+    HTML: 370411
+    Shell: 509
+- type: Git tree
+  status: captured
+  sha: 46ee3768ea521d288f4549085979a37ee2a4fb76
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: 520f5594b8690df2e444c16d30a1f6710cca3cec
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 055591e1308a911ea081b8636b8602ab25d3a812
+  retrieved: true
+- type: source_file
+  path: src/inject/index.js
+  blob_sha: a17a943a772227c40157057cf6bd34aacbb76ada
+  retrieved: true
+- type: source_file
+  path: cypress/plugins/index.js
+  blob_sha: 934c4c4b1a66ac38af7f14d1f474df6472605666
+  retrieved: true

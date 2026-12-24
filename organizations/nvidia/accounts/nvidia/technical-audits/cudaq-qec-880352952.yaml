@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:14:03+00:00'
+evidence_fingerprint: 8030a95ed1736145ac2d7512c90c4321e0c28007ef85b18228e3172e4ccd75fb
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cudaq-qec
+  repository_id: 880352952
+  url: https://github.com/NVIDIA/cudaq-qec
+  description: 'Accelerated libraries for quantum-classical computing built on CUDA-Q.  '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T01:11:14Z'
+  stars: 124
+  readme_url: https://github.com/NVIDIA/cudaq-qec/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cc559cf36f01389a9d4d908d63e443fbc42d1552
+  manifest_paths:
+  - CMakeLists.txt
+  - docs/CMakeLists.txt
+  - benchmarks/qec/CMakeLists.txt
+  - docker/release/Dockerfile
+  - libs/core/CMakeLists.txt
+  - libs/qec/CMakeLists.txt
+  source_files_inspected:
+  - libs/core/include/cuda-qx/core/extension_point.h
+  - libs/core/include/cuda-qx/core/graph.h
+  - libs/core/include/cuda-qx/core/heterogeneous_map.h
+  - libs/core/include/cuda-qx/core/kwargs_utils.h
+  repository_tree:
+    status: captured
+    sha: d9e040ccd04defe7b04a1b9d94ea59b26dfa53a5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the CUDA-Q QEC library, which builds on NVIDIA CUDA-Q to enable the rapid development
+    of quantum error correction applications leveraging state-of-the-art CPUs, GPUs, and QPUs.
+  why_used: Accelerated libraries for quantum-classical computing built on CUDA-Q.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - Cuda
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: libs/core/include/cuda-qx/core/extension_point.h,
+    libs/core/include/cuda-qx/core/graph.h, libs/core/include/cuda-qx/core/heterogeneous_map.h, libs/core/include/cuda-qx/core/kwargs_utils.h'
+  setup_and_usage:
+  - 'Getting Started: To learn more about how to work with the CUDA-Q QEC library, please take a look at the'
+  - 'Getting Started: [CUDA-Q QEC Documentation][cudaq_qec_docs]. The page contains detailed'
+  - 'Getting Started: [installation instructions][official_install] for officially released packages.'
+  - 'Getting Started: [cudaq_qec_docs]: https://nvidia.github.io/cudaq-qec'
+  - 'Getting Started: [official_install]: https://nvidia.github.io/cudaq-qec/quickstart/installation.html'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cudaq-qec/blob/main/README.md
+  path: README.md
+  blob_sha: cc559cf36f01389a9d4d908d63e443fbc42d1552
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: a979c50269b9d38b2486ab2121aa33c15d4be52c
+  retrieved: true
+- type: manifest
+  path: docs/CMakeLists.txt
+  blob_sha: c5b28c150499badb46ff94a1132ebc765b7d7597
+  retrieved: true
+- type: manifest
+  path: benchmarks/qec/CMakeLists.txt
+  blob_sha: eff9a6380bf95a763fc6885969c00265c280d342
+  retrieved: true
+- type: manifest
+  path: docker/release/Dockerfile
+  blob_sha: b0eb4325da295e9a6c5fd75cc5d40b68e591e1a4
+  retrieved: true
+- type: manifest
+  path: libs/core/CMakeLists.txt
+  blob_sha: af6d6e6d26fd4cf429aff6ed800601680a9319d4
+  retrieved: true
+- type: manifest
+  path: libs/qec/CMakeLists.txt
+  blob_sha: e0bf1d2483712290bd2e40b3aa6c70ae29550b08
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 6815268
+    Python: 1096925
+    CMake: 293760
+    Shell: 290678
+    Cuda: 42942
+    Dockerfile: 23857
+- type: Git tree
+  status: captured
+  sha: d9e040ccd04defe7b04a1b9d94ea59b26dfa53a5
+  truncated: false
+- type: source_file
+  path: libs/core/include/cuda-qx/core/extension_point.h
+  blob_sha: f94136b14d1fd962f20dc115d0d4d7c53a0d6c6f
+  retrieved: true
+- type: source_file
+  path: libs/core/include/cuda-qx/core/graph.h
+  blob_sha: f831aced208e729839689bf6bc33b218cd46e1de
+  retrieved: true
+- type: source_file
+  path: libs/core/include/cuda-qx/core/heterogeneous_map.h
+  blob_sha: 501130c787b91218bdb3396e59d1f765b7769680
+  retrieved: true
+- type: source_file
+  path: libs/core/include/cuda-qx/core/kwargs_utils.h
+  blob_sha: 1277e16fa1d34dc4f9680593a8e36fa500ed3aad
+  retrieved: true

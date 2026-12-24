@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:21:17+00:00'
+evidence_fingerprint: d9cc730a25b89b65b17c209c2aca9f1a969030e37b9aa658bef1cba5db7da69f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bottery
+  repository_id: 108880625
+  url: https://github.com/google/bottery
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-10-14T18:16:05Z'
+  stars: 3264
+  readme_url: https://github.com/google/bottery/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1995e13c9ea08f8cdd4e96cff05a0e8b944c0d96
+  manifest_paths: []
+  source_files_inspected:
+  - js/app.js
+  - bots/amIPsychic.js
+  - bots/besties.js
+  - bots/emotionFlow.js
+  repository_tree:
+    status: captured
+    sha: 4349a51126cafff2aaeb5020f19eecf9af943289
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: (This is not an official Google product.)
+  why_used: (This is not an official Google product.)
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: js/app.js, bots/amIPsychic.js,
+    bots/besties.js, bots/emotionFlow.js'
+  setup_and_usage: []
+  limitations:
+  - 'A conversational agent prototyping platform by Kate Compton.: (This is not an official Google product.)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bottery/blob/master/README.md
+  path: README.md
+  blob_sha: 1995e13c9ea08f8cdd4e96cff05a0e8b944c0d96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 133545
+    CSS: 15073
+    HTML: 2404
+- type: Git tree
+  status: captured
+  sha: 4349a51126cafff2aaeb5020f19eecf9af943289
+  truncated: false
+- type: source_file
+  path: js/app.js
+  blob_sha: 825053349e9d79f48cbf6f52b4453b6702ad8cc7
+  retrieved: true
+- type: source_file
+  path: bots/amIPsychic.js
+  blob_sha: 662676ad4e111f06a72a02ba40153889591e2857
+  retrieved: true
+- type: source_file
+  path: bots/besties.js
+  blob_sha: ea17ccd7ec6fc85d55d45a9504258104c0ba1780
+  retrieved: true
+- type: source_file
+  path: bots/emotionFlow.js
+  blob_sha: d38604ae2bf949bb32fd731df59d7c5ab271f0ad
+  retrieved: true

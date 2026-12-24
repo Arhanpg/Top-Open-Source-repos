@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:04:33+00:00'
+evidence_fingerprint: d4eb2f329a2214c553120fb53e407c4163a49bc9b70328ba1a9bda7ebf94e3f2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cloudwatch-monitoring-for-couchbase
+  repository_id: 363155141
+  url: https://github.com/aws-samples/amazon-cloudwatch-monitoring-for-couchbase
+  description: Leverage AWS services to create cost-effective serverless architectures to enable monitoring of Couchbase
+    clusters using Amazon CloudWatch.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-03T14:59:01Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-cloudwatch-monitoring-for-couchbase/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d79814ebd453a7cfffad29a65dfc95ad22f731fe
+  manifest_paths:
+  - http_monitoring/couchbase_monitor_lambda/requirements.txt
+  source_files_inspected:
+  - cli_monitoring/couchbase_monitor_cli.py
+  - cli_monitoring/metrics-cloudwatch.sh
+  - http_monitoring/couchbase_monitor_lambda/couchbase_monitor.py
+  repository_tree:
+    status: captured
+    sha: faad4156c73748eb9400ce82f865430802ee9040
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Leverage AWS services to create cost-effective serverless architectures to enable monitoring of Couchbase
+    clusters using Amazon CloudWatch.
+  why_used: Leverage AWS services to create cost-effective serverless architectures to enable monitoring of Couchbase
+    clusters using Amazon CloudWatch.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli_monitoring/couchbase_monitor_cli.py,
+    cli_monitoring/metrics-cloudwatch.sh, http_monitoring/couchbase_monitor_lambda/couchbase_monitor.py'
+  setup_and_usage:
+  - 'Getting started: 1. Follow the following guidelines to deploy rest monitoring sample.'
+  - 'Getting started: You can deploy the rest monitoring solution example by getting started with SAM model.'
+  - 'Getting started: 1. Check sample script for node internal monitoring.'
+  - 'Getting started: 1. Check examples for Amazon CloudWatch Logs unified agent configuration.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cloudwatch-monitoring-for-couchbase/blob/main/README.md
+  path: README.md
+  blob_sha: d79814ebd453a7cfffad29a65dfc95ad22f731fe
+  retrieved: true
+- type: manifest
+  path: http_monitoring/couchbase_monitor_lambda/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 11787
+    Shell: 848
+- type: Git tree
+  status: captured
+  sha: faad4156c73748eb9400ce82f865430802ee9040
+  truncated: false
+- type: source_file
+  path: cli_monitoring/couchbase_monitor_cli.py
+  blob_sha: af14c5697a42af4960c581a47bf6e408feac193f
+  retrieved: true
+- type: source_file
+  path: cli_monitoring/metrics-cloudwatch.sh
+  blob_sha: 583dd7b3ed090284fe6854fa4ce15a3f027da183
+  retrieved: true
+- type: source_file
+  path: http_monitoring/couchbase_monitor_lambda/couchbase_monitor.py
+  blob_sha: 5f980d84e0066569443b4ade152df995aa457955
+  retrieved: true

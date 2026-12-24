@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:26:33+00:00'
+evidence_fingerprint: 9d10de1791f8a0adf7fb0b1f94edd374f40fe8351b1a789d1403fb966b26499d
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/statistical-byte-pair-encoding
+  repository_id: 387626231
+  url: https://github.com/amazon-science/statistical-byte-pair-encoding
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-03T09:54:21Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/statistical-byte-pair-encoding/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 70fa5d2563c579cf0d6629d4671743ab0ac14492
+  manifest_paths: []
+  source_files_inspected:
+  - heap.py
+  - learn_bpe.py
+  repository_tree:
+    status: captured
+    sha: 199cc07b45715a39e54691e9533121cf247d2aae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for the paper: A Statistical Extension of Byte-Pair Encoding by David Vilar and Marcello Federico.'
+  why_used: 'Code for the paper: A Statistical Extension of Byte-Pair Encoding by David Vilar and Marcello Federico.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: heap.py, learn_bpe.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/statistical-byte-pair-encoding/blob/main/README.md
+  path: README.md
+  blob_sha: 70fa5d2563c579cf0d6629d4671743ab0ac14492
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30158
+- type: Git tree
+  status: captured
+  sha: 199cc07b45715a39e54691e9533121cf247d2aae
+  truncated: false
+- type: source_file
+  path: heap.py
+  blob_sha: 6458e689d74a2c02e3004afbf55607332009d693
+  retrieved: true
+- type: source_file
+  path: learn_bpe.py
+  blob_sha: 5c0f4fe037dd327343521e5033380434e493cbbe
+  retrieved: true

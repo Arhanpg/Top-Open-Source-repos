@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:12:01+00:00'
+evidence_fingerprint: 6eb1b4630a4978bd356f688fcfedaf10413edf55d1ff528fd32a3d18ba3987bb
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureADGraphApps
+  repository_id: 389698401
+  url: https://github.com/microsoft/AzureADGraphApps
+  description: 'These are the applications which are using Azure AD Graph permissions in your tenant. '
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-11T13:44:57Z'
+  stars: 40
+  readme_url: https://github.com/microsoft/AzureADGraphApps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a3c792da3eb0293d8426a478a0920a596d94ee9
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 9613fa4ac531c9ff4b1d951d6c4092027b0f2e4f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This PowerShell script lists applications in your tenant that use permissions for Azure AD Graph. Azure
+    AD Graph will be retired soon.
+  why_used: These are the applications which are using Azure AD Graph permissions in your tenant.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The command below will create a csv of all the apps in the tenant that rely on the Azure AD Graph.'
+  - 'Usage: .\Get-AzureADGraphApps.ps1 | Export-Csv .\aadgraphapps.csv -NoTypeInformation'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureADGraphApps/blob/main/README.md
+  path: README.md
+  blob_sha: 9a3c792da3eb0293d8426a478a0920a596d94ee9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 9427
+- type: Git tree
+  status: captured
+  sha: 9613fa4ac531c9ff4b1d951d6c4092027b0f2e4f
+  truncated: false

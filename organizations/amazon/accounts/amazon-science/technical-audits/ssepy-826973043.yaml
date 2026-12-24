@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:21:34+00:00'
+evidence_fingerprint: d7c0addb40b0dbcdb44166414c5040bcaf643000f0917ea0a133b3079ee1ac16
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/ssepy
+  repository_id: 826973043
+  url: https://github.com/amazon-science/ssepy
+  description: Python package for stratifying, sampling, and estimating model performance with fewer annotations.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-06T05:05:42Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/ssepy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6e11d522fa551d88d79064f0d0cc952f1d08ccee
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  source_files_inspected:
+  - ssepy/__init__.py
+  - ssepy/model_performance_evaluator.py
+  - ssepy/oracle_estimator.py
+  repository_tree:
+    status: captured
+    sha: 98ea3b87de2ead6b60e78a66dd8790129c58e80c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Given an unlabeled dataset and model predictions, how can we select which instances to annotate in
+    one go to maximize the precision of our estimates of model performance on the entire dataset?**'
+  why_used: Python package for stratifying, sampling, and estimating model performance with fewer annotations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - sphinx
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ssepy/__init__.py,
+    ssepy/model_performance_evaluator.py, ssepy/oracle_estimator.py'
+  setup_and_usage:
+  - 'Getting started: In order to intall the package, run'
+  - 'Getting started: Alternatively, clone the repo, cd into it, and run'
+  - 'Getting started: You may want to initialize a conda environment before running this operation.'
+  - 'Getting started: Test your setup using this example, which demonstrates data stratification,'
+  - 'Getting started: n allocation for annotation via proportional allocation, sampling via'
+  - 'Getting started: stratified simple random sampling, and estimation using the Horvitz-Thompson'
+  - 'Getting started: from sklearn.cluster import KMeans'
+  - 'Getting started: from ssepy import ModelPerformanceEvaluator'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/ssepy/blob/main/README.md
+  path: README.md
+  blob_sha: 6e11d522fa551d88d79064f0d0cc952f1d08ccee
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4baea52fc463597c80b9fdc0b45870a2e924fddd
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 26125
+- type: Git tree
+  status: captured
+  sha: 98ea3b87de2ead6b60e78a66dd8790129c58e80c
+  truncated: false
+- type: source_file
+  path: ssepy/__init__.py
+  blob_sha: 046d31b717216065bb78a7a33aefba3c78067308
+  retrieved: true
+- type: source_file
+  path: ssepy/model_performance_evaluator.py
+  blob_sha: 90c6ef9187168eea667b99a9dc07edb9a2b3ab58
+  retrieved: true
+- type: source_file
+  path: ssepy/oracle_estimator.py
+  blob_sha: cdf16cb81c86409c895268dd3eab3a178d8747ab
+  retrieved: true

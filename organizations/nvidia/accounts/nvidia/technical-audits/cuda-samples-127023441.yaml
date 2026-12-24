@@ -1,0 +1,163 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:07:07+00:00'
+evidence_fingerprint: 6e58b0791b80121063bce96c6dfe2287b09d90a0328c93b187d65b9cae11148e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-samples
+  repository_id: 127023441
+  url: https://github.com/NVIDIA/cuda-samples
+  description: Samples for CUDA Developers which demonstrates features in CUDA Toolkit
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-04T20:53:59Z'
+  stars: 9867
+  readme_url: https://github.com/NVIDIA/cuda-samples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 27a18af88135567affcf7cb3ca8cb42aafd3f2d5
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - cpp/CMakeLists.txt
+  - python/requirements.txt
+  - cpp/0_Introduction/CMakeLists.txt
+  - cpp/10_Safety/CMakeLists.txt
+  source_files_inspected:
+  - cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineP/src/main.cpp
+  - cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineQ/src/main.cpp
+  - cpp/2_Concepts_and_Techniques/MC_EstimatePiP/src/main.cpp
+  - cpp/2_Concepts_and_Techniques/MC_EstimatePiQ/src/main.cpp
+  repository_tree:
+    status: captured
+    sha: ac3cfda23366e236dfccf32bba1a9bcecb1e610c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Samples for CUDA Developers which demonstrates features in CUDA Toolkit. This version supports CUDA Toolkit
+    13.5.
+  why_used: Samples for CUDA Developers which demonstrates features in CUDA Toolkit
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - C
+    - Python
+    - CMake
+    - LLVM
+    - GLSL
+    - HLSL
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cuda-core
+    - cuda-python
+    - cupy-cuda13x
+    - numpy
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineP/src/main.cpp,
+    cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineQ/src/main.cpp, cpp/2_Concepts_and_Techniques/MC_EstimatePiP/src/main.cpp,
+    cpp/2_Concepts_and_Techniques/MC_EstimatePiQ/src/main.cpp'
+  setup_and_usage:
+  - 'Installation Path Structure: The installation system automatically organizes samples into a structured directory
+    layout based on:'
+  - 'Installation Path Structure: - **Target Architecture**: ${CMAKE_SYSTEM_PROCESSOR}, e.g. x64, aarch64, amd64,
+    etc.'
+  - 'Installation Path Structure: - **Target OS**: linux, windows, darwin, qnx'
+  - 'Installation Path Structure: - **Build Type**: release, debug, etc.'
+  - 'Installation Path Structure: The default installation path is: build/bin/${TARGET_ARCH}/${TARGET_OS}/${BUILD_TYPE}'
+  - 'Installation Path Structure: - Linux x86_64 Release: build/bin/x64/linux/release'
+  - 'Installation Path Structure: - Linux aarch64 Release: build/bin/aarch64/linux/release'
+  - 'Installation Path Structure: - Windows amd64 Release: build/bin/amd64/windows/release'
+  limitations:
+  - 'Platform-Specific Samples: Some CUDA samples are specific to certain platforms, and require passing flags into
+    CMake to enable. In particular, we define the following platform-specific flags:'
+  - 'Platform-Specific Samples: * BUILD_TEGRA - for Tegra-specific samples'
+  - 'Platform-Specific Samples: To build these samples, set the variables either on the command line or through
+    your CMake GUI. For example:'
+  - 'Platform-Specific Samples: cmake -DBUILD_TEGRA=True ..'
+  - 'Native Building on Tegra Platforms: Build on the Tegra device itself (Jetson L4T or Drive OS Linux). Do not
+    pass a CMake toolchain file; the compilers on the board already target aarch64 Linux. Cross compilation from
+    x86 is covered in the Automotive Linux and QNX sections below.'
+  - 'Native Building on Tegra Platforms: Ensure that CMake (version 3.20 or later) and the CUDA toolkit are installed
+    on the device. Then, from the repository root:'
+  - 'Native Building on Tegra Platforms: mkdir build && cd build'
+  - 'Native Building on Tegra Platforms: cmake .. -DBUILD_TEGRA=True \'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-samples/blob/master/README.md
+  path: README.md
+  blob_sha: 27a18af88135567affcf7cb3ca8cb42aafd3f2d5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 1fafbd80229a162a1a2582ba5ccd3d6994758889
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d49762053234c7732178429d68d2d31fff40b215
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: e4a76ee13e9f026ccaa519b89f5aaf95606249ea
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: fef8b4d9b651f127781ef096c0b694fe959deaef
+  retrieved: true
+- type: manifest
+  path: cpp/0_Introduction/CMakeLists.txt
+  blob_sha: 92fd8f8633cad6f57dcbfb592c5b26cc8fee0bc4
+  retrieved: true
+- type: manifest
+  path: cpp/10_Safety/CMakeLists.txt
+  blob_sha: 78c172a19818b5fc5382d0426c5ad7a625b8fd8f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4118481
+    Cuda: 2549786
+    C: 2228191
+    Python: 389487
+    CMake: 345813
+    LLVM: 23584
+    GLSL: 20677
+    HLSL: 1928
+    Shell: 574
+    Batchfile: 135
+- type: Git tree
+  status: captured
+  sha: ac3cfda23366e236dfccf32bba1a9bcecb1e610c
+  truncated: false
+- type: source_file
+  path: cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineP/src/main.cpp
+  blob_sha: d22cda10668533bc7c0fb10ed839edb81c24c528
+  retrieved: true
+- type: source_file
+  path: cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineQ/src/main.cpp
+  blob_sha: 5b58a86dfd8442e11375dc201ed695d9463ad01b
+  retrieved: true
+- type: source_file
+  path: cpp/2_Concepts_and_Techniques/MC_EstimatePiP/src/main.cpp
+  blob_sha: a7cbe5a6915ae15fc3ba417a0f8c303461b48a4c
+  retrieved: true
+- type: source_file
+  path: cpp/2_Concepts_and_Techniques/MC_EstimatePiQ/src/main.cpp
+  blob_sha: 7448abd926aaa5130eafeaf8d95ea89a1bd8eef5
+  retrieved: true

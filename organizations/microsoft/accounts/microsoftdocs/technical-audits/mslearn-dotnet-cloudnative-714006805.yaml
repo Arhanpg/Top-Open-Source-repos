@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:17:22+00:00'
+evidence_fingerprint: 526a40d041f5bbd2681854247768eca682ae021a60bc25ea10c9765f4c93c3d0
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-dotnet-cloudnative
+  repository_id: 714006805
+  url: https://github.com/MicrosoftDocs/mslearn-dotnet-cloudnative
+  description: Sample apps for the Microsoft Learn modules for creating cloud native apps with ASP.NET Core
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-21T22:05:35Z'
+  stars: 79
+  readme_url: https://github.com/MicrosoftDocs/mslearn-dotnet-cloudnative/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6f3e5d62621983e73a12a9cbcf9767b5474df8b
+  manifest_paths:
+  - dotnet-docker/finished-files/Dockerfile
+  - dotnet-observability/eShopLite/Products/Dockerfile
+  - dotnet-observability/eShopLite/Store/Dockerfile
+  - dotnet-observability/finished-files/eShopLite/Products/Dockerfile
+  - dotnet-observability/finished-files/eShopLite/Store/Dockerfile
+  source_files_inspected:
+  - dotnet-compliance/eShopLite/DataEntities/Order.cs
+  - dotnet-compliance/eShopLite/DataEntities/Product.cs
+  - dotnet-compliance/eShopLite/Products/Data/EShopDataContext.cs
+  - dotnet-compliance/eShopLite/Products/Endpoints/EShopEndpoints.cs
+  repository_tree:
+    status: captured
+    sha: f129d82f8a40e23437df7ecd78106fbd0fb116cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the sample code for all the exercises in the cloud native learning path for .NET.
+  why_used: Sample apps for the Microsoft Learn modules for creating cloud native apps with ASP.NET Core
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dotnet-compliance/eShopLite/DataEntities/Order.cs,
+    dotnet-compliance/eShopLite/DataEntities/Product.cs, dotnet-compliance/eShopLite/Products/Data/EShopDataContext.cs,
+    dotnet-compliance/eShopLite/Products/Endpoints/EShopEndpoints.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-dotnet-cloudnative/blob/main/README.md
+  path: README.md
+  blob_sha: d6f3e5d62621983e73a12a9cbcf9767b5474df8b
+  retrieved: true
+- type: manifest
+  path: dotnet-docker/finished-files/Dockerfile
+  blob_sha: c3f84c822630335bc457ed55e392540026ee46f4
+  retrieved: true
+- type: manifest
+  path: dotnet-observability/eShopLite/Products/Dockerfile
+  blob_sha: e13a40d88399977d12f99c34d4597fec96f53f4d
+  retrieved: true
+- type: manifest
+  path: dotnet-observability/eShopLite/Store/Dockerfile
+  blob_sha: 2c3ac307635dbea91a22910cbefbdfe4eb011436
+  retrieved: true
+- type: manifest
+  path: dotnet-observability/finished-files/eShopLite/Products/Dockerfile
+  blob_sha: bc5d74a700f8bc6064447b4bac8cf7a1f810ef15
+  retrieved: true
+- type: manifest
+  path: dotnet-observability/finished-files/eShopLite/Store/Dockerfile
+  blob_sha: 413ab4e7f18bee2d6f27467e5610f1c4af6f00d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 81541
+    CSS: 52399
+    HTML: 36577
+    Dockerfile: 2712
+- type: Git tree
+  status: captured
+  sha: f129d82f8a40e23437df7ecd78106fbd0fb116cc
+  truncated: false
+- type: source_file
+  path: dotnet-compliance/eShopLite/DataEntities/Order.cs
+  blob_sha: 1de691877a34986273565dd1f1e57f3d5bb7843a
+  retrieved: true
+- type: source_file
+  path: dotnet-compliance/eShopLite/DataEntities/Product.cs
+  blob_sha: b3f3dee86fe79ee59a9079eb5dca5ef5330d97fc
+  retrieved: true
+- type: source_file
+  path: dotnet-compliance/eShopLite/Products/Data/EShopDataContext.cs
+  blob_sha: 370c1656c13efc2e3d51052a3da8124ce4bda9a8
+  retrieved: true
+- type: source_file
+  path: dotnet-compliance/eShopLite/Products/Endpoints/EShopEndpoints.cs
+  blob_sha: 520ab4491ef403e598d94046ca969e8e9d053e39
+  retrieved: true

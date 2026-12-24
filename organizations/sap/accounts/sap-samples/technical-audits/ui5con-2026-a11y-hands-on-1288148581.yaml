@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:03:54+00:00'
+evidence_fingerprint: 641284f14639c6067323d60c67c2a4153c7bc5220043d446def362cbe98cd56d
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/ui5con-2026-a11y-hands-on
+  repository_id: 1288148581
+  url: https://github.com/SAP-samples/ui5con-2026-a11y-hands-on
+  description: A hands-on workshop repo that teaches UI5 developers how to fix real accessibility issues in a small
+    UI5 (TypeScript) app — first by hand, then at scale with a Claude Code skill.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-13T13:22:57Z'
+  stars: 2
+  readme_url: https://github.com/SAP-samples/ui5con-2026-a11y-hands-on/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 639a0b320a1eb84271738bd044b311b4334e0dd4
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - webapp/Component.ts
+  - webapp/controller/BaseController.ts
+  - webapp/controller/Main.controller.ts
+  - webapp/model/formatter.ts
+  repository_tree:
+    status: captured
+    sha: d12a45c8ca31dd9e9a4bdaad884dfd9b904be5a8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **UI5con 2026 Hands-on Workshop:** Identify and fix accessibility (a11y) issues in a UI5 application
+    — a series of guided hand-fixes covering the most common defects you''ll see in real UI5 apps.'
+  why_used: A hands-on workshop repo that teaches UI5 developers how to fix real accessibility issues in a small
+    UI5 (TypeScript) app — first by hand, then at scale with a Claude Code skill.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sapui5/types'
+    - '@ui5/cli'
+    - '@ui5/linter'
+    - babel-plugin-istanbul
+    - eslint
+    - globals
+    - rimraf
+    - typescript
+    - typescript-eslint
+    - ui5-middleware-livereload
+    - ui5-test-runner
+    - ui5-tooling-transpile
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/Component.ts,
+    webapp/controller/BaseController.ts, webapp/controller/Main.controller.ts, webapp/model/formatter.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/ui5con-2026-a11y-hands-on/blob/main/README.md
+  path: README.md
+  blob_sha: 639a0b320a1eb84271738bd044b311b4334e0dd4
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cf443b3c6191b739cf0da5ec371c3f6d4ba10a7a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 23822
+    HTML: 3714
+    CSS: 3594
+    JavaScript: 609
+- type: Git tree
+  status: captured
+  sha: d12a45c8ca31dd9e9a4bdaad884dfd9b904be5a8
+  truncated: false
+- type: source_file
+  path: webapp/Component.ts
+  blob_sha: 6b650d4f2d09e6c10f34ef058aa5ad707faee58a
+  retrieved: true
+- type: source_file
+  path: webapp/controller/BaseController.ts
+  blob_sha: ee50c9efdc1d38e03241ac630b34bed0a7264d7d
+  retrieved: true
+- type: source_file
+  path: webapp/controller/Main.controller.ts
+  blob_sha: 382cca9432eb2c6b850058c1f4a6d011e9894084
+  retrieved: true
+- type: source_file
+  path: webapp/model/formatter.ts
+  blob_sha: ac525cb7f743159243075ebdfeb308523ad17ea4
+  retrieved: true

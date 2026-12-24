@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:03:37+00:00'
+evidence_fingerprint: c96673a29d3ad627df6503d30a30057564eb3b89bc11785cd31613ddcce2fd9f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuda-repo-management
+  repository_id: 419475846
+  url: https://github.com/NVIDIA/cuda-repo-management
+  description: Scripts for managing Debian and RPM package repositories
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-14T19:03:29Z'
+  stars: 19
+  readme_url: https://github.com/NVIDIA/cuda-repo-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3709b053318ceaf0b5d4181a7d1f57d9a63a4737
+  manifest_paths: []
+  source_files_inspected:
+  - genmodules.py
+  - repo-debian.sh
+  - repo-mirror.sh
+  - repo-overlay.sh
+  repository_tree:
+    status: captured
+    sha: 2c1221bf792d6c7653a2d0dc08e51a08be811bc8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Scripts for managing Debian and RPM package repositories containing many files.
+  why_used: Scripts for managing Debian and RPM package repositories
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: genmodules.py, repo-debian.sh,
+    repo-mirror.sh, repo-overlay.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuda-repo-management/blob/main/README.md
+  path: README.md
+  blob_sha: 3709b053318ceaf0b5d4181a7d1f57d9a63a4737
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 58686
+    Python: 18290
+- type: Git tree
+  status: captured
+  sha: 2c1221bf792d6c7653a2d0dc08e51a08be811bc8
+  truncated: false
+- type: source_file
+  path: genmodules.py
+  blob_sha: a3c33c2f56527233c888e83d71f1a299eea4081d
+  retrieved: true
+- type: source_file
+  path: repo-debian.sh
+  blob_sha: 065e8a2580de7d312e7dce0e86d3172103264977
+  retrieved: true
+- type: source_file
+  path: repo-mirror.sh
+  blob_sha: ea867fbaecd81f2583a1b210a5bd131c9ab4ab83
+  retrieved: true
+- type: source_file
+  path: repo-overlay.sh
+  blob_sha: 85727dccc545ab42d3a0cc3f86c2478ac57e6863
+  retrieved: true

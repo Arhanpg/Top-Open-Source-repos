@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:27:21+00:00'
+evidence_fingerprint: 2d8598cf984d7074172f77468ffc1dcd1a52d8280063d19622d6e8659c3d5d00
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureAutomation-Account-Modules-Update
+  repository_id: 163810792
+  url: https://github.com/microsoft/AzureAutomation-Account-Modules-Update
+  description: An Azure Automation runbook that updates Azure modules imported into an Azure Automation account
+    with module versions available on the PowerShell Gallery.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-09T14:15:11Z'
+  stars: 77
+  readme_url: https://github.com/microsoft/AzureAutomation-Account-Modules-Update/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1c004af3c55d0d7cc1e62577d1145b9e331b463e
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 84a1a34bc435af9f3d9697822c573bde68b27df7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Azure Automation runbook updates Azure PowerShell modules imported into an Azure Automation account
+    with the module versions published to the PowerShell Gallery. See How to update Azure PowerShell modules in
+    Azure Automation for more details.
+  why_used: An Azure Automation runbook that updates Azure modules imported into an Azure Automation account with
+    module versions available on the PowerShell Gallery.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: Import this runbook into your Automation account, and start it as a regular Automation runbook.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureAutomation-Account-Modules-Update/blob/master/README.md
+  path: README.md
+  blob_sha: 1c004af3c55d0d7cc1e62577d1145b9e331b463e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 48407
+- type: Git tree
+  status: captured
+  sha: 84a1a34bc435af9f3d9697822c573bde68b27df7
+  truncated: false

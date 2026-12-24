@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:16:02+00:00'
+evidence_fingerprint: 225674b31d97550aeb43b538e238a24a4b972f59409fbe1b65ca71ceb631ee7f
+repository_metadata:
+  company: SAP
+  account: SAP-samples
+  full_name: SAP-samples/workzone-content-package-templates
+  repository_id: 305844816
+  url: https://github.com/SAP-samples/workzone-content-package-templates
+  description: Github templates for developers to create content packages and their contained artifacts for SAP
+    Work Zone.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-03T09:27:19Z'
+  stars: 21
+  readme_url: https://github.com/SAP-samples/workzone-content-package-templates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0546f626ac1d471ef775875336c35a82dfc836c6
+  manifest_paths:
+  - package.json
+  - card/package.json
+  - content-package/package.json
+  - homepage/package.json
+  - tools/package.json
+  - workflow/package.json
+  source_files_inspected:
+  - index.js
+  - tools/index.js
+  - card/src/configuration/configuration.js
+  - card/src/ext/extension.js
+  repository_tree:
+    status: captured
+    sha: a168d588a6665b7e7bc3900d618864e1bfd99b81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains templates to setup repositories/projects and tools to create Content Packages
+    for SAP Work Zone. Content Packages can contain a variety of artifacts. Project templates for these artifacts
+    can be found here
+  why_used: Github templates for developers to create content packages and their contained artifacts for SAP Work
+    Zone.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HCL
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@ui5/cli'
+    - archiver
+    - express
+    - fs-extra
+    - glob
+    - handlebars
+    - jszip
+    - properties-reader
+    - rimraf
+    - sap-workzone-cpkg-tools
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, tools/index.js,
+    card/src/configuration/configuration.js, card/src/ext/extension.js'
+  setup_and_usage:
+  - 'Download and Installation: The location to be cloned is'
+  - 'Download and Installation: https://github.com/SAP-samples/workzone-content-package-templates.git'
+  limitations:
+  - 'Known Issues: You can find the known issues here: Issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP-samples/workzone-content-package-templates/blob/main/README.md
+  path: README.md
+  blob_sha: 0546f626ac1d471ef775875336c35a82dfc836c6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4283c377798c6ce4a0c035da5b51e46b04e2c8c0
+  retrieved: true
+- type: manifest
+  path: card/package.json
+  blob_sha: 6c85a7e6a0ec7936ab2d0bbd0a32ae1246cefe2d
+  retrieved: true
+- type: manifest
+  path: content-package/package.json
+  blob_sha: 7e741142bb246e0ed353abb5b76f6cbcd5448340
+  retrieved: true
+- type: manifest
+  path: homepage/package.json
+  blob_sha: ef564ef92c6d9b5b18a67d89ad30f596112fdf78
+  retrieved: true
+- type: manifest
+  path: tools/package.json
+  blob_sha: 043a68743986db27fafd0373343e932002e09786
+  retrieved: true
+- type: manifest
+  path: workflow/package.json
+  blob_sha: d20910bc145bc76fe65def9dcb6751eff93e265d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 61498
+    HCL: 12318
+    HTML: 4194
+- type: Git tree
+  status: captured
+  sha: a168d588a6665b7e7bc3900d618864e1bfd99b81
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: eec6ae974da1ce456c0a3cbe7edaf865290a7bf8
+  retrieved: true
+- type: source_file
+  path: tools/index.js
+  blob_sha: 2184724f5228c6d672da96a51af60aa3eff149da
+  retrieved: true
+- type: source_file
+  path: card/src/configuration/configuration.js
+  blob_sha: ffab00965b9cff71b5e547657a173ea19f7149ee
+  retrieved: true
+- type: source_file
+  path: card/src/ext/extension.js
+  blob_sha: 87365ec32ae8fa1b22b36c243cff7fb65a090ce1
+  retrieved: true

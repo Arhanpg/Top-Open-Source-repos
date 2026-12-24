@@ -1,0 +1,175 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:24:26+00:00'
+evidence_fingerprint: 015c655ddce893505a19a1525686cf410a312a0b553c19dc7cf870fde2a84c82
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sap-commerce-db-sync
+  repository_id: 561598599
+  url: https://github.com/SAP/sap-commerce-db-sync
+  description: SAP Commerce extensions to perform table-to-table replication in single-directionally manner between
+    two SAP Commerce instances or between SAP Commerce and an external database.
+  default_branch: main-jdk21
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T06:16:43Z'
+  stars: 40
+  readme_url: https://github.com/SAP/sap-commerce-db-sync/blob/main-jdk21/README.md
+  readme_path: README.md
+  readme_sha: be04ca44f678dd0ff4353aac19892e441206c5ad
+  manifest_paths: []
+  source_files_inspected:
+  - commercedbsync/src/com/sap/cx/boosters/commercedbsync/adapter/DataRepositoryAdapter.java
+  - commercedbsync/src/com/sap/cx/boosters/commercedbsync/adapter/impl/ContextualDataRepositoryAdapter.java
+  - commercedbsync/src/com/sap/cx/boosters/commercedbsync/anonymizer/AnonymizeFunctions.java
+  - commercedbsync/src/com/sap/cx/boosters/commercedbsync/anonymizer/AnonymizerConfigurator.java
+  repository_tree:
+    status: captured
+    sha: 2c8dba6791d1cd4217750ac2de4b86b2674e97ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SAP Commerce DB Sync performs table-to-table replication in single-directionally manner between two SAP
+    Commerce instances (onPrem to Cloud) or between SAP Commerce and an external database.
+  why_used: SAP Commerce extensions to perform table-to-table replication in single-directionally manner between
+    two SAP Commerce instances or between SAP Commerce and an external database.
+  core_features:
+  - name: Database Connectivity
+    description: Database Connectivity
+    evidence:
+    - README.md#Features Overview
+  - name: 'Multipe supported databases: Oracle, MySQL, HANA, MSSQL, PostgreSQL'
+    description: 'Multipe supported databases: Oracle, MySQL, HANA, MSSQL, PostgreSQL'
+    evidence:
+    - README.md#Features Overview
+  - name: UI based connection validation
+    description: UI based connection validation
+    evidence:
+    - README.md#Features Overview
+  - name: Schema Differences
+    description: Schema Differences
+    evidence:
+    - README.md#Features Overview
+  - name: UI based schema differences detector
+    description: UI based schema differences detector
+    evidence:
+    - README.md#Features Overview
+  - name: Automated target schema adaption
+    description: Automated target schema adaption
+    evidence:
+    - README.md#Features Overview
+  - name: Table creation / removal
+    description: Table creation / removal
+    evidence:
+    - README.md#Features Overview
+  - name: Column creation / removal
+    description: Column creation / removal
+    evidence:
+    - README.md#Features Overview
+  - name: Configurable behaviour
+    description: Configurable behaviour
+    evidence:
+    - README.md#Features Overview
+  - name: UI based copy trigger
+    description: UI based copy trigger
+    evidence:
+    - README.md#Features Overview
+  - name: Configurable target table truncation
+    description: Configurable target table truncation
+    evidence:
+    - README.md#Features Overview
+  - name: Configurable index disabling
+    description: Configurable index disabling
+    evidence:
+    - README.md#Features Overview
+  - name: Read/write batching with configurable sizes
+    description: Read/write batching with configurable sizes
+    evidence:
+    - README.md#Features Overview
+  - name: Copy parallelization
+    description: Copy parallelization
+    evidence:
+    - README.md#Features Overview
+  - name: Cluster awareness
+    description: Cluster awareness
+    evidence:
+    - README.md#Features Overview
+  technology_stack:
+    languages:
+    - Java
+    - JavaScript
+    - PLSQL
+    - TSQL
+    - PLpgSQL
+    - Groovy
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: commercedbsync/src/com/sap/cx/boosters/commercedbsync/adapter/DataRepositoryAdapter.java,
+    commercedbsync/src/com/sap/cx/boosters/commercedbsync/adapter/impl/ContextualDataRepositoryAdapter.java, commercedbsync/src/com/sap/cx/boosters/commercedbsync/anonymizer/AnonymizeFunctions.java,
+    commercedbsync/src/com/sap/cx/boosters/commercedbsync/anonymizer/AnonymizerConfigurator.java'
+  setup_and_usage:
+  - 'Getting started: * User Guide for Data Replication Go through the details about Data replication between SAP
+    Commerce Cloud and an external database.'
+  - 'Getting started: * User Guide for Data Migration When ready to start the migration activities, follow the instructions
+    in the User Guide to trigger the data migration.'
+  - 'Getting started: * Configuration Guide The extensions ship with a default configuration that may need to be
+    adjusted depending on the desired behaviour. This guide explains how different features and behaviours can be
+    configured.'
+  - 'Getting started: * Security Guide A data migration typically features sensitive data and uses delicate system
+    access. Make sure you have read the Security Guide before you proceed with any migration activities and thereby
+    acknowledge the security recommendations stated in the guide.'
+  - 'Getting started: * Performance Guide Performance is crucial for any data migration, not only for large databases
+    but also generally to reduce the time of the cut-over window. The performance guide explains the basic concept
+    of performance tuning and also provides benchmarks that will give you an impression of how to estimate the cutover
+    time window.'
+  - 'Getting started: * Developer Guide If you want to contribute please read this guide.'
+  - 'Getting started: * Troubleshooting Guide A collection of common problems and how to tackle them.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sap-commerce-db-sync/blob/main-jdk21/README.md
+  path: README.md
+  blob_sha: be04ca44f678dd0ff4353aac19892e441206c5ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 838454
+    JavaScript: 42683
+    PLSQL: 34072
+    TSQL: 7632
+    PLpgSQL: 7193
+    Groovy: 5424
+    CSS: 3313
+- type: Git tree
+  status: captured
+  sha: 2c8dba6791d1cd4217750ac2de4b86b2674e97ef
+  truncated: false
+- type: source_file
+  path: commercedbsync/src/com/sap/cx/boosters/commercedbsync/adapter/DataRepositoryAdapter.java
+  blob_sha: b4ffbce005249498d8bd61c5a8952a353b52345a
+  retrieved: true
+- type: source_file
+  path: commercedbsync/src/com/sap/cx/boosters/commercedbsync/adapter/impl/ContextualDataRepositoryAdapter.java
+  blob_sha: d821b5e559684bd4feac67ce33ff15a3dc2c31af
+  retrieved: true
+- type: source_file
+  path: commercedbsync/src/com/sap/cx/boosters/commercedbsync/anonymizer/AnonymizeFunctions.java
+  blob_sha: 3be5125b63a699081e0a291ff0662b510f576f47
+  retrieved: true
+- type: source_file
+  path: commercedbsync/src/com/sap/cx/boosters/commercedbsync/anonymizer/AnonymizerConfigurator.java
+  blob_sha: 4c305698537597985fcc594f87631a2bba7b6884
+  retrieved: true

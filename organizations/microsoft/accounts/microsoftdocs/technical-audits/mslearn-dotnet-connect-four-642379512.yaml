@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:20:45+00:00'
+evidence_fingerprint: c57c368f71a93739928e9a31854d83c24b44b5c55aedf79cee29e2a8e0c7970f
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-dotnet-connect-four
+  repository_id: 642379512
+  url: https://github.com/MicrosoftDocs/mslearn-dotnet-connect-four
+  description: a repository supporting the learn module https://learn.microsoft.com/en-us/training/modules/dotnet-connect-four/
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-18T13:16:13Z'
+  stars: 6
+  readme_url: https://github.com/MicrosoftDocs/mslearn-dotnet-connect-four/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - ConnectFour/Program.cs
+  repository_tree:
+    status: captured
+    sha: 779e3f2c9f701c9b5b370e8f0ac4e69889eda130
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: a repository supporting the learn module https://learn.microsoft.com/en-us/training/modules/dotnet-connect-four/
+  core_features: []
+  technology_stack:
+    languages:
+    - CSS
+    - HTML
+    - C#
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ConnectFour/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-dotnet-connect-four/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 677558cf90dc05b00b0381b7e81155ada8b4bff3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    CSS: 6362
+    HTML: 5750
+    C#: 425
+    Dockerfile: 386
+- type: Git tree
+  status: captured
+  sha: 779e3f2c9f701c9b5b370e8f0ac4e69889eda130
+  truncated: false
+- type: source_file
+  path: ConnectFour/Program.cs
+  blob_sha: eb2b9fbf35ea671821f3aab37d4f5a1addfb7d27
+  retrieved: true

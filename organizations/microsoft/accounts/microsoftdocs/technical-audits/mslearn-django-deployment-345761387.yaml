@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:10:26+00:00'
+evidence_fingerprint: f9301db1fd940dd2a3076f9f1d2dfd5d5b22c6a4c4d114598f329475024838e9
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-django-deployment
+  repository_id: 345761387
+  url: https://github.com/MicrosoftDocs/mslearn-django-deployment
+  description: Code repo for Django deployment module.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-19T22:17:47Z'
+  stars: 4
+  readme_url: https://github.com/MicrosoftDocs/mslearn-django-deployment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - solution/requirements.txt
+  - starter/requirements.txt
+  source_files_inspected:
+  - solution/dog_shelters/admin.py
+  - solution/dog_shelters/apps.py
+  - solution/dog_shelters/migrations/0001_initial.py
+  - solution/dog_shelters/migrations/0001_squashed_0002_auto_20210213_1821.py
+  repository_tree:
+    status: captured
+    sha: 44f764da71a2a5f30d05b481d252e0f359dd36a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Code repo for Django deployment module.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Django
+    - autopep8
+    - django-crispy-forms
+    - psycopg2-binary
+    - pylint
+    - whitenoise
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solution/dog_shelters/admin.py,
+    solution/dog_shelters/apps.py, solution/dog_shelters/migrations/0001_initial.py, solution/dog_shelters/migrations/0001_squashed_0002_auto_20210213_1821.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-django-deployment/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: solution/requirements.txt
+  blob_sha: ea2c80e3c83067c3daddaa9862992511f68d9fce
+  retrieved: true
+- type: manifest
+  path: starter/requirements.txt
+  blob_sha: ba47734e5ddf7beeadc2744a27fb6c0249f294cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 22521
+    HTML: 4636
+- type: Git tree
+  status: captured
+  sha: 44f764da71a2a5f30d05b481d252e0f359dd36a1
+  truncated: false
+- type: source_file
+  path: solution/dog_shelters/admin.py
+  blob_sha: ab210b7667f71b37996ed65a3cfe786096e52992
+  retrieved: true
+- type: source_file
+  path: solution/dog_shelters/apps.py
+  blob_sha: 80aab3e1f687b67bc3c8ebaf85c52d7851ce88e6
+  retrieved: true
+- type: source_file
+  path: solution/dog_shelters/migrations/0001_initial.py
+  blob_sha: cbba42e74e26537035af80d7cce1dc958a5d759e
+  retrieved: true
+- type: source_file
+  path: solution/dog_shelters/migrations/0001_squashed_0002_auto_20210213_1821.py
+  blob_sha: 8d01c2c9a295646ef3d60550549f7df193da7a3d
+  retrieved: true

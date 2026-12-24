@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:08:58+00:00'
+evidence_fingerprint: a0d98637fff974c4ca16dd72a1c82042bcafe20aa7d12d092e438b51b616bf36
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/replicationpackage-2025-icseseip-llm-generated-flakiness
+  repository_id: 1140641045
+  url: https://github.com/SAP/replicationpackage-2025-icseseip-llm-generated-flakiness
+  description: Replication Package for the 2025 ICSE SEIP paper "On the Flakiness of LLM-Generated Tests for Industrial
+    and Open-Source Database Management Systems" from SAP.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-12T22:46:04Z'
+  stars: 0
+  readme_url: https://github.com/SAP/replicationpackage-2025-icseseip-llm-generated-flakiness/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c50f3e177c864b55c5e95891e16e462afcf6d1c
+  manifest_paths:
+  - experimental_setup/pyproject.toml
+  - experimental_setup/result_db/Dockerfile
+  source_files_inspected:
+  - experimental_setup/src/analyze/count_tests/mysql/baseline/count_all.py
+  - experimental_setup/src/analyze/count_tests/mysql/run_all.py
+  - experimental_setup/src/execute/duckdb/run.py
+  repository_tree:
+    status: captured
+    sha: 6cee6ebdcd6b157ee6c58fc7ce865cee0df54e8e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the source code for the paper:'
+  why_used: Replication Package for the 2025 ICSE SEIP paper "On the Flakiness of LLM-Generated Tests for Industrial
+    and Open-Source Database Management Systems" from SAP.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - graphviz
+    - ipywidgets
+    - jinja2
+    - nltk
+    - statsmodels
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: experimental_setup/src/__init__.py,
+    experimental_setup/src/analyze/count_tests/mysql/baseline/count_all.py, experimental_setup/src/analyze/count_tests/mysql/run_all.py,
+    experimental_setup/src/execute/duckdb/run.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: As this is a replication package, we pin dependencies on the exact version we used for
+    our experiments.'
+  - 'Security / Disclosure: These versions can and probably will have known security issues over time that we do
+    not fix due to the nature of a replication package.'
+  - 'Security / Disclosure: We recommend to execute the replication package only in a secured environment, such
+    as a virtual system that has limited access to the outside world.'
+  - 'Security / Disclosure: If you find any other bug that may be a security problem, please follow our instructions
+    at in our security policy on how to report it. Please do not create GitHub issues for security-related doubts
+    or problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/replicationpackage-2025-icseseip-llm-generated-flakiness/blob/main/README.md
+  path: README.md
+  blob_sha: 6c50f3e177c864b55c5e95891e16e462afcf6d1c
+  retrieved: true
+- type: manifest
+  path: experimental_setup/pyproject.toml
+  blob_sha: 18de6256a25f14c702c6df6621badb189bd1a767
+  retrieved: true
+- type: manifest
+  path: experimental_setup/result_db/Dockerfile
+  blob_sha: 3ea9b8aefd058a93356e7e80a9fac5992e2f39f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 22816987
+    Jupyter Notebook: 266366
+    Python: 94269
+    Dockerfile: 1048
+- type: Git tree
+  status: captured
+  sha: 6cee6ebdcd6b157ee6c58fc7ce865cee0df54e8e
+  truncated: false
+- type: source_file
+  path: experimental_setup/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: experimental_setup/src/analyze/count_tests/mysql/baseline/count_all.py
+  blob_sha: 63f4df61d3b46a8b94977fd6dd97419ef38d4800
+  retrieved: true
+- type: source_file
+  path: experimental_setup/src/analyze/count_tests/mysql/run_all.py
+  blob_sha: cc0c62b29aac1d59fb4f2283a512acfdbd8daf8a
+  retrieved: true
+- type: source_file
+  path: experimental_setup/src/execute/duckdb/run.py
+  blob_sha: a04d18c908dd5bf48818cd4f006d806a709607a4
+  retrieved: true

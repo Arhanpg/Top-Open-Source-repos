@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-24T01:00:38+00:00
+Updated: 2026-12-24T09:28:42+00:00
 
 ## Status counts
 
-- evidence_only: 364
+- evidence_only: 379
 - insufficient_evidence: 11
 
 ## Repository dossiers
@@ -296,6 +296,21 @@ Updated: 2026-12-24T01:00:38+00:00
 | mslearn-deployspringbatch-in-azure-function-523292800 | evidence_only | [mslearn-deployspringbatch-in-azure-function-523292800.md](mslearn-deployspringbatch-in-azure-function-523292800.md) | [mslearn-deployspringbatch-in-azure-function-523292800.yaml](mslearn-deployspringbatch-in-azure-function-523292800.yaml) |
 | mslearn-detect-anomalies-in-realtime-447395056 | evidence_only | [mslearn-detect-anomalies-in-realtime-447395056.md](mslearn-detect-anomalies-in-realtime-447395056.md) | [mslearn-detect-anomalies-in-realtime-447395056.yaml](mslearn-detect-anomalies-in-realtime-447395056.yaml) |
 | mslearn-develop-app-that-queries-azure-sql-194128812 | evidence_only | [mslearn-develop-app-that-queries-azure-sql-194128812.md](mslearn-develop-app-that-queries-azure-sql-194128812.md) | [mslearn-develop-app-that-queries-azure-sql-194128812.yaml](mslearn-develop-app-that-queries-azure-sql-194128812.yaml) |
+| mslearn-developer-tools-power-platform-193780390 | evidence_only | [mslearn-developer-tools-power-platform-193780390.md](mslearn-developer-tools-power-platform-193780390.md) | [mslearn-developer-tools-power-platform-193780390.yaml](mslearn-developer-tools-power-platform-193780390.yaml) |
+| mslearn-diagnose-performance-with-application-insights-183988017 | evidence_only | [mslearn-diagnose-performance-with-application-insights-183988017.md](mslearn-diagnose-performance-with-application-insights-183988017.md) | [mslearn-diagnose-performance-with-application-insights-183988017.yaml](mslearn-diagnose-performance-with-application-insights-183988017.yaml) |
+| mslearn-distribute-load-with-traffic-manager-179371738 | evidence_only | [mslearn-distribute-load-with-traffic-manager-179371738.md](mslearn-distribute-load-with-traffic-manager-179371738.md) | [mslearn-distribute-load-with-traffic-manager-179371738.yaml](mslearn-distribute-load-with-traffic-manager-179371738.yaml) |
+| mslearn-django-admin-site-344213438 | evidence_only | [mslearn-django-admin-site-344213438.md](mslearn-django-admin-site-344213438.md) | [mslearn-django-admin-site-344213438.yaml](mslearn-django-admin-site-344213438.yaml) |
+| mslearn-django-deployment-345761387 | evidence_only | [mslearn-django-deployment-345761387.md](mslearn-django-deployment-345761387.md) | [mslearn-django-deployment-345761387.yaml](mslearn-django-deployment-345761387.yaml) |
+| mslearn-django-get-started-342039416 | evidence_only | [mslearn-django-get-started-342039416.md](mslearn-django-get-started-342039416.md) | [mslearn-django-get-started-342039416.yaml](mslearn-django-get-started-342039416.yaml) |
+| mslearn-django-models-data-342071343 | evidence_only | [mslearn-django-models-data-342071343.md](mslearn-django-models-data-342071343.md) | [mslearn-django-models-data-342071343.yaml](mslearn-django-models-data-342071343.yaml) |
+| mslearn-django-views-templates-344216016 | evidence_only | [mslearn-django-views-templates-344216016.md](mslearn-django-views-templates-344216016.md) | [mslearn-django-views-templates-344216016.yaml](mslearn-django-views-templates-344216016.yaml) |
+| mslearn-dotnet-cloudnative-714006805 | evidence_only | [mslearn-dotnet-cloudnative-714006805.md](mslearn-dotnet-cloudnative-714006805.md) | [mslearn-dotnet-cloudnative-714006805.yaml](mslearn-dotnet-cloudnative-714006805.yaml) |
+| mslearn-dotnet-cloudnative-devops-715331810 | evidence_only | [mslearn-dotnet-cloudnative-devops-715331810.md](mslearn-dotnet-cloudnative-devops-715331810.md) | [mslearn-dotnet-cloudnative-devops-715331810.yaml](mslearn-dotnet-cloudnative-devops-715331810.yaml) |
+| mslearn-dotnet-connect-four-642379512 | evidence_only | [mslearn-dotnet-connect-four-642379512.md](mslearn-dotnet-connect-four-642379512.md) | [mslearn-dotnet-connect-four-642379512.yaml](mslearn-dotnet-connect-four-642379512.yaml) |
+| mslearn-dotnet-debug-visual-studio-app-service-493732826 | evidence_only | [mslearn-dotnet-debug-visual-studio-app-service-493732826.md](mslearn-dotnet-debug-visual-studio-app-service-493732826.md) | [mslearn-dotnet-debug-visual-studio-app-service-493732826.yaml](mslearn-dotnet-debug-visual-studio-app-service-493732826.yaml) |
+| mslearn-dotnet-files-307869338 | evidence_only | [mslearn-dotnet-files-307869338.md](mslearn-dotnet-files-307869338.md) | [mslearn-dotnet-files-307869338.yaml](mslearn-dotnet-files-307869338.yaml) |
+| mslearn-dotnet-kubernetes-395723574 | evidence_only | [mslearn-dotnet-kubernetes-395723574.md](mslearn-dotnet-kubernetes-395723574.md) | [mslearn-dotnet-kubernetes-395723574.yaml](mslearn-dotnet-kubernetes-395723574.yaml) |
+| mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945 | evidence_only | [mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.md](mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.md) | [mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.yaml](mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |

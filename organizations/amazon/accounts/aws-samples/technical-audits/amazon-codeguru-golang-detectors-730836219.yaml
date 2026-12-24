@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:20:09+00:00'
+evidence_fingerprint: 2a7f44d562b478dff1212b3cca96ec67a812d83e53bd8f9b96daa71e700c25d5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-golang-detectors
+  repository_id: 730836219
+  url: https://github.com/aws-samples/amazon-codeguru-golang-detectors
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-01T18:55:09Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-codeguru-golang-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a023f1b51d6d13bfb323a94fc4ff0249fca4a2e
+  manifest_paths: []
+  source_files_inspected:
+  - src/golang/detectors/aws-unchecked-batch-failures/AwsUncheckedBatchFailures.go
+  - src/golang/detectors/bind-to-all-interfaces/BindToAllInterfaces.go
+  - src/golang/detectors/channel-guarded-with-mutex/ChannelGuardedWithMutex.go
+  - src/golang/detectors/code-injection/CodeInjection.go
+  repository_tree:
+    status: captured
+    sha: 5da17715e7baa547a5e82ca50b8cc8efc9c47154
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru, see the Amazon CodeGuru User Guide.
+  why_used: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru, see the Amazon CodeGuru User Guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/golang/detectors/aws-unchecked-batch-failures/AwsUncheckedBatchFailures.go,
+    src/golang/detectors/bind-to-all-interfaces/BindToAllInterfaces.go, src/golang/detectors/channel-guarded-with-mutex/ChannelGuardedWithMutex.go,
+    src/golang/detectors/code-injection/CodeInjection.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-golang-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 6a023f1b51d6d13bfb323a94fc4ff0249fca4a2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 39324
+- type: Git tree
+  status: captured
+  sha: 5da17715e7baa547a5e82ca50b8cc8efc9c47154
+  truncated: false
+- type: source_file
+  path: src/golang/detectors/aws-unchecked-batch-failures/AwsUncheckedBatchFailures.go
+  blob_sha: d4c987a67cd8950875bde2ac0b4a7185b5016601
+  retrieved: true
+- type: source_file
+  path: src/golang/detectors/bind-to-all-interfaces/BindToAllInterfaces.go
+  blob_sha: 5d57513ed4fc79e7b9d02ebc5585798ca7093eea
+  retrieved: true
+- type: source_file
+  path: src/golang/detectors/channel-guarded-with-mutex/ChannelGuardedWithMutex.go
+  blob_sha: 49a56cf35e4bc99bb2d843d5ae086bd330b8472b
+  retrieved: true
+- type: source_file
+  path: src/golang/detectors/code-injection/CodeInjection.go
+  blob_sha: 21474f2ce5b03b705facc47b30990f06e1e6ae05
+  retrieved: true

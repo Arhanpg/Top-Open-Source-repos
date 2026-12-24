@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-24T01:00:37+00:00
+Updated: 2026-12-24T09:28:43+00:00
 
 ## Status counts
 
-- evidence_only: 258
+- evidence_only: 273
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -150,10 +150,25 @@ Updated: 2026-12-24T01:00:37+00:00
 | cuda-python-381173759 | evidence_only | [cuda-python-381173759.md](cuda-python-381173759.md) | [cuda-python-381173759.yaml](cuda-python-381173759.yaml) |
 | cuda-q-academic-826972051 | evidence_only | [cuda-q-academic-826972051.md](cuda-q-academic-826972051.md) | [cuda-q-academic-826972051.yaml](cuda-q-academic-826972051.yaml) |
 | cuda-quantum-614026597 | evidence_only | [cuda-quantum-614026597.md](cuda-quantum-614026597.md) | [cuda-quantum-614026597.yaml](cuda-quantum-614026597.yaml) |
+| cuda-repo-management-419475846 | evidence_only | [cuda-repo-management-419475846.md](cuda-repo-management-419475846.md) | [cuda-repo-management-419475846.yaml](cuda-repo-management-419475846.yaml) |
+| cuda-rust-1218231004 | evidence_only | [cuda-rust-1218231004.md](cuda-rust-1218231004.md) | [cuda-rust-1218231004.yaml](cuda-rust-1218231004.yaml) |
+| cuda-samples-127023441 | evidence_only | [cuda-samples-127023441.md](cuda-samples-127023441.md) | [cuda-samples-127023441.yaml](cuda-samples-127023441.yaml) |
+| cuda-tile-1090473997 | evidence_only | [cuda-tile-1090473997.md](cuda-tile-1090473997.md) | [cuda-tile-1090473997.yaml](cuda-tile-1090473997.yaml) |
 | cudalibrarysamples-185834676 | manual_reviewed | [cudalibrarysamples-185834676.md](cudalibrarysamples-185834676.md) | [cudalibrarysamples-185834676.yaml](cudalibrarysamples-185834676.yaml) |
+| cudaq-algorithms-1239201017 | evidence_only | [cudaq-algorithms-1239201017.md](cudaq-algorithms-1239201017.md) | [cudaq-algorithms-1239201017.yaml](cudaq-algorithms-1239201017.yaml) |
+| cudaq-pulse-1416004384 | evidence_only | [cudaq-pulse-1416004384.md](cudaq-pulse-1416004384.md) | [cudaq-pulse-1416004384.yaml](cudaq-pulse-1416004384.yaml) |
+| cudaq-qec-880352952 | evidence_only | [cudaq-qec-880352952.md](cudaq-qec-880352952.md) | [cudaq-qec-880352952.yaml](cudaq-qec-880352952.yaml) |
 | cudecomp-505909511 | evidence_only | [cudecomp-505909511.md](cudecomp-505909511.md) | [cudecomp-505909511.yaml](cudecomp-505909511.yaml) |
+| cudf-90506918 | evidence_only | [cudf-90506918.md](cudf-90506918.md) | [cudf-90506918.yaml](cudf-90506918.yaml) |
+| cudf-spark-264043501 | evidence_only | [cudf-spark-264043501.md](cudf-spark-264043501.md) | [cudf-spark-264043501.yaml](cudf-spark-264043501.yaml) |
+| cudf-spark-benchmarks-495959544 | evidence_only | [cudf-spark-benchmarks-495959544.md](cudf-spark-benchmarks-495959544.md) | [cudf-spark-benchmarks-495959544.yaml](cudf-spark-benchmarks-495959544.yaml) |
+| cudf-spark-examples-394337539 | evidence_only | [cudf-spark-examples-394337539.md](cudf-spark-examples-394337539.md) | [cudf-spark-examples-394337539.yaml](cudf-spark-examples-394337539.yaml) |
+| cudf-spark-jni-447289206 | evidence_only | [cudf-spark-jni-447289206.md](cudf-spark-jni-447289206.md) | [cudf-spark-jni-447289206.yaml](cudf-spark-jni-447289206.yaml) |
+| cudf-spark-tools-561401129 | evidence_only | [cudf-spark-tools-561401129.md](cudf-spark-tools-561401129.md) | [cudf-spark-tools-561401129.yaml](cudf-spark-tools-561401129.yaml) |
+| cudnn-frontend-331998392 | evidence_only | [cudnn-frontend-331998392.md](cudnn-frontend-331998392.md) | [cudnn-frontend-331998392.yaml](cudnn-frontend-331998392.yaml) |
 | cuembed-903033902 | evidence_only | [cuembed-903033902.md](cuembed-903033902.md) | [cuembed-903033902.yaml](cuembed-903033902.yaml) |
 | cuequivariance-876809949 | evidence_only | [cuequivariance-876809949.md](cuequivariance-876809949.md) | [cuequivariance-876809949.yaml](cuequivariance-876809949.yaml) |
+| cugeo-1465808525 | evidence_only | [cugeo-1465808525.md](cugeo-1465808525.md) | [cugeo-1465808525.yaml](cugeo-1465808525.yaml) |
 | cuphoton-1328163587 | evidence_only | [cuphoton-1328163587.md](cuphoton-1328163587.md) | [cuphoton-1328163587.yaml](cuphoton-1328163587.yaml) |
 | cupotential-1427652401 | evidence_only | [cupotential-1427652401.md](cupotential-1427652401.md) | [cupotential-1427652401.yaml](cupotential-1427652401.yaml) |
 | cupqc-1144624126 | evidence_only | [cupqc-1144624126.md](cupqc-1144624126.md) | [cupqc-1144624126.yaml](cupqc-1144624126.yaml) |

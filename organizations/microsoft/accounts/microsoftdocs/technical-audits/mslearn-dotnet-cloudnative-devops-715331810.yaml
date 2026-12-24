@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:19:05+00:00'
+evidence_fingerprint: b58e4d7341c27edfa5479148694c0698a18e6bf07d48cd8c1e79cc83f53577c1
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-dotnet-cloudnative-devops
+  repository_id: 715331810
+  url: https://github.com/MicrosoftDocs/mslearn-dotnet-cloudnative-devops
+  description: Sample repo for the dev ops with .NET cloud native training module
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-13T16:00:53Z'
+  stars: 20
+  readme_url: https://github.com/MicrosoftDocs/mslearn-dotnet-cloudnative-devops/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b4774af0aa62344040839f32b98be829d34f2e6
+  manifest_paths: []
+  source_files_inspected:
+  - DataEntities/Product.cs
+  - Products/Data/ProductDataContext.cs
+  - Products/Endpoints/ProductEndpoints.cs
+  - Products/Program.cs
+  repository_tree:
+    status: captured
+    sha: b38327bc19ef512a384e8cb7ea3b31d31c921f04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The code in this repository supports a Learn module focused on automating CI/CD with .NET. The module
+    shows you how to:'
+  why_used: Sample repo for the dev ops with .NET cloud native training module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DataEntities/Product.cs,
+    Products/Data/ProductDataContext.cs, Products/Endpoints/ProductEndpoints.cs, Products/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-dotnet-cloudnative-devops/blob/main/README.md
+  path: README.md
+  blob_sha: 7b4774af0aa62344040839f32b98be829d34f2e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 8821
+    CSS: 7501
+    HTML: 3959
+- type: Git tree
+  status: captured
+  sha: b38327bc19ef512a384e8cb7ea3b31d31c921f04
+  truncated: false
+- type: source_file
+  path: DataEntities/Product.cs
+  blob_sha: 530b2b6281059782d2f6d548d26e545b6734de3c
+  retrieved: true
+- type: source_file
+  path: Products/Data/ProductDataContext.cs
+  blob_sha: 1f8df7cb9916572a439b8789a5b6627952f5f739
+  retrieved: true
+- type: source_file
+  path: Products/Endpoints/ProductEndpoints.cs
+  blob_sha: 9c3d967ca8221f1f829d7344ca9dcb15ceb24387
+  retrieved: true
+- type: source_file
+  path: Products/Program.cs
+  blob_sha: 656e8a8a40295ec8a79dff2b0f4ce6e05971ebf7
+  retrieved: true

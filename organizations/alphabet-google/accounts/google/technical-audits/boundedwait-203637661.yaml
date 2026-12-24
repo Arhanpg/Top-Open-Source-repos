@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T09:24:42+00:00'
+evidence_fingerprint: 694f6a9ac315e911491bdd009486d4fdcaaaa0362e27455e28883f0fc9daf9f1
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/boundedwait
+  repository_id: 203637661
+  url: https://github.com/google/boundedwait
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-09-03T18:20:27Z'
+  stars: 7
+  readme_url: https://github.com/google/boundedwait/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bcaf747622f40dd6c97f017db12c38d8419de4ca
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - errgroup.go
+  - errgroup_test.go
+  - wait.go
+  - wait_test.go
+  repository_tree:
+    status: captured
+    sha: 94fbaa64f3780b0ab5f346652b5486987045e5f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This library implements a waitgroup combined with a semaphore.
+  why_used: This library implements a waitgroup combined with a semaphore.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: errgroup.go, errgroup_test.go,
+    wait.go, wait_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/boundedwait/blob/master/README.md
+  path: README.md
+  blob_sha: bcaf747622f40dd6c97f017db12c38d8419de4ca
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 8fd4d8b52fe5e6bd787bcfdcdbd369e221e3619c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 4212
+- type: Git tree
+  status: captured
+  sha: 94fbaa64f3780b0ab5f346652b5486987045e5f8
+  truncated: false
+- type: source_file
+  path: errgroup.go
+  blob_sha: c2e5ceb150df50a4c299207e5592895a83235896
+  retrieved: true
+- type: source_file
+  path: errgroup_test.go
+  blob_sha: 93d8ed1fbe1df1e796ba6cd346df994a59a3a570
+  retrieved: true
+- type: source_file
+  path: wait.go
+  blob_sha: cc6fe34f7e8880c2eef3e696f12546cfd2f07cc7
+  retrieved: true
+- type: source_file
+  path: wait_test.go
+  blob_sha: af6d0d8746af42ac03b22acb1f9a7229a9266f5d
+  retrieved: true

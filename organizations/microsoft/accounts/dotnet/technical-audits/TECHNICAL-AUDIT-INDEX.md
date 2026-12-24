@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-24T01:00:39+00:00
+Updated: 2026-12-24T09:28:45+00:00
 
 ## Status counts
 
-- evidence_only: 249
+- evidence_only: 264
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -257,8 +257,23 @@ Updated: 2026-12-24T01:00:39+00:00
 | systemweb-adapters-485544891 | evidence_only | [systemweb-adapters-485544891.md](systemweb-adapters-485544891.md) | [systemweb-adapters-485544891.yaml](systemweb-adapters-485544891.yaml) |
 | templates-121448052 | evidence_only | [templates-121448052.md](templates-121448052.md) | [templates-121448052.yaml](templates-121448052.yaml) |
 | templating-62173688 | evidence_only | [templating-62173688.md](templating-62173688.md) | [templating-62173688.yaml](templating-62173688.yaml) |
+| test-templates-140603396 | evidence_only | [test-templates-140603396.md](test-templates-140603396.md) | [test-templates-140603396.yaml](test-templates-140603396.yaml) |
+| toolset-104528241 | evidence_only | [toolset-104528241.md](toolset-104528241.md) | [toolset-104528241.yaml](toolset-104528241.yaml) |
 | torchsharp-152770407 | evidence_only | [torchsharp-152770407.md](torchsharp-152770407.md) | [torchsharp-152770407.yaml](torchsharp-152770407.yaml) |
 | torchsharpexamples-414263802 | evidence_only | [torchsharpexamples-414263802.md](torchsharpexamples-414263802.md) | [torchsharpexamples-414263802.yaml](torchsharpexamples-414263802.yaml) |
+| training-tutorials-59598094 | evidence_only | [training-tutorials-59598094.md](training-tutorials-59598094.md) | [training-tutorials-59598094.yaml](training-tutorials-59598094.yaml) |
+| try-104407534 | evidence_only | [try-104407534.md](try-104407534.md) | [try-104407534.yaml](try-104407534.yaml) |
+| try-convert-209180058 | evidence_only | [try-convert-209180058.md](try-convert-209180058.md) | [try-convert-209180058.yaml](try-convert-209180058.yaml) |
+| try-samples-192004719 | evidence_only | [try-samples-192004719.md](try-samples-192004719.md) | [try-samples-192004719.yaml](try-samples-192004719.yaml) |
+| tutorial-codespace-1113244875 | evidence_only | [tutorial-codespace-1113244875.md](tutorial-codespace-1113244875.md) | [tutorial-codespace-1113244875.yaml](tutorial-codespace-1113244875.yaml) |
+| tye-243854166 | evidence_only | [tye-243854166.md](tye-243854166.md) | [tye-243854166.yaml](tye-243854166.yaml) |
+| vblang-75990754 | evidence_only | [vblang-75990754.md](vblang-75990754.md) | [vblang-75990754.yaml](vblang-75990754.yaml) |
+| versions-56803734 | evidence_only | [versions-56803734.md](versions-56803734.md) | [versions-56803734.yaml](versions-56803734.yaml) |
+| versionsweeper-329435923 | evidence_only | [versionsweeper-329435923.md](versionsweeper-329435923.md) | [versionsweeper-329435923.yaml](versionsweeper-329435923.yaml) |
+| vscode-csharp-47341961 | evidence_only | [vscode-csharp-47341961.md](vscode-csharp-47341961.md) | [vscode-csharp-47341961.yaml](vscode-csharp-47341961.yaml) |
+| vscode-dotnet-pack-334299546 | evidence_only | [vscode-dotnet-pack-334299546.md](vscode-dotnet-pack-334299546.md) | [vscode-dotnet-pack-334299546.yaml](vscode-dotnet-pack-334299546.yaml) |
+| vscode-dotnet-runtime-176015789 | evidence_only | [vscode-dotnet-runtime-176015789.md](vscode-dotnet-runtime-176015789.md) | [vscode-dotnet-runtime-176015789.yaml](vscode-dotnet-runtime-176015789.yaml) |
+| wasi-sdk-605758864 | evidence_only | [wasi-sdk-605758864.md](wasi-sdk-605758864.md) | [wasi-sdk-605758864.yaml](wasi-sdk-605758864.yaml) |
 | watsontcp-72965948 | evidence_only | [watsontcp-72965948.md](watsontcp-72965948.md) | [watsontcp-72965948.yaml](watsontcp-72965948.yaml) |
 | watsonwebserver-65032440 | evidence_only | [watsonwebserver-65032440.md](watsonwebserver-65032440.md) | [watsonwebserver-65032440.yaml](watsonwebserver-65032440.yaml) |
 | xamlstudio-1077130857 | evidence_only | [xamlstudio-1077130857.md](xamlstudio-1077130857.md) | [xamlstudio-1077130857.yaml](xamlstudio-1077130857.yaml) |
