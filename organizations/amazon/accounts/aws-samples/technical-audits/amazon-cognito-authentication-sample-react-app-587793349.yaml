@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:26:12+00:00'
+evidence_fingerprint: 0e86b4dcea359a8f0e3fb429963f8e86aface9e8b07cc83b398d9fbae451278a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-authentication-sample-react-app
+  repository_id: 587793349
+  url: https://github.com/aws-samples/amazon-cognito-authentication-sample-react-app
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-30T02:58:29Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-cognito-authentication-sample-react-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c125946b4eb92934661b2167b71c28c80437206c
+  manifest_paths:
+  - custom-workflow/package.json
+  - hosted-ui/package.json
+  source_files_inspected:
+  - custom-workflow/src/App.tsx
+  - custom-workflow/src/auth/ConfirmResetPassword.tsx
+  - custom-workflow/src/auth/ConfirmSignUp.tsx
+  - custom-workflow/src/auth/ResetPassword.tsx
+  repository_tree:
+    status: captured
+    sha: cd3b7fa83ca8720f5d33dc1418b33d10761b8163
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CONTRIBUTING for more information.
+  why_used: See CONTRIBUTING for more information.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@react-native-async-storage/async-storage'
+    - '@react-native-community/netinfo'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/node'
+    - '@types/prop-types'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@typescript-eslint/parser'
+    - amazon-cognito-identity-js
+    - aws-amplify
+    - prop-types
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - source-map-loader
+    - ts-loader
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: custom-workflow/src/App.tsx,
+    custom-workflow/src/auth/ConfirmResetPassword.tsx, custom-workflow/src/auth/ConfirmSignUp.tsx, custom-workflow/src/auth/ResetPassword.tsx'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-authentication-sample-react-app/blob/main/README.md
+  path: README.md
+  blob_sha: c125946b4eb92934661b2167b71c28c80437206c
+  retrieved: true
+- type: manifest
+  path: custom-workflow/package.json
+  blob_sha: 0d26b374c63f2cf439d8347c8d2ed826f01dbc74
+  retrieved: true
+- type: manifest
+  path: hosted-ui/package.json
+  blob_sha: 0d26b374c63f2cf439d8347c8d2ed826f01dbc74
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 22280
+    HTML: 2786
+    JavaScript: 1206
+- type: Git tree
+  status: captured
+  sha: cd3b7fa83ca8720f5d33dc1418b33d10761b8163
+  truncated: false
+- type: source_file
+  path: custom-workflow/src/App.tsx
+  blob_sha: 9eff30b95d6451ddd8de8e3928a221cf3babe366
+  retrieved: true
+- type: source_file
+  path: custom-workflow/src/auth/ConfirmResetPassword.tsx
+  blob_sha: 6346b5e5e5c90bdae75dbdb47bf1b7ec5a85839e
+  retrieved: true
+- type: source_file
+  path: custom-workflow/src/auth/ConfirmSignUp.tsx
+  blob_sha: 627220e0908dfd515321c86345d26313911c3317
+  retrieved: true
+- type: source_file
+  path: custom-workflow/src/auth/ResetPassword.tsx
+  blob_sha: bcc496d39c8ce938b729cd1e288c3df3edefcc0d
+  retrieved: true

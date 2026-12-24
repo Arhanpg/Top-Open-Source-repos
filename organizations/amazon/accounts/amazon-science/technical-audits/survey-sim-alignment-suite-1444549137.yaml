@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:21:07+00:00'
+evidence_fingerprint: daff82d961a714da9acde31473afa2f245c85c99c6f9531cd9eac911b0482f8e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/survey_sim_alignment_suite
+  repository_id: 1444549137
+  url: https://github.com/amazon-science/survey_sim_alignment_suite
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-03T17:22:38Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/survey_sim_alignment_suite/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f2ad15e65e81cfe1fc24d7b65b06b6f7dedfac4
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - personagen/__init__.py
+  - personagen/evaluation.py
+  - personagen/llm.py
+  - personagen/prompts/__init__.py
+  repository_tree:
+    status: captured
+    sha: 37087c5b497c1105333e30abd9fda8f9c844278a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code is being released solely for academic and scientific reproducibility purposes, in support of
+    the methods and findings described in the associated publication. Pull requests are not being accepted in order
+    to maintain the code exactly as it was used in the paper.
+  why_used: This code is being released solely for academic and scientific reproducibility purposes, in support
+    of the methods and findings described in the associated publication. Pull requests are not being accepted in
+    order to maintain the code exactly as it was used in the paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - datasets
+    - numpy
+    - pandas
+    - scipy
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: personagen/__init__.py,
+    personagen/evaluation.py, personagen/llm.py, personagen/prompts/__init__.py'
+  setup_and_usage:
+  - 'Installation: pip install -r requirements.txt'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/survey_sim_alignment_suite/blob/main/README.md
+  path: README.md
+  blob_sha: 5f2ad15e65e81cfe1fc24d7b65b06b6f7dedfac4
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 03d7540b7f751c8e6a6a94a79f9aa1c4485ce491
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 651743841ed58b3bc634edde6502ce9ab56da39a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 71140
+    Shell: 2220
+- type: Git tree
+  status: captured
+  sha: 37087c5b497c1105333e30abd9fda8f9c844278a
+  truncated: false
+- type: source_file
+  path: personagen/__init__.py
+  blob_sha: c8ec08b52fce65fbc4669e564002b332b7a1f75b
+  retrieved: true
+- type: source_file
+  path: personagen/evaluation.py
+  blob_sha: 06900550ba51ce72fa6fbd4758fbac07c47710eb
+  retrieved: true
+- type: source_file
+  path: personagen/llm.py
+  blob_sha: b4653a57a18834335703e04ed7d0ace3537cede2
+  retrieved: true
+- type: source_file
+  path: personagen/prompts/__init__.py
+  blob_sha: 9266c74f664087cda7777e354a7454ae4ff9149d
+  retrieved: true

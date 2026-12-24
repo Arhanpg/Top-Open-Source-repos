@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:10:26+00:00'
+evidence_fingerprint: dd2f3e97a031904f560d832c90396607760e478f424bc5b4c7a50f1417aae251
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Hangman
+  repository_id: 91612665
+  url: https://github.com/Azure/Hangman
+  description: A tutorial demonstrating how to train a neural network to play hangman using CNTK
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-11-02T18:07:18Z'
+  stars: 54
+  readme_url: https://github.com/Azure/Hangman/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7031c98f56a24b6e64d3186b5ea4d33ccfb942c7
+  manifest_paths: []
+  source_files_inspected:
+  - webapp/app.py
+  repository_tree:
+    status: captured
+    sha: ff238f4763da0bfb75ae1fbaf6e5479dd4ac8eff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: by Mary Wahl, Shaheen Gauher, Fidan Boylu Uz, Katherine Zhao
+  why_used: A tutorial demonstrating how to train a neural network to play hangman using CNTK
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HTML
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: webapp/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Hangman/blob/master/README.md
+  path: README.md
+  blob_sha: 7031c98f56a24b6e64d3186b5ea4d33ccfb942c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 25376
+    HTML: 3474
+    Python: 3282
+    Batchfile: 3104
+- type: Git tree
+  status: captured
+  sha: ff238f4763da0bfb75ae1fbaf6e5479dd4ac8eff
+  truncated: false
+- type: source_file
+  path: webapp/app.py
+  blob_sha: 62fc63beb45e2cfffa4c83af1866103db846cb31
+  retrieved: true

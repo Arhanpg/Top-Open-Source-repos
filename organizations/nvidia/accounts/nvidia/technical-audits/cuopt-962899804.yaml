@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:11:01+00:00'
+evidence_fingerprint: 62e654394701e96f0a3098701607a8f09ae3aced067a1bd0457b8edd05a26782
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuopt
+  repository_id: 962899804
+  url: https://github.com/NVIDIA/cuopt
+  description: 'GPU accelerated decision optimization '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T23:48:35Z'
+  stars: 1168
+  readme_url: https://github.com/NVIDIA/cuopt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 175bd31f2988f9eec2c13f1824c2ac33fc737c8d
+  manifest_paths:
+  - pyproject.toml
+  - cpp/CMakeLists.txt
+  - cpp/Makefile
+  - ci/docker/Dockerfile
+  - cpp/src/CMakeLists.txt
+  - cpp/tests/CMakeLists.txt
+  source_files_inspected:
+  - cpp/src/barrier/barrier.hpp
+  - cpp/src/barrier/barrier_transform.hpp
+  - cpp/src/barrier/conjugate_gradient.hpp
+  - cpp/src/barrier/cudss_mtlayer_cuopt.cpp
+  repository_tree:
+    status: captured
+    sha: 448f793197b6ed47702a29f91781fe600410a00b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA® cuOpt™ is a GPU-accelerated optimization engine that excels in linear programming (LP), quadratic
+    programming (QP), and vehicle routing problems (VRP), with support for quadratically constrained quadratic programming
+    (QCQP) (beta), second-order cone programming (SOCP) (beta), and mixed integer programming (MIP) (beta). cuOpt
+    enables near real-time solutions for large-scale LPs with millions of variables and constraints and offers easy
+    integration into existing modeling languages with seamless deployment across hybrid and multi-cloud environments.
+  why_used: GPU accelerated decision optimization
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - Shell
+    - Cython
+    - Java
+    - C
+    - CMake
+    - HTML
+    - Standard ML
+    - Dockerfile
+    - Linear Programming
+    - Go Template
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/barrier/barrier.hpp,
+    cpp/src/barrier/barrier_transform.hpp, cpp/src/barrier/conjugate_gradient.hpp, cpp/src/barrier/cudss_mtlayer_cuopt.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuopt/blob/main/README.md
+  path: README.md
+  blob_sha: 175bd31f2988f9eec2c13f1824c2ac33fc737c8d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 51aa3b6c7481dc13d213a9600b2d358144bcad57
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 4811ccff519fed07a42dcc914ee18b134bffcd69
+  retrieved: true
+- type: manifest
+  path: cpp/Makefile
+  blob_sha: d451e9bed6c046b553c02c3b2727c898fc4212d8
+  retrieved: true
+- type: manifest
+  path: ci/docker/Dockerfile
+  blob_sha: 05a413112bb0e7464c7a341b21b1b2baefa69968
+  retrieved: true
+- type: manifest
+  path: cpp/src/CMakeLists.txt
+  blob_sha: 37f1ecfc44f3438193cac11a459c14bb40dbfdcb
+  retrieved: true
+- type: manifest
+  path: cpp/tests/CMakeLists.txt
+  blob_sha: 7ed75b284025c8956a3410d1a9846e3637031bf5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 6411027
+    C++: 5987517
+    Python: 1955919
+    Shell: 404443
+    Cython: 225975
+    Java: 213258
+    C: 185994
+    CMake: 164421
+    HTML: 95979
+    Standard ML: 21712
+    Dockerfile: 7190
+    Linear Programming: 4517
+    Go Template: 3073
+    Makefile: 364
+- type: Git tree
+  status: captured
+  sha: 448f793197b6ed47702a29f91781fe600410a00b
+  truncated: false
+- type: source_file
+  path: cpp/src/barrier/barrier.hpp
+  blob_sha: 6de3d2b1be821b1707895ed6d5826a628162ac64
+  retrieved: true
+- type: source_file
+  path: cpp/src/barrier/barrier_transform.hpp
+  blob_sha: 50b0f351537a2c207311d467367c508af2cf86b5
+  retrieved: true
+- type: source_file
+  path: cpp/src/barrier/conjugate_gradient.hpp
+  blob_sha: 39e6eadefccde22f8e46e204bca6e02bfe444e87
+  retrieved: true
+- type: source_file
+  path: cpp/src/barrier/cudss_mtlayer_cuopt.cpp
+  blob_sha: 08c5720dc168c94c69b49e1531363faca561ec3f
+  retrieved: true

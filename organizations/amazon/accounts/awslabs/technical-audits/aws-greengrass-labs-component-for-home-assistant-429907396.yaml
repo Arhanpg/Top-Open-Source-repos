@@ -1,0 +1,140 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:16:43+00:00'
+evidence_fingerprint: ceda53dbff14901c10b7afd9a9126a2cdb537c7bde59bff8dd930aca56980677
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-component-for-home-assistant
+  repository_id: 429907396
+  url: https://github.com/awslabs/aws-greengrass-labs-component-for-home-assistant
+  description: Home Assistant packaged as an AWS IoT Greengrass component
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T11:20:27Z'
+  stars: 18
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-component-for-home-assistant/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aa9d71d72daea830ab4e88ab74e26e866569ab8c
+  manifest_paths:
+  - requirements.txt
+  - cicd/package.json
+  source_files_inspected:
+  - cicd/lib/cicd-stack.ts
+  - artifacts/install.py
+  - artifacts/secret.py
+  - cicd/bin/cicd.ts
+  repository_tree:
+    status: captured
+    sha: 8686d9fb915ff15cd263fc0ae3a24caf5cf1ea68
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Home Assistant is an open-source home automation solution.
+  why_used: Home Assistant packaged as an AWS IoT Greengrass component
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@swc/core'
+    - '@swc/jest'
+    - '@types/jest'
+    - '@types/node'
+    - PyYAML
+    - aws-cdk
+    - aws-cdk-lib
+    - awsiot
+    - awsiotsdk
+    - bandit
+    - boto3
+    - cdk-nag
+    - constructs
+    - jest
+    - mypy
+    - pylint
+    - pytest
+    - pytest-cov
+    - pytest-mock
+    - tsx
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cicd/lib/cicd-stack.ts,
+    artifacts/install.py, artifacts/secret.py, cicd/bin/cicd.ts'
+  setup_and_usage:
+  - 'Getting Started: You can choose between two ways to get started: Quickstart or Slowstart.'
+  - 'Getting Started: All scripts are compatible with Linux, Mac or Windows operating systems, provided a Bash environment
+    is available.'
+  - 'Quickstart: The **quickstart.sh** bash script is supplied to help you get going fast. It rolls the constituent
+    steps up into a single command.'
+  - 'Quickstart: Before running the script, users must deploy Greengrass V2 to a physical machine, virtual machine
+    or EC2 instance, meeting all of the prerequisites including the requirements to run Docker containers using
+    Docker Compose and Docker Hub. Addtionally, users must set the AWS region in **gdk-config.json**.'
+  - 'Quickstart: It is not necessary to perform any Home Assistant configuration changes. Out of the box, Home Assistant
+    will be deployed with default configuration.'
+  - 'Quickstart: The Quickstart script will:'
+  - 'Quickstart: 1. Install required Python packages on your developer machine.'
+  - 'Quickstart: 2. Upload the default (null) secret configuration (**secrets.yaml**) to a secret in Secrets Manager,
+    creating the secret.'
+  limitations:
+  - 'Platform: This component requires that the Greengrass device be running a Linux operating system. It supports
+    all architectures supported by Greengrass itself.'
+  - 'Security Scanning: Security scanning is performed using Bandit. Example execution:'
+  - 'Security Scanning: bandit -r -v artifacts libs *.py'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-component-for-home-assistant/blob/main/README.md
+  path: README.md
+  blob_sha: aa9d71d72daea830ab4e88ab74e26e866569ab8c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4bc4341714f2f5f96514fb0e72fdc7c080b9a97d
+  retrieved: true
+- type: manifest
+  path: cicd/package.json
+  blob_sha: 7b3cc08612456e7bbfdb436b32581debcb374451
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 41090
+    TypeScript: 14921
+    Shell: 3052
+    JavaScript: 228
+- type: Git tree
+  status: captured
+  sha: 8686d9fb915ff15cd263fc0ae3a24caf5cf1ea68
+  truncated: false
+- type: source_file
+  path: cicd/lib/cicd-stack.ts
+  blob_sha: 07ec967fb28798b1eba198a9773b0dfce1fe9508
+  retrieved: true
+- type: source_file
+  path: artifacts/install.py
+  blob_sha: 1d69b48da1a2d7bc94233b94d3a38a2b0642029e
+  retrieved: true
+- type: source_file
+  path: artifacts/secret.py
+  blob_sha: 017d17f7c6f39281be42d65ad7a39da0b30e2100
+  retrieved: true
+- type: source_file
+  path: cicd/bin/cicd.ts
+  blob_sha: 0c6390e3eb8a4ee7d31e5c4e005e4770fbb100f8
+  retrieved: true

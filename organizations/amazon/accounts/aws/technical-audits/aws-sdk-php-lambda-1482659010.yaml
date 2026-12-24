@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:27:39+00:00'
+evidence_fingerprint: 2267fee1353c1516d9ad4a4e299b2484f6e9ade1c853f8b7556ab2475d33cfca
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-lambda
+  repository_id: 1482659010
+  url: https://github.com/aws/aws-sdk-php-lambda
+  description: 'Read Only sub-split: AWS Lambda client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:39:28Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-lambda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 670214c2ddba5b3e8adedec81335c98cba3f067a
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Endpoint/LambdaEndpointBytecode.php
+  - Endpoint/LambdaEndpointKeyBuilder.php
+  - Exception/AliasLimitExceededException.php
+  - Exception/CallbackTimeoutException.php
+  repository_tree:
+    status: captured
+    sha: 20c3802d89b593905da6f90c8b1868951c42c299
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: AWS Lambda client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: AWS Lambda client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Endpoint/LambdaEndpointBytecode.php,
+    Endpoint/LambdaEndpointKeyBuilder.php, Exception/AliasLimitExceededException.php, Exception/CallbackTimeoutException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-lambda/blob/main/README.md
+  path: README.md
+  blob_sha: 670214c2ddba5b3e8adedec81335c98cba3f067a
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: 20c492eeb66b4916c34e2b55307b18aedcaef109
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 20c3802d89b593905da6f90c8b1868951c42c299
+  truncated: false
+- type: source_file
+  path: Endpoint/LambdaEndpointBytecode.php
+  blob_sha: 29175926739de9a157c44151e8d1717c9cfe45f8
+  retrieved: true
+- type: source_file
+  path: Endpoint/LambdaEndpointKeyBuilder.php
+  blob_sha: a91a33beac8e194bc26bd59ba149cf8cf0c6bdd0
+  retrieved: true
+- type: source_file
+  path: Exception/AliasLimitExceededException.php
+  blob_sha: 59d6a43ec8289c9355113d020aa3ac46c5d1300c
+  retrieved: true
+- type: source_file
+  path: Exception/CallbackTimeoutException.php
+  blob_sha: 73951e22c49fcdeeae03c70b0636b3b9ea884aca
+  retrieved: true

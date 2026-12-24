@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:20:27+00:00'
+evidence_fingerprint: 031f4992ea4416e24dcfb8cb6bed2ab34ca586a68b6db0d241bf745b31c91924
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-dotnetmicroservices
+  repository_id: 366465937
+  url: https://github.com/MicrosoftDocs/mslearn-dotnetmicroservices
+  description: Sample app that learners can clone to follow along with how to build a .NET microservice's exercises
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-15T01:47:02Z'
+  stars: 47
+  readme_url: https://github.com/MicrosoftDocs/mslearn-dotnetmicroservices/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 33ce78a785b00fa045a61724e6d8d8ee75495b78
+  manifest_paths:
+  - backend/Dockerfile
+  - finished-files/Dockerfile
+  - frontend/Dockerfile
+  source_files_inspected:
+  - frontend/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - frontend/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  - backend/Controllers/PizzaInfoController.cs
+  - backend/PizzaInfo.cs
+  repository_tree:
+    status: captured
+    sha: 225b48dfb58375ab48a3cb6596fe23c913fc12bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microservice applications are composed of small, independently versioned, and scalable customer-focused
+    services that communicate with each other over standard protocols with well-defined interfaces. Each microservice
+    typically encapsulates simple business logic, which you can scale out or in, test, deploy, and manage independently.
+    Smaller teams develop a microservice based on a customer scenario and use any technologies that they want to
+    use. This module will teach you how to build your first microservice with .NET.
+  why_used: Sample app that learners can clone to follow along with how to build a .NET microservice's exercises
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    - CSS
+    - Dockerfile
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js,
+    frontend/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js, backend/Controllers/PizzaInfoController.cs,
+    backend/PizzaInfo.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-dotnetmicroservices/blob/main/README.md
+  path: README.md
+  blob_sha: 33ce78a785b00fa045a61724e6d8d8ee75495b78
+  retrieved: true
+- type: manifest
+  path: backend/Dockerfile
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: finished-files/Dockerfile
+  blob_sha: 316b15376d42e5f96e615f4c5c997abf1018e110
+  retrieved: true
+- type: manifest
+  path: frontend/Dockerfile
+  blob_sha: 55d38e366f2e0dd1c797a16631b693dd724d818a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 10423
+    HTML: 4258
+    CSS: 1346
+    Dockerfile: 572
+    JavaScript: 226
+- type: Git tree
+  status: captured
+  sha: 225b48dfb58375ab48a3cb6596fe23c913fc12bb
+  truncated: false
+- type: source_file
+  path: frontend/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true
+- type: source_file
+  path: frontend/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 57e8b2e475d66846218245e26c6b7d2744d14c72
+  retrieved: true
+- type: source_file
+  path: backend/Controllers/PizzaInfoController.cs
+  blob_sha: fed8502b72f0c7e01caf94c4f6a62feb797a2991
+  retrieved: true
+- type: source_file
+  path: backend/PizzaInfo.cs
+  blob_sha: 59a922fe1bce67dc5af5d51b64dfc55fd2278ed8
+  retrieved: true

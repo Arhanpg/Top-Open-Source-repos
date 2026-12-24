@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:09:31+00:00'
+evidence_fingerprint: 3301c7f35fc66dfc5b25f2ad1df8b43d25d62e0c6de00199940ea2f33cb2b0dd
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sapmachine-manager-for-macos
+  repository_id: 716120400
+  url: https://github.com/SAP/sapmachine-manager-for-macos
+  description: SapMachine Manager is designed to easily install, manage, and automatically update one or more instances
+    of SapMachine on a Mac. SapMachine Manager supports the creation of SapMachine installer packages for macOS
+    and the definition of the default Java environment.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T11:04:26Z'
+  stars: 19
+  readme_url: https://github.com/SAP/sapmachine-manager-for-macos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3af90e8b9e7debef3d2d8500eba372dfb307b386
+  manifest_paths: []
+  source_files_inspected:
+  - source/SapMachine Manager/AppDelegate.h
+  - source/SapMachine Manager/AppDelegate.m
+  - source/SapMachine Manager/Classes/MTDaemonConnection.h
+  - source/SapMachine Manager/Classes/MTDaemonConnection.m
+  repository_tree:
+    status: captured
+    sha: 8f70b4f1addb318901b0987b85bcf5c447e7b952
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _SapMachine Manager_ is a handy and easy-to-use tool allowing Mac users to easily install, uninstall,
+    manage, and automatically update one or more instances of SapMachine on a Mac. _SapMachine_ is a version of
+    OpenJDK maintained and supported by SAP. Additionally, the app supports the creation of _SapMachine_ installer
+    packages for macOS and the definition of the default Java environment. _SapMachine Manager_ can be deployed
+    and managed via MDM.
+  why_used: SapMachine Manager is designed to easily install, manage, and automatically update one or more instances
+    of SapMachine on a Mac. SapMachine Manager supports the creation of SapMachine installer packages for macOS
+    and the definition of the default Java environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Objective-C
+    - C
+    - Shell
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/SapMachine
+    Manager/AppDelegate.h, source/SapMachine Manager/AppDelegate.m, source/SapMachine Manager/Classes/MTDaemonConnection.h,
+    source/SapMachine Manager/Classes/MTDaemonConnection.m'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sapmachine-manager-for-macos/blob/main/README.md
+  path: README.md
+  blob_sha: 3af90e8b9e7debef3d2d8500eba372dfb307b386
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Objective-C: 326582
+    C: 3090
+    Shell: 1834
+    Rich Text Format: 1641
+- type: Git tree
+  status: captured
+  sha: 8f70b4f1addb318901b0987b85bcf5c447e7b952
+  truncated: false
+- type: source_file
+  path: source/SapMachine Manager/AppDelegate.h
+  blob_sha: c0bbd08d956f7f8ef1e922a3caf26d8db0379d84
+  retrieved: true
+- type: source_file
+  path: source/SapMachine Manager/AppDelegate.m
+  blob_sha: 2aea413f2e2af822d4e859ea782abd1d87e2755b
+  retrieved: true
+- type: source_file
+  path: source/SapMachine Manager/Classes/MTDaemonConnection.h
+  blob_sha: 98468d7bc310b82e62b8872ac4bdad26b56f0776
+  retrieved: true
+- type: source_file
+  path: source/SapMachine Manager/Classes/MTDaemonConnection.m
+  blob_sha: ceb83237ecf55acdf640db36487cd138a8eaeed2
+  retrieved: true

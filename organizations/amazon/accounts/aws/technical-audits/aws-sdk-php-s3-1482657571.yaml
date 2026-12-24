@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:30:52+00:00'
+evidence_fingerprint: 81349957f09a001df5bcde764e67f04daf4d810c8427ef9bb9cd72db538aeb45
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-s3
+  repository_id: 1482657571
+  url: https://github.com/aws/aws-sdk-php-s3
+  description: 'Read Only sub-split: Amazon S3 client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:37:54Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-s3/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24e5e1d60561060757f510f49c553c0f36659239
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Endpoint/S3EndpointBytecode.php
+  - Endpoint/S3EndpointKeyBuilder.php
+  - Exception/AccessDeniedException.php
+  - Exception/AnnotationLimitExceededException.php
+  repository_tree:
+    status: captured
+    sha: a3fcc9e154405f42dbf60e9135d31eba551ca57f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: Amazon S3 client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: Amazon S3 client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Endpoint/S3EndpointBytecode.php,
+    Endpoint/S3EndpointKeyBuilder.php, Exception/AccessDeniedException.php, Exception/AnnotationLimitExceededException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-s3/blob/main/README.md
+  path: README.md
+  blob_sha: 24e5e1d60561060757f510f49c553c0f36659239
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: 37c2e25a08fa45fed8b97d1dca2ea7e6f3e780bb
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: a3fcc9e154405f42dbf60e9135d31eba551ca57f
+  truncated: false
+- type: source_file
+  path: Endpoint/S3EndpointBytecode.php
+  blob_sha: b1c6c9f8660df84b2e6d71f82e480c6b6609a09e
+  retrieved: true
+- type: source_file
+  path: Endpoint/S3EndpointKeyBuilder.php
+  blob_sha: 7a6351aae392a1f98ee726bff076f2d40b4d593b
+  retrieved: true
+- type: source_file
+  path: Exception/AccessDeniedException.php
+  blob_sha: a3378524a1def0d14ea42d9e126576ea1ee3b203
+  retrieved: true
+- type: source_file
+  path: Exception/AnnotationLimitExceededException.php
+  blob_sha: 04b34feeeb037d578c0d635fd07a22c65e23efb6
+  retrieved: true

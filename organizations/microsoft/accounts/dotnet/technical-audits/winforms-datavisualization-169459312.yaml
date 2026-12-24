@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:18:35+00:00'
+evidence_fingerprint: 9fbbe6e6334224a8a93e15b34ebc7d529632de6616304b00767d26db8634f29a
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/winforms-datavisualization
+  repository_id: 169459312
+  url: https://github.com/dotnet/winforms-datavisualization
+  description: System.Windows.Forms.DataVisualization provides basic charting for WinForms applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-01T05:15:51Z'
+  stars: 162
+  readme_url: https://github.com/dotnet/winforms-datavisualization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c1a016f31dee641013870f022b2aa5cee211df08
+  manifest_paths: []
+  source_files_inspected:
+  - src/System.Windows.Forms.DataVisualization/Annotation/AnnotationCollection.cs
+  - src/System.Windows.Forms.DataVisualization/Annotation/AnnotationDesign.cs
+  - src/System.Windows.Forms.DataVisualization/Annotation/ArrowAnnotation.cs
+  - src/System.Windows.Forms.DataVisualization/Annotation/CalloutAnnotation.cs
+  repository_tree:
+    status: captured
+    sha: 1b7e5cb16c0748aa898f4befd18dbbdc4ec591b4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: We consider the System.Windows.Forms.DataVisualization deprecated and we only provide it to ease porting
+    to .NET Core 3. We're not going to innovate in this component and subsequently will not accept any issues and/or
+    PRs. You're welcome to fork the source, and update it as you see fit.
+  why_used: System.Windows.Forms.DataVisualization provides basic charting for WinForms applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/System.Windows.Forms.DataVisualization/Annotation/AnnotationCollection.cs,
+    src/System.Windows.Forms.DataVisualization/Annotation/AnnotationDesign.cs, src/System.Windows.Forms.DataVisualization/Annotation/ArrowAnnotation.cs,
+    src/System.Windows.Forms.DataVisualization/Annotation/CalloutAnnotation.cs'
+  setup_and_usage:
+  - 'Getting started with Chart Controls: The best way to learn about Chart Controls is by looking at the sample
+    solution where via interactive experience with the app you can learn about every chart type and every major
+    feature. While modifying the control parameters and instantly seeing how that affects the look of the control,
+    you can also get the generated C# or Visual Basic code to us'
+  - 'Getting started with Chart Controls: There is also a .NET Framework version of this sample available on Microsoft
+    samples portal.'
+  - 'Getting started with Chart Controls: Pre-release version of this package is available from NuGet Gallery'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/winforms-datavisualization/blob/main/README.md
+  path: README.md
+  blob_sha: c1a016f31dee641013870f022b2aa5cee211df08
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 6023984
+    Shell: 47880
+    PowerShell: 44777
+    CMake: 9153
+    Batchfile: 538
+- type: Git tree
+  status: captured
+  sha: 1b7e5cb16c0748aa898f4befd18dbbdc4ec591b4
+  truncated: false
+- type: source_file
+  path: src/System.Windows.Forms.DataVisualization/Annotation/AnnotationCollection.cs
+  blob_sha: e3b33d2b147cf2e4817ca1589d9c1141324c0daa
+  retrieved: true
+- type: source_file
+  path: src/System.Windows.Forms.DataVisualization/Annotation/AnnotationDesign.cs
+  blob_sha: d7792ac11ad76c9a62de926a015db9eeec9b44c2
+  retrieved: true
+- type: source_file
+  path: src/System.Windows.Forms.DataVisualization/Annotation/ArrowAnnotation.cs
+  blob_sha: 22ae85683d547a50b9a63baa01f2b479b87cf0af
+  retrieved: true
+- type: source_file
+  path: src/System.Windows.Forms.DataVisualization/Annotation/CalloutAnnotation.cs
+  blob_sha: 2a9f6725007b3e3c52efb3aba52fbecff4c05dab
+  retrieved: true

@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:09:22+00:00'
+evidence_fingerprint: 2ba92c30d238de18a604212dd10fce3bfac1f3aba67177cc0f7f976e53faa28f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cumulus-test-drive
+  repository_id: 644516162
+  url: https://github.com/NVIDIA/cumulus-test-drive
+  description: Testing and validation scripts and playbooks for Cumulus Linux Workshops
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-15T16:14:50Z'
+  stars: 16
+  readme_url: https://github.com/NVIDIA/cumulus-test-drive/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 09b3252fc6eca387cb09b1cb497b0a94469ce344
+  manifest_paths: []
+  source_files_inspected:
+  - runtests.sh
+  repository_tree:
+    status: captured
+    sha: a9e710d19e3263f1af393e66585b96540443c233
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds automation scripts for the NVIDIA Cumulus Linux Virtual Workshop (aka Test Drive)
+    Lab.
+  why_used: Testing and validation scripts and playbooks for Cumulus Linux Workshops
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: runtests.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cumulus-test-drive/blob/main/README.md
+  path: README.md
+  blob_sha: 09b3252fc6eca387cb09b1cb497b0a94469ce344
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2354
+- type: Git tree
+  status: captured
+  sha: a9e710d19e3263f1af393e66585b96540443c233
+  truncated: false
+- type: source_file
+  path: runtests.sh
+  blob_sha: 5dc31aa691baabab695f68b8659a29badeef61a4
+  retrieved: true

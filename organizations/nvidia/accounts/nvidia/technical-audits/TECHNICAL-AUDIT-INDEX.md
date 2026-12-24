@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-24T09:28:43+00:00
+Updated: 2026-12-24T20:31:39+00:00
 
 ## Status counts
 
-- evidence_only: 273
+- evidence_only: 289
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -169,14 +169,30 @@ Updated: 2026-12-24T09:28:43+00:00
 | cuembed-903033902 | evidence_only | [cuembed-903033902.md](cuembed-903033902.md) | [cuembed-903033902.yaml](cuembed-903033902.yaml) |
 | cuequivariance-876809949 | evidence_only | [cuequivariance-876809949.md](cuequivariance-876809949.md) | [cuequivariance-876809949.yaml](cuequivariance-876809949.yaml) |
 | cugeo-1465808525 | evidence_only | [cugeo-1465808525.md](cugeo-1465808525.md) | [cugeo-1465808525.yaml](cugeo-1465808525.yaml) |
+| cuml-152616802 | evidence_only | [cuml-152616802.md](cuml-152616802.md) | [cuml-152616802.yaml](cuml-152616802.yaml) |
+| cuml-spark-409646191 | evidence_only | [cuml-spark-409646191.md](cuml-spark-409646191.md) | [cuml-spark-409646191.yaml](cuml-spark-409646191.yaml) |
+| cumulus-test-drive-644516162 | evidence_only | [cumulus-test-drive-644516162.md](cumulus-test-drive-644516162.md) | [cumulus-test-drive-644516162.yaml](cumulus-test-drive-644516162.yaml) |
+| cuopt-962899804 | evidence_only | [cuopt-962899804.md](cuopt-962899804.md) | [cuopt-962899804.yaml](cuopt-962899804.yaml) |
+| cuopt-examples-534405460 | evidence_only | [cuopt-examples-534405460.md](cuopt-examples-534405460.md) | [cuopt-examples-534405460.yaml](cuopt-examples-534405460.yaml) |
+| cuopt-jupyter-987921285 | evidence_only | [cuopt-jupyter-987921285.md](cuopt-jupyter-987921285.md) | [cuopt-jupyter-987921285.yaml](cuopt-jupyter-987921285.yaml) |
 | cuphoton-1328163587 | evidence_only | [cuphoton-1328163587.md](cuphoton-1328163587.md) | [cuphoton-1328163587.yaml](cuphoton-1328163587.yaml) |
 | cupotential-1427652401 | evidence_only | [cupotential-1427652401.md](cupotential-1427652401.md) | [cupotential-1427652401.yaml](cupotential-1427652401.yaml) |
 | cupqc-1144624126 | evidence_only | [cupqc-1144624126.md](cupqc-1144624126.md) | [cupqc-1144624126.yaml](cupqc-1144624126.yaml) |
 | cuquantum-435003852 | evidence_only | [cuquantum-435003852.md](cuquantum-435003852.md) | [cuquantum-435003852.yaml](cuquantum-435003852.yaml) |
 | curf-1465810423 | evidence_only | [curf-1465810423.md](curf-1465810423.md) | [curf-1465810423.yaml](curf-1465810423.yaml) |
+| cuspa-1352612940 | evidence_only | [cuspa-1352612940.md](cuspa-1352612940.md) | [cuspa-1352612940.yaml](cuspa-1352612940.yaml) |
+| cutile-python-1001718807 | evidence_only | [cutile-python-1001718807.md](cutile-python-1001718807.md) | [cutile-python-1001718807.yaml](cutile-python-1001718807.yaml) |
+| cutlass-112542515 | evidence_only | [cutlass-112542515.md](cutlass-112542515.md) | [cutlass-112542515.yaml](cutlass-112542515.yaml) |
+| cuvs-721217347 | evidence_only | [cuvs-721217347.md](cuvs-721217347.md) | [cuvs-721217347.yaml](cuvs-721217347.yaml) |
+| cuvs-lucene-980181228 | evidence_only | [cuvs-lucene-980181228.md](cuvs-lucene-980181228.md) | [cuvs-lucene-980181228.yaml](cuvs-lucene-980181228.yaml) |
 | dali-135768037 | manual_reviewed | [dali-135768037.md](dali-135768037.md) | [dali-135768037.yaml](dali-135768037.yaml) |
 | dali-deps-348020227 | evidence_only | [dali-deps-348020227.md](dali-deps-348020227.md) | [dali-deps-348020227.yaml](dali-deps-348020227.yaml) |
 | dali-extra-153647177 | evidence_only | [dali-extra-153647177.md](dali-extra-153647177.md) | [dali-extra-153647177.yaml](dali-extra-153647177.yaml) |
+| dante-1301077699 | evidence_only | [dante-1301077699.md](dante-1301077699.md) | [dante-1301077699.yaml](dante-1301077699.yaml) |
+| daqiri-1203102774 | evidence_only | [daqiri-1203102774.md](daqiri-1203102774.md) | [daqiri-1203102774.yaml](daqiri-1203102774.yaml) |
+| data-federation-mesh-1165929935 | evidence_only | [data-federation-mesh-1165929935.md](data-federation-mesh-1165929935.md) | [data-federation-mesh-1165929935.yaml](data-federation-mesh-1165929935.yaml) |
+| data-science-blueprints-394455667 | evidence_only | [data-science-blueprints-394455667.md](data-science-blueprints-394455667.md) | [data-science-blueprints-394455667.yaml](data-science-blueprints-394455667.yaml) |
+| data-science-stack-238087356 | evidence_only | [data-science-stack-238087356.md](data-science-stack-238087356.md) | [data-science-stack-238087356.yaml](data-science-stack-238087356.yaml) |
 | dataset-synthesizer-139643430 | manual_reviewed | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
 | dataset-utilities-140768571 | evidence_only | [dataset-utilities-140768571.md](dataset-utilities-140768571.md) | [dataset-utilities-140768571.yaml](dataset-utilities-140768571.yaml) |
 | dcgm-321811880 | manual_reviewed | [dcgm-321811880.md](dcgm-321811880.md) | [dcgm-321811880.yaml](dcgm-321811880.yaml) |

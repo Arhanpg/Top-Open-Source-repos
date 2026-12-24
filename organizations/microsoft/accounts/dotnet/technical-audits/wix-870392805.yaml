@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:20:11+00:00'
+evidence_fingerprint: 1c7898fa5037462999e472a2dc3b95902185df203fb66d133422c92c24fdc0cf
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/wix
+  repository_id: 870392805
+  url: https://github.com/dotnet/wix
+  description: WiX Toolset Code
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-06-24T23:23:12Z'
+  stars: 4
+  readme_url: https://github.com/dotnet/wix/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 600d65bd2e2a1e5b862c6233f18eb7135356ae71
+  manifest_paths: []
+  source_files_inspected:
+  - src/api/burn/balutil/BalBootstrapperEngine.cpp
+  - src/api/burn/balutil/BalBootstrapperEngine.h
+  - src/api/burn/balutil/balcondition.cpp
+  - src/api/burn/balutil/balinfo.cpp
+  repository_tree:
+    status: captured
+    sha: 7ac4b6ff45e6e6bf985bcff02eb0d7f6b0979c8b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the WiX Toolset codebase.
+  why_used: WiX Toolset Code
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - C
+    - JavaScript
+    - HTML
+    - Batchfile
+    - CSS
+    - Pascal
+    - XSLT
+    - Puppet
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/api/burn/balutil/BalBootstrapperEngine.cpp,
+    src/api/burn/balutil/BalBootstrapperEngine.h, src/api/burn/balutil/balcondition.cpp, src/api/burn/balutil/balinfo.cpp'
+  setup_and_usage:
+  - 'Getting started:: * Fork the WiX repository'
+  - 'Getting started:: into your own GitHub repository'
+  - 'Getting started:: * Clone the WiX repository from your fork (git clone https://github.com/yourdomain/wix.git)'
+  - 'Getting started:: into the directory of your choice'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/wix/blob/main/README.md
+  path: README.md
+  blob_sha: 600d65bd2e2a1e5b862c6233f18eb7135356ae71
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 14815855
+    C++: 6915680
+    C: 710951
+    JavaScript: 236973
+    HTML: 124717
+    Batchfile: 40349
+    CSS: 7495
+    Pascal: 5417
+    XSLT: 4769
+    Puppet: 2713
+    ASP.NET: 116
+- type: Git tree
+  status: captured
+  sha: 7ac4b6ff45e6e6bf985bcff02eb0d7f6b0979c8b
+  truncated: false
+- type: source_file
+  path: src/api/burn/balutil/BalBootstrapperEngine.cpp
+  blob_sha: 28608cb9b410d7607a19176f7c39616ee6ae080b
+  retrieved: true
+- type: source_file
+  path: src/api/burn/balutil/BalBootstrapperEngine.h
+  blob_sha: b3bd4ca764dd465a2197d4e31daea6219ccc82d2
+  retrieved: true
+- type: source_file
+  path: src/api/burn/balutil/balcondition.cpp
+  blob_sha: 00a46e055611fa88036af795dbb301610c4283b2
+  retrieved: true
+- type: source_file
+  path: src/api/burn/balutil/balinfo.cpp
+  blob_sha: 6f609a400f41902f06b85bd87967750800ab1c7d
+  retrieved: true

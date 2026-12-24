@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:22:27+00:00'
+evidence_fingerprint: f680b6d4bddce501ebfa2da845629528b53363d7a27bb0eb9c3907469aa02150
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/brunsli
+  repository_id: 175486647
+  url: https://github.com/google/brunsli
+  description: Practical JPEG Repacker
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-14T12:18:52Z'
+  stars: 759
+  readme_url: https://github.com/google/brunsli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: cdf8879e5157ca2f201e30c60b8f5df6283a2d1c
+  manifest_paths:
+  - CMakeLists.txt
+  - Makefile
+  source_files_inspected:
+  - contrib/ngx_brunsli/src/ngx_http_brunsli_static_module.c
+  - c/common/ans_params.cc
+  - c/common/ans_params.h
+  - c/common/constants.cc
+  repository_tree:
+    status: captured
+    sha: 7fa575f4c71d39cd0dca3b9f0d200240f2a888eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Brunsli is a lossless JPEG repacking library.
+  why_used: Practical JPEG Repacker
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - Python
+    - Starlark
+    - CMake
+    - Shell
+    - Java
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: contrib/ngx_brunsli/src/ngx_http_brunsli_static_module.c,
+    c/common/ans_params.cc, c/common/ans_params.h, c/common/constants.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/brunsli/blob/master/README.md
+  path: README.md
+  blob_sha: cdf8879e5157ca2f201e30c60b8f5df6283a2d1c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 22733c3e6e89380309894984dfe73e7ed45e89e0
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: fc90f4e7702f6216dc90682e40dc1cd5ed218472
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 548226
+    C: 25318
+    Python: 19409
+    Starlark: 10547
+    CMake: 9241
+    Shell: 5256
+    Java: 4853
+    Makefile: 1913
+- type: Git tree
+  status: captured
+  sha: 7fa575f4c71d39cd0dca3b9f0d200240f2a888eb
+  truncated: false
+- type: source_file
+  path: contrib/ngx_brunsli/src/ngx_http_brunsli_static_module.c
+  blob_sha: 25b45267e46015a318083503ac61d9d4f0471721
+  retrieved: true
+- type: source_file
+  path: c/common/ans_params.cc
+  blob_sha: c93c214ed8c416e8081d606088ae2349acc338a2
+  retrieved: true
+- type: source_file
+  path: c/common/ans_params.h
+  blob_sha: c2f2e9e926c6ce38cf1fd568f40f3ad9d2781548
+  retrieved: true
+- type: source_file
+  path: c/common/constants.cc
+  blob_sha: d7880611eb9c7614a8824fd9aeaf41db2944fb5c
+  retrieved: true

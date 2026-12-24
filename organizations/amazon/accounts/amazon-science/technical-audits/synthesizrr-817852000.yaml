@@ -1,0 +1,198 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:22:43+00:00'
+evidence_fingerprint: b70f5c405e8322564f0bcc9682e9304356f596b5c9d9c33f5aafd773eebaebe5
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/synthesizrr
+  repository_id: 817852000
+  url: https://github.com/amazon-science/synthesizrr
+  description: Synthesizing realistic and diverse text-datasets from augmented LLMs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-04T08:57:03Z'
+  stars: 19
+  readme_url: https://github.com/amazon-science/synthesizrr/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3faefa87dadd08860b9029fc2521ed740ed68065
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - src/synthesizrr/main.py
+  - src/synthesizrr/__init__.py
+  - src/synthesizrr/corpus.py
+  - src/synthesizrr/data.py
+  repository_tree:
+    status: captured
+    sha: 45894c4fa07717d4dedbdf7db7c669e2e50e2c6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the implementation of the paper "SynthesizRR: Generating Diverse Datasets with
+    Retrieval Augmentation" (https://arxiv.org/abs/2405.10040)'
+  why_used: Synthesizing realistic and diverse text-datasets from augmented LLMs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - accelerate
+    - aim
+    - aim-ui
+    - aimrecords
+    - aimrocks
+    - aiobotocore
+    - aiofiles
+    - aiohttp
+    - aiohttp-cors
+    - aioitertools
+    - aiorwlock
+    - aiosignal
+    - alembic
+    - altair
+    - anyio
+    - argon2-cffi
+    - argon2-cffi-bindings
+    - arrow
+    - art
+    - asttokens
+    - async-lru
+    - attrs
+    - babel
+    - base58
+    - beautifulsoup4
+    - bitsandbytes
+    - bleach
+    - blessed
+    - blinker
+    - bokeh
+    - boto3
+    - botocore
+    - brotli
+    - cachetools
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - cmake
+    - colorcet
+    - colorful
+    - comm
+    - contourpy
+    - cramjam
+    - cryptography
+    - cycler
+    - dask
+    - datasets
+    - debugpy
+    - decorator
+    - deepspeed
+    - defusedxml
+    - dill
+    - distlib
+    - distributed
+    - docker-pycreds
+    - einops
+    - et-xmlfile
+    - evaluate
+    - executing
+    - faiss-cpu
+    - fastapi
+    - fastjsonschema
+    - fastparquet
+    - filelock
+    - fmcore
+    - fonttools
+    - fqdn
+    - frozenlist
+    - fsspec
+    - gitdb
+    - gitpython
+    - google-api-core
+    - google-auth
+    - googleapis-common-protos
+    - gpustat
+    - greenlet
+    - grpcio
+    - h11
+    - hjson
+    - holoviews
+    - httpcore
+    - httptools
+    - httpx
+    - huggingface-hub
+    - hvplot
+    - idna
+    - imageio
+    - importlib-metadata
+    - ipykernel
+    - ipython
+    - ipywidgets
+    - isoduration
+    - jedi
+    - jinja2
+    - jmespath
+    - joblib
+    - json5
+    - jsonpointer
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/synthesizrr/main.py,
+    src/synthesizrr/__init__.py, src/synthesizrr/corpus.py, src/synthesizrr/data.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/synthesizrr/blob/main/README.md
+  path: README.md
+  blob_sha: 3faefa87dadd08860b9029fc2521ed740ed68065
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2c7f31b9f747fdcf62faa4391b4d9c043064fd4c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a27175b15089e86029add84da4607ad598b1df40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 479955
+- type: Git tree
+  status: captured
+  sha: 45894c4fa07717d4dedbdf7db7c669e2e50e2c6c
+  truncated: false
+- type: source_file
+  path: src/synthesizrr/main.py
+  blob_sha: 187ae67bc24d631da42843cfb8f1d45f0c528c59
+  retrieved: true
+- type: source_file
+  path: src/synthesizrr/__init__.py
+  blob_sha: b3d17d8f20a03d1b3b95d3bfc5018dfd15280d35
+  retrieved: true
+- type: source_file
+  path: src/synthesizrr/corpus.py
+  blob_sha: e7862c20324752c15447d6ce0251ece1f4894e75
+  retrieved: true
+- type: source_file
+  path: src/synthesizrr/data.py
+  blob_sha: b99184146ddb05b8c0c6814d385b122d4af8c0f1
+  retrieved: true

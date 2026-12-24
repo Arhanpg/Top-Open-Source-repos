@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:30:11+00:00'
+evidence_fingerprint: c90207850cee0372af833d1fc05886a3495269190ad50c82d39a7a70288c8f78
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/data-science-stack
+  repository_id: 238087356
+  url: https://github.com/NVIDIA/data-science-stack
+  description: NVIDIA Data Science stack tools
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-05T23:26:49Z'
+  stars: 401
+  readme_url: https://github.com/NVIDIA/data-science-stack/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 610bb801a93da72bce84e9946ed85b062e887754
+  manifest_paths:
+  - examples/image_classification/pl/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2848fac1276736f2dd4522cbef14be147cd69852
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Data Science Stack is a tool to make it easy to setup a machine and manage the software stacks
+    for GPU accelerated Data Science. This includes laptops, desktops, workstations, and cloud virtual machines.
+  why_used: NVIDIA Data Science stack tools
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Quick Start: _For usage and command documentation: ./data-science-stack help at any time._'
+  - 'Quick Start: _Note: The script is designed to run as the user, and ask for sudo password'
+  - 'Quick Start: when needed. Do not run it with sudo ...'
+  - 'Quick Start: On Ubuntu 18.04, 20.04, or Red Hat Enterprise Linux (RHEL) 8.x:'
+  - 'Quick Start: git clone https://github.com/NVIDIA/data-science-stack'
+  - 'Quick Start: cd data-science-stack'
+  - 'Quick Start: ./data-science-stack setup-system'
+  - 'Quick Start: On RHEL Workstation 7.x:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/data-science-stack/blob/master/README.md
+  path: README.md
+  blob_sha: 610bb801a93da72bce84e9946ed85b062e887754
+  retrieved: true
+- type: manifest
+  path: examples/image_classification/pl/Dockerfile
+  blob_sha: fb3c58536006d51ddfc9a3ca11f052d2ae7f39d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 38204
+    Dockerfile: 2903
+- type: Git tree
+  status: captured
+  sha: 2848fac1276736f2dd4522cbef14be147cd69852
+  truncated: false

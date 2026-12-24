@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-24T09:28:55+00:00
+Updated: 2026-12-24T20:31:30+00:00
 
 ## Status counts
 
-- evidence_only: 388
+- evidence_only: 405
 
 ## Repository dossiers
 
@@ -316,6 +316,23 @@ Updated: 2026-12-24T09:28:55+00:00
 | amazon-codeguru-javascript-detectors-603116574 | evidence_only | [amazon-codeguru-javascript-detectors-603116574.md](amazon-codeguru-javascript-detectors-603116574.md) | [amazon-codeguru-javascript-detectors-603116574.yaml](amazon-codeguru-javascript-detectors-603116574.yaml) |
 | amazon-codeguru-python-detectors-436475872 | evidence_only | [amazon-codeguru-python-detectors-436475872.md](amazon-codeguru-python-detectors-436475872.md) | [amazon-codeguru-python-detectors-436475872.yaml](amazon-codeguru-python-detectors-436475872.yaml) |
 | amazon-codeguru-reviewer-github-actions-shift-left-example-516379123 | evidence_only | [amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.md](amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.md) | [amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.yaml](amazon-codeguru-reviewer-github-actions-shift-left-example-516379123.yaml) |
+| amazon-codeguru-reviewer-sample-app-262150383 | evidence_only | [amazon-codeguru-reviewer-sample-app-262150383.md](amazon-codeguru-reviewer-sample-app-262150383.md) | [amazon-codeguru-reviewer-sample-app-262150383.yaml](amazon-codeguru-reviewer-sample-app-262150383.yaml) |
+| amazon-codeguru-ruby-detectors-731389552 | evidence_only | [amazon-codeguru-ruby-detectors-731389552.md](amazon-codeguru-ruby-detectors-731389552.md) | [amazon-codeguru-ruby-detectors-731389552.yaml](amazon-codeguru-ruby-detectors-731389552.yaml) |
+| amazon-codeguru-samples-336123932 | evidence_only | [amazon-codeguru-samples-336123932.md](amazon-codeguru-samples-336123932.md) | [amazon-codeguru-samples-336123932.yaml](amazon-codeguru-samples-336123932.yaml) |
+| amazon-codeguru-suite-cdk-python-875853585 | evidence_only | [amazon-codeguru-suite-cdk-python-875853585.md](amazon-codeguru-suite-cdk-python-875853585.md) | [amazon-codeguru-suite-cdk-python-875853585.yaml](amazon-codeguru-suite-cdk-python-875853585.yaml) |
+| amazon-codeguru-terraform-detectors-713512509 | evidence_only | [amazon-codeguru-terraform-detectors-713512509.md](amazon-codeguru-terraform-detectors-713512509.md) | [amazon-codeguru-terraform-detectors-713512509.yaml](amazon-codeguru-terraform-detectors-713512509.yaml) |
+| amazon-codeguru-typescript-detectors-694288230 | evidence_only | [amazon-codeguru-typescript-detectors-694288230.md](amazon-codeguru-typescript-detectors-694288230.md) | [amazon-codeguru-typescript-detectors-694288230.yaml](amazon-codeguru-typescript-detectors-694288230.yaml) |
+| amazon-codewhisperer-immersion-day-646127581 | evidence_only | [amazon-codewhisperer-immersion-day-646127581.md](amazon-codewhisperer-immersion-day-646127581.md) | [amazon-codewhisperer-immersion-day-646127581.yaml](amazon-codewhisperer-immersion-day-646127581.yaml) |
+| amazon-codewhisperer-usage-analyzer-693070911 | evidence_only | [amazon-codewhisperer-usage-analyzer-693070911.md](amazon-codewhisperer-usage-analyzer-693070911.md) | [amazon-codewhisperer-usage-analyzer-693070911.yaml](amazon-codewhisperer-usage-analyzer-693070911.yaml) |
+| amazon-codewhisperer-workshop-510474454 | evidence_only | [amazon-codewhisperer-workshop-510474454.md](amazon-codewhisperer-workshop-510474454.md) | [amazon-codewhisperer-workshop-510474454.yaml](amazon-codewhisperer-workshop-510474454.yaml) |
+| amazon-cognito-abac-authorization-with-react-example-473114992 | evidence_only | [amazon-cognito-abac-authorization-with-react-example-473114992.md](amazon-cognito-abac-authorization-with-react-example-473114992.md) | [amazon-cognito-abac-authorization-with-react-example-473114992.yaml](amazon-cognito-abac-authorization-with-react-example-473114992.yaml) |
+| amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk-470186320 | evidence_only | [amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk-470186320.md](amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk-470186320.md) | [amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk-470186320.yaml](amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk-470186320.yaml) |
+| amazon-cognito-api-gateway-339213978 | evidence_only | [amazon-cognito-api-gateway-339213978.md](amazon-cognito-api-gateway-339213978.md) | [amazon-cognito-api-gateway-339213978.yaml](amazon-cognito-api-gateway-339213978.yaml) |
+| amazon-cognito-aspnetcore-webapp-for-serverless-223239181 | evidence_only | [amazon-cognito-aspnetcore-webapp-for-serverless-223239181.md](amazon-cognito-aspnetcore-webapp-for-serverless-223239181.md) | [amazon-cognito-aspnetcore-webapp-for-serverless-223239181.yaml](amazon-cognito-aspnetcore-webapp-for-serverless-223239181.yaml) |
+| amazon-cognito-authentication-sample-react-app-587793349 | evidence_only | [amazon-cognito-authentication-sample-react-app-587793349.md](amazon-cognito-authentication-sample-react-app-587793349.md) | [amazon-cognito-authentication-sample-react-app-587793349.yaml](amazon-cognito-authentication-sample-react-app-587793349.yaml) |
+| amazon-cognito-developer-authentication-sample-28935977 | evidence_only | [amazon-cognito-developer-authentication-sample-28935977.md](amazon-cognito-developer-authentication-sample-28935977.md) | [amazon-cognito-developer-authentication-sample-28935977.yaml](amazon-cognito-developer-authentication-sample-28935977.yaml) |
+| amazon-cognito-example-for-external-idp-190666058 | evidence_only | [amazon-cognito-example-for-external-idp-190666058.md](amazon-cognito-example-for-external-idp-190666058.md) | [amazon-cognito-example-for-external-idp-190666058.yaml](amazon-cognito-example-for-external-idp-190666058.yaml) |
+| amazon-cognito-example-for-multi-tenant-621437446 | evidence_only | [amazon-cognito-example-for-multi-tenant-621437446.md](amazon-cognito-example-for-multi-tenant-621437446.md) | [amazon-cognito-example-for-multi-tenant-621437446.yaml](amazon-cognito-example-for-multi-tenant-621437446.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

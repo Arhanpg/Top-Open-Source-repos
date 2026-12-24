@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:28:27+00:00'
+evidence_fingerprint: 3fd251e42dabb35742948875b64354f06a303d7dbc192ca021cc39e8f1213a96
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-expose-hybrid-services-with-azure-relay
+  repository_id: 225432022
+  url: https://github.com/MicrosoftDocs/mslearn-expose-hybrid-services-with-azure-relay
+  description: Sample code for the "Expose hybrid services securely with Azure Relay" Microsoft Learn module
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-25T23:45:10Z'
+  stars: 5
+  readme_url: https://github.com/MicrosoftDocs/mslearn-expose-hybrid-services-with-azure-relay/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 45b39c14b98eb6b72e1bcac98ba1c490abad5623
+  manifest_paths: []
+  source_files_inspected:
+  - solution/listener/Program.cs
+  - solution/sender/Program.cs
+  - starter/listener/Program.cs
+  - starter/sender/Program.cs
+  repository_tree:
+    status: captured
+    sha: e59324e939259e57d5dace37cc1824a39a49cb47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: description: "Simple command-line sender and listener apps
+    for Azure Relay" urlFragment: "update-this-to-unique-url-stub" ---'
+  why_used: Sample code for the "Expose hybrid services securely with Azure Relay" Microsoft Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: solution/listener/Program.cs,
+    solution/sender/Program.cs, starter/listener/Program.cs, starter/sender/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-expose-hybrid-services-with-azure-relay/blob/master/README.md
+  path: README.md
+  blob_sha: 45b39c14b98eb6b72e1bcac98ba1c490abad5623
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 8100
+- type: Git tree
+  status: captured
+  sha: e59324e939259e57d5dace37cc1824a39a49cb47
+  truncated: false
+- type: source_file
+  path: solution/listener/Program.cs
+  blob_sha: e66d231988cc6ba74a7ff1b716ac43dbd4d61f80
+  retrieved: true
+- type: source_file
+  path: solution/sender/Program.cs
+  blob_sha: 6711e66245098828423ac9671b6cfa9a0c4f4d5e
+  retrieved: true
+- type: source_file
+  path: starter/listener/Program.cs
+  blob_sha: 7deac6e8cbb6d1309bbf8ad11c22c20929d5508b
+  retrieved: true
+- type: source_file
+  path: starter/sender/Program.cs
+  blob_sha: 4baafd8dcea3ac9905ce77b361c3abc7a9008e9f
+  retrieved: true

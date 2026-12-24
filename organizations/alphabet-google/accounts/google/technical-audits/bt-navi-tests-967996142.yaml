@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:25:39+00:00'
+evidence_fingerprint: c5daf9018b3b8a47a4e6b7df09d94f5b21bbd476ec364626bd97373a13238b78
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bt-navi-tests
+  repository_id: 967996142
+  url: https://github.com/google/bt-navi-tests
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-12T09:50:10Z'
+  stars: 7
+  readme_url: https://github.com/google/bt-navi-tests/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 65c37d5cae7e0aba2d9bfc5b11cee424fbe64f87
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - navi/__init__.py
+  - navi/bumble_ext/__init__.py
+  - navi/bumble_ext/a2dp.py
+  - navi/bumble_ext/aics.py
+  repository_tree:
+    status: captured
+    sha: 0158b4c72bf77ae0434153146ccf942e249b7e61
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a test suite for Bluetooth on Android devices.
+  why_used: This is a test suite for Bluetooth on Android devices.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - audioop-lts
+    - bumble
+    - mobly
+    - mobly-android-partner-tools
+    - numpy
+    - pydub
+    - snippet-uiautomator
+    - typing_extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: navi/__init__.py,
+    navi/bumble_ext/__init__.py, navi/bumble_ext/a2dp.py, navi/bumble_ext/aics.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bt-navi-tests/blob/main/README.md
+  path: README.md
+  blob_sha: 65c37d5cae7e0aba2d9bfc5b11cee424fbe64f87
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 2a8e1aca07021bf95d64009829990522271528d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2020725
+    Kotlin: 337633
+- type: Git tree
+  status: captured
+  sha: 0158b4c72bf77ae0434153146ccf942e249b7e61
+  truncated: false
+- type: source_file
+  path: navi/__init__.py
+  blob_sha: d0742582a56cd89c7b15ca98b36dd5b2b960cd06
+  retrieved: true
+- type: source_file
+  path: navi/bumble_ext/__init__.py
+  blob_sha: d0742582a56cd89c7b15ca98b36dd5b2b960cd06
+  retrieved: true
+- type: source_file
+  path: navi/bumble_ext/a2dp.py
+  blob_sha: 8608e9577f35dbf3535c54f2768f3c2a7f7fa87c
+  retrieved: true
+- type: source_file
+  path: navi/bumble_ext/aics.py
+  blob_sha: 9bd848784c7a2cc56d172a155942772898f6a457
+  retrieved: true

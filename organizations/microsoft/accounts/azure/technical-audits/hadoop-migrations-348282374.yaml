@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:08:51+00:00'
+evidence_fingerprint: d5198a72d02cfe4b97ff2adce1b35dccc85af3cce23f863cf7a2881470d9e7b9
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Hadoop-Migrations
+  repository_id: 348282374
+  url: https://github.com/Azure/Hadoop-Migrations
+  description: Hadoop Migrations to Azure
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-23T02:32:31Z'
+  stars: 28
+  readme_url: https://github.com/Azure/Hadoop-Migrations/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 097afd250b9d336217a08f9a2967177b1da2564a
+  manifest_paths: []
+  source_files_inspected:
+  - bicep/build-modules.sh
+  - bicep/build.sh
+  - bicep/find-module-refs.sh
+  - bicep/load-public-key.sh
+  repository_tree:
+    status: captured
+    sha: 50df27c818818e4405c29b635380abe571effd9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Contributors: Namrata Maheshwary, Ram Yerrabotu, Daman Kaur, Hideo Takagi, Amanjeet Singh, Raja N,
+    Ram Baskaran, Pawan Hosatti, Ben Sadeghi, Sunil Sattiraju, Danny Liu, Nagaraj Seeplapudur Venkatesan, Jose Mendez,
+    Eugene Chung.**'
+  why_used: Hadoop Migrations to Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bicep/build-modules.sh,
+    bicep/build.sh, bicep/find-module-refs.sh, bicep/load-public-key.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Hadoop-Migrations/blob/main/README.md
+  path: README.md
+  blob_sha: 097afd250b9d336217a08f9a2967177b1da2564a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 82393
+    Shell: 3048
+- type: Git tree
+  status: captured
+  sha: 50df27c818818e4405c29b635380abe571effd9b
+  truncated: false
+- type: source_file
+  path: bicep/build-modules.sh
+  blob_sha: 8072e75a9f2f7af13515c73a137efe3e66095cb8
+  retrieved: true
+- type: source_file
+  path: bicep/build.sh
+  blob_sha: ff93fd4c5c71a6931c315181a81359ab2c598cf6
+  retrieved: true
+- type: source_file
+  path: bicep/find-module-refs.sh
+  blob_sha: 7a10e5040f73d79a94503649fdb60c65c3a7ab0b
+  retrieved: true
+- type: source_file
+  path: bicep/load-public-key.sh
+  blob_sha: 947436ea23c83c9f0abd68818d25ec64aaf1cf01
+  retrieved: true

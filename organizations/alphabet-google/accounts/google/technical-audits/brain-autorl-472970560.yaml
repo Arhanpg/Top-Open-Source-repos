@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:06:27+00:00'
+evidence_fingerprint: 077082c866358b95df3f74d25f5d873bec26fdbf070db27ab890884d6d089c92
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/brain_autorl
+  repository_id: 472970560
+  url: https://github.com/google/brain_autorl
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-28T17:45:39Z'
+  stars: 56
+  readme_url: https://github.com/google/brain_autorl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0222f7a6ecfa7765b504979ee2ce6a1929d0c7a3
+  manifest_paths:
+  - evolving_rl/requirements.txt
+  - rl_darts/requirements.txt
+  source_files_inspected:
+  - __init__.py
+  - evolving_rl/__init__.py
+  - evolving_rl/custom_dqn.py
+  - evolving_rl/custom_replay.py
+  repository_tree:
+    status: captured
+    sha: 22bc31479295f54bf83da42662e53159c1d8ea47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Repository for AutoRL related codes.
+  why_used: Repository for AutoRL related codes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - baselines
+    - bsuite
+    - dm-acme
+    - dm-launchpad
+    - dm-reverb
+    - dm-sonnet
+    - gin-config
+    - gym
+    - gym_minigrid
+    - jax
+    - jaxlib
+    - ml-collections
+    - numpy
+    - procgen
+    - protobuf
+    - pydot
+    - pyglove
+    - pytype
+    - tensorflow
+    - tensorflow-probability
+    - tf-agents
+    - trfl
+    - typing
+    - xmanager
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, evolving_rl/__init__.py,
+    evolving_rl/custom_dqn.py, evolving_rl/custom_replay.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/brain_autorl/blob/main/README.md
+  path: README.md
+  blob_sha: 0222f7a6ecfa7765b504979ee2ce6a1929d0c7a3
+  retrieved: true
+- type: manifest
+  path: evolving_rl/requirements.txt
+  blob_sha: b85fc1b93faf80920d2082cf56d4c4a034216a91
+  retrieved: true
+- type: manifest
+  path: rl_darts/requirements.txt
+  blob_sha: d005751515c745528034814a0b146a2ee46b14a4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 442496
+    Jupyter Notebook: 38904
+- type: Git tree
+  status: captured
+  sha: 22bc31479295f54bf83da42662e53159c1d8ea47
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 6d6d1266c329fd60129d68b2a80179e0102633e0
+  retrieved: true
+- type: source_file
+  path: evolving_rl/__init__.py
+  blob_sha: bb488a813893e887ed2d43e1055caf4fb0be7f1d
+  retrieved: true
+- type: source_file
+  path: evolving_rl/custom_dqn.py
+  blob_sha: 2c27bf8346883fa3bac387bf1543b8a5d3330770
+  retrieved: true
+- type: source_file
+  path: evolving_rl/custom_replay.py
+  blob_sha: fd3782348a3286aaab5cfcd041e1513f26e8904e
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-24T09:28:53+00:00
+Updated: 2026-12-24T20:31:41+00:00
 
 ## Status counts
 
-- evidence_only: 345
+- evidence_only: 362
 
 ## Repository dossiers
 
@@ -323,6 +323,23 @@ Updated: 2026-12-24T09:28:53+00:00
 | aws-glue-data-catalog-client-for-apache-hive-metastore-165758293 | evidence_only | [aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.md](aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.md) | [aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.yaml](aws-glue-data-catalog-client-for-apache-hive-metastore-165758293.yaml) |
 | aws-glue-data-catalog-federation-617405563 | evidence_only | [aws-glue-data-catalog-federation-617405563.md](aws-glue-data-catalog-federation-617405563.md) | [aws-glue-data-catalog-federation-617405563.yaml](aws-glue-data-catalog-federation-617405563.yaml) |
 | aws-glue-libs-99974960 | evidence_only | [aws-glue-libs-99974960.md](aws-glue-libs-99974960.md) | [aws-glue-libs-99974960.yaml](aws-glue-libs-99974960.yaml) |
+| aws-glue-schema-registry-246133980 | evidence_only | [aws-glue-schema-registry-246133980.md](aws-glue-schema-registry-246133980.md) | [aws-glue-schema-registry-246133980.yaml](aws-glue-schema-registry-246133980.yaml) |
+| aws-glue-streaming-libs-491729888 | evidence_only | [aws-glue-streaming-libs-491729888.md](aws-glue-streaming-libs-491729888.md) | [aws-glue-streaming-libs-491729888.yaml](aws-glue-streaming-libs-491729888.yaml) |
+| aws-go-multi-module-repository-tools-380331379 | evidence_only | [aws-go-multi-module-repository-tools-380331379.md](aws-go-multi-module-repository-tools-380331379.md) | [aws-go-multi-module-repository-tools-380331379.yaml](aws-go-multi-module-repository-tools-380331379.yaml) |
+| aws-gov-cloud-import-129307705 | evidence_only | [aws-gov-cloud-import-129307705.md](aws-gov-cloud-import-129307705.md) | [aws-gov-cloud-import-129307705.yaml](aws-gov-cloud-import-129307705.yaml) |
+| aws-greengrass-group-setup-94299091 | evidence_only | [aws-greengrass-group-setup-94299091.md](aws-greengrass-group-setup-94299091.md) | [aws-greengrass-group-setup-94299091.yaml](aws-greengrass-group-setup-94299091.yaml) |
+| aws-greengrass-labs-bluetooth-gateway-431113940 | evidence_only | [aws-greengrass-labs-bluetooth-gateway-431113940.md](aws-greengrass-labs-bluetooth-gateway-431113940.md) | [aws-greengrass-labs-bluetooth-gateway-431113940.yaml](aws-greengrass-labs-bluetooth-gateway-431113940.yaml) |
+| aws-greengrass-labs-certificate-rotator-628449112 | evidence_only | [aws-greengrass-labs-certificate-rotator-628449112.md](aws-greengrass-labs-certificate-rotator-628449112.md) | [aws-greengrass-labs-certificate-rotator-628449112.yaml](aws-greengrass-labs-certificate-rotator-628449112.yaml) |
+| aws-greengrass-labs-component-for-home-assistant-429907396 | evidence_only | [aws-greengrass-labs-component-for-home-assistant-429907396.md](aws-greengrass-labs-component-for-home-assistant-429907396.md) | [aws-greengrass-labs-component-for-home-assistant-429907396.yaml](aws-greengrass-labs-component-for-home-assistant-429907396.yaml) |
+| aws-greengrass-labs-component-for-the-things-stack-lorawan-414750752 | evidence_only | [aws-greengrass-labs-component-for-the-things-stack-lorawan-414750752.md](aws-greengrass-labs-component-for-the-things-stack-lorawan-414750752.md) | [aws-greengrass-labs-component-for-the-things-stack-lorawan-414750752.yaml](aws-greengrass-labs-component-for-the-things-stack-lorawan-414750752.yaml) |
+| aws-greengrass-labs-containerized-secure-tunneling-479515654 | evidence_only | [aws-greengrass-labs-containerized-secure-tunneling-479515654.md](aws-greengrass-labs-containerized-secure-tunneling-479515654.md) | [aws-greengrass-labs-containerized-secure-tunneling-479515654.yaml](aws-greengrass-labs-containerized-secure-tunneling-479515654.yaml) |
+| aws-greengrass-labs-dashboard-grafana-429534286 | evidence_only | [aws-greengrass-labs-dashboard-grafana-429534286.md](aws-greengrass-labs-dashboard-grafana-429534286.md) | [aws-greengrass-labs-dashboard-grafana-429534286.yaml](aws-greengrass-labs-dashboard-grafana-429534286.yaml) |
+| aws-greengrass-labs-dashboard-influxdb-grafana-452784375 | evidence_only | [aws-greengrass-labs-dashboard-influxdb-grafana-452784375.md](aws-greengrass-labs-dashboard-influxdb-grafana-452784375.md) | [aws-greengrass-labs-dashboard-influxdb-grafana-452784375.yaml](aws-greengrass-labs-dashboard-influxdb-grafana-452784375.yaml) |
+| aws-greengrass-labs-database-influxdb-429533233 | evidence_only | [aws-greengrass-labs-database-influxdb-429533233.md](aws-greengrass-labs-database-influxdb-429533233.md) | [aws-greengrass-labs-database-influxdb-429533233.yaml](aws-greengrass-labs-database-influxdb-429533233.yaml) |
+| aws-greengrass-labs-database-postgresql-534414526 | evidence_only | [aws-greengrass-labs-database-postgresql-534414526.md](aws-greengrass-labs-database-postgresql-534414526.md) | [aws-greengrass-labs-database-postgresql-534414526.yaml](aws-greengrass-labs-database-postgresql-534414526.yaml) |
+| aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598 | evidence_only | [aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.md](aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.md) | [aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.yaml](aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.yaml) |
+| aws-greengrass-labs-jupyterlab-431650979 | evidence_only | [aws-greengrass-labs-jupyterlab-431650979.md](aws-greengrass-labs-jupyterlab-431650979.md) | [aws-greengrass-labs-jupyterlab-431650979.yaml](aws-greengrass-labs-jupyterlab-431650979.yaml) |
+| aws-greengrass-labs-kvs-stream-uploader-411100974 | evidence_only | [aws-greengrass-labs-kvs-stream-uploader-411100974.md](aws-greengrass-labs-kvs-stream-uploader-411100974.md) | [aws-greengrass-labs-kvs-stream-uploader-411100974.yaml](aws-greengrass-labs-kvs-stream-uploader-411100974.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:06:12+00:00'
+evidence_fingerprint: 486870068836e668ada75c88052dca41d921bfd0122fb78d4d167f5923a6e9e7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuml
+  repository_id: 152616802
+  url: https://github.com/NVIDIA/cuml
+  description: 'NVIDIA cuML: GPU-Accelerated Machine Learning'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T16:07:04Z'
+  stars: 5342
+  readme_url: https://github.com/NVIDIA/cuml/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ce5c8679f5a5d951417681e210a4a249ab63d5a3
+  manifest_paths:
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - cpp/CMakeLists.txt
+  - docs/Makefile
+  - cpp/bench/CMakeLists.txt
+  - cpp/examples/CMakeLists.txt
+  source_files_inspected:
+  - cpp/bench/sg/main.cpp
+  - python/cuml/cuml/accel/__main__.py
+  - python/cuml/cuml/benchmark/__main__.py
+  - python/cuml/cuml/benchmark/cli.py
+  repository_tree:
+    status: captured
+    sha: 00663d70cae7df1da622b065a7fc7f1ab7bc546c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'NVIDIA cuML is an open-source CUDA-X Data Science library for GPU-accelerated machine learning. It provides
+    two ways to run machine learning workloads on NVIDIA GPUs:'
+  why_used: 'NVIDIA cuML: GPU-Accelerated Machine Learning'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Cuda
+    - Cython
+    - Jupyter Notebook
+    - CMake
+    - Shell
+    - Standard ML
+    - HTML
+    - Dockerfile
+    - Just
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/bench/sg/main.cpp,
+    python/cuml/cuml/accel/__main__.py, python/cuml/cuml/benchmark/__main__.py, python/cuml/cuml/benchmark/cli.py'
+  setup_and_usage:
+  - 'Installation: Use the installation selector to'
+  - 'Installation: generate a command for installing nightly or release cuML packages with conda,'
+  - 'Installation: Additional resources:'
+  - 'Installation: - NVIDIA cuML documentation'
+  - 'Installation: - NVIDIA cuML product page'
+  - 'Installation: - Walkthrough notebooks'
+  - 'Installation: - CUDA-X Data Science libraries'
+  limitations:
+  - 'Scikit-learn compatibility: cuML is compatible with scikit-learn version 1.6 or higher.'
+  - 'Model serialization and security: cuML models can be serialized with pickle or joblib and loaded later for'
+  - 'Model serialization and security: inference. cuML uses cloudpickle so that models trained with cuml.accel can
+    be'
+  - 'Model serialization and security: loaded and used with scikit-learn.'
+  - 'Model serialization and security: **Only unpickle or deserialize from trusted sources.** The pickle module
+    (and'
+  - 'Model serialization and security: by extension joblib) is not secure: malicious payloads can execute arbitrary'
+  - 'Model serialization and security: code during deserialization and compromise your system. **Do not unpickle
+    or'
+  - 'Model serialization and security: load data from untrusted or tampered sources.** This applies to pickle.load(),'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuml/blob/main/README.md
+  path: README.md
+  blob_sha: ce5c8679f5a5d951417681e210a4a249ab63d5a3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: be5cf32b1635c976b75163ccef6fd08affaf5ced
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 21a54d49173db717ff7cd7c84092e47f7f261db4
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: 509798c1888e8d9ea465adf688656e9d907af136
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 8e6bfd96973377a29ec9a59c4169724ca1ee2c0d
+  retrieved: true
+- type: manifest
+  path: cpp/bench/CMakeLists.txt
+  blob_sha: 64ad53f2e5cc0e5475c60c797ad1003e633d28c4
+  retrieved: true
+- type: manifest
+  path: cpp/examples/CMakeLists.txt
+  blob_sha: e109e30034ff3c39fd1e47017edea7c8df17698e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3558797
+    C++: 2932778
+    Cuda: 2552363
+    Cython: 838977
+    Jupyter Notebook: 89782
+    CMake: 73333
+    Shell: 69897
+    Standard ML: 6221
+    HTML: 2066
+    Dockerfile: 1636
+    Just: 1058
+- type: Git tree
+  status: captured
+  sha: 00663d70cae7df1da622b065a7fc7f1ab7bc546c
+  truncated: false
+- type: source_file
+  path: cpp/bench/sg/main.cpp
+  blob_sha: 721fe364552511ee9d0f61f3b5af1b8d08b03dc5
+  retrieved: true
+- type: source_file
+  path: python/cuml/cuml/accel/__main__.py
+  blob_sha: 8c9da917c061d183b7d5836ba483dde555d89aca
+  retrieved: true
+- type: source_file
+  path: python/cuml/cuml/benchmark/__main__.py
+  blob_sha: b81702c12a15fabd58e7d2350bfc1db85cbecc51
+  retrieved: true
+- type: source_file
+  path: python/cuml/cuml/benchmark/cli.py
+  blob_sha: f9db7bdec83cd452e667aa265b53d28dd9e0262d
+  retrieved: true

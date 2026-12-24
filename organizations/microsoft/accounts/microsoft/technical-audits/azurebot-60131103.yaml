@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:07:31+00:00'
+evidence_fingerprint: d0217135fb0c4de54c62e0634a67f9a3a8553786edc0f213608e52fcb015ec7b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureBot
+  repository_id: 60131103
+  url: https://github.com/microsoft/AzureBot
+  description: This is the source code which runs the Microsoft AzureBot.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-29T05:07:53Z'
+  stars: 172
+  readme_url: https://github.com/microsoft/AzureBot/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 66385cd49c275d651636e40b9def9366e201edbd
+  manifest_paths: []
+  source_files_inspected:
+  - AzureBot.ConsoleConversation/Program.cs
+  - AzureBot.ConsoleConversation/Properties/AssemblyInfo.cs
+  - AzureBot.Services.Common/ContextConstants.cs
+  - AzureBot.Services.Common/ContextExtensions.cs
+  repository_tree:
+    status: captured
+    sha: a0a1e05f8b75c8c3db9df799c21f46652dc5f4ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AzureBot is a sample that showcases how the Microsoft Bot Framework and Cognitive services can be
+    used to create intelligent bots. The sample was created to show how a bot can be used to improve the productivity
+    of any developer, admin, or team working with Azure. If you would like to set it up yourself and contribute,
+    follow our Developer Set Up.
+  why_used: This is the source code which runs the Microsoft AzureBot.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - HTML
+    - ASP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureBot.ConsoleConversation/Program.cs,
+    AzureBot.ConsoleConversation/Properties/AssemblyInfo.cs, AzureBot.Services.Common/ContextConstants.cs, AzureBot.Services.Common/ContextExtensions.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureBot/blob/master/README.md
+  path: README.md
+  blob_sha: 66385cd49c275d651636e40b9def9366e201edbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 197007
+    C#: 188793
+    HTML: 449
+    ASP: 103
+- type: Git tree
+  status: captured
+  sha: a0a1e05f8b75c8c3db9df799c21f46652dc5f4ac
+  truncated: false
+- type: source_file
+  path: AzureBot.ConsoleConversation/Program.cs
+  blob_sha: ef73859520fffc91fffdc900174958c5af4e206c
+  retrieved: true
+- type: source_file
+  path: AzureBot.ConsoleConversation/Properties/AssemblyInfo.cs
+  blob_sha: 21f2d0655d90d71c90bec42cd11f7981c5a1e00c
+  retrieved: true
+- type: source_file
+  path: AzureBot.Services.Common/ContextConstants.cs
+  blob_sha: 700c3fab61faa9a998afe98d7b76fdc9034cd389
+  retrieved: true
+- type: source_file
+  path: AzureBot.Services.Common/ContextExtensions.cs
+  blob_sha: bd2ed91e0a55e203cdf86beacec301e86d080537
+  retrieved: true

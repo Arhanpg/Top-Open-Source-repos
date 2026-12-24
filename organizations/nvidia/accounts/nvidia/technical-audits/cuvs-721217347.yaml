@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:20:36+00:00'
+evidence_fingerprint: f1f8e5c81b899dfa382f3d9499aa2bd0a1a1d93d0adb85b7acb8a2aef86b34c9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuvs
+  repository_id: 721217347
+  url: https://github.com/NVIDIA/cuvs
+  description: cuVS - a library for vector search and clustering on the GPU
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T01:34:46Z'
+  stars: 920
+  readme_url: https://github.com/NVIDIA/cuvs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8eb2f13693179e9b825002fca95158cfbb34ecaa
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - .devcontainer/Dockerfile
+  - c/CMakeLists.txt
+  - cpp/CMakeLists.txt
+  - go/go.mod
+  source_files_inspected:
+  - rust/cuvs-sys/src/lib.rs
+  - rust/cuvs/src/cluster/kmeans/mod.rs
+  - rust/cuvs/src/cluster/mod.rs
+  - rust/cuvs/src/distance/mod.rs
+  repository_tree:
+    status: captured
+    sha: 75d59b92dec8b267043f1fd71ef143805aae3c29
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 1. Useful Resources 2. What is cuVS? 3. Installing cuVS 4. Getting Started 5. Contributing 6. References
+  why_used: cuVS - a library for vector search and clustering on the GPU
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Java
+    - Jupyter Notebook
+    - Python
+    - Cython
+    - C
+    - Rust
+    - CMake
+    - Shell
+    - Go
+    - CSS
+    - TypeScript
+    - Dockerfile
+    - Perl
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Go module manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/cuvs-sys/src/lib.rs,
+    rust/cuvs/src/cluster/kmeans/mod.rs, rust/cuvs/src/cluster/mod.rs, rust/cuvs/src/distance/mod.rs'
+  setup_and_usage:
+  - 'Getting Started: The following code snippets train an approximate nearest neighbors index for the CAGRA algorithm
+    in the various different languages supported by cuVS.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuvs/blob/main/README.md
+  path: README.md
+  blob_sha: 8eb2f13693179e9b825002fca95158cfbb34ecaa
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 97e8ca2ef29b93ee4ff2027fd427eab2001dffbc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ac3fc1e4fa211f923a231caf8f8f7a5f11edf980
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 7c6b54a59d6e56ebf76224a651f3d72e7228655b
+  retrieved: true
+- type: manifest
+  path: c/CMakeLists.txt
+  blob_sha: 14a388a3aacc257186b407aafdfe39563bd34fa6
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: e5b8c2011728f787488b8351418090f83272b716
+  retrieved: true
+- type: manifest
+  path: go/go.mod
+  blob_sha: cc758e0d4bf1557716ba13a2ffd20338a3afd11a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 6648518
+    C++: 2932761
+    Java: 1806722
+    Jupyter Notebook: 1175887
+    Python: 1125907
+    Cython: 432983
+    C: 348311
+    Rust: 300792
+    CMake: 200126
+    Shell: 112482
+    Go: 86289
+    CSS: 31862
+    TypeScript: 15163
+    Dockerfile: 8625
+    Perl: 878
+- type: Git tree
+  status: captured
+  sha: 75d59b92dec8b267043f1fd71ef143805aae3c29
+  truncated: false
+- type: source_file
+  path: rust/cuvs-sys/src/lib.rs
+  blob_sha: 252e6bff9ff32a9fdb1f22a546abbb61cddc1923
+  retrieved: true
+- type: source_file
+  path: rust/cuvs/src/cluster/kmeans/mod.rs
+  blob_sha: b44f079796a2f6def7e7ff9ba7810debe4d275ab
+  retrieved: true
+- type: source_file
+  path: rust/cuvs/src/cluster/mod.rs
+  blob_sha: 33d967bac423319ff091f2db8b728e7c02333971
+  retrieved: true
+- type: source_file
+  path: rust/cuvs/src/distance/mod.rs
+  blob_sha: e1f183cc93c44dbf0ed66aa5953edb0b50751fec
+  retrieved: true

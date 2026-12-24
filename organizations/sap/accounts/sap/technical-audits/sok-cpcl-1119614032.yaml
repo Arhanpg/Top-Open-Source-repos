@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:22:20+00:00'
+evidence_fingerprint: 78cbeea2331ffd12d9d7d1822b669e9101baa715016691704c9ff76a1261400c
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sok-cpcl
+  repository_id: 1119614032
+  url: https://github.com/SAP/sok-cpcl
+  description: 'SoK: Enhancing Cryptographic Collaborative Learning with Differential Privacy'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T12:26:12Z'
+  stars: 2
+  readme_url: https://github.com/SAP/sok-cpcl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ebf8e49a9ce7f42fcc9fb1d68467a27ad418f949
+  manifest_paths:
+  - mpc_noise_sampling/requirements.txt
+  - trade_offs_evaluation/requirements.txt
+  - trade_offs_evaluation/Crypten/requirements.txt
+  - trade_offs_evaluation/Crypten/setup.py
+  - trade_offs_evaluation/Crypten/benchmarks/dash_app/requirements.txt
+  source_files_inspected:
+  - trade_offs_evaluation/Crypten/benchmarks/dash_app/app.py
+  - mpc_noise_sampling/src/python/dgauss_exact.py
+  - mpc_noise_sampling/src/python/discrete_gaussian.py
+  - mpc_noise_sampling/src/python/find_parameters.py
+  repository_tree:
+    status: captured
+    sha: 5fa965511e1bec71653b4bae3c03bdb4960f1849
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code for the experiments of the paper SoK: Enhancing Cryptographic Collaborative
+    Learning with Differential Privacy accepted at SaTML 2026 available on arXiv'
+  why_used: 'SoK: Enhancing Cryptographic Collaborative Learning with Differential Privacy'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - TeX
+    - Shell
+    - CSS
+    - Procfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Click
+    - Flask
+    - Flask-Compress
+    - Jinja2
+    - MarkupSafe
+    - Werkzeug
+    - appdirs
+    - attrs
+    - black
+    - dash
+    - dash-core-components
+    - dash-html-components
+    - dash-renderer
+    - dash-table
+    - future
+    - gunicorn
+    - itsdangerous
+    - jupyter
+    - matplotlib
+    - numpy
+    - omegaconf
+    - onnx
+    - opacus
+    - pandas
+    - pathspec
+    - pfl
+    - plotly
+    - python-dateutil
+    - pytz
+    - pyyaml
+    - regex
+    - retrying
+    - scikit-learn
+    - scipy
+    - seaborn
+    - six
+    - tensorboard
+    - toml
+    - torch
+    - torchvision
+    - typed-ast
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: trade_offs_evaluation/Crypten/benchmarks/dash_app/app.py,
+    mpc_noise_sampling/src/python/dgauss_exact.py, mpc_noise_sampling/src/python/discrete_gaussian.py, mpc_noise_sampling/src/python/find_parameters.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sok-cpcl/blob/main/README.md
+  path: README.md
+  blob_sha: ebf8e49a9ce7f42fcc9fb1d68467a27ad418f949
+  retrieved: true
+- type: manifest
+  path: mpc_noise_sampling/requirements.txt
+  blob_sha: 5eb6d6d14ea9cba8d95e40850f07e32d956f1db2
+  retrieved: true
+- type: manifest
+  path: trade_offs_evaluation/requirements.txt
+  blob_sha: a77c8761ada4d12f3fc9382fbbe6cc0d4d9cc91b
+  retrieved: true
+- type: manifest
+  path: trade_offs_evaluation/Crypten/requirements.txt
+  blob_sha: 5858471a55db9746e71297514f299e1a601ed83c
+  retrieved: true
+- type: manifest
+  path: trade_offs_evaluation/Crypten/setup.py
+  blob_sha: d58710dc79a25de88cd859c954e85f9084563c03
+  retrieved: true
+- type: manifest
+  path: trade_offs_evaluation/Crypten/benchmarks/dash_app/requirements.txt
+  blob_sha: 5efac95b49ad524f458471bf9b93a8cb1a06cc35
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2382457
+    Jupyter Notebook: 87930
+    TeX: 27164
+    Shell: 14516
+    CSS: 1710
+    Procfile: 25
+- type: Git tree
+  status: captured
+  sha: 5fa965511e1bec71653b4bae3c03bdb4960f1849
+  truncated: false
+- type: source_file
+  path: trade_offs_evaluation/Crypten/benchmarks/dash_app/app.py
+  blob_sha: 073caf1dc451cb3730b6712206f453335258a0af
+  retrieved: true
+- type: source_file
+  path: mpc_noise_sampling/src/python/dgauss_exact.py
+  blob_sha: d4cc486b2d43a9bf4ef9e63a49ade64db2169571
+  retrieved: true
+- type: source_file
+  path: mpc_noise_sampling/src/python/discrete_gaussian.py
+  blob_sha: 476bf854ee602fc2dbbf5de530e2b03afb2cee96
+  retrieved: true
+- type: source_file
+  path: mpc_noise_sampling/src/python/find_parameters.py
+  blob_sha: 001da2887a7b5468e69af24fc899e882abb2fbd4
+  retrieved: true

@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:16:35+00:00'
+evidence_fingerprint: 931ee644250761457bdadafeb616177eb4fe62c3074ebeefbb0808d0ae7ea6d2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codewhisperer-usage-analyzer
+  repository_id: 693070911
+  url: https://github.com/aws-samples/amazon-codewhisperer-usage-analyzer
+  description: The Amazon CodeWhisperer usage analyzer is used to perform analysis on code suggestions and security
+    scans for Organizations using the CodeWhisperer professional tier.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-28T03:32:37Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-codewhisperer-usage-analyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 281197c029f79b6b0f1e59917de97156f47c091f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - pipeline/cloudtrail.py
+  - pipeline/code_whisperer_professional_edition_analysis_stack.py
+  repository_tree:
+    status: captured
+    sha: 322d56fc1543b3f738d08005d7e1a0eab45757fb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon CodeWhisperer usage analyzer is used to perform analysis on code suggestions and security
+    scans for Organizations using the CodeWhisperer professional tier.
+  why_used: The Amazon CodeWhisperer usage analyzer is used to perform analysis on code suggestions and security
+    scans for Organizations using the CodeWhisperer professional tier.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, pipeline/__init__.py,
+    pipeline/cloudtrail.py, pipeline/code_whisperer_professional_edition_analysis_stack.py'
+  setup_and_usage:
+  - 'Usage Analyzer for Amazon CodeWhisperer: The Amazon CodeWhisperer usage analyzer is used to perform analysis
+    on code suggestions and security scans for Organizations using the CodeWhisperer professional tier.'
+  - 'Usage Analyzer for Amazon CodeWhisperer: Once deployed all code suggestions and security scans will publish
+    metrics into a data pipeline, which will make the information readily available to query via Amazon Athena.
+    With these metrics you can write queries that are capable of reporting on usage and attributing total spend
+    to a particular user or group.'
+  limitations:
+  - 'How many security scans have we run?: COUNT(*) as "total_scans"'
+  - 'How many security scans have we run?: "codewhisperer_events"."codewhispererevents"'
+  - 'How many security scans have we run?: "event_type"=''SecurityScanInvocation'''
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codewhisperer-usage-analyzer/blob/main/README.md
+  path: README.md
+  blob_sha: 281197c029f79b6b0f1e59917de97156f47c091f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 25792844014b949f69782bc36aea4909dbffb52f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 22694
+- type: Git tree
+  status: captured
+  sha: 322d56fc1543b3f738d08005d7e1a0eab45757fb
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: e36c0543bc15d292329f3ac3137a2806f9affb71
+  retrieved: true
+- type: source_file
+  path: pipeline/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: pipeline/cloudtrail.py
+  blob_sha: 5788f09efd78899ee77c3f2ce667ab80a9840a99
+  retrieved: true
+- type: source_file
+  path: pipeline/code_whisperer_professional_edition_analysis_stack.py
+  blob_sha: a5423844939e8813cc304a4e4c7347dbc624fc95
+  retrieved: true

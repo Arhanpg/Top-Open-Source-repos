@@ -1,0 +1,274 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:05:32+00:00'
+evidence_fingerprint: f6415e8e60ab1c678b6bac1370eb82b0b732b19efb7cfa64ed9db0e485ae1619
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-schema-registry
+  repository_id: 246133980
+  url: https://github.com/awslabs/aws-glue-schema-registry
+  description: AWS Glue Schema Registry Client library provides serializers / de-serializers for applications to
+    integrate with AWS Glue Schema Registry Service. The library currently supports Avro, JSON and Protobuf data
+    formats. See https://docs.aws.amazon.com/glue/latest/dg/schema-registry.html to get started.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T23:39:22Z'
+  stars: 150
+  readme_url: https://github.com/awslabs/aws-glue-schema-registry/blob/master/README.md
+  readme_path: README.md
+  readme_sha: db436b5934789e1eb192052f34df2f0e8486f747
+  manifest_paths:
+  - pom.xml
+  - avro-flink-serde/pom.xml
+  - avro-kafkaconnect-converter/pom.xml
+  - build-tools/pom.xml
+  - common/pom.xml
+  - examples/pom.xml
+  source_files_inspected:
+  - avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroDeserializationSchema.java
+  - avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSchemaCoder.java
+  - avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSchemaCoderProvider.java
+  - avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSerializationSchema.java
+  repository_tree:
+    status: captured
+    sha: 890972db08109c4041b8c1c9d897edaadf44a89a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**AWS Glue Schema Registry** provides a solution for customers to centrally discover, control and evolve
+    schemas while ensuring data produced was validated by registered schemas. **AWS Glue Schema Registry Library**
+    offers Serializers and Deserializers that plug-in with Glue Schema Registry.'
+  why_used: AWS Glue Schema Registry Client library provides serializers / de-serializers for applications to integrate
+    with AWS Glue Schema Registry Service. The library currently supports Avro, JSON and Protobuf data formats.
+    See https://docs.aws.amazon.com/glue/latest/dg/schema-registry.html to get started.
+  core_features:
+  - name: Messages/records are serialized on producer front and deserialized on the consumer front by using
+    description: Messages/records are serialized on producer front and deserialized on the consumer front by using
+    evidence:
+    - README.md#Features
+  - name: 'Support for three data formats: AVRO, JSON (with JSON Schema Draft04, Draft06, Draft07), and Protocol
+      Buffers (Protobuf syntax versions 2 and 3).'
+    description: 'Support for three data formats: AVRO, JSON (with JSON Schema Draft04, Draft06, Draft07), and Protocol
+      Buffers (Protobuf syntax versions 2 and 3).'
+    evidence:
+    - README.md#Features
+  - name: Kafka Streams support for AWS Glue Schema Registry.
+    description: Kafka Streams support for AWS Glue Schema Registry.
+    evidence:
+    - README.md#Features
+  - name: Records can be compressed to reduce message size.
+    description: Records can be compressed to reduce message size.
+    evidence:
+    - README.md#Features
+  - name: An inbuilt local in-memory cache to save calls to AWS Glue Schema Registry. The schema version id for
+      a schema
+    description: An inbuilt local in-memory cache to save calls to AWS Glue Schema Registry. The schema version
+      id for a schema
+    evidence:
+    - README.md#Features
+  - name: Auto registration of schema can be enabled for any new schema to be auto-registered.
+    description: Auto registration of schema can be enabled for any new schema to be auto-registered.
+    evidence:
+    - README.md#Features
+  - name: For Schemas, Evolution check is performed while registering.
+    description: For Schemas, Evolution check is performed while registering.
+    evidence:
+    - README.md#Features
+  - name: Migration from a third party Schema Registry.
+    description: Migration from a third party Schema Registry.
+    evidence:
+    - README.md#Features
+  - name: Flink support for
+    description: Flink support for
+    evidence:
+    - README.md#Features
+  - name: Kafka Connect support for AWS Glue Schema Registry.
+    description: Kafka Connect support for AWS Glue Schema Registry.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Java
+    - C#
+    - C
+    - CMake
+    - Shell
+    - Python
+    - SWIG
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-kinesis-client
+    - amazon-kinesis-producer
+    - apache-client
+    - avro
+    - avro-compiler
+    - avro-ipc
+    - avro-maven-plugin
+    - awaitility
+    - aws-json-protocol
+    - bom
+    - central-publishing-maven-plugin
+    - classgraph
+    - commons-cli
+    - commons-compress
+    - commons-lang3
+    - connect-api
+    - connect-json
+    - everit-json-schema
+    - flink-avro
+    - flink-streaming-java_2.11
+    - glue
+    - guava
+    - hamcrest
+    - hamcrest-all
+    - ion-java
+    - jackson-bom
+    - jackson-core
+    - jackson-databind
+    - jackson-dataformat-cbor
+    - jacoco-maven-plugin
+    - json
+    - junit
+    - junit-jupiter
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - junit-jupiter-params
+    - junit-platform-commons
+    - junit-platform-surefire-provider
+    - kafka-clients
+    - kafka-streams
+    - kafka_${kafka.scala.version}
+    - kinesis
+    - localstack-utils
+    - log4j-1.2-api
+    - log4j-api
+    - log4j-core
+    - log4j-slf4j-impl
+    - lombok
+    - lz4-java
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - mbknor-jackson-jsonschema_${kafka.scala.version}
+    - mockito-core
+    - mockito-inline
+    - mockito-junit-jupiter
+    - netty-bom
+    - podam
+    - powermock-reflect
+    - protobuf-java
+    - scala-library
+    - schema-registry-build-tools
+    - schema-registry-common
+    - schema-registry-examples
+    - schema-registry-flink-serde
+    - schema-registry-kafkaconnect-converter
+    - schema-registry-parent
+    - schema-registry-serde
+    - slf4j-api
+    - slf4j-simple
+    - templating-maven-plugin
+    - url-connection-client
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroDeserializationSchema.java,
+    avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSchemaCoder.java,
+    avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSchemaCoderProvider.java,
+    avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSerializationSchema.java'
+  setup_and_usage:
+  - 'Getting Started: 1. **Sign up for AWS** &mdash; Before you begin, you need an AWS account. For more information
+    about creating an AWS'
+  - 'Getting Started: account and retrieving your AWS credentials, see AWS Account and Credentials in the AWS SDK
+    for Java Developer Guide.'
+  - 'Getting Started: 1. **Sign up for AWS Glue Schema Registry** &mdash; Go to the AWS Glue Schema Registry console
+    to sign up for the'
+  - 'Getting Started: service and create an AWS Glue Schema Registry. For more information, see [Getting Started
+    with Glue Schema'
+  - 'Getting Started: Registry](https://docs.aws.amazon.com/glue/latest/dg/schema-registry-gs.html) in the AWS Glue
+    Developer Guide.'
+  - 'Getting Started: 1. **Minimum requirements** &mdash; To use the AWS Glue Schema Registry, you''ll need **Java
+    > 1.8 and < Java 15**.'
+  limitations:
+  - 'Providing Compatibility Setting for Schema: Registry Description can be provided by setting this property -'
+  - 'Providing Compatibility Setting for Schema: properties.put(AWSSchemaRegistryConstants.COMPATIBILITY_SETTING,
+    Compatibility.FULL); // Pass a compatibility mode. If not passed, uses Compatibility.BACKWARD'
+  - 'Security issue notifications: If you discover a potential security issue in this project we ask that you notify
+    AWS/Amazon Security via our vulnerability reporting page. Please do **not** create a public github issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-schema-registry/blob/master/README.md
+  path: README.md
+  blob_sha: db436b5934789e1eb192052f34df2f0e8486f747
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: a6f51d45cd4a55b317f6930e13258de4ab8d8054
+  retrieved: true
+- type: manifest
+  path: avro-flink-serde/pom.xml
+  blob_sha: 8ffa0375abae513d641588a4862db2b99bd47194
+  retrieved: true
+- type: manifest
+  path: avro-kafkaconnect-converter/pom.xml
+  blob_sha: 65b773bf56b8d920003d811145f9b0043ef1ac47
+  retrieved: true
+- type: manifest
+  path: build-tools/pom.xml
+  blob_sha: 974b4c3f6d50024d1104a691845aecbe960ed099
+  retrieved: true
+- type: manifest
+  path: common/pom.xml
+  blob_sha: 1fa00c553ae2d1fbd5fdd870fc8f7a435b0a6464
+  retrieved: true
+- type: manifest
+  path: examples/pom.xml
+  blob_sha: 9f62c68766dffe7c9897029c89b06b6fedd89261
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 2137833
+    C#: 349753
+    C: 93488
+    CMake: 25202
+    Shell: 18087
+    Python: 11004
+    SWIG: 8776
+    Dockerfile: 2167
+- type: Git tree
+  status: captured
+  sha: 890972db08109c4041b8c1c9d897edaadf44a89a
+  truncated: false
+- type: source_file
+  path: avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroDeserializationSchema.java
+  blob_sha: 9ea861e681cf6f8bbf91e08398ac6cd6dd7a510f
+  retrieved: true
+- type: source_file
+  path: avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSchemaCoder.java
+  blob_sha: 6fc25c85db986e93c1a7c2fcea6a07dce515ae1c
+  retrieved: true
+- type: source_file
+  path: avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSchemaCoderProvider.java
+  blob_sha: 35d8ee8a62b865beeb0ddfd976023ae4f9c293a3
+  retrieved: true
+- type: source_file
+  path: avro-flink-serde/src/main/java/com/amazonaws/services/schemaregistry/flink/avro/GlueSchemaRegistryAvroSerializationSchema.java
+  blob_sha: ee113e992420110871ce80af47bc9a33217764af
+  retrieved: true

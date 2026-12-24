@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:19:00+00:00'
+evidence_fingerprint: 9a13d03233410e99e8d4df0f08c6710baa87a1fdfd3272b646e08b3f4bd5fe46
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cutlass
+  repository_id: 112542515
+  url: https://github.com/NVIDIA/cutlass
+  description: CUDA Templates and Python DSLs for High-Performance Linear Algebra
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T01:15:45Z'
+  stars: 10849
+  readme_url: https://github.com/NVIDIA/cutlass/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3c4758bca0ef8ee5eefadceb568b5381e99698a2
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - cutlass_compiler/CMakeLists.txt
+  - examples/CMakeLists.txt
+  - operators/pyproject.toml
+  - test/CMakeLists.txt
+  source_files_inspected:
+  - tools/profiler/src/main.cpp
+  - operators/cutlass/profiler/__main__.py
+  - operators/cutlass/profiler/cli.py
+  - cutlass_compiler/base/lib/Conversion/BaseToTargets/AttachNVVMTarget.cpp
+  repository_tree:
+    status: captured
+    sha: 856b1d5aaf6b72c1c80f15f7c41bb629dec7c06b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _CUTLASS 4.9.0 - Dec. 2026_
+  why_used: CUDA Templates and Python DSLs for High-Performance Linear Algebra
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Cuda
+    - MLIR
+    - HTML
+    - CMake
+    - LLVM TableGen
+    - Jupyter Notebook
+    - C
+    - Shell
+    - Standard ML
+    - Batchfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - apache-tvm-ffi
+    - cuda-python
+    - networkx
+    - numpy
+    - nvidia-cutlass-dsl
+    - pydot
+    - scipy
+    - treelib
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/profiler/src/main.cpp,
+    operators/cutlass/profiler/__main__.py, operators/cutlass/profiler/cli.py, cutlass_compiler/base/lib/Conversion/BaseToTargets/AttachNVVMTarget.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility: Minimum requirements:'
+  - 'Compatibility: - Architecture: Volta (compute capability 7.0)'
+  - 'Compatibility: - Compiler: Must support at least C++17'
+  - 'Compatibility: - CUDA Toolkit version: 11.4'
+  - 'Compatibility: CUTLASS requires a C++17 host compiler and'
+  - 'Compatibility: performs best when built with the **CUDA 12.8 Toolkit**.'
+  - 'Compatibility: It is also compatible with CUDA 11.4, CUDA 11.5, CUDA 11.6, CUDA 11.7, CUDA 11.8, and all other
+    CUDA 12.x versions.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cutlass/blob/main/README.md
+  path: README.md
+  blob_sha: 3c4758bca0ef8ee5eefadceb568b5381e99698a2
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ab87741b28854b85816d239a1ed3d37675b302ff
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d14493b9a5e57df01c9155aabdc833359c1e2008
+  retrieved: true
+- type: manifest
+  path: cutlass_compiler/CMakeLists.txt
+  blob_sha: 488c835d9c62c4393488ede81e4417c0fe41b0d5
+  retrieved: true
+- type: manifest
+  path: examples/CMakeLists.txt
+  blob_sha: 997ce240ac36b5f64167d4c88cd74cd06fd83b46
+  retrieved: true
+- type: manifest
+  path: operators/pyproject.toml
+  blob_sha: e8b49b11d1613ed16e622c80835300bcfaeee6be
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: d7f5c09f415a2f197866157da072ae117c05decc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 32802175
+    Python: 15801320
+    Cuda: 14551467
+    MLIR: 2518114
+    HTML: 870024
+    CMake: 397060
+    LLVM TableGen: 320853
+    Jupyter Notebook: 245453
+    C: 30139
+    Shell: 17326
+    Standard ML: 6725
+    Batchfile: 765
+    Makefile: 639
+- type: Git tree
+  status: captured
+  sha: 856b1d5aaf6b72c1c80f15f7c41bb629dec7c06b
+  truncated: false
+- type: source_file
+  path: tools/profiler/src/main.cpp
+  blob_sha: 3972986c46ec1d88537e1d1f08d67ce842406e61
+  retrieved: true
+- type: source_file
+  path: operators/cutlass/profiler/__main__.py
+  blob_sha: b8d24c0d810daaba8d35194e5e9b56f79aa00472
+  retrieved: true
+- type: source_file
+  path: operators/cutlass/profiler/cli.py
+  blob_sha: 4916328471aa73f08577984228c83f711110f8a3
+  retrieved: true
+- type: source_file
+  path: cutlass_compiler/base/lib/Conversion/BaseToTargets/AttachNVVMTarget.cpp
+  blob_sha: d85b438d2eddf3c20fb5fb6d3d5cf5f9bbe6ab86
+  retrieved: true

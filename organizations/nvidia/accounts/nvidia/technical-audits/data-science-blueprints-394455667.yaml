@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:28:35+00:00'
+evidence_fingerprint: e8387a4c384be5aa59990119906729dff32a218f9bd92956661135a2b7161c0f
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/data-science-blueprints
+  repository_id: 394455667
+  url: https://github.com/NVIDIA/data-science-blueprints
+  description: Systems that show how to accelerate modern machine learning and data processing
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-14T22:34:25Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/data-science-blueprints/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c57f36f0ad05a9593ad8ac66cc38ca313b7bb2a3
+  manifest_paths:
+  - churn/docker/Dockerfile
+  source_files_inspected:
+  - churn/churn/augment.py
+  - churn/churn/eda.py
+  - churn/churn/etl.py
+  - churn/cpu.env.sh
+  repository_tree:
+    status: captured
+    sha: 279cdce51f43f49d81122362afaa1363464412d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > As of April 2026, this repository is no longer maintained; some of the code developed
+    for the data science blueprints program was ultimately released or reused in other contexts, while other NVIDIA
+    projects (like NVIDIA AI Blueprints and DGX Spark Playbooks) are actively maintained and provide substantial
+    examples of AI techniques and end-to-end applications.'
+  why_used: Systems that show how to accelerate modern machine learning and data processing
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: churn/churn/augment.py,
+    churn/churn/eda.py, churn/churn/etl.py, churn/cpu.env.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/data-science-blueprints/blob/main/README.md
+  path: README.md
+  blob_sha: c57f36f0ad05a9593ad8ac66cc38ca313b7bb2a3
+  retrieved: true
+- type: manifest
+  path: churn/docker/Dockerfile
+  blob_sha: 41aac6f086c13f17c7fc432786c97e1ef16fec2b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46916
+    Jupyter Notebook: 33089
+    Shell: 17640
+    Dockerfile: 617
+- type: Git tree
+  status: captured
+  sha: 279cdce51f43f49d81122362afaa1363464412d4
+  truncated: false
+- type: source_file
+  path: churn/churn/augment.py
+  blob_sha: ffa83cc1eae63e80dbb430b2118f99dbf0074e97
+  retrieved: true
+- type: source_file
+  path: churn/churn/eda.py
+  blob_sha: 8dfab7a580b9795e28a1048be36ca1778c60be47
+  retrieved: true
+- type: source_file
+  path: churn/churn/etl.py
+  blob_sha: 725a438905a1b83f59c5f12e02996d50b70ab899
+  retrieved: true
+- type: source_file
+  path: churn/cpu.env.sh
+  blob_sha: 558a09907b75cf768f89c51b2c03e8d327ad8e36
+  retrieved: true

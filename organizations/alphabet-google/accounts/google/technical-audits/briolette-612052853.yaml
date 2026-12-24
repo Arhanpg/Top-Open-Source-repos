@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:16:04+00:00'
+evidence_fingerprint: fc6bbf82e3b77a230d1d877eade4ac04e6ae525ff87d1fd89ee438163607bdc8
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/briolette
+  repository_id: 612052853
+  url: https://github.com/google/briolette
+  description: Briolette is an experimental framework for researching offline digital currency designs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-14T02:49:50Z'
+  stars: 72
+  readme_url: https://github.com/google/briolette/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87c914639a55306d9ece9e944685b781cf9dabf0
+  manifest_paths:
+  - Cargo.toml
+  - src/clerk/Cargo.toml
+  - src/crypto/Cargo.toml
+  - src/mint/Cargo.toml
+  - src/proto/Cargo.toml
+  - src/receiver/Cargo.toml
+  source_files_inspected:
+  - src/clerk/src/lib.rs
+  - src/crypto/src/lib.rs
+  - src/mint/src/lib.rs
+  - src/proto/src/briolette/mod.rs
+  repository_tree:
+    status: captured
+    sha: 10ef150e707dddd3ec3f19989e9d2162a9887098
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Briolette is an experimental framework for researching offline digital currency designs. This project
+    is a proof-of-concept only and does not reflect a completed system nor a finalized design. Its purpose is solely
+    for research and experimentation. This is not an officially supported Google product.
+  why_used: Briolette is an experimental framework for researching offline digital currency designs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - briolette-crypto
+    - briolette-proto
+    - briolette-wallet
+    - bytes
+    - cc
+    - chrono
+    - clap
+    - digest
+    - ecdsa
+    - elliptic-curve
+    - http
+    - hyper-util
+    - libc
+    - log
+    - p256
+    - prost
+    - rand
+    - rand_core
+    - rusqlite
+    - serde
+    - serde_derive
+    - serde_json
+    - sha2
+    - stderrlog
+    - thiserror
+    - tokio
+    - tonic
+    - tonic-build
+    - tower
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/clerk/src/lib.rs,
+    src/crypto/src/lib.rs, src/mint/src/lib.rs, src/proto/src/briolette/mod.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/briolette/blob/main/README.md
+  path: README.md
+  blob_sha: 87c914639a55306d9ece9e944685b781cf9dabf0
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 9bf7a28ed84ee18b97aa2dd2bc367fc564225619
+  retrieved: true
+- type: manifest
+  path: src/clerk/Cargo.toml
+  blob_sha: 62f209460947bf2086a41cc79296c1c5ce180356
+  retrieved: true
+- type: manifest
+  path: src/crypto/Cargo.toml
+  blob_sha: 46763efefb35664fefcd1eef354bbe4703c76f32
+  retrieved: true
+- type: manifest
+  path: src/mint/Cargo.toml
+  blob_sha: 14fb38ad251a6ad9cd4282237ccb99cdd314eaab
+  retrieved: true
+- type: manifest
+  path: src/proto/Cargo.toml
+  blob_sha: 03afc2faad97c9bd8a17b89bfe67960be37caf79
+  retrieved: true
+- type: manifest
+  path: src/receiver/Cargo.toml
+  blob_sha: 1e2ba6a5a96648c1cc87858054cae011249c1602
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 419623
+    C: 13158
+    Shell: 4009
+- type: Git tree
+  status: captured
+  sha: 10ef150e707dddd3ec3f19989e9d2162a9887098
+  truncated: false
+- type: source_file
+  path: src/clerk/src/lib.rs
+  blob_sha: 684957a3eb365d9cb9c33a63dd96035af04cebf3
+  retrieved: true
+- type: source_file
+  path: src/crypto/src/lib.rs
+  blob_sha: e33dd743c3bd252afa9967d71eb34bf7387d8684
+  retrieved: true
+- type: source_file
+  path: src/mint/src/lib.rs
+  blob_sha: 684957a3eb365d9cb9c33a63dd96035af04cebf3
+  retrieved: true
+- type: source_file
+  path: src/proto/src/briolette/mod.rs
+  blob_sha: 0d6402c52703e61c0839e7d306fc89bee98ddbee
+  retrieved: true

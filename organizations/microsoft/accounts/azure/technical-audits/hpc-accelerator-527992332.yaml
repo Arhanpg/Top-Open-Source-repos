@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:07:16+00:00'
+evidence_fingerprint: 3d5a72b54367c02bb21f47719950740a151d676a4a79ef4e44008ecd4a50d603
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/HPC-Accelerator
+  repository_id: 527992332
+  url: https://github.com/Azure/HPC-Accelerator
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-05T22:33:56Z'
+  stars: 9
+  readme_url: https://github.com/Azure/HPC-Accelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a8e5142b4f7436df26597c50ca0b4a012c44583
+  manifest_paths:
+  - scenarios/hpc_ai_lab/src/requirements.txt
+  - scenarios/vm_selector/code/requirements.txt
+  - scenarios/batch/code/src/requirements.txt
+  - scenarios/hpc_ai_lab/images/src/requirements.txt
+  source_files_inspected:
+  - scenarios/hpc_ai_lab/images/src/main.py
+  - scenarios/hpc_ai_lab/src/main.py
+  - scenarios/vm_selector/code/app.py
+  - scenarios/batch/code/src/azfinsim.py
+  repository_tree:
+    status: captured
+    sha: 43616cc165e63696e28f8698c8a4bd34ba21be2a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo is under active developemnt!'
+  why_used: '> This repo is under active developemnt!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Smarty
+    - Bicep
+    - HCL
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - adlfs
+    - applicationinsights
+    - azure.batch
+    - azure.common
+    - azure.identity
+    - azure.keyvault
+    - azure.storage.blob
+    - azureml-mlflow
+    - mlflow
+    - numpy
+    - openpyxl
+    - pandas
+    - psutil
+    - redis
+    - scikit-learn
+    - scipy
+    - setuptools
+    - torch
+    - torchvision
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scenarios/hpc_ai_lab/images/src/main.py,
+    scenarios/hpc_ai_lab/src/main.py, scenarios/vm_selector/code/app.py, scenarios/batch/code/src/azfinsim.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/HPC-Accelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 6a8e5142b4f7436df26597c50ca0b4a012c44583
+  retrieved: true
+- type: manifest
+  path: scenarios/hpc_ai_lab/src/requirements.txt
+  blob_sha: 496877d2988a808b8351f29359a0401147c472ef
+  retrieved: true
+- type: manifest
+  path: scenarios/vm_selector/code/requirements.txt
+  blob_sha: 68d110359f82708ad238470ec2e146dc67fda65d
+  retrieved: true
+- type: manifest
+  path: scenarios/batch/code/src/requirements.txt
+  blob_sha: 1fe17ae5f6bc5d4cdc7a4acc2429ead47ece8709
+  retrieved: true
+- type: manifest
+  path: scenarios/hpc_ai_lab/images/src/requirements.txt
+  blob_sha: 496877d2988a808b8351f29359a0401147c472ef
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 128999
+    Shell: 115239
+    Smarty: 30796
+    Bicep: 28289
+    HCL: 23351
+    HTML: 9809
+    JavaScript: 667
+- type: Git tree
+  status: captured
+  sha: 43616cc165e63696e28f8698c8a4bd34ba21be2a
+  truncated: false
+- type: source_file
+  path: scenarios/hpc_ai_lab/images/src/main.py
+  blob_sha: 57d7de9c41d25e480e1fa0ec393882618494d27a
+  retrieved: true
+- type: source_file
+  path: scenarios/hpc_ai_lab/src/main.py
+  blob_sha: 57d7de9c41d25e480e1fa0ec393882618494d27a
+  retrieved: true
+- type: source_file
+  path: scenarios/vm_selector/code/app.py
+  blob_sha: 99295cf4d00be11edc872ac69eafc7d5e0c72364
+  retrieved: true
+- type: source_file
+  path: scenarios/batch/code/src/azfinsim.py
+  blob_sha: 62ce567e29ae4cd91333a361e56a1361d72000dd
+  retrieved: true

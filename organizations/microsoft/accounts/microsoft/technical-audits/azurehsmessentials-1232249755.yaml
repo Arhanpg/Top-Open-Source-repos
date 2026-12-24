@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:29:55+00:00'
+evidence_fingerprint: 9f30146ebd2755b96cdf289e7d80651ffa4d3ba3c0a8ad18cbd2d569221197bc
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureHSMEssentials
+  repository_id: 1232249755
+  url: https://github.com/microsoft/AzureHSMEssentials
+  description: End-to-end toolkit for Azure HSM scenarios — deployment templates, migration scripts, and validation
+    tests for Key Vault, Managed HSM, Cloud HSM, Dedicated HSM, and Payment HSM.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-02T20:35:30Z'
+  stars: 1
+  readme_url: https://github.com/microsoft/AzureHSMEssentials/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 480f520e808731b43e8dbd8e4a57e02579911c73
+  manifest_paths:
+  - azure_functions/requirements.txt
+  source_files_inspected:
+  - azure_functions/function_app.py
+  - deployhsm/azuremanagedhsm/activate-mhsm.sh
+  - deployhsm/deploy-hsm.sh
+  - uninstallhsm/uninstall-hsm.sh
+  repository_tree:
+    status: captured
+    sha: ceaed8ad83399a7695e259476e3336cbe587ca76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ _ _ ___ __ __
+  why_used: End-to-end toolkit for Azure HSM scenarios — deployment templates, migration scripts, and validation
+    tests for Key Vault, Managed HSM, Cloud HSM, Dedicated HSM, and Payment HSM.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-functions
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: azure_functions/function_app.py,
+    deployhsm/azuremanagedhsm/activate-mhsm.sh, deployhsm/deploy-hsm.sh, uninstallhsm/uninstall-hsm.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: | Platform | Description | Key Features |'
+  - 'Supported Platforms: | ----------------------------- | -------------------------------------------------------------
+    | --------------------------------------------------------------------------------------------------- |'
+  - 'Supported Platforms: | **Azure Cloud HSM** | FIPS 140-3 Level 3 HSM Cluster (Standard_B1) | Private endpoint,
+    DNS zone, VNet, diagnostic logging, optional admin VM |'
+  - 'Supported Platforms: | **Azure Dedicated HSM** | Thales SafeNet Luna A790 (bare-metal) | VNet injection, ExpressRoute
+    gateway, delegated hsmSubnet, optional admin VM |'
+  - 'Supported Platforms: | **Azure Key Vault** | Premium SKU with HSM-backed keys | Private endpoint, DNS zone,
+    VNet, Entra ID RBAC, diagnostic logging, optional admin VM |'
+  - 'Supported Platforms: | **Azure Managed HSM** | FIPS 140-3 Level 3, Entra ID RBAC-only HSM Pool (Standard_B1)
+    | Private endpoint, DNS zone, VNet, security domain activation, diagnostic logging, optional admin VM |'
+  - 'Supported Platforms: | **Azure Payment HSM** | Thales payShield 10K for payment processing (bare-metal) | VNet
+    injection, separate data/management subnets, optional admin VM |'
+  - 'Remove all resources for a platform: .\uninstallhsm\uninstall-hsm.ps1 -Platform AzureCloudHSM -SubscriptionId
+    " "'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureHSMEssentials/blob/main/README.md
+  path: README.md
+  blob_sha: 480f520e808731b43e8dbd8e4a57e02579911c73
+  retrieved: true
+- type: manifest
+  path: azure_functions/requirements.txt
+  blob_sha: 75db2c4f60f8adc74e6fc0511e46e3430916470c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 891791
+    Shell: 32147
+    Python: 3619
+- type: Git tree
+  status: captured
+  sha: ceaed8ad83399a7695e259476e3336cbe587ca76
+  truncated: false
+- type: source_file
+  path: azure_functions/function_app.py
+  blob_sha: efcc89acc448cb237a6ab0d25537974f9d2079a7
+  retrieved: true
+- type: source_file
+  path: deployhsm/azuremanagedhsm/activate-mhsm.sh
+  blob_sha: 490e8c237167d568edc285bbbb133dda76685e95
+  retrieved: true
+- type: source_file
+  path: deployhsm/deploy-hsm.sh
+  blob_sha: 35b4fe0a5b4d19e58c446ecd19182bf9270bb6bf
+  retrieved: true
+- type: source_file
+  path: uninstallhsm/uninstall-hsm.sh
+  blob_sha: b8cce7677885f027330ffbdb008d74b3c501dcb3
+  retrieved: true

@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:31:15+00:00'
+evidence_fingerprint: e2ec2799a25e685c0a0eed3707849d16f816605ece51c508562ca3326b6f165f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Industrial-IoT-Gateway-Installer
+  repository_id: 189879840
+  url: https://github.com/Azure/Industrial-IoT-Gateway-Installer
+  description: Installer for Industrial Gateways and VMs leveraging Azure IoT Edge and OPC modules
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-04T06:17:27Z'
+  stars: 19
+  readme_url: https://github.com/Azure/Industrial-IoT-Gateway-Installer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3eeea72be050d6bc929aba6c72bd59c8b02c35ce
+  manifest_paths: []
+  source_files_inspected:
+  - Common/IoTHub.cs
+  - Common/Strings.Designer.cs
+  - Common/Tools.cs
+  - IoTEdgeInstallerApp/App.xaml.cs
+  repository_tree:
+    status: captured
+    sha: 89c3ec070d22c8aefc4457fe3b5abb27a938d97c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **IMPORTANT**'
+  why_used: Installer for Industrial Gateways and VMs leveraging Azure IoT Edge and OPC modules
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Common/IoTHub.cs,
+    Common/Strings.Designer.cs, Common/Tools.cs, IoTEdgeInstallerApp/App.xaml.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Industrial-IoT-Gateway-Installer/blob/master/README.md
+  path: README.md
+  blob_sha: 3eeea72be050d6bc929aba6c72bd59c8b02c35ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 51545
+- type: Git tree
+  status: captured
+  sha: 89c3ec070d22c8aefc4457fe3b5abb27a938d97c
+  truncated: false
+- type: source_file
+  path: Common/IoTHub.cs
+  blob_sha: 41675b06adffea11d0c159b85354dbef121cf226
+  retrieved: true
+- type: source_file
+  path: Common/Strings.Designer.cs
+  blob_sha: 454d62ccf6dadf18d28c5a055532287681f62c48
+  retrieved: true
+- type: source_file
+  path: Common/Tools.cs
+  blob_sha: 1249145cf0249ea5ae5dac9b5282c800dc85cce0
+  retrieved: true
+- type: source_file
+  path: IoTEdgeInstallerApp/App.xaml.cs
+  blob_sha: 8b1ee9f20980f23b0f565317707e2c348363c79f
+  retrieved: true

@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:14:54+00:00'
+evidence_fingerprint: e1c37a37dca8412264cc3334dcb34b330e8f6a872a7bb3e9714a6fc68016be9e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-net
+  repository_id: 3251639
+  url: https://github.com/aws/aws-sdk-net
+  description: ' The official AWS SDK for .NET. For more information on the AWS SDK for .NET, see our web site:'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T22:27:59Z'
+  stars: 161
+  readme_url: https://github.com/aws/aws-sdk-net/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bf286d017da16d81d35f6bc821d3a309760004eb
+  manifest_paths:
+  - generator/ProtocolTestsGenerator/build.gradle.kts
+  - generator/ProtocolTestsGenerator/smithy-dotnet-codegen-test/build.gradle.kts
+  - generator/ProtocolTestsGenerator/smithy-dotnet-codegen/build.gradle.kts
+  - generator/ProtocolTestsGenerator/smithy-dotnet-protocol-test/build.gradle.kts
+  source_files_inspected:
+  - extensions/src/AWSSDK.Extensions.CborProtocol/CborWriterExtensions.cs
+  - extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborStreamReader.cs
+  - extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborWriterPool.cs
+  - extensions/src/AWSSDK.Extensions.CborProtocol/Internal/EventStreams/CborEventStreamPublisher.cs
+  repository_tree:
+    status: captured
+    sha: 68d5da248dd8d576724608ee2d8eb01336c596a2
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AWS SDK for .NET** enables .NET developers to easily work with Amazon Web Services and build scalable
+    solutions with Amazon S3, Amazon DynamoDB, Amazon Glacier, and more.
+  why_used: 'The official AWS SDK for .NET. For more information on the AWS SDK for .NET, see our web site:'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Java
+    - Python
+    - Smithy
+    - HTML
+    - CSS
+    - Shell
+    - JavaScript
+    - XSLT
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: extensions/src/AWSSDK.Extensions.CborProtocol/CborWriterExtensions.cs,
+    extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborStreamReader.cs, extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborWriterPool.cs,
+    extensions/src/AWSSDK.Extensions.CborProtocol/Internal/EventStreams/CborEventStreamPublisher.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-net/blob/main/README.md
+  path: README.md
+  blob_sha: bf286d017da16d81d35f6bc821d3a309760004eb
+  retrieved: true
+- type: manifest
+  path: generator/ProtocolTestsGenerator/build.gradle.kts
+  blob_sha: 7df3de1e6cce8b3390e74842bd1921fd0dbe20c9
+  retrieved: true
+- type: manifest
+  path: generator/ProtocolTestsGenerator/smithy-dotnet-codegen-test/build.gradle.kts
+  blob_sha: 44f55291cd14a964ade6cf1f55352afe58ff7995
+  retrieved: true
+- type: manifest
+  path: generator/ProtocolTestsGenerator/smithy-dotnet-codegen/build.gradle.kts
+  blob_sha: 1aec17b4790721a1917c7c7de0847fbe15df5ec7
+  retrieved: true
+- type: manifest
+  path: generator/ProtocolTestsGenerator/smithy-dotnet-protocol-test/build.gradle.kts
+  blob_sha: 874b34ae93b365d70c215b167a1ebadf5c44e60d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 27644387
+    PowerShell: 126326
+    Java: 109215
+    Python: 53971
+    Smithy: 29859
+    HTML: 28038
+    CSS: 19771
+    Shell: 15321
+    JavaScript: 12288
+    XSLT: 7010
+    Batchfile: 752
+- type: Git tree
+  status: captured
+  sha: 68d5da248dd8d576724608ee2d8eb01336c596a2
+  truncated: true
+- type: source_file
+  path: extensions/src/AWSSDK.Extensions.CborProtocol/CborWriterExtensions.cs
+  blob_sha: ca685a23c1bc958774f6b7f5ab48cd6335058a69
+  retrieved: true
+- type: source_file
+  path: extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborStreamReader.cs
+  blob_sha: 1f2f66faf38fec8b4fed6f047a6a300d76a32c14
+  retrieved: true
+- type: source_file
+  path: extensions/src/AWSSDK.Extensions.CborProtocol/Internal/CborWriterPool.cs
+  blob_sha: c8fc001d426da6aee207837733bc19487f1dbeba
+  retrieved: true
+- type: source_file
+  path: extensions/src/AWSSDK.Extensions.CborProtocol/Internal/EventStreams/CborEventStreamPublisher.cs
+  blob_sha: 677e72fbf271899c817421bd8cd48e57770b14db
+  retrieved: true

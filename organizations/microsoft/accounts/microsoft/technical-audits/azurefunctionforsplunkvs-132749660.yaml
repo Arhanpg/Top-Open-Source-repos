@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:28:19+00:00'
+evidence_fingerprint: 109b4ec35413b92fd798ea7cc1fea515ba35a707893b1a37fbae32ee9b7fbb14
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureFunctionforSplunkVS
+  repository_id: 132749660
+  url: https://github.com/microsoft/AzureFunctionforSplunkVS
+  description: An Azure Function to make Azure Monitor telemetry available to a Splunk monitoring system.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-10T10:41:48Z'
+  stars: 52
+  readme_url: https://github.com/microsoft/AzureFunctionforSplunkVS/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f53e37b182fad52107a8a0c084ba02650cd2a644
+  manifest_paths: []
+  source_files_inspected:
+  - AzureFunctionForSplunk/AzMonMessage.cs
+  - AzureFunctionForSplunk/AzMonMessages.cs
+  - AzureFunctionForSplunk/EhActivityLogsExt.cs
+  - AzureFunctionForSplunk/EhDiagnosticLogsExt.cs
+  repository_tree:
+    status: captured
+    sha: 98adb2b0b174c10fabda34943ea4189aa9a943b8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Due to lack of resources to maintain and changes in underlying dependencies, this repo is archived. It
+    can still be forked.
+  why_used: An Azure Function to make Azure Monitor telemetry available to a Splunk monitoring system.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: AzureFunctionForSplunk/AzMonMessage.cs,
+    AzureFunctionForSplunk/AzMonMessages.cs, AzureFunctionForSplunk/EhActivityLogsExt.cs, AzureFunctionForSplunk/EhDiagnosticLogsExt.cs'
+  setup_and_usage:
+  - 'Installation and Configuration: Installation and Configuration tasks for the overall solution fall into a few
+    buckets:'
+  - 'Installation and Configuration: * Diagnostics profiles'
+  limitations:
+  - 'Important Security Note: The HEC endpoint for a Splunk instance is SSL encrypted. This function CAN ignore
+    the validity of the certificate. To do so, do not provide App Setting ''splunkCertThumbprint'' or leave it blank.
+    To ENABLE cert validation, make the value of that setting the thumbprint of the cert. If you provide the cert
+    thumbprint, the splunkAddress must be https://'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureFunctionforSplunkVS/blob/master/README.md
+  path: README.md
+  blob_sha: f53e37b182fad52107a8a0c084ba02650cd2a644
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 58515
+- type: Git tree
+  status: captured
+  sha: 98adb2b0b174c10fabda34943ea4189aa9a943b8
+  truncated: false
+- type: source_file
+  path: AzureFunctionForSplunk/AzMonMessage.cs
+  blob_sha: bc7b9924e9a66b45f10dec910f0f2cf399e303ab
+  retrieved: true
+- type: source_file
+  path: AzureFunctionForSplunk/AzMonMessages.cs
+  blob_sha: aee020fc87feb6a6d7ddc2e6789354f8c3ec86aa
+  retrieved: true
+- type: source_file
+  path: AzureFunctionForSplunk/EhActivityLogsExt.cs
+  blob_sha: 8fd8317ce3d98a084fde8cd95dd89234478760dc
+  retrieved: true
+- type: source_file
+  path: AzureFunctionForSplunk/EhDiagnosticLogsExt.cs
+  blob_sha: 6c2cf2d2f1514a672b2e2d3c84fbbcd955fbe486
+  retrieved: true

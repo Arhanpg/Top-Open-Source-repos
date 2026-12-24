@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:09:39+00:00'
+evidence_fingerprint: 59e329a8939a598c172cfb1e8320cd28bb6432ece18af01193325e2a57f89967
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/brax
+  repository_id: 373310764
+  url: https://github.com/google/brax
+  description: Massively parallel rigidbody physics simulation on accelerator hardware.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T11:20:51Z'
+  stars: 3282
+  readme_url: https://github.com/google/brax/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f3866a6b4d008c73941a652a5e934391ef038d5
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - brax/__init__.py
+  - brax/actuator.py
+  - brax/actuator_test.py
+  - brax/base.py
+  repository_tree:
+    status: captured
+    sha: 546ba41168d21142402b8df8b4a306407559f8f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **WARNING** > brax is no longer being maintained. For an active library of RL environments on top
+    of MuJoCo Warp, see MuJoCo Playground. MuJoCo Warp is the successor to MJX-JAX and brax.'
+  why_used: Massively parallel rigidbody physics simulation on accelerator hardware.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - absl-py
+    - dataclasses
+    - etils
+    - flask
+    - flask_cors
+    - flax
+    - jax
+    - jaxlib
+    - jaxopt
+    - jinja2
+    - ml_collections
+    - mujoco
+    - mujoco-mjx
+    - numpy
+    - optax
+    - orbax-checkpoint
+    - scipy
+    - tensorboardX
+    - trimesh
+    - typing-extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: brax/__init__.py,
+    brax/actuator.py, brax/actuator_test.py, brax/base.py'
+  setup_and_usage:
+  - 'Quickstart: Colab in the Cloud: Explore Brax easily and quickly through a series of colab notebooks:'
+  - 'Quickstart: Colab in the Cloud: * Brax Basics introduces the Brax API, and shows how to simulate basic physics
+    primitives.'
+  - 'Quickstart: Colab in the Cloud: * Brax Training introduces Brax''s training algorithms, and lets you train
+    your own policies directly within the colab. It also demonstrates loading and saving policies.'
+  - 'Quickstart: Colab in the Cloud: * Brax Training with MuJoCo XLA - MJX demonstrates training in Brax using the
+    MJX physics simulator.'
+  - 'Quickstart: Colab in the Cloud: * Brax Training with PyTorch on GPU demonstrates how Brax can be used in other
+    ML frameworks for fast training, in this case PyTorch.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/brax/blob/main/README.md
+  path: README.md
+  blob_sha: 6f3866a6b4d008c73941a652a5e934391ef038d5
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 5e852266e2044e832620cc0c4ee7f24368b050c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1755437
+    Python: 827064
+    JavaScript: 24746
+    HTML: 1734
+- type: Git tree
+  status: captured
+  sha: 546ba41168d21142402b8df8b4a306407559f8f4
+  truncated: false
+- type: source_file
+  path: brax/__init__.py
+  blob_sha: 354eaeccf32dbf457b6bd222545c1b9ef876406d
+  retrieved: true
+- type: source_file
+  path: brax/actuator.py
+  blob_sha: 31f1eb1cec6ec14156dd331572697df15138da00
+  retrieved: true
+- type: source_file
+  path: brax/actuator_test.py
+  blob_sha: 75b07adb56007a70c19163dc04bfa38dec644d1e
+  retrieved: true
+- type: source_file
+  path: brax/base.py
+  blob_sha: c7e4d4bc85145fd9b5c109bf9fb869e308826d61
+  retrieved: true

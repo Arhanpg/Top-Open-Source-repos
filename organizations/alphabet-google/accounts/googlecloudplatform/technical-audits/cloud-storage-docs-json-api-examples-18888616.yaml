@@ -1,0 +1,79 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:06:35+00:00'
+evidence_fingerprint: 553c827a98805823555a310814cee0fa9f52a6b4256636aae862f7e7777109dd
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-storage-docs-json-api-examples
+  repository_id: 18888616
+  url: https://github.com/GoogleCloudPlatform/cloud-storage-docs-json-api-examples
+  description: Examples used in Google Cloud Storage documentation.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-09T17:07:10Z'
+  stars: 26
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-storage-docs-json-api-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fbe222b195aa947f8f7d76e3a6b31aaec1a62509
+  manifest_paths:
+  - java-example/pom.xml
+  source_files_inspected:
+  - java-example/src/main/java/StorageSample.java
+  repository_tree:
+    status: captured
+    sha: 5e66e294cbbf4db90efaeff0f61dc4e85ddcacf6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cloud-storage-docs-json-api-examples ====================================
+  why_used: Examples used in Google Cloud Storage documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - exec-maven-plugin
+    - google-api-client-java6
+    - google-api-services-storage
+    - google-http-client-jackson2
+    - google-oauth-client-jetty
+    - storage-cmd-line-sample
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: java-example/src/main/java/StorageSample.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-storage-docs-json-api-examples/blob/master/README.md
+  path: README.md
+  blob_sha: fbe222b195aa947f8f7d76e3a6b31aaec1a62509
+  retrieved: true
+- type: manifest
+  path: java-example/pom.xml
+  blob_sha: 3331fa06922c346ef9c7ad5817a9020e001f2cfa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 7243
+- type: Git tree
+  status: captured
+  sha: 5e66e294cbbf4db90efaeff0f61dc4e85ddcacf6
+  truncated: false
+- type: source_file
+  path: java-example/src/main/java/StorageSample.java
+  blob_sha: 2787236c72870ae03fa0f58b28e89653fad1dbf5
+  retrieved: true

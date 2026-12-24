@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:04:58+00:00'
+evidence_fingerprint: 17f92f33bcd3d15f3418321b4fae24507ced16e8fbd7de7ae620f0b477db9a1d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-sql-sqlserver-plugin
+  repository_id: 1055656778
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-sqlserver-plugin
+  description: Skills for Cloud SQL for SQL Server
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T00:57:32Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-sql-sqlserver-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3fc6a14074ccd8e87f9104313e6bd56f0a8f85f4
+  manifest_paths: []
+  source_files_inspected:
+  - evals/substitute_env.py
+  repository_tree:
+    status: captured
+    sha: d1e8193b25f11e3d4663c97a5ab81346f6ae0928
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > This extension is currently in beta (pre-v1.0), and may see breaking changes until the first
+    stable release (v1.0).'
+  why_used: Skills for Cloud SQL for SQL Server
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evals/substitute_env.py'
+  setup_and_usage:
+  - 'Installation & Usage: To start interacting with your database, install the extension for your preferred AI
+    agent, then launch the agent and use natural language to ask questions or perform tasks.'
+  - 'Installation & Usage: For the latest version, check the [releases page][releases].'
+  - 'Installation & Usage: [releases]: https://github.com/GoogleCloudPlatform/cloud-sql-sqlserver-plugin/releases'
+  - 'Installation & Usage: You can use either of these two agents for Antigravity:'
+  - 'Installation & Usage: - Antigravity CLI version **v1.6.0** or higher'
+  - 'Installation & Usage: - Antigravity 2.0 version **v2.0.0** or higher.'
+  - 'Installation & Usage: 💡 Tip — Migrating from Gemini CLI?'
+  - 'Installation & Usage: If you previously installed this extension with gemini extensions install , you can convert
+    it to an Antigravity plugin instead of reinstalling from scratch:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-sql-sqlserver-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 3fc6a14074ccd8e87f9104313e6bd56f0a8f85f4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 674
+- type: Git tree
+  status: captured
+  sha: d1e8193b25f11e3d4663c97a5ab81346f6ae0928
+  truncated: false
+- type: source_file
+  path: evals/substitute_env.py
+  blob_sha: 8505fc9a4102a1ceaca55a58980e8686c13fb8e2
+  retrieved: true

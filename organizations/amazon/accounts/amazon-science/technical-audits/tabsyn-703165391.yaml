@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:27:31+00:00'
+evidence_fingerprint: 4715e595b66d5c6dccd9fba7ca4568c8536c989d60c5dbf37813bd9ddc4c3375
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tabsyn
+  repository_id: 703165391
+  url: https://github.com/amazon-science/tabsyn
+  description: Official Implementations of "Mixed-Type Tabular Data Synthesis with Score-based Diffusion in Latent
+    Space""
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-15T13:00:02Z'
+  stars: 212
+  readme_url: https://github.com/amazon-science/tabsyn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dfff06b71428ea8087469e0bf444c550b16465ca
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - baselines/codi/main.py
+  - baselines/goggle/main.py
+  - baselines/great/main.py
+  - baselines/smote/main.py
+  repository_tree:
+    status: captured
+    sha: cb10c6da6e4b5c6f27261dfa0e4c593df9cc19ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the implementation of the paper: > **Mixed-Type Tabular Data Synthesis with
+    Score-based Diffusion in Latent Space** > The Twelfth International Conference on Learning Representations (ICLR
+    2024, Oral Presentation) > Hengrui Zhang, Jiani Zhang, Balasubramaniam Srinivasan, Zhengyuan Shen, Xiao Qin,
+    Christos Faloutsos, Huzefa Rangwala, George Karypis'
+  why_used: Official Implementations of "Mixed-Type Tabular Data Synthesis with Score-based Diffusion in Latent
+    Space""
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - category_encoders
+    - datasets
+    - icecream
+    - imbalanced-learn
+    - kaggle
+    - ml_collections
+    - numpy
+    - openpyxl
+    - pandas
+    - peft
+    - prdc
+    - rdt
+    - scikit-learn
+    - scipy
+    - sdmetrics
+    - tomli-w
+    - transformers
+    - xgboost
+    - xlrd
+    - zero
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: baselines/codi/main.py,
+    baselines/goggle/main.py, baselines/great/main.py, baselines/smote/main.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tabsyn/blob/main/README.md
+  path: README.md
+  blob_sha: dfff06b71428ea8087469e0bf444c550b16465ca
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 87810d8f98720a6943c3201a9fadcd8bb48caa80
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 496698
+- type: Git tree
+  status: captured
+  sha: cb10c6da6e4b5c6f27261dfa0e4c593df9cc19ca
+  truncated: false
+- type: source_file
+  path: baselines/codi/main.py
+  blob_sha: 7f2e0544a8515bfa610ce13fec745b7785a013df
+  retrieved: true
+- type: source_file
+  path: baselines/goggle/main.py
+  blob_sha: afb9e2c6d2d74d3bfa3e15c1fe864af828ec63ae
+  retrieved: true
+- type: source_file
+  path: baselines/great/main.py
+  blob_sha: 705d2836373b01bbd7aa7e9348ed1670d0fec1cf
+  retrieved: true
+- type: source_file
+  path: baselines/smote/main.py
+  blob_sha: 624e9bd6eca9be49bd39d9ebe2abfc15bb8870da
+  retrieved: true

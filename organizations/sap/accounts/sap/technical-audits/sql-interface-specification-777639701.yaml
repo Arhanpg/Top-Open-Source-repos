@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:28:43+00:00'
+evidence_fingerprint: d598f2723fd8ae0e282e0fdcc6b738de46b6028b77a44ee739f0331c0f280785
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sql-interface-specification
+  repository_id: 777639701
+  url: https://github.com/SAP/sql-interface-specification
+  description: The SQL interface specification for SAP ecosystem defines a standard document format for describing
+    and publishing metadata of database-level API resources of a (database) server to allow consumers to discover
+    API resources and to interact with a server via SQL client interfaces and SQL query or data manipulation statements.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T08:55:35Z'
+  stars: 2
+  readme_url: https://github.com/SAP/sql-interface-specification/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 67b3ca68e1d5f19299602bb56f6c8ab3da2126da
+  manifest_paths:
+  - package.json
+  - scripts/package.json
+  source_files_inspected:
+  - scripts/lib/stdin.js
+  - scripts/lib/validator-ajv.js
+  repository_tree:
+    status: captured
+    sha: 4593a40df33a7868bb06fd4119502905da73f4ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SQL interface specification for SAP ecosystem defines a standard document format for describing and
+    publishing metadata of database-level API resources of a (database) server to allow consumers to discover API
+    resources and to interact with a server via SQL client interfaces and SQL query or data manipulation statements.
+  why_used: The SQL interface specification for SAP ecosystem defines a standard document format for describing
+    and publishing metadata of database-level API resources of a (database) server to allow consumers to discover
+    API resources and to interact with a server via SQL client interfaces and SQL query or data manipulation statements.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@stoplight/json-ref-resolver'
+    - ajv
+    - ajv-formats
+    - chalk
+    - json-pointer
+    - jsonpath-plus
+    - node-dir
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/lib/stdin.js,
+    scripts/lib/validator-ajv.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sql-interface-specification/blob/main/README.md
+  path: README.md
+  blob_sha: 67b3ca68e1d5f19299602bb56f6c8ab3da2126da
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e4e9af5ee48173468df1946917688d4cf660ef3a
+  retrieved: true
+- type: manifest
+  path: scripts/package.json
+  blob_sha: 6b406a3d782fdc6e23992f9e1b705ea09d483d8b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 8547
+    TypeScript: 2663
+- type: Git tree
+  status: captured
+  sha: 4593a40df33a7868bb06fd4119502905da73f4ae
+  truncated: false
+- type: source_file
+  path: scripts/lib/stdin.js
+  blob_sha: 8d5ea5d9824c338d726b42b6ca92acf8ff04abd8
+  retrieved: true
+- type: source_file
+  path: scripts/lib/validator-ajv.js
+  blob_sha: d9705b784aa9b24c7fcc5dad8902a6996144f43d
+  retrieved: true

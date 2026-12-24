@@ -1,0 +1,174 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:18:44+00:00'
+evidence_fingerprint: 6f2705b32d6acafa4c317846ec0294820a07dd2e8b2e33ae92ee1772a307dcac
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureDeepStreamAccelerator
+  repository_id: 575156040
+  url: https://github.com/microsoft/AzureDeepStreamAccelerator
+  description: Example program for connecting Azure IoT Edge with NVIDIA DeepStream
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-07T05:37:54Z'
+  stars: 27
+  readme_url: https://github.com/microsoft/AzureDeepStreamAccelerator/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 662f4bae55ef53c430c535d3c744a60dbb7609cc
+  manifest_paths:
+  - business-logic-container/requirements.txt
+  - cli/setup.py
+  - get-started-demo/requirements.txt
+  - rtsp-simulator/Dockerfile
+  - widget/package.json
+  - cli/tests/Dockerfile
+  source_files_inspected:
+  - ds-ai-pipeline/src/main.py
+  - widget/example-app/src/index.js
+  - business-logic-container/main.py
+  - video-uploader/modules/VideoUploader/main.py
+  repository_tree:
+    status: captured
+    sha: 1dbd835ee173a8f6f951799a9089ff37177310dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE** Please note that while the code in this repository is licensed under MIT, it makes use of third
+    party software that may be under different licenses. Especially note that the ai-pipeline container is derived
+    from NVIDIA''s DeepStream containers. Your use of NVIDIA DeepStream and/or related deliverables is currently
+    subject to the terms and limitations stated in this license.'
+  why_used: Example program for connecting Azure IoT Edge with NVIDIA DeepStream
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - C++
+    - JavaScript
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    - CMake
+    - CSS
+    - HTML
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/storage-blob'
+    - '@babel/cli'
+    - '@babel/core'
+    - '@babel/preset-env'
+    - '@babel/preset-react'
+    - '@fluentui/react-components'
+    - '@types/react'
+    - '@types/react-color'
+    - '@types/uuid'
+    - absl-py
+    - axios
+    - azure-iot-device
+    - azure-iothub
+    - azure-storage-blob
+    - babel-loader
+    - css-loader
+    - csv-loader
+    - html-webpack-plugin
+    - node-polyfill-webpack-plugin
+    - numpy
+    - nvidia-tao
+    - pycocotools
+    - react
+    - react-color
+    - react-dom
+    - save-dev
+    - shapely
+    - style-loader
+    - tensorflow-object-detection-api
+    - ts-loader
+    - typescript
+    - uuid
+    - webpack
+    - webpack-cli
+    - xml-loader
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ds-ai-pipeline/src/main.py,
+    widget/example-app/src/index.js, business-logic-container/main.py, video-uploader/modules/VideoUploader/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureDeepStreamAccelerator/blob/main/README.md
+  path: README.md
+  blob_sha: 662f4bae55ef53c430c535d3c744a60dbb7609cc
+  retrieved: true
+- type: manifest
+  path: business-logic-container/requirements.txt
+  blob_sha: 29bbb69b4c0ba3676247b27825ca0153d8f2bd10
+  retrieved: true
+- type: manifest
+  path: cli/setup.py
+  blob_sha: 618b3f3c76764ec75cd82429535c4cc9529c9732
+  retrieved: true
+- type: manifest
+  path: get-started-demo/requirements.txt
+  blob_sha: 55097dc7f8832063f8d79dd198b507825567e150
+  retrieved: true
+- type: manifest
+  path: rtsp-simulator/Dockerfile
+  blob_sha: bfbd0d08dfedbaba8c16042d531497956c56599c
+  retrieved: true
+- type: manifest
+  path: widget/package.json
+  blob_sha: 4b7a17f714b27bce4b78d93e79eca8bfda4415d9
+  retrieved: true
+- type: manifest
+  path: cli/tests/Dockerfile
+  blob_sha: c17d5f036597c4e89979f176db606111604d1983
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 356888
+    TypeScript: 99747
+    C++: 39642
+    JavaScript: 37991
+    Jupyter Notebook: 33799
+    Shell: 6649
+    Dockerfile: 5070
+    CMake: 1207
+    CSS: 903
+    HTML: 452
+    C: 374
+- type: Git tree
+  status: captured
+  sha: 1dbd835ee173a8f6f951799a9089ff37177310dc
+  truncated: false
+- type: source_file
+  path: ds-ai-pipeline/src/main.py
+  blob_sha: 688aaed0e983d9c1baf829a8bb4a48262c71843e
+  retrieved: true
+- type: source_file
+  path: widget/example-app/src/index.js
+  blob_sha: 21346b2db4bc5dc2d4ade3a4ff4cd895cfd719a2
+  retrieved: true
+- type: source_file
+  path: business-logic-container/main.py
+  blob_sha: e218fdd42dcab70dc94686d8fa36373360b41927
+  retrieved: true
+- type: source_file
+  path: video-uploader/modules/VideoUploader/main.py
+  blob_sha: 095479cd47b2ef28e85119b2aa1538be19ec053c
+  retrieved: true

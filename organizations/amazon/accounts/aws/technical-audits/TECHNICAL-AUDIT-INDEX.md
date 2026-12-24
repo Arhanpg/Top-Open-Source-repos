@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-24T09:28:48+00:00
+Updated: 2026-12-24T20:31:28+00:00
 
 ## Status counts
 
-- evidence_only: 287
+- evidence_only: 304
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -301,6 +301,23 @@ Updated: 2026-12-24T09:28:48+00:00
 | aws-sdk-java-archetype-17760003 | evidence_only | [aws-sdk-java-archetype-17760003.md](aws-sdk-java-archetype-17760003.md) | [aws-sdk-java-archetype-17760003.yaml](aws-sdk-java-archetype-17760003.yaml) |
 | aws-sdk-java-v2-95247959 | evidence_only | [aws-sdk-java-v2-95247959.md](aws-sdk-java-v2-95247959.md) | [aws-sdk-java-v2-95247959.yaml](aws-sdk-java-v2-95247959.yaml) |
 | aws-sdk-js-5694513 | evidence_only | [aws-sdk-js-5694513.md](aws-sdk-js-5694513.md) | [aws-sdk-js-5694513.yaml](aws-sdk-js-5694513.yaml) |
+| aws-sdk-js-codemod-464663888 | evidence_only | [aws-sdk-js-codemod-464663888.md](aws-sdk-js-codemod-464663888.md) | [aws-sdk-js-codemod-464663888.yaml](aws-sdk-js-codemod-464663888.yaml) |
+| aws-sdk-js-crypto-helpers-149673986 | evidence_only | [aws-sdk-js-crypto-helpers-149673986.md](aws-sdk-js-crypto-helpers-149673986.md) | [aws-sdk-js-crypto-helpers-149673986.yaml](aws-sdk-js-crypto-helpers-149673986.yaml) |
+| aws-sdk-js-dist-tools-16222464 | evidence_only | [aws-sdk-js-dist-tools-16222464.md](aws-sdk-js-dist-tools-16222464.md) | [aws-sdk-js-dist-tools-16222464.yaml](aws-sdk-js-dist-tools-16222464.yaml) |
+| aws-sdk-js-v3-87228090 | evidence_only | [aws-sdk-js-v3-87228090.md](aws-sdk-js-v3-87228090.md) | [aws-sdk-js-v3-87228090.yaml](aws-sdk-js-v3-87228090.yaml) |
+| aws-sdk-kotlin-121333316 | evidence_only | [aws-sdk-kotlin-121333316.md](aws-sdk-kotlin-121333316.md) | [aws-sdk-kotlin-121333316.yaml](aws-sdk-kotlin-121333316.yaml) |
+| aws-sdk-mobile-analytics-js-31976898 | evidence_only | [aws-sdk-mobile-analytics-js-31976898.md](aws-sdk-mobile-analytics-js-31976898.md) | [aws-sdk-mobile-analytics-js-31976898.yaml](aws-sdk-mobile-analytics-js-31976898.yaml) |
+| aws-sdk-net-3251639 | evidence_only | [aws-sdk-net-3251639.md](aws-sdk-net-3251639.md) | [aws-sdk-net-3251639.yaml](aws-sdk-net-3251639.yaml) |
+| aws-sdk-net-extensions-cognito-151462011 | evidence_only | [aws-sdk-net-extensions-cognito-151462011.md](aws-sdk-net-extensions-cognito-151462011.md) | [aws-sdk-net-extensions-cognito-151462011.yaml](aws-sdk-net-extensions-cognito-151462011.yaml) |
+| aws-sdk-pandas-172615836 | evidence_only | [aws-sdk-pandas-172615836.md](aws-sdk-pandas-172615836.md) | [aws-sdk-pandas-172615836.yaml](aws-sdk-pandas-172615836.yaml) |
+| aws-sdk-php-6269013 | evidence_only | [aws-sdk-php-6269013.md](aws-sdk-php-6269013.md) | [aws-sdk-php-6269013.yaml](aws-sdk-php-6269013.yaml) |
+| aws-sdk-php-core-1482658122 | evidence_only | [aws-sdk-php-core-1482658122.md](aws-sdk-php-core-1482658122.md) | [aws-sdk-php-core-1482658122.yaml](aws-sdk-php-core-1482658122.yaml) |
+| aws-sdk-php-credentials-1482658471 | evidence_only | [aws-sdk-php-credentials-1482658471.md](aws-sdk-php-credentials-1482658471.md) | [aws-sdk-php-credentials-1482658471.yaml](aws-sdk-php-credentials-1482658471.yaml) |
+| aws-sdk-php-ec2-1482659347 | evidence_only | [aws-sdk-php-ec2-1482659347.md](aws-sdk-php-ec2-1482659347.md) | [aws-sdk-php-ec2-1482659347.yaml](aws-sdk-php-ec2-1482659347.yaml) |
+| aws-sdk-php-iam-1482662865 | evidence_only | [aws-sdk-php-iam-1482662865.md](aws-sdk-php-iam-1482662865.md) | [aws-sdk-php-iam-1482662865.yaml](aws-sdk-php-iam-1482662865.yaml) |
+| aws-sdk-php-lambda-1482659010 | evidence_only | [aws-sdk-php-lambda-1482659010.md](aws-sdk-php-lambda-1482659010.md) | [aws-sdk-php-lambda-1482659010.yaml](aws-sdk-php-lambda-1482659010.yaml) |
+| aws-sdk-php-laravel-8189133 | evidence_only | [aws-sdk-php-laravel-8189133.md](aws-sdk-php-laravel-8189133.md) | [aws-sdk-php-laravel-8189133.yaml](aws-sdk-php-laravel-8189133.yaml) |
+| aws-sdk-php-s3-1482657571 | evidence_only | [aws-sdk-php-s3-1482657571.md](aws-sdk-php-s3-1482657571.md) | [aws-sdk-php-s3-1482657571.yaml](aws-sdk-php-s3-1482657571.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

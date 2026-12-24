@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:27:55+00:00'
+evidence_fingerprint: 7fd786212d103f6a1ae6c5f6332c898f9e90cd083eed2cdaffaf7754b50b0224
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-iot-pubsub-sdk-for-python
+  repository_id: 392518598
+  url: https://github.com/awslabs/aws-greengrass-labs-iot-pubsub-sdk-for-python
+  description: AWS IoT Greengrass PubSub SDK for Python
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-10T22:49:43Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-iot-pubsub-sdk-for-python/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db76ac6376173524dbeccce4bb6477642f673de0
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - samples/gg-pubsub-sdk-component-template/src/main.py
+  - samples/gg-pubsub-sdk-component-template/src/pubsub_message_handlers/my_sensor_message_handler.py
+  - samples/gg-pubsub-sdk-component-template/src/pubsub_message_handlers/my_system_message_handler.py
+  repository_tree:
+    status: captured
+    sha: 0fb22d536422c4d682c6a27557f034d56455d8a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This document provides information about the AWS IoT Greengrass PubSub SDK for Python.
+  why_used: AWS IoT Greengrass PubSub SDK for Python
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/gg-pubsub-sdk-component-template/src/main.py,
+    samples/gg-pubsub-sdk-component-template/src/pubsub_message_handlers/my_sensor_message_handler.py, samples/gg-pubsub-sdk-component-template/src/pubsub_message_handlers/my_system_message_handler.py,
+    awsgreengrasspubsubsdk/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: The easiest way to get started is to build and deploy the AWS IoT Greengrass PubSub SDK component
+    template described in the Samples directory.'
+  - 'Getting Started: For new users just starting out with AWS IoT Greengrass or those that want to see a more detailed
+    example of using the SDK to deploy multiple components that we recommend running through the workshop Build
+    a Distributed IoT Application with the AWS IoT Greengrass PubSub SDK where you build a Smart Factory IoT application
+    using the AWS IoT Greengras'
+  - 'Usage and Code Examples: Once the AWS IoT Greengrass PubSub SDK is deployed with an AWS IoT Greengrass Component,
+    you can route messages to your application logic via user defined Message Handlers that you register with the
+    SDK'
+  - 'Usage and Code Examples: A production ready AWS IoT Greengrass component template and more detailed examples
+    are provided in the Samples directory.'
+  - 'Usage and Code Examples: The SDK defines the following required message format (with more details provided
+    in the Developer Guide'
+  - 'Usage and Code Examples: "sdk_version": "0.1.4",'
+  - 'Usage and Code Examples: "message_id": "20220403170948930231",'
+  - 'Usage and Code Examples: "route": "MyPubSubMessageHandler.pubsub_message_route_target",'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-iot-pubsub-sdk-for-python/blob/main/README.md
+  path: README.md
+  blob_sha: db76ac6376173524dbeccce4bb6477642f673de0
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 28a3890ec5109622e62d4bde8d330dd57a21c46e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 43158
+    Shell: 119
+- type: Git tree
+  status: captured
+  sha: 0fb22d536422c4d682c6a27557f034d56455d8a9
+  truncated: false
+- type: source_file
+  path: samples/gg-pubsub-sdk-component-template/src/main.py
+  blob_sha: 360b2448ebc95ca588745f895f34c3b724ab740c
+  retrieved: true
+- type: source_file
+  path: samples/gg-pubsub-sdk-component-template/src/pubsub_message_handlers/my_sensor_message_handler.py
+  blob_sha: 1e6b0829f3041331194ff2eadbdf80a5d2cae702
+  retrieved: true
+- type: source_file
+  path: samples/gg-pubsub-sdk-component-template/src/pubsub_message_handlers/my_system_message_handler.py
+  blob_sha: 9169804086a97dfaf52ba2e5d06e39fbb08e7731
+  retrieved: true
+- type: source_file
+  path: awsgreengrasspubsubsdk/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

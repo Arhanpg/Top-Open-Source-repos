@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:20:19+00:00'
+evidence_fingerprint: ba5e16e068578fc8f3bc35e6d38d3d701ab43a44c19e2c70b55225f02e2158bd
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureDevOps-WSJF-Extension
+  repository_id: 70078927
+  url: https://github.com/microsoft/AzureDevOps-WSJF-Extension
+  description: Sample work item form extension that auto calculates WSJF (weighted shortest job first) per work
+    item and stores it in a work item field
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T13:16:46Z'
+  stars: 30
+  readme_url: https://github.com/microsoft/AzureDevOps-WSJF-Extension/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: e0bb215335c9278520d4bf4edb95c66a5d3a18ac
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/wsjf.tsx
+  - src/wsjfModels.tsx
+  - src/wsjfSettings.tsx
+  repository_tree:
+    status: captured
+    sha: 19fd3c4bd2847239ffc8b53e995f980156de8ab7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Weighted Shortest Job First (WSJF) is a prioritization technique used in the Scaled Agile Framework (SAFe)
+    to sequence work items based on their economic impact and size. It calculates the Cost of Delay (considering
+    user value, time criticality, and risk reduction/opportunity enablement) divided by the job size to determine
+    priority. WSJF helps teams maximize ROI by ensuring the most valuable tasks are tackled first, fostering efficient
+    resource allocation and decision-making in agile environments.
+  why_used: Sample work item form extension that auto calculates WSJF (weighted shortest job first) per work item
+    and stores it in a work item field
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - tfx-cli
+    - typescript
+    - vss-web-extension-sdk
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/wsjf.tsx, src/wsjfModels.tsx,
+    src/wsjfSettings.tsx'
+  setup_and_usage: []
+  limitations:
+  - 'Microsoft Support Policy: Support for this project is limited to the resources listed above.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureDevOps-WSJF-Extension/blob/master/readme.md
+  path: readme.md
+  blob_sha: e0bb215335c9278520d4bf4edb95c66a5d3a18ac
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: eb6e37fa9b83e1301fcbf45af2426b2d21e4363a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 18545
+    HTML: 1262
+    CSS: 415
+- type: Git tree
+  status: captured
+  sha: 19fd3c4bd2847239ffc8b53e995f980156de8ab7
+  truncated: false
+- type: source_file
+  path: src/wsjf.tsx
+  blob_sha: 254e9828b2ded9be586f83d08ff41b0107f1810b
+  retrieved: true
+- type: source_file
+  path: src/wsjfModels.tsx
+  blob_sha: a99ea82dad77dc0f311fe5c33c2d31cfcea616f7
+  retrieved: true
+- type: source_file
+  path: src/wsjfSettings.tsx
+  blob_sha: 4bbcc7231ad18e2b06c737cacd89bb01d1ea5cd0
+  retrieved: true

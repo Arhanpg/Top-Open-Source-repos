@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:25:07+00:00'
+evidence_fingerprint: 0d02e4212da5e8b92e8758fab992b0d7aa1c70ebcb43f560151a83e49829184c
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureFilesFUSE
+  repository_id: 99595747
+  url: https://github.com/microsoft/AzureFilesFUSE
+  description: I wanted to be able to use Shared Access Signature (SAS) Tokens for connecting to file shares. Microsoft
+    Azure Files provides CIFS/SMB mounting but, unfortunately, only mounting via Account Key is supported.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-31T11:00:48Z'
+  stars: 19
+  readme_url: https://github.com/microsoft/AzureFilesFUSE/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 92a95651da867b1288fb81e500782c318498cd0e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - azfilesfuse.py
+  - test_azfilesfuse.py
+  repository_tree:
+    status: captured
+    sha: 9e9558c1386d54fca1e0b944b3f34886511cb5da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: I wanted to be able to use Shared Access Signature (SAS) Tokens for connecting to file shares. Microsoft
+    Azure Files provides CIFS/SMB mounting but, unfortunately, only mounting via Account Key is supported.
+  why_used: I wanted to be able to use Shared Access Signature (SAS) Tokens for connecting to file shares. Microsoft
+    Azure Files provides CIFS/SMB mounting but, unfortunately, only mounting via Account Key is supported.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure
+    - fusepy
+    - ptvsd
+    - python-dateutil
+    - requests
+    - vcrpy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: azfilesfuse.py, test_azfilesfuse.py'
+  setup_and_usage:
+  - 'Example Usage: sudo -H -u username python3 azfilesfuse.py ''crwilcoxteststorage'' ''testshare'' ''se=2017-07-16T20%3A42%3A33Z&sp=rwdl&sv=2016-05-31&sr=s&sig=C/N0tRE%AlLYaKeyD''
+    ''testmount'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureFilesFUSE/blob/master/README.md
+  path: README.md
+  blob_sha: 92a95651da867b1288fb81e500782c318498cd0e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f5850fe4a02c4b13f6111767f1c548a30e8eab1a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 49126
+- type: Git tree
+  status: captured
+  sha: 9e9558c1386d54fca1e0b944b3f34886511cb5da
+  truncated: false
+- type: source_file
+  path: azfilesfuse.py
+  blob_sha: 3f940b5bcba63a8a7c2786816bdecce7b757944b
+  retrieved: true
+- type: source_file
+  path: test_azfilesfuse.py
+  blob_sha: 407e61faa6c09ac94bd4950159beaeaec4311fa1
+  retrieved: true

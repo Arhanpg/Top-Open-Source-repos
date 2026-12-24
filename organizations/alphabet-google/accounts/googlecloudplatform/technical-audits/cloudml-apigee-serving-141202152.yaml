@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:30:35+00:00'
+evidence_fingerprint: f54b55a95dc1ae9e3d0713595e51b1717a6d96f9f8dc33658c882257dbc18b8e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudml-apigee-serving
+  repository_id: 141202152
+  url: https://github.com/GoogleCloudPlatform/cloudml-apigee-serving
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-08-14T04:24:12Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/cloudml-apigee-serving/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c12f6df08ba4ab6a877d850a002bcb673083fa91
+  manifest_paths: []
+  source_files_inspected:
+  - apiproxy/resources/jsc/adjustExpiry.js
+  repository_tree:
+    status: captured
+    sha: 23a3a752ff9e3b729f1dbe72439e2c43378b89fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the accompanying code for the tutorial at https://cloud.google.com/solutions/serving-models-apigee-edge-ml-engine.
+  why_used: This repository contains the accompanying code for the tutorial at https://cloud.google.com/solutions/serving-models-apigee-edge-ml-engine.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apiproxy/resources/jsc/adjustExpiry.js'
+  setup_and_usage:
+  - 'Installation: See the tutorial page for full instructions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudml-apigee-serving/blob/master/README.md
+  path: README.md
+  blob_sha: c12f6df08ba4ab6a877d850a002bcb673083fa91
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 751
+- type: Git tree
+  status: captured
+  sha: 23a3a752ff9e3b729f1dbe72439e2c43378b89fe
+  truncated: false
+- type: source_file
+  path: apiproxy/resources/jsc/adjustExpiry.js
+  blob_sha: b90e0aa91967072df65d5fb16731a6aa161cee39
+  retrieved: true

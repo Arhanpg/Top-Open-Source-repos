@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:11:55+00:00'
+evidence_fingerprint: 00fbfb2cb6a6b25db2081382be288d3f4ed79e2a913d59ec5ac2721c2276f95d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-group-setup
+  repository_id: 94299091
+  url: https://github.com/awslabs/aws-greengrass-group-setup
+  description: File-driven creation of an entire AWS Greengrass group
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-03T22:55:06Z'
+  stars: 52
+  readme_url: https://github.com/awslabs/aws-greengrass-group-setup/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 98fa147e2ec1d767d71e7bd26a991a8a59b7207c
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - gg_group_setup/__init__.py
+  - gg_group_setup/cmd.py
+  - gg_group_setup/group.py
+  - gg_group_setup/mock_device.py
+  repository_tree:
+    status: captured
+    sha: 6f64157d79d42e1b344f6c0a8a3838927fc3552e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Greengrass **gg_group_setup** is an example file-driven approach to the creation of an entire AWS Greengrass
+    group.
+  why_used: File-driven creation of an entire AWS Greengrass group
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - fire
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gg_group_setup/__init__.py,
+    gg_group_setup/cmd.py, gg_group_setup/group.py, gg_group_setup/mock_device.py'
+  setup_and_usage:
+  - 'Installation: The quickest way to get gg_group_setup is to install the latest stable version via pip.'
+  - 'Installation: pip install gg-group-setup'
+  - 'Installation: After installation, for command line help type:'
+  - 'Installation: gg_group_setup create -- --help'
+  - 'Installation: gg_group_setup deploy -- --help'
+  - 'Installation: gg_group_setup create-core -- --help'
+  - 'Installation: gg_group_setup create-devices -- --help'
+  - 'Installation: gg_group_setup clean-core -- --help'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-group-setup/blob/master/README.md
+  path: README.md
+  blob_sha: 98fa147e2ec1d767d71e7bd26a991a8a59b7207c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: ff0f50b595ca7744efb60a6a3bb396be1e0069a9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4be46850c5b6658ca9fb8012c61a0d333cdfabe8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 61237
+- type: Git tree
+  status: captured
+  sha: 6f64157d79d42e1b344f6c0a8a3838927fc3552e
+  truncated: false
+- type: source_file
+  path: gg_group_setup/__init__.py
+  blob_sha: 12e535c64fe80cb19d824b78a0f86c05b3d73ff9
+  retrieved: true
+- type: source_file
+  path: gg_group_setup/cmd.py
+  blob_sha: 42b244eabf2aad3b38f7befe37626df140cad92b
+  retrieved: true
+- type: source_file
+  path: gg_group_setup/group.py
+  blob_sha: 5a4c185ece6f904d2c141210ec8db4eb3ce6d345
+  retrieved: true
+- type: source_file
+  path: gg_group_setup/mock_device.py
+  blob_sha: 67146ae786fd7685aa7eb8adb1164ce10e615d90
+  retrieved: true

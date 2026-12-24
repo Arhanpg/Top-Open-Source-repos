@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-24T09:28:42+00:00
+Updated: 2026-12-24T20:31:24+00:00
 
 ## Status counts
 
-- evidence_only: 379
+- evidence_only: 395
 - insufficient_evidence: 11
 
 ## Repository dossiers
@@ -311,6 +311,22 @@ Updated: 2026-12-24T09:28:42+00:00
 | mslearn-dotnet-files-307869338 | evidence_only | [mslearn-dotnet-files-307869338.md](mslearn-dotnet-files-307869338.md) | [mslearn-dotnet-files-307869338.yaml](mslearn-dotnet-files-307869338.yaml) |
 | mslearn-dotnet-kubernetes-395723574 | evidence_only | [mslearn-dotnet-kubernetes-395723574.md](mslearn-dotnet-kubernetes-395723574.md) | [mslearn-dotnet-kubernetes-395723574.yaml](mslearn-dotnet-kubernetes-395723574.yaml) |
 | mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945 | evidence_only | [mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.md](mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.md) | [mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.yaml](mslearn-dotnetmaui-build-mobile-and-desktop-apps-491292945.yaml) |
+| mslearn-dotnetmaui-consume-rest-services-491294757 | evidence_only | [mslearn-dotnetmaui-consume-rest-services-491294757.md](mslearn-dotnetmaui-consume-rest-services-491294757.md) | [mslearn-dotnetmaui-consume-rest-services-491294757.yaml](mslearn-dotnetmaui-consume-rest-services-491294757.yaml) |
+| mslearn-dotnetmaui-create-multi-page-apps-491212430 | evidence_only | [mslearn-dotnetmaui-create-multi-page-apps-491212430.md](mslearn-dotnetmaui-create-multi-page-apps-491212430.md) | [mslearn-dotnetmaui-create-multi-page-apps-491212430.yaml](mslearn-dotnetmaui-create-multi-page-apps-491212430.yaml) |
+| mslearn-dotnetmaui-create-user-interface-xaml-491293533 | evidence_only | [mslearn-dotnetmaui-create-user-interface-xaml-491293533.md](mslearn-dotnetmaui-create-user-interface-xaml-491293533.md) | [mslearn-dotnetmaui-create-user-interface-xaml-491293533.yaml](mslearn-dotnetmaui-create-user-interface-xaml-491293533.yaml) |
+| mslearn-dotnetmaui-customize-xaml-pages-layout-491293992 | evidence_only | [mslearn-dotnetmaui-customize-xaml-pages-layout-491293992.md](mslearn-dotnetmaui-customize-xaml-pages-layout-491293992.md) | [mslearn-dotnetmaui-customize-xaml-pages-layout-491293992.yaml](mslearn-dotnetmaui-customize-xaml-pages-layout-491293992.yaml) |
+| mslearn-dotnetmaui-databinding1-761362908 | evidence_only | [mslearn-dotnetmaui-databinding1-761362908.md](mslearn-dotnetmaui-databinding1-761362908.md) | [mslearn-dotnetmaui-databinding1-761362908.yaml](mslearn-dotnetmaui-databinding1-761362908.yaml) |
+| mslearn-dotnetmaui-mvvm1-791991249 | evidence_only | [mslearn-dotnetmaui-mvvm1-791991249.md](mslearn-dotnetmaui-mvvm1-791991249.md) | [mslearn-dotnetmaui-mvvm1-791991249.yaml](mslearn-dotnetmaui-mvvm1-791991249.yaml) |
+| mslearn-dotnetmaui-navigate-with-shell-491295463 | evidence_only | [mslearn-dotnetmaui-navigate-with-shell-491295463.md](mslearn-dotnetmaui-navigate-with-shell-491295463.md) | [mslearn-dotnetmaui-navigate-with-shell-491295463.yaml](mslearn-dotnetmaui-navigate-with-shell-491295463.yaml) |
+| mslearn-dotnetmaui-store-local-data-491295122 | evidence_only | [mslearn-dotnetmaui-store-local-data-491295122.md](mslearn-dotnetmaui-store-local-data-491295122.md) | [mslearn-dotnetmaui-store-local-data-491295122.yaml](mslearn-dotnetmaui-store-local-data-491295122.yaml) |
+| mslearn-dotnetmaui-use-shared-resources-491294440 | evidence_only | [mslearn-dotnetmaui-use-shared-resources-491294440.md](mslearn-dotnetmaui-use-shared-resources-491294440.md) | [mslearn-dotnetmaui-use-shared-resources-491294440.yaml](mslearn-dotnetmaui-use-shared-resources-491294440.yaml) |
+| mslearn-dotnetmicroservices-366465937 | evidence_only | [mslearn-dotnetmicroservices-366465937.md](mslearn-dotnetmicroservices-366465937.md) | [mslearn-dotnetmicroservices-366465937.yaml](mslearn-dotnetmicroservices-366465937.yaml) |
+| mslearn-end-to-end-encryption-with-app-gateway-187286345 | evidence_only | [mslearn-end-to-end-encryption-with-app-gateway-187286345.md](mslearn-end-to-end-encryption-with-app-gateway-187286345.md) | [mslearn-end-to-end-encryption-with-app-gateway-187286345.yaml](mslearn-end-to-end-encryption-with-app-gateway-187286345.yaml) |
+| mslearn-exploratory-data-analysis-165761961 | evidence_only | [mslearn-exploratory-data-analysis-165761961.md](mslearn-exploratory-data-analysis-165761961.md) | [mslearn-exploratory-data-analysis-165761961.yaml](mslearn-exploratory-data-analysis-165761961.yaml) |
+| mslearn-explore-data-visualization-azure-271583461 | evidence_only | [mslearn-explore-data-visualization-azure-271583461.md](mslearn-explore-data-visualization-azure-271583461.md) | [mslearn-explore-data-visualization-azure-271583461.yaml](mslearn-explore-data-visualization-azure-271583461.yaml) |
+| mslearn-explore-non-relational-data-stores-azure-267192515 | evidence_only | [mslearn-explore-non-relational-data-stores-azure-267192515.md](mslearn-explore-non-relational-data-stores-azure-267192515.md) | [mslearn-explore-non-relational-data-stores-azure-267192515.yaml](mslearn-explore-non-relational-data-stores-azure-267192515.yaml) |
+| mslearn-expose-hybrid-services-with-azure-relay-225432022 | evidence_only | [mslearn-expose-hybrid-services-with-azure-relay-225432022.md](mslearn-expose-hybrid-services-with-azure-relay-225432022.md) | [mslearn-expose-hybrid-services-with-azure-relay-225432022.yaml](mslearn-expose-hybrid-services-with-azure-relay-225432022.yaml) |
+| mslearn-extend-share-capacity-with-azure-file-sync-209336840 | evidence_only | [mslearn-extend-share-capacity-with-azure-file-sync-209336840.md](mslearn-extend-share-capacity-with-azure-file-sync-209336840.md) | [mslearn-extend-share-capacity-with-azure-file-sync-209336840.yaml](mslearn-extend-share-capacity-with-azure-file-sync-209336840.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |

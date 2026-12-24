@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:29:40+00:00'
+evidence_fingerprint: 89e25fcc1685482b546022ee247cab6bd082e57697f13577ce1190d542ec16d2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Industrial-IoT
+  repository_id: 173776180
+  url: https://github.com/Azure/Industrial-IoT
+  description: OPC Publisher
+  default_branch: preview
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T18:11:08Z'
+  stars: 578
+  readme_url: https://github.com/Azure/Industrial-IoT/blob/preview/readme.md
+  readme_path: readme.md
+  readme_sha: 2ecd65f82772ab845bde8f40506904d6044ab556
+  manifest_paths:
+  - deploy/kubernetes/debug/Dockerfile
+  - samples/Netcap/src/Dockerfile
+  source_files_inspected:
+  - samples/Netcap/src/Extensions.cs
+  - samples/Netcap/src/Gateway.cs
+  - samples/Netcap/src/Netcap.cs
+  - samples/Netcap/src/Pcap.cs
+  repository_tree:
+    status: captured
+    sha: 38880ba89ad697fc40476952cb0eb77c465569c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Microsoft OPC Publisher allows you to discover and operate OPC UA enabled industrial assets.
+  why_used: OPC Publisher
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Python
+    - Batchfile
+    - Shell
+    - Bicep
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/Netcap/src/Extensions.cs,
+    samples/Netcap/src/Gateway.cs, samples/Netcap/src/Netcap.cs, samples/Netcap/src/Pcap.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Supported releases and support policy: Our releases are tagged following semantic versioning (“semver”) conventions.
+    Minor and patch releases do not break backwards compatibility. Releases not shown in the table (e.g., 2.4.x,
+    2.5.x, 2.6.x, 2.7.x) are out of support already.'
+  - 'Supported releases and support policy: | Release (tag) | Last release (tag) | End of support | Successor (tag)
+    | Update instructions |'
+  - 'Supported releases and support policy: |--------------------|--------------------|----------------|-----------------------|---------------------|'
+  - 'Supported releases and support policy: | OPC Publisher 2.8 | 2.8.7 | 12/15/2023 | OPC Publisher 2.9 | N/A |'
+  - 'Supported releases and support policy: | OPC Publisher 2.9 | 2.9.19 | 11/10/2026 | OPC Publisher 3.0 | Migration
+    Path |'
+  - 'Supported releases and support policy: | OPC Publisher 3.0 | 3.0.0 | TBD (Community support) | N/A | 2.9 to
+    3.0 |'
+  - 'Supported releases and support policy: We only support the latest patch version of a release which per semantic
+    versioning convention is identified by the 3rd part of the version string.'
+  - 'Supported releases and support policy: If you are using a container image with a major.minor version tag that
+    is supported per above table, but a patch version lower than the latest patch version, you need to update your
+    images to the latest version to ensure secure operation and take advantage of the latest fixes. If you unexpectedly
+    encounter bugs and require help, please ensure you a'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Industrial-IoT/blob/preview/readme.md
+  path: readme.md
+  blob_sha: 2ecd65f82772ab845bde8f40506904d6044ab556
+  retrieved: true
+- type: manifest
+  path: deploy/kubernetes/debug/Dockerfile
+  blob_sha: 43bff9f75ae57f8e53a2e6d27f092b6288be8ef5
+  retrieved: true
+- type: manifest
+  path: samples/Netcap/src/Dockerfile
+  blob_sha: 04d477f3b50d9efa1fc06a0f4bc3af299e7177e5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 12237610
+    PowerShell: 292543
+    Python: 45772
+    Batchfile: 12266
+    Shell: 9797
+    Bicep: 8009
+    Go Template: 2807
+    Dockerfile: 1330
+- type: Git tree
+  status: captured
+  sha: 38880ba89ad697fc40476952cb0eb77c465569c0
+  truncated: false
+- type: source_file
+  path: samples/Netcap/src/Extensions.cs
+  blob_sha: 9558d515a7d8a67e5d6408085e5d1fe024bb3c6e
+  retrieved: true
+- type: source_file
+  path: samples/Netcap/src/Gateway.cs
+  blob_sha: 45e00d4a2e6af76273dd817909ea17ef82e969a4
+  retrieved: true
+- type: source_file
+  path: samples/Netcap/src/Netcap.cs
+  blob_sha: b3920e25067168cc0b5c195594f6568d6c3d299e
+  retrieved: true
+- type: source_file
+  path: samples/Netcap/src/Pcap.cs
+  blob_sha: 2e1dcd550fc31755d52e50b875f61dde70f4cd11
+  retrieved: true

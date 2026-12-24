@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:11:40+00:00'
+evidence_fingerprint: ee7602ab9a89788fc53d4ccb084ca4b65629b44b46bc31f14ec99e255a215814
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-kotlin
+  repository_id: 121333316
+  url: https://github.com/aws/aws-sdk-kotlin
+  description: Multiplatform AWS SDK for Kotlin
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T00:06:01Z'
+  stars: 508
+  readme_url: https://github.com/aws/aws-sdk-kotlin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 950c6e17ad8309898ca9406bff9c94650c23dd70
+  manifest_paths:
+  - build.gradle.kts
+  - aws-runtime/build.gradle.kts
+  - bom/build.gradle.kts
+  - build-support/build.gradle.kts
+  - buildSrc/build.gradle.kts
+  - dokka-aws/build.gradle.kts
+  source_files_inspected:
+  - aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/arns/Arn.kt
+  - aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/CredentialsInvalidationInterceptor.kt
+  - aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainBearerTokenProvider.kt
+  - aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainCredentialsProvider.kt
+  repository_tree:
+    status: captured
+    sha: 8a83db3fe649b0fb38a86f02fa5bfc6c9ed3d82e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[apache-badge]: https://img.shields.io/badge/license-APACHE2-blue.svg [apache-url]: https://github.com/aws/aws-sdk-kotlin/blob/main/LICENSE'
+  why_used: Multiplatform AWS SDK for Kotlin
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - Smithy
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/arns/Arn.kt,
+    aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/CredentialsInvalidationInterceptor.kt,
+    aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainBearerTokenProvider.kt,
+    aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainCredentialsProvider.kt'
+  setup_and_usage:
+  - 'Getting Started: See the Getting Started Guide to learn how to use the AWS SDK for Kotlin in your program.'
+  limitations:
+  - 'Security: Please refer to our security policy.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-kotlin/blob/main/README.md
+  path: README.md
+  blob_sha: 950c6e17ad8309898ca9406bff9c94650c23dd70
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 34564c49eff91fc55d862b371437cb5f3d62fc51
+  retrieved: true
+- type: manifest
+  path: aws-runtime/build.gradle.kts
+  blob_sha: c116815d7cfffac5ba0b48d09d079dedfcdcea91
+  retrieved: true
+- type: manifest
+  path: bom/build.gradle.kts
+  blob_sha: 9678ae67404a932631386ad43f20d7ba9457b75e
+  retrieved: true
+- type: manifest
+  path: build-support/build.gradle.kts
+  blob_sha: 78d5d92517758704e1eee399b7ceaaa83c668fac
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: bcf1afae3e8812a2ccd7e579bd8432870d7c1fa3
+  retrieved: true
+- type: manifest
+  path: dokka-aws/build.gradle.kts
+  blob_sha: b3dc49c574a193901c1cb4d320cb1089ea6c4458
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 2772003
+    Smithy: 13519
+- type: Git tree
+  status: captured
+  sha: 8a83db3fe649b0fb38a86f02fa5bfc6c9ed3d82e
+  truncated: false
+- type: source_file
+  path: aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/arns/Arn.kt
+  blob_sha: fdfeafe1b719fe3fa8ef6cb210bdec3846b3869f
+  retrieved: true
+- type: source_file
+  path: aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/CredentialsInvalidationInterceptor.kt
+  blob_sha: 6ec12f01934133d19db683bc9b4f7436fe4b02af
+  retrieved: true
+- type: source_file
+  path: aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainBearerTokenProvider.kt
+  blob_sha: 604b3984233aa09bc963466cf4595a9512d1223a
+  retrieved: true
+- type: source_file
+  path: aws-runtime/aws-config/common/src/aws/sdk/kotlin/runtime/auth/credentials/DefaultChainCredentialsProvider.kt
+  blob_sha: 752a67b46ca84a1087895a14dbeba0007a490ebf
+  retrieved: true

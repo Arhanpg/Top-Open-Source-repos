@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:21:23+00:00'
+evidence_fingerprint: 699cc9a6e027747367271802ecddb766ef32019eb336eb9aba47c8b2980b91d2
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk
+  repository_id: 470186320
+  url: https://github.com/aws-samples/amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk
+  description: This repository describes how to integrate Amazon Cognito User Pool(OAuth 2.0 Client credentials
+    grant) and Amazon API Gateway(Cognito Authorizer) using AWS CDK.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-10T02:06:07Z'
+  stars: 51
+  readme_url: https://github.com/aws-samples/amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 08590f479cb043c3965633d712c1bccb0f6bd314
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - codes/lambda/book-api/src/index.js
+  - codes/lambda/user-api/src/index.js
+  - lib/template/app-config.ts
+  - lib/template/app-context.ts
+  repository_tree:
+    status: captured
+    sha: e1df3fde949f8962792649da8fd059d6aa15fe98
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository describes how to integrate Amazon Cognito User Pool(OAuth 2.0 Client credentials grant)
+    and Amazon API Gateway(Cognito Authorizer) using AWS CDK. This sample is applicable to a usecase for machine
+    to machine authorization rather than user-login authentication. All resources and configuration is provided
+    through AWS CDK(typescript codes).
+  why_used: This repository describes how to integrate Amazon Cognito User Pool(OAuth 2.0 Client credentials grant)
+    and Amazon API Gateway(Cognito Authorizer) using AWS CDK.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - env-var
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codes/lambda/book-api/src/index.js,
+    codes/lambda/user-api/src/index.js, lib/template/app-config.ts, lib/template/app-context.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-and-api-gateway-based-machine-to-machine-authorization-using-aws-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 08590f479cb043c3965633d712c1bccb0f6bd314
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ba7a4fcd63908ea901546dd354a130083c068c57
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 53144
+    JavaScript: 2536
+    Shell: 2411
+- type: Git tree
+  status: captured
+  sha: e1df3fde949f8962792649da8fd059d6aa15fe98
+  truncated: false
+- type: source_file
+  path: codes/lambda/book-api/src/index.js
+  blob_sha: 71667c605d619d928677299aac6c3a1d3593f9dd
+  retrieved: true
+- type: source_file
+  path: codes/lambda/user-api/src/index.js
+  blob_sha: 71667c605d619d928677299aac6c3a1d3593f9dd
+  retrieved: true
+- type: source_file
+  path: lib/template/app-config.ts
+  blob_sha: 02e3d993904f152821b114d2eb12db195df1d1fb
+  retrieved: true
+- type: source_file
+  path: lib/template/app-context.ts
+  blob_sha: f076bdf9eb7d062637043275655bfbbca5b69a54
+  retrieved: true

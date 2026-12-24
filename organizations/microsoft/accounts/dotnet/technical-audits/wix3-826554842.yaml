@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:21:48+00:00'
+evidence_fingerprint: 80a5e18b4ca7925f36c1b7485c58b1dc917960f4a06388164ab9339582f36a45
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/wix3
+  repository_id: 826554842
+  url: https://github.com/dotnet/wix3
+  description: WiX Toolset v3.x
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-06-24T23:23:08Z'
+  stars: 3
+  readme_url: https://github.com/dotnet/wix3/blob/develop/Readme.md
+  readme_path: Readme.md
+  readme_sha: 5bc40b3e93b191b3c3deca98d88ade5b12120b71
+  manifest_paths:
+  - test/data/BurnTestPayloads/MSIsandMSPs/src/Makefile
+  source_files_inspected:
+  - src/burn/engine/apply.cpp
+  - src/burn/engine/apply.h
+  - src/burn/engine/approvedexe.cpp
+  - src/burn/engine/approvedexe.h
+  repository_tree:
+    status: captured
+    sha: b7d47ce8af244f0ec6187df402f8242b1977ad57
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The WiX Toolset builds Windows installation packages from XML source code. The toolset supports a command-line
+    environment that developers may integrate into their build processes to build Windows Installer (MSI) packages
+    and executable bundles. The WiX GitHub project hosts the WiX source code Git repositories. The following links
+    will take you to more details:'
+  why_used: WiX Toolset v3.x
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - C
+    - HTML
+    - Batchfile
+    - CSS
+    - JavaScript
+    - Makefile
+    - Roff
+    - VBScript
+    - TSQL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/burn/engine/apply.cpp,
+    src/burn/engine/apply.h, src/burn/engine/approvedexe.cpp, src/burn/engine/approvedexe.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/wix3/blob/develop/Readme.md
+  path: Readme.md
+  blob_sha: 5bc40b3e93b191b3c3deca98d88ade5b12120b71
+  retrieved: true
+- type: manifest
+  path: test/data/BurnTestPayloads/MSIsandMSPs/src/Makefile
+  blob_sha: 6760ea7d814c0781f02091e9603c081bf94ed852
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 10420856
+    C++: 4807571
+    C: 448635
+    HTML: 118940
+    Batchfile: 14142
+    CSS: 13248
+    JavaScript: 11448
+    Makefile: 10738
+    Roff: 8583
+    VBScript: 2888
+    TSQL: 784
+- type: Git tree
+  status: captured
+  sha: b7d47ce8af244f0ec6187df402f8242b1977ad57
+  truncated: false
+- type: source_file
+  path: src/burn/engine/apply.cpp
+  blob_sha: 879b99b84d0a8bdd439797554ff9c8b65b8e5b75
+  retrieved: true
+- type: source_file
+  path: src/burn/engine/apply.h
+  blob_sha: b717251e1cf0bc4d70a61bba9c96aee5409cbce8
+  retrieved: true
+- type: source_file
+  path: src/burn/engine/approvedexe.cpp
+  blob_sha: 9f4459f59636a23d5085c251ac54ae3285f79c4f
+  retrieved: true
+- type: source_file
+  path: src/burn/engine/approvedexe.h
+  blob_sha: 23f3b1bb69eca0a7273f27cd90e5242da14e29c7
+  retrieved: true

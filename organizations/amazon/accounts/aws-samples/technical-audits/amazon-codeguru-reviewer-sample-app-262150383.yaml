@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:05:23+00:00'
+evidence_fingerprint: 792e26013187a74167e438290e79723108c735dec58072a58c2596d136904f2c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-reviewer-sample-app
+  repository_id: 262150383
+  url: https://github.com/aws-samples/amazon-codeguru-reviewer-sample-app
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-12T01:57:31Z'
+  stars: 38
+  readme_url: https://github.com/aws-samples/amazon-codeguru-reviewer-sample-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9fd4551462c588dcce3293a35a45a72c8590281d
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/some-package/java/com/mainpackage/Main.java
+  - src/main/java/com/shipmentEvents/handlers/EventHandler.java
+  - src/main/java/com/shipmentEvents/util/Constants.java
+  - src/main/java/com/shipmentEvents/util/S3ClientUtil.java
+  repository_tree:
+    status: captured
+    sha: 7fd692096f1da96ebe7303134a79ea6c1e3d2a6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application is intended as a test case for Amazon CodeGuru Reviewer, a service that uses program
+    analysis and machine learning to detect potential defects in code. The implementation of this example is intentionally
+    suboptimal to demonstrate the ability of CodeGuru Reviewer to provide recommendations. You should not use this
+    example code in production.
+  why_used: This application is intended as a test case for Amazon CodeGuru Reviewer, a service that uses program
+    analysis and machine learning to detect potential defects in code. The implementation of this example is intentionally
+    suboptimal to demonstrate the ability of CodeGuru Reviewer to provide recommendations. You should not use this
+    example code in production.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - Guru-Sample-application
+    - aws-java-sdk-s3
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - commons-lang3
+    - maven-shade-plugin
+    - shopify-sdk
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/some-package/java/com/mainpackage/Main.java,
+    src/main/java/com/shipmentEvents/handlers/EventHandler.java, src/main/java/com/shipmentEvents/util/Constants.java,
+    src/main/java/com/shipmentEvents/util/S3ClientUtil.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-reviewer-sample-app/blob/master/README.md
+  path: README.md
+  blob_sha: 9fd4551462c588dcce3293a35a45a72c8590281d
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: a6bba101c203bd3fcada77729b7b7ef3f4493c5c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 11473
+- type: Git tree
+  status: captured
+  sha: 7fd692096f1da96ebe7303134a79ea6c1e3d2a6c
+  truncated: false
+- type: source_file
+  path: src/some-package/java/com/mainpackage/Main.java
+  blob_sha: a29f50a7bdd30fe6c5d44863bd098d943110c1b2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/shipmentEvents/handlers/EventHandler.java
+  blob_sha: aa77b00736e68a4c6827dd2218a24306fa8ecb0b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/shipmentEvents/util/Constants.java
+  blob_sha: 60e1a3cdba19eaab9f6d12e4a0b6f1daf023c70c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/shipmentEvents/util/S3ClientUtil.java
+  blob_sha: 16554f271faaf539db4c291f7ddf1f80f8eb1c64
+  retrieved: true

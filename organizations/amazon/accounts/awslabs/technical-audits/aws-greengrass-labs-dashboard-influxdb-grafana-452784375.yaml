@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:23:07+00:00'
+evidence_fingerprint: fba381f220f454b29b63e8f87f46902147429e1dce3933bdc3dd5d6437458503
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-dashboard-influxdb-grafana
+  repository_id: 452784375
+  url: https://github.com/awslabs/aws-greengrass-labs-dashboard-influxdb-grafana
+  description: The AWS IoT Greengrass Labs InfluxDB Grafana Dashboard Component (aws.greengrass.labs.dashboard.InfluxDBGrafana)
+    allows you to provision and manage a fully setup Grafana Dashboard connected to InfluxDB.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-11T23:28:55Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-dashboard-influxdb-grafana/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7983aff35b7ff4cead1e26c8b53b02cd8cb0ef59
+  manifest_paths: []
+  source_files_inspected:
+  - src/addGrafanaDataSources.py
+  - src/dashboard.py
+  - src/retrieveGrafanaSecrets.py
+  repository_tree:
+    status: captured
+    sha: 7154ba9327ae0640a8d5714bb59a6245806fc24e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS IoT Greengrass component allows you to automatically provision and manage a local real-time
+    telemetry dashboard with InfluxDB and Grafana on your device.
+  why_used: The AWS IoT Greengrass Labs InfluxDB Grafana Dashboard Component (aws.greengrass.labs.dashboard.InfluxDBGrafana)
+    allows you to provision and manage a fully setup Grafana Dashboard connected to InfluxDB.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/addGrafanaDataSources.py,
+    src/dashboard.py, src/retrieveGrafanaSecrets.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-dashboard-influxdb-grafana/blob/main/README.md
+  path: README.md
+  blob_sha: 7983aff35b7ff4cead1e26c8b53b02cd8cb0ef59
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 34829
+- type: Git tree
+  status: captured
+  sha: 7154ba9327ae0640a8d5714bb59a6245806fc24e
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/addGrafanaDataSources.py
+  blob_sha: 735c19bb8d362fac6cc282a77c920b1b98bfb126
+  retrieved: true
+- type: source_file
+  path: src/dashboard.py
+  blob_sha: 3924362c6e92bea363f2e64dedc593a984edfbb9
+  retrieved: true
+- type: source_file
+  path: src/retrieveGrafanaSecrets.py
+  blob_sha: 36b42ed625d85730e2eabd632a848d61f3f588e3
+  retrieved: true

@@ -1,0 +1,195 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:17:55+00:00'
+evidence_fingerprint: 9b6ca5b349155d5bc09cf35b28485e2b2630d383ca52a8a50705fb175f3bf20e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/sumren
+  repository_id: 574722580
+  url: https://github.com/amazon-science/sumren
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T14:49:18Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/sumren/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c3cf821713ace63fbeaf6ec9d546b8630e04714d
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - download_cc.sh
+  - expand_eval.py
+  - expand_train.py
+  - map_cc.sh
+  repository_tree:
+    status: captured
+    sha: 1ceec98cc253cc22ab5a188d71f7f54eb7ed7b67
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code used for creating the dataset in the paper:'
+  why_used: 'This repository contains the code used for creating the dataset in the paper:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - Jinja2
+    - MarkupSafe
+    - Pillow
+    - PyYAML
+    - Pygments
+    - allennlp
+    - attrs
+    - base58
+    - beautifulsoup4
+    - blis
+    - boto3
+    - botocore
+    - cached-path
+    - cachetools
+    - catalogue
+    - charset-normalizer
+    - click
+    - commonmark
+    - cssselect
+    - cymem
+    - dill
+    - docker-pycreds
+    - exceptiongroup
+    - fairscale
+    - feedfinder2
+    - feedparser
+    - filelock
+    - gitdb
+    - google-api-core
+    - google-auth
+    - google-cloud-core
+    - google-cloud-storage
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - h5py
+    - huggingface-hub
+    - idna
+    - iniconfig
+    - jieba3k
+    - jmespath
+    - joblib
+    - jsonnet
+    - langcodes
+    - lmdb
+    - lxml
+    - more-itertools
+    - murmurhash
+    - newspaper3k
+    - nltk
+    - numpy
+    - packaging
+    - pathtools
+    - pathy
+    - pluggy
+    - preshed
+    - promise
+    - protobuf
+    - psutil
+    - pyasn1
+    - pyasn1-modules
+    - pydantic
+    - pytest
+    - python-dateutil
+    - regex
+    - requests
+    - requests-file
+    - rich
+    - rsa
+    - s3transfer
+    - sacremoses
+    - scikit-learn
+    - scipy
+    - sentencepiece
+    - sentry-sdk
+    - setproctitle
+    - sgmllib3k
+    - shortuuid
+    - six
+    - smart-open
+    - smmap
+    - soupsieve
+    - spacy
+    - spacy-legacy
+    - spacy-loggers
+    - srsly
+    - tensorboardX
+    - termcolor
+    - thinc
+    - threadpoolctl
+    - tinysegmenter
+    - tldextract
+    - tokenizers
+    - tomli
+    - torch
+    - torchvision
+    - tqdm
+    - traitlets
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: download_cc.sh, expand_eval.py,
+    expand_train.py, map_cc.sh'
+  setup_and_usage:
+  - 'Installation: Please follow the steps below for installation:'
+  - 'Installation: conda create --name sumren python=3.8.15'
+  - 'Installation: conda activate sumren'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/sumren/blob/main/README.md
+  path: README.md
+  blob_sha: c3cf821713ace63fbeaf6ec9d546b8630e04714d
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cdbfe5be66c61717f5532a65cd10ee85b1020a8b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11912
+    Shell: 605
+- type: Git tree
+  status: captured
+  sha: 1ceec98cc253cc22ab5a188d71f7f54eb7ed7b67
+  truncated: false
+- type: source_file
+  path: download_cc.sh
+  blob_sha: 854f541dd82915766073a807f0c7103be68cd352
+  retrieved: true
+- type: source_file
+  path: expand_eval.py
+  blob_sha: 3fe0e5c3fdc3717d4a468ccac488575752e5bb99
+  retrieved: true
+- type: source_file
+  path: expand_train.py
+  blob_sha: f372d61614d0d8e7097e15ed471c8010f9f0bffb
+  retrieved: true
+- type: source_file
+  path: map_cc.sh
+  blob_sha: d602562e95955b1fa8208b1a6d3c6808f2e30acb
+  retrieved: true

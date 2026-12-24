@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-24T09:28:47+00:00
+Updated: 2026-12-24T20:31:26+00:00
 
 ## Status counts
 
-- evidence_only: 365
+- evidence_only: 382
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -357,7 +357,24 @@ Updated: 2026-12-24T09:28:47+00:00
 | cloud-sql-proxy-43526067 | evidence_only | [cloud-sql-proxy-43526067.md](cloud-sql-proxy-43526067.md) | [cloud-sql-proxy-43526067.yaml](cloud-sql-proxy-43526067.yaml) |
 | cloud-sql-proxy-operator-526268629 | evidence_only | [cloud-sql-proxy-operator-526268629.md](cloud-sql-proxy-operator-526268629.md) | [cloud-sql-proxy-operator-526268629.yaml](cloud-sql-proxy-operator-526268629.yaml) |
 | cloud-sql-python-connector-193736469 | evidence_only | [cloud-sql-python-connector-193736469.md](cloud-sql-python-connector-193736469.md) | [cloud-sql-python-connector-193736469.yaml](cloud-sql-python-connector-193736469.yaml) |
+| cloud-sql-sqlserver-plugin-1055656778 | evidence_only | [cloud-sql-sqlserver-plugin-1055656778.md](cloud-sql-sqlserver-plugin-1055656778.md) | [cloud-sql-sqlserver-plugin-1055656778.yaml](cloud-sql-sqlserver-plugin-1055656778.yaml) |
+| cloud-storage-docs-json-api-examples-18888616 | evidence_only | [cloud-storage-docs-json-api-examples-18888616.md](cloud-storage-docs-json-api-examples-18888616.md) | [cloud-storage-docs-json-api-examples-18888616.yaml](cloud-storage-docs-json-api-examples-18888616.yaml) |
+| cloud-storage-docs-xml-api-examples-18849272 | evidence_only | [cloud-storage-docs-xml-api-examples-18849272.md](cloud-storage-docs-xml-api-examples-18849272.md) | [cloud-storage-docs-xml-api-examples-18849272.yaml](cloud-storage-docs-xml-api-examples-18849272.yaml) |
+| cloud-tasks-pizza-map-215137227 | evidence_only | [cloud-tasks-pizza-map-215137227.md](cloud-tasks-pizza-map-215137227.md) | [cloud-tasks-pizza-map-215137227.yaml](cloud-tasks-pizza-map-215137227.yaml) |
+| cloud-testenv-broker-36515222 | evidence_only | [cloud-testenv-broker-36515222.md](cloud-testenv-broker-36515222.md) | [cloud-testenv-broker-36515222.yaml](cloud-testenv-broker-36515222.yaml) |
+| cloud-trace-data-source-plugin-653925244 | evidence_only | [cloud-trace-data-source-plugin-653925244.md](cloud-trace-data-source-plugin-653925244.md) | [cloud-trace-data-source-plugin-653925244.yaml](cloud-trace-data-source-plugin-653925244.yaml) |
+| cloud-trace-java-41767364 | evidence_only | [cloud-trace-java-41767364.md](cloud-trace-java-41767364.md) | [cloud-trace-java-41767364.yaml](cloud-trace-java-41767364.yaml) |
+| cloud-trace-java-instrumentation-74059585 | evidence_only | [cloud-trace-java-instrumentation-74059585.md](cloud-trace-java-instrumentation-74059585.md) | [cloud-trace-java-instrumentation-74059585.yaml](cloud-trace-java-instrumentation-74059585.yaml) |
+| cloud-vision-50685592 | evidence_only | [cloud-vision-50685592.md](cloud-vision-50685592.md) | [cloud-vision-50685592.yaml](cloud-vision-50685592.yaml) |
+| cloud-workbench-693693424 | evidence_only | [cloud-workbench-693693424.md](cloud-workbench-693693424.md) | [cloud-workbench-693693424.yaml](cloud-workbench-693693424.yaml) |
+| cloud-workstations-custom-image-examples-886951581 | evidence_only | [cloud-workstations-custom-image-examples-886951581.md](cloud-workstations-custom-image-examples-886951581.md) | [cloud-workstations-custom-image-examples-886951581.yaml](cloud-workstations-custom-image-examples-886951581.yaml) |
+| cloudbowl-microservice-game-241275380 | evidence_only | [cloudbowl-microservice-game-241275380.md](cloudbowl-microservice-game-241275380.md) | [cloudbowl-microservice-game-241275380.yaml](cloudbowl-microservice-game-241275380.yaml) |
+| cloudbuild-integration-testing-171782604 | evidence_only | [cloudbuild-integration-testing-171782604.md](cloudbuild-integration-testing-171782604.md) | [cloudbuild-integration-testing-171782604.yaml](cloudbuild-integration-testing-171782604.yaml) |
+| cloudbuild-test-runner-example-80237811 | evidence_only | [cloudbuild-test-runner-example-80237811.md](cloudbuild-test-runner-example-80237811.md) | [cloudbuild-test-runner-example-80237811.yaml](cloudbuild-test-runner-example-80237811.yaml) |
+| cloudcdn-signed-cookie-nginx-279452472 | evidence_only | [cloudcdn-signed-cookie-nginx-279452472.md](cloudcdn-signed-cookie-nginx-279452472.md) | [cloudcdn-signed-cookie-nginx-279452472.yaml](cloudcdn-signed-cookie-nginx-279452472.yaml) |
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
+| cloudjourneysidecar-184157900 | evidence_only | [cloudjourneysidecar-184157900.md](cloudjourneysidecar-184157900.md) | [cloudjourneysidecar-184157900.yaml](cloudjourneysidecar-184157900.yaml) |
+| cloudml-apigee-serving-141202152 | evidence_only | [cloudml-apigee-serving-141202152.md](cloudml-apigee-serving-141202152.md) | [cloudml-apigee-serving-141202152.yaml](cloudml-apigee-serving-141202152.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |

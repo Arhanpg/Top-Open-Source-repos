@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:25:00+00:00'
+evidence_fingerprint: 828ec14de03a7bd619bbc580872eca2140dbfc41f301ea1dc95d69a265fb5db8
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/wpf
+  repository_id: 153711945
+  url: https://github.com/dotnet/wpf
+  description: WPF is a .NET Core UI framework for building Windows desktop applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T02:19:13Z'
+  stars: 7779
+  readme_url: https://github.com/dotnet/wpf/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2075d8550b08b344f9ade429ce1df70a0494a857
+  manifest_paths:
+  - src/Microsoft.DotNet.Wpf/src/WpfGfx/core/common/exts/makefile
+  - src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/Collector/makefile
+  - src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/Compiler/makefile
+  - src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/PixelShader/makefile
+  - src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/Platform/makefile
+  source_files_inspected:
+  - src/Microsoft.DotNet.Wpf/src/DirectWriteForwarder/main.cpp
+  - src/Microsoft.DotNet.Wpf/src/WpfGfx/core/hw/shaders/ShaderGen/main.cpp
+  - src/Microsoft.DotNet.Wpf/cycle-breakers/PresentationFramework/System.Windows.Controls.DocumentViewer.cs
+  - src/Microsoft.DotNet.Wpf/cycle-breakers/PresentationFramework/System.Windows.Controls.PageRange.cs
+  repository_tree:
+    status: captured
+    sha: 85144717a0c679924bf04390d7e38b51d3b26a4f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# Windows Presentation Foundation (WPF)"
+  why_used: WPF is a .NET Core UI framework for building Windows desktop applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - C
+    - PowerShell
+    - Smalltalk
+    - Shell
+    - Roff
+    - Smarty
+    - Perl
+    - Batchfile
+    - HLSL
+    - Assembly
+    - Python
+    - Go Template
+    - CMake
+    - CWeb
+    - BitBake
+    - Visual Basic .NET
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DotNet.Wpf/src/DirectWriteForwarder/main.cpp,
+    src/Microsoft.DotNet.Wpf/src/WpfGfx/core/hw/shaders/ShaderGen/main.cpp, src/Microsoft.DotNet.Wpf/cycle-breakers/PresentationFramework/System.Windows.Controls.DocumentViewer.cs,
+    src/Microsoft.DotNet.Wpf/cycle-breakers/PresentationFramework/System.Windows.Controls.PageRange.cs'
+  setup_and_usage:
+  - 'Getting started: * .NET 6.0 SDK, .NET 7.0 SDK, .NET 8.0 SDK, .NET 9.0 SDK'
+  - 'Getting started: * Getting started instructions'
+  - 'Getting started: * Migrating .NET Framework WPF Apps to .NET Core'
+  limitations:
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately, via email,
+    to the Microsoft Security Response Center (MSRC) . You should receive a response within 24 hours. If for some
+    reason you do not, please follow up via email to ensure we received your original message. Further information,
+    including the MSRC PGP key, can be found in the Security TechC'
+  - 'Reporting security issues and security bugs: Also see info about related Microsoft .NET Core and ASP.NET Core
+    Bug Bounty Program.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/wpf/blob/main/README.md
+  path: README.md
+  blob_sha: 2075d8550b08b344f9ade429ce1df70a0494a857
+  retrieved: true
+- type: manifest
+  path: src/Microsoft.DotNet.Wpf/src/WpfGfx/core/common/exts/makefile
+  blob_sha: 6ee4f43fa46bdf2a8aa8ac429d1bd61221cd5bd6
+  retrieved: true
+- type: manifest
+  path: src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/Collector/makefile
+  blob_sha: 6ee4f43fa46bdf2a8aa8ac429d1bd61221cd5bd6
+  retrieved: true
+- type: manifest
+  path: src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/Compiler/makefile
+  blob_sha: 6ee4f43fa46bdf2a8aa8ac429d1bd61221cd5bd6
+  retrieved: true
+- type: manifest
+  path: src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/PixelShader/makefile
+  blob_sha: 6ee4f43fa46bdf2a8aa8ac429d1bd61221cd5bd6
+  retrieved: true
+- type: manifest
+  path: src/Microsoft.DotNet.Wpf/src/WpfGfx/core/fxjit/Platform/makefile
+  blob_sha: 6ee4f43fa46bdf2a8aa8ac429d1bd61221cd5bd6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 73086905
+    C++: 11453022
+    C: 4600356
+    PowerShell: 245797
+    Smalltalk: 233630
+    Shell: 187385
+    Roff: 150205
+    Smarty: 116643
+    Perl: 79888
+    Batchfile: 54352
+    HLSL: 42816
+    Assembly: 24734
+    Python: 21828
+    Go Template: 16176
+    CMake: 14295
+    CWeb: 12172
+    BitBake: 4344
+    Visual Basic .NET: 2787
+    Makefile: 1205
+- type: Git tree
+  status: captured
+  sha: 85144717a0c679924bf04390d7e38b51d3b26a4f
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DotNet.Wpf/src/DirectWriteForwarder/main.cpp
+  blob_sha: dfa1bf5bd041b40a6e44a4267d1be2e071f13cff
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.Wpf/src/WpfGfx/core/hw/shaders/ShaderGen/main.cpp
+  blob_sha: c8fd0bc58098b549c619f4d77e4c2368fe996942
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.Wpf/cycle-breakers/PresentationFramework/System.Windows.Controls.DocumentViewer.cs
+  blob_sha: fff31a2b7b132a552549cf25aa8be6d656cb2014
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.Wpf/cycle-breakers/PresentationFramework/System.Windows.Controls.PageRange.cs
+  blob_sha: ec8b08d833f6ef42684438e1ac60fdda3e2039c0
+  retrieved: true

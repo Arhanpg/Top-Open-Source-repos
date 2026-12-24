@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:11:31+00:00'
+evidence_fingerprint: 6b2b8399f2b9aeb5c3f40afd5e55da1f532f1357aed20f077b6e8d69f3f4c5cb
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/street-reasoning
+  repository_id: 608442282
+  url: https://github.com/amazon-science/street-reasoning
+  description: 'STREET: a multi-task and multi-step reasoning dataset'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-28T01:19:30Z'
+  stars: 26
+  readme_url: https://github.com/amazon-science/street-reasoning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: be0204f40e7a7fa4920f65250b715070f4c46752
+  manifest_paths: []
+  source_files_inspected:
+  - run_street_data_generation.py
+  - utils/dataset_utils.py
+  - utils/utils.py
+  repository_tree:
+    status: captured
+    sha: 13fa1c4a9b9238cc09411de1d925a7e76330b924
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the annotations and script to generate the data for the STREET dataset.
+  why_used: 'STREET: a multi-task and multi-step reasoning dataset'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: run_street_data_generation.py,
+    utils/__init__.py, utils/dataset_utils.py, utils/utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/street-reasoning/blob/main/README.md
+  path: README.md
+  blob_sha: be0204f40e7a7fa4920f65250b715070f4c46752
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 25193
+- type: Git tree
+  status: captured
+  sha: 13fa1c4a9b9238cc09411de1d925a7e76330b924
+  truncated: false
+- type: source_file
+  path: run_street_data_generation.py
+  blob_sha: dc2e88ebbfde2a6ba87b8e62c5784d9654334a80
+  retrieved: true
+- type: source_file
+  path: utils/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: utils/dataset_utils.py
+  blob_sha: de39705a3bfd2576c73eedadb92f683cda6b2e4f
+  retrieved: true
+- type: source_file
+  path: utils/utils.py
+  blob_sha: b7e21f9a681e75542eda68d14e27ed3ab4c13fb0
+  retrieved: true

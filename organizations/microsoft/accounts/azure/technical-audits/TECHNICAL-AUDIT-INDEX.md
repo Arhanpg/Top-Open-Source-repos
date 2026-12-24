@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-24T09:28:52+00:00
+Updated: 2026-12-24T20:31:32+00:00
 
 ## Status counts
 
-- evidence_only: 352
+- evidence_only: 369
 
 ## Repository dossiers
 
@@ -361,4 +361,21 @@ Updated: 2026-12-24T09:28:52+00:00
 | guestconfiguration-162737999 | evidence_only | [guestconfiguration-162737999.md](guestconfiguration-162737999.md) | [guestconfiguration-162737999.yaml](guestconfiguration-162737999.yaml) |
 | guestproxyagent-769353745 | evidence_only | [guestproxyagent-769353745.md](guestproxyagent-769353745.md) | [guestproxyagent-769353745.yaml](guestproxyagent-769353745.yaml) |
 | guidance-observability-472395744 | evidence_only | [guidance-observability-472395744.md](guidance-observability-472395744.md) | [guidance-observability-472395744.yaml](guidance-observability-472395744.yaml) |
+| hadoop-migrations-348282374 | evidence_only | [hadoop-migrations-348282374.md](hadoop-migrations-348282374.md) | [hadoop-migrations-348282374.yaml](hadoop-migrations-348282374.yaml) |
+| hangman-91612665 | evidence_only | [hangman-91612665.md](hangman-91612665.md) | [hangman-91612665.yaml](hangman-91612665.yaml) |
+| hci-quickstart-templates-766790926 | evidence_only | [hci-quickstart-templates-766790926.md](hci-quickstart-templates-766790926.md) | [hci-quickstart-templates-766790926.yaml](hci-quickstart-templates-766790926.yaml) |
+| hdinsight-295818899 | evidence_only | [hdinsight-295818899.md](hdinsight-295818899.md) | [hdinsight-295818899.yaml](hdinsight-295818899.yaml) |
+| health-data-and-ai-blueprint-116878164 | evidence_only | [health-data-and-ai-blueprint-116878164.md](health-data-and-ai-blueprint-116878164.md) | [health-data-and-ai-blueprint-116878164.yaml](health-data-and-ai-blueprint-116878164.yaml) |
+| hpc-accelerator-527992332 | evidence_only | [hpc-accelerator-527992332.md](hpc-accelerator-527992332.md) | [hpc-accelerator-527992332.yaml](hpc-accelerator-527992332.yaml) |
+| hubandspokeresearchenclave-588668830 | evidence_only | [hubandspokeresearchenclave-588668830.md](hubandspokeresearchenclave-588668830.md) | [hubandspokeresearchenclave-588668830.yaml](hubandspokeresearchenclave-588668830.yaml) |
+| huggingface-on-azure-databricks-537158698 | evidence_only | [huggingface-on-azure-databricks-537158698.md](huggingface-on-azure-databricks-537158698.md) | [huggingface-on-azure-databricks-537158698.yaml](huggingface-on-azure-databricks-537158698.yaml) |
+| hyperledger-fabric-on-azure-kubernetes-service-214242804 | evidence_only | [hyperledger-fabric-on-azure-kubernetes-service-214242804.md](hyperledger-fabric-on-azure-kubernetes-service-214242804.md) | [hyperledger-fabric-on-azure-kubernetes-service-214242804.yaml](hyperledger-fabric-on-azure-kubernetes-service-214242804.yaml) |
+| iac-telemetry-790583669 | evidence_only | [iac-telemetry-790583669.md](iac-telemetry-790583669.md) | [iac-telemetry-790583669.yaml](iac-telemetry-790583669.yaml) |
+| ignite-finetuning-workshop-855343974 | evidence_only | [ignite-finetuning-workshop-855343974.md](ignite-finetuning-workshop-855343974.md) | [ignite-finetuning-workshop-855343974.yaml](ignite-finetuning-workshop-855343974.yaml) |
+| ignite2019-iac-pre-day-docs-213727211 | evidence_only | [ignite2019-iac-pre-day-docs-213727211.md](ignite2019-iac-pre-day-docs-213727211.md) | [ignite2019-iac-pre-day-docs-213727211.yaml](ignite2019-iac-pre-day-docs-213727211.yaml) |
+| imageclassificationusingcntk-92549546 | evidence_only | [imageclassificationusingcntk-92549546.md](imageclassificationusingcntk-92549546.md) | [imageclassificationusingcntk-92549546.yaml](imageclassificationusingcntk-92549546.yaml) |
+| imagesimilarityusingcntk-89243362 | evidence_only | [imagesimilarityusingcntk-89243362.md](imagesimilarityusingcntk-89243362.md) | [imagesimilarityusingcntk-89243362.yaml](imagesimilarityusingcntk-89243362.yaml) |
+| industrial-iot-173776180 | evidence_only | [industrial-iot-173776180.md](industrial-iot-173776180.md) | [industrial-iot-173776180.yaml](industrial-iot-173776180.yaml) |
+| industrial-iot-gateway-installer-189879840 | evidence_only | [industrial-iot-gateway-installer-189879840.md](industrial-iot-gateway-installer-189879840.md) | [industrial-iot-gateway-installer-189879840.yaml](industrial-iot-gateway-installer-189879840.yaml) |
+| isd-skills-guild-761141125 | evidence_only | [isd-skills-guild-761141125.md](isd-skills-guild-761141125.md) | [isd-skills-guild-761141125.yaml](isd-skills-guild-761141125.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

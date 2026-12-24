@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:06:59+00:00'
+evidence_fingerprint: d8803ff55b0bae36f3b1822934938ddfbb1e24a2abd834b3f1ed59623a83baa4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-ruby-detectors
+  repository_id: 731389552
+  url: https://github.com/aws-samples/amazon-codeguru-ruby-detectors
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-15T22:33:27Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-codeguru-ruby-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  manifest_paths: []
+  source_files_inspected:
+  - src/ruby/detectors/code-injection/code-injection.rb
+  - src/ruby/detectors/cross-site-request-forgery/cross-site-request-forgery.rb
+  - src/ruby/detectors/cross-site-scripting/cross-site-scripting.rb
+  - src/ruby/detectors/divide_by_zero/divide_by_zero.rb
+  repository_tree:
+    status: captured
+    sha: 5ef4903b27018cb3ef646d51ff745c22e96f6fcf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'TODO: Fill this README out!'
+  why_used: 'TODO: Fill this README out!'
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ruby/detectors/code-injection/code-injection.rb,
+    src/ruby/detectors/cross-site-request-forgery/cross-site-request-forgery.rb, src/ruby/detectors/cross-site-scripting/cross-site-scripting.rb,
+    src/ruby/detectors/divide_by_zero/divide_by_zero.rb'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-ruby-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 847260ca5152a8bc296dc62b079cd4828de63e8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 15528
+- type: Git tree
+  status: captured
+  sha: 5ef4903b27018cb3ef646d51ff745c22e96f6fcf
+  truncated: false
+- type: source_file
+  path: src/ruby/detectors/code-injection/code-injection.rb
+  blob_sha: fb4eb56f1ed1b455a836e842785aaa10c8e5c9cc
+  retrieved: true
+- type: source_file
+  path: src/ruby/detectors/cross-site-request-forgery/cross-site-request-forgery.rb
+  blob_sha: 05616356ec2c83d133df9708a79c5d57e7b3f991
+  retrieved: true
+- type: source_file
+  path: src/ruby/detectors/cross-site-scripting/cross-site-scripting.rb
+  blob_sha: 14a50a19658f521556f8d084b55eeab2b6fe92bb
+  retrieved: true
+- type: source_file
+  path: src/ruby/detectors/divide_by_zero/divide_by_zero.rb
+  blob_sha: 659ad468d065424fbe69e4ed07f444e9df7d77f4
+  retrieved: true

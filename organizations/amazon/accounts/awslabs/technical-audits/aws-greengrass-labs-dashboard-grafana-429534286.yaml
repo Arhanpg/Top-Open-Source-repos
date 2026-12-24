@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:21:31+00:00'
+evidence_fingerprint: 929ad34a16054047ccc816e3a19c17da16ca6415ada90a55aa2ce09c0c5592ab
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-dashboard-grafana
+  repository_id: 429534286
+  url: https://github.com/awslabs/aws-greengrass-labs-dashboard-grafana
+  description: The AWS IoT Greengrass Labs Grafana Component (aws.greengrass.labs.dashboard.Grafana) allows you
+    to provision and manage a local Grafana instance on your device.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-04T21:23:41Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-dashboard-grafana/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 670019271cf8e86206b1558a4ef7514ac34a5a82
+  manifest_paths: []
+  source_files_inspected:
+  - src/retrieveGrafanaSecrets.py
+  - src/run_grafana.sh
+  repository_tree:
+    status: captured
+    sha: c709ea1203f995cb288a2326a4eba6f505bcc7e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS IoT Greengrass component allows you to provision and manage a local Grafana instance on your
+    device.
+  why_used: The AWS IoT Greengrass Labs Grafana Component (aws.greengrass.labs.dashboard.Grafana) allows you to
+    provision and manage a local Grafana instance on your device.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/retrieveGrafanaSecrets.py,
+    src/run_grafana.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Container Security: * Greengrass does not manage or distribute the Grafana Docker image referenced in this
+    Greengrass component. You are responsible for securing Docker containers on your device and ensuring it does
+    not contain vulnerabilities or security risks.'
+  - 'Container Security: * HTTPS support is turned on by default; if you would like to use only HTTP, set ServerProtocol
+    to http in the component configuration.'
+  - 'Container Security: * Consider using Docker secrets with Grafana as directed in the Grafana documentation.'
+  - 'Container Security: * The component will expect Grafana secrets to be present at'
+  - 'Container Security: * {configuration:/GrafanaMountPath}/greengrass_grafana_secrets/admin_password and'
+  - 'Container Security: * {configuration:/GrafanaMountPath}/greengrass_grafana_secrets/admin_username'
+  - 'Container Security: * Additional secrets for datasources are expected at {artifacts:decompressedPath}/aws-greengrass-labs-dashboard-grafana/src/datasources.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-dashboard-grafana/blob/main/README.md
+  path: README.md
+  blob_sha: 670019271cf8e86206b1558a4ef7514ac34a5a82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5458
+    Shell: 4937
+- type: Git tree
+  status: captured
+  sha: c709ea1203f995cb288a2326a4eba6f505bcc7e8
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/retrieveGrafanaSecrets.py
+  blob_sha: 9ec94b4f037825e7b567eb3d0019ce88ba3f10d4
+  retrieved: true
+- type: source_file
+  path: src/run_grafana.sh
+  blob_sha: b1bb30fcd03949631f6ba234c3d7b9aeffb7eb3b
+  retrieved: true

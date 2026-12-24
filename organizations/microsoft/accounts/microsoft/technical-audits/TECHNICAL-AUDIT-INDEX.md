@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-24T09:28:44+00:00
+Updated: 2026-12-24T20:31:34+00:00
 
 ## Status counts
 
-- evidence_only: 347
+- evidence_only: 363
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -359,6 +359,22 @@ Updated: 2026-12-24T09:28:44+00:00
 | azureautomaticgradingengine-399831762 | evidence_only | [azureautomaticgradingengine-399831762.md](azureautomaticgradingengine-399831762.md) | [azureautomaticgradingengine-399831762.yaml](azureautomaticgradingengine-399831762.yaml) |
 | azureautomaticgradingengine-assignments-417116843 | evidence_only | [azureautomaticgradingengine-assignments-417116843.md](azureautomaticgradingengine-assignments-417116843.md) | [azureautomaticgradingengine-assignments-417116843.yaml](azureautomaticgradingengine-assignments-417116843.yaml) |
 | azureautomation-account-modules-update-163810792 | evidence_only | [azureautomation-account-modules-update-163810792.md](azureautomation-account-modules-update-163810792.md) | [azureautomation-account-modules-update-163810792.yaml](azureautomation-account-modules-update-163810792.yaml) |
+| azurebcdrscripts-486430556 | evidence_only | [azurebcdrscripts-486430556.md](azurebcdrscripts-486430556.md) | [azurebcdrscripts-486430556.yaml](azurebcdrscripts-486430556.yaml) |
+| azurebot-60131103 | evidence_only | [azurebot-60131103.md](azurebot-60131103.md) | [azurebot-60131103.yaml](azurebot-60131103.yaml) |
+| azurebotservices-scenarios-90401516 | evidence_only | [azurebotservices-scenarios-90401516.md](azurebotservices-scenarios-90401516.md) | [azurebotservices-scenarios-90401516.yaml](azurebotservices-scenarios-90401516.yaml) |
+| azureclusterlesshpc-jl-368590039 | evidence_only | [azureclusterlesshpc-jl-368590039.md](azureclusterlesshpc-jl-368590039.md) | [azureclusterlesshpc-jl-368590039.yaml](azureclusterlesshpc-jl-368590039.yaml) |
+| azuredatacommunity-647303842 | evidence_only | [azuredatacommunity-647303842.md](azuredatacommunity-647303842.md) | [azuredatacommunity-647303842.yaml](azuredatacommunity-647303842.yaml) |
+| azuredatalaketoolsforvscode-88973601 | evidence_only | [azuredatalaketoolsforvscode-88973601.md](azuredatalaketoolsforvscode-88973601.md) | [azuredatalaketoolsforvscode-88973601.yaml](azuredatalaketoolsforvscode-88973601.yaml) |
+| azuredataretrievalaugmentedgenerationsamples-654251502 | evidence_only | [azuredataretrievalaugmentedgenerationsamples-654251502.md](azuredataretrievalaugmentedgenerationsamples-654251502.md) | [azuredataretrievalaugmentedgenerationsamples-654251502.yaml](azuredataretrievalaugmentedgenerationsamples-654251502.yaml) |
+| azuredeepstreamaccelerator-575156040 | evidence_only | [azuredeepstreamaccelerator-575156040.md](azuredeepstreamaccelerator-575156040.md) | [azuredeepstreamaccelerator-575156040.yaml](azuredeepstreamaccelerator-575156040.yaml) |
+| azuredevops-wsjf-extension-70078927 | evidence_only | [azuredevops-wsjf-extension-70078927.md](azuredevops-wsjf-extension-70078927.md) | [azuredevops-wsjf-extension-70078927.yaml](azuredevops-wsjf-extension-70078927.yaml) |
+| azuredevopsserverscripts-1136023385 | evidence_only | [azuredevopsserverscripts-1136023385.md](azuredevopsserverscripts-1136023385.md) | [azuredevopsserverscripts-1136023385.yaml](azuredevopsserverscripts-1136023385.yaml) |
+| azurediagnostics-211125459 | evidence_only | [azurediagnostics-211125459.md](azurediagnostics-211125459.md) | [azurediagnostics-211125459.yaml](azurediagnostics-211125459.yaml) |
+| azuredwscriptsandutilities-148210447 | evidence_only | [azuredwscriptsandutilities-148210447.md](azuredwscriptsandutilities-148210447.md) | [azuredwscriptsandutilities-148210447.yaml](azuredwscriptsandutilities-148210447.yaml) |
+| azurefilesfuse-99595747 | evidence_only | [azurefilesfuse-99595747.md](azurefilesfuse-99595747.md) | [azurefilesfuse-99595747.yaml](azurefilesfuse-99595747.yaml) |
+| azurefordevelopers-527632221 | evidence_only | [azurefordevelopers-527632221.md](azurefordevelopers-527632221.md) | [azurefordevelopers-527632221.yaml](azurefordevelopers-527632221.yaml) |
+| azurefunctionforsplunkvs-132749660 | evidence_only | [azurefunctionforsplunkvs-132749660.md](azurefunctionforsplunkvs-132749660.md) | [azurefunctionforsplunkvs-132749660.yaml](azurefunctionforsplunkvs-132749660.yaml) |
+| azurehsmessentials-1232249755 | evidence_only | [azurehsmessentials-1232249755.md](azurehsmessentials-1232249755.md) | [azurehsmessentials-1232249755.yaml](azurehsmessentials-1232249755.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

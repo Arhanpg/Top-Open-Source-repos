@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:22:11+00:00'
+evidence_fingerprint: 8a690a8d7169c25f4214b6a639727aef592ff2dfe1fbbbb7d063cfef401ece87
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuvs-lucene
+  repository_id: 980181228
+  url: https://github.com/NVIDIA/cuvs-lucene
+  description: A Lucene codec for vector search and clustering on the GPU
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-17T16:49:20Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/cuvs-lucene/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d609bcc335edf0b7d2e419441044d3646dcf268f
+  manifest_paths:
+  - pom.xml
+  - bench/pom.xml
+  - examples/pom.xml
+  source_files_inspected:
+  - bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/AcceleratedHnswIndexingBenchmarks.java
+  - bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/AcceleratedHnswSearchBenchmarks.java
+  - bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/CagraIndexingBenchmarks.java
+  - bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/CagraSearchBenchmarks.java
+  repository_tree:
+    status: captured
+    sha: 1f48ccf50929fb27b12a95e136d4a69c3497e4bf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > Active development of this project has moved to the cuVS repository. Please open new
+    issues and pull requests against cuvs-lucene there instead of in this repository. See NVIDIA/cuvs#2353 for more
+    information.'
+  why_used: A Lucene codec for vector search and clustering on the GPU
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - commons-io
+    - cuvs-java
+    - cuvs-lucene
+    - cuvs-lucene-benchmarks
+    - examples
+    - jacoco-maven-plugin
+    - jmh-core
+    - jmh-generator-annprocess
+    - lucene-backward-codecs
+    - lucene-codecs
+    - lucene-core
+    - lucene-test-framework
+    - maven-assembly-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-shade-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - spotless-maven-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/AcceleratedHnswIndexingBenchmarks.java,
+    bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/AcceleratedHnswSearchBenchmarks.java, bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/CagraIndexingBenchmarks.java,
+    bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/CagraSearchBenchmarks.java'
+  setup_and_usage:
+  - 'Getting Started: The example below plugs the GPU-accelerated HNSW codec into a standard Lucene IndexWriter.
+    Once the codec is set on the IndexWriterConfig, indexing proceeds exactly as it would with the default Lucene
+    codec, and search uses the stock KnnFloatVectorQuery.'
+  - 'Getting Started: Before running it, make sure cuVS is installed and available on your system library load path.
+    The cuVS tarball install instructions show how to set this up.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuvs-lucene/blob/main/README.md
+  path: README.md
+  blob_sha: d609bcc335edf0b7d2e419441044d3646dcf268f
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 8826ec75e75e58a9f7fd6f7de4478d8914f1efe3
+  retrieved: true
+- type: manifest
+  path: bench/pom.xml
+  blob_sha: d4bc7fbc228ce36c1aff6a3e9601918725b9f930
+  retrieved: true
+- type: manifest
+  path: examples/pom.xml
+  blob_sha: 9b8fcaaff485c7df6f7535f372f32234e2e8cca3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 511954
+    Shell: 10244
+- type: Git tree
+  status: captured
+  sha: 1f48ccf50929fb27b12a95e136d4a69c3497e4bf
+  truncated: false
+- type: source_file
+  path: bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/AcceleratedHnswIndexingBenchmarks.java
+  blob_sha: e91e816ce6443f69e9683730fb2f1cc5d0dfc88a
+  retrieved: true
+- type: source_file
+  path: bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/AcceleratedHnswSearchBenchmarks.java
+  blob_sha: 161c6a393481bac7dd17e60ccb65371f5c4c38c0
+  retrieved: true
+- type: source_file
+  path: bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/CagraIndexingBenchmarks.java
+  blob_sha: 01cf540c853711a2a9249bd50f4ab113e86e3f0d
+  retrieved: true
+- type: source_file
+  path: bench/src/main/java/com/nvidia/cuvs/lucene/benchmarks/CagraSearchBenchmarks.java
+  blob_sha: 111d8c1417c79f420ffd3834be95f59c7c10ce41
+  retrieved: true

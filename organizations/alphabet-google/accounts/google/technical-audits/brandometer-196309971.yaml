@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:08:03+00:00'
+evidence_fingerprint: 7179d47a32e8ff69fa150b359aa8cce3fd8630e03095bc9c918ff6ef6f4a0ee9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/brandometer
+  repository_id: 196309971
+  url: https://github.com/google/brandometer
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-06T16:10:16Z'
+  stars: 10
+  readme_url: https://github.com/google/brandometer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4cdea4672d8a97cd33f78186e262d17319847bea
+  manifest_paths:
+  - receiver/requirements.txt
+  - creative/app/requirements.txt
+  source_files_inspected:
+  - creative/app/main.py
+  - receiver/main.py
+  - creative/app/forms.py
+  - creative/app/survey_collection.py
+  repository_tree:
+    status: captured
+    sha: 9c09e0bc09dd2d48e58bae7201c2888de344122d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: N.B. This is not an officially supported Google product
+  why_used: N.B. This is not an officially supported Google product
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-BasicAuth
+    - Flask-Bootstrap
+    - Flask-WTF
+    - Jinja2
+    - MarkupSafe
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - google-cloud-firestore
+    - ipython
+    - itsdangerous
+    - mock-firestore
+    - pandas
+    - protobuf
+    - pyarrow
+    - pytest
+    - werkzeug
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: creative/app/main.py,
+    receiver/main.py, creative/app/forms.py, creative/app/survey_collection.py'
+  setup_and_usage:
+  - 'Quick start to deployment: 1. Create a Google Cloud project with billing enabled.'
+  - 'Quick start to deployment: Take note of the project id.'
+  - 'Quick start to deployment: 2. Download source code from github on your workstation.'
+  - 'Quick start to deployment: git clone https://github.com/google/brandometer.git'
+  - 'Quick start to deployment: 3. Set up project with gcloud'
+  - 'Quick start to deployment: Run command: gcloud auth login. It will pop up a new login page to authorize your
+    account'
+  - 'Quick start to deployment: 4. After login, set up the project config to your working PROJECT_ID'
+  - 'Quick start to deployment: gcloud config set project $YOUR_PROJECT_ID'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/brandometer/blob/master/README.md
+  path: README.md
+  blob_sha: 4cdea4672d8a97cd33f78186e262d17319847bea
+  retrieved: true
+- type: manifest
+  path: receiver/requirements.txt
+  blob_sha: 6e637353de1736f152680bb13e99b5a4aead4941
+  retrieved: true
+- type: manifest
+  path: creative/app/requirements.txt
+  blob_sha: 465a009a7303ae3a286f4b24b636873a58151321
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 41390
+    HTML: 39285
+    Shell: 2796
+- type: Git tree
+  status: captured
+  sha: 9c09e0bc09dd2d48e58bae7201c2888de344122d
+  truncated: false
+- type: source_file
+  path: creative/app/main.py
+  blob_sha: a80c31ec476d14f93c4901435f450675600de46f
+  retrieved: true
+- type: source_file
+  path: receiver/main.py
+  blob_sha: b9defc5e371ce8cc25b16c5a8ffa9784b6323d09
+  retrieved: true
+- type: source_file
+  path: creative/app/forms.py
+  blob_sha: 61d8e0e7078bf64fd8377e869f0cc5c687c8244c
+  retrieved: true
+- type: source_file
+  path: creative/app/survey_collection.py
+  blob_sha: ee55206441ac8abbc90c87d53d1071974e9be658
+  retrieved: true

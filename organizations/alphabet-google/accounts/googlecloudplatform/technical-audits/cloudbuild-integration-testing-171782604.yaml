@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:24:11+00:00'
+evidence_fingerprint: cfdc8c8297021338ca12b53194e41081db3c3633a95fe1d6162e4a917edde2e1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudbuild-integration-testing
+  repository_id: 171782604
+  url: https://github.com/GoogleCloudPlatform/cloudbuild-integration-testing
+  description: Example of techniques for using Google Cloud Build to do integration tests of a microservices application
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-29T02:02:26Z'
+  stars: 88
+  readme_url: https://github.com/GoogleCloudPlatform/cloudbuild-integration-testing/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7c15dea2951dc59bea895b237341d9542a37003e
+  manifest_paths:
+  - mysql/Dockerfile
+  - web/Dockerfile
+  - web/package.json
+  source_files_inspected:
+  - web/app.js
+  - web/routes/index.js
+  - web/api/getProducts.js
+  - web/db.js
+  repository_tree:
+    status: captured
+    sha: d8603dec4eeabdcbd76c63a6697bcd97a67f427c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a demo showing how to execute multi-container integration tests as part of a Google Cloud Build
+    invocation.
+  why_used: Example of techniques for using Google Cloud Build to do integration tests of a microservices application
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - HCL
+    - TSQL
+    - CSS
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - chai
+    - chai-http
+    - cookie-parser
+    - debug
+    - eslint
+    - express
+    - http-errors
+    - mocha
+    - morgan
+    - mysql
+    - pug
+    - sinon
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: web/app.js, web/routes/index.js,
+    web/api/getProducts.js, web/db.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudbuild-integration-testing/blob/master/README.md
+  path: README.md
+  blob_sha: 7c15dea2951dc59bea895b237341d9542a37003e
+  retrieved: true
+- type: manifest
+  path: mysql/Dockerfile
+  blob_sha: 74c06e45f82a24539b47ce016b80b694013cf146
+  retrieved: true
+- type: manifest
+  path: web/Dockerfile
+  blob_sha: b19cb915159dba8eb239e9db72b45fea008b0134
+  retrieved: true
+- type: manifest
+  path: web/package.json
+  blob_sha: 217763d98d01c2aa849ece9be4080d4e8551aa47
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 9206
+    Shell: 3574
+    HCL: 2513
+    TSQL: 1201
+    CSS: 707
+    HTML: 363
+    Dockerfile: 322
+- type: Git tree
+  status: captured
+  sha: d8603dec4eeabdcbd76c63a6697bcd97a67f427c
+  truncated: false
+- type: source_file
+  path: web/app.js
+  blob_sha: 151b02512540e0a8631f0b706a91422118cf93b6
+  retrieved: true
+- type: source_file
+  path: web/routes/index.js
+  blob_sha: 2d255c3c9200e2f8ca80dfef205d553580c528bb
+  retrieved: true
+- type: source_file
+  path: web/api/getProducts.js
+  blob_sha: f371188f707d9889b40e0f74696ef9f103cbf482
+  retrieved: true
+- type: source_file
+  path: web/db.js
+  blob_sha: 7d7600b8b5e68054b52d14fd184048239b0b6928
+  retrieved: true

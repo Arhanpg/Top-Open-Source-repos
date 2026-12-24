@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:17:48+00:00'
+evidence_fingerprint: 7b5b2df0078061a940e915cb82e784aea53bfde6dd838c6b68f0ae6f18ff039c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-vision
+  repository_id: 50685592
+  url: https://github.com/GoogleCloudPlatform/cloud-vision
+  description: Sample code for Google Cloud Vision
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-18T16:37:45Z'
+  stars: 1107
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-vision/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 75b227d3623ae07a891bd15503b8bb5e882c1cbb
+  manifest_paths:
+  - android/CloudVision/build.gradle
+  - python/awwvision/Makefile
+  - python/landmark_detection/requirements.txt
+  - python/text/requirements.txt
+  - android/CloudVision/app/build.gradle
+  - python/awwvision/redis/Makefile
+  source_files_inspected:
+  - python/awwvision/webapp/src/main.py
+  - python/awwvision/worker/src/main.py
+  - android/CloudVision/app/src/main/java/com/google/sample/cloudvision/MainActivity.java
+  - android/CloudVision/app/src/main/java/com/google/sample/cloudvision/PackageManagerUtils.java
+  repository_tree:
+    status: captured
+    sha: b57aab2567c3e17f7460be188e58c736eeed743a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repo has been deprecated**. All new work will be found at a given language''s repo:'
+  why_used: Sample code for Google Cloud Vision
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Swift
+    - Objective-C
+    - HTML
+    - Dockerfile
+    - Makefile
+    - CSS
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-python-client
+    - nltk
+    - redis
+    build_and_package_tools:
+    - Gradle build file
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/awwvision/webapp/src/main.py,
+    python/awwvision/worker/src/main.py, android/CloudVision/app/src/main/java/com/google/sample/cloudvision/MainActivity.java,
+    android/CloudVision/app/src/main/java/com/google/sample/cloudvision/PackageManagerUtils.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-vision/blob/master/README.md
+  path: README.md
+  blob_sha: 75b227d3623ae07a891bd15503b8bb5e882c1cbb
+  retrieved: true
+- type: manifest
+  path: android/CloudVision/build.gradle
+  blob_sha: 4ab2b1e84c1fade7d91be9fb8efff05a3d3c5201
+  retrieved: true
+- type: manifest
+  path: python/awwvision/Makefile
+  blob_sha: 76f490501acbae0d6b12e9970756b135e5b166e3
+  retrieved: true
+- type: manifest
+  path: python/landmark_detection/requirements.txt
+  blob_sha: fccf106b93e91c3564b78a1678fc9a78e70e8986
+  retrieved: true
+- type: manifest
+  path: python/text/requirements.txt
+  blob_sha: 704f7b0980b2bda70143a9669df89a2b28c3a2db
+  retrieved: true
+- type: manifest
+  path: android/CloudVision/app/build.gradle
+  blob_sha: 92caed5cd0aa75c13f942d3feb04fd8f447066ae
+  retrieved: true
+- type: manifest
+  path: python/awwvision/redis/Makefile
+  blob_sha: 9ae7b93181249e25d28bd3347ce53a8abae4c92f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 43652
+    Java: 17979
+    Swift: 14225
+    Objective-C: 13335
+    HTML: 6003
+    Dockerfile: 2307
+    Makefile: 1642
+    CSS: 1478
+    Ruby: 690
+- type: Git tree
+  status: captured
+  sha: b57aab2567c3e17f7460be188e58c736eeed743a
+  truncated: false
+- type: source_file
+  path: python/awwvision/webapp/src/main.py
+  blob_sha: e3bd5e4cf85e16f6c35d5a2711f885978a616750
+  retrieved: true
+- type: source_file
+  path: python/awwvision/worker/src/main.py
+  blob_sha: 9b91bbba99871261774d669a528758bd00406da8
+  retrieved: true
+- type: source_file
+  path: android/CloudVision/app/src/main/java/com/google/sample/cloudvision/MainActivity.java
+  blob_sha: 81186dcdc0930ddb6a6db851dec3025a73bee943
+  retrieved: true
+- type: source_file
+  path: android/CloudVision/app/src/main/java/com/google/sample/cloudvision/PackageManagerUtils.java
+  blob_sha: 07f9d462625ef70ba6e20c6e28cc69d5f67fe2bf
+  retrieved: true

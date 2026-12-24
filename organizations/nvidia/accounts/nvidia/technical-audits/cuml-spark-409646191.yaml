@@ -1,0 +1,160 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:07:48+00:00'
+evidence_fingerprint: 1b46b7fd46b1dc15944a3840fc8d679cfdb1d6569aeda5bf8597365ece294022
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuml-spark
+  repository_id: 409646191
+  url: https://github.com/NVIDIA/cuml-spark
+  description: cuML Spark – accelerate Apache Spark MLlib with GPUs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T08:40:29Z'
+  stars: 92
+  readme_url: https://github.com/NVIDIA/cuml-spark/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ead64fbc01eee5ed33ae8903b6f39701c2304238
+  manifest_paths:
+  - ci/Dockerfile
+  - deprecated/pom.xml
+  - docs/Makefile
+  - docs/requirements.txt
+  - jvm/pom.xml
+  - python/pyproject.toml
+  source_files_inspected:
+  - python/src/spark_rapids_ml/__main__.py
+  - deprecated/native/src/rapidsml_jni.cpp
+  - deprecated/native/src/rapidsml_jni.hpp
+  - deprecated/src/main/java/com/nvidia/spark/ml/linalg/JniRAPIDSML.java
+  repository_tree:
+    status: captured
+    sha: f73d199e28b1b4381cb4f283ab46db6d29ea6481
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cuML Spark enables GPU accelerated distributed machine learning on Apache Spark. It provides several
+    PySpark ML compatible algorithms powered by the cuML library.
+  why_used: cuML Spark – accelerate Apache Spark MLlib with GPUs
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Scala
+    - Shell
+    - Cuda
+    - Groovy
+    - CMake
+    - C++
+    - Java
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-rat-plugin
+    - commons-text
+    - maven-antrun-plugin
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-resources-plugin
+    - ml
+    - numpydoc
+    - pydata-sphinx-theme
+    - rapids-4-spark-ml_2.12
+    - rapids-4-spark_2.12
+    - scala-library
+    - scala-maven-plugin
+    - scalatest-maven-plugin
+    - scalatest_${scala.binary.version}
+    - silencer-plugin_${scala.version}
+    - spark-catalyst_${scala.binary.version}
+    - spark-connect_${scala.binary.version}
+    - spark-core_${scala.binary.version}
+    - spark-mllib-local_${scala.binary.version}
+    - spark-mllib_${scala.binary.version}
+    - spark-sql_${scala.binary.version}
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: python/src/spark_rapids_ml/__main__.py,
+    deprecated/native/src/rapidsml_jni.cpp, deprecated/native/src/rapidsml_jni.hpp, deprecated/src/main/java/com/nvidia/spark/ml/linalg/JniRAPIDSML.java'
+  setup_and_usage:
+  - 'Getting started: For PySpark (Python) users, see this guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuml-spark/blob/main/README.md
+  path: README.md
+  blob_sha: ead64fbc01eee5ed33ae8903b6f39701c2304238
+  retrieved: true
+- type: manifest
+  path: ci/Dockerfile
+  blob_sha: 8bcc4cc6f2a4864a01907eab7056d0443709f4be
+  retrieved: true
+- type: manifest
+  path: deprecated/pom.xml
+  blob_sha: 35564cf38005095dc77dbf3f5e740c2fd7578f7e
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 1eec769a53e75876df788e52369ae54270af9804
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 20c051f7c0b570ff54182368c8a9e65cb9de541a
+  retrieved: true
+- type: manifest
+  path: jvm/pom.xml
+  blob_sha: 0f2b1fc564e53d5c8b92c52ce5cf6856767e6b3e
+  retrieved: true
+- type: manifest
+  path: python/pyproject.toml
+  blob_sha: b85cc554ea6fea8514a65e4a896b315b0715d46b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1388836
+    Python: 1101101
+    Scala: 98556
+    Shell: 93142
+    Cuda: 10767
+    Groovy: 10379
+    CMake: 5338
+    C++: 3235
+    Java: 3161
+    Dockerfile: 2252
+- type: Git tree
+  status: captured
+  sha: f73d199e28b1b4381cb4f283ab46db6d29ea6481
+  truncated: false
+- type: source_file
+  path: python/src/spark_rapids_ml/__main__.py
+  blob_sha: e2fa0c3927d7f062e49e48bb01caea087438bbc8
+  retrieved: true
+- type: source_file
+  path: deprecated/native/src/rapidsml_jni.cpp
+  blob_sha: 94cb2d4c23e6ab08be7bbc2d4b78621e2cfa108c
+  retrieved: true
+- type: source_file
+  path: deprecated/native/src/rapidsml_jni.hpp
+  blob_sha: 17912f4e2ce4401357426e5f5997b96abb188820
+  retrieved: true
+- type: source_file
+  path: deprecated/src/main/java/com/nvidia/spark/ml/linalg/JniRAPIDSML.java
+  blob_sha: 3ca934b24998b17f3ddac679dc4e4b78c875b489
+  retrieved: true

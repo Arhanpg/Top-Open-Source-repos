@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:13:23+00:00'
+evidence_fingerprint: 0292457afbe635b736e612c60feaec0a150475955e97f32e0b83917ff40a21b7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-typescript-detectors
+  repository_id: 694288230
+  url: https://github.com/aws-samples/amazon-codeguru-typescript-detectors
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-03-29T09:50:19Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-codeguru-typescript-detectors/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7b24c211cf42a58e2f0bf05b4deae9232dcdeff5
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/typescript/detector/critical/code_injection/code_injection.ts
+  - src/typescript/detector/critical/hardcoded_credentials/hardcoded_credentials.ts
+  - src/typescript/detector/critical/insecure-cryptography/insecure-cryptography.ts
+  - src/typescript/detector/critical/session_fixation/session_fixation.ts
+  repository_tree:
+    status: captured
+    sha: 702c40264db0772988da8327d221e932d05ced1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru Reviewer, see the Amazon CodeGuru User Guide.
+  why_used: Amazon CodeGuru is an AWS service that uses program analysis and machine learning to detect potential
+    defects that are difficult for developers to find and offers suggestions for improvement. For more information
+    about how to set up and use CodeGuru Reviewer, see the Amazon CodeGuru User Guide.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/execa'
+    - '@types/express'
+    - '@types/helmet'
+    - '@types/jquery'
+    - '@types/passport'
+    - ajax
+    - crypto
+    - express
+    - https
+    - ts-node
+    - typescript
+    - typesync
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/typescript/detector/critical/code_injection/code_injection.ts,
+    src/typescript/detector/critical/hardcoded_credentials/hardcoded_credentials.ts, src/typescript/detector/critical/insecure-cryptography/insecure-cryptography.ts,
+    src/typescript/detector/critical/session_fixation/session_fixation.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-typescript-detectors/blob/main/README.md
+  path: README.md
+  blob_sha: 7b24c211cf42a58e2f0bf05b4deae9232dcdeff5
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c73f4e762b708ecabec343576e27476a95dae114
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 56742
+- type: Git tree
+  status: captured
+  sha: 702c40264db0772988da8327d221e932d05ced1c
+  truncated: false
+- type: source_file
+  path: src/typescript/detector/critical/code_injection/code_injection.ts
+  blob_sha: 8b0d614f80f8886cb353d85ef70af340acda4963
+  retrieved: true
+- type: source_file
+  path: src/typescript/detector/critical/hardcoded_credentials/hardcoded_credentials.ts
+  blob_sha: f1bdbf743d8f254196b829d8745c991d20feebba
+  retrieved: true
+- type: source_file
+  path: src/typescript/detector/critical/insecure-cryptography/insecure-cryptography.ts
+  blob_sha: 4225c1eaf352c44c901dfaa76cc8b31681c31536
+  retrieved: true
+- type: source_file
+  path: src/typescript/detector/critical/session_fixation/session_fixation.ts
+  blob_sha: fdcf40306f939cab4ab5d59790b7973e5f47e756
+  retrieved: true

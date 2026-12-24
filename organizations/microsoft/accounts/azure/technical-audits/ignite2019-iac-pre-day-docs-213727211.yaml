@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:23:15+00:00'
+evidence_fingerprint: 68a44a734a48bea86d0fa077d49d49cfd9d1baaa69a691742c9a449b94107505
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Ignite2019_IaC_pre-day_docs
+  repository_id: 213727211
+  url: https://github.com/Azure/Ignite2019_IaC_pre-day_docs
+  description: Ignite 2019 Infrastructure as Code pre-day docs
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-17T03:58:24Z'
+  stars: 11
+  readme_url: https://github.com/Azure/Ignite2019_IaC_pre-day_docs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b289d48a996972a407c5b2f9924bf0cc173c5788
+  manifest_paths: []
+  source_files_inspected:
+  - Ansible/04-Security/Code/modules/library/azure_rm_keyvaultsecret_info.py
+  - Ansible/05-Reusability/Code/modules/library/azure_rm_keyvaultsecret_info.py
+  repository_tree:
+    status: captured
+    sha: ea031f2a7a494587bb6afffb9e4619bac08b3117
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Infrastructure as code (IaC) is an important pillar of modern DevOps and is used by most enterprise customers
+    to safely and efficiently provision and manage their cloud solutions. HashiCorp Terraform and Red Hat Ansible
+    are very popular technologies allowing the practice of IaC - they abstract infrastructure provisioning, making
+    it faster and easier for teams to deploy cloud resources in a variety of scenarios such as hybrid and multi
+    cloud environments. In this workshop, learn about the practice of infrastructure as code, get an overview of
+    Terraform, Ansible, and Azure Resource Manager templates, as well as gain hands-on experience in using these
+    to deploy and provision resources on Azure.
+  why_used: Ignite 2019 Infrastructure as Code pre-day docs
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Ansible/04-Security/Code/modules/library/azure_rm_keyvaultsecret_info.py,
+    Ansible/05-Reusability/Code/modules/library/azure_rm_keyvaultsecret_info.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Ignite2019_IaC_pre-day_docs/blob/master/README.md
+  path: README.md
+  blob_sha: b289d48a996972a407c5b2f9924bf0cc173c5788
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 23179
+    Python: 12762
+    PowerShell: 3293
+- type: Git tree
+  status: captured
+  sha: ea031f2a7a494587bb6afffb9e4619bac08b3117
+  truncated: false
+- type: source_file
+  path: Ansible/04-Security/Code/modules/library/azure_rm_keyvaultsecret_info.py
+  blob_sha: 3e5fe7bf00a5864a79f120e6ae8fb7a0d1ff2467
+  retrieved: true
+- type: source_file
+  path: Ansible/05-Reusability/Code/modules/library/azure_rm_keyvaultsecret_info.py
+  blob_sha: 3e5fe7bf00a5864a79f120e6ae8fb7a0d1ff2467
+  retrieved: true

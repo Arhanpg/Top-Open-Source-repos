@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:18:04+00:00'
+evidence_fingerprint: e4240ff68493cd5ba145948db1e448284334deb3f747455c6e887d21cb839190
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-pandas
+  repository_id: 172615836
+  url: https://github.com/aws/aws-sdk-pandas
+  description: pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight,
+    Chime, CloudWatchLogs, DynamoDB, EMR, SecretManager, PostgreSQL, MySQL, SQLServer and S3 (Parquet, CSV, JSON
+    and EXCEL).
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T09:05:42Z'
+  stars: 4125
+  readme_url: https://github.com/aws/aws-sdk-pandas/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0061e15cfb0a36625dfbbce0a736df34366b000e
+  manifest_paths:
+  - pyproject.toml
+  - docs/Makefile
+  - test_infra/pyproject.toml
+  - building/lambda/Dockerfile
+  - docs/source/requirements.txt
+  source_files_inspected:
+  - test_infra/app.py
+  - awswrangler/__init__.py
+  - awswrangler/__metadata__.py
+  - awswrangler/_arrow.py
+  repository_tree:
+    status: captured
+    sha: c414e0955f847834ef45f4b2b4015af21748cd38
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*Pandas on AWS*'
+  why_used: pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight,
+    Chime, CloudWatchLogs, DynamoDB, EMR, SecretManager, PostgreSQL, MySQL, SQLServer and S3 (Parquet, CSV, JSON
+    and EXCEL).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - IPython
+    - aws-cdk-lib
+    - aws-cdk.aws-glue-alpha
+    - aws-cdk.aws-neptune-alpha
+    - aws-cdk.aws-redshift-alpha
+    - boto3
+    - botocore
+    - ipykernel
+    - myst_parser
+    - nbsphinx
+    - nbsphinx-link
+    - numpy
+    - packaging
+    - pandas
+    - pandoc
+    - pip
+    - pyarrow
+    - setuptools
+    - sphinx
+    - sphinx-autodoc-typehints
+    - sphinx-copybutton
+    - sphinx_bootstrap_theme
+    - typing-extensions
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: test_infra/app.py,
+    awswrangler/__init__.py, awswrangler/__metadata__.py, awswrangler/_arrow.py'
+  setup_and_usage:
+  - 'Quick Start: Installation command: pip install awswrangler'
+  - 'Quick Start: > ⚠️ **Starting version 3.0, optional modules must be installed explicitly:**'
+  - 'Quick Start: ➡️pip install ''awswrangler[redshift]'''
+  - 'Quick Start: import awswrangler as wr'
+  - 'Quick Start: from datetime import datetime'
+  - 'Quick Start: df = pd.DataFrame({"id": [1, 2], "value": ["foo", "boo"]})'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-pandas/blob/main/README.md
+  path: README.md
+  blob_sha: 0061e15cfb0a36625dfbbce0a736df34366b000e
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ffb7a551eac5a3e1ba38eb41250e6bc091a7a6a5
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d0c3cbf1020d5c292abdedf27627c6abe25e2293
+  retrieved: true
+- type: manifest
+  path: test_infra/pyproject.toml
+  blob_sha: 99b8e9cf778ad0392abd5f39094b6e9ce670b429
+  retrieved: true
+- type: manifest
+  path: building/lambda/Dockerfile
+  blob_sha: 59050263402075b958beb62108593041c966a858
+  retrieved: true
+- type: manifest
+  path: docs/source/requirements.txt
+  blob_sha: 046bedb432eb61d40421b91e630e58d87262f297
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2723632
+    Jupyter Notebook: 703636
+    Shell: 11647
+    Dockerfile: 2172
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: c414e0955f847834ef45f4b2b4015af21748cd38
+  truncated: false
+- type: source_file
+  path: test_infra/app.py
+  blob_sha: 60d0dec07c82b00e8cb97875e5286006b2d62f43
+  retrieved: true
+- type: source_file
+  path: awswrangler/__init__.py
+  blob_sha: a1b9aba33b7b445bed85dcad8921ce8e0e9b4fba
+  retrieved: true
+- type: source_file
+  path: awswrangler/__metadata__.py
+  blob_sha: d1b256224b1137a39c4980e979833144c817c30e
+  retrieved: true
+- type: source_file
+  path: awswrangler/_arrow.py
+  blob_sha: 41dde4bd85832d26a3e53e4e2642a8cbbe202344
+  retrieved: true

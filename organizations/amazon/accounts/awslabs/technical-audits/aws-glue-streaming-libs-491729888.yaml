@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:07:08+00:00'
+evidence_fingerprint: 71573aabbc1f558315212f86df44b3cd3f27f871df19a81308fe2dcd631c8b8f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-glue-streaming-libs
+  repository_id: 491729888
+  url: https://github.com/awslabs/aws-glue-streaming-libs
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-02-26T21:01:58Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/aws-glue-streaming-libs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5e39bb964ca3992c8b3318839ecfc806ebdf402
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - awsglue/__init__.py
+  - awsglue/context.py
+  - awsglue/data_sink.py
+  - awsglue/data_source.py
+  repository_tree:
+    status: captured
+    sha: f8de5f3c09f81530a9dae34832d6747fa12da0ea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Glue Streaming Libraries are additions and enhancements to Spark Structured Streaming for ETL operations.
+  why_used: AWS Glue Streaming Libraries are additions and enhancements to Spark Structured Streaming for ETL operations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - AWSGlueStreamingETL
+    - AWSGlueStreamingETLPython
+    - maven-enforcer-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awsglue/__init__.py,
+    awsglue/context.py, awsglue/data_sink.py, awsglue/data_source.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-glue-streaming-libs/blob/master/README.md
+  path: README.md
+  blob_sha: a5e39bb964ca3992c8b3318839ecfc806ebdf402
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 7026a0db1131adc23b44be2b8b9bc28c7f1adfa8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 228205
+    Shell: 1366
+- type: Git tree
+  status: captured
+  sha: f8de5f3c09f81530a9dae34832d6747fa12da0ea
+  truncated: false
+- type: source_file
+  path: awsglue/__init__.py
+  blob_sha: ab57b02c999e3ada1836e830df42c8fad6626fa2
+  retrieved: true
+- type: source_file
+  path: awsglue/context.py
+  blob_sha: 584b85883e4ccd377cc77141a4643bc8b9ca141e
+  retrieved: true
+- type: source_file
+  path: awsglue/data_sink.py
+  blob_sha: 3af99867caff093d9c60170b70632c5443d78bb4
+  retrieved: true
+- type: source_file
+  path: awsglue/data_source.py
+  blob_sha: 2c400a18d9cbfd40d665d198c7dbbad885bef9f1
+  retrieved: true

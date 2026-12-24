@@ -1,0 +1,152 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:18:27+00:00'
+evidence_fingerprint: cca4cc9930b9db58046830478358ffdb4815131df37c58a01ec4165cbd068b57
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Hyperledger-Fabric-on-Azure-Kubernetes-Service
+  repository_id: 214242804
+  url: https://github.com/Azure/Hyperledger-Fabric-on-Azure-Kubernetes-Service
+  description: We are excited to support Hyperledger Fabric(HLF) Blockchain version 1.4.4 on Azure Kubernetes Service
+    through a solution that helps to deploy blockchain network of your choice with minimal Azure and HLF knowledge.
+    You are only charged for the underlying infrastructure resources consumed, such as AKS cluster, storage, and
+    networking.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-10T15:57:44Z'
+  stars: 35
+  readme_url: https://github.com/Azure/Hyperledger-Fabric-on-Azure-Kubernetes-Service/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8753986ee34f0548b5e667494c0646494a62f5af
+  manifest_paths:
+  - azhlfTool/package.json
+  - funcNodeJS/package.json
+  - hlfRestService/package.json
+  source_files_inspected:
+  - funcNodeJS/ConfigManager/index.js
+  - funcNodeJS/HttpTrigger/index.js
+  - azhlfTool/samples/chaincode/src/chaincode_example02/go/chaincode_example02.go
+  - azhlfTool/samples/chaincode/src/private_marbles/go/marbles_chaincode_private.go
+  repository_tree:
+    status: captured
+    sha: 19664ae42ad8df09265d2228e68eca79dd7cceb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Hyperledger Fabric on AKS marketplace template as been deprecated as of July 30th, 2021. The repository
+    is no longer maintained and thus, it is archived.
+  why_used: We are excited to support Hyperledger Fabric(HLF) Blockchain version 1.4.4 on Azure Kubernetes Service
+    through a solution that helps to deploy blockchain network of your choice with minimal Azure and HLF knowledge.
+    You are only charged for the underlying infrastructure resources consumed, such as AKS cluster, storage, and
+    networking.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    - Go
+    - Dockerfile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/arm-resources'
+    - '@azure/ms-rest-js'
+    - '@azure/ms-rest-nodeauth'
+    - '@azure/storage-blob'
+    - '@azure/storage-file-share'
+    - '@types/chai'
+    - '@types/fs-extra'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/tar-fs'
+    - '@types/yargs'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - axios
+    - body-parser
+    - chai
+    - chalk
+    - env-cmd
+    - eslint
+    - express
+    - fabric-ca-client
+    - fabric-client
+    - fabric-network
+    - fabric-protos
+    - fs-extra
+    - js-yaml
+    - kubernetes-client
+    - mocha
+    - mocha-junit-reporter
+    - run-script-os
+    - tar-fs
+    - typescript
+    - uuid
+    - yargs
+    - zlib
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: funcNodeJS/ConfigManager/index.js,
+    funcNodeJS/HttpTrigger/index.js, azhlfTool/samples/chaincode/src/chaincode_example02/go/chaincode_example02.go,
+    azhlfTool/samples/chaincode/src/private_marbles/go/marbles_chaincode_private.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Hyperledger-Fabric-on-Azure-Kubernetes-Service/blob/master/README.md
+  path: README.md
+  blob_sha: 8753986ee34f0548b5e667494c0646494a62f5af
+  retrieved: true
+- type: manifest
+  path: azhlfTool/package.json
+  blob_sha: 35fa2dd334dd020586b2534a4378f8ee34286d93
+  retrieved: true
+- type: manifest
+  path: funcNodeJS/package.json
+  blob_sha: 6c815de71f893f59224928ffd04e37aa5854cab2
+  retrieved: true
+- type: manifest
+  path: hlfRestService/package.json
+  blob_sha: 75ee2cec84d7cf97eca626bd561125fe503c9269
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 118704
+    Shell: 59654
+    JavaScript: 43393
+    Go: 31280
+    Dockerfile: 3024
+    Batchfile: 20
+- type: Git tree
+  status: captured
+  sha: 19664ae42ad8df09265d2228e68eca79dd7cceb6
+  truncated: false
+- type: source_file
+  path: funcNodeJS/ConfigManager/index.js
+  blob_sha: 410d73e8da92ea41bdd9eafca84346116a1d6d65
+  retrieved: true
+- type: source_file
+  path: funcNodeJS/HttpTrigger/index.js
+  blob_sha: 085d8ce1e6a3654afc6ba6b844add9dfecdc1133
+  retrieved: true
+- type: source_file
+  path: azhlfTool/samples/chaincode/src/chaincode_example02/go/chaincode_example02.go
+  blob_sha: 53438066430fcefbf7a69940b0ca61df97403d58
+  retrieved: true
+- type: source_file
+  path: azhlfTool/samples/chaincode/src/private_marbles/go/marbles_chaincode_private.go
+  blob_sha: b5bafb8da870d3d40405b45245d04ed2fbe33734
+  retrieved: true

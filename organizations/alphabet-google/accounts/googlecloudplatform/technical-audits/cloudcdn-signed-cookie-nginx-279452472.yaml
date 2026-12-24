@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:27:23+00:00'
+evidence_fingerprint: 6110cc9cec3cc3e84c998296a6a616d342793717d944dba585f8f8a0cd77b82e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudcdn-signed-cookie-nginx
+  repository_id: 279452472
+  url: https://github.com/GoogleCloudPlatform/cloudcdn-signed-cookie-nginx
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-07-14T01:45:26Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/cloudcdn-signed-cookie-nginx/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c36ea067f498446c38897f5f1c6073e39c36e5bc
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - fetcher.py
+  - nginx/conf.d/all.js
+  - run.sh
+  repository_tree:
+    status: captured
+    sha: fe66f6850378dee6bc2248035e24187fe0920b71
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product.
+  why_used: This is not an officially supported Google product.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: fetcher.py, nginx/conf.d/all.js,
+    run.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudcdn-signed-cookie-nginx/blob/master/README.md
+  path: README.md
+  blob_sha: c36ea067f498446c38897f5f1c6073e39c36e5bc
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3c4aa2ea51c0b9a44a5997208daecbc46623d7c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 3287
+    Python: 1902
+    Shell: 1184
+    Dockerfile: 945
+- type: Git tree
+  status: captured
+  sha: fe66f6850378dee6bc2248035e24187fe0920b71
+  truncated: false
+- type: source_file
+  path: fetcher.py
+  blob_sha: 6d0bfa0a0d4afe290f2f1bfa54fb5f4a4598b42c
+  retrieved: true
+- type: source_file
+  path: nginx/conf.d/all.js
+  blob_sha: c6c1b3e23ca96a869d091470b1a183329c4e9b96
+  retrieved: true
+- type: source_file
+  path: run.sh
+  blob_sha: 357299de8c52de01080e2957549ba8193d0f8965
+  retrieved: true

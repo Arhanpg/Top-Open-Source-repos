@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:16:27+00:00'
+evidence_fingerprint: b4f94297e132e81a159e1b18e67d604b1c2026749ea1d03e6e65f6d1011d28f2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-net-extensions-cognito
+  repository_id: 151462011
+  url: https://github.com/aws/aws-sdk-net-extensions-cognito
+  description: An extension library to assist in the Amazon Cognito User Pools authentication process
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T19:51:15Z'
+  stars: 104
+  readme_url: https://github.com/aws/aws-sdk-net-extensions-cognito/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba454985afc7482d02ba51f0f3199a5ab828c470
+  manifest_paths: []
+  source_files_inspected:
+  - src/Amazon.Extensions.CognitoAuthentication/CognitoAuthenticationClasses.cs
+  - src/Amazon.Extensions.CognitoAuthentication/CognitoDevice.cs
+  - src/Amazon.Extensions.CognitoAuthentication/CognitoUser.cs
+  - src/Amazon.Extensions.CognitoAuthentication/CognitoUserAuthentication.cs
+  repository_tree:
+    status: captured
+    sha: fe0019a329ac02a7da956564a96a24c590d84d3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon.Extensions.CognitoAuthentication simplifies the authentication process of Amazon Cognito User
+    Pools for .NET developers.
+  why_used: An extension library to assist in the Amazon Cognito User Pools authentication process
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Amazon.Extensions.CognitoAuthentication/CognitoAuthenticationClasses.cs,
+    src/Amazon.Extensions.CognitoAuthentication/CognitoDevice.cs, src/Amazon.Extensions.CognitoAuthentication/CognitoUser.cs,
+    src/Amazon.Extensions.CognitoAuthentication/CognitoUserAuthentication.cs'
+  setup_and_usage:
+  - 'Getting Started: To take advantage of this library, set up an AWS account and install the AWS SDK for .NET
+    as described in Getting Started with the AWS SDK for .NET.'
+  - 'Getting Started: While this library is in development, you will need to build it manually.'
+  - 'Getting Started: Create a new project in Visual Studio and add the Amazon Cognito Authentication Extension
+    Library as a reference to the project.'
+  - 'Getting Started: Using the library to make calls to the Amazon Cognito Identity Provider API from the AWS SDK
+    for .NET is as simple as creating the necessary **CognitoAuthentication** objects and calling the appropriate
+    **AmazonCognitoIdentityProviderClient** methods. The principal Amazon Cognito authentication objects are:'
+  - 'Getting Started: - **CognitoUserPool** objects store information about a user pool, including the poolID, clientID,
+    and other pool attributes.'
+  - 'Getting Started: - **CognitoUser** objects contain a user’s username, the pool they are associated with, session
+    information, and other user properties.'
+  - 'Getting Started: - **CognitoDevice** objects include device information, such as the device key.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-net-extensions-cognito/blob/main/README.md
+  path: README.md
+  blob_sha: ba454985afc7482d02ba51f0f3199a5ab828c470
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 235302
+- type: Git tree
+  status: captured
+  sha: fe0019a329ac02a7da956564a96a24c590d84d3a
+  truncated: false
+- type: source_file
+  path: src/Amazon.Extensions.CognitoAuthentication/CognitoAuthenticationClasses.cs
+  blob_sha: 92b0a3fe6b806bf7a2199feae1e68e1cabf9fc9e
+  retrieved: true
+- type: source_file
+  path: src/Amazon.Extensions.CognitoAuthentication/CognitoDevice.cs
+  blob_sha: 3067ca37f4bae056a81b41dbfa0f620f092277b4
+  retrieved: true
+- type: source_file
+  path: src/Amazon.Extensions.CognitoAuthentication/CognitoUser.cs
+  blob_sha: 0a38f7c7464cd47c21cb069d50b485e76dfe5262
+  retrieved: true
+- type: source_file
+  path: src/Amazon.Extensions.CognitoAuthentication/CognitoUserAuthentication.cs
+  blob_sha: 072ed76871eb1007c6d16137d6702b22a00c9b1a
+  retrieved: true

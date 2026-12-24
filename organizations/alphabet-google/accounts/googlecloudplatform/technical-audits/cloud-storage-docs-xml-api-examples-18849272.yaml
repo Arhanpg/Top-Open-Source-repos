@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:08:11+00:00'
+evidence_fingerprint: d3f465fe90f1314f6c4a32b979f5f606992c275eb528a6807389b01ddc3ccdee
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-storage-docs-xml-api-examples
+  repository_id: 18849272
+  url: https://github.com/GoogleCloudPlatform/cloud-storage-docs-xml-api-examples
+  description: Samples used in Google Cloud Storage documentation.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-29T19:13:24Z'
+  stars: 18
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-storage-docs-xml-api-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 660c544045983845f86bab703c889ef52823e691
+  manifest_paths:
+  - storage-serviceaccount-appengine-sample/pom.xml
+  - storage-serviceaccount-cmdline-sample/pom.xml
+  source_files_inspected:
+  - storage-serviceaccount-appengine-sample/src/main/java/com/google/api/client/sample/storage/appengine/serviceaccount/StorageSample.java
+  - storage-serviceaccount-cmdline-sample/src/main/java/StorageServiceAccountSample.java
+  repository_tree:
+    status: captured
+    sha: d06b77009bdc3d84b614cd62f9b44c1c738db2e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained. For new work on this check out the XML API
+    Java samples and the XML API documentation.
+  why_used: Samples used in Google Cloud Storage documentation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies:
+    - appengine-api-1.0-sdk
+    - appengine-maven-plugin
+    - exec-maven-plugin
+    - findbugs-maven-plugin
+    - google
+    - google-api-client-appengine
+    - google-api-services-storage
+    - google-http-client-jackson2
+    - guava
+    - maven-checkstyle-plugin
+    - maven-compiler-plugin
+    - maven-release-plugin
+    - maven-war-plugin
+    - storage-cmd-line-sample
+    - storage-serviceaccounts-appengine-sample
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: storage-serviceaccount-appengine-sample/src/main/java/com/google/api/client/sample/storage/appengine/serviceaccount/StorageSample.java,
+    storage-serviceaccount-cmdline-sample/src/main/java/StorageServiceAccountSample.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-storage-docs-xml-api-examples/blob/master/README.md
+  path: README.md
+  blob_sha: 660c544045983845f86bab703c889ef52823e691
+  retrieved: true
+- type: manifest
+  path: storage-serviceaccount-appengine-sample/pom.xml
+  blob_sha: 1430a0eb4fb0b996e46fb506ff7b13e999d91b45
+  retrieved: true
+- type: manifest
+  path: storage-serviceaccount-cmdline-sample/pom.xml
+  blob_sha: 00ceb8eb4ffa1bff0b287bdfd5794df5cefadf1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 8800
+    XSLT: 1055
+- type: Git tree
+  status: captured
+  sha: d06b77009bdc3d84b614cd62f9b44c1c738db2e2
+  truncated: false
+- type: source_file
+  path: storage-serviceaccount-appengine-sample/src/main/java/com/google/api/client/sample/storage/appengine/serviceaccount/StorageSample.java
+  blob_sha: b7914835ba3ff1a0493f09369e7bed16293ee19c
+  retrieved: true
+- type: source_file
+  path: storage-serviceaccount-cmdline-sample/src/main/java/StorageServiceAccountSample.java
+  blob_sha: 8b79db7aafd231ba05cc4ff432f0e8859e4db13d
+  retrieved: true

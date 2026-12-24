@@ -1,0 +1,138 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:15:47+00:00'
+evidence_fingerprint: cd615cc1d9201c8cadc732008062262d14b86a7862fa963e4871257e67b1f1f7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/cuspa
+  repository_id: 1352612940
+  url: https://github.com/NVIDIA/cuspa
+  description: Lightweight GPU-accelerated spatial operations for spatial omics, with CUDA kernels and Python APIs
+    for point-in-polygon queries, overlap detection, and cell-level aggregation.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T17:26:16Z'
+  stars: 18
+  readme_url: https://github.com/NVIDIA/cuspa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 944e7cb3e1953d247f7bd53f574ff6f2f70127ea
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - cpp/CMakeLists.txt
+  - docs/requirements.txt
+  source_files_inspected:
+  - cpp/src/module.cpp
+  - cpp/src/ops.hpp
+  - ci/build_docs_site.py
+  - ci/check_gpu_target.py
+  repository_tree:
+    status: captured
+    sha: 2e3148e7de61fc0d3ee4c85ccaf21548d6af24b2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cuspa assigns transcript coordinates to cell polygons and builds sparse cells-by-genes count matrices
+    on the GPU. Geometry is stored in flat GeoArrow-style buffers. GeoPandas and SpatialData inputs are converted
+    before GPU computation.
+  why_used: Lightweight GPU-accelerated spatial operations for spatial omics, with CUDA kernels and Python APIs
+    for point-in-polygon queries, overlap detection, and cell-level aggregation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Python
+    - Shell
+    - CMake
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - hatch-vcs
+    - hatchling
+    - myst-parser
+    - numpy
+    - numpydoc
+    - nvidia-sphinx-theme
+    - pydata-sphinx-theme
+    - sphinx
+    - sphinx-copybutton
+    - sphinx-design
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cpp/src/module.cpp,
+    cpp/src/ops.hpp, ci/build_docs_site.py, ci/check_gpu_target.py'
+  setup_and_usage:
+  - 'Installation: Install the prebuilt wheel for your CUDA major version:'
+  - 'Installation: [uv] pip install cuspa-cu12 # CUDA 12'
+  - 'Installation: [uv] pip install cuspa-cu13 # CUDA 13'
+  - 'Installation: Both distributions provide the cuspa Python package; install only one per'
+  - 'Installation: environment. The optional adapters are extras, for example'
+  - 'Installation: [uv] pip install "cuspa-cu12[geopandas]"; geoarrow and spatialdata work'
+  - 'Installation: cuspa requires Python 3.12 or newer, a compatible NVIDIA GPU and driver, a CUDA'
+  - 'Installation: 12 or CUDA 13 runtime, and CuPy or CUDA-enabled PyTorch. Install the CuPy or'
+  limitations:
+  - 'Security: Do not report vulnerabilities through public GitHub issues. See'
+  - 'Security: SECURITY.md for NVIDIA''s private reporting channels.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/cuspa/blob/main/README.md
+  path: README.md
+  blob_sha: 944e7cb3e1953d247f7bd53f574ff6f2f70127ea
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: d645d2f0cb1c399cb180ac1e97f149606a799457
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 11277268f018c85300d0cb08a8843165212df21d
+  retrieved: true
+- type: manifest
+  path: cpp/CMakeLists.txt
+  blob_sha: cd2564043f818c1d35ebadd2cbd065dfd5d53c40
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 5f4f8bfeaf75c32e1e767a63eeb61c4ba4315888
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 98832
+    Python: 89561
+    Shell: 13449
+    CMake: 1724
+    C++: 1150
+- type: Git tree
+  status: captured
+  sha: 2e3148e7de61fc0d3ee4c85ccaf21548d6af24b2
+  truncated: false
+- type: source_file
+  path: cpp/src/module.cpp
+  blob_sha: 105aca3cd9d7a8607a6af78b756bcfd8e32507d6
+  retrieved: true
+- type: source_file
+  path: cpp/src/ops.hpp
+  blob_sha: cd1f0dadda064698d39ac00e390fb5a07fe9cf7a
+  retrieved: true
+- type: source_file
+  path: ci/build_docs_site.py
+  blob_sha: 10001c10705a2a4bbd967c79329bbec7353ed786
+  retrieved: true
+- type: source_file
+  path: ci/check_gpu_target.py
+  blob_sha: cd2a53db6a92707fac4790302ebc35187d591e95
+  retrieved: true

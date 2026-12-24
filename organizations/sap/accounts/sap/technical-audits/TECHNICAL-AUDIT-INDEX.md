@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-24T09:28:54+00:00
+Updated: 2026-12-24T20:31:38+00:00
 
 ## Status counts
 
-- evidence_only: 223
+- evidence_only: 239
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -241,6 +241,22 @@ Updated: 2026-12-24T09:28:54+00:00
 | sap-commerce-db-sync-561598599 | evidence_only | [sap-commerce-db-sync-561598599.md](sap-commerce-db-sync-561598599.md) | [sap-commerce-db-sync-561598599.yaml](sap-commerce-db-sync-561598599.yaml) |
 | sap-customer-data-cloud-accelerator-666067269 | evidence_only | [sap-customer-data-cloud-accelerator-666067269.md](sap-customer-data-cloud-accelerator-666067269.md) | [sap-customer-data-cloud-accelerator-666067269.yaml](sap-customer-data-cloud-accelerator-666067269.yaml) |
 | sap-customer-data-cloud-toolkit-665582164 | evidence_only | [sap-customer-data-cloud-toolkit-665582164.md](sap-customer-data-cloud-toolkit-665582164.md) | [sap-customer-data-cloud-toolkit-665582164.yaml](sap-customer-data-cloud-toolkit-665582164.yaml) |
+| sap-github-io-343339672 | evidence_only | [sap-github-io-343339672.md](sap-github-io-343339672.md) | [sap-github-io-343339672.yaml](sap-github-io-343339672.yaml) |
+| sap-hana-plugin-for-cytoscape-413463099 | evidence_only | [sap-hana-plugin-for-cytoscape-413463099.md](sap-hana-plugin-for-cytoscape-413463099.md) | [sap-hana-plugin-for-cytoscape-413463099.yaml](sap-hana-plugin-for-cytoscape-413463099.yaml) |
 | sapmachine-110605490 | evidence_only | [sapmachine-110605490.md](sapmachine-110605490.md) | [sapmachine-110605490.yaml](sapmachine-110605490.yaml) |
 | sapmachine-infrastructure-112484587 | evidence_only | [sapmachine-infrastructure-112484587.md](sapmachine-infrastructure-112484587.md) | [sapmachine-infrastructure-112484587.yaml](sapmachine-infrastructure-112484587.yaml) |
+| sapmachine-manager-for-macos-716120400 | evidence_only | [sapmachine-manager-for-macos-716120400.md](sapmachine-manager-for-macos-716120400.md) | [sapmachine-manager-for-macos-716120400.yaml](sapmachine-manager-for-macos-716120400.yaml) |
+| scientific-publications-of-sap-hana-database-analytics-784368527 | evidence_only | [scientific-publications-of-sap-hana-database-analytics-784368527.md](scientific-publications-of-sap-hana-database-analytics-784368527.md) | [scientific-publications-of-sap-hana-database-analytics-784368527.yaml](scientific-publications-of-sap-hana-database-analytics-784368527.yaml) |
+| script-to-package-tool-for-macos-630386940 | evidence_only | [script-to-package-tool-for-macos-630386940.md](script-to-package-tool-for-macos-630386940.md) | [script-to-package-tool-for-macos-630386940.yaml](script-to-package-tool-for-macos-630386940.yaml) |
+| secret-generator-652954101 | evidence_only | [secret-generator-652954101.md](secret-generator-652954101.md) | [secret-generator-652954101.yaml](secret-generator-652954101.yaml) |
+| secret-generator-cop-652954128 | evidence_only | [secret-generator-cop-652954128.md](secret-generator-cop-652954128.md) | [secret-generator-cop-652954128.yaml](secret-generator-cop-652954128.yaml) |
+| secret-generator-helm-652954113 | evidence_only | [secret-generator-helm-652954113.md](secret-generator-helm-652954113.md) | [secret-generator-helm-652954113.yaml](secret-generator-helm-652954113.yaml) |
+| smart-test-picker-1253346370 | evidence_only | [smart-test-picker-1253346370.md](smart-test-picker-1253346370.md) | [smart-test-picker-1253346370.yaml](smart-test-picker-1253346370.yaml) |
+| software-documentation-data-set-for-machine-translation-264635393 | evidence_only | [software-documentation-data-set-for-machine-translation-264635393.md](software-documentation-data-set-for-machine-translation-264635393.md) | [software-documentation-data-set-for-machine-translation-264635393.yaml](software-documentation-data-set-for-machine-translation-264635393.yaml) |
+| sok-cpcl-1119614032 | evidence_only | [sok-cpcl-1119614032.md](sok-cpcl-1119614032.md) | [sok-cpcl-1119614032.yaml](sok-cpcl-1119614032.yaml) |
+| spartacus-149351199 | evidence_only | [spartacus-149351199.md](spartacus-149351199.md) | [spartacus-149351199.yaml](spartacus-149351199.yaml) |
+| spartacus-docs-186970721 | evidence_only | [spartacus-docs-186970721.md](spartacus-docs-186970721.md) | [spartacus-docs-186970721.yaml](spartacus-docs-186970721.yaml) |
+| sprint-1008871984 | evidence_only | [sprint-1008871984.md](sprint-1008871984.md) | [sprint-1008871984.yaml](sprint-1008871984.yaml) |
+| sql-interface-specification-777639701 | evidence_only | [sql-interface-specification-777639701.md](sql-interface-specification-777639701.md) | [sql-interface-specification-777639701.yaml](sql-interface-specification-777639701.yaml) |
+| sqlalchemy-hana-32150335 | evidence_only | [sqlalchemy-hana-32150335.md](sqlalchemy-hana-32150335.md) | [sqlalchemy-hana-32150335.yaml](sqlalchemy-hana-32150335.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |

@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:28:51+00:00'
+evidence_fingerprint: f2f2fb7621bded0b7361f396bb63a05764e780ecb118cecd1c4610deb7a31c49
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/btls
+  repository_id: 130731888
+  url: https://github.com/google/btls
+  description: BoringSSL-backed TLS and cryptography library for Haskell
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-21T17:04:10Z'
+  stars: 15
+  readme_url: https://github.com/google/btls/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7d3f21f327936477f92a7bcb5f67b1126184fe1c
+  manifest_paths: []
+  source_files_inspected:
+  - cbits/btls.c
+  repository_tree:
+    status: captured
+    sha: 1e6b6edcf1c55e768e6b9d287d5b3b3880ff6c45
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: btls is a TLS and cryptography library for Haskell. It’s built on top of BoringSSL, Google’s audited
+    fork of OpenSSL.
+  why_used: BoringSSL-backed TLS and cryptography library for Haskell
+  core_features: []
+  technology_stack:
+    languages:
+    - Haskell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cbits/btls.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/btls/blob/master/README.md
+  path: README.md
+  blob_sha: 7d3f21f327936477f92a7bcb5f67b1126184fe1c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Haskell: 127282
+    C: 831
+- type: Git tree
+  status: captured
+  sha: 1e6b6edcf1c55e768e6b9d287d5b3b3880ff6c45
+  truncated: false
+- type: source_file
+  path: cbits/btls.c
+  blob_sha: 38cf73a09c2a393b208ad7b239c5775784f00f5f
+  retrieved: true

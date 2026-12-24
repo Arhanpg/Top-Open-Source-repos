@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:26:04+00:00'
+evidence_fingerprint: 2a65348803c6bd8b35c9030835ec3cf7638986138d8054e63618b807c169d0ef
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-iam
+  repository_id: 1482662865
+  url: https://github.com/aws/aws-sdk-php-iam
+  description: 'Read Only sub-split: AWS IAM client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:43:38Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-iam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f137e5e51b911e3976ff1187d04a7a6ed820d382
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Endpoint/IamEndpointBytecode.php
+  - Endpoint/IamEndpointKeyBuilder.php
+  - Exception/AccountNotManagementOrDelegatedAdministratorException.php
+  - Exception/CallerIsNotManagementAccountException.php
+  repository_tree:
+    status: captured
+    sha: 1d237ff71a6bab826c2e494ca436c1a416c02e73
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: AWS IAM client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: AWS IAM client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Endpoint/IamEndpointBytecode.php,
+    Endpoint/IamEndpointKeyBuilder.php, Exception/AccountNotManagementOrDelegatedAdministratorException.php, Exception/CallerIsNotManagementAccountException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-iam/blob/main/README.md
+  path: README.md
+  blob_sha: f137e5e51b911e3976ff1187d04a7a6ed820d382
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: 345690691dfd7b68f139f93ff54e5ad76325afe5
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 1d237ff71a6bab826c2e494ca436c1a416c02e73
+  truncated: false
+- type: source_file
+  path: Endpoint/IamEndpointBytecode.php
+  blob_sha: ec440bb2302fb93acc56720bf20d7748e52d9336
+  retrieved: true
+- type: source_file
+  path: Endpoint/IamEndpointKeyBuilder.php
+  blob_sha: fff46c275d257c2e2a2bdbb113f2d91458d6a60d
+  retrieved: true
+- type: source_file
+  path: Exception/AccountNotManagementOrDelegatedAdministratorException.php
+  blob_sha: 90cb4e26642b3d7078b8dcab679cd0b2d44c144a
+  retrieved: true
+- type: source_file
+  path: Exception/CallerIsNotManagementAccountException.php
+  blob_sha: 5872e113089e4c5bfd2cd22f02ef746d27b2e7d5
+  retrieved: true

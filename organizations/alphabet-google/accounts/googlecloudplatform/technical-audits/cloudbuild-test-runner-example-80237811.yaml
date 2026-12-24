@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:25:47+00:00'
+evidence_fingerprint: b57d983bee709d08ce1b74281b54cf2d6ab43b69e716b7ac1718f68e7aac9df0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudbuild-test-runner-example
+  repository_id: 80237811
+  url: https://github.com/GoogleCloudPlatform/cloudbuild-test-runner-example
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-19T22:06:53Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/cloudbuild-test-runner-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4e6a1c788a0c3ce83ebd663131a61f1a3921b01f
+  manifest_paths:
+  - php/composer.json
+  - php/test/runner/Dockerfile
+  source_files_inspected:
+  - php/src/Hello.php
+  - scripts/dump_credentials.php
+  - scripts/install_gcloud.sh
+  repository_tree:
+    status: captured
+    sha: a4fcbb45d362a7c4210380b4ee92e22619780293
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🗄️ This repo has been archived, and is no longer maintained.
+  why_used: 🗄️ This repo has been archived, and is no longer maintained.
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - google/cloud
+    build_and_package_tools:
+    - Composer manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: php/src/Hello.php,
+    scripts/dump_credentials.php, scripts/install_gcloud.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudbuild-test-runner-example/blob/master/README.md
+  path: README.md
+  blob_sha: 4e6a1c788a0c3ce83ebd663131a61f1a3921b01f
+  retrieved: true
+- type: manifest
+  path: php/composer.json
+  blob_sha: 2c0f475eae21d8e30f01dbfcdc93c06472ccbd97
+  retrieved: true
+- type: manifest
+  path: php/test/runner/Dockerfile
+  blob_sha: ce89c1126a187a9583b9d311d83feb262980bce8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 2557
+    Shell: 2324
+    Dockerfile: 1623
+- type: Git tree
+  status: captured
+  sha: a4fcbb45d362a7c4210380b4ee92e22619780293
+  truncated: false
+- type: source_file
+  path: php/src/Hello.php
+  blob_sha: bc6b5cf190c8e9d431cd00684658cabf34014327
+  retrieved: true
+- type: source_file
+  path: scripts/dump_credentials.php
+  blob_sha: 373e0afd13501debf5a40e5c8e835e288db50766
+  retrieved: true
+- type: source_file
+  path: scripts/install_gcloud.sh
+  blob_sha: f10170f9517e2fa2d6628e418e745b8e0a962eb1
+  retrieved: true

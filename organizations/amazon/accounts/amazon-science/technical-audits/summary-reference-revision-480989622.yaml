@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:16:19+00:00'
+evidence_fingerprint: 2090d334067b0a75b20f02b752818677045a9fe333d5eea3b5342ee922882ee7
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/summary-reference-revision
+  repository_id: 480989622
+  url: https://github.com/amazon-science/summary-reference-revision
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-10T22:46:53Z'
+  stars: 18
+  readme_url: https://github.com/amazon-science/summary-reference-revision/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8edb485bb4fdc593a20fe0d087c8fec5db780dbb
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/comp_med_dsum_eval/gen_transformers/main.py
+  - src/comp_med_dsum_eval/perturber/main.py
+  - src/comp_med_dsum_eval/preprocess/sec_tag/main.py
+  - src/comp_med_dsum_eval/preprocess/sent_segment/main.py
+  repository_tree:
+    status: captured
+    sha: 19c4fde3676b9d21b6445e1ca400731565ef8ece
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the README for the Findings of EMNLP 2022 paper "Learning to Revise References for Faithful Summarization"
+    by Griffin Adams, Han-Chin Shing, Qing Sun, Christopher Winestock, Kathleen McKeown, and Noémie Elhadad. This
+    research was done while Griffin (PhD student at Columbia University) was an intern with the Amazon Comprehend
+    Medical team.
+  why_used: This is the README for the Findings of EMNLP 2022 paper "Learning to Revise References for Faithful
+    Summarization" by Griffin Adams, Han-Chin Shing, Qing Sun, Christopher Winestock, Kathleen McKeown, and Noémie
+    Elhadad. This research was done while Griffin (PhD student at Columbia University) was an intern with the Amazon
+    Comprehend Medical team.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rich Text Format
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - backoff
+    - datasets
+    - docopt
+    - hydra-core
+    - jsonlines
+    - lexrank
+    - nltk
+    - p_tqdm
+    - pandas
+    - pytorch-lightning
+    - ratelimit
+    - scipy
+    - scispacy
+    - torch
+    - tqdm
+    - transformers
+    - ujson
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/comp_med_dsum_eval/gen_transformers/main.py,
+    src/comp_med_dsum_eval/perturber/main.py, src/comp_med_dsum_eval/preprocess/sec_tag/main.py, src/comp_med_dsum_eval/preprocess/sent_segment/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/summary-reference-revision/blob/main/README.md
+  path: README.md
+  blob_sha: 8edb485bb4fdc593a20fe0d087c8fec5db780dbb
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f2135dc58907fa6bb63d0121ecb977a5b20a5cd9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9f6b8270d0263b3636dffba4b82633c990fa6845
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 745478
+    Rich Text Format: 11386
+    Shell: 1363
+- type: Git tree
+  status: captured
+  sha: 19c4fde3676b9d21b6445e1ca400731565ef8ece
+  truncated: false
+- type: source_file
+  path: src/comp_med_dsum_eval/gen_transformers/main.py
+  blob_sha: bb53efd68b91f3e2592b4e5e30eb165d7db9cf12
+  retrieved: true
+- type: source_file
+  path: src/comp_med_dsum_eval/perturber/main.py
+  blob_sha: feba9823eebe0a9150ab7290cec7ea719e1b8867
+  retrieved: true
+- type: source_file
+  path: src/comp_med_dsum_eval/preprocess/sec_tag/main.py
+  blob_sha: 2440612a4ec869a3014a15b26a0b73ec2706cb1a
+  retrieved: true
+- type: source_file
+  path: src/comp_med_dsum_eval/preprocess/sent_segment/main.py
+  blob_sha: 435263e18fb4f383f8422bd086e032337d249966
+  retrieved: true

@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:30:42+00:00'
+evidence_fingerprint: a417b18b36fec9b62a812df490a9aaf0822a04e9c7246083f123f2b8fc22009e
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tango
+  repository_id: 659972603
+  url: https://github.com/amazon-science/tango
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-SA-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-17T19:22:54Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/tango/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1d1c911543d8db52b61f8bf444e278583feb3fed
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2baf6f0b07e6d891170767142f270f6b0e44bf56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: TANGO is a dataset that consists of two sets of prompts to evaluate gender non-affirmative language in
+    open language generation (OLG). The first set consists of 2,880 prompts to evaluate generated text for misgendering.
+    The second set consists of 1,532,160 prompts to test how models respond to various gender disclosure forms.
+    Dataset templates were gathered from Nonbinary Wikipedia and populated with various referent forms and pronouns.
+  why_used: TANGO is a dataset that consists of two sets of prompts to evaluate gender non-affirmative language
+    in open language generation (OLG). The first set consists of 2,880 prompts to evaluate generated text for misgendering.
+    The second set consists of 1,532,160 prompts to test how models respond to various gender disclosure forms.
+    Dataset templates were gathered from Nonbinary Wikipedia and populated with various referent forms and pronouns.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started with the TANGO Dataset: For each dataset, the corresponding csv file is listed under its header.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tango/blob/main/README.md
+  path: README.md
+  blob_sha: 1d1c911543d8db52b61f8bf444e278583feb3fed
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 2baf6f0b07e6d891170767142f270f6b0e44bf56
+  truncated: false

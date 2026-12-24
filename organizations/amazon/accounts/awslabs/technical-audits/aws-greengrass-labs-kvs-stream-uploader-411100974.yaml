@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:31:07+00:00'
+evidence_fingerprint: 7cf7c3839ea121760c9583ea7e66a02a83234600993b25eccc33e7ff8b2ab092
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-kvs-stream-uploader
+  repository_id: 411100974
+  url: https://github.com/awslabs/aws-greengrass-labs-kvs-stream-uploader
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-10T23:46:59Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-kvs-stream-uploader/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bc0f97ff2d97b79ab20b736067b773f08a22449e
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/HistoricalUploadingIntegrationTest.java
+  - src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/LiveUploadingIntegrationTest.java
+  - src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/videorecorder/VideoRecorderIntegrationTest.java
+  - src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/videorecorder/VideoRecorderNewRecorderAppPathTest.java
+  repository_tree:
+    status: captured
+    sha: d69b08b98da832cfecdd86c9a2cf043b8b8ea553
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package builds an AWS Greengrass component that can be deployed to Greengrass core device and enable
+    Amazon Kinesis Video Streams (KVS) service to ingest video workload from brownfield IP cameras. Kinesis Video
+    Streams (KVS) is an AWS service that lets IP cameras stream video to AWS for storage, replay and analytics.
+  why_used: This package builds an AWS Greengrass component that can be deployed to Greengrass core device and enable
+    Amazon Kinesis Video Streams (KVS) service to ingest video workload from brownfield IP cameras. Kinesis Video
+    Streams (KVS) is an AWS service that lets IP cameras stream video to AWS for storage, replay and analytics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - StreamUploader
+    - amazon-kinesis-video-streams-parser-library
+    - aws-java-sdk-bom
+    - aws-java-sdk-core
+    - bom
+    - build-helper-maven-plugin
+    - commons-lang3
+    - gst1-java-core
+    - jacoco-maven-plugin
+    - jna
+    - jna-platform
+    - junit-jupiter-api
+    - junit-jupiter-engine
+    - log4j-api
+    - log4j-core
+    - lombok
+    - maven-compiler-plugin
+    - maven-failsafe-plugin
+    - maven-pmd-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-inline
+    - mockito-junit-jupiter
+    - spotbugs-maven-plugin
+    - system-stubs-jupiter
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/HistoricalUploadingIntegrationTest.java,
+    src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/LiveUploadingIntegrationTest.java,
+    src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/videorecorder/VideoRecorderIntegrationTest.java,
+    src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/videorecorder/VideoRecorderNewRecorderAppPathTest.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-kvs-stream-uploader/blob/main/README.md
+  path: README.md
+  blob_sha: bc0f97ff2d97b79ab20b736067b773f08a22449e
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: fa1e253786ad20182b91c90f6a121be8a9ab8152
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 528139
+    Shell: 25989
+- type: Git tree
+  status: captured
+  sha: d69b08b98da832cfecdd86c9a2cf043b8b8ea553
+  truncated: false
+- type: source_file
+  path: src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/HistoricalUploadingIntegrationTest.java
+  blob_sha: b69244b7b60aec449ff027afd5c3942b9c1ac4d8
+  retrieved: true
+- type: source_file
+  path: src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/LiveUploadingIntegrationTest.java
+  blob_sha: b653bf26d80345161b8788a8ce06afc6bb67d329
+  retrieved: true
+- type: source_file
+  path: src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/videorecorder/VideoRecorderIntegrationTest.java
+  blob_sha: 87d38fc55f45d9e16f382f038e57c8f4ea0dd515
+  retrieved: true
+- type: source_file
+  path: src/integrationtests/java/com/aws/iot/integrationtests/edgeconnectorforkvs/videorecorder/VideoRecorderNewRecorderAppPathTest.java
+  blob_sha: bcc3847b997ff88dde28a92cbaa52b63a8354ae7
+  retrieved: true

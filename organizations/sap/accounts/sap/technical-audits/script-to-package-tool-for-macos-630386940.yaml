@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:12:43+00:00'
+evidence_fingerprint: 1406d8332806fecc24a266a59e4fabfde7c6a079594b7aea6d191b875359942b
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/script-to-package-tool-for-macos
+  repository_id: 630386940
+  url: https://github.com/SAP/script-to-package-tool-for-macos
+  description: Script2Pkg is an application for creating payload-free installer packages for macOS.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T11:04:49Z'
+  stars: 125
+  readme_url: https://github.com/SAP/script-to-package-tool-for-macos/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 49e02d966352e40ca8a55c00710edd88b9c7d408
+  manifest_paths: []
+  source_files_inspected:
+  - source/Script2Pkg/AppDelegate.h
+  - source/Script2Pkg/AppDelegate.m
+  - source/Script2Pkg/Classes/MTDeveloperIdentity.h
+  - source/Script2Pkg/Classes/MTDeveloperIdentity.m
+  repository_tree:
+    status: captured
+    sha: 81304ed4603161f2c7b7a758f9d9185b1b289466
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This application is designed to help you with the process of creating payload-free installer packages
+    for macOS.
+  why_used: Script2Pkg is an application for creating payload-free installer packages for macOS.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Objective-C
+    - CSS
+    - C
+    - JavaScript
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/Script2Pkg/AppDelegate.h,
+    source/Script2Pkg/AppDelegate.m, source/Script2Pkg/Classes/MTDeveloperIdentity.h, source/Script2Pkg/Classes/MTDeveloperIdentity.m'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Found a security-related issue or vulnerability and want to notify us? Please see here for how to
+    report it.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/script-to-package-tool-for-macos/blob/main/README.md
+  path: README.md
+  blob_sha: 49e02d966352e40ca8a55c00710edd88b9c7d408
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 234194
+    Objective-C: 176420
+    CSS: 22365
+    C: 3830
+    JavaScript: 3232
+    Rich Text Format: 1962
+- type: Git tree
+  status: captured
+  sha: 81304ed4603161f2c7b7a758f9d9185b1b289466
+  truncated: false
+- type: source_file
+  path: source/Script2Pkg/AppDelegate.h
+  blob_sha: 5f584d424632be0e28654b9304f1356fc6634dea
+  retrieved: true
+- type: source_file
+  path: source/Script2Pkg/AppDelegate.m
+  blob_sha: bc3b5b6208a799aece5ae27c99f8e64d12240d71
+  retrieved: true
+- type: source_file
+  path: source/Script2Pkg/Classes/MTDeveloperIdentity.h
+  blob_sha: b218c35a86b2e6494d62a68a6fc6cc8fe4ae0380
+  retrieved: true
+- type: source_file
+  path: source/Script2Pkg/Classes/MTDeveloperIdentity.m
+  blob_sha: 4a5f714e048096ef2a4b1091b80ef2edbe33e5c3
+  retrieved: true

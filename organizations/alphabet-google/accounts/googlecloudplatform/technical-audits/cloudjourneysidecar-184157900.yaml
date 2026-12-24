@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:29:00+00:00'
+evidence_fingerprint: d75c8da17c00126a050c041d02b09f317c4cb8ee26f6fe09324732ffb99fa3f9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudjourneysidecar
+  repository_id: 184157900
+  url: https://github.com/GoogleCloudPlatform/cloudjourneysidecar
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-09-30T17:46:08Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/cloudjourneysidecar/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: b30aeb4cce5052eecc68e1eb67c22eeefe5ef5b7
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - vendor/google.golang.org/appengine/go.mod
+  source_files_inspected:
+  - main.go
+  - gcp_bigquery.go
+  - gcp_build.go
+  - gcp_compute.go
+  repository_tree:
+    status: captured
+    sha: 237d5e9aeec758183648250839f6e89a7e1de62e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the companion app for Cloud Journey. It must be installed in your GCP project to get Cloud Journey
+    to work.
+  why_used: This is the companion app for Cloud Journey. It must be installed in your GCP project to get Cloud Journey
+    to work.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - github.com/golang/protobuf
+    - github.com/sqs/goreturns
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/text
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, gcp_bigquery.go,
+    gcp_build.go, gcp_compute.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudjourneysidecar/blob/master/readme.md
+  path: readme.md
+  blob_sha: b30aeb4cce5052eecc68e1eb67c22eeefe5ef5b7
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 28cb3c76efe52ba7df667f9b34d9c44e572889f1
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7b3b1786189cd4e3d4fa6b7ea9d4e9b554baed5e
+  retrieved: true
+- type: manifest
+  path: vendor/google.golang.org/appengine/go.mod
+  blob_sha: f449359d2f8501c95f3dbe2e325c1f3235b04baa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 33633
+    Makefile: 18625
+- type: Git tree
+  status: captured
+  sha: 237d5e9aeec758183648250839f6e89a7e1de62e
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: c12dd169291ea1905a5b37360743b284279bfaca
+  retrieved: true
+- type: source_file
+  path: gcp_bigquery.go
+  blob_sha: 2e69d6c809b11966a3c3cc5002fa27b70e131da2
+  retrieved: true
+- type: source_file
+  path: gcp_build.go
+  blob_sha: d840bd70f731bba3743200a2392e82718dec240a
+  retrieved: true
+- type: source_file
+  path: gcp_compute.go
+  blob_sha: a445b85bf9b3341e2e794d16938fcec416ed2710
+  retrieved: true

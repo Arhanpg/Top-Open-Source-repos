@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:26:37+00:00'
+evidence_fingerprint: b656ea2705c1ea6d6cef3abea64979eb790bfb18feb96a545f4d52b6ef47ce6c
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/wpf-test
+  repository_id: 367484359
+  url: https://github.com/dotnet/wpf-test
+  description: 'WPF is a .NET Core UI framework for building Windows desktop applications.  wpf-test contains test
+    infrastructure and test collateral for the WPF framework. '
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T09:14:37Z'
+  stars: 73
+  readme_url: https://github.com/dotnet/wpf-test/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e844524a99596c83efcef7c396fec49364056148
+  manifest_paths:
+  - src/Test/mil/makefile
+  - src/Test/Effects/FeatureTests/code/ExplodeBitmapEffect/makefile
+  source_files_inspected:
+  - eng/common/build.sh
+  - eng/common/cibuild.sh
+  - eng/common/cross/build-android-rootfs.sh
+  - eng/common/cross/build-rootfs.sh
+  repository_tree:
+    status: captured
+    sha: 42509dbe4f715452679b59daa67a623f8414cf44
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the source code of the tests for WPF UI Framework. It has the test infrastructure
+    and different suites of tests ( DRTs, Microsuites and Feature Tests) for testing different areas of WPF.
+  why_used: WPF is a .NET Core UI framework for building Windows desktop applications.  wpf-test contains test infrastructure
+    and test collateral for the WPF framework.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Rich Text Format
+    - MoonBit
+    - HLSL
+    - XSLT
+    - PowerShell
+    - C
+    - Smalltalk
+    - Shell
+    - C++
+    - Visual Basic .NET
+    - ASL
+    - VBScript
+    - Assembly
+    - HTML
+    - Batchfile
+    - Python
+    - 1C Enterprise
+    - BitBake
+    - CMake
+    - PHP
+    - JavaScript
+    - Perl
+    - PostScript
+    - Makefile
+    - Lex
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: eng/common/build.sh,
+    eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh, eng/common/cross/build-rootfs.sh'
+  setup_and_usage:
+  - 'Getting started: Follow the Developer Guide instructions for machine setup and understanding the workflow.'
+  - 'Quickstart: In order to run the tests on your local machine,'
+  - 'Quickstart: - Build the tests with build.cmd script. Use /help parameter to check the different arguments that
+    can be passed along with the build command.'
+  - 'Quickstart: - cd into $(RepoRoot)\publish\test\$(Configuration)\$(Platform)\Test and run RunDrts.cmd to run
+    the DRT tests.'
+  - 'Quickstart: At the end of the run, you should see something like this:'
+  - 'Quickstart: A total of 84 test Infos were processed, with the following results.'
+  - 'Quickstart: Failed (need to analyze): 0'
+  - 'Quickstart: Failed (with BugIDs): 0'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/wpf-test/blob/main/README.md
+  path: README.md
+  blob_sha: e844524a99596c83efcef7c396fec49364056148
+  retrieved: true
+- type: manifest
+  path: src/Test/mil/makefile
+  blob_sha: 1b5bb4bfc522908737156b9d8acfe2044d15d976
+  retrieved: true
+- type: manifest
+  path: src/Test/Effects/FeatureTests/code/ExplodeBitmapEffect/makefile
+  blob_sha: 31f64e23d483920cd114a094e3c63d26c84fac0b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 87397225
+    Rich Text Format: 13105111
+    MoonBit: 3581766
+    HLSL: 2877131
+    XSLT: 203299
+    PowerShell: 171929
+    C: 168479
+    Smalltalk: 167832
+    Shell: 166364
+    C++: 119260
+    Visual Basic .NET: 106432
+    ASL: 90001
+    VBScript: 68812
+    Assembly: 43312
+    HTML: 40825
+    Batchfile: 39087
+    Python: 21828
+    1C Enterprise: 18660
+    BitBake: 15754
+    CMake: 14295
+    PHP: 4889
+    JavaScript: 3798
+    Perl: 1893
+    PostScript: 1048
+    Makefile: 446
+    Lex: 361
+- type: Git tree
+  status: captured
+  sha: 42509dbe4f715452679b59daa67a623f8414cf44
+  truncated: false
+- type: source_file
+  path: eng/common/build.sh
+  blob_sha: f65b048aa87ee23d47a77cc5988f9e05636f2d92
+  retrieved: true
+- type: source_file
+  path: eng/common/cibuild.sh
+  blob_sha: 66e3b0ac61c365f8670fbd6acafdd09f6783b051
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-android-rootfs.sh
+  blob_sha: fbd8d80848a6ce28721615baa1321cccefd0d12e
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-rootfs.sh
+  blob_sha: e649b0c3e29c0dd80c76eff58ef4ce681e2ee184
+  retrieved: true

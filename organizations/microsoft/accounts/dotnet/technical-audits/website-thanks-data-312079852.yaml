@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:10:35+00:00'
+evidence_fingerprint: 7268dad912315cb4ed54f2476e9d5e2314f6371f01477e6c9159b69c9cea6051
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/website-thanks-data
+  repository_id: 312079852
+  url: https://github.com/dotnet/website-thanks-data
+  description: Console app for creating data file for https://thanks.dot.net
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T19:44:01Z'
+  stars: 10
+  readme_url: https://github.com/dotnet/website-thanks-data/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f6a63625957d65aa451a2bf5d9b301043c901c6d
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - Constants/BotExclusionConstants.cs
+  - Constants/RepoConstants.cs
+  - Models/MajorRelease.cs
+  - Models/RateLimit.cs
+  repository_tree:
+    status: captured
+    sha: 05a96c4280a28fa921c19fd7a3289d883785c21d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the loader application that creates the data file "core.json" for http://thanks.dot.net
+  why_used: Console app for creating data file for https://thanks.dot.net
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Constants/BotExclusionConstants.cs,
+    Constants/RepoConstants.cs, Models/MajorRelease.cs, Models/RateLimit.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/website-thanks-data/blob/main/README.md
+  path: README.md
+  blob_sha: f6a63625957d65aa451a2bf5d9b301043c901c6d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 608d2ea97b952887fb3403a09f7c465e0fa13dbd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 91668
+    PowerShell: 4703
+    Dockerfile: 741
+    Shell: 641
+- type: Git tree
+  status: captured
+  sha: 05a96c4280a28fa921c19fd7a3289d883785c21d
+  truncated: false
+- type: source_file
+  path: Constants/BotExclusionConstants.cs
+  blob_sha: 0898eb5acfe5e0973e16bdefd25526af98f4be77
+  retrieved: true
+- type: source_file
+  path: Constants/RepoConstants.cs
+  blob_sha: 1fd393be5bc7fb6fa182a25e68edae1376fa7d92
+  retrieved: true
+- type: source_file
+  path: Models/MajorRelease.cs
+  blob_sha: be96c4b54bb832d8e63ecf2e30dab5cc83981c4b
+  retrieved: true
+- type: source_file
+  path: Models/RateLimit.cs
+  blob_sha: e18716879f067b200380f710768cb04c1de0e48c
+  retrieved: true

@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:10:19+00:00'
+evidence_fingerprint: b6b376f468758868a5cd9b575a7f5ed0df449c34a88a10a0f3104095218d1ef3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-gov-cloud-import
+  repository_id: 129307705
+  url: https://github.com/awslabs/aws-gov-cloud-import
+  description: GovCloud Import Tool allows you to import AMI, Snapshots, and S3 Buckets from AWS into AWS GovCloud
+    (US).
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-27T16:18:27Z'
+  stars: 47
+  readme_url: https://github.com/awslabs/aws-gov-cloud-import/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6f7315f67fb04deb9ec5a20ebc674e1244e9cc19
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/appStatus/index.js
+  - lambda/cleanUp/index.js
+  - lambda/ec2Run/index.js
+  - lambda/importImage/index.js
+  repository_tree:
+    status: captured
+    sha: b9b6b7661d97c43e9689044825b9b6be6eb65e09
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS has multiple Identity partitions; AWS, AWS GovCloud (US), and AWS China. You can see these represented
+    in their ARNs. Respectively; arn:aws, arn:aws-us-gov, arn:aws-cn. For security, services like Amazon Simple
+    Storage Service (Amazon S3) do not have access to credentials beyond their boundary, which can make it difficult
+    to transfer information from inside one Identity boundary to another. With the tool GovCloud Import Tool, you
+    have a web-based UI that allows you to import an AMI or Snapshot ID from Commercial to GovCloud (up to 100GiB).
+    Within the same tool you can input a Commercial S3 bucket and a GovCloud Destination Bucket and perform one
+    way synchronizations(up to 1TiB).
+  why_used: GovCloud Import Tool allows you to import AMI, Snapshots, and S3 Buckets from AWS into AWS GovCloud
+    (US).
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/appStatus/index.js,
+    lambda/cleanUp/index.js, lambda/ec2Run/index.js, lambda/importImage/index.js'
+  setup_and_usage:
+  - 'Installation: The installation script deploys two CloudFormation Templates, one in Commercial and one in GovCloud.
+    In GovCloud, an S3 Bucket(for Importing Images only) and IAM resources to make the necessary API Calls for importing.
+    In Commercial, we deploy Step Functions, EC2, Lambda, SSM, S3, and SNS. Step Functions will control the workflow
+    as well as show pr'
+  - 'Installation: Prior to install, please remove vmimport role from GovCloud if currently created. Script should
+    be able to install on any BASH shell(tested on MacOS and Amzn Linux). You''ll need API Keys with admin privileges
+    for Commercial and GovCloud. Installation takes a few minutes and will give progress during that time. When
+    finished, it will give you a URL '
+  - 'Installation: Please note the errors. These are from checking if cloudformation stack exists. If they don''t
+    exist, the AWS CLI doesn''t allow to suppress the errors.'
+  - 'Installation: git clone https://github.com/awslabs/aws-gov-cloud-import.git'
+  - 'Installation: cd aws-gov-cloud-import'
+  - 'Installation: chmod +x gov-cloud-import-install.sh'
+  - 'Installation: ./gov-cloud-import-install.sh'
+  - 'Usage gov-cloud-import-image: Browse to the URL output by the installation script. You need keys that allow
+    for lambda-invoke, lambda-list, and e2-describeRegions. Browse to the API Key page, enter keys, and click validate.
+    Then click notifications if you like to add your email or phone(sms) alerts.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-gov-cloud-import/blob/master/README.md
+  path: README.md
+  blob_sha: 6f7315f67fb04deb9ec5a20ebc674e1244e9cc19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 114125
+    HTML: 36074
+    Shell: 22023
+- type: Git tree
+  status: captured
+  sha: b9b6b7661d97c43e9689044825b9b6be6eb65e09
+  truncated: false
+- type: source_file
+  path: lambda/appStatus/index.js
+  blob_sha: a82f1f19f058f850686042d314c00a3ca943b48d
+  retrieved: true
+- type: source_file
+  path: lambda/cleanUp/index.js
+  blob_sha: e00d2a6268a4b7705e2f25698a4002590cd83d1a
+  retrieved: true
+- type: source_file
+  path: lambda/ec2Run/index.js
+  blob_sha: a1509db70dca58db3e8fc228f0609830e394b6ce
+  retrieved: true
+- type: source_file
+  path: lambda/importImage/index.js
+  blob_sha: 16bd1e3fb1308c4337954711abace969b76abd5e
+  retrieved: true

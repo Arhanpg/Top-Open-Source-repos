@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:12:11+00:00'
+evidence_fingerprint: ce7836d7c541db6839ca47fa9df29ce22e412e92f134cbb4b96e3a001cd94310
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/windows-desktop
+  repository_id: 172605492
+  url: https://github.com/dotnet/windows-desktop
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:44:38Z'
+  stars: 85
+  readme_url: https://github.com/dotnet/windows-desktop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 25960b309212707e7896912f273d9b8cd8adfa0a
+  manifest_paths: []
+  source_files_inspected:
+  - Samples/BeanTrader/NetCore/BeanTraderClient/App.xaml.cs
+  - Samples/BeanTrader/NetCore/BeanTraderClient/BeanTrader.cs
+  - Samples/BeanTrader/NetCore/BeanTraderClient/BeanTraderCallback.cs
+  - Samples/BeanTrader/NetCore/BeanTraderClient/Connected Services/BeanTraderService/Reference.cs
+  repository_tree:
+    status: captured
+    sha: 9f6fede2aac09745e9cc19c435de5c632ab2cc4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains information to help you modernize your .NET desktop applications. We are prioriizing
+    the following *high level* topics to document and provide samples, but feel free to suggest new topics in our
+    issues section.
+  why_used: This repo contains information to help you modernize your .NET desktop applications. We are prioriizing
+    the following *high level* topics to document and provide samples, but feel free to suggest new topics in our
+    issues section.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Samples/BeanTrader/NetCore/BeanTraderClient/App.xaml.cs,
+    Samples/BeanTrader/NetCore/BeanTraderClient/BeanTrader.cs, Samples/BeanTrader/NetCore/BeanTraderClient/BeanTraderCallback.cs,
+    Samples/BeanTrader/NetCore/BeanTraderClient/Connected Services/BeanTraderService/Reference.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Known issues: - WCF Client supported features'
+  - 'Known issues: - Non-String Resources'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/windows-desktop/blob/main/README.md
+  path: README.md
+  blob_sha: 25960b309212707e7896912f273d9b8cd8adfa0a
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 9f6fede2aac09745e9cc19c435de5c632ab2cc4c
+  truncated: false
+- type: source_file
+  path: Samples/BeanTrader/NetCore/BeanTraderClient/App.xaml.cs
+  blob_sha: 52f4f21fa1694175889f345bc4a578532ba8b364
+  retrieved: true
+- type: source_file
+  path: Samples/BeanTrader/NetCore/BeanTraderClient/BeanTrader.cs
+  blob_sha: 0bcfdaa8264d85379683f00cf0d8327dfb028e04
+  retrieved: true
+- type: source_file
+  path: Samples/BeanTrader/NetCore/BeanTraderClient/BeanTraderCallback.cs
+  blob_sha: 1be2b1b0e00309ace0cbd5908f1132f6c9cd7333
+  retrieved: true
+- type: source_file
+  path: Samples/BeanTrader/NetCore/BeanTraderClient/Connected Services/BeanTraderService/Reference.cs
+  blob_sha: 7447d1225d96e9ff3831fb481795ab3cacca219c
+  retrieved: true

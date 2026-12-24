@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:15:15+00:00'
+evidence_fingerprint: 6880924dc80c7b21b184790d557bb74df4bc4e265c6466c7a5fc6c6975dbd768
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/HubAndSpokeResearchEnclave
+  repository_id: 588668830
+  url: https://github.com/Azure/HubAndSpokeResearchEnclave
+  description: A Hub-and-Spoke Azure enclave for secure research.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T15:19:33Z'
+  stars: 18
+  readme_url: https://github.com/Azure/HubAndSpokeResearchEnclave/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7fd8bd90d63c890c631866f20b8bf110e11da74
+  manifest_paths:
+  - .devcontainer/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 0092a18fede77af34591dd1272bb46a97fd817ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Hub-and-Spoke Azure enclave for secure research.
+  why_used: A Hub-and-Spoke Azure enclave for secure research.
+  core_features:
+  - name: Optional use of customer-managed keys for encryption at rest (required for FedRAMP Moderate and similar
+      compliance requirements).
+    description: Optional use of customer-managed keys for encryption at rest (required for FedRAMP Moderate and
+      similar compliance requirements).
+    evidence:
+    - README.md#Features
+  - name: Optional peering to a central hub.
+    description: Optional peering to a central hub.
+    evidence:
+    - README.md#Features
+  - name: Choice between Active Directory or Entra ID for device authentication and management. Optionally, use
+      Intune for device management with Entra ID.
+    description: Choice between Active Directory or Entra ID for device authentication and management. Optionally,
+      use Intune for device management with Entra ID.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Bicep
+    - PowerShell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/HubAndSpokeResearchEnclave/blob/main/README.md
+  path: README.md
+  blob_sha: b7fd8bd90d63c890c631866f20b8bf110e11da74
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: 83f67d7d09c477447f1ba75a8c825ed7b803dfd2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 269061
+    PowerShell: 68270
+    Dockerfile: 3165
+- type: Git tree
+  status: captured
+  sha: 0092a18fede77af34591dd1272bb46a97fd817ff
+  truncated: false

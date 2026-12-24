@@ -1,0 +1,262 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:23:57+00:00'
+evidence_fingerprint: 0415b70f0b6916e0f9686c279f065acfba841c8a8787da024f8681ec51e8c8b6
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/spartacus
+  repository_id: 149351199
+  url: https://github.com/SAP/spartacus
+  description: Spartacus is a lean, Angular-based JavaScript storefront for SAP Commerce Cloud that communicates
+    exclusively through the Commerce REST API.
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T18:43:15Z'
+  stars: 788
+  readme_url: https://github.com/SAP/spartacus/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: ed8043e9c50178c2ff95891f5c6d3df8a87a41e3
+  manifest_paths:
+  - package.json
+  - ci-scripts/requirements.txt
+  - .github/api-extractor-action/Dockerfile
+  - .github/api-extractor-action/package.json
+  - .github/cache-builded-libs/Dockerfile
+  - .github/cache-builded-libs/package.json
+  source_files_inspected:
+  - .github/api-extractor-action/src/index.ts
+  - core-libs/assets/src/translations/cs/index.ts
+  - core-libs/assets/src/translations/de/index.ts
+  - core-libs/assets/src/translations/en/index.ts
+  repository_tree:
+    status: captured
+    sha: 06711b10d058691b66cd9fa55525b96c7db7b2eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Hello and welcome!
+  why_used: Spartacus is a lean, Angular-based JavaScript storefront for SAP Commerce Cloud that communicates exclusively
+    through the Commerce REST API.
+  core_features:
+  - name: Product details
+    description: Product details
+    evidence:
+    - README.md#Storefront Features
+  - name: Adding to cart
+    description: Adding to cart
+    evidence:
+    - README.md#Storefront Features
+  - name: Order history
+    description: Order history
+    evidence:
+    - README.md#Storefront Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - SCSS
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@actions/cache'
+    - '@actions/core'
+    - '@actions/exec'
+    - '@actions/github'
+    - '@actions/glob'
+    - '@actions/io'
+    - '@analogjs/vite-plugin-angular'
+    - '@angular-builders/custom-esbuild'
+    - '@angular-devkit/build-angular'
+    - '@angular-devkit/core'
+    - '@angular-devkit/schematics'
+    - '@angular-eslint/builder'
+    - '@angular-eslint/schematics'
+    - '@angular-eslint/test-utils'
+    - '@angular/animations'
+    - '@angular/build'
+    - '@angular/cli'
+    - '@angular/common'
+    - '@angular/compiler'
+    - '@angular/compiler-cli'
+    - '@angular/core'
+    - '@angular/forms'
+    - '@angular/language-service'
+    - '@angular/platform-browser'
+    - '@angular/platform-browser-dynamic'
+    - '@angular/platform-server'
+    - '@angular/pwa'
+    - '@angular/router'
+    - '@angular/service-worker'
+    - '@angular/ssr'
+    - '@babel/runtime'
+    - '@fontsource/open-sans'
+    - '@fortawesome/fontawesome-free'
+    - '@lhci/cli'
+    - '@ng-select/ng-select'
+    - '@ngrx/effects'
+    - '@ngrx/operators'
+    - '@ngrx/router-store'
+    - '@ngrx/store'
+    - '@ngrx/store-devtools'
+    - '@nx/angular'
+    - '@nx/devkit'
+    - '@nx/eslint-plugin'
+    - '@nx/jest'
+    - '@nx/vite'
+    - '@nx/workspace'
+    - '@sapui5/ts-types-esm'
+    - '@schematics/angular'
+    - '@stylistic/eslint-plugin-ts'
+    - '@swc-node/register'
+    - '@swc/core'
+    - '@types/applepayjs'
+    - '@types/express'
+    - '@types/fs-extra'
+    - '@types/google.maps'
+    - '@types/googlepay'
+    - '@types/http-proxy'
+    - '@types/i18next'
+    - '@types/jasmine'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/semver'
+    - '@types/shelljs'
+    - '@typescript-eslint/utils'
+    - '@vitest/coverage-v8'
+    - angular-eslint
+    - angular-oauth2-oidc
+    - browser-sync
+    - commander
+    - comment-json
+    - concurrently
+    - core-js
+    - cross-env
+    - diff-lines
+    - enquirer
+    - env-cmd
+    - eslint
+    - eslint-plugin-import
+    - eslint-plugin-jsdoc
+    - eslint-plugin-prefer-arrow
+    - express
+    - fs-extra
+    - glob
+    - hamburgers
+    - http-proxy
+    - http-server
+    - i18n-lint
+    - i18next
+    - i18next-http-backend
+    - i18next-resources-to-backend
+    - jasmine-core
+    - jasmine-marbles
+    - jest
+    - jest-circus
+    - jest-environment-jsdom
+    - jest-environment-node
+    - jest-preset-angular
+    - jest-util
+    - jsdom
+    - jsonc-parser
+    - karma
+    - karma-chrome-launcher
+    - karma-cli
+    - karma-coverage
+    - karma-jasmine
+    - karma-jasmine-html-reporter
+    - karma-junit-reporter
+    - normalize-newline
+    - reuse
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/api-extractor-action/src/index.ts,
+    core-libs/assets/src/translations/cs/index.ts, core-libs/assets/src/translations/de/index.ts, core-libs/assets/src/translations/en/index.ts'
+  setup_and_usage:
+  - 'Download and Installation: To get up and running with Spartacus, the recommended approach is to build your
+    storefront application from ready-made libraries. You can also clone and build from source, but upgrading is
+    not as simple.'
+  - 'Download and Installation: Spartacus currently can only be used with a SAP Commerce Cloud instance through
+    Commerce APIs.'
+  - 'Download and Installation: To quickly add Spartacus libraries to an Angular application, you can use Spartacus
+    schematics: ng add @spartacus/schematics. This will setup and install Spartacus libraries to your Angular project.
+    Please check the official Spartacus schematics documentation for all the prerequisites and instruction on how
+    to use Spartacus schematics.'
+  - 'Download and Installation: For complete setup instructions, see Setting Up the Composable Storefront on the
+    SAP Help Portal.'
+  limitations:
+  - 'Limitations: Spartacus is also being updated so that it works well with upcoming releases of SAP Commerce Cloud.
+    This means that certain features of Spartacus may only work with unreleased future editions of SAP Commerce
+    Cloud. This will be noted as we release new versions of Spartacus.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/spartacus/blob/develop/README.md
+  path: README.md
+  blob_sha: ed8043e9c50178c2ff95891f5c6d3df8a87a41e3
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 15d289967da7b40621d22dfcfdda9cabfbd4c6d1
+  retrieved: true
+- type: manifest
+  path: ci-scripts/requirements.txt
+  blob_sha: 4666d51bf865b1d54669e2727d6743c8963357ea
+  retrieved: true
+- type: manifest
+  path: .github/api-extractor-action/Dockerfile
+  blob_sha: b19b01a8cdeec971f46846d93a1f35f10e8bbd80
+  retrieved: true
+- type: manifest
+  path: .github/api-extractor-action/package.json
+  blob_sha: f87e4446f45f24cfe49f82bc6d880c5039316820
+  retrieved: true
+- type: manifest
+  path: .github/cache-builded-libs/Dockerfile
+  blob_sha: e6b0f8195b057567d4e7b47858fefbbf21b42570
+  retrieved: true
+- type: manifest
+  path: .github/cache-builded-libs/package.json
+  blob_sha: d9d3211a6b5cc232ab23881af3e980d0defcb15d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 23949565
+    HTML: 1156265
+    SCSS: 786694
+    Shell: 106647
+    JavaScript: 102226
+- type: Git tree
+  status: captured
+  sha: 06711b10d058691b66cd9fa55525b96c7db7b2eb
+  truncated: false
+- type: source_file
+  path: .github/api-extractor-action/src/index.ts
+  blob_sha: 2b8055ae4014b7930ce4871b2f59d1d8ce869a09
+  retrieved: true
+- type: source_file
+  path: core-libs/assets/src/translations/cs/index.ts
+  blob_sha: e61695f8df67e34d79a8dbbd13dd3a02f7a7f900
+  retrieved: true
+- type: source_file
+  path: core-libs/assets/src/translations/de/index.ts
+  blob_sha: ed28377e92aee3f598060b20f7c95bb9a99dd24e
+  retrieved: true
+- type: source_file
+  path: core-libs/assets/src/translations/en/index.ts
+  blob_sha: 4e90c2338b0efff97ff80ad61b6cf35566726fe6
+  retrieved: true

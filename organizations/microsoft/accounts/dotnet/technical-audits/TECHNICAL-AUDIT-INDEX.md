@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-24T09:28:45+00:00
+Updated: 2026-12-24T20:31:31+00:00
 
 ## Status counts
 
-- evidence_only: 264
+- evidence_only: 281
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -276,4 +276,21 @@ Updated: 2026-12-24T09:28:45+00:00
 | wasi-sdk-605758864 | evidence_only | [wasi-sdk-605758864.md](wasi-sdk-605758864.md) | [wasi-sdk-605758864.yaml](wasi-sdk-605758864.yaml) |
 | watsontcp-72965948 | evidence_only | [watsontcp-72965948.md](watsontcp-72965948.md) | [watsontcp-72965948.yaml](watsontcp-72965948.yaml) |
 | watsonwebserver-65032440 | evidence_only | [watsonwebserver-65032440.md](watsonwebserver-65032440.md) | [watsonwebserver-65032440.yaml](watsonwebserver-65032440.yaml) |
+| wcf-35562993 | evidence_only | [wcf-35562993.md](wcf-35562993.md) | [wcf-35562993.yaml](wcf-35562993.yaml) |
+| websdk-63909987 | evidence_only | [websdk-63909987.md](websdk-63909987.md) | [websdk-63909987.yaml](websdk-63909987.yaml) |
+| website-feedback-754272420 | evidence_only | [website-feedback-754272420.md](website-feedback-754272420.md) | [website-feedback-754272420.yaml](website-feedback-754272420.yaml) |
+| website-thanks-data-312079852 | evidence_only | [website-thanks-data-312079852.md](website-thanks-data-312079852.md) | [website-thanks-data-312079852.yaml](website-thanks-data-312079852.yaml) |
+| windows-desktop-172605492 | evidence_only | [windows-desktop-172605492.md](windows-desktop-172605492.md) | [windows-desktop-172605492.yaml](windows-desktop-172605492.yaml) |
+| windows-sdk-for-google-analytics-80538766 | evidence_only | [windows-sdk-for-google-analytics-80538766.md](windows-sdk-for-google-analytics-80538766.md) | [windows-sdk-for-google-analytics-80538766.yaml](windows-sdk-for-google-analytics-80538766.yaml) |
+| windowsdesktop-211919470 | evidence_only | [windowsdesktop-211919470.md](windowsdesktop-211919470.md) | [windowsdesktop-211919470.yaml](windowsdesktop-211919470.yaml) |
+| winforms-153711830 | evidence_only | [winforms-153711830.md](winforms-153711830.md) | [winforms-153711830.yaml](winforms-153711830.yaml) |
+| winforms-datavisualization-169459312 | evidence_only | [winforms-datavisualization-169459312.md](winforms-datavisualization-169459312.md) | [winforms-datavisualization-169459312.yaml](winforms-datavisualization-169459312.yaml) |
+| wix-870392805 | evidence_only | [wix-870392805.md](wix-870392805.md) | [wix-870392805.yaml](wix-870392805.yaml) |
+| wix3-826554842 | evidence_only | [wix3-826554842.md](wix3-826554842.md) | [wix3-826554842.yaml](wix3-826554842.yaml) |
+| workload-versions-679486424 | evidence_only | [workload-versions-679486424.md](workload-versions-679486424.md) | [workload-versions-679486424.yaml](workload-versions-679486424.yaml) |
+| wpf-153711945 | evidence_only | [wpf-153711945.md](wpf-153711945.md) | [wpf-153711945.yaml](wpf-153711945.yaml) |
+| wpf-test-367484359 | evidence_only | [wpf-test-367484359.md](wpf-test-367484359.md) | [wpf-test-367484359.yaml](wpf-test-367484359.yaml) |
+| xamarin-306432970 | evidence_only | [xamarin-306432970.md](xamarin-306432970.md) | [xamarin-306432970.yaml](xamarin-306432970.yaml) |
 | xamlstudio-1077130857 | evidence_only | [xamlstudio-1077130857.md](xamlstudio-1077130857.md) | [xamlstudio-1077130857.yaml](xamlstudio-1077130857.yaml) |
+| xcsync-839597921 | evidence_only | [xcsync-839597921.md](xcsync-839597921.md) | [xcsync-839597921.yaml](xcsync-839597921.yaml) |
+| xdt-67748442 | evidence_only | [xdt-67748442.md](xdt-67748442.md) | [xdt-67748442.yaml](xdt-67748442.yaml) |

@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:06:19+00:00'
+evidence_fingerprint: 5f0f14914e675ac9b2bb66590e1c872da228e13f3f7959564e7e379a63f54c63
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sap-hana-plugin-for-cytoscape
+  repository_id: 413463099
+  url: https://github.com/SAP/sap-hana-plugin-for-cytoscape
+  description: Connect Cytoscape and SAP HANA to enable import, export and visualization of graph data stored in
+    SAP HANA.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T13:34:54Z'
+  stars: 4
+  readme_url: https://github.com/SAP/sap-hana-plugin-for-cytoscape/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4857ccb1e7b646225272a36df106c29ceeaf54bf
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/sap/db/util/SocketUtils.java
+  - src/main/java/org/sap/cytoscape/internal/CyActivator.java
+  - src/main/java/org/sap/cytoscape/internal/exceptions/GraphInconsistencyException.java
+  - src/main/java/org/sap/cytoscape/internal/exceptions/HanaConnectionManagerException.java
+  repository_tree:
+    status: captured
+    sha: af6e869a4f83e0d9fba26284ce4fd8846f544701
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The SAP HANA plug-in for Cytoscape is an app to connect Cytoscape to the SAP HANA (Cloud) Property Graph
+    Engine. The current version delivers a basic integration for interacting with Graph Workspaces on SAP HANA.
+  why_used: Connect Cytoscape and SAP HANA to enable import, export and visualization of graph data stored in SAP
+    HANA.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - api-bundle
+    - junit
+    - maven-antrun-plugin
+    - maven-bundle-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-failsafe-plugin
+    - ngdbc
+    - osgi.core
+    - pax-logging-api
+    - pax-logging-service
+    - sap-hana-plugin-for-cytoscape
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/sap/db/util/SocketUtils.java,
+    src/main/java/org/sap/cytoscape/internal/CyActivator.java, src/main/java/org/sap/cytoscape/internal/exceptions/GraphInconsistencyException.java,
+    src/main/java/org/sap/cytoscape/internal/exceptions/HanaConnectionManagerException.java'
+  setup_and_usage:
+  - 'Download and Installation via Cytoscape App Store: The easiest way to install the plug-in is directly through
+    the Cytoscape App Store. Open Cytoscape, navigate to Apps > App Manager, search for **SAP HANA**, and click
+    Install. After installation, the plug-in is available under Apps > SAP HANA.'
+  - 'Local Installation: After building, copy the JAR into Cytoscape''s apps folder and restart Cytoscape:'
+  - 'Local Installation: cp target/sap-hana-plugin-for-cytoscape- .jar \'
+  - 'Local Installation: ~/CytoscapeConfiguration/3/apps/installed/'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sap-hana-plugin-for-cytoscape/blob/main/README.md
+  path: README.md
+  blob_sha: 4857ccb1e7b646225272a36df106c29ceeaf54bf
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: c36000cc677913a6d3a62bc73a61f5d07bba279d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 166766
+- type: Git tree
+  status: captured
+  sha: af6e869a4f83e0d9fba26284ce4fd8846f544701
+  truncated: false
+- type: source_file
+  path: src/main/java/com/sap/db/util/SocketUtils.java
+  blob_sha: 3b4bfe09c006028fccf94a3f21cc2036fc2f4758
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/sap/cytoscape/internal/CyActivator.java
+  blob_sha: 4a9a855248e16bcf793c8e8105ee304c60a2619f
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/sap/cytoscape/internal/exceptions/GraphInconsistencyException.java
+  blob_sha: 577d96465db99b2344021db6f4d53792922c4b57
+  retrieved: true
+- type: source_file
+  path: src/main/java/org/sap/cytoscape/internal/exceptions/HanaConnectionManagerException.java
+  blob_sha: 90ccbe4b576a3ac261e13b6e659c2d68ce907ca2
+  retrieved: true

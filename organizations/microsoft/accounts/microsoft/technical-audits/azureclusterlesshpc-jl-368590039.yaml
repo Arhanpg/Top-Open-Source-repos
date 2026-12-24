@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:10:43+00:00'
+evidence_fingerprint: 3184aec6cc2f265b76921aaeb01e0a2acbad1d11ee911e9d1422bd231c30e27f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureClusterlessHPC.jl
+  repository_id: 368590039
+  url: https://github.com/microsoft/AzureClusterlessHPC.jl
+  description: A Julia package for clusterless distributed computing on Azure
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-18T03:24:56Z'
+  stars: 40
+  readme_url: https://github.com/microsoft/AzureClusterlessHPC.jl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac3321c4db2fb9de596fb32056620b3becb99621
+  manifest_paths:
+  - Dockerfile
+  - examples/container/Dockerfile
+  - examples/judi/Dockerfile
+  - examples/opm/docker/Dockerfile
+  source_files_inspected:
+  - src/pyinterface/azureclusterlesshpc.py
+  - deploy.sh
+  repository_tree:
+    status: captured
+    sha: 038dd499a02c34fcc21407f3e54a48a39029358d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**AzureClusterlessHPC.jl** is a package for simplified parallal computing on Azure. AzureClusterlessHPC.jl
+    borrows the syntax of Julia''s Distributed Programming package to easily execute parallel Julia workloads in
+    the cloud using Azure Batch. Instead of a parallel Julia session, users create one or multiple worker pools
+    and remotely execute code on them.'
+  why_used: A Julia package for clusterless distributed computing on Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - Julia
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/pyinterface/azureclusterlesshpc.py,
+    deploy.sh'
+  setup_and_usage:
+  - 'Installation: To install AzureClusterlessHPC.jl, run the following command from an interactive Julia session
+    (press the ] key and then type the command):'
+  - 'Installation: ] add AzureClusterlessHPC.jl'
+  - 'Installation: Before being able to use AzureClusterlessHPC.jl you need to create a few Azure resources. Follow
+    the instructions here.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureClusterlessHPC.jl/blob/main/README.md
+  path: README.md
+  blob_sha: ac3321c4db2fb9de596fb32056620b3becb99621
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 15853019b6dd9cbba5ad634a485f9d5150236749
+  retrieved: true
+- type: manifest
+  path: examples/container/Dockerfile
+  blob_sha: 1d5d4bf4417a9ffc9e07bc3e34d038438f6f33bb
+  retrieved: true
+- type: manifest
+  path: examples/judi/Dockerfile
+  blob_sha: 71252c2823566ee00428400d3c08c5050e492d95
+  retrieved: true
+- type: manifest
+  path: examples/opm/docker/Dockerfile
+  blob_sha: 32773e7d10a3cbf23d19f15ce1e75da8052efd65
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Julia: 133515
+    Python: 32389
+    Shell: 4252
+    Dockerfile: 851
+- type: Git tree
+  status: captured
+  sha: 038dd499a02c34fcc21407f3e54a48a39029358d
+  truncated: false
+- type: source_file
+  path: src/pyinterface/azureclusterlesshpc.py
+  blob_sha: bff9bccaf90a67a58e6e7a9ad193175f9fb4084c
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: e54ceea62d5e4fb833e7db6b0ebdb2d13bc72343
+  retrieved: true

@@ -1,0 +1,144 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:27:07+00:00'
+evidence_fingerprint: 71883a09de391da3d561447205f1ccb796235eafc768c34d47b546f90cd50c2b
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sprint
+  repository_id: 1008871984
+  url: https://github.com/SAP/sprint
+  description: SPRINT is a scalable framework for differentially private (DP) fine-tuning and inference via multiparty
+    computation (MPC) of transformer-based models. SPRINT is built on top of PyTorch, Opacus for DP fine-tuning
+    and CrypTen for MPC inference.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T12:36:53Z'
+  stars: 0
+  readme_url: https://github.com/SAP/sprint/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b55718c9ec75fc2459226e0f11bf688947314f01
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/aws/aws_launcher.py
+  - src/aws/aws_mpc_inference.sh
+  repository_tree:
+    status: captured
+    sha: 0b5a076cba653f2eb12aa3741d4ca0b19527c043
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SPRINT is a scalable framework for differentially private (DP) fine-tuning and inference via multiparty
+    computation (MPC) of transformer-based models. SPRINT is built on top of PyTorch, Opacus for DP fine-tuning
+    and CrypTen for MPC inference.
+  why_used: SPRINT is a scalable framework for differentially private (DP) fine-tuning and inference via multiparty
+    computation (MPC) of transformer-based models. SPRINT is built on top of PyTorch, Opacus for DP fine-tuning
+    and CrypTen for MPC inference.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - bitsandbytes
+    - boto3
+    - botocore
+    - crypten
+    - future
+    - huggingface-hub
+    - numpy
+    - omegaconf
+    - onnx
+    - opacus
+    - pandas
+    - paramiko
+    - peft
+    - pyyaml
+    - requests
+    - s3transfer
+    - scikit-learn
+    - scipy
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/aws/aws_launcher.py,
+    src/aws/aws_mpc_inference.sh, src/modeling/__init__.py'
+  setup_and_usage:
+  - 'Installation: 1. Clone the repository:'
+  - 'Installation: git clone https://github.com/SAP/sprint.git'
+  - 'Installation: 2. Make setup script executable and run it:'
+  - 'Installation: - It is possible to run the setup script installing python either system-wide and creating a
+    virtual environment, or installing python via conda (using the --conda flag).'
+  - 'Installation: ./setup.sh --conda # for conda installation (otherwise, omit the --conda flag)'
+  - 'Installation: 3. Activate the conda environment:'
+  - 'Installation: conda activate sprint'
+  - 'Installation: or the virtual environment:'
+  limitations:
+  - 'Security/Privacy Issues and Ethical Concerns: This artifact does not intentionally disable security mechanisms
+    or run vulnerable code. However, it relies on research-grade libraries for secure and private machine learning,
+    which have the following caveats:'
+  - 'Security/Privacy Issues and Ethical Concerns: - **private-transformers**: The codebase is not production-grade.
+    For example, cryptographically secure PRNGs are recommended for sampling noise in differential privacy, but
+    the current implementation uses standard PRNGs for performance reasons.'
+  - 'Security/Privacy Issues and Ethical Concerns: - **CrypTen**: This library is intended for research and is not
+    production-ready. It may lack some security hardening and should not be used for sensitive deployments.'
+  - 'Security/Privacy Issues and Ethical Concerns: - **General**: The artifact does not collect, store, or process
+    real user data. All experiments use public datasets or synthetic data. No user study or personal data is included.'
+  - 'Security/Privacy Issues and Ethical Concerns: **Ethical Review**: No user study or human subject data is included,
+    so no IRB process was required.'
+  - 'Security/Privacy Issues and Ethical Concerns: **Recommendation**: Users should not deploy this code in production
+    or on sensitive data without further security review and hardening.'
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sprint/blob/main/README.md
+  path: README.md
+  blob_sha: b55718c9ec75fc2459226e0f11bf688947314f01
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 01cdf454b5313f97be168f1abb58eaf0873ad697
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 306187
+    Shell: 19128
+- type: Git tree
+  status: captured
+  sha: 0b5a076cba653f2eb12aa3741d4ca0b19527c043
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: df3932b968fe80a26f8e8af41e06d2a7f85fcc53
+  retrieved: true
+- type: source_file
+  path: src/aws/aws_launcher.py
+  blob_sha: 5cec8a4a29eaa43365f43f7b355768da411ba2e8
+  retrieved: true
+- type: source_file
+  path: src/aws/aws_mpc_inference.sh
+  blob_sha: b9ce35ba3344e5a470d5e29061743d5e5aff6879
+  retrieved: true
+- type: source_file
+  path: src/modeling/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:15:23+00:00'
+evidence_fingerprint: 530e5dec8637fe02e061e5b1387a5d0dc468eb19884e68b23b224ed9635b2328
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/windowsdesktop
+  repository_id: 211919470
+  url: https://github.com/dotnet/windowsdesktop
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T02:28:30Z'
+  stars: 213
+  readme_url: https://github.com/dotnet/windowsdesktop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c3a2ae23096fab07690ffa39309d9daf4bb84bc
+  manifest_paths: []
+  source_files_inspected:
+  - build.sh
+  - eng/common/build.sh
+  - eng/common/cibuild.sh
+  - eng/common/cross/build-android-rootfs.sh
+  repository_tree:
+    status: captured
+    sha: e1491bfa2c6030b34ab7a259335463bce2b6960f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code to build the .NET Windows Desktop Runtime for all supported platforms.
+  why_used: This repo contains the code to build the .NET Windows Desktop Runtime for all supported platforms.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - C#
+    - Batchfile
+    - Rich Text Format
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, eng/common/build.sh,
+    eng/common/cibuild.sh, eng/common/cross/build-android-rootfs.sh'
+  setup_and_usage:
+  - 'Getting started: * Windows Forms repository'
+  limitations:
+  - 'Reporting security issues and security bugs: Security issues and bugs should be reported privately, via email,
+    to the'
+  - 'Reporting security issues and security bugs: Microsoft Security Response Center (MSRC) . You should'
+  - 'Reporting security issues and security bugs: receive a response within 24 hours. If for some reason you do
+    not, please follow'
+  - 'Reporting security issues and security bugs: up via email to ensure we received your original message. Further
+    information,'
+  - 'Reporting security issues and security bugs: including the MSRC PGP key, can be found in the [Security'
+  - 'Reporting security issues and security bugs: TechCenter](https://www.microsoft.com/msrc/faqs-report-an-issue).'
+  - 'Reporting security issues and security bugs: Also see info about related [Microsoft .NET Core and ASP.NET Core
+    Bug Bounty'
+  - 'Reporting security issues and security bugs: Program](https://www.microsoft.com/msrc/bounty-dot-net-core).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/windowsdesktop/blob/main/README.md
+  path: README.md
+  blob_sha: 1c3a2ae23096fab07690ffa39309d9daf4bb84bc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 185571
+    PowerShell: 155243
+    Python: 21828
+    CMake: 14295
+    C#: 10890
+    Batchfile: 833
+    Rich Text Format: 208
+- type: Git tree
+  status: captured
+  sha: e1491bfa2c6030b34ab7a259335463bce2b6960f
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 45e5ce2b8a51f05e9ee2e62245374229c8af6a22
+  retrieved: true
+- type: source_file
+  path: eng/common/build.sh
+  blob_sha: f65b048aa87ee23d47a77cc5988f9e05636f2d92
+  retrieved: true
+- type: source_file
+  path: eng/common/cibuild.sh
+  blob_sha: 66e3b0ac61c365f8670fbd6acafdd09f6783b051
+  retrieved: true
+- type: source_file
+  path: eng/common/cross/build-android-rootfs.sh
+  blob_sha: fbd8d80848a6ce28721615baa1321cccefd0d12e
+  retrieved: true

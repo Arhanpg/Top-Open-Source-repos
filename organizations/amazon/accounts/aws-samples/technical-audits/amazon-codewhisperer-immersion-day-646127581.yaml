@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:15:00+00:00'
+evidence_fingerprint: 3113a4635183c0ee8b80737c86ba52f508d23a761e8479312b90ce3149ca3316
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codewhisperer-immersion-day
+  repository_id: 646127581
+  url: https://github.com/aws-samples/amazon-codewhisperer-immersion-day
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-10T23:24:08Z'
+  stars: 25
+  readme_url: https://github.com/aws-samples/amazon-codewhisperer-immersion-day/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1c3ad04cd900c25b5f65dc53adbd573973f9dbd0
+  manifest_paths:
+  - java/pom.xml
+  - python/requirements.txt
+  - datascience/product_reviews/requirements.txt
+  - react/calculator/package.json
+  source_files_inspected:
+  - react/calculator/src/App.js
+  - react/calculator/src/components/index.js
+  - react/calculator/src/index.js
+  - react/calculator/src/pages/index.js
+  repository_tree:
+    status: captured
+    sha: 059c44bfee9eae9ddb774acf581cf40cab3fe46e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository includes sample code used in the CodeWhisperer Immersion Day.
+  why_used: This repository includes sample code used in the CodeWhisperer Immersion Day.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C#
+    - Python
+    - JavaScript
+    - Java
+    - HTML
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - bootstrap
+    - boto3
+    - botocore
+    - customerapi
+    - h2
+    - jmespath
+    - junit-jupiter-api
+    - mock
+    - nltk
+    - pandas
+    - pip
+    - pytest
+    - python-dateutil
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - s3
+    - s3transfer
+    - scikit-learn
+    - six
+    - spring-boot-devtools
+    - spring-boot-maven-plugin
+    - spring-boot-starter-data-jpa
+    - spring-boot-starter-parent
+    - spring-boot-starter-test
+    - spring-boot-starter-web
+    - urllib3
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: react/calculator/src/App.js,
+    react/calculator/src/components/index.js, react/calculator/src/index.js, react/calculator/src/pages/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codewhisperer-immersion-day/blob/main/README.md
+  path: README.md
+  blob_sha: 1c3ad04cd900c25b5f65dc53adbd573973f9dbd0
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: 8c0dbe0e4d468b11f02754f2143adb39312fb7d8
+  retrieved: true
+- type: manifest
+  path: python/requirements.txt
+  blob_sha: e8c843dabde24df1c16222fbd8d39c1b854a6da2
+  retrieved: true
+- type: manifest
+  path: datascience/product_reviews/requirements.txt
+  blob_sha: 8ef5756789a48dafd431dd871a2d3bbc325af807
+  retrieved: true
+- type: manifest
+  path: react/calculator/package.json
+  blob_sha: 93556931e45a1d58439b3fef333592baa80a2c40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 265588
+    C#: 44697
+    Python: 26211
+    JavaScript: 17411
+    Java: 12207
+    HTML: 12093
+    CSS: 1652
+    Shell: 635
+- type: Git tree
+  status: captured
+  sha: 059c44bfee9eae9ddb774acf581cf40cab3fe46e
+  truncated: false
+- type: source_file
+  path: react/calculator/src/App.js
+  blob_sha: 74d380cedf57a1b7a290ffc3ef1ddd9e030713dc
+  retrieved: true
+- type: source_file
+  path: react/calculator/src/components/index.js
+  blob_sha: 008b224903334d44c92e4cdfda303d5da50570d2
+  retrieved: true
+- type: source_file
+  path: react/calculator/src/index.js
+  blob_sha: 3342d71bb10c5b87a3b255cd548637f3178f864a
+  retrieved: true
+- type: source_file
+  path: react/calculator/src/pages/index.js
+  blob_sha: 17e4a7c2697715dd25165054caff02b448025a6e
+  retrieved: true

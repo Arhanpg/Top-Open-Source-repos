@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:25:31+00:00'
+evidence_fingerprint: 3924578759bc72e1112f4a7f93a4e4d6d38af01b6579322eeccf20a6a4d1ef5e
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/spartacus-docs
+  repository_id: 186970721
+  url: https://github.com/SAP/spartacus-docs
+  description: Spartacus documentation published in GitHub Pages
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T14:47:09Z'
+  stars: 11
+  readme_url: https://github.com/SAP/spartacus-docs/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 271e6189178cb5c902087fed4623d49964dcf918
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - assets/js/_main.js
+  - assets/js/lunr/lunr-en.js
+  - assets/js/lunr/lunr-gr.js
+  - assets/js/lunr/lunr-store.js
+  repository_tree:
+    status: captured
+    sha: 6b00ef824dde82326b0bcbde2500a9b8baaf5ee3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the source for Spartacus documentation, which is hosted here:'
+  why_used: Spartacus documentation published in GitHub Pages
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - SCSS
+    - Shell
+    - TypeScript
+    - CSS
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: assets/js/_main.js,
+    assets/js/lunr/lunr-en.js, assets/js/lunr/lunr-gr.js, assets/js/lunr/lunr-store.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/spartacus-docs/blob/develop/README.md
+  path: README.md
+  blob_sha: 271e6189178cb5c902087fed4623d49964dcf918
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: ca5a5dbfb1f947a0b25b134f073805bc6c7774f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 915729
+    JavaScript: 219493
+    SCSS: 96528
+    Shell: 3390
+    TypeScript: 3264
+    CSS: 2485
+    Ruby: 495
+- type: Git tree
+  status: captured
+  sha: 6b00ef824dde82326b0bcbde2500a9b8baaf5ee3
+  truncated: false
+- type: source_file
+  path: assets/js/_main.js
+  blob_sha: 79f974d71bcd47725d7183118c2e4957f7e5cc1f
+  retrieved: true
+- type: source_file
+  path: assets/js/lunr/lunr-en.js
+  blob_sha: 5ecfe13bab503da17818255ac27591be43440a65
+  retrieved: true
+- type: source_file
+  path: assets/js/lunr/lunr-gr.js
+  blob_sha: bdde6a7ac3678c0639c7e9afcc93222836b3f4c6
+  retrieved: true
+- type: source_file
+  path: assets/js/lunr/lunr-store.js
+  blob_sha: 660e9f2b23ed6556024b469a32d479677dbcf348
+  retrieved: true

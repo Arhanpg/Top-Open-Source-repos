@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:20:59+00:00'
+evidence_fingerprint: d52f158ff3c13f705c5462c1e5dc414676d9970633eabaf554168f9f30578ca0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-workstations-custom-image-examples
+  repository_id: 886951581
+  url: https://github.com/GoogleCloudPlatform/cloud-workstations-custom-image-examples
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-17T18:48:14Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-workstations-custom-image-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5e00f60b8963d92699b449b7a52e36ba1d5f9534
+  manifest_paths:
+  - examples/images/minimal/Dockerfile
+  - examples/images/systemd/Dockerfile
+  - examples/images/android-open-source-project/android-studio-for-platform/Dockerfile
+  - examples/images/android-open-source-project/code-oss/Dockerfile
+  - examples/images/android-open-source-project/repo-builder/Dockerfile
+  - examples/images/android/android-studio/Dockerfile
+  source_files_inspected:
+  - demos/android-automotive/scripts/create_admin_workstation.sh
+  repository_tree:
+    status: captured
+    sha: c2812fbe5247e8f44be4c51fb1f251249a178cd0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains examples intended to help you get started creating customized container images
+    for use on Cloud Workstations. The examples provided demonstrate how to extend various Cloud Workstations preconfigured
+    base images to integrate various VDI technologies, IDEs, and other development resources and tooling.
+  why_used: This repository contains examples intended to help you get started creating customized container images
+    for use on Cloud Workstations. The examples provided demonstrate how to extend various Cloud Workstations preconfigured
+    base images to integrate various VDI technologies, IDEs, and other development resources and tooling.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demos/android-automotive/scripts/create_admin_workstation.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-workstations-custom-image-examples/blob/main/README.md
+  path: README.md
+  blob_sha: 5e00f60b8963d92699b449b7a52e36ba1d5f9534
+  retrieved: true
+- type: manifest
+  path: examples/images/minimal/Dockerfile
+  blob_sha: 362d5acd04b5a5f2aabb2eb2dc7f125558985627
+  retrieved: true
+- type: manifest
+  path: examples/images/systemd/Dockerfile
+  blob_sha: 9040f50140a061223ba186aa4eeb53c5abd98752
+  retrieved: true
+- type: manifest
+  path: examples/images/android-open-source-project/android-studio-for-platform/Dockerfile
+  blob_sha: fd220672f76560a21b26e0cfb6b8db90935cf08b
+  retrieved: true
+- type: manifest
+  path: examples/images/android-open-source-project/code-oss/Dockerfile
+  blob_sha: 29601df7881bb3ea6a6cd8c85f87dfcba57e5852
+  retrieved: true
+- type: manifest
+  path: examples/images/android-open-source-project/repo-builder/Dockerfile
+  blob_sha: bdabeff41c79c656ca2f798c3a6193fae855495a
+  retrieved: true
+- type: manifest
+  path: examples/images/android/android-studio/Dockerfile
+  blob_sha: 2c076481092fc3a41182e6692cc36d2f4e3e7d00
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: c2812fbe5247e8f44be4c51fb1f251249a178cd0
+  truncated: false
+- type: source_file
+  path: demos/android-automotive/scripts/create_admin_workstation.sh
+  blob_sha: 9740c70ae6835b1c31493f99046eb9f3e4a11e57
+  retrieved: true

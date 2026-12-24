@@ -1,0 +1,233 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:10:06+00:00'
+evidence_fingerprint: c6b9a5d4564e5acefb3487e5bd063d8fad779e39756dbad8a7c5544a9ed234e2
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-js-v3
+  repository_id: 87228090
+  url: https://github.com/aws/aws-sdk-js-v3
+  description: Modularized AWS SDK for JavaScript.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T21:56:19Z'
+  stars: 3687
+  readme_url: https://github.com/aws/aws-sdk-js-v3/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64bdd2724aa4a6ca796a2b58d8ecbfe3c3e6561d
+  manifest_paths:
+  - Makefile
+  - package.json
+  - codegen/build.gradle.kts
+  - clients/client-abuse-signal/package.json
+  - clients/client-accessanalyzer/package.json
+  - clients/client-account-access-runtime/package.json
+  source_files_inspected:
+  - clients/client-abuse-signal/src/commands/index.ts
+  - clients/client-abuse-signal/src/index.ts
+  - clients/client-abuse-signal/src/pagination/index.ts
+  - clients/client-abuse-signal/src/waiters/index.ts
+  repository_tree:
+    status: captured
+    sha: 74bfb2e1bfe33ce0304bed4f90ec523ee1f5ce26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The **AWS SDK for JavaScript v3** is a rewrite of v2 with some great new features. As with version 2,
+    it enables you to easily work with Amazon Web Services, but has a modular architecture with a separate package
+    for each service. It also includes many frequently requested features, such as a first-class TypeScript support
+    and a new middleware stack. For more details, visit blog post on general availability of Modular AWS SDK for
+    JavaScript.
+  why_used: Modularized AWS SDK for JavaScript.
+  core_features:
+  - name: Amazon S3 Multi-Region Access Points
+    description: Amazon S3 Multi-Region Access Points
+    evidence:
+    - README.md#Functionality requiring AWS Common Runtime (CRT)
+  - name: Amazon S3 Object Integrity
+    description: Amazon S3 Object Integrity
+    evidence:
+    - README.md#Functionality requiring AWS Common Runtime (CRT)
+  - name: Amazon CloudFront-KeyValueStore
+    description: Amazon CloudFront-KeyValueStore
+    evidence:
+    - README.md#Functionality requiring AWS Common Runtime (CRT)
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Java
+    - Makefile
+    - Smithy
+    - Handlebars
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-crypto/crc32'
+    - '@aws-crypto/crc32c'
+    - '@aws-crypto/sha256-js'
+    - '@aws-crypto/util'
+    - '@aws-sdk/core'
+    - '@aws-sdk/credential-provider-node'
+    - '@aws-sdk/signature-v4-multi-region'
+    - '@aws-sdk/token-providers'
+    - '@aws-sdk/types'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@fastify/formbody'
+    - '@jazzer.js/core'
+    - '@microsoft/api-extractor'
+    - '@rollup/plugin-json'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-typescript'
+    - '@smithy/core'
+    - '@smithy/fetch-http-handler'
+    - '@smithy/node-http-handler'
+    - '@smithy/types'
+    - '@tsconfig/node20'
+    - '@tsconfig/recommended'
+    - '@types/fs-extra'
+    - '@types/jsdom'
+    - '@types/node'
+    - async
+    - concurrently
+    - decomment
+    - downlevel-dts
+    - esbuild
+    - fast-check
+    - fast-xml-parser
+    - fastify
+    - figlet
+    - fs-extra
+    - generate-changelog
+    - glob
+    - happy-dom
+    - hash-test-vectors
+    - husky
+    - jmespath
+    - json5
+    - kill-port
+    - lerna
+    - lint-staged
+    - oxc-parser
+    - oxc-transform
+    - oxfmt
+    - oxlint
+    - premove
+    - rimraf
+    - ts-loader
+    - tslib
+    - tsx
+    - turbo
+    - typescript
+    - typescript-6
+    - verdaccio
+    - vite
+    - vitest
+    - webpack
+    - webpack-cli
+    - yargs
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clients/client-abuse-signal/src/commands/index.ts,
+    clients/client-abuse-signal/src/index.ts, clients/client-abuse-signal/src/pagination/index.ts, clients/client-abuse-signal/src/waiters/index.ts'
+  setup_and_usage:
+  - 'Getting Started: Let’s walk through setting up a project that depends on DynamoDB from the SDK and makes a
+    simple service call. The following steps use yarn as an example. These steps assume you have Node.js and yarn
+    already installed.'
+  - 'Getting Started: 1. Create a new Node.js project.'
+  - 'Getting Started: 2. Inside of the project, run: yarn add @aws-sdk/client-dynamodb. Adding packages results
+    in update in lock file, yarn.lock or package-lock.json. You **should** commit your lock file along with your
+    code to avoid potential breaking changes.'
+  - 'Getting Started: 3. Create a new file called index.js, create a DynamoDB service client and send a request.'
+  - 'Getting Started: const { DynamoDBClient, ListTablesCommand } = require("@aws-sdk/client-dynamodb");'
+  - 'Getting Started: const client = new DynamoDBClient({ region: "us-west-2" });'
+  - 'Getting Started: const command = new ListTablesCommand({});'
+  - 'Getting Started: const results = await client.send(command);'
+  limitations:
+  - 'Node.js and ECMAScript Version Support Policy: In 2025, we announced that JS SDK v3 will start following the
+    Node.js release schedule for'
+  - 'Node.js and ECMAScript Version Support Policy: ending support for Node.js and ECMAScript versions. The Node.js
+    LTS versions reach end-of-life (EOL) in April. We will'
+  - 'Node.js and ECMAScript Version Support Policy: drop support for the EOL Node.js LTS versions after 8 months
+    of it going EOL, i.e. in the January the following year.'
+  - 'TypeScript Version Support Policy: In 2026, we announced'
+  - 'TypeScript Version Support Policy: an update to the range of TypeScript versions supported by AWS SDK for JavaScript
+    v3.'
+  - 'TypeScript Version Support Policy: | TypeScript version | Release Date | DefinitelyTyped end-of-support | JS
+    SDK end-of-support |'
+  - 'TypeScript Version Support Policy: | ------------------ | ------------------ | ------------------------------
+    | --------------------- |'
+  - 'TypeScript Version Support Policy: | <= 5.5 | June 20, 2024 | June 20, 2026\* | January 4, 2027 |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-js-v3/blob/main/README.md
+  path: README.md
+  blob_sha: 64bdd2724aa4a6ca796a2b58d8ecbfe3c3e6561d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0470ee3d0e0e864766499822db2b9c82463d68b7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 7668a26043ea7f2920afaed172ddd29d9e625efb
+  retrieved: true
+- type: manifest
+  path: codegen/build.gradle.kts
+  blob_sha: bd2a0d04a488a94afcb9309478d7a601c512a90d
+  retrieved: true
+- type: manifest
+  path: clients/client-abuse-signal/package.json
+  blob_sha: bd412cbd238d3b105563727b5bff7ed5c3b45244
+  retrieved: true
+- type: manifest
+  path: clients/client-accessanalyzer/package.json
+  blob_sha: c5c36680d1bf93bcda9d1ee5aba1cee0f95e781b
+  retrieved: true
+- type: manifest
+  path: clients/client-account-access-runtime/package.json
+  blob_sha: 437e9710bc18621a243f799a42337aaa97a7fe3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 279775531
+    JavaScript: 12688644
+    Java: 662835
+    Makefile: 6817
+    Smithy: 4922
+    Handlebars: 393
+    Shell: 260
+- type: Git tree
+  status: captured
+  sha: 74bfb2e1bfe33ce0304bed4f90ec523ee1f5ce26
+  truncated: false
+- type: source_file
+  path: clients/client-abuse-signal/src/commands/index.ts
+  blob_sha: 7635bbb9f999a1869a33083b277fbb3e666cb21f
+  retrieved: true
+- type: source_file
+  path: clients/client-abuse-signal/src/index.ts
+  blob_sha: 421038bc902219551f7b52fb5b84475653e781c7
+  retrieved: true
+- type: source_file
+  path: clients/client-abuse-signal/src/pagination/index.ts
+  blob_sha: eccc25968640409fa27001241126e20e190d4ab9
+  retrieved: true
+- type: source_file
+  path: clients/client-abuse-signal/src/waiters/index.ts
+  blob_sha: 1065d69e8e63a1843a359c7e2f3753e8ba5742d5
+  retrieved: true

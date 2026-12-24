@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:28:03+00:00'
+evidence_fingerprint: dbe2e2039b22501504810ed3d94f2b485d0490c95bdd2f4f2164197ff483d4a8
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ImageSimilarityUsingCntk
+  repository_id: 89243362
+  url: https://github.com/Azure/ImageSimilarityUsingCntk
+  description: 'Deep Neural Network based Image Similarity ranking on Azure using CNTK '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-03-10T17:38:18Z'
+  stars: 129
+  readme_url: https://github.com/Azure/ImageSimilarityUsingCntk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: baca5ca68033805aecc08d8015ae42979be49c38
+  manifest_paths:
+  - resources/python34_64bit_requirements/requirements.txt
+  - resources/python35_64bit_requirements/requirements.txt
+  source_files_inspected:
+  - 0_downloadImages.py
+  - 1_prepareData.py
+  - 2_refineDNN.py
+  - 3_featurizeImages.py
+  repository_tree:
+    status: captured
+    sha: 08b44a2e1f429beb765f3bc0bfae241e349c3c5e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: diff https://github.com/microsoft/computervision-recipes
+  why_used: Deep Neural Network based Image Similarity ranking on Azure using CNTK
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - scikit-learn
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 0_downloadImages.py,
+    1_prepareData.py, 2_refineDNN.py, 3_featurizeImages.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ImageSimilarityUsingCntk/blob/master/README.md
+  path: README.md
+  blob_sha: baca5ca68033805aecc08d8015ae42979be49c38
+  retrieved: true
+- type: manifest
+  path: resources/python34_64bit_requirements/requirements.txt
+  blob_sha: d9e8287a0a9b24d1095c763a7169f2c0500ac3d5
+  retrieved: true
+- type: manifest
+  path: resources/python35_64bit_requirements/requirements.txt
+  blob_sha: 14efe516ec681815f2ecc9d280b4f1abd4fa0691
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 58522
+- type: Git tree
+  status: captured
+  sha: 08b44a2e1f429beb765f3bc0bfae241e349c3c5e
+  truncated: false
+- type: source_file
+  path: 0_downloadImages.py
+  blob_sha: 27f3494dae777659b687335306be9d5fc19d566a
+  retrieved: true
+- type: source_file
+  path: 1_prepareData.py
+  blob_sha: 8200ebae4fe5192bde17bbc5e29f556fa9f01001
+  retrieved: true
+- type: source_file
+  path: 2_refineDNN.py
+  blob_sha: f89271ad2f5b445f2b2b59351bf3062f4ccab1fc
+  retrieved: true
+- type: source_file
+  path: 3_featurizeImages.py
+  blob_sha: 1d3db012204246195b59b6764a17fbe9e2f175f9
+  retrieved: true

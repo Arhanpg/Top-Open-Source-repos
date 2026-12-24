@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:19:55+00:00'
+evidence_fingerprint: 19da4d2ac4d06e076ea52d3969f2be736e46dd06d8e646e93977abded50f56e6
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-containerized-secure-tunneling
+  repository_id: 479515654
+  url: https://github.com/awslabs/aws-greengrass-labs-containerized-secure-tunneling
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-11T14:11:05Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-containerized-secure-tunneling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9ddc1733d93b7443a0515740b6285151025e6b82
+  manifest_paths:
+  - src/Dockerfile
+  source_files_inspected:
+  - src/secure_tunnel_watcher.py
+  - build-custom.sh
+  - get-ssh.sh
+  repository_tree:
+    status: captured
+    sha: c2c2e28eb46fb65f102fa28d153f9715a9b4e18d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: For details on the AWS IoT Secure Tunneling, please refer to [the documentation](https://docs.aws.amazon.com/iot/latest/developerguide/secure-tunneling.html).
+  why_used: For details on the AWS IoT Secure Tunneling, please refer to [the documentation](https://docs.aws.amazon.com/iot/latest/developerguide/secure-tunneling.html).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/secure_tunnel_watcher.py,
+    build-custom.sh, get-ssh.sh'
+  setup_and_usage:
+  - 'Usage: First, build and publish the component into your AWS account.'
+  - 'Usage: Second, deploy the component to your Greengrass devices.'
+  - 'Usage: Third, on your local computer, use the get-ssh.sh script to create a new'
+  - 'Usage: Secure Tunnel and open a local proxy to it. This requires the Docker image of'
+  - 'Usage: local-proxy and Docker running on your local computer, see the script for'
+  - 'Usage: detailed instructions:'
+  - 'Usage: $ ./get-ssh.sh MyTestThing'
+  - 'Usage: Secure Tunnel created with tunnelId: a6f53db4-6a65-4cc9-b24c-800442b166d8.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-containerized-secure-tunneling/blob/main/README.md
+  path: README.md
+  blob_sha: 9ddc1733d93b7443a0515740b6285151025e6b82
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 65c0367452588341132633eeadf174d251a32eeb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 12358
+    Shell: 1454
+    Dockerfile: 1253
+- type: Git tree
+  status: captured
+  sha: c2c2e28eb46fb65f102fa28d153f9715a9b4e18d
+  truncated: false
+- type: source_file
+  path: src/secure_tunnel_watcher.py
+  blob_sha: c319ada9721c6c8367017e84c65ce1f76c46d380
+  retrieved: true
+- type: source_file
+  path: build-custom.sh
+  blob_sha: 4a06e6f1ad4c00437aeee90dd7f9b330207ec117
+  retrieved: true
+- type: source_file
+  path: get-ssh.sh
+  blob_sha: 925653b89f7a59f5012a68d0b1acc2cd9280f0a1
+  retrieved: true

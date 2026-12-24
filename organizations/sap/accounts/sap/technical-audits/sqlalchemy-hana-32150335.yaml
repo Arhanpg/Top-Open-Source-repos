@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:30:19+00:00'
+evidence_fingerprint: 12418bbc02df9105f801befe621441d28d189e06bc311b9963b347418ad74557
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/sqlalchemy-hana
+  repository_id: 32150335
+  url: https://github.com/SAP/sqlalchemy-hana
+  description: SQLAlchemy Dialect for SAP HANA
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T00:33:59Z'
+  stars: 153
+  readme_url: https://github.com/SAP/sqlalchemy-hana/blob/main/README.rst
+  readme_path: README.rst
+  readme_sha: fb28b1dcd32c306002095854bac490a9562cd7d4
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - sqlalchemy_hana/__init__.py
+  - sqlalchemy_hana/_uuid.py
+  - sqlalchemy_hana/alembic.py
+  - sqlalchemy_hana/dialect.py
+  repository_tree:
+    status: captured
+    sha: 853acdea58ad2fb068d4a2e637c4f2893216f19d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SQLAlchemy dialect for SAP HANA ===============================
+  why_used: SQLAlchemy Dialect for SAP HANA
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - hdbcli
+    - sqlalchemy
+    - typing_extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sqlalchemy_hana/__init__.py,
+    sqlalchemy_hana/_uuid.py, sqlalchemy_hana/alembic.py, sqlalchemy_hana/dialect.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/sqlalchemy-hana/blob/main/README.rst
+  path: README.rst
+  blob_sha: fb28b1dcd32c306002095854bac490a9562cd7d4
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: fb0f2f1531e8070c334b0bce30014208b1e065cb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 140236
+- type: Git tree
+  status: captured
+  sha: 853acdea58ad2fb068d4a2e637c4f2893216f19d
+  truncated: false
+- type: source_file
+  path: sqlalchemy_hana/__init__.py
+  blob_sha: 08d5e4673b83f18bb5e0b1de8cce612b6b0fe9e0
+  retrieved: true
+- type: source_file
+  path: sqlalchemy_hana/_uuid.py
+  blob_sha: a7dc17e9a61119a1d347946be03312de31c75fe7
+  retrieved: true
+- type: source_file
+  path: sqlalchemy_hana/alembic.py
+  blob_sha: 786d2054ce6fbfa01c56f3833ed2da0256808268
+  retrieved: true
+- type: source_file
+  path: sqlalchemy_hana/dialect.py
+  blob_sha: 65b41f378a898adfd030abbbc29d977338b4d6f2
+  retrieved: true

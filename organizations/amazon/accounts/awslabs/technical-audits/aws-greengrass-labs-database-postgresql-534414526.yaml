@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:26:19+00:00'
+evidence_fingerprint: 1e3337dbee813c989fd1300615e7c8264fda00ea4fc0ab93e0cba63e58b487e8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-database-postgresql
+  repository_id: 534414526
+  url: https://github.com/awslabs/aws-greengrass-labs-database-postgresql
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-06T01:17:38Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-database-postgresql/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6a11981c7ce62834d1ec6806fe2a618b46670fcb
+  manifest_paths: []
+  source_files_inspected:
+  - src/configuration.py
+  - src/configuration_handler.py
+  - src/constants.py
+  repository_tree:
+    status: captured
+    sha: b288cb850787d23919bb20ff1b5645b483b77382
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS IoT Greengrass component allows you to provision and manage a PostgreSQL database on your device.
+    It is currently only released for Linux based distributions.
+  why_used: This AWS IoT Greengrass component allows you to provision and manage a PostgreSQL database on your device.
+    It is currently only released for Linux based distributions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/configuration.py,
+    src/configuration_handler.py, src/constants.py'
+  setup_and_usage: []
+  limitations:
+  - 'Container Security: * Greengrass does not manage or distribute the PostgreSQL Alpine Linux Docker image referenced
+    in this Greengrass component. You are responsible for securing Docker containers on your device and ensuring
+    it does not contain vulnerabilities or security risks.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-database-postgresql/blob/main/README.md
+  path: README.md
+  blob_sha: 6a11981c7ce62834d1ec6806fe2a618b46670fcb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 38063
+- type: Git tree
+  status: captured
+  sha: b288cb850787d23919bb20ff1b5645b483b77382
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/configuration.py
+  blob_sha: 13d8aff26828eae017f274c2533911bc6a7ecaad
+  retrieved: true
+- type: source_file
+  path: src/configuration_handler.py
+  blob_sha: c9c034bc312f8a75c0d5d7807f654a80d2d213f4
+  retrieved: true
+- type: source_file
+  path: src/constants.py
+  blob_sha: 5ce69452ce4a985fbf39c236d78ce92e98283519
+  retrieved: true

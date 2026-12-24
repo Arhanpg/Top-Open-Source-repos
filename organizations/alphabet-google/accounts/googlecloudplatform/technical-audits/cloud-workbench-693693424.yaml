@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:19:23+00:00'
+evidence_fingerprint: c53191d337a0dc562074ca45398c00d45f1b66a4e4a9b1c37a77c7defc0fffd0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloud-workbench
+  repository_id: 693693424
+  url: https://github.com/GoogleCloudPlatform/cloud-workbench
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-03T16:46:31Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/cloud-workbench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e32b49be6e0fb9bfe9d46a319fa1799158c094f7
+  manifest_paths:
+  - Dockerfile
+  - package.json
+  - server/Dockerfile
+  - ui/Dockerfile
+  - ui/package.json
+  source_files_inspected:
+  - ui/server.js
+  repository_tree:
+    status: captured
+    sha: b619399a2187f9a92e8181650811b69eb8791b03
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Not an officially supported Google product**'
+  why_used: '**Not an officially supported Google product**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Dart
+    - Dockerfile
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - express
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ui/server.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloud-workbench/blob/main/README.md
+  path: README.md
+  blob_sha: e32b49be6e0fb9bfe9d46a319fa1799158c094f7
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d94efe5dacba8228e32aa286dd0fc857cc3396b9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e9095a117eda30e861ac064ad6860a7b89b6b32f
+  retrieved: true
+- type: manifest
+  path: server/Dockerfile
+  blob_sha: 54682bac6824450c7c0e2a03913d511fd33138e4
+  retrieved: true
+- type: manifest
+  path: ui/Dockerfile
+  blob_sha: 8fce69c158f52d84257cfa2c5f3cc59ae399ce3c
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: 38dc79bb06a535ab6bc8b1040baaa31ba0d42320
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 431092
+    Dockerfile: 5982
+    HTML: 2407
+    JavaScript: 1206
+- type: Git tree
+  status: captured
+  sha: b619399a2187f9a92e8181650811b69eb8791b03
+  truncated: false
+- type: source_file
+  path: ui/server.js
+  blob_sha: a062ccafab671f04341dfb43f7773eda566623fd
+  retrieved: true

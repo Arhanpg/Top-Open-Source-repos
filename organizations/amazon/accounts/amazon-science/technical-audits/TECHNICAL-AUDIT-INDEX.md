@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-24T09:28:50+00:00
+Updated: 2026-12-24T20:31:36+00:00
 
 ## Status counts
 
-- evidence_only: 475
+- evidence_only: 492
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -469,10 +469,27 @@ Updated: 2026-12-24T09:28:50+00:00
 | state-aware-rag-1213890088 | evidence_only | [state-aware-rag-1213890088.md](state-aware-rag-1213890088.md) | [state-aware-rag-1213890088.yaml](state-aware-rag-1213890088.yaml) |
 | statistical-byte-pair-encoding-387626231 | evidence_only | [statistical-byte-pair-encoding-387626231.md](statistical-byte-pair-encoding-387626231.md) | [statistical-byte-pair-encoding-387626231.yaml](statistical-byte-pair-encoding-387626231.yaml) |
 | sted-1104290024 | evidence_only | [sted-1104290024.md](sted-1104290024.md) | [sted-1104290024.yaml](sted-1104290024.yaml) |
+| steerfair-816539148 | evidence_only | [steerfair-816539148.md](steerfair-816539148.md) | [steerfair-816539148.yaml](steerfair-816539148.yaml) |
+| stil-mbart-multiatis-322942035 | evidence_only | [stil-mbart-multiatis-322942035.md](stil-mbart-multiatis-322942035.md) | [stil-mbart-multiatis-322942035.yaml](stil-mbart-multiatis-322942035.yaml) |
+| stochastic-backpropagation-499262542 | evidence_only | [stochastic-backpropagation-499262542.md](stochastic-backpropagation-499262542.md) | [stochastic-backpropagation-499262542.yaml](stochastic-backpropagation-499262542.yaml) |
+| storm-referring-multi-object-grounding-1200827569 | evidence_only | [storm-referring-multi-object-grounding-1200827569.md](storm-referring-multi-object-grounding-1200827569.md) | [storm-referring-multi-object-grounding-1200827569.yaml](storm-referring-multi-object-grounding-1200827569.yaml) |
+| street-reasoning-608442282 | evidence_only | [street-reasoning-608442282.md](street-reasoning-608442282.md) | [street-reasoning-608442282.yaml](street-reasoning-608442282.yaml) |
 | structrl-1396077713 | evidence_only | [structrl-1396077713.md](structrl-1396077713.md) | [structrl-1396077713.yaml](structrl-1396077713.yaml) |
+| structure-aware-language-models-434677105 | evidence_only | [structure-aware-language-models-434677105.md](structure-aware-language-models-434677105.md) | [structure-aware-language-models-434677105.yaml](structure-aware-language-models-434677105.yaml) |
+| summarization-sicf-score-768270970 | evidence_only | [summarization-sicf-score-768270970.md](summarization-sicf-score-768270970.md) | [summarization-sicf-score-768270970.yaml](summarization-sicf-score-768270970.yaml) |
+| summary-reference-revision-480989622 | evidence_only | [summary-reference-revision-480989622.md](summary-reference-revision-480989622.md) | [summary-reference-revision-480989622.yaml](summary-reference-revision-480989622.yaml) |
+| sumren-574722580 | evidence_only | [sumren-574722580.md](sumren-574722580.md) | [sumren-574722580.yaml](sumren-574722580.yaml) |
+| supervised-intent-clustering-700511507 | evidence_only | [supervised-intent-clustering-700511507.md](supervised-intent-clustering-700511507.md) | [supervised-intent-clustering-700511507.yaml](supervised-intent-clustering-700511507.yaml) |
+| survey-sim-alignment-suite-1444549137 | evidence_only | [survey-sim-alignment-suite-1444549137.md](survey-sim-alignment-suite-1444549137.md) | [survey-sim-alignment-suite-1444549137.yaml](survey-sim-alignment-suite-1444549137.yaml) |
 | swan-1230099901 | evidence_only | [swan-1230099901.md](swan-1230099901.md) | [swan-1230099901.yaml](swan-1230099901.yaml) |
 | swe-polybench-958230624 | evidence_only | [swe-polybench-958230624.md](swe-polybench-958230624.md) | [swe-polybench-958230624.yaml](swe-polybench-958230624.yaml) |
 | synthave-1381125750 | evidence_only | [synthave-1381125750.md](synthave-1381125750.md) | [synthave-1381125750.yaml](synthave-1381125750.yaml) |
+| synthesizrr-817852000 | evidence_only | [synthesizrr-817852000.md](synthesizrr-817852000.md) | [synthesizrr-817852000.yaml](synthesizrr-817852000.yaml) |
+| tab-dataset-663231207 | evidence_only | [tab-dataset-663231207.md](tab-dataset-663231207.md) | [tab-dataset-663231207.yaml](tab-dataset-663231207.yaml) |
+| tabpfn-automl2026-1309194378 | evidence_only | [tabpfn-automl2026-1309194378.md](tabpfn-automl2026-1309194378.md) | [tabpfn-automl2026-1309194378.yaml](tabpfn-automl2026-1309194378.yaml) |
+| tabsyn-703165391 | evidence_only | [tabsyn-703165391.md](tabsyn-703165391.md) | [tabsyn-703165391.yaml](tabsyn-703165391.yaml) |
+| talk2move-1157411132 | evidence_only | [talk2move-1157411132.md](talk2move-1157411132.md) | [talk2move-1157411132.yaml](talk2move-1157411132.yaml) |
+| tango-659972603 | evidence_only | [tango-659972603.md](tango-659972603.md) | [tango-659972603.yaml](tango-659972603.yaml) |
 | throne-952772593 | evidence_only | [throne-952772593.md](throne-952772593.md) | [throne-952772593.yaml](throne-952772593.yaml) |
 | tiser-995403812 | evidence_only | [tiser-995403812.md](tiser-995403812.md) | [tiser-995403812.yaml](tiser-995403812.yaml) |
 | tn-eval-1005768885 | evidence_only | [tn-eval-1005768885.md](tn-eval-1005768885.md) | [tn-eval-1005768885.yaml](tn-eval-1005768885.yaml) |

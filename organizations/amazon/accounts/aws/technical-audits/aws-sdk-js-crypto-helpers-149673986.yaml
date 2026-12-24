@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:06:52+00:00'
+evidence_fingerprint: be86996af4d6eae1e01037a89cc4a68b415aaadfad2a6aa91fb752f447b3fc11
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-js-crypto-helpers
+  repository_id: 149673986
+  url: https://github.com/aws/aws-sdk-js-crypto-helpers
+  description: AWS Cryptographic helpers for Javascript and Node.js
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T19:12:48Z'
+  stars: 70
+  readme_url: https://github.com/aws/aws-sdk-js-crypto-helpers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 402d741711e3e0dd8c0e0faa450083c280cd0f96
+  manifest_paths:
+  - package.json
+  - packages/crc32/package.json
+  - packages/crc32c/package.json
+  - packages/random-source-browser/package.json
+  - packages/random-source-node/package.json
+  - packages/random-source-universal/package.json
+  source_files_inspected:
+  - packages/crc32/src/index.ts
+  - packages/crc32c/src/index.ts
+  - packages/random-source-browser/src/index.ts
+  - packages/random-source-node/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 1eed374a114b3ddfb2850f7bfbd256941ba5deb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Cryptographic Helpers for Javascript and Node.js
+  why_used: AWS Cryptographic helpers for Javascript and Node.js
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-crypto/crc32'
+    - '@aws-crypto/crc32c'
+    - '@aws-crypto/random-source-browser'
+    - '@aws-crypto/random-source-node'
+    - '@aws-crypto/random-source-universal'
+    - '@aws-crypto/sha256-browser'
+    - '@aws-crypto/sha256-js'
+    - '@aws-crypto/sha256-universal'
+    - '@aws-crypto/supports-web-crypto'
+    - '@aws-crypto/util'
+    - '@aws-sdk/types'
+    - '@aws-sdk/util-locate-window'
+    - '@smithy/util-buffer-from'
+    - '@smithy/util-hex-encoding'
+    - '@smithy/util-utf8'
+    - '@types/chai'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/sinon'
+    - chai
+    - dot-prop
+    - glob
+    - husky
+    - lerna
+    - lint-staged
+    - mocha
+    - nyc
+    - prettier
+    - rimraf
+    - sinon
+    - tmp
+    - ts-node
+    - tslib
+    - typescript
+    - verdaccio
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/crc32/src/index.ts,
+    packages/crc32c/src/index.ts, packages/random-source-browser/src/index.ts, packages/random-source-node/src/index.ts'
+  setup_and_usage:
+  - 'Getting started: Let’s walk through setting up a project that requires a cryptographically secure random value.
+    The following steps use npm as an example. They assume you have node.js and npm already installed.'
+  - 'Getting started: 1. Create a new node.js project.'
+  - 'Getting started: 2. In the project, run: npm install --save @aws-crypto/random-source-node@preview'
+  - 'Getting started: 3. Create a new file called index.js, require the function, and then use it to get a random
+    value.'
+  - 'Getting started: const { randomValues } = require("@aws-crypto/random-source-node");'
+  - 'Getting started: async function example() {'
+  - 'Getting started: const rand = await randomValues(32);'
+  - 'Getting started: console.log(rand.length);'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-js-crypto-helpers/blob/master/README.md
+  path: README.md
+  blob_sha: 402d741711e3e0dd8c0e0faa450083c280cd0f96
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 6032071e0731c5367b56d1077d20fed3edb21660
+  retrieved: true
+- type: manifest
+  path: packages/crc32/package.json
+  blob_sha: 9822d921c731fe4c73eec13260a7c33f79a201c4
+  retrieved: true
+- type: manifest
+  path: packages/crc32c/package.json
+  blob_sha: 8bf3d752af7978becf4306e0fc1cad67740abd32
+  retrieved: true
+- type: manifest
+  path: packages/random-source-browser/package.json
+  blob_sha: f9b14b926aee8874c170e154ca9a6c55bed7933d
+  retrieved: true
+- type: manifest
+  path: packages/random-source-node/package.json
+  blob_sha: 8a05e71c0cd7ec907d070be572a1c9723a12101c
+  retrieved: true
+- type: manifest
+  path: packages/random-source-universal/package.json
+  blob_sha: caf944e1fb354fbfbb345c7f588d434f755cf5a5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 86060
+    JavaScript: 1775
+- type: Git tree
+  status: captured
+  sha: 1eed374a114b3ddfb2850f7bfbd256941ba5deb6
+  truncated: false
+- type: source_file
+  path: packages/crc32/src/index.ts
+  blob_sha: c96c5f923768a9ef87d9ce523c69737659bc9d93
+  retrieved: true
+- type: source_file
+  path: packages/crc32c/src/index.ts
+  blob_sha: 83a7824ec35c52694a8ded70d3d3160fceb6eb68
+  retrieved: true
+- type: source_file
+  path: packages/random-source-browser/src/index.ts
+  blob_sha: ba196a7f1d3108cb35af18439ad67997924aaecc
+  retrieved: true
+- type: source_file
+  path: packages/random-source-node/src/index.ts
+  blob_sha: 2136084ea206961ada7b7c8ee2e2295e2d005705
+  retrieved: true

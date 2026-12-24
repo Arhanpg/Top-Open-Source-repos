@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:24:29+00:00'
+evidence_fingerprint: 62b23d58a44c77d87004768535c112146db10a11cc4522201db6fa1c494b0064
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-ec2
+  repository_id: 1482659347
+  url: https://github.com/aws/aws-sdk-php-ec2
+  description: 'Read Only sub-split: Amazon EC2 client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:39:49Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-ec2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dce3f9302d84220f912282172ea117714f248b19
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Ec2ClientConfig.php
+  - Endpoint/Ec2EndpointBytecode.php
+  - Endpoint/Ec2EndpointKeyBuilder.php
+  - Exception/Ec2Exception.php
+  repository_tree:
+    status: captured
+    sha: 6d6e00552c17bbc734211b4fd7821e423c32f423
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: Amazon EC2 client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: Amazon EC2 client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Ec2ClientConfig.php,
+    Endpoint/Ec2EndpointBytecode.php, Endpoint/Ec2EndpointKeyBuilder.php, Exception/Ec2Exception.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-ec2/blob/main/README.md
+  path: README.md
+  blob_sha: dce3f9302d84220f912282172ea117714f248b19
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: 494d6b215fb40766e21c9baacfda35409cb1f0d5
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 6d6e00552c17bbc734211b4fd7821e423c32f423
+  truncated: false
+- type: source_file
+  path: Ec2ClientConfig.php
+  blob_sha: 9e729c3bffd7b834a3a209ae6a7b168222cb68ae
+  retrieved: true
+- type: source_file
+  path: Endpoint/Ec2EndpointBytecode.php
+  blob_sha: 4d170a26ae668b43819a7acb32c78720ab060cb7
+  retrieved: true
+- type: source_file
+  path: Endpoint/Ec2EndpointKeyBuilder.php
+  blob_sha: bb84356f22209d04ea2929b1144fd85bf837f4c5
+  retrieved: true
+- type: source_file
+  path: Exception/Ec2Exception.php
+  blob_sha: 17c72d214725fc43fa0979dd0cf6a1e90125494f
+  retrieved: true

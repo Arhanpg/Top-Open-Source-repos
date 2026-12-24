@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-24T20:08:35+00:00'
+evidence_fingerprint: 87a88d92822795d28d3d6ce43e14c9532b88469753c0806ca10d7f76860ae7bf
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-codeguru-samples
+  repository_id: 336123932
+  url: https://github.com/aws-samples/amazon-codeguru-samples
+  description: 'This repository will provide snippets of sample code to demonstrate the functionality of Amazon
+    CodeGuru Reviewer. Please navigate to respective directories to obtain the code. '
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-27T13:15:19Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-codeguru-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 044a72b9ad3997ee65eec6ba5235606e913bc0d6
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/Main.java
+  - src/main/java/com/shipmentEvents/util/Constants.java
+  - src/main/java/com/shipmentEvents/util/S3ClientUtil.java
+  repository_tree:
+    status: captured
+    sha: 38bce0c429929ea0d1407608551fbe3821131d51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository will provide snippets of sample code to demonstrate the functionality of Amazon CodeGuru
+    Reviewer. Please navigate to respective directories to obtain the code.
+  why_used: This repository will provide snippets of sample code to demonstrate the functionality of Amazon CodeGuru
+    Reviewer. Please navigate to respective directories to obtain the code.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/Main.java,
+    src/main/java/com/shipmentEvents/util/Constants.java, src/main/java/com/shipmentEvents/util/S3ClientUtil.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-codeguru-samples/blob/main/README.md
+  path: README.md
+  blob_sha: 044a72b9ad3997ee65eec6ba5235606e913bc0d6
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: dd1825c0fde2cc27df752bc7ea01f568e42417de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 7276
+- type: Git tree
+  status: captured
+  sha: 38bce0c429929ea0d1407608551fbe3821131d51
+  truncated: false
+- type: source_file
+  path: src/main/java/Main.java
+  blob_sha: 566d97359e0d937e62d126a3a483b312f6c33988
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/shipmentEvents/util/Constants.java
+  blob_sha: 60e1a3cdba19eaab9f6d12e4a0b6f1daf023c70c
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/shipmentEvents/util/S3ClientUtil.java
+  blob_sha: 16554f271faaf539db4c291f7ddf1f80f8eb1c64
+  retrieved: true
