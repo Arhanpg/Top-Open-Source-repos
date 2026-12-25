@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:51:22+00:00'
+evidence_fingerprint: bb2c4d22b6dc03a443f3dd7c5e48156e72a91f8c66dddf5f606875f83f06cd07
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/coconut-svsm
+  repository_id: 1478633791
+  url: https://github.com/GoogleCloudPlatform/coconut-svsm
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T16:24:04Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/coconut-svsm/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e912e97890552a5a0b629cb747ea42c186429785
+  manifest_paths:
+  - Cargo.toml
+  - Makefile
+  - cpuarch/Cargo.toml
+  - elf/Cargo.toml
+  - fuzz/Cargo.toml
+  - kernel/Cargo.toml
+  source_files_inspected:
+  - boot/bootimg/src/lib.rs
+  - boot/defs/src/lib.rs
+  - cpuarch/src/lib.rs
+  - elf/src/lib.rs
+  repository_tree:
+    status: captured
+    sha: ced3e3edd2f596c8d3c7d12ca1c3d6f92938d79d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Fork of COCONUT-SVSM ===========================
+  why_used: Google Fork of COCONUT-SVSM ===========================
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Perl
+    - Rust
+    - C++
+    - Assembly
+    - Go Template
+    - Raku
+    - Shell
+    - CMake
+    - M4
+    - Python
+    - Makefile
+    - Batchfile
+    - eC
+    - Dockerfile
+    - DIGITAL Command Language
+    - Emacs Lisp
+    - Linker Script
+    - Ruby
+    - Module Management System
+    - sed
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - aes-gcm
+    - aes-kw
+    - arbitrary
+    - bitfield-struct
+    - bitflags
+    - bootdefs
+    - bootimg
+    - cocoon-tpm-crypto
+    - cocoon-tpm-tpm2-interface
+    - cocoon-tpm-utils-common
+    - concat-kdf
+    - cpuarch
+    - elf
+    - gdbstub
+    - gdbstub_arch
+    - igvm_defs
+    - intrusive-collections
+    - kbs-types
+    - libaproxy
+    - libfuzzer-sys
+    - libtcgtpm
+    - log
+    - packit
+    - release
+    - rustc-demangle
+    - rustc_version
+    - serde
+    - serde_json
+    - sha2
+    - svsm
+    - syscall
+    - uuid
+    - verify_external
+    - verify_proof
+    - verus_builtin
+    - verus_builtin_macros
+    - verus_stub
+    - virtio-drivers
+    - vstd
+    - zerocopy
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: boot/bootimg/src/lib.rs,
+    boot/defs/src/lib.rs, cpuarch/src/lib.rs, elf/src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/coconut-svsm/blob/main/README.md
+  path: README.md
+  blob_sha: e912e97890552a5a0b629cb747ea42c186429785
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: d4823eb53852add8f9aee2419864ecb370c50859
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 76113d6e7a9b71ad7401746f0626bc3018c958f7
+  retrieved: true
+- type: manifest
+  path: cpuarch/Cargo.toml
+  blob_sha: 1b3e0c7d387f6797638f50d5b496ab012f7dec84
+  retrieved: true
+- type: manifest
+  path: elf/Cargo.toml
+  blob_sha: 9c844b8ab833c8a00634ea20c3a3339cb030bdcb
+  retrieved: true
+- type: manifest
+  path: fuzz/Cargo.toml
+  blob_sha: 8a43ca008c161d577eca2a1862a08aff4d488983
+  retrieved: true
+- type: manifest
+  path: kernel/Cargo.toml
+  blob_sha: 95319487678560a841bc76b088f58caae26faa9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 33658206
+    Perl: 8588654
+    Rust: 2346324
+    C++: 654922
+    Assembly: 217589
+    Go Template: 204038
+    Raku: 203889
+    Shell: 189723
+    CMake: 83201
+    M4: 52063
+    Python: 42535
+    Makefile: 29902
+    Batchfile: 16384
+    eC: 7476
+    Dockerfile: 6836
+    DIGITAL Command Language: 5687
+    Emacs Lisp: 3734
+    Linker Script: 3468
+    Ruby: 1344
+    Module Management System: 1304
+    sed: 502
+    PowerShell: 483
+- type: Git tree
+  status: captured
+  sha: ced3e3edd2f596c8d3c7d12ca1c3d6f92938d79d
+  truncated: false
+- type: source_file
+  path: boot/bootimg/src/lib.rs
+  blob_sha: efeb269c7d952fb89d5ca85bfadf9392f50e773c
+  retrieved: true
+- type: source_file
+  path: boot/defs/src/lib.rs
+  blob_sha: 82ed83ce8d7784e99ac21102f6884412d974b508
+  retrieved: true
+- type: source_file
+  path: cpuarch/src/lib.rs
+  blob_sha: 4cde4d362eb93e86daeb101b90428f9aba2b1f9f
+  retrieved: true
+- type: source_file
+  path: elf/src/lib.rs
+  blob_sha: 1a88473d8f3af87cef5f24566d8ca2878216fab1
+  retrieved: true

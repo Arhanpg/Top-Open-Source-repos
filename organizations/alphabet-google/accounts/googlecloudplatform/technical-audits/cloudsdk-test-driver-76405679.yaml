@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:35:13+00:00'
+evidence_fingerprint: 3468289bfb48f49d59363deba8df04adc7e46062c33fe87f579bd8d655df11e3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudsdk-test-driver
+  repository_id: 76405679
+  url: https://github.com/GoogleCloudPlatform/cloudsdk-test-driver
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-03-07T22:58:30Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/cloudsdk-test-driver/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7645414fed70105e0e9525ba15990185a6f891ac
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  - _config.py
+  - _sdk_tar.py
+  - constants.py
+  repository_tree:
+    status: captured
+    sha: f684b25fe7fe4b44759a2813d251e146d71dbb8a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cloudsdk-test-driver =============
+  why_used: cloudsdk-test-driver =============
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, _config.py,
+    _sdk_tar.py, constants.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudsdk-test-driver/blob/master/README.md
+  path: README.md
+  blob_sha: 7645414fed70105e0e9525ba15990185a6f891ac
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 69717
+- type: Git tree
+  status: captured
+  sha: f684b25fe7fe4b44759a2813d251e146d71dbb8a
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: af9d13eafbb3d6ea508e4f892672a000c90e41ef
+  retrieved: true
+- type: source_file
+  path: _config.py
+  blob_sha: 77a766aa9b66aa4e5deb7fd0433a32e5597acf76
+  retrieved: true
+- type: source_file
+  path: _sdk_tar.py
+  blob_sha: 092a9f9e1d1f5e7267a0e5a6b98dbe5cc58c3b10
+  retrieved: true
+- type: source_file
+  path: constants.py
+  blob_sha: 4fa99783c87c87a62e42f5d80d786fb1353d42a3
+  retrieved: true

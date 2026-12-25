@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:42:33+00:00'
+evidence_fingerprint: de9e97029ca97ae11ed7a164994c6092d6fdb2878e0b354bc079a1efe8b79643
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudsql-upgrade
+  repository_id: 871135313
+  url: https://github.com/GoogleCloudPlatform/cloudsql-upgrade
+  description: The tool simplifies upgrading your Cloud SQL databases to newer major versions (MySQL 5.7 to 8.0
+    and PostgreSQL 9.6/10/11/12 to 14/15) and the Enterprise Plus edition. It provides upgrade assessments, issue
+    resolution scripts, and in-place upgrades to minimize risks, downtime, and costs associated with manual upgrades
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-14T10:50:53Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/cloudsql-upgrade/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f7f6281d75deed09d49cdc4324e4de3ca46153d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 27d51738d5b45e6eb77ae74679efbda76cfd8679
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance
+    with the License. You may obtain a copy of the License at
+  why_used: The tool simplifies upgrading your Cloud SQL databases to newer major versions (MySQL 5.7 to 8.0 and
+    PostgreSQL 9.6/10/11/12 to 14/15) and the Enterprise Plus edition. It provides upgrade assessments, issue resolution
+    scripts, and in-place upgrades to minimize risks, downtime, and costs associated with manual upgrades
+  core_features:
+  - name: Automated pre-upgrade assessment, where checks are curated based on recommendations available for MySQL
+      and PostgreSQL upgrades, as well as from insights from r
+    description: Automated pre-upgrade assessment, where checks are curated based on recommendations available for
+      MySQL and PostgreSQL upgrades, as well as from insights from real customer experiences.
+    evidence:
+    - README.md#Key features
+  - name: Detailed assessment reports
+    description: Detailed assessment reports
+    evidence:
+    - README.md#Key features
+  - name: Automated scripts to resolve issues
+    description: Automated scripts to resolve issues
+    evidence:
+    - README.md#Key features
+  - name: In-place major version and Enterprise Plus upgrades leveraging Cloud SQL’s in-place major version upgrade
+      feature.
+    description: In-place major version and Enterprise Plus upgrades leveraging Cloud SQL’s in-place major version
+      upgrade feature.
+    evidence:
+    - README.md#Key features
+  - name: You can visualize how these elements work together in the diagram below.
+    description: You can visualize how these elements work together in the diagram below.
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudsql-upgrade/blob/main/README.md
+  path: README.md
+  blob_sha: 6f7f6281d75deed09d49cdc4324e4de3ca46153d
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 27d51738d5b45e6eb77ae74679efbda76cfd8679
+  truncated: false

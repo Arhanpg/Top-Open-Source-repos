@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:29:05+00:00'
+evidence_fingerprint: 02fd0e3647907577df808bc9da15b078af4cda8bec8966445a222f188e8486f7
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/budoux
+  repository_id: 429243895
+  url: https://github.com/google/budoux
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T13:24:07Z'
+  stars: 1815
+  readme_url: https://github.com/google/budoux/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b547dc7e35a3dd0caddf8e3fddd1b0c3a29bfde0
+  manifest_paths:
+  - pyproject.toml
+  - demo/package.json
+  - java/pom.xml
+  - javascript/package.json
+  source_files_inspected:
+  - demo/src/app.ts
+  - javascript/src/index.ts
+  - budoux/main.py
+  - demo/src/worker.ts
+  repository_tree:
+    status: captured
+    sha: 1b8457688933d90b5bb2a41d991b50b84f261c6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[pypi-badge]: https://img.shields.io/pypi/v/budoux?color=blue [pypi-url]: https://pypi.org/project/budoux/
+    [npm-badge]: https://img.shields.io/npm/v/budoux?color=yellow [npm-url]: https://www.npmjs.com/package/budoux
+    [maven-badge]: https://img.shields.io/maven-central/v/com.google.budoux/budoux [maven-url]: https://mvnrepository.com/artifact/com.google.budoux/budoux'
+  why_used: '[pypi-badge]: https://img.shields.io/pypi/v/budoux?color=blue [pypi-url]: https://pypi.org/project/budoux/
+    [npm-badge]: https://img.shields.io/npm/v/budoux?color=yellow [npm-url]: https://www.npmjs.com/package/budoux
+    [maven-badge]: https://img.shields.io/maven-central/v/com.google.budoux/budoux [maven-url]: https://mvnrepository.com/artifact/com.google.budoux/budoux'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Java
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@biomejs/biome'
+    - '@types/node'
+    - '@vitest/browser'
+    - '@vitest/browser-playwright'
+    - artifactregistry-maven-wagon
+    - budoux
+    - commander
+    - dompurify
+    - esbuild
+    - gson
+    - jsoup
+    - junit
+    - linkedom
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-deploy-plugin
+    - maven-gpg-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-javadoc-plugin
+    - maven-project-info-reports-plugin
+    - maven-resources-plugin
+    - maven-site-plugin
+    - maven-source-plugin
+    - maven-surefire-plugin
+    - playwright
+    - spotless-maven-plugin
+    - typescript
+    - vite
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/src/app.ts, javascript/src/index.ts,
+    budoux/main.py, demo/src/worker.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/budoux/blob/main/README.md
+  path: README.md
+  blob_sha: b547dc7e35a3dd0caddf8e3fddd1b0c3a29bfde0
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 37ca6299694baeb891fd51352158ea8f4ac7d22c
+  retrieved: true
+- type: manifest
+  path: demo/package.json
+  blob_sha: 47d77a6867fd8c9bd915f16178144d56833b820a
+  retrieved: true
+- type: manifest
+  path: java/pom.xml
+  blob_sha: f476df4c46c73e9f0ade5d457a0c459b3bbb67ce
+  retrieved: true
+- type: manifest
+  path: javascript/package.json
+  blob_sha: 5054a29f3e88b707f91ca4de7bdb78d89f962374
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 306614
+    TypeScript: 107571
+    Java: 68094
+    JavaScript: 4326
+- type: Git tree
+  status: captured
+  sha: 1b8457688933d90b5bb2a41d991b50b84f261c6f
+  truncated: false
+- type: source_file
+  path: demo/src/app.ts
+  blob_sha: 3a0fb991129629a6fca1f9e85274188035dfd83e
+  retrieved: true
+- type: source_file
+  path: javascript/src/index.ts
+  blob_sha: 4bd6efa8a31d31e1d936f9784fbe99b6365cff41
+  retrieved: true
+- type: source_file
+  path: budoux/main.py
+  blob_sha: 476ad5d45e3666913e522b81bdbf26784a1f61f9
+  retrieved: true
+- type: source_file
+  path: demo/src/worker.ts
+  blob_sha: 281db8a63874bc1061e3bdeac64e5ef52b870570
+  retrieved: true

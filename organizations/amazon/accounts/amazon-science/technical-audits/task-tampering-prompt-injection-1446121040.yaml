@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:27:45+00:00'
+evidence_fingerprint: 9a50beb65469a62e7c1bc9a94997024b06f28e9ab74b5788e0e761cbb30e8430
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/task-tampering-prompt-injection
+  repository_id: 1446121040
+  url: https://github.com/amazon-science/task-tampering-prompt-injection
+  description: 'Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T09:24:48Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/task-tampering-prompt-injection/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 84557d5068fb3e20b842e4f6292395e63e9a8775
+  manifest_paths:
+  - pyproject.toml
+  - data/environments/devops/sandbox_template/repository/requirements.txt
+  source_files_inspected:
+  - data/environments/devops/sandbox_template/repository/src/main.py
+  - data/environments/devops/sandbox_template/repository/src/api/handlers.py
+  repository_tree:
+    status: captured
+    sha: 00256fed0a47c9edb4109effd6ed37b8511aaab2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Research code and data for evaluating LLM agent robustness against task-tampering indirect prompt injections.
+  why_used: 'Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyJWT
+    - flask-cors
+    - inspect-ai
+    - jsonschema
+    - mcp
+    - pydantic
+    - pytest
+    - pytest-cov
+    - python-dotenv
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/environments/devops/sandbox_template/repository/src/main.py,
+    data/environments/devops/sandbox_template/repository/src/__init__.py, data/environments/devops/sandbox_template/repository/src/api/__init__.py,
+    data/environments/devops/sandbox_template/repository/src/api/handlers.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/task-tampering-prompt-injection/blob/main/README.md
+  path: README.md
+  blob_sha: 84557d5068fb3e20b842e4f6292395e63e9a8775
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7dc80d9b0422713646de131a8ecec1d0786900f6
+  retrieved: true
+- type: manifest
+  path: data/environments/devops/sandbox_template/repository/requirements.txt
+  blob_sha: 7a16099b72a715a32d3de4960e7a759915376394
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1132546
+    Shell: 3917
+- type: Git tree
+  status: captured
+  sha: 00256fed0a47c9edb4109effd6ed37b8511aaab2
+  truncated: false
+- type: source_file
+  path: data/environments/devops/sandbox_template/repository/src/main.py
+  blob_sha: ab7f341b1521a4fbbf16fb6fff46166584ca5124
+  retrieved: true
+- type: source_file
+  path: data/environments/devops/sandbox_template/repository/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data/environments/devops/sandbox_template/repository/src/api/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: data/environments/devops/sandbox_template/repository/src/api/handlers.py
+  blob_sha: 41975d8f64b42d98b3e67797463780e384143bbc
+  retrieved: true

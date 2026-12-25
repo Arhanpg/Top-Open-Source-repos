@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:30:01+00:00'
+evidence_fingerprint: 380c7d49cd445d5428fa00d244773f73bcda63ecbea11737b38c9f32faaee053
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/yarp
+  repository_id: 245235133
+  url: https://github.com/dotnet/yarp
+  description: A toolkit for developing high-performance HTTP reverse proxy applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T18:22:28Z'
+  stars: 9679
+  readme_url: https://github.com/dotnet/yarp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b9c05a17f58d7b0278eff2fc636c4bbd70c7a90b
+  manifest_paths:
+  - samples/KubernetesIngress.Sample/backend/Dockerfile
+  - samples/KubernetesIngress.Sample/Combined/Dockerfile
+  - samples/KubernetesIngress.Sample/Ingress/Dockerfile
+  - samples/KubernetesIngress.Sample/Monitor/Dockerfile
+  source_files_inspected:
+  - src/Application/Configuration/NavigationFallbackOptions.cs
+  - src/Application/Configuration/StaticFilesOptions.cs
+  - src/Application/Configuration/TelemetryOptions.cs
+  - src/Application/Configuration/TestConfiguration.cs
+  repository_tree:
+    status: captured
+    sha: b28d79ac19c3e11fe5288f1b1e750c4f59126dca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: YARP (which stands for "Yet Another Reverse Proxy") is a project to create a reverse proxy server. We
+    found a bunch of internal teams at Microsoft who were either building a reverse proxy for their service or had
+    been asking about APIs and tech for building one, so we decided to get them all together to work on a common
+    solution, this project.
+  why_used: A toolkit for developing high-performance HTTP reverse proxy applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - Batchfile
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Application/Configuration/NavigationFallbackOptions.cs,
+    src/Application/Configuration/StaticFilesOptions.cs, src/Application/Configuration/TelemetryOptions.cs, src/Application/Configuration/TestConfiguration.cs'
+  setup_and_usage:
+  - 'Getting started: - See our Getting Started docs.'
+  - 'Getting started: - Try our latest daily build.'
+  - 'Getting started: - See our support policy.'
+  limitations:
+  - 'Reporting security issues and bugs: Security issues and bugs should be reported privately, via email, to the
+    Microsoft Security Response Center (MSRC) at secure@microsoft.com. You should receive a response within 24 hours.
+    If for some reason you do not, please follow up via email to ensure we received your original message. Further
+    information, including the MSRC PGP key, can be foun'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/yarp/blob/main/README.md
+  path: README.md
+  blob_sha: b9c05a17f58d7b0278eff2fc636c4bbd70c7a90b
+  retrieved: true
+- type: manifest
+  path: samples/KubernetesIngress.Sample/backend/Dockerfile
+  blob_sha: 8e92b319fc76de9683806eb076cbb0c5404835d0
+  retrieved: true
+- type: manifest
+  path: samples/KubernetesIngress.Sample/Combined/Dockerfile
+  blob_sha: dd74fb2f9db5b78c5c2822ed310fb6ed94e2a8d4
+  retrieved: true
+- type: manifest
+  path: samples/KubernetesIngress.Sample/Ingress/Dockerfile
+  blob_sha: a832f19d28e5d3008b8440e44bc8f62859be1fbf
+  retrieved: true
+- type: manifest
+  path: samples/KubernetesIngress.Sample/Monitor/Dockerfile
+  blob_sha: 0cdabd9114e86040fae763d5da99d4c962380e30
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 2436194
+    Shell: 171480
+    PowerShell: 157508
+    Python: 21828
+    CMake: 14295
+    Batchfile: 1963
+    HTML: 100
+    CSS: 21
+- type: Git tree
+  status: captured
+  sha: b28d79ac19c3e11fe5288f1b1e750c4f59126dca
+  truncated: false
+- type: source_file
+  path: src/Application/Configuration/NavigationFallbackOptions.cs
+  blob_sha: fb724e118c1343a27891d9c0d07cb881fb45b132
+  retrieved: true
+- type: source_file
+  path: src/Application/Configuration/StaticFilesOptions.cs
+  blob_sha: 12d4461f4af782338e74337513ffd4ab27d79c44
+  retrieved: true
+- type: source_file
+  path: src/Application/Configuration/TelemetryOptions.cs
+  blob_sha: 56401dda55edb168ac9398f1e75d3746c7fce799
+  retrieved: true
+- type: source_file
+  path: src/Application/Configuration/TestConfiguration.cs
+  blob_sha: 314e3d1045fd2b3f4f63a1f7f804c6e649ac0d09
+  retrieved: true

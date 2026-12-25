@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:49:22+00:00'
+evidence_fingerprint: 00d0bfd5da94c664ded3c0affaca6f42695bba1f6582a9f2f6c5e1bb0153c0ac
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-intro-translator-text-to-speech
+  repository_id: 349222801
+  url: https://github.com/MicrosoftDocs/mslearn-intro-translator-text-to-speech
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-20T21:40:38Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-intro-translator-text-to-speech/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7a2cad6cd7a69ad8e3c416f485eb4c759df9b39b
+  manifest_paths:
+  - src/ClientApp/package.json
+  source_files_inspected:
+  - src/ClientApp/src/api/index.js
+  - src/ClientApp/src/App.js
+  - src/ClientApp/src/components/formControls/index.js
+  - src/ClientApp/src/components/index.js
+  repository_tree:
+    status: captured
+    sha: b71f42deb4ab31724e0a05037edd0b35343e62e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code for the MS Learn Text to speech, translator demo.
+  why_used: This repo contains the code for the MS Learn Text to speech, translator demo.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - CSS
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - classnames
+    - react
+    - react-dom
+    - react-scripts
+    - react-typing-effect
+    - react-typist
+    - use-onclickoutside
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ClientApp/src/api/index.js,
+    src/ClientApp/src/App.js, src/ClientApp/src/components/formControls/index.js, src/ClientApp/src/components/index.js'
+  setup_and_usage:
+  - 'Getting started: The first thing you need to do is add various secrets to your app replacing the values in
+    {} from the Azure Portal:'
+  - 'Getting started: dotnet user-secrets set SpeechService:Region "{speechServiceRegion}"'
+  - 'Getting started: dotnet user-secrets set SpeechService:ApiKey "{speechServiceApiKey}"'
+  - 'Getting started: dotnet user-secrets set BlobStorage:ConnectionString "{blobStorageConnectionString}"'
+  - 'Getting started: dotnet user-secrets set BlobStorage:ContainerName "{blobStorageContainerName}"'
+  - 'Getting started: dotnet user-secrets set Translator:Region "{translatorRegion}"'
+  - 'Getting started: dotnet user-secrets set Translator:ApiKey "{translatorServiceApiKey}"'
+  - 'Getting started: To run the app with live reload run the following:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-intro-translator-text-to-speech/blob/main/README.md
+  path: README.md
+  blob_sha: 7a2cad6cd7a69ad8e3c416f485eb4c759df9b39b
+  retrieved: true
+- type: manifest
+  path: src/ClientApp/package.json
+  blob_sha: 8f306d86371a02492f3379030dcd5e50b84433d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 32624
+    C#: 31609
+    CSS: 9824
+    Shell: 4081
+    HTML: 773
+- type: Git tree
+  status: captured
+  sha: b71f42deb4ab31724e0a05037edd0b35343e62e3
+  truncated: false
+- type: source_file
+  path: src/ClientApp/src/api/index.js
+  blob_sha: 2c7c0950dd6880292066ca056f20f98cab8ae0ab
+  retrieved: true
+- type: source_file
+  path: src/ClientApp/src/App.js
+  blob_sha: 57081efe2b81562b21ac0ceac3e1507d41f90bb8
+  retrieved: true
+- type: source_file
+  path: src/ClientApp/src/components/formControls/index.js
+  blob_sha: f368c4cc8133e23c0eada2bb09425abbde5c3dd4
+  retrieved: true
+- type: source_file
+  path: src/ClientApp/src/components/index.js
+  blob_sha: 8b8e33843bb08f75ddea8a97c1236439fa656ddf
+  retrieved: true

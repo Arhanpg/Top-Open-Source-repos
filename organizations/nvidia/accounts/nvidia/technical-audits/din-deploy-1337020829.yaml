@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:49:30+00:00'
+evidence_fingerprint: c2cbe3d3a92bc6e41d54f5e2b5418c92277b683d0f105e69216b4dbfa7f24235
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/din-deploy
+  repository_id: 1337020829
+  url: https://github.com/NVIDIA/din-deploy
+  description: Do inference now - local inference samples for client PCs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-30T04:48:56Z'
+  stars: 8
+  readme_url: https://github.com/NVIDIA/din-deploy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f111ffebcfc8ef8be100f767542a86fdd30e84f
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - common/CMakeLists.txt
+  - asr/diarization/CMakeLists.txt
+  - asr/qwen3/CMakeLists.txt
+  - asr/qwen3/requirements.txt
+  source_files_inspected:
+  - asr/diarization/main.cpp
+  - asr/qwen3/main.cpp
+  - asr/rnnt/python/rnnt/nemotron_asr/cli.py
+  - asr/rnnt/python/rnnt/parakeet_tdt/cli.py
+  repository_tree:
+    status: captured
+    sha: 2cfb730b526e6c40ae0d838310f851eed97856cc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Do inference now** — local inference samples for client PCs.'
+  why_used: Do inference now - local inference samples for client PCs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    - Cuda
+    - Slang
+    frameworks_and_libraries: []
+    dependencies:
+    - Pillow
+    - datasets
+    - huggingface_hub
+    - librosa
+    - matplotlib
+    - nanobind
+    - numpy
+    - onnx
+    - onnxruntime
+    - onnxruntime-ep-nv-tensorrt-rtx
+    - onnxscript
+    - safetensors
+    - scipy
+    - soundfile
+    - torch
+    - torchaudio
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: asr/diarization/main.cpp,
+    asr/qwen3/main.cpp, asr/rnnt/python/rnnt/nemotron_asr/cli.py, asr/rnnt/python/rnnt/parakeet_tdt/cli.py'
+  setup_and_usage:
+  - 'Getting Started: Each model sample has two parts:'
+  - 'Getting Started: 1. a Python exporter that downloads/converts a model into an ONNX artifact directory; and'
+  - 'Getting Started: 2. a native CLI that runs that directory with ONNX Runtime using TensorRT RTX execution provider
+    (EP) or CPU EP.'
+  - 'Getting Started: Use the model-specific README for the exporter command and CLI arguments.'
+  - 'Usage: Run the desired din_*_cli executable from the build directory with the model directory and arguments
+    described in its sample README. Each CLI also documents its options through --help.'
+  - 'Usage: For an introductory native ONNX integration example, build and run din_base_onnx, which uses ResNet-18.'
+  limitations:
+  - 'Security: Do not report potential security vulnerabilities in public issues. Report them through NVIDIA''s
+    Security Vulnerability Submission Form or by email to psirt@nvidia.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/din-deploy/blob/main/README.md
+  path: README.md
+  blob_sha: 5f111ffebcfc8ef8be100f767542a86fdd30e84f
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 14fee48bc0f51d5cf01aea86fa12eb22aac1aca3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 54f617fcced67b18cba9fffa20c9cedc1675fd98
+  retrieved: true
+- type: manifest
+  path: common/CMakeLists.txt
+  blob_sha: e7e2c3b3a55742aff5ec446536bcaf1bc1dd728f
+  retrieved: true
+- type: manifest
+  path: asr/diarization/CMakeLists.txt
+  blob_sha: 5846780506a1ad56ed170aed66d5c5f29b2df37c
+  retrieved: true
+- type: manifest
+  path: asr/qwen3/CMakeLists.txt
+  blob_sha: 34263104353db1ae6ef566b7e8f95ac7d445ab62
+  retrieved: true
+- type: manifest
+  path: asr/qwen3/requirements.txt
+  blob_sha: 23c9a8a4513b4f8a8f1a01331ab000ae9c07f4ea
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 829488
+    Python: 484029
+    CMake: 70907
+    Cuda: 19537
+    Slang: 2941
+- type: Git tree
+  status: captured
+  sha: 2cfb730b526e6c40ae0d838310f851eed97856cc
+  truncated: false
+- type: source_file
+  path: asr/diarization/main.cpp
+  blob_sha: 214f2feb5248234e6e1ec2343313f8e2df476879
+  retrieved: true
+- type: source_file
+  path: asr/qwen3/main.cpp
+  blob_sha: 0bf2c0d7a5e5232763f535d2de058f4cc0fd910d
+  retrieved: true
+- type: source_file
+  path: asr/rnnt/python/rnnt/nemotron_asr/cli.py
+  blob_sha: 49d68bb3abc90352eca43bce6f35ade613c22ae6
+  retrieved: true
+- type: source_file
+  path: asr/rnnt/python/rnnt/parakeet_tdt/cli.py
+  blob_sha: 12612dd4e3cf0481b4963c1cf9d16c11b21fa0d4
+  retrieved: true

@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:39:38+00:00'
+evidence_fingerprint: 8812ce4c0f95d73ebd2ca8842e82053cc9729225383bf03d5add5baffe491995
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudsql-jump-start-solution-for-genai
+  repository_id: 748828291
+  url: https://github.com/GoogleCloudPlatform/cloudsql-jump-start-solution-for-genai
+  description: A jump start solution using GKE or Cloud Run with Cloud SQL and VertexAI
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-20T02:04:59Z'
+  stars: 64
+  readme_url: https://github.com/GoogleCloudPlatform/cloudsql-jump-start-solution-for-genai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b6c235219285ee9300c342ff5a590b8a1335db1a
+  manifest_paths:
+  - gke/chatbot-api/Dockerfile
+  - gke/chatbot-api/requirements.txt
+  - gke/init-db/Dockerfile
+  - gke/init-db/requirements.txt
+  - gke/load-embeddings/Dockerfile
+  - gke/load-embeddings/requirements.txt
+  source_files_inspected:
+  - gke/chatbot-api/app/main.py
+  - run/chatbot-api/app/main.py
+  - gke/init-db/main.py
+  - gke/load-embeddings/main.py
+  repository_tree:
+    status: captured
+    sha: f4840a17bc88b5191eaa22eb5eb64fde3e9d582c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Here is a jump start solution of how to build a basic chatbot API that:'
+  why_used: A jump start solution using GKE or Cloud Run with Cloud SQL and VertexAI
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiohttp
+    - async-timeout
+    - asyncpg
+    - fastapi
+    - google-auth
+    - google-cloud-aiplatform
+    - langchain
+    - langchain-core
+    - langchain-google-vertexai
+    - langchain-text-splitters
+    - numpy
+    - pandas
+    - pgvector
+    - uvicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gke/chatbot-api/app/main.py,
+    run/chatbot-api/app/main.py, gke/init-db/main.py, gke/load-embeddings/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudsql-jump-start-solution-for-genai/blob/main/README.md
+  path: README.md
+  blob_sha: b6c235219285ee9300c342ff5a590b8a1335db1a
+  retrieved: true
+- type: manifest
+  path: gke/chatbot-api/Dockerfile
+  blob_sha: 21dc1ad19ca66496c0d72808f6edc0b1cbc7644b
+  retrieved: true
+- type: manifest
+  path: gke/chatbot-api/requirements.txt
+  blob_sha: f672f16e4a58d35813c99f348c44d053ee3799af
+  retrieved: true
+- type: manifest
+  path: gke/init-db/Dockerfile
+  blob_sha: 05e8e10ca6437afe9c88dce88ad1903e1bc7ee5b
+  retrieved: true
+- type: manifest
+  path: gke/init-db/requirements.txt
+  blob_sha: 4914ed2b8e7dbdd24e7be2db9b4d6578e02e0801
+  retrieved: true
+- type: manifest
+  path: gke/load-embeddings/Dockerfile
+  blob_sha: 8517394d964f69863dbef463076a24cd6136560e
+  retrieved: true
+- type: manifest
+  path: gke/load-embeddings/requirements.txt
+  blob_sha: 4fa0d88aba7241ae164e09d29c7d4f4ca20d9ebb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 42588
+    Python: 32965
+    Dockerfile: 4890
+- type: Git tree
+  status: captured
+  sha: f4840a17bc88b5191eaa22eb5eb64fde3e9d582c
+  truncated: false
+- type: source_file
+  path: gke/chatbot-api/app/main.py
+  blob_sha: 95d4ac017c79d08f38b8a87f322d1c4a5c381246
+  retrieved: true
+- type: source_file
+  path: run/chatbot-api/app/main.py
+  blob_sha: 95d4ac017c79d08f38b8a87f322d1c4a5c381246
+  retrieved: true
+- type: source_file
+  path: gke/init-db/main.py
+  blob_sha: b1e053669c50c51cd5b7d51739a103a83cc9d598
+  retrieved: true
+- type: source_file
+  path: gke/load-embeddings/main.py
+  blob_sha: dba5af52a55158bdf776f89c348f87ecd44df405
+  retrieved: true

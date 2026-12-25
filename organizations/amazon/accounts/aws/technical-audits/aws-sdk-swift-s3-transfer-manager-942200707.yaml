@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:48:41+00:00'
+evidence_fingerprint: 248e93d17714f5d6749d666a46966ccfd74d940448acb05b95ff880695d3096c
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-swift-s3-transfer-manager
+  repository_id: 942200707
+  url: https://github.com/aws/aws-sdk-swift-s3-transfer-manager
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-22T16:36:43Z'
+  stars: 3
+  readme_url: https://github.com/aws/aws-sdk-swift-s3-transfer-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f254c0b478b923228d00c97b52733e2db45817e0
+  manifest_paths: []
+  source_files_inspected:
+  - Package.swift
+  - scripts/create_test_dataset.sh
+  - Sources/S3TransferManager/Model/FailurePolicy.swift
+  - Sources/S3TransferManager/Model/OperationInput/DownloadBucketInput.swift
+  repository_tree:
+    status: captured
+    sha: bfdbeb32acd3b0927eaefe41c63b2db4526c2f07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[apache-badge]: https://img.shields.io/badge/License-Apache%202.0-blue.svg [apache-url]: LICENSE'
+  why_used: '[apache-badge]: https://img.shields.io/badge/License-Apache%202.0-blue.svg [apache-url]: LICENSE'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Package.swift, scripts/create_test_dataset.sh,
+    Sources/S3TransferManager/Model/FailurePolicy.swift, Sources/S3TransferManager/Model/OperationInput/DownloadBucketInput.swift'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-swift-s3-transfer-manager/blob/main/README.md
+  path: README.md
+  blob_sha: f254c0b478b923228d00c97b52733e2db45817e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 313725
+    Shell: 2501
+- type: Git tree
+  status: captured
+  sha: bfdbeb32acd3b0927eaefe41c63b2db4526c2f07
+  truncated: false
+- type: source_file
+  path: Package.swift
+  blob_sha: 29abbfdaddc2b67686aaf6dd596957e5b6ff6114
+  retrieved: true
+- type: source_file
+  path: scripts/create_test_dataset.sh
+  blob_sha: e58d660ddaaae0df3f19a742207c9c05de845e53
+  retrieved: true
+- type: source_file
+  path: Sources/S3TransferManager/Model/FailurePolicy.swift
+  blob_sha: 50a43ef03f24a16769ddfad69ad2e891b45ee954
+  retrieved: true
+- type: source_file
+  path: Sources/S3TransferManager/Model/OperationInput/DownloadBucketInput.swift
+  blob_sha: 7acc184919b951c1a2734e62fb9fd110b7baa221
+  retrieved: true

@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:42:57+00:00'
+evidence_fingerprint: c358b5257fcc3d7ac41864dfbd4bf1a1f5b399de6e85a39e72bd29b86f45979a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-active-learning-framework
+  repository_id: 294521170
+  url: https://github.com/aws-samples/amazon-comprehend-active-learning-framework
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-01-27T19:40:38Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-comprehend-active-learning-framework/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6537960a5d3209d1fed0a70ca6f299339f5ae313
+  manifest_paths: []
+  source_files_inspected:
+  - lambda/comprehend-active-learning-user-feedback-via-api-gw-lambda.py
+  - lambda/comprehend-batch-feedback.py
+  - lambda/comprehend-create-human-classification-tasks.py
+  - lambda/comprehend-realtime-text-classification-lambda.py
+  repository_tree:
+    status: captured
+    sha: d577b35a8dfd7896eac5786c37c2306af60df2af
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Comprehend Custom Classification API enables you to easily build custom text classification models
+    using your business-specific labels without learning ML. For example, your customer support organization can
+    use Custom Classification to automatically categorize inbound requests by problem type based on how the customer
+    has described the issue. You can use custom classifiers to automatically label support emails with appropriate
+    issue types, routing customer phone calls to the right agents, and categorizing social media posts into user
+    segments.
+  why_used: Amazon Comprehend Custom Classification API enables you to easily build custom text classification models
+    using your business-specific labels without learning ML. For example, your customer support organization can
+    use Custom Classification to automatically categorize inbound requests by problem type based on how the customer
+    has described the issue. You can use custom classifiers to automatically label support emails with appropriate
+    issue types, routing customer phone calls to the right agents, and categorizing social media posts into user
+    segments.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/comprehend-active-learning-user-feedback-via-api-gw-lambda.py,
+    lambda/comprehend-batch-feedback.py, lambda/comprehend-create-human-classification-tasks.py, lambda/comprehend-realtime-text-classification-lambda.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-active-learning-framework/blob/master/README.md
+  path: README.md
+  blob_sha: 6537960a5d3209d1fed0a70ca6f299339f5ae313
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10557
+    HTML: 1293
+- type: Git tree
+  status: captured
+  sha: d577b35a8dfd7896eac5786c37c2306af60df2af
+  truncated: false
+- type: source_file
+  path: lambda/comprehend-active-learning-user-feedback-via-api-gw-lambda.py
+  blob_sha: 2fddb1ddd3039886094d58bdb1f4e30c537d4af5
+  retrieved: true
+- type: source_file
+  path: lambda/comprehend-batch-feedback.py
+  blob_sha: ef0e2884f1899624b69e9b878c29671cebe5549d
+  retrieved: true
+- type: source_file
+  path: lambda/comprehend-create-human-classification-tasks.py
+  blob_sha: 250f1d5b9a74fc7d072b523098830d17ff62fa5f
+  retrieved: true
+- type: source_file
+  path: lambda/comprehend-realtime-text-classification-lambda.py
+  blob_sha: f722b202bfa2ecdcd28d900f7e723d89f993c74b
+  retrieved: true

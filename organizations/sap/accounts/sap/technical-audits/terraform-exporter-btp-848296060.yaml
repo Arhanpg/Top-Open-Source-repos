@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:37:53+00:00'
+evidence_fingerprint: fe53de72862cf1a47cf9e17015c01b5bf1b5c38cb092a9722efcb5180e51d0ca
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/terraform-exporter-btp
+  repository_id: 848296060
+  url: https://github.com/SAP/terraform-exporter-btp
+  description: The Terraform Exporter for SAP BTP is a tool that helps export resources from a SAP BTP account.  It
+    generates Terraform scripts for the import of resources and enables the import of the Terraform state.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T20:12:41Z'
+  stars: 34
+  readme_url: https://github.com/SAP/terraform-exporter-btp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1bb0cc7e344f249cb7b856e370e6f10ee7f6bb3f
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - .github/scripts/package.json
+  source_files_inspected:
+  - main.go
+  - cmd/cmdDocsHelper.go
+  - cmd/cmdMarkdownHelper.go
+  - cmd/createJson.go
+  repository_tree:
+    status: captured
+    sha: 9cdf27d01356db80c9991a86a95b8e744f1c1b33
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The *Terraform Exporter for SAP BTP* (btptf CLI) is a handy tool that makes it easier to bring your existing
+    SAP Business Technology Platform (BTP) resources into Terraform. With it, you can take things like subaccounts
+    and directories in BTP and turn them into configuration files including the import of the state. It's especially
+    useful for teams who are moving to Terraform but still need to manage older infrastructure or SAP BTP accounts
+    that are already set up.
+  why_used: The Terraform Exporter for SAP BTP is a tool that helps export resources from a SAP BTP account.  It
+    generates Terraform scripts for the import of resources and enables the import of the Terraform state.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - Shell
+    - Ruby
+    - Tcl
+    - Makefile
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/AlecAivazis/survey/v2
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/apparentlymart/go-textseg/v17
+    - github.com/clipperhouse/uax29/v2
+    - github.com/cloudfoundry/go-cfclient/v3
+    - github.com/codegangsta/inject
+    - github.com/danieljoos/wincred
+    - github.com/davecgh/go-spew
+    - github.com/fatih/color
+    - github.com/fsnotify/fsnotify
+    - github.com/go-martini/martini
+    - github.com/go-viper/mapstructure/v2
+    - github.com/godbus/dbus/v5
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/hashicorp/go-uuid
+    - github.com/hashicorp/hcl/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/jedib0t/go-pretty/v6
+    - github.com/kballard/go-shellquote
+    - github.com/martini-contrib/render
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mgutz/ansi
+    - github.com/mitchellh/go-wordwrap
+    - github.com/oxtoacart/bpool
+    - github.com/pelletier/go-toml/v2
+    - github.com/rivo/uniseg
+    - github.com/rogpeppe/go-internal
+    - github.com/sagikazarmark/locafero
+    - github.com/spf13/afero
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/spf13/viper
+    - github.com/stretchr/testify
+    - github.com/subosito/gotenv
+    - github.com/theckman/yacspin
+    - github.com/zalando/go-keyring
+    - github.com/zclconf/go-cty
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/tools
+    build_and_package_tools:
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/cmdDocsHelper.go,
+    cmd/cmdMarkdownHelper.go, cmd/createJson.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/terraform-exporter-btp/blob/main/README.md
+  path: README.md
+  blob_sha: 1bb0cc7e344f249cb7b856e370e6f10ee7f6bb3f
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: be463f28f76b321a21ad06b8624f9550a4561813
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 00978a1e04dc1b9ead79df7695b90978af1c452d
+  retrieved: true
+- type: manifest
+  path: .github/scripts/package.json
+  blob_sha: dc5bae3aff9a543d4aa365b4a6ffcd808f67c375
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 516500
+    HCL: 10092
+    Shell: 1744
+    Ruby: 1480
+    Tcl: 1083
+    Makefile: 849
+    PowerShell: 564
+- type: Git tree
+  status: captured
+  sha: 9cdf27d01356db80c9991a86a95b8e744f1c1b33
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 9a31b3944ae1f4f8a83026a0c3a0765a5842d281
+  retrieved: true
+- type: source_file
+  path: cmd/cmdDocsHelper.go
+  blob_sha: 841eb7309b46201740e099ad6c7f7c4ed349debd
+  retrieved: true
+- type: source_file
+  path: cmd/cmdMarkdownHelper.go
+  blob_sha: 104985c778faf935f0cdada62e71958082d94ab8
+  retrieved: true
+- type: source_file
+  path: cmd/createJson.go
+  blob_sha: 272a2cfc31a4f941df65186adf3228a187a29bdc
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-24T20:31:36+00:00
+Updated: 2026-12-25T00:52:36+00:00
 
 ## Status counts
 
-- evidence_only: 492
+- evidence_only: 510
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -490,13 +490,31 @@ Updated: 2026-12-24T20:31:36+00:00
 | tabsyn-703165391 | evidence_only | [tabsyn-703165391.md](tabsyn-703165391.md) | [tabsyn-703165391.yaml](tabsyn-703165391.yaml) |
 | talk2move-1157411132 | evidence_only | [talk2move-1157411132.md](talk2move-1157411132.md) | [talk2move-1157411132.yaml](talk2move-1157411132.yaml) |
 | tango-659972603 | evidence_only | [tango-659972603.md](tango-659972603.md) | [tango-659972603.yaml](tango-659972603.yaml) |
+| tanl-344601437 | evidence_only | [tanl-344601437.md](tanl-344601437.md) | [tanl-344601437.yaml](tanl-344601437.yaml) |
+| task-tampering-prompt-injection-1446121040 | evidence_only | [task-tampering-prompt-injection-1446121040.md](task-tampering-prompt-injection-1446121040.md) | [task-tampering-prompt-injection-1446121040.yaml](task-tampering-prompt-injection-1446121040.yaml) |
+| temporal-reasoning-dataset-1237733042 | evidence_only | [temporal-reasoning-dataset-1237733042.md](temporal-reasoning-dataset-1237733042.md) | [temporal-reasoning-dataset-1237733042.yaml](temporal-reasoning-dataset-1237733042.yaml) |
+| temporal-robustness-596687224 | evidence_only | [temporal-robustness-596687224.md](temporal-robustness-596687224.md) | [temporal-robustness-596687224.yaml](temporal-robustness-596687224.yaml) |
+| tensor-train-for-gcn-565287580 | evidence_only | [tensor-train-for-gcn-565287580.md](tensor-train-for-gcn-565287580.md) | [tensor-train-for-gcn-565287580.yaml](tensor-train-for-gcn-565287580.yaml) |
+| text-generation-diffusion-llm-topic-750578130 | evidence_only | [text-generation-diffusion-llm-topic-750578130.md](text-generation-diffusion-llm-topic-750578130.md) | [text-generation-diffusion-llm-topic-750578130.yaml](text-generation-diffusion-llm-topic-750578130.yaml) |
+| textadain-robust-recognition-513195443 | evidence_only | [textadain-robust-recognition-513195443.md](textadain-robust-recognition-513195443.md) | [textadain-robust-recognition-513195443.yaml](textadain-robust-recognition-513195443.yaml) |
+| tgl-461600360 | evidence_only | [tgl-461600360.md](tgl-461600360.md) | [tgl-461600360.yaml](tgl-461600360.yaml) |
+| thermal-forge-1218355666 | evidence_only | [thermal-forge-1218355666.md](thermal-forge-1218355666.md) | [thermal-forge-1218355666.yaml](thermal-forge-1218355666.yaml) |
 | throne-952772593 | evidence_only | [throne-952772593.md](throne-952772593.md) | [throne-952772593.yaml](throne-952772593.yaml) |
 | tiser-995403812 | evidence_only | [tiser-995403812.md](tiser-995403812.md) | [tiser-995403812.yaml](tiser-995403812.yaml) |
 | tn-eval-1005768885 | evidence_only | [tn-eval-1005768885.md](tn-eval-1005768885.md) | [tn-eval-1005768885.yaml](tn-eval-1005768885.yaml) |
 | tn-eval-data-1005773078 | evidence_only | [tn-eval-data-1005773078.md](tn-eval-data-1005773078.md) | [tn-eval-data-1005773078.yaml](tn-eval-data-1005773078.yaml) |
+| tofueval-758645792 | evidence_only | [tofueval-758645792.md](tofueval-758645792.md) | [tofueval-758645792.yaml](tofueval-758645792.yaml) |
+| tokenalign-838482071 | evidence_only | [tokenalign-838482071.md](tokenalign-838482071.md) | [tokenalign-838482071.yaml](tokenalign-838482071.yaml) |
+| toward-clinical-coding-verification-adaptation-1075917803 | evidence_only | [toward-clinical-coding-verification-adaptation-1075917803.md](toward-clinical-coding-verification-adaptation-1075917803.md) | [toward-clinical-coding-verification-adaptation-1075917803.yaml](toward-clinical-coding-verification-adaptation-1075917803.yaml) |
+| tracking-dataset-515366391 | evidence_only | [tracking-dataset-515366391.md](tracking-dataset-515366391.md) | [tracking-dataset-515366391.yaml](tracking-dataset-515366391.yaml) |
+| transformer-gan-349561227 | evidence_only | [transformer-gan-349561227.md](transformer-gan-349561227.md) | [transformer-gan-349561227.yaml](transformer-gan-349561227.yaml) |
+| transformers-data-augmentation-333844631 | evidence_only | [transformers-data-augmentation-333844631.md](transformers-data-augmentation-333844631.md) | [transformers-data-augmentation-333844631.yaml](transformers-data-augmentation-333844631.yaml) |
 | transitionflowmatching-1207284165 | evidence_only | [transitionflowmatching-1207284165.md](transitionflowmatching-1207284165.md) | [transitionflowmatching-1207284165.yaml](transitionflowmatching-1207284165.yaml) |
+| trd-gnn-657449669 | evidence_only | [trd-gnn-657449669.md](trd-gnn-657449669.md) | [trd-gnn-657449669.yaml](trd-gnn-657449669.yaml) |
+| tree-of-traversals-811094177 | evidence_only | [tree-of-traversals-811094177.md](tree-of-traversals-811094177.md) | [tree-of-traversals-811094177.yaml](tree-of-traversals-811094177.yaml) |
 | tsfm-biases-1185746753 | evidence_only | [tsfm-biases-1185746753.md](tsfm-biases-1185746753.md) | [tsfm-biases-1185746753.yaml](tsfm-biases-1185746753.yaml) |
 | tsfm-compression-1181250799 | evidence_only | [tsfm-compression-1181250799.md](tsfm-compression-1181250799.md) | [tsfm-compression-1181250799.yaml](tsfm-compression-1181250799.yaml) |
+| tubelet-transformer-499308664 | evidence_only | [tubelet-transformer-499308664.md](tubelet-transformer-499308664.md) | [tubelet-transformer-499308664.yaml](tubelet-transformer-499308664.yaml) |
 | turbofuzzllm-974378731 | evidence_only | [turbofuzzllm-974378731.md](turbofuzzllm-974378731.md) | [turbofuzzllm-974378731.yaml](turbofuzzllm-974378731.yaml) |
 | vendster-1443721595 | evidence_only | [vendster-1443721595.md](vendster-1443721595.md) | [vendster-1443721595.yaml](vendster-1443721595.yaml) |
 | videolisa-891490994 | evidence_only | [videolisa-891490994.md](videolisa-891490994.md) | [videolisa-891490994.yaml](videolisa-891490994.yaml) |

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:33:05+00:00'
+evidence_fingerprint: ffe37c5c6a31b288b26398170ff57323c8adfd492bf48ca67206944a2688a63f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureLocal-Network-Switch-Validation
+  repository_id: 489068711
+  url: https://github.com/microsoft/AzureLocal-Network-Switch-Validation
+  description: Validates network switch according to the MSFT definitions and Switch Requirements for AzureStack
+  default_branch: release
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-05T09:52:15Z'
+  stars: 9
+  readme_url: https://github.com/microsoft/AzureLocal-Network-Switch-Validation/blob/release/README.md
+  readme_path: README.md
+  readme_sha: 21d02cf469d9f825deb2633e4a69f9129545cc9f
+  manifest_paths:
+  - src/go.mod
+  source_files_inspected:
+  - src/main.go
+  - src/featureBGP.go
+  - src/featureDHCP.go
+  - src/featureLLDP.go
+  repository_tree:
+    status: captured
+    sha: 74ec6c74d0908cf94d15b185e8c3757c8ebb1f4c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This tool is intended to be used as a device testing tool for Azure Local. For more information on the
+    requirements, please see: Physical network requirements for Azure Local'
+  why_used: Validates network switch according to the MSFT definitions and Switch Requirements for AzureStack
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-pdf/fpdf
+    - github.com/google/gopacket
+    - golang.org/x/image
+    - golang.org/x/net
+    - golang.org/x/sys
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.go, src/featureBGP.go,
+    src/featureDHCP.go, src/featureLLDP.go'
+  setup_and_usage: []
+  limitations:
+  - 'Host not able to run the tool or alert security scan required: Current version is still beta version, so hasn''t
+    been signed, so that cause the alert, but it will be passed if running with administrator level.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureLocal-Network-Switch-Validation/blob/release/README.md
+  path: README.md
+  blob_sha: 21d02cf469d9f825deb2633e4a69f9129545cc9f
+  retrieved: true
+- type: manifest
+  path: src/go.mod
+  blob_sha: 44835754433d67ae8a0ae42fe0279722b04e6628
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 35436
+- type: Git tree
+  status: captured
+  sha: 74ec6c74d0908cf94d15b185e8c3757c8ebb1f4c
+  truncated: false
+- type: source_file
+  path: src/main.go
+  blob_sha: d8f11ca1e2db09f968de02fe8cd86d8ffd495f3a
+  retrieved: true
+- type: source_file
+  path: src/featureBGP.go
+  blob_sha: 1510670698b7085555de9cc60af65f719383a265
+  retrieved: true
+- type: source_file
+  path: src/featureDHCP.go
+  blob_sha: 750dc7da75391e076ef5f395b5c682ad2401345d
+  retrieved: true
+- type: source_file
+  path: src/featureLLDP.go
+  blob_sha: 030a5e2bd59873437f37ab0bc14bbfa9de14b4c0
+  retrieved: true

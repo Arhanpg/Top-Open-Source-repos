@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-24T20:31:28+00:00
+Updated: 2026-12-25T00:52:32+00:00
 
 ## Status counts
 
-- evidence_only: 304
+- evidence_only: 322
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -318,6 +318,24 @@ Updated: 2026-12-24T20:31:28+00:00
 | aws-sdk-php-lambda-1482659010 | evidence_only | [aws-sdk-php-lambda-1482659010.md](aws-sdk-php-lambda-1482659010.md) | [aws-sdk-php-lambda-1482659010.yaml](aws-sdk-php-lambda-1482659010.yaml) |
 | aws-sdk-php-laravel-8189133 | evidence_only | [aws-sdk-php-laravel-8189133.md](aws-sdk-php-laravel-8189133.md) | [aws-sdk-php-laravel-8189133.yaml](aws-sdk-php-laravel-8189133.yaml) |
 | aws-sdk-php-s3-1482657571 | evidence_only | [aws-sdk-php-s3-1482657571.md](aws-sdk-php-s3-1482657571.md) | [aws-sdk-php-s3-1482657571.yaml](aws-sdk-php-s3-1482657571.yaml) |
+| aws-sdk-php-sesv2-1482661798 | evidence_only | [aws-sdk-php-sesv2-1482661798.md](aws-sdk-php-sesv2-1482661798.md) | [aws-sdk-php-sesv2-1482661798.yaml](aws-sdk-php-sesv2-1482661798.yaml) |
+| aws-sdk-php-silex-7757559 | evidence_only | [aws-sdk-php-silex-7757559.md](aws-sdk-php-silex-7757559.md) | [aws-sdk-php-silex-7757559.yaml](aws-sdk-php-silex-7757559.yaml) |
+| aws-sdk-php-sns-1482661268 | evidence_only | [aws-sdk-php-sns-1482661268.md](aws-sdk-php-sns-1482661268.md) | [aws-sdk-php-sns-1482661268.yaml](aws-sdk-php-sns-1482661268.yaml) |
+| aws-sdk-php-sqs-1482663162 | evidence_only | [aws-sdk-php-sqs-1482663162.md](aws-sdk-php-sqs-1482663162.md) | [aws-sdk-php-sqs-1482663162.yaml](aws-sdk-php-sqs-1482663162.yaml) |
+| aws-sdk-php-sso-1482659715 | evidence_only | [aws-sdk-php-sso-1482659715.md](aws-sdk-php-sso-1482659715.md) | [aws-sdk-php-sso-1482659715.yaml](aws-sdk-php-sso-1482659715.yaml) |
+| aws-sdk-php-sso-oidc-1482660103 | evidence_only | [aws-sdk-php-sso-oidc-1482660103.md](aws-sdk-php-sso-oidc-1482660103.md) | [aws-sdk-php-sso-oidc-1482660103.yaml](aws-sdk-php-sso-oidc-1482660103.yaml) |
+| aws-sdk-php-sts-1482658753 | evidence_only | [aws-sdk-php-sts-1482658753.md](aws-sdk-php-sts-1482658753.md) | [aws-sdk-php-sts-1482658753.yaml](aws-sdk-php-sts-1482658753.yaml) |
+| aws-sdk-php-symfony-38137559 | evidence_only | [aws-sdk-php-symfony-38137559.md](aws-sdk-php-symfony-38137559.md) | [aws-sdk-php-symfony-38137559.yaml](aws-sdk-php-symfony-38137559.yaml) |
+| aws-sdk-php-v3-bridge-43578604 | evidence_only | [aws-sdk-php-v3-bridge-43578604.md](aws-sdk-php-v3-bridge-43578604.md) | [aws-sdk-php-v3-bridge-43578604.yaml](aws-sdk-php-v3-bridge-43578604.yaml) |
+| aws-sdk-php-zf2-6553948 | evidence_only | [aws-sdk-php-zf2-6553948.md](aws-sdk-php-zf2-6553948.md) | [aws-sdk-php-zf2-6553948.yaml](aws-sdk-php-zf2-6553948.yaml) |
+| aws-sdk-python-954213877 | evidence_only | [aws-sdk-python-954213877.md](aws-sdk-python-954213877.md) | [aws-sdk-python-954213877.yaml](aws-sdk-python-954213877.yaml) |
+| aws-sdk-rails-32409894 | evidence_only | [aws-sdk-rails-32409894.md](aws-sdk-rails-32409894.md) | [aws-sdk-rails-32409894.yaml](aws-sdk-rails-32409894.yaml) |
+| aws-sdk-ruby-2050163 | evidence_only | [aws-sdk-ruby-2050163.md](aws-sdk-ruby-2050163.md) | [aws-sdk-ruby-2050163.yaml](aws-sdk-ruby-2050163.yaml) |
+| aws-sdk-ruby-benchmark-tools-797928000 | evidence_only | [aws-sdk-ruby-benchmark-tools-797928000.md](aws-sdk-ruby-benchmark-tools-797928000.md) | [aws-sdk-ruby-benchmark-tools-797928000.yaml](aws-sdk-ruby-benchmark-tools-797928000.yaml) |
+| aws-sdk-ruby-release-tools-253878424 | evidence_only | [aws-sdk-ruby-release-tools-253878424.md](aws-sdk-ruby-release-tools-253878424.md) | [aws-sdk-ruby-release-tools-253878424.yaml](aws-sdk-ruby-release-tools-253878424.yaml) |
+| aws-sdk-swift-s3-transfer-manager-942200707 | evidence_only | [aws-sdk-swift-s3-transfer-manager-942200707.md](aws-sdk-swift-s3-transfer-manager-942200707.md) | [aws-sdk-swift-s3-transfer-manager-942200707.yaml](aws-sdk-swift-s3-transfer-manager-942200707.yaml) |
+| aws-sdk-unity-net-226977573 | evidence_only | [aws-sdk-unity-net-226977573.md](aws-sdk-unity-net-226977573.md) | [aws-sdk-unity-net-226977573.yaml](aws-sdk-unity-net-226977573.yaml) |
+| aws-secretsmanager-caching-go-173168715 | evidence_only | [aws-secretsmanager-caching-go-173168715.md](aws-secretsmanager-caching-go-173168715.md) | [aws-secretsmanager-caching-go-173168715.yaml](aws-secretsmanager-caching-go-173168715.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

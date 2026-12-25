@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:34:26+00:00'
+evidence_fingerprint: a044a956675cdf6e80c4be0d23bc238e9bb8ddac09e1e3e30ce1b2ceb746c802
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/IntelligentEdgeHOL
+  repository_id: 202200775
+  url: https://github.com/Azure/IntelligentEdgeHOL
+  description: 'The IntelligentEdgeHOL walks through the process of deploying an Azure IoT Edge module to an Nvidia
+    Jetson Nano device to allow for detection of objects in YouTube videos, RTSP streams, or an attached web cam '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-11T19:49:17Z'
+  stars: 42
+  readme_url: https://github.com/Azure/IntelligentEdgeHOL/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a5ed4313b36f656adc24781c30f4fd7bd29bc041
+  manifest_paths:
+  - docker/jetson-nano-l4t-cuda-cudnn-opencv-darknet/Dockerfile
+  - docker/jetson-nano-l4t-cuda-cudnn-opencv/Dockerfile
+  - docker/jetson-nano-l4t-cuda-cudnn/Dockerfile
+  - docker/jetson-nano-l4t-cuda/Dockerfile
+  - docker/jetson-nano-l4t/Dockerfile
+  - modules/YoloModule/build/requirements.txt
+  source_files_inspected:
+  - modules/YoloModule/app/main.py
+  - modules/YoloModule/app/AppState.py
+  - modules/YoloModule/app/darknet/darknet.py
+  - modules/YoloModule/app/ImageServer.py
+  repository_tree:
+    status: captured
+    sha: 2916564bad54e27db8ae44549c1b0df0350c4702
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: description: "The IntelligentEdgeHOL walks through the process
+    of deploying an IoT Edge module to an Nvidia Jetson Nano device to allow for detection of objects in YouTube
+    videos, RTSP streams, or an attached web cam " urlFragment: "https://github.com/Azure/IntelligentEdgeHOL" ---'
+  why_used: The IntelligentEdgeHOL walks through the process of deploying an Azure IoT Edge module to an Nvidia
+    Jetson Nano device to allow for detection of objects in YouTube videos, RTSP streams, or an attached web cam
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: modules/YoloModule/app/main.py,
+    modules/YoloModule/app/AppState.py, modules/YoloModule/app/darknet/darknet.py, modules/YoloModule/app/ImageServer.py'
+  setup_and_usage:
+  - 'Getting Started: This lab requires that you have the following:'
+  - 'Getting Started: * Nvidia Jetson Nano Device'
+  - 'Getting Started: * A cooling fan installed on or pointed at the Nvidia Jetson Nano device'
+  - 'Getting Started: * USB Webcam (Optional)'
+  - 'Getting Started: - Note: The power consumption will require that your device is configured to use a 5V/4A barrel
+    adapter as mentioned here with an Open-CV compatible camera.'
+  - 'Getting Started: Development Environment:'
+  - 'Getting Started: - Visual Studio Code (VSCode)'
+  - 'Getting Started: - Azure Account Extension'
+  limitations:
+  - 'Install IoT Edge and the Security Daemon: sudo apt-get install iotedge'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/IntelligentEdgeHOL/blob/master/README.md
+  path: README.md
+  blob_sha: a5ed4313b36f656adc24781c30f4fd7bd29bc041
+  retrieved: true
+- type: manifest
+  path: docker/jetson-nano-l4t-cuda-cudnn-opencv-darknet/Dockerfile
+  blob_sha: 14ecf67ac6f599771c6feec3825fb341d2bb1f4a
+  retrieved: true
+- type: manifest
+  path: docker/jetson-nano-l4t-cuda-cudnn-opencv/Dockerfile
+  blob_sha: 9e8e13ebe538c47235dc3d6a012f2cf86bfd5d47
+  retrieved: true
+- type: manifest
+  path: docker/jetson-nano-l4t-cuda-cudnn/Dockerfile
+  blob_sha: cc70b1e2a9402dbbbdb61705dddef14c9401ab9b
+  retrieved: true
+- type: manifest
+  path: docker/jetson-nano-l4t-cuda/Dockerfile
+  blob_sha: bcfca0f9e2356465dfda6fee410828bef067efd0
+  retrieved: true
+- type: manifest
+  path: docker/jetson-nano-l4t/Dockerfile
+  blob_sha: cba9b58c1afd4ca5832cc9cfa31d9dfe2c475c5a
+  retrieved: true
+- type: manifest
+  path: modules/YoloModule/build/requirements.txt
+  blob_sha: af2aa1014ef343c62ed871b334249430dc4f84f8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 42823
+    Dockerfile: 6526
+    HTML: 666
+- type: Git tree
+  status: captured
+  sha: 2916564bad54e27db8ae44549c1b0df0350c4702
+  truncated: false
+- type: source_file
+  path: modules/YoloModule/app/main.py
+  blob_sha: 5e9cc87589632e42dd7847e4f77dc303c9e4784a
+  retrieved: true
+- type: source_file
+  path: modules/YoloModule/app/AppState.py
+  blob_sha: a3b35946840b73fd0dfba877025a9a75cc73bfda
+  retrieved: true
+- type: source_file
+  path: modules/YoloModule/app/darknet/darknet.py
+  blob_sha: d9cf3fdc360cf62db7184118dbf8471be3844da3
+  retrieved: true
+- type: source_file
+  path: modules/YoloModule/app/ImageServer.py
+  blob_sha: 4ffbb48e473dffb5a9af79dd1c7b095555911daa
+  retrieved: true

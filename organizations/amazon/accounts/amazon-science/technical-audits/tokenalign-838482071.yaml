@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:41:13+00:00'
+evidence_fingerprint: 2817357fc81bc924644646c79ff272aac21ae8b3cc0c98cfcc911d9d70a2dbe5
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tokenalign
+  repository_id: 838482071
+  url: https://github.com/amazon-science/tokenalign
+  description: Token Alignment via Character Matching for Subword Completion (ACL Findings 2024)
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-05T18:59:21Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/tokenalign/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bacbae7644716c923674b348964eb83041425597
+  manifest_paths: []
+  source_files_inspected:
+  - evaluate_model.py
+  - fewshot_prompting/java_fewshot_v1.java
+  - fewshot_prompting/javascript_fewshot_v1.js
+  - fewshot_prompting/kotlin_fewshot_v1.kt
+  repository_tree:
+    status: captured
+    sha: 6093fd383fb5ba3c51a48872c11c13e926a44c79
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo releasing the code and benchmark datasets for paper "Token Alignment via Character Matching
+    for Subword Completion" in ACL Findings 2024. In our paper, we noticed LLMs usually generate sub-optimal responses
+    when their input prompts ending with partial tokens. The issues are generically associated to tokenization artifacts,
+    and are especially important when applying LLMs in practical applications like code completions. This paper
+    proposes a novel technique, namely token alignment, to well mitigate such issues. We optimized the inference
+    efficiency with pre-built character trie and mask cache. We conducted extensive experiments on code completions
+    and general NL tasks to validate the improvements of our proposed token alignment.
+  why_used: Token Alignment via Character Matching for Subword Completion (ACL Findings 2024)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Kotlin
+    - Java
+    - PHP
+    - JavaScript
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: evaluate_model.py,
+    fewshot_prompting/java_fewshot_v1.java, fewshot_prompting/javascript_fewshot_v1.js, fewshot_prompting/kotlin_fewshot_v1.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tokenalign/blob/main/README.md
+  path: README.md
+  blob_sha: bacbae7644716c923674b348964eb83041425597
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 319394
+    Shell: 9652
+    Kotlin: 3300
+    Java: 2198
+    PHP: 1513
+    JavaScript: 1054
+    Ruby: 1021
+- type: Git tree
+  status: captured
+  sha: 6093fd383fb5ba3c51a48872c11c13e926a44c79
+  truncated: false
+- type: source_file
+  path: evaluate_model.py
+  blob_sha: fe5f34a8b98a055b3fa2b46034aa2b38cf2400a7
+  retrieved: true
+- type: source_file
+  path: fewshot_prompting/java_fewshot_v1.java
+  blob_sha: 03a373caf5f3b1ae12c51ff1fb1267325550bc78
+  retrieved: true
+- type: source_file
+  path: fewshot_prompting/javascript_fewshot_v1.js
+  blob_sha: 4e490efabcb457b9eb4e880bea2ca898b78b9cba
+  retrieved: true
+- type: source_file
+  path: fewshot_prompting/kotlin_fewshot_v1.kt
+  blob_sha: fff40c2406b8b2653b8fba904e1e84975eb7aff3
+  retrieved: true

@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:32:25+00:00'
+evidence_fingerprint: 20f61eed92d85552122db2c6147c9394c29295877880693cb913707c66619727
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tensor-train-for-gcn
+  repository_id: 565287580
+  url: https://github.com/amazon-science/tensor-train-for-gcn
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-17T07:12:54Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/tensor-train-for-gcn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 66b0495440cfa3f071919329f7593ab6bb652429
+  manifest_paths: []
+  source_files_inspected:
+  - gcn_clustering.py
+  - gcn_partition.py
+  - models_orig.py
+  - partition_utils.py
+  repository_tree:
+    status: captured
+    sha: eac4de6c64df431306719eb8f523849ef9f5a6df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this project, we use tensor-train decomposition to compress the learnable embedding tables for graph
+    neural network models (GNN) on featureless graphs.
+  why_used: In this project, we use tensor-train decomposition to compress the learnable embedding tables for graph
+    neural network models (GNN) on featureless graphs.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: gcn_clustering.py,
+    gcn_partition.py, models_orig.py, partition_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tensor-train-for-gcn/blob/main/README.md
+  path: README.md
+  blob_sha: 66b0495440cfa3f071919329f7593ab6bb652429
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 84595
+- type: Git tree
+  status: captured
+  sha: eac4de6c64df431306719eb8f523849ef9f5a6df
+  truncated: false
+- type: source_file
+  path: gcn_clustering.py
+  blob_sha: 3fb635f72f3d50b4807f11f28a761f5c1d8f0dd3
+  retrieved: true
+- type: source_file
+  path: gcn_partition.py
+  blob_sha: afbe5d52df6709a9829a4df3a39149702402d78b
+  retrieved: true
+- type: source_file
+  path: models_orig.py
+  blob_sha: c6be932ce0e0e4255674333a9723d47f0bbc3b4c
+  retrieved: true
+- type: source_file
+  path: partition_utils.py
+  blob_sha: af819430fa950c9b8e2b7c87634d95a812266d7e
+  retrieved: true

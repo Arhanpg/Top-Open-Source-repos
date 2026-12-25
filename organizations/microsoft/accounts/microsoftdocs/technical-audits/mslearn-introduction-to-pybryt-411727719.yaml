@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:52:17+00:00'
+evidence_fingerprint: 4b7ccccc616e991407245ec0187b3ead58514cb5893e65b6fa177bdd303a6db7
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-introduction-to-pybryt
+  repository_id: 411727719
+  url: https://github.com/MicrosoftDocs/mslearn-introduction-to-pybryt
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-25T06:10:58Z'
+  stars: 1
+  readme_url: https://github.com/MicrosoftDocs/mslearn-introduction-to-pybryt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 569ad5d99054ce4294354407917d4a8cd90b146a
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  source_files_inspected:
+  - exercise_utils.py
+  - update_markdown.py
+  - update_notebooks.py
+  repository_tree:
+    status: captured
+    sha: 991cf63d171d57e098a2ff139b622471ee85d8e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[Microsoft Learn Module]()'
+  why_used: '[Microsoft Learn Module]()'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    - otter-grader
+    - pybryt
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: exercise_utils.py,
+    update_markdown.py, update_notebooks.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-introduction-to-pybryt/blob/main/README.md
+  path: README.md
+  blob_sha: 569ad5d99054ce4294354407917d4a8cd90b146a
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4648fbf98d9379c6c8301cc25a4b817936a53165
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0694355fa5c2552c92b3ad06e3af9369e80de830
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 83577
+    Python: 2213
+    Makefile: 212
+- type: Git tree
+  status: captured
+  sha: 991cf63d171d57e098a2ff139b622471ee85d8e8
+  truncated: false
+- type: source_file
+  path: exercise_utils.py
+  blob_sha: b8819f2e8926674be868472c6d574afe8788e8db
+  retrieved: true
+- type: source_file
+  path: update_markdown.py
+  blob_sha: 6838210f588280446002fea701c3f38841bac891
+  retrieved: true
+- type: source_file
+  path: update_notebooks.py
+  blob_sha: 87fa858ba8fea9f84bc8482b8f39decbd91f251a
+  retrieved: true

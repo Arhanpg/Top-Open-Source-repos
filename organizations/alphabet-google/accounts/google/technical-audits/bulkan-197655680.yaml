@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:46:49+00:00'
+evidence_fingerprint: 0363e6084791c368fc412bb1599884a752491a6f565de3d4c8541af37f7968d9
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bulkan
+  repository_id: 197655680
+  url: https://github.com/google/bulkan
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-27T14:06:43Z'
+  stars: 7
+  readme_url: https://github.com/google/bulkan/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dcd968ac55b79afd2eeacab8329ec9be84452c81
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - register/index.js
+  - src/bundle.ts
+  - src/bytecode.ts
+  repository_tree:
+    status: captured
+    sha: 6c99b81c4fe68651bc2cacbe6f1db56561bfc1b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Bulkan is a dependency bundler/loader for node focused on working anywhere and loading fast.
+  why_used: Bulkan is a dependency bundler/loader for node focused on working anywhere and loading fast.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@istanbuljs/nyc-config-typescript'
+    - '@oclif/command'
+    - '@oclif/config'
+    - '@oclif/dev-cli'
+    - '@oclif/plugin-help'
+    - '@oclif/test'
+    - '@oclif/tslint'
+    - '@types/chai'
+    - '@types/filesize'
+    - '@types/mocha'
+    - '@types/node'
+    - chai
+    - fast-glob
+    - filesize
+    - globby
+    - gts
+    - mocha
+    - node-module-resolution
+    - nyc
+    - shebang-regex
+    - source-map-support
+    - ts-node
+    - tslib
+    - tslint
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, register/index.js,
+    src/bundle.ts, src/bytecode.ts'
+  setup_and_usage:
+  - 'Usage: To build a bundle from within your project root:'
+  - 'Usage: npm i # to ensure node_modules is where you want it'
+  - 'Usage: To use bulkan as a run-time loader from the generated bundle.blkn:'
+  - 'Usage: node -r bulkan index.js # OR'
+  - 'Usage: node -r bulkan/register index.js # OR for verbose output of dependency resolution+compiling:'
+  - 'Usage: node -r bulkan/register/verbose index.js'
+  - 'Usage: For more information on the included CLI, read on!'
+  - 'Usage: $ npm install -g bulkan'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bulkan/blob/master/README.md
+  path: README.md
+  blob_sha: dcd968ac55b79afd2eeacab8329ec9be84452c81
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 838698d7caed7b61a4fb3d751c2aef6d9e25afcc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 24517
+    JavaScript: 2129
+    Batchfile: 31
+- type: Git tree
+  status: captured
+  sha: 6c99b81c4fe68651bc2cacbe6f1db56561bfc1b5
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 24d995a707bc0fd48e9272d98ef755b005eaf161
+  retrieved: true
+- type: source_file
+  path: register/index.js
+  blob_sha: f8d17b84cb701434f4249d5c0050d57a63a57b3a
+  retrieved: true
+- type: source_file
+  path: src/bundle.ts
+  blob_sha: 36b2acdfa1fea93e77125e535a0adca4f286dc07
+  retrieved: true
+- type: source_file
+  path: src/bytecode.ts
+  blob_sha: eaba9ff939646d5441acfbe9cff7301ef366d1b9
+  retrieved: true

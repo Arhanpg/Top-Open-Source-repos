@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:30:33+00:00'
+evidence_fingerprint: 51950b9f4051946fd843134dd9bb1a1a3f199173cd33b73b6170acf54a72284c
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/swagger-plugin-for-sphinx
+  repository_id: 468266571
+  url: https://github.com/SAP/swagger-plugin-for-sphinx
+  description: A sphinx plugin which renders a OpenAPI specification with Swagger.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T22:29:26Z'
+  stars: 12
+  readme_url: https://github.com/SAP/swagger-plugin-for-sphinx/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae718428f0bbdd2133ecd15b335112ccfca327de
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - swagger_plugin_for_sphinx/__init__.py
+  - swagger_plugin_for_sphinx/_openapi_index.py
+  - swagger_plugin_for_sphinx/_plugin.py
+  repository_tree:
+    status: captured
+    sha: 5d4be058f01591ea5df3f49a01add2f6a6517955
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a handy plugin to bring Swagger and Sphinx together.
+  why_used: A sphinx plugin which renders a OpenAPI specification with Swagger.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - docutils
+    - jinja2
+    - pyyaml
+    - sphinx
+    - typing_extensions
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: swagger_plugin_for_sphinx/__init__.py,
+    swagger_plugin_for_sphinx/_openapi_index.py, swagger_plugin_for_sphinx/_plugin.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/swagger-plugin-for-sphinx/blob/main/README.md
+  path: README.md
+  blob_sha: ae718428f0bbdd2133ecd15b335112ccfca327de
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8e8d9975ea875db21e46ad59bc77e492b732c4af
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 39323
+    Jinja: 853
+- type: Git tree
+  status: captured
+  sha: 5d4be058f01591ea5df3f49a01add2f6a6517955
+  truncated: false
+- type: source_file
+  path: swagger_plugin_for_sphinx/__init__.py
+  blob_sha: e6664dc8010793e2f89035292316ef2c40987b96
+  retrieved: true
+- type: source_file
+  path: swagger_plugin_for_sphinx/_openapi_index.py
+  blob_sha: 6c0384479c360f4fb66a0bc83ff3a80f868a92bf
+  retrieved: true
+- type: source_file
+  path: swagger_plugin_for_sphinx/_plugin.py
+  blob_sha: 5aacab025ee8f91aea5cdc5a31737a66ba854f92
+  retrieved: true

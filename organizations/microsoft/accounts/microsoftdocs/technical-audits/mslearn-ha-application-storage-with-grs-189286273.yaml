@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:30:17+00:00'
+evidence_fingerprint: b60245d0997494b61d534014340e06a93f96f32f0df20ca22eaefccf6540fd54
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-ha-application-storage-with-grs
+  repository_id: 189286273
+  url: https://github.com/MicrosoftDocs/mslearn-ha-application-storage-with-grs
+  description: Sample code for the "Make your application storage highly available with read-access geo-redundant
+    storage" Microsoft Learn module
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-24T19:54:47Z'
+  stars: 7
+  readme_url: https://github.com/MicrosoftDocs/mslearn-ha-application-storage-with-grs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - Properties/AssemblyInfo.cs
+  - storage-dotnet-circuit-breaker-ha-ra-grs/Program.cs
+  repository_tree:
+    status: captured
+    sha: 8a0687b0d9a872b65deb798797c03602e9cb839d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for the "Make your application storage highly available with read-access geo-redundant storage"
+    Microsoft Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Properties/AssemblyInfo.cs,
+    storage-dotnet-circuit-breaker-ha-ra-grs/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-ha-application-storage-with-grs/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 19583
+- type: Git tree
+  status: captured
+  sha: 8a0687b0d9a872b65deb798797c03602e9cb839d
+  truncated: false
+- type: source_file
+  path: Properties/AssemblyInfo.cs
+  blob_sha: e59637192c3dfd37aaca44ea731c861a1ad29637
+  retrieved: true
+- type: source_file
+  path: storage-dotnet-circuit-breaker-ha-ra-grs/Program.cs
+  blob_sha: b6f06d23dc3f3d511db8ed39af9071c511d96c4c
+  retrieved: true

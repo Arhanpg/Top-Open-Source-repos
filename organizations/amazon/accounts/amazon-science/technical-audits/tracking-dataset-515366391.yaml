@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:44:09+00:00'
+evidence_fingerprint: 7ca59a1cfcfd87882b1941f5a3a8de6a0a70c5e788a11d124486c78f99042490
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tracking-dataset
+  repository_id: 515366391
+  url: https://github.com/amazon-science/tracking-dataset
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-28T20:17:40Z'
+  stars: 66
+  readme_url: https://github.com/amazon-science/tracking-dataset/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a9fbe5538a084d65f872bf22e6d68716a1decc7c
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - download.py
+  repository_tree:
+    status: captured
+    sha: fbec916a3b522cf52a91ea5679863c83988c7dda
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains utility codes for the PersonPath22 dataset introduced in the following ECCV 2022 paper.
+  why_used: This repo contains utility codes for the PersonPath22 dataset introduced in the following ECCV 2022
+    paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - requests
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: download.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tracking-dataset/blob/main/README.md
+  path: README.md
+  blob_sha: a9fbe5538a084d65f872bf22e6d68716a1decc7c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b35cf681bb1f17271a508f8e7742fb7a327e38bf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19367
+- type: Git tree
+  status: captured
+  sha: fbec916a3b522cf52a91ea5679863c83988c7dda
+  truncated: false
+- type: source_file
+  path: download.py
+  blob_sha: ec941753a32c6b980ede236032c9cf92dc119589
+  retrieved: true

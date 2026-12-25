@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:28:25+00:00'
+evidence_fingerprint: b99f77918d7758ea04e5d1fe4eee44622fc261f2ef2f98a78bea1cc43cb83edb
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/xliff-tasks
+  repository_id: 85882834
+  url: https://github.com/dotnet/xliff-tasks
+  description: MSBuild tasks and targets which allow the localization of string resources using xliff
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-21T16:15:10Z'
+  stars: 52
+  readme_url: https://github.com/dotnet/xliff-tasks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c798d527023aa0dae52e1640801dbfe4f82bc1f
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.DotNet.XliffTasks.Tests/AssertHelper.cs
+  - src/Microsoft.DotNet.XliffTasks.Tests/ResxDocumentTests.cs
+  - src/Microsoft.DotNet.XliffTasks.Tests/StringExtensionsTests.cs
+  - src/Microsoft.DotNet.XliffTasks.Tests/UnstructuredDocumentTests.cs
+  repository_tree:
+    status: captured
+    sha: d09585daf3ee665a6dd71233cc49a7a5cfe3b5dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A set of MSBuild tasks and targets to automatically update xliff (.xlf) files for localizable resources,
+    and to build satellite assemblies from those xliff files.
+  why_used: MSBuild tasks and targets which allow the localization of string resources using xliff
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - C#
+    - Shell
+    - CMake
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DotNet.XliffTasks.Tests/AssertHelper.cs,
+    src/Microsoft.DotNet.XliffTasks.Tests/ResxDocumentTests.cs, src/Microsoft.DotNet.XliffTasks.Tests/StringExtensionsTests.cs,
+    src/Microsoft.DotNet.XliffTasks.Tests/UnstructuredDocumentTests.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/xliff-tasks/blob/main/README.md
+  path: README.md
+  blob_sha: 6c798d527023aa0dae52e1640801dbfe4f82bc1f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 170738
+    C#: 149206
+    Shell: 122279
+    CMake: 14945
+    Batchfile: 777
+- type: Git tree
+  status: captured
+  sha: d09585daf3ee665a6dd71233cc49a7a5cfe3b5dd
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DotNet.XliffTasks.Tests/AssertHelper.cs
+  blob_sha: afeb2fc9a7170a63b08e6ae910a8d518442c597e
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.XliffTasks.Tests/ResxDocumentTests.cs
+  blob_sha: 9154fc2d8e821d15aa086aa4a78e6255080b304d
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.XliffTasks.Tests/StringExtensionsTests.cs
+  blob_sha: 43bdcf968546c5bb064532b0a31e7cc454745444
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.XliffTasks.Tests/UnstructuredDocumentTests.cs
+  blob_sha: 44863eca0f25198f1f443085478a9f2bd8a5e397
+  retrieved: true

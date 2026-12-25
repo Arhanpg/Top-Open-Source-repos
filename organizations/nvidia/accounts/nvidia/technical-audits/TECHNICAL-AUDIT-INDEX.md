@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-24T20:31:39+00:00
+Updated: 2026-12-25T00:52:29+00:00
 
 ## Status counts
 
-- evidence_only: 289
+- evidence_only: 307
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -195,14 +195,32 @@ Updated: 2026-12-24T20:31:39+00:00
 | data-science-stack-238087356 | evidence_only | [data-science-stack-238087356.md](data-science-stack-238087356.md) | [data-science-stack-238087356.yaml](data-science-stack-238087356.yaml) |
 | dataset-synthesizer-139643430 | manual_reviewed | [dataset-synthesizer-139643430.md](dataset-synthesizer-139643430.md) | [dataset-synthesizer-139643430.yaml](dataset-synthesizer-139643430.yaml) |
 | dataset-utilities-140768571 | evidence_only | [dataset-utilities-140768571.md](dataset-utilities-140768571.md) | [dataset-utilities-140768571.yaml](dataset-utilities-140768571.yaml) |
+| dbcompiler-1471138820 | evidence_only | [dbcompiler-1471138820.md](dbcompiler-1471138820.md) | [dbcompiler-1471138820.yaml](dbcompiler-1471138820.yaml) |
+| dbus-sensors-796799551 | evidence_only | [dbus-sensors-796799551.md](dbus-sensors-796799551.md) | [dbus-sensors-796799551.yaml](dbus-sensors-796799551.yaml) |
 | dcgm-321811880 | manual_reviewed | [dcgm-321811880.md](dcgm-321811880.md) | [dcgm-321811880.yaml](dcgm-321811880.yaml) |
+| dcgm-exporter-395039200 | evidence_only | [dcgm-exporter-395039200.md](dcgm-exporter-395039200.md) | [dcgm-exporter-395039200.yaml](dcgm-exporter-395039200.yaml) |
+| debian-packaging-nvidia-driver-509501134 | evidence_only | [debian-packaging-nvidia-driver-509501134.md](debian-packaging-nvidia-driver-509501134.md) | [debian-packaging-nvidia-driver-509501134.yaml](debian-packaging-nvidia-driver-509501134.yaml) |
 | deep-learning-accelerator-sw-576345374 | evidence_only | [deep-learning-accelerator-sw-576345374.md](deep-learning-accelerator-sw-576345374.md) | [deep-learning-accelerator-sw-576345374.yaml](deep-learning-accelerator-sw-576345374.yaml) |
+| deepeert-1072383782 | evidence_only | [deepeert-1072383782.md](deepeert-1072383782.md) | [deepeert-1072383782.yaml](deepeert-1072383782.yaml) |
 | deeplearningexamples-131881622 | evidence_only | [deeplearningexamples-131881622.md](deeplearningexamples-131881622.md) | [deeplearningexamples-131881622.yaml](deeplearningexamples-131881622.yaml) |
+| deepops-134776948 | evidence_only | [deepops-134776948.md](deepops-134776948.md) | [deepops-134776948.yaml](deepops-134776948.yaml) |
 | deeprecommender-102903284 | evidence_only | [deeprecommender-102903284.md](deeprecommender-102903284.md) | [deeprecommender-102903284.yaml](deeprecommender-102903284.yaml) |
 | deepstream-1232558464 | manual_reviewed | [deepstream-1232558464.md](deepstream-1232558464.md) | [deepstream-1232558464.yaml](deepstream-1232558464.yaml) |
 | dependency-patterns-1067858516 | evidence_only | [dependency-patterns-1067858516.md](dependency-patterns-1067858516.md) | [dependency-patterns-1067858516.yaml](dependency-patterns-1067858516.yaml) |
+| df-nvshmem-prototype-131211036 | evidence_only | [df-nvshmem-prototype-131211036.md](df-nvshmem-prototype-131211036.md) | [df-nvshmem-prototype-131211036.yaml](df-nvshmem-prototype-131211036.yaml) |
+| dgx-cloud-examples-1025018192 | evidence_only | [dgx-cloud-examples-1025018192.md](dgx-cloud-examples-1025018192.md) | [dgx-cloud-examples-1025018192.yaml](dgx-cloud-examples-1025018192.yaml) |
+| dgx-selinux-173142132 | evidence_only | [dgx-selinux-173142132.md](dgx-selinux-173142132.md) | [dgx-selinux-173142132.yaml](dgx-selinux-173142132.yaml) |
+| dgx-spark-playbooks-1069323514 | evidence_only | [dgx-spark-playbooks-1069323514.md](dgx-spark-playbooks-1069323514.md) | [dgx-spark-playbooks-1069323514.yaml](dgx-spark-playbooks-1069323514.yaml) |
+| dgx-spark-skills-1373518727 | evidence_only | [dgx-spark-skills-1373518727.md](dgx-spark-skills-1373518727.md) | [dgx-spark-skills-1373518727.yaml](dgx-spark-skills-1373518727.yaml) |
+| diag-oss-1116629823 | evidence_only | [diag-oss-1116629823.md](diag-oss-1116629823.md) | [diag-oss-1116629823.yaml](diag-oss-1116629823.yaml) |
+| diffusion-audio-restoration-1020309620 | evidence_only | [diffusion-audio-restoration-1020309620.md](diffusion-audio-restoration-1020309620.md) | [diffusion-audio-restoration-1020309620.yaml](diffusion-audio-restoration-1020309620.yaml) |
+| digital-biology-examples-629462826 | evidence_only | [digital-biology-examples-629462826.md](digital-biology-examples-629462826.md) | [digital-biology-examples-629462826.yaml](digital-biology-examples-629462826.yaml) |
+| digital-health-skills-1239067917 | evidence_only | [digital-health-skills-1239067917.md](digital-health-skills-1239067917.md) | [digital-health-skills-1239067917.yaml](digital-health-skills-1239067917.yaml) |
 | digits-32403967 | evidence_only | [digits-32403967.md](digits-32403967.md) | [digits-32403967.yaml](digits-32403967.yaml) |
+| din-deploy-1337020829 | evidence_only | [din-deploy-1337020829.md](din-deploy-1337020829.md) | [din-deploy-1337020829.yaml](din-deploy-1337020829.yaml) |
+| display-config-server-1311164647 | evidence_only | [display-config-server-1311164647.md](display-config-server-1311164647.md) | [display-config-server-1311164647.yaml](display-config-server-1311164647.yaml) |
 | diversity-sampling-734092499 | evidence_only | [diversity-sampling-734092499.md](diversity-sampling-734092499.md) | [diversity-sampling-734092499.yaml](diversity-sampling-734092499.yaml) |
+| dl-cuda-graph-doc-1139536966 | evidence_only | [dl-cuda-graph-doc-1139536966.md](dl-cuda-graph-doc-1139536966.md) | [dl-cuda-graph-doc-1139536966.yaml](dl-cuda-graph-doc-1139536966.yaml) |
 | dl4agx-180070507 | manual_reviewed | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
 | dlss-390024694 | evidence_only | [dlss-390024694.md](dlss-390024694.md) | [dlss-390024694.yaml](dlss-390024694.yaml) |
 | dreamdojo-1153657100 | evidence_only | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |

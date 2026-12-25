@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:44:18+00:00'
+evidence_fingerprint: c9fafaea69c9aff78d85ea2c0ed5943963f093bbf4b131a0f6a7d48574a58fae
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-ruby
+  repository_id: 2050163
+  url: https://github.com/aws/aws-sdk-ruby
+  description: The official AWS SDK for Ruby
+  default_branch: version-3
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T22:44:27Z'
+  stars: 3653
+  readme_url: https://github.com/aws/aws-sdk-ruby/blob/version-3/README.md
+  readme_path: README.md
+  readme_sha: 8de101bdba7a1e8cd097cc4e9de47825597c1ce5
+  manifest_paths:
+  - Gemfile
+  - benchmarks/ops_cpu_sec/Gemfile
+  source_files_inspected:
+  - doc-src/templates/default/fulldoc/html/js/app.js
+  - benchmarks/ops_cpu_sec/lib/cases.rb
+  - benchmarks/ops_cpu_sec/lib/https_loopback.rb
+  - benchmarks/ops_cpu_sec/lib/options.rb
+  repository_tree:
+    status: captured
+    sha: 3067a9c333db17035b05c78b60c494f8c8373ed3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS SDK for Ruby is available from RubyGems. With V3 modularization, you should pick the specific
+    AWS service gems to install.
+  why_used: The official AWS SDK for Ruby
+  core_features:
+  - name: CRC-32c support for S3 Additional Checksums
+    description: CRC-32c support for S3 Additional Checksums
+    evidence:
+    - README.md#Functionality requiring AWS Common Runtime (CRT)
+  technology_stack:
+    languages:
+    - Ruby
+    - Gherkin
+    - Mustache
+    - JavaScript
+    - HTML
+    - Shell
+    - CSS
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: doc-src/templates/default/fulldoc/html/js/app.js,
+    benchmarks/ops_cpu_sec/lib/cases.rb, benchmarks/ops_cpu_sec/lib/https_loopback.rb, benchmarks/ops_cpu_sec/lib/options.rb'
+  setup_and_usage:
+  - 'Installation: The AWS SDK for Ruby is available from RubyGems. With V3 modularization, you'
+  - 'Installation: should pick the specific AWS service gems to install.'
+  - 'Installation: gem ''aws-sdk-s3'', ''~> 1'''
+  - 'Installation: gem ''aws-sdk-ec2'', ''~> 1'''
+  - 'Installation: Alternatively, the aws-sdk gem contains every available AWS service gem. This'
+  - 'Installation: gem is very large; it is recommended to use it only as a quick way to migrate'
+  - 'Installation: from V2 or if you depend on many AWS services.'
+  - 'Installation: gem ''aws-sdk'', ''~> 3'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-ruby/blob/version-3/README.md
+  path: README.md
+  blob_sha: 8de101bdba7a1e8cd097cc4e9de47825597c1ce5
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 6290c2eb0d6dbe36119f24a7e65bacd82a99a8bb
+  retrieved: true
+- type: manifest
+  path: benchmarks/ops_cpu_sec/Gemfile
+  blob_sha: 607b3a8da9484c0c976a9312d766300dd891039e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 287407971
+    Gherkin: 271765
+    Mustache: 60651
+    JavaScript: 17197
+    HTML: 3012
+    Shell: 1060
+    CSS: 855
+    Java: 661
+- type: Git tree
+  status: captured
+  sha: 3067a9c333db17035b05c78b60c494f8c8373ed3
+  truncated: false
+- type: source_file
+  path: doc-src/templates/default/fulldoc/html/js/app.js
+  blob_sha: 1471a1901927515741e7b009b9bbe1e3d40a147c
+  retrieved: true
+- type: source_file
+  path: benchmarks/ops_cpu_sec/lib/cases.rb
+  blob_sha: 78c1aa00f859907bee568228590c6a3f74b43559
+  retrieved: true
+- type: source_file
+  path: benchmarks/ops_cpu_sec/lib/https_loopback.rb
+  blob_sha: 1f84f64c89334a443662ca10b01ba9cfe4662a55
+  retrieved: true
+- type: source_file
+  path: benchmarks/ops_cpu_sec/lib/options.rb
+  blob_sha: 427a400bbd292186e8c41c9db9c986a0c8b09a86
+  retrieved: true

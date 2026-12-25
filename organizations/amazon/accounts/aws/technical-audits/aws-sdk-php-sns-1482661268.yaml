@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:29:29+00:00'
+evidence_fingerprint: ce91f6784df0649ed39720d76182498611aa60c82d22e64df5ea59244634f46d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-sns
+  repository_id: 1482661268
+  url: https://github.com/aws/aws-sdk-php-sns
+  description: 'Read Only sub-split: Amazon SNS client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:41:52Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-sns/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6ee218ea2b7eea5f5c8e596a7719ca13892ca256
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Endpoint/SnsEndpointBytecode.php
+  - Endpoint/SnsEndpointKeyBuilder.php
+  - Exception/AuthorizationErrorException.php
+  - Exception/BatchEntryIdsNotDistinctException.php
+  repository_tree:
+    status: captured
+    sha: 547c0fd5e2ec6eade6e83e15033c76182c0bfc20
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: Amazon SNS client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: Amazon SNS client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Endpoint/SnsEndpointBytecode.php,
+    Endpoint/SnsEndpointKeyBuilder.php, Exception/AuthorizationErrorException.php, Exception/BatchEntryIdsNotDistinctException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-sns/blob/main/README.md
+  path: README.md
+  blob_sha: 6ee218ea2b7eea5f5c8e596a7719ca13892ca256
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: 69845529c473a0913d9acc3f892cdbd86576e288
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 547c0fd5e2ec6eade6e83e15033c76182c0bfc20
+  truncated: false
+- type: source_file
+  path: Endpoint/SnsEndpointBytecode.php
+  blob_sha: a0687a16831b320e10afbc788486e6be82d409b4
+  retrieved: true
+- type: source_file
+  path: Endpoint/SnsEndpointKeyBuilder.php
+  blob_sha: e1c66693396d5d256a35da8d66c189464ae859e8
+  retrieved: true
+- type: source_file
+  path: Exception/AuthorizationErrorException.php
+  blob_sha: 08d84f35cfc20f99aa3c9938b38d1db8d1f3eadf
+  retrieved: true
+- type: source_file
+  path: Exception/BatchEntryIdsNotDistinctException.php
+  blob_sha: 3e925317443dba27302b8f1aa0c42f09b5945f61
+  retrieved: true

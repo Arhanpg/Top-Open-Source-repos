@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:01+00:00'
+evidence_fingerprint: ed36dc65408d40ee07bfaffb421fa08e68cf533a0df6c5258593bdd9c655c0af
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudml-dist-mnist-example
+  repository_id: 79511625
+  url: https://github.com/GoogleCloudPlatform/cloudml-dist-mnist-example
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-12-17T00:40:10Z'
+  stars: 83
+  readme_url: https://github.com/GoogleCloudPlatform/cloudml-dist-mnist-example/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dbcc3c0574e5da444b3f3b935b8c0b0abaa0e7f5
+  manifest_paths:
+  - trainer/setup.py
+  source_files_inspected:
+  - scripts/create_records.py
+  - scripts/make_request.py
+  - scripts/start-dist-mnist.sh
+  - scripts/start-training.sh
+  repository_tree:
+    status: captured
+    sha: eea636a29f35cf4043406dee2029ac02deab139f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Disclaimer: This is not an official Google product.'
+  why_used: 'Disclaimer: This is not an official Google product.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/create_records.py,
+    scripts/make_request.py, scripts/start-dist-mnist.sh, scripts/start-training.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudml-dist-mnist-example/blob/master/README.md
+  path: README.md
+  blob_sha: dbcc3c0574e5da444b3f3b935b8c0b0abaa0e7f5
+  retrieved: true
+- type: manifest
+  path: trainer/setup.py
+  blob_sha: bd4fce01165611098c968ce0c6772321e6a470db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24698
+    Jupyter Notebook: 13614
+    Shell: 11654
+- type: Git tree
+  status: captured
+  sha: eea636a29f35cf4043406dee2029ac02deab139f
+  truncated: false
+- type: source_file
+  path: scripts/create_records.py
+  blob_sha: 00f4d2f305c62870444c00e17fa27aa3d5af0065
+  retrieved: true
+- type: source_file
+  path: scripts/make_request.py
+  blob_sha: 2875f2c31ddbe291ea373f6d3eb2f5134c089869
+  retrieved: true
+- type: source_file
+  path: scripts/start-dist-mnist.sh
+  blob_sha: 1a4f6f91d12db689716b802d5e785181621b0ea4
+  retrieved: true
+- type: source_file
+  path: scripts/start-training.sh
+  blob_sha: 64bb1241ac0ce84517f081e3bd33b97ed0cebd4d
+  retrieved: true

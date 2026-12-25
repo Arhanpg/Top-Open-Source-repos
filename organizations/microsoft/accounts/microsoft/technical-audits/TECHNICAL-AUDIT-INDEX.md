@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-24T20:31:34+00:00
+Updated: 2026-12-25T00:52:30+00:00
 
 ## Status counts
 
-- evidence_only: 363
+- evidence_only: 381
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -375,6 +375,24 @@ Updated: 2026-12-24T20:31:34+00:00
 | azurefordevelopers-527632221 | evidence_only | [azurefordevelopers-527632221.md](azurefordevelopers-527632221.md) | [azurefordevelopers-527632221.yaml](azurefordevelopers-527632221.yaml) |
 | azurefunctionforsplunkvs-132749660 | evidence_only | [azurefunctionforsplunkvs-132749660.md](azurefunctionforsplunkvs-132749660.md) | [azurefunctionforsplunkvs-132749660.yaml](azurefunctionforsplunkvs-132749660.yaml) |
 | azurehsmessentials-1232249755 | evidence_only | [azurehsmessentials-1232249755.md](azurehsmessentials-1232249755.md) | [azurehsmessentials-1232249755.yaml](azurehsmessentials-1232249755.yaml) |
+| azurekeyvaultexplorer-71388552 | evidence_only | [azurekeyvaultexplorer-71388552.md](azurekeyvaultexplorer-71388552.md) | [azurekeyvaultexplorer-71388552.yaml](azurekeyvaultexplorer-71388552.yaml) |
+| azurekeyvaultmanagedhsmengine-428473333 | evidence_only | [azurekeyvaultmanagedhsmengine-428473333.md](azurekeyvaultmanagedhsmengine-428473333.md) | [azurekeyvaultmanagedhsmengine-428473333.yaml](azurekeyvaultmanagedhsmengine-428473333.yaml) |
+| azurelinuxvulnerabilitydata-318640052 | evidence_only | [azurelinuxvulnerabilitydata-318640052.md](azurelinuxvulnerabilitydata-318640052.md) | [azurelinuxvulnerabilitydata-318640052.yaml](azurelinuxvulnerabilitydata-318640052.yaml) |
+| azurelocal-network-switch-validation-489068711 | evidence_only | [azurelocal-network-switch-validation-489068711.md](azurelocal-network-switch-validation-489068711.md) | [azurelocal-network-switch-validation-489068711.yaml](azurelocal-network-switch-validation-489068711.yaml) |
+| azureltiassessmentapp-404305649 | evidence_only | [azureltiassessmentapp-404305649.md](azureltiassessmentapp-404305649.md) | [azureltiassessmentapp-404305649.yaml](azureltiassessmentapp-404305649.yaml) |
+| azuremanagedhsmtlsoffload-558918574 | evidence_only | [azuremanagedhsmtlsoffload-558918574.md](azuremanagedhsmtlsoffload-558918574.md) | [azuremanagedhsmtlsoffload-558918574.yaml](azuremanagedhsmtlsoffload-558918574.yaml) |
+| azureml-bert-160595817 | evidence_only | [azureml-bert-160595817.md](azureml-bert-160595817.md) | [azureml-bert-160595817.yaml](azureml-bert-160595817.yaml) |
+| azureml-healthcare-insurance-fraud-503864813 | evidence_only | [azureml-healthcare-insurance-fraud-503864813.md](azureml-healthcare-insurance-fraud-503864813.md) | [azureml-healthcare-insurance-fraud-503864813.yaml](azureml-healthcare-insurance-fraud-503864813.yaml) |
+| azureml-observability-491663486 | evidence_only | [azureml-observability-491663486.md](azureml-observability-491663486.md) | [azureml-observability-491663486.yaml](azureml-observability-491663486.yaml) |
+| azureml-powerappsolution-676480557 | evidence_only | [azureml-powerappsolution-676480557.md](azureml-powerappsolution-676480557.md) | [azureml-powerappsolution-676480557.yaml](azureml-powerappsolution-676480557.yaml) |
+| azureml-r-template-305458705 | evidence_only | [azureml-r-template-305458705.md](azureml-r-template-305458705.md) | [azureml-r-template-305458705.yaml](azureml-r-template-305458705.yaml) |
+| azuremonitor-grafana-839951109 | evidence_only | [azuremonitor-grafana-839951109.md](azuremonitor-grafana-839951109.md) | [azuremonitor-grafana-839951109.yaml](azuremonitor-grafana-839951109.yaml) |
+| azuremonitor-telegraf-285926809 | evidence_only | [azuremonitor-telegraf-285926809.md](azuremonitor-telegraf-285926809.md) | [azuremonitor-telegraf-285926809.yaml](azuremonitor-telegraf-285926809.yaml) |
+| azuremonitoraddonforsplunk-82345707 | evidence_only | [azuremonitoraddonforsplunk-82345707.md](azuremonitoraddonforsplunk-82345707.md) | [azuremonitoraddonforsplunk-82345707.yaml](azuremonitoraddonforsplunk-82345707.yaml) |
+| azuremonitorcommunity-272258715 | evidence_only | [azuremonitorcommunity-272258715.md](azuremonitorcommunity-272258715.md) | [azuremonitorcommunity-272258715.yaml](azuremonitorcommunity-272258715.yaml) |
+| azurenamingtool-873856477 | evidence_only | [azurenamingtool-873856477.md](azurenamingtool-873856477.md) | [azurenamingtool-873856477.yaml](azurenamingtool-873856477.yaml) |
+| azurenetworkwatchernsgflowlogsconnector-100424588 | evidence_only | [azurenetworkwatchernsgflowlogsconnector-100424588.md](azurenetworkwatchernsgflowlogsconnector-100424588.md) | [azurenetworkwatchernsgflowlogsconnector-100424588.yaml](azurenetworkwatchernsgflowlogsconnector-100424588.yaml) |
+| azurenotebooktests-196111043 | evidence_only | [azurenotebooktests-196111043.md](azurenotebooktests-196111043.md) | [azurenotebooktests-196111043.yaml](azurenotebooktests-196111043.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

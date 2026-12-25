@@ -1,0 +1,288 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:48:26+00:00'
+evidence_fingerprint: 77a67c085ce3fdfaf0d1d628cb6fb2df6bf1ebc04e45a25cfb9a913ec5dae319
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cluster-toolkit
+  repository_id: 414313597
+  url: https://github.com/GoogleCloudPlatform/cluster-toolkit
+  description: Cluster Toolkit is an open-source software offered by Google Cloud which makes it easy for customers
+    to deploy AI/ML and HPC environments on Google Cloud.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T20:59:11Z'
+  stars: 373
+  readme_url: https://github.com/GoogleCloudPlatform/cluster-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 12d3150a1c097b1a186d3bef4d504120649f6c42
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - community/cluster-health-check/Dockerfile
+  - community/cluster-health-check/go.mod
+  - community/goog-gpu-bug-report/Dockerfile
+  - community/h4d-hpc-benchmarks/requirements.txt
+  source_files_inspected:
+  - community/cluster-health-check/cmd/dcgm-healthcheck/main.go
+  - community/goog-gpu-health-recovery/gpu-health-recovery/engine/cmd/gpu_health_recovery/main.go
+  - community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/dsx_hv/cmd/dsx_hv/main.go
+  - community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/gce_emergent_maintenance/cmd/gce_emergent_maintenance/main.go
+  repository_tree:
+    status: captured
+    sha: ddce37ae4b044025ebdc4011eec08a73918a2032
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cluster Toolkit is an open-source software provided by Google Cloud that makes it easy to deploy AI/ML
+    and high performance computing (HPC) environments following Google Cloud best practices.
+  why_used: Cluster Toolkit is an open-source software offered by Google Cloud which makes it easy for customers
+    to deploy AI/ML and HPC environments on Google Cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - HCL
+    - Shell
+    - HTML
+    - Go Template
+    - Smarty
+    - Dockerfile
+    - JavaScript
+    - Makefile
+    - Jinja
+    - Jupyter Notebook
+    - Perl
+    - CSS
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - archspec
+    - attrs
+    - cel.dev/expr
+    - certifi
+    - cffi
+    - charset-normalizer
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/billing
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/filestore
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/resourcemanager
+    - cloud.google.com/go/storage
+    - contourpy
+    - cryptography
+    - cycler
+    - dario.cat/mergo
+    - deprecation
+    - distro
+    - fonttools
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/apparentlymart/go-textseg/v17
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/bgentry/go-netrc
+    - github.com/cespare/xxhash/v2
+    - github.com/cloudflare/circl
+    - github.com/cncf/xds/go
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/docker/cli
+    - github.com/docker/docker-credential-helpers
+    - github.com/emicklei/go-restful/v3
+    - github.com/emirpasic/gods
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-git/gcfg
+    - github.com/go-git/go-billy/v5
+    - github.com/go-git/go-git/v5
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/go-containerregistry
+    - github.com/google/s2a-go
+    - github.com/google/safetext
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/hashicorp/aws-sdk-go-base/v2
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-getter
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/hcl
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/terraform-config-inspect
+    - github.com/hashicorp/terraform-exec
+    - github.com/hashicorp/terraform-json
+    - github.com/inconshreveable/mousetrap
+    - github.com/jbenet/go-context
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/kevinburke/ssh_config
+    - github.com/klauspost/compress
+    - github.com/kr/pretty
+    - github.com/kr/text
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-wordwrap
+    - github.com/moby/patternmatcher
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/munnerz/goautoneg
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/otiai10/copy
+    - github.com/otiai10/mint
+    - github.com/pborman/uuid
+    - github.com/pjbgf/sha1cd
+    - github.com/pkg/errors
+    - github.com/planetscale/vtprotobuf
+    - github.com/rogpeppe/go-internal
+    - github.com/sergi/go-diff
+    - github.com/stretchr/testify
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: community/cluster-health-check/cmd/dcgm-healthcheck/main.go,
+    community/goog-gpu-health-recovery/gpu-health-recovery/engine/cmd/gpu_health_recovery/main.go, community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/dsx_hv/cmd/dsx_hv/main.go,
+    community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/gce_emergent_maintenance/cmd/gce_emergent_maintenance/main.go'
+  setup_and_usage:
+  - 'Quickstart: To get started with Cluster Toolkit deployments, you can follow one of the following quickstart
+    guides:'
+  - 'Quickstart: - Use Cluster Toolkit with AI coding agents — end-to-end setup for GKE, Slurm, and Cloud Batch
+    from your own project folder.'
+  - 'Quickstart: - Create an AI-optimized GKE cluster.'
+  - 'Quickstart: - Deploy an HPC cluster with Slurm.'
+  - 'Quickstart: - Create a self-managed Slurm cluster with an A4 (B200 GPU) VM.'
+  - 'Quickstart: - Create a Cloud RDMA-enabled HPC Slurm cluster with H4D instances.'
+  limitations:
+  - 'Bundle compatibility matrix: The pre-built bundles are compiled for Linux and macOS and support running gcluster
+    on the following workstation operating systems.'
+  - 'Bundle compatibility matrix: | Platform | Support Status | Notes |'
+  - 'Bundle compatibility matrix: | :--- | :---: | :--- |'
+  - 'Bundle compatibility matrix: | **Linux (amd64 / arm64)** | ✅ | Pre-compiled on Debian Bullseye. |'
+  - 'Bundle compatibility matrix: | **Google Cloud Shell** | ✅ | Native support via the Linux amd64 binary. |'
+  - 'Bundle compatibility matrix: | **macOS (amd64 / arm64)** | ✅ | Native support via the Mac binary. |'
+  - 'Bundle compatibility matrix: | **Windows** | ⚠️ | Pre-built bundle and native Windows PyPI wheels are not yet
+    provided; install via WSL2 (PyPI or Linux bundle) or Build from source (go build -o gcluster.exe .). WSL2 is
+    recommended for blueprints that run local shell commands during deployment (Terraform local-exec). |'
+  - 'Bundle compatibility matrix: 1. Download and extract the latest bundle from Releases. Run this from the folder
+    where you keep tools (for example, your home directory), not from inside your project:'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cluster-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 12d3150a1c097b1a186d3bef4d504120649f6c42
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: b91585b7f5b4a4bffa2c0d5053c8a40d75665eb9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a3703dd87bd612f672ba3839b5ee5ea7b67178ca
+  retrieved: true
+- type: manifest
+  path: community/cluster-health-check/Dockerfile
+  blob_sha: f0d50401c6f2dc35d837c8dff339b65a229a3a75
+  retrieved: true
+- type: manifest
+  path: community/cluster-health-check/go.mod
+  blob_sha: d493937abf8b86a1589802f2f3583a6a1d35c0e3
+  retrieved: true
+- type: manifest
+  path: community/goog-gpu-bug-report/Dockerfile
+  blob_sha: eed8522b0afdf8711353b4d29f292d66bc4d4d1f
+  retrieved: true
+- type: manifest
+  path: community/h4d-hpc-benchmarks/requirements.txt
+  blob_sha: 5f58b10c4265d63c1974d68395e4d918d7409e9e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 9965524
+    Python: 3165866
+    HCL: 2038689
+    Shell: 713761
+    HTML: 306767
+    Go Template: 34275
+    Smarty: 27206
+    Dockerfile: 25722
+    JavaScript: 21250
+    Makefile: 18877
+    Jinja: 14399
+    Jupyter Notebook: 3345
+    Perl: 1176
+    CSS: 986
+    PowerShell: 697
+- type: Git tree
+  status: captured
+  sha: ddce37ae4b044025ebdc4011eec08a73918a2032
+  truncated: false
+- type: source_file
+  path: community/cluster-health-check/cmd/dcgm-healthcheck/main.go
+  blob_sha: 559aa21249ec52667207e2c5468d66661bb92dd3
+  retrieved: true
+- type: source_file
+  path: community/goog-gpu-health-recovery/gpu-health-recovery/engine/cmd/gpu_health_recovery/main.go
+  blob_sha: 5568c13a05d2ccb2792c42e9c46fef78c1834a2a
+  retrieved: true
+- type: source_file
+  path: community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/dsx_hv/cmd/dsx_hv/main.go
+  blob_sha: c6b4de3925b2b57cfb8439040fe14550505796a1
+  retrieved: true
+- type: source_file
+  path: community/goog-gpu-health-recovery/gpu-health-recovery/spec/plugin/gce_emergent_maintenance/cmd/gce_emergent_maintenance/main.go
+  blob_sha: 5cadfe0d80bce6dd4100c9224d949346add9ed9b
+  retrieved: true

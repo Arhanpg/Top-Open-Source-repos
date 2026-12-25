@@ -1,0 +1,121 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:42:49+00:00'
+evidence_fingerprint: 444d5ac9de55c77eda67fc09a2fa79e4d7afd49b74ec3a47c8ddb114b0192da6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-rails
+  repository_id: 32409894
+  url: https://github.com/aws/aws-sdk-rails
+  description: Official repository for the aws-sdk-rails gem, which integrates the AWS SDK for Ruby with Ruby on
+    Rails.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T19:35:13Z'
+  stars: 614
+  readme_url: https://github.com/aws/aws-sdk-rails/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 124fae4c0318488ad39746dd85704221166a0f6f
+  manifest_paths:
+  - Gemfile
+  - sample-app/Dockerfile
+  - sample-app/Gemfile
+  source_files_inspected:
+  - lib/aws-sdk-rails.rb
+  - lib/aws/rails/middleware/elastic_beanstalk_sqsd.rb
+  - lib/aws/rails/middleware/elastic_beanstalk_sqsd/configuration.rb
+  - lib/aws/rails/notifications.rb
+  repository_tree:
+    status: captured
+    sha: 36535748185e14e41919e72bd2a5ae3580abeb04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Ruby on Rails plugin that integrates AWS services with your application using the latest version of
+    AWS SDK For Ruby.
+  why_used: Official repository for the aws-sdk-rails gem, which integrates the AWS SDK for Ruby with Ruby on Rails.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    - Dockerfile
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws-sdk-rails.rb,
+    lib/aws/rails/middleware/elastic_beanstalk_sqsd.rb, lib/aws/rails/middleware/elastic_beanstalk_sqsd/configuration.rb,
+    lib/aws/rails/notifications.rb'
+  setup_and_usage:
+  - 'Installation: Add this gem to your Rails project''s Gemfile:'
+  - 'Installation: gem ''aws-sdk-rails'', ''~> 5'''
+  - 'Installation: This gem also brings in the following AWS gems:'
+  - 'Installation: You will have to ensure that you provide credentials for the SDK to use. See the'
+  - 'Installation: latest AWS SDK for Ruby Docs'
+  - 'Installation: If you''re running your Rails application on Amazon EC2, the AWS SDK will'
+  - 'Installation: check Amazon EC2 instance metadata for credentials to load. Learn more:'
+  - 'Installation: IAM Roles for Amazon EC2'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-rails/blob/main/README.md
+  path: README.md
+  blob_sha: 124fae4c0318488ad39746dd85704221166a0f6f
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: a12629a3fce64b914467793d2297c37b58d18e98
+  retrieved: true
+- type: manifest
+  path: sample-app/Dockerfile
+  blob_sha: 20c3487d38e5e68d5955f03cef293c67e8505692
+  retrieved: true
+- type: manifest
+  path: sample-app/Gemfile
+  blob_sha: e63af5d3d4690c9ac5b0bdad235b6120f8d387cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 85702
+    HTML: 10749
+    Dockerfile: 2117
+    JavaScript: 939
+    CSS: 721
+    Shell: 381
+- type: Git tree
+  status: captured
+  sha: 36535748185e14e41919e72bd2a5ae3580abeb04
+  truncated: false
+- type: source_file
+  path: lib/aws-sdk-rails.rb
+  blob_sha: 66b78255aa6331ac804fbe61c6ae82f00ab3b28a
+  retrieved: true
+- type: source_file
+  path: lib/aws/rails/middleware/elastic_beanstalk_sqsd.rb
+  blob_sha: 2c86a5815122b5c97420b644af11b00d7e072446
+  retrieved: true
+- type: source_file
+  path: lib/aws/rails/middleware/elastic_beanstalk_sqsd/configuration.rb
+  blob_sha: 5bfa887b9d3a80aca71570a8ae16a6de040834cf
+  retrieved: true
+- type: source_file
+  path: lib/aws/rails/notifications.rb
+  blob_sha: 8c8064cf3c1a38460c7542eb92041fe0f30301b1
+  retrieved: true

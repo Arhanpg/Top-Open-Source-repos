@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:41:37+00:00'
+evidence_fingerprint: 23dd04a6fbd6ff3a4d045588309c1a0b3e86c07189c6fac3b1ee6d5dbe106cc3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-parsec-provider
+  repository_id: 577958855
+  url: https://github.com/awslabs/aws-greengrass-labs-parsec-provider
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-19T02:42:52Z'
+  stars: 5
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-parsec-provider/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 097981ef2b4d16bb1a7b87fa9f1ce0104cb8a276
+  manifest_paths:
+  - pom.xml
+  - parsec-greengrass-plugin/pom.xml
+  - parsec-greengrass-run-config/docker/Dockerfile
+  source_files_inspected:
+  - parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecCryptoKeyService.java
+  - parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecCryptoKeysSpi.java
+  - parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecKeyOperationHandler.java
+  - parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecURI.java
+  repository_tree:
+    status: captured
+    sha: 3446a00b268dba6758778799f523bd48e2fd7c4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Parsec Provider plug-in for AWS IoT Greengrass v2. This community component allows AWS
+    IoT Greengrass devices to integrate hardware security solutions using the open-source Parsec project from [Cloud
+    Native Computing Foundation (CNCF)](https://www.cncf.io). Starting from the Greengrass v2.8 release, Parsec
+    can be used as an alternative to the [PKCS#11 Provider](https://docs.aws.amazon.com/greengrass/v2/developerguide/pkcs11-provider-component.html)
+    to manage the creation and storage of private keys within hardware-enforced security boundaries on a variety
+    of platforms, including devices that use a Hardware Security Module (HSM) or a Trusted Platform Module (TPM).
+    With ongoing investment from the open-source community, Parsec is making it easier and more portable to integrate
+    cloud-native applications with an increasing number of diverse hardware security solutions.
+  why_used: Welcome to the Parsec Provider plug-in for AWS IoT Greengrass v2. This community component allows AWS
+    IoT Greengrass devices to integrate hardware security solutions using the open-source Parsec project from [Cloud
+    Native Computing Foundation (CNCF)](https://www.cncf.io). Starting from the Greengrass v2.8 release, Parsec
+    can be used as an alternative to the [PKCS#11 Provider](https://docs.aws.amazon.com/greengrass/v2/developerguide/pkcs11-provider-component.html)
+    to manage the creation and storage of private keys within hardware-enforced security boundaries on a variety
+    of platforms, including devices that use a Hardware Security Module (HSM) or a Trusted Platform Module (TPM).
+    With ongoing investment from the open-source community, Parsec is making it easier and more portable to integrate
+    cloud-native applications with an increasing number of diverse hardware security solutions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-iot-device-sdk
+    - flatten-maven-plugin
+    - greengrass
+    - hamcrest-core
+    - junit-jupiter-api
+    - logback-classic
+    - lombok
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - nucleus
+    - parsec-greengrass-plugin
+    - parsec-java
+    - parsec-jca-java
+    - parsec-testcontainers
+    build_and_package_tools:
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecCryptoKeyService.java,
+    parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecCryptoKeysSpi.java,
+    parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecKeyOperationHandler.java,
+    parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecURI.java'
+  setup_and_usage:
+  - 'Installation and Usage: The AWS IoT Greengrass Core software includes an installer that sets up your device
+    as a Greengrass'
+  - 'Installation and Usage: core device. To successfully provision your device and register it with the AWS IoT
+    service, you'
+  - 'Installation and Usage: need a private key and a corresponding certificate in order to establish trust and
+    a secure'
+  - 'Installation and Usage: connection between your device and the service. There are also various additional resources
+    that'
+  - 'Installation and Usage: need to exist within the cloud to represent and manage your device once it is connected.
+    The process'
+  - 'Installation and Usage: of creating all of these assets is collectively known as *provisioning*.'
+  - 'Installation and Usage: AWS IoT Greengrass v2 supports a variety of provisioning methods, summarised as follows:'
+  - 'Installation and Usage: - **Automatic** provisioning. The private key, device certificate, and all other resources
+    are'
+  limitations:
+  - 'Limitations: Currently, the Parsec Provider plug-in for AWS IoT Greenrass v2 is only supported on Linux devices.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-parsec-provider/blob/main/README.md
+  path: README.md
+  blob_sha: 097981ef2b4d16bb1a7b87fa9f1ce0104cb8a276
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 6afc9cdfc725387232c0607062cdffee7429dd02
+  retrieved: true
+- type: manifest
+  path: parsec-greengrass-plugin/pom.xml
+  blob_sha: ca251d9abb317d84ad71a6b1bdb69349689c5234
+  retrieved: true
+- type: manifest
+  path: parsec-greengrass-run-config/docker/Dockerfile
+  blob_sha: da729ca40423acca35bd2b6b846a97fa9cb945e0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 22719
+    Shell: 7339
+    Dockerfile: 3190
+- type: Git tree
+  status: captured
+  sha: 3446a00b268dba6758778799f523bd48e2fd7c4d
+  truncated: false
+- type: source_file
+  path: parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecCryptoKeyService.java
+  blob_sha: 323265e073afdf20ff3c75b89f7c02258a3361e3
+  retrieved: true
+- type: source_file
+  path: parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecCryptoKeysSpi.java
+  blob_sha: 6bc44d50d63ad599081483fe85b329e0567eac41
+  retrieved: true
+- type: source_file
+  path: parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecKeyOperationHandler.java
+  blob_sha: dbc639422ed8711e665a129e68769484efe28fea
+  retrieved: true
+- type: source_file
+  path: parsec-greengrass-plugin/src/main/java/com/aws/greengrass/security/provider/parsec/ParsecURI.java
+  blob_sha: dea52505067a416cee12e6ab3e5baf962281e618
+  retrieved: true

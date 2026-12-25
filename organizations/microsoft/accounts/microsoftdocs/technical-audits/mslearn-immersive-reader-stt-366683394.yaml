@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:37:37+00:00'
+evidence_fingerprint: b5b1dbde8bb5a4fbd1ffd02c2939dcf2069fe000117e01ae9dfe4ae983367b86
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-immersive-reader-stt
+  repository_id: 366683394
+  url: https://github.com/MicrosoftDocs/mslearn-immersive-reader-stt
+  description: null
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-13T03:34:22Z'
+  stars: 4
+  readme_url: https://github.com/MicrosoftDocs/mslearn-immersive-reader-stt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b14cbaecbf4f8a3dfde3c13b343e802b07606d2f
+  manifest_paths:
+  - src/ImmersiveReaderDemo/ClientApp/package.json
+  source_files_inspected:
+  - src/ImmersiveReaderDemo/ClientApp/src/api/index.js
+  - src/ImmersiveReaderDemo/ClientApp/src/App.js
+  - src/ImmersiveReaderDemo/ClientApp/src/components/index.js
+  - src/ImmersiveReaderDemo/ClientApp/src/config/index.js
+  repository_tree:
+    status: captured
+    sha: 565941ad3f85d947b956fdfcb667863bb5f714df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code for the MS Learn Immersive Reader Demo.
+  why_used: This repo contains the code for the MS Learn Immersive Reader Demo.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - C#
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@microsoft/immersive-reader-sdk'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - extendable-media-recorder
+    - extendable-media-recorder-wav-encoder
+    - react
+    - react-dom
+    - react-query
+    - react-scripts
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ImmersiveReaderDemo/ClientApp/src/api/index.js,
+    src/ImmersiveReaderDemo/ClientApp/src/App.js, src/ImmersiveReaderDemo/ClientApp/src/components/index.js, src/ImmersiveReaderDemo/ClientApp/src/config/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-immersive-reader-stt/blob/main/README.md
+  path: README.md
+  blob_sha: b14cbaecbf4f8a3dfde3c13b343e802b07606d2f
+  retrieved: true
+- type: manifest
+  path: src/ImmersiveReaderDemo/ClientApp/package.json
+  blob_sha: 031b64918e22d2f05d390633686883dc50bfff9b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 25934
+    C#: 13472
+    Shell: 5358
+    HTML: 1912
+    CSS: 607
+- type: Git tree
+  status: captured
+  sha: 565941ad3f85d947b956fdfcb667863bb5f714df
+  truncated: false
+- type: source_file
+  path: src/ImmersiveReaderDemo/ClientApp/src/api/index.js
+  blob_sha: 447941c4b512b4efc6dd89978be796ae76c6b23f
+  retrieved: true
+- type: source_file
+  path: src/ImmersiveReaderDemo/ClientApp/src/App.js
+  blob_sha: 7b2ce3a07918827ab307e455ec17978db9b7c2c5
+  retrieved: true
+- type: source_file
+  path: src/ImmersiveReaderDemo/ClientApp/src/components/index.js
+  blob_sha: 9341ebda41a47e00c8d314197a05d16520bdb769
+  retrieved: true
+- type: source_file
+  path: src/ImmersiveReaderDemo/ClientApp/src/config/index.js
+  blob_sha: 16b5aadf4877ed4ba7e0331194ff5ae325850916
+  retrieved: true

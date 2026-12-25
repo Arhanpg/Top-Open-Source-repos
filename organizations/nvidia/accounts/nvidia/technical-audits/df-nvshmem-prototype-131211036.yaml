@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:36:17+00:00'
+evidence_fingerprint: 869eff76b96962a995aa68b186673598a6f5fa12f6198d34cc386345f60870f1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/df-nvshmem-prototype
+  repository_id: 131211036
+  url: https://github.com/NVIDIA/df-nvshmem-prototype
+  description: 'Prototype of OpenSHMEM for NVIDIA GPUs, developed as part of DoE Design Forward '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-04-26T22:19:52Z'
+  stars: 24
+  readme_url: https://github.com/NVIDIA/df-nvshmem-prototype/blob/master/README
+  readme_path: README
+  readme_sha: 1dee3051cc8f40e1e8a02cbff655799e316d1e4f
+  manifest_paths:
+  - Makefile
+  - microbench/Makefile
+  source_files_inspected:
+  - build.sh
+  - nvshmem.h
+  - nvshmem_constants.h
+  - nvshmem_device.h
+  repository_tree:
+    status: captured
+    sha: cc29f43d538b8807afaf454491fe98d35da62e32
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVSHMEM Overview ****************
+  why_used: Prototype of OpenSHMEM for NVIDIA GPUs, developed as part of DoE Design Forward
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C
+    - Makefile
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, nvshmem.h,
+    nvshmem_constants.h, nvshmem_device.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/df-nvshmem-prototype/blob/master/README
+  path: README
+  blob_sha: 1dee3051cc8f40e1e8a02cbff655799e316d1e4f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 51c1f05c16560bcdae5410b0b9dd2e5c31098766
+  retrieved: true
+- type: manifest
+  path: microbench/Makefile
+  blob_sha: 6c026efd246a5297576aeb5f241b20b2ac45604a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 73343
+    C: 9680
+    Makefile: 3751
+    Shell: 640
+    Python: 212
+- type: Git tree
+  status: captured
+  sha: cc29f43d538b8807afaf454491fe98d35da62e32
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: b62f3b64c8c0dcaab2ccb00d0ff3a00cfdb324bd
+  retrieved: true
+- type: source_file
+  path: nvshmem.h
+  blob_sha: 19ae714d763c6c3f6627715d34a66fa601e44979
+  retrieved: true
+- type: source_file
+  path: nvshmem_constants.h
+  blob_sha: 13bab1702e06fb8a192e11e07d044df3edac85ff
+  retrieved: true
+- type: source_file
+  path: nvshmem_device.h
+  blob_sha: 04fc5034d90fb6727c1ee7751c04e166e3dd4146
+  retrieved: true

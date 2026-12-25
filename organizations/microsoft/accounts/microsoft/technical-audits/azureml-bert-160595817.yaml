@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:34:33+00:00'
+evidence_fingerprint: 02386324da896c0a7f3645ebc92db8b1855663a1767a8769adc767f371eb3572
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureML-BERT
+  repository_id: 160595817
+  url: https://github.com/microsoft/AzureML-BERT
+  description: End-to-End recipes for pre-training and fine-tuning BERT using Azure Machine Learning Service
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T18:59:00Z'
+  stars: 405
+  readme_url: https://github.com/microsoft/AzureML-BERT/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 23c7f05b18aaa39f847c9033e272a8f20b81b06d
+  manifest_paths:
+  - finetune/PyTorch/dockerfile
+  source_files_inspected:
+  - finetune/evaluate_squad.py
+  - finetune/PyTorch/azureml_bert_util.py
+  - finetune/PyTorch/run_classifier_azureml.py
+  - finetune/run_classifier_azureml.py
+  repository_tree:
+    status: captured
+    sha: d5c87598a9f2978945fba79c17709b2c96500fb3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains end-to-end recipes to pretrain and finetune the BERT (Bidirectional Encoder Representations
+    from Transformers) language representation model using Azure Machine Learning service.
+  why_used: End-to-End recipes for pre-training and fine-tuning BERT using Azure Machine Learning Service
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: finetune/evaluate_squad.py,
+    finetune/PyTorch/azureml_bert_util.py, finetune/PyTorch/run_classifier_azureml.py, finetune/run_classifier_azureml.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureML-BERT/blob/master/README.md
+  path: README.md
+  blob_sha: 23c7f05b18aaa39f847c9033e272a8f20b81b06d
+  retrieved: true
+- type: manifest
+  path: finetune/PyTorch/dockerfile
+  blob_sha: 5fe7395720b499d6f452383d426570cf3648f869
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 255322
+    Python: 250710
+- type: Git tree
+  status: captured
+  sha: d5c87598a9f2978945fba79c17709b2c96500fb3
+  truncated: false
+- type: source_file
+  path: finetune/evaluate_squad.py
+  blob_sha: a1f7a9f60a2c33e679ca0977bda51dd86de812bf
+  retrieved: true
+- type: source_file
+  path: finetune/PyTorch/azureml_bert_util.py
+  blob_sha: dc60d8e69e8e604d8ab3f60c0e0ca886ba82a996
+  retrieved: true
+- type: source_file
+  path: finetune/PyTorch/run_classifier_azureml.py
+  blob_sha: 8791e4e6476fc5a5c2ac581b2b9c4fe5e5cffd8c
+  retrieved: true
+- type: source_file
+  path: finetune/run_classifier_azureml.py
+  blob_sha: 9c2aad68819c148ed8043a194d23402c59b6c9cc
+  retrieved: true

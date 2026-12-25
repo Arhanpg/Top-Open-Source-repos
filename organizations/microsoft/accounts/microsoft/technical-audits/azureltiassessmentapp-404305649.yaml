@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:30:09+00:00'
+evidence_fingerprint: ce9fb8057a83f9e3cae237bd3b310163b31efaefadbb6b0a6d3d69c0f955b7b6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureLTIAssessmentApp
+  repository_id: 404305649
+  url: https://github.com/microsoft/AzureLTIAssessmentApp
+  description: Most modern Learning Management systems (LMS), such as Moodle using LTI protocol - an education technology,
+    which represents a method for a learning system to connect with external applications.  Assessment App is an
+    LTI extension, implemented as a web application, which can be integrated into LMS using LTI protocol to allow
+    Educators to easily create and manage assessments.  The Assessment App aims to reduce time spent by Educators
+    on assessment management because it works independently from any LMS, provides a unified user interface and
+    eliminates the need to transfer the questions from one format to another when switching between different LMS.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-19T09:37:05Z'
+  stars: 17
+  readme_url: https://github.com/microsoft/AzureLTIAssessmentApp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f28a8b7090bce960825011229e4a5a58fe495df
+  manifest_paths:
+  - client/package.json
+  source_files_inspected:
+  - client/src/utils/FluentUI/index.ts
+  - client/src/App.tsx
+  - client/src/components/AssessmentCommandBar.tsx
+  - client/src/components/AssessmentStatisticsComponent.tsx
+  repository_tree:
+    status: captured
+    sha: 369321f2dd6da8143412469b3ce70ce0f2895dc7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Most modern Learning Management systems (LMS), such as Moodle, Blackboard and Canvas, support extensions
+    using LTI protocol - an education technology, which represents a method for a learning system to connect with
+    external applications.
+  why_used: Most modern Learning Management systems (LMS), such as Moodle using LTI protocol - an education technology,
+    which represents a method for a learning system to connect with external applications.  Assessment App is an
+    LTI extension, implemented as a web application, which can be integrated into LMS using LTI protocol to allow
+    Educators to easily create and manage assessments.  The Assessment App aims to reduce time spent by Educators
+    on assessment management because it works independently from any LMS, provides a unified user interface and
+    eliminates the need to transfer the questions from one format to another when switching between different LMS.
+  core_features:
+  - name: '**Single Sign-On (SSO)** - to access the Assessment App, users only need to sign into their institution’s
+      LMS.'
+    description: '**Single Sign-On (SSO)** - to access the Assessment App, users only need to sign into their institution’s
+      LMS.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: '**Participants and Grading** - the Assessment App securely retrieves the course participants from LMS
+      and returns their grades back to LMS grade book.'
+    description: '**Participants and Grading** - the Assessment App securely retrieves the course participants from
+      LMS and returns their grades back to LMS grade book.'
+    evidence:
+    - 'README.md#Key Features:'
+  - name: '**Assessment Analytics** - illustrative insights for educators.'
+    description: '**Assessment Analytics** - illustrative insights for educators.'
+    evidence:
+    - 'README.md#Key Features:'
+  technology_stack:
+    languages:
+    - TypeScript
+    - C#
+    - PowerShell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/msal-browser'
+    - '@azure/msal-react'
+    - '@azure/static-web-apps-cli'
+    - '@fluentui/example-data'
+    - '@fluentui/react'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/d3'
+    - '@types/file-saver'
+    - '@types/html-to-text'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-helmet'
+    - '@types/react-router-dom'
+    - '@types/selenium-webdriver'
+    - axios
+    - azure-functions-core-tools
+    - concurrently
+    - d3
+    - fast-xml-parser
+    - file-saver
+    - gift-pegjs
+    - html-react-parser
+    - nth-check
+    - react
+    - react-countdown-circle-timer
+    - react-dev-utils
+    - react-dom
+    - react-grid-system
+    - react-helmet
+    - react-router-dom
+    - react-scripts
+    - resolve-url-loader
+    - selenium-webdriver
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/src/utils/FluentUI/index.ts,
+    client/src/App.tsx, client/src/components/AssessmentCommandBar.tsx, client/src/components/AssessmentStatisticsComponent.tsx'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureLTIAssessmentApp/blob/main/README.md
+  path: README.md
+  blob_sha: 6f28a8b7090bce960825011229e4a5a58fe495df
+  retrieved: true
+- type: manifest
+  path: client/package.json
+  blob_sha: ba45e2eb554064658e61718ab01a8ae303bca7e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 188429
+    C#: 94619
+    PowerShell: 24319
+    HTML: 1721
+    CSS: 930
+- type: Git tree
+  status: captured
+  sha: 369321f2dd6da8143412469b3ce70ce0f2895dc7
+  truncated: false
+- type: source_file
+  path: client/src/utils/FluentUI/index.ts
+  blob_sha: 35854dd6366fe0ea5e52e5a8c95a1e3e1b51586b
+  retrieved: true
+- type: source_file
+  path: client/src/App.tsx
+  blob_sha: 86a29c5af96b10a7331f62083c5237d5fbfc222b
+  retrieved: true
+- type: source_file
+  path: client/src/components/AssessmentCommandBar.tsx
+  blob_sha: e96cf25c165de64b133d0bdc05a82fce9b9256c7
+  retrieved: true
+- type: source_file
+  path: client/src/components/AssessmentStatisticsComponent.tsx
+  blob_sha: dc0714c1e9f1d26b4c0b9c72bd851fa06d68b175
+  retrieved: true

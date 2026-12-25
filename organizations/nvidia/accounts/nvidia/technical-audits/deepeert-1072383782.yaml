@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:33:22+00:00'
+evidence_fingerprint: b9086684ec49d112c8756e5c3f70ca2627c93ed7ebaa558247f07b7c00b27527
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/deepeeRT
+  repository_id: 1072383782
+  url: https://github.com/NVIDIA/deepeeRT
+  description: A Library for Double Precision Ray Tracing
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T17:04:15Z'
+  stars: 18
+  readme_url: https://github.com/NVIDIA/deepeeRT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b3551122920c23155c95a34deaf28e90d76cc6ca
+  manifest_paths:
+  - CMakeLists.txt
+  - dprt/CMakeLists.txt
+  - miniapp/CMakeLists.txt
+  - dprt/cuBQL/CMakeLists.txt
+  - dprt/owl/CMakeLists.txt
+  - .github/ci/install-test/CMakeLists.txt
+  source_files_inspected:
+  - .github/ci/install-test/main.c
+  - .github/ci/install-test/main.cpp
+  - 3rdParty/tinyOBJ/tiny_obj_loader.h
+  - dprt/Backend.cpp
+  repository_tree:
+    status: captured
+    sha: 7dd6d7df5c9d7e4716cd107d24dc94cc0011ff23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Build Status:'
+  why_used: A Library for Double Precision Ray Tracing
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/ci/install-test/main.c,
+    .github/ci/install-test/main.cpp, 3rdParty/tinyOBJ/tiny_obj_loader.h, dprt/Backend.cpp'
+  setup_and_usage:
+  - 'Building and Usage: Preferred way of using this library is as a git submodule through'
+  - 'Building and Usage: cmaked, included in your CMake script via'
+  - 'Building and Usage: add_subdirectory( /deepeeRT EXCLUDE_FROM_ALL)'
+  - 'Building and Usage: then linked to your library as'
+  - 'Building and Usage: target_link_libraries(yourLib PUBLIC deepeeRT)'
+  - 'Building and Usage: This project uses "modern cmake", so this should pull in all'
+  - 'Building and Usage: dependencies, includes, defines, etc.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/deepeeRT/blob/main/README.md
+  path: README.md
+  blob_sha: b3551122920c23155c95a34deaf28e90d76cc6ca
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 91e4f05aa748e8cae187c641888187fcfaeb8625
+  retrieved: true
+- type: manifest
+  path: dprt/CMakeLists.txt
+  blob_sha: 2a607c0be8b30613286ef37057f3a4049bcededc
+  retrieved: true
+- type: manifest
+  path: miniapp/CMakeLists.txt
+  blob_sha: 7024c859e20b2b971c0c70b92288093ba8401b96
+  retrieved: true
+- type: manifest
+  path: dprt/cuBQL/CMakeLists.txt
+  blob_sha: 53a53c39f715c9c874b0066f5129b9ef811d186f
+  retrieved: true
+- type: manifest
+  path: dprt/owl/CMakeLists.txt
+  blob_sha: 2f5f888dc4fd6b883d2ddea9d84256c2841aa0db
+  retrieved: true
+- type: manifest
+  path: .github/ci/install-test/CMakeLists.txt
+  blob_sha: 05ca4013d536c549b628b5c38850ba68fd22d401
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 102659
+    C++: 55327
+    CMake: 12868
+    C: 11496
+- type: Git tree
+  status: captured
+  sha: 7dd6d7df5c9d7e4716cd107d24dc94cc0011ff23
+  truncated: false
+- type: source_file
+  path: .github/ci/install-test/main.c
+  blob_sha: 9d7c8fcf1b4b2f09a39448840de8dd62f162ce64
+  retrieved: true
+- type: source_file
+  path: .github/ci/install-test/main.cpp
+  blob_sha: aa442904163f9785715e74e9d0d110d894d28908
+  retrieved: true
+- type: source_file
+  path: 3rdParty/tinyOBJ/tiny_obj_loader.h
+  blob_sha: 7fa95c901786b0f50ab0b15e41896fc8dd51c509
+  retrieved: true
+- type: source_file
+  path: dprt/Backend.cpp
+  blob_sha: 9a27ee4f5c789e462404380a972e678509440264
+  retrieved: true

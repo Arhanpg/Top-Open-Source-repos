@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:33:45+00:00'
+evidence_fingerprint: 1d44100fafeebcb6d5d7d4f29df5a4d241d1cd844aee46faf33e61677d0fb277
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudrun-gpus-opencv-cuda-demo
+  repository_id: 839325275
+  url: https://github.com/GoogleCloudPlatform/cloudrun-gpus-opencv-cuda-demo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T23:51:07Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/cloudrun-gpus-opencv-cuda-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0e83b6eec558d749797ddd90cd8904386644898
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - entrypoint.sh
+  - pipeline/cpu_pipeline.py
+  - pipeline/gpu_pipeline.py
+  repository_tree:
+    status: captured
+    sha: 6498fc11f2cb54adb0d457d77cd5c3fa463f04ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**crGPU** is simple demo that leverages GPUs on Cloud Run to accelerate OpenCV workloads with CUDA.'
+  why_used: '**crGPU** is simple demo that leverages GPUs on Cloud Run to accelerate OpenCV workloads with CUDA.'
+  core_features:
+  - name: This sample demo uses Farneback algorithm for estimating optical flow. It supports both CPU and GPU (CUDA
+      based) implementations from OpenCV.
+    description: This sample demo uses Farneback algorithm for estimating optical flow. It supports both CPU and
+      GPU (CUDA based) implementations from OpenCV.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - HTML
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Werkzeug
+    - numpy
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, entrypoint.sh,
+    pipeline/cpu_pipeline.py, pipeline/gpu_pipeline.py'
+  setup_and_usage:
+  - 'Usage: Open the local or deployed url and select whether you want the video to be processed on the CPU or the
+    GPU. Also select the post-processing effect and the resolution. Compare the stats for multiple resolutions to
+    observe what improvments in performance GPUs bring.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudrun-gpus-opencv-cuda-demo/blob/main/README.md
+  path: README.md
+  blob_sha: c0e83b6eec558d749797ddd90cd8904386644898
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: eaaa16f181402f4c445cb5baa2e0827fe26bf1ee
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 266ae012541296794eca2ef0a0ed7e21521d5c05
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 17894
+    JavaScript: 7328
+    CSS: 7068
+    HTML: 6718
+    Dockerfile: 2826
+    Shell: 800
+- type: Git tree
+  status: captured
+  sha: 6498fc11f2cb54adb0d457d77cd5c3fa463f04ef
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 5076bec2f3ea0a2c4b8c457f3914341f0d0f183f
+  retrieved: true
+- type: source_file
+  path: entrypoint.sh
+  blob_sha: ddc97c1258f015925ddc80a7cbc8b4f50f16092e
+  retrieved: true
+- type: source_file
+  path: pipeline/cpu_pipeline.py
+  blob_sha: 163eab60bc5c73d9f782fbb052296368310aa4ab
+  retrieved: true
+- type: source_file
+  path: pipeline/gpu_pipeline.py
+  blob_sha: 964e29819226b8c2d1068d1ac39753d698f900c0
+  retrieved: true

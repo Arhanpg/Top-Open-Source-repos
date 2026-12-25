@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:46:09+00:00'
+evidence_fingerprint: 6bff825301e220b8aa42d5d0e2fe73975732103ae2f69b649339afb2373b74f6
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Kaito-Exec-Docs
+  repository_id: 1117083777
+  url: https://github.com/Azure/Kaito-Exec-Docs
+  description: E2E Executable Docs for Kubernetes AI Toolchain Operator (KAITO)
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-15T22:55:36Z'
+  stars: 0
+  readme_url: https://github.com/Azure/Kaito-Exec-Docs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4afc7b50421e7a49fe1fa243b58f7d4679d76883
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/test.sh
+  repository_tree:
+    status: captured
+    sha: 73e0f5cf8108aa30093193cfc82586429541e7a9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is a playground for **end-to-end KAITO workloads on AKS**, built around **Executable
+    Docs** – self-testing markdown playbooks that take you from an empty subscription to a running, app-ready model
+    endpoint.
+  why_used: E2E Executable Docs for Kubernetes AI Toolchain Operator (KAITO)
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/test.sh'
+  setup_and_usage:
+  - 'Getting Started: Documentation and guides are available in the docs/ directory. A good starting sequence is:'
+  - 'Getting Started: 1. docs/Create_AKS.md – create a suitable AKS cluster.'
+  - 'Getting Started: 2. docs/Check_VM_Quota.md – validate GPU quota.'
+  - 'Getting Started: 3. docs/Install_Kaito_On_AKS.md – install KAITO on your AKS cluster.'
+  - 'Getting Started: 4. docs/incubation/Deploy_Kaito_Workspace.md – deploy a KAITO workspace and model.'
+  - 'Getting Started: Once you have a stable, testable KAITO endpoint, you can build applications (chat, RAG, agents,
+    vision, streaming, etc.) on top.'
+  - 'MCP Server (innovation-engine-mcp) – Developer Quick Start: The innovation-engine-mcp/ folder contains an experimental
+    MCP server that can be used to surface KAITO and Executable Doc workflows.'
+  - 'MCP Server (innovation-engine-mcp) – Developer Quick Start: First, scaffold and validate a simple MCP server
+    using KMCP:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Kaito-Exec-Docs/blob/main/README.md
+  path: README.md
+  blob_sha: 4afc7b50421e7a49fe1fa243b58f7d4679d76883
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 115824
+    Shell: 390
+- type: Git tree
+  status: captured
+  sha: 73e0f5cf8108aa30093193cfc82586429541e7a9
+  truncated: false
+- type: source_file
+  path: scripts/test.sh
+  blob_sha: 2dc33190e163c8e3cdd2adc376952a76ff78a3c8
+  retrieved: true

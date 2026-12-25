@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:45:37+00:00'
+evidence_fingerprint: ed7588e589f000d98c95a52f34c3f31b68f72374b9052ccaa2219b7ef537fde9
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/transformer-gan
+  repository_id: 349561227
+  url: https://github.com/amazon-science/transformer-gan
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-18T21:02:11Z'
+  stars: 50
+  readme_url: https://github.com/amazon-science/transformer-gan/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fea8637c1e1e048ef41bb019b94726c1a7926138
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - BERT/main.py
+  - __init__.py
+  - BERT/tokenization_midi.py
+  repository_tree:
+    status: captured
+    sha: f6ed5a54ddef39b50276d37202966a7c22284c76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Symbolic Music Generation with Transformer-GANs
+  why_used: Symbolic Music Generation with Transformer-GANs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BERT/main.py, __init__.py,
+    BERT/__init__.py, BERT/tokenization_midi.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/transformer-gan/blob/main/README.md
+  path: README.md
+  blob_sha: fea8637c1e1e048ef41bb019b94726c1a7926138
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 3e3ef80e61db3428aab0d21a88b5709ca12b95fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 280227
+    Shell: 745
+- type: Git tree
+  status: captured
+  sha: f6ed5a54ddef39b50276d37202966a7c22284c76
+  truncated: false
+- type: source_file
+  path: BERT/main.py
+  blob_sha: 8f916c22e907eaf75eda43f381f85725982919fb
+  retrieved: true
+- type: source_file
+  path: __init__.py
+  blob_sha: 97fa08f7610c2c4a8b9f392e95b3e3e98c306967
+  retrieved: true
+- type: source_file
+  path: BERT/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: BERT/tokenization_midi.py
+  blob_sha: 934ee076de10f57931c41fa4c3a5601deb18c6dd
+  retrieved: true

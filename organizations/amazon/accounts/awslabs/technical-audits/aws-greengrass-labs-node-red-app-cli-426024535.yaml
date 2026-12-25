@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:32:49+00:00'
+evidence_fingerprint: 46227488f0eb958ca1cb834a9340e5b48996b827791c21fc9fa6344b3802e266
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-node-red-app-cli
+  repository_id: 426024535
+  url: https://github.com/awslabs/aws-greengrass-labs-node-red-app-cli
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T09:28:07Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-node-red-app-cli/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10c2d4b87cdc1973d9e2b9709b760e71df143115
+  manifest_paths:
+  - package.json
+  - examples/aws-services/data/package.json
+  - examples/basic/data/package.json
+  - examples/stream-manager/data/package.json
+  source_files_inspected:
+  - lib/index.js
+  - src/index.ts
+  - lib/awsclient.test.d.ts
+  - lib/awsclient.test.js
+  repository_tree:
+    status: captured
+    sha: f412b2d41a7d0ddf7feefa4c4fe807e40c779e34
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A CLI tool that create Greengrass v2 components from your Node-RED flows.
+  why_used: A CLI tool that create Greengrass v2 components from your Node-RED flows.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-ec2'
+    - '@aws-sdk/client-greengrassv2'
+    - '@aws-sdk/client-iot'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/credential-provider-ini'
+    - '@aws-sdk/lib-storage'
+    - '@types/archiver'
+    - '@types/bcrypt'
+    - '@types/inquirer'
+    - '@types/jest'
+    - '@types/listr'
+    - '@types/semver'
+    - '@types/tmp'
+    - archiver
+    - arg
+    - bcrypt
+    - chalk
+    - commander
+    - execa
+    - inquirer
+    - jest
+    - listr2
+    - node-red-contrib-aws
+    - node-red-contrib-aws-stream-manager
+    - semver
+    - tmp
+    - ts-jest
+    - yaml
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/index.js, src/index.ts,
+    lib/awsclient.test.d.ts, lib/awsclient.test.js'
+  setup_and_usage:
+  - 'Installation: You can run this tool via npx or by cloning the repo locally.'
+  - 'Usage: Node-RED applications can be created and deployed in 4 simple steps:'
+  - 'Usage: 1. Launch Node-RED on your development machine (laptop, VM, cloud instance) either via docker or from
+    the host'
+  - 'Usage: 1. Design you application in Node-RED as one or multiple flows'
+  - 'Usage: 1. Deploy the flows locally'
+  - 'Usage: For installing and running Node-RED and creating flows, please refer to Node-RED documentation.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-node-red-app-cli/blob/main/README.md
+  path: README.md
+  blob_sha: 10c2d4b87cdc1973d9e2b9709b760e71df143115
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 37dd0cce809f94be162a489da6c93241317a9f4a
+  retrieved: true
+- type: manifest
+  path: examples/aws-services/data/package.json
+  blob_sha: 54eb26f37aea861613b99c77033997b8703091fb
+  retrieved: true
+- type: manifest
+  path: examples/basic/data/package.json
+  blob_sha: b788fd491dd91aae164f823097d59ffa7b8b1896
+  retrieved: true
+- type: manifest
+  path: examples/stream-manager/data/package.json
+  blob_sha: 694a67120f7be3de8efefe587ffa7f97785709cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 33444
+    JavaScript: 6484
+- type: Git tree
+  status: captured
+  sha: f412b2d41a7d0ddf7feefa4c4fe807e40c779e34
+  truncated: false
+- type: source_file
+  path: lib/index.js
+  blob_sha: 4e23376d184f1df27b02b66b980c7c589bf5750e
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: aabc49df057879d075e1942a77499b5af0b5796c
+  retrieved: true
+- type: source_file
+  path: lib/awsclient.test.d.ts
+  blob_sha: cb0ff5c3b541f646105198ee23ac0fc3d805023e
+  retrieved: true
+- type: source_file
+  path: lib/awsclient.test.js
+  blob_sha: 87c9518c0e709b9c22b51262a530347626e4c09a
+  retrieved: true

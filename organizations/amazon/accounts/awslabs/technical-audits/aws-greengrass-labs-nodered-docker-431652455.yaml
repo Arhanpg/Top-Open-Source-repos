@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:37:13+00:00'
+evidence_fingerprint: 2531cfe8e962eae2f3430c1ca35b352ffd270346eb45f33f00d1985d8b622fa0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-nodered-docker
+  repository_id: 431652455
+  url: https://github.com/awslabs/aws-greengrass-labs-nodered-docker
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-10T09:54:58Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-nodered-docker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ad551808c639f32f8b5ac81c806f7f5e87154eed
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 85429d298560f7378470149f071a1d6b46d4f2a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This component deploys Node-RED onto a Greengrass device using the nodered/node-red container from Docker
+    Hub. The Node-Red environment has access to all the environment variable resources set by Greengrass which allows
+    to interact with Greengrass services and other component such as TokenExchangeServer and StreamManager. For
+    this it uses host networking mode. If you prefer running the container with bridge networking or dedicated networking
+    you might not be able to access external services without additional configuration of the host.
+  why_used: This component deploys Node-RED onto a Greengrass device using the nodered/node-red container from Docker
+    Hub. The Node-Red environment has access to all the environment variable resources set by Greengrass which allows
+    to interact with Greengrass services and other component such as TokenExchangeServer and StreamManager. For
+    this it uses host networking mode. If you prefer running the container with bridge networking or dedicated networking
+    you might not be able to access external services without additional configuration of the host.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-nodered-docker/blob/main/README.md
+  path: README.md
+  blob_sha: ad551808c639f32f8b5ac81c806f7f5e87154eed
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 85429d298560f7378470149f071a1d6b46d4f2a0
+  truncated: false

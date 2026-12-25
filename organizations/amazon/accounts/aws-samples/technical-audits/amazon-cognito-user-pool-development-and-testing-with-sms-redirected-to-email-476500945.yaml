@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:37:05+00:00'
+evidence_fingerprint: 39ddd2ba50d3d2eedefe2d6d6675e9499d9fbbef9d3895e0465546b60ba4982c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email
+  repository_id: 476500945
+  url: https://github.com/aws-samples/amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-14T00:34:00Z'
+  stars: 12
+  readme_url: https://github.com/aws-samples/amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 47795b7e39b91eb42d273033b847ab9de7a9cb16
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e068234f6fcf9e8c060127d2c4f4234baf00af3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: You can use a Custom SMS sender Lambda trigger to evaluate the SMS capabilities of Amazon Cognito user
+    pool. You can set up a test environment that, instead of sending SMS messages, sends messages to an email address
+    that you choose.
+  why_used: You can use a Custom SMS sender Lambda trigger to evaluate the SMS capabilities of Amazon Cognito user
+    pool. You can set up a test environment that, instead of sending SMS messages, sends messages to an email address
+    that you choose.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Notes and security considerations: 1. Don’t use this solution in a production environment.'
+  - 'Notes and security considerations: 2. The codes that this solution generates are private and can be used to
+    gain access to your app. All SMS messages are'
+  - 'Notes and security considerations: sent to a single email address. Secure access to your SNS topic accordingly.'
+  - 'Notes and security considerations: 3. You create all of the resources that this solution uses, including the
+    CloudWatch log groups, in one stack. Make a'
+  - 'Notes and security considerations: copy of any Lambda function logs that you want to preserve before you delete
+    a stack from this template.'
+  - 'Notes and security considerations: 4. When your CloudFormation stack creates custom resources, the helper function
+    activates and adds the AWS Encryption'
+  - 'Notes and security considerations: SDK to the custom SMS sender function as a Lambda layer. When you delete
+    the stack, you also remove the AWS'
+  - 'Notes and security considerations: Encryption SDK layer. You can’t edit your custom SMS sender Lambda function
+    from the Amazon Cognito console.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email/blob/main/README.md
+  path: README.md
+  blob_sha: 47795b7e39b91eb42d273033b847ab9de7a9cb16
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: e068234f6fcf9e8c060127d2c4f4234baf00af3a
+  truncated: false

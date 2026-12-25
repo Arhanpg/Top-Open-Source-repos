@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:46:58+00:00'
+evidence_fingerprint: 1ae0ff5ab67eef8d63b279911c79c91db099ba29f3dbcca2696ccbf0625ce5a2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cluster-health-scanner
+  repository_id: 842124424
+  url: https://github.com/GoogleCloudPlatform/cluster-health-scanner
+  description: Cluster Health Scanner is an open-source E2E diagnostic tool offered by Google Cloud for evaluating
+    the health, performance, and reliability of TPU and GPU
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T16:48:59Z'
+  stars: 40
+  readme_url: https://github.com/GoogleCloudPlatform/cluster-health-scanner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f055741f30aa281c7579616b39d997abe181a24
+  manifest_paths:
+  - Dockerfile
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/chs/main.py
+  - src/chs/__init__.py
+  - src/chs/boh_generator.py
+  - src/chs/cli/__init__.py
+  repository_tree:
+    status: captured
+    sha: 8a6577a5f2b02e73fcf9f833bc54629fd429829c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cluster Health Scanner (CHS) is an end-to-end diagnostic tool for evaluating the health, performance,
+    and reliability of TPU and GPU hardware. It abstracts away the underlying infrastructure so that the same tool
+    runs natively on Kubernetes (including Google Kubernetes Engine (GKE)), Slurm, and standalone TPU and GPU VMs,
+    with a unified, deterministic approach to hardware validation.
+  why_used: Cluster Health Scanner is an open-source E2E diagnostic tool offered by Google Cloud for evaluating
+    the health, performance, and reliability of TPU and GPU
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - Smarty
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - accelerator_microbenchmarks
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - archspec
+    - attrs
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - colorama
+    - contourpy
+    - cryptography
+    - google-cloud-compute
+    - google-cloud-storage
+    - kubernetes
+    - platformdirs
+    - protobuf
+    - pyyaml
+    - questionary
+    - ramble
+    - rich
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/chs/main.py, src/chs/__init__.py,
+    src/chs/boh_generator.py, src/chs/cli/__init__.py'
+  setup_and_usage:
+  - 'Installation: Install CHS using either the Python package or the container image on the machine that runs the
+    tests — **any machine with a kubeconfig** for Kubernetes, the **controller or login node** for Slurm, or **the
+    TPU or GPU VM itself** for standalone mode (see Where to run for environment setup).'
+  - 'Quickstart: > **Tip:** Append --help to any command for detailed usage, or see the CLI reference for all commands
+    and options.'
+  limitations:
+  - 'Limitations: - Multiple TPU slices can be tested in parallel in a single run, with a **max** topology per slice
+    of 4x4x4 on TPU7x and 16x16 on TPU v6e.'
+  - 'Limitations: - **Cross-slice testing** is not supported; each TPU slice is tested independently.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cluster-health-scanner/blob/main/README.md
+  path: README.md
+  blob_sha: 4f055741f30aa281c7579616b39d997abe181a24
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d5c7c73d4925eb59c994325a2d7bae2d1c85fad1
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 4a8740c2527fbfa7f89ed01d8528f51e77e41b68
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bc6c3709606c7de6ccabd69dcacd0f3729ab9270
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e8e0239bbcff7fb3ccc368793647af5803489839
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2833786
+    HTML: 51320
+    Smarty: 6746
+    Dockerfile: 2732
+    Shell: 529
+- type: Git tree
+  status: captured
+  sha: 8a6577a5f2b02e73fcf9f833bc54629fd429829c
+  truncated: false
+- type: source_file
+  path: src/chs/main.py
+  blob_sha: 36aacf51796da1c9ab87e9e2c0ec0e3378038e2b
+  retrieved: true
+- type: source_file
+  path: src/chs/__init__.py
+  blob_sha: 1b38a248fdcee3b0255671d935e9b6bd2b28a89a
+  retrieved: true
+- type: source_file
+  path: src/chs/boh_generator.py
+  blob_sha: 701a821b986e42da999066be2af41c897882c349
+  retrieved: true
+- type: source_file
+  path: src/chs/cli/__init__.py
+  blob_sha: ca6d77b7abf08c1dc53e0bb45ea89698deee2d87
+  retrieved: true

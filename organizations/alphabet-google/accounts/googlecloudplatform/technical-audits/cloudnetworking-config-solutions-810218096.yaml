@@ -1,0 +1,224 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:32:18+00:00'
+evidence_fingerprint: 85bf48ae3a96658bfd3ed7597db4089d71c02a51711b5a5759594a9aa6e245c0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudnetworking-config-solutions
+  repository_id: 810218096
+  url: https://github.com/GoogleCloudPlatform/cloudnetworking-config-solutions
+  description: Cloud Networking config solution makes it easy for you to connect your on-premises network or VPC
+    to Google-managed services.The solution simplifies complex network configurations and takes care of that for
+    you, so you can focus on your business. Plus, it's designed to be scalable and reliable, so you can count on
+    it to handle your growing needs.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T08:37:24Z'
+  stars: 26
+  readme_url: https://github.com/GoogleCloudPlatform/cloudnetworking-config-solutions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2acd1a756122c2f8088776968564a99ecf3c284c
+  manifest_paths:
+  - config-generator-beta/requirements.txt
+  - execution/test/integration/common_utils/go.mod
+  - execution/test/integration/networking/go.mod
+  - execution/test/integration/network-security-integration/PacketMirroringRule/go.mod
+  - execution/test/integration/networking/FirewallEndpoint/go.mod
+  - execution/test/integration/producer/AlloyDB/go.mod
+  source_files_inspected:
+  - config-generator-beta/config_generator.py
+  - config-generator-beta/utilities/config_generator_engine.py
+  - config-generator-beta/utilities/defaults_json_loader.py
+  repository_tree:
+    status: captured
+    sha: cabfe88efff61f49b90ef220bdd2b81a8b0a3817
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository leverages pre-built terraform templates to streamline the setup and management of Google
+    Cloud's networking infrastructure. This project accelerates your access to managed services like AlloyDB, GKE,
+    Vertex AI services, Cloud SQL and Memorystore for Redis Clusters while maintaining robust security boundaries
+    between your on-premises resources and the cloud environment. By defining role-based stages, the solution ensures
+    that only authorized users can modify specific network components, adhering to the principle of least privilege
+    and enhancing overall security.
+  why_used: Cloud Networking config solution makes it easy for you to connect your on-premises network or VPC to
+    Google-managed services.The solution simplifies complex network configurations and takes care of that for you,
+    so you can focus on your business. Plus, it's designed to be scalable and reliable, so you can count on it to
+    handle your growing needs.
+  core_features:
+  - name: '**Click-to-Deploy Functionality:**'
+    description: '**Click-to-Deploy Functionality:**'
+    evidence:
+    - README.md#Deployment Features
+  - name: 'Increased coverage for AlloyDB: Expanded support with PSA and PSC. (PSA Documentation)'
+    description: 'Increased coverage for AlloyDB: Expanded support with PSA and PSC. (PSA Documentation)'
+    evidence:
+    - README.md#Deployment Features
+  - name: Expanded support for External Load Balancers. (ELB Documentation)
+    description: Expanded support for External Load Balancers. (ELB Documentation)
+    evidence:
+    - README.md#Deployment Features
+  - name: Expanded support for External Network Passthrough Load Balancers. (ENLB Documentation)
+    description: Expanded support for External Network Passthrough Load Balancers. (ENLB Documentation)
+    evidence:
+    - README.md#Deployment Features
+  - name: Expanded support for Internal Network Passthrough Load Balancers. (INLP Documentation)
+    description: Expanded support for Internal Network Passthrough Load Balancers. (INLP Documentation)
+    evidence:
+    - README.md#Deployment Features
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    - Python
+    - Shell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - Jinja2
+    - PyYAML
+    - absl-py
+    - github.com/GoogleCloudPlatform/cloudnetworking-config-solutions/common_utils
+    - github.com/GoogleCloudPlatform/cloudnetworking-config-solutions/test/integration/common_utils
+    - github.com/agext/levenshtein
+    - github.com/apparentlymart/go-textseg/v15
+    - github.com/bgentry/go-netrc
+    - github.com/davecgh/go-spew
+    - github.com/google/go-cmp
+    - github.com/gruntwork-io/terratest
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-getter/v2
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-safetemp
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/hcl/v2
+    - github.com/hashicorp/terraform-json
+    - github.com/jinzhu/copier
+    - github.com/klauspost/compress
+    - github.com/mattn/go-zglob
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-testing-interface
+    - github.com/mitchellh/go-wordwrap
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/tidwall/gjson
+    - github.com/tidwall/match
+    - github.com/tidwall/pretty
+    - github.com/tmccombs/hcl2json
+    - github.com/ulikunitz/xz
+    - github.com/zclconf/go-cty
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - pyfakefs
+    - requests
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: config-generator-beta/config_generator.py,
+    config-generator-beta/utilities/__init__.py, config-generator-beta/utilities/config_generator_engine.py, config-generator-beta/utilities/defaults_json_loader.py'
+  setup_and_usage:
+  - '🚀 Getting Started: 1. **Clone the Repository**'
+  - '🚀 Getting Started: git clone https://github.com/GoogleCloudPlatform/cloudnetworking-config-solutions.git'
+  - '🚀 Getting Started: cd cloudnetworking-config-solutions'
+  - '🚀 Getting Started: 2. **Customize Configuration**'
+  - '🚀 Getting Started: Edit relevant *.tfvars or yaml configurations in the configuration/ folder.'
+  - '🚀 Getting Started: 3. **Execute the terraform script**'
+  - '🚀 Getting Started: You can now deploy the stages individually using **run.sh** or you can deploy all the stages
+    automatically using the run.sh file. Navigate to the execution/ directory and run this command to run the automatic
+    deployment using **run.sh .**'
+  - '🚀 Getting Started: ./run.sh -s all -t init-apply-auto-approve'
+  limitations:
+  - 'Security Services: * **Security Profiles and Security Profile Groups:** Added for improved security management.
+    (Documentation)'
+  - 'Security Services: * **Secure Firewall Rules for Google Cloud Vertex AI Workbench:** Added for secure access
+    to Vertex AI Workbench instances. (Documentation)'
+  - 'Security Services: * **Firewall Rules for Google Cloud Managed Instance Groups (MIGs):** Added for secure communication
+    between MIG instances, including health checks. (Documentation)'
+  - 'Security Services: * **Firewall Policies:** Added for centralized and scalable management of firewall rules.
+    (Documentation)'
+  - 'Security Services: * **Google Compute Managed SSL Certificate:** Facilitates the creation and management of
+    Google Compute Managed SSL Certificate. (Documentation)'
+  - 'Network Security Integration: * **Network Security Integration (NSI) Out of Band:** Deploys Network Security
+    Integration Out of Band reasouces like Mirroring Deployment, Mirroring Deployment Groups, Mirroring Endpoints
+    and Mirroing Endpoint groups. (NSI Out of Band Documentation)'
+  - 'Network Security Integration: * **Security Profiles and Security Profile Groups:** Deploys Security profiles
+    and security profile groups. (Security Profiles Documentation)'
+  - 'Network Security Integration: * **Packet Mirroring Rule:** Deploys Firewall Policy Packet Mirroring Rule. (Packet
+    Mirroring Rule Documentation)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudnetworking-config-solutions/blob/main/README.md
+  path: README.md
+  blob_sha: 2acd1a756122c2f8088776968564a99ecf3c284c
+  retrieved: true
+- type: manifest
+  path: config-generator-beta/requirements.txt
+  blob_sha: c526e123d3f9704e8dfbe5b9a50dfe64ef0eca5c
+  retrieved: true
+- type: manifest
+  path: execution/test/integration/common_utils/go.mod
+  blob_sha: 4aa9b640bf0c9577be5f7a5b23a0041e643e6a75
+  retrieved: true
+- type: manifest
+  path: execution/test/integration/networking/go.mod
+  blob_sha: 050d1e5c3721f4aa8668581f59a67bb054e03b14
+  retrieved: true
+- type: manifest
+  path: execution/test/integration/network-security-integration/PacketMirroringRule/go.mod
+  blob_sha: fb76de3d7b2b81991c1b80ca438ca1c4d24b4c23
+  retrieved: true
+- type: manifest
+  path: execution/test/integration/networking/FirewallEndpoint/go.mod
+  blob_sha: 308c03f83cfde4a2aceb091b92799d4067e0a8c7
+  retrieved: true
+- type: manifest
+  path: execution/test/integration/producer/AlloyDB/go.mod
+  blob_sha: 5058b924b06e65e939995caa9cb5a9c56a4ec92c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 667873
+    Go: 632220
+    Python: 183064
+    Shell: 23490
+    Jinja: 14306
+- type: Git tree
+  status: captured
+  sha: cabfe88efff61f49b90ef220bdd2b81a8b0a3817
+  truncated: false
+- type: source_file
+  path: config-generator-beta/config_generator.py
+  blob_sha: e6af4473ef48e2ea99227bcfe3e9c3eccd4f813b
+  retrieved: true
+- type: source_file
+  path: config-generator-beta/utilities/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: config-generator-beta/utilities/config_generator_engine.py
+  blob_sha: 012982e85d755d3485d525896e0d6ff6144a9ac6
+  retrieved: true
+- type: source_file
+  path: config-generator-beta/utilities/defaults_json_loader.py
+  blob_sha: 937e5305c3cb01250397a0dd2d592118b8dc926a
+  retrieved: true

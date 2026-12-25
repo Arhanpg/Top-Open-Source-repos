@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:49+00:00'
+evidence_fingerprint: f8e9f24ae82f836fca6c3abdc9204fe900f460c9199e41d076241896e3393c4e
+repository_metadata:
+  company: Microsoft
+  account: dotnet
+  full_name: dotnet/xharness
+  repository_id: 247681382
+  url: https://github.com/dotnet/xharness
+  description: C# command line tool for running tests on Android / iOS / tvOS devices and simulators
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T05:19:03Z'
+  stars: 189
+  readme_url: https://github.com/dotnet/xharness/blob/main/README.md
+  readme_path: README.md
+  readme_sha: da2ca07c5e92a22f8bbbd353b4d70e928b7c4a69
+  manifest_paths: []
+  source_files_inspected:
+  - src/Microsoft.DotNet.XHarness.Android/AdbExitCodes.cs
+  - src/Microsoft.DotNet.XHarness.Android/AdbFailureException.cs
+  - src/Microsoft.DotNet.XHarness.Android/AdbRunner.cs
+  - src/Microsoft.DotNet.XHarness.Android/AndroidDevice.cs
+  repository_tree:
+    status: captured
+    sha: 2253db1c72ec69e1c8142a0b105c41a73c7b7a04
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the code to build the **XHarness dotnet tool** and a **TestRunner library** that makes
+    running unit tests in mobile platforms easier.
+  why_used: C# command line tool for running tests on Android / iOS / tvOS devices and simulators
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Shell
+    - PowerShell
+    - Python
+    - CMake
+    - XSLT
+    - Batchfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Microsoft.DotNet.XHarness.Android/AdbExitCodes.cs,
+    src/Microsoft.DotNet.XHarness.Android/AdbFailureException.cs, src/Microsoft.DotNet.XHarness.Android/AdbRunner.cs,
+    src/Microsoft.DotNet.XHarness.Android/AndroidDevice.cs'
+  setup_and_usage:
+  - 'Installation and usage: To install the latest version of the tool run (in bash):'
+  - 'Installation and usage: dotnet tool install Microsoft.DotNet.XHarness.CLI \'
+  - 'Installation and usage: --add-source https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet-eng/nuget/v3/index.json
+    \'
+  - 'Installation and usage: --version "11.0.0-prerelease*"'
+  - 'Installation and usage: Or run (in PowerShell):'
+  - 'Installation and usage: dotnet tool install Microsoft.DotNet.XHarness.CLI'
+  - 'Installation and usage: --add-source https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet-eng/nuget/v3/index.json'
+  - 'Installation and usage: --version "11.0.0-prerelease*"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/dotnet/xharness/blob/main/README.md
+  path: README.md
+  blob_sha: da2ca07c5e92a22f8bbbd353b4d70e928b7c4a69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 1745449
+    Shell: 163880
+    PowerShell: 153875
+    Python: 21828
+    CMake: 14295
+    XSLT: 12502
+    Batchfile: 854
+    HTML: 390
+- type: Git tree
+  status: captured
+  sha: 2253db1c72ec69e1c8142a0b105c41a73c7b7a04
+  truncated: false
+- type: source_file
+  path: src/Microsoft.DotNet.XHarness.Android/AdbExitCodes.cs
+  blob_sha: 2fbad8ef6a4afae890ab1fcdc7591833ff669ea6
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.XHarness.Android/AdbFailureException.cs
+  blob_sha: c9647b5c080ff420e3afc01efb5691ccbde0ab34
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.XHarness.Android/AdbRunner.cs
+  blob_sha: 8621a441b25d35a553d5d81d08039d9274bc2863
+  retrieved: true
+- type: source_file
+  path: src/Microsoft.DotNet.XHarness.Android/AndroidDevice.cs
+  blob_sha: cc1bb948ccb14e39245e71498d7f2cfdda7ad466
+  retrieved: true

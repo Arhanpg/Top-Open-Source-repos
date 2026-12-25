@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:44:26+00:00'
+evidence_fingerprint: 54a7bce8508f9d0af47a070b3493139bf946191121c21ac7584e9a209ed89c06
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-automated-pdf-prelabeling-tool
+  repository_id: 712031562
+  url: https://github.com/aws-samples/amazon-comprehend-automated-pdf-prelabeling-tool
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-23T02:35:17Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-comprehend-automated-pdf-prelabeling-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 85bcc57560500730e56ce0895b87b177b0acc6d2
+  manifest_paths:
+  - Makefile
+  - src/requirements.txt
+  - Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/requirements.txt
+  - Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_write_manifest/requirements.txt
+  - Pre_labeling_tool/src/lambda/code/prelabeling_create_gt_labeling_job/requirements.txt
+  - Pre_labeling_tool/src/lambda/code/prelabeling_execute_preannotation_jobs_mapstate/requirements.txt
+  source_files_inspected:
+  - Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_check_comprehend_batch_prediction/check_active_comprehend_jobs.py
+  - Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_check_comprehend_batch_prediction/comprehend_prelabeling_check_comprehend_batch_prediction.py
+  - Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/comprehend_prelabeling_combine_outputs.py
+  - Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/data_handling_combine.py
+  repository_tree:
+    status: captured
+    sha: 3c5ed2086749c00711fb8fdb5bee538f561764d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Training a custom entity recognizer on Comprehend for PDF documents requires the user to provide **Annotation
+    files** which map the custom entities to their location in the PDF. The most common way to get these Annotation
+    files, is to use Ground Truth Labeling jobs and let human annotators manually annotate the documents by drawing
+    bounding boxes around the entities that need to be detected. This process of labeling is time consuming and
+    can be expensive for customers.
+  why_used: Training a custom entity recognizer on Comprehend for PDF documents requires the user to provide **Annotation
+    files** which map the custom entities to their location in the PDF. The most common way to get these Annotation
+    files, is to use Ground Truth Labeling jobs and let human annotators manually annotate the documents by drawing
+    bounding boxes around the entities that need to be detected. This process of labeling is time consuming and
+    can be expensive for customers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - HTML
+    - CSS
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-textract-caller
+    - boto3
+    - botocore
+    - certifi
+    - chardet
+    - charset-normalizer
+    - fuzzywuzzy
+    - idna
+    - jmespath
+    - numpy
+    - pandas
+    - pdfminer.six
+    - pdfplumber
+    - pillow
+    - pycryptodome
+    - pydantic
+    - pypdf2
+    - python-Levenshtein
+    - python-dateutil
+    - requests
+    - s3fs
+    - s3transfer
+    - six
+    - sortedcontainers
+    - typing-extensions
+    - urllib3
+    - wand
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_check_comprehend_batch_prediction/check_active_comprehend_jobs.py,
+    Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_check_comprehend_batch_prediction/comprehend_prelabeling_check_comprehend_batch_prediction.py,
+    Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/comprehend_prelabeling_combine_outputs.py,
+    Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/data_handling_combine.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-automated-pdf-prelabeling-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 85bcc57560500730e56ce0895b87b177b0acc6d2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 62bd9df67cbf57654680e1156d405562f5bde05a
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: c8ef447ffa119c216b763589516792cb65d1d9fd
+  retrieved: true
+- type: manifest
+  path: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/requirements.txt
+  blob_sha: 55236918342533eb484b3b438e321f4a42db6d43
+  retrieved: true
+- type: manifest
+  path: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_write_manifest/requirements.txt
+  blob_sha: 55236918342533eb484b3b438e321f4a42db6d43
+  retrieved: true
+- type: manifest
+  path: Pre_labeling_tool/src/lambda/code/prelabeling_create_gt_labeling_job/requirements.txt
+  blob_sha: 59cc1e9f09afba4fa789da46db10aed0557ef8ea
+  retrieved: true
+- type: manifest
+  path: Pre_labeling_tool/src/lambda/code/prelabeling_execute_preannotation_jobs_mapstate/requirements.txt
+  blob_sha: e9a7fe5667bf5e0880e5518d428e79cf9f14496b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 264664
+    Jupyter Notebook: 199550
+    HTML: 52922
+    CSS: 33036
+    JavaScript: 5824
+    Makefile: 3284
+- type: Git tree
+  status: captured
+  sha: 3c5ed2086749c00711fb8fdb5bee538f561764d9
+  truncated: false
+- type: source_file
+  path: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_check_comprehend_batch_prediction/check_active_comprehend_jobs.py
+  blob_sha: 0f07bb43683e7362c117ebcee21885cc5ca3066c
+  retrieved: true
+- type: source_file
+  path: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_check_comprehend_batch_prediction/comprehend_prelabeling_check_comprehend_batch_prediction.py
+  blob_sha: e24bad2c04f53b4f100c219d030874cf3aee5333
+  retrieved: true
+- type: source_file
+  path: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/comprehend_prelabeling_combine_outputs.py
+  blob_sha: 30334a8d9eda6a8961f1ae898019a4800a1b95f7
+  retrieved: true
+- type: source_file
+  path: Pre_labeling_tool/src/lambda/code/comprehend_prelabeling_combine_outputs/data_handling_combine.py
+  blob_sha: 30165cc33b49d98f3e129634c3f3d31eeb0e427f
+  retrieved: true

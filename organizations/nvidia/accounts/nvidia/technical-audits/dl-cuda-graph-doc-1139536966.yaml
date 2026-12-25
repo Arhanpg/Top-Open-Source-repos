@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:52:25+00:00'
+evidence_fingerprint: fe2b26426633989f0ccfb14da95e5a22ad812e6d7af57740870fb9adc17d9304
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dl-cuda-graph-doc
+  repository_id: 1139536966
+  url: https://github.com/NVIDIA/dl-cuda-graph-doc
+  description: A comprehensive guide to using CUDA Graphs effectively with PyTorch, covering CUDA fundamentals,
+    PyTorch integration, Megatron-LM implementations, and practical troubleshooting.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T04:38:22Z'
+  stars: 12
+  readme_url: https://github.com/NVIDIA/dl-cuda-graph-doc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f55efac3d7dd86d2eb91fe09804849dd71cf5573
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - scripts/build-release.sh
+  - scripts/sphinx-serve.sh
+  repository_tree:
+    status: captured
+    sha: e475318d31c0ea648662eb8473cc7368a96d0854
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A comprehensive guide to using CUDA Graphs effectively with PyTorch, covering CUDA fundamentals, PyTorch
+    integration, Megatron-LM implementations, and practical troubleshooting.
+  why_used: A comprehensive guide to using CUDA Graphs effectively with PyTorch, covering CUDA fundamentals, PyTorch
+    integration, Megatron-LM implementations, and practical troubleshooting.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/build-release.sh,
+    scripts/sphinx-serve.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dl-cuda-graph-doc/blob/main/README.md
+  path: README.md
+  blob_sha: f55efac3d7dd86d2eb91fe09804849dd71cf5573
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9212dfb68e66f942b021b7cb2b2adedc3c86972b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 2162
+- type: Git tree
+  status: captured
+  sha: e475318d31c0ea648662eb8473cc7368a96d0854
+  truncated: false
+- type: source_file
+  path: scripts/build-release.sh
+  blob_sha: d135ec788a1ae0edf4a41c9d55a70ea511f07185
+  retrieved: true
+- type: source_file
+  path: scripts/sphinx-serve.sh
+  blob_sha: a87c5fa7ab06e7f997ba96828d54edd602b7b3cc
+  retrieved: true

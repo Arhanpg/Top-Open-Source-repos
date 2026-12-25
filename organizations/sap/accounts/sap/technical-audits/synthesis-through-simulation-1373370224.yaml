@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:32:02+00:00'
+evidence_fingerprint: 81acf9c2987aca7f998f2ce14c664a72fc10450727c8f67a90f9d9676aecd598
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/synthesis-through-simulation
+  repository_id: 1373370224
+  url: https://github.com/SAP/synthesis-through-simulation
+  description: '[NeurIPS 2026] Generating Coherent Enterprise Data via Scalable Agent-System Interaction'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-16T17:29:50Z'
+  stars: 4
+  readme_url: https://github.com/SAP/synthesis-through-simulation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6c4452e3fccf6301ba2a75ea7d05d4994d90402a
+  manifest_paths:
+  - pyproject.toml
+  - src/synthesize/environments/airline/setup.py
+  - src/synthesize/environments/banking/setup.py
+  - src/synthesize/environments/cloud/setup.py
+  - src/synthesize/environments/ecommerce/setup.py
+  - src/synthesize/environments/forum/setup.py
+  source_files_inspected:
+  - src/synthesize/cli.py
+  - src/synthesize/benchmarking/__init__.py
+  - src/synthesize/benchmarking/_utils.py
+  repository_tree:
+    status: captured
+    sha: d9664e329d6046c66481884835b11c741c6b2a4a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Generating coherent enterprise data by letting an LLM agent *act* inside policy-enforcing simulated
+    systems — no schemas, no templates, no per-domain authoring.**'
+  why_used: '[NeurIPS 2026] Generating Coherent Enterprise Data via Scalable Agent-System Interaction'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - faker
+    - openai
+    - pydantic
+    - python-dotenv
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/synthesize/cli.py,
+    src/synthesize/__init__.py, src/synthesize/benchmarking/__init__.py, src/synthesize/benchmarking/_utils.py'
+  setup_and_usage:
+  - 'Installation: Requires **Python 3.13** and uv.'
+  - 'Installation: git clone https://github.com/SAP/synthesis-through-simulation.git'
+  - 'Installation: cd synthesis-through-simulation'
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our'
+  - 'Security / Disclosure: instructions in our security policy'
+  - 'Security / Disclosure: on how to report it. Please do not create GitHub issues for security-related'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/synthesis-through-simulation/blob/main/README.md
+  path: README.md
+  blob_sha: 6c4452e3fccf6301ba2a75ea7d05d4994d90402a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b6fc77c3eeb1d7a5cc5d5921ff3b17340e823695
+  retrieved: true
+- type: manifest
+  path: src/synthesize/environments/airline/setup.py
+  blob_sha: 8f7318364aa5fd2d68e44ed13ccf50b26d18f608
+  retrieved: true
+- type: manifest
+  path: src/synthesize/environments/banking/setup.py
+  blob_sha: f4409d29a253d1e9b1284d0e75f9e3db73571702
+  retrieved: true
+- type: manifest
+  path: src/synthesize/environments/cloud/setup.py
+  blob_sha: 5473ec5ab0fb5b4f926e6ee320c5c1f84e406fec
+  retrieved: true
+- type: manifest
+  path: src/synthesize/environments/ecommerce/setup.py
+  blob_sha: 4fb74aa66a19c953f643f6972ac8ac1fcf0cd27f
+  retrieved: true
+- type: manifest
+  path: src/synthesize/environments/forum/setup.py
+  blob_sha: 4e8de2ff7655512a7e94a7ead28b2d949f888757
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1572864
+    Shell: 5413
+- type: Git tree
+  status: captured
+  sha: d9664e329d6046c66481884835b11c741c6b2a4a
+  truncated: false
+- type: source_file
+  path: src/synthesize/cli.py
+  blob_sha: 51e2511aca7dce0a4d73254c252aa7ed23e4ed5e
+  retrieved: true
+- type: source_file
+  path: src/synthesize/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/synthesize/benchmarking/__init__.py
+  blob_sha: ab00756c6882d4a4d895bf43939952a194c38283
+  retrieved: true
+- type: source_file
+  path: src/synthesize/benchmarking/_utils.py
+  blob_sha: b61682071ffb4794ad59ca47f7da9a4a35bdf824
+  retrieved: true

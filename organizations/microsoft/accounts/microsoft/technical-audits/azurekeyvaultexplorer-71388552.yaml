@@ -1,0 +1,154 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:57+00:00'
+evidence_fingerprint: 210b943766e704a0c5bfe5a076581bc1f42a8ada36660e7726eb8854845af9b2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureKeyVaultExplorer
+  repository_id: 71388552
+  url: https://github.com/microsoft/AzureKeyVaultExplorer
+  description: Azure Key Vault Explorer
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-07T21:34:40Z'
+  stars: 218
+  readme_url: https://github.com/microsoft/AzureKeyVaultExplorer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a6b1cc513266f3c552890d090d600b814715d4db
+  manifest_paths: []
+  source_files_inspected:
+  - Vault/Core/AssemblyResolver.cs
+  - Vault/Core/CryptoRandomGenerator.cs
+  - Vault/Core/ExceptionMessages.Designer.cs
+  - Vault/Core/Guard.cs
+  repository_tree:
+    status: captured
+    sha: 7cf52037a095c0351835f13fa64bcc248d935bd7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Key Vault Explorer - be productive when working with secrets!
+  why_used: Azure Key Vault Explorer
+  core_features:
+  - name: Best user experience for authentication, you will be prompted at most *once* to enter your credentials
+    description: Best user experience for authentication, you will be prompted at most *once* to enter your credentials
+    evidence:
+    - README.md#Key features
+  - name: 'All types of authentications are supported: Certificate, Secret and User based with 2FA (including PHX
+      or GME)'
+    description: 'All types of authentications are supported: Certificate, Secret and User based with 2FA (including
+      PHX or GME)'
+    evidence:
+    - README.md#Key features
+  - name: 'One click activation, just run this: https://aka.ms/ve?vault://[ENTER HERE YOUR VAULT NAME]'
+    description: 'One click activation, just run this: https://aka.ms/ve?vault://[ENTER HERE YOUR VAULT NAME]'
+    evidence:
+    - README.md#Key features
+  - name: Support single or dual vaults
+    description: Support single or dual vaults
+    evidence:
+    - README.md#Key features
+  - name: Upload and download certificate (.pfx, .p12 and .cer) files
+    description: Upload and download certificate (.pfx, .p12 and .cer) files
+    evidence:
+    - README.md#Key features
+  - name: Import and export certificates to user or machine stores in just few clicks
+    description: Import and export certificates to user or machine stores in just few clicks
+    evidence:
+    - README.md#Key features
+  - name: 'Support both secret based certitifactes and new Azure Key Vault Certificates, for more details see here:
+      http://aka.ms/kvssl'
+    description: 'Support both secret based certitifactes and new Azure Key Vault Certificates, for more details
+      see here: http://aka.ms/kvssl'
+    evidence:
+    - README.md#Key features
+  - name: Secret compression, to allow secrets which are bigger than 25 KB limit
+    description: Secret compression, to allow secrets which are bigger than 25 KB limit
+    evidence:
+    - README.md#Key features
+  - name: Drag and Drop of certificates and secrets to / from Windows Explorer or another instance of Vault Explorer
+    description: Drag and Drop of certificates and secrets to / from Windows Explorer or another instance of Vault
+      Explorer
+    evidence:
+    - README.md#Key features
+  - name: Copy secret to clipboard for a configurable short time, just hit Ctrl + C
+    description: Copy secret to clipboard for a configurable short time, just hit Ctrl + C
+    evidence:
+    - README.md#Key features
+  - name: Share certificate or secret in a safely manner, by copying link (Ctrl + Shift + C) to the item and pasting
+      it anywhere (email, IM, desktop, etc.)
+    description: Share certificate or secret in a safely manner, by copying link (Ctrl + Shift + C) to the item
+      and pasting it anywhere (email, IM, desktop, etc.)
+    evidence:
+    - README.md#Key features
+  - name: Export all or selected items to .tsv file for future analysis or reporting
+    description: Export all or selected items to .tsv file for future analysis or reporting
+    evidence:
+    - README.md#Key features
+  - name: Favorite items per vault
+    description: Favorite items per vault
+    evidence:
+    - README.md#Key features
+  - name: Explore your vaults and access policy from your subscriptions
+    description: Explore your vaults and access policy from your subscriptions
+    evidence:
+    - README.md#Key features
+  - name: Open PowerShell session with currently selected vaults and quickly automate things
+    description: Open PowerShell session with currently selected vaults and quickly automate things
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Vault/Core/AssemblyResolver.cs,
+    Vault/Core/CryptoRandomGenerator.cs, Vault/Core/ExceptionMessages.Designer.cs, Vault/Core/Guard.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureKeyVaultExplorer/blob/master/README.md
+  path: README.md
+  blob_sha: a6b1cc513266f3c552890d090d600b814715d4db
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 349841
+    PowerShell: 22104
+    Batchfile: 1648
+- type: Git tree
+  status: captured
+  sha: 7cf52037a095c0351835f13fa64bcc248d935bd7
+  truncated: false
+- type: source_file
+  path: Vault/Core/AssemblyResolver.cs
+  blob_sha: f717bb3e54cab4465d385f9d0cae4acb92ddbb54
+  retrieved: true
+- type: source_file
+  path: Vault/Core/CryptoRandomGenerator.cs
+  blob_sha: adfac5cc9211eb544ac5959c6042a274450d7755
+  retrieved: true
+- type: source_file
+  path: Vault/Core/ExceptionMessages.Designer.cs
+  blob_sha: eeab4905fd8d860b85b6bca236aac343f767f474
+  retrieved: true
+- type: source_file
+  path: Vault/Core/Guard.cs
+  blob_sha: 430bac19abafa6a48f9dd2af6dae695e3bd381d4
+  retrieved: true

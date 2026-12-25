@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:29:53+00:00'
+evidence_fingerprint: edfd92e06cd93d2fa06388284fe7ca903286a16674ad90af49fff3d723ed3089
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/InstantAccess
+  repository_id: 1147720400
+  url: https://github.com/Azure/InstantAccess
+  description: Instant access for restore points
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-01T09:02:47Z'
+  stars: 0
+  readme_url: https://github.com/Azure/InstantAccess/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 643f18b28bf52b8aecf3628a2f85a5029015f78b
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: fbcbd1abc82c08b811c99c6c809132d7b6dd6123
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This document explains how to create and manage Instant Access (IA) application consistent restore points
+    for VMs having Premium SSD v2 and Ultra disks, leveraging the latest API features. Instant Access enables rapid
+    disk restoration from snapshots, with configurable access duration and enhanced performance.
+  why_used: Instant access for restore points
+  core_features:
+  - name: Open the Cloud shell (PowerShell) from portal. Direct link -> https://shell.azure.com/
+    description: Open the Cloud shell (PowerShell) from portal. Direct link -> https://shell.azure.com/
+    evidence:
+    - README.md#Enable subscritpion with this feature
+  - name: Ensure your using the subscription which will be used for testing this feature.
+    description: Ensure your using the subscription which will be used for testing this feature.
+    evidence:
+    - README.md#Enable subscritpion with this feature
+  - name: API version **2025-04-01** or later is supported.
+    description: API version **2025-04-01** or later is supported.
+    evidence:
+    - README.md#Enable subscritpion with this feature
+  - name: 'Regions Supported: EASTUS2EUAP.'
+    description: 'Regions Supported: EASTUS2EUAP.'
+    evidence:
+    - README.md#Enable subscritpion with this feature
+  - name: 'Client tools supported: REST API and SDK.'
+    description: 'Client tools supported: REST API and SDK.'
+    evidence:
+    - README.md#Enable subscritpion with this feature
+  - name: Please check below on how to disable the feature along with unregistering this feature.
+    description: Please check below on how to disable the feature along with unregistering this feature.
+    evidence:
+    - README.md#Enable subscritpion with this feature
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/InstantAccess/blob/main/README.md
+  path: README.md
+  blob_sha: 643f18b28bf52b8aecf3628a2f85a5029015f78b
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: fbcbd1abc82c08b811c99c6c809132d7b6dd6123
+  truncated: false

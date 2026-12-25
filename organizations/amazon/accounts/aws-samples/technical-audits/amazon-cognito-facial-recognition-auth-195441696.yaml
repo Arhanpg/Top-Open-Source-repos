@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:25+00:00'
+evidence_fingerprint: 52e0bdb7f4ac1222fe7f1ecdceb7812a56f16d0fa548f51d9b01edf4ff750e26
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-facial-recognition-auth
+  repository_id: 195441696
+  url: https://github.com/aws-samples/amazon-cognito-facial-recognition-auth
+  description: Amazon Cognito User Pool with Passwordless Facial Recognition Auth configured
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-10T21:13:35Z'
+  stars: 36
+  readme_url: https://github.com/aws-samples/amazon-cognito-facial-recognition-auth/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c78d642b71a850cf58f8fd06ff5387bbec604d2c
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - cognito-triggers/create-auth-challenge/create-auth-challenge.js
+  - cognito-triggers/define-auth-challenge/define-auth-challenge.js
+  - cognito-triggers/pre-sign-up/pre-sign-up.js
+  - cognito-triggers/verify-auth-challenge-response/verify-auth-challenge-response.js
+  repository_tree:
+    status: captured
+    sha: 428d50a93a6400aa7bc93fde60045b861a301a07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The purpose of this sample code is to demonstrate how Amazon Cognito Custom Authentication Flows can
+    be used to implement passwordless facial recognition auth using Amazon Rekognition. Please treat the code as
+    an _**illustration**_––thoroughly review it and adapt it to your needs, if you want to use it for production-ready
+    workloads.
+  why_used: Amazon Cognito User Pool with Passwordless Facial Recognition Auth configured
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - crypto-secure-random-digit
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cognito-triggers/create-auth-challenge/create-auth-challenge.js,
+    cognito-triggers/define-auth-challenge/define-auth-challenge.js, cognito-triggers/pre-sign-up/pre-sign-up.js,
+    cognito-triggers/verify-auth-challenge-response/verify-auth-challenge-response.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-facial-recognition-auth/blob/master/README.md
+  path: README.md
+  blob_sha: c78d642b71a850cf58f8fd06ff5387bbec604d2c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 91ff2c813a2be7ab69d3b0005c367de43a7ea7ce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4560
+    Python: 3745
+- type: Git tree
+  status: captured
+  sha: 428d50a93a6400aa7bc93fde60045b861a301a07
+  truncated: false
+- type: source_file
+  path: cognito-triggers/create-auth-challenge/create-auth-challenge.js
+  blob_sha: b48d95b30965a66b6d3f12d5593d1ec224603f9b
+  retrieved: true
+- type: source_file
+  path: cognito-triggers/define-auth-challenge/define-auth-challenge.js
+  blob_sha: e1d2ce5700088c5a3ff238e17f81698e564a5d1f
+  retrieved: true
+- type: source_file
+  path: cognito-triggers/pre-sign-up/pre-sign-up.js
+  blob_sha: 2b4b4e859f33cc7853e2e65c4260c71837f38cdb
+  retrieved: true
+- type: source_file
+  path: cognito-triggers/verify-auth-challenge-response/verify-auth-challenge-response.js
+  blob_sha: 5a0106ab84cb15e9a0a01cc86958db69b871e12c
+  retrieved: true

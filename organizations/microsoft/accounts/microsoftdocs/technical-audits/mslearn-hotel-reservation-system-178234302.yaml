@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:34:41+00:00'
+evidence_fingerprint: f34a898d429b8f75267f00f30c8ea75d936edb42981ffc490497a2eebe222b08
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-hotel-reservation-system
+  repository_id: 178234302
+  url: https://github.com/MicrosoftDocs/mslearn-hotel-reservation-system
+  description: Hotel reservation system sample for Microsoft Learn
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-29T13:02:22Z'
+  stars: 39
+  readme_url: https://github.com/MicrosoftDocs/mslearn-hotel-reservation-system/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - src/HotelReservationSystem/Controllers/ReservationsController.cs
+  - src/HotelReservationSystem/Program.cs
+  - src/HotelReservationSystem/Startup.cs
+  - src/HotelReservationSystemTestClient/Program.cs
+  repository_tree:
+    status: captured
+    sha: 3942882c2ed6f1a83cccec38eabc2bd1df34129a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Hotel reservation system sample for Microsoft Learn
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/HotelReservationSystem/Controllers/ReservationsController.cs,
+    src/HotelReservationSystem/Program.cs, src/HotelReservationSystem/Startup.cs, src/HotelReservationSystemTestClient/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-hotel-reservation-system/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 9708
+- type: Git tree
+  status: captured
+  sha: 3942882c2ed6f1a83cccec38eabc2bd1df34129a
+  truncated: false
+- type: source_file
+  path: src/HotelReservationSystem/Controllers/ReservationsController.cs
+  blob_sha: dd40c2cfe70827de21e9672b36a781f90fac2ef7
+  retrieved: true
+- type: source_file
+  path: src/HotelReservationSystem/Program.cs
+  blob_sha: c9f98cf7d40cebe6a8a3209c5b40dae2b2272340
+  retrieved: true
+- type: source_file
+  path: src/HotelReservationSystem/Startup.cs
+  blob_sha: 81e7de43b41053f62f37c8fb2b7ea5c73f3b7408
+  retrieved: true
+- type: source_file
+  path: src/HotelReservationSystemTestClient/Program.cs
+  blob_sha: d62d63e8fa1c4f5f1bcd80fc6ad9a34fd4bea158
+  retrieved: true

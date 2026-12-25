@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:47:05+00:00'
+evidence_fingerprint: 96375a90324330a7b429ac794e5c80eeda5f1a2a370a6ab3467720c52bacc746
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/transformers-data-augmentation
+  repository_id: 333844631
+  url: https://github.com/amazon-science/transformers-data-augmentation
+  description: Code associated with the "Data Augmentation using Pre-trained Transformer Models" paper
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:28:44Z'
+  stars: 50
+  readme_url: https://github.com/amazon-science/transformers-data-augmentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9281d6a73d878459f740ed08a6eeeac94396635
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/bart_aug/__init__.py
+  - src/bart_aug/denoised_dataset.py
+  - src/bart_aug/masking_task.py
+  repository_tree:
+    status: captured
+    sha: 5742cc6e1802834e9a06961aa87adc46f8defc06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code associated with the Data Augmentation using Pre-trained Transformer Models paper
+  why_used: Code associated with the "Data Augmentation using Pre-trained Transformer Models" paper
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - fairseq
+    - pytorch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bart_aug/__init__.py,
+    src/bart_aug/denoised_dataset.py, src/bart_aug/masking_task.py, src/bert_aug/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/transformers-data-augmentation/blob/main/README.md
+  path: README.md
+  blob_sha: c9281d6a73d878459f740ed08a6eeeac94396635
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 733754c0f8a83cef5d9b520d909e2a402d55f75b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 116313
+    Shell: 29044
+- type: Git tree
+  status: captured
+  sha: 5742cc6e1802834e9a06961aa87adc46f8defc06
+  truncated: false
+- type: source_file
+  path: src/bart_aug/__init__.py
+  blob_sha: efafb7ce27429537db2c26da987eef3aa5f48eb9
+  retrieved: true
+- type: source_file
+  path: src/bart_aug/denoised_dataset.py
+  blob_sha: aa668f94e62500fa2d3d8c594aef64f340dbaecf
+  retrieved: true
+- type: source_file
+  path: src/bart_aug/masking_task.py
+  blob_sha: 6038190e1727c33a791b2a2427786142bbe6c868
+  retrieved: true
+- type: source_file
+  path: src/bert_aug/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

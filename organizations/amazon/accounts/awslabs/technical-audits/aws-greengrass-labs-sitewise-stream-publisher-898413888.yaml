@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:47:29+00:00'
+evidence_fingerprint: a7be9cdc01d75af65b819ef9042d9c2de4fcea7bd1f71707382f1048afef5d97
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-sitewise-stream-publisher
+  repository_id: 898413888
+  url: https://github.com/awslabs/aws-greengrass-labs-sitewise-stream-publisher
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-05T05:14:42Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-sitewise-stream-publisher/blob/main/README.md
+  readme_path: README.md
+  readme_sha: def5afec8a6b6c172a01ce35ccf0d985dd2619a8
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  repository_tree:
+    status: captured
+    sha: 03949ece5389634456de4c87f1ebefba19e67e06
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This component monitors the local MQTT topic local/swe_stream/publish and pushes the incoming data to
+    the SiteWise_Edge_Stream stream.
+  why_used: This component monitors the local MQTT topic local/swe_stream/publish and pushes the incoming data to
+    the SiteWise_Edge_Stream stream.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py'
+  setup_and_usage: []
+  limitations:
+  - 'Contributing and Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-sitewise-stream-publisher/blob/main/README.md
+  path: README.md
+  blob_sha: def5afec8a6b6c172a01ce35ccf0d985dd2619a8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6393
+- type: Git tree
+  status: captured
+  sha: 03949ece5389634456de4c87f1ebefba19e67e06
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: ab6812af069e80df9271aae1fb949d23f7cd9681
+  retrieved: true

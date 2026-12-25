@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:49:13+00:00'
+evidence_fingerprint: db730047602c846b320b45ca5bbcb2abe5dfa205ae50990e22bfe3a3d11c758d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureNamingTool
+  repository_id: 873856477
+  url: https://github.com/microsoft/AzureNamingTool
+  description: The Azure Naming Tool is a .NET 8 Blazor application, with a RESTful API. The UI consists of several
+    pages to allow the configuration and generation of Azure Resource names. The API provides a programmatic interface
+    for the functionality.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2026-07-17T21:25:21Z'
+  stars: 2
+  readme_url: https://github.com/microsoft/AzureNamingTool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2818f55a9733c9e05d786833c9d43ff833daefef
+  manifest_paths:
+  - src/Dockerfile
+  source_files_inspected:
+  - src/Attributes/ApiKeyAttribute.cs
+  - src/Attributes/CustomHeaderSwaggerAttribute.cs
+  - src/Attributes/RateFilter.cs
+  - src/Controllers/AdminController.cs
+  repository_tree:
+    status: captured
+    sha: 54ad7b5afcaf9ee1966c4381b778e7b50221e173
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Azure Naming Tool was created to help administrators define and manage their naming conventions,
+    while providing a simple interface for users to generate a compliant name. The tool was developed using a naming
+    pattern based on Microsoft's best practices. Once an administrator has defined the organizational components,
+    users can use the tool to generate a name for the desired Azure resource.
+  why_used: The Azure Naming Tool is a .NET 8 Blazor application, with a RESTful API. The UI consists of several
+    pages to allow the configuration and generation of Azure Resource names. The API provides a programmatic interface
+    for the functionality.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - CSS
+    - Bicep
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Attributes/ApiKeyAttribute.cs,
+    src/Attributes/CustomHeaderSwaggerAttribute.cs, src/Attributes/RateFilter.cs, src/Controllers/AdminController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureNamingTool/blob/main/README.md
+  path: README.md
+  blob_sha: 2818f55a9733c9e05d786833c9d43ff833daefef
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: 4fb67223a2b6e55697af74989bc663501acb67d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 799438
+    C#: 535025
+    CSS: 12498
+    Bicep: 9859
+    Dockerfile: 696
+- type: Git tree
+  status: captured
+  sha: 54ad7b5afcaf9ee1966c4381b778e7b50221e173
+  truncated: false
+- type: source_file
+  path: src/Attributes/ApiKeyAttribute.cs
+  blob_sha: 35e32348bba30649ad0d51fdac813d783893d808
+  retrieved: true
+- type: source_file
+  path: src/Attributes/CustomHeaderSwaggerAttribute.cs
+  blob_sha: a774cba87472da8598276d68482355641e789a38
+  retrieved: true
+- type: source_file
+  path: src/Attributes/RateFilter.cs
+  blob_sha: 1bb7f582882b07b5fbd0e87da59d2851007e6ade
+  retrieved: true
+- type: source_file
+  path: src/Controllers/AdminController.cs
+  blob_sha: 7fa3dfe8806e4cdcc1046b12c719ee3c80079ecc
+  retrieved: true

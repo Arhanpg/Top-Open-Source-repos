@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:49:53+00:00'
+evidence_fingerprint: 42719995dde7c342ad2b0923434d0d4cf6856ee101c0332641074274b5e94e6d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cnrm-blueprints
+  repository_id: 278703777
+  url: https://github.com/GoogleCloudPlatform/cnrm-blueprints
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-09-27T20:38:41Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/cnrm-blueprints/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 54c69fea37c00f5bd6d966b1a94031ad814e9787
+  manifest_paths:
+  - test/Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 2079123dbf6d4f2cab27a568e4deb90c76c9b0dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository sets up a central qualification framework for blueprint releases (e.g. Anthos Service
+    Mesh) to guarantee they work for a particular version of Anthos CLI. It provides a continuous integration pipeline
+    to monitor new blueprint releases, trigger integration tests for validation, and eventually tag the release
+    candidate for all blueprints.
+  why_used: This repository sets up a central qualification framework for blueprint releases (e.g. Anthos Service
+    Mesh) to guarantee they work for a particular version of Anthos CLI. It provides a continuous integration pipeline
+    to monitor new blueprint releases, trigger integration tests for validation, and eventually tag the release
+    candidate for all blueprints.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cnrm-blueprints/blob/master/README.md
+  path: README.md
+  blob_sha: 54c69fea37c00f5bd6d966b1a94031ad814e9787
+  retrieved: true
+- type: manifest
+  path: test/Dockerfile
+  blob_sha: 93f203f0072eec3e65705be9247b39cd064104ae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 30123
+    Jupyter Notebook: 13462
+    Dockerfile: 517
+- type: Git tree
+  status: captured
+  sha: 2079123dbf6d4f2cab27a568e4deb90c76c9b0dd
+  truncated: false

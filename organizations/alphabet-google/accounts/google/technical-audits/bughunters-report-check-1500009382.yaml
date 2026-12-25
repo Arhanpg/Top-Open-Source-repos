@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:35:05+00:00'
+evidence_fingerprint: 34f7f4d7e0c55e234053294e1419e2324e8c2d6f98417c0cbddc4fd13ce03c40
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bughunters-report-check
+  repository_id: 1500009382
+  url: https://github.com/google/bughunters-report-check
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T16:17:33Z'
+  stars: 0
+  readme_url: https://github.com/google/bughunters-report-check/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0255271eb2e1f9857bc32fd9309bffcfde430471
+  manifest_paths: []
+  source_files_inspected:
+  - __init__.py
+  - agent.py
+  - bughunters_report_check_import_test.py
+  - test_agent_tools.py
+  repository_tree:
+    status: captured
+    sha: 9985250c829fc4d769258fe50c58bf21b0ad5f9a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool is an agentic report checker for Google's Vulnerability Reward Programs (VRPs). It inspects
+    the scoping and other details of your vulnerability reports before you submit them to bughunters.google.com
+    and provides hints on potential improvements. Please note that using this tool does not guarantee acceptance
+    of your report – reports are always subject to detailed triage after being submitted.
+  why_used: This tool is an agentic report checker for Google's Vulnerability Reward Programs (VRPs). It inspects
+    the scoping and other details of your vulnerability reports before you submit them to bughunters.google.com
+    and provides hints on potential improvements. Please note that using this tool does not guarantee acceptance
+    of your report – reports are always subject to detailed triage after being submitted.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, agent.py,
+    bughunters_report_check_import_test.py, test_agent_tools.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bughunters-report-check/blob/main/README.md
+  path: README.md
+  blob_sha: 0255271eb2e1f9857bc32fd9309bffcfde430471
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 32952
+- type: Git tree
+  status: captured
+  sha: 9985250c829fc4d769258fe50c58bf21b0ad5f9a
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 09eb361fff8f1c1399c51da7d539612a0c8d8540
+  retrieved: true
+- type: source_file
+  path: agent.py
+  blob_sha: 9335f61168891f2f5e857719f29839a81ebab1f6
+  retrieved: true
+- type: source_file
+  path: bughunters_report_check_import_test.py
+  blob_sha: aacd887cbb4a50b837fd98365595518ec36d33cd
+  retrieved: true
+- type: source_file
+  path: test_agent_tools.py
+  blob_sha: b0c646429c4e20a736731c3806edc0f38bb84e7b
+  retrieved: true

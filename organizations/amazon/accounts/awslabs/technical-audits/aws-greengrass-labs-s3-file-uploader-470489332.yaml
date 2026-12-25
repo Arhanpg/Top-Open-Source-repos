@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:44:33+00:00'
+evidence_fingerprint: 0ee0581b391330713d08543427d14fcd4bdb4c9bce97f70c003f4f2e841f2316
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-s3-file-uploader
+  repository_id: 470489332
+  url: https://github.com/awslabs/aws-greengrass-labs-s3-file-uploader
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T18:43:32Z'
+  stars: 21
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-s3-file-uploader/blob/main/README.md
+  readme_path: README.md
+  readme_sha: daa8fab309cb38392c730f81c8d0215cdbdf4754
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - src/__init__.py
+  - src/DirectoryUploader.py
+  repository_tree:
+    status: captured
+    sha: 5cd8785bc259aa37a892b3d9997a1d5ac2411409
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This component monitors a directory for new files, upload them to S3 and delete them upon successful
+    upload. For the upload to S3, aws-greengrass-labs-s3-file-uploader uses greengrass stream manager. Asyncio is
+    used to monitor concurrently the directory and the stream manager status stream.
+  why_used: This component monitors a directory for new files, upload them to S3 and delete them upon successful
+    upload. For the upload to S3, aws-greengrass-labs-s3-file-uploader uses greengrass stream manager. Asyncio is
+    used to monitor concurrently the directory and the stream manager status stream.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - stream-manager
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, src/__init__.py,
+    src/DirectoryUploader.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-s3-file-uploader/blob/main/README.md
+  path: README.md
+  blob_sha: daa8fab309cb38392c730f81c8d0215cdbdf4754
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bfb40040f008fe5ae58a21ed2ed4738cda06d0e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 20715
+- type: Git tree
+  status: captured
+  sha: 5cd8785bc259aa37a892b3d9997a1d5ac2411409
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 408577dde596616a06808677e6bf36df234f39fd
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 711fb7f4faad58c806f9a08a42eeb27d952206ae
+  retrieved: true
+- type: source_file
+  path: src/DirectoryUploader.py
+  blob_sha: 3f2b4714ac05f1b7bb1bac634e51c26532989ab0
+  retrieved: true

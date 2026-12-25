@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:46:17+00:00'
+evidence_fingerprint: c153a8625a068e9b13d7f411816acdbb1218078dc7577202d9371ecd7af8f334
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureMonitorAddonForSplunk
+  repository_id: 82345707
+  url: https://github.com/microsoft/AzureMonitorAddonForSplunk
+  description: A Splunk add-on (aka modular input) that brings Metrics and Diagnostic Logs from various Azure ARM
+    resources and the subscription-wide Activity Log (aka Audit Log) to Splunk Enterprise.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-10T10:36:32Z'
+  stars: 63
+  readme_url: https://github.com/microsoft/AzureMonitorAddonForSplunk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 50735930b67783784e3ae0241563dd8fe23357b3
+  manifest_paths:
+  - bin/app/package.json
+  source_files_inspected:
+  - bin/app/azure_activity_log.js
+  - bin/app/azure_diagnostic_logs.js
+  - bin/app/azure_monitor_logs.js
+  - bin/app/checkpoints.js
+  repository_tree:
+    status: captured
+    sha: 791d66b1b3eb57efee96805627448029827d4110
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This Splunk TA (add-on) is Open Source and not an officially support Microsoft product. Support is best
+    effort. Members of the community (you) are encouraged to participate so that this popular TA can get the support
+    its users richly deserve.
+  why_used: A Splunk add-on (aka modular input) that brings Metrics and Diagnostic Logs from various Azure ARM resources
+    and the subscription-wide Activity Log (aka Audit Log) to Splunk Enterprise.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Shell
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - adal-node
+    - amqp10
+    - async
+    - bluebird
+    - ms-rest-azure
+    - request
+    - request-promise
+    - splunk-sdk
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bin/app/azure_activity_log.js,
+    bin/app/azure_diagnostic_logs.js, bin/app/azure_monitor_logs.js, bin/app/checkpoints.js'
+  setup_and_usage:
+  - 'Installation and Configuration: This add-on requires an Azure Event Hub, Key Vault, Azure AD Service Principal
+    and other configurations to properly integrate Splunk with Azure. Creating and configuring the Azure resources
+    can be accomplished using one of the scripts available in the .\scripts folder as shown here:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureMonitorAddonForSplunk/blob/master/README.md
+  path: README.md
+  blob_sha: 50735930b67783784e3ae0241563dd8fe23357b3
+  retrieved: true
+- type: manifest
+  path: bin/app/package.json
+  blob_sha: 4d1acb74931e9fc750be0a5f47d8dfa2aa09000f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 48069
+    JavaScript: 42498
+    Shell: 14767
+    PowerShell: 8395
+    Batchfile: 2271
+- type: Git tree
+  status: captured
+  sha: 791d66b1b3eb57efee96805627448029827d4110
+  truncated: false
+- type: source_file
+  path: bin/app/azure_activity_log.js
+  blob_sha: 5ae8e103baef4718aebad9bc0b6d6faa3b0d9425
+  retrieved: true
+- type: source_file
+  path: bin/app/azure_diagnostic_logs.js
+  blob_sha: e745565a7232943fe3b494766ba69ddd3772621f
+  retrieved: true
+- type: source_file
+  path: bin/app/azure_monitor_logs.js
+  blob_sha: a47aa0d38916d018f5a3c506118d7566bf57864c
+  retrieved: true
+- type: source_file
+  path: bin/app/checkpoints.js
+  blob_sha: 2e699b06d53fc15b3627462635ebf6ffdc85e5cb
+  retrieved: true

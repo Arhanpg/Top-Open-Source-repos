@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:27:29+00:00'
+evidence_fingerprint: c76441b718101110361c1135e2076caa169b60d4840984b38399bd67d66e65a0
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/budou
+  repository_id: 67390307
+  url: https://github.com/google/budou
+  description: Budou is an automatic organizer tool for beautiful line breaking in CJK (Chinese, Japanese, and Korean).
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-09T23:56:52Z'
+  stars: 1184
+  readme_url: https://github.com/google/budou/blob/master/README.rst
+  readme_path: README.rst
+  readme_sha: 75e124c99b5b6f3c457b0437ae4766c110563117
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - budou/__init__.py
+  - budou/__version__.py
+  - budou/budou.py
+  - budou/cachefactory.py
+  repository_tree:
+    status: captured
+    sha: 0eac082a7623e19a2ceadd054f4bdaf5b24294b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Budou 🍇 ===========
+  why_used: Budou is an automatic organizer tool for beautiful line breaking in CJK (Chinese, Japanese, and Korean).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - chardet
+    - docopt
+    - future
+    - google-api-python-client
+    - google-auth
+    - google-auth-httplib2
+    - html5lib
+    - six
+    - tinysegmenter3
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: budou/__init__.py,
+    budou/__version__.py, budou/budou.py, budou/cachefactory.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/budou/blob/master/README.rst
+  path: README.rst
+  blob_sha: 75e124c99b5b6f3c457b0437ae4766c110563117
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1f17ea67310163d8a32ace982d1e34d6dd2095c0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2c962d8648fa0aacdb6c85b52d2a90aae306953d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2e74afcdc3e6d3d389c6cc1713cd78c99d102e9d
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 592db16814b8c7bf2a321d92e7e3f3bc1d7d17cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 74023
+    Makefile: 583
+- type: Git tree
+  status: captured
+  sha: 0eac082a7623e19a2ceadd054f4bdaf5b24294b0
+  truncated: false
+- type: source_file
+  path: budou/__init__.py
+  blob_sha: 574aa8b67de29f31be298eff118b6c7c83525928
+  retrieved: true
+- type: source_file
+  path: budou/__version__.py
+  blob_sha: 54243a9ac40ae24431ae0fa7fd381b0af6aab316
+  retrieved: true
+- type: source_file
+  path: budou/budou.py
+  blob_sha: 4f582adb285b107efdddefa5e9315a9bce4d26ee
+  retrieved: true
+- type: source_file
+  path: budou/cachefactory.py
+  blob_sha: 524279ef195e5862c76a15d8946feae2d0511434
+  retrieved: true

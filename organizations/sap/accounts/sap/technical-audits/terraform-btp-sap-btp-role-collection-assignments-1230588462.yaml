@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:36:25+00:00'
+evidence_fingerprint: c7bdb013804e41a0203fe587d7752bc0605d44bb6114fca42d7ee359f98d3448
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/terraform-btp-sap-btp-role-collection-assignments
+  repository_id: 1230588462
+  url: https://github.com/SAP/terraform-btp-sap-btp-role-collection-assignments
+  description: Terraform Module for Role Collection Assignment on SAP BTP
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T16:19:04Z'
+  stars: 2
+  readme_url: https://github.com/SAP/terraform-btp-sap-btp-role-collection-assignments/blob/main/README.md
+  readme_path: README.md
+  readme_sha: bb0f2e0cd3ab96ce7fbcd1b7bc18f5e4e366a804
+  manifest_paths: []
+  source_files_inspected:
+  - .devcontainer/scripts/install-tflint.sh
+  repository_tree:
+    status: captured
+    sha: ee1af44abe6d9ce7776045d6807fd3d32fb3a20c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module manages role collection assignments on SAP BTPat the subaccount level.
+  why_used: Terraform Module for Role Collection Assignment on SAP BTP
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/scripts/install-tflint.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Authentication and security: This module uses the SAP BTP provider configured by the calling root module and
+    supports all authentication mechanisms offered by that provider. It does not require BTP_USERNAME/BTP_PASSWORD
+    or implement its own authentication. See the provider authentication documentation for configuration and prerequisites
+    for your selected provider version.'
+  - 'Authentication and security: **Automation and CI/CD should use the provider''s more secure authentication options
+    instead of a long-lived user password:**'
+  - 'Authentication and security: - Prefer short-lived JWT bearer assertions with a trusted custom identity provider,
+    supplied at runtime through BTP_ASSERTION. Configure the identity provider''s trust for the intended automation
+    workload.'
+  - 'Authentication and security: - Alternatively, use X.509 authentication with SAP Cloud Identity Services and
+    the provider''s tls_client_certificate, tls_client_key, and tls_idp_url settings. Protect the private key, use
+    limited certificate lifetimes, and automate certificate renewal and rotation.'
+  - 'Authentication and security: - For local testing and interactive desktop use, use the provider''s Single Sign-On
+    support (BTP_ENABLE_SSO=true) with MFA enforced by your identity provider. This SSO flow is not intended for
+    CI/CD. The provider''s username/password flow does not support MFA.'
+  - 'Authentication and security: The executing identity requires the Subaccount Administrator role collection in
+    the target subaccount to manage role collection assignments. This authorization requirement comes from SAP BTP
+    and is enforced by the platform. Use a dedicated automation identity and limit its access to the subaccounts
+    it needs to manage. A compromised identity with as'
+  - 'Authentication and security: Keep passwords, tokens, and private keys out of source control and committed .tfvars
+    files. Supply them at runtime from a protected CI secret store or secret manager, restrict access to runners
+    and logs, and rotate or revoke credentials according to your organization''s policy and immediately on suspected
+    exposure. Environment variables are a delive'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/terraform-btp-sap-btp-role-collection-assignments/blob/main/README.md
+  path: README.md
+  blob_sha: bb0f2e0cd3ab96ce7fbcd1b7bc18f5e4e366a804
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 22720
+    Shell: 1520
+- type: Git tree
+  status: captured
+  sha: ee1af44abe6d9ce7776045d6807fd3d32fb3a20c
+  truncated: false
+- type: source_file
+  path: .devcontainer/scripts/install-tflint.sh
+  blob_sha: 8a09022dc2ab9f333712a9966343a7f5c759a37f
+  retrieved: true

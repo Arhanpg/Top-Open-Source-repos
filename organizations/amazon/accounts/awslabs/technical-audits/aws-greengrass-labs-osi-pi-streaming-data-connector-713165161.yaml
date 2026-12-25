@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:40:09+00:00'
+evidence_fingerprint: 7b832bdcc9ac03710574b72530a27b0d28f6262206393953c8bbb80e578021aa
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-osi-pi-streaming-data-connector
+  repository_id: 713165161
+  url: https://github.com/awslabs/aws-greengrass-labs-osi-pi-streaming-data-connector
+  description: Provides real-time data ingestion from OSI PI Data Archive to a modern data architecture on AWS with
+    integrations to OSI PI Asset Framework centrally managed over AWS IoT PubSub messaging.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-08T05:32:14Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-osi-pi-streaming-data-connector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9a8b1ca8c9b6798f28ed3653d8ebb7e0bbb888ed
+  manifest_paths:
+  - src/package.json
+  source_files_inspected:
+  - src/index.js
+  - src/.eslintrc.js
+  - src/configs/componentName.js
+  - src/configs/pubsubTopics.js
+  repository_tree:
+    status: captured
+    sha: 8a31e2a3be3e58e41fda0291a8abc73ad93966fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The OSI Pi Streaming Data Connector provides real-time data ingestion from OSI Pi to the AWS Industrial
+    Data Architecture shown below. The connector is an AWS IoT Greengrass component that integrates to the Rest'ful
+    PiWebAPI to access and ingest real-time streaming data over WebSocket’s from OSI Pi to AWS IoT Sitewise.
+  why_used: Provides real-time data ingestion from OSI PI Data Archive to a modern data architecture on AWS with
+    integrations to OSI PI Asset Framework centrally managed over AWS IoT PubSub messaging.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-iotsitewise'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/util-utf8-browser'
+    - aws-iot-device-sdk-v2
+    - axios
+    - axios-debug-log
+    - axios-request-throttle
+    - eslint
+    - eslint-config-standard
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.js, src/.eslintrc.js,
+    src/configs/componentName.js, src/configs/pubsubTopics.js'
+  setup_and_usage:
+  - 'Getting Started and Usage: For detailed deployment and usage guide see the AWS OSI Pi Streaming Data Collector
+    Developers Guide'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-osi-pi-streaming-data-connector/blob/main/README.md
+  path: README.md
+  blob_sha: 9a8b1ca8c9b6798f28ed3653d8ebb7e0bbb888ed
+  retrieved: true
+- type: manifest
+  path: src/package.json
+  blob_sha: e3dfd55a08d4712330e551eb746410c1c32968e7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 197373
+- type: Git tree
+  status: captured
+  sha: 8a31e2a3be3e58e41fda0291a8abc73ad93966fd
+  truncated: false
+- type: source_file
+  path: src/index.js
+  blob_sha: b8d02301fc0d89ee4affdaf3f6708c28f5b70cbd
+  retrieved: true
+- type: source_file
+  path: src/.eslintrc.js
+  blob_sha: ba2a15f1f4f0b5a83b657ac1c14d552cfb6803fb
+  retrieved: true
+- type: source_file
+  path: src/configs/componentName.js
+  blob_sha: d3f129aac1abef94996ca5ba8e75b84337233556
+  retrieved: true
+- type: source_file
+  path: src/configs/pubsubTopics.js
+  blob_sha: 98351a0295472b190cf080b532e628ae1e2ab116
+  retrieved: true

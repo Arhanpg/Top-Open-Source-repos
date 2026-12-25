@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:40:41+00:00'
+evidence_fingerprint: 0b45c99869c91742e00a91bb82491b5fa5d865a40ef03777431203212a1a097b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dgx-spark-playbooks
+  repository_id: 1069323514
+  url: https://github.com/NVIDIA/dgx-spark-playbooks
+  description: Collection of step-by-step playbooks for setting up AI/ML workloads on NVIDIA DGX Spark devices with
+    Blackwell architecture.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T00:30:27Z'
+  stars: 1554
+  readme_url: https://github.com/NVIDIA/dgx-spark-playbooks/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 38e71ee0253076e69c9696f533108bf0f18a6744
+  manifest_paths:
+  - nvidia/jax/assets/Dockerfile
+  - nvidia/playbook-comfyui/assets/Dockerfile
+  - nvidia/playbook-healthcare-agent/assets/Makefile
+  - nvidia/playbook-vlm-finetuning/assets/Dockerfile
+  - nvidia/station-comfyui/assets/Dockerfile
+  - nvidia/station-healthcare-agent/assets/Makefile
+  source_files_inspected:
+  - nvidia/playbook-living-home/assets/runtime/openclaw-adapter/src/index.ts
+  - nvidia/multi-agent-chatbot/assets/backend/main.py
+  - nvidia/playbook-living-home/assets/runtime/backend/server.py
+  - nvidia/playbook-living-home/assets/runtime/ui/app.py
+  repository_tree:
+    status: captured
+    sha: 617fe86d05e8cc82ad5f621074a68734e3a1665c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Collection of step-by-step playbooks for setting up AI/ML workloads on NVIDIA DGX Spark devices with
+    Blackwell architecture.
+  why_used: Collection of step-by-step playbooks for setting up AI/ML workloads on NVIDIA DGX Spark devices with
+    Blackwell architecture.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - TypeScript
+    - Python
+    - Shell
+    - PowerShell
+    - CSS
+    - C#
+    - JavaScript
+    - Dockerfile
+    - Makefile
+    - C
+    - HTML
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvidia/playbook-living-home/assets/runtime/openclaw-adapter/src/index.ts,
+    nvidia/multi-agent-chatbot/assets/backend/main.py, nvidia/playbook-living-home/assets/runtime/backend/server.py,
+    nvidia/playbook-living-home/assets/runtime/ui/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dgx-spark-playbooks/blob/main/README.md
+  path: README.md
+  blob_sha: 38e71ee0253076e69c9696f533108bf0f18a6744
+  retrieved: true
+- type: manifest
+  path: nvidia/jax/assets/Dockerfile
+  blob_sha: e8ee3b1bc49fb9430d8aec413504281c7b528470
+  retrieved: true
+- type: manifest
+  path: nvidia/playbook-comfyui/assets/Dockerfile
+  blob_sha: f7558fccef37a2c992f2979aaf2e3309fd140b46
+  retrieved: true
+- type: manifest
+  path: nvidia/playbook-healthcare-agent/assets/Makefile
+  blob_sha: 8cab7bddfb4341fdedc612389da8063f7c4b2048
+  retrieved: true
+- type: manifest
+  path: nvidia/playbook-vlm-finetuning/assets/Dockerfile
+  blob_sha: 626ac2ab94946d7683423c9069715d81d66312fb
+  retrieved: true
+- type: manifest
+  path: nvidia/station-comfyui/assets/Dockerfile
+  blob_sha: 4184edb2ac681d59777e88340004fc6d41569305
+  retrieved: true
+- type: manifest
+  path: nvidia/station-healthcare-agent/assets/Makefile
+  blob_sha: e4a6da39518a66f645477cb5525fdaaaf84f7074
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 63166230
+    TypeScript: 4615715
+    Python: 4073128
+    Shell: 758509
+    PowerShell: 139002
+    CSS: 116005
+    C#: 108933
+    JavaScript: 64858
+    Dockerfile: 34476
+    Makefile: 15323
+    C: 8661
+    HTML: 8062
+    Batchfile: 2920
+- type: Git tree
+  status: captured
+  sha: 617fe86d05e8cc82ad5f621074a68734e3a1665c
+  truncated: false
+- type: source_file
+  path: nvidia/playbook-living-home/assets/runtime/openclaw-adapter/src/index.ts
+  blob_sha: 356063a85af1ed24d78765aab97255ad98a46fa7
+  retrieved: true
+- type: source_file
+  path: nvidia/multi-agent-chatbot/assets/backend/main.py
+  blob_sha: cbac396299970fd511f409f8019ef2752e28b717
+  retrieved: true
+- type: source_file
+  path: nvidia/playbook-living-home/assets/runtime/backend/server.py
+  blob_sha: 34f208f5a23888911265d7870bf2d190af5b0f59
+  retrieved: true
+- type: source_file
+  path: nvidia/playbook-living-home/assets/runtime/ui/app.py
+  blob_sha: 3e6d3e890c474a8e90cd3d7f5a6f2127eaeef5f8
+  retrieved: true

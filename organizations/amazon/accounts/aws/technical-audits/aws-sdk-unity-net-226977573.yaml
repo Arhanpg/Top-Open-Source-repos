@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:50:09+00:00'
+evidence_fingerprint: 1b5317e275fa84c79b5372ebfb45f91a6192fe7c2b451e48492aa48e34a25fd4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-unity-net
+  repository_id: 226977573
+  url: https://github.com/aws/aws-sdk-unity-net
+  description: 'This is the archive for legacy Unity support. This repository is provided for customers who are
+    using the legacy, Unity-specific binaries. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-14T16:51:41Z'
+  stars: 14
+  readme_url: https://github.com/aws/aws-sdk-unity-net/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 71f8022e958bf1b8b89c92becb7bc9f3fc5c342b
+  manifest_paths: []
+  source_files_inspected:
+  - src/Core/_unity/AWSConfigs.unity.cs
+  - src/Core/_unity/UnityInitializer.cs
+  - src/Core/Amazon.Auth/AccessControlPolicy/ActionIdentifier.cs
+  - src/Core/Amazon.Auth/AccessControlPolicy/ActionIdentifiers/AppStreamActionIdentifiers.cs
+  repository_tree:
+    status: captured
+    sha: c4869a7450e1df5002af0120836564528534acfd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: If you are using Unity 2018.1 or later, please use the AWS SDK for .NET .NET Standard 2.0 binaries. Doing
+    so will let you use all AWS offerings, use new features as soon as they are available, and offers the same support
+    as all other .NET Standard 2.0 platforms.
+  why_used: This is the archive for legacy Unity support. This repository is provided for customers who are using
+    the legacy, Unity-specific binaries.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Smalltalk
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Core/_unity/AWSConfigs.unity.cs,
+    src/Core/_unity/UnityInitializer.cs, src/Core/Amazon.Auth/AccessControlPolicy/ActionIdentifier.cs, src/Core/Amazon.Auth/AccessControlPolicy/ActionIdentifiers/AppStreamActionIdentifiers.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: The AWS SDK for .NET (Unity) is currently only supported on Android, iOS and on Standalone
+    platforms.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-unity-net/blob/master/README.md
+  path: README.md
+  blob_sha: 71f8022e958bf1b8b89c92becb7bc9f3fc5c342b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 19853709
+    PowerShell: 5565
+    Smalltalk: 3
+- type: Git tree
+  status: captured
+  sha: c4869a7450e1df5002af0120836564528534acfd
+  truncated: false
+- type: source_file
+  path: src/Core/_unity/AWSConfigs.unity.cs
+  blob_sha: 92aa207ca9463f1807df4cc79d93b1b9100b17c3
+  retrieved: true
+- type: source_file
+  path: src/Core/_unity/UnityInitializer.cs
+  blob_sha: a447bb14cc68863f36fc67ca38cf0c653c57836e
+  retrieved: true
+- type: source_file
+  path: src/Core/Amazon.Auth/AccessControlPolicy/ActionIdentifier.cs
+  blob_sha: 989fcfc0d6aa9a34ea96c68b5b794eac350a3fdc
+  retrieved: true
+- type: source_file
+  path: src/Core/Amazon.Auth/AccessControlPolicy/ActionIdentifiers/AppStreamActionIdentifiers.cs
+  blob_sha: a3cc6f4acc2970a9db1d76422ea5c3dc512ba55e
+  retrieved: true

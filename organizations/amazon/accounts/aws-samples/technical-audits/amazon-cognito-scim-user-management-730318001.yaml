@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:34:09+00:00'
+evidence_fingerprint: 3cb8066806b6edab576d92987df0ea9d68ed28563eacb7ace3c278b1c7a4dc69
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-scim-user-management
+  repository_id: 730318001
+  url: https://github.com/aws-samples/amazon-cognito-scim-user-management
+  description: This sample solution creates SCIM endpoints to update and delete Amazon Cognito users.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-11T15:28:34Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-cognito-scim-user-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 422192daf264d007800e58b16c8ff7b093c4ae43
+  manifest_paths: []
+  source_files_inspected:
+  - CloudFormation/lambdas/lambda_authorizer/lambda_authorizer.py
+  - CloudFormation/lambdas/user_management/user_management_lambda.py
+  repository_tree:
+    status: captured
+    sha: 0529cb852d6ddccf3344789f0deeb2e5ad962a7b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This sample solution is a lightweight SCIM interface for Cognito that leverages Amazon API Gateway and
+    Lambda functions to facilitate the following actions:'
+  why_used: This sample solution creates SCIM endpoints to update and delete Amazon Cognito users.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: CloudFormation/lambdas/lambda_authorizer/lambda_authorizer.py,
+    CloudFormation/lambdas/user_management/user_management_lambda.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-scim-user-management/blob/main/README.md
+  path: README.md
+  blob_sha: 422192daf264d007800e58b16c8ff7b093c4ae43
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27177
+- type: Git tree
+  status: captured
+  sha: 0529cb852d6ddccf3344789f0deeb2e5ad962a7b
+  truncated: false
+- type: source_file
+  path: CloudFormation/lambdas/lambda_authorizer/lambda_authorizer.py
+  blob_sha: 22e028b47fe02c9d90cba35643c6b6baa47d3bb5
+  retrieved: true
+- type: source_file
+  path: CloudFormation/lambdas/user_management/user_management_lambda.py
+  blob_sha: be9ca0a28d8992a88ceff599889e78a0ee65948d
+  retrieved: true

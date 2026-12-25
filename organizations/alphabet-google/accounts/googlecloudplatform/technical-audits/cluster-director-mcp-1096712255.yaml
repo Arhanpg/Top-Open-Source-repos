@@ -1,0 +1,242 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:45:29+00:00'
+evidence_fingerprint: 6d30f1715e3696d495335ab8384a1c4aaf88b268349ee11cb49d8277c935020d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cluster-director-mcp
+  repository_id: 1096712255
+  url: https://github.com/GoogleCloudPlatform/cluster-director-mcp
+  description: null
+  default_branch: release
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-23T23:08:48Z'
+  stars: 9
+  readme_url: https://github.com/GoogleCloudPlatform/cluster-director-mcp/blob/release/README.md
+  readme_path: README.md
+  readme_sha: b5b554c394918bd3c816c13f6d9a2f8f2d729ef9
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - regressions/requirements.txt
+  - rag/localrag/requirements.txt
+  source_files_inspected:
+  - main.go
+  - cmd/root.go
+  - pkg/config/config.go
+  - pkg/genericCore/genericCore.go
+  repository_tree:
+    status: captured
+    sha: 8e9d084f903e5a34c208e7d48e4b32ef159b80ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Interact with Cluster Director in natural language to use, monitor, maintain and benchmark your Clusters.
+  why_used: Interact with Cluster Director in natural language to use, monitor, maintain and benchmark your Clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Bottleneck
+    - PyPika
+    - PyYAML
+    - Pygments
+    - SQLAlchemy
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - anyio
+    - attrs
+    - backoff
+    - bcrypt
+    - build
+    - cachetools
+    - certifi
+    - charset-normalizer
+    - chromadb
+    - click
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - coloredlogs
+    - dataclasses-json
+    - distro
+    - docstring_parser
+    - durationpy
+    - filelock
+    - flatbuffers
+    - frozenlist
+    - fsspec
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/inconshreveable/mousetrap
+    - github.com/mark3labs/mcp-go
+    - github.com/spf13/cast
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/yosida95/uritemplate/v3
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google-api-core
+    - google-auth
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-resource-manager
+    - google-cloud-storage
+    - google-crc32c
+    - google-genai
+    - google-resumable-media
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - googleapis-common-protos
+    - greenlet
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - h11
+    - hf-xet
+    - httpcore
+    - httptools
+    - httpx
+    - httpx-sse
+    - huggingface_hub
+    - humanfriendly
+    - idna
+    - importlib_metadata
+    - importlib_resources
+    - jsonpatch
+    - jsonpointer
+    - jsonschema
+    - jsonschema-specifications
+    - kubernetes
+    - langchain
+    - langchain-classic
+    - langchain-community
+    - langchain-core
+    - langchain-google-vertexai
+    - langchain-text-splitters
+    - langgraph
+    - langgraph-checkpoint
+    - langgraph-prebuilt
+    - langgraph-sdk
+    - langsmith
+    - markdown-it-py
+    - marshmallow
+    - mdurl
+    - mmh3
+    - mpmath
+    - multidict
+    - mypy_extensions
+    - numexpr
+    - numpy
+    - oauthlib
+    - onnxruntime
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-common
+    - opentelemetry-exporter-otlp-proto-grpc
+    - opentelemetry-proto
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - orjson
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, cmd/root.go,
+    pkg/config/config.go, pkg/genericCore/genericCore.go'
+  setup_and_usage:
+  - 'Installation and Running Cluster Director MCP: Cluster Director MCP Server is intended to be used on Google
+    Cloud Shell as a Gemini CLI extension.'
+  - 'Installation and Running Cluster Director MCP: 1. Request the following IAM roles from the owner of your GCP
+    project'
+  - 'Installation and Running Cluster Director MCP: roles/compute.osLogin'
+  - 'Installation and Running Cluster Director MCP: roles/iam.serviceAccountUser'
+  - 'Installation and Running Cluster Director MCP: roles/compute.instanceAdmin.v1'
+  - 'Installation and Running Cluster Director MCP: roles/iap.tunnelResourceAccessor'
+  - 'Installation and Running Cluster Director MCP: 2. git clone https://github.com/GoogleCloudPlatform/cluster-director-mcp.git'
+  - 'Installation and Running Cluster Director MCP: 3. Run gemini-cli with the necessary cluster-director-mcp extensions
+    installed'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cluster-director-mcp/blob/release/README.md
+  path: README.md
+  blob_sha: b5b554c394918bd3c816c13f6d9a2f8f2d729ef9
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ba1a617fe7ab9ba2dfa81f19ea36c020dbc7852f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 6c9e98a7a5a9672b1a511246863083aa5380e536
+  retrieved: true
+- type: manifest
+  path: regressions/requirements.txt
+  blob_sha: b5a7c7191f635dc0e16d183d63db3c6b1a99a054
+  retrieved: true
+- type: manifest
+  path: rag/localrag/requirements.txt
+  blob_sha: 422294e333ae398d8e2298e14b7a032a064e09b2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 104257
+    Python: 22519
+    Shell: 3305
+    Makefile: 1519
+- type: Git tree
+  status: captured
+  sha: 8e9d084f903e5a34c208e7d48e4b32ef159b80ac
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 9b5c200f61f70a9fb0b595066f63f04df0884b34
+  retrieved: true
+- type: source_file
+  path: cmd/root.go
+  blob_sha: d77d6fb11f5a7e55e0d02bde65083edaf330b420
+  retrieved: true
+- type: source_file
+  path: pkg/config/config.go
+  blob_sha: 7df381f993d7f8ecd85be1c653b1fa7b9cc25d42
+  retrieved: true
+- type: source_file
+  path: pkg/genericCore/genericCore.go
+  blob_sha: 533a6dafe1ebe682f9b0d68c7cef950b3b88ca3a
+  retrieved: true

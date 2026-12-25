@@ -1,0 +1,64 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:34:17+00:00'
+evidence_fingerprint: 2ff31c07c8f6278c6c11a5361e4fcd73beefd95b2ed4da8a5df5775fde9bfa38
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-nodered
+  repository_id: 431652782
+  url: https://github.com/awslabs/aws-greengrass-labs-nodered
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-24T08:39:37Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-nodered/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6d4d5da968a4b31498e07738b83b1d4719763c3e
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 83a04647a54888e00d3105a0fa7184e472447586
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This component deploys Node-RED onto a Greengrass device. The Node-Red environment has access to all
+    the environment variable resources set by Greengrass which allows to interact with Greengrass services and other
+    component such as TokenExchangeServer and StreamManager.
+  why_used: This component deploys Node-RED onto a Greengrass device. The Node-Red environment has access to all
+    the environment variable resources set by Greengrass which allows to interact with Greengrass services and other
+    component such as TokenExchangeServer and StreamManager.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-nodered/blob/main/README.md
+  path: README.md
+  blob_sha: 6d4d5da968a4b31498e07738b83b1d4719763c3e
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 83a04647a54888e00d3105a0fa7184e472447586
+  truncated: false

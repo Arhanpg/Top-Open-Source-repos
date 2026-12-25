@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:36:49+00:00'
+evidence_fingerprint: a9f1210bb347ed853e39af8a27d22f3814fa357cdf3e7ebd66037d363d7cc092
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tgl
+  repository_id: 461600360
+  url: https://github.com/amazon-science/tgl
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-25T09:27:39Z'
+  stars: 219
+  readme_url: https://github.com/amazon-science/tgl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 21e22d957094fb28f0282956cf020ee026870023
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - down.sh
+  - extract_node_dist.py
+  - gen_graph.py
+  - layers.py
+  repository_tree:
+    status: captured
+    sha: 142d27329d8b0ddab636b3b3e5a991ff04ef14b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo is the open-sourced code for our work *TGL: A General Framework for Temporal Graph Training
+    on Billion-Scale Graphs*.'
+  why_used: 'This repo is the open-sourced code for our work *TGL: A General Framework for Temporal Graph Training
+    on Billion-Scale Graphs*.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: down.sh, extract_node_dist.py,
+    gen_graph.py, layers.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tgl/blob/main/README.md
+  path: README.md
+  blob_sha: 21e22d957094fb28f0282956cf020ee026870023
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6d41e936347ce67b89222a3aa87b246b03dbda1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 113301
+    C++: 19832
+    Shell: 3382
+- type: Git tree
+  status: captured
+  sha: 142d27329d8b0ddab636b3b3e5a991ff04ef14b3
+  truncated: false
+- type: source_file
+  path: down.sh
+  blob_sha: 1d79474485232245743a1928486230e7d01ede2e
+  retrieved: true
+- type: source_file
+  path: extract_node_dist.py
+  blob_sha: 71d4ab983d1ebedb7d6e6d9544a6d190049c0f81
+  retrieved: true
+- type: source_file
+  path: gen_graph.py
+  blob_sha: 1d4fadd8e6b0e13b1a52053d2385fab4f49532a9
+  retrieved: true
+- type: source_file
+  path: layers.py
+  blob_sha: 695a94cb0007d43c7dcba180a0831dc14ea8ac75
+  retrieved: true

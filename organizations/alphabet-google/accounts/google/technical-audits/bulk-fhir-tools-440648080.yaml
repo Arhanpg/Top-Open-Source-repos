@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:45:21+00:00'
+evidence_fingerprint: 44835332bf4a15cf4732d55728d0412b716a25943e718df8d291b80001ada526
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bulk_fhir_tools
+  repository_id: 440648080
+  url: https://github.com/google/bulk_fhir_tools
+  description: Examples, libraries, and tools for working with bulk FHIR data.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-11T23:49:36Z'
+  stars: 68
+  readme_url: https://github.com/google/bulk_fhir_tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 10eed603155c5fa35ecf0eab6a95b8e6c34e443e
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/bulk_fhir_fetch/bulk_fhir_fetch.go
+  - cmd/bulk_fhir_fetch/bulk_fhir_fetch_test.go
+  - cmd/test_server/synthea.go
+  - cmd/test_server/synthea_test.go
+  repository_tree:
+    status: captured
+    sha: 59ce31f96f89d3687da3cd773ace37bba7272809
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 👀 _Please tell us more about your interest in or usage of these tools at our survey here!_
+  why_used: Examples, libraries, and tools for working with bulk FHIR data.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - bitbucket.org/creachadair/stringset
+    - cloud.google.com/go
+    - cloud.google.com/go/compute
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/storage
+    - cloud.google.com/go/trace
+    - contrib.go.opencensus.io/exporter/stackdriver
+    - github.com/aws/aws-sdk-go
+    - github.com/census-instrumentation/opencensus-proto
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang-jwt/jwt
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/google/fhir/go
+    - github.com/google/go-cmp
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/jmespath/go-jmespath
+    - github.com/json-iterator/go
+    - github.com/julienschmidt/httprouter
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/pkg/errors
+    - github.com/prometheus/prometheus
+    - github.com/serenize/snaker
+    - go.opencensus.io
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/xerrors
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/bulk_fhir_fetch/bulk_fhir_fetch.go,
+    cmd/bulk_fhir_fetch/bulk_fhir_fetch_test.go, cmd/test_server/synthea.go, cmd/test_server/synthea_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bulk_fhir_tools/blob/main/README.md
+  path: README.md
+  blob_sha: 10eed603155c5fa35ecf0eab6a95b8e6c34e443e
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4e3edc41a4d00355b656b08c05ef2e7654d69942
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 456123
+    Jupyter Notebook: 131690
+    Shell: 7021
+- type: Git tree
+  status: captured
+  sha: 59ce31f96f89d3687da3cd773ace37bba7272809
+  truncated: false
+- type: source_file
+  path: cmd/bulk_fhir_fetch/bulk_fhir_fetch.go
+  blob_sha: 2ae6c48e5d1a526d0c6e9efeb224dd71a44f41f7
+  retrieved: true
+- type: source_file
+  path: cmd/bulk_fhir_fetch/bulk_fhir_fetch_test.go
+  blob_sha: cb11ff4b15b771f175a49c78baa527ef50b24e73
+  retrieved: true
+- type: source_file
+  path: cmd/test_server/synthea.go
+  blob_sha: 3b94c0f6a7a1cd43dfe16fb10adb8de315c080e5
+  retrieved: true
+- type: source_file
+  path: cmd/test_server/synthea_test.go
+  blob_sha: 60593a15aa13cfedefe64850448e7159dbf91bd7
+  retrieved: true

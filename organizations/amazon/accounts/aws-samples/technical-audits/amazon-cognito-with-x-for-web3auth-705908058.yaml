@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:41:29+00:00'
+evidence_fingerprint: 25d5c1db2a55b1deb7aa4bf94e7ccf60acab3edd9a73bc5b6aec6000c817d0be
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-with-x-for-web3auth
+  repository_id: 705908058
+  url: https://github.com/aws-samples/amazon-cognito-with-x-for-web3auth
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-10T05:48:01Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-cognito-with-x-for-web3auth/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d6c3291870fa561f1d0062c7c8bdd7d9c1bdffaf
+  manifest_paths:
+  - cdk/package.json
+  - cdk/lambda/package.json
+  source_files_inspected:
+  - cdk/lambda/server.ts
+  - cdk/lambda/lib/interface.ts
+  - cdk/lambda/lib/memcached.ts
+  - cdk/lambda/lib/utils.ts
+  repository_tree:
+    status: captured
+    sha: 636a2f564b79b5fa4c1679aa4b59710e281cc7b6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Authenticate with Amazon Cognito using your X (formerly Twitter) credentials, and employ X account data
+    to generate a blockchain-specific private key using Web3Auth.
+  why_used: Authenticate with Amazon Cognito using your X (formerly Twitter) credentials, and employ X account data
+    to generate a blockchain-specific private key using Web3Auth.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-cognito-identitypool-alpha'
+    - '@aws-lambda-powertools/commons'
+    - '@aws-lambda-powertools/logger'
+    - '@aws-lambda-powertools/metrics'
+    - '@aws-lambda-powertools/parameters'
+    - '@aws-lambda-powertools/tracer'
+    - '@aws-solutions-constructs/core'
+    - '@aws/pdk'
+    - '@types/aws-lambda'
+    - '@types/aws-serverless-express'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/oauth'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - aws-serverless-express
+    - axios
+    - body-parser
+    - cdk-remote-stack
+    - connect-ensure-login
+    - constructs
+    - dotenv
+    - ejs
+    - esbuild
+    - eslint
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    - express
+    - express-session
+    - jest
+    - jsonwebtoken
+    - memcache-client
+    - morgan
+    - oauth
+    - passport
+    - passport-twitter
+    - pem-jwk
+    - query-string
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk/lambda/server.ts,
+    cdk/lambda/lib/interface.ts, cdk/lambda/lib/memcached.ts, cdk/lambda/lib/utils.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-with-x-for-web3auth/blob/main/README.md
+  path: README.md
+  blob_sha: d6c3291870fa561f1d0062c7c8bdd7d9c1bdffaf
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: b93b806d39c304f023957f6246b2daeec9a14d09
+  retrieved: true
+- type: manifest
+  path: cdk/lambda/package.json
+  blob_sha: 0106830878359e6686f8372a9c857e1f99c97405
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 49909
+    JavaScript: 2487
+- type: Git tree
+  status: captured
+  sha: 636a2f564b79b5fa4c1679aa4b59710e281cc7b6
+  truncated: false
+- type: source_file
+  path: cdk/lambda/server.ts
+  blob_sha: 4f3ac8b5745ee69fdfca78f6157271fc6c21ce16
+  retrieved: true
+- type: source_file
+  path: cdk/lambda/lib/interface.ts
+  blob_sha: b7df3cdfa97bd0e5734dd8758c6abb501d79474b
+  retrieved: true
+- type: source_file
+  path: cdk/lambda/lib/memcached.ts
+  blob_sha: a637053c853cf5c8253c713bc94c75a21f5fff4c
+  retrieved: true
+- type: source_file
+  path: cdk/lambda/lib/utils.ts
+  blob_sha: 307d1e52655edd251f79571ae2d1980115d91c8a
+  retrieved: true

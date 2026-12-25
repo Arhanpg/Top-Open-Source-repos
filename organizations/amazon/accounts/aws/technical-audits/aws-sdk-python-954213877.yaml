@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:41:22+00:00'
+evidence_fingerprint: e13c1ee3b13cb2741b18e4cb96b80ce1cf14fbdbc7914e8efa44eaec6fb694cf
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-python
+  repository_id: 954213877
+  url: https://github.com/aws/aws-sdk-python
+  description: AWS SDK for Python v4
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T21:14:11Z'
+  stars: 191
+  readme_url: https://github.com/aws/aws-sdk-python/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: ff999d798b50acd7b421753b6f48671ca5412392
+  manifest_paths:
+  - Makefile
+  - codegen/build.gradle.kts
+  - clients/aws-sdk-account/pyproject.toml
+  - clients/aws-sdk-acm/pyproject.toml
+  - clients/aws-sdk-amplify/pyproject.toml
+  - clients/aws-sdk-api-gateway/pyproject.toml
+  source_files_inspected:
+  - clients/aws-sdk-account/src/aws_sdk_account/__init__.py
+  - clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py
+  - clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py
+  - clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py
+  repository_tree:
+    status: captured
+    sha: 209a2926c0c9d8a01ec4468decd9dec059a8ea76
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[apache-badge]: https://img.shields.io/badge/license-APACHE2-blue.svg [apache-url]: https://github.com/aws/aws-sdk-python/blob/main/LICENSE'
+  why_used: AWS SDK for Python v4
+  core_features:
+  - name: '**Synchronous and asynchronous clients**: Each service package provides a synchronous client and an asynchronous
+      client that uses asyncio for non-blocking opera'
+    description: '**Synchronous and asynchronous clients**: Each service package provides a synchronous client and
+      an asynchronous client that uses asyncio for non-blocking operations and concurrent I/O.'
+    evidence:
+    - README.md#Key features
+  - name: '**Modular packages**: Each service client is available as a separate package, ensuring you only install
+      services you need.'
+    description: '**Modular packages**: Each service client is available as a separate package, ensuring you only
+      install services you need.'
+    evidence:
+    - README.md#Key features
+  - name: '**Bidirectional streaming**: Supported asynchronous clients can send and receive event streams concurrently
+      over HTTP/2.'
+    description: '**Bidirectional streaming**: Supported asynchronous clients can send and receive event streams
+      concurrently over HTTP/2.'
+    evidence:
+    - README.md#Key features
+  - name: '**Generated types**: Every client, operation, and request and response model ships with type annotations
+      and API documentation, so type checkers catch invalid r'
+    description: '**Generated types**: Every client, operation, and request and response model ships with type annotations
+      and API documentation, so type checkers catch invalid requests before your code runs.'
+    evidence:
+    - README.md#Key features
+  - name: '**Keyword and dictionary inputs**: Operations accept request parameters as keyword arguments, as a dictionary,
+      or as a typed input model.'
+    description: '**Keyword and dictionary inputs**: Operations accept request parameters as keyword arguments,
+      as a dictionary, or as a typed input model.'
+    evidence:
+    - README.md#Key features
+  technology_stack:
+    languages:
+    - Python
+    - Java
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - smithy-aws-core
+    - smithy-core
+    - smithy-http
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clients/aws-sdk-account/src/aws_sdk_account/__init__.py,
+    clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py, clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py,
+    clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py'
+  setup_and_usage:
+  - 'Installation: The SDK requires Python 3.12 or later. For example, the following command'
+  - 'Installation: installs the Amazon S3 and Amazon Bedrock Runtime clients:'
+  - 'Installation: python -m pip install aws-sdk-s3 aws-sdk-bedrock-runtime'
+  - 'Installation: To install several clients at compatible versions, select them as extras of the'
+  - 'Installation: aws-sdk-python meta-package, which installs only the clients that you select:'
+  - 'Installation: python -m pip install "aws-sdk-python[s3,bedrock-runtime]"'
+  - 'Quick start: First, create a virtual environment to keep this project''s packages separate'
+  - 'Quick start: from other Python projects, and activate it:'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-python/blob/develop/README.md
+  path: README.md
+  blob_sha: ff999d798b50acd7b421753b6f48671ca5412392
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 534f3b10c3d2e2efb67fe6065bb51ad84d27a275
+  retrieved: true
+- type: manifest
+  path: codegen/build.gradle.kts
+  blob_sha: c71ee1c82fc1359a354dd616a299aa5c0fb1e506
+  retrieved: true
+- type: manifest
+  path: clients/aws-sdk-account/pyproject.toml
+  blob_sha: 7e207674d2025c2d9ec471af1a0e812c73d8c9aa
+  retrieved: true
+- type: manifest
+  path: clients/aws-sdk-acm/pyproject.toml
+  blob_sha: 2514a269936a1c3926df3b7d46e085b32aff0865
+  retrieved: true
+- type: manifest
+  path: clients/aws-sdk-amplify/pyproject.toml
+  blob_sha: 1a23cbb03cf5ba5cabfdfaf1a2e78a89f4a76723
+  retrieved: true
+- type: manifest
+  path: clients/aws-sdk-api-gateway/pyproject.toml
+  blob_sha: b2066451253ed41a13562c5ac536b96cef462e0d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 141511792
+    Java: 38318
+    Makefile: 14365
+    HTML: 5206
+- type: Git tree
+  status: captured
+  sha: 209a2926c0c9d8a01ec4468decd9dec059a8ea76
+  truncated: false
+- type: source_file
+  path: clients/aws-sdk-account/src/aws_sdk_account/__init__.py
+  blob_sha: 284578ebaf71360a664408ef13569031141b82b7
+  retrieved: true
+- type: source_file
+  path: clients/aws-sdk-account/src/aws_sdk_account/_private/__init__.py
+  blob_sha: 247be3e3d4d7ec90e7dd0cad38652d3ebffa6c56
+  retrieved: true
+- type: source_file
+  path: clients/aws-sdk-account/src/aws_sdk_account/_private/endpoints.py
+  blob_sha: ab4e880b3206877e30be172f60971ec9817b8a42
+  retrieved: true
+- type: source_file
+  path: clients/aws-sdk-account/src/aws_sdk_account/_private/schemas.py
+  blob_sha: e37a20eeb0c5c32299ea51380ebf469f21ea31ca
+  retrieved: true

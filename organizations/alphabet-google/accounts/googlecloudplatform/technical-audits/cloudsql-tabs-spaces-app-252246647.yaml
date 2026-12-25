@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:41:05+00:00'
+evidence_fingerprint: 204ebaaf855566557da1213e377e8738af82daefa60f234bc92b8630e26a835f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudsql-tabs-spaces-app
+  repository_id: 252246647
+  url: https://github.com/GoogleCloudPlatform/cloudsql-tabs-spaces-app
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-04-01T17:55:27Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/cloudsql-tabs-spaces-app/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 876297109bdba2ff7e32f5faac0432a67ba7cc8a
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - src/DB.php
+  - src/Votes.php
+  - index.php
+  - template.php
+  repository_tree:
+    status: captured
+    sha: dbdb52891654f914d429b156a0d6c65b1cc73e47
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code Sample for the codelab.
+  why_used: Code Sample for the codelab.
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/DB.php, src/Votes.php,
+    index.php, template.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudsql-tabs-spaces-app/blob/master/README.md
+  path: README.md
+  blob_sha: 876297109bdba2ff7e32f5faac0432a67ba7cc8a
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 64aacc79f6a8e8adb7fcc74dedfd3a01bf2f9a36
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 9322
+    Dockerfile: 760
+- type: Git tree
+  status: captured
+  sha: dbdb52891654f914d429b156a0d6c65b1cc73e47
+  truncated: false
+- type: source_file
+  path: src/DB.php
+  blob_sha: 98a5b91c2d2066a8bf05fbfa0b246237367a46ae
+  retrieved: true
+- type: source_file
+  path: src/Votes.php
+  blob_sha: 6206da914905498779f9fcea25f11fd6a997b729
+  retrieved: true
+- type: source_file
+  path: index.php
+  blob_sha: 6c5088787183369a1caa451f31c27efa830fa575
+  retrieved: true
+- type: source_file
+  path: template.php
+  blob_sha: 32dd978880967a2410e0f46fc4d26afb451917e4
+  retrieved: true

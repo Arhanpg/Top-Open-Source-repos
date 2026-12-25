@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:35:37+00:00'
+evidence_fingerprint: fbc4d887b90b08d5d187de817d1599589b11bef50a5dcef6d4746b4df297a1b7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-unity-integration
+  repository_id: 710609478
+  url: https://github.com/aws-samples/amazon-cognito-unity-integration
+  description: Amazon Cognito and AWS services for your next Unity VR application.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-11T17:42:11Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-cognito-unity-integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 97a1bc6d0b0c7437daa7d0b423e4cd39875c93f5
+  manifest_paths: []
+  source_files_inspected:
+  - backend/src/CdkDotnet/CdkDotnetStack.cs
+  - backend/src/CdkDotnet/GlobalSuppressions.cs
+  - backend/src/CdkDotnet/Program.cs
+  - unity/aws-cognito-unity-integration/Assets/_ThirdParty/UnityMainThreadDispatcher.cs
+  repository_tree:
+    status: captured
+    sha: 9b5a6c22b39e25c64cc2b7f8747ec078c03acb41
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Take the undifferentiated heavy lifting out of your Unity project with this sample app, delivering an
+    authorization and authentication layer, seamless integration with your AWS backend services, and much more for
+    your upcoming project.
+  why_used: Amazon Cognito and AWS services for your next Unity VR application.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/src/CdkDotnet/CdkDotnetStack.cs,
+    backend/src/CdkDotnet/GlobalSuppressions.cs, backend/src/CdkDotnet/Program.cs, unity/aws-cognito-unity-integration/Assets/_ThirdParty/UnityMainThreadDispatcher.cs'
+  setup_and_usage:
+  - 'Getting Started: 1. **Backend Deployment:**'
+  - 'Getting Started: - Navigate to the /backend folder.'
+  - 'Getting Started: - Deploy CDK using dotnet build src followed by cdk deploy.'
+  - 'Getting Started: - Retrieve output variables: ApiGatewayEndpoint, IdentityPool, UserPoolId, AppClientId, S3BucketName,
+    DynamoDBTableName for next step.'
+  - 'Getting Started: 2. **Unity Configuration:**'
+  - 'Getting Started: - Include the necessary DLLs in the /unity/aws-cognito-unity-integration/Assets/Plugins folder.'
+  - 'Getting Started: - Modify the ExternalParameters.cs file by incorporating the output variables obtained from
+    the CDK deployment. The file is located at /unity/aws-cognito-unity-integration/Assets/Scripts/ExternalParameters.cs.'
+  - 'Getting Started: - Utilize Unity Hub to open the project located in /unity/aws-cognito-unity-integration. (The
+    project has been tested on version 2022.3.12f1.)'
+  limitations:
+  - 'Security Considerations: When implementing the Unity AWS integration, it''s essential to prioritize security
+    considerations. Here are some key points to keep in mind:'
+  - 'IAM Role Limitations:: - Ensure IAM roles associated with your Unity application have only the necessary permissions
+    and are not overly permissive.'
+  - 'IAM Role Limitations:: - Regularly review and update IAM roles to align with the principle of least privilege.'
+  - 'Network Security:: - Implement secure communication channels between Unity and AWS services. Use secure protocols
+    and consider encryption where applicable.'
+  - 'Network Security:: - Regularly review network configurations and access controls to identify and mitigate potential
+    vulnerabilities.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-unity-integration/blob/main/README.md
+  path: README.md
+  blob_sha: 97a1bc6d0b0c7437daa7d0b423e4cd39875c93f5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 114677
+- type: Git tree
+  status: captured
+  sha: 9b5a6c22b39e25c64cc2b7f8747ec078c03acb41
+  truncated: false
+- type: source_file
+  path: backend/src/CdkDotnet/CdkDotnetStack.cs
+  blob_sha: d73922bd39015030a241d051ff389f252f793bae
+  retrieved: true
+- type: source_file
+  path: backend/src/CdkDotnet/GlobalSuppressions.cs
+  blob_sha: 26233fcb54b5c3832a1fa8be955f62ccb763744b
+  retrieved: true
+- type: source_file
+  path: backend/src/CdkDotnet/Program.cs
+  blob_sha: 728a2c87247e6043e320c2fe6a558e96b40750ed
+  retrieved: true
+- type: source_file
+  path: unity/aws-cognito-unity-integration/Assets/_ThirdParty/UnityMainThreadDispatcher.cs
+  blob_sha: c47ddd5a4e0177249cf8a286ee92b6bff47b101c
+  retrieved: true

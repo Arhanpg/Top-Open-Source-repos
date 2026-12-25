@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:36:33+00:00'
+evidence_fingerprint: 71457862c95d1a8b7c5d6ba09fc71ef123d09a02f3554e9adf4e4bba90813d44
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/build-debian-cloud
+  repository_id: 8858648
+  url: https://github.com/google/build-debian-cloud
+  description: Script to create Debian Squeeze & Wheezy Amazon Machine Images (AMIs) and Google Compute Engine images
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2014-06-17T18:52:10Z'
+  stars: 35
+  readme_url: https://github.com/google/build-debian-cloud/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 734eeb45b7b64cdd0908e3af717e55ab823a0674
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e48994527cbdfca2c6051c7d96511a8126408c97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This script bootstraps a vanilla Debian installation to create either an Amazon machine image or a Google
+    Compute Engine image. The image contains no latent logfiles no .bash\_history or even the apt package cache.
+    The machine configuration this script creates has been thoroughly tested.
+  why_used: Script to create Debian Squeeze & Wheezy Amazon Machine Images (AMIs) and Google Compute Engine images
+  core_features:
+  - name: Base installation uses only 289MB
+    description: Base installation uses only 289MB
+    evidence:
+    - README.md#AMI features
+  - name: Base installation bootup time ~45s* (from AMI launch to SSH connectivity)
+    description: Base installation bootup time ~45s* (from AMI launch to SSH connectivity)
+    evidence:
+    - README.md#AMI features
+  - name: Support for both ext* and xfs
+    description: Support for both ext* and xfs
+    evidence:
+    - README.md#AMI features
+  - name: Uses standard Debian Xen kernel from apt
+    description: Uses standard Debian Xen kernel from apt
+    evidence:
+    - README.md#AMI features
+  - name: update-grub creates an actual menu.lst which pvGrub can read
+    description: update-grub creates an actual menu.lst which pvGrub can read
+    evidence:
+    - README.md#AMI features
+  - name: ec2 system log is not cluttered by grub menu
+    description: ec2 system log is not cluttered by grub menu
+    evidence:
+    - README.md#AMI features
+  - name: 'ec2 startup scripts:'
+    description: 'ec2 startup scripts:'
+    evidence:
+    - README.md#AMI features
+  - name: 'ec2-get-credentials: Copies the ec2 keypair to ~/.ssh/authorized_keys'
+    description: 'ec2-get-credentials: Copies the ec2 keypair to ~/.ssh/authorized_keys'
+    evidence:
+    - README.md#AMI features
+  - name: 'ec2-run-user-data: If the userdata starts with #! it will be executed'
+    description: 'ec2-run-user-data: If the userdata starts with #! it will be executed'
+    evidence:
+    - README.md#AMI features
+  - name: 'generate-ssh-hostkeys: Generates hostkeys for sshd on first boot'
+    description: 'generate-ssh-hostkeys: Generates hostkeys for sshd on first boot'
+    evidence:
+    - README.md#AMI features
+  - name: 'expand-volume: Expands the root partition to the volume size'
+    description: 'expand-volume: Expands the root partition to the volume size'
+    evidence:
+    - README.md#AMI features
+  - name: EBS volume is automatically created, mounted, formatted, unmounted, "snapshotted" and deleted
+    description: EBS volume is automatically created, mounted, formatted, unmounted, "snapshotted" and deleted
+    evidence:
+    - README.md#Bootstrapper (AMI) features
+  - name: AMI is automatically registered with the right kernels for the current region of the host machine
+    description: AMI is automatically registered with the right kernels for the current region of the host machine
+    evidence:
+    - README.md#Bootstrapper (AMI) features
+  - name: Supports Debian squeeze and wheezy
+    description: Supports Debian squeeze and wheezy
+    evidence:
+    - README.md#Bootstrapper (AMI) features
+  - name: Can create both 32-bit and 64-bit AMIs
+    description: Can create both 32-bit and 64-bit AMIs
+    evidence:
+    - README.md#Bootstrapper (AMI) features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Usage: The script is started with ./build-debian-cloud.'
+  - 'Usage: You can choose to either bootstrap a Debian AMI (./build-debian-cloud ec2)'
+  - 'Usage: or a Google Compute Engine image (./build-debian-cloud gce).'
+  - 'Usage: Both modes have sensible defaults and can be configured with options and plugins.'
+  - 'Usage: To see a list of options use --help.'
+  - 'Usage: When creating an AMI the script at least needs to know your AWS credentials.'
+  - 'Usage: There are no interactive prompts, the bootstrapping can run entirely unattended'
+  - 'Usage: from start till finish.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/build-debian-cloud/blob/master/README.md
+  path: README.md
+  blob_sha: 734eeb45b7b64cdd0908e3af717e55ab823a0674
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4409
+    Shell: 2732
+- type: Git tree
+  status: captured
+  sha: e48994527cbdfca2c6051c7d96511a8126408c97
+  truncated: false

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:51:29+00:00'
+evidence_fingerprint: 8c7552876f3801959bb39398a25aaa78bc172a9fafe51a49f88d35347cf58942
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tubelet-transformer
+  repository_id: 499308664
+  url: https://github.com/amazon-science/tubelet-transformer
+  description: 'This is an official implementation of TubeR: Tubelet Transformer for Video Action Detection'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-14T01:00:05Z'
+  stars: 99
+  readme_url: https://github.com/amazon-science/tubelet-transformer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3dc61220a23e037195a76b2d2a3955ee82b9b77c
+  manifest_paths: []
+  source_files_inspected:
+  - datasets/ava_frame.py
+  - datasets/chunk_video.sh
+  - datasets/extract_frame.sh
+  repository_tree:
+    status: captured
+    sha: f5ce3aaeb2b0f083af3bd3e0f7a20003f7cf2577
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains the supported code to reproduce spatio-temporal action detection results of TubeR:
+    Tubelet Transformer for Video Action Detection.'
+  why_used: 'This is an official implementation of TubeR: Tubelet Transformer for Video Action Detection'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: datasets/__init__.py,
+    datasets/ava_frame.py, datasets/chunk_video.sh, datasets/extract_frame.sh'
+  setup_and_usage:
+  - 'Usage: The project is developed based on GluonCV-torch.'
+  - 'Usage: Please refer to tutorial for details.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tubelet-transformer/blob/main/README.md
+  path: README.md
+  blob_sha: 3dc61220a23e037195a76b2d2a3955ee82b9b77c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 507497
+    Shell: 1390
+- type: Git tree
+  status: captured
+  sha: f5ce3aaeb2b0f083af3bd3e0f7a20003f7cf2577
+  truncated: false
+- type: source_file
+  path: datasets/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: datasets/ava_frame.py
+  blob_sha: 3b322dcf71dc2a7c2ae6edbd54c08338addaa849
+  retrieved: true
+- type: source_file
+  path: datasets/chunk_video.sh
+  blob_sha: f7319633db61d0736c15a5b5e2b29aa0919c8a89
+  retrieved: true
+- type: source_file
+  path: datasets/extract_frame.sh
+  blob_sha: 9f30c029967c1dd30e9000acb6773ff52faafed7
+  retrieved: true

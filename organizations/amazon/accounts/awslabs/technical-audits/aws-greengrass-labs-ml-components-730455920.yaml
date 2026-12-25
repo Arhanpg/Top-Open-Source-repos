@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:29:45+00:00'
+evidence_fingerprint: 02e54c2a8b5e3e7dd10561469b6ec45b7e394d53f9b1fce909d97eb99a3b2d60
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-ml-components
+  repository_id: 730455920
+  url: https://github.com/awslabs/aws-greengrass-labs-ml-components
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-04T22:57:32Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-ml-components/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1321a19f726d704e59b7de87728630def1c26a4c
+  manifest_paths: []
+  source_files_inspected:
+  - dlr/aws.greengrass.DLRImageClassification/image_classification/config_utils.py
+  - dlr/aws.greengrass.DLRImageClassification/image_classification/inference.py
+  - dlr/aws.greengrass.DLRImageClassification/image_classification/IPCUtils.py
+  - dlr/aws.greengrass.DLRImageClassification/image_classification/prediction_utils.py
+  repository_tree:
+    status: captured
+    sha: f9c2346e266017cd38570878c95f4ec02e0af894
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository consists of sample components for performing ML inference such as image classification
+    and object detection using Deep Learning Runtime and TensorFlow Lite machine learning runtimes.
+  why_used: This repository consists of sample components for performing ML inference such as image classification
+    and object detection using Deep Learning Runtime and TensorFlow Lite machine learning runtimes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dlr/aws.greengrass.DLRImageClassification/image_classification/config_utils.py,
+    dlr/aws.greengrass.DLRImageClassification/image_classification/inference.py, dlr/aws.greengrass.DLRImageClassification/image_classification/IPCUtils.py,
+    dlr/aws.greengrass.DLRImageClassification/image_classification/prediction_utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-ml-components/blob/main/README.md
+  path: README.md
+  blob_sha: 1321a19f726d704e59b7de87728630def1c26a4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 74252
+    Shell: 34576
+    Batchfile: 1010
+- type: Git tree
+  status: captured
+  sha: f9c2346e266017cd38570878c95f4ec02e0af894
+  truncated: false
+- type: source_file
+  path: dlr/aws.greengrass.DLRImageClassification/image_classification/config_utils.py
+  blob_sha: dd92c3a22048ac971a040c86bfc5ac6437c68bdd
+  retrieved: true
+- type: source_file
+  path: dlr/aws.greengrass.DLRImageClassification/image_classification/inference.py
+  blob_sha: 01c4c9365464434dd308b3bbbbaa111a3caa8dae
+  retrieved: true
+- type: source_file
+  path: dlr/aws.greengrass.DLRImageClassification/image_classification/IPCUtils.py
+  blob_sha: b802959c334405cd58d01604d38d414feb9a0a39
+  retrieved: true
+- type: source_file
+  path: dlr/aws.greengrass.DLRImageClassification/image_classification/prediction_utils.py
+  blob_sha: 43d914343b18c303bea493ff2355800e6626c183
+  retrieved: true

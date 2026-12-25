@@ -1,0 +1,64 @@
+# GoogleCloudPlatform/cloudsdk-test-driver
+
+- Company: Alphabet (Google)
+- Account: GoogleCloudPlatform
+- Repository: https://github.com/GoogleCloudPlatform/cloudsdk-test-driver
+- Default branch: master
+- Audit status: evidence_only
+- Confidence: medium
+- Generated: 2026-12-25T00:35:13+00:00
+
+## Project purpose
+
+cloudsdk-test-driver =============
+
+## Why this project is used
+
+cloudsdk-test-driver =============
+
+## Core features
+
+No separately supported feature list extracted.
+
+## Technology stack
+
+- Languages: Python
+- Frameworks/libraries: Unknown / not established
+- Dependency names: Unknown / not established
+- Build/package tools: Unknown / not established
+- Runtimes: Unknown / not established
+- Databases/storage: Unknown / not established
+- Infrastructure: Unknown / not established
+- Platforms: Unknown / not established
+
+## Architecture
+
+Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, _config.py, _sdk_tar.py, constants.py
+
+## Setup and usage
+
+No setup information established.
+
+## Limitations and caveats
+
+No explicit limitations extracted; this does not mean none exist.
+
+## Evidence and provenance
+
+- README: https://github.com/GoogleCloudPlatform/cloudsdk-test-driver/blob/master/README.md
+- README SHA: 7645414fed70105e0e9525ba15990185a6f891ac
+- Manifests: none
+- Sampled source files: __init__.py, _config.py, _sdk_tar.py, constants.py
+- Git tree state: captured
+- Evidence fingerprint: 3468289bfb48f49d59363deba8df04adc7e46062c33fe87f579bd8d655df11e3
+
+## Unverified / unknown
+
+- Semantic feature and architecture interpretation is pending.
+- Framework, database, runtime and infrastructure require direct evidence.
+
+> Evidence-only output; not a complete semantic, source-code, security or runtime audit. Configure model credentials for semantic interpretation.
+
+---
+
+Generated from upstream repository evidence; verify source links before relying on interpretations.

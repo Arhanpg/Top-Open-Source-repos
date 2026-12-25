@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:46:33+00:00'
+evidence_fingerprint: 21b62077052c6359fc89c5a8eee47d1f3532d2dcb3cfec18a37f76df2fe3846e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/digital-biology-examples
+  repository_id: 629462826
+  url: https://github.com/NVIDIA/digital-biology-examples
+  description: NVIDIA Digital Biology examples for optimized inference and training at scale
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T16:19:13Z'
+  stars: 257
+  readme_url: https://github.com/NVIDIA/digital-biology-examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e8bc3859129e2fc2886939bfd587fe2f3742fc37
+  manifest_paths:
+  - examples/nims/boltz-2/pyproject.toml
+  - examples/nims/genmol/requirements.txt
+  - examples/nims/molmim/molmim-client/requirements.txt
+  - examples/nims/molmim/molmim-opt-api/Dockerfile
+  - examples/nims/molmim/molmim-opt-api/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3de87ba46d3735cd6b314e18a72b76450999c1be
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a collection of examples showcasing NVIDIA's suite of digital biology and computational
+    drug discovery solutions. From AI-powered protein folding and molecular generation to structure-based drug design
+    and virtual screening, these examples demonstrate how NVIDIA's accelerated computing platform can transform
+    biological research and pharmaceutical development workflows.
+  why_used: NVIDIA Digital Biology examples for optimized inference and training at scale
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - aiofiles
+    - aiohttp
+    - click
+    - cma
+    - datamol
+    - httpx
+    - ipython
+    - jupyterlab
+    - matplotlib
+    - numpy
+    - pandas
+    - pydantic
+    - rdkit
+    - rich
+    - safe-mol
+    - transformers
+    - typing-extensions
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: To get started with **NVIDIA NIM Microservices**, see the set of example NIM workflows.'
+  - 'Getting Started: To get started with **NIM Blueprints**, see the blueprint examples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/digital-biology-examples/blob/main/README.md
+  path: README.md
+  blob_sha: e8bc3859129e2fc2886939bfd587fe2f3742fc37
+  retrieved: true
+- type: manifest
+  path: examples/nims/boltz-2/pyproject.toml
+  blob_sha: c20f64dc302807f6a1a468b4a5d6864b6f7b7cf4
+  retrieved: true
+- type: manifest
+  path: examples/nims/genmol/requirements.txt
+  blob_sha: f716f5250a65843181aed51ede4bf2252f1274af
+  retrieved: true
+- type: manifest
+  path: examples/nims/molmim/molmim-client/requirements.txt
+  blob_sha: 2ef78315fb27342eaba0a8866569c4aebdff13cd
+  retrieved: true
+- type: manifest
+  path: examples/nims/molmim/molmim-opt-api/Dockerfile
+  blob_sha: 3bf66fcbef956435d4c94332674dcbf015334dda
+  retrieved: true
+- type: manifest
+  path: examples/nims/molmim/molmim-opt-api/requirements.txt
+  blob_sha: a0a01b7755289d29c7724c43347d82a3b76184bd
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 3de87ba46d3735cd6b314e18a72b76450999c1be
+  truncated: false

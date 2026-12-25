@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:48:33+00:00'
+evidence_fingerprint: 8d05ccf1041bf9123aa5609a91af0d1cde5f89109c0aa26ae2df785759e2a670
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/trd-gnn
+  repository_id: 657449669
+  url: https://github.com/amazon-science/trd-gnn
+  description: This is the PyTorch implementation for TRD-GNN approach.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-26T18:10:59Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/trd-gnn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b3abaed271ec3331cbd1165912fab0e71f350620
+  manifest_paths: []
+  source_files_inspected:
+  - trd-gcn.py
+  repository_tree:
+    status: captured
+    sha: 37fb5eb78c61c8790021b69277fc85cd27467baf
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Arihant Jain, Gundeep Arora, Anoop Saladi**\ International Machine Learning, Amazon, Bengaluru, India'
+  why_used: This is the PyTorch implementation for TRD-GNN approach.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: trd-gcn.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/trd-gnn/blob/main/README.md
+  path: README.md
+  blob_sha: b3abaed271ec3331cbd1165912fab0e71f350620
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 28200
+- type: Git tree
+  status: captured
+  sha: 37fb5eb78c61c8790021b69277fc85cd27467baf
+  truncated: false
+- type: source_file
+  path: trd-gcn.py
+  blob_sha: 8169758c6564f0ee815dc733f133aed7f3bf91db
+  retrieved: true

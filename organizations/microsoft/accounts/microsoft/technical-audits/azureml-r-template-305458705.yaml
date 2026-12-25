@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:40:25+00:00'
+evidence_fingerprint: cc420d5c77e846c9aad45f2a9491665813c1f67c6fd5be7967a39ff24eef1c4f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureML-R-template
+  repository_id: 305458705
+  url: https://github.com/microsoft/AzureML-R-template
+  description: Patterns and examples for running R code with Azure Machine Learning
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-29T10:25:09Z'
+  stars: 23
+  readme_url: https://github.com/microsoft/AzureML-R-template/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a72d1878a81f2709af87167defbfbc87114d3001
+  manifest_paths:
+  - 01-job/environment/Dockerfile
+  - 02-logging/environment/Dockerfile
+  source_files_inspected:
+  - utils/setup.sh
+  repository_tree:
+    status: captured
+    sha: d59ce97cbbc5edba8f2efdf4a61498e2bbb0ec94
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Guidelines on README format: https://review.docs.microsoft.com/help/onboard/admin/samples/concepts/readme-template?branch=master'
+  why_used: Patterns and examples for running R code with Azure Machine Learning
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: utils/setup.sh'
+  setup_and_usage:
+  - 'Getting Started: To begin, start in 00-setup/.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureML-R-template/blob/main/README.md
+  path: README.md
+  blob_sha: a72d1878a81f2709af87167defbfbc87114d3001
+  retrieved: true
+- type: manifest
+  path: 01-job/environment/Dockerfile
+  blob_sha: 22892f942f016bfa0946d52f2d3426761e100e13
+  retrieved: true
+- type: manifest
+  path: 02-logging/environment/Dockerfile
+  blob_sha: d56351fe2db9d1c6ea65b34901764447e47ab6ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 8389
+    Dockerfile: 1862
+    Shell: 771
+- type: Git tree
+  status: captured
+  sha: d59ce97cbbc5edba8f2efdf4a61498e2bbb0ec94
+  truncated: false
+- type: source_file
+  path: utils/setup.sh
+  blob_sha: 7dabcf0a493253c2485c984fd27dff93a3d4616c
+  retrieved: true

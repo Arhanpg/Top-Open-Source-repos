@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:34:50+00:00'
+evidence_fingerprint: 8ea6dba708eca87713ca12d9981937e196e029fd62a64c1dd73b89deda14b50e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/deepops
+  repository_id: 134776948
+  url: https://github.com/NVIDIA/deepops
+  description: Tools for building GPU clusters
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T15:11:53Z'
+  stars: 1504
+  readme_url: https://github.com/NVIDIA/deepops/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b8672b988dc6e29ed5ee3a54dcd273ab96a5ac4a
+  manifest_paths:
+  - examples/model-cache/requirements.txt
+  - examples/vllm/requirements.txt
+  - roles/prometheus-slurm-exporter/files/docker/Dockerfile
+  - roles/prometheus-slurm-exporter/files/exporter/go.mod
+  - src/containers/nccl-tests/nccl-tests-tf20.06-ubuntu18.04/Dockerfile
+  - src/containers/ngc/pytorch/Dockerfile
+  source_files_inspected:
+  - roles/prometheus-slurm-exporter/files/exporter/main.go
+  - roles/slurm/templates/etc/slurm/shared/lib/epilog-job-scope.sh
+  - src/containers/ngc/build.sh
+  - src/repo/githooks/check-ansible.py
+  repository_tree:
+    status: captured
+    sha: 10062e9c9af152b3053d164317f16ace5c76b257
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Infrastructure automation tools for Kubernetes and Slurm clusters with NVIDIA GPUs.
+  why_used: Tools for building GPU clusters
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jinja
+    - Go
+    - Dockerfile
+    - Jupyter Notebook
+    - Go Template
+    - Lua
+    - C
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface_hub
+    - vllm
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: roles/prometheus-slurm-exporter/files/exporter/main.go,
+    roles/slurm/templates/etc/slurm/shared/lib/epilog-job-scope.sh, src/containers/ngc/build.sh, src/repo/githooks/check-ansible.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/deepops/blob/master/README.md
+  path: README.md
+  blob_sha: b8672b988dc6e29ed5ee3a54dcd273ab96a5ac4a
+  retrieved: true
+- type: manifest
+  path: examples/model-cache/requirements.txt
+  blob_sha: 8020d46f30761a1579775886eba43de2583343ea
+  retrieved: true
+- type: manifest
+  path: examples/vllm/requirements.txt
+  blob_sha: 32d4c0e8668e473fa1e0dec56b6e7141aea3535d
+  retrieved: true
+- type: manifest
+  path: roles/prometheus-slurm-exporter/files/docker/Dockerfile
+  blob_sha: f4dcdcc9f2f33bb2f290888ab4b5f21773022c37
+  retrieved: true
+- type: manifest
+  path: roles/prometheus-slurm-exporter/files/exporter/go.mod
+  blob_sha: 1eb8baa36d587f32a984931241bc44a9779b714a
+  retrieved: true
+- type: manifest
+  path: src/containers/nccl-tests/nccl-tests-tf20.06-ubuntu18.04/Dockerfile
+  blob_sha: a2ff53bff4f50faa3324d8ec284d1318addc302f
+  retrieved: true
+- type: manifest
+  path: src/containers/ngc/pytorch/Dockerfile
+  blob_sha: 741d9e1b55443531292ad4d7e8ebaf260802415e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 353327
+    Shell: 295214
+    Jinja: 20470
+    Go: 11656
+    Dockerfile: 8352
+    Jupyter Notebook: 3691
+    Go Template: 1932
+    Lua: 1107
+    C: 668
+- type: Git tree
+  status: captured
+  sha: 10062e9c9af152b3053d164317f16ace5c76b257
+  truncated: false
+- type: source_file
+  path: roles/prometheus-slurm-exporter/files/exporter/main.go
+  blob_sha: 2029584eeb758e7389ef07ce32158618ccc57139
+  retrieved: true
+- type: source_file
+  path: roles/slurm/templates/etc/slurm/shared/lib/epilog-job-scope.sh
+  blob_sha: 45de17046a5365c38fa50c5f79e950b03d710fb4
+  retrieved: true
+- type: source_file
+  path: src/containers/ngc/build.sh
+  blob_sha: 806374b32c10c6a94cb7c3be5888abcc8473b5b1
+  retrieved: true
+- type: source_file
+  path: src/repo/githooks/check-ansible.py
+  blob_sha: 7632e184f40d765053aca50ccd5856a4c88d784a
+  retrieved: true

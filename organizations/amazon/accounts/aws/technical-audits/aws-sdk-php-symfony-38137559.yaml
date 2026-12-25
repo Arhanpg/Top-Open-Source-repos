@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:36:57+00:00'
+evidence_fingerprint: 03464c393a18fd1691957d57b6dd53e78c9bbcb84699f5d7b35de63d87b59c6e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-symfony
+  repository_id: 38137559
+  url: https://github.com/aws/aws-sdk-php-symfony
+  description: A Symfony 5+ service provider for the AWS SDK for PHP
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-17T21:19:09Z'
+  stars: 363
+  readme_url: https://github.com/aws/aws-sdk-php-symfony/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 65a69b85f40928eb869402425d0087ca8d2356eb
+  manifest_paths:
+  - composer.json
+  - Makefile
+  source_files_inspected:
+  - src/AwsBundle.php
+  - src/DependencyInjection/AwsExtension.php
+  - src/DependencyInjection/Configuration.php
+  repository_tree:
+    status: captured
+    sha: eb684fce2b539f11dd3e6c48d30e1f15fecfb276
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Symfony bundle for including the AWS SDK for PHP.
+  why_used: A Symfony 5+ service provider for the AWS SDK for PHP
+  core_features: []
+  technology_stack:
+    languages:
+    - PHP
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws/aws-sdk-php
+    - phpunit/phpunit
+    - symfony/config
+    - symfony/dependency-injection
+    - symfony/framework-bundle
+    - symfony/http-kernel
+    - symfony/yaml
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AwsBundle.php,
+    src/DependencyInjection/AwsExtension.php, src/DependencyInjection/Configuration.php'
+  setup_and_usage:
+  - 'Installation: The AWS bundle can be installed via Composer by'
+  - 'Installation: requiring theaws/aws-sdk-php-symfony package in your project''s composer.json:'
+  - 'Installation: "aws/aws-sdk-php-symfony": "~2.0"'
+  - 'Installation: and adding an instance of Aws\Symfony\AwsBundle to your application''s kernel:'
+  - 'Installation: class AppKernel extends Kernel'
+  - 'Installation: public function registerBundles()'
+  - 'Installation: new \Aws\Symfony\AwsBundle(),'
+  - 'Usage: This bundle exposes an instance of the Aws\Sdk object as well as instances of'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-symfony/blob/master/README.md
+  path: README.md
+  blob_sha: 65a69b85f40928eb869402425d0087ca8d2356eb
+  retrieved: true
+- type: manifest
+  path: composer.json
+  blob_sha: 6c1e0a94743bb41e1a99212a4f9934eb6358c48f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 729c033720b27dfc916fe49b9976a084a6569250
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PHP: 18635
+    Makefile: 904
+- type: Git tree
+  status: captured
+  sha: eb684fce2b539f11dd3e6c48d30e1f15fecfb276
+  truncated: false
+- type: source_file
+  path: src/AwsBundle.php
+  blob_sha: 3dbcb4eff5e532f679230bb7299985afe1fcc08b
+  retrieved: true
+- type: source_file
+  path: src/DependencyInjection/AwsExtension.php
+  blob_sha: b496eb5775abba06cc8d74608c78ab99d0d5e248
+  retrieved: true
+- type: source_file
+  path: src/DependencyInjection/Configuration.php
+  blob_sha: 2a13fbe2b96e3cc5f2015b918e30553009e77a08
+  retrieved: true

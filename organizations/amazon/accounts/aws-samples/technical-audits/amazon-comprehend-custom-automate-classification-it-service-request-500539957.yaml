@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:45:53+00:00'
+evidence_fingerprint: 9e5778eb4831a01eb815160e24e0e11e5a9cc4abfc48f3692e9a237fd8883e1a
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-custom-automate-classification-it-service-request
+  repository_id: 500539957
+  url: https://github.com/aws-samples/amazon-comprehend-custom-automate-classification-it-service-request
+  description: This solution demonstrates on how you can implement a supervised machine learning model using custom
+    classification with Amazon Comprehend and deploy the solution using AWS Cloud Development Kit (AWS CDK) v2 in
+    an isolated VPC environment consisting of only private subnets.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-28T18:16:19Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-comprehend-custom-automate-classification-it-service-request/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 11d59bf8bd12f67ba4ef905a0705e743aee857e2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - apiclientinvoke.py
+  - apigateway_inference_stack/apigateway_inference_stack.py
+  repository_tree:
+    status: captured
+    sha: bed0252b42d41a42735ae617ca1f94a15dcd46d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this post, we show you how your enterprise can implement a supervised machine learning model using
+    custom classification with Amazon Comprehend . This post demonstrates how to implement and deploy the solution
+    using the AWS Cloud Development Kit (AWS CDK) v2 in an isolated VPC environment consisting of only private subnets.
+    This post will also use the code to demonstrate how you can use the AWS CDK provider framework, a “mini-framework”
+    for implementing provider for AWS CloudFormation custom resources to create, update, or delete a custom resource
+    – such as an Amazon Comprehend endpoint as part of your stack lifecycle events.
+  why_used: This solution demonstrates on how you can implement a supervised machine learning model using custom
+    classification with Amazon Comprehend and deploy the solution using AWS Cloud Development Kit (AWS CDK) v2 in
+    an isolated VPC environment consisting of only private subnets.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - boto3
+    - constructs
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, apiclientinvoke.py,
+    apigateway_inference_stack/__init__.py, apigateway_inference_stack/apigateway_inference_stack.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-custom-automate-classification-it-service-request/blob/main/README.md
+  path: README.md
+  blob_sha: 11d59bf8bd12f67ba4ef905a0705e743aee857e2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8053d3c6a0bead95930a0892c7759f78fcd5ebec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 41659
+    Batchfile: 437
+- type: Git tree
+  status: captured
+  sha: bed0252b42d41a42735ae617ca1f94a15dcd46d9
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: 40c1613bc2968a8af474bdee2cb38650c10f635f
+  retrieved: true
+- type: source_file
+  path: apiclientinvoke.py
+  blob_sha: 399e646ab76dc7106eab4cf77357888cf217adeb
+  retrieved: true
+- type: source_file
+  path: apigateway_inference_stack/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: apigateway_inference_stack/apigateway_inference_stack.py
+  blob_sha: 8452d6d400c1572bd451d1ac30e3c78177440e94
+  retrieved: true

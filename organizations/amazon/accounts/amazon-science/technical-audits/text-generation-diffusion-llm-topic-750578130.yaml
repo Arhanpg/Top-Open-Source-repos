@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:33:53+00:00'
+evidence_fingerprint: 8b0d48fa1ecb8eb0243fbe756d16c9587b14cc3d1497bd07b59bb09ddbc0f403
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/text_generation_diffusion_llm_topic
+  repository_id: 750578130
+  url: https://github.com/amazon-science/text_generation_diffusion_llm_topic
+  description: Topic Embedding, Text Generation and Modeling using diffusion
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-24T06:04:43Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/text_generation_diffusion_llm_topic/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 964585b43da94bca3fd0f23ed8e2ddf8bf9f2113
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - main.py
+  - src/diffusion/diffuser_training.py
+  - src/diffusion/diffusion.py
+  repository_tree:
+    status: captured
+    sha: a9157a08bdb1558fd4692568e3151c9df9d7995c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository is the official implementation of DeTiME: Diffusion-Enhanced Topic Modeling using Encoder-decoder
+    based LLM.'
+  why_used: Topic Embedding, Text Generation and Modeling using diffusion
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    - gensim
+    - huggingface-hub
+    - nltk
+    - octis
+    - scikit-learn
+    - torch
+    - torchvision
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, src/diffusion/__init__.py,
+    src/diffusion/diffuser_training.py, src/diffusion/diffusion.py'
+  setup_and_usage:
+  - 'Installation: To install requirements:'
+  - 'Installation: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/text_generation_diffusion_llm_topic/blob/main/README.md
+  path: README.md
+  blob_sha: 964585b43da94bca3fd0f23ed8e2ddf8bf9f2113
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3c2761ca4d3a38c3f3c8eb228b5e10d2edf15f2c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 113009
+    Jupyter Notebook: 84768
+- type: Git tree
+  status: captured
+  sha: a9157a08bdb1558fd4692568e3151c9df9d7995c
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: 27fc29127d0229107c7053a05b0a54d03c61f6b0
+  retrieved: true
+- type: source_file
+  path: src/diffusion/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/diffusion/diffuser_training.py
+  blob_sha: 6e46612fb6d0329ef8f20a37106e426f9acfff85
+  retrieved: true
+- type: source_file
+  path: src/diffusion/diffusion.py
+  blob_sha: 9e26160139a092e634c06d774d15e4bef486522c
+  retrieved: true

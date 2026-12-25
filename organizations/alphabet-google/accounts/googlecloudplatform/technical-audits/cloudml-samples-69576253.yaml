@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:30:50+00:00'
+evidence_fingerprint: 8f8c69f8a0652b17782a8db8e1e125ef56c81d562fc8854e75d68b448fa90cce
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cloudml-samples
+  repository_id: 69576253
+  url: https://github.com/GoogleCloudPlatform/cloudml-samples
+  description: Cloud ML Engine repo. Please visit the new Vertex AI samples repo at https://github.com/GoogleCloudPlatform/vertex-ai-samples
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-17T01:37:36Z'
+  stars: 1544
+  readme_url: https://github.com/GoogleCloudPlatform/cloudml-samples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f33f24c01a75619c6a79de66e6447eb6cbcb6e23
+  manifest_paths:
+  - census/requirements.txt
+  - cloudml-template/requirements.txt
+  - molecules/requirements.txt
+  - molecules/setup.py
+  - tools/requirements.txt
+  - census/customestimator/requirements.txt
+  source_files_inspected:
+  - .kokoro/trampoline.sh
+  - census/customestimator/scripts/train-local.sh
+  - census/customestimator/trainer/model.py
+  repository_tree:
+    status: captured
+    sha: 0f47ea1c58d1a3620f07e262185088d8561d88c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the AI Platform Training and Prediction sample code repository. This repository contains samples
+    for how to use AI Platform for model training and serving.
+  why_used: Cloud ML Engine repo. Please visit the new Vertex AI samples repo at https://github.com/GoogleCloudPlatform/vertex-ai-samples
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    - Dockerfile
+    - OpenEdge ABL
+    frameworks_and_libraries: []
+    dependencies:
+    - Keras
+    - absl-py
+    - apache-beam
+    - future
+    - h5py
+    - ipython
+    - numexpr
+    - pandas
+    - pyyaml
+    - tensorflow
+    - tensorflow-model-analysis
+    - tensorflow-serving-api
+    - tensorflow-transform
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .kokoro/trampoline.sh,
+    census/customestimator/scripts/train-local.sh, census/customestimator/trainer/__init__.py, census/customestimator/trainer/model.py'
+  setup_and_usage: []
+  limitations:
+  - 'AI Platform Training and Prediction: Welcome to the AI Platform Training and Prediction sample code repository.
+    This repository contains samples for how to use AI Platform for model training and serving.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cloudml-samples/blob/main/README.md
+  path: README.md
+  blob_sha: f33f24c01a75619c6a79de66e6447eb6cbcb6e23
+  retrieved: true
+- type: manifest
+  path: census/requirements.txt
+  blob_sha: 3b4b0e2e67707f144800813b82ea983b713345c7
+  retrieved: true
+- type: manifest
+  path: cloudml-template/requirements.txt
+  blob_sha: 0691f12236ef49cb20d4f5720134fa1406a85f1e
+  retrieved: true
+- type: manifest
+  path: molecules/requirements.txt
+  blob_sha: f00e57244f247cdfdfef30601c50abb24e2cb54f
+  retrieved: true
+- type: manifest
+  path: molecules/setup.py
+  blob_sha: d94dd91b732da2dfeb41a640ad4051519ba5e443
+  retrieved: true
+- type: manifest
+  path: tools/requirements.txt
+  blob_sha: 925b7247e56dbb4dfa0d408902a44b378a7ebaa8
+  retrieved: true
+- type: manifest
+  path: census/customestimator/requirements.txt
+  blob_sha: f19f2b8581aaf16c1e11b62d9237e35cf66ffb7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1174159
+    Jupyter Notebook: 1081052
+    Shell: 50370
+    Dockerfile: 7846
+    OpenEdge ABL: 1846
+- type: Git tree
+  status: captured
+  sha: 0f47ea1c58d1a3620f07e262185088d8561d88c1
+  truncated: false
+- type: source_file
+  path: .kokoro/trampoline.sh
+  blob_sha: 483c87a9dd2fcf1869dee0b528df0be146849873
+  retrieved: true
+- type: source_file
+  path: census/customestimator/scripts/train-local.sh
+  blob_sha: 560b3116a51812928bf5426bbf0340f63b463e10
+  retrieved: true
+- type: source_file
+  path: census/customestimator/trainer/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: census/customestimator/trainer/model.py
+  blob_sha: 963921cbccbeffd8029e75784fe8d46fd4d3c6a9
+  retrieved: true

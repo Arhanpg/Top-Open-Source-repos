@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:27:21+00:00'
+evidence_fingerprint: 60879ffd98eaca7bb4667a30e4440729247e24ed7c41ffdba69e8dee2e4670e6
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/ssi-dim-middle-layer
+  repository_id: 775908748
+  url: https://github.com/SAP/ssi-dim-middle-layer
+  description: Integration layer between DIM solution and Tractus-X Portal.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T14:28:40Z'
+  stars: 5
+  readme_url: https://github.com/SAP/ssi-dim-middle-layer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8acf66b2000a91f1951ca90723ceac69f1c3283f
+  manifest_paths: []
+  source_files_inspected:
+  - src/clients/Dim.Clients/Api/Dim/DependencyInjection/DimClientServiceExtensions.cs
+  - src/clients/Dim.Clients/Api/Dim/DimClient.cs
+  - src/clients/Dim.Clients/Api/Dim/IDimClient.cs
+  - src/clients/Dim.Clients/Api/Dim/Models/CompanyData.cs
+  repository_tree:
+    status: captured
+    sha: ee199d965de1670b32b1d15ba37467e63fc9cd99
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the Integration layer between Digital Identity Management (DIM)
+    solution and Tractus-X Portal written in C#. It's used to create a wallet and configure all needed information.
+  why_used: Integration layer between DIM solution and Tractus-X Portal.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/clients/Dim.Clients/Api/Dim/DependencyInjection/DimClientServiceExtensions.cs,
+    src/clients/Dim.Clients/Api/Dim/DimClient.cs, src/clients/Dim.Clients/Api/Dim/IDimClient.cs, src/clients/Dim.Clients/Api/Dim/Models/CompanyData.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security / Disclosure: If you find any bug that may be a security problem, please follow our instructions at
+    in our security policy on how to report it. Please do not create GitHub issues for security-related doubts or
+    problems.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/ssi-dim-middle-layer/blob/main/README.md
+  path: README.md
+  blob_sha: 8acf66b2000a91f1951ca90723ceac69f1c3283f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 440929
+    Go Template: 3900
+- type: Git tree
+  status: captured
+  sha: ee199d965de1670b32b1d15ba37467e63fc9cd99
+  truncated: false
+- type: source_file
+  path: src/clients/Dim.Clients/Api/Dim/DependencyInjection/DimClientServiceExtensions.cs
+  blob_sha: 7dcc39f7b4537d8577f80b1767f067878758e915
+  retrieved: true
+- type: source_file
+  path: src/clients/Dim.Clients/Api/Dim/DimClient.cs
+  blob_sha: 3d7fa17939fb92eaabce8bdb9fb17dd5e3d5206f
+  retrieved: true
+- type: source_file
+  path: src/clients/Dim.Clients/Api/Dim/IDimClient.cs
+  blob_sha: 32445f03ce718a6a1de20197e79f78039d4b7fb4
+  retrieved: true
+- type: source_file
+  path: src/clients/Dim.Clients/Api/Dim/Models/CompanyData.cs
+  blob_sha: db8b66b29901aac2e8866e9d7f836f94cae0f47e
+  retrieved: true

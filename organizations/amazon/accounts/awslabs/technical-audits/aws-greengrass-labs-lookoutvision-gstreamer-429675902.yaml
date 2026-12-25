@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:28:09+00:00'
+evidence_fingerprint: 6830c18166a71ab95257ad0b241f6311aac00653b49fdc5dacca0dfdbab9f710
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-lookoutvision-gstreamer
+  repository_id: 429675902
+  url: https://github.com/awslabs/aws-greengrass-labs-lookoutvision-gstreamer
+  description: The GStreamer for LookoutForVision Component (aws.greengrass.labs.lookoutvision.GStreamer) provides
+    a GStreamer plugin that enables you to perform Lookout for Vision anomaly detection in your custom GStreamer
+    pipelines.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-12-01T20:06:57Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-lookoutvision-gstreamer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d90e186bbcecd9312f1721c91f4306d3638c907c
+  manifest_paths:
+  - CMakeLists.txt
+  - tst/CMakeLists.txt
+  - mqtt-publish-sample/mqttpublisher-gstreamer-plugin/CMakeLists.txt
+  source_files_inspected:
+  - src/gst/lookoutvision/gstlookoutvision.cc
+  - src/gst/lookoutvision/gstlookoutvision.h
+  - src/gst/lookoutvisionmeta/gstlookoutvisionmeta.cc
+  - src/gst/lookoutvisionmeta/gstlookoutvisionmeta.h
+  repository_tree:
+    status: captured
+    sha: 6dc72784b0535104dbfce6491ce5067d1cf3a59c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This AWS IoT Greengrass component provides a GStreamer plugin that enables you to perform Lookout for
+    Vision anomaly detection in your custom GStreamer pipelines. This plugin takes the image buffer and sends it
+    to Lookout for Vision Edge Agent and gets back the inference result as response.
+  why_used: The GStreamer for LookoutForVision Component (aws.greengrass.labs.lookoutvision.GStreamer) provides
+    a GStreamer plugin that enables you to perform Lookout for Vision anomaly detection in your custom GStreamer
+    pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/gst/lookoutvision/gstlookoutvision.cc,
+    src/gst/lookoutvision/gstlookoutvision.h, src/gst/lookoutvisionmeta/gstlookoutvisionmeta.cc, src/gst/lookoutvisionmeta/gstlookoutvisionmeta.h'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-lookoutvision-gstreamer/blob/main/README.md
+  path: README.md
+  blob_sha: d90e186bbcecd9312f1721c91f4306d3638c907c
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: c366e295c9b1ff3460cb064aa5992f155541358e
+  retrieved: true
+- type: manifest
+  path: tst/CMakeLists.txt
+  blob_sha: 4935c18c2ca31afbafcec4b6257308aaaef11a4c
+  retrieved: true
+- type: manifest
+  path: mqtt-publish-sample/mqttpublisher-gstreamer-plugin/CMakeLists.txt
+  blob_sha: 53da3a5fae14eb4ed301dffbf930b0bf5f214f84
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 73380
+    CMake: 6858
+    C: 4747
+    Shell: 294
+- type: Git tree
+  status: captured
+  sha: 6dc72784b0535104dbfce6491ce5067d1cf3a59c
+  truncated: false
+- type: source_file
+  path: src/gst/lookoutvision/gstlookoutvision.cc
+  blob_sha: ba0a89e6f4636158cfdc25a3cfb28c75969b69f8
+  retrieved: true
+- type: source_file
+  path: src/gst/lookoutvision/gstlookoutvision.h
+  blob_sha: 888261e6500b75a956c67ef8d93a2124029831bb
+  retrieved: true
+- type: source_file
+  path: src/gst/lookoutvisionmeta/gstlookoutvisionmeta.cc
+  blob_sha: 23551b02b8bc7742943110f3a50e8b9a544e55bc
+  retrieved: true
+- type: source_file
+  path: src/gst/lookoutvisionmeta/gstlookoutvisionmeta.h
+  blob_sha: 40b7ce572983ad3bacb615725a7c258b79fb1a5c
+  retrieved: true

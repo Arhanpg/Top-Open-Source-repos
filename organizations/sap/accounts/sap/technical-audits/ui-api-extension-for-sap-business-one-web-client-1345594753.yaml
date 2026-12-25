@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:48:09+00:00'
+evidence_fingerprint: f2352d6be6e038637296ff918f6f2b47829ac20dbb8fafa2924178bd4dcb8404
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/ui-api-extension-for-sap-business-one-web-client
+  repository_id: 1345594753
+  url: https://github.com/SAP/ui-api-extension-for-sap-business-one-web-client
+  description: A Visual Studio Code extension on GithubGitHub Copilot to support UI API development for SAP Business
+    One, Web cClient UI API development.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T03:51:24Z'
+  stars: 1
+  readme_url: https://github.com/SAP/ui-api-extension-for-sap-business-one-web-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 819b377f663d724e919ef095b6c6c055744a3288
+  manifest_paths:
+  - package.json
+  - references/sbo-webclient-uiapi-sdk/package.json
+  source_files_inspected:
+  - src/commands/CreateWorkspace.ts
+  - src/commands/InspectUIControl.ts
+  - src/commands/InstallSdkToGlobalNodeModules.ts
+  - src/commands/openWebClientURLSetting.ts
+  repository_tree:
+    status: captured
+    sha: 96191255b72aabb615eabcd63bfa5b8a7ecb81fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This VS Code extension is built on GitHub Copilot and helps you build UI API extensions for SAP Business
+    One, Web client. For a complete overview of the extension and its features, see the detailed documentation.
+  why_used: A Visual Studio Code extension on GithubGitHub Copilot to support UI API development for SAP Business
+    One, Web cClient UI API development.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@stylistic/eslint-plugin'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/vscode'
+    - '@types/xml2js'
+    - '@vscode-logging/logger'
+    - '@vscode/prompt-tsx'
+    - eslint
+    - jsonc-parser
+    - rimraf
+    - short-uuid
+    - ts-loader
+    - typedoc
+    - typescript
+    - typescript-eslint
+    - uuid
+    - webpack
+    - webpack-cli
+    - xml2js
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/commands/CreateWorkspace.ts,
+    src/commands/InspectUIControl.ts, src/commands/InstallSdkToGlobalNodeModules.ts, src/commands/openWebClientURLSetting.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security and Disclosure: If you find any bug that may be a security problem, please follow the instructions
+    at in our security policy on how to report it. Please do not create GitHub issues for security-related doubts
+    or concerns.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/ui-api-extension-for-sap-business-one-web-client/blob/main/README.md
+  path: README.md
+  blob_sha: 819b377f663d724e919ef095b6c6c055744a3288
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: c9cad42175683b6ad844a5633523410cbfbc0ebe
+  retrieved: true
+- type: manifest
+  path: references/sbo-webclient-uiapi-sdk/package.json
+  blob_sha: aa14c330ac9b8bfae6cd486b5e73460f9088b7b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 303542
+    JavaScript: 2186
+- type: Git tree
+  status: captured
+  sha: 96191255b72aabb615eabcd63bfa5b8a7ecb81fe
+  truncated: false
+- type: source_file
+  path: src/commands/CreateWorkspace.ts
+  blob_sha: 794268cce98f65c79f60ef9cb76e9b168074b2a9
+  retrieved: true
+- type: source_file
+  path: src/commands/InspectUIControl.ts
+  blob_sha: e7a3595a8d731cce66f438a43c3690cc6f1f241c
+  retrieved: true
+- type: source_file
+  path: src/commands/InstallSdkToGlobalNodeModules.ts
+  blob_sha: 555945353fdbf07a6e591d97bdccf8aa97e6a835
+  retrieved: true
+- type: source_file
+  path: src/commands/openWebClientURLSetting.ts
+  blob_sha: c17693965cf290356b233863974e3d162ea9481a
+  retrieved: true

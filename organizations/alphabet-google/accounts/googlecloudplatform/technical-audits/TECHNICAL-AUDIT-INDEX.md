@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-24T20:31:26+00:00
+Updated: 2026-12-25T00:52:38+00:00
 
 ## Status counts
 
-- evidence_only: 382
+- evidence_only: 400
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -375,6 +375,24 @@ Updated: 2026-12-24T20:31:26+00:00
 | cloudgauge-1064747588 | evidence_only | [cloudgauge-1064747588.md](cloudgauge-1064747588.md) | [cloudgauge-1064747588.yaml](cloudgauge-1064747588.yaml) |
 | cloudjourneysidecar-184157900 | evidence_only | [cloudjourneysidecar-184157900.md](cloudjourneysidecar-184157900.md) | [cloudjourneysidecar-184157900.yaml](cloudjourneysidecar-184157900.yaml) |
 | cloudml-apigee-serving-141202152 | evidence_only | [cloudml-apigee-serving-141202152.md](cloudml-apigee-serving-141202152.md) | [cloudml-apigee-serving-141202152.yaml](cloudml-apigee-serving-141202152.yaml) |
+| cloudml-dist-mnist-example-79511625 | evidence_only | [cloudml-dist-mnist-example-79511625.md](cloudml-dist-mnist-example-79511625.md) | [cloudml-dist-mnist-example-79511625.yaml](cloudml-dist-mnist-example-79511625.yaml) |
+| cloudml-edge-automation-106711613 | evidence_only | [cloudml-edge-automation-106711613.md](cloudml-edge-automation-106711613.md) | [cloudml-edge-automation-106711613.yaml](cloudml-edge-automation-106711613.yaml) |
+| cloudml-hypertune-135615959 | evidence_only | [cloudml-hypertune-135615959.md](cloudml-hypertune-135615959.md) | [cloudml-hypertune-135615959.yaml](cloudml-hypertune-135615959.yaml) |
+| cloudml-samples-69576253 | evidence_only | [cloudml-samples-69576253.md](cloudml-samples-69576253.md) | [cloudml-samples-69576253.yaml](cloudml-samples-69576253.yaml) |
+| cloudnetworking-config-solutions-810218096 | evidence_only | [cloudnetworking-config-solutions-810218096.md](cloudnetworking-config-solutions-810218096.md) | [cloudnetworking-config-solutions-810218096.yaml](cloudnetworking-config-solutions-810218096.yaml) |
+| cloudrun-gpus-opencv-cuda-demo-839325275 | evidence_only | [cloudrun-gpus-opencv-cuda-demo-839325275.md](cloudrun-gpus-opencv-cuda-demo-839325275.md) | [cloudrun-gpus-opencv-cuda-demo-839325275.yaml](cloudrun-gpus-opencv-cuda-demo-839325275.yaml) |
+| cloudsdk-test-driver-76405679 | evidence_only | [cloudsdk-test-driver-76405679.md](cloudsdk-test-driver-76405679.md) | [cloudsdk-test-driver-76405679.yaml](cloudsdk-test-driver-76405679.yaml) |
+| cloudspanner-next18-showcase-142363558 | evidence_only | [cloudspanner-next18-showcase-142363558.md](cloudspanner-next18-showcase-142363558.md) | [cloudspanner-next18-showcase-142363558.yaml](cloudspanner-next18-showcase-142363558.yaml) |
+| cloudspanner-ticketshop-demo-128386812 | evidence_only | [cloudspanner-ticketshop-demo-128386812.md](cloudspanner-ticketshop-demo-128386812.md) | [cloudspanner-ticketshop-demo-128386812.yaml](cloudspanner-ticketshop-demo-128386812.yaml) |
+| cloudsql-jump-start-solution-for-genai-748828291 | evidence_only | [cloudsql-jump-start-solution-for-genai-748828291.md](cloudsql-jump-start-solution-for-genai-748828291.md) | [cloudsql-jump-start-solution-for-genai-748828291.yaml](cloudsql-jump-start-solution-for-genai-748828291.yaml) |
+| cloudsql-tabs-spaces-app-252246647 | evidence_only | [cloudsql-tabs-spaces-app-252246647.md](cloudsql-tabs-spaces-app-252246647.md) | [cloudsql-tabs-spaces-app-252246647.yaml](cloudsql-tabs-spaces-app-252246647.yaml) |
+| cloudsql-upgrade-871135313 | evidence_only | [cloudsql-upgrade-871135313.md](cloudsql-upgrade-871135313.md) | [cloudsql-upgrade-871135313.yaml](cloudsql-upgrade-871135313.yaml) |
+| cluster-autoscaler-1253295514 | evidence_only | [cluster-autoscaler-1253295514.md](cluster-autoscaler-1253295514.md) | [cluster-autoscaler-1253295514.yaml](cluster-autoscaler-1253295514.yaml) |
+| cluster-director-mcp-1096712255 | evidence_only | [cluster-director-mcp-1096712255.md](cluster-director-mcp-1096712255.md) | [cluster-director-mcp-1096712255.yaml](cluster-director-mcp-1096712255.yaml) |
+| cluster-health-scanner-842124424 | evidence_only | [cluster-health-scanner-842124424.md](cluster-health-scanner-842124424.md) | [cluster-health-scanner-842124424.yaml](cluster-health-scanner-842124424.yaml) |
+| cluster-toolkit-414313597 | evidence_only | [cluster-toolkit-414313597.md](cluster-toolkit-414313597.md) | [cluster-toolkit-414313597.yaml](cluster-toolkit-414313597.yaml) |
+| cnrm-blueprints-278703777 | evidence_only | [cnrm-blueprints-278703777.md](cnrm-blueprints-278703777.md) | [cnrm-blueprints-278703777.yaml](cnrm-blueprints-278703777.yaml) |
+| coconut-svsm-1478633791 | evidence_only | [coconut-svsm-1478633791.md](coconut-svsm-1478633791.md) | [coconut-svsm-1478633791.yaml](coconut-svsm-1478633791.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |

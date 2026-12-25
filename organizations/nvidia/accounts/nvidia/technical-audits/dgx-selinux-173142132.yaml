@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:39:13+00:00'
+evidence_fingerprint: eb327533c4bf45e6884c8ca2979048f38f912837878cd913c780aae6c08b0fa5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dgx-selinux
+  repository_id: 173142132
+  url: https://github.com/NVIDIA/dgx-selinux
+  description: DGX RHEL SELinux Policies
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-12T17:59:00Z'
+  stars: 19
+  readme_url: https://github.com/NVIDIA/dgx-selinux/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c107ba0113236024b33c0bb972d3ef883b1cdcda
+  manifest_paths:
+  - src/nvidia-container-selinux/Makefile
+  - src/nvidia-dgxcache-selinux/Makefile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: dc6e12c0f4b15914b589abbf65b8de6c91a77b93
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains the SELinux policies used in DGX products.
+  why_used: DGX RHEL SELinux Policies
+  core_features: []
+  technology_stack:
+    languages:
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dgx-selinux/blob/master/README.md
+  path: README.md
+  blob_sha: c107ba0113236024b33c0bb972d3ef883b1cdcda
+  retrieved: true
+- type: manifest
+  path: src/nvidia-container-selinux/Makefile
+  blob_sha: 55aa2d49cf09c8aaebec4d1093f99c494586d3f5
+  retrieved: true
+- type: manifest
+  path: src/nvidia-dgxcache-selinux/Makefile
+  blob_sha: bf2b0f43bfd19acc2bd661b64f9c9fd81dc15c69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Makefile: 1240
+- type: Git tree
+  status: captured
+  sha: dc6e12c0f4b15914b589abbf65b8de6c91a77b93
+  truncated: false

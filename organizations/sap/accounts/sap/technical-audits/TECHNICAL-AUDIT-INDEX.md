@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-24T20:31:38+00:00
+Updated: 2026-12-25T00:52:35+00:00
 
 ## Status counts
 
-- evidence_only: 239
+- evidence_only: 256
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -259,4 +259,21 @@ Updated: 2026-12-24T20:31:38+00:00
 | sprint-1008871984 | evidence_only | [sprint-1008871984.md](sprint-1008871984.md) | [sprint-1008871984.yaml](sprint-1008871984.yaml) |
 | sql-interface-specification-777639701 | evidence_only | [sql-interface-specification-777639701.md](sql-interface-specification-777639701.md) | [sql-interface-specification-777639701.yaml](sql-interface-specification-777639701.yaml) |
 | sqlalchemy-hana-32150335 | evidence_only | [sqlalchemy-hana-32150335.md](sqlalchemy-hana-32150335.md) | [sqlalchemy-hana-32150335.yaml](sqlalchemy-hana-32150335.yaml) |
+| ssi-dim-middle-layer-775908748 | evidence_only | [ssi-dim-middle-layer-775908748.md](ssi-dim-middle-layer-775908748.md) | [ssi-dim-middle-layer-775908748.yaml](ssi-dim-middle-layer-775908748.yaml) |
 | stars-895962779 | manual_reviewed | [stars-895962779.md](stars-895962779.md) | [stars-895962779.yaml](stars-895962779.yaml) |
+| styleguides-183526229 | evidence_only | [styleguides-183526229.md](styleguides-183526229.md) | [styleguides-183526229.yaml](styleguides-183526229.yaml) |
+| swagger-plugin-for-sphinx-468266571 | evidence_only | [swagger-plugin-for-sphinx-468266571.md](swagger-plugin-for-sphinx-468266571.md) | [swagger-plugin-for-sphinx-468266571.yaml](swagger-plugin-for-sphinx-468266571.yaml) |
+| synthesis-through-simulation-1373370224 | evidence_only | [synthesis-through-simulation-1373370224.md](synthesis-through-simulation-1373370224.md) | [synthesis-through-simulation-1373370224.yaml](synthesis-through-simulation-1373370224.yaml) |
+| task-execution-data-set-984179350 | evidence_only | [task-execution-data-set-984179350.md](task-execution-data-set-984179350.md) | [task-execution-data-set-984179350.yaml](task-execution-data-set-984179350.yaml) |
+| task-management-sample-app-sfsf-solutions-364527540 | evidence_only | [task-management-sample-app-sfsf-solutions-364527540.md](task-management-sample-app-sfsf-solutions-364527540.md) | [task-management-sample-app-sfsf-solutions-364527540.yaml](task-management-sample-app-sfsf-solutions-364527540.yaml) |
+| terraform-btp-sap-btp-role-collection-assignments-1230588462 | evidence_only | [terraform-btp-sap-btp-role-collection-assignments-1230588462.md](terraform-btp-sap-btp-role-collection-assignments-1230588462.md) | [terraform-btp-sap-btp-role-collection-assignments-1230588462.yaml](terraform-btp-sap-btp-role-collection-assignments-1230588462.yaml) |
+| terraform-exporter-btp-848296060 | evidence_only | [terraform-exporter-btp-848296060.md](terraform-exporter-btp-848296060.md) | [terraform-exporter-btp-848296060.yaml](terraform-exporter-btp-848296060.yaml) |
+| terraform-provider-btp-618531988 | evidence_only | [terraform-provider-btp-618531988.md](terraform-provider-btp-618531988.md) | [terraform-provider-btp-618531988.yaml](terraform-provider-btp-618531988.yaml) |
+| terraform-provider-btp-services-1246554000 | evidence_only | [terraform-provider-btp-services-1246554000.md](terraform-provider-btp-services-1246554000.md) | [terraform-provider-btp-services-1246554000.yaml](terraform-provider-btp-services-1246554000.yaml) |
+| terraform-provider-sap-cloud-identity-services-901114857 | evidence_only | [terraform-provider-sap-cloud-identity-services-901114857.md](terraform-provider-sap-cloud-identity-services-901114857.md) | [terraform-provider-sap-cloud-identity-services-901114857.yaml](terraform-provider-sap-cloud-identity-services-901114857.yaml) |
+| terraform-provider-scc-936524638 | evidence_only | [terraform-provider-scc-936524638.md](terraform-provider-scc-936524638.md) | [terraform-provider-scc-936524638.yaml](terraform-provider-scc-936524638.yaml) |
+| theming-base-content-192310543 | evidence_only | [theming-base-content-192310543.md](theming-base-content-192310543.md) | [theming-base-content-192310543.yaml](theming-base-content-192310543.yaml) |
+| toolsense-1251892333 | evidence_only | [toolsense-1251892333.md](toolsense-1251892333.md) | [toolsense-1251892333.yaml](toolsense-1251892333.yaml) |
+| ui-api-extension-for-sap-business-one-web-client-1345594753 | evidence_only | [ui-api-extension-for-sap-business-one-web-client-1345594753.md](ui-api-extension-for-sap-business-one-web-client-1345594753.md) | [ui-api-extension-for-sap-business-one-web-client-1345594753.yaml](ui-api-extension-for-sap-business-one-web-client-1345594753.yaml) |
+| ui-theme-designer-plugins-for-coding-agents-1270249698 | evidence_only | [ui-theme-designer-plugins-for-coding-agents-1270249698.md](ui-theme-designer-plugins-for-coding-agents-1270249698.md) | [ui-theme-designer-plugins-for-coding-agents-1270249698.yaml](ui-theme-designer-plugins-for-coding-agents-1270249698.yaml) |
+| ui5-builder-126843838 | evidence_only | [ui5-builder-126843838.md](ui5-builder-126843838.md) | [ui5-builder-126843838.yaml](ui5-builder-126843838.yaml) |

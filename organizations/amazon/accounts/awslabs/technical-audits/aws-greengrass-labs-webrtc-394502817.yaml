@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:51:53+00:00'
+evidence_fingerprint: 8724e15810baeeda7259622a9f89f24ef3e866db5c0fae5cdb10c22b3f4e6486
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-webrtc
+  repository_id: 394502817
+  url: https://github.com/awslabs/aws-greengrass-labs-webrtc
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-26T05:14:08Z'
+  stars: 10
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-webrtc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8b21305ea6ae3d23c108db648dbd611ae6e35f6
+  manifest_paths:
+  - source/CMakeLists.txt
+  - source/test/CMakeLists.txt
+  - source/test/unit-test/CMakeLists.txt
+  source_files_inspected:
+  - source/src/AppCommon.c
+  - source/src/AppCredential.c
+  - source/src/AppCredentialWrap.c
+  - source/src/AppDataChannel.c
+  repository_tree:
+    status: captured
+    sha: d0cf1fc5b467acf1d516c8221ac159f93e407c02
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is an application that runs on AWS IoT Greengrass v2 gateway devices as a Greengrass Component.
+    The app receives video streams from multiple IP cameras, allowing remote viewers to watch the streams using
+    Amazon Kinesis Video Stream WebRTC.
+  why_used: This is an application that runs on AWS IoT Greengrass v2 gateway devices as a Greengrass Component.
+    The app receives video streams from multiple IP cameras, allowing remote viewers to watch the streams using
+    Amazon Kinesis Video Stream WebRTC.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - CMake
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/src/AppCommon.c,
+    source/src/AppCredential.c, source/src/AppCredentialWrap.c, source/src/AppDataChannel.c'
+  setup_and_usage: []
+  limitations:
+  - 'Platform Prerequisites: - For running unit tests'
+  - 'Platform Prerequisites: - **C90 compiler** like gcc'
+  - 'Platform Prerequisites: - **CMake 3.13.0 or later**'
+  - 'Platform Prerequisites: - **Ruby 2.0.0 or later** is additionally required for the CMock test framework (that
+    we use).'
+  - 'Platform Prerequisites: - For running the coverage target, **gcov** and **lcov** are additionally required.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-webrtc/blob/main/README.md
+  path: README.md
+  blob_sha: a8b21305ea6ae3d23c108db648dbd611ae6e35f6
+  retrieved: true
+- type: manifest
+  path: source/CMakeLists.txt
+  blob_sha: 08a9be19758bd4e4d022a9a305483195e76516ed
+  retrieved: true
+- type: manifest
+  path: source/test/CMakeLists.txt
+  blob_sha: 07d914cf305d030f73f2736e879f5f515fa3e235
+  retrieved: true
+- type: manifest
+  path: source/test/unit-test/CMakeLists.txt
+  blob_sha: 6b4568125151f766a41d5e365b3fb1f9605ceae9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 621761
+    Shell: 30334
+    CMake: 25509
+    Python: 3821
+- type: Git tree
+  status: captured
+  sha: d0cf1fc5b467acf1d516c8221ac159f93e407c02
+  truncated: false
+- type: source_file
+  path: source/src/AppCommon.c
+  blob_sha: bda370f53fcd8afccd4fd8ae0503f86e8f7f1459
+  retrieved: true
+- type: source_file
+  path: source/src/AppCredential.c
+  blob_sha: 5cee981c71e88c349521ed87ca9f3b496fb7add4
+  retrieved: true
+- type: source_file
+  path: source/src/AppCredentialWrap.c
+  blob_sha: 5dfe6be5084cf835b35a0bf47489dcf68f6538f4
+  retrieved: true
+- type: source_file
+  path: source/src/AppDataChannel.c
+  blob_sha: d7201015f1b23a9bb8943571a0d782ebc70c9127
+  retrieved: true

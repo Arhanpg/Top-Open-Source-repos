@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:28:49+00:00'
+evidence_fingerprint: 84cd9da0936880723a3168fa15f0754cc49e7efc754947aa90f37d81788b8709
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dbus-sensors
+  repository_id: 796799551
+  url: https://github.com/NVIDIA/dbus-sensors
+  description: D-Bus configurable sensor scanning applications
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-19T00:47:32Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/dbus-sensors/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 5e37096fb351a610a946f2f7b4155ce61150853e
+  manifest_paths:
+  - docs/mctp/Makefile
+  source_files_inspected:
+  - src/nvidia-fw-write-protect/main.cpp
+  - src/adc/ADCSensor.cpp
+  - src/adc/ADCSensor.hpp
+  - src/adc/ADCSensorMain.cpp
+  repository_tree:
+    status: captured
+    sha: 87292178226686ae6306f1672d290ca0ffce36a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: dbus-sensors is a collection of sensor applications that provide the xyz.openbmc_project.Sensor collection
+    of interfaces. They read sensor values from hwmon, d-bus, or direct driver access to provide readings. Some
+    advance non-sensor features such as fan presence, pwm control, and automatic cpu detection (x86) are also supported.
+  why_used: D-Bus configurable sensor scanning applications
+  core_features:
+  - name: runtime re-configurable from d-bus (entity-manager or the like)
+    description: runtime re-configurable from d-bus (entity-manager or the like)
+    evidence:
+    - README.md#key features
+  - name: 'isolated: each sensor type is isolated into its own daemon, so a bug in one'
+    description: 'isolated: each sensor type is isolated into its own daemon, so a bug in one'
+    evidence:
+    - README.md#key features
+  - name: 'async single-threaded: uses sdbusplus/asio bindings'
+    description: 'async single-threaded: uses sdbusplus/asio bindings'
+    evidence:
+    - README.md#key features
+  - name: 'multiple data inputs: hwmon, d-bus, direct driver access'
+    description: 'multiple data inputs: hwmon, d-bus, direct driver access'
+    evidence:
+    - README.md#key features
+  technology_stack:
+    languages:
+    - C++
+    - Meson
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nvidia-fw-write-protect/main.cpp,
+    src/adc/ADCSensor.cpp, src/adc/ADCSensor.hpp, src/adc/ADCSensorMain.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dbus-sensors/blob/develop/README.md
+  path: README.md
+  blob_sha: 5e37096fb351a610a946f2f7b4155ce61150853e
+  retrieved: true
+- type: manifest
+  path: docs/mctp/Makefile
+  blob_sha: 247db399daea7966cfb4376aea1ff44675b2ec58
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 4313637
+    Meson: 53065
+    C: 21126
+    Shell: 1289
+- type: Git tree
+  status: captured
+  sha: 87292178226686ae6306f1672d290ca0ffce36a6
+  truncated: false
+- type: source_file
+  path: src/nvidia-fw-write-protect/main.cpp
+  blob_sha: 7b3a44c1d365375a58e1a137e10879aa77d18d44
+  retrieved: true
+- type: source_file
+  path: src/adc/ADCSensor.cpp
+  blob_sha: 03fcf58f141cd7497a078bcd771c5c2eb59cfee5
+  retrieved: true
+- type: source_file
+  path: src/adc/ADCSensor.hpp
+  blob_sha: adade00165ae20ca4c4fb03195f5bc8c1a6ea5b7
+  retrieved: true
+- type: source_file
+  path: src/adc/ADCSensorMain.cpp
+  blob_sha: d1513eba6dabf7f0628481ee4012fe25bebc0d47
+  retrieved: true

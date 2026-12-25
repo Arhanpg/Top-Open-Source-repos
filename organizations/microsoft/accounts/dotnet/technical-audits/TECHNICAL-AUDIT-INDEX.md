@@ -1,10 +1,10 @@
 # Technical audits — dotnet
 
-Updated: 2026-12-24T20:31:31+00:00
+Updated: 2026-12-25T00:52:42+00:00
 
 ## Status counts
 
-- evidence_only: 281
+- evidence_only: 284
 - insufficient_evidence: 2
 
 ## Repository dossiers
@@ -294,3 +294,6 @@ Updated: 2026-12-24T20:31:31+00:00
 | xamlstudio-1077130857 | evidence_only | [xamlstudio-1077130857.md](xamlstudio-1077130857.md) | [xamlstudio-1077130857.yaml](xamlstudio-1077130857.yaml) |
 | xcsync-839597921 | evidence_only | [xcsync-839597921.md](xcsync-839597921.md) | [xcsync-839597921.yaml](xcsync-839597921.yaml) |
 | xdt-67748442 | evidence_only | [xdt-67748442.md](xdt-67748442.md) | [xdt-67748442.yaml](xdt-67748442.yaml) |
+| xharness-247681382 | evidence_only | [xharness-247681382.md](xharness-247681382.md) | [xharness-247681382.yaml](xharness-247681382.yaml) |
+| xliff-tasks-85882834 | evidence_only | [xliff-tasks-85882834.md](xliff-tasks-85882834.md) | [xliff-tasks-85882834.yaml](xliff-tasks-85882834.yaml) |
+| yarp-245235133 | evidence_only | [yarp-245235133.md](yarp-245235133.md) | [yarp-245235133.yaml](yarp-245235133.yaml) |

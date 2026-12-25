@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-24T20:31:43+00:00
+Updated: 2026-12-25T00:52:33+00:00
 
 ## Status counts
 
-- evidence_only: 389
+- evidence_only: 407
 - insufficient_evidence: 9
 - manual_reviewed: 8
 
@@ -334,6 +334,24 @@ Updated: 2026-12-24T20:31:43+00:00
 | btls-130731888 | evidence_only | [btls-130731888.md](btls-130731888.md) | [btls-130731888.yaml](btls-130731888.yaml) |
 | btree-22479136 | evidence_only | [btree-22479136.md](btree-22479136.md) | [btree-22479136.yaml](btree-22479136.yaml) |
 | bucketserver-151745332 | evidence_only | [bucketserver-151745332.md](bucketserver-151745332.md) | [bucketserver-151745332.yaml](bucketserver-151745332.yaml) |
+| budget-protector-449923459 | evidence_only | [budget-protector-449923459.md](budget-protector-449923459.md) | [budget-protector-449923459.yaml](budget-protector-449923459.yaml) |
+| budou-67390307 | evidence_only | [budou-67390307.md](budou-67390307.md) | [budou-67390307.yaml](budou-67390307.yaml) |
+| budoux-429243895 | evidence_only | [budoux-429243895.md](budoux-429243895.md) | [budoux-429243895.yaml](budoux-429243895.yaml) |
+| budoux-extension-447096445 | evidence_only | [budoux-extension-447096445.md](budoux-extension-447096445.md) | [budoux-extension-447096445.yaml](budoux-extension-447096445.yaml) |
+| budoux-illustrator-script-590784677 | evidence_only | [budoux-illustrator-script-590784677.md](budoux-illustrator-script-590784677.md) | [budoux-illustrator-script-590784677.yaml](budoux-illustrator-script-590784677.yaml) |
+| bughunters-731211151 | evidence_only | [bughunters-731211151.md](bughunters-731211151.md) | [bughunters-731211151.yaml](bughunters-731211151.yaml) |
+| bughunters-report-check-1500009382 | evidence_only | [bughunters-report-check-1500009382.md](bughunters-report-check-1500009382.md) | [bughunters-report-check-1500009382.yaml](bughunters-report-check-1500009382.yaml) |
+| build-debian-cloud-8858648 | evidence_only | [build-debian-cloud-8858648.md](build-debian-cloud-8858648.md) | [build-debian-cloud-8858648.yaml](build-debian-cloud-8858648.yaml) |
+| building-secure-and-reliable-systems-474174069 | evidence_only | [building-secure-and-reliable-systems-474174069.md](building-secure-and-reliable-systems-474174069.md) | [building-secure-and-reliable-systems-474174069.yaml](building-secure-and-reliable-systems-474174069.yaml) |
+| built-collection-dart-33324519 | evidence_only | [built-collection-dart-33324519.md](built-collection-dart-33324519.md) | [built-collection-dart-33324519.yaml](built-collection-dart-33324519.yaml) |
+| built-json-dart-39123895 | evidence_only | [built-json-dart-39123895.md](built-json-dart-39123895.md) | [built-json-dart-39123895.yaml](built-json-dart-39123895.yaml) |
+| built-value-dart-39123862 | evidence_only | [built-value-dart-39123862.md](built-value-dart-39123862.md) | [built-value-dart-39123862.yaml](built-value-dart-39123862.yaml) |
+| bulk-actions-framework-909172286 | evidence_only | [bulk-actions-framework-909172286.md](bulk-actions-framework-909172286.md) | [bulk-actions-framework-909172286.yaml](bulk-actions-framework-909172286.yaml) |
+| bulk-fhir-tools-440648080 | evidence_only | [bulk-fhir-tools-440648080.md](bulk-fhir-tools-440648080.md) | [bulk-fhir-tools-440648080.yaml](bulk-fhir-tools-440648080.yaml) |
+| bulkan-197655680 | evidence_only | [bulkan-197655680.md](bulkan-197655680.md) | [bulkan-197655680.yaml](bulkan-197655680.yaml) |
+| bulkdozer-285318280 | evidence_only | [bulkdozer-285318280.md](bulkdozer-285318280.md) | [bulkdozer-285318280.yaml](bulkdozer-285318280.yaml) |
+| bumble-492982151 | evidence_only | [bumble-492982151.md](bumble-492982151.md) | [bumble-492982151.yaml](bumble-492982151.yaml) |
+| bundletool-132104296 | evidence_only | [bundletool-132104296.md](bundletool-132104296.md) | [bundletool-132104296.yaml](bundletool-132104296.yaml) |
 | callbuilder-33280870 | evidence_only | [callbuilder-33280870.md](callbuilder-33280870.md) | [callbuilder-33280870.yaml](callbuilder-33280870.yaml) |
 | causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |
 | cfu-playground-346151420 | evidence_only | [cfu-playground-346151420.md](cfu-playground-346151420.md) | [cfu-playground-346151420.yaml](cfu-playground-346151420.yaml) |

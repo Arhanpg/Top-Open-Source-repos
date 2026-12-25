@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:49:46+00:00'
+evidence_fingerprint: 1faef1b046c3b6e597a94bbe336c3c41cc47e58efb445706edfbae6508a22111
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/bumble
+  repository_id: 492982151
+  url: https://github.com/google/bumble
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T13:36:20Z'
+  stars: 605
+  readme_url: https://github.com/google/bumble/blob/main/README.md
+  readme_path: README.md
+  readme_sha: cbd4ebf418245cb230bf4489f21295dc4188a70d
+  manifest_paths:
+  - pyproject.toml
+  - rust/Cargo.toml
+  - docs/mkdocs/requirements.txt
+  - extras/android/BtBench/build.gradle.kts
+  - extras/android/RemoteHCI/build.gradle.kts
+  - extras/android/BtBench/app/build.gradle.kts
+  source_files_inspected:
+  - rust/src/cli/firmware/mod.rs
+  - rust/src/cli/l2cap/mod.rs
+  - rust/src/cli/mod.rs
+  - rust/src/cli/usb/mod.rs
+  repository_tree:
+    status: captured
+    sha: 02f9e42b52bcba3d58618f1812e8fc167714a887
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: _ _ _
+  why_used: _ _ _
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    - Java
+    - Kotlin
+    - JavaScript
+    - HTML
+    - AIDL
+    - Shell
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - bytes
+    - clap
+    - click
+    - cryptography
+    - directories
+    - env_logger
+    - file-header
+    - futures
+    - globset
+    - hex
+    - itertools
+    - lazy_static
+    - libusb-package
+    - libusb1
+    - log
+    - mkdocs
+    - mkdocs-material
+    - mkdocs-material-extensions
+    - mkdocstrings-python
+    - nix
+    - nom
+    - owo-colors
+    - pdl-derive
+    - pdl-runtime
+    - platformdirs
+    - prompt_toolkit
+    - pyee
+    - pymdown-extensions
+    - pyo3
+    - pyo3-asyncio
+    - pyserial
+    - pyserial-asyncio
+    - pyusb
+    - rand
+    - reqwest
+    - rusb
+    - strum
+    - strum_macros
+    - tempfile
+    - thiserror
+    - tokio
+    - tomli
+    - websockets
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Cargo manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/src/cli/firmware/mod.rs,
+    rust/src/cli/l2cap/mod.rs, rust/src/cli/mod.rs, rust/src/cli/usb/mod.rs'
+  setup_and_usage:
+  - 'Getting Started: For a quick start to using Bumble, see the Getting Started guide.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/bumble/blob/main/README.md
+  path: README.md
+  blob_sha: cbd4ebf418245cb230bf4489f21295dc4188a70d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: a6d09d0dd271a784552837c8e6ca919a5df18c96
+  retrieved: true
+- type: manifest
+  path: rust/Cargo.toml
+  blob_sha: f820a6032be92da74c064899f4b0bf0610736045
+  retrieved: true
+- type: manifest
+  path: docs/mkdocs/requirements.txt
+  blob_sha: c3e41fd29a538d05349e08bc6f82147c50155c6c
+  retrieved: true
+- type: manifest
+  path: extras/android/BtBench/build.gradle.kts
+  blob_sha: 20d87a703f97a773308fad1b8adba50a8aaf56b7
+  retrieved: true
+- type: manifest
+  path: extras/android/RemoteHCI/build.gradle.kts
+  blob_sha: 3a03bf6a6631f24bc8ecf2780bf09d4043f5847a
+  retrieved: true
+- type: manifest
+  path: extras/android/BtBench/app/build.gradle.kts
+  blob_sha: 887be16624d48ab1426a136e52b92189309e86e1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3913300
+    Rust: 338271
+    Java: 194455
+    Kotlin: 105111
+    JavaScript: 30817
+    HTML: 6959
+    AIDL: 5973
+    Shell: 3068
+    CSS: 2651
+- type: Git tree
+  status: captured
+  sha: 02f9e42b52bcba3d58618f1812e8fc167714a887
+  truncated: false
+- type: source_file
+  path: rust/src/cli/firmware/mod.rs
+  blob_sha: 1fa141766360dee11382efc28c89ae8dac81d636
+  retrieved: true
+- type: source_file
+  path: rust/src/cli/l2cap/mod.rs
+  blob_sha: 5cdc8973ffa54a7ef0025d2626c6418c80ad9054
+  retrieved: true
+- type: source_file
+  path: rust/src/cli/mod.rs
+  blob_sha: e58f88c7d1280d6a850b067ac0c8304285e8c6ce
+  retrieved: true
+- type: source_file
+  path: rust/src/cli/usb/mod.rs
+  blob_sha: 32de4e0e387a591f11f64259b10363c4b7025bbd
+  retrieved: true

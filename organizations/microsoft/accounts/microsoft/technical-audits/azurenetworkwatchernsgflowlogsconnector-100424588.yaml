@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:50:41+00:00'
+evidence_fingerprint: d5405bfcfd921a7757c863e832af9c6a85c88a38308f1cd61703090fc25635dc
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureNetworkWatcherNSGFlowLogsConnector
+  repository_id: 100424588
+  url: https://github.com/microsoft/AzureNetworkWatcherNSGFlowLogsConnector
+  description: Ingest NSG flow logs and transmit to your log analytics system.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-08-16T11:33:40Z'
+  stars: 39
+  readme_url: https://github.com/microsoft/AzureNetworkWatcherNSGFlowLogsConnector/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7b9a18d8e903a6296a42845d086b9d7c28e71c1e
+  manifest_paths: []
+  source_files_inspected:
+  - NwNsgProject/BlobDetails.cs
+  - NwNsgProject/BlobTriggerIngestAndTransmit.cs
+  - NwNsgProject/Checkpoint.cs
+  - NwNsgProject/classes.cs
+  repository_tree:
+    status: captured
+    sha: 539e139e7e58d7eca022cde90fbbd522bf77c28e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project installs into an Azure Function in your Azure subscription. Its job is to read NSG Flow
+    Logs from your configured storage account, break the data into chunks that are the right size for your log analytics
+    system to ingest, then transmit the chunks to that system. At present, you may choose from four output bindings:
+    ArcSight, LogStash, Splunk HEC, Event Hub.'
+  why_used: Ingest NSG flow logs and transmit to your log analytics system.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: NwNsgProject/BlobDetails.cs,
+    NwNsgProject/BlobTriggerIngestAndTransmit.cs, NwNsgProject/Checkpoint.cs, NwNsgProject/classes.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureNetworkWatcherNSGFlowLogsConnector/blob/master/README.md
+  path: README.md
+  blob_sha: 7b9a18d8e903a6296a42845d086b9d7c28e71c1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 86633
+- type: Git tree
+  status: captured
+  sha: 539e139e7e58d7eca022cde90fbbd522bf77c28e
+  truncated: false
+- type: source_file
+  path: NwNsgProject/BlobDetails.cs
+  blob_sha: 81d57bff470d3a358bfda3f23769bbc190e30840
+  retrieved: true
+- type: source_file
+  path: NwNsgProject/BlobTriggerIngestAndTransmit.cs
+  blob_sha: 21c2b5a768495fabb6e82557273d37a6fe7f557f
+  retrieved: true
+- type: source_file
+  path: NwNsgProject/Checkpoint.cs
+  blob_sha: 194e96716f6dfa6881d834f15fac824738fe79dc
+  retrieved: true
+- type: source_file
+  path: NwNsgProject/classes.cs
+  blob_sha: c625a066fa904061c127cde37b884b98d49d78d1
+  retrieved: true

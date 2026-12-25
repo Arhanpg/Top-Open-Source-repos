@@ -1,0 +1,213 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:44:49+00:00'
+evidence_fingerprint: bce787145206eae73a803d623ef5feb28fa0650a329e247a09c33b1527457d98
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureMonitor-Telegraf
+  repository_id: 285926809
+  url: https://github.com/microsoft/AzureMonitor-Telegraf
+  description: null
+  default_branch: dev
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-23T15:07:08Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/AzureMonitor-Telegraf/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: 2069dcde285a6072e4a17e1089049bd7f2056343
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - .pipelines/Makefile
+  source_files_inspected:
+  - plugins/common/shim/example/cmd/main.go
+  - plugins/inputs/execd/shim/example/cmd/main.go
+  - cmd/telegraf/telegraf.go
+  - cmd/telegraf/telegraf_posix.go
+  repository_tree:
+    status: captured
+    sha: 2140b52fd703ef848a5eba8ca557798ac2283817
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
+  why_used: Telegraf is an agent for collecting, processing, aggregating, and writing metrics.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Ragel
+    - Ruby
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/bigquery
+    - cloud.google.com/go/pubsub
+    - code.cloudfoundry.org/clock
+    - collectd.org
+    - github.com/Azure/azure-event-hubs-go/v3
+    - github.com/Azure/azure-storage-queue-go
+    - github.com/Azure/go-autorest/autorest
+    - github.com/Azure/go-autorest/autorest/adal
+    - github.com/Azure/go-autorest/autorest/azure/auth
+    - github.com/BurntSushi/toml
+    - github.com/Mellanox/rdmamap
+    - github.com/Shopify/sarama
+    - github.com/StackExchange/wmi
+    - github.com/aerospike/aerospike-client-go
+    - github.com/alecthomas/units
+    - github.com/aliyun/alibaba-cloud-sdk-go
+    - github.com/amir/raidman
+    - github.com/antchfx/xmlquery
+    - github.com/antchfx/xpath
+    - github.com/apache/thrift
+    - github.com/aristanetworks/glog
+    - github.com/aristanetworks/goarista
+    - github.com/aws/aws-sdk-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/smithy-go
+    - github.com/benbjohnson/clock
+    - github.com/bitly/go-hostpool
+    - github.com/bmatcuk/doublestar/v3
+    - github.com/bmizerany/assert
+    - github.com/caio/go-tdigest
+    - github.com/cisco-ie/nx-telemetry-proto
+    - github.com/couchbase/go-couchbase
+    - github.com/couchbase/gomemcached
+    - github.com/couchbase/goutils
+    - github.com/denisenkom/go-mssqldb
+    - github.com/dgrijalva/jwt-go/v4
+    - github.com/dimchansky/utfbom
+    - github.com/docker/docker
+    - github.com/dynatrace-oss/dynatrace-metric-utils-go
+    - github.com/eclipse/paho.mqtt.golang
+    - github.com/form3tech-oss/jwt-go
+    - github.com/ghodss/yaml
+    - github.com/go-logfmt/logfmt
+    - github.com/go-ping/ping
+    - github.com/go-redis/redis
+    - github.com/go-sql-driver/mysql
+    - github.com/goburrow/modbus
+    - github.com/goburrow/serial
+    - github.com/gobwas/glob
+    - github.com/gofrs/uuid
+    - github.com/gogo/protobuf
+    - github.com/golang/geo
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/google/go-cmp
+    - github.com/google/go-github/v32
+    - github.com/gopcua/opcua
+    - github.com/gorilla/mux
+    - github.com/gorilla/websocket
+    - github.com/gosnmp/gosnmp
+    - github.com/grid-x/modbus
+    - github.com/grpc-ecosystem/grpc-gateway
+    - github.com/hailocab/go-hostpool
+    - github.com/harlow/kinesis-consumer
+    - github.com/hashicorp/consul/api
+    - github.com/hashicorp/go-msgpack
+    - github.com/influxdata/go-syslog/v2
+    - github.com/influxdata/influxdb-observability/common
+    - github.com/influxdata/influxdb-observability/otel2influx
+    - github.com/influxdata/influxdb-observability/otlp
+    - github.com/influxdata/tail
+    - github.com/influxdata/toml
+    - github.com/influxdata/wlog
+    - github.com/jackc/pgx/v4
+    - github.com/james4k/rcon
+    - github.com/jmespath/go-jmespath
+    - github.com/kardianos/service
+    - github.com/karrick/godirwalk
+    - github.com/kballard/go-shellquote
+    - github.com/lib/pq
+    - github.com/matttproud/golang_protobuf_extensions
+    - github.com/mdlayher/apcupsd
+    - github.com/microsoft/ApplicationInsights-Go
+    - github.com/miekg/dns
+    - github.com/moby/ipvs
+    - github.com/multiplay/go-ts3
+    - github.com/naoina/go-stringutil
+    - github.com/nats-io/nats-server/v2
+    - github.com/nats-io/nats.go
+    - github.com/newrelic/newrelic-telemetry-sdk-go
+    - github.com/nsqio/go-nsq
+    - github.com/openconfig/gnmi
+    - github.com/openzipkin/zipkin-go-opentracing
+    - github.com/pkg/errors
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/common/shim/example/cmd/main.go,
+    plugins/inputs/execd/shim/example/cmd/main.go, cmd/telegraf/telegraf.go, cmd/telegraf/telegraf_posix.go'
+  setup_and_usage:
+  - 'Installation:: You can download the binaries directly from the downloads page'
+  - 'Installation:: or from the releases section.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureMonitor-Telegraf/blob/dev/README.md
+  path: README.md
+  blob_sha: 2069dcde285a6072e4a17e1089049bd7f2056343
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: aece5288d276ac1e2edabf8e81e65adafcaa5190
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 4f6ef13e8e4afcecff454f07999e9b31e3489d09
+  retrieved: true
+- type: manifest
+  path: .pipelines/Makefile
+  blob_sha: 2b59f44f7bee4e9063a7af42c0dc138c03e948b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 8367515
+    Shell: 49667
+    Makefile: 27345
+    Ragel: 10377
+    Ruby: 1981
+    PowerShell: 1385
+    Batchfile: 6
+- type: Git tree
+  status: captured
+  sha: 2140b52fd703ef848a5eba8ca557798ac2283817
+  truncated: false
+- type: source_file
+  path: plugins/common/shim/example/cmd/main.go
+  blob_sha: ddabaa5da2a81b24c82639e901dff285eb203d94
+  retrieved: true
+- type: source_file
+  path: plugins/inputs/execd/shim/example/cmd/main.go
+  blob_sha: 601353483e00114bd38e559432c0eaedda0ea382
+  retrieved: true
+- type: source_file
+  path: cmd/telegraf/telegraf.go
+  blob_sha: 02acdbbdebeb474cdb43d162896afbfbfb5091df
+  retrieved: true
+- type: source_file
+  path: cmd/telegraf/telegraf_posix.go
+  blob_sha: a2d6b1e4e365c043b5e8ff31a882ddbdfb9503f0
+  retrieved: true

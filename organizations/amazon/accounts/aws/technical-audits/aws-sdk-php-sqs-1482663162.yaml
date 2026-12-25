@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:31:05+00:00'
+evidence_fingerprint: a81efd7ea33693ae0a9a2c2f5f8151ec7c480848f53591a13e0a9b19f4c99067
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-sqs
+  repository_id: 1482663162
+  url: https://github.com/aws/aws-sdk-php-sqs
+  description: 'Read Only sub-split: Amazon SQS client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:43:56Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-sqs/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0acdff17731d77769a0b41f38ae12f8d25083e29
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Endpoint/SqsEndpointBytecode.php
+  - Endpoint/SqsEndpointKeyBuilder.php
+  - Exception/BatchEntryIdsNotDistinctException.php
+  - Exception/BatchRequestTooLongException.php
+  repository_tree:
+    status: captured
+    sha: fa894cad00cb1bfd09f27f2a6dabb8000a34c6ab
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: Amazon SQS client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: Amazon SQS client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Endpoint/SqsEndpointBytecode.php,
+    Endpoint/SqsEndpointKeyBuilder.php, Exception/BatchEntryIdsNotDistinctException.php, Exception/BatchRequestTooLongException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-sqs/blob/main/README.md
+  path: README.md
+  blob_sha: 0acdff17731d77769a0b41f38ae12f8d25083e29
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: 4937cf0c1d94e0959ddb8f10b57b8cb908a4d7ac
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: fa894cad00cb1bfd09f27f2a6dabb8000a34c6ab
+  truncated: false
+- type: source_file
+  path: Endpoint/SqsEndpointBytecode.php
+  blob_sha: eecebc62ad0b4304429da3ad0d947db10c7e338e
+  retrieved: true
+- type: source_file
+  path: Endpoint/SqsEndpointKeyBuilder.php
+  blob_sha: 7b25b2ee0b52e9c2500ca3f945498821dcde9c33
+  retrieved: true
+- type: source_file
+  path: Exception/BatchEntryIdsNotDistinctException.php
+  blob_sha: 91f4438e831de304d2d77921704783ce991b15b6
+  retrieved: true
+- type: source_file
+  path: Exception/BatchRequestTooLongException.php
+  blob_sha: d6473b7a2bc649a6297df448dc85ed3decc6500b
+  retrieved: true

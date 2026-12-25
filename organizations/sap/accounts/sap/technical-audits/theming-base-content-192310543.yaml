@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:45:13+00:00'
+evidence_fingerprint: 3a82fe0faf181fb4fd74e7235dda5c2fa75223b71289e9f8b66132332347e84c
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/theming-base-content
+  repository_id: 192310543
+  url: https://github.com/SAP/theming-base-content
+  description: Color, font and metric definitions of SAP themes to be used by application UIs and UI frameworks.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-28T07:36:38Z'
+  stars: 69
+  readme_url: https://github.com/SAP/theming-base-content/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 960ec9cbcbca83b7d1c929671d89f93669877b63
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e46d0fe44481cdae8125f692eb1b7fb3d47e9610
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides color, font and metric definitions of SAP themes to be used by application UIs
+    and UI frameworks.
+  why_used: Color, font and metric definitions of SAP themes to be used by application UIs and UI frameworks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Less
+    - CSS
+    - SCSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: This repository contains all the source files and generated files a framework needs to connect
+    to the theming infrastructure.'
+  - 'Installation: There is no installation needed to consume the files.'
+  - 'Installation: You can clone the repository or get wanted the ZIP/TAR from the release section of this repository.'
+  - 'Installation: You can also consume the SAP theming Base Content via npm:'
+  - 'Installation: npm install @sap-theming/theming-base-content'
+  - 'Usage: The SAP Theming Base Content is structured in the “content” of the project folder'
+  - 'Usage: The Base Framework content is backward compatible. Therefore, the latest released version can be used
+    for all older versions.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/theming-base-content/blob/master/README.md
+  path: README.md
+  blob_sha: 960ec9cbcbca83b7d1c929671d89f93669877b63
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 343da335e9fa32a57bb93dc1c97e6e13728bc69a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Less: 4337050
+    CSS: 2554439
+    SCSS: 956048
+    JavaScript: 284
+- type: Git tree
+  status: captured
+  sha: e46d0fe44481cdae8125f692eb1b7fb3d47e9610
+  truncated: false

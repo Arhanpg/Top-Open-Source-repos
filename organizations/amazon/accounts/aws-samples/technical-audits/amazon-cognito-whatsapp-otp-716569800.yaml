@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:40:01+00:00'
+evidence_fingerprint: 89dab34f79a3f522b892932fa6dc78affacd253e315aec148ff3ce403f497ffb
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-whatsapp-otp
+  repository_id: 716569800
+  url: https://github.com/aws-samples/amazon-cognito-whatsapp-otp
+  description: This repository offers guidance on how to use an Amazon Cognito Userpool's custom SMS sender Lambda
+    trigger to send OTP messages on WhatsApp when a user signs up.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-10T02:18:15Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-cognito-whatsapp-otp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8068cfdf9d822294005da168ab40775613cef769
+  manifest_paths:
+  - package.json
+  - lambda/code/requirements.txt
+  source_files_inspected:
+  - lib/constants.ts
+  - lib/whatsapp_otp-stack.ts
+  - bin/whatsapp_otp.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: c823ff9929ea4aa487bf14602e586e33ae1acba2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository offers guidance on how to use an Amazon Cognito Userpool's custom SMS sender Lambda trigger
+    to send OTP messages on WhatsApp when a user signs up.
+  why_used: This repository offers guidance on how to use an Amazon Cognito Userpool's custom SMS sender Lambda
+    trigger to send OTP messages on WhatsApp when a user signs up.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-lambda-python-alpha'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws_encryption_sdk
+    - constructs
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/constants.ts,
+    lib/whatsapp_otp-stack.ts, bin/whatsapp_otp.ts, jest.config.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-whatsapp-otp/blob/main/README.md
+  path: README.md
+  blob_sha: 8068cfdf9d822294005da168ab40775613cef769
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 4316337ec2f5295fbe593c38ef0b8679dee29ddc
+  retrieved: true
+- type: manifest
+  path: lambda/code/requirements.txt
+  blob_sha: ba43916e19d16fc3df6beda08b0724450e0614c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 5472
+    Python: 3214
+    JavaScript: 1118
+- type: Git tree
+  status: captured
+  sha: c823ff9929ea4aa487bf14602e586e33ae1acba2
+  truncated: false
+- type: source_file
+  path: lib/constants.ts
+  blob_sha: 7b3ad3e816c2a6ddbc0695c24223dd658d71e27b
+  retrieved: true
+- type: source_file
+  path: lib/whatsapp_otp-stack.ts
+  blob_sha: ad4ee79c2b00b89ab3867780c58295f8f49427f5
+  retrieved: true
+- type: source_file
+  path: bin/whatsapp_otp.ts
+  blob_sha: ffbd7586764116f7ea4dd90b0c5bff6918813fc0
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

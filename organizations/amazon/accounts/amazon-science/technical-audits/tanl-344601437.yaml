@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:09+00:00'
+evidence_fingerprint: 60efc979d0fa8a78db3591a87f6e20c6184155bb5e7defa96822d2a8e1e51ecd
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/tanl
+  repository_id: 344601437
+  url: https://github.com/amazon-science/tanl
+  description: Structured Prediction as Translation between Augmented Natural Languages
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-02T19:58:38Z'
+  stars: 138
+  readme_url: https://github.com/amazon-science/tanl/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 96d230adc764434b1aad60db6fa210e1d8742bc6
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - arguments.py
+  - base_dataset.py
+  - coreference_metrics.py
+  - datasets.py
+  repository_tree:
+    status: captured
+    sha: c8e452e994e9588cd283847c8b6030846191f58d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Code for the paper "Structured Prediction as Translation between Augmented Natural Languages" (ICLR 2021)
+    and fine-tuned multi-task model.
+  why_used: Structured Prediction as Translation between Augmented Natural Languages
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - networkx
+    - scipy
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arguments.py, base_dataset.py,
+    coreference_metrics.py, datasets.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/tanl/blob/main/README.md
+  path: README.md
+  blob_sha: 96d230adc764434b1aad60db6fa210e1d8742bc6
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 774d2ec46ef0c9bffea7ea336ba6f0cf0621c697
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 185576
+- type: Git tree
+  status: captured
+  sha: c8e452e994e9588cd283847c8b6030846191f58d
+  truncated: false
+- type: source_file
+  path: arguments.py
+  blob_sha: ca0a481f14b3883902f1d370de15456a3c56e693
+  retrieved: true
+- type: source_file
+  path: base_dataset.py
+  blob_sha: b55d7883d8768a850bbb783bcf6272c8123146a7
+  retrieved: true
+- type: source_file
+  path: coreference_metrics.py
+  blob_sha: b3ce1e3d7e0ac87e1ea70ea87093a0f2ea4df61d
+  retrieved: true
+- type: source_file
+  path: datasets.py
+  blob_sha: 6f5fdb0c48ff10700693e83fc8e7db36ee4a8a6a
+  retrieved: true

@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:34+00:00'
+evidence_fingerprint: 54829328c4501a3c754592aae220c4a4b4b5935db7e6f06876f7bcb2ef587a3c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-greengrass-labs-local-web-server
+  repository_id: 402882302
+  url: https://github.com/awslabs/aws-greengrass-labs-local-web-server
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-20T17:23:47Z'
+  stars: 16
+  readme_url: https://github.com/awslabs/aws-greengrass-labs-local-web-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 63d1a656b3802693961ed38e493e923bcb15a2c3
+  manifest_paths:
+  - src/backend/Dockerfile
+  - src/backend/requirements.txt
+  - src/frontend/Dockerfile
+  - src/frontend/package.json
+  source_files_inspected:
+  - src/backend/app.py
+  - src/frontend/src/App.js
+  - src/frontend/src/index.js
+  - src/frontend/src/App.test.js
+  repository_tree:
+    status: captured
+    sha: d9016945f9d7555bb1aa4eeacf17f68983b53989
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains code artifacts deploying an interactive local web server hosted on a Linux-based
+    Greengrass v2 device.
+  why_used: This repository contains code artifacts deploying an interactive local web server hosted on a Linux-based
+    Greengrass v2 device.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    - Shell
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - awsiotsdk
+    - axios
+    - bootstrap
+    - flask-login
+    - flask-socketio
+    - react
+    - react-dom
+    - react-scripts
+    - socket.io-client
+    - web-vitals
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/backend/app.py,
+    src/frontend/src/App.js, src/frontend/src/index.js, src/frontend/src/App.test.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-greengrass-labs-local-web-server/blob/main/README.md
+  path: README.md
+  blob_sha: 63d1a656b3802693961ed38e493e923bcb15a2c3
+  retrieved: true
+- type: manifest
+  path: src/backend/Dockerfile
+  blob_sha: 798702b86a46f83d24713f84397cf10b07dfb1aa
+  retrieved: true
+- type: manifest
+  path: src/backend/requirements.txt
+  blob_sha: 95a366198fc15825808874186690ee8e56338e4d
+  retrieved: true
+- type: manifest
+  path: src/frontend/Dockerfile
+  blob_sha: bcf4720308ad379577418da82b3b6b856b40448c
+  retrieved: true
+- type: manifest
+  path: src/frontend/package.json
+  blob_sha: f05648204fa0c063dd7c25f3ab76e640ba1fa144
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 10028
+    JavaScript: 6480
+    HTML: 1694
+    Shell: 1038
+    Dockerfile: 920
+    CSS: 675
+- type: Git tree
+  status: captured
+  sha: d9016945f9d7555bb1aa4eeacf17f68983b53989
+  truncated: false
+- type: source_file
+  path: src/backend/app.py
+  blob_sha: 0f68015d6fe56d885ae42bbf9b066f4d164ad0a3
+  retrieved: true
+- type: source_file
+  path: src/frontend/src/App.js
+  blob_sha: f4566758527f55ed02b82d7267ceb4bf9dd01063
+  retrieved: true
+- type: source_file
+  path: src/frontend/src/index.js
+  blob_sha: 6ab5bc45f803b7966dbfc5e0c2fe619dd01c35da
+  retrieved: true
+- type: source_file
+  path: src/frontend/src/App.test.js
+  blob_sha: 1f03afeece5ac28064fa3c73a29215037465f789
+  retrieved: true

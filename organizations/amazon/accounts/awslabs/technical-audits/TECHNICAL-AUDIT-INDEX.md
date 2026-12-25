@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-24T20:31:41+00:00
+Updated: 2026-12-25T00:52:41+00:00
 
 ## Status counts
 
-- evidence_only: 362
+- evidence_only: 380
 
 ## Repository dossiers
 
@@ -340,6 +340,24 @@ Updated: 2026-12-24T20:31:41+00:00
 | aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598 | evidence_only | [aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.md](aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.md) | [aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.yaml](aws-greengrass-labs-iot-pubsub-sdk-for-python-392518598.yaml) |
 | aws-greengrass-labs-jupyterlab-431650979 | evidence_only | [aws-greengrass-labs-jupyterlab-431650979.md](aws-greengrass-labs-jupyterlab-431650979.md) | [aws-greengrass-labs-jupyterlab-431650979.yaml](aws-greengrass-labs-jupyterlab-431650979.yaml) |
 | aws-greengrass-labs-kvs-stream-uploader-411100974 | evidence_only | [aws-greengrass-labs-kvs-stream-uploader-411100974.md](aws-greengrass-labs-kvs-stream-uploader-411100974.md) | [aws-greengrass-labs-kvs-stream-uploader-411100974.yaml](aws-greengrass-labs-kvs-stream-uploader-411100974.yaml) |
+| aws-greengrass-labs-local-web-server-402882302 | evidence_only | [aws-greengrass-labs-local-web-server-402882302.md](aws-greengrass-labs-local-web-server-402882302.md) | [aws-greengrass-labs-local-web-server-402882302.yaml](aws-greengrass-labs-local-web-server-402882302.yaml) |
+| aws-greengrass-labs-lookoutvision-gstreamer-429675902 | evidence_only | [aws-greengrass-labs-lookoutvision-gstreamer-429675902.md](aws-greengrass-labs-lookoutvision-gstreamer-429675902.md) | [aws-greengrass-labs-lookoutvision-gstreamer-429675902.yaml](aws-greengrass-labs-lookoutvision-gstreamer-429675902.yaml) |
+| aws-greengrass-labs-ml-components-730455920 | evidence_only | [aws-greengrass-labs-ml-components-730455920.md](aws-greengrass-labs-ml-components-730455920.md) | [aws-greengrass-labs-ml-components-730455920.yaml](aws-greengrass-labs-ml-components-730455920.yaml) |
+| aws-greengrass-labs-modbus-tcp-protocol-adapter-431201497 | evidence_only | [aws-greengrass-labs-modbus-tcp-protocol-adapter-431201497.md](aws-greengrass-labs-modbus-tcp-protocol-adapter-431201497.md) | [aws-greengrass-labs-modbus-tcp-protocol-adapter-431201497.yaml](aws-greengrass-labs-modbus-tcp-protocol-adapter-431201497.yaml) |
+| aws-greengrass-labs-node-red-app-cli-426024535 | evidence_only | [aws-greengrass-labs-node-red-app-cli-426024535.md](aws-greengrass-labs-node-red-app-cli-426024535.md) | [aws-greengrass-labs-node-red-app-cli-426024535.yaml](aws-greengrass-labs-node-red-app-cli-426024535.yaml) |
+| aws-greengrass-labs-nodered-431652782 | evidence_only | [aws-greengrass-labs-nodered-431652782.md](aws-greengrass-labs-nodered-431652782.md) | [aws-greengrass-labs-nodered-431652782.yaml](aws-greengrass-labs-nodered-431652782.yaml) |
+| aws-greengrass-labs-nodered-auth-431652231 | evidence_only | [aws-greengrass-labs-nodered-auth-431652231.md](aws-greengrass-labs-nodered-auth-431652231.md) | [aws-greengrass-labs-nodered-auth-431652231.yaml](aws-greengrass-labs-nodered-auth-431652231.yaml) |
+| aws-greengrass-labs-nodered-docker-431652455 | evidence_only | [aws-greengrass-labs-nodered-docker-431652455.md](aws-greengrass-labs-nodered-docker-431652455.md) | [aws-greengrass-labs-nodered-docker-431652455.yaml](aws-greengrass-labs-nodered-docker-431652455.yaml) |
+| aws-greengrass-labs-openthread-border-router-632351956 | evidence_only | [aws-greengrass-labs-openthread-border-router-632351956.md](aws-greengrass-labs-openthread-border-router-632351956.md) | [aws-greengrass-labs-openthread-border-router-632351956.yaml](aws-greengrass-labs-openthread-border-router-632351956.yaml) |
+| aws-greengrass-labs-osi-pi-streaming-data-connector-713165161 | evidence_only | [aws-greengrass-labs-osi-pi-streaming-data-connector-713165161.md](aws-greengrass-labs-osi-pi-streaming-data-connector-713165161.md) | [aws-greengrass-labs-osi-pi-streaming-data-connector-713165161.yaml](aws-greengrass-labs-osi-pi-streaming-data-connector-713165161.yaml) |
+| aws-greengrass-labs-parsec-provider-577958855 | evidence_only | [aws-greengrass-labs-parsec-provider-577958855.md](aws-greengrass-labs-parsec-provider-577958855.md) | [aws-greengrass-labs-parsec-provider-577958855.yaml](aws-greengrass-labs-parsec-provider-577958855.yaml) |
+| aws-greengrass-labs-s3-file-downloader-707067147 | evidence_only | [aws-greengrass-labs-s3-file-downloader-707067147.md](aws-greengrass-labs-s3-file-downloader-707067147.md) | [aws-greengrass-labs-s3-file-downloader-707067147.yaml](aws-greengrass-labs-s3-file-downloader-707067147.yaml) |
+| aws-greengrass-labs-s3-file-uploader-470489332 | evidence_only | [aws-greengrass-labs-s3-file-uploader-470489332.md](aws-greengrass-labs-s3-file-uploader-470489332.md) | [aws-greengrass-labs-s3-file-uploader-470489332.yaml](aws-greengrass-labs-s3-file-uploader-470489332.yaml) |
+| aws-greengrass-labs-secretsmanagerclient-431651961 | evidence_only | [aws-greengrass-labs-secretsmanagerclient-431651961.md](aws-greengrass-labs-secretsmanagerclient-431651961.md) | [aws-greengrass-labs-secretsmanagerclient-431651961.yaml](aws-greengrass-labs-secretsmanagerclient-431651961.yaml) |
+| aws-greengrass-labs-sitewise-stream-publisher-898413888 | evidence_only | [aws-greengrass-labs-sitewise-stream-publisher-898413888.md](aws-greengrass-labs-sitewise-stream-publisher-898413888.md) | [aws-greengrass-labs-sitewise-stream-publisher-898413888.yaml](aws-greengrass-labs-sitewise-stream-publisher-898413888.yaml) |
+| aws-greengrass-labs-telemetry-influxdbpublisher-429533950 | evidence_only | [aws-greengrass-labs-telemetry-influxdbpublisher-429533950.md](aws-greengrass-labs-telemetry-influxdbpublisher-429533950.md) | [aws-greengrass-labs-telemetry-influxdbpublisher-429533950.yaml](aws-greengrass-labs-telemetry-influxdbpublisher-429533950.yaml) |
+| aws-greengrass-labs-tes-router-431651646 | evidence_only | [aws-greengrass-labs-tes-router-431651646.md](aws-greengrass-labs-tes-router-431651646.md) | [aws-greengrass-labs-tes-router-431651646.yaml](aws-greengrass-labs-tes-router-431651646.yaml) |
+| aws-greengrass-labs-webrtc-394502817 | evidence_only | [aws-greengrass-labs-webrtc-394502817.md](aws-greengrass-labs-webrtc-394502817.md) | [aws-greengrass-labs-webrtc-394502817.yaml](aws-greengrass-labs-webrtc-394502817.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

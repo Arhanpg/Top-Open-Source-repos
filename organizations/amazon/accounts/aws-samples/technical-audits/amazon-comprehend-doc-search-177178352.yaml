@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:50:17+00:00'
+evidence_fingerprint: 23eb451519c51b147b07dc0e4a5b9fed67d00e9cad027608b7011ce183409372
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-doc-search
+  repository_id: 177178352
+  url: https://github.com/aws-samples/amazon-comprehend-doc-search
+  description: Using Amazon Comprehend, Amazon Elasticsearch with Kibana, Amazon S3, Amazon Cognito to search over
+    large number of documents.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-08T22:39:48Z'
+  stars: 24
+  readme_url: https://github.com/aws-samples/amazon-comprehend-doc-search/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 79dee3d38b9f16b4786f3ccd9b88b7c2fc6ea077
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - comprehend.py
+  repository_tree:
+    status: captured
+    sha: a733eaac8570281c2639268da6e03252791bc2fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Using Amazon Comprehend, Amazon Elasticsearch with Kibana, Amazon S3, Amazon Cognito to search over large
+    number of documents such as pdf files.
+  why_used: Using Amazon Comprehend, Amazon Elasticsearch with Kibana, Amazon S3, Amazon Cognito to search over
+    large number of documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PyPDF2
+    - aws-requests-auth
+    - elasticsearch
+    - lxml
+    - requests-aws4auth
+    - urllib3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: comprehend.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-doc-search/blob/master/README.md
+  path: README.md
+  blob_sha: 79dee3d38b9f16b4786f3ccd9b88b7c2fc6ea077
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: bb01cb697d0cc4e64c9a6af5e9f6b6770de1fc3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5094
+- type: Git tree
+  status: captured
+  sha: a733eaac8570281c2639268da6e03252791bc2fa
+  truncated: false
+- type: source_file
+  path: comprehend.py
+  blob_sha: 6b745c742e71338de24ba69c015f3a19fef4a1d2
+  retrieved: true

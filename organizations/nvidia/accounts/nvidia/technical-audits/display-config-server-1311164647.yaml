@@ -1,0 +1,126 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:50:58+00:00'
+evidence_fingerprint: 0501a6f61599743385dfb97aa2d4547ff0d1c44876512c6cc4bc3901383f7c8d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/display-config-server
+  repository_id: 1311164647
+  url: https://github.com/NVIDIA/display-config-server
+  description: Configuration and persistence server for workstation display features
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-29T21:04:52Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/display-config-server/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 644dae4b05b661f4bef3fbffd4aca28373250c95
+  manifest_paths:
+  - Cargo.toml
+  - dcs-client/Cargo.toml
+  - dcs-test/Cargo.toml
+  - dcs-tool/Cargo.toml
+  source_files_inspected:
+  - dcs-client/src/lib.rs
+  - dcs-test/src/main.rs
+  - dcs-tool/src/main.rs
+  - src/attribute/mod.rs
+  repository_tree:
+    status: captured
+    sha: 379c01985071df6de9ddd90af97b7b2c423b2073
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A leasing server that configures displays and leases them to Vulkan Direct-to-Display (D2D) applications
+    on demand. This supports display walls and advanced workstation features on platforms which do not have X11-based
+    features such as NVIDIA Mosaic.
+  why_used: Configuration and persistence server for workstation display features
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - ash
+    - clap
+    - dcs-client
+    - drm
+    - drm-fourcc
+    - gbm
+    - libc
+    - png
+    - serde
+    - serde_yaml
+    - smithay
+    - tracing
+    - tracing-subscriber
+    - wayland-client
+    - wayland-protocols
+    - wayland-scanner
+    - wayland-server
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dcs-client/src/lib.rs,
+    dcs-test/src/main.rs, dcs-tool/src/main.rs, src/attribute/mod.rs'
+  setup_and_usage:
+  - 'Usage examples: The examples below assume display-config-server and dcs-tool are on your'
+  - 'Usage examples: PATH and that you are running as a user with access to /dev/dri.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/display-config-server/blob/main/README.md
+  path: README.md
+  blob_sha: 644dae4b05b661f4bef3fbffd4aca28373250c95
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 7bb981da88b32e10d642ae8d75a0d49b7c4f62c4
+  retrieved: true
+- type: manifest
+  path: dcs-client/Cargo.toml
+  blob_sha: 9f9c0bea332aae51a9fcd3e0c27b34582f7527ff
+  retrieved: true
+- type: manifest
+  path: dcs-test/Cargo.toml
+  blob_sha: 473d8ae20282ad309976a70fdbbbb4c35f19129a
+  retrieved: true
+- type: manifest
+  path: dcs-tool/Cargo.toml
+  blob_sha: 5e43cd616f176e10078417768723cdca1c0189fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 237288
+- type: Git tree
+  status: captured
+  sha: 379c01985071df6de9ddd90af97b7b2c423b2073
+  truncated: false
+- type: source_file
+  path: dcs-client/src/lib.rs
+  blob_sha: a094c9876778cad5ffe923ea4712b3842ab31828
+  retrieved: true
+- type: source_file
+  path: dcs-test/src/main.rs
+  blob_sha: 37aea5e93992fa47a2cf4dacc9713b92738a1a18
+  retrieved: true
+- type: source_file
+  path: dcs-tool/src/main.rs
+  blob_sha: b5ac92eb019c620ac3f13b4c0d1598bda1c58412
+  retrieved: true
+- type: source_file
+  path: src/attribute/mod.rs
+  blob_sha: 3ead9e003c49a32e174627a4375938e5859d9006
+  retrieved: true

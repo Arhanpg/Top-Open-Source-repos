@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:38:33+00:00'
+evidence_fingerprint: 36b51ff89fc9d524e752184f63e41e976f1a40372f004c1f56054f4c30032211
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-vue-workshop
+  repository_id: 366236265
+  url: https://github.com/aws-samples/amazon-cognito-vue-workshop
+  description: This repo contains all the code needed to run the Cognito Vue workshop
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-16T19:36:38Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-cognito-vue-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eb651b05e307006f9122cc6c1e79d0de2bdf143f
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/router/index.js
+  - src/store/auth/index.js
+  - src/store/contacts/index.js
+  - src/store/index.js
+  repository_tree:
+    status: captured
+    sha: 7774ae7129058caf9276a6fcb9437be09169f9f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'In this workshop you will walk-through building a single page web application that allows you to track
+    contacts. The application will integrate with Cognito, API Gateway and store the application data in DynamoDB.
+    Below is an outline of what you will be doing in the workshop:'
+  why_used: This repo contains all the code needed to run the Cognito Vue workshop
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vue/cli-plugin-babel'
+    - '@vue/cli-plugin-eslint'
+    - '@vue/cli-plugin-router'
+    - '@vue/cli-plugin-vuex'
+    - '@vue/cli-service'
+    - '@vue/compiler-sfc'
+    - '@vue/eslint-config-prettier'
+    - amazon-cognito-identity-js
+    - axios
+    - babel-eslint
+    - core-js
+    - eslint
+    - eslint-plugin-prettier
+    - eslint-plugin-vue
+    - prettier
+    - qrcode.vue
+    - vue
+    - vue-axios
+    - vue-router
+    - vuex
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/router/index.js,
+    src/store/auth/index.js, src/store/contacts/index.js, src/store/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-vue-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: eb651b05e307006f9122cc6c1e79d0de2bdf143f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bde89a68053608fdeea3cac416b608001fcf721f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 56235
+    JavaScript: 17129
+    HTML: 1535
+- type: Git tree
+  status: captured
+  sha: 7774ae7129058caf9276a6fcb9437be09169f9f4
+  truncated: false
+- type: source_file
+  path: src/router/index.js
+  blob_sha: c9c0b50c60fdb5e0b989dfff8997971d1c574880
+  retrieved: true
+- type: source_file
+  path: src/store/auth/index.js
+  blob_sha: 14434202229f5006852ca15da3d53e41fc4980f6
+  retrieved: true
+- type: source_file
+  path: src/store/contacts/index.js
+  blob_sha: 8eab762536fd1dd98ce2c317f044caa277f646c1
+  retrieved: true
+- type: source_file
+  path: src/store/index.js
+  blob_sha: 610822fe94de627dce04480465e8867613fffb9b
+  retrieved: true

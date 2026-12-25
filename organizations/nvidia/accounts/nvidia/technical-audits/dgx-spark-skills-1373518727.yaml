@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:42:09+00:00'
+evidence_fingerprint: 74068314c887c9d9d4096cbef671e417dcc9d19678a4e4489b351f00660b1d00
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dgx-spark-skills
+  repository_id: 1373518727
+  url: https://github.com/NVIDIA/dgx-spark-skills
+  description: A repo for dgx-spark-skills intended for publishing with NVCARPS.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-29T17:34:20Z'
+  stars: 6
+  readme_url: https://github.com/NVIDIA/dgx-spark-skills/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff461cb53a54933f8b6dc1eb1ec4d6d93d5d4fbe
+  manifest_paths: []
+  source_files_inspected:
+  - skills/dgx-spark-skills/references/get-spark-support/scripts/redact-support-text.py
+  - skills/dgx-spark-skills/references/identify-spark-system/scripts/identify-spark-system.py
+  repository_tree:
+    status: captured
+    sha: 3f4a087fee655a9ecc02718473d31b5131d71afd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A portable NVIDIA-authored agent skill for DGX Spark and related GB10 systems, with guidance for system
+    identification, troubleshooting, updates, playbooks, NVIDIA Sync, diagnostics, and support preparation.
+  why_used: A repo for dgx-spark-skills intended for publishing with NVCARPS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Standard ML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: skills/dgx-spark-skills/references/get-spark-support/scripts/redact-support-text.py,
+    skills/dgx-spark-skills/references/identify-spark-system/scripts/identify-spark-system.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dgx-spark-skills/blob/main/README.md
+  path: README.md
+  blob_sha: ff461cb53a54933f8b6dc1eb1ec4d6d93d5d4fbe
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 31792
+    Standard ML: 9753
+- type: Git tree
+  status: captured
+  sha: 3f4a087fee655a9ecc02718473d31b5131d71afd
+  truncated: false
+- type: source_file
+  path: skills/dgx-spark-skills/references/get-spark-support/scripts/redact-support-text.py
+  blob_sha: 097118f3be28e115f7e745a05e971c297de4727f
+  retrieved: true
+- type: source_file
+  path: skills/dgx-spark-skills/references/identify-spark-system/scripts/identify-spark-system.py
+  blob_sha: 9c767cc115fd9de6aa7a50c3dea6336be784dd8e
+  retrieved: true

@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:47:13+00:00'
+evidence_fingerprint: 96491ff20d2490d7d1a9c18320da6222808eba8c0ec68bf99d21f6a0de95494e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-ruby-release-tools
+  repository_id: 253878424
+  url: https://github.com/aws/aws-sdk-ruby-release-tools
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T22:04:19Z'
+  stars: 8
+  readme_url: https://github.com/aws/aws-sdk-ruby-release-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 848521cd8ef96c6e1f3f0c3a7f03170c6cc39466
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - release_utils.rb
+  repository_tree:
+    status: captured
+    sha: 052ed795213f64d0f01f4e66b9be22ca67eb00ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Common release tasks intended to be included as a submodule. See the internal runbook for full instructions.
+  why_used: Common release tasks intended to be included as a submodule. See the internal runbook for full instructions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: release_utils.rb'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-ruby-release-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 848521cd8ef96c6e1f3f0c3a7f03170c6cc39466
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 11d1436b69fd2df033603e4c311b77a44bc0329f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 17045
+- type: Git tree
+  status: captured
+  sha: 052ed795213f64d0f01f4e66b9be22ca67eb00ae
+  truncated: false
+- type: source_file
+  path: release_utils.rb
+  blob_sha: 18021c3b80104a58f0bda18501a05629ff30f8fa
+  retrieved: true

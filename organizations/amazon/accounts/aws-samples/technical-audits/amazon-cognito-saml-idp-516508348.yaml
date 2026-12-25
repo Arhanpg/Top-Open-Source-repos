@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:32:41+00:00'
+evidence_fingerprint: 487e57ee1251ac565eb4663d433ad57af06c3c8b9cf1fd93ac33676ab355c74c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-cognito-saml-idp
+  repository_id: 516508348
+  url: https://github.com/aws-samples/amazon-cognito-saml-idp
+  description: This project is a simple template for getting started with a React app that has SSO configured using
+    Cognito's SAML interface
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-24T23:55:56Z'
+  stars: 29
+  readme_url: https://github.com/aws-samples/amazon-cognito-saml-idp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3545a4c4bc0b6b1445413bbda8c5b35c690556e2
+  manifest_paths:
+  - package.json
+  - cdk-infra/package.json
+  source_files_inspected:
+  - src/App.js
+  - src/index.js
+  - cdk-infra/lib/cdk-infra-stack.ts
+  - src/App.test.js
+  repository_tree:
+    status: captured
+    sha: aa136dd58a37cc9347294396d265bd3096f1258c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project is a simple template for getting started with a React app that has SAML SSO configured.
+    This template also features the ability to restrict access to UI components based on the user''s groups that
+    are preconfigured in the Identity provider''s console. The template includes:'
+  why_used: This project is a simple template for getting started with a React app that has SSO configured using
+    Cognito's SAML interface
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/ui-react'
+    - '@aws-sdk/client-ssm'
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mui/icons-material'
+    - '@mui/material'
+    - '@mui/styles'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/prettier'
+    - aws-amplify
+    - aws-amplify-react
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - jest
+    - react
+    - react-dom
+    - react-router-dom
+    - react-scripts
+    - source-map-support
+    - ts-jest
+    - typescript
+    - web-vitals
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/App.js, src/index.js,
+    cdk-infra/lib/cdk-infra-stack.ts, src/App.test.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-cognito-saml-idp/blob/main/README.md
+  path: README.md
+  blob_sha: 3545a4c4bc0b6b1445413bbda8c5b35c690556e2
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5d984abd71d0dfd3ceda2c00707ed694517780e6
+  retrieved: true
+- type: manifest
+  path: cdk-infra/package.json
+  blob_sha: 80a0f84c651c2cec1ab8e5314128ba47d54b64ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 23452
+    TypeScript: 13292
+    Shell: 2068
+    HTML: 1441
+    CSS: 927
+- type: Git tree
+  status: captured
+  sha: aa136dd58a37cc9347294396d265bd3096f1258c
+  truncated: false
+- type: source_file
+  path: src/App.js
+  blob_sha: 8ced3987792ed93f16a35fafed9a5857bb35cf38
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: 636c4a18aa1f8bd70924aff0678f4781999a5fca
+  retrieved: true
+- type: source_file
+  path: cdk-infra/lib/cdk-infra-stack.ts
+  blob_sha: 90dabef21719a9f238574c91b5d6e24b09d0ccb1
+  retrieved: true
+- type: source_file
+  path: src/App.test.js
+  blob_sha: 111a91f3231861a86934d5936f76421a246b3aa8
+  retrieved: true

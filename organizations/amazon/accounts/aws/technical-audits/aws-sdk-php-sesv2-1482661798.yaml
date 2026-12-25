@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:26:17+00:00'
+evidence_fingerprint: 829c36299cd725dc7ae90e95c65abc5e333724bd7c56a2dedb6203200bc61141
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sdk-php-sesv2
+  repository_id: 1482661798
+  url: https://github.com/aws/aws-sdk-php-sesv2
+  description: 'Read Only sub-split: Amazon SES v2 client for the AWS SDK for PHP.'
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-03T20:42:24Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-sdk-php-sesv2/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 94f5b82269a7696c2b24e39732079e656a49e68d
+  manifest_paths:
+  - composer.json
+  source_files_inspected:
+  - Endpoint/Sesv2EndpointBytecode.php
+  - Endpoint/Sesv2EndpointKeyBuilder.php
+  - Exception/AccountSuspendedException.php
+  - Exception/AlreadyExistsException.php
+  repository_tree:
+    status: captured
+    sha: 2090a4b102c485f694667796d4fa679feef591a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Read Only sub-split: Amazon SES v2 client for the AWS SDK for PHP.'
+  why_used: 'Read Only sub-split: Amazon SES v2 client for the AWS SDK for PHP.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk/core
+    - smithy/auth
+    - smithy/client
+    - smithy/core
+    - smithy/http
+    - smithy/protocol
+    - smithy/protocol-aws
+    build_and_package_tools:
+    - Composer manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Endpoint/Sesv2EndpointBytecode.php,
+    Endpoint/Sesv2EndpointKeyBuilder.php, Exception/AccountSuspendedException.php, Exception/AlreadyExistsException.php'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: low
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sdk-php-sesv2/blob/main/README.md
+  path: README.md
+  blob_sha: 94f5b82269a7696c2b24e39732079e656a49e68d
+  retrieved: false
+- type: manifest
+  path: composer.json
+  blob_sha: e2d14e63c55d994839e6ec6341c18dc4c9748271
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 2090a4b102c485f694667796d4fa679feef591a1
+  truncated: false
+- type: source_file
+  path: Endpoint/Sesv2EndpointBytecode.php
+  blob_sha: 12b575f65f4d68de1ee5ef1c3ffec62a3673c848
+  retrieved: true
+- type: source_file
+  path: Endpoint/Sesv2EndpointKeyBuilder.php
+  blob_sha: 4fb495302bf7c348a71e4611b35a4d97945426fe
+  retrieved: true
+- type: source_file
+  path: Exception/AccountSuspendedException.php
+  blob_sha: f0f50351958dcd3f9482b88a9870d54ec7103402
+  retrieved: true
+- type: source_file
+  path: Exception/AlreadyExistsException.php
+  blob_sha: 5629bb4d557415558f00a034dfc6dfd492908134
+  retrieved: true

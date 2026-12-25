@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-24T20:31:30+00:00
+Updated: 2026-12-25T00:52:40+00:00
 
 ## Status counts
 
-- evidence_only: 405
+- evidence_only: 423
 
 ## Repository dossiers
 
@@ -333,6 +333,24 @@ Updated: 2026-12-24T20:31:30+00:00
 | amazon-cognito-developer-authentication-sample-28935977 | evidence_only | [amazon-cognito-developer-authentication-sample-28935977.md](amazon-cognito-developer-authentication-sample-28935977.md) | [amazon-cognito-developer-authentication-sample-28935977.yaml](amazon-cognito-developer-authentication-sample-28935977.yaml) |
 | amazon-cognito-example-for-external-idp-190666058 | evidence_only | [amazon-cognito-example-for-external-idp-190666058.md](amazon-cognito-example-for-external-idp-190666058.md) | [amazon-cognito-example-for-external-idp-190666058.yaml](amazon-cognito-example-for-external-idp-190666058.yaml) |
 | amazon-cognito-example-for-multi-tenant-621437446 | evidence_only | [amazon-cognito-example-for-multi-tenant-621437446.md](amazon-cognito-example-for-multi-tenant-621437446.md) | [amazon-cognito-example-for-multi-tenant-621437446.yaml](amazon-cognito-example-for-multi-tenant-621437446.yaml) |
+| amazon-cognito-facial-recognition-auth-195441696 | evidence_only | [amazon-cognito-facial-recognition-auth-195441696.md](amazon-cognito-facial-recognition-auth-195441696.md) | [amazon-cognito-facial-recognition-auth-195441696.yaml](amazon-cognito-facial-recognition-auth-195441696.yaml) |
+| amazon-cognito-gamelogin-sample-184457034 | evidence_only | [amazon-cognito-gamelogin-sample-184457034.md](amazon-cognito-gamelogin-sample-184457034.md) | [amazon-cognito-gamelogin-sample-184457034.yaml](amazon-cognito-gamelogin-sample-184457034.yaml) |
+| amazon-cognito-passwordless-auth-602061757 | evidence_only | [amazon-cognito-passwordless-auth-602061757.md](amazon-cognito-passwordless-auth-602061757.md) | [amazon-cognito-passwordless-auth-602061757.yaml](amazon-cognito-passwordless-auth-602061757.yaml) |
+| amazon-cognito-passwordless-email-auth-163018689 | evidence_only | [amazon-cognito-passwordless-email-auth-163018689.md](amazon-cognito-passwordless-email-auth-163018689.md) | [amazon-cognito-passwordless-email-auth-163018689.yaml](amazon-cognito-passwordless-email-auth-163018689.yaml) |
+| amazon-cognito-saml-idp-516508348 | evidence_only | [amazon-cognito-saml-idp-516508348.md](amazon-cognito-saml-idp-516508348.md) | [amazon-cognito-saml-idp-516508348.yaml](amazon-cognito-saml-idp-516508348.yaml) |
+| amazon-cognito-scim-user-management-730318001 | evidence_only | [amazon-cognito-scim-user-management-730318001.md](amazon-cognito-scim-user-management-730318001.md) | [amazon-cognito-scim-user-management-730318001.yaml](amazon-cognito-scim-user-management-730318001.yaml) |
+| amazon-cognito-unity-integration-710609478 | evidence_only | [amazon-cognito-unity-integration-710609478.md](amazon-cognito-unity-integration-710609478.md) | [amazon-cognito-unity-integration-710609478.yaml](amazon-cognito-unity-integration-710609478.yaml) |
+| amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email-476500945 | evidence_only | [amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email-476500945.md](amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email-476500945.md) | [amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email-476500945.yaml](amazon-cognito-user-pool-development-and-testing-with-sms-redirected-to-email-476500945.yaml) |
+| amazon-cognito-vue-workshop-366236265 | evidence_only | [amazon-cognito-vue-workshop-366236265.md](amazon-cognito-vue-workshop-366236265.md) | [amazon-cognito-vue-workshop-366236265.yaml](amazon-cognito-vue-workshop-366236265.yaml) |
+| amazon-cognito-whatsapp-otp-716569800 | evidence_only | [amazon-cognito-whatsapp-otp-716569800.md](amazon-cognito-whatsapp-otp-716569800.md) | [amazon-cognito-whatsapp-otp-716569800.yaml](amazon-cognito-whatsapp-otp-716569800.yaml) |
+| amazon-cognito-with-x-for-web3auth-705908058 | evidence_only | [amazon-cognito-with-x-for-web3auth-705908058.md](amazon-cognito-with-x-for-web3auth-705908058.md) | [amazon-cognito-with-x-for-web3auth-705908058.yaml](amazon-cognito-with-x-for-web3auth-705908058.yaml) |
+| amazon-comprehend-active-learning-framework-294521170 | evidence_only | [amazon-comprehend-active-learning-framework-294521170.md](amazon-comprehend-active-learning-framework-294521170.md) | [amazon-comprehend-active-learning-framework-294521170.yaml](amazon-comprehend-active-learning-framework-294521170.yaml) |
+| amazon-comprehend-automated-pdf-prelabeling-tool-712031562 | evidence_only | [amazon-comprehend-automated-pdf-prelabeling-tool-712031562.md](amazon-comprehend-automated-pdf-prelabeling-tool-712031562.md) | [amazon-comprehend-automated-pdf-prelabeling-tool-712031562.yaml](amazon-comprehend-automated-pdf-prelabeling-tool-712031562.yaml) |
+| amazon-comprehend-custom-automate-classification-it-service-request-500539957 | evidence_only | [amazon-comprehend-custom-automate-classification-it-service-request-500539957.md](amazon-comprehend-custom-automate-classification-it-service-request-500539957.md) | [amazon-comprehend-custom-automate-classification-it-service-request-500539957.yaml](amazon-comprehend-custom-automate-classification-it-service-request-500539957.yaml) |
+| amazon-comprehend-custom-entity-212674635 | evidence_only | [amazon-comprehend-custom-entity-212674635.md](amazon-comprehend-custom-entity-212674635.md) | [amazon-comprehend-custom-entity-212674635.yaml](amazon-comprehend-custom-entity-212674635.yaml) |
+| amazon-comprehend-custom-entity-recognizer-api-example-302047844 | evidence_only | [amazon-comprehend-custom-entity-recognizer-api-example-302047844.md](amazon-comprehend-custom-entity-recognizer-api-example-302047844.md) | [amazon-comprehend-custom-entity-recognizer-api-example-302047844.yaml](amazon-comprehend-custom-entity-recognizer-api-example-302047844.yaml) |
+| amazon-comprehend-doc-search-177178352 | evidence_only | [amazon-comprehend-doc-search-177178352.md](amazon-comprehend-doc-search-177178352.md) | [amazon-comprehend-doc-search-177178352.yaml](amazon-comprehend-doc-search-177178352.yaml) |
+| amazon-comprehend-energy-geoscience-nlp-296650263 | evidence_only | [amazon-comprehend-energy-geoscience-nlp-296650263.md](amazon-comprehend-energy-geoscience-nlp-296650263.md) | [amazon-comprehend-energy-geoscience-nlp-296650263.yaml](amazon-comprehend-energy-geoscience-nlp-296650263.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

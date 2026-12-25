@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-24T20:31:32+00:00
+Updated: 2026-12-25T00:52:26+00:00
 
 ## Status counts
 
-- evidence_only: 369
+- evidence_only: 387
 
 ## Repository dossiers
 
@@ -377,5 +377,23 @@ Updated: 2026-12-24T20:31:32+00:00
 | imagesimilarityusingcntk-89243362 | evidence_only | [imagesimilarityusingcntk-89243362.md](imagesimilarityusingcntk-89243362.md) | [imagesimilarityusingcntk-89243362.yaml](imagesimilarityusingcntk-89243362.yaml) |
 | industrial-iot-173776180 | evidence_only | [industrial-iot-173776180.md](industrial-iot-173776180.md) | [industrial-iot-173776180.yaml](industrial-iot-173776180.yaml) |
 | industrial-iot-gateway-installer-189879840 | evidence_only | [industrial-iot-gateway-installer-189879840.md](industrial-iot-gateway-installer-189879840.md) | [industrial-iot-gateway-installer-189879840.yaml](industrial-iot-gateway-installer-189879840.yaml) |
+| inferenceschema-172757483 | evidence_only | [inferenceschema-172757483.md](inferenceschema-172757483.md) | [inferenceschema-172757483.yaml](inferenceschema-172757483.yaml) |
+| innovationengine-493838614 | evidence_only | [innovationengine-493838614.md](innovationengine-493838614.md) | [innovationengine-493838614.yaml](innovationengine-493838614.yaml) |
+| instantaccess-1147720400 | evidence_only | [instantaccess-1147720400.md](instantaccess-1147720400.md) | [instantaccess-1147720400.yaml](instantaccess-1147720400.yaml) |
+| insurance-claim-damage-assessment-862738481 | evidence_only | [insurance-claim-damage-assessment-862738481.md](insurance-claim-damage-assessment-862738481.md) | [insurance-claim-damage-assessment-862738481.yaml](insurance-claim-damage-assessment-862738481.yaml) |
+| integration-services-landing-zone-accelerator-561976688 | evidence_only | [integration-services-landing-zone-accelerator-561976688.md](integration-services-landing-zone-accelerator-561976688.md) | [integration-services-landing-zone-accelerator-561976688.yaml](integration-services-landing-zone-accelerator-561976688.yaml) |
+| intelligentedgehol-202200775 | evidence_only | [intelligentedgehol-202200775.md](intelligentedgehol-202200775.md) | [intelligentedgehol-202200775.yaml](intelligentedgehol-202200775.yaml) |
+| iot-pi-day-167693110 | evidence_only | [iot-pi-day-167693110.md](iot-pi-day-167693110.md) | [iot-pi-day-167693110.yaml](iot-pi-day-167693110.yaml) |
+| iotc-reserved-iothub-list-215878505 | evidence_only | [iotc-reserved-iothub-list-215878505.md](iotc-reserved-iothub-list-215878505.md) | [iotc-reserved-iothub-list-215878505.yaml](iotc-reserved-iothub-list-215878505.yaml) |
+| iottrainingpack-580065421 | evidence_only | [iottrainingpack-580065421.md](iottrainingpack-580065421.md) | [iottrainingpack-580065421.yaml](iottrainingpack-580065421.yaml) |
 | isd-skills-guild-761141125 | evidence_only | [isd-skills-guild-761141125.md](isd-skills-guild-761141125.md) | [isd-skills-guild-761141125.yaml](isd-skills-guild-761141125.yaml) |
+| jmeter-signalr-740290210 | evidence_only | [jmeter-signalr-740290210.md](jmeter-signalr-740290210.md) | [jmeter-signalr-740290210.yaml](jmeter-signalr-740290210.yaml) |
+| kaito-exec-docs-1117083777 | evidence_only | [kaito-exec-docs-1117083777.md](kaito-exec-docs-1117083777.md) | [kaito-exec-docs-1117083777.yaml](kaito-exec-docs-1117083777.yaml) |
+| kan-475585402 | evidence_only | [kan-475585402.md](kan-475585402.md) | [kan-475585402.yaml](kan-475585402.yaml) |
+| kdahackathon-644392321 | evidence_only | [kdahackathon-644392321.md](kdahackathon-644392321.md) | [kdahackathon-644392321.yaml](kdahackathon-644392321.yaml) |
+| kdd2017r-95235201 | evidence_only | [kdd2017r-95235201.md](kdd2017r-95235201.md) | [kdd2017r-95235201.yaml](kdd2017r-95235201.yaml) |
+| keyvault-accesspolicytorbac-comparetool-585359948 | evidence_only | [keyvault-accesspolicytorbac-comparetool-585359948.md](keyvault-accesspolicytorbac-comparetool-585359948.md) | [keyvault-accesspolicytorbac-comparetool-585359948.yaml](keyvault-accesspolicytorbac-comparetool-585359948.yaml) |
+| keyvault-automated-secret-rotation-functions-810962275 | evidence_only | [keyvault-automated-secret-rotation-functions-810962275.md](keyvault-automated-secret-rotation-functions-810962275.md) | [keyvault-automated-secret-rotation-functions-810962275.yaml](keyvault-automated-secret-rotation-functions-810962275.yaml) |
+| keyvault-secrets-rotation-aadapp-powershell-583742268 | evidence_only | [keyvault-secrets-rotation-aadapp-powershell-583742268.md](keyvault-secrets-rotation-aadapp-powershell-583742268.md) | [keyvault-secrets-rotation-aadapp-powershell-583742268.yaml](keyvault-secrets-rotation-aadapp-powershell-583742268.yaml) |
+| keyvault-secrets-rotation-cosmosdb-powershell-325853158 | evidence_only | [keyvault-secrets-rotation-cosmosdb-powershell-325853158.md](keyvault-secrets-rotation-cosmosdb-powershell-325853158.md) | [keyvault-secrets-rotation-cosmosdb-powershell-325853158.yaml](keyvault-secrets-rotation-cosmosdb-powershell-325853158.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

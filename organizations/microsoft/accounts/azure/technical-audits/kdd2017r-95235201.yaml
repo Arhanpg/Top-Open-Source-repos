@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T00:44:41+00:00'
+evidence_fingerprint: c4561093cc0dbb4dfb083155adf2dbaa7982987f1df8cc9d2df7c60364174781
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/KDD2017R
+  repository_id: 95235201
+  url: https://github.com/Azure/KDD2017R
+  description: Tutorial on Scaling R at KDD 2017
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:46:25Z'
+  stars: 6
+  readme_url: https://github.com/Azure/KDD2017R/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2dc45001ab521935e7bed77a5e6cfdea2a90977d
+  manifest_paths: []
+  source_files_inspected:
+  - Scripts/DSVM_Customization_Script.sh
+  repository_tree:
+    status: captured
+    sha: 38f992a28bc741a5066f6ef02d729beae8e1622b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: \# This repository has content for the KDD 2017 tutorial "Using R for Scalable Data Science"
+  why_used: Tutorial on Scaling R at KDD 2017
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - R
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Scripts/DSVM_Customization_Script.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/KDD2017R/blob/master/README.md
+  path: README.md
+  blob_sha: 2dc45001ab521935e7bed77a5e6cfdea2a90977d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 575753
+    R: 51531
+    Shell: 5476
+- type: Git tree
+  status: captured
+  sha: 38f992a28bc741a5066f6ef02d729beae8e1622b
+  truncated: false
+- type: source_file
+  path: Scripts/DSVM_Customization_Script.sh
+  blob_sha: 839c3fdc389a8d89ecae8f4a62205cff5de0b752
+  retrieved: true
