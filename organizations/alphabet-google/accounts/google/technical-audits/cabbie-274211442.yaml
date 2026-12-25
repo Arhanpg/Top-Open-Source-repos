@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:26:13+00:00'
+evidence_fingerprint: 12f0d03fc5f38636e986f787bd9fbfa83dcfa166de79849fd60986acf13b25e3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cabbie
+  repository_id: 274211442
+  url: https://github.com/google/cabbie
+  description: A client side tool for managing the installation of Microsoft Windows updates on a device.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T14:17:14Z'
+  stars: 105
+  readme_url: https://github.com/google/cabbie/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d36ee63c8c02636e958e7f3be6b85d2b78479cfa
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cabbie.go
+  - cabbie_test.go
+  - cablib/cablib.go
+  - cablib/cablib_test.go
+  repository_tree:
+    status: captured
+    sha: 312215642598507ea7014fcc788402bd55354647
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cabbie is a standalone Go binary that utilizes the Windows Update Agent API to search, download, and
+    install Windows Updates. Cabbie can be configured to connect to the public Windows Updates or to a local WSUS
+    server.
+  why_used: A client side tool for managing the installation of Microsoft Windows updates on a device.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-ole/go-ole
+    - github.com/google/aukera
+    - github.com/google/deck
+    - github.com/google/glazier
+    - github.com/google/go-cmp
+    - github.com/google/subcommands
+    - github.com/iamacarpet/go-win64api
+    - github.com/nu7hatch/gouuid
+    - github.com/robfig/cron/v3
+    - github.com/scjalliance/comshim
+    - golang.org/x/net
+    - golang.org/x/sys
+    - gopkg.in/fsnotify.v1
+    - gopkg.in/toast.v1
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cabbie.go, cabbie_test.go,
+    cablib/cablib.go, cablib/cablib_test.go'
+  setup_and_usage:
+  - 'Getting Started: Pre-compiled binaries are available as release assets.'
+  - 'Getting Started: Building Cabbie manually:'
+  - 'Getting Started: 1. Clone the repository'
+  - 'Getting Started: 1. Install any missing imports with go get -u'
+  - 'Getting Started: 1. Run go build C:\Path\to\cabbie\src'
+  - 'Service Usage: Cabbie can run as a Windows Service to enable constant update and reboot'
+  - 'Service Usage: The basic steps to install the Cabbie service:'
+  - 'Service Usage: 1. Compile the Cabbie binary using go build C:\Path\to\cabbie\src.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cabbie/blob/master/README.md
+  path: README.md
+  blob_sha: d36ee63c8c02636e958e7f3be6b85d2b78479cfa
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9a3433bbaa7bd41881667685d73ac248af27f117
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 266233
+- type: Git tree
+  status: captured
+  sha: 312215642598507ea7014fcc788402bd55354647
+  truncated: false
+- type: source_file
+  path: cabbie.go
+  blob_sha: 1ebee729f1b135d9c395d3c01d922d10f879f24e
+  retrieved: true
+- type: source_file
+  path: cabbie_test.go
+  blob_sha: 7c0f2e1bd19c8fc4503d7def308dd2683f6e7ed2
+  retrieved: true
+- type: source_file
+  path: cablib/cablib.go
+  blob_sha: fc8a4170c6f242d6db1ac32d586e42d542d20ef6
+  retrieved: true
+- type: source_file
+  path: cablib/cablib_test.go
+  blob_sha: c6520d0606edde91b7e20130dd6c3d30a5814303
+  retrieved: true

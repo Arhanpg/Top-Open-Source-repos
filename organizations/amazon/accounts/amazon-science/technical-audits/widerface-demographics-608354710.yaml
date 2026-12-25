@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:39:40+00:00'
+evidence_fingerprint: dc73786a570fca9754f5a435ca8f57791d1cf4190f038a9439665510701a811f
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/widerface-demographics
+  repository_id: 608354710
+  url: https://github.com/amazon-science/widerface-demographics
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-18T16:47:43Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/widerface-demographics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 98c385e400814c356242b068d049ea842b74d702
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/update_demographics_for_annotations.py
+  repository_tree:
+    status: captured
+    sha: 8f560b31f59349a8bb25a5706f0e99021903899d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Fairness has become an important agenda in computer vision and artificial intelligence. Demographically
+    diverse datasets can help mitigate bias. We collected perceived demographic attributes on a popular face detection
+    benchmark dataset, WIDER FACE. In this repository, we release the demographic annotations for a subset of Widerface
+    data which can be used by works to retrospect on their model fairness, and to mitigate biases in face detection.
+  why_used: Fairness has become an important agenda in computer vision and artificial intelligence. Demographically
+    diverse datasets can help mitigate bias. We collected perceived demographic attributes on a popular face detection
+    benchmark dataset, WIDER FACE. In this repository, we release the demographic annotations for a subset of Widerface
+    data which can be used by works to retrospect on their model fairness, and to mitigate biases in face detection.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/update_demographics_for_annotations.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/widerface-demographics/blob/main/README.md
+  path: README.md
+  blob_sha: 98c385e400814c356242b068d049ea842b74d702
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2127
+- type: Git tree
+  status: captured
+  sha: 8f560b31f59349a8bb25a5706f0e99021903899d
+  truncated: false
+- type: source_file
+  path: scripts/update_demographics_for_annotations.py
+  blob_sha: 42e6c2117a2b4fd2144a9ebfc30bab1b87378d45
+  retrieved: true

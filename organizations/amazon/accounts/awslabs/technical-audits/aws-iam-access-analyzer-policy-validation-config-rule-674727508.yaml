@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:22:29+00:00'
+evidence_fingerprint: b04213671c40482085ec580aafd97d4078fb9890c439b4ba174dc0e657b3910f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iam-access-analyzer-policy-validation-config-rule
+  repository_id: 674727508
+  url: https://github.com/awslabs/aws-iam-access-analyzer-policy-validation-config-rule
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-23T18:38:02Z'
+  stars: 8
+  readme_url: https://github.com/awslabs/aws-iam-access-analyzer-policy-validation-config-rule/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 066be7398791169e4db6d777cc144c8797120874
+  manifest_paths:
+  - function/requirements.txt
+  source_files_inspected:
+  - function/__init__.py
+  - function/base_config_handler.py
+  - function/filters/ignore_finding_types.py
+  - function/filters/ignore_findings_with_filter.py
+  repository_tree:
+    status: captured
+    sha: 37accdf639aac9b163dfe4cfed0bd450b256e609
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An AWS Config Custom Lambda Rule that uses IAM Access Analyzer policy validation to validate identity-based
+    and resource-based policies attached to resources in your account. IAM policies are considered noncompliant
+    if there are any validation findings returned from the Access Analyzer ValidatePolicy API.
+  why_used: An AWS Config Custom Lambda Rule that uses IAM Access Analyzer policy validation to validate identity-based
+    and resource-based policies attached to resources in your account. IAM policies are considered noncompliant
+    if there are any validation findings returned from the Access Analyzer ValidatePolicy API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - jsonschema
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: function/__init__.py,
+    function/base_config_handler.py, function/filters/ignore_finding_types.py, function/filters/ignore_findings_with_filter.py'
+  setup_and_usage:
+  - 'Getting Started: Deploy the CloudFormation template using the AWS CLI:'
+  - 'Getting Started: git clone https://github.com/awslabs/aws-iam-access-analyzer-policy-validation-config-rule.git'
+  - 'Getting Started: cd aws-iam-access-analyzer-policy-validation-config-rule'
+  - 'Getting Started: aws cloudformation deploy --region us-east-1 \'
+  - 'Getting Started: --stack-name iam-policy-validation-config-rule \'
+  - 'Getting Started: --template-file templates/template.yaml \'
+  - 'Getting Started: --capabilities CAPABILITY_IAM CAPABILITY_NAMED_IAM \'
+  - 'Getting Started: --parameter-overrides RegionToValidateGlobalResources=''us-east-1'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iam-access-analyzer-policy-validation-config-rule/blob/main/README.md
+  path: README.md
+  blob_sha: 066be7398791169e4db6d777cc144c8797120874
+  retrieved: true
+- type: manifest
+  path: function/requirements.txt
+  blob_sha: 6d46b5dd8e0cfddee23c2da81adc74e479b3ae9a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 118094
+    Shell: 149
+- type: Git tree
+  status: captured
+  sha: 37accdf639aac9b163dfe4cfed0bd450b256e609
+  truncated: false
+- type: source_file
+  path: function/__init__.py
+  blob_sha: a19877416a9273b90df2839d4203623525df6c41
+  retrieved: true
+- type: source_file
+  path: function/base_config_handler.py
+  blob_sha: e96db6903a0fe23c444674ccf18b422b669df87b
+  retrieved: true
+- type: source_file
+  path: function/filters/ignore_finding_types.py
+  blob_sha: 925941fd5f2d24c7d978d87eee9647ac50ce2f70
+  retrieved: true
+- type: source_file
+  path: function/filters/ignore_findings_with_filter.py
+  blob_sha: f3aff63b5f250138cf1b88662c4dc0b7384371b0
+  retrieved: true

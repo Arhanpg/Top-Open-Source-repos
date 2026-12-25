@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:18:49+00:00'
+evidence_fingerprint: e1d66f4a51d2f6b2acef52809760a5da8802a46321271138725627cda380da9b
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/ui5-flexibility-utils
+  repository_id: 255558094
+  url: https://github.com/SAP/ui5-flexibility-utils
+  description: Utilities to generate the UI5 flexibility changes programmatically
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T12:30:28Z'
+  stars: 2
+  readme_url: https://github.com/SAP/ui5-flexibility-utils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d56bf1aee2663723f5eb682fe7876005c45b94c0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - index.js
+  - src/changeUtils.js
+  - jsdoc/scripts/linenumber.js
+  - jsdoc/scripts/prettify/lang-css.js
+  repository_tree:
+    status: captured
+    sha: d9a4c477335f71dbd0f8a6e40a0f554777054eef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project provides an API to create SAPUI5 flexibility change files outside of a OpenUI5 and SAPUI5
+    runtime.
+  why_used: Utilities to generate the UI5 flexibility changes programmatically
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - ava
+    - jsdoc
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: index.js, src/changeUtils.js,
+    jsdoc/scripts/linenumber.js, jsdoc/scripts/prettify/lang-css.js'
+  setup_and_usage:
+  - 'Installation: npm install @ui5/flexibility-utils'
+  - 'Usage: flexibilityUtils = require("@ui5/flexibility-utils");'
+  - 'Usage: let changeDefinitionInCreation = {...}'
+  - 'Usage: let stringifiedChange = flexibilityUtils.change.createChangeString(changeDefinitionInCreation, manifest)'
+  - 'Usage: let changeDefinition = flexibilityUtils.change.parse(stringifiedChange)'
+  - 'Usage: stringifiedChange = flexibilityUtils.change.toString(changeDefinition)'
+  - 'Usage: For more details about the functions and types, see the JSDoc.'
+  limitations:
+  - 'Known Issues: No issues are currently known.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/ui5-flexibility-utils/blob/master/README.md
+  path: README.md
+  blob_sha: d56bf1aee2663723f5eb682fe7876005c45b94c0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 197d06e86ef46a0609c9168ee93d2d2fc8cf0d29
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 30592
+    JavaScript: 19784
+    CSS: 9523
+- type: Git tree
+  status: captured
+  sha: d9a4c477335f71dbd0f8a6e40a0f554777054eef
+  truncated: false
+- type: source_file
+  path: index.js
+  blob_sha: 1f799a4a26e1287a227ef2602b8d24dd55a876ed
+  retrieved: true
+- type: source_file
+  path: src/changeUtils.js
+  blob_sha: 22e6bf848dfc476ab5790d0906c2bfe871ca2d10
+  retrieved: true
+- type: source_file
+  path: jsdoc/scripts/linenumber.js
+  blob_sha: 4354785cea73f847d719e42cca760d5714b2e197
+  retrieved: true
+- type: source_file
+  path: jsdoc/scripts/prettify/lang-css.js
+  blob_sha: 041e1f59067977554f29146ed51c13bcf509f0af
+  retrieved: true

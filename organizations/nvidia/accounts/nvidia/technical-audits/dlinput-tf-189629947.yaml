@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:18:41+00:00'
+evidence_fingerprint: c3d364e9ac79a8b47b121f339279c6865d60c781e2aa3e53023da729cdea47f6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dlinput-tf
+  repository_id: 189629947
+  url: https://github.com/NVIDIA/dlinput-tf
+  description: Optimized data input pipeline for deep learning frameworks
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2019-06-04T17:38:17Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/dlinput-tf/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 67193713fb9713fa861317220484fb4a54f8a5c0
+  manifest_paths:
+  - CMakeLists.txt
+  - setup.py
+  - nvzmq_ops/CMakeLists.txt
+  - nvzmq_ops/kernel/CMakeLists.txt
+  source_files_inspected:
+  - example/perf_test.py
+  - format.sh
+  - nvzmq_ops/__init__.py
+  - nvzmq_ops/kernel/datatypes.h
+  repository_tree:
+    status: captured
+    sha: 493001582ed8807959e4a92ae79c12c577772e26
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a tensorflow operator that allows you to pull tensors from an upstream pipeline using ZMQ
+  why_used: Optimized data input pipeline for deep learning frameworks
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - C++
+    - Python
+    - Shell
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/perf_test.py,
+    format.sh, nvzmq_ops/__init__.py, nvzmq_ops/kernel/datatypes.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dlinput-tf/blob/master/README.md
+  path: README.md
+  blob_sha: 67193713fb9713fa861317220484fb4a54f8a5c0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 54b0baa270f5fc94f82b9bab5bd135274cd4ef38
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: a2d8eb188308b38dfd25b6a72e87e461bcbf3309
+  retrieved: true
+- type: manifest
+  path: nvzmq_ops/CMakeLists.txt
+  blob_sha: 08b2a68082d802df59331b2d0ca095b12d5bab80
+  retrieved: true
+- type: manifest
+  path: nvzmq_ops/kernel/CMakeLists.txt
+  blob_sha: d875c5c9f870ea64d605a12725339b6cfc788cd8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 34046
+    C++: 17460
+    Python: 14617
+    Shell: 1674
+    CMake: 1018
+- type: Git tree
+  status: captured
+  sha: 493001582ed8807959e4a92ae79c12c577772e26
+  truncated: false
+- type: source_file
+  path: example/perf_test.py
+  blob_sha: 2219af6f53aa89d049628a58a375d0ec71573b1b
+  retrieved: true
+- type: source_file
+  path: format.sh
+  blob_sha: b4b920e3b0df1c6fd3b38da0cd3d548fd739ae4d
+  retrieved: true
+- type: source_file
+  path: nvzmq_ops/__init__.py
+  blob_sha: edabaebaa7beb9a54aa26be1914f0870b555692e
+  retrieved: true
+- type: source_file
+  path: nvzmq_ops/kernel/datatypes.h
+  blob_sha: 71c7e5afc5bafa11b90211ae9c3e3347c0e76d09
+  retrieved: true

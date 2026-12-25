@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:18:33+00:00'
+evidence_fingerprint: 1d15acf71b8a72312c2ffee3fcb0a4d4c6d6806c420708b7a7c13c7301212205
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-java-containers
+  repository_id: 256336629
+  url: https://github.com/MicrosoftDocs/mslearn-java-containers
+  description: Code used in Microsoft Learn modules to support Azure DevOps
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-04T21:02:15Z'
+  stars: 7
+  readme_url: https://github.com/MicrosoftDocs/mslearn-java-containers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3516611addbff1021e2198cb5c3c710c26564f76
+  manifest_paths:
+  - pom.xml
+  - gradle/build.gradle
+  - src/Dockerfile
+  - src/db/Dockerfile
+  source_files_inspected:
+  - src/main/java/com/microsoft/example/DataAccess.java
+  - src/main/java/com/microsoft/example/models/Distance.java
+  - src/main/java/com/microsoft/example/models/Employee.java
+  - src/main/java/com/microsoft/example/models/Fare.java
+  repository_tree:
+    status: captured
+    sha: 9568d24ef031af33bc9ab8bff660c353555ad0f9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: MyShuttle is a sample Java/JEE application that provides booking system, admin portal and a control system
+    for the drivers. The application uses entirely open source software including Linux, Java, Apache, and MySQL
+    which creates a web front end, an order service, and an integration service.
+  why_used: Code used in Microsoft Learn modules to support Azure DevOps
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - jacoco-maven-plugin
+    - javax.servlet-api
+    - jstl
+    - junit
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-failsafe-plugin
+    - maven-jar-plugin
+    - myshuttle
+    - mysql-connector-java
+    - phantomjsdriver
+    - testng
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/microsoft/example/DataAccess.java,
+    src/main/java/com/microsoft/example/models/Distance.java, src/main/java/com/microsoft/example/models/Employee.java,
+    src/main/java/com/microsoft/example/models/Fare.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-java-containers/blob/main/README.md
+  path: README.md
+  blob_sha: 3516611addbff1021e2198cb5c3c710c26564f76
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f9245edc77cc31d02c5a4dceeafd36a38e00d320
+  retrieved: true
+- type: manifest
+  path: gradle/build.gradle
+  blob_sha: 5d235b5734e515451a561d3c11e971144f0fe074
+  retrieved: true
+- type: manifest
+  path: src/Dockerfile
+  blob_sha: eedf520403f06027b711b8ed8433ee3b9cd4eccc
+  retrieved: true
+- type: manifest
+  path: src/db/Dockerfile
+  blob_sha: bae059138b6dcadc5a65335ea99c45363d3570ad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 26844
+    Dockerfile: 792
+    Shell: 234
+- type: Git tree
+  status: captured
+  sha: 9568d24ef031af33bc9ab8bff660c353555ad0f9
+  truncated: false
+- type: source_file
+  path: src/main/java/com/microsoft/example/DataAccess.java
+  blob_sha: 95dbe60d80fefd88cbf104369b7c01a542e8e8ab
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/microsoft/example/models/Distance.java
+  blob_sha: 4d6fd9384c811de0bdece80fa5706b9f191dd22e
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/microsoft/example/models/Employee.java
+  blob_sha: 96263e6999e8528954fe7fe8f3848527d2322b5f
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/microsoft/example/models/Fare.java
+  blob_sha: 75fbd6a56ee8be577cdd447a6274e0af5b4caba1
+  retrieved: true

@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:17:14+00:00'
+evidence_fingerprint: 28c1bd438ecc9c8f50a7ed74a3fea17cd26c47a99d9cbd676772ba6fd63f0143
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dl-lowlat-infer
+  repository_id: 1159137966
+  url: https://github.com/NVIDIA/dl-lowlat-infer
+  description: Low Latency inference for sliding window LSTMs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T15:33:19Z'
+  stars: 18
+  readme_url: https://github.com/NVIDIA/dl-lowlat-infer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6f6d8b966938d89f564d2e5e20c8c5d7743d7ed8
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  - docker/Dockerfile
+  - docker/Makefile
+  - src/python/CMakeLists.txt
+  - src/python/requirements.txt
+  source_files_inspected:
+  - src/cpp/nvlstm_inf/cuda_error_util.cpp
+  - src/cpp/nvlstm_inf/cuda_error_util.h
+  - src/cpp/nvlstm_inf/DataIterator.h
+  - src/cpp/nvlstm_inf/gdrcopy_stub.h
+  repository_tree:
+    status: captured
+    sha: c8adc7d08ba54efad11c1b513a49ce60f7d11eef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Coding-agent instructions (build constraints, architecture, conventions): see AGENTS.md.'
+  why_used: Low Latency inference for sliding window LSTMs
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - C++
+    - Python
+    - CMake
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - numpy
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/cpp/nvlstm_inf/cuda_error_util.cpp,
+    src/cpp/nvlstm_inf/cuda_error_util.h, src/cpp/nvlstm_inf/DataIterator.h, src/cpp/nvlstm_inf/gdrcopy_stub.h'
+  setup_and_usage:
+  - 'Installation: You may also specify an installation directory to CMake by passing the CMAKE_INSTALL_PREFIX option
+    like so:'
+  - 'Installation: cmake -DCMAKE_BUILD_TYPE=Release -DCPU_ARCH=native -DCMAKE_CUDA_ARCHITECTURES="120a-real" -DCMAKE_INSTALL_PREFIX=../../nvLstmInf
+    -B build'
+  - 'Installation: Then running cd build && make install -j will install the nvLstmInf executable binary and the
+    nvLstmSingleStepGemmTune tool in directory ../../nvLstmInf; add -DINSTALL_PYTHON_TOOLS=ON to install the Python
+    tools of src/python there as well.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dl-lowlat-infer/blob/main/README.md
+  path: README.md
+  blob_sha: 6f6d8b966938d89f564d2e5e20c8c5d7743d7ed8
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 45ffc5556e01d21a4f064ecbfd7f90ffd9aecb9c
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f047e748855f18be634435ea2e02e19a2356964e
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 8477cca5bdc5adbd25090b391b136815c47bf51d
+  retrieved: true
+- type: manifest
+  path: docker/Makefile
+  blob_sha: c81745a6392ad5d369ab811bba4d0253931fc1aa
+  retrieved: true
+- type: manifest
+  path: src/python/CMakeLists.txt
+  blob_sha: f975d0563c3c2e3ab80ae5cb3b68d9e079fa8b88
+  retrieved: true
+- type: manifest
+  path: src/python/requirements.txt
+  blob_sha: 74a8a950ad18b8878e63a6d17feb7e8e9f3c983a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 654547
+    C++: 181119
+    Python: 33525
+    CMake: 21397
+    Shell: 5582
+    Makefile: 4707
+    Dockerfile: 4366
+- type: Git tree
+  status: captured
+  sha: c8adc7d08ba54efad11c1b513a49ce60f7d11eef
+  truncated: false
+- type: source_file
+  path: src/cpp/nvlstm_inf/cuda_error_util.cpp
+  blob_sha: f0d5f3a1bc73ec4cd4878e3a606cd292423a1b74
+  retrieved: true
+- type: source_file
+  path: src/cpp/nvlstm_inf/cuda_error_util.h
+  blob_sha: 6ea87fd8798ce76452892bb5cd3c6111b9ddcc38
+  retrieved: true
+- type: source_file
+  path: src/cpp/nvlstm_inf/DataIterator.h
+  blob_sha: ab7fd914634f93fcd699f59cdcffe16f07da840d
+  retrieved: true
+- type: source_file
+  path: src/cpp/nvlstm_inf/gdrcopy_stub.h
+  blob_sha: fdd24c816e2c0bda07bfd384ef7e95a4e788f822
+  retrieved: true

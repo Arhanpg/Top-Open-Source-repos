@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:25:57+00:00'
+evidence_fingerprint: 4ebb57bd70b4f9f9fb0de97ef121debeaf45745424239984671ae2976f5347ee
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/docker-distribution
+  repository_id: 90762736
+  url: https://github.com/NVIDIA/docker-distribution
+  description: The Docker toolset to pack, ship, store, and deliver content
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: true
+  disabled: false
+  pushed_at: '2017-09-06T19:52:52Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/docker-distribution/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 998878850cde3b3a2b5d0b857ad9b9570abd8f08
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - contrib/docker-integration/Dockerfile
+  - project/dev-image/Dockerfile
+  - contrib/compose/nginx/Dockerfile
+  - contrib/docker-integration/nginx/Dockerfile
+  source_files_inspected:
+  - cmd/digest/main.go
+  - cmd/registry-api-descriptor-template/main.go
+  - cmd/registry/main.go
+  - contrib/token-server/main.go
+  repository_tree:
+    status: captured
+    sha: de70284b2aae7ba6c19d04c1a4d991d59ed5c06a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Docker toolset to pack, ship, store, and deliver content.
+  why_used: The Docker toolset to pack, ship, store, and deliver content
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Nginx
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/digest/main.go,
+    cmd/registry-api-descriptor-template/main.go, cmd/registry/main.go, contrib/token-server/main.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/docker-distribution/blob/master/README.md
+  path: README.md
+  blob_sha: 998878850cde3b3a2b5d0b857ad9b9570abd8f08
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ac8dbca2fbced03627ab72ec335afc1ff51a1ae2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7c6f9c7a6c52ab55b136817f350468cb8dfc76f9
+  retrieved: true
+- type: manifest
+  path: contrib/docker-integration/Dockerfile
+  blob_sha: 7a047a689e8433c528ffe966984a5d418d5f6ada
+  retrieved: true
+- type: manifest
+  path: project/dev-image/Dockerfile
+  blob_sha: 1e2a8471cfb4eff09dde0d3418a78bae90e21321
+  retrieved: true
+- type: manifest
+  path: contrib/compose/nginx/Dockerfile
+  blob_sha: 2b252ec7d87f4c2ea3aa12228c7706f479613460
+  retrieved: true
+- type: manifest
+  path: contrib/docker-integration/nginx/Dockerfile
+  blob_sha: 17f999d24070927f198a80813b6529cd748ad095
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1390971
+    Shell: 20849
+    Makefile: 3029
+    Nginx: 1796
+- type: Git tree
+  status: captured
+  sha: de70284b2aae7ba6c19d04c1a4d991d59ed5c06a
+  truncated: false
+- type: source_file
+  path: cmd/digest/main.go
+  blob_sha: 20f64ddb48428e48fc611bf30fcd1247d5dab457
+  retrieved: true
+- type: source_file
+  path: cmd/registry-api-descriptor-template/main.go
+  blob_sha: e9cbc42a42d1bf28d23045930de871cdc5b3c99c
+  retrieved: true
+- type: source_file
+  path: cmd/registry/main.go
+  blob_sha: c077a0c18099069c119a6f60c7c0e85e8a45df7b
+  retrieved: true
+- type: source_file
+  path: contrib/token-server/main.go
+  blob_sha: 138793c732a340792b2845a67f8a91261ac99c80
+  retrieved: true

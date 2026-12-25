@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:29:32+00:00'
+evidence_fingerprint: f6614d86d27b4d72feffec9dba77a4433b59e9cce5c7282d45b07681c3830cc1
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sigv4-auth-cassandra-java-driver-plugin
+  repository_id: 242829701
+  url: https://github.com/aws/aws-sigv4-auth-cassandra-java-driver-plugin
+  description: A SigV4 authentication plugin for the open-source DataStax Java Driver for Apache Cassandra.  Allows
+    use of AWS IAM users and roles for direct authentication.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-02T00:29:44Z'
+  stars: 15
+  readme_url: https://github.com/aws/aws-sigv4-auth-cassandra-java-driver-plugin/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 02d8e2f5a64e6845d61abe918e50878f096887d3
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/software/aws/mcs/auth/SigV4AuthProvider.java
+  repository_tree:
+    status: captured
+    sha: d35089a43c2de5053966257829cbb501a79f71e1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The current version is 4.0.9. Please see the changelog for details on version history.
+  why_used: A SigV4 authentication plugin for the open-source DataStax Java Driver for Apache Cassandra.  Allows
+    use of AWS IAM users and roles for direct authentication.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - auth
+    - aws-sigv4-auth-cassandra-java-driver-plugin
+    - commons-codec
+    - jackson-annotations
+    - jackson-core
+    - jackson-databind
+    - jacoco-maven-plugin
+    - java-driver-core
+    - junit-jupiter-api
+    - maven-compiler-plugin
+    - maven-enforcer-plugin
+    - maven-gpg-plugin
+    - maven-javadoc-plugin
+    - maven-shade-plugin
+    - maven-source-plugin
+    - nexus-staging-maven-plugin
+    - sts
+    - validation-api
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/software/aws/mcs/auth/SigV4AuthProvider.java'
+  setup_and_usage:
+  - 'Example Usage: For example code, see https://github.com/aws-samples/aws-sigv4-auth-cassandra-java-driver-examples.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sigv4-auth-cassandra-java-driver-plugin/blob/master/README.md
+  path: README.md
+  blob_sha: 02d8e2f5a64e6845d61abe918e50878f096887d3
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 74b10759adf9c121b4428934323fd719783a68cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 30400
+- type: Git tree
+  status: captured
+  sha: d35089a43c2de5053966257829cbb501a79f71e1
+  truncated: false
+- type: source_file
+  path: src/main/java/software/aws/mcs/auth/SigV4AuthProvider.java
+  blob_sha: 6ec9d1a102122ccf675de2e025d675bfe6c02ff4
+  retrieved: true

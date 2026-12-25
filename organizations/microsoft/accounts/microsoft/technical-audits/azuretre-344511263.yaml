@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:41:42+00:00'
+evidence_fingerprint: 1e69f352959b77e5ec3850c3ccc56c018880ea1e7766db8348e06feb2eb03bb6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureTRE
+  repository_id: 344511263
+  url: https://github.com/microsoft/AzureTRE
+  description: An accelerator to help organizations build Trusted Research Environments on Azure.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T18:37:38Z'
+  stars: 239
+  readme_url: https://github.com/microsoft/AzureTRE/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5063e5de1f4bf4daaffa1c863b741709ff794d0c
+  manifest_paths:
+  - GEMFILE
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  - .devcontainer/Dockerfile
+  - airlock_processor/Dockerfile
+  source_files_inspected:
+  - api_app/main.py
+  - cli/tre/main.py
+  - api_app/core/config.py
+  repository_tree:
+    status: captured
+    sha: 4391f524d742cdbc3c1cc9706056cbb89ad7c22a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Azure TRE documentation site**:'
+  why_used: An accelerator to help organizations build Trusted Research Environments on Azure.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HCL
+    - Shell
+    - Java
+    - Makefile
+    - PowerShell
+    - Go Template
+    - Dockerfile
+    - SCSS
+    - HTML
+    - PLpgSQL
+    - TSQL
+    - JavaScript
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - bandit
+    - pre-commit
+    - ruff
+    - semantic-version
+    - shellcheck-py
+    build_and_package_tools:
+    - Docker build configuration
+    - Bundler manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api_app/main.py, cli/tre/main.py,
+    api_app/core/__init__.py, api_app/core/config.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureTRE/blob/main/README.md
+  path: README.md
+  blob_sha: 5063e5de1f4bf4daaffa1c863b741709ff794d0c
+  retrieved: true
+- type: manifest
+  path: GEMFILE
+  blob_sha: 99df88a16e7b9ac387f2d78b8a80d7377390d4e9
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1b240698596852a46b6033a3036903d25b09041d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: ddaec57db019a0022b0e9e20d0ae230b15d0788c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 56636ba91281bd04212fa1341c81f19b0bb943f4
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: f39a3b595878daf40a698de3582aefc5c595e10b
+  retrieved: true
+- type: manifest
+  path: airlock_processor/Dockerfile
+  blob_sha: 68d1174ffc4565f9ae8c9b90b2a5f9496b04c7f1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3265181
+    TypeScript: 735630
+    HCL: 693815
+    Shell: 313154
+    Java: 106058
+    Makefile: 34531
+    PowerShell: 28552
+    Go Template: 18332
+    Dockerfile: 13466
+    SCSS: 5618
+    HTML: 3481
+    PLpgSQL: 1764
+    TSQL: 1761
+    JavaScript: 556
+    Batchfile: 72
+- type: Git tree
+  status: captured
+  sha: 4391f524d742cdbc3c1cc9706056cbb89ad7c22a
+  truncated: false
+- type: source_file
+  path: api_app/main.py
+  blob_sha: 4b287f40258c0077ecc95f1eaa8e81a043fe0b34
+  retrieved: true
+- type: source_file
+  path: cli/tre/main.py
+  blob_sha: 26aa27886bd0965a61629ac76f76fd714bcb6066
+  retrieved: true
+- type: source_file
+  path: api_app/core/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: api_app/core/config.py
+  blob_sha: f4de2e4a1854e3a62e0cb030183a1b4cb06950cc
+  retrieved: true

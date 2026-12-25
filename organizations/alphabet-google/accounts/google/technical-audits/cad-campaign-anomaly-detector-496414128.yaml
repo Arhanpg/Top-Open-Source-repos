@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:27:40+00:00'
+evidence_fingerprint: 2e214c9bb432d4686bbd5a0c25c2f56d7bb2bf0902894c4029b5a10b478aca21
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cad_campaign_anomaly_detector
+  repository_id: 496414128
+  url: https://github.com/google/cad_campaign_anomaly_detector
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-17T08:09:19Z'
+  stars: 11
+  readme_url: https://github.com/google/cad_campaign_anomaly_detector/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0bafa6cbec25b8bef216ab1333c2ede9fc2443b3
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d82f2101af308b1d63c048b6ea2cde51d22792fc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A simple ad script solution that monitors accounts and campaigns for anomalies in various metrics. An
+    anomaly is a significant increase/decrease between past and current time lengths. CAD can be scheduled to run
+    recurringly and automatically. It will send the users emails when anomalies are caught.
+  why_used: A simple ad script solution that monitors accounts and campaigns for anomalies in various metrics. An
+    anomaly is a significant increase/decrease between past and current time lengths. CAD can be scheduled to run
+    recurringly and automatically. It will send the users emails when anomalies are caught.
+  core_features:
+  - name: Simplified and more interactive UI
+    description: Simplified and more interactive UI
+    evidence:
+    - README.md#Features
+  - name: 'Three new built-in time-length comparisons:'
+    description: 'Three new built-in time-length comparisons:'
+    evidence:
+    - README.md#Features
+  - name: 'Within Today: comparing last-hour (with data) vs. hourly average of all the hours today before it.'
+    description: 'Within Today: comparing last-hour (with data) vs. hourly average of all the hours today before
+      it.'
+    evidence:
+    - README.md#Features
+  - name: 'Today vs. Yesterday: Since today data is not finished, the comparison would be midnight till last data
+      hour for both days.'
+    description: 'Today vs. Yesterday: Since today data is not finished, the comparison would be midnight till last
+      data hour for both days.'
+    evidence:
+    - README.md#Features
+  - name: 'Today vs. daily average of past instances of same weekday as today: Since today data is not finished,
+      the comparison would be midnight till last data hour for e'
+    description: 'Today vs. daily average of past instances of same weekday as today: Since today data is not finished,
+      the comparison would be midnight till last data hour for every past same weekday.'
+    evidence:
+    - README.md#Features
+  - name: 'Tip: You can click on "logs" tab in G-Ads script UI. Search for the text current query and past query
+      to see what queries were sent to the Google Ads API. In th'
+    description: 'Tip: You can click on "logs" tab in G-Ads script UI. Search for the text current query and past
+      query to see what queries were sent to the Google Ads API. In the same way you can see current results and
+      past results for the raw responses from Google Ads API.'
+    evidence:
+    - README.md#Features
+  - name: Allows comparing custom past and current time lengths.
+    description: Allows comparing custom past and current time lengths.
+    evidence:
+    - README.md#Features
+  - name: Monitor account level and/or campaign level.
+    description: Monitor account level and/or campaign level.
+    evidence:
+    - README.md#Features
+  - name: Can filter out metrics with too low (insignificant) absolute numbers.
+    description: Can filter out metrics with too low (insignificant) absolute numbers.
+    evidence:
+    - README.md#Features
+  - name: Various metrics.
+    description: Various metrics.
+    evidence:
+    - README.md#Features
+  - name: Define upper and lower change threshold as anomalies.
+    description: Define upper and lower change threshold as anomalies.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - GLSL
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cad_campaign_anomaly_detector/blob/main/README.md
+  path: README.md
+  blob_sha: 0bafa6cbec25b8bef216ab1333c2ede9fc2443b3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 115943
+    GLSL: 1911
+- type: Git tree
+  status: captured
+  sha: d82f2101af308b1d63c048b6ea2cde51d22792fc
+  truncated: false

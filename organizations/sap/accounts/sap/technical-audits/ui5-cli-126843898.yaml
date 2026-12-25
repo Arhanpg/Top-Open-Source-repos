@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:17:22+00:00'
+evidence_fingerprint: 7a443fbe3de92a891b3d469000bc8fc409c09ac1e0b35904a0e0d929815ec64b
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/ui5-cli
+  repository_id: 126843898
+  url: https://github.com/SAP/ui5-cli
+  description: UI5 CLI
+  default_branch: v4
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T09:57:08Z'
+  stars: 103
+  readme_url: https://github.com/SAP/ui5-cli/blob/v4/README.md
+  readme_path: README.md
+  readme_sha: 4574c464f9cbc05ad877d5bb6b05adf1e8139572
+  manifest_paths:
+  - package.json
+  - test/e2e/Dockerfile
+  - test/fixtures/@ui5/builder/package.json
+  - test/fixtures/@ui5/fs/package.json
+  - test/fixtures/@ui5/logger/package.json
+  - test/fixtures/@ui5/project/package.json
+  source_files_inspected:
+  - lib/cli/base.js
+  - lib/cli/cli.js
+  - lib/cli/commands/add.js
+  - lib/cli/commands/build.js
+  repository_tree:
+    status: captured
+    sha: bf0755a1ebf0696d947a21fbc0924aa859bbcc59
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> ⚠️ **REPOSITORY MOVED** > > The @ui5/cli package is now maintained in the UI5 CLI monorepo. This repository
+    contains the code up to and including CLI version 4, with further development continuing in the monorepo. >
+    > - **New location**: https://github.com/UI5/cli/tree/main/packages/cli > - **Issues & PRs**: Please submit
+    to the monorepo > - **Latest releases**: Available from the monorepo'
+  why_used: UI5 CLI
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@istanbuljs/esm-loader-hook'
+    - '@ui5/builder'
+    - '@ui5/fs'
+    - '@ui5/logger'
+    - '@ui5/project'
+    - '@ui5/server'
+    - ava
+    - chalk
+    - check-engine-light
+    - chokidar-cli
+    - cross-env
+    - data-with-position
+    - docdash
+    - eslint
+    - eslint-config-google
+    - eslint-plugin-ava
+    - eslint-plugin-jsdoc
+    - esmock
+    - execa
+    - globals
+    - import-local
+    - js-yaml
+    - jsdoc
+    - knip
+    - licensee
+    - nyc
+    - open
+    - open-cli
+    - pretty-hrtime
+    - rimraf
+    - semver
+    - sinon
+    - strip-ansi
+    - testdouble
+    - update-notifier
+    - yargs
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/cli/base.js, lib/cli/cli.js,
+    lib/cli/commands/add.js, lib/cli/commands/build.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/ui5-cli/blob/v4/README.md
+  path: README.md
+  blob_sha: 4574c464f9cbc05ad877d5bb6b05adf1e8139572
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 01a3471f4f8fa51916e4f7f11bf163c92564a8c0
+  retrieved: true
+- type: manifest
+  path: test/e2e/Dockerfile
+  blob_sha: dd829e2a265de96881981f8b701dbea5a3b93337
+  retrieved: true
+- type: manifest
+  path: test/fixtures/@ui5/builder/package.json
+  blob_sha: e93ddd3622eaf2c50389247bf8fd9a194a937ca3
+  retrieved: true
+- type: manifest
+  path: test/fixtures/@ui5/fs/package.json
+  blob_sha: 5405315b75011ad60909c08fa93d0759ec4f1b51
+  retrieved: true
+- type: manifest
+  path: test/fixtures/@ui5/logger/package.json
+  blob_sha: 176d5a9ca350a23bb616cda2333cabe3efd989e2
+  retrieved: true
+- type: manifest
+  path: test/fixtures/@ui5/project/package.json
+  blob_sha: fe902d507335773936940ea69a2746e29c5a1f94
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 289196
+    Shell: 2335
+    Dockerfile: 192
+- type: Git tree
+  status: captured
+  sha: bf0755a1ebf0696d947a21fbc0924aa859bbcc59
+  truncated: false
+- type: source_file
+  path: lib/cli/base.js
+  blob_sha: 260dd1d36b43a8a575f1d8e38831b0db42505bc1
+  retrieved: true
+- type: source_file
+  path: lib/cli/cli.js
+  blob_sha: e46a519368cae2913652271d6130978526f212d6
+  retrieved: true
+- type: source_file
+  path: lib/cli/commands/add.js
+  blob_sha: d8943a6067c204acbf06eb60bd28222c88808e9e
+  retrieved: true
+- type: source_file
+  path: lib/cli/commands/build.js
+  blob_sha: df93ac5a12ebd87b39a328023f57226bb0faed33
+  retrieved: true

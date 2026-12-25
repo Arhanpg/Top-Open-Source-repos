@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-25T00:52:36+00:00
+Updated: 2026-12-25T09:42:40+00:00
 
 ## Status counts
 
-- evidence_only: 510
+- evidence_only: 529
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -516,9 +516,28 @@ Updated: 2026-12-25T00:52:36+00:00
 | tsfm-compression-1181250799 | evidence_only | [tsfm-compression-1181250799.md](tsfm-compression-1181250799.md) | [tsfm-compression-1181250799.yaml](tsfm-compression-1181250799.yaml) |
 | tubelet-transformer-499308664 | evidence_only | [tubelet-transformer-499308664.md](tubelet-transformer-499308664.md) | [tubelet-transformer-499308664.yaml](tubelet-transformer-499308664.yaml) |
 | turbofuzzllm-974378731 | evidence_only | [turbofuzzllm-974378731.md](turbofuzzllm-974378731.md) | [turbofuzzllm-974378731.yaml](turbofuzzllm-974378731.yaml) |
+| unconditional-time-series-diffusion-716622158 | evidence_only | [unconditional-time-series-diffusion-716622158.md](unconditional-time-series-diffusion-716622158.md) | [unconditional-time-series-diffusion-716622158.yaml](unconditional-time-series-diffusion-716622158.yaml) |
+| unified-ept-399249263 | evidence_only | [unified-ept-399249263.md](unified-ept-399249263.md) | [unified-ept-399249263.yaml](unified-ept-399249263.yaml) |
+| uniform-episodic-sampling-405210847 | evidence_only | [uniform-episodic-sampling-405210847.md](uniform-episodic-sampling-405210847.md) | [uniform-episodic-sampling-405210847.yaml](uniform-episodic-sampling-405210847.yaml) |
+| uniqsketch-865633351 | evidence_only | [uniqsketch-865633351.md](uniqsketch-865633351.md) | [uniqsketch-865633351.yaml](uniqsketch-865633351.yaml) |
+| unique-batches-600152184 | evidence_only | [unique-batches-600152184.md](unique-batches-600152184.md) | [unique-batches-600152184.yaml](unique-batches-600152184.yaml) |
+| univeral-prompt-production-systems-693350539 | evidence_only | [univeral-prompt-production-systems-693350539.md](univeral-prompt-production-systems-693350539.md) | [univeral-prompt-production-systems-693350539.yaml](univeral-prompt-production-systems-693350539.yaml) |
+| unsat-proof-skeletons-546539230 | evidence_only | [unsat-proof-skeletons-546539230.md](unsat-proof-skeletons-546539230.md) | [unsat-proof-skeletons-546539230.yaml](unsat-proof-skeletons-546539230.yaml) |
+| unsupervised-melody-to-lyrics-generation-645069022 | evidence_only | [unsupervised-melody-to-lyrics-generation-645069022.md](unsupervised-melody-to-lyrics-generation-645069022.md) | [unsupervised-melody-to-lyrics-generation-645069022.yaml](unsupervised-melody-to-lyrics-generation-645069022.yaml) |
 | vendster-1443721595 | evidence_only | [vendster-1443721595.md](vendster-1443721595.md) | [vendster-1443721595.yaml](vendster-1443721595.yaml) |
+| video-contrastive-learning-390864670 | evidence_only | [video-contrastive-learning-390864670.md](video-contrastive-learning-390864670.md) | [video-contrastive-learning-390864670.yaml](video-contrastive-learning-390864670.yaml) |
+| video-frame-selection-survey-1479545182 | evidence_only | [video-frame-selection-survey-1479545182.md](video-frame-selection-survey-1479545182.md) | [video-frame-selection-survey-1479545182.yaml](video-frame-selection-survey-1479545182.yaml) |
 | videolisa-891490994 | evidence_only | [videolisa-891490994.md](videolisa-891490994.md) | [videolisa-891490994.yaml](videolisa-891490994.yaml) |
+| vigor-827898783 | evidence_only | [vigor-827898783.md](vigor-827898783.md) | [vigor-827898783.yaml](vigor-827898783.yaml) |
 | vila-865638917 | evidence_only | [vila-865638917.md](vila-865638917.md) | [vila-865638917.yaml](vila-865638917.yaml) |
+| visfocus-863432185 | evidence_only | [visfocus-863432185.md](visfocus-863432185.md) | [visfocus-863432185.yaml](visfocus-863432185.yaml) |
 | waymark-1396077713 | evidence_only | [waymark-1396077713.md](waymark-1396077713.md) | [waymark-1396077713.yaml](waymark-1396077713.yaml) |
+| weak-supervision-for-few-shot-absa-1045188448 | evidence_only | [weak-supervision-for-few-shot-absa-1045188448.md](weak-supervision-for-few-shot-absa-1045188448.md) | [weak-supervision-for-few-shot-absa-1045188448.yaml](weak-supervision-for-few-shot-absa-1045188448.yaml) |
+| webie-653767404 | evidence_only | [webie-653767404.md](webie-653767404.md) | [webie-653767404.yaml](webie-653767404.yaml) |
+| whatfits-1410843976 | evidence_only | [whatfits-1410843976.md](whatfits-1410843976.md) | [whatfits-1410843976.yaml](whatfits-1410843976.yaml) |
+| when-thinking-fails-rllm-if-evaluation-1080120831 | evidence_only | [when-thinking-fails-rllm-if-evaluation-1080120831.md](when-thinking-fails-rllm-if-evaluation-1080120831.md) | [when-thinking-fails-rllm-if-evaluation-1080120831.yaml](when-thinking-fails-rllm-if-evaluation-1080120831.yaml) |
+| widerface-demographics-608354710 | evidence_only | [widerface-demographics-608354710.md](widerface-demographics-608354710.md) | [widerface-demographics-608354710.yaml](widerface-demographics-608354710.yaml) |
+| wikiwiki-dataset-485508639 | evidence_only | [wikiwiki-dataset-485508639.md](wikiwiki-dataset-485508639.md) | [wikiwiki-dataset-485508639.yaml](wikiwiki-dataset-485508639.yaml) |
+| wire-1446217940 | evidence_only | [wire-1446217940.md](wire-1446217940.md) | [wire-1446217940.yaml](wire-1446217940.yaml) |
 | xplainrecommendation-1353867861 | evidence_only | [xplainrecommendation-1353867861.md](xplainrecommendation-1353867861.md) | [xplainrecommendation-1353867861.yaml](xplainrecommendation-1353867861.yaml) |
 | xrag-989250745 | evidence_only | [xrag-989250745.md](xrag-989250745.md) | [xrag-989250745.yaml](xrag-989250745.yaml) |

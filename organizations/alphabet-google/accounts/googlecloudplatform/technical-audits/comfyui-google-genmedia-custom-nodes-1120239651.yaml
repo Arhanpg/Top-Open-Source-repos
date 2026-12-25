@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:24:53+00:00'
+evidence_fingerprint: 960fc703dc987088c8ed826866f0f389126121f2dbf888c82cb81a9ecd60952d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/comfyui-google-genmedia-custom-nodes
+  repository_id: 1120239651
+  url: https://github.com/GoogleCloudPlatform/comfyui-google-genmedia-custom-nodes
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-27T17:10:20Z'
+  stars: 51
+  readme_url: https://github.com/GoogleCloudPlatform/comfyui-google-genmedia-custom-nodes/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e03cc008dd84eefdb9d12a76dc99585dc43009ac
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  source_files_inspected:
+  - __init__.py
+  - google_genmedia/base.py
+  - google_genmedia/config.py
+  - google_genmedia/constants.py
+  repository_tree:
+    status: captured
+    sha: 57816bc4dbdf536179403fdc4af83de5afd32949
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  why_used: This is not an officially supported Google product. This project is not eligible for the [Google Open
+    Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-core
+    - google-cloud-aiplatform
+    - google-cloud-storage
+    - google-genai
+    - moviepy
+    - opencv-python-headless
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, google_genmedia/base.py,
+    google_genmedia/config.py, google_genmedia/constants.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/comfyui-google-genmedia-custom-nodes/blob/main/README.md
+  path: README.md
+  blob_sha: e03cc008dd84eefdb9d12a76dc99585dc43009ac
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8f2439cc7394d6bf7c45a89fe7346605eace26c7
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: a4adb1837239960704ef36b95138c3d546242f97
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 272496
+    JavaScript: 15600
+- type: Git tree
+  status: captured
+  sha: 57816bc4dbdf536179403fdc4af83de5afd32949
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: 3a0b0d7e66f061aadc5c22828f4ad27db49ad758
+  retrieved: true
+- type: source_file
+  path: google_genmedia/base.py
+  blob_sha: 485a48979758c60fef9d93d5979aaba10ae5ae78
+  retrieved: true
+- type: source_file
+  path: google_genmedia/config.py
+  blob_sha: f73396d42f80f8db31b601008f1172a1374fc4a4
+  retrieved: true
+- type: source_file
+  path: google_genmedia/constants.py
+  blob_sha: d76edcdc6043d932be9b99f817d86ce8cdb4ef2a
+  retrieved: true

@@ -1,0 +1,76 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:42:12+00:00'
+evidence_fingerprint: b5b0e67f5f1e44961b3150691bfa8bb429f42f409d0d1e71a0976e473188e339
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-custom-boot-images
+  repository_id: 158264744
+  url: https://github.com/GoogleCloudPlatform/compute-custom-boot-images
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-23T21:27:18Z'
+  stars: 10
+  readme_url: https://github.com/GoogleCloudPlatform/compute-custom-boot-images/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 08f9641739bb11cb799af4d20ff7529377dccd82
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/gce.sh
+  - scripts/linux-guest-environment.sh
+  repository_tree:
+    status: captured
+    sha: 8aef418469877a05a91859c0f52d9b9b21df00d8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the set of scripts for Creating custom base Images for Compute Engine with Jenkins or Cloud Build
+    and Packer. The tutorial explains how to create a Jenkins job and Packer scripts to build a custom boot image
+    from an ISO and Kickstart file.
+  why_used: This is the set of scripts for Creating custom base Images for Compute Engine with Jenkins or Cloud
+    Build and Packer. The tutorial explains how to create a Jenkins job and Packer scripts to build a custom boot
+    image from an ISO and Kickstart file.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/gce.sh, scripts/linux-guest-environment.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-custom-boot-images/blob/master/README.md
+  path: README.md
+  blob_sha: 08f9641739bb11cb799af4d20ff7529377dccd82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 5990
+- type: Git tree
+  status: captured
+  sha: 8aef418469877a05a91859c0f52d9b9b21df00d8
+  truncated: false
+- type: source_file
+  path: scripts/gce.sh
+  blob_sha: 7f5464becd48531ab8a7bcd25eba5b0d4bc8ab77
+  retrieved: true
+- type: source_file
+  path: scripts/linux-guest-environment.sh
+  blob_sha: c0baaa6e7ace4bc7876845e79f3fb6e75d3d755b
+  retrieved: true

@@ -1,0 +1,187 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:33:17+00:00'
+evidence_fingerprint: 14aaaa919f5ef1b4cea688715c6b6c1abdd6382f60ba7309cf2b8b467de89451
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dream-team
+  repository_id: 1302003040
+  url: https://github.com/NVIDIA/dream-team
+  description: DreamTeam is a multi-agent solver for interactive ARC-AGI-3 environments
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-15T20:22:53Z'
+  stars: 10
+  readme_url: https://github.com/NVIDIA/dream-team/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0f3fc298f77e17a0a4bd03beedeb2fd83e8f7ea3
+  manifest_paths:
+  - pyproject.toml
+  - arc_agi_3/arc_league/viewer/frontend/package.json
+  - beam/agent/mcp/mcp-rocketchat/pyproject.toml
+  source_files_inspected:
+  - arc_agi_3/arc_league/viewer/__main__.py
+  - arc_agi_3/arc_league/viewer/server.py
+  - beam/serve/server.py
+  - arc_agi_3/arc_league/viewer/frontend/src/api/client.ts
+  repository_tree:
+    status: captured
+    sha: 0eeefb015c7538ef0008989e7f16126d3baa90a0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'DreamTeam is a multi-agent solver for interactive ARC-AGI-3 environments. It coordinates six specialized
+    agents around a shared, executable world model: an observer encodes the scene, a simulator models dynamics,
+    two explorers propose experiments and policies, a critic checks the evidence, and a team leader selects the
+    action to execute.'
+  why_used: DreamTeam is a multi-agent solver for interactive ARC-AGI-3 environments
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - Jinja
+    - CSS
+    - Shell
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@tailwindcss/vite'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - anthropic
+    - arc-agi
+    - arcengine
+    - boto3
+    - clsx
+    - eslint
+    - eslint-plugin-react-hooks
+    - eslint-plugin-react-refresh
+    - fastapi
+    - globals
+    - httpx
+    - jinja2
+    - jsonpatch
+    - jsonschema
+    - kubernetes
+    - langchain
+    - langchain-anthropic
+    - langchain-core
+    - langchain-mcp-adapters
+    - langchain-openai
+    - langgraph
+    - loguru
+    - lucide-react
+    - matplotlib
+    - mcp
+    - mnemonic
+    - names-generator
+    - numpy
+    - openai
+    - pandas
+    - pillow
+    - pydantic
+    - python-dotenv
+    - pyyaml
+    - react
+    - react-dom
+    - react-router-dom
+    - recharts
+    - requests
+    - rich
+    - scikit-image
+    - scipy
+    - tailwind-merge
+    - tailwindcss
+    - termcolor
+    - textual
+    - tiktoken
+    - tqdm
+    - typescript
+    - typescript-eslint
+    - urllib3
+    - uvicorn
+    - vite
+    - watchfiles
+    - websockets
+    - zustand
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: arc_agi_3/arc_league/viewer/__main__.py,
+    arc_agi_3/arc_league/viewer/server.py, beam/serve/server.py, arc_agi_3/arc_league/viewer/frontend/src/api/client.ts'
+  setup_and_usage:
+  - 'Requirements and installation: - Node.js and npm only if you want to build the HTTP viewer frontend'
+  - 'Requirements and installation: - An OpenAI-compatible LLM gateway for the configured model profiles'
+  - 'Requirements and installation: - The ARC-AGI-3 SDK data for offline runs, or an ARC API key for competition'
+  - 'Requirements and installation: source .venv/bin/activate'
+  - 'Requirements and installation: python3.12 -m venv .venv'
+  - 'Requirements and installation: source .venv/bin/activate'
+  - 'Requirements and installation: python -m pip install --upgrade pip'
+  - 'Requirements and installation: python -m pip install -e .'
+  limitations:
+  - 'Security: Do not report security vulnerabilities through public GitHub issues. Follow'
+  - 'Security: the private reporting instructions in SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dream-team/blob/main/README.md
+  path: README.md
+  blob_sha: 0f3fc298f77e17a0a4bd03beedeb2fd83e8f7ea3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b9629494dccdbc6c1d06c3f2ce66e1441164a839
+  retrieved: true
+- type: manifest
+  path: arc_agi_3/arc_league/viewer/frontend/package.json
+  blob_sha: 397d1e09e373336cc2ed72aaab8c7fbc03a09876
+  retrieved: true
+- type: manifest
+  path: beam/agent/mcp/mcp-rocketchat/pyproject.toml
+  blob_sha: eddd05e5cf7d5ffae78fa44c5e5191a40f469ed7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6799554
+    TypeScript: 360548
+    Jinja: 277184
+    CSS: 2341
+    Shell: 1061
+    JavaScript: 756
+    HTML: 480
+- type: Git tree
+  status: captured
+  sha: 0eeefb015c7538ef0008989e7f16126d3baa90a0
+  truncated: false
+- type: source_file
+  path: arc_agi_3/arc_league/viewer/__main__.py
+  blob_sha: 2fc2b97569d074e54efca2a085b02c3c3c353ba2
+  retrieved: true
+- type: source_file
+  path: arc_agi_3/arc_league/viewer/server.py
+  blob_sha: b4308dcd7b50dd943aee248f09ebae8960dcc668
+  retrieved: true
+- type: source_file
+  path: beam/serve/server.py
+  blob_sha: c38bdd13c07fbfe1db28ce009ed082bce1576461
+  retrieved: true
+- type: source_file
+  path: arc_agi_3/arc_league/viewer/frontend/src/api/client.ts
+  blob_sha: e15134fe59ca83168c5da0e738eae48e2fed8db2
+  retrieved: true

@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:40:38+00:00'
+evidence_fingerprint: fa5043339d0ee768c6b13c4881941ee70ed564c46a18eb5872829c7b984f259a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/edk2
+  repository_id: 464693189
+  url: https://github.com/NVIDIA/edk2
+  description: NVIDIA fork of tianocore/edk2
+  default_branch: main-edk2-stable202508
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T10:07:00Z'
+  stars: 29
+  readme_url: https://github.com/NVIDIA/edk2/blob/main-edk2-stable202508/ReadMe.rst
+  readme_path: ReadMe.rst
+  readme_sha: ecde5cc2eb0368f7351db052fb3e874289746a2c
+  manifest_paths:
+  - BaseTools/Makefile
+  - .github/scripts/requirements.txt
+  - ArmPlatformPkg/Scripts/Makefile
+  - BaseTools/Source/C/Makefile
+  - BaseTools/Source/Python/Makefile
+  - BaseTools/Source/C/BrotliCompress/Makefile
+  source_files_inspected:
+  - BaseTools/Source/C/VfrCompile/Pccts/antlr/main.c
+  - BaseTools/Source/C/VfrCompile/Pccts/dlg/main.c
+  - BaseTools/Source/Python/FMMT/core/BinaryFactoryProduct.py
+  - BaseTools/Source/Python/FMMT/core/BiosTree.py
+  repository_tree:
+    status: captured
+    sha: caaeeee03ccda998b93c42e5f0eecaf1f3b4b630
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ============== EDK II Project ==============
+  why_used: NVIDIA fork of tianocore/edk2
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - Python
+    - Rich Text Format
+    - C++
+    - DenizenScript
+    - GAP
+    - BitBake
+    - ASL
+    - Makefile
+    - Batchfile
+    - Shell
+    - NASL
+    - Rez
+    - ANTLR
+    - Roff
+    - HTML
+    - Linker Script
+    - NSIS
+    - Perl
+    - Pawn
+    - GDB
+    frameworks_and_libraries: []
+    dependencies:
+    - GitPython
+    - PyGithub
+    - edk2-pytool-library
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BaseTools/Source/C/VfrCompile/Pccts/antlr/main.c,
+    BaseTools/Source/C/VfrCompile/Pccts/dlg/main.c, BaseTools/Source/Python/FMMT/core/BinaryFactoryProduct.py, BaseTools/Source/Python/FMMT/core/BiosTree.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/edk2/blob/main-edk2-stable202508/ReadMe.rst
+  path: ReadMe.rst
+  blob_sha: ecde5cc2eb0368f7351db052fb3e874289746a2c
+  retrieved: true
+- type: manifest
+  path: BaseTools/Makefile
+  blob_sha: 9597e5d9da5ce3a5df5e767669648d820db0fba3
+  retrieved: true
+- type: manifest
+  path: .github/scripts/requirements.txt
+  blob_sha: c589084ab0352a506a0f23ff95d35c76ce6a4a07
+  retrieved: true
+- type: manifest
+  path: ArmPlatformPkg/Scripts/Makefile
+  blob_sha: baa618456413d4bda900b865258970bcd639f6c1
+  retrieved: true
+- type: manifest
+  path: BaseTools/Source/C/Makefile
+  blob_sha: 0f26de0aa19a348d3894d8e230eac5fe67f206cc
+  retrieved: true
+- type: manifest
+  path: BaseTools/Source/Python/Makefile
+  blob_sha: 6c3bedbadf3a7da2d17f89c6b50647f91d3eba55
+  retrieved: true
+- type: manifest
+  path: BaseTools/Source/C/BrotliCompress/Makefile
+  blob_sha: 36e69aa656767f80e1b56dfdcf24f215d53ccaf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 74082132
+    Assembly: 22096997
+    Python: 8585604
+    Rich Text Format: 1357003
+    C++: 1174869
+    DenizenScript: 720539
+    GAP: 426810
+    BitBake: 111552
+    ASL: 89427
+    Makefile: 73942
+    Batchfile: 53019
+    Shell: 44035
+    NASL: 30935
+    Rez: 21053
+    ANTLR: 15914
+    Roff: 13862
+    HTML: 6086
+    Linker Script: 2769
+    NSIS: 1847
+    Perl: 1410
+    Pawn: 321
+    GDB: 96
+- type: Git tree
+  status: captured
+  sha: caaeeee03ccda998b93c42e5f0eecaf1f3b4b630
+  truncated: false
+- type: source_file
+  path: BaseTools/Source/C/VfrCompile/Pccts/antlr/main.c
+  blob_sha: 488b4b90461c6abb2472e1adeb47985d0129782a
+  retrieved: true
+- type: source_file
+  path: BaseTools/Source/C/VfrCompile/Pccts/dlg/main.c
+  blob_sha: 35bd827f8c9e9756c3457fce4489afc1e5f6d9b0
+  retrieved: true
+- type: source_file
+  path: BaseTools/Source/Python/FMMT/core/BinaryFactoryProduct.py
+  blob_sha: 9dd717cfcf165d4713470084af8bef18b817a799
+  retrieved: true
+- type: source_file
+  path: BaseTools/Source/Python/FMMT/core/BiosTree.py
+  blob_sha: d99f964e64c2507f21cfbff3e52d53a3f5e541d1
+  retrieved: true

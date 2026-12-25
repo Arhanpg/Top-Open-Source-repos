@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:20:52+00:00'
+evidence_fingerprint: ddf40d10ae569ed4c8fee7faf0d0a26fe9ac45148850c3690dcefd5da778225d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-medical-enrich-custom-models
+  repository_id: 373268273
+  url: https://github.com/aws-samples/amazon-comprehend-medical-enrich-custom-models
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-19T13:26:58Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-comprehend-medical-enrich-custom-models/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c51ccdc0decaf2b48b078f3570de09b4254fc349
+  manifest_paths:
+  - files/lambda_code/requirements.txt
+  source_files_inspected:
+  - files/lambda_code/call_cm_other_models_lambda.py
+  - files/lambda_code/install_lambda_function_requirements.sh
+  repository_tree:
+    status: captured
+    sha: 93cefe63447a1c23ebc66060108615f2e87b614c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Extracting important information from unstructured medical and healthcare texts like transcribed physician
+    notes is a key step in understanding the content of such documents, yet many healthcare and life sciences organizations
+    struggle with this. Manually extracting the data is a time consuming process, while automated rule-based attempts
+    to extract the data don’t capture the full story as they fail to take context into account.
+  why_used: Extracting important information from unstructured medical and healthcare texts like transcribed physician
+    notes is a key step in understanding the content of such documents, yet many healthcare and life sciences organizations
+    struggle with this. Manually extracting the data is a time consuming process, while automated rule-based attempts
+    to extract the data don’t capture the full story as they fail to take context into account.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - swalign
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: files/lambda_code/call_cm_other_models_lambda.py,
+    files/lambda_code/install_lambda_function_requirements.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-medical-enrich-custom-models/blob/main/README.md
+  path: README.md
+  blob_sha: c51ccdc0decaf2b48b078f3570de09b4254fc349
+  retrieved: true
+- type: manifest
+  path: files/lambda_code/requirements.txt
+  blob_sha: 7f17aec83661f9b7f7740e9eb9caa23fc7afe469
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 24020
+    Python: 7385
+    Shell: 369
+- type: Git tree
+  status: captured
+  sha: 93cefe63447a1c23ebc66060108615f2e87b614c
+  truncated: false
+- type: source_file
+  path: files/lambda_code/call_cm_other_models_lambda.py
+  blob_sha: 26d65569e23e9311703abe9ab6da7becbabe8918
+  retrieved: true
+- type: source_file
+  path: files/lambda_code/install_lambda_function_requirements.sh
+  blob_sha: ab77334788ed6bc1d5f1056fdf3f19cc28fb8e9a
+  retrieved: true

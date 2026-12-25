@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:31:25+00:00'
+evidence_fingerprint: 5799b9272d120416d9b59159ae5d3c063742e72e4625ea3041189378d334db52
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/LinuxPatchExtension
+  repository_id: 235871407
+  url: https://github.com/Azure/LinuxPatchExtension
+  description: Microsoft Azure VM Guest Linux Patch Extension
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T21:23:55Z'
+  stars: 12
+  readme_url: https://github.com/Azure/LinuxPatchExtension/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a4504ddc6ab6ab8378206168d63bf2f694ae27a4
+  manifest_paths:
+  - Makefile
+  - .github/workflows/requirements.txt
+  source_files_inspected:
+  - src/core/src/__main__.py
+  - src/extension/src/__main__.py
+  - src/build.sh
+  - src/core/__init__.py
+  repository_tree:
+    status: captured
+    sha: 0447fb80608a900c551c706a85f4686dd4467552
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Linux VM Patch Extension allows users to securely update their Linux IaaS VMs with latest patches.
+    It provides a two-fold solution of assessment and patching wherein, assessment identifies the patches available
+    on the VM and patching enables users to select and install patches, while ensuring azure native availability
+    and resiliency standards are met.
+  why_used: Microsoft Azure VM Guest Linux Patch Extension
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - coverage
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/core/src/__main__.py,
+    src/extension/src/__main__.py, src/build.sh, src/core/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/LinuxPatchExtension/blob/master/README.md
+  path: README.md
+  blob_sha: a4504ddc6ab6ab8378206168d63bf2f694ae27a4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3989fec52e169b5da16fe3e72f5607a934787f9c
+  retrieved: true
+- type: manifest
+  path: .github/workflows/requirements.txt
+  blob_sha: ed9f9cc128510d103f9acc3b050ba4179c0ff2a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2539361
+    Shell: 7800
+    Makefile: 637
+    Batchfile: 101
+- type: Git tree
+  status: captured
+  sha: 0447fb80608a900c551c706a85f4686dd4467552
+  truncated: false
+- type: source_file
+  path: src/core/src/__main__.py
+  blob_sha: 57317d3fceb47d999924097f0bf1965d912f3bc6
+  retrieved: true
+- type: source_file
+  path: src/extension/src/__main__.py
+  blob_sha: 2664ead730e69e18411bc42ce98d5ac30761cf53
+  retrieved: true
+- type: source_file
+  path: src/build.sh
+  blob_sha: 74eaad6bf4b3068217185429666a8c78c959dd29
+  retrieved: true
+- type: source_file
+  path: src/core/__init__.py
+  blob_sha: a1eee39e6289c763de9fd3491f5c3eb34bda5e3d
+  retrieved: true

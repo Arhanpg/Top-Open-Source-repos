@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:36:53+00:00'
+evidence_fingerprint: 5975b53ce30c768a51c7bf11caee91e81ed1e30696b1336bf43c4c1cce61cf46
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-swf-build-tools
+  repository_id: 56812172
+  url: https://github.com/aws/aws-swf-build-tools
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-19T18:27:05Z'
+  stars: 13
+  readme_url: https://github.com/aws/aws-swf-build-tools/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b25fa3ab964df4b8b9ebc6faae0c448e9a265222
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ActivitiesDeclarationVisitor.java
+  - src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ActivitiesValidator.java
+  - src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/AsynchronyDeciderAnnotationProcessor.java
+  - src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ProcessorUtils.java
+  repository_tree:
+    status: captured
+    sha: a7d8547fbffa584332d681449203b75d3c57219f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The AWS SWF build tools helps to generate several key classes based on annotated source code in customer''s
+    flow code base. The build tools jar can be downloaded from Maven by: xml'
+  why_used: 'The AWS SWF build tools helps to generate several key classes based on annotated source code in customer''s
+    flow code base. The build tools jar can be downloaded from Maven by: xml'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - FreeMarker
+    - Fluent
+    frameworks_and_libraries: []
+    dependencies:
+    - aspectj-maven-plugin
+    - aspectjrt
+    - aws-java-sdk-swf-libraries
+    - aws-swf-build-tools
+    - central-publishing-maven-plugin
+    - freemarker
+    - junit
+    - maven-compiler-plugin
+    - maven-gpg-plugin
+    - maven-jar-plugin
+    - maven-source-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ActivitiesDeclarationVisitor.java,
+    src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ActivitiesValidator.java,
+    src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/AsynchronyDeciderAnnotationProcessor.java,
+    src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ProcessorUtils.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-swf-build-tools/blob/master/README.md
+  path: README.md
+  blob_sha: b25fa3ab964df4b8b9ebc6faae0c448e9a265222
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: d778aa924f76a0d9c419642636f2954d8cef1ed9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 92471
+    FreeMarker: 37761
+    Fluent: 272
+- type: Git tree
+  status: captured
+  sha: a7d8547fbffa584332d681449203b75d3c57219f
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ActivitiesDeclarationVisitor.java
+  blob_sha: 253982fe64fa4f2aebb1b6d2d058b4a62b44c983
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ActivitiesValidator.java
+  blob_sha: 36445a52e8fe9c2d43ba6c9d34adcdad6e71c8b4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/AsynchronyDeciderAnnotationProcessor.java
+  blob_sha: 4fa03086b4fbc6814431cf8eee2d98af2416d146
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/eclipse/simpleworkflow/asynchrony/annotationprocessor/ProcessorUtils.java
+  blob_sha: 87ac73a115df9302fb6b2a123a5167b1407f30b5
+  retrieved: true

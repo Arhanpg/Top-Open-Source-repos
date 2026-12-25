@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:20:29+00:00'
+evidence_fingerprint: c38d9c4a4fe4eed12f691f5079d44181ace6e5432325a45857b7c7cb83d64df6
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/colab-enterprise-vscode
+  repository_id: 1132806349
+  url: https://github.com/GoogleCloudPlatform/colab-enterprise-vscode
+  description: A Visual Studio Code extension for Vertex AI Workbench.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T15:49:38Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/colab-enterprise-vscode/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 22519e9780e95436053e6bd41f332cb1a5a20df1
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/auth/auth-provider.ts
+  - src/auth/auth-provider.unit.test.ts
+  - src/auth/code-manager.ts
+  - src/auth/code-manager.unit.test.ts
+  repository_tree:
+    status: captured
+    sha: a8f7d6d3cb68b91d902d5a21c345e2d2c00b87c2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Workbench Notebooks instances are Jupyter notebook-based development environments for the entire data
+    science workflow. You can interact with other Google Cloud services from within a Workbench instance's Jupyter
+    notebook. Built atop the [Jupyter extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter),
+    this extension exposes Workbench Jupyter servers directly in VS Code!
+  why_used: A Visual Studio Code extension for Vertex AI Workbench.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Shell
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@cspell/eslint-plugin'
+    - '@eslint/js'
+    - '@google-cloud/notebooks'
+    - '@google-cloud/resource-manager'
+    - '@stylistic/eslint-plugin'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/eslint-config-prettier'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@types/uuid'
+    - '@types/vscode'
+    - '@vscode/jupyter-extension'
+    - '@vscode/test-cli'
+    - '@vscode/test-electron'
+    - chai
+    - chai-as-promised
+    - clipboardy
+    - concurrently
+    - cspell
+    - dotenv
+    - esbuild
+    - esbuild-node-externals
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-check-file
+    - eslint-plugin-import
+    - eslint-plugin-license-header
+    - eslint-plugin-tsdoc
+    - glob
+    - google-auth-library
+    - mocha
+    - node-fetch
+    - prettier
+    - selenium-webdriver
+    - semver
+    - sinon
+    - tsx
+    - typescript
+    - typescript-eslint
+    - uuid
+    - vscode-extension-tester
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/auth/auth-provider.ts,
+    src/auth/auth-provider.unit.test.ts, src/auth/code-manager.ts, src/auth/code-manager.unit.test.ts'
+  setup_and_usage:
+  - 'Quick Start: 1. Install the Workbench extension from either the [Visual Studio'
+  - 'Quick Start: Marketplace](https://marketplace.visualstudio.com/items?itemName=googlecloudtools.workbench-notebooks)'
+  - 'Quick Start: 1. Install the [Jupyter'
+  - 'Quick Start: extension](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) if not already
+    installed.'
+  - 'Quick Start: 1. Open or create a notebook file.'
+  - 'Quick Start: 1. Click Select Kernel > Google Cloud > Workbench.'
+  - 'Quick Start: 1. When prompted, sign in.'
+  - 'Quick Start: 1. Search and select a GCP project.'
+  limitations:
+  - 'Security: To mitigate the risk of malicious extensions accessing your OAuth credentials, ensure the extension
+    is installed from a trusted source (such as the [Visual Studio'
+  - 'Security: Marketplace](https://marketplace.visualstudio.com) or Open VSX) and is authored by the **verified
+    publisher (GoogleCloudTools)**.'
+  - 'Security: Please see our security disclosure process. All [security'
+  - 'Security: advisories](https://github.com/GoogleCloudPlatform/colab-enterprise-vscode/security/advisories) are'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/colab-enterprise-vscode/blob/main/README.md
+  path: README.md
+  blob_sha: 22519e9780e95436053e6bd41f332cb1a5a20df1
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2be2f67374265527743987128d12102fd92058c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 278884
+    Shell: 4197
+    JavaScript: 668
+- type: Git tree
+  status: captured
+  sha: a8f7d6d3cb68b91d902d5a21c345e2d2c00b87c2
+  truncated: false
+- type: source_file
+  path: src/auth/auth-provider.ts
+  blob_sha: 3be017aeda6bf4363b623667b9b20a06522697fe
+  retrieved: true
+- type: source_file
+  path: src/auth/auth-provider.unit.test.ts
+  blob_sha: 788f28644a033a8a048ac8109f1803cac38a4764
+  retrieved: true
+- type: source_file
+  path: src/auth/code-manager.ts
+  blob_sha: f24ee5f389f47bd8f93ab068caad44aaa87ce671
+  retrieved: true
+- type: source_file
+  path: src/auth/code-manager.unit.test.ts
+  blob_sha: 93cf6b8aacd0b8adf3b65a0859b835d922501949
+  retrieved: true

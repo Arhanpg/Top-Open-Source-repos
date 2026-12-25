@@ -1,10 +1,10 @@
 # Technical audits — sap
 
-Updated: 2026-12-25T00:52:35+00:00
+Updated: 2026-12-25T09:42:43+00:00
 
 ## Status counts
 
-- evidence_only: 256
+- evidence_only: 272
 - insufficient_evidence: 1
 - manual_reviewed: 8
 
@@ -277,3 +277,19 @@ Updated: 2026-12-25T00:52:35+00:00
 | ui-api-extension-for-sap-business-one-web-client-1345594753 | evidence_only | [ui-api-extension-for-sap-business-one-web-client-1345594753.md](ui-api-extension-for-sap-business-one-web-client-1345594753.md) | [ui-api-extension-for-sap-business-one-web-client-1345594753.yaml](ui-api-extension-for-sap-business-one-web-client-1345594753.yaml) |
 | ui-theme-designer-plugins-for-coding-agents-1270249698 | evidence_only | [ui-theme-designer-plugins-for-coding-agents-1270249698.md](ui-theme-designer-plugins-for-coding-agents-1270249698.md) | [ui-theme-designer-plugins-for-coding-agents-1270249698.yaml](ui-theme-designer-plugins-for-coding-agents-1270249698.yaml) |
 | ui5-builder-126843838 | evidence_only | [ui5-builder-126843838.md](ui5-builder-126843838.md) | [ui5-builder-126843838.yaml](ui5-builder-126843838.yaml) |
+| ui5-cli-126843898 | evidence_only | [ui5-cli-126843898.md](ui5-cli-126843898.md) | [ui5-cli-126843898.yaml](ui5-cli-126843898.yaml) |
+| ui5-flexibility-utils-255558094 | evidence_only | [ui5-flexibility-utils-255558094.md](ui5-flexibility-utils-255558094.md) | [ui5-flexibility-utils-255558094.yaml](ui5-flexibility-utils-255558094.yaml) |
+| ui5-fs-126844129 | evidence_only | [ui5-fs-126844129.md](ui5-fs-126844129.md) | [ui5-fs-126844129.yaml](ui5-fs-126844129.yaml) |
+| ui5-language-assistant-246264320 | evidence_only | [ui5-language-assistant-246264320.md](ui5-language-assistant-246264320.md) | [ui5-language-assistant-246264320.yaml](ui5-language-assistant-246264320.yaml) |
+| ui5-logger-126844007 | evidence_only | [ui5-logger-126844007.md](ui5-logger-126844007.md) | [ui5-logger-126844007.yaml](ui5-logger-126844007.yaml) |
+| ui5-project-126844045 | evidence_only | [ui5-project-126844045.md](ui5-project-126844045.md) | [ui5-project-126844045.yaml](ui5-project-126844045.yaml) |
+| ui5-server-126843959 | evidence_only | [ui5-server-126843959.md](ui5-server-126843959.md) | [ui5-server-126843959.yaml](ui5-server-126843959.yaml) |
+| ui5-simple-require-232818850 | evidence_only | [ui5-simple-require-232818850.md](ui5-simple-require-232818850.md) | [ui5-simple-require-232818850.yaml](ui5-simple-require-232818850.yaml) |
+| ui5-task-adaptation-302727125 | evidence_only | [ui5-task-adaptation-302727125.md](ui5-task-adaptation-302727125.md) | [ui5-task-adaptation-302727125.yaml](ui5-task-adaptation-302727125.yaml) |
+| ui5-webcomponents-ngx-577838073 | evidence_only | [ui5-webcomponents-ngx-577838073.md](ui5-webcomponents-ngx-577838073.md) | [ui5-webcomponents-ngx-577838073.yaml](ui5-webcomponents-ngx-577838073.yaml) |
+| valkey-operator-822445479 | evidence_only | [valkey-operator-822445479.md](valkey-operator-822445479.md) | [valkey-operator-822445479.yaml](valkey-operator-822445479.yaml) |
+| valkey-operator-cop-822446632 | evidence_only | [valkey-operator-cop-822446632.md](valkey-operator-cop-822446632.md) | [valkey-operator-cop-822446632.yaml](valkey-operator-cop-822446632.yaml) |
+| valkey-operator-helm-822446258 | evidence_only | [valkey-operator-helm-822446258.md](valkey-operator-helm-822446258.md) | [valkey-operator-helm-822446258.yaml](valkey-operator-helm-822446258.yaml) |
+| wdio-qmate-service-486202542 | evidence_only | [wdio-qmate-service-486202542.md](wdio-qmate-service-486202542.md) | [wdio-qmate-service-486202542.yaml](wdio-qmate-service-486202542.yaml) |
+| webres6-1073671566 | evidence_only | [webres6-1073671566.md](webres6-1073671566.md) | [webres6-1073671566.yaml](webres6-1073671566.yaml) |
+| xp-clifford-1129561665 | evidence_only | [xp-clifford-1129561665.md](xp-clifford-1129561665.md) | [xp-clifford-1129561665.yaml](xp-clifford-1129561665.yaml) |

@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-25T00:52:27+00:00
+Updated: 2026-12-25T09:42:31+00:00
 
 ## Status counts
 
-- evidence_only: 413
+- evidence_only: 431
 - insufficient_evidence: 11
 
 ## Repository dossiers
@@ -346,6 +346,24 @@ Updated: 2026-12-25T00:52:27+00:00
 | mslearn-introduction-to-azure-search-186676524 | evidence_only | [mslearn-introduction-to-azure-search-186676524.md](mslearn-introduction-to-azure-search-186676524.md) | [mslearn-introduction-to-azure-search-186676524.yaml](mslearn-introduction-to-azure-search-186676524.yaml) |
 | mslearn-introduction-to-pybryt-411727719 | evidence_only | [mslearn-introduction-to-pybryt-411727719.md](mslearn-introduction-to-pybryt-411727719.md) | [mslearn-introduction-to-pybryt-411727719.yaml](mslearn-introduction-to-pybryt-411727719.yaml) |
 | mslearn-iot-device-registration-provisioning-312463390 | evidence_only | [mslearn-iot-device-registration-provisioning-312463390.md](mslearn-iot-device-registration-provisioning-312463390.md) | [mslearn-iot-device-registration-provisioning-312463390.yaml](mslearn-iot-device-registration-provisioning-312463390.yaml) |
+| mslearn-jakarta-ee-azure-331733617 | evidence_only | [mslearn-jakarta-ee-azure-331733617.md](mslearn-jakarta-ee-azure-331733617.md) | [mslearn-jakarta-ee-azure-331733617.yaml](mslearn-jakarta-ee-azure-331733617.yaml) |
+| mslearn-java-containers-256336629 | evidence_only | [mslearn-java-containers-256336629.md](mslearn-java-containers-256336629.md) | [mslearn-java-containers-256336629.yaml](mslearn-java-containers-256336629.yaml) |
+| mslearn-java-petclinic-simplified-317612852 | evidence_only | [mslearn-java-petclinic-simplified-317612852.md](mslearn-java-petclinic-simplified-317612852.md) | [mslearn-java-petclinic-simplified-317612852.yaml](mslearn-java-petclinic-simplified-317612852.yaml) |
+| mslearn-key-vault-web-app-config-340957536 | evidence_only | [mslearn-key-vault-web-app-config-340957536.md](mslearn-key-vault-web-app-config-340957536.md) | [mslearn-key-vault-web-app-config-340957536.yaml](mslearn-key-vault-web-app-config-340957536.yaml) |
+| mslearn-live-migrating-to-the-cloud-217113696 | evidence_only | [mslearn-live-migrating-to-the-cloud-217113696.md](mslearn-live-migrating-to-the-cloud-217113696.md) | [mslearn-live-migrating-to-the-cloud-217113696.yaml](mslearn-live-migrating-to-the-cloud-217113696.yaml) |
+| mslearn-load-balance-web-traffic-with-application-gateway-181514500 | evidence_only | [mslearn-load-balance-web-traffic-with-application-gateway-181514500.md](mslearn-load-balance-web-traffic-with-application-gateway-181514500.md) | [mslearn-load-balance-web-traffic-with-application-gateway-181514500.yaml](mslearn-load-balance-web-traffic-with-application-gateway-181514500.yaml) |
+| mslearn-load-test-web-app-azure-devops-171760373 | evidence_only | [mslearn-load-test-web-app-azure-devops-171760373.md](mslearn-load-test-web-app-azure-devops-171760373.md) | [mslearn-load-test-web-app-azure-devops-171760373.yaml](mslearn-load-test-web-app-azure-devops-171760373.yaml) |
+| mslearn-logic-apps-and-arm-templates-184275872 | evidence_only | [mslearn-logic-apps-and-arm-templates-184275872.md](mslearn-logic-apps-and-arm-templates-184275872.md) | [mslearn-logic-apps-and-arm-templates-184275872.yaml](mslearn-logic-apps-and-arm-templates-184275872.yaml) |
+| mslearn-logic-apps-and-custom-connectors-179589593 | evidence_only | [mslearn-logic-apps-and-custom-connectors-179589593.md](mslearn-logic-apps-and-custom-connectors-179589593.md) | [mslearn-logic-apps-and-custom-connectors-179589593.yaml](mslearn-logic-apps-and-custom-connectors-179589593.yaml) |
+| mslearn-m365-microsoftgraph-dotnetcorerazor-404895602 | evidence_only | [mslearn-m365-microsoftgraph-dotnetcorerazor-404895602.md](mslearn-m365-microsoftgraph-dotnetcorerazor-404895602.md) | [mslearn-m365-microsoftgraph-dotnetcorerazor-404895602.yaml](mslearn-m365-microsoftgraph-dotnetcorerazor-404895602.yaml) |
+| mslearn-machine-learning-with-r-492750791 | evidence_only | [mslearn-machine-learning-with-r-492750791.md](mslearn-machine-learning-with-r-492750791.md) | [mslearn-machine-learning-with-r-492750791.yaml](mslearn-machine-learning-with-r-492750791.yaml) |
+| mslearn-machine-teaching-for-autonomous-ai-567865564 | evidence_only | [mslearn-machine-teaching-for-autonomous-ai-567865564.md](mslearn-machine-teaching-for-autonomous-ai-567865564.md) | [mslearn-machine-teaching-for-autonomous-ai-567865564.yaml](mslearn-machine-teaching-for-autonomous-ai-567865564.yaml) |
+| mslearn-manage-end-end-deployment-scenarios-using-bicep-azure-pipelines-415498097 | evidence_only | [mslearn-manage-end-end-deployment-scenarios-using-bicep-azure-pipelines-415498097.md](mslearn-manage-end-end-deployment-scenarios-using-bicep-azure-pipelines-415498097.md) | [mslearn-manage-end-end-deployment-scenarios-using-bicep-azure-pipelines-415498097.yaml](mslearn-manage-end-end-deployment-scenarios-using-bicep-azure-pipelines-415498097.yaml) |
+| mslearn-manage-multiple-environments-using-bicep-azure-pipelines-404273379 | evidence_only | [mslearn-manage-multiple-environments-using-bicep-azure-pipelines-404273379.md](mslearn-manage-multiple-environments-using-bicep-azure-pipelines-404273379.md) | [mslearn-manage-multiple-environments-using-bicep-azure-pipelines-404273379.yaml](mslearn-manage-multiple-environments-using-bicep-azure-pipelines-404273379.yaml) |
+| mslearn-manage-multiple-environments-using-bicep-github-actions-425324692 | evidence_only | [mslearn-manage-multiple-environments-using-bicep-github-actions-425324692.md](mslearn-manage-multiple-environments-using-bicep-github-actions-425324692.md) | [mslearn-manage-multiple-environments-using-bicep-github-actions-425324692.yaml](mslearn-manage-multiple-environments-using-bicep-github-actions-425324692.yaml) |
+| mslearn-microservices-architecture-187660505 | evidence_only | [mslearn-microservices-architecture-187660505.md](mslearn-microservices-architecture-187660505.md) | [mslearn-microservices-architecture-187660505.yaml](mslearn-microservices-architecture-187660505.yaml) |
+| mslearn-microservices-devops-aspnet-core-294505513 | evidence_only | [mslearn-microservices-devops-aspnet-core-294505513.md](mslearn-microservices-devops-aspnet-core-294505513.md) | [mslearn-microservices-devops-aspnet-core-294505513.yaml](mslearn-microservices-devops-aspnet-core-294505513.yaml) |
+| mslearn-migrate-sql-server-relational-data-231118067 | evidence_only | [mslearn-migrate-sql-server-relational-data-231118067.md](mslearn-migrate-sql-server-relational-data-231118067.md) | [mslearn-migrate-sql-server-relational-data-231118067.yaml](mslearn-migrate-sql-server-relational-data-231118067.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |

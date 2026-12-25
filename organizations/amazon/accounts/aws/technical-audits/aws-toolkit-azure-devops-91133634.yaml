@@ -1,0 +1,228 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:39:49+00:00'
+evidence_fingerprint: 91544acf9f1311ee6433d600abf99a9f0b9c20bc96b292807ef79afba98abb16
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-toolkit-azure-devops
+  repository_id: 91133634
+  url: https://github.com/aws/aws-toolkit-azure-devops
+  description: AWS Toolkit for Azure DevOps
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T19:04:38Z'
+  stars: 257
+  readme_url: https://github.com/aws/aws-toolkit-azure-devops/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9dc28e4f6f297133a00018145428c3db77b3fce9
+  manifest_paths:
+  - package.json
+  - src/tasks/AWSCLI/package.json
+  - src/tasks/AWSShellScript/package.json
+  - src/tasks/BeanstalkCreateApplicationVersion/package.json
+  - src/tasks/BeanstalkDeployApplication/package.json
+  - src/tasks/CloudFormationCreateOrUpdateStack/package.json
+  source_files_inspected:
+  - src/lib/awsConnectionParameters.ts
+  - src/lib/beanstalkUtils.ts
+  - src/lib/cloudformationutils.ts
+  - src/lib/defaultClients.ts
+  repository_tree:
+    status: captured
+    sha: f4b0ad29414d3f98d9be74861222a49158baf6dd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Coverage: [](https://codecov.io/gh/aws/aws-vsts-tools)'
+  why_used: AWS Toolkit for Azure DevOps
+  core_features:
+  - name: AWSCLI - Interact with the AWSCLI (Windows hosts only)
+    description: AWSCLI - Interact with the AWSCLI (Windows hosts only)
+    evidence:
+    - README.md#Highlighted Features
+  - name: AWS Powershell Module - Interact with AWS through powershell (Windows hosts only)
+    description: AWS Powershell Module - Interact with AWS through powershell (Windows hosts only)
+    evidence:
+    - README.md#Highlighted Features
+  - name: Beanstalk - Deploy ElasticBeanstalk applications
+    description: Beanstalk - Deploy ElasticBeanstalk applications
+    evidence:
+    - README.md#Highlighted Features
+  - name: CodeDeploy - Deploy with CodeDeploy
+    description: CodeDeploy - Deploy with CodeDeploy
+    evidence:
+    - README.md#Highlighted Features
+  - name: CloudFormation - Create/Delete/Update CloudFormation stacks
+    description: CloudFormation - Create/Delete/Update CloudFormation stacks
+    evidence:
+    - README.md#Highlighted Features
+  - name: ECR - Push an image to an ECR repository
+    description: ECR - Push an image to an ECR repository
+    evidence:
+    - README.md#Highlighted Features
+  - name: Lambda - Deploy from S3, .net core applications, or any other language that builds on Azure DevOps
+    description: Lambda - Deploy from S3, .net core applications, or any other language that builds on Azure DevOps
+    evidence:
+    - README.md#Highlighted Features
+  - name: Run Pentest - Run an AWS Security Agent (now part of AWS Continuum) penetration test against a deployed
+      endpoint and gate promotion on the findings
+    description: Run Pentest - Run an AWS Security Agent (now part of AWS Continuum) penetration test against a
+      deployed endpoint and gate promotion on the findings
+    evidence:
+    - README.md#Highlighted Features
+  - name: S3 - Upload/Download to/from S3 buckets
+    description: S3 - Upload/Download to/from S3 buckets
+    evidence:
+    - README.md#Highlighted Features
+  - name: Secrets Manager - Create and retrieve secrets
+    description: Secrets Manager - Create and retrieve secrets
+    evidence:
+    - README.md#Highlighted Features
+  - name: SQS - Send SQS messages
+    description: SQS - Send SQS messages
+    evidence:
+    - README.md#Highlighted Features
+  - name: SNS - Send SNS messages
+    description: SNS - Send SNS messages
+    evidence:
+    - README.md#Highlighted Features
+  - name: Systems manager - Get/set parameters and run commands
+    description: Systems manager - Get/set parameters and run commands
+    evidence:
+    - README.md#Highlighted Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - PowerShell
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-securityagent'
+    - '@sinonjs/fake-timers'
+    - '@types/adm-zip'
+    - '@types/base-64'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/json-query'
+    - '@types/mime-types'
+    - '@types/node'
+    - '@types/q'
+    - '@types/readline-sync'
+    - '@types/semver'
+    - '@types/sinon'
+    - '@types/sinonjs__fake-timers'
+    - '@types/tmp'
+    - '@types/uuid'
+    - '@types/validator'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@typescript-eslint/typescript-estree'
+    - adm-zip
+    - aws-sdk
+    - axios
+    - azure-devops-node-api
+    - azure-pipelines-task-lib
+    - base-64
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-header
+    - eslint-plugin-no-null
+    - fs-extra
+    - https-proxy-agent
+    - husky
+    - jest
+    - jest-junit
+    - js-yaml
+    - json-query
+    - mime-types
+    - prettier
+    - pretty-quick
+    - readline-sync
+    - semver
+    - sinon
+    - tfx-cli
+    - tmp
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typed-rest-client
+    - typescript
+    - uuid
+    - validator
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lib/awsConnectionParameters.ts,
+    src/lib/beanstalkUtils.ts, src/lib/cloudformationutils.ts, src/lib/defaultClients.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-toolkit-azure-devops/blob/master/README.md
+  path: README.md
+  blob_sha: 9dc28e4f6f297133a00018145428c3db77b3fce9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f9b69aec0693f5447955ccc8e5e8e1911ca75342
+  retrieved: true
+- type: manifest
+  path: src/tasks/AWSCLI/package.json
+  blob_sha: 0539fb5f2d709e0be49fdaf4ec6a73271f7c9ab1
+  retrieved: true
+- type: manifest
+  path: src/tasks/AWSShellScript/package.json
+  blob_sha: 3945cf029853a68ec8862893feae5bde4d33aedc
+  retrieved: true
+- type: manifest
+  path: src/tasks/BeanstalkCreateApplicationVersion/package.json
+  blob_sha: b09c81d29b1594d1837742314185874ea97468bf
+  retrieved: true
+- type: manifest
+  path: src/tasks/BeanstalkDeployApplication/package.json
+  blob_sha: 179346dfaeb85e19ce5692d5daf5666d76e2079d
+  retrieved: true
+- type: manifest
+  path: src/tasks/CloudFormationCreateOrUpdateStack/package.json
+  blob_sha: a221ad9d480fe592062a36e9980bc0c76da0bd91
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 784918
+    PowerShell: 147333
+    JavaScript: 1744
+    Shell: 1129
+- type: Git tree
+  status: captured
+  sha: f4b0ad29414d3f98d9be74861222a49158baf6dd
+  truncated: false
+- type: source_file
+  path: src/lib/awsConnectionParameters.ts
+  blob_sha: bc4617bf6dda27ecab2eb88847811749e8df6f40
+  retrieved: true
+- type: source_file
+  path: src/lib/beanstalkUtils.ts
+  blob_sha: cfeb8aee391f554cbc6d7255f1c0e939d91012ca
+  retrieved: true
+- type: source_file
+  path: src/lib/cloudformationutils.ts
+  blob_sha: 118282ad8bdd3650b07a0e3d2a513397af8192e4
+  retrieved: true
+- type: source_file
+  path: src/lib/defaultClients.ts
+  blob_sha: 2ab7b32e91700565f8730dcf9404cbb97e20d898
+  retrieved: true

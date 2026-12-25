@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:36:21+00:00'
+evidence_fingerprint: 30378fc64090144ec87d16b2ffda254111dc39aed6b0985f51537bea4cd14d75
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/wdio-qmate-service
+  repository_id: 486202542
+  url: https://github.com/SAP/wdio-qmate-service
+  description: Custom wdio service for testing SAP web applications
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T03:24:08Z'
+  stars: 16
+  readme_url: https://github.com/SAP/wdio-qmate-service/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5dd87bebae371773f51aa04151b0871c017a1e70
+  manifest_paths:
+  - package.json
+  - packages/qcrypt/package.json
+  - test/authenticator/package.json
+  - test/core/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/reuse/index.ts
+  - src/scripts/locators/qmateLocatorSrc/index.ts
+  - src/bin/typesGenerator.ts
+  repository_tree:
+    status: captured
+    sha: cbf3bbb15acf0799dd8fc82d88e079bbc08c9ad3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Qmate Service is a custom WebdriverIO service built in TypeScript for testing web applications and APIs.
+  why_used: Custom wdio service for testing SAP web applications
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@sap_oss/odata-library'
+    - '@types/fs-extra'
+    - '@types/node-localstorage'
+    - '@types/pdf-parse'
+    - '@types/sha.js'
+    - '@types/xml2js'
+    - '@wdio/cli'
+    - '@wdio/local-runner'
+    - '@wdio/mocha-framework'
+    - '@wdio/sauce-service'
+    - '@wdio/spec-reporter'
+    - '@wdio/static-server-service'
+    - app-root-path
+    - axios
+    - chai
+    - chromedriver
+    - concurrently
+    - deepmerge
+    - doctrine
+    - esbuild
+    - eslint
+    - eslint-plugin-wdio
+    - fs-extra
+    - glob
+    - globals
+    - jsdoc-to-markdown
+    - json-server
+    - node-localstorage
+    - pdfjs-dist
+    - prettier
+    - qcrypt
+    - query-string
+    - rimraf
+    - sha.js
+    - supertest
+    - ts-node
+    - typescript
+    - undici
+    - vitest
+    - wdio-chromedriver-service
+    - xlsx
+    - xml2js
+    - yargs
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/reuse/index.ts,
+    src/scripts/locators/qmateLocatorSrc/index.ts, src/bin/typesGenerator.ts'
+  setup_and_usage:
+  - 'Installation: To install the latest version of the service, simply execute the following command:'
+  - 'Installation: npm install @sap_oss/wdio-qmate-service@latest'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/wdio-qmate-service/blob/main/README.md
+  path: README.md
+  blob_sha: 5dd87bebae371773f51aa04151b0871c017a1e70
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 384624ff37516c140a64f5cabd0aca5e2c1f4f2f
+  retrieved: true
+- type: manifest
+  path: packages/qcrypt/package.json
+  blob_sha: 846111774864178a734c6c0f96344132dd195fc4
+  retrieved: true
+- type: manifest
+  path: test/authenticator/package.json
+  blob_sha: 8cb9b69c326ac80d12e072c73085b6db549d3581
+  retrieved: true
+- type: manifest
+  path: test/core/package.json
+  blob_sha: e4a09c648033cf22327fe126e6bc56d6cd151cb5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 975466
+    TypeScript: 595410
+    HTML: 44331
+    CSS: 2020
+- type: Git tree
+  status: captured
+  sha: cbf3bbb15acf0799dd8fc82d88e079bbc08c9ad3
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 56b9ac9af75ad5585d956460b8cd5413094b4de5
+  retrieved: true
+- type: source_file
+  path: src/reuse/index.ts
+  blob_sha: 90be2e49bb31be1cab27bd30b1ea8835f31d115d
+  retrieved: true
+- type: source_file
+  path: src/scripts/locators/qmateLocatorSrc/index.ts
+  blob_sha: 02a07fbe5b200e866a5687578f87e50b4293df64
+  retrieved: true
+- type: source_file
+  path: src/bin/typesGenerator.ts
+  blob_sha: 89605f9559e6e2a766a7f806253c55e66934c4a6
+  retrieved: true

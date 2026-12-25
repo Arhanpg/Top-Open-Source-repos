@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:30:45+00:00'
+evidence_fingerprint: db2bc80465deb4aeff85a7f737e9790557cc3ff902faf999f4467427d7da1eb9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/composer-local-dev
+  repository_id: 553784241
+  url: https://github.com/GoogleCloudPlatform/composer-local-dev
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T20:50:05Z'
+  stars: 113
+  readme_url: https://github.com/GoogleCloudPlatform/composer-local-dev/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 79f2157e2766c195156e462be25e7c3ff5572af2
+  manifest_paths:
+  - pyproject.toml
+  - setup.py
+  - docs/Makefile
+  - .kokoro/tests/requirements.txt
+  - tests/e2e/legacy_env/requirements.txt
+  source_files_inspected:
+  - composer_local_dev/__main__.py
+  - composer_local_dev/cli.py
+  - .kokoro/linter/run_kokoro.sh
+  - .kokoro/unit/kokoro_build.sh
+  repository_tree:
+    status: captured
+    sha: 177f45e44cfb82194375140f57b8bce805f83f50
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Cloud Privacy Notice
+  why_used: Google Cloud Privacy Notice
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - argcomplete
+    - attrs
+    - click
+    - colorlog
+    - dependency-groups
+    - distlib
+    - docker
+    - filelock
+    - google-auth
+    - google-cloud-artifact-registry
+    - google-cloud-orchestration-airflow
+    - humanize
+    - importlib-metadata
+    - nox
+    - packaging
+    - platformdirs
+    - python-discovery
+    - rich-click
+    - typing-extensions
+    - virtualenv
+    - zipp
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: composer_local_dev/__main__.py,
+    composer_local_dev/cli.py, .kokoro/linter/run_kokoro.sh, .kokoro/unit/kokoro_build.sh'
+  setup_and_usage:
+  - 'Prerequisites & Installation: 1. Make sure Podman is installed and running.'
+  - 'Prerequisites & Installation: To install it, follow the Podman for Windows installation instructions in Podman
+    documentation.'
+  - 'Prerequisites & Installation: 2. Set **WSL 2** configuration (.wslconfig)'
+  - 'Prerequisites & Installation: Before initializing your Podman machine, you MUST ensure **WSL 2** has a defined
+    memory'
+  - 'Prerequisites & Installation: and swap boundary. Without this, multi-container deployments can hit heavy memory
+    spikes'
+  - 'Prerequisites & Installation: during image extraction. Also it is important to set restriction for concurrent
+    downloads limit.'
+  - 'Prerequisites & Installation: Change or create file %USERPROFILE%\.wslconfig'
+  - 'Prerequisites & Installation: max_concurrent_downloads = 2'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/composer-local-dev/blob/main/README.md
+  path: README.md
+  blob_sha: 79f2157e2766c195156e462be25e7c3ff5572af2
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 0da692cfc0689722f4ac6ea9dd17ec5ed4e91377
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: f1ddb258ef31830c17a5c33aa767a128535bdc29
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 269cadcf83e9817fe95f9770e2f774fab7057542
+  retrieved: true
+- type: manifest
+  path: .kokoro/tests/requirements.txt
+  blob_sha: 099ad5eab3f479fdafc316c1533eb89df33646eb
+  retrieved: true
+- type: manifest
+  path: tests/e2e/legacy_env/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 449734
+    Shell: 15957
+    Batchfile: 2845
+- type: Git tree
+  status: captured
+  sha: 177f45e44cfb82194375140f57b8bce805f83f50
+  truncated: false
+- type: source_file
+  path: composer_local_dev/__main__.py
+  blob_sha: 4c33811400e607ecc05c390b093b9909ad5847ac
+  retrieved: true
+- type: source_file
+  path: composer_local_dev/cli.py
+  blob_sha: c022ffb9bd308e87c39a23523db9aa84f9f5d723
+  retrieved: true
+- type: source_file
+  path: .kokoro/linter/run_kokoro.sh
+  blob_sha: b7431c46559de40d0e92b59be9ab316cbe076175
+  retrieved: true
+- type: source_file
+  path: .kokoro/unit/kokoro_build.sh
+  blob_sha: 3d0272e3db9bf8cee4bcb726989c2246c6545236
+  retrieved: true

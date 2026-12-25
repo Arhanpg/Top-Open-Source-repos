@@ -1,0 +1,261 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:40:14+00:00'
+evidence_fingerprint: 67362d46b8dd58405031c86cedf2cfd820c62d8539f1530d784aab78e33e42a9
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/LogicAppsUX
+  repository_id: 399618999
+  url: https://github.com/Azure/LogicAppsUX
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T01:36:56Z'
+  stars: 118
+  readme_url: https://github.com/Azure/LogicAppsUX/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7107e4c8a8d84f223e6530bc7316bbb9837c3565
+  manifest_paths:
+  - package.json
+  - apps/docs/package.json
+  - apps/iframe-app/package.json
+  - apps/Standalone/package.json
+  - apps/vs-code-designer/package.json
+  - apps/vs-code-react/package.json
+  source_files_inspected:
+  - apps/iframe-app/src/components/ErrorDisplay/index.ts
+  - apps/iframe-app/src/components/LoadingDisplay/index.ts
+  - apps/iframe-app/src/components/LoginPrompt/index.ts
+  - apps/Standalone/src/dataMapperV1/mapDefinitions/index.ts
+  repository_tree:
+    status: captured
+    sha: 4a52948e13142e48cceaa4f7d929e3bb638878ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Azure Logic Apps UX is the monorepo for the visual workflow designer, shared UI components, data-mapping
+    experiences, chat integrations, and VS Code extension used to author and manage Azure Logic Apps.
+  why_used: Azure Logic Apps UX is the monorepo for the visual workflow designer, shared UI components, data-mapping
+    experiences, chat integrations, and VS Code extension used to author and manage Azure Logic Apps.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - C#
+    - Less
+    - CSS
+    - MDX
+    - HTML
+    - XSLT
+    - Python
+    - Shell
+    - Bicep
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@azure/arm-appcontainers'
+    - '@azure/arm-appinsights'
+    - '@azure/arm-appservice'
+    - '@azure/arm-resourcegraph'
+    - '@azure/arm-resources'
+    - '@azure/arm-storage'
+    - '@azure/arm-subscriptions'
+    - '@azure/core-client'
+    - '@azure/core-rest-pipeline'
+    - '@azure/identity'
+    - '@azure/storage-file-share'
+    - '@biomejs/biome'
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-mermaid'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@esbuild-plugins/node-globals-polyfill'
+    - '@eslint/compat'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@faker-js/faker'
+    - '@fluentui/azure-themes'
+    - '@fluentui/font-icons-mdl2'
+    - '@fluentui/foundation-legacy'
+    - '@fluentui/react'
+    - '@fluentui/react-components'
+    - '@fluentui/react-datepicker-compat'
+    - '@fluentui/react-focus'
+    - '@fluentui/react-hooks'
+    - '@fluentui/react-icons'
+    - '@fluentui/react-migration-v8-v9'
+    - '@fluentui/react-portal-compat'
+    - '@fluentui/react-timepicker-compat'
+    - '@fluentui/style-utilities'
+    - '@fluentui/theme'
+    - '@fluentui/utilities'
+    - '@formatjs/cli'
+    - '@mdx-js/react'
+    - '@microsoft/designer-ui'
+    - '@microsoft/logic-apps-chat'
+    - '@microsoft/logic-apps-chatbot'
+    - '@microsoft/logic-apps-data-mapper'
+    - '@microsoft/logic-apps-data-mapper-v2'
+    - '@microsoft/logic-apps-designer'
+    - '@microsoft/logic-apps-designer-v2'
+    - '@microsoft/logic-apps-graph-layout'
+    - '@microsoft/logic-apps-shared'
+    - '@microsoft/vscode-azext-azureappservice'
+    - '@microsoft/vscode-azext-azureappsettings'
+    - '@microsoft/vscode-azext-azureauth'
+    - '@microsoft/vscode-azext-azureutils'
+    - '@microsoft/vscode-azext-utils'
+    - '@microsoft/vscode-azureresources-api'
+    - '@microsoft/vscode-extension-logic-apps'
+    - '@playwright/test'
+    - '@react-hookz/web'
+    - '@reduxjs/toolkit'
+    - '@tanstack/query-sync-storage-persister'
+    - '@tanstack/react-query'
+    - '@tanstack/react-query-devtools'
+    - '@tanstack/react-query-persist-client'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/react-hooks'
+    - '@testing-library/user-event'
+    - '@types/adm-zip'
+    - '@types/chai'
+    - '@types/fs-extra'
+    - '@types/lodash.isequal'
+    - '@types/mocha'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/react-test-renderer'
+    - '@types/react-window'
+    - '@types/semver'
+    - '@types/vscode'
+    - '@types/vscode-webview'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@use-it/event-listener'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-istanbul'
+    - '@vitest/coverage-v8'
+    - '@vitest/ui'
+    - '@vscode/extension-telemetry'
+    - '@vscode/test-cli'
+    - '@vscode/test-electron'
+    - '@vscode/vsce'
+    - '@xyflow/system'
+    - D
+    - adm-zip
+    - archiver
+    - axios
+    - axios-retry
+    - azure-storage
+    - btm-data-mapper
+    - chai
+    - child_process
+    - clsx
+    - common-es
+    - concurrently
+    - core-js
+    - deepmerge-json
+    - docusaurus-plugin-remote-content
+    - dotenv
+    - elkjs
+    - esbuild-plugin-less
+    - esbuild-plugin-svg
+    - esbuild-plugin-svgr
+    - eslint
+    - eslint-config-standard-with-typescript
+    - eslint-plugin-formatjs
+    - eslint-plugin-import
+    - eslint-plugin-n
+    - eslint-plugin-promise
+    - eslint-plugin-react
+    - eslint-plugin-react-hooks
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: apps/iframe-app/src/components/ErrorDisplay/index.ts,
+    apps/iframe-app/src/components/LoadingDisplay/index.ts, apps/iframe-app/src/components/LoginPrompt/index.ts,
+    apps/Standalone/src/dataMapperV1/mapDefinitions/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Support and security: - For support, see SUPPORT.md.'
+  - 'Support and security: - To report a security issue, follow SECURITY.md.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/LogicAppsUX/blob/main/README.md
+  path: README.md
+  blob_sha: 7107e4c8a8d84f223e6530bc7316bbb9837c3565
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: a6aae0df88b554f8ec83a66fb12e92a52cb4a9eb
+  retrieved: true
+- type: manifest
+  path: apps/docs/package.json
+  blob_sha: fbf8431ff21193aa3bb20b7ee5d56649714bfcd6
+  retrieved: true
+- type: manifest
+  path: apps/iframe-app/package.json
+  blob_sha: 25ea1a1865efb72ef9f2b8c3e3acefd51f721481
+  retrieved: true
+- type: manifest
+  path: apps/Standalone/package.json
+  blob_sha: 9d39654ac7e0fce485e4e71abbd97c62455616d5
+  retrieved: true
+- type: manifest
+  path: apps/vs-code-designer/package.json
+  blob_sha: c06936eaf817872ab46b4af82c8fb1e587c46f6a
+  retrieved: true
+- type: manifest
+  path: apps/vs-code-react/package.json
+  blob_sha: 596285b8f9a9710342a4235f2f3cc611133e9552
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 33633826
+    JavaScript: 750375
+    C#: 597093
+    Less: 220428
+    CSS: 103320
+    MDX: 78374
+    HTML: 43363
+    XSLT: 20789
+    Python: 17698
+    Shell: 9945
+    Bicep: 2871
+    PowerShell: 2358
+- type: Git tree
+  status: captured
+  sha: 4a52948e13142e48cceaa4f7d929e3bb638878ae
+  truncated: false
+- type: source_file
+  path: apps/iframe-app/src/components/ErrorDisplay/index.ts
+  blob_sha: 4bf4dbfcc4abdee85ce2ecb3b6c9ad269d6d311a
+  retrieved: true
+- type: source_file
+  path: apps/iframe-app/src/components/LoadingDisplay/index.ts
+  blob_sha: 710147f9026d15d07ac966faa315a47fd787887f
+  retrieved: true
+- type: source_file
+  path: apps/iframe-app/src/components/LoginPrompt/index.ts
+  blob_sha: 9dd820f1d12ed1a0128f14c71b630a16b06ad670
+  retrieved: true
+- type: source_file
+  path: apps/Standalone/src/dataMapperV1/mapDefinitions/index.ts
+  blob_sha: af0b2ae92faa720f49cf6032a221ce4a3b0ae32d
+  retrieved: true

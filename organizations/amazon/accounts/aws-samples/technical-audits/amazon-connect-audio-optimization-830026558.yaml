@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:38:29+00:00'
+evidence_fingerprint: 3ac63041c9990348fea88f1e510471feea266665995ad621a8e86edd1416a4b5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-audio-optimization
+  repository_id: 830026558
+  url: https://github.com/aws-samples/amazon-connect-audio-optimization
+  description: This project enables Amazon Connect, while using Connect RTC JS and Streams API, to redirect audio
+    for contact centers agents using VDI services.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-23T20:52:28Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-connect-audio-optimization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 2b46ff911973069b9cb831fce6b1cbddc1144f53
+  manifest_paths:
+  - Citrix/Custom CCP/package.json
+  - Citrix/Embedded CCP/package.json
+  source_files_inspected:
+  - Citrix/Custom CCP/src/scripts/index.js
+  - Citrix/Embedded CCP/src/scripts/index.js
+  - Citrix/Custom CCP/app.js
+  - Citrix/Embedded CCP/app.js
+  repository_tree:
+    status: captured
+    sha: f104399c3e5093539e61c015a84d463231bae959
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Integrating Amazon Connect, an omnichannel cloud contact center solution from AWS, with virtualization
+    technology poses unique challenges, particularly in audio quality during customer interactions. This project
+    addresses these challenges, enabling seamless and high-quality audio communication utilizing Amazon Connect
+    - Connect RTC JS and Amazon Connect - Streams API to enhance audio quality for contact centers agents using
+    VDI services.
+  why_used: This project enables Amazon Connect, while using Connect RTC JS and Streams API, to redirect audio for
+    contact centers agents using VDI services.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - TypeScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - eslint
+    - express
+    - source-map-support
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Citrix/Custom CCP/src/scripts/index.js,
+    Citrix/Embedded CCP/src/scripts/index.js, Citrix/Custom CCP/app.js, Citrix/Embedded CCP/app.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-audio-optimization/blob/main/README.md
+  path: README.md
+  blob_sha: 2b46ff911973069b9cb831fce6b1cbddc1144f53
+  retrieved: true
+- type: manifest
+  path: Citrix/Custom CCP/package.json
+  blob_sha: eaf92c2ddcec6812f4743283066bd2ef34ff5796
+  retrieved: true
+- type: manifest
+  path: Citrix/Embedded CCP/package.json
+  blob_sha: 19eefcd9223f4256c967d6601161161b71bebefa
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 53480
+    TypeScript: 9940
+    HTML: 9215
+- type: Git tree
+  status: captured
+  sha: f104399c3e5093539e61c015a84d463231bae959
+  truncated: false
+- type: source_file
+  path: Citrix/Custom CCP/src/scripts/index.js
+  blob_sha: 766192c26b6d17e95fbaba52c0a4f5ae7b444313
+  retrieved: true
+- type: source_file
+  path: Citrix/Embedded CCP/src/scripts/index.js
+  blob_sha: f9e9ada7100e7f065bcb8895e72c235c30197bf4
+  retrieved: true
+- type: source_file
+  path: Citrix/Custom CCP/app.js
+  blob_sha: d6863d7709331a6f5ff94808f91cc55047825e45
+  retrieved: true
+- type: source_file
+  path: Citrix/Embedded CCP/app.js
+  blob_sha: 6eef3c20d292af0effa6573269464d846a98c674
+  retrieved: true

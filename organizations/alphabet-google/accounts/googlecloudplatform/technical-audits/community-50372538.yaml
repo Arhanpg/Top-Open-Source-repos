@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:26:22+00:00'
+evidence_fingerprint: 01122e3b1c32ce0723c7a5835a1e714ddeb06016163d7adb5489ee2a856fef38
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/community
+  repository_id: 50372538
+  url: https://github.com/GoogleCloudPlatform/community
+  description: null
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-31T01:30:42Z'
+  stars: 1933
+  readme_url: https://github.com/GoogleCloudPlatform/community/blob/master/README.md
+  readme_path: README.md
+  readme_sha: dad48df3b98bc202af9a88c916be6c59c5a421e8
+  manifest_paths:
+  - package.json
+  - archived/appengine-angular-nginx-docker/Dockerfile
+  - archived/authenicated-browser-downloads-with-audit-logging/package.json
+  - archived/bigquery-ibis/requirements.txt
+  - archived/bigtable-stackdriver/requirements.txt
+  - archived/cleaning-up-at-scale/package.json
+  source_files_inspected:
+  - archived/cloud-iot-logging/functions/src/index.ts
+  - archived/cloud-iot-logging/sample-device/src/index.ts
+  - archived/cloud-iot-mender-ota/auth-function/functions/src/index.ts
+  - archived/deploy-react-nginx-cloud-run/src/App.js
+  repository_tree:
+    status: captured
+    sha: 635cddc2adfd5195d1b05b120160bbf957c6adb2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository is no longer accepting submissions of new documents. Documents that had previously been
+    published through this system have been moved to the /archived folder of this repository and are not being maintained.
+  why_used: This repository is no longer accepting submissions of new documents. Documents that had previously been
+    published through this system have been moved to the /archived folder of this repository and are not being maintained.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - HCL
+    - Shell
+    - HTML
+    - TypeScript
+    - Dockerfile
+    - C#
+    - Vue
+    - Go
+    - BitBake
+    - Groovy
+    - Swift
+    - CSS
+    - C++
+    - Ruby
+    - Pug
+    - Kotlin
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/compute'
+    - '@google-cloud/storage'
+    - express
+    - google-cloud-monitoring
+    - ibis-bigquery
+    - ibis-framework
+    - isodate
+    - jupyter
+    - matplotlib
+    - mime
+    - mocha
+    - pandas
+    - safe-buffer
+    - semistandard
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: archived/cloud-iot-logging/functions/src/index.ts,
+    archived/cloud-iot-logging/sample-device/src/index.ts, archived/cloud-iot-mender-ota/auth-function/functions/src/index.ts,
+    archived/deploy-react-nginx-cloud-run/src/App.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/community/blob/master/README.md
+  path: README.md
+  blob_sha: dad48df3b98bc202af9a88c916be6c59c5a421e8
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f348450bbc5d991dd3fc6ab271e6cc7fc7723729
+  retrieved: true
+- type: manifest
+  path: archived/appengine-angular-nginx-docker/Dockerfile
+  blob_sha: 7e5ee06ba1f9c553d788db15e1619a4384028818
+  retrieved: true
+- type: manifest
+  path: archived/authenicated-browser-downloads-with-audit-logging/package.json
+  blob_sha: 6fb2948648ffd8f2be81e5326e148b34f63423bf
+  retrieved: true
+- type: manifest
+  path: archived/bigquery-ibis/requirements.txt
+  blob_sha: 44ad411a24fc354a32d14af699498942d65dc627
+  retrieved: true
+- type: manifest
+  path: archived/bigtable-stackdriver/requirements.txt
+  blob_sha: 2875225fb95b390ef9646eef30102bf3a7b02b45
+  retrieved: true
+- type: manifest
+  path: archived/cleaning-up-at-scale/package.json
+  blob_sha: 87d2371a999204bebae6ec78d26ead1cfb03a8d8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 217105
+    Jupyter Notebook: 208546
+    Python: 157610
+    JavaScript: 88198
+    HCL: 60000
+    Shell: 48291
+    HTML: 31933
+    TypeScript: 31469
+    Dockerfile: 23437
+    C#: 9441
+    Vue: 5779
+    Go: 5575
+    BitBake: 5194
+    Groovy: 3287
+    Swift: 2731
+    CSS: 2170
+    C++: 1460
+    Ruby: 823
+    Pug: 794
+    Kotlin: 379
+    SCSS: 81
+- type: Git tree
+  status: captured
+  sha: 635cddc2adfd5195d1b05b120160bbf957c6adb2
+  truncated: false
+- type: source_file
+  path: archived/cloud-iot-logging/functions/src/index.ts
+  blob_sha: 01642e209f5761827e84e8da72c98a55da88078c
+  retrieved: true
+- type: source_file
+  path: archived/cloud-iot-logging/sample-device/src/index.ts
+  blob_sha: ed3d5487af419a4d52510481912d491b74c89317
+  retrieved: true
+- type: source_file
+  path: archived/cloud-iot-mender-ota/auth-function/functions/src/index.ts
+  blob_sha: 9bbd5b6545ec8cbbb52a941aec590fba3df8910f
+  retrieved: true
+- type: source_file
+  path: archived/deploy-react-nginx-cloud-run/src/App.js
+  blob_sha: bbaab3a459bb6924b60b0d3301263dc63f4fee25
+  retrieved: true

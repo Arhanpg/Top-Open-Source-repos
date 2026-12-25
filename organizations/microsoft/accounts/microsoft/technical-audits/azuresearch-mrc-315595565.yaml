@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:28:37+00:00'
+evidence_fingerprint: bba75e98fb780e2e64dec9ae035fab82201bf904fc72416b12f550036e06bb83
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureSearch-MRC
+  repository_id: 315595565
+  url: https://github.com/microsoft/AzureSearch-MRC
+  description: Transformer-based machine reading comprehension in combination with Azure Cognitive Search
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:29:57Z'
+  stars: 6
+  readme_url: https://github.com/microsoft/AzureSearch-MRC/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a6fd48c03a88708006d5492b3fd4333969d45a74
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - MRC/__init__.py
+  - MRC/bm25.py
+  - MRC/helper.py
+  - MRC/reader.py
+  repository_tree:
+    status: captured
+    sha: 58e61d18008b4ef02e24545e2f76ad144b43e3cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This documentation serves to describe the technical setup of a Machine Reading Comprehension (MRC) component
+    in an Azure Function, how to deploy and as well as how to use it. In this setup, we require the combination
+    with Azure Cognitive Search, so that documents retrieved from the index given an input question can be processed
+    using a MRC model. The component has been implemented in Python 3.7.
+  why_used: Transformer-based machine reading comprehension in combination with Azure Cognitive Search
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-functions
+    - azure-search-documents
+    - nltk
+    - torch
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: MRC/__init__.py, MRC/bm25.py,
+    MRC/helper.py, MRC/reader.py'
+  setup_and_usage:
+  - 'Local Installation: First, you have to install/set up following components:'
+  - 'Local Installation: - Azure Command Line Interface (CLI), command line tools for Azure using PowerShell'
+  - 'Local Installation: - Azure Functions Core Tools, download for your local runtime environment, e.g. as .exe
+    -> _v3.x: Windows 64-Bit_'
+  - 'Local Installation: - A restart is highly recommended or even required after installing these components, otherwise
+    you will run into issues!'
+  - 'Local Installation: - From the Windows Store or from Python, make sure you install pip and set Python as path
+    variable during the installation'
+  - 'Local Installation: - Framework to test endpoints, download it here'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureSearch-MRC/blob/main/README.md
+  path: README.md
+  blob_sha: a6fd48c03a88708006d5492b3fd4333969d45a74
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cee3946f20287e04a00a2b9a339a510ab90af686
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 21329
+- type: Git tree
+  status: captured
+  sha: 58e61d18008b4ef02e24545e2f76ad144b43e3cb
+  truncated: false
+- type: source_file
+  path: MRC/__init__.py
+  blob_sha: c3ceea755586acd6e07a1ea6c7ce1a9d0517feaf
+  retrieved: true
+- type: source_file
+  path: MRC/bm25.py
+  blob_sha: c14bb9278f0a8a0d5d236a5baddfb858e889860c
+  retrieved: true
+- type: source_file
+  path: MRC/helper.py
+  blob_sha: af92b65153c7b072d7f00ee2fdf7611c5d9e06a5
+  retrieved: true
+- type: source_file
+  path: MRC/reader.py
+  blob_sha: cd86539db2bcc44d5643cd26ecb1a69e53c32839
+  retrieved: true

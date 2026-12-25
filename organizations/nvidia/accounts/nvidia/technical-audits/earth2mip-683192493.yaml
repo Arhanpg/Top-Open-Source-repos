@@ -1,0 +1,162 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:37:41+00:00'
+evidence_fingerprint: 877abd4ed23742b07e7a272de6946c9d9fc04fb459565abde62fad9968528fcd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/earth2mip
+  repository_id: 683192493
+  url: https://github.com/NVIDIA/earth2mip
+  description: Earth-2 Model Intercomparison Project (MIP) is a python framework that enables climate researchers
+    and scientists to inter-compare AI models for weather and climate.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-28T18:37:34Z'
+  stars: 257
+  readme_url: https://github.com/NVIDIA/earth2mip/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5253be72a8100568c287784ef80b53501aea4b8f
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - earth2mip/lagged_ensembles/__main__.py
+  - conftest.py
+  - earth2mip/__init__.py
+  - earth2mip/_channel_stds.py
+  repository_tree:
+    status: captured
+    sha: 376f2f37ff2314c8a233cf50fab35c721a6cf5e7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: )](https://github.com/NVIDIA/earth2mip)
+  why_used: Earth-2 Model Intercomparison Project (MIP) is a python framework that enables climate researchers and
+    scientists to inter-compare AI models for weather and climate.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - altair
+    - boto3
+    - cdsapi
+    - cfgrib
+    - cftime
+    - coverage
+    - dask
+    - distributed
+    - eccodes
+    - ecmwf-opendata
+    - ecmwflibs
+    - einops
+    - fsspec
+    - h5netcdf
+    - h5py
+    - importlib_metadata
+    - jax
+    - joblib
+    - loguru
+    - netCDF4
+    - numpy
+    - nvidia-modulus
+    - pandas
+    - properscoring
+    - pydantic
+    - pydantic-settings
+    - pytest
+    - pytest-asyncio
+    - pytest-regtest
+    - pytest-timeout
+    - python-dotenv
+    - s3fs
+    - setuptools
+    - torch
+    - torch_harmonics
+    - tqdm
+    - typer
+    - xarray
+    - xskillscore
+    - zarr
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: earth2mip/lagged_ensembles/__main__.py,
+    conftest.py, earth2mip/__init__.py, earth2mip/_channel_stds.py'
+  setup_and_usage:
+  - 'Installation: Earth-2 MIP will be installable on PyPi upon general release.'
+  - 'Installation: In the mean time, one can install from source:'
+  - 'Installation: git clone git@github.com:NVIDIA/earth2mip.git'
+  - 'Installation: cd earth2mip && pip install .'
+  - 'Installation: See installation documentation'
+  - 'Installation: for more details and other options.'
+  - 'Getting Started: Earth-2 MIP provides a set of examples which can be viewed on the examples documentation'
+  - 'Getting Started: page which can be used to get started with various workflows.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/earth2mip/blob/main/README.md
+  path: README.md
+  blob_sha: 5253be72a8100568c287784ef80b53501aea4b8f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 1f9bd94367ca543f189f3ea2fd252453b81d861f
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 610e848b10b79fded5b2298664e8845b02baf2f8
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6bceeeca13ebc32d45b2b5b61df791c506513947
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 45bd950b1fdf24b17730f5f0338abbbf69b5e14f
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 488773
+    Makefile: 1602
+- type: Git tree
+  status: captured
+  sha: 376f2f37ff2314c8a233cf50fab35c721a6cf5e7
+  truncated: false
+- type: source_file
+  path: earth2mip/lagged_ensembles/__main__.py
+  blob_sha: 4d89fda159e3dd7f0a30413df59a2a944849d3f0
+  retrieved: true
+- type: source_file
+  path: conftest.py
+  blob_sha: 1edfa31a60642322149571139f40f86bd425c7ce
+  retrieved: true
+- type: source_file
+  path: earth2mip/__init__.py
+  blob_sha: 1cf95bfabf9c952cdcfe70f30aac8ed62b1e084e
+  retrieved: true
+- type: source_file
+  path: earth2mip/_channel_stds.py
+  blob_sha: 396ae4d0faf6c424edfc27d5d3fcc474fad0482a
+  retrieved: true

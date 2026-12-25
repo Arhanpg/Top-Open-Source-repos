@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:33:48+00:00'
+evidence_fingerprint: 45ef8752dcbacdad19f601eecdb5f91534dd9a75bdf89f3778a6d2f672f90dab
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/weak-supervision-for-few-shot-absa
+  repository_id: 1045188448
+  url: https://github.com/amazon-science/weak-supervision-for-few-shot-absa
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-08-28T06:01:06Z'
+  stars: 1
+  readme_url: https://github.com/amazon-science/weak-supervision-for-few-shot-absa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 07ff460dab746f02b53048791c01b1424d560c32
+  manifest_paths: []
+  source_files_inspected:
+  - src/weak_supervision_for_few_shot_absa/instruction_tuning/main.py
+  - src/weak_supervision_for_few_shot_absa/baselines/adding_sentiment/predict_sentiment.py
+  repository_tree:
+    status: captured
+    sha: 786a54d42fae485913cee2aaf96b3b5b42896104
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the code repository for the papers:'
+  why_used: 'This is the code repository for the papers:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/weak_supervision_for_few_shot_absa/instruction_tuning/main.py,
+    src/weak_supervision_for_few_shot_absa/baselines/__init__.py, src/weak_supervision_for_few_shot_absa/baselines/adding_sentiment/predict_sentiment.py,
+    src/weak_supervision_for_few_shot_absa/baselines/aspect_term_extraction/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/weak-supervision-for-few-shot-absa/blob/main/README.md
+  path: README.md
+  blob_sha: 07ff460dab746f02b53048791c01b1424d560c32
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 313061
+    Jupyter Notebook: 117440
+    Shell: 16947
+- type: Git tree
+  status: captured
+  sha: 786a54d42fae485913cee2aaf96b3b5b42896104
+  truncated: false
+- type: source_file
+  path: src/weak_supervision_for_few_shot_absa/instruction_tuning/main.py
+  blob_sha: 1316413c5a0edfe9ec619b1144f20e88653a0dd3
+  retrieved: true
+- type: source_file
+  path: src/weak_supervision_for_few_shot_absa/baselines/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/weak_supervision_for_few_shot_absa/baselines/adding_sentiment/predict_sentiment.py
+  blob_sha: 81373d954d0cdec11e054a3a41e19facd3f28e66
+  retrieved: true
+- type: source_file
+  path: src/weak_supervision_for_few_shot_absa/baselines/aspect_term_extraction/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

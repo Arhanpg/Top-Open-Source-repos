@@ -1,0 +1,67 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:28:20+00:00'
+evidence_fingerprint: 9698982793208ef27df97ae53bd48db2a86675368ca9cfa06e7eca7bc733366c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-image-builder-document-generator
+  repository_id: 266735908
+  url: https://github.com/awslabs/aws-image-builder-document-generator
+  description: 'EC2 Image Builder Component Document Generator. A PowerShell module to convert your Bash and PowerShell
+    scripts into EC2 Image Builder Component Documents. '
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-11T14:54:31Z'
+  stars: 12
+  readme_url: https://github.com/awslabs/aws-image-builder-document-generator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 84a94c9fd63d336ce5f54307a1ed7e830df51885
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: e86bc86bb455c658c4d1203c5c4b30859e9b7218
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This module allows you use file content from script files (Such as .ps1 or .sh) and embed them inside
+    Image Builder YAML documents.
+  why_used: EC2 Image Builder Component Document Generator. A PowerShell module to convert your Bash and PowerShell
+    scripts into EC2 Image Builder Component Documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-image-builder-document-generator/blob/master/README.md
+  path: README.md
+  blob_sha: 84a94c9fd63d336ce5f54307a1ed7e830df51885
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 43582
+    Shell: 577
+- type: Git tree
+  status: captured
+  sha: e86bc86bb455c658c4d1203c5c4b30859e9b7218
+  truncated: false

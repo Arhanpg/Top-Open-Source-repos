@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:32:36+00:00'
+evidence_fingerprint: bcb7aa4e89e6a246f5c56fb687a099ebff438424802211c4800c92716e5bbe54
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-congnito-user-pool-exporter
+  repository_id: 359654896
+  url: https://github.com/aws-samples/amazon-congnito-user-pool-exporter
+  description: Python script that exports Amazon Cognito user pool to a csv file. This file can be used to restore
+    the user pool at a later point in time.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-29T14:32:11Z'
+  stars: 17
+  readme_url: https://github.com/aws-samples/amazon-congnito-user-pool-exporter/blob/main/readme.md
+  readme_path: readme.md
+  readme_sha: 3a9d4fc19a48151c441e158798a760730d990ba2
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/common/utilities.py
+  - src/pooltool.py
+  repository_tree:
+    status: captured
+    sha: 8a0f6719b2f9f899f7054a85c5d131b3c560db72
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This script that leverages the AWS Boto API to export a cognito user pool to a CSV file. The CSV file
+    can then be used to re-hydrate another Cognito user pool with users.
+  why_used: Python script that exports Amazon Cognito user pool to a csv file. This file can be used to restore
+    the user pool at a later point in time.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - argparse
+    - boto
+    - boto3
+    - botocore
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/common/__init__.py,
+    src/common/utilities.py, src/pooltool.py'
+  setup_and_usage:
+  - 'Usage: For up-to-date inline help documentation type the following:'
+  - 'Usage: python pooltool.py --help'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-congnito-user-pool-exporter/blob/main/readme.md
+  path: readme.md
+  blob_sha: 3a9d4fc19a48151c441e158798a760730d990ba2
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: b742e329e58771033ad3a442f4e61f8a320bfd8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 8261
+- type: Git tree
+  status: captured
+  sha: 8a0f6719b2f9f899f7054a85c5d131b3c560db72
+  truncated: false
+- type: source_file
+  path: src/common/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/common/utilities.py
+  blob_sha: 532581f4896df1817c47e74360891c29c8975933
+  retrieved: true
+- type: source_file
+  path: src/pooltool.py
+  blob_sha: b2fea919a9d4620ce45b8f4ddc7810fc600d7ca8
+  retrieved: true

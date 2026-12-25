@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:18:25+00:00'
+evidence_fingerprint: 57801fd8805de8099cb61d621f7dd2db75cfd341f3aa79c257408640b5056c61
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzurePolicyTestFramework
+  repository_id: 422509790
+  url: https://github.com/microsoft/AzurePolicyTestFramework
+  description: A command line tool to test Azure Policy relying on Terraform + Golang
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T14:42:08Z'
+  stars: 40
+  readme_url: https://github.com/microsoft/AzurePolicyTestFramework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f978ed7ecf348d537c12075bcccedc2d67b00aab
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/policyTester/main.go
+  - pkg/tester/config.go
+  - pkg/tester/goTest.go
+  - pkg/tester/runner.go
+  repository_tree:
+    status: captured
+    sha: 22d237c86bbf234a2ef550fff5f9457200f6f942
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '** Important note: this repository does not have CSS support **'
+  why_used: A command line tool to test Azure Policy relying on Terraform + Golang
+  core_features: []
+  technology_stack:
+    languages:
+    - HCL
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go
+    - cloud.google.com/go/storage
+    - github.com/BurntSushi/toml
+    - github.com/aws/aws-sdk-go
+    - github.com/bgentry/go-netrc
+    - github.com/davecgh/go-spew
+    - github.com/golang/groupcache
+    - github.com/golang/protobuf
+    - github.com/googleapis/gax-go/v2
+    - github.com/gruntwork-io/terratest
+    - github.com/hashicorp/go-checkpoint
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-getter
+    - github.com/hashicorp/go-safetemp
+    - github.com/hashicorp/go-uuid
+    - github.com/hashicorp/go-version
+    - github.com/hashicorp/terraform-exec
+    - github.com/hashicorp/terraform-json
+    - github.com/jmespath/go-jmespath
+    - github.com/jstemmer/go-junit-report
+    - github.com/klauspost/compress
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-testing-interface
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/ulikunitz/xz
+    - github.com/zclconf/go-cty
+    - go.opencensus.io
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/lint
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - google.golang.org/api
+    - google.golang.org/appengine
+    - google.golang.org/genproto
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - honnef.co/go/tools
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/policyTester/main.go,
+    pkg/tester/config.go, pkg/tester/goTest.go, pkg/tester/runner.go'
+  setup_and_usage:
+  - 'Usage: For each test case, the following directory structure must be created:'
+  - 'Usage: | | +-- terraform files to setup the policy'
+  - 'Usage: | +-- terraform files for test cases'
+  - 'Usage: Note: the definition of the policy and the content of the terraform test code is up to you. The folders
+    policy_defintions and test aim to be used as examples.'
+  - 'Usage: You may define policies in Json (see policy_defintions/location), in TF (any other definition), in ARM
+    template or whatever suits your need as long as you are able to wrap it in Terraform.'
+  - 'Usage: Additionally, a .yaml configuration file must describe the test as following:'
+  - 'Usage: name: Name of the test'
+  - 'Usage: - key: variable name in TF'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzurePolicyTestFramework/blob/main/README.md
+  path: README.md
+  blob_sha: f978ed7ecf348d537c12075bcccedc2d67b00aab
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: a38458baf995a750365153ac11883f563a22ff47
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HCL: 16960
+    Go: 6867
+- type: Git tree
+  status: captured
+  sha: 22d237c86bbf234a2ef550fff5f9457200f6f942
+  truncated: false
+- type: source_file
+  path: cmd/policyTester/main.go
+  blob_sha: dadb3c1e7913b9a41ad8138948304c459af7c011
+  retrieved: true
+- type: source_file
+  path: pkg/tester/config.go
+  blob_sha: 3a486df986bf81deab9c954ea7589acb1b619fb4
+  retrieved: true
+- type: source_file
+  path: pkg/tester/goTest.go
+  blob_sha: 8bb33884d0e1dd4711a6518a93d228e115862774
+  retrieved: true
+- type: source_file
+  path: pkg/tester/runner.go
+  blob_sha: bac89ecb4390fc31d0a7b2b00cf129456e11e756
+  retrieved: true

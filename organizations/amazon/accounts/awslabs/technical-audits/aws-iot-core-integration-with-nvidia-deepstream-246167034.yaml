@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:38:37+00:00'
+evidence_fingerprint: 73311a80bb1623c187bc80efbe093c82fe8ccc1dff537cc43451da3c9bad18b7
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-core-integration-with-nvidia-deepstream
+  repository_id: 246167034
+  url: https://github.com/awslabs/aws-iot-core-integration-with-nvidia-deepstream
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-06T23:26:52Z'
+  stars: 23
+  readme_url: https://github.com/awslabs/aws-iot-core-integration-with-nvidia-deepstream/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0f83d6cbeeac16f17abdeddf879a19ec57cee195
+  manifest_paths:
+  - aws_protocol_adaptor/device_client/Makefile
+  source_files_inspected:
+  - aws_protocol_adaptor/device_client/aws_config_parser.c
+  - aws_protocol_adaptor/device_client/aws_config_parser.h
+  - aws_protocol_adaptor/device_client/aws_iot_config.h
+  - aws_protocol_adaptor/device_client/aws_nvmsgbroker.c
+  repository_tree:
+    status: captured
+    sha: 5f71ced7b2aed6a918ad06071b0c3c031617b59f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project implements protocol adaptor between NVIDIA DeepStream SDK and AWS (edge to cloud messaging).
+    The adaptor implements the API for client applications to publish inference results or metadata using MQTT messages
+    to AWS IoT Core.
+  why_used: This project implements protocol adaptor between NVIDIA DeepStream SDK and AWS (edge to cloud messaging).
+    The adaptor implements the API for client applications to publish inference results or metadata using MQTT messages
+    to AWS IoT Core.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_protocol_adaptor/device_client/aws_config_parser.c,
+    aws_protocol_adaptor/device_client/aws_config_parser.h, aws_protocol_adaptor/device_client/aws_iot_config.h,
+    aws_protocol_adaptor/device_client/aws_nvmsgbroker.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-core-integration-with-nvidia-deepstream/blob/master/README.md
+  path: README.md
+  blob_sha: 0f83d6cbeeac16f17abdeddf879a19ec57cee195
+  retrieved: true
+- type: manifest
+  path: aws_protocol_adaptor/device_client/Makefile
+  blob_sha: 55ecb091e73997852d6f1b30c88504bec0d74ac7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 26878
+    C++: 4293
+    Makefile: 4134
+- type: Git tree
+  status: captured
+  sha: 5f71ced7b2aed6a918ad06071b0c3c031617b59f
+  truncated: false
+- type: source_file
+  path: aws_protocol_adaptor/device_client/aws_config_parser.c
+  blob_sha: 3f35e68414ee35a9c57d695f946a3ed53e3679a7
+  retrieved: true
+- type: source_file
+  path: aws_protocol_adaptor/device_client/aws_config_parser.h
+  blob_sha: 81726ff861e0d57d670e67be181a75db82d61434
+  retrieved: true
+- type: source_file
+  path: aws_protocol_adaptor/device_client/aws_iot_config.h
+  blob_sha: 3067e520303d5b0599df7ae13a785241990cae87
+  retrieved: true
+- type: source_file
+  path: aws_protocol_adaptor/device_client/aws_nvmsgbroker.c
+  blob_sha: 2939fb80686e6920b85d96f1db6314aa2cd09166
+  retrieved: true

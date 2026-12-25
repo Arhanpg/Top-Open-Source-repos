@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:19:04+00:00'
+evidence_fingerprint: 16d11abacd6f89a76cef7a3411c3b126256387ca46ff75927cbdb78867215e63
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/cogbeam
+  repository_id: 310042942
+  url: https://github.com/GoogleCloudPlatform/cogbeam
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-11-06T21:26:10Z'
+  stars: 12
+  readme_url: https://github.com/GoogleCloudPlatform/cogbeam/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 43d44403ae8c4f0e23aac204f44aa9968b3a4fb9
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - cogbeam.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: 3b0c60e54a84f128894e8b40d2ddacea208b334d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is not an officially supported Google product, though support will be provided on a best-effort
+    basis.
+  why_used: This is not an officially supported Google product, though support will be provided on a best-effort
+    basis.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cogbeam.py, setup.py'
+  setup_and_usage:
+  - 'Usage: python3 cogbeam.py -h'
+  - 'Usage: | Flag | Required | Default | Description |'
+  - 'Usage: |-------------------|----------|---------------|------------------------------------------------------------------------------------------------------------------------------------|'
+  - 'Usage: | --project | Yes | | Specify GCP project where pipeline will run and usage will be billed |'
+  - 'Usage: | --cog\_bucket | Yes | | GCS Output Bucket ONLY (no folders) e.g. "bucket_name" for Converted COGs
+    |'
+  - 'Usage: | --cog\_folder | Yes | | GCS Output Bucket folder(s) e.g. "folder\_1/folder\_2" for Converted COGs
+    - can be blank for root of bucket |'
+  - 'Usage: | --source\_bucket | Yes | | GCS Source Bucket ONLY (no folders) e.g. "bucket_name" |'
+  - 'Usage: | --source\_folder | Yes | | GCS Bucket folder(s) e.g. "folder\_1/folder\_2" |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/cogbeam/blob/main/README.md
+  path: README.md
+  blob_sha: 43d44403ae8c4f0e23aac204f44aa9968b3a4fb9
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: c088e5db20400133b0a874a8a7a90f25e6b08f28
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13508
+- type: Git tree
+  status: captured
+  sha: 3b0c60e54a84f128894e8b40d2ddacea208b334d
+  truncated: false
+- type: source_file
+  path: cogbeam.py
+  blob_sha: 551ac8e7d0d4808983a2acf146c09ceb7af54813
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: c088e5db20400133b0a874a8a7a90f25e6b08f28
+  retrieved: true

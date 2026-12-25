@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:16:56+00:00'
+evidence_fingerprint: 6be6b8276bdbc1aba743e0110596337570fdc1fbad052f6cdadd45a01dcca7fa
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureOpenAI-with-APIM
+  repository_id: 690700274
+  url: https://github.com/microsoft/AzureOpenAI-with-APIM
+  description: Deploy APIM. Auto-configure it to work with your Azure Open AI.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-30T17:14:34Z'
+  stars: 117
+  readme_url: https://github.com/microsoft/AzureOpenAI-with-APIM/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a675ed5807ea2d4ace8b547cbb4e3d9757db2a64
+  manifest_paths: []
+  source_files_inspected:
+  - example_code/example.py
+  - example_code/example.sh
+  repository_tree:
+    status: captured
+    sha: 33abac2825ed4ad68058c63adb51fbf5099e8e64
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] > > Updated on 2024-12-03, > > - Added Priority routing policy > - This provides the ability
+    to include a Priority value in the HTTP header, which will route the request to your predefined backend. You
+    can combine this with other policies like rate throttling to control throughput while ensuring defined services
+    meet organizational SLAs. Combine with the circuit breaker pool for requests that do not include priority header
+    info. > - Added more details and reporting on Cost Management > - Details on implementing the policies and how
+    to generate log analytics reports via App insights > - Details on creating Power BI reports using log analytics
+    as a data source, this can provide leadership and management access to reporting without needing access to Azure
+    Portal.'
+  why_used: Deploy APIM. Auto-configure it to work with your Azure Open AI.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - Python
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example_code/example.py,
+    example_code/example.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureOpenAI-with-APIM/blob/main/README.md
+  path: README.md
+  blob_sha: a675ed5807ea2d4ace8b547cbb4e3d9757db2a64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 35846
+    Python: 1126
+    PowerShell: 975
+    Shell: 817
+- type: Git tree
+  status: captured
+  sha: 33abac2825ed4ad68058c63adb51fbf5099e8e64
+  truncated: false
+- type: source_file
+  path: example_code/example.py
+  blob_sha: 5cef4638d6ffbbde21a93b3e1a397228b5cdbfac
+  retrieved: true
+- type: source_file
+  path: example_code/example.sh
+  blob_sha: 509872ccc3e72ab04a9be601f87e53d3e413b151
+  retrieved: true

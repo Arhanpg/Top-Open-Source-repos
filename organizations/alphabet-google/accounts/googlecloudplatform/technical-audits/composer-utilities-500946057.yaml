@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:32:13+00:00'
+evidence_fingerprint: b1f4a5e543f908e420bdb4bd407c34eb3a3d4d27fc99321c4e2b5a5b3bcc54e3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/composer-utilities
+  repository_id: 500946057
+  url: https://github.com/GoogleCloudPlatform/composer-utilities
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T16:53:49Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/composer-utilities/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 782080c51eabc610d677e7943e8d11b24ee29b53
+  manifest_paths:
+  - composer_cluster_policy/pyproject.toml
+  - composer_cluster_policy/setup.py
+  - control_panel/Dockerfile
+  - control_panel/package.json
+  - control_panel/pyproject.toml
+  - control_panel/requirements.txt
+  source_files_inspected:
+  - control_panel/src/App.js
+  - control_panel/src/index.js
+  - environment_diff/src/environment_diff/__main__.py
+  - migration/gen1_to_gen2/src/composer_migration/__main__.py
+  repository_tree:
+    status: captured
+    sha: 9da94ec18b41a64f210fea505ed60daad1e310d4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains experimental utilities to help users of Cloud Composer.
+  why_used: This repo contains experimental utilities to help users of Cloud Composer.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/storage'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - axios
+    - bootstrap
+    - certifi
+    - cors
+    - express
+    - fastapi
+    - google-api-python-client
+    - google-auth
+    - google-auth-library
+    - google-cloud-storage
+    - gunicorn
+    - httpx
+    - pyopenssl
+    - pytest
+    - react
+    - react-bootstrap
+    - react-dom
+    - react-router-bootstrap
+    - react-router-dom
+    - react-scripts
+    - ruff
+    - uvicorn
+    - web-vitals
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: control_panel/src/App.js,
+    control_panel/src/index.js, environment_diff/src/environment_diff/__main__.py, migration/gen1_to_gen2/src/composer_migration/__main__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/composer-utilities/blob/main/README.md
+  path: README.md
+  blob_sha: 782080c51eabc610d677e7943e8d11b24ee29b53
+  retrieved: true
+- type: manifest
+  path: composer_cluster_policy/pyproject.toml
+  blob_sha: 07bd2a49001a0e73d25babbba5fcd823e973b0ab
+  retrieved: true
+- type: manifest
+  path: composer_cluster_policy/setup.py
+  blob_sha: e951361e2046c7c8ec5cdb1dfcd989e995f535b8
+  retrieved: true
+- type: manifest
+  path: control_panel/Dockerfile
+  blob_sha: 8ad604d6947350215490807836c4c3f7f5ac3951
+  retrieved: true
+- type: manifest
+  path: control_panel/package.json
+  blob_sha: e361d8f574b3c77e5ff4f3deaa5b27a09e568013
+  retrieved: true
+- type: manifest
+  path: control_panel/pyproject.toml
+  blob_sha: 834c34eb95b162f343060a43db73907d8e312daa
+  retrieved: true
+- type: manifest
+  path: control_panel/requirements.txt
+  blob_sha: 51e1e227ed514af6e0637caefcdbbcbc777aa97e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 417783
+    JavaScript: 142372
+    CSS: 14787
+    Shell: 12028
+    HTML: 2604
+    Dockerfile: 1583
+- type: Git tree
+  status: captured
+  sha: 9da94ec18b41a64f210fea505ed60daad1e310d4
+  truncated: false
+- type: source_file
+  path: control_panel/src/App.js
+  blob_sha: 9c2fb2d371d975be9dd6947f5c6f81c06332e013
+  retrieved: true
+- type: source_file
+  path: control_panel/src/index.js
+  blob_sha: 27c05d17c118ecab784d2436a8279b4d1ace3632
+  retrieved: true
+- type: source_file
+  path: environment_diff/src/environment_diff/__main__.py
+  blob_sha: 59ffe7bf68d19e5284470595f943a064d031bbe9
+  retrieved: true
+- type: source_file
+  path: migration/gen1_to_gen2/src/composer_migration/__main__.py
+  blob_sha: 836c0f2721d36f65391eb58bfa88a78d36bba519
+  retrieved: true

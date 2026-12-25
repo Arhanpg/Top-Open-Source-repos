@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:28:05+00:00'
+evidence_fingerprint: 8f3b697b0a7b2c60a31688c94ad7d3b45ed1b85a19c2263fbd4db33a41c037ea
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sigv4-auth-cassandra-gocql-driver-plugin
+  repository_id: 304078211
+  url: https://github.com/aws/aws-sigv4-auth-cassandra-gocql-driver-plugin
+  description: A SigV4 authentication plugin for the open-source Gocql Driver for Apache Cassandra. Allows use of
+    IAM users and roles
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-10T00:52:52Z'
+  stars: 16
+  readme_url: https://github.com/aws/aws-sigv4-auth-cassandra-gocql-driver-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 131e6b441c4fb30ea316e66beaee17552f452904
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - sigv4/internal/crypt.go
+  - sigv4/internal/crypt_test.go
+  - sigv4/sigv4.go
+  - sigv4/sigv4_test.go
+  repository_tree:
+    status: captured
+    sha: 19dfc7efb31c1a95b951da9a9c77f16e87cc137e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The current version is 1.0.0. Please see the changelog for details on version history.
+  why_used: A SigV4 authentication plugin for the open-source Gocql Driver for Apache Cassandra. Allows use of IAM
+    users and roles
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/gocql/gocql
+    - github.com/stretchr/testify
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sigv4/internal/crypt.go,
+    sigv4/internal/crypt_test.go, sigv4/sigv4.go, sigv4/sigv4_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sigv4-auth-cassandra-gocql-driver-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 131e6b441c4fb30ea316e66beaee17552f452904
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ea3e87f595acbe094a6166bc564a17dfb4b44a85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 16125
+- type: Git tree
+  status: captured
+  sha: 19dfc7efb31c1a95b951da9a9c77f16e87cc137e
+  truncated: false
+- type: source_file
+  path: sigv4/internal/crypt.go
+  blob_sha: abcc73a9ab5b76dacaccbeae5f09112abac2a75c
+  retrieved: true
+- type: source_file
+  path: sigv4/internal/crypt_test.go
+  blob_sha: 06c6fbb7cebedeab53f4f43754d390502f0f4ae7
+  retrieved: true
+- type: source_file
+  path: sigv4/sigv4.go
+  blob_sha: e7eef864753378a71cf6655fa4174285e5cd17ac
+  retrieved: true
+- type: source_file
+  path: sigv4/sigv4_test.go
+  blob_sha: 6429caececaaa5592d1dba5c8834af4419548c6b
+  retrieved: true

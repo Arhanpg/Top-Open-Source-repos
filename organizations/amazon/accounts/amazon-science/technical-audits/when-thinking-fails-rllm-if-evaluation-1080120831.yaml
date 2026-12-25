@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:38:13+00:00'
+evidence_fingerprint: 9296d9dc70c3ddacbea11606daa0e8b6cbd5a2dc94b77fe719190410f50f64af
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/when-thinking-fails-RLLM-if-evaluation
+  repository_id: 1080120831
+  url: https://github.com/amazon-science/when-thinking-fails-RLLM-if-evaluation
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-22T18:01:02Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/when-thinking-fails-RLLM-if-evaluation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a4cc5c302907b30e33adbcab3e1048c956ea0076
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - attention_utils.py
+  - ComplexBench/eval_all.sh
+  - ComplexBench/evaluation/aggregation.py
+  - ComplexBench/evaluation/con_rule.py
+  repository_tree:
+    status: captured
+    sha: a12ec6c7bd1ddb492960dfff61a9e5104b1395ca
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 🎉 **Our paper has been accepted to NeurIPS 2025 as a Spotlight paper (https://neurips.cc/virtual/2025/poster/115354)!**
+  why_used: 🎉 **Our paper has been accepted to NeurIPS 2025 as a Spotlight paper (https://neurips.cc/virtual/2025/poster/115354)!**
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - openai
+    - pandas
+    - scikit-learn
+    - torch
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: attention_utils.py,
+    ComplexBench/eval_all.sh, ComplexBench/evaluation/aggregation.py, ComplexBench/evaluation/con_rule.py'
+  setup_and_usage:
+  - 'Quickstart: 1. **Clone the repo**'
+  - 'Quickstart: 2. **Install dependencies**'
+  - 'Quickstart: pip install -r requirements.txt'
+  - 'Quickstart: 3. **Generate CoT and non-CoT outputs**'
+  - 'Quickstart: - Use reasoning_prompt_template() in templates.py to prompt LLMs on IFEval and ComplexBench instructions.'
+  - 'Quickstart: 4. **Clean and parse responses**'
+  - 'Quickstart: from utils import clean_think_responses'
+  - 'Example usage:: responses = [...] # raw model generations'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/when-thinking-fails-RLLM-if-evaluation/blob/main/README.md
+  path: README.md
+  blob_sha: a4cc5c302907b30e33adbcab3e1048c956ea0076
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2ea4c4283fbf5188a768c4b3c1190d401f0ab271
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 110521
+    Shell: 3943
+- type: Git tree
+  status: captured
+  sha: a12ec6c7bd1ddb492960dfff61a9e5104b1395ca
+  truncated: false
+- type: source_file
+  path: attention_utils.py
+  blob_sha: 96c550943f3e28c10f7f9f3cda10a4ca4302ce73
+  retrieved: true
+- type: source_file
+  path: ComplexBench/eval_all.sh
+  blob_sha: 99cc10609c0db7a6a4df9630ef584d74e0b80466
+  retrieved: true
+- type: source_file
+  path: ComplexBench/evaluation/aggregation.py
+  blob_sha: 957406a6cbf31e62f7103263bd1255464f9333f8
+  retrieved: true
+- type: source_file
+  path: ComplexBench/evaluation/con_rule.py
+  blob_sha: 219932316eaf949d173fad1648f5f38d0f88748f
+  retrieved: true

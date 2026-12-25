@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:19:29+00:00'
+evidence_fingerprint: 408871b09c846e3c29ab90dbd9ec2df6245798ad1e7e4b2571cdf2b1390ec25f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-job-runner
+  repository_id: 656400112
+  url: https://github.com/aws-samples/amazon-comprehend-job-runner
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-20T22:15:14Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-comprehend-job-runner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d53d84405e05c0d83e1053c4ff92b2b9d120072c
+  manifest_paths:
+  - src/lambdas/common_layer/package.json
+  - src/lambdas/keyphrase_detection_completed_job/package.json
+  - src/lambdas/start_keyphrase_detection_job/package.json
+  - src/lambdas/start_topic_detection_job/package.json
+  - src/lambdas/topic_detection_complete_job/package.json
+  source_files_inspected:
+  - src/lambdas/keyphrase_detection_completed_job/index.js
+  - src/lambdas/start_keyphrase_detection_job/index.js
+  - src/lambdas/start_topic_detection_job/index.js
+  - src/lambdas/topic_detection_complete_job/index.js
+  repository_tree:
+    status: captured
+    sha: 1ea6d27d8b7ef13b9f20e7303867cdb661582e0b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: You can use Amazon Comprehend to examine the content of a collection of documents to determine common
+    themes. For example, you can give Amazon Comprehend a collection of news articles, and it will determine the
+    subjects, such as sports, politics, or entertainment. The text in the documents doesn't need to be annotated.
+  why_used: You can use Amazon Comprehend to examine the content of a collection of documents to determine common
+    themes. For example, you can give Amazon Comprehend a collection of news articles, and it will determine the
+    subjects, such as sports, politics, or entertainment. The text in the documents doesn't need to be annotated.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - buffer
+    - decode-html
+    - lodash
+    - mysql2
+    - striptags
+    - targz
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/lambdas/keyphrase_detection_completed_job/index.js,
+    src/lambdas/start_keyphrase_detection_job/index.js, src/lambdas/start_topic_detection_job/index.js, src/lambdas/topic_detection_complete_job/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-job-runner/blob/main/README.md
+  path: README.md
+  blob_sha: d53d84405e05c0d83e1053c4ff92b2b9d120072c
+  retrieved: true
+- type: manifest
+  path: src/lambdas/common_layer/package.json
+  blob_sha: 90fee22a691c74d3e4641b4341b1b4314562652f
+  retrieved: true
+- type: manifest
+  path: src/lambdas/keyphrase_detection_completed_job/package.json
+  blob_sha: 562950cbf0a01a3ba163740b543b0e53a9ccd44d
+  retrieved: true
+- type: manifest
+  path: src/lambdas/start_keyphrase_detection_job/package.json
+  blob_sha: 9997584003da24c5620006383bf7369a8329c52f
+  retrieved: true
+- type: manifest
+  path: src/lambdas/start_topic_detection_job/package.json
+  blob_sha: 479a01cb704d3a1399cc1e68fdfc69ed0555073b
+  retrieved: true
+- type: manifest
+  path: src/lambdas/topic_detection_complete_job/package.json
+  blob_sha: 7ef298632634c92edf202726901c79bcbd6d5522
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 21742
+- type: Git tree
+  status: captured
+  sha: 1ea6d27d8b7ef13b9f20e7303867cdb661582e0b
+  truncated: false
+- type: source_file
+  path: src/lambdas/keyphrase_detection_completed_job/index.js
+  blob_sha: e733df437f5fbadc1e17c59572bc36e9567d9645
+  retrieved: true
+- type: source_file
+  path: src/lambdas/start_keyphrase_detection_job/index.js
+  blob_sha: 61768548b78c40255cc083ab657a12a0e0d573d8
+  retrieved: true
+- type: source_file
+  path: src/lambdas/start_topic_detection_job/index.js
+  blob_sha: cb94452adc3a29cbdddcb480c45e2a02b4dfdd9b
+  retrieved: true
+- type: source_file
+  path: src/lambdas/topic_detection_complete_job/index.js
+  blob_sha: f12ae7e90c3b6953efd555ec388cd20acd5819c7
+  retrieved: true

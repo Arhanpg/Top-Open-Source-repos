@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-25T00:52:32+00:00
+Updated: 2026-12-25T09:42:38+00:00
 
 ## Status counts
 
-- evidence_only: 322
+- evidence_only: 341
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -336,6 +336,25 @@ Updated: 2026-12-25T00:52:32+00:00
 | aws-sdk-swift-s3-transfer-manager-942200707 | evidence_only | [aws-sdk-swift-s3-transfer-manager-942200707.md](aws-sdk-swift-s3-transfer-manager-942200707.md) | [aws-sdk-swift-s3-transfer-manager-942200707.yaml](aws-sdk-swift-s3-transfer-manager-942200707.yaml) |
 | aws-sdk-unity-net-226977573 | evidence_only | [aws-sdk-unity-net-226977573.md](aws-sdk-unity-net-226977573.md) | [aws-sdk-unity-net-226977573.yaml](aws-sdk-unity-net-226977573.yaml) |
 | aws-secretsmanager-caching-go-173168715 | evidence_only | [aws-secretsmanager-caching-go-173168715.md](aws-secretsmanager-caching-go-173168715.md) | [aws-secretsmanager-caching-go-173168715.yaml](aws-secretsmanager-caching-go-173168715.yaml) |
+| aws-secretsmanager-caching-java-154230005 | evidence_only | [aws-secretsmanager-caching-java-154230005.md](aws-secretsmanager-caching-java-154230005.md) | [aws-secretsmanager-caching-java-154230005.yaml](aws-secretsmanager-caching-java-154230005.yaml) |
+| aws-secretsmanager-caching-net-177008782 | evidence_only | [aws-secretsmanager-caching-net-177008782.md](aws-secretsmanager-caching-net-177008782.md) | [aws-secretsmanager-caching-net-177008782.yaml](aws-secretsmanager-caching-net-177008782.yaml) |
+| aws-secretsmanager-caching-python-154230305 | evidence_only | [aws-secretsmanager-caching-python-154230305.md](aws-secretsmanager-caching-python-154230305.md) | [aws-secretsmanager-caching-python-154230305.yaml](aws-secretsmanager-caching-python-154230305.yaml) |
+| aws-secretsmanager-jdbc-154230371 | evidence_only | [aws-secretsmanager-jdbc-154230371.md](aws-secretsmanager-jdbc-154230371.md) | [aws-secretsmanager-jdbc-154230371.yaml](aws-secretsmanager-jdbc-154230371.yaml) |
+| aws-security-services-best-practices-727919129 | evidence_only | [aws-security-services-best-practices-727919129.md](aws-security-services-best-practices-727919129.md) | [aws-security-services-best-practices-727919129.yaml](aws-security-services-best-practices-727919129.yaml) |
+| aws-sessionstore-dynamodb-ruby-12163811 | evidence_only | [aws-sessionstore-dynamodb-ruby-12163811.md](aws-sessionstore-dynamodb-ruby-12163811.md) | [aws-sessionstore-dynamodb-ruby-12163811.yaml](aws-sessionstore-dynamodb-ruby-12163811.yaml) |
+| aws-signer-ecs-admission-controller-1055043603 | evidence_only | [aws-signer-ecs-admission-controller-1055043603.md](aws-signer-ecs-admission-controller-1055043603.md) | [aws-signer-ecs-admission-controller-1055043603.yaml](aws-signer-ecs-admission-controller-1055043603.yaml) |
+| aws-signer-notation-plugin-770636372 | evidence_only | [aws-signer-notation-plugin-770636372.md](aws-signer-notation-plugin-770636372.md) | [aws-signer-notation-plugin-770636372.yaml](aws-signer-notation-plugin-770636372.yaml) |
+| aws-sigv4-auth-cassandra-gocql-driver-plugin-304078211 | evidence_only | [aws-sigv4-auth-cassandra-gocql-driver-plugin-304078211.md](aws-sigv4-auth-cassandra-gocql-driver-plugin-304078211.md) | [aws-sigv4-auth-cassandra-gocql-driver-plugin-304078211.yaml](aws-sigv4-auth-cassandra-gocql-driver-plugin-304078211.yaml) |
+| aws-sigv4-auth-cassandra-java-driver-plugin-242829701 | evidence_only | [aws-sigv4-auth-cassandra-java-driver-plugin-242829701.md](aws-sigv4-auth-cassandra-java-driver-plugin-242829701.md) | [aws-sigv4-auth-cassandra-java-driver-plugin-242829701.yaml](aws-sigv4-auth-cassandra-java-driver-plugin-242829701.yaml) |
+| aws-sigv4-auth-cassandra-nodejs-driver-plugin-304341116 | evidence_only | [aws-sigv4-auth-cassandra-nodejs-driver-plugin-304341116.md](aws-sigv4-auth-cassandra-nodejs-driver-plugin-304341116.md) | [aws-sigv4-auth-cassandra-nodejs-driver-plugin-304341116.yaml](aws-sigv4-auth-cassandra-nodejs-driver-plugin-304341116.yaml) |
+| aws-sigv4-auth-cassandra-python-driver-plugin-304424589 | evidence_only | [aws-sigv4-auth-cassandra-python-driver-plugin-304424589.md](aws-sigv4-auth-cassandra-python-driver-plugin-304424589.md) | [aws-sigv4-auth-cassandra-python-driver-plugin-304424589.yaml](aws-sigv4-auth-cassandra-python-driver-plugin-304424589.yaml) |
+| aws-ssm-data-protection-provider-for-aspnet-157776296 | evidence_only | [aws-ssm-data-protection-provider-for-aspnet-157776296.md](aws-ssm-data-protection-provider-for-aspnet-157776296.md) | [aws-ssm-data-protection-provider-for-aspnet-157776296.yaml](aws-ssm-data-protection-provider-for-aspnet-157776296.yaml) |
+| aws-step-functions-data-science-sdk-python-209399090 | evidence_only | [aws-step-functions-data-science-sdk-python-209399090.md](aws-step-functions-data-science-sdk-python-209399090.md) | [aws-step-functions-data-science-sdk-python-209399090.yaml](aws-step-functions-data-science-sdk-python-209399090.yaml) |
+| aws-swf-build-tools-56812172 | evidence_only | [aws-swf-build-tools-56812172.md](aws-swf-build-tools-56812172.md) | [aws-swf-build-tools-56812172.yaml](aws-swf-build-tools-56812172.yaml) |
+| aws-swf-flow-library-64263386 | evidence_only | [aws-swf-flow-library-64263386.md](aws-swf-flow-library-64263386.md) | [aws-swf-flow-library-64263386.yaml](aws-swf-flow-library-64263386.yaml) |
+| aws-toolkit-azure-devops-91133634 | evidence_only | [aws-toolkit-azure-devops-91133634.md](aws-toolkit-azure-devops-91133634.md) | [aws-toolkit-azure-devops-91133634.yaml](aws-toolkit-azure-devops-91133634.yaml) |
+| aws-toolkit-common-232870983 | evidence_only | [aws-toolkit-common-232870983.md](aws-toolkit-common-232870983.md) | [aws-toolkit-common-232870983.yaml](aws-toolkit-common-232870983.yaml) |
+| aws-toolkit-eclipse-1176081 | evidence_only | [aws-toolkit-eclipse-1176081.md](aws-toolkit-eclipse-1176081.md) | [aws-toolkit-eclipse-1176081.yaml](aws-toolkit-eclipse-1176081.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

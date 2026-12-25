@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-25T00:52:33+00:00
+Updated: 2026-12-25T09:42:46+00:00
 
 ## Status counts
 
-- evidence_only: 407
-- insufficient_evidence: 9
+- evidence_only: 425
+- insufficient_evidence: 10
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -352,7 +352,26 @@ Updated: 2026-12-25T00:52:33+00:00
 | bulkdozer-285318280 | evidence_only | [bulkdozer-285318280.md](bulkdozer-285318280.md) | [bulkdozer-285318280.yaml](bulkdozer-285318280.yaml) |
 | bumble-492982151 | evidence_only | [bumble-492982151.md](bumble-492982151.md) | [bumble-492982151.yaml](bumble-492982151.yaml) |
 | bundletool-132104296 | evidence_only | [bundletool-132104296.md](bundletool-132104296.md) | [bundletool-132104296.yaml](bundletool-132104296.yaml) |
+| burst-denoising-118688786 | evidence_only | [burst-denoising-118688786.md](burst-denoising-118688786.md) | [burst-denoising-118688786.yaml](burst-denoising-118688786.yaml) |
+| business-intelligence-group-532803069 | evidence_only | [business-intelligence-group-532803069.md](business-intelligence-group-532803069.md) | [business-intelligence-group-532803069.yaml](business-intelligence-group-532803069.yaml) |
+| butteraugli-51076841 | evidence_only | [butteraugli-51076841.md](butteraugli-51076841.md) | [butteraugli-51076841.yaml](butteraugli-51076841.yaml) |
+| buzzer-616981397 | evidence_only | [buzzer-616981397.md](buzzer-616981397.md) | [buzzer-616981397.yaml](buzzer-616981397.yaml) |
+| byterun-22477645 | evidence_only | [byterun-22477645.md](byterun-22477645.md) | [byterun-22477645.yaml](byterun-22477645.yaml) |
+| bzip2-rpc-56308384 | evidence_only | [bzip2-rpc-56308384.md](bzip2-rpc-56308384.md) | [bzip2-rpc-56308384.yaml](bzip2-rpc-56308384.yaml) |
+| cabal2bazel-131946354 | evidence_only | [cabal2bazel-131946354.md](cabal2bazel-131946354.md) | [cabal2bazel-131946354.yaml](cabal2bazel-131946354.yaml) |
+| cabbie-274211442 | evidence_only | [cabbie-274211442.md](cabbie-274211442.md) | [cabbie-274211442.yaml](cabbie-274211442.yaml) |
+| cad-campaign-anomaly-detector-496414128 | evidence_only | [cad-campaign-anomaly-detector-496414128.md](cad-campaign-anomaly-detector-496414128.md) | [cad-campaign-anomaly-detector-496414128.yaml](cad-campaign-anomaly-detector-496414128.yaml) |
+| cadvisor-20653934 | evidence_only | [cadvisor-20653934.md](cadvisor-20653934.md) | [cadvisor-20653934.yaml](cadvisor-20653934.yaml) |
+| cairn-703128487 | evidence_only | [cairn-703128487.md](cairn-703128487.md) | [cairn-703128487.yaml](cairn-703128487.yaml) |
+| calblink-92317492 | evidence_only | [calblink-92317492.md](calblink-92317492.md) | [calblink-92317492.yaml](calblink-92317492.yaml) |
+| calenviroscreen-38009921 | insufficient_evidence | [calenviroscreen-38009921.md](calenviroscreen-38009921.md) | [calenviroscreen-38009921.yaml](calenviroscreen-38009921.yaml) |
+| caliban-268875034 | evidence_only | [caliban-268875034.md](caliban-268875034.md) | [caliban-268875034.yaml](caliban-268875034.yaml) |
+| caliper-35890978 | evidence_only | [caliper-35890978.md](caliper-35890978.md) | [caliper-35890978.yaml](caliper-35890978.yaml) |
 | callbuilder-33280870 | evidence_only | [callbuilder-33280870.md](callbuilder-33280870.md) | [callbuilder-33280870.yaml](callbuilder-33280870.yaml) |
+| calligator-1252822145 | evidence_only | [calligator-1252822145.md](calligator-1252822145.md) | [calligator-1252822145.yaml](calligator-1252822145.yaml) |
+| calliope-paper-robot-531466875 | evidence_only | [calliope-paper-robot-531466875.md](calliope-paper-robot-531466875.md) | [calliope-paper-robot-531466875.yaml](calliope-paper-robot-531466875.yaml) |
+| cameraraw-22998478 | evidence_only | [cameraraw-22998478.md](cameraraw-22998478.md) | [cameraraw-22998478.yaml](cameraraw-22998478.yaml) |
+| cameratrapai-853459855 | evidence_only | [cameratrapai-853459855.md](cameratrapai-853459855.md) | [cameratrapai-853459855.yaml](cameratrapai-853459855.yaml) |
 | causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |
 | cfu-playground-346151420 | evidence_only | [cfu-playground-346151420.md](cfu-playground-346151420.md) | [cfu-playground-346151420.yaml](cfu-playground-346151420.yaml) |
 | channelplate-5511393 | evidence_only | [channelplate-5511393.md](channelplate-5511393.md) | [channelplate-5511393.yaml](channelplate-5511393.yaml) |

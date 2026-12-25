@@ -1,0 +1,146 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:20:14+00:00'
+evidence_fingerprint: 76ccceffd22ea7bcc40cbeaf9303f968b08c5f07f46eee67abd6bac3f9e3e07d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/ui5-fs
+  repository_id: 126844129
+  url: https://github.com/SAP/ui5-fs
+  description: 'UI5 CLI: File System Abstraction'
+  default_branch: v4
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-13T10:02:29Z'
+  stars: 24
+  readme_url: https://github.com/SAP/ui5-fs/blob/v4/README.md
+  readme_path: README.md
+  readme_sha: e89fcd38f7f0430efaf8bf688da66e4b47c0d395
+  manifest_paths:
+  - package.json
+  - test/fixtures/application.a/package.json
+  - test/fixtures/application.b/package.json
+  - test/fixtures/glob/package.json
+  - test/fixtures/library.l/package.json
+  - test/fixtures/glob/application.a/package.json
+  source_files_inspected:
+  - lib/AbstractReader.js
+  - lib/AbstractReaderWriter.js
+  - lib/adapters/AbstractAdapter.js
+  - lib/adapters/FileSystem.js
+  repository_tree:
+    status: captured
+    sha: 0910a5acdf796f8ad546058249f1b83daedf17da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> ⚠️ **REPOSITORY MOVED** > > The @ui5/fs package is now maintained in the UI5 CLI monorepo. This repository
+    contains the code up to and including CLI version 4, with further development continuing in the monorepo. >
+    > - **New location**: https://github.com/UI5/cli/tree/main/packages/fs > - **Issues & PRs**: Please submit to
+    the monorepo > - **Latest releases**: Available from the monorepo'
+  why_used: 'UI5 CLI: File System Abstraction'
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - '@istanbuljs/esm-loader-hook'
+    - '@ui5/logger'
+    - ava
+    - check-engine-light
+    - chokidar-cli
+    - collection
+    - cross-env
+    - docdash
+    - escape-string-regexp
+    - eslint
+    - eslint-config-google
+    - eslint-plugin-ava
+    - eslint-plugin-jsdoc
+    - esmock
+    - globals
+    - globby
+    - graceful-fs
+    - jsdoc
+    - knip
+    - library.d
+    - micromatch
+    - minimatch
+    - nyc
+    - open-cli
+    - pretty-hrtime
+    - random-int
+    - rimraf
+    - sinon
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/AbstractReader.js,
+    lib/AbstractReaderWriter.js, lib/adapters/AbstractAdapter.js, lib/adapters/FileSystem.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/ui5-fs/blob/v4/README.md
+  path: README.md
+  blob_sha: e89fcd38f7f0430efaf8bf688da66e4b47c0d395
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5aaa0ac49c443894c2a7e1c690d034ddc6cfc84c
+  retrieved: true
+- type: manifest
+  path: test/fixtures/application.a/package.json
+  blob_sha: 7da37b86a56c7453cae82df9d07810384c91465d
+  retrieved: true
+- type: manifest
+  path: test/fixtures/application.b/package.json
+  blob_sha: 0243e3a900109ec3924c0abdc2847d47f040641c
+  retrieved: true
+- type: manifest
+  path: test/fixtures/glob/package.json
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: test/fixtures/library.l/package.json
+  blob_sha: db52483b8d57f0f48fc4aeafd2378a725a66b62c
+  retrieved: true
+- type: manifest
+  path: test/fixtures/glob/application.a/package.json
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    JavaScript: 289213
+- type: Git tree
+  status: captured
+  sha: 0910a5acdf796f8ad546058249f1b83daedf17da
+  truncated: false
+- type: source_file
+  path: lib/AbstractReader.js
+  blob_sha: 8f5c3632f832ad2408d9de5a1aa00112987a92a7
+  retrieved: true
+- type: source_file
+  path: lib/AbstractReaderWriter.js
+  blob_sha: 9e07da5ef889c0f0f539d29f731cb55b47a5600b
+  retrieved: true
+- type: source_file
+  path: lib/adapters/AbstractAdapter.js
+  blob_sha: 9d50fe5f94795f09e8b62949826c805896d90c07
+  retrieved: true
+- type: source_file
+  path: lib/adapters/FileSystem.js
+  blob_sha: d086fac40dd452f7b9453192fa79d40d313bc835
+  retrieved: true

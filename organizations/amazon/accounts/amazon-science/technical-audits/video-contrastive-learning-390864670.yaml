@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:27:57+00:00'
+evidence_fingerprint: 5b2f16d7bdaa543b1eaa09d6f1a94926b3df921bba19b660f4625da0ce6667a0
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/video-contrastive-learning
+  repository_id: 390864670
+  url: https://github.com/amazon-science/video-contrastive-learning
+  description: Video Contrastive Learning with Global Context, ICCVW 2021
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-30T16:01:15Z'
+  stars: 162
+  readme_url: https://github.com/amazon-science/video-contrastive-learning/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 643830564a134dcf1c80174b8555c1ccde0d4746
+  manifest_paths: []
+  source_files_inspected:
+  - dataset/__init__.py
+  - dataset/dataset_builder.py
+  - dataset/dataset_downstream.py
+  - dataset/dataset_kinetics.py
+  repository_tree:
+    status: captured
+    sha: ecef2a5a36cf9388901e93d2956312166c1a12b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the official PyTorch implementation of our VCLR paper.
+  why_used: Video Contrastive Learning with Global Context, ICCVW 2021
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: dataset/__init__.py,
+    dataset/dataset_builder.py, dataset/dataset_downstream.py, dataset/dataset_kinetics.py'
+  setup_and_usage:
+  - 'Installation: - Step1: Install mmaction2'
+  - 'Installation: To make sure the results can be reproduced, please use our forked version of mmaction2 (version:
+    0.11.0):'
+  - 'Installation: git clone https://github.com/KuangHaofei/mmaction2'
+  - 'Installation: - Step2: Prepare the pretrained weights'
+  - 'Installation: Our pretrained backbone have different format with the backbone of mmaction2, it should be transferred
+    to mmaction2 format. We provide the transferred version of our K400 pretrained weights, TSN and TSM. We also
+    provide the script for transferring weights, you can find it here.'
+  - 'Installation: Moving the pretrained weights to checkpoints directory:'
+  - 'Installation: wget https://haofeik-data.s3.amazonaws.com/VCLR/pretrained/vclr_mm.pth'
+  - 'Installation: wget https://haofeik-data.s3.amazonaws.com/VCLR/pretrained/vclr_mm_tsm.pth'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/video-contrastive-learning/blob/main/README.md
+  path: README.md
+  blob_sha: 643830564a134dcf1c80174b8555c1ccde0d4746
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 123988
+    Shell: 2445
+- type: Git tree
+  status: captured
+  sha: ecef2a5a36cf9388901e93d2956312166c1a12b1
+  truncated: false
+- type: source_file
+  path: dataset/__init__.py
+  blob_sha: 5ba7f03f0f1da3a4f9f427852c3da24d3f3be03e
+  retrieved: true
+- type: source_file
+  path: dataset/dataset_builder.py
+  blob_sha: f0250dce8bb887b1c8f16647f7d579dc40a805cf
+  retrieved: true
+- type: source_file
+  path: dataset/dataset_downstream.py
+  blob_sha: d1186640c059f87891192112be98f5eb49aeb161
+  retrieved: true
+- type: source_file
+  path: dataset/dataset_kinetics.py
+  blob_sha: ff46dc462160e5720ab424d68157cf2970e86e2a
+  retrieved: true

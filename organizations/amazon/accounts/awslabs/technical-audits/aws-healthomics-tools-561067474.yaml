@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:19:37+00:00'
+evidence_fingerprint: 9179119ab8ee2fd48e7565108cc430bfa56e959bbd0e2ec3dbc6cca55521ddc1
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-healthomics-tools
+  repository_id: 561067474
+  url: https://github.com/awslabs/aws-healthomics-tools
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T09:03:33Z'
+  stars: 44
+  readme_url: https://github.com/awslabs/aws-healthomics-tools/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 192f16db0e3c7101cc0746dcc0ccabb538dacaf4
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - omics/cli/rerun/__main__.py
+  - omics/cli/run_analyzer/__main__.py
+  - omics/cli/run_dashboard/__main__.py
+  repository_tree:
+    status: captured
+    sha: d055df000b818bba37cb1f2b02028ce427b7eac5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: SDK and CLI Tools for working with the AWS HealthOmics Service.
+  why_used: SDK and CLI Tools for working with the AWS HealthOmics Service.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - bokeh
+    - boto3
+    - boto3-stubs
+    - botocore-stubs
+    - docopt
+    - mypy-boto3-omics
+    - pandas
+    - pillow
+    - pygments
+    - python-dateutil
+    - requests
+    - s3transfer
+    - tornado
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: omics/cli/rerun/__main__.py,
+    omics/cli/run_analyzer/__main__.py, omics/cli/run_dashboard/__main__.py, omics/__init__.py'
+  setup_and_usage:
+  - 'Installation: AWS HealthOmics Tools is available through pypi. To install, type:'
+  - 'Installation: pip install aws-healthomics-tools'
+  - 'Basic Usage: The TransferManager class makes it easy to download files from a AWS HealthOmics reference or
+    read set. By default the files are saved to the current directory, or you can specify a custom location with
+    the directory parameter.'
+  - 'Basic Usage: from omics.common.omics_file_types import ReadSetFileName, ReferenceFileName, ReadSetFileType'
+  - 'Basic Usage: from omics.transfer.manager import TransferManager'
+  - 'Basic Usage: from omics.transfer.config import TransferConfig'
+  - 'Basic Usage: REFERENCE_STORE_ID = " "'
+  - 'Basic Usage: SEQUENCE_STORE_ID = " "'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-healthomics-tools/blob/main/README.md
+  path: README.md
+  blob_sha: 192f16db0e3c7101cc0746dcc0ccabb538dacaf4
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 5d1878c17f2770ca6ceb413ba33ff459700bd6ce
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 73210814a1b8119e701018331f1668a6c63911e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 333423
+    Makefile: 1148
+- type: Git tree
+  status: captured
+  sha: d055df000b818bba37cb1f2b02028ce427b7eac5
+  truncated: false
+- type: source_file
+  path: omics/cli/rerun/__main__.py
+  blob_sha: 56248d6a217840316ca60db5a409ba272f1013d9
+  retrieved: true
+- type: source_file
+  path: omics/cli/run_analyzer/__main__.py
+  blob_sha: 185274a4ee0392cd9015b175b0090eb911d5fb3b
+  retrieved: true
+- type: source_file
+  path: omics/cli/run_dashboard/__main__.py
+  blob_sha: 89bf12f3c3872f6c8eb7f03c55d17b872c08f381
+  retrieved: true
+- type: source_file
+  path: omics/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

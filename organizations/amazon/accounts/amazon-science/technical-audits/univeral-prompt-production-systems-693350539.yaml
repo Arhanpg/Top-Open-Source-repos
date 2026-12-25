@@ -1,0 +1,112 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:23:33+00:00'
+evidence_fingerprint: 91450008116edb642497b0767ee669bbe90fb65428046d8a35f7aa88bf925938
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/univeral-prompt-production-systems
+  repository_id: 693350539
+  url: https://github.com/amazon-science/univeral-prompt-production-systems
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-09-29T07:39:54Z'
+  stars: 5
+  readme_url: https://github.com/amazon-science/univeral-prompt-production-systems/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5d5e4c9060d7348c3dbbe8fbdbf546c4d144e8a0
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/multi_task_data/data_args.py
+  - src/multi_task_data/lightning_data_wrapper.py
+  repository_tree:
+    status: captured
+    sha: ada0bbf79a0c76a05fa322ef18cf35d676b56bb2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The source code uses the huggingface implementation of transformers adapted for multitask training. The
+    code in this repo replicates results of the paper On Conditional and Compositional Language Model Differentiable
+    Prompting. Our paper was accepted at IJCAI 2023 (https://arxiv.org/abs/2307.01446).
+  why_used: The source code uses the huggingface implementation of transformers adapted for multitask training.
+    The code in this repo replicates results of the paper On Conditional and Compositional Language Model Differentiable
+    Prompting. Our paper was accepted at IJCAI 2023 (https://arxiv.org/abs/2307.01446).
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - comet_ml
+    - datasets
+    - pytorch-lightning
+    - pyyaml
+    - scikit-learn
+    - swifter
+    - torch
+    - torchsort
+    - torchvision
+    - tqdm
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/multi_task_data/__init__.py,
+    src/multi_task_data/data_args.py, src/multi_task_data/lightning_data_wrapper.py'
+  setup_and_usage:
+  - 'Usage: usage: run.py [-h] --model_name_or_path MODEL_NAME_OR_PATH'
+  - 'Usage: [--model_variation MODEL_VARIATION] [--config_name CONFIG_NAME]'
+  - 'Usage: [--tokenizer_name TOKENIZER_NAME]'
+  - 'Usage: [--length_penalty LENGTH_PENALTY] [--num_beams NUM_BEAMS]'
+  - 'Usage: [--cache_dir CACHE_DIR]'
+  - 'Usage: [--freeze_encoder_layers FREEZE_ENCODER_LAYERS]'
+  - 'Usage: [--freeze_decoder_layers FREEZE_DECODER_LAYERS]'
+  - 'Usage: [--unfreeze_up_proj [UNFREEZE_UP_PROJ]]'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/univeral-prompt-production-systems/blob/main/README.md
+  path: README.md
+  blob_sha: 5d5e4c9060d7348c3dbbe8fbdbf546c4d144e8a0
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3c17af77c9ebb2fc26b6ed6c592add207538b35c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 312263
+    Shell: 25916
+- type: Git tree
+  status: captured
+  sha: ada0bbf79a0c76a05fa322ef18cf35d676b56bb2
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/multi_task_data/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/multi_task_data/data_args.py
+  blob_sha: ebcf2ab4940b1ff3b9d80bf746529917513d025d
+  retrieved: true
+- type: source_file
+  path: src/multi_task_data/lightning_data_wrapper.py
+  blob_sha: a6c98e51ccf31d5da34e58feb00171182cdf6470
+  retrieved: true

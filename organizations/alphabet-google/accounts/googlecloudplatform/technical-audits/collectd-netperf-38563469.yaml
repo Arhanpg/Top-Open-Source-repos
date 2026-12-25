@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:23:25+00:00'
+evidence_fingerprint: 9cf6d644669b125fb0a5c5e06a443f2004715b9c91ff3d88016db586477d5f9e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/collectd-netperf
+  repository_id: 38563469
+  url: https://github.com/GoogleCloudPlatform/collectd-netperf
+  description: null
+  default_branch: netperf-master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-12-08T13:47:24Z'
+  stars: 19
+  readme_url: https://github.com/GoogleCloudPlatform/collectd-netperf/blob/netperf-master/README
+  readme_path: README
+  readme_sha: 1572bd9456128943dbd8cba627b7dfcee528e6ef
+  manifest_paths:
+  - src/nanopb/docs/Makefile
+  - src/nanopb/tests/Makefile
+  - src/nanopb/generator/proto/Makefile
+  source_files_inspected:
+  - src/aggregation.c
+  - src/amqp.c
+  - src/apache.c
+  - src/apcups.c
+  repository_tree:
+    status: captured
+    sha: 74538dce0bfe16e4bd00e16dab25d8647f2b66c1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: collectd - System information collection daemon ================================================= http://collectd.org/
+  why_used: collectd - System information collection daemon ================================================= http://collectd.org/
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Perl
+    - PHP
+    - Python
+    - Java
+    - Protocol Buffer
+    - JavaScript
+    - Shell
+    - CMake
+    - Yacc
+    - Lex
+    - CSS
+    - Ruby
+    - Makefile
+    - C++
+    - Batchfile
+    - ApacheConf
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aggregation.c,
+    src/amqp.c, src/apache.c, src/apcups.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/collectd-netperf/blob/netperf-master/README
+  path: README
+  blob_sha: 1572bd9456128943dbd8cba627b7dfcee528e6ef
+  retrieved: true
+- type: manifest
+  path: src/nanopb/docs/Makefile
+  blob_sha: 0dbd97cfec34274421a07705ae6143eabde56115
+  retrieved: true
+- type: manifest
+  path: src/nanopb/tests/Makefile
+  blob_sha: cee6bf67eb681075903746e5c64723e73072db42
+  retrieved: true
+- type: manifest
+  path: src/nanopb/generator/proto/Makefile
+  blob_sha: 89bfe52864ecfe9a00e94d8be2c6090528a8d0d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 3506842
+    Perl: 1026099
+    PHP: 131827
+    Python: 107240
+    Java: 94876
+    Protocol Buffer: 69574
+    JavaScript: 35485
+    Shell: 31324
+    CMake: 8196
+    Yacc: 5718
+    Lex: 4869
+    CSS: 4568
+    Ruby: 3661
+    Makefile: 1925
+    C++: 749
+    Batchfile: 435
+    ApacheConf: 105
+- type: Git tree
+  status: captured
+  sha: 74538dce0bfe16e4bd00e16dab25d8647f2b66c1
+  truncated: false
+- type: source_file
+  path: src/aggregation.c
+  blob_sha: 8175c66c18fb14ded8b5a4be282a9cf4e1a418c0
+  retrieved: true
+- type: source_file
+  path: src/amqp.c
+  blob_sha: 97359cfd394facc2fa81669385c3bedecd019d98
+  retrieved: true
+- type: source_file
+  path: src/apache.c
+  blob_sha: 0c6318e30f31fd02b75a6f7ecf19e1dea334ce8b
+  retrieved: true
+- type: source_file
+  path: src/apcups.c
+  blob_sha: be7673c5df9e1854ed1c32e0a2b55f89561dac3c
+  retrieved: true

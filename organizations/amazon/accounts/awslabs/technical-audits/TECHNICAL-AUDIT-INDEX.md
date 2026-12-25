@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-25T00:52:41+00:00
+Updated: 2026-12-25T09:42:42+00:00
 
 ## Status counts
 
-- evidence_only: 380
+- evidence_only: 398
 
 ## Repository dossiers
 
@@ -358,6 +358,24 @@ Updated: 2026-12-25T00:52:41+00:00
 | aws-greengrass-labs-telemetry-influxdbpublisher-429533950 | evidence_only | [aws-greengrass-labs-telemetry-influxdbpublisher-429533950.md](aws-greengrass-labs-telemetry-influxdbpublisher-429533950.md) | [aws-greengrass-labs-telemetry-influxdbpublisher-429533950.yaml](aws-greengrass-labs-telemetry-influxdbpublisher-429533950.yaml) |
 | aws-greengrass-labs-tes-router-431651646 | evidence_only | [aws-greengrass-labs-tes-router-431651646.md](aws-greengrass-labs-tes-router-431651646.md) | [aws-greengrass-labs-tes-router-431651646.yaml](aws-greengrass-labs-tes-router-431651646.yaml) |
 | aws-greengrass-labs-webrtc-394502817 | evidence_only | [aws-greengrass-labs-webrtc-394502817.md](aws-greengrass-labs-webrtc-394502817.md) | [aws-greengrass-labs-webrtc-394502817.yaml](aws-greengrass-labs-webrtc-394502817.yaml) |
+| aws-groundstation-eos-pipeline-315722947 | evidence_only | [aws-groundstation-eos-pipeline-315722947.md](aws-groundstation-eos-pipeline-315722947.md) | [aws-groundstation-eos-pipeline-315722947.yaml](aws-groundstation-eos-pipeline-315722947.yaml) |
+| aws-healthomics-extension-1146270566 | evidence_only | [aws-healthomics-extension-1146270566.md](aws-healthomics-extension-1146270566.md) | [aws-healthomics-extension-1146270566.yaml](aws-healthomics-extension-1146270566.yaml) |
+| aws-healthomics-tools-561067474 | evidence_only | [aws-healthomics-tools-561067474.md](aws-healthomics-tools-561067474.md) | [aws-healthomics-tools-561067474.yaml](aws-healthomics-tools-561067474.yaml) |
+| aws-iam-aad-127008862 | evidence_only | [aws-iam-aad-127008862.md](aws-iam-aad-127008862.md) | [aws-iam-aad-127008862.yaml](aws-iam-aad-127008862.yaml) |
+| aws-iam-access-analyzer-policy-validation-config-rule-674727508 | evidence_only | [aws-iam-access-analyzer-policy-validation-config-rule-674727508.md](aws-iam-access-analyzer-policy-validation-config-rule-674727508.md) | [aws-iam-access-analyzer-policy-validation-config-rule-674727508.yaml](aws-iam-access-analyzer-policy-validation-config-rule-674727508.yaml) |
+| aws-iam-generator-97280556 | evidence_only | [aws-iam-generator-97280556.md](aws-iam-generator-97280556.md) | [aws-iam-generator-97280556.yaml](aws-iam-generator-97280556.yaml) |
+| aws-iatk-653291515 | evidence_only | [aws-iatk-653291515.md](aws-iatk-653291515.md) | [aws-iatk-653291515.yaml](aws-iatk-653291515.yaml) |
+| aws-icons-for-plantuml-182876983 | evidence_only | [aws-icons-for-plantuml-182876983.md](aws-icons-for-plantuml-182876983.md) | [aws-icons-for-plantuml-182876983.yaml](aws-icons-for-plantuml-182876983.yaml) |
+| aws-image-builder-document-generator-266735908 | evidence_only | [aws-image-builder-document-generator-266735908.md](aws-image-builder-document-generator-266735908.md) | [aws-image-builder-document-generator-266735908.yaml](aws-image-builder-document-generator-266735908.yaml) |
+| aws-innovation-sandbox-355358186 | evidence_only | [aws-innovation-sandbox-355358186.md](aws-innovation-sandbox-355358186.md) | [aws-innovation-sandbox-355358186.yaml](aws-innovation-sandbox-355358186.yaml) |
+| aws-iot-analytics-notebook-containers-144882506 | evidence_only | [aws-iot-analytics-notebook-containers-144882506.md](aws-iot-analytics-notebook-containers-144882506.md) | [aws-iot-analytics-notebook-containers-144882506.yaml](aws-iot-analytics-notebook-containers-144882506.yaml) |
+| aws-iot-certificate-vending-machine-127453394 | evidence_only | [aws-iot-certificate-vending-machine-127453394.md](aws-iot-certificate-vending-machine-127453394.md) | [aws-iot-certificate-vending-machine-127453394.yaml](aws-iot-certificate-vending-machine-127453394.yaml) |
+| aws-iot-client-185253227 | evidence_only | [aws-iot-client-185253227.md](aws-iot-client-185253227.md) | [aws-iot-client-185253227.yaml](aws-iot-client-185253227.yaml) |
+| aws-iot-core-accelerators-213750286 | evidence_only | [aws-iot-core-accelerators-213750286.md](aws-iot-core-accelerators-213750286.md) | [aws-iot-core-accelerators-213750286.yaml](aws-iot-core-accelerators-213750286.yaml) |
+| aws-iot-core-credential-provider-session-helper-599767892 | evidence_only | [aws-iot-core-credential-provider-session-helper-599767892.md](aws-iot-core-credential-provider-session-helper-599767892.md) | [aws-iot-core-credential-provider-session-helper-599767892.yaml](aws-iot-core-credential-provider-session-helper-599767892.yaml) |
+| aws-iot-core-integration-with-nvidia-deepstream-246167034 | evidence_only | [aws-iot-core-integration-with-nvidia-deepstream-246167034.md](aws-iot-core-integration-with-nvidia-deepstream-246167034.md) | [aws-iot-core-integration-with-nvidia-deepstream-246167034.yaml](aws-iot-core-integration-with-nvidia-deepstream-246167034.yaml) |
+| aws-iot-core-websockets-194748442 | evidence_only | [aws-iot-core-websockets-194748442.md](aws-iot-core-websockets-194748442.md) | [aws-iot-core-websockets-194748442.yaml](aws-iot-core-websockets-194748442.yaml) |
+| aws-iot-device-client-314410175 | evidence_only | [aws-iot-device-client-314410175.md](aws-iot-device-client-314410175.md) | [aws-iot-device-client-314410175.yaml](aws-iot-device-client-314410175.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

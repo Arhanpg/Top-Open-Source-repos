@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:39:57+00:00'
+evidence_fingerprint: 9f291997e539faccc48d177fc70ef784a37eab174ca3988b8fa57a0538d62e9d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-call-recording-cost-optimizer
+  repository_id: 496218287
+  url: https://github.com/aws-samples/amazon-connect-call-recording-cost-optimizer
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-24T17:53:17Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-connect-call-recording-cost-optimizer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 28513e0d712ead75e02c3fe5ee898847ba56d941
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - app.py
+  - lib/convert/convert_stack.py
+  - cdk-deploy.sh
+  - lambda-layers/layer-ffmpeg/build_layer_x86.sh
+  repository_tree:
+    status: captured
+    sha: 0f5e4fd1a40f2c9980eb09eb0c1f31cd6b6cf902
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This solution enables you to reduce the storage cost of archived contact center call recordings, by automating
+    scheduling, storage tiering, and resampling of contact center call recording files. The solution is designed
+    as serverless asynchronous workflow, utilizing AWS Step Functions, Amazon SQS, and AWS Lambda.
+  why_used: This solution enables you to reduce the storage cost of archived contact center call recordings, by
+    automating scheduling, storage tiering, and resampling of contact center call recording files. The solution
+    is designed as serverless asynchronous workflow, utilizing AWS Step Functions, Amazon SQS, and AWS Lambda.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - constructs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, lib/convert/convert_stack.py,
+    cdk-deploy.sh, lambda-layers/layer-ffmpeg/build_layer_x86.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-call-recording-cost-optimizer/blob/main/README.md
+  path: README.md
+  blob_sha: 28513e0d712ead75e02c3fe5ee898847ba56d941
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 4894ffec4f65f1351aafb86a39ad0ee4608cf94f
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: dee012baa6aaa173be8eefd857ac8e9a4d677780
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27035
+    Shell: 667
+- type: Git tree
+  status: captured
+  sha: 0f5e4fd1a40f2c9980eb09eb0c1f31cd6b6cf902
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: c6f7abb553433c548e9f68475ed37b64c32f3632
+  retrieved: true
+- type: source_file
+  path: lib/convert/convert_stack.py
+  blob_sha: b67a21fefb0dfa2d248b620c9d48864830717cd2
+  retrieved: true
+- type: source_file
+  path: cdk-deploy.sh
+  blob_sha: 04df3767a30bd2399e94a9f7cabc9b021e637f39
+  retrieved: true
+- type: source_file
+  path: lambda-layers/layer-ffmpeg/build_layer_x86.sh
+  blob_sha: 1a11f9cd4c01e9608acb5ad9f671bed08217ff1c
+  retrieved: true

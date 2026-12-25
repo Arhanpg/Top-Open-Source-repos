@@ -1,10 +1,11 @@
 # Technical audits — azure
 
-Updated: 2026-12-25T00:52:26+00:00
+Updated: 2026-12-25T09:42:35+00:00
 
 ## Status counts
 
-- evidence_only: 387
+- evidence_only: 404
+- insufficient_evidence: 1
 
 ## Repository dossiers
 
@@ -394,6 +395,24 @@ Updated: 2026-12-25T00:52:26+00:00
 | kdd2017r-95235201 | evidence_only | [kdd2017r-95235201.md](kdd2017r-95235201.md) | [kdd2017r-95235201.yaml](kdd2017r-95235201.yaml) |
 | keyvault-accesspolicytorbac-comparetool-585359948 | evidence_only | [keyvault-accesspolicytorbac-comparetool-585359948.md](keyvault-accesspolicytorbac-comparetool-585359948.md) | [keyvault-accesspolicytorbac-comparetool-585359948.yaml](keyvault-accesspolicytorbac-comparetool-585359948.yaml) |
 | keyvault-automated-secret-rotation-functions-810962275 | evidence_only | [keyvault-automated-secret-rotation-functions-810962275.md](keyvault-automated-secret-rotation-functions-810962275.md) | [keyvault-automated-secret-rotation-functions-810962275.yaml](keyvault-automated-secret-rotation-functions-810962275.yaml) |
+| keyvault-rotation-template-powershell-325616145 | insufficient_evidence | [keyvault-rotation-template-powershell-325616145.md](keyvault-rotation-template-powershell-325616145.md) | [keyvault-rotation-template-powershell-325616145.yaml](keyvault-rotation-template-powershell-325616145.yaml) |
 | keyvault-secrets-rotation-aadapp-powershell-583742268 | evidence_only | [keyvault-secrets-rotation-aadapp-powershell-583742268.md](keyvault-secrets-rotation-aadapp-powershell-583742268.md) | [keyvault-secrets-rotation-aadapp-powershell-583742268.yaml](keyvault-secrets-rotation-aadapp-powershell-583742268.yaml) |
 | keyvault-secrets-rotation-cosmosdb-powershell-325853158 | evidence_only | [keyvault-secrets-rotation-cosmosdb-powershell-325853158.md](keyvault-secrets-rotation-cosmosdb-powershell-325853158.md) | [keyvault-secrets-rotation-cosmosdb-powershell-325853158.yaml](keyvault-secrets-rotation-cosmosdb-powershell-325853158.yaml) |
+| keyvault-secrets-rotation-redis-powershell-325703300 | evidence_only | [keyvault-secrets-rotation-redis-powershell-325703300.md](keyvault-secrets-rotation-redis-powershell-325703300.md) | [keyvault-secrets-rotation-redis-powershell-325703300.yaml](keyvault-secrets-rotation-redis-powershell-325703300.yaml) |
+| keyvault-secrets-rotation-storageaccount-powershell-325664416 | evidence_only | [keyvault-secrets-rotation-storageaccount-powershell-325664416.md](keyvault-secrets-rotation-storageaccount-powershell-325664416.md) | [keyvault-secrets-rotation-storageaccount-powershell-325664416.yaml](keyvault-secrets-rotation-storageaccount-powershell-325664416.yaml) |
+| keyvault-secrets-rotation-template-powershell-325624093 | evidence_only | [keyvault-secrets-rotation-template-powershell-325624093.md](keyvault-secrets-rotation-template-powershell-325624093.md) | [keyvault-secrets-rotation-template-powershell-325624093.yaml](keyvault-secrets-rotation-template-powershell-325624093.yaml) |
+| kubernetes-windows-gpu-device-plugin-964240392 | evidence_only | [kubernetes-windows-gpu-device-plugin-964240392.md](kubernetes-windows-gpu-device-plugin-964240392.md) | [kubernetes-windows-gpu-device-plugin-964240392.yaml](kubernetes-windows-gpu-device-plugin-964240392.yaml) |
+| kusto-lightingest-647656602 | evidence_only | [kusto-lightingest-647656602.md](kusto-lightingest-647656602.md) | [kusto-lightingest-647656602.yaml](kusto-lightingest-647656602.yaml) |
+| labservices-425013702 | evidence_only | [labservices-425013702.md](labservices-425013702.md) | [labservices-425013702.yaml](labservices-425013702.yaml) |
+| lamp-153195716 | evidence_only | [lamp-153195716.md](lamp-153195716.md) | [lamp-153195716.yaml](lamp-153195716.yaml) |
+| liftnshiftplus-110569911 | evidence_only | [liftnshiftplus-110569911.md](liftnshiftplus-110569911.md) | [liftnshiftplus-110569911.yaml](liftnshiftplus-110569911.yaml) |
+| linuxpatchextension-235871407 | evidence_only | [linuxpatchextension-235871407.md](linuxpatchextension-235871407.md) | [linuxpatchextension-235871407.yaml](linuxpatchextension-235871407.yaml) |
+| linuxtoolbox-523919462 | evidence_only | [linuxtoolbox-523919462.md](linuxtoolbox-523919462.md) | [linuxtoolbox-523919462.yaml](linuxtoolbox-523919462.yaml) |
+| linuxtoolboxdevkit-526263204 | evidence_only | [linuxtoolboxdevkit-526263204.md](linuxtoolboxdevkit-526263204.md) | [linuxtoolboxdevkit-526263204.yaml](linuxtoolboxdevkit-526263204.yaml) |
+| llm-fine-tuning-azure-778821166 | evidence_only | [llm-fine-tuning-azure-778821166.md](llm-fine-tuning-azure-778821166.md) | [llm-fine-tuning-azure-778821166.yaml](llm-fine-tuning-azure-778821166.yaml) |
+| logic-apps-automation-1250745995 | evidence_only | [logic-apps-automation-1250745995.md](logic-apps-automation-1250745995.md) | [logic-apps-automation-1250745995.yaml](logic-apps-automation-1250745995.yaml) |
+| logicappsagentchat-1005898974 | evidence_only | [logicappsagentchat-1005898974.md](logicappsagentchat-1005898974.md) | [logicappsagentchat-1005898974.yaml](logicappsagentchat-1005898974.yaml) |
+| logicappstemplates-794199964 | evidence_only | [logicappstemplates-794199964.md](logicappstemplates-794199964.md) | [logicappstemplates-794199964.yaml](logicappstemplates-794199964.yaml) |
+| logicappsux-399618999 | evidence_only | [logicappsux-399618999.md](logicappsux-399618999.md) | [logicappsux-399618999.yaml](logicappsux-399618999.yaml) |
+| logicappsuxredesign-1042223949 | evidence_only | [logicappsuxredesign-1042223949.md](logicappsuxredesign-1042223949.md) | [logicappsuxredesign-1042223949.yaml](logicappsuxredesign-1042223949.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |

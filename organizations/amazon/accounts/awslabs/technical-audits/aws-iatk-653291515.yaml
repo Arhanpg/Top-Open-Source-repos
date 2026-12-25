@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:25:26+00:00'
+evidence_fingerprint: 10e1d71f281e05d41b79c17e1ab19541680f07429a9c49b6e1c9c75fab0567d3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iatk
+  repository_id: 653291515
+  url: https://github.com/awslabs/aws-iatk
+  description: null
+  default_branch: develop
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-08T02:04:12Z'
+  stars: 99
+  readme_url: https://github.com/awslabs/aws-iatk/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 24973f527fdd9a78cf7c1273522d4c0244139063
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - requirements.txt
+  - python-client/Makefile
+  - python-client/pyproject.toml
+  - python-client/setup.py
+  source_files_inspected:
+  - cmd/iatk/main.go
+  - cmd/rpcspecs/main.go
+  - internal/pkg/aws/config/config.go
+  - internal/pkg/aws/config/config_test.go
+  repository_tree:
+    status: captured
+    sha: 785d88f99b33988eaa6727ad2ce14efe74a7748b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ':warning: **AWS Integrated Application Test Kit is under Public Preview**'
+  why_used: ':warning: **AWS Integrated Application Test Kit is under Public Preview**'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/cloudformation
+    - github.com/aws/aws-sdk-go-v2/service/eventbridge
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/lambda
+    - github.com/aws/aws-sdk-go-v2/service/resourcegroupstaggingapi
+    - github.com/aws/aws-sdk-go-v2/service/schemas
+    - github.com/aws/aws-sdk-go-v2/service/sfn
+    - github.com/aws/aws-sdk-go-v2/service/sns
+    - github.com/aws/aws-sdk-go-v2/service/sqs
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/aws-sdk-go-v2/service/xray
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/getkin/kin-openapi
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/swag
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/invopop/yaml
+    - github.com/jmespath/go-jmespath
+    - github.com/josharian/intern
+    - github.com/mailru/easyjson
+    - github.com/mohae/deepcopy
+    - github.com/perimeterx/marshmallow
+    - github.com/pmezard/go-difflib
+    - github.com/rs/xid
+    - github.com/santhosh-tekuri/jsonschema/v4
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - golang.org/x/exp
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - mkdocs-git-revision-date-plugin
+    - mkdocs-material
+    build_and_package_tools:
+    - Go module manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/iatk/main.go,
+    cmd/rpcspecs/main.go, internal/pkg/aws/config/config.go, internal/pkg/aws/config/config_test.go'
+  setup_and_usage:
+  - 'Getting Started: For a detailed walkthrough, see the tutorial or examples.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iatk/blob/develop/README.md
+  path: README.md
+  blob_sha: 24973f527fdd9a78cf7c1273522d4c0244139063
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 79a951b1d4c1832fa15a0c34ac4ac425bdcaeb71
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c2f5743e45cae0937baf8a8c04e70d904358ec23
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 618a4e0ce9bb18914984650e1d496ba910e2f315
+  retrieved: true
+- type: manifest
+  path: python-client/Makefile
+  blob_sha: b9b9fde24b3bbdb286ff955e6de7b14570d57c31
+  retrieved: true
+- type: manifest
+  path: python-client/pyproject.toml
+  blob_sha: 288c70ed37a52e43dd3d2c7649c8a04a0e4989ea
+  retrieved: true
+- type: manifest
+  path: python-client/setup.py
+  blob_sha: e1eda1c42ab3e35e8d97432db021c198f4e665b8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 321538
+    Python: 117654
+    Makefile: 1394
+- type: Git tree
+  status: captured
+  sha: 785d88f99b33988eaa6727ad2ce14efe74a7748b
+  truncated: false
+- type: source_file
+  path: cmd/iatk/main.go
+  blob_sha: b3940fe1ed98b36060d1c6b1ae9fad2a6af3aeee
+  retrieved: true
+- type: source_file
+  path: cmd/rpcspecs/main.go
+  blob_sha: 696c901aafb4a543e82d3e14ef95c1ba9b878c6a
+  retrieved: true
+- type: source_file
+  path: internal/pkg/aws/config/config.go
+  blob_sha: e9acca7da5ab1542a94382559ba9110022c3d8b8
+  retrieved: true
+- type: source_file
+  path: internal/pkg/aws/config/config_test.go
+  blob_sha: 08bf0ed37b1dd8dac5f8d2089208d832302fef12
+  retrieved: true

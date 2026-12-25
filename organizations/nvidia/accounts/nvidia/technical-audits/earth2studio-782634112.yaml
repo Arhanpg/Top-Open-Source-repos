@@ -1,0 +1,274 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:39:11+00:00'
+evidence_fingerprint: 862601e4f0fcf7ccdeff0cb358f8062b05a410514ecfd7aac494a47f7478eae4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/earth2studio
+  repository_id: 782634112
+  url: https://github.com/NVIDIA/earth2studio
+  description: Open-source deep-learning framework for exploring, building and deploying AI weather/climate workflows.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T20:19:45Z'
+  stars: 1295
+  readme_url: https://github.com/NVIDIA/earth2studio/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5a1536052da25f85199dfa44df128a72cc04385f
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  - test/Dockerfile
+  source_files_inspected:
+  - recipes/eval/src/report/main.py
+  - recipes/eval/main.py
+  - recipes/hens/main.py
+  - recipes/s2s/main.py
+  repository_tree:
+    status: captured
+    sha: ce354646e37877eab114ed630e0aaf1d55004d23
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > **1.0.0**: This is a major release with breaking changes from pre-1.0 releases. > See
+    the migration guide > if you need help transitioning, or point your agent to it. > To install the legacy version,
+    please refer to the > 0.20.0 installation instructions.'
+  why_used: Open-source deep-learning framework for exploring, building and deploying AI weather/climate workflows.
+  core_features:
+  - name: '[**Forecast**][e2studio_px_api] with global and regional prognostic AI models.'
+    description: '[**Forecast**][e2studio_px_api] with global and regional prognostic AI models.'
+    evidence:
+    - README.md#Main Features
+  - name: '[**Diagnose**][e2studio_dx_api] derived fields such as precipitation, wind speed and downscaled output.'
+    description: '[**Diagnose**][e2studio_dx_api] derived fields such as precipitation, wind speed and downscaled
+      output.'
+    evidence:
+    - README.md#Main Features
+  - name: '[**Assimilate**][e2studio_da_api] sparse observations into global and regional analyses.'
+    description: '[**Assimilate**][e2studio_da_api] sparse observations into global and regional analyses.'
+    evidence:
+    - README.md#Main Features
+  - name: '[**Fetch**][e2studio_data_api] analysis, forecast and observation data from public sources.'
+    description: '[**Fetch**][e2studio_data_api] analysis, forecast and observation data from public sources.'
+    evidence:
+    - README.md#Main Features
+  - name: '[**Compose**][e2studio_examples_url] ensembles and coupled multi-model workflows.'
+    description: '[**Compose**][e2studio_examples_url] ensembles and coupled multi-model workflows.'
+    evidence:
+    - README.md#Main Features
+  - name: '[**Store**][e2studio_io_api] results to Zarr, NetCDF and more.'
+    description: '[**Store**][e2studio_io_api] results to Zarr, NetCDF and more.'
+    evidence:
+    - README.md#Main Features
+  technology_stack:
+    languages:
+    - Python
+    - Standard ML
+    - Shell
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - aiobotocore
+    - aiohappyeyeballs
+    - aiohttp
+    - aioitertools
+    - aiosignal
+    - annotated-doc
+    - anyio
+    - attrs
+    - bokeh
+    - botocore
+    - certifi
+    - cffi
+    - cftime
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - colorama
+    - contourpy
+    - cryptography
+    - cuda-bindings
+    - cuda-pathfinder
+    - cuda-python
+    - cuda-toolkit
+    - cupy-cuda13x
+    - dask
+    - decorator
+    - distributed
+    - donfig
+    - filelock
+    - frozenlist
+    - fsspec
+    - gcsfs
+    - google-api-core
+    - google-auth
+    - google-auth-oauthlib
+    - google-cloud-core
+    - google-cloud-storage
+    - google-cloud-storage-control
+    - google-crc32c
+    - google-resumable-media
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - h11
+    - h5netcdf
+    - h5py
+    - hatchling
+    - hf-xet
+    - httpcore
+    - httpx
+    - huggingface-hub
+    - idna
+    - importlib-metadata
+    - jinja2
+    - jmespath
+    - librmm-cu13
+    - locket
+    - loguru
+    - lz4
+    - markdown-it-py
+    - markupsafe
+    - mdurl
+    - mpmath
+    - msgpack
+    - multidict
+    - narwhals
+    - netCDF4
+    - netcdf4
+    - networkx
+    - ninja
+    - numcodecs
+    - numpy
+    - nvidia-cublas
+    - nvidia-cuda-cupti
+    - nvidia-cuda-nvrtc
+    - nvidia-cuda-runtime
+    - nvidia-cudnn-cu13
+    - nvidia-cufft
+    - nvidia-cufile
+    - nvidia-curand
+    - nvidia-cusolver
+    - nvidia-cusparse
+    - nvidia-cusparselt-cu13
+    - nvidia-nccl-cu13
+    - nvidia-nvjitlink
+    - nvidia-nvshmem-cu13
+    - nvidia-nvtx
+    - oauthlib
+    - obspec
+    - obstore
+    - packaging
+    - pandas
+    - partd
+    - pathspec
+    - pillow
+    - pluggy
+    - propcache
+    - proto-plus
+    - protobuf
+    - psutil
+    - pyarrow
+    - pygrib
+    - pyproj
+    - python-dotenv
+    - rich
+    - rmm-cu13
+    - s3fs
+    - torch
+    - tqdm
+    - xarray
+    - zarr
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: recipes/eval/src/report/main.py,
+    recipes/eval/main.py, recipes/hens/main.py, recipes/s2s/main.py'
+  setup_and_usage:
+  - 'Installation and Examples: Each model has different dependencies; the install guide provides the exact commands
+    for your setup.'
+  - 'Installation and Examples: | Resource | What''s there |'
+  - 'Installation and Examples: | [**Install**][e2studio_install_url] | Environments, model-specific extras, hardware
+    |'
+  - 'Installation and Examples: | [**Examples**][e2studio_examples_url] | Deterministic, ensemble, diagnostic and
+    coupled workflows |'
+  - 'Installation and Examples: | [**User Guide**][e2studio_userguide_url] | Components, design philosophy and extending
+    the package |'
+  - 'Installation and Examples: | [**API**][e2studio_api_url] | Every [prognostic][e2studio_px_api], [diagnostic][e2studio_dx_api]
+    and [data source][e2studio_data_api] |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/earth2studio/blob/main/README.md
+  path: README.md
+  blob_sha: 5a1536052da25f85199dfa44df128a72cc04385f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 9b2223f9a37da499bd8fcfce984f3c295d84a165
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 36d478fb12114445cf6bb07a549ddde846aa65b3
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: eb34b5b8877ca731797f65a28b557af6d9ab7c98
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 20e6e779f089e343bc642913085caca8a54a929e
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 112f4896a16d659d25e6f4a52f0982aa76fd5e78
+  retrieved: true
+- type: manifest
+  path: test/Dockerfile
+  blob_sha: fdcf225dff33aafa3213da765befbd76ab685b3a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 9914821
+    Standard ML: 44488
+    Shell: 23760
+    Dockerfile: 10742
+    Makefile: 3972
+- type: Git tree
+  status: captured
+  sha: ce354646e37877eab114ed630e0aaf1d55004d23
+  truncated: false
+- type: source_file
+  path: recipes/eval/src/report/main.py
+  blob_sha: bca591a1ecaff97344bf21c8a70e4ee4253ca302
+  retrieved: true
+- type: source_file
+  path: recipes/eval/main.py
+  blob_sha: 3f5da7d6896a4c8619a95bce04205be21704b8a0
+  retrieved: true
+- type: source_file
+  path: recipes/hens/main.py
+  blob_sha: 15a4586aff181c1c0896639236385158aa604c63
+  retrieved: true
+- type: source_file
+  path: recipes/s2s/main.py
+  blob_sha: a3f42439fbfeeba7edc2148465036d2d1341b68f
+  retrieved: true

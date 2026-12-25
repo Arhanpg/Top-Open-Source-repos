@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:20:21+00:00'
+evidence_fingerprint: cec559944dbfb9b09592b62eaad2a68c9178fcef7aae29404a9249f1e08b6f58
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/buzzer
+  repository_id: 616981397
+  url: https://github.com/google/buzzer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-27T13:59:21Z'
+  stars: 476
+  readme_url: https://github.com/google/buzzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e3b9fe5ab6ee37734e03b03fbb0464ef83cd46a2
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - pkg/cbpf/alu_instructions.go
+  - pkg/cbpf/alu_instructions_test.go
+  - pkg/cbpf/constants.go
+  repository_tree:
+    status: captured
+    sha: 1d4e37b9b22c9491c5c8f09a00ba643a416d122c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Buzzer is a fuzzer toolchain that allows to write eBPF _fuzzing strategies_.
+  why_used: Buzzer is a fuzzer toolchain that allows to write eBPF _fuzzing strategies_.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - C++
+    - Starlark
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/go-echarts/go-echarts/v2
+    - github.com/golang/protobuf
+    - github.com/google/safehtml
+    - golang.org/x/text
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, pkg/cbpf/alu_instructions.go,
+    pkg/cbpf/alu_instructions_test.go, pkg/cbpf/constants.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/buzzer/blob/main/README.md
+  path: README.md
+  blob_sha: e3b9fe5ab6ee37734e03b03fbb0464ef83cd46a2
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: db4240e621d48ceda7f71b9140e2c2b854b91baf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 265247
+    C++: 27852
+    Starlark: 14825
+    Shell: 751
+- type: Git tree
+  status: captured
+  sha: 1d4e37b9b22c9491c5c8f09a00ba643a416d122c
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 738e57ea448a789b3a90fa4b3ae7de50d5aa828e
+  retrieved: true
+- type: source_file
+  path: pkg/cbpf/alu_instructions.go
+  blob_sha: 654801feb266a6d055a2e38e784d9aa39592bbde
+  retrieved: true
+- type: source_file
+  path: pkg/cbpf/alu_instructions_test.go
+  blob_sha: 1e4e5b30290177c669c90cfd16f69de2b61925f7
+  retrieved: true
+- type: source_file
+  path: pkg/cbpf/constants.go
+  blob_sha: 2af01c404313e3e2bdbe19f5930f0432d425246e
+  retrieved: true

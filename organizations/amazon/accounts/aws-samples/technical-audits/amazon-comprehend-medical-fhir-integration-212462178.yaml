@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:22:21+00:00'
+evidence_fingerprint: a8d92715eeffe0508befe866e6a069a8aa28777158828d6db416c637500e74f4
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-medical-fhir-integration
+  repository_id: 212462178
+  url: https://github.com/aws-samples/amazon-comprehend-medical-fhir-integration
+  description: Workshop demonstrating the use of Amazon Comprehend Medical to extract clinical entities from unstructured
+    text and map them to FHIR resources.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-22T17:19:09Z'
+  stars: 54
+  readme_url: https://github.com/aws-samples/amazon-comprehend-medical-fhir-integration/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a17f0f7449af2e7736f303b201c2c61210374707
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/com/amazonaws/lab/CMData.java
+  - src/com/amazonaws/lab/CMUtil.java
+  - src/com/amazonaws/lab/Entity.java
+  - src/com/amazonaws/lab/EntitySearchResultDTO.java
+  repository_tree:
+    status: captured
+    sha: abbd6d990ac491d0edd24660c49db38f9faf9667
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Workshop demonstrating the use of Amazon Comprehend Medical to extract clinical entities from unstructured
+    text and map them to FHIR resources. It is divided into two parts. The first part covers creation of the FHIR
+    interface and second part covers integration with Comprehend Medical.
+  why_used: Workshop demonstrating the use of Amazon Comprehend Medical to extract clinical entities from unstructured
+    text and map them to FHIR resources.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-comprehend-medical-fhir-integration
+    - aws-java-sdk-bom
+    - aws-java-sdk-cognitoidp
+    - aws-java-sdk-comprehendmedical
+    - aws-java-sdk-s3
+    - aws-java-sdk-secretsmanager
+    - aws-java-sdk-stepfunctions
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - gson
+    - hapi-fhir-base
+    - hapi-fhir-structures-dstu3
+    - hapi-fhir-validation-resources-dstu3
+    - hapi-structures-v23
+    - jersey-client
+    - jersey-hk2
+    - json-path
+    - log4j-api
+    - log4j-core
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - maven-shade-plugin.log4j2-cachefile-transformer
+    - spring-core
+    - velocity
+    - velocity-tools-generic
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/com/amazonaws/lab/CMData.java,
+    src/com/amazonaws/lab/CMUtil.java, src/com/amazonaws/lab/Entity.java, src/com/amazonaws/lab/EntitySearchResultDTO.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-medical-fhir-integration/blob/master/README.md
+  path: README.md
+  blob_sha: a17f0f7449af2e7736f303b201c2c61210374707
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 8a414ac77044bbfa7f030db72c403bbd811afa78
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 142546
+    Python: 1251
+    Shell: 1175
+- type: Git tree
+  status: captured
+  sha: abbd6d990ac491d0edd24660c49db38f9faf9667
+  truncated: false
+- type: source_file
+  path: src/com/amazonaws/lab/CMData.java
+  blob_sha: 547ce6ca29cb761fa73675457bf8a9f9d26a5710
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/lab/CMUtil.java
+  blob_sha: 48e0615219fbad96b16c4124e7fb81d0ede4c94d
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/lab/Entity.java
+  blob_sha: a70019093e0243b28a8cafa0a73a79f9f09604ec
+  retrieved: true
+- type: source_file
+  path: src/com/amazonaws/lab/EntitySearchResultDTO.java
+  blob_sha: e62c7fec1ebacb4887adca6d0be9e7970991bb26
+  retrieved: true

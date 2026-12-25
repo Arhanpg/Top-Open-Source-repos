@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:25:01+00:00'
+evidence_fingerprint: daf56846059bd9e00516c16b503adeabb80873c7f40d3b68eba92b6a3ce6de31
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/unsat-proof-skeletons
+  repository_id: 546539230
+  url: https://github.com/amazon-science/unsat-proof-skeletons
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-16T10:08:12Z'
+  stars: 2
+  readme_url: https://github.com/amazon-science/unsat-proof-skeletons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8c40a9aa092c127ba97b702f906bab89a9942c97
+  manifest_paths:
+  - Cadical-proof-skeleton/drat-trim/Makefile
+  source_files_inspected:
+  - Cadical-proof-skeleton/lrat-mapper/src/main.cpp
+  - Cadical-proof-skeleton/lrat-skeleton/src/main.cpp
+  - Cadical-proof-skeleton/cadical/src/analyze.cpp
+  - Cadical-proof-skeleton/cadical/src/arena.cpp
+  repository_tree:
+    status: captured
+    sha: f046bc65371297d32b803d63b53348f4411cb4e5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains a toolchain for compressing DRAT proofs of unsatisfiability as produced by state-of-the-art
+    SAT solvers. Details can be found in the directory Cadical-proof-skeleton
+  why_used: This repository contains a toolchain for compressing DRAT proofs of unsatisfiability as produced by
+    state-of-the-art SAT solvers. Details can be found in the directory Cadical-proof-skeleton
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - TeX
+    - C
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Cadical-proof-skeleton/lrat-mapper/src/main.cpp,
+    Cadical-proof-skeleton/lrat-skeleton/src/main.cpp, Cadical-proof-skeleton/cadical/src/analyze.cpp, Cadical-proof-skeleton/cadical/src/arena.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/unsat-proof-skeletons/blob/main/README.md
+  path: README.md
+  blob_sha: 8c40a9aa092c127ba97b702f906bab89a9942c97
+  retrieved: true
+- type: manifest
+  path: Cadical-proof-skeleton/drat-trim/Makefile
+  blob_sha: 99459253200a884a92beb8dcac38c502dbe15887
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1063023
+    TeX: 208049
+    C: 166611
+    Python: 86279
+    Shell: 55219
+    Makefile: 371
+- type: Git tree
+  status: captured
+  sha: f046bc65371297d32b803d63b53348f4411cb4e5
+  truncated: false
+- type: source_file
+  path: Cadical-proof-skeleton/lrat-mapper/src/main.cpp
+  blob_sha: a387b119d6f2d4a04547cb441a6aecab302508c8
+  retrieved: true
+- type: source_file
+  path: Cadical-proof-skeleton/lrat-skeleton/src/main.cpp
+  blob_sha: e24e207e432d709e9cf6cacb6a9a1a3b622d12c8
+  retrieved: true
+- type: source_file
+  path: Cadical-proof-skeleton/cadical/src/analyze.cpp
+  blob_sha: 7c39a8a9dab8f803409e4500669e46d944ad9961
+  retrieved: true
+- type: source_file
+  path: Cadical-proof-skeleton/cadical/src/arena.cpp
+  blob_sha: 61123ecbd4becff53d800de4e835b975394453c7
+  retrieved: true

@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:22:05+00:00'
+evidence_fingerprint: 8543e5f4d7c933ce55eeeecbc4e529f4738df9fccaad80f7fdf6d530b334b204
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/unique-batches
+  repository_id: 600152184
+  url: https://github.com/amazon-science/unique-batches
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-13T06:53:58Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/unique-batches/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9eea5e26179632a5a4182b53882aad0996ffe62f
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  - docs/Makefile
+  source_files_inspected:
+  - scripts/main.py
+  - src/unique_batches/configuration.py
+  - src/unique_batches/constants.py
+  - src/unique_batches/data/__init__.py
+  repository_tree:
+    status: captured
+    sha: c19069496fe63879df0c45bcb65bbf56a59c8209
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package contains the code to implement and test a new approach to model training. Its goal is to
+    reduce the training time while keeping the final accuracy on par. We do these by taking advantage (reducing)
+    data redundancy. We defined it Unique Batches because we deduplicate the data on a batch level and not on the
+    entire dataset, keeping the model learning trajectory very close to the full dataset one.
+  why_used: This package contains the code to implement and test a new approach to model training. Its goal is to
+    reduce the training time while keeping the final accuracy on par. We do these by taking advantage (reducing)
+    data redundancy. We defined it Unique Batches because we deduplicate the data on a batch level and not on the
+    entire dataset, keeping the model learning trajectory very close to the full dataset one.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - huggingface-hub
+    - hydra-core
+    - numpy
+    - pandas
+    - pytorch-lightning
+    - pyyaml
+    - scikit-learn
+    - torch
+    - torchmetrics
+    - tqdm
+    - transformers
+    - wandb
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/main.py, src/unique_batches/configuration.py,
+    src/unique_batches/constants.py, src/unique_batches/data/__init__.py'
+  setup_and_usage:
+  - 'Installation: A Linux environment is suggested. UniqueBatches dependencies are listed in the requirements file.'
+  - 'Installation: You can easily install the package by creating a virtual environment (or conda environment),
+    and then running'
+  - 'Installation: in the root folder of the project.'
+  - 'Usage: Training and evaluation of models and deduplicators can be started by running'
+  - 'Usage: python3 scripts/main.py'
+  - 'Usage: from the root folder of the project.'
+  - 'Usage: We use Hydra to maintain multiple configurations leading to reproducible experimental results.'
+  - 'Usage: These are kept in the configs/ folder, and by default the one specified in the defaults.yaml config
+    will be run, but everything can be overridden via the CLI.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/unique-batches/blob/main/README.md
+  path: README.md
+  blob_sha: 9eea5e26179632a5a4182b53882aad0996ffe62f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 66b89ad1f3d00f3ad28825ae9f9ee40669281f00
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e6ff1b619829e6714474cea9ff156d42bfdfddb6
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: d4bb2cbb9eddb1bb1b4f366623044af8e4830919
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 5723931
+    Python: 139849
+- type: Git tree
+  status: captured
+  sha: c19069496fe63879df0c45bcb65bbf56a59c8209
+  truncated: false
+- type: source_file
+  path: scripts/main.py
+  blob_sha: e06f3fd2aa0479443956d1b58f6ce6b4bc042d94
+  retrieved: true
+- type: source_file
+  path: src/unique_batches/configuration.py
+  blob_sha: 6dd55a74e3ac70bdcfff63b007ce2f92d64dff4a
+  retrieved: true
+- type: source_file
+  path: src/unique_batches/constants.py
+  blob_sha: 8a85d4b3b957b45910590e68f4cbb03a23b99999
+  retrieved: true
+- type: source_file
+  path: src/unique_batches/data/__init__.py
+  blob_sha: 39e2dde31127116a3e76906bfe2e7452365142ca
+  retrieved: true

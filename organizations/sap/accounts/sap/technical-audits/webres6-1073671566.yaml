@@ -1,0 +1,220 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:37:49+00:00'
+evidence_fingerprint: 729c77755cf52c9d43d0f64559e2b13c1fe5161b6e30a92efc5dfdedea78c21d
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/webres6
+  repository_id: 1073671566
+  url: https://github.com/SAP/webres6
+  description: A small command-line tool and web service to checks IPv6-only readiness of a Web page or app. It
+    loads a website using Selenium and displays the IP addresses and protocols of all hosts it fetches resources
+    from.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T12:24:08Z'
+  stars: 7
+  readme_url: https://github.com/SAP/webres6/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f5f20447aba1be0b328af6e42b7c0ad201ae6831
+  manifest_paths:
+  - api/Dockerfile
+  - api/pyproject.toml
+  - cli/pyproject.toml
+  - mcp/Dockerfile
+  - mcp/pyproject.toml
+  - viewer/Dockerfile
+  source_files_inspected:
+  - mcp/webres6_mcp/server.py
+  - api/create-venv.sh
+  - api/run_tests.sh
+  - api/serverconfig/webres6_extension.debug_output.py
+  repository_tree:
+    status: captured
+    sha: 2b190324c1f98f4a3c6b37769d5b0b3713cb52e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The *IPv6 Web Resource Checker (Webres6)* is a small tool to check IPv6-only readiness of a Web page
+    or app. It loads a given URL using Selenium and displays the IP addresses of all hosts it fetches resources
+    from. It comes with a CLI and Web app.
+  why_used: A small command-line tool and web service to checks IPv6-only readiness of a Web page or app. It loads
+    a website using Selenium and displays the IP addresses and protocols of all hosts it fetches resources from.
+  core_features:
+  - name: Fetches a web site/app using Selenium and extracts host names and IP addresses from the performance log.
+    description: Fetches a web site/app using Selenium and extracts host names and IP addresses from the performance
+      log.
+    evidence:
+    - README.md#Features
+  - name: Shows IPv4 and IPv6 addresses for all hosts used and whether the website is ready for IPv6-only clients.
+    description: Shows IPv4 and IPv6 addresses for all hosts used and whether the website is ready for IPv6-only
+      clients.
+    evidence:
+    - README.md#Features
+  - name: Can take screenshots from the pages crawled for debugging purpose.
+    description: Can take screenshots from the pages crawled for debugging purpose.
+    evidence:
+    - README.md#Features
+  - name: Can add WHOIS data to provide a hint about the infrastructure behind the resources.
+    description: Can add WHOIS data to provide a hint about the infrastructure behind the resources.
+    evidence:
+    - README.md#Features
+  - name: Can load custom Selenium/Python code to instrument the crawling process.
+    description: Can load custom Selenium/Python code to instrument the crawling process.
+    evidence:
+    - README.md#Features
+  - name: Can handle NAT64 on the API server side.
+    description: Can handle NAT64 on the API server side.
+    evidence:
+    - README.md#Features
+  - name: Exports data using a REST API as JSON for further analysis.
+    description: Exports data using a REST API as JSON for further analysis.
+    evidence:
+    - README.md#Features
+  - name: Allows caching and archiving of results in Valkey or flat files.
+    description: Allows caching and archiving of results in Valkey or flat files.
+    evidence:
+    - README.md#Features
+  - name: Calculates scores based on the share of resources available for IPv6-only clients (reduced to 0 if initial
+      request is over v4) and keeps a score-board of the re
+    description: Calculates scores based on the share of resources available for IPv6-only clients (reduced to 0
+      if initial request is over v4) and keeps a score-board of the results.
+    evidence:
+    - README.md#Features
+  - name: Splits domain names into host/domain part using public suffix list.
+    description: Splits domain names into host/domain part using public suffix list.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - CSS
+    - Shell
+    - HTML
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - boto3
+    - hishel
+    - httpx
+    - ipwhois
+    - mcp
+    - opentelemetry-api
+    - opentelemetry-exporter-otlp-proto-http
+    - opentelemetry-instrumentation-botocore
+    - opentelemetry-instrumentation-flask
+    - opentelemetry-instrumentation-urllib
+    - opentelemetry-instrumentation-urllib3
+    - opentelemetry-python-contrib-external-valkey
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - prometheus-client
+    - selenium
+    - urllib3
+    - urllib3-future
+    - valkey
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mcp/webres6_mcp/server.py,
+    api/create-venv.sh, api/run_tests.sh, api/serverconfig/webres6_extension.debug_output.py'
+  setup_and_usage:
+  - 'CLI Client Usage: webres6 [options] URL'
+  - 'CLI Client Usage: positional arguments:'
+  - 'CLI Client Usage: url URL to analyze (will be passed to /res6)'
+  - 'CLI Client Usage: -h, --help Show this help message and exit'
+  - 'CLI Client Usage: --api API Base API endpoint overriding WEBRES6_API_URL env (default: https://webres6.dev.sap/res6)'
+  - 'CLI Client Usage: -V, --serverconfig Show server configuration - incl. supported extensions and screenshot
+    modes - and exit'
+  - 'CLI Client Usage: -R, --get-report REPORT_ID Get a previously generated report by ID and display it'
+  - 'CLI Client Usage: -r, --read-json FILE.json Read JSON input from file ignoring URL argument'
+  limitations:
+  - 'Known limitations: Only works if Selenium is running on a dual-stack host (or on an IPv6-only host with NAT64)
+    and dual-stack DNS.'
+  - 'Known limitations: - If the host is IPv4-only, everything will be reported in red even if the Web pages are
+    IPv6 ready.'
+  - 'Known limitations: - If the host is IPv6-only without NAT64, all IPv4-only resources are missed out. This will
+    result in failing to detect resources only available over IPv4 and make the result useless.'
+  - 'Known limitations: - If DNS recursor used by Selenium is not dual-stack, resources with IPv6 gaps on the DNS
+    delegation chain will be missing and make the result useless too.'
+  - 'Known limitations: As we use the normal Happy Eyeballs implementation of Chromium, resources that are slow
+    to respond over IPv6 may be loaded over IPv4 and reported as IPv4 only.'
+  - 'Known limitations: No auto-detection of NAT64 prefixes - prefixes other than the well-known prefix 64:ff9b::/96
+    need to be statically configured.'
+  - 'Known limitations: The Selenium automation is quite simple and just loads the URL.'
+  - 'Known limitations: As modern Web pages tend to be complex, this will most likely result in many resources not
+    getting loaded/analyzed a normal browser would load.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/webres6/blob/main/README.md
+  path: README.md
+  blob_sha: f5f20447aba1be0b328af6e42b7c0ad201ae6831
+  retrieved: true
+- type: manifest
+  path: api/Dockerfile
+  blob_sha: 16ae522d82f063ee70ae1b5a6be896d9c6630e89
+  retrieved: true
+- type: manifest
+  path: api/pyproject.toml
+  blob_sha: 291399f5862a3ffbddc3d07bbe2135d30802f8fe
+  retrieved: true
+- type: manifest
+  path: cli/pyproject.toml
+  blob_sha: 9e426441105ebc32ca6749e17474bab05d32efba
+  retrieved: true
+- type: manifest
+  path: mcp/Dockerfile
+  blob_sha: ff0b5b0682f3ebb9990b42ea25bb53ad786bcb95
+  retrieved: true
+- type: manifest
+  path: mcp/pyproject.toml
+  blob_sha: 095e83776f7d2b03abf32952fe0d7dfffb5092d1
+  retrieved: true
+- type: manifest
+  path: viewer/Dockerfile
+  blob_sha: 9e7a8a853612c9bc53d21e466f1845fac7ed76e9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 321455
+    JavaScript: 39238
+    CSS: 27704
+    Shell: 17220
+    HTML: 16289
+    Dockerfile: 6332
+    Go Template: 5427
+- type: Git tree
+  status: captured
+  sha: 2b190324c1f98f4a3c6b37769d5b0b3713cb52e3
+  truncated: false
+- type: source_file
+  path: mcp/webres6_mcp/server.py
+  blob_sha: 97c4177061d202fcfe7c4223a92b869b282c373f
+  retrieved: true
+- type: source_file
+  path: api/create-venv.sh
+  blob_sha: 874dbfcd52a26f72614e24411dad1fa233066cf5
+  retrieved: true
+- type: source_file
+  path: api/run_tests.sh
+  blob_sha: 770b833b1fe141338e2aee63f520f5139f351001
+  retrieved: true
+- type: source_file
+  path: api/serverconfig/webres6_extension.debug_output.py
+  blob_sha: c21d56374c8bcafe6bdd5e8fe560e47ac90bf15b
+  retrieved: true

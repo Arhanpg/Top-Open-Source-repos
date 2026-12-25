@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:41:17+00:00'
+evidence_fingerprint: 6ec9b2481f64dcd66648baa57c6a7c7f230e71b8490435ee0319c677acc41df7
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-callback-contact-management
+  repository_id: 711930250
+  url: https://github.com/aws-samples/amazon-connect-callback-contact-management
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-31T15:03:23Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-connect-callback-contact-management/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9cde7dc0546e1378c37293314ec2676240fd7aeb
+  manifest_paths:
+  - backend/package.json
+  source_files_inspected:
+  - backend/index.js
+  - frontend/js/index.js
+  - backend/cognito/cognitoAdminCreateUser.js
+  - backend/cognito/initiateAuth.js
+  repository_tree:
+    status: captured
+    sha: a170b5d558b4aaa4537e708ecad83661b21addc0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Customer wants the capability to programmatically stop queued callbacks using the StopContact API. Queued
+    callbacks reduce the time callers have to wait by enabling them to provide a phone number to be called back
+    when an agent becomes available. In some situations, customers can end up calling repeatedly and registering
+    for multiple callbacks. You can now use the StopContact API to prevent duplicate callback requests, improving
+    customer experience and reducing contact center costs as callers will no longer receive multiple callbacks for
+    the same issue.
+  why_used: Customer wants the capability to programmatically stop queued callbacks using the StopContact API. Queued
+    callbacks reduce the time callers have to wait by enabling them to provide a phone number to be called back
+    when an agent becomes available. In some situations, customers can end up calling repeatedly and registering
+    for multiple callbacks. You can now use the StopContact API to prevent duplicate callback requests, improving
+    customer experience and reducing contact center costs as callers will no longer receive multiple callbacks for
+    the same issue.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-dynamodb'
+    - cfn-response
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: backend/index.js,
+    frontend/js/index.js, backend/cognito/cognitoAdminCreateUser.js, backend/cognito/initiateAuth.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-callback-contact-management/blob/main/README.md
+  path: README.md
+  blob_sha: 9cde7dc0546e1378c37293314ec2676240fd7aeb
+  retrieved: true
+- type: manifest
+  path: backend/package.json
+  blob_sha: e22778bc006c2c61e230ceabf041614b0ae49979
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 34170
+    CSS: 8878
+    HTML: 3324
+- type: Git tree
+  status: captured
+  sha: a170b5d558b4aaa4537e708ecad83661b21addc0
+  truncated: false
+- type: source_file
+  path: backend/index.js
+  blob_sha: c3677cc729a2cb5b8a9f6c44650fddb5937bb9f0
+  retrieved: true
+- type: source_file
+  path: frontend/js/index.js
+  blob_sha: c7344722bde4ccc0eef816931c91d842c2376f60
+  retrieved: true
+- type: source_file
+  path: backend/cognito/cognitoAdminCreateUser.js
+  blob_sha: 917b57912a01ca39096c51bde7fd9872f78880bf
+  retrieved: true
+- type: source_file
+  path: backend/cognito/initiateAuth.js
+  blob_sha: c05b16aa6d45483f7bdfc28586385ca585e97de5
+  retrieved: true

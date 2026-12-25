@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-25T00:52:29+00:00
+Updated: 2026-12-25T09:42:45+00:00
 
 ## Status counts
 
-- evidence_only: 307
+- evidence_only: 325
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -221,9 +221,27 @@ Updated: 2026-12-25T00:52:29+00:00
 | display-config-server-1311164647 | evidence_only | [display-config-server-1311164647.md](display-config-server-1311164647.md) | [display-config-server-1311164647.yaml](display-config-server-1311164647.yaml) |
 | diversity-sampling-734092499 | evidence_only | [diversity-sampling-734092499.md](diversity-sampling-734092499.md) | [diversity-sampling-734092499.yaml](diversity-sampling-734092499.yaml) |
 | dl-cuda-graph-doc-1139536966 | evidence_only | [dl-cuda-graph-doc-1139536966.md](dl-cuda-graph-doc-1139536966.md) | [dl-cuda-graph-doc-1139536966.yaml](dl-cuda-graph-doc-1139536966.yaml) |
+| dl-lowlat-infer-1159137966 | evidence_only | [dl-lowlat-infer-1159137966.md](dl-lowlat-infer-1159137966.md) | [dl-lowlat-infer-1159137966.yaml](dl-lowlat-infer-1159137966.yaml) |
 | dl4agx-180070507 | manual_reviewed | [dl4agx-180070507.md](dl4agx-180070507.md) | [dl4agx-180070507.yaml](dl4agx-180070507.yaml) |
+| dlinput-tf-189629947 | evidence_only | [dlinput-tf-189629947.md](dlinput-tf-189629947.md) | [dlinput-tf-189629947.yaml](dlinput-tf-189629947.yaml) |
+| dllogger-215837863 | evidence_only | [dllogger-215837863.md](dllogger-215837863.md) | [dllogger-215837863.yaml](dllogger-215837863.yaml) |
 | dlss-390024694 | evidence_only | [dlss-390024694.md](dlss-390024694.md) | [dlss-390024694.yaml](dlss-390024694.yaml) |
+| doca-platform-870247059 | evidence_only | [doca-platform-870247059.md](doca-platform-870247059.md) | [doca-platform-870247059.yaml](doca-platform-870247059.yaml) |
+| doca-platform-scale-sim-1411911563 | evidence_only | [doca-platform-scale-sim-1411911563.md](doca-platform-scale-sim-1411911563.md) | [doca-platform-scale-sim-1411911563.yaml](doca-platform-scale-sim-1411911563.yaml) |
+| doca-sosreport-823802669 | evidence_only | [doca-sosreport-823802669.md](doca-sosreport-823802669.md) | [doca-sosreport-823802669.yaml](doca-sosreport-823802669.yaml) |
+| docker-distribution-90762736 | evidence_only | [docker-distribution-90762736.md](docker-distribution-90762736.md) | [docker-distribution-90762736.yaml](docker-distribution-90762736.yaml) |
+| docker-swift-13476887 | evidence_only | [docker-swift-13476887.md](docker-swift-13476887.md) | [docker-swift-13476887.yaml](docker-swift-13476887.yaml) |
+| docker-volume-netshare-83487173 | evidence_only | [docker-volume-netshare-83487173.md](docker-volume-netshare-83487173.md) | [docker-volume-netshare-83487173.yaml](docker-volume-netshare-83487173.yaml) |
+| docs-builder-1131313353 | evidence_only | [docs-builder-1131313353.md](docs-builder-1131313353.md) | [docs-builder-1131313353.yaml](docs-builder-1131313353.yaml) |
+| doroce-linux-319715635 | evidence_only | [doroce-linux-319715635.md](doroce-linux-319715635.md) | [doroce-linux-319715635.yaml](doroce-linux-319715635.yaml) |
+| dream-team-1302003040 | evidence_only | [dream-team-1302003040.md](dream-team-1302003040.md) | [dream-team-1302003040.yaml](dream-team-1302003040.yaml) |
 | dreamdojo-1153657100 | evidence_only | [dreamdojo-1153657100.md](dreamdojo-1153657100.md) | [dreamdojo-1153657100.yaml](dreamdojo-1153657100.yaml) |
+| dw-ros-331433699 | evidence_only | [dw-ros-331433699.md](dw-ros-331433699.md) | [dw-ros-331433699.yaml](dw-ros-331433699.yaml) |
+| earth2bufr-1393802540 | evidence_only | [earth2bufr-1393802540.md](earth2bufr-1393802540.md) | [earth2bufr-1393802540.yaml](earth2bufr-1393802540.yaml) |
+| earth2mip-683192493 | evidence_only | [earth2mip-683192493.md](earth2mip-683192493.md) | [earth2mip-683192493.yaml](earth2mip-683192493.yaml) |
+| earth2studio-782634112 | evidence_only | [earth2studio-782634112.md](earth2studio-782634112.md) | [earth2studio-782634112.yaml](earth2studio-782634112.yaml) |
+| edk2-464693189 | evidence_only | [edk2-464693189.md](edk2-464693189.md) | [edk2-464693189.yaml](edk2-464693189.yaml) |
+| edk2-edkrepo-manifest-464693586 | evidence_only | [edk2-edkrepo-manifest-464693586.md](edk2-edkrepo-manifest-464693586.md) | [edk2-edkrepo-manifest-464693586.yaml](edk2-edkrepo-manifest-464693586.yaml) |
 | eigensolver-gpu-92551715 | evidence_only | [eigensolver-gpu-92551715.md](eigensolver-gpu-92551715.md) | [eigensolver-gpu-92551715.yaml](eigensolver-gpu-92551715.yaml) |
 | fabric-manager-client-943478182 | evidence_only | [fabric-manager-client-943478182.md](fabric-manager-client-943478182.md) | [fabric-manager-client-943478182.yaml](fabric-manager-client-943478182.yaml) |
 | falcor-64880686 | evidence_only | [falcor-64880686.md](falcor-64880686.md) | [falcor-64880686.yaml](falcor-64880686.yaml) |

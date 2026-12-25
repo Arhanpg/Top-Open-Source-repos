@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:35:16+00:00'
+evidence_fingerprint: 3b44becd41fd3c3dddcb29ea91a4b725948bb2b26d97f1a23dc7e94d4e9f3e54
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/webie
+  repository_id: 653767404
+  url: https://github.com/amazon-science/webie
+  description: Dataset for web-scaled information extraction.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-09T23:51:22Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/webie/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a1a7759878d25d140f40817d9add3ec3f4ca0381
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - sentence_extractor/extract_sentences.py
+  - sentence_extractor/get_c4_subset.py
+  repository_tree:
+    status: captured
+    sha: add471c6eaac2a8695868452fa8d38d11505f5b3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is a repository for the dataset of our paper WebIE: Faithful and Robust Information Extraction
+    on the Web, published at ACL 2023.'
+  why_used: Dataset for web-scaled information extraction.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - datasets
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sentence_extractor/extract_sentences.py,
+    sentence_extractor/get_c4_subset.py'
+  setup_and_usage:
+  - 'Installation: First, activate a virtual environment, e.g. conda. Then, install the HuggingFace datasets library.'
+  - 'Installation: git clone https://github.com/amazon-science/webie.git'
+  - 'Installation: conda create -n webie python=3.8'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/webie/blob/main/README.md
+  path: README.md
+  blob_sha: a1a7759878d25d140f40817d9add3ec3f4ca0381
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 83df1de7eb1a3ed0f41fe867ae2e32606efafe43
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4957
+- type: Git tree
+  status: captured
+  sha: add471c6eaac2a8695868452fa8d38d11505f5b3
+  truncated: false
+- type: source_file
+  path: sentence_extractor/extract_sentences.py
+  blob_sha: 6fa21a070a90ac59f7a647e22475f967574189d2
+  retrieved: true
+- type: source_file
+  path: sentence_extractor/get_c4_subset.py
+  blob_sha: 2d10e250b35b4a231420f00c70df0567fdc4af40
+  retrieved: true

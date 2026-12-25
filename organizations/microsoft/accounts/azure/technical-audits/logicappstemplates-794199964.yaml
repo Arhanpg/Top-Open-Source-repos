@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:38:44+00:00'
+evidence_fingerprint: 5762131b2474c76cb1f01c17be8b56c6ee571d9d7b3d29bc5db7548817e7c71a
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/LogicAppsTemplates
+  repository_id: 794199964
+  url: https://github.com/Azure/LogicAppsTemplates
+  description: Templates for Logic Apps Workflow Gallery
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-27T20:21:57Z'
+  stars: 30
+  readme_url: https://github.com/Azure/LogicAppsTemplates/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - patch_template_variables.js
+  - restructure_templates.js
+  - validate_templates.ts
+  repository_tree:
+    status: captured
+    sha: c99d515fb7251ba801fc649f76e1a7853dce60d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: Templates for Logic Apps Workflow Gallery
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - XSLT
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - commander
+    - tsx
+    - typescript
+    - zod
+    - zod-validation-error
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: patch_template_variables.js,
+    restructure_templates.js, validate_templates.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/LogicAppsTemplates/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd7cecfc87a7a3d4fe78421b6e04ba7d501b1b0
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e9fdf71eefaed232e5563c0ea21c01351f9192f4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 17758
+    JavaScript: 14814
+    XSLT: 2091
+- type: Git tree
+  status: captured
+  sha: c99d515fb7251ba801fc649f76e1a7853dce60d6
+  truncated: false
+- type: source_file
+  path: patch_template_variables.js
+  blob_sha: 44bc9786b4ba705b3d892d85395978379a11bfbf
+  retrieved: true
+- type: source_file
+  path: restructure_templates.js
+  blob_sha: 1d7cce2b7de3e129b159a2afaa1178b691899d23
+  retrieved: true
+- type: source_file
+  path: validate_templates.ts
+  blob_sha: 000e9f1b335de6f4f7f0d8195f19803caed07cdd
+  retrieved: true

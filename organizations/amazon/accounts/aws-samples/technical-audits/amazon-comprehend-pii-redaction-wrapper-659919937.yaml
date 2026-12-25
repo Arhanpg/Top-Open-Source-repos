@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:28:12+00:00'
+evidence_fingerprint: afa03926d640aeb33acec9702b9adc86d6268e3bd67038458700a785a112ea42
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-pii-redaction-wrapper
+  repository_id: 659919937
+  url: https://github.com/aws-samples/amazon-comprehend-pii-redaction-wrapper
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-07-01T11:34:34Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-comprehend-pii-redaction-wrapper/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4cb9da3136650fdfe630c11503271b35ec1139c0
+  manifest_paths: []
+  source_files_inspected:
+  - redact.py
+  - setup_redact_modules.sh
+  - test.py
+  - test_concurrency.sh
+  repository_tree:
+    status: captured
+    sha: c96fedd016105c66ed374acb125183903e66ebb6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a simple bash script to create the subdirectory redact_modules by cloning an existing GitHub
+    repo which already contains logic for redacting an arbitrarily long text string (chunking, recombining, etc)
+  why_used: This is a simple bash script to create the subdirectory redact_modules by cloning an existing GitHub
+    repo which already contains logic for redacting an arbitrarily long text string (chunking, recombining, etc)
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: redact.py, setup_redact_modules.sh,
+    test.py, test_concurrency.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-pii-redaction-wrapper/blob/main/README.md
+  path: README.md
+  blob_sha: 4cb9da3136650fdfe630c11503271b35ec1139c0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3703
+    Shell: 1957
+- type: Git tree
+  status: captured
+  sha: c96fedd016105c66ed374acb125183903e66ebb6
+  truncated: false
+- type: source_file
+  path: redact.py
+  blob_sha: bac87ce1a19b933defcebc12ad702e067e6ad1a4
+  retrieved: true
+- type: source_file
+  path: setup_redact_modules.sh
+  blob_sha: b62a14444bde096b4ab053585d51873809b98cc8
+  retrieved: true
+- type: source_file
+  path: test.py
+  blob_sha: b9f33b908ee5aefbd4ac03318446b7f717b35400
+  retrieved: true
+- type: source_file
+  path: test_concurrency.sh
+  blob_sha: 3957fc871c198d07ea7273903258de148095fd93
+  retrieved: true

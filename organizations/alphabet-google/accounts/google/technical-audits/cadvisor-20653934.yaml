@@ -1,0 +1,245 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:29:09+00:00'
+evidence_fingerprint: 6ab12e3903802a0dd25d02a16a29c9be35d516701e445dd1765ad6d73fcf3f1c
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cadvisor
+  repository_id: 20653934
+  url: https://github.com/google/cadvisor
+  description: Analyzes resource usage and performance characteristics of running containers.
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T15:50:04Z'
+  stars: 19604
+  readme_url: https://github.com/google/cadvisor/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d93d54e974e055a58c84fd3b55189fa497387abc
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - cmd/go.mod
+  - deploy/Dockerfile
+  - lib/go.mod
+  - deploy/canary/Dockerfile
+  source_files_inspected:
+  - client/clientexample/main.go
+  - cmd/cadvisor.go
+  - cmd/cadvisor_test.go
+  - cmd/internal/api/handler.go
+  repository_tree:
+    status: captured
+    sha: 54bf119916730f7fde4d3bf6ee109b02865ad927
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: cAdvisor (Container Advisor) provides container users an understanding of the resource usage and performance
+    characteristics of their running containers. It is a running daemon that collects, aggregates, processes, and
+    exports information about running containers. Specifically, for each container it keeps resource isolation parameters,
+    historical resource usage, histograms of complete historical resource usage and network statistics. This data
+    is exported by container and machine-wide.
+  why_used: Analyzes resource usage and performance characteristics of running containers.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - JavaScript
+    - HTML
+    - Python
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - github.com/Microsoft/go-winio
+    - github.com/SeanDolphin/bqschema
+    - github.com/Shopify/sarama
+    - github.com/abbot/go-http-auth
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/containerd/api
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/log
+    - github.com/containerd/ttrpc
+    - github.com/containerd/typeurl/v2
+    - github.com/coreos/go-systemd/v22
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/distribution/reference
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/eapache/go-resiliency
+    - github.com/eapache/go-xerial-snappy
+    - github.com/eapache/queue
+    - github.com/euank/go-kmsg-parser
+    - github.com/felixge/httpsnoop
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/godbus/dbus/v5
+    - github.com/golang/snappy
+    - github.com/gomodule/redigo
+    - github.com/google/cadvisor/lib
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-uuid
+    - github.com/influxdata/influxdb
+    - github.com/influxdb/influxdb
+    - github.com/jcmturner/aescts/v2
+    - github.com/jcmturner/dnsutils/v2
+    - github.com/jcmturner/gofork
+    - github.com/jcmturner/gokrb5/v8
+    - github.com/jcmturner/rpc/v2
+    - github.com/klauspost/compress
+    - github.com/kylelemons/godebug
+    - github.com/mistifyio/go-zfs
+    - github.com/moby/docker-image-spec
+    - github.com/moby/moby/api
+    - github.com/moby/moby/client
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/sys/userns
+    - github.com/munnerz/goautoneg
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/opencontainers/cgroups
+    - github.com/opencontainers/go-digest
+    - github.com/opencontainers/image-spec
+    - github.com/opencontainers/runc
+    - github.com/opencontainers/runtime-spec
+    - github.com/pierrec/lz4/v4
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rcrowley/go-metrics
+    - github.com/sirupsen/logrus
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/trace
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - golang.org/x/telemetry
+    - golang.org/x/text
+    - google.golang.org/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/olivere/elastic.v2
+    - k8s.io/klog/v2
+    - k8s.io/utils
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: client/clientexample/main.go,
+    cmd/cadvisor.go, cmd/cadvisor_test.go, cmd/internal/api/handler.go'
+  setup_and_usage:
+  - 'Quick Start: Running cAdvisor in a Docker Container: To quickly tryout cAdvisor on your machine with Docker,
+    we have a Docker image that includes everything you need to get started. You can run a single cAdvisor to monitor
+    the whole machine. Simply run:'
+  - 'Quick Start: Running cAdvisor in a Docker Container: VERSION=0.55.1 # use the latest release version from https://github.com/google/cadvisor/releases'
+  - 'Quick Start: Running cAdvisor in a Docker Container: --volume=/:/rootfs:ro \'
+  - 'Quick Start: Running cAdvisor in a Docker Container: --volume=/var/run:/var/run:ro \'
+  - 'Quick Start: Running cAdvisor in a Docker Container: --volume=/sys:/sys:ro \'
+  - 'Quick Start: Running cAdvisor in a Docker Container: --volume=/var/lib/docker/:/var/lib/docker:ro \'
+  - 'Quick Start: Running cAdvisor in a Docker Container: --volume=/dev/disk/:/dev/disk:ro \'
+  - 'Quick Start: Running cAdvisor in a Docker Container: --publish=8080:8080 \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cadvisor/blob/master/README.md
+  path: README.md
+  blob_sha: d93d54e974e055a58c84fd3b55189fa497387abc
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 57b8996aa2a0ce66ff3f9e0a6626ba98b7fbf06d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a72c1eba7646a4dc503b8e49b4c9fe74b2f1c74d
+  retrieved: true
+- type: manifest
+  path: cmd/go.mod
+  blob_sha: be0e706db2d6b81e9bbd498704c79f8ccb873f18
+  retrieved: true
+- type: manifest
+  path: deploy/Dockerfile
+  blob_sha: 7b2dc41f387426bab5b961be75968d861a02d692
+  retrieved: true
+- type: manifest
+  path: lib/go.mod
+  blob_sha: 187542aa51055cf93fa199ea4c96564e4c9f2921
+  retrieved: true
+- type: manifest
+  path: deploy/canary/Dockerfile
+  blob_sha: 839eac1c7f50a516c93859832c475372d3f7ecdc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1611087
+    Shell: 48781
+    JavaScript: 34605
+    HTML: 9640
+    Python: 5378
+    Makefile: 3692
+    Dockerfile: 3460
+- type: Git tree
+  status: captured
+  sha: 54bf119916730f7fde4d3bf6ee109b02865ad927
+  truncated: false
+- type: source_file
+  path: client/clientexample/main.go
+  blob_sha: 8f29a1e109b2fd748c8d52ee1d77f5403eabac57
+  retrieved: true
+- type: source_file
+  path: cmd/cadvisor.go
+  blob_sha: ad64c90401ba83364673a845323dbc264b58f2a5
+  retrieved: true
+- type: source_file
+  path: cmd/cadvisor_test.go
+  blob_sha: e4dbce30adef66b179039ca6043694da68ca8bfa
+  retrieved: true
+- type: source_file
+  path: cmd/internal/api/handler.go
+  blob_sha: 8d9180d6361d5e6147b0b50aa817c4d02aa069cb
+  retrieved: true

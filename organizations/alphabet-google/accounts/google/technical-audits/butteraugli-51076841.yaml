@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:18:56+00:00'
+evidence_fingerprint: c438c39cfa1127d10bc18a141ca4e43827597066f961b97e2b77659b5fdad13a
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/butteraugli
+  repository_id: 51076841
+  url: https://github.com/google/butteraugli
+  description: butteraugli estimates the psychovisual difference between two images
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-09T07:22:58Z'
+  stars: 1997
+  readme_url: https://github.com/google/butteraugli/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 462344223eafb33c3a54a190c5c262fe62fc287f
+  manifest_paths:
+  - butteraugli/Makefile
+  source_files_inspected:
+  - butteraugli/butteraugli.cc
+  - butteraugli/butteraugli.h
+  - butteraugli/butteraugli_main.cc
+  repository_tree:
+    status: captured
+    sha: 2701e388a6e95c15d38947501139be0a0c03dd5e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> A tool for measuring perceived differences between images'
+  why_used: butteraugli estimates the psychovisual difference between two images
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: butteraugli/butteraugli.cc,
+    butteraugli/butteraugli.h, butteraugli/butteraugli_main.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/butteraugli/blob/master/README.md
+  path: README.md
+  blob_sha: 462344223eafb33c3a54a190c5c262fe62fc287f
+  retrieved: true
+- type: manifest
+  path: butteraugli/Makefile
+  blob_sha: 76b3a9bfcc4fcadeda675b73128075644b55289c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 96753
+    Python: 1686
+    Makefile: 169
+- type: Git tree
+  status: captured
+  sha: 2701e388a6e95c15d38947501139be0a0c03dd5e
+  truncated: false
+- type: source_file
+  path: butteraugli/butteraugli.cc
+  blob_sha: a9973b1f25aed6f85a2714a138ae8faf46f8312a
+  retrieved: true
+- type: source_file
+  path: butteraugli/butteraugli.h
+  blob_sha: 372a4ba33236b340b427a0805915f9a86d1f3d5a
+  retrieved: true
+- type: source_file
+  path: butteraugli/butteraugli_main.cc
+  blob_sha: bd8ae09e1adb004a6f563378afce6a1aed872fe4
+  retrieved: true

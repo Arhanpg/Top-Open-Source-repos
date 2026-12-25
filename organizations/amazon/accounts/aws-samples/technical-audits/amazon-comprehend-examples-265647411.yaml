@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:16:33+00:00'
+evidence_fingerprint: 1430c48747cc9bab5d284a9fa29ea13e946d37c1c2288f9d01b8b1194656f0b5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-examples
+  repository_id: 265647411
+  url: https://github.com/aws-samples/amazon-comprehend-examples
+  description: A sample set of notebooks demonstrating Amazon Comprehend capabilities.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-28T18:26:32Z'
+  stars: 47
+  readme_url: https://github.com/aws-samples/amazon-comprehend-examples/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e1945df879cf4d0c6bc4e004f19e44dedbb45b95
+  manifest_paths:
+  - amazon_comprehend_events_tutorial/notebooks/requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 269932e1ea9ef3ed86fea06c277ffa71c45eaf75
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains scripts, tutorials, and data for our customers to use when experimenting with
+    features released by AWS Comprehend.
+  why_used: A sample set of notebooks demonstrating Amazon Comprehend capabilities.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - ipywidgets
+    - networkx
+    - pandas
+    - pyvis
+    - smart-open
+    - spacy
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: comprehend_groundtruth_integration/src/__init__.py,
+    comprehend_groundtruth_integration/src/comprehend_customer_scripts/__init__.py, comprehend_groundtruth_integration/src/comprehend_customer_scripts/GroundTruth/__init__.py,
+    comprehend_groundtruth_integration/src/comprehend_customer_scripts/GroundTruth/DocumentClassifier/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-examples/blob/master/README.md
+  path: README.md
+  blob_sha: e1945df879cf4d0c6bc4e004f19e44dedbb45b95
+  retrieved: true
+- type: manifest
+  path: amazon_comprehend_events_tutorial/notebooks/requirements.txt
+  blob_sha: fb17fea61fae9e1245ffceec950157a52d76d9c1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 251951
+    Python: 52269
+    HTML: 12870
+    Shell: 3112
+- type: Git tree
+  status: captured
+  sha: 269932e1ea9ef3ed86fea06c277ffa71c45eaf75
+  truncated: false
+- type: source_file
+  path: comprehend_groundtruth_integration/src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: comprehend_groundtruth_integration/src/comprehend_customer_scripts/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: comprehend_groundtruth_integration/src/comprehend_customer_scripts/GroundTruth/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: comprehend_groundtruth_integration/src/comprehend_customer_scripts/GroundTruth/DocumentClassifier/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

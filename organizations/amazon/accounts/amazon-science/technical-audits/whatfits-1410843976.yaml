@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:36:45+00:00'
+evidence_fingerprint: 517dbb200afbfa5ab4d2e755ecc44ff34b00a08733fb20a8f671aeda85b43afa
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/whatfits
+  repository_id: 1410843976
+  url: https://github.com/amazon-science/whatfits
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-24T00:51:14Z'
+  stars: 0
+  readme_url: https://github.com/amazon-science/whatfits/blob/main/README.md
+  readme_path: README.md
+  readme_sha: de4eef594492c1ec233cbeff3ed72ddb9785f162
+  manifest_paths:
+  - pyproject.toml
+  - experiments/gene-expr-sealed/pyproject.toml
+  - experiments/gene-expr/pyproject.toml
+  - experiments/nyc-311/pyproject.toml
+  source_files_inspected:
+  - codebook/pipeline/build_codebook_agent.py
+  - codebook/pipeline/build_codebook_from_configs.py
+  - codebook/pipeline/compress.py
+  - codebook/pipeline/compress_iterative.py
+  repository_tree:
+    status: captured
+    sha: 8201e5ec391858e0e2d9f40505fa3a8ac4e23d97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: CC-BY-NC-4.0
+    -->'
+  why_used: 'Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved. SPDX-License-Identifier: CC-BY-NC-4.0
+    -->'
+  core_features:
+  - name: '**Full agentic pipeline**: explore → compress → reproduce → audit, plus the'
+    description: '**Full agentic pipeline**: explore → compress → reproduce → audit, plus the'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Configurable agent provider**: runs explorer, compressor, and reproducer loops'
+    description: '**Configurable agent provider**: runs explorer, compressor, and reproducer loops'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Leakage auditing** (experiments/pipeline/audit.py) and a token-budget'
+    description: '**Leakage auditing** (experiments/pipeline/audit.py) and a token-budget'
+    evidence:
+    - README.md#Capabilities
+  - name: '**Datasets** live together under experiments/, each a self-contained module'
+    description: '**Datasets** live together under experiments/, each a self-contained module'
+    evidence:
+    - README.md#Capabilities
+  - name: gene-expr — synthetic high-dimensional (p ≫ n) classification.
+    description: gene-expr — synthetic high-dimensional (p ≫ n) classification.
+    evidence:
+    - README.md#Capabilities
+  - name: gene-expr-sealed — same data with the generator hidden, so the strategy
+    description: gene-expr-sealed — same data with the generator hidden, so the strategy
+    evidence:
+    - README.md#Capabilities
+  - name: nyc-311 — real tabular classification on NYC 311 service requests.
+    description: nyc-311 — real tabular classification on NYC 311 service requests.
+    evidence:
+    - README.md#Capabilities
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - matplotlib
+    - numpy
+    - pandas
+    - scikit-learn
+    - scipy
+    - xgboost
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codebook/pipeline/build_codebook_agent.py,
+    codebook/pipeline/build_codebook_from_configs.py, codebook/pipeline/compress.py, codebook/pipeline/compress_iterative.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/whatfits/blob/main/README.md
+  path: README.md
+  blob_sha: de4eef594492c1ec233cbeff3ed72ddb9785f162
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9ab7313950c862345ae20c86623ecdf77941436c
+  retrieved: true
+- type: manifest
+  path: experiments/gene-expr-sealed/pyproject.toml
+  blob_sha: 7f0e47b59a87735bfc337eb77f806653905cafe2
+  retrieved: true
+- type: manifest
+  path: experiments/gene-expr/pyproject.toml
+  blob_sha: 7f0e47b59a87735bfc337eb77f806653905cafe2
+  retrieved: true
+- type: manifest
+  path: experiments/nyc-311/pyproject.toml
+  blob_sha: 376fd7ca7c38ced4dae3374b83b7f87adad7c977
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 321820
+    Shell: 112088
+    Go Template: 16862
+- type: Git tree
+  status: captured
+  sha: 8201e5ec391858e0e2d9f40505fa3a8ac4e23d97
+  truncated: false
+- type: source_file
+  path: codebook/pipeline/build_codebook_agent.py
+  blob_sha: 78d066a4e2c9e82a634ca719278e24d328c36df4
+  retrieved: true
+- type: source_file
+  path: codebook/pipeline/build_codebook_from_configs.py
+  blob_sha: ea7b9c6cb43e9baf9b778ca10b7e816ee934bb4f
+  retrieved: true
+- type: source_file
+  path: codebook/pipeline/compress.py
+  blob_sha: 77668177380b833e2b23416a581cb20689d65aa0
+  retrieved: true
+- type: source_file
+  path: codebook/pipeline/compress_iterative.py
+  blob_sha: baf39a26f98b52e9a0d0c02330506bc0ccfdcd71
+  retrieved: true

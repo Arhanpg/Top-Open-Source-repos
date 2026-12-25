@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:38:04+00:00'
+evidence_fingerprint: 1a5da5c5386ff82d346f10a5439e1d73b04881c9ddc5b4792bf39baf6be2a5b7
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-cassandra-python
+  repository_id: 10250056
+  url: https://github.com/GoogleCloudPlatform/compute-cassandra-python
+  description: Cassandra Cluster running on Google Compute Engine guideline
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-10T21:07:38Z'
+  stars: 38
+  readme_url: https://github.com/GoogleCloudPlatform/compute-cassandra-python/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f3579085efc8bf0267144cde73cf3586b6109638
+  manifest_paths: []
+  source_files_inspected:
+  - tools/common.py
+  - tools/create_cluster.py
+  - tools/destroy_cluster.py
+  repository_tree:
+    status: captured
+    sha: 87c3046bf45c89701d90d47dbfed2eaa16b4f5d6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is no longer actively developed or maintained.
+  why_used: Cassandra Cluster running on Google Compute Engine guideline
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/common.py, tools/create_cluster.py,
+    tools/destroy_cluster.py'
+  setup_and_usage:
+  - 'CQL: Getting Started: It''s beyond the scope of this guide to create a real Cassandra schema,'
+  - 'CQL: Getting Started: but here are a few commands that will demonstrate that your cluster is'
+  - 'CQL: Getting Started: Start by SSH''ing into one of your cluster nodes, for example:'
+  - 'CQL: Getting Started: $ gcutil ssh --zone us-central1-a cassnode-a-2'
+  - 'CQL: Getting Started: Once logged in, fire up the included python-based CQL interpreter and create'
+  - 'CQL: Getting Started: a demo keyspace. In the example below, a keyspace is created with the'
+  - 'CQL: Getting Started: NetworkTopologyStrategy class with a data replication factor of 2 for each'
+  - 'CQL: Getting Started: zone. A few informational commands show some the keyspace''s properties and'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-cassandra-python/blob/master/README.md
+  path: README.md
+  blob_sha: f3579085efc8bf0267144cde73cf3586b6109638
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 87c3046bf45c89701d90d47dbfed2eaa16b4f5d6
+  truncated: false
+- type: source_file
+  path: tools/common.py
+  blob_sha: 48d476feffecb9a3588997b22afd29c90db99cf1
+  retrieved: true
+- type: source_file
+  path: tools/create_cluster.py
+  blob_sha: 231b0c59bef3d8ca4c6ade09435350511d6c88ae
+  retrieved: true
+- type: source_file
+  path: tools/destroy_cluster.py
+  blob_sha: 3a4068b607752f20c27e640ea315e00979e55132
+  retrieved: true

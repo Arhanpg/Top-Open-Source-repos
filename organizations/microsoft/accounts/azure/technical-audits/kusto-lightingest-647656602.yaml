@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:24:05+00:00'
+evidence_fingerprint: 842c46fd50d8f1a08cbb0a9f9c8a4bce981d0c9846193f0bdb3e1e51ba02d5af
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Kusto-Lightingest
+  repository_id: 647656602
+  url: https://github.com/Azure/Kusto-Lightingest
+  description: Kusto Lightingest tool
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T07:12:58Z'
+  stars: 4
+  readme_url: https://github.com/Azure/Kusto-Lightingest/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8909897cef09962388ecf1c83a052e26b8c22877
+  manifest_paths: []
+  source_files_inspected:
+  - src/AdditionalArguments.cs
+  - src/Constants.cs
+  - src/Ingestor.cs
+  - src/Program.cs
+  repository_tree:
+    status: captured
+    sha: deac2f39be65ad7dc64b98b2147cfe618df42dbd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: LightIngest is a command-line utility for ad-hoc data ingestion into Azure Data Explorer. The utility
+    can pull source data from a local folder or from a storage container. LightIngest is most useful when you want
+    to ingest a large amount of data, because there is no time constraint on ingestion duration. It's also useful
+    when you want to later query records according to the time they were created, and not the time they were ingested.
+  why_used: Kusto Lightingest tool
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/AdditionalArguments.cs,
+    src/Constants.cs, src/Ingestor.cs, src/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Kusto-Lightingest/blob/main/README.md
+  path: README.md
+  blob_sha: 8909897cef09962388ecf1c83a052e26b8c22877
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 125571
+- type: Git tree
+  status: captured
+  sha: deac2f39be65ad7dc64b98b2147cfe618df42dbd
+  truncated: false
+- type: source_file
+  path: src/AdditionalArguments.cs
+  blob_sha: 7dbb996f6f1f193473e84f9e56d8084a45f5a52c
+  retrieved: true
+- type: source_file
+  path: src/Constants.cs
+  blob_sha: 29f4f5037787d1bccff0349f3f53fd92c35bbd82
+  retrieved: true
+- type: source_file
+  path: src/Ingestor.cs
+  blob_sha: 7fa8e59c8a8cf0447c4d9cdf0697ae36a1de6a99
+  retrieved: true
+- type: source_file
+  path: src/Program.cs
+  blob_sha: dafe10057634b67080a8686ee80bb433e5c32aa0
+  retrieved: true

@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:40:05+00:00'
+evidence_fingerprint: 1fc7a34a3a2465577f22d10167538d17143abf0d141c2f8a0693b97b86cb72ab
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-core-websockets
+  repository_id: 194748442
+  url: https://github.com/awslabs/aws-iot-core-websockets
+  description: A library that handles connecting third-party websockets based MQTT clients to AWS IoT Core.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-23T18:09:59Z'
+  stars: 29
+  readme_url: https://github.com/awslabs/aws-iot-core-websockets/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 57abe5830ab14441369c54067839ad8a270637da
+  manifest_paths:
+  - build.gradle.kts
+  source_files_inspected:
+  - src/main/java/com/awslabs/aws/iot/websockets/BasicMqttOverWebsocketsProvider.java
+  - src/main/java/com/awslabs/aws/iot/websockets/data/ClientId.java
+  - src/main/java/com/awslabs/aws/iot/websockets/data/EndpointAddress.java
+  - src/main/java/com/awslabs/aws/iot/websockets/data/MqttClientConfig.java
+  repository_tree:
+    status: captured
+    sha: 0e4a75009fea927d3464cfa53fb96c6c6f1681bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A library that handles connecting third-party websockets based MQTT clients to AWS IoT Core.
+  why_used: A library that handles connecting third-party websockets based MQTT clients to AWS IoT Core.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/awslabs/aws/iot/websockets/BasicMqttOverWebsocketsProvider.java,
+    src/main/java/com/awslabs/aws/iot/websockets/data/ClientId.java, src/main/java/com/awslabs/aws/iot/websockets/data/EndpointAddress.java,
+    src/main/java/com/awslabs/aws/iot/websockets/data/MqttClientConfig.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-core-websockets/blob/master/README.md
+  path: README.md
+  blob_sha: 57abe5830ab14441369c54067839ad8a270637da
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: acfd95cf16dc147546c63b0d7906b399de711b45
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 36026
+    Kotlin: 2230
+- type: Git tree
+  status: captured
+  sha: 0e4a75009fea927d3464cfa53fb96c6c6f1681bd
+  truncated: false
+- type: source_file
+  path: src/main/java/com/awslabs/aws/iot/websockets/BasicMqttOverWebsocketsProvider.java
+  blob_sha: 80556d8b84d678556315585bc561a6ed59e06c31
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/awslabs/aws/iot/websockets/data/ClientId.java
+  blob_sha: d37ef52cda6e5bbad764380b72e92f68ec9b5adc
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/awslabs/aws/iot/websockets/data/EndpointAddress.java
+  blob_sha: a8195483b22c7b7d2d4318b76feac36f46262f23
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/awslabs/aws/iot/websockets/data/MqttClientConfig.java
+  blob_sha: bd265f1c30ea9ce3a3565ffe08815d93f118347d
+  retrieved: true

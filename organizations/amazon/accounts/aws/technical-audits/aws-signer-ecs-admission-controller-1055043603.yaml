@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:25:09+00:00'
+evidence_fingerprint: d5aea7d71cb5c3e44dd35551ddb2b6c1756bb1b66dbfa47ad262111c9e6dc00d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-signer-ecs-admission-controller
+  repository_id: 1055043603
+  url: https://github.com/aws/aws-signer-ecs-admission-controller
+  description: Admission controller for validating container image signatures during ECS deployments using AWS Signer
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-11T19:20:14Z'
+  stars: 0
+  readme_url: https://github.com/aws/aws-signer-ecs-admission-controller/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 12b9bd5f77ac0f4b6377bc742b689940aa31e5a1
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/ecr-helper.ts
+  - src/flags.ts
+  - src/main.ts
+  - src/notation-helper.ts
+  repository_tree:
+    status: captured
+    sha: 0d42618d80d913e998990a79fdb90f3aa061df91
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS Signer Admission Controller for Amazon Elastic Container Service (ECS) is an AWS Lambda-based
+    solution that performs deployment-time verification of container image signatures for ECS workloads. When configured
+    as an ECS lifecycle hook, the admission controller will inspect the signatures of any images deployed to the
+    associated ECS cluster. Depending on how it is configured, it can either prevent untrusted code from being deployed,
+    or it can provide alerts when that happens.
+  why_used: Admission controller for validating container image signatures during ECS deployments using AWS Signer
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-ecr'
+    - '@aws-sdk/client-ecs'
+    - '@tsconfig/node22'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - eslint
+    - eslint-config-prettier
+    - prettier
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ecr-helper.ts,
+    src/flags.ts, src/main.ts, src/notation-helper.ts'
+  setup_and_usage:
+  - 'Getting Started: To use the AWS Signer admission controller for ECS, please refer to this blog post: https://aws.amazon.com/blogs/containers/streamline-container-image-signatures-with-amazon-ecr-managed-signing/'
+  limitations:
+  - 'Security Disclosures: To report a potential security issue, please do not create a new Issue in the repository.
+    Instead, please report using the instructions here or email AWS security directly.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-signer-ecs-admission-controller/blob/main/README.md
+  path: README.md
+  blob_sha: 12b9bd5f77ac0f4b6377bc742b689940aa31e5a1
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f751ffeb69cf10d97de61fd99f00721fa5c3b49e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 15595
+    JavaScript: 586
+- type: Git tree
+  status: captured
+  sha: 0d42618d80d913e998990a79fdb90f3aa061df91
+  truncated: false
+- type: source_file
+  path: src/ecr-helper.ts
+  blob_sha: 50c14a6eb5fb2429541de848130868445d991bf9
+  retrieved: true
+- type: source_file
+  path: src/flags.ts
+  blob_sha: 6e0aa0cf9a77d06e1a89b5f7a0b9a71590fccf82
+  retrieved: true
+- type: source_file
+  path: src/main.ts
+  blob_sha: 2caca57b01c53d4d9b45888ce877b0211b75f194
+  retrieved: true
+- type: source_file
+  path: src/notation-helper.ts
+  blob_sha: fee3d346ddcbcf1a395d44c5cc6db2a38cb6036e
+  retrieved: true

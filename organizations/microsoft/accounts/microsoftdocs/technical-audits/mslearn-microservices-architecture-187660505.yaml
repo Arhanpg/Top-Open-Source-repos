@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:39:01+00:00'
+evidence_fingerprint: e96f287de2b3910e223593aaa02f34b230618a459b9f55106f45ce711fd8c31a
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-microservices-architecture
+  repository_id: 187660505
+  url: https://github.com/MicrosoftDocs/mslearn-microservices-architecture
+  description: Sample code for the "Decompose a monolithic application into a microservices architecture" Microsoft
+    Learn module
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-12-08T08:20:27Z'
+  stars: 16
+  readme_url: https://github.com/MicrosoftDocs/mslearn-microservices-architecture/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  manifest_paths: []
+  source_files_inspected:
+  - src/after/DroneDelivery-after/Controllers/DeliveriesController.cs
+  - src/after/DroneDelivery-after/Controllers/DeliveryRequestsController.cs
+  - src/after/DroneDelivery-after/Controllers/HomeController.cs
+  - src/after/DroneDelivery-after/Program.cs
+  repository_tree:
+    status: captured
+    sha: 048ae7d31d8daa77bd62be48938ea6349a805f17
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Sample code for the "Decompose a monolithic application into a microservices architecture" Microsoft
+    Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/after/DroneDelivery-after/Controllers/DeliveriesController.cs,
+    src/after/DroneDelivery-after/Controllers/DeliveryRequestsController.cs, src/after/DroneDelivery-after/Controllers/HomeController.cs,
+    src/after/DroneDelivery-after/Program.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-microservices-architecture/blob/master/README.md
+  path: README.md
+  blob_sha: 80ef5ab61935c997493de17ac25222470daa954b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 37583
+    HTML: 1270
+- type: Git tree
+  status: captured
+  sha: 048ae7d31d8daa77bd62be48938ea6349a805f17
+  truncated: false
+- type: source_file
+  path: src/after/DroneDelivery-after/Controllers/DeliveriesController.cs
+  blob_sha: c49bdc088bce1bebfb73be13cd035b417566364c
+  retrieved: true
+- type: source_file
+  path: src/after/DroneDelivery-after/Controllers/DeliveryRequestsController.cs
+  blob_sha: 109ab018bfb0a8d2f9776685bbb6fbf7e0f9b8a6
+  retrieved: true
+- type: source_file
+  path: src/after/DroneDelivery-after/Controllers/HomeController.cs
+  blob_sha: cd18069a203439c77b9196356f9e9f6c859ae36d
+  retrieved: true
+- type: source_file
+  path: src/after/DroneDelivery-after/Program.cs
+  blob_sha: 1bbd5999e0065449214009dad7b69b13c98a3917
+  retrieved: true

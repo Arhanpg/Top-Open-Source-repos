@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:31:17+00:00'
+evidence_fingerprint: 62b1c0cec922086ac9bf9d53bb0865c95e454efd0d56bc8975e42722da51c8e6
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-analytics-notebook-containers
+  repository_id: 144882506
+  url: https://github.com/awslabs/aws-iot-analytics-notebook-containers
+  description: An extension for Jupyter notebooks that allows running notebooks inside a Docker container and converting
+    them to runnable Docker images.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-08-14T21:51:12Z'
+  stars: 28
+  readme_url: https://github.com/awslabs/aws-iot-analytics-notebook-containers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 4fad553e004ced333a46f8b700434e7b11e37099
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - iota_notebook_containers/static/index.js
+  - install.sh
+  - iota_notebook_containers/__init__.py
+  - iota_notebook_containers/constants.py
+  repository_tree:
+    status: captured
+    sha: 5758a348f5e28adbfbc28ad3876bd43b69814787
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: An extension for Jupyter notebooks that allows running notebooks inside a Docker container and converting
+    them to executable Docker images.
+  why_used: An extension for Jupyter notebooks that allows running notebooks inside a Docker container and converting
+    them to runnable Docker images.
+  core_features:
+  - name: Special Jupyter kernels that execute cells inside a Docker container
+    description: Special Jupyter kernels that execute cells inside a Docker container
+    evidence:
+    - README.md#Features
+  - name: Simple wizard UI for converting the container to an executable Docker image
+    description: Simple wizard UI for converting the container to an executable Docker image
+    evidence:
+    - README.md#Features
+  - name: Parameterized execution of notebooks with a variable replacement mechanism (read more in the **Notebook
+      parameterization** section below)
+    description: Parameterized execution of notebooks with a variable replacement mechanism (read more in the **Notebook
+      parameterization** section below)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: iota_notebook_containers/static/index.js,
+    install.sh, iota_notebook_containers/__init__.py, iota_notebook_containers/constants.py'
+  setup_and_usage:
+  - 'Installation: The extension is automatically installed in Jupyter notebooks provisioned via the AWS IoT Analytics
+    Console.'
+  - 'Installation: To install the extension manually, run the install.sh script.'
+  - 'Installation: Run the following commands in a Jupyter Terminal to download and install the most recent version
+    of the extension:'
+  - 'Installation: aws s3 cp s3://iotanalytics-notebook-containers/iota_notebook_containers.zip /tmp'
+  - 'Installation: unzip iota_notebook_containers.zip'
+  - 'Installation: cd iota_notebook_containers'
+  limitations:
+  - 'Jupyter Compatibility: The extension relies on certain configurations specific to Jupyter notebooks offered
+    by Amazon SageMaker service. In particular, it assumes that Docker is installed, relies on Environment Kernels
+    plugin and specific kernel name prefix to create matching containerized kernels. It also expects certain directories
+    to be present (in order to mount them'
+  - 'Jupyter Compatibility: With that said, the core functionality of the extension should be compatible with most
+    Jupyter installations.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-analytics-notebook-containers/blob/master/README.md
+  path: README.md
+  blob_sha: 4fad553e004ced333a46f8b700434e7b11e37099
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 15fa55a7dfeb480a7cb61d7a2c331d91e9e0062d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 104460
+    JavaScript: 48879
+    Jupyter Notebook: 3683
+    Shell: 763
+- type: Git tree
+  status: captured
+  sha: 5758a348f5e28adbfbc28ad3876bd43b69814787
+  truncated: false
+- type: source_file
+  path: iota_notebook_containers/static/index.js
+  blob_sha: 5db3d58e2b7267d1d1805f750e04cffd411e7689
+  retrieved: true
+- type: source_file
+  path: install.sh
+  blob_sha: 8c2f150a77e6517fd6674d59b82712c03cbec4e0
+  retrieved: true
+- type: source_file
+  path: iota_notebook_containers/__init__.py
+  blob_sha: 7855d2955a9c66cf32bd3d9c45c83ca85e18a554
+  retrieved: true
+- type: source_file
+  path: iota_notebook_containers/constants.py
+  blob_sha: cc14afcddcff84a99d13345f5a7b433e8f235c61
+  retrieved: true

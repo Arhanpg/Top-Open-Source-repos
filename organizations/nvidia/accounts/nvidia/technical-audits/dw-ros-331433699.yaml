@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:34:45+00:00'
+evidence_fingerprint: 6369183124c11ec6e4112e059788fc936f8717499119df16f17524d1d91bdad0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/dw-ros
+  repository_id: 331433699
+  url: https://github.com/NVIDIA/dw-ros
+  description: ROS cross-compilation with DriveWorks
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-23T00:22:17Z'
+  stars: 30
+  readme_url: https://github.com/NVIDIA/dw-ros/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c8db53d117b2c3ea67eab3eee3d9ef3ec10fdf31
+  manifest_paths:
+  - src/nv_sensors/CMakeLists.txt
+  source_files_inspected:
+  - src/nv_sensors/include/camera.h
+  - src/nv_sensors/src/camera.cpp
+  - src/nv_sensors/src/nv_sensors_producer.cpp
+  - src/nv_sensors/src/nvcommon.h
+  repository_tree:
+    status: captured
+    sha: aaf23c412f3c89f2a92d450c8aec085a59b7bf40
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: follow the download page to install NVIDIA DRIVE™ OS 5.2.0 and DriveWorks 3.5 (Linux).
+  why_used: ROS cross-compilation with DriveWorks
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/nv_sensors/include/camera.h,
+    src/nv_sensors/src/camera.cpp, src/nv_sensors/src/nv_sensors_producer.cpp, src/nv_sensors/src/nvcommon.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/dw-ros/blob/main/README.md
+  path: README.md
+  blob_sha: c8db53d117b2c3ea67eab3eee3d9ef3ec10fdf31
+  retrieved: true
+- type: manifest
+  path: src/nv_sensors/CMakeLists.txt
+  blob_sha: d791532baf538f341e3621a183a89a8407c48872
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 17912
+    CMake: 1567
+- type: Git tree
+  status: captured
+  sha: aaf23c412f3c89f2a92d450c8aec085a59b7bf40
+  truncated: false
+- type: source_file
+  path: src/nv_sensors/include/camera.h
+  blob_sha: 8bfda2a308530f30f523a119cc4fa6519e9975ba
+  retrieved: true
+- type: source_file
+  path: src/nv_sensors/src/camera.cpp
+  blob_sha: df509445323282b016b28a7b22aa1ba572a50c20
+  retrieved: true
+- type: source_file
+  path: src/nv_sensors/src/nv_sensors_producer.cpp
+  blob_sha: fc9c512535251b085e0a6e11d40afb36a0d46bfb
+  retrieved: true
+- type: source_file
+  path: src/nv_sensors/src/nvcommon.h
+  blob_sha: 34f5659707f3af64443d39733edd451d290c5e68
+  retrieved: true

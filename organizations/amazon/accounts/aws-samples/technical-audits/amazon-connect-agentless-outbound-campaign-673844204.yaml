@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:35:33+00:00'
+evidence_fingerprint: e570024a6d29635269537957765e92f07306cb82a53bccc789ec2619a48fd0f5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-agentless-outbound-campaign
+  repository_id: 673844204
+  url: https://github.com/aws-samples/amazon-connect-agentless-outbound-campaign
+  description: Create Amazon Connect Agentless Outbound Campaign using AWS Step Functions.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-02T22:06:30Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-connect-agentless-outbound-campaign/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5f8417b26a7621109c1aa474693b0b7811772145
+  manifest_paths:
+  - pom.xml
+  - Infra/pom.xml
+  source_files_inspected:
+  - Infra/src/main/java/com/amazonaws/cdk/ConnectAgentlessCampaignApp.java
+  - Infra/src/main/java/com/amazonaws/cdk/ConnectAgentlessCampaignStack.java
+  repository_tree:
+    status: captured
+    sha: 2289167fb061f89ddee95be8e10e4153eb0a46db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Connect Outbound Campaign is a feature of cloud-based contact center Amazon Connect by Amazon
+    Web Services (AWS) that allows businesses to proactively reach out to customers.
+  why_used: Create Amazon Connect Agentless Outbound Campaign using AWS Step Functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - amazon-connect-agentless-outbound-campaign
+    - aws-cdk-lib
+    - cdknag
+    - commons-beanutils
+    - commons-codec
+    - constructs
+    - exec-maven-plugin
+    - guava
+    - infra
+    - junit-jupiter
+    - license-maven-plugin
+    - maven-compiler-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Infra/src/main/java/com/amazonaws/cdk/ConnectAgentlessCampaignApp.java,
+    Infra/src/main/java/com/amazonaws/cdk/ConnectAgentlessCampaignStack.java'
+  setup_and_usage:
+  - 'Installation: Clone the repository and navigate to the project directory.'
+  - 'Installation: cd amazon-connect-agentless-outbound-campaign'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-agentless-outbound-campaign/blob/main/README.md
+  path: README.md
+  blob_sha: 5f8417b26a7621109c1aa474693b0b7811772145
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: b41bf23218a05b8e81caa11f48e7620e8488c24b
+  retrieved: true
+- type: manifest
+  path: Infra/pom.xml
+  blob_sha: 1307dfcd9cc73d9c3a181127382bedf54e85ab8a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 21151
+- type: Git tree
+  status: captured
+  sha: 2289167fb061f89ddee95be8e10e4153eb0a46db
+  truncated: false
+- type: source_file
+  path: Infra/src/main/java/com/amazonaws/cdk/ConnectAgentlessCampaignApp.java
+  blob_sha: f466d4160925cfd5c6ef29583bf581e23ca928e9
+  retrieved: true
+- type: source_file
+  path: Infra/src/main/java/com/amazonaws/cdk/ConnectAgentlessCampaignStack.java
+  blob_sha: f6e87ac8925d5b69c9845488bd7bc5c93697e53b
+  retrieved: true

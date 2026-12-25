@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:41:00+00:00'
+evidence_fingerprint: a639de674b7a69c7df6919d76573be8f0b500d8567a581b280408cba79c66b23
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/wikiwiki-dataset
+  repository_id: 485508639
+  url: https://github.com/amazon-science/wikiwiki-dataset
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-11T16:21:41Z'
+  stars: 11
+  readme_url: https://github.com/amazon-science/wikiwiki-dataset/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c7418d664afab84bb6b24d6690b23616f267e0b5
+  manifest_paths: []
+  source_files_inspected:
+  - data/download_data.sh
+  repository_tree:
+    status: captured
+    sha: af38ced3830fdd8ceb2ffa2712665faad7169555
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WikiWiki dataset curates (mentions, entity_id, entity_type_id) triples from 10M wikipedia documents.
+    WikiWiki contains ~2.2M entities comprising of 40K entity types referencing ~39M mentions across documents.
+  why_used: WikiWiki dataset curates (mentions, entity_id, entity_type_id) triples from 10M wikipedia documents.
+    WikiWiki contains ~2.2M entities comprising of 40K entity types referencing ~39M mentions across documents.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data/download_data.sh'
+  setup_and_usage:
+  - 'Getting Started: We will release the data in the following files:'
+  - 'Getting Started: - train.jsonl : consists of all training instances used in our pretraining experiments'
+  - 'Getting Started: - test_seen_entities.jsonl : our testset containing entities seen in training'
+  - 'Getting Started: - test_unseen_entities.jsonl : our testset containing unseen entities & hence possibly unseen
+    types, not seen in training.'
+  - 'Getting Started: - glossary.tsv : glossary file where each line is has 3 columns (qid, name, natural language
+    description from wikidata)'
+  - 'Getting Started: Accessing the data : bash data/download_data.sh'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/wikiwiki-dataset/blob/main/README.md
+  path: README.md
+  blob_sha: c7418d664afab84bb6b24d6690b23616f267e0b5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 253
+- type: Git tree
+  status: captured
+  sha: af38ced3830fdd8ceb2ffa2712665faad7169555
+  truncated: false
+- type: source_file
+  path: data/download_data.sh
+  blob_sha: 886d889f23aafc4246b98326c3ee99f682fff74f
+  retrieved: true

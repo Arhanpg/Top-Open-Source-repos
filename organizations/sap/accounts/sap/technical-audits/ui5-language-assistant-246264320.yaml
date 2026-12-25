@@ -1,0 +1,204 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:21:41+00:00'
+evidence_fingerprint: 7fd2258adc1cd5785912c8a2069cb3a0188793dd89e5e850d6ff7b0339158747
+repository_metadata:
+  company: SAP
+  account: SAP
+  full_name: SAP/ui5-language-assistant
+  repository_id: 246264320
+  url: https://github.com/SAP/ui5-language-assistant
+  description: VSCode Extension and Editor Tooling for SAPUI5
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T16:48:23Z'
+  stars: 58
+  readme_url: https://github.com/SAP/ui5-language-assistant/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 50b9a9fc11a01a1e8ae51e570ab5a652f3855654
+  manifest_paths:
+  - package.json
+  - packages/binding-parser/package.json
+  - packages/binding/package.json
+  - packages/constant/package.json
+  - packages/context/package.json
+  - packages/fe/package.json
+  source_files_inspected:
+  - packages/binding-parser/src/ast/index.ts
+  - packages/binding-parser/src/lexer/index.ts
+  - packages/binding-parser/src/parser/index.ts
+  - packages/binding-parser/src/types/index.ts
+  repository_tree:
+    status: captured
+    sha: d308cc434837720cac0b7fe727e2ff343057eccb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This npm [mono-repo][mono-repo] contains editor related tooling for [SAPUI5][ui5] and [OpenUI5][openui5]
+    projects.
+  why_used: VSCode Extension and Editor Tooling for SAPUI5
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - CAP CDS
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@changesets/cli'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@sap-ux/annotation-converter'
+    - '@sap-ux/edmx-parser'
+    - '@sap-ux/project-access'
+    - '@sap-ux/vocabularies-types'
+    - '@types/chai'
+    - '@types/deep-equal-in-any-order'
+    - '@types/fs-extra'
+    - '@types/jest'
+    - '@types/js-yaml'
+    - '@types/klaw-sync'
+    - '@types/lodash'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/rimraf'
+    - '@types/semver'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@ui5-language-assistant/binding-parser'
+    - '@ui5-language-assistant/constant'
+    - '@ui5-language-assistant/context'
+    - '@ui5-language-assistant/logger'
+    - '@ui5-language-assistant/logic-utils'
+    - '@ui5-language-assistant/semantic-model'
+    - '@ui5-language-assistant/semantic-model-types'
+    - '@ui5-language-assistant/settings'
+    - '@ui5-language-assistant/test-framework'
+    - '@ui5-language-assistant/test-utils'
+    - '@ui5-language-assistant/xml-views-completion'
+    - '@ui5-language-assistant/xml-views-validation'
+    - '@xml-tools/ast'
+    - '@xml-tools/ast-position'
+    - '@xml-tools/content-assist'
+    - '@xml-tools/parser'
+    - assert-never
+    - chai
+    - chevrotain
+    - cross-env
+    - cz-conventional-changelog
+    - deep-equal-in-any-order
+    - deep-freeze-strict
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-plugin-eslint-comments
+    - find-up
+    - fs-extra
+    - globby
+    - husky
+    - i18next
+    - jest
+    - jest-config
+    - jest-environment-node
+    - jest-extended
+    - jest-sonar
+    - js-yaml
+    - klaw-sync
+    - lint-staged
+    - lodash
+    - mock-fs
+    - npm-run-all
+    - path-parse
+    - prettier
+    - proxyquire
+    - rimraf
+    - semver
+    - shx
+    - string-width
+    - strip-ansi
+    - tmp-promise
+    - ts-jest
+    - ts-node
+    - typescript
+    - vscode-languageserver
+    - vscode-languageserver-protocol
+    - vscode-languageserver-textdocument
+    - vscode-languageserver-types
+    - vscode-uri
+    - wrap-ansi
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/binding-parser/src/ast/index.ts,
+    packages/binding-parser/src/lexer/index.ts, packages/binding-parser/src/parser/index.ts, packages/binding-parser/src/types/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/SAP/ui5-language-assistant/blob/master/README.md
+  path: README.md
+  blob_sha: 50b9a9fc11a01a1e8ae51e570ab5a652f3855654
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 26fd76583de6acbf81ea20a6cf5e22ecdbd9b8b4
+  retrieved: true
+- type: manifest
+  path: packages/binding-parser/package.json
+  blob_sha: 3db2d1ced650c4af1ecc527b5db0ecf8b418f438
+  retrieved: true
+- type: manifest
+  path: packages/binding/package.json
+  blob_sha: a720ba25c56301caae198674d08cfb1da0289a68
+  retrieved: true
+- type: manifest
+  path: packages/constant/package.json
+  blob_sha: 94e8be562ce9701e2d9f24020396e8448c31a427
+  retrieved: true
+- type: manifest
+  path: packages/context/package.json
+  blob_sha: 9227c0d3362bfd685b510f013484ca199c026f58
+  retrieved: true
+- type: manifest
+  path: packages/fe/package.json
+  blob_sha: 1f173ff30ee6cfa4fb88b98a6303caef02ba25c8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1690575
+    JavaScript: 50133
+    CAP CDS: 42048
+    HTML: 7932
+    Shell: 154
+- type: Git tree
+  status: captured
+  sha: d308cc434837720cac0b7fe727e2ff343057eccb
+  truncated: false
+- type: source_file
+  path: packages/binding-parser/src/ast/index.ts
+  blob_sha: 973d7fddd1ea746bc966e4ea0c5ca711508da499
+  retrieved: true
+- type: source_file
+  path: packages/binding-parser/src/lexer/index.ts
+  blob_sha: ebd40da29f4da6317d4e47ae30d56731b16856a1
+  retrieved: true
+- type: source_file
+  path: packages/binding-parser/src/parser/index.ts
+  blob_sha: acc4f9450044f1836ca5edc735c9b7d33c7fbcd3
+  retrieved: true
+- type: source_file
+  path: packages/binding-parser/src/types/index.ts
+  blob_sha: b0c4daca47b99e451663d0df0a0c693350f918fc
+  retrieved: true

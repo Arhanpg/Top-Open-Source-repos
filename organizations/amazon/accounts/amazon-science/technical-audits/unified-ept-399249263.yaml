@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:17:44+00:00'
+evidence_fingerprint: b377937e031ec4c02a2d3f256506e0f9216ad39aabda086a6ca38e60c532b4ca
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/unified-ept
+  repository_id: 399249263
+  url: https://github.com/amazon-science/unified-ept
+  description: A Unified Efficient Pyramid Transformer for Semantic Segmentation, ICCVW 2021
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-11T15:01:51Z'
+  stars: 31
+  readme_url: https://github.com/amazon-science/unified-ept/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a8b43015af486f8284aff9930d5167c0d1d86e5c
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - models/ops/src/cuda/ms_deform_attn_cuda.h
+  - models/ops/src/ms_deform_attn.h
+  - models/ops/src/vision.cpp
+  - builder.py
+  repository_tree:
+    status: captured
+    sha: fbd89c4d62b472a773879bbcae3db3c38db8ea79
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Code for the ICCV 2021 Workshop paper: A Unified Efficient Pyramid Transformer for Semantic Segmentation.'
+  why_used: A Unified Efficient Pyramid Transformer for Semantic Segmentation, ICCVW 2021
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    frameworks_and_libraries: []
+    dependencies:
+    - mmcv
+    - mmsegmentation
+    - timm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: models/ops/src/cuda/ms_deform_attn_cuda.h,
+    models/ops/src/ms_deform_attn.h, models/ops/src/vision.cpp, builder.py'
+  setup_and_usage:
+  - 'Installation: * Linux, CUDA>=10.0, GCC>=5.4'
+  - 'Installation: * Create a conda environment:'
+  - 'Installation: conda create -n unept python=3.7 pip'
+  - 'Installation: Then, activate the environment:'
+  - 'Installation: * PyTorch>=1.5.1, torchvision>=0.6.1 (following instructions here)'
+  - 'Installation: conda install pytorch==1.5.1 torchvision==0.6.1 cudatoolkit=10.2 -c pytorch'
+  - 'Installation: * Install MMCV, MMSegmentation, timm'
+  - 'Installation: pip install -r requirements.txt'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/unified-ept/blob/main/README.md
+  path: README.md
+  blob_sha: a8b43015af486f8284aff9930d5167c0d1d86e5c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 90d4b2c5add910169cc80f2d9fe5e98eb0406668
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 199770
+    Cuda: 62010
+    C++: 3777
+- type: Git tree
+  status: captured
+  sha: fbd89c4d62b472a773879bbcae3db3c38db8ea79
+  truncated: false
+- type: source_file
+  path: models/ops/src/cuda/ms_deform_attn_cuda.h
+  blob_sha: c7ae53f99c820ce6193b608ad344550348a0b42c
+  retrieved: true
+- type: source_file
+  path: models/ops/src/ms_deform_attn.h
+  blob_sha: ac0ef2ec25f7d0ee51ca2d807b159ddf85652017
+  retrieved: true
+- type: source_file
+  path: models/ops/src/vision.cpp
+  blob_sha: 2201f63a51dca16d0b31148ed2c9e8e47ec15bdc
+  retrieved: true
+- type: source_file
+  path: builder.py
+  blob_sha: 486b6899ee05479d68e5a903ae52de9f4266030b
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:32:04+00:00'
+evidence_fingerprint: e4b4c982f8dca577c119692c9780a6802da74e2b34ecc3a448deb931f574fef3
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/calblink
+  repository_id: 92317492
+  url: https://github.com/google/calblink
+  description: Blink(1) monitor for Google Calendar
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-30T20:04:34Z'
+  stars: 43
+  readme_url: https://github.com/google/calblink/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d1fb227eca3d2e05caf3586961e4503dc6c207ab
+  manifest_paths: []
+  source_files_inspected:
+  - blinker.go
+  - calblink.go
+  - calendar.go
+  - config.go
+  repository_tree:
+    status: captured
+    sha: 34901955b056995bc4ef9173aa03cddbf7538446
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Calblink is a small program to watch your Google Calendar and set a blink(1) USB LED to change colors
+    based on your next meeting. The colors it will use are:'
+  why_used: Blink(1) monitor for Google Calendar
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: blinker.go, calblink.go,
+    calendar.go, config.go'
+  setup_and_usage: []
+  limitations:
+  - 'Known Issues: * Occasionally the shutdown is not as clean as it should be.'
+  - 'Known Issues: * Something seems to cause an occasional crash.'
+  - 'Known Issues: * If the blink(1) becomes disconnected, sometimes the program crashes instead of failing'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/calblink/blob/master/README.md
+  path: README.md
+  blob_sha: d1fb227eca3d2e05caf3586961e4503dc6c207ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 43320
+- type: Git tree
+  status: captured
+  sha: 34901955b056995bc4ef9173aa03cddbf7538446
+  truncated: false
+- type: source_file
+  path: blinker.go
+  blob_sha: 67db293e67b33297bdb9a40d78615e0bfa5a5b27
+  retrieved: true
+- type: source_file
+  path: calblink.go
+  blob_sha: f8035832db2665b598b2ac6638b6e9c2def83b45
+  retrieved: true
+- type: source_file
+  path: calendar.go
+  blob_sha: 6116e705c54bb62341e78c269294f184c263296b
+  retrieved: true
+- type: source_file
+  path: config.go
+  blob_sha: 8e0a670928ff3923cda64bf8faed522ae3ce60f7
+  retrieved: true

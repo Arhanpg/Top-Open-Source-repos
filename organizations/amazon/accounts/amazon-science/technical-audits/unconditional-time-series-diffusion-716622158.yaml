@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:16:17+00:00'
+evidence_fingerprint: 2abf2c0a042ff94b5e3d885c0ba8616bad1a00532c6b140db5b3d88855041cb4
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/unconditional-time-series-diffusion
+  repository_id: 716622158
+  url: https://github.com/amazon-science/unconditional-time-series-diffusion
+  description: 'Official PyTorch implementation of TSDiff models presented in the NeurIPS 2023 paper "Predict, Refine,
+    Synthesize: Self-Guiding Diffusion Models for Probabilistic Time Series Forecasting"'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-30T18:58:36Z'
+  stars: 262
+  readme_url: https://github.com/amazon-science/unconditional-time-series-diffusion/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 12d9bcf8c8134f2952cf24a425f3bc23cd73420d
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/uncond_ts_diff/arch/__init__.py
+  - src/uncond_ts_diff/arch/backbones.py
+  - src/uncond_ts_diff/arch/s4.py
+  - src/uncond_ts_diff/configs.py
+  repository_tree:
+    status: captured
+    sha: 8723ed01970fcb5586c413b3a7a330beab366ff1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'conditioned during inference to perform predictive tasks such as forecasting. Refine: Predictions of
+    base forecasters can be improved by leveraging the implicit probability density of TSDiff. performance on real
+    test data.'
+  why_used: 'Official PyTorch implementation of TSDiff models presented in the NeurIPS 2023 paper "Predict, Refine,
+    Synthesize: Self-Guiding Diffusion Models for Probabilistic Time Series Forecasting"'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - einops
+    - gluonts
+    - jupyter
+    - matplotlib
+    - numba
+    - opt_einsum
+    - pykeops
+    - pytorch-lightning
+    - rich
+    - scikit-learn
+    - scipy
+    - seaborn
+    - torch
+    - tqdm
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/uncond_ts_diff/arch/__init__.py,
+    src/uncond_ts_diff/arch/backbones.py, src/uncond_ts_diff/arch/s4.py, src/uncond_ts_diff/configs.py'
+  setup_and_usage:
+  - 'Installation: TSDiff requires Python 3.8 or higher.'
+  - 'Installation: * Create a conda environment (optional, but recommended).'
+  - 'Installation: conda create --name tsdiff --yes python=3.8 && conda activate tsdiff'
+  - 'Installation: * Install this package.'
+  - 'Installation: pip install --editable "."'
+  - 'Installation: > We have some updates in the update branch. If you''re interested in testing out TSDiff or training
+    it on a custom dataset, using the update branch maybe faster for training.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/unconditional-time-series-diffusion/blob/main/README.md
+  path: README.md
+  blob_sha: 12d9bcf8c8134f2952cf24a425f3bc23cd73420d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: f33083dad3acd63a95d36e60d753e1936988c18f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 216965
+- type: Git tree
+  status: captured
+  sha: 8723ed01970fcb5586c413b3a7a330beab366ff1
+  truncated: false
+- type: source_file
+  path: src/uncond_ts_diff/arch/__init__.py
+  blob_sha: 633791452f280025cda2de16d72a9f65d91e67ce
+  retrieved: true
+- type: source_file
+  path: src/uncond_ts_diff/arch/backbones.py
+  blob_sha: 4398f8a591bcc71e0638096d28ff3a796a92157d
+  retrieved: true
+- type: source_file
+  path: src/uncond_ts_diff/arch/s4.py
+  blob_sha: dd58fd83b699969b9057b5ebf618fb61c3b408b2
+  retrieved: true
+- type: source_file
+  path: src/uncond_ts_diff/configs.py
+  blob_sha: 89f334478c35b42f99bd003726ffe78acd7ef531
+  retrieved: true

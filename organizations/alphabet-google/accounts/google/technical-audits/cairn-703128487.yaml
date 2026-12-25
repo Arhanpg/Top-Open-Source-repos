@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:30:37+00:00'
+evidence_fingerprint: 3c8f05f4f64a1c403cbc7641211bef43bcdfc8fd2abd9a39747d9608840a8e95
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cairn
+  repository_id: 703128487
+  url: https://github.com/google/cairn
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-19T20:22:34Z'
+  stars: 7
+  readme_url: https://github.com/google/cairn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b209e98e1aaf941b802b8def642655793e399482
+  manifest_paths:
+  - requirements.txt
+  - compiler/CMakeLists.txt
+  source_files_inspected:
+  - compiler/main.cpp
+  - compiler/CAIRN_toP4.cpp
+  - compiler/CAIRN_toP4.h
+  - compiler/ExtractandLookaheadConversion.cpp
+  repository_tree:
+    status: captured
+    sha: a61fe8a93c828dc1bc24ca972fb4d32adbfd0ea2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CAIRN (Constraint Aware IR for Networking) is a configurable abstract model of packet processing hardware
+    architecture, and an accompanying P4 compiler toolchain targeting this model.
+  why_used: CAIRN (Constraint Aware IR for Networking) is a configurable abstract model of packet processing hardware
+    architecture, and an accompanying P4 compiler toolchain targeting this model.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - Starlark
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - build
+    - clang-format
+    - click
+    - isort
+    - mypy-extensions
+    - packaging
+    - pathspec
+    - pip
+    - pip-tools
+    - platformdirs
+    - ply
+    - ptf
+    - pyproject-hooks
+    - pyroute2
+    - scapy
+    - setuptools
+    - six
+    - tomli
+    - wheel
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: compiler/main.cpp,
+    compiler/CAIRN_toP4.cpp, compiler/CAIRN_toP4.h, compiler/ExtractandLookaheadConversion.cpp'
+  setup_and_usage:
+  - 'Installation: Clone this repo and update all submodules:'
+  - 'Installation: git clone git@github.com:google/cairn.git'
+  - 'Installation: git submodule update --init --recursive'
+  - 'Installation: Install dependencies:'
+  - 'Installation: ./tools/install-dependencies-ubuntu.sh'
+  - 'Installation: Build p4c with CAIRN backend:'
+  - 'Usage: -o scratch/test_out.p4 \'
+  - 'Usage: compiler/testdata/eth.p4'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cairn/blob/main/README.md
+  path: README.md
+  blob_sha: b209e98e1aaf941b802b8def642655793e399482
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: d6d6cdaeed6af5ce3ca9a07292668466b9758bcf
+  retrieved: true
+- type: manifest
+  path: compiler/CMakeLists.txt
+  blob_sha: f610f52b7f4b0682b1763aa1b928ce167006c3e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 89743
+    Python: 81632
+    Shell: 2587
+    Starlark: 2273
+    CMake: 1003
+- type: Git tree
+  status: captured
+  sha: a61fe8a93c828dc1bc24ca972fb4d32adbfd0ea2
+  truncated: false
+- type: source_file
+  path: compiler/main.cpp
+  blob_sha: 835caee467119507d7cabfe31cd2b0a5eaa3da02
+  retrieved: true
+- type: source_file
+  path: compiler/CAIRN_toP4.cpp
+  blob_sha: 3f367c63582e840c87f14fe110bc24e749c48527
+  retrieved: true
+- type: source_file
+  path: compiler/CAIRN_toP4.h
+  blob_sha: fbbbd5b7f6ea9b76869dcea0f1a368df50257aae
+  retrieved: true
+- type: source_file
+  path: compiler/ExtractandLookaheadConversion.cpp
+  blob_sha: 4141861c1023c816d542467cd1b022e706e0e57d
+  retrieved: true

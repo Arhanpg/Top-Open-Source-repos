@@ -1,0 +1,235 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:37:17+00:00'
+evidence_fingerprint: a6cfe2cfc675da601f00944f35f8beddd240f921f12f3ae03b1031629ee25acd
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/LogicAppsAgentChat
+  repository_id: 1005898974
+  url: https://github.com/Azure/LogicAppsAgentChat
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-11-17T16:14:34Z'
+  stars: 5
+  readme_url: https://github.com/Azure/LogicAppsAgentChat/blob/main/README.md
+  readme_path: README.md
+  readme_sha: de70833261c0d8e9fc879900681e644142f9835c
+  manifest_paths:
+  - package.json
+  - apps/docs-site/package.json
+  - apps/iframe-app/package.json
+  - packages/a2a-core/package.json
+  source_files_inspected:
+  - packages/a2a-core/src/api/index.ts
+  - packages/a2a-core/src/chat/index.ts
+  - packages/a2a-core/src/client/index.ts
+  - packages/a2a-core/src/discovery/index.ts
+  repository_tree:
+    status: captured
+    sha: 32b082b281013fb4374da3be98dffb91f4f07940
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A TypeScript SDK for building chat interfaces that connect to A2A (Agent-to-Agent) protocol agents. Available
+    as both a library and an embeddable iframe widget.
+  why_used: A TypeScript SDK for building chat interfaces that connect to A2A (Agent-to-Agent) protocol agents.
+    Available as both a library and an embeddable iframe widget.
+  core_features:
+  - name: '🚀 **Small bundle size**: ~45KB with React as peer dependency'
+    description: '🚀 **Small bundle size**: ~45KB with React as peer dependency'
+    evidence:
+    - README.md#Core Features
+  - name: '📦 **Dual distribution**: NPM package + iframe embed'
+    description: '📦 **Dual distribution**: NPM package + iframe embed'
+    evidence:
+    - README.md#Core Features
+  - name: '🎨 **Fully customizable**: CSS variables for runtime theming'
+    description: '🎨 **Fully customizable**: CSS variables for runtime theming'
+    evidence:
+    - README.md#Core Features
+  - name: '⚛️ **React 19+ compatible**: Modern React applications'
+    description: '⚛️ **React 19+ compatible**: Modern React applications'
+    evidence:
+    - README.md#Core Features
+  - name: '✅ **TypeScript**: Full type safety and IntelliSense'
+    description: '✅ **TypeScript**: Full type safety and IntelliSense'
+    evidence:
+    - README.md#Core Features
+  - name: '🧪 **Well tested**: Comprehensive test suite with Vitest'
+    description: '🧪 **Well tested**: Comprehensive test suite with Vitest'
+    evidence:
+    - README.md#Core Features
+  - name: '📝 **Markdown support**: Rich text formatting with syntax highlighting'
+    description: '📝 **Markdown support**: Rich text formatting with syntax highlighting'
+    evidence:
+    - README.md#Chat Features
+  - name: '📎 **File uploads**: Built-in file attachment support with progress tracking'
+    description: '📎 **File uploads**: Built-in file attachment support with progress tracking'
+    evidence:
+    - README.md#Chat Features
+  - name: '🏢 **Company branding**: Add your logo to the chat interface'
+    description: '🏢 **Company branding**: Add your logo to the chat interface'
+    evidence:
+    - README.md#Chat Features
+  - name: '💬 **Multi-session**: Multiple concurrent conversations with sidebar UI'
+    description: '💬 **Multi-session**: Multiple concurrent conversations with sidebar UI'
+    evidence:
+    - README.md#Chat Features
+  - name: '🔐 **Authentication**: Bearer, API Key, OAuth2, Cookie, and custom handlers'
+    description: '🔐 **Authentication**: Bearer, API Key, OAuth2, Cookie, and custom handlers'
+    evidence:
+    - README.md#Chat Features
+  - name: '🌊 **Real-time streaming**: Server-Sent Events (SSE) for real-time agent responses'
+    description: '🌊 **Real-time streaming**: Server-Sent Events (SSE) for real-time agent responses'
+    evidence:
+    - README.md#Chat Features
+  - name: '💾 **Chat history**: Client-side (IndexedDB) or server-side storage'
+    description: '💾 **Chat history**: Client-side (IndexedDB) or server-side storage'
+    evidence:
+    - README.md#Chat Features
+  - name: '🔍 **Agent discovery**: Automatic agent card resolution'
+    description: '🔍 **Agent discovery**: Automatic agent card resolution'
+    evidence:
+    - README.md#Chat Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    - CSS
+    - JavaScript
+    - MDX
+    frameworks_and_libraries: []
+    dependencies:
+    - '@changesets/cli'
+    - '@docusaurus/core'
+    - '@docusaurus/module-type-aliases'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/tsconfig'
+    - '@docusaurus/types'
+    - '@fluentui/react-components'
+    - '@fluentui/react-icons'
+    - '@mdx-js/react'
+    - '@microsoft/logicAppsChat'
+    - '@playwright/test'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/events'
+    - '@types/node'
+    - '@types/prismjs'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@vitejs/plugin-react'
+    - '@vitest/coverage-v8'
+    - '@vitest/ui'
+    - clsx
+    - eventemitter3
+    - husky
+    - idb
+    - immer
+    - jsdom
+    - lint-staged
+    - marked
+    - marked-highlight
+    - msw
+    - p-retry
+    - postcss
+    - postcss-modules
+    - prettier
+    - prism-react-renderer
+    - prismjs
+    - react
+    - react-dom
+    - tsup
+    - turbo
+    - typescript
+    - vite
+    - vite-bundle-analyzer
+    - vite-plugin-mkcert
+    - vitest
+    - zod
+    - zustand
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/a2a-core/src/api/index.ts,
+    packages/a2a-core/src/chat/index.ts, packages/a2a-core/src/client/index.ts, packages/a2a-core/src/discovery/index.ts'
+  setup_and_usage:
+  - 'Installation: npm install @microsoft/a2achat-core'
+  - 'Library Usage (React): import { ChatWidget } from ''@microsoft/a2achat-core/react'';'
+  - 'Library Usage (React): import ''@microsoft/a2achat-core/react/styles.css'';'
+  - 'Library Usage (React): agentCard="https://my-agent.example.com"'
+  - 'Library Usage (React): auth={{ type: ''bearer'', token: ''your-token'' }}'
+  - 'Library Usage (React): welcomeMessage="Hello! How can I help you today?"'
+  - 'Library Usage (React): allowFileUpload={true}'
+  - 'Library Usage (React): primaryText: ''#ffffff'','
+  limitations:
+  - 'Security: The iframe validates postMessage origins against:'
+  - 'Security: 1. Explicitly configured allowedOrigins'
+  - 'Security: 2. Document referrer origin'
+  - 'Security: 3. Current iframe origin'
+  - 'Security: 4. Development origins (localhost)'
+  - 'Security: Wildcard subdomain matching supported: *.example.com'
+  - 'Security: src="https://your-domain.com/iframe.html?allowedOrigins=https://app.example.com,https://*.example.com"'
+  - '🔒 Security: For security issues, please see SECURITY.md for reporting guidelines.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/LogicAppsAgentChat/blob/main/README.md
+  path: README.md
+  blob_sha: de70833261c0d8e9fc879900681e644142f9835c
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e7fe8d48e81ccf46e260d6650d80469a256a8a3e
+  retrieved: true
+- type: manifest
+  path: apps/docs-site/package.json
+  blob_sha: 2c3023fb6b6a97be60141a6a120f4038b863b46c
+  retrieved: true
+- type: manifest
+  path: apps/iframe-app/package.json
+  blob_sha: 91e8f444fe67a05a60bd335a6d6f14c9b3567cdc
+  retrieved: true
+- type: manifest
+  path: packages/a2a-core/package.json
+  blob_sha: c59d5e16884ba30710b535e3f44f2e37057dec99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1358621
+    HTML: 75363
+    CSS: 66359
+    JavaScript: 3837
+    MDX: 512
+- type: Git tree
+  status: captured
+  sha: 32b082b281013fb4374da3be98dffb91f4f07940
+  truncated: false
+- type: source_file
+  path: packages/a2a-core/src/api/index.ts
+  blob_sha: 02970b51f4dec14eaa5ddff48920907994265b1e
+  retrieved: true
+- type: source_file
+  path: packages/a2a-core/src/chat/index.ts
+  blob_sha: d103b50986c1db878f3addf6cf2b345299e70877
+  retrieved: true
+- type: source_file
+  path: packages/a2a-core/src/client/index.ts
+  blob_sha: 84ccc3daeaee95377ca5572646c5cffad4c8e0b7
+  retrieved: true
+- type: source_file
+  path: packages/a2a-core/src/discovery/index.ts
+  blob_sha: d578fac580b4da7e56b2448c41be3ed7e736774e
+  retrieved: true

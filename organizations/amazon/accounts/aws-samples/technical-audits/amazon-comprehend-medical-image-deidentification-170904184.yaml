@@ -1,0 +1,65 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:23:48+00:00'
+evidence_fingerprint: 56333174a09b0062e2180584bbeaefa115cae6d4ca0b922d200efae2a7f8d5fe
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-medical-image-deidentification
+  repository_id: 170904184
+  url: https://github.com/aws-samples/amazon-comprehend-medical-image-deidentification
+  description: De-identify medical images with the help of Amazon Comprehend Medical and Rekognition.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-12-10T03:09:12Z'
+  stars: 25
+  readme_url: https://github.com/aws-samples/amazon-comprehend-medical-image-deidentification/blob/master/README.md
+  readme_path: README.md
+  readme_sha: aec44af0559978daa0bc18baac6bade82e1bde19
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f5a64c093663330dd64b9579dc3a3f3096c86584
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides Python code to use Amazon Rekognition to extract text from images and Amazon
+    Comprehend Medical to help us to identify and detect the PHI. After the PHI is detected it is then redacted.
+    All of the image files will be read from and written to a bucket in Amazon Simple Storage Service (Amazon S3),
+    an object storage service that offers industry-leading scalability, data availability, security, and performance.
+  why_used: De-identify medical images with the help of Amazon Comprehend Medical and Rekognition.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-medical-image-deidentification/blob/master/README.md
+  path: README.md
+  blob_sha: aec44af0559978daa0bc18baac6bade82e1bde19
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2002912
+- type: Git tree
+  status: captured
+  sha: f5a64c093663330dd64b9579dc3a3f3096c86584
+  truncated: false

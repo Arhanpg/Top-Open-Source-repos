@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:41:25+00:00'
+evidence_fingerprint: 3d60cf17cc5f545973d1f2fd1ac2020cd4e45d60046b78aaa1b723c4c428c071
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-device-client
+  repository_id: 314410175
+  url: https://github.com/awslabs/aws-iot-device-client
+  description: The AWS IoT Device Client provides device-side functionality for AWS IoT Services.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-30T00:25:15Z'
+  stars: 161
+  readme_url: https://github.com/awslabs/aws-iot-device-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 96cedea9a03c688255d60d144461e48ff6fda3a4
+  manifest_paths:
+  - CMakeLists.txt
+  - integration-tests/CMakeLists.txt
+  - test/CMakeLists.txt
+  - .github/docker-images/Dockerfile
+  - source/samples/sensor-publish/CMakeLists.txt
+  - .github/docker-images/integration-tests/amazonlinux/Dockerfile
+  source_files_inspected:
+  - source/main.cpp
+  - source/samples/sensor-publish/example-server-cpp/main.cpp
+  - .github/build.sh
+  - .github/docker-images/entry-script.sh
+  repository_tree:
+    status: captured
+    sha: f482698538889083d1f6786480bd45716633988a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Notice:** Previously available images are no longer available in the public gallery and will need
+    to be built manually. **Notice:** Running the AWS IoT Device Client will incur usage of AWS IoT services, and
+    is likely to incur charges on your AWS account. Please refer the pricing pages for AWS IoT Core, AWS IoT Device
+    Management, and AWS IoT Device Defender for more details.'
+  why_used: The AWS IoT Device Client provides device-side functionality for AWS IoT Services.
+  core_features:
+  - name: The base client handles MQTT connectivity with AWS IoT core - it enables your IoT device to automatically
+    description: The base client handles MQTT connectivity with AWS IoT core - it enables your IoT device to automatically
+    evidence:
+    - README.md#Current Capabilities
+  - name: The client-side Jobs feature enables you to execute remote actions on your device when you use the Jobs
+      feature of
+    description: The client-side Jobs feature enables you to execute remote actions on your device when you use
+      the Jobs feature of
+    evidence:
+    - README.md#Current Capabilities
+  - name: The client-side Secure Tunneling feature enables secure, privileged access to your IoT device when you
+      use the
+    description: The client-side Secure Tunneling feature enables secure, privileged access to your IoT device when
+      you use the
+    evidence:
+    - README.md#Current Capabilities
+  - name: The client-side Device Defender feature enables you to collect standard Device Side Metrics when you use
+      the [Rules
+    description: The client-side Device Defender feature enables you to collect standard Device Side Metrics when
+      you use the [Rules
+    evidence:
+    - README.md#Current Capabilities
+  - name: The client-side Fleet Provisioning feature enables you to replace provisional credentials with device-specific
+      ones
+    description: The client-side Fleet Provisioning feature enables you to replace provisional credentials with
+      device-specific ones
+    evidence:
+    - README.md#Current Capabilities
+  - name: 'The client-side Named Shadows feature enables you to control your IoT device using AWS IoT Named Shadows.
+      Shadows can store your device''s state information and '
+    description: The client-side Named Shadows feature enables you to control your IoT device using AWS IoT Named
+      Shadows. Shadows can store your device's state information and make it available to your device, AWS IoT services,
+      your custom apps and other AWS services whether the device is online and connected to AWS IoT or not.
+    evidence:
+    - README.md#Current Capabilities
+  - name: Jobs Feature Readme
+    description: Jobs Feature Readme
+    evidence:
+    - README.md#AWS IoT Features
+  - name: Fleet Provisioning Feature Readme
+    description: Fleet Provisioning Feature Readme
+    evidence:
+    - README.md#AWS IoT Features
+  - name: Device Defender Feature Readme
+    description: Device Defender Feature Readme
+    evidence:
+    - README.md#AWS IoT Features
+  - name: Secure Tunneling Feature Readme
+    description: Secure Tunneling Feature Readme
+    evidence:
+    - README.md#AWS IoT Features
+  - name: Named Shadow Feature Readme
+    description: Named Shadow Feature Readme
+    evidence:
+    - README.md#AWS IoT Features
+  - name: Sensor Publish Feature
+    description: Sensor Publish Feature
+    evidence:
+    - README.md#AWS IoT Features
+  - name: Provisioning with Secure Elements Feature
+    description: Provisioning with Secure Elements Feature
+    evidence:
+    - README.md#AWS IoT Features
+  technology_stack:
+    languages:
+    - C++
+    - Shell
+    - CMake
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: source/main.cpp, source/samples/sensor-publish/example-server-cpp/main.cpp,
+    .github/build.sh, .github/docker-images/entry-script.sh'
+  setup_and_usage:
+  - 'Installation: + Minimum Requirements'
+  - 'Installation: + Building from source'
+  - 'Installation: + Advanced Compilation'
+  - 'Quick Start: The following commands should work for most users when you plan to run the AWS IoT Device Client
+    on the same machine'
+  - 'Quick Start: that you''re performing the compilation on:'
+  limitations:
+  - 'List of Supported Platforms: The AWS IoT Device Client is currently compatible with x86_64, aarch64, armv7l,
+    mips32, ppc64, and ppc64le architectures and common Linux software environments (Debian, Ubuntu, and RHEL).'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-device-client/blob/main/README.md
+  path: README.md
+  blob_sha: 96cedea9a03c688255d60d144461e48ff6fda3a4
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 7f3a8c0e1502d4dace3ad0945980d8ed5901858e
+  retrieved: true
+- type: manifest
+  path: integration-tests/CMakeLists.txt
+  blob_sha: 89bb3fd2d4005b718dfba8af18c4743a1b1765ee
+  retrieved: true
+- type: manifest
+  path: test/CMakeLists.txt
+  blob_sha: bda6eacc24fafadb18bccc2798d8b60d31bd8724
+  retrieved: true
+- type: manifest
+  path: .github/docker-images/Dockerfile
+  blob_sha: bd9a1dce0035724f808f0e8a01b89902ac1f6f88
+  retrieved: true
+- type: manifest
+  path: source/samples/sensor-publish/CMakeLists.txt
+  blob_sha: 57df7adc2ac45e5976c82ecab65be4f5834add70
+  retrieved: true
+- type: manifest
+  path: .github/docker-images/integration-tests/amazonlinux/Dockerfile
+  blob_sha: 7cec11895dbcdcc8b24dd97e28f2a997111cb5f9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 939051
+    Shell: 36316
+    CMake: 21269
+    C: 532
+- type: Git tree
+  status: captured
+  sha: f482698538889083d1f6786480bd45716633988a
+  truncated: false
+- type: source_file
+  path: source/main.cpp
+  blob_sha: c4d809abce597d195a627dc9c17ff294f5e09284
+  retrieved: true
+- type: source_file
+  path: source/samples/sensor-publish/example-server-cpp/main.cpp
+  blob_sha: 9ea7d2a57e6079bbee5fcd26efb0a855831c9c65
+  retrieved: true
+- type: source_file
+  path: .github/build.sh
+  blob_sha: 4e518850355feb07ccf36149d941d1b5dcef911e
+  retrieved: true
+- type: source_file
+  path: .github/docker-images/entry-script.sh
+  blob_sha: e046f6be97d7a5bbd2c40697ad05b2e31321bc01
+  retrieved: true

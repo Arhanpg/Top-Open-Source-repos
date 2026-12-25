@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:19:13+00:00'
+evidence_fingerprint: 4c4959dfd6b06c39fde5f4334a87a20ce3078f1428d9fa4dd9a00cc843f2fc47
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/uniform-episodic-sampling
+  repository_id: 405210847
+  url: https://github.com/amazon-science/uniform-episodic-sampling
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-04-13T20:20:36Z'
+  stars: 3
+  readme_url: https://github.com/amazon-science/uniform-episodic-sampling/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0b950328a0aea164296c5436b66146434315a364
+  manifest_paths: []
+  source_files_inspected:
+  - algorithms.py
+  - datasets.py
+  - models.py
+  - samplers.py
+  repository_tree:
+    status: captured
+    sha: b0fc31e050b864d03957f3429309c21ac0dd7010
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code for the paper:'
+  why_used: 'This repository contains the code for the paper:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: algorithms.py, datasets.py,
+    models.py, samplers.py'
+  setup_and_usage:
+  - 'Usage: The training script takes the following arguments:'
+  - 'Usage: - dataset : the dataset'
+  - 'Usage: - options - ''mini-imagenet'', ''tiered-imagenet'''
+  - 'Usage: - model : the network architecture'
+  - 'Usage: - options - ''cnn4'', ''resnet12'''
+  - 'Usage: - algorithm : the few-shot algorithm'
+  - 'Usage: - options - ''proto'', ''cosine_proto'', ''maml'', ''anil'''
+  - 'Usage: - sampler : the episodic sampler'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/uniform-episodic-sampling/blob/main/README.md
+  path: README.md
+  blob_sha: 0b950328a0aea164296c5436b66146434315a364
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 24999
+- type: Git tree
+  status: captured
+  sha: b0fc31e050b864d03957f3429309c21ac0dd7010
+  truncated: false
+- type: source_file
+  path: algorithms.py
+  blob_sha: b8799bf93a70940556d70a2fa88bf8a9633041bd
+  retrieved: true
+- type: source_file
+  path: datasets.py
+  blob_sha: fac364dea79f062704e2747ea2db08c53a1ef68b
+  retrieved: true
+- type: source_file
+  path: models.py
+  blob_sha: 5021e9b78e05fa7359cb7e0c5d4b10bca74c9195
+  retrieved: true
+- type: source_file
+  path: samplers.py
+  blob_sha: 58da99f3e5fd258818dcbf20125cbca293300222
+  retrieved: true

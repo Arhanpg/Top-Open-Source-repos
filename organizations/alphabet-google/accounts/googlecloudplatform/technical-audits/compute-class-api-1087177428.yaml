@@ -1,0 +1,157 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:40:53+00:00'
+evidence_fingerprint: f2f11fab0c7acc8e98757f4b4cc91e4ccebe15592938ea7491e58f4d74c47c20
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-class-api
+  repository_id: 1087177428
+  url: https://github.com/GoogleCloudPlatform/compute-class-api
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T22:22:02Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/compute-class-api/blob/master/README.md
+  readme_path: README.md
+  readme_sha: abc1ab5f94ce29b73401173397395d19a77558ba
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - api/cloud.google.com/v1/doc.go
+  - api/cloud.google.com/v1/integration_test.go
+  - api/cloud.google.com/v1/node_system_config.go
+  - api/cloud.google.com/v1/node_system_config_test.go
+  repository_tree:
+    status: captured
+    sha: 6e5502a4e4297c2816b8039c154bbf9f70792715
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains the type definitions for GKE Compute Class types as described in About custom ComputeClasses
+  why_used: This repo contains the type definitions for GKE Compute Class types as described in About custom ComputeClasses
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - github.com/antlr4-go/antlr/v4
+    - github.com/beorn7/perks
+    - github.com/cespare/xxhash/v2
+    - github.com/davecgh/go-spew
+    - github.com/evanphx/json-patch/v5
+    - github.com/fatih/color
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/typeutils
+    - github.com/gobuffalo/flect
+    - github.com/google/cel-go
+    - github.com/google/gnostic-models
+    - github.com/google/uuid
+    - github.com/inconshreveable/mousetrap
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/munnerz/goautoneg
+    - github.com/pandatix/go-abnf
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stoewer/go-strcase
+    - github.com/x448/float16
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/exp
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apiextensions-api
+    - k8s.io/apiextensions-apiserver
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    - k8s.io/code-generator
+    - k8s.io/gengo/v2
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/utils
+    - sigs.k8s.io/controller-runtime
+    - sigs.k8s.io/controller-tools
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v7
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/cloud.google.com/v1/doc.go,
+    api/cloud.google.com/v1/integration_test.go, api/cloud.google.com/v1/node_system_config.go, api/cloud.google.com/v1/node_system_config_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-class-api/blob/master/README.md
+  path: README.md
+  blob_sha: abc1ab5f94ce29b73401173397395d19a77558ba
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 62e93611cf00206d2b9ccdd64ad88039de688bc6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 343428
+    Shell: 3019
+- type: Git tree
+  status: captured
+  sha: 6e5502a4e4297c2816b8039c154bbf9f70792715
+  truncated: false
+- type: source_file
+  path: api/cloud.google.com/v1/doc.go
+  blob_sha: a43b862bb30d45262b967acc9d704be0a2a496bd
+  retrieved: true
+- type: source_file
+  path: api/cloud.google.com/v1/integration_test.go
+  blob_sha: b24b1a0483517b0819af376642b0237d0fff7533
+  retrieved: true
+- type: source_file
+  path: api/cloud.google.com/v1/node_system_config.go
+  blob_sha: 8457e9194ab47b0e852ce3a42d8c5cdf46ea69e3
+  retrieved: true
+- type: source_file
+  path: api/cloud.google.com/v1/node_system_config_test.go
+  blob_sha: 83327109fdedd6a451d37f74b851c1da062134e9
+  retrieved: true

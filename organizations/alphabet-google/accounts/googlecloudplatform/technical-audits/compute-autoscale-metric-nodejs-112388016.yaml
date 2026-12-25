@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:36:36+00:00'
+evidence_fingerprint: b26bd3f2e7c3bb62b266eaed916dabc42831915ed3f6792d63e8efd63857a6d5
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-autoscale-metric-nodejs
+  repository_id: 112388016
+  url: https://github.com/GoogleCloudPlatform/compute-autoscale-metric-nodejs
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-01-20T15:20:43Z'
+  stars: 8
+  readme_url: https://github.com/GoogleCloudPlatform/compute-autoscale-metric-nodejs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 62887200315c82d1857efc2f25e11b7d0e412bd7
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - startup.sh
+  - writeToCustomMetric.js
+  - writeToCustomMetric.sh
+  repository_tree:
+    status: captured
+    sha: f77f64b67f783a349eca5a3a6e2112700a58a3f8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This code is an example reference implementation for the Compute Engine Autoscaling using custom Cloud
+    Monitoring metric tutorial on the Google Cloud solutions site.
+  why_used: This code is an example reference implementation for the Compute Engine Autoscaling using custom Cloud
+    Monitoring metric tutorial on the Google Cloud solutions site.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/monitoring'
+    - '@google-cloud/nodejs-repo-tools'
+    - ava
+    - proxyquire
+    - sinon
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: startup.sh, writeToCustomMetric.js,
+    writeToCustomMetric.sh'
+  setup_and_usage:
+  - 'Installation: 1. Follow the detailed steps in the Compute Engine Autoscaling Using Stackdriver Custom Metrics
+    tutorial to configure and deploy the code'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-autoscale-metric-nodejs/blob/master/README.md
+  path: README.md
+  blob_sha: 62887200315c82d1857efc2f25e11b7d0e412bd7
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 87bc94dc3c52dcc9c8cef9ebcb6a591302205c85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 5046
+    Shell: 3747
+- type: Git tree
+  status: captured
+  sha: f77f64b67f783a349eca5a3a6e2112700a58a3f8
+  truncated: false
+- type: source_file
+  path: startup.sh
+  blob_sha: 60b45b493bfcbb01116eb130e60cf1e25fb079c5
+  retrieved: true
+- type: source_file
+  path: writeToCustomMetric.js
+  blob_sha: 71495d62e0909722062cf31b5e3834e3f51c5c56
+  retrieved: true
+- type: source_file
+  path: writeToCustomMetric.sh
+  blob_sha: 541dfd5d892c1082330130b948351a5cbc8c4adc
+  retrieved: true

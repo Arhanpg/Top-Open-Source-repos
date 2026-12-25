@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:25:32+00:00'
+evidence_fingerprint: abfcd81a56e0a560323a456519eea995a25678dee33f886eb7d94862883c82f0
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/LAMP
+  repository_id: 153195716
+  url: https://github.com/Azure/LAMP
+  description: Guidance on deploying scalable LAMP clusters on Azure
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-01-23T13:45:21Z'
+  stars: 25
+  readme_url: https://github.com/Azure/LAMP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: abd794a6b0c0a4a03d8bd83d092e307372b2fca4
+  manifest_paths: []
+  source_files_inspected:
+  - managedApplication/createServiceCatlogUpdate.sh
+  - scripts/ansiblePlaybook/wordpress/roles/wordpress/templates/wp-config.php
+  - scripts/helper_functions.sh
+  - scripts/install_gluster.sh
+  repository_tree:
+    status: captured
+    sha: 3877405228ce457ee01a19bdaa4b70c3dc9bad30
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo contains guides and Azure Resource Manager templates designed to help you deploy and manage
+    a highly available and scalable LAMP) cluster on Azure. The template(s) provided here deploy an *empty* infrastructure/stack
+    to deploy any general LAMP application.
+  why_used: Guidance on deploying scalable LAMP clusters on Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PHP
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: managedApplication/createServiceCatlogUpdate.sh,
+    scripts/ansiblePlaybook/wordpress/roles/wordpress/templates/wp-config.php, scripts/helper_functions.sh, scripts/install_gluster.sh'
+  setup_and_usage:
+  - 'Installation Destination: An example LAMP application (WordPress) is illustrated here for the sake of clarity.
+    The approach is similar to any LAMP application out there.'
+  - 'Installation Destination: First, you''d need to navigate to /azlamp/html and create a directory based on a
+    domain name you have in mind. An example domain name is used below:'
+  - 'Installation Destination: mkdir wpsitename.mydomain.com'
+  - 'Installation Destination: cd /azlamp/html/wpsitename.mydomain.com'
+  - 'Installation Destination: Download the latest version of WordPress, for example with:'
+  - 'Installation Destination: wget https://wordpress.org/latest.tar.gz'
+  - 'Installation Destination: tar xvfz latest.tar.gz --strip 1'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/LAMP/blob/main/README.md
+  path: README.md
+  blob_sha: abd794a6b0c0a4a03d8bd83d092e307372b2fca4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 106955
+    PHP: 2411
+- type: Git tree
+  status: captured
+  sha: 3877405228ce457ee01a19bdaa4b70c3dc9bad30
+  truncated: false
+- type: source_file
+  path: managedApplication/createServiceCatlogUpdate.sh
+  blob_sha: 817161bb0eeef526a4ba19068990ca7fc381f9f9
+  retrieved: true
+- type: source_file
+  path: scripts/ansiblePlaybook/wordpress/roles/wordpress/templates/wp-config.php
+  blob_sha: 65384093b6f50d9425d2e93e6bb15ca228c7746c
+  retrieved: true
+- type: source_file
+  path: scripts/helper_functions.sh
+  blob_sha: 8a2d7ca7da7b84c082edd232ab24b7e1f193de44
+  retrieved: true
+- type: source_file
+  path: scripts/install_gluster.sh
+  blob_sha: c21ae2e4ea96479ab956912dde7c98dd3b778b01
+  retrieved: true

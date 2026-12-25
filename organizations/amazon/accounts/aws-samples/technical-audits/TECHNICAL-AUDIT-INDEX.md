@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-25T00:52:40+00:00
+Updated: 2026-12-25T09:42:34+00:00
 
 ## Status counts
 
-- evidence_only: 423
+- evidence_only: 441
 
 ## Repository dossiers
 
@@ -351,6 +351,24 @@ Updated: 2026-12-25T00:52:40+00:00
 | amazon-comprehend-custom-entity-recognizer-api-example-302047844 | evidence_only | [amazon-comprehend-custom-entity-recognizer-api-example-302047844.md](amazon-comprehend-custom-entity-recognizer-api-example-302047844.md) | [amazon-comprehend-custom-entity-recognizer-api-example-302047844.yaml](amazon-comprehend-custom-entity-recognizer-api-example-302047844.yaml) |
 | amazon-comprehend-doc-search-177178352 | evidence_only | [amazon-comprehend-doc-search-177178352.md](amazon-comprehend-doc-search-177178352.md) | [amazon-comprehend-doc-search-177178352.yaml](amazon-comprehend-doc-search-177178352.yaml) |
 | amazon-comprehend-energy-geoscience-nlp-296650263 | evidence_only | [amazon-comprehend-energy-geoscience-nlp-296650263.md](amazon-comprehend-energy-geoscience-nlp-296650263.md) | [amazon-comprehend-energy-geoscience-nlp-296650263.yaml](amazon-comprehend-energy-geoscience-nlp-296650263.yaml) |
+| amazon-comprehend-examples-265647411 | evidence_only | [amazon-comprehend-examples-265647411.md](amazon-comprehend-examples-265647411.md) | [amazon-comprehend-examples-265647411.yaml](amazon-comprehend-examples-265647411.yaml) |
+| amazon-comprehend-immersion-day-382137989 | evidence_only | [amazon-comprehend-immersion-day-382137989.md](amazon-comprehend-immersion-day-382137989.md) | [amazon-comprehend-immersion-day-382137989.yaml](amazon-comprehend-immersion-day-382137989.yaml) |
+| amazon-comprehend-job-runner-656400112 | evidence_only | [amazon-comprehend-job-runner-656400112.md](amazon-comprehend-job-runner-656400112.md) | [amazon-comprehend-job-runner-656400112.yaml](amazon-comprehend-job-runner-656400112.yaml) |
+| amazon-comprehend-medical-enrich-custom-models-373268273 | evidence_only | [amazon-comprehend-medical-enrich-custom-models-373268273.md](amazon-comprehend-medical-enrich-custom-models-373268273.md) | [amazon-comprehend-medical-enrich-custom-models-373268273.yaml](amazon-comprehend-medical-enrich-custom-models-373268273.yaml) |
+| amazon-comprehend-medical-fhir-integration-212462178 | evidence_only | [amazon-comprehend-medical-fhir-integration-212462178.md](amazon-comprehend-medical-fhir-integration-212462178.md) | [amazon-comprehend-medical-fhir-integration-212462178.yaml](amazon-comprehend-medical-fhir-integration-212462178.yaml) |
+| amazon-comprehend-medical-image-deidentification-170904184 | evidence_only | [amazon-comprehend-medical-image-deidentification-170904184.md](amazon-comprehend-medical-image-deidentification-170904184.md) | [amazon-comprehend-medical-image-deidentification-170904184.yaml](amazon-comprehend-medical-image-deidentification-170904184.yaml) |
+| amazon-comprehend-medical-omop-notes-mapping-173166282 | evidence_only | [amazon-comprehend-medical-omop-notes-mapping-173166282.md](amazon-comprehend-medical-omop-notes-mapping-173166282.md) | [amazon-comprehend-medical-omop-notes-mapping-173166282.yaml](amazon-comprehend-medical-omop-notes-mapping-173166282.yaml) |
+| amazon-comprehend-news-classifier-475480559 | evidence_only | [amazon-comprehend-news-classifier-475480559.md](amazon-comprehend-news-classifier-475480559.md) | [amazon-comprehend-news-classifier-475480559.yaml](amazon-comprehend-news-classifier-475480559.yaml) |
+| amazon-comprehend-pii-redaction-wrapper-659919937 | evidence_only | [amazon-comprehend-pii-redaction-wrapper-659919937.md](amazon-comprehend-pii-redaction-wrapper-659919937.md) | [amazon-comprehend-pii-redaction-wrapper-659919937.yaml](amazon-comprehend-pii-redaction-wrapper-659919937.yaml) |
+| amazon-comprehend-s3-object-lambda-functions-326774682 | evidence_only | [amazon-comprehend-s3-object-lambda-functions-326774682.md](amazon-comprehend-s3-object-lambda-functions-326774682.md) | [amazon-comprehend-s3-object-lambda-functions-326774682.yaml](amazon-comprehend-s3-object-lambda-functions-326774682.yaml) |
+| amazon-comprehend-semi-structured-documents-annotation-tools-383936885 | evidence_only | [amazon-comprehend-semi-structured-documents-annotation-tools-383936885.md](amazon-comprehend-semi-structured-documents-annotation-tools-383936885.md) | [amazon-comprehend-semi-structured-documents-annotation-tools-383936885.yaml](amazon-comprehend-semi-structured-documents-annotation-tools-383936885.yaml) |
+| amazon-congnito-user-pool-exporter-359654896 | evidence_only | [amazon-congnito-user-pool-exporter-359654896.md](amazon-congnito-user-pool-exporter-359654896.md) | [amazon-congnito-user-pool-exporter-359654896.yaml](amazon-congnito-user-pool-exporter-359654896.yaml) |
+| amazon-connect-agent-hold-pause-resume-recording-693230737 | evidence_only | [amazon-connect-agent-hold-pause-resume-recording-693230737.md](amazon-connect-agent-hold-pause-resume-recording-693230737.md) | [amazon-connect-agent-hold-pause-resume-recording-693230737.yaml](amazon-connect-agent-hold-pause-resume-recording-693230737.yaml) |
+| amazon-connect-agentless-outbound-campaign-673844204 | evidence_only | [amazon-connect-agentless-outbound-campaign-673844204.md](amazon-connect-agentless-outbound-campaign-673844204.md) | [amazon-connect-agentless-outbound-campaign-673844204.yaml](amazon-connect-agentless-outbound-campaign-673844204.yaml) |
+| amazon-connect-alexa-skill-integration-542246083 | evidence_only | [amazon-connect-alexa-skill-integration-542246083.md](amazon-connect-alexa-skill-integration-542246083.md) | [amazon-connect-alexa-skill-integration-542246083.yaml](amazon-connect-alexa-skill-integration-542246083.yaml) |
+| amazon-connect-audio-optimization-830026558 | evidence_only | [amazon-connect-audio-optimization-830026558.md](amazon-connect-audio-optimization-830026558.md) | [amazon-connect-audio-optimization-830026558.yaml](amazon-connect-audio-optimization-830026558.yaml) |
+| amazon-connect-call-recording-cost-optimizer-496218287 | evidence_only | [amazon-connect-call-recording-cost-optimizer-496218287.md](amazon-connect-call-recording-cost-optimizer-496218287.md) | [amazon-connect-call-recording-cost-optimizer-496218287.yaml](amazon-connect-call-recording-cost-optimizer-496218287.yaml) |
+| amazon-connect-callback-contact-management-711930250 | evidence_only | [amazon-connect-callback-contact-management-711930250.md](amazon-connect-callback-contact-management-711930250.md) | [amazon-connect-callback-contact-management-711930250.yaml](amazon-connect-callback-contact-management-711930250.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

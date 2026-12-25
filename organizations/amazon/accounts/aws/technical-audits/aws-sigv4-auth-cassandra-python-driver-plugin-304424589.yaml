@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:32:29+00:00'
+evidence_fingerprint: 3aa04af1e436cbd920db0b02e6b07fb13e2bfd0f6ca186891f8e08aeee1a969f
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-sigv4-auth-cassandra-python-driver-plugin
+  repository_id: 304424589
+  url: https://github.com/aws/aws-sigv4-auth-cassandra-python-driver-plugin
+  description: A SigV4 authentication plugin for the open-source Python Driver for Apache Cassandra. Allows use
+    of IAM users and roles.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-15T20:56:05Z'
+  stars: 10
+  readme_url: https://github.com/aws/aws-sigv4-auth-cassandra-python-driver-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 31546a5bb07a9e97d39239355132a4293788281c
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - cassandra_sigv4/__init__.py
+  - cassandra_sigv4/auth.py
+  - setup.py
+  repository_tree:
+    status: captured
+    sha: e5c3bad9bfc6afa0ce6705186543295e2cc5167a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The current version is 4.0.2. Please see the changelog for details on version history.
+  why_used: A SigV4 authentication plugin for the open-source Python Driver for Apache Cassandra. Allows use of
+    IAM users and roles.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cassandra_sigv4/__init__.py,
+    cassandra_sigv4/auth.py, setup.py'
+  setup_and_usage:
+  - 'Example Usage: ssl_context = SSLContext(PROTOCOL_TLSv1_2)'
+  - 'Example Usage: ssl_context.load_verify_locations(''./AmazonRootCA1.pem'')'
+  - 'Example Usage: ssl_context.verify_mode = CERT_REQUIRED'
+  - 'Example Usage: boto_session = boto3.Session(aws_access_key_id="AKIAIOSFODNN7EXAMPLE",'
+  - 'Example Usage: aws_secret_access_key="wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",'
+  - 'Example Usage: aws_session_token="AQoDYXdzEJr... ",'
+  - 'Example Usage: region_name="us-east-2")'
+  - 'Example Usage: auth_provider = SigV4AuthProvider(boto_session)'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-sigv4-auth-cassandra-python-driver-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 31546a5bb07a9e97d39239355132a4293788281c
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: d9d83ae9fb872fedb72e31bc1ba27ff03407338c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 27158
+    Shell: 2669
+- type: Git tree
+  status: captured
+  sha: e5c3bad9bfc6afa0ce6705186543295e2cc5167a
+  truncated: false
+- type: source_file
+  path: cassandra_sigv4/__init__.py
+  blob_sha: 9f99b1d9dfa1921e9048dd25652ac81638083044
+  retrieved: true
+- type: source_file
+  path: cassandra_sigv4/auth.py
+  blob_sha: 4d9a4616870910aaf28f4daf91c0a6deb981037c
+  retrieved: true
+- type: source_file
+  path: setup.py
+  blob_sha: d9d83ae9fb872fedb72e31bc1ba27ff03407338c
+  retrieved: true

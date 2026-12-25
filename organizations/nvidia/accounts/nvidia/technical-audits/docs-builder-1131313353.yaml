@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:30:21+00:00'
+evidence_fingerprint: c7750b6b5723f0ee564184481a60b072417f401b1a08a75f6a66e4933524be49
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/docs-builder
+  repository_id: 1131313353
+  url: https://github.com/NVIDIA/docs-builder
+  description: Documentation builder for NVIDIA products
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T15:02:24Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/docs-builder/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d475e53532df7285b5a4eac8d91895b2dded4521
+  manifest_paths:
+  - Dockerfile
+  - Makefile
+  - requirements.txt
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 554b4686a6024dd64b97995df16fd1957c79756d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: Documentation builder for NVIDIA products
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - Sphinx
+    - edgegrid-python
+    - httpie
+    - httpie-edgegrid
+    - linuxdoc
+    - myst-parser
+    - nvidia-sphinx-theme
+    - sphinx-argparse
+    - sphinx-autobuild
+    - sphinx-autodoc2
+    - sphinx-copybutton
+    - sphinx-llm
+    - sphinx-reredirects
+    - sphinx-substitution-extensions
+    - sphinx_design
+    - sphinxcontrib-mermaid
+    - swagger-plugin-for-sphinx
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/docs-builder/blob/main/README.md
+  path: README.md
+  blob_sha: d475e53532df7285b5a4eac8d91895b2dded4521
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 406fec8a6da65d97d9fd220a8d39184910c20a99
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8fa8b1c09235a95f60249e47725308eb09288aaa
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: c664a546cd41682fa6486f9dbed1631f6a1dcc69
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3614
+    Dockerfile: 2605
+    Makefile: 1184
+- type: Git tree
+  status: captured
+  sha: 554b4686a6024dd64b97995df16fd1957c79756d
+  truncated: false

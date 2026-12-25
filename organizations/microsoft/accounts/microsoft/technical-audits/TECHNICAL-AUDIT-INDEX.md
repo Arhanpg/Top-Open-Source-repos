@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-25T00:52:30+00:00
+Updated: 2026-12-25T09:42:37+00:00
 
 ## Status counts
 
-- evidence_only: 381
+- evidence_only: 399
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -393,6 +393,24 @@ Updated: 2026-12-25T00:52:30+00:00
 | azurenamingtool-873856477 | evidence_only | [azurenamingtool-873856477.md](azurenamingtool-873856477.md) | [azurenamingtool-873856477.yaml](azurenamingtool-873856477.yaml) |
 | azurenetworkwatchernsgflowlogsconnector-100424588 | evidence_only | [azurenetworkwatchernsgflowlogsconnector-100424588.md](azurenetworkwatchernsgflowlogsconnector-100424588.md) | [azurenetworkwatchernsgflowlogsconnector-100424588.yaml](azurenetworkwatchernsgflowlogsconnector-100424588.yaml) |
 | azurenotebooktests-196111043 | evidence_only | [azurenotebooktests-196111043.md](azurenotebooktests-196111043.md) | [azurenotebooktests-196111043.yaml](azurenotebooktests-196111043.yaml) |
+| azureopenai-with-apim-690700274 | evidence_only | [azureopenai-with-apim-690700274.md](azureopenai-with-apim-690700274.md) | [azureopenai-with-apim-690700274.yaml](azureopenai-with-apim-690700274.yaml) |
+| azurepolicytestframework-422509790 | evidence_only | [azurepolicytestframework-422509790.md](azurepolicytestframework-422509790.md) | [azurepolicytestframework-422509790.yaml](azurepolicytestframework-422509790.yaml) |
+| azureprovisioningusingfunctions-484097125 | evidence_only | [azureprovisioningusingfunctions-484097125.md](azureprovisioningusingfunctions-484097125.md) | [azureprovisioningusingfunctions-484097125.yaml](azureprovisioningusingfunctions-484097125.yaml) |
+| azureresiliency-486430556 | evidence_only | [azureresiliency-486430556.md](azureresiliency-486430556.md) | [azureresiliency-486430556.yaml](azureresiliency-486430556.yaml) |
+| azurescheduledeventsservice-192620032 | evidence_only | [azurescheduledeventsservice-192620032.md](azurescheduledeventsservice-192620032.md) | [azurescheduledeventsservice-192620032.yaml](azurescheduledeventsservice-192620032.yaml) |
+| azuresearch-mrc-315595565 | evidence_only | [azuresearch-mrc-315595565.md](azuresearch-mrc-315595565.md) | [azuresearch-mrc-315595565.yaml](azuresearch-mrc-315595565.yaml) |
+| azuresmr-64696503 | evidence_only | [azuresmr-64696503.md](azuresmr-64696503.md) | [azuresmr-64696503.yaml](azuresmr-64696503.yaml) |
+| azuresqldatasynchealthchecker-170665592 | evidence_only | [azuresqldatasynchealthchecker-170665592.md](azuresqldatasynchealthchecker-170665592.md) | [azuresqldatasynchealthchecker-170665592.yaml](azuresqldatasynchealthchecker-170665592.yaml) |
+| azuresqlpromptflowsamples-712095732 | evidence_only | [azuresqlpromptflowsamples-712095732.md](azuresqlpromptflowsamples-712095732.md) | [azuresqlpromptflowsamples-712095732.yaml](azuresqlpromptflowsamples-712095732.yaml) |
+| azurestackhci-liftoff-564583337 | evidence_only | [azurestackhci-liftoff-564583337.md](azurestackhci-liftoff-564583337.md) | [azurestackhci-liftoff-564583337.yaml](azurestackhci-liftoff-564583337.yaml) |
+| azurestackhcijumpstart-226537883 | evidence_only | [azurestackhcijumpstart-226537883.md](azurestackhcijumpstart-226537883.md) | [azurestackhcijumpstart-226537883.yaml](azurestackhcijumpstart-226537883.yaml) |
+| azurestackwansimulator-671188949 | evidence_only | [azurestackwansimulator-671188949.md](azurestackwansimulator-671188949.md) | [azurestackwansimulator-671188949.yaml](azurestackwansimulator-671188949.yaml) |
+| azurestorageexplorer-124597291 | evidence_only | [azurestorageexplorer-124597291.md](azurestorageexplorer-124597291.md) | [azurestorageexplorer-124597291.yaml](azurestorageexplorer-124597291.yaml) |
+| azurestreamanalyticsinvscode-156658475 | evidence_only | [azurestreamanalyticsinvscode-156658475.md](azurestreamanalyticsinvscode-156658475.md) | [azurestreamanalyticsinvscode-156658475.yaml](azurestreamanalyticsinvscode-156658475.yaml) |
+| azuresuperpowers-195146686 | evidence_only | [azuresuperpowers-195146686.md](azuresuperpowers-195146686.md) | [azuresuperpowers-195146686.yaml](azuresuperpowers-195146686.yaml) |
+| azuresynapseendtoenddemo-531673538 | evidence_only | [azuresynapseendtoenddemo-531673538.md](azuresynapseendtoenddemo-531673538.md) | [azuresynapseendtoenddemo-531673538.yaml](azuresynapseendtoenddemo-531673538.yaml) |
+| azuresynapsescriptsandaccelerators-285613005 | evidence_only | [azuresynapsescriptsandaccelerators-285613005.md](azuresynapsescriptsandaccelerators-285613005.md) | [azuresynapsescriptsandaccelerators-285613005.yaml](azuresynapsescriptsandaccelerators-285613005.yaml) |
+| azuretre-344511263 | evidence_only | [azuretre-344511263.md](azuretre-344511263.md) | [azuretre-344511263.yaml](azuretre-344511263.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |

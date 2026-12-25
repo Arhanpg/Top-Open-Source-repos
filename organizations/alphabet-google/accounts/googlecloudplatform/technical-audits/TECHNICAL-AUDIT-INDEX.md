@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-25T00:52:38+00:00
+Updated: 2026-12-25T09:42:32+00:00
 
 ## Status counts
 
-- evidence_only: 400
+- evidence_only: 419
 - insufficient_evidence: 5
 
 ## Repository dossiers
@@ -394,6 +394,25 @@ Updated: 2026-12-25T00:52:38+00:00
 | cnrm-blueprints-278703777 | evidence_only | [cnrm-blueprints-278703777.md](cnrm-blueprints-278703777.md) | [cnrm-blueprints-278703777.yaml](cnrm-blueprints-278703777.yaml) |
 | coconut-svsm-1478633791 | evidence_only | [coconut-svsm-1478633791.md](coconut-svsm-1478633791.md) | [coconut-svsm-1478633791.yaml](coconut-svsm-1478633791.yaml) |
 | codeigniter-34619949 | evidence_only | [codeigniter-34619949.md](codeigniter-34619949.md) | [codeigniter-34619949.yaml](codeigniter-34619949.yaml) |
+| codelab-mlops-airflow-gke-885446400 | evidence_only | [codelab-mlops-airflow-gke-885446400.md](codelab-mlops-airflow-gke-885446400.md) | [codelab-mlops-airflow-gke-885446400.yaml](codelab-mlops-airflow-gke-885446400.yaml) |
+| codelabs-630668883 | evidence_only | [codelabs-630668883.md](codelabs-630668883.md) | [codelabs-630668883.yaml](codelabs-630668883.yaml) |
+| cogbeam-310042942 | evidence_only | [cogbeam-310042942.md](cogbeam-310042942.md) | [cogbeam-310042942.yaml](cogbeam-310042942.yaml) |
+| colab-enterprise-vscode-1132806349 | evidence_only | [colab-enterprise-vscode-1132806349.md](colab-enterprise-vscode-1132806349.md) | [colab-enterprise-vscode-1132806349.yaml](colab-enterprise-vscode-1132806349.yaml) |
+| colabfold-on-cloud-batch-workflows-596622322 | evidence_only | [colabfold-on-cloud-batch-workflows-596622322.md](colabfold-on-cloud-batch-workflows-596622322.md) | [colabfold-on-cloud-batch-workflows-596622322.yaml](colabfold-on-cloud-batch-workflows-596622322.yaml) |
+| collectd-netperf-38563469 | evidence_only | [collectd-netperf-38563469.md](collectd-netperf-38563469.md) | [collectd-netperf-38563469.yaml](collectd-netperf-38563469.yaml) |
+| comfyui-google-genmedia-custom-nodes-1120239651 | evidence_only | [comfyui-google-genmedia-custom-nodes-1120239651.md](comfyui-google-genmedia-custom-nodes-1120239651.md) | [comfyui-google-genmedia-custom-nodes-1120239651.yaml](comfyui-google-genmedia-custom-nodes-1120239651.yaml) |
+| community-50372538 | evidence_only | [community-50372538.md](community-50372538.md) | [community-50372538.yaml](community-50372538.yaml) |
+| composer-airflow-221551563 | evidence_only | [composer-airflow-221551563.md](composer-airflow-221551563.md) | [composer-airflow-221551563.yaml](composer-airflow-221551563.yaml) |
+| composer-infra-python-167515904 | evidence_only | [composer-infra-python-167515904.md](composer-infra-python-167515904.md) | [composer-infra-python-167515904.yaml](composer-infra-python-167515904.yaml) |
+| composer-local-dev-553784241 | evidence_only | [composer-local-dev-553784241.md](composer-local-dev-553784241.md) | [composer-local-dev-553784241.yaml](composer-local-dev-553784241.yaml) |
+| composer-utilities-500946057 | evidence_only | [composer-utilities-500946057.md](composer-utilities-500946057.md) | [composer-utilities-500946057.yaml](composer-utilities-500946057.yaml) |
+| compute-ansible-gluster-59242978 | evidence_only | [compute-ansible-gluster-59242978.md](compute-ansible-gluster-59242978.md) | [compute-ansible-gluster-59242978.yaml](compute-ansible-gluster-59242978.yaml) |
+| compute-archlinux-image-builder-22233744 | evidence_only | [compute-archlinux-image-builder-22233744.md](compute-archlinux-image-builder-22233744.md) | [compute-archlinux-image-builder-22233744.yaml](compute-archlinux-image-builder-22233744.yaml) |
+| compute-autoscale-metric-nodejs-112388016 | evidence_only | [compute-autoscale-metric-nodejs-112388016.md](compute-autoscale-metric-nodejs-112388016.md) | [compute-autoscale-metric-nodejs-112388016.yaml](compute-autoscale-metric-nodejs-112388016.yaml) |
+| compute-cassandra-python-10250056 | evidence_only | [compute-cassandra-python-10250056.md](compute-cassandra-python-10250056.md) | [compute-cassandra-python-10250056.yaml](compute-cassandra-python-10250056.yaml) |
+| compute-centos5-drivers-65237157 | evidence_only | [compute-centos5-drivers-65237157.md](compute-centos5-drivers-65237157.md) | [compute-centos5-drivers-65237157.yaml](compute-centos5-drivers-65237157.yaml) |
+| compute-class-api-1087177428 | evidence_only | [compute-class-api-1087177428.md](compute-class-api-1087177428.md) | [compute-class-api-1087177428.yaml](compute-class-api-1087177428.yaml) |
+| compute-custom-boot-images-158264744 | evidence_only | [compute-custom-boot-images-158264744.md](compute-custom-boot-images-158264744.md) | [compute-custom-boot-images-158264744.yaml](compute-custom-boot-images-158264744.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |
 | dataflowpythonsdk-52123243 | evidence_only | [dataflowpythonsdk-52123243.md](dataflowpythonsdk-52123243.md) | [dataflowpythonsdk-52123243.yaml](dataflowpythonsdk-52123243.yaml) |

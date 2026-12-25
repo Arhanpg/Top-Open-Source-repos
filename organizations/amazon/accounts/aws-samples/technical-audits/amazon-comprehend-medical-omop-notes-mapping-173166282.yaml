@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T09:25:16+00:00'
+evidence_fingerprint: b98577886f70443f91383812146646ade5f393b46062eb0153bda416e127efb5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-comprehend-medical-omop-notes-mapping
+  repository_id: 173166282
+  url: https://github.com/aws-samples/amazon-comprehend-medical-omop-notes-mapping
+  description: Use Amazon Comprehend Medical to extract medical insight from notes inside the OMOP Common Data Model
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-28T18:36:56Z'
+  stars: 14
+  readme_url: https://github.com/aws-samples/amazon-comprehend-medical-omop-notes-mapping/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 96702049b8b4aca13d0c3202fe1f79cd95d2318e
+  manifest_paths: []
+  source_files_inspected:
+  - call_comprehend_medical.py
+  repository_tree:
+    status: captured
+    sha: 8ab2268507da53253287b0e24b792de4e578fe13
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Gain medical insights from clinical notes stored in the OMOP Common Data Model using the Amazon Comprehend
+    Medical NLP service.
+  why_used: Use Amazon Comprehend Medical to extract medical insight from notes inside the OMOP Common Data Model
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: call_comprehend_medical.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-comprehend-medical-omop-notes-mapping/blob/master/README.md
+  path: README.md
+  blob_sha: 96702049b8b4aca13d0c3202fe1f79cd95d2318e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 6776
+    Python: 311
+- type: Git tree
+  status: captured
+  sha: 8ab2268507da53253287b0e24b792de4e578fe13
+  truncated: false
+- type: source_file
+  path: call_comprehend_medical.py
+  blob_sha: 66749ec4d21dd8b82922c2690eaa345a0efc5a25
+  retrieved: true
