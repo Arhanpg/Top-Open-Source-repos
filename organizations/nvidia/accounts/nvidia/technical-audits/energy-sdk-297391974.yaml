@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:16:52+00:00'
+evidence_fingerprint: abaad3eacf2ad9e8c538fc90fbfa44966cbfabbe6283dc96f18ac6535404e8cd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/energy-sdk
+  repository_id: 297391974
+  url: https://github.com/NVIDIA/energy-sdk
+  description: GPU Accelerated Building Blocks integrating HPC+AI for Energy Customers
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-15T18:48:22Z'
+  stars: 42
+  readme_url: https://github.com/NVIDIA/energy-sdk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7870febbc8b116af17a18d2f84c4df809b2bd501
+  manifest_paths:
+  - rapids_seismic_facies/dockerfile/0.14-cuda10.2/Dockerfile
+  - rapids_seismic_facies/dockerfile/0.15-cuda11.0/Dockerfile
+  source_files_inspected:
+  - rapids_seismic_facies/build_docker.sh
+  - rapids_seismic_facies/facies_utils.py
+  - rapids_seismic_facies/run_docker.sh
+  repository_tree:
+    status: captured
+    sha: c6b9abd4c8666555a6920ac8b70681cbd6075c68
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Energy Samples is a collection of GPU accelerated algorithms and techniques for the Energy industry.
+  why_used: GPU Accelerated Building Blocks integrating HPC+AI for Energy Customers
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rapids_seismic_facies/build_docker.sh,
+    rapids_seismic_facies/facies_utils.py, rapids_seismic_facies/run_docker.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/energy-sdk/blob/master/README.md
+  path: README.md
+  blob_sha: 7870febbc8b116af17a18d2f84c4df809b2bd501
+  retrieved: true
+- type: manifest
+  path: rapids_seismic_facies/dockerfile/0.14-cuda10.2/Dockerfile
+  blob_sha: 7a07e86c64f8e4694e00284633fb6355129f09e5
+  retrieved: true
+- type: manifest
+  path: rapids_seismic_facies/dockerfile/0.15-cuda11.0/Dockerfile
+  blob_sha: c0424aa59cc2e7fa23e1c1b6f6ddf82624b5cc88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1645336
+    Python: 2921
+    Dockerfile: 696
+    Shell: 233
+    HTML: 160
+- type: Git tree
+  status: captured
+  sha: c6b9abd4c8666555a6920ac8b70681cbd6075c68
+  truncated: false
+- type: source_file
+  path: rapids_seismic_facies/build_docker.sh
+  blob_sha: 64bbd5fbfd4d8b222030ff56e7382e4f5f3bbc60
+  retrieved: true
+- type: source_file
+  path: rapids_seismic_facies/facies_utils.py
+  blob_sha: 3504c1491389068ccfb78243d54021709263a447
+  retrieved: true
+- type: source_file
+  path: rapids_seismic_facies/run_docker.sh
+  blob_sha: 551e25fd476ef892ab8d7225b2e76286fb0d25d9
+  retrieved: true

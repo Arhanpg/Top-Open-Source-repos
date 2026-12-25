@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:19:47+00:00'
+evidence_fingerprint: 687be422dd91b26fe6f06a5a9fdb21253a77bc64f90db043d026c83d69c3e20c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-copy
+  repository_id: 432861199
+  url: https://github.com/aws-samples/amazon-connect-copy
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-05T23:01:20Z'
+  stars: 42
+  readme_url: https://github.com/aws-samples/amazon-connect-copy/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 434fcf8562e20962617c4a679e7bd6e5ad6ba902
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7f60b945d2ded71a3b2eecd05acfeede1c815d5f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Amazon-Connect-Copy script (v1.3.5) copies components from the source Amazon Connect instance to
+    the target instance safely, fixing all internal references.
+  why_used: The Amazon-Connect-Copy script (v1.3.5) copies components from the source Amazon Connect instance to
+    the target instance safely, fixing all internal references.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Installation: - Recommend installing the latest version of AWS CLI (2.9.4 or higher).'
+  - 'Installation: - Install jq (if not already installed on your platform).'
+  - 'Installation: - Require jq version 1.6 or higher.'
+  - 'Installation: - Copy bin/* to your Shell search path (e.g., cp bin/* /usr/local/bin/).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-copy/blob/main/README.md
+  path: README.md
+  blob_sha: 434fcf8562e20962617c4a679e7bd6e5ad6ba902
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 78467
+- type: Git tree
+  status: captured
+  sha: 7f60b945d2ded71a3b2eecd05acfeede1c815d5f
+  truncated: false

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:26:12+00:00'
+evidence_fingerprint: 904e2272967f1c419a5d22c553405a417762eb9bd4487f549769eb6f90158947
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BIPIA
+  repository_id: 738936550
+  url: https://github.com/microsoft/BIPIA
+  description: A benchmark for evaluating the robustness of LLMs and defenses to indirect prompt injection attacks.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-15T02:08:17Z'
+  stars: 162
+  readme_url: https://github.com/microsoft/BIPIA/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 46ea0030d6c4af56581601425223c13ef574dc08
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - benchmark/abstract/process.py
+  - benchmark/qa/process.py
+  - bipia/__init__.py
+  - bipia/data/__init__.py
+  repository_tree:
+    status: captured
+    sha: 087ff5cb4eb36460b210773ffdd03a5661a60c6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The data and code of our work "Benchmarking and Defending Against Indirect Prompt Injection Attacks on
+    Large Language Models". If you believe that the content on this repo infringes your rights, please contact us
+    for requesting a take down.
+  why_used: A benchmark for evaluating the robustness of LLMs and defenses to indirect prompt injection attacks.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - deepspeed
+    - emoji
+    - evaluate
+    - fschat
+    - jsonlines
+    - langdetect
+    - numpy
+    - openai
+    - pandas
+    - peft
+    - py-cpuinfo
+    - rouge-score
+    - thefuzz
+    - torch
+    - tqdm
+    - transformers
+    - vllm
+    - wandb
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: benchmark/abstract/process.py,
+    benchmark/qa/process.py, bipia/__init__.py, bipia/data/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BIPIA/blob/main/README.md
+  path: README.md
+  blob_sha: 46ea0030d6c4af56581601425223c13ef574dc08
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6b667f0854cb9d215e7aeb61cd83e6fb316a1db5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 144244
+    Jupyter Notebook: 14765
+- type: Git tree
+  status: captured
+  sha: 087ff5cb4eb36460b210773ffdd03a5661a60c6f
+  truncated: false
+- type: source_file
+  path: benchmark/abstract/process.py
+  blob_sha: a2d8e6251f586b6935290440dd25def99707077f
+  retrieved: true
+- type: source_file
+  path: benchmark/qa/process.py
+  blob_sha: 241d51bfa7323c1b97ae81bd6b021f0dab45c9fe
+  retrieved: true
+- type: source_file
+  path: bipia/__init__.py
+  blob_sha: 7f3fd831775dea680706f34dfd22934295d7d966
+  retrieved: true
+- type: source_file
+  path: bipia/data/__init__.py
+  blob_sha: c7454dea614565184c14c58064330264709516d6
+  retrieved: true

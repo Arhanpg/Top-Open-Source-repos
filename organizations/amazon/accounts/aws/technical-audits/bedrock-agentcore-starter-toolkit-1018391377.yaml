@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:24:28+00:00'
+evidence_fingerprint: 368a31af78f3abc985d1abf0d875a20f14263e337b6f4b0fd7ceb72af5cea25d
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/bedrock-agentcore-starter-toolkit
+  repository_id: 1018391377
+  url: https://github.com/aws/bedrock-agentcore-starter-toolkit
+  description: 'DEPRECATED — Do not use this toolkit. Use the AgentCore CLI instead: https://github.com/aws/agentcore-cli'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T21:46:19Z'
+  stars: 517
+  readme_url: https://github.com/aws/bedrock-agentcore-starter-toolkit/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 29fe939237022fb70a5553532d96b6733bcc7e40
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/bedrock_agentcore_starter_toolkit/cli/cli.py
+  - src/bedrock_agentcore_starter_toolkit/__init__.py
+  - src/bedrock_agentcore_starter_toolkit/cli/__init__.py
+  - src/bedrock_agentcore_starter_toolkit/cli/cli_ui.py
+  repository_tree:
+    status: captured
+    sha: 5eee79e25f7cce2d13b288619f3a0794ade0c191
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'DEPRECATED: Bedrock AgentCore Starter Toolkit'
+  why_used: 'DEPRECATED — Do not use this toolkit. Use the AgentCore CLI instead: https://github.com/aws/agentcore-cli'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Jinja
+    - Shell
+    - TypeScript
+    frameworks_and_libraries: []
+    dependencies:
+    - autopep8
+    - bedrock-agentcore
+    - boto3
+    - botocore
+    - docstring_parser
+    - httpx
+    - jinja2
+    - openapi-spec-validator
+    - prance
+    - prompt-toolkit
+    - py-openapi-schema-to-json-schema
+    - pydantic
+    - pyyaml
+    - questionary
+    - requests
+    - rich
+    - ruamel-yaml
+    - starlette
+    - toml
+    - typer
+    - typing-extensions
+    - urllib3
+    - uvicorn
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bedrock_agentcore_starter_toolkit/cli/cli.py,
+    src/bedrock_agentcore_starter_toolkit/__init__.py, src/bedrock_agentcore_starter_toolkit/cli/__init__.py, src/bedrock_agentcore_starter_toolkit/cli/cli_ui.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/bedrock-agentcore-starter-toolkit/blob/main/README.md
+  path: README.md
+  blob_sha: 29fe939237022fb70a5553532d96b6733bcc7e40
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: b41038d14bb6ea91490c392561a32716c1dca988
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 4408324
+    Jupyter Notebook: 162228
+    Jinja: 128829
+    Shell: 2735
+    TypeScript: 1290
+- type: Git tree
+  status: captured
+  sha: 5eee79e25f7cce2d13b288619f3a0794ade0c191
+  truncated: false
+- type: source_file
+  path: src/bedrock_agentcore_starter_toolkit/cli/cli.py
+  blob_sha: c74ed41b49086c4e599290652c1753f5a8d7cefc
+  retrieved: true
+- type: source_file
+  path: src/bedrock_agentcore_starter_toolkit/__init__.py
+  blob_sha: 8066a8250f8b447f232def653e5e70bd37413807
+  retrieved: true
+- type: source_file
+  path: src/bedrock_agentcore_starter_toolkit/cli/__init__.py
+  blob_sha: 83d631eef5304170a90ecbdb7269fbb1e8041166
+  retrieved: true
+- type: source_file
+  path: src/bedrock_agentcore_starter_toolkit/cli/cli_ui.py
+  blob_sha: fa6ceea784fbb0cf3522d8a0f2f3bc22ae39eac2
+  retrieved: true

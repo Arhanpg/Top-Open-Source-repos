@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:03:56+00:00'
+evidence_fingerprint: ac447be9340b35536c12d389f01c2abd64471e9446e62fc7b2e37b2ae2e9bd2b
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/edk2-nvidia
+  repository_id: 464693406
+  url: https://github.com/NVIDIA/edk2-nvidia
+  description: NVIDIA EDK2 platform support
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T21:35:39Z'
+  stars: 151
+  readme_url: https://github.com/NVIDIA/edk2-nvidia/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 03bde6d6f362ca7aefc6d586688efb802298b3d3
+  manifest_paths: []
+  source_files_inspected:
+  - Sdk/TH500Gpu/include/src/common/inc/swref/published/blackwell/gb100/dev_fb.h
+  - Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_fb.h
+  - Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_fsp_pri.h
+  - Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_therm.h
+  repository_tree:
+    status: captured
+    sha: c89a543d0fa7305f2ad59a073a3ab06ea7414583
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sources necessary to build UEFI for NVIDIA Platforms. UEFI for NVIDIA Platforms
+    is based on EDK2.
+  why_used: NVIDIA EDK2 platform support
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    - ASL
+    - BitBake
+    - Python
+    - Assembly
+    - DenizenScript
+    - Pawn
+    - Shell
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Sdk/TH500Gpu/include/src/common/inc/swref/published/blackwell/gb100/dev_fb.h,
+    Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_fb.h, Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_fsp_pri.h,
+    Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_therm.h'
+  setup_and_usage: []
+  limitations:
+  - 'UEFI for NVIDIA Platforms: This repository contains sources necessary to build UEFI for NVIDIA Platforms.'
+  - 'UEFI for NVIDIA Platforms: UEFI for NVIDIA Platforms is based on EDK2.'
+  - 'UEFI for NVIDIA Platforms: See the wiki for more'
+  - 'UEFI for NVIDIA Platforms: information, including build and flash instructions.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/edk2-nvidia/blob/main/README.md
+  path: README.md
+  blob_sha: 03bde6d6f362ca7aefc6d586688efb802298b3d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 16481123
+    C++: 1323871
+    ASL: 565239
+    BitBake: 229970
+    Python: 71142
+    Assembly: 31632
+    DenizenScript: 30028
+    Pawn: 28804
+    Shell: 15707
+    Linker Script: 1710
+- type: Git tree
+  status: captured
+  sha: c89a543d0fa7305f2ad59a073a3ab06ea7414583
+  truncated: false
+- type: source_file
+  path: Sdk/TH500Gpu/include/src/common/inc/swref/published/blackwell/gb100/dev_fb.h
+  blob_sha: 9930e58c107ce8b5eeca2c5973c8aec0884db8a2
+  retrieved: true
+- type: source_file
+  path: Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_fb.h
+  blob_sha: 97b04828beeb4d4838d07b2670165b03aff85ac8
+  retrieved: true
+- type: source_file
+  path: Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_fsp_pri.h
+  blob_sha: 22d217203b279551b38dbb732d3ccf9685d85e40
+  retrieved: true
+- type: source_file
+  path: Sdk/TH500Gpu/include/src/common/inc/swref/published/hopper/gh100/dev_therm.h
+  blob_sha: 330e43aa0a05e018e7ba1346cdcca9098506bddc
+  retrieved: true

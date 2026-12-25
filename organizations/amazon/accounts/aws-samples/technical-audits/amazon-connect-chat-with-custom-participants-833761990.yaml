@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:11:16+00:00'
+evidence_fingerprint: 00f23c907515f3d441ff82ce90831885541bed752185eff1350fc62407ab2549
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-chat-with-custom-participants
+  repository_id: 833761990
+  url: https://github.com/aws-samples/amazon-connect-chat-with-custom-participants
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-10-16T12:49:12Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-connect-chat-with-custom-participants/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77e21be84b07cca477ea447789cabe49709440d6
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - functions/chatBot/index.ts
+  - functions/startBot/index.ts
+  - lib/amazon-connect-custom-bot-stack.ts
+  - automated-scans.sh
+  repository_tree:
+    status: captured
+    sha: 2a124218f484608b7a2c97ddc1cd69bf869f9420
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: See CONTRIBUTING for more information.
+  why_used: See CONTRIBUTING for more information.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-bedrock-runtime'
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-connectparticipant'
+    - '@aws-sdk/client-dynamodb'
+    - '@aws-sdk/lib-dynamodb'
+    - '@tsconfig/node20'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - esbuild
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: functions/chatBot/index.ts,
+    functions/startBot/index.ts, lib/amazon-connect-custom-bot-stack.ts, automated-scans.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-chat-with-custom-participants/blob/main/README.md
+  path: README.md
+  blob_sha: 77e21be84b07cca477ea447789cabe49709440d6
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: f831c80e7514595d9ed558383291814f0e10685e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 17277
+    JavaScript: 1048
+    Shell: 538
+- type: Git tree
+  status: captured
+  sha: 2a124218f484608b7a2c97ddc1cd69bf869f9420
+  truncated: false
+- type: source_file
+  path: functions/chatBot/index.ts
+  blob_sha: 30937b8e417c69fcb85be838dddb62a3afe2a473
+  retrieved: true
+- type: source_file
+  path: functions/startBot/index.ts
+  blob_sha: efa16e65ea272980402606c5f78d6f0ee112f64d
+  retrieved: true
+- type: source_file
+  path: lib/amazon-connect-custom-bot-stack.ts
+  blob_sha: 7336f72c164344edb24776f56c9af0928b673db3
+  retrieved: true
+- type: source_file
+  path: automated-scans.sh
+  blob_sha: 8800b6d907db6d3a0bb227abc9306438bb8daee3
+  retrieved: true

@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:16:20+00:00'
+evidence_fingerprint: f3d1ffb106ee889635deff7a8e8cacb23e95272bfc4d12bbc060ce976f3d6a8b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-kubernetes-migration-factory
+  repository_id: 445319082
+  url: https://github.com/awslabs/aws-kubernetes-migration-factory
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-09-25T20:41:08Z'
+  stars: 133
+  readme_url: https://github.com/awslabs/aws-kubernetes-migration-factory/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6fa8e9e9a0a6f2ef357853bd5d620fce627f29eb
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - app/cluster/cluster.go
+  - app/resource/resource.go
+  - app/source/aks/aks.go
+  repository_tree:
+    status: captured
+    sha: 2cfdc6b886b718e6d897e9dc1aed51fcbf31692c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Kubernetes Migrations Factory (KMF) is a tool developed for migrating Kubernetes workloads to Amazon
+    EKS. KMF is written in Golang and offers command line interface. The Kubernetes Migration Factory solution is
+    an orchestration platform for migrating containers to Amazon EKS at scale. It is designed to coordinate and
+    automate many of the manual processes, eliminating human error and speeding migration phases down to minutes
+    from weeks of planning and data collection. With just a few inputs provided to the KMF command line interface(CLI),
+    customers will be able to set, launch, and track the migration plan for their current container platform configuration
+    into Amazon EKS. This solution is able to scan the source platform and generate a blueprint of the running workload.
+    After the scan is done, you can also see list of all the Kubernetes resources that will be created onthe destination.
+    Th
+  why_used: Kubernetes Migrations Factory (KMF) is a tool developed for migrating Kubernetes workloads to Amazon
+    EKS. KMF is written in Golang and offers command line interface. The Kubernetes Migration Factory solution is
+    an orchestration platform for migrating containers to Amazon EKS at scale. It is designed to coordinate and
+    automate many of the manual processes, eliminating human error and speeding migration phases down to minutes
+    from weeks of planning and data collection. With just a few inputs provided to the KMF command line interface(CLI),
+    customers will be able to set, launch, and track the migration plan for their current container platform configuration
+    into Amazon EKS. This solution is able to scan the source platform and generate a blueprint of the running workload.
+    After the scan is done, you can also see list of all the Kubernetes resources that will be created onthe destination.
+    Th
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/aws/aws-sdk-go
+    - github.com/bigkevmcd/go-configparser
+    - github.com/ghodss/yaml
+    - github.com/gofrs/flock
+    - github.com/pkg/errors
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    - helm.sh/helm/v3
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/client-go
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, app/cluster/cluster.go,
+    app/resource/resource.go, app/source/aks/aks.go'
+  setup_and_usage: []
+  limitations:
+  - '**Limitations:**: (1) Currently KMF supports migrating Kubernetes resources running on Google Kubernetes Engine
+    (GKE) to Amazon EKS. However, slight changes to the code should allow you to use it for any other Kubernetes
+    source.'
+  - '**Limitations:**: (2) KMF supports only Kubernetes resources migration, but not the data.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-kubernetes-migration-factory/blob/main/README.md
+  path: README.md
+  blob_sha: 6fa8e9e9a0a6f2ef357853bd5d620fce627f29eb
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 9d8850ebf8f05a78dde323dc48dfe25e278d9410
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 113756
+- type: Git tree
+  status: captured
+  sha: 2cfdc6b886b718e6d897e9dc1aed51fcbf31692c
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 9d98e7ab5857862f5dcac7fb5b0a9fb095006e5b
+  retrieved: true
+- type: source_file
+  path: app/cluster/cluster.go
+  blob_sha: 75884a240849144cefc04508f45cadf57defac5a
+  retrieved: true
+- type: source_file
+  path: app/resource/resource.go
+  blob_sha: 599821320a067896f614bcf507b178bc39a239cb
+  retrieved: true
+- type: source_file
+  path: app/source/aks/aks.go
+  blob_sha: e78ded765581e00a75d2c662935dfe34a1506905
+  retrieved: true

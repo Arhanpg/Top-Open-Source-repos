@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:03:24+00:00'
+evidence_fingerprint: 6a71ebf7ca590b31e1e3c89e588607f17623394233001824dff35497963d8734
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-framework-for-agl
+  repository_id: 122237744
+  url: https://github.com/awslabs/aws-iot-framework-for-agl
+  description: 'AWS IoT Framework for AGL is the reference implementation to enable native integration of AWS Greengrass
+    and AWS IoT into the AGL software stack. This allows developers, OEMS, suppliers and Auto Tech start-ups to
+    easily connect their implementations to the AWS cloud. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-25T21:49:38Z'
+  stars: 20
+  readme_url: https://github.com/awslabs/aws-iot-framework-for-agl/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e718337cf7d9b89fe3725a244bb5e43522c4c385
+  manifest_paths:
+  - source/aws-iot-binding/CMakeLists.txt
+  - source/aws-iot-binding/aws-iot-afb/CMakeLists.txt
+  - source/aws-iot-binding/data/CMakeLists.txt
+  source_files_inspected:
+  - deployment/build-wgt.sh
+  - source/aws-iot-binding/aws-iot-afb/binding/application.cpp
+  - source/aws-iot-binding/aws-iot-afb/binding/application.hpp
+  - source/aws-iot-binding/aws-iot-afb/binding/aws-gg-pubsub.cpp
+  repository_tree:
+    status: captured
+    sha: 0b0ba12a384c50745e2bf68bed5961f3660cadf9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS IoT Framework for AGL is the reference implementation to enable native integration of AWS IoT Greengrass
+    and AWS IoT into the AGL software stack. The AWS IoT Framework is composed of the AWS Greengrass Core and a
+    AWS IoT binding service. The AWS IoT binding service is built using AGL Framework SDK and AWS IoT device SDK
+    to provide APIs for publishing and subscribing to MQTT topics on AWS Greengrass core.
+  why_used: AWS IoT Framework for AGL is the reference implementation to enable native integration of AWS Greengrass
+    and AWS IoT into the AGL software stack. This allows developers, OEMS, suppliers and Auto Tech start-ups to
+    easily connect their implementations to the AWS cloud.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployment/build-wgt.sh,
+    source/aws-iot-binding/aws-iot-afb/binding/application.cpp, source/aws-iot-binding/aws-iot-afb/binding/application.hpp,
+    source/aws-iot-binding/aws-iot-afb/binding/aws-gg-pubsub.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-framework-for-agl/blob/master/README.md
+  path: README.md
+  blob_sha: e718337cf7d9b89fe3725a244bb5e43522c4c385
+  retrieved: true
+- type: manifest
+  path: source/aws-iot-binding/CMakeLists.txt
+  blob_sha: f7577218794cb9aecdabc1d1f754ffc44da16609
+  retrieved: true
+- type: manifest
+  path: source/aws-iot-binding/aws-iot-afb/CMakeLists.txt
+  blob_sha: a5d6da252ca343b822aedad223a198be94e5bd03
+  retrieved: true
+- type: manifest
+  path: source/aws-iot-binding/data/CMakeLists.txt
+  blob_sha: 46d0bccf47e612b65f283cf93fd8d5cc059d6207
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 20009
+    CMake: 8390
+    Shell: 1521
+- type: Git tree
+  status: captured
+  sha: 0b0ba12a384c50745e2bf68bed5961f3660cadf9
+  truncated: false
+- type: source_file
+  path: deployment/build-wgt.sh
+  blob_sha: 2cf0f17ff79b92aa6a21a98fd4369675d2036f8c
+  retrieved: true
+- type: source_file
+  path: source/aws-iot-binding/aws-iot-afb/binding/application.cpp
+  blob_sha: 3d66ba69fe5b0835fcf6c1f75f36853ab6fe77e1
+  retrieved: true
+- type: source_file
+  path: source/aws-iot-binding/aws-iot-afb/binding/application.hpp
+  blob_sha: f7d958b7701e748f79f4cfea10567520578e90a6
+  retrieved: true
+- type: source_file
+  path: source/aws-iot-binding/aws-iot-afb/binding/aws-gg-pubsub.cpp
+  blob_sha: 48adf3983db16094710f6f7f3c40126044a87597
+  retrieved: true

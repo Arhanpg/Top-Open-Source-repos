@@ -1,0 +1,171 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:21:24+00:00'
+evidence_fingerprint: 27d92a0e2060595c3b090de5a46aad0a087bb494d37f6677d4e791465be4950e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BCP
+  repository_id: 1326273059
+  url: https://github.com/microsoft/BCP
+  description: Official code for "Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon
+    Execution"
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T08:53:14Z'
+  stars: 0
+  readme_url: https://github.com/microsoft/BCP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ff3063aecb6d5476cc01d77b4af95cfeb320c75d
+  manifest_paths:
+  - pyproject.toml
+  - docker/Dockerfile
+  source_files_inspected:
+  - rlinf/workers/rollout/server/__init__.py
+  - rlinf/workers/rollout/server/online_router_worker.py
+  - rlinf/workers/rollout/server/server_rollout_worker.py
+  - ray_utils/check_ray.sh
+  repository_tree:
+    status: captured
+    sha: 76407a5eb485d3b66673560c4568c39d6c263f6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon Execution**'
+  why_used: Official code for "Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon Execution"
+  core_features:
+  - name: '🔗 **Bernoulli-Continuation Head**: Decomposes execution-horizon selection into a chain of *continue-or-replan*
+      binary decisions, imposing an **ordinal, prefix-s'
+    description: '🔗 **Bernoulli-Continuation Head**: Decomposes execution-horizon selection into a chain of *continue-or-replan*
+      binary decisions, imposing an **ordinal, prefix-sharing** inductive bias over candidate horizons (a longer
+      horizon subsumes a shorter one) instead of treating them as independent classes.'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🎯 **Reinforcement Learning from Outcomes**: The optimal horizon per chunk is not observable, so the head
+      is trained from **trajectory-level rewards** via **GRPO'
+    description: '🎯 **Reinforcement Learning from Outcomes**: The optimal horizon per chunk is not observable, so
+      the head is trained from **trajectory-level rewards** via **GRPO**, with a fixed-horizon reference trajectory
+      anchoring the advantage.'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '⚖️ **Replanning-Efficiency Reward**: Jointly rewards **task success** and **efficient VLA usage**, preventing
+      the policy from collapsing to unnecessarily short '
+    description: '⚖️ **Replanning-Efficiency Reward**: Jointly rewards **task success** and **efficient VLA usage**,
+      preventing the policy from collapsing to unnecessarily short horizons.'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🧩 **Plug-and-Play & Frozen Base**: Adds only a ~16M-parameter head on top of a frozen VLA; **negligible**
+      per-query overhead (+2.03 ms) and *lower* overall runt'
+    description: '🧩 **Plug-and-Play & Frozen Base**: Adds only a ~16M-parameter head on top of a frozen VLA; **negligible**
+      per-query overhead (+2.03 ms) and *lower* overall runtime than fixed-horizon baselines.'
+    evidence:
+    - README.md#✨ Key Features
+  - name: '🌍 **Broad Transfer**: Validated across RoboTwin 2.0, LIBERO / LIBERO-PRO, and a real AGIBOT G1 robot,
+      with base policies including LingBot-VLA, ABot-M0, ACT, an'
+    description: '🌍 **Broad Transfer**: Validated across RoboTwin 2.0, LIBERO / LIBERO-PRO, and a real AGIBOT G1
+      robot, with base policies including LingBot-VLA, ABot-M0, ACT, and π₀.₅.'
+    evidence:
+    - README.md#✨ Key Features
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - datasets
+    - debugpy
+    - einops
+    - gsutil
+    - huggingface_hub
+    - hydra-core
+    - icmplib
+    - liger_kernel
+    - ninja
+    - numpy
+    - nvitop
+    - pip
+    - pre-commit
+    - pybind11
+    - pyrealsense2
+    - pytest
+    - ray
+    - ruff
+    - scipy
+    - setuptools
+    - swanlab
+    - tensorboard
+    - torch
+    - torchdata
+    - uv
+    - wandb
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rlinf/workers/rollout/server/__init__.py,
+    rlinf/workers/rollout/server/online_router_worker.py, rlinf/workers/rollout/server/server_rollout_worker.py,
+    ray_utils/check_ray.sh'
+  setup_and_usage:
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): The main experiments use the **LingBot-VLA** model with the **RoboTwin
+    2.0** environment.'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): **Option 1 — 🐳 Docker (recommended)**'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): docker pull rlinf/rlinf:agentic-rlinf0.2-robotwin'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): docker run -it --gpus all --shm-size 20g --network host --name
+    rlinf \'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): -v .:/workspace/RLinf rlinf/rlinf:agentic-rlinf0.2-robotwin'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): source switch_env lingbotvla'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): bash requirements/install.sh embodied --model lingbotvla --env
+    robotwin'
+  - '📦 Installation (LingBot-VLA + RoboTwin 2.0): source .venv/bin/activate'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BCP/blob/main/README.md
+  path: README.md
+  blob_sha: ff3063aecb6d5476cc01d77b4af95cfeb320c75d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 451124fc31ebdffde3258181fb32f40dc1205eaf
+  retrieved: true
+- type: manifest
+  path: docker/Dockerfile
+  blob_sha: 4cfd667f30bad38540abf7d5ac902e0fab87f183
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 5746067
+    Shell: 71731
+    Dockerfile: 14945
+- type: Git tree
+  status: captured
+  sha: 76407a5eb485d3b66673560c4568c39d6c263f6c
+  truncated: false
+- type: source_file
+  path: rlinf/workers/rollout/server/__init__.py
+  blob_sha: d51c0c068b0b498ba999c51b895347ae0712016c
+  retrieved: true
+- type: source_file
+  path: rlinf/workers/rollout/server/online_router_worker.py
+  blob_sha: 06f291f784774e03cbd5f1c6d05bae17ed957433
+  retrieved: true
+- type: source_file
+  path: rlinf/workers/rollout/server/server_rollout_worker.py
+  blob_sha: 74f822961919f498a6ba305132ac0c74391a4af8
+  retrieved: true
+- type: source_file
+  path: ray_utils/check_ray.sh
+  blob_sha: a7ccd43ddd6f75b928d9f8ddb2192d2bee9da6e4
+  retrieved: true

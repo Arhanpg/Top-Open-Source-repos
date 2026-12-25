@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:23:40+00:00'
+evidence_fingerprint: d2a84da13a2470cff14a7432b30cc0b04b8874bbb5f27ff7c1db90050b1c82ab
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Managed-Instance-on-Azure-App-Service
+  repository_id: 1088742273
+  url: https://github.com/Azure/Managed-Instance-on-Azure-App-Service
+  description: Repository for example installation and configuration scripts, FAQs and samples
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T22:29:01Z'
+  stars: 1
+  readme_url: https://github.com/Azure/Managed-Instance-on-Azure-App-Service/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 76f613aac13200c23dd6abc5d73ed337b6e2dc27
+  manifest_paths: []
+  source_files_inspected:
+  - DevShop/ApiKeyAuthorizeAttribute.cs
+  - DevShop/App_Start/SwaggerConfig.cs
+  - DevShop/Components/ProductsDB.cs
+  - DevShop/Controllers/ProductInventoryController.cs
+  repository_tree:
+    status: captured
+    sha: 43136d293fc10243d627ea9f147904e848739ba1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Managed Instance on Azure App Service is generally available for Windows web apps in select regions on
+    Pv4 and Pmv4 plans. It doesn't support Linux or containers. See the Managed Instance quickstart for current
+    regional availability and setup instructions.
+  why_used: Repository for example installation and configuration scripts, FAQs and samples
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - TSQL
+    - ASP.NET
+    - PowerShell
+    - JavaScript
+    - Python
+    - PHP
+    - CSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: DevShop/ApiKeyAuthorizeAttribute.cs,
+    DevShop/App_Start/SwaggerConfig.cs, DevShop/Components/ProductsDB.cs, DevShop/Controllers/ProductInventoryController.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Managed-Instance-on-Azure-App-Service/blob/main/README.md
+  path: README.md
+  blob_sha: 76f613aac13200c23dd6abc5d73ed337b6e2dc27
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 86450
+    TSQL: 67149
+    ASP.NET: 35359
+    PowerShell: 28793
+    JavaScript: 9358
+    Python: 8414
+    PHP: 7984
+    CSS: 1318
+- type: Git tree
+  status: captured
+  sha: 43136d293fc10243d627ea9f147904e848739ba1
+  truncated: false
+- type: source_file
+  path: DevShop/ApiKeyAuthorizeAttribute.cs
+  blob_sha: 07f5a0452e8461773ce7c25de3b1f0ade30de610
+  retrieved: true
+- type: source_file
+  path: DevShop/App_Start/SwaggerConfig.cs
+  blob_sha: f0948f0c78d7e37e6f93be04c88ceaeb625beebd
+  retrieved: true
+- type: source_file
+  path: DevShop/Components/ProductsDB.cs
+  blob_sha: 6245c63fcdee40d7a8ce9f21b6f7dec6bb342ad9
+  retrieved: true
+- type: source_file
+  path: DevShop/Controllers/ProductInventoryController.cs
+  blob_sha: ec30c06f1372bb2178bc0be1fab0dc9f6c30b9ed
+  retrieved: true

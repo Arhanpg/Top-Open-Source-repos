@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:25:48+00:00'
+evidence_fingerprint: 24befb74185df22fcaa04c7294c0dbf85d1da45e1c1ac0f744942a035d2f5277
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-encryption
+  repository_id: 553922454
+  url: https://github.com/aws-samples/amazon-connect-encryption
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-04-01T01:47:40Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-connect-encryption/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5c977a34b60fe8aa02776f41a2e648aa35bab199
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/app.ts
+  - src/stack-core/lambdas/assemble-lex-bot/index.ts
+  - src/stack-core/lambdas/decrypt/index.ts
+  - src/stack-core/lambdas/encrypt/index.ts
+  repository_tree:
+    status: captured
+    sha: 31324058c9767864106e3581441ef5daac330fcc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This sample project demonstrates how to encrypt sensitive data such as PCI and PII collected through
+    Amazon Connect and an Amazon Lex conversational bot. Included in this CDK-based project are:'
+  why_used: 'This sample project demonstrates how to encrypt sensitive data such as PCI and PII collected through
+    Amazon Connect and an Amazon Lex conversational bot. Included in this CDK-based project are:'
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-crypto/client-node'
+    - '@aws-sdk/client-lex-model-building-service'
+    - '@types/jest'
+    - '@types/lodash'
+    - '@types/luxon'
+    - '@types/node'
+    - '@types/node-fetch'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - exponential-backoff
+    - fs-extra
+    - jest
+    - rmdir-cli
+    - shelljs
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/app.ts, src/stack-core/lambdas/assemble-lex-bot/index.ts,
+    src/stack-core/lambdas/decrypt/index.ts, src/stack-core/lambdas/encrypt/index.ts'
+  setup_and_usage:
+  - 'Getting Started: 1. Clone the project source files from the GitHub repository'
+  - 'Getting Started: 1. From the command line, cd to the project''s root directory'
+  - 'Getting Started: 1. Run npm run build to transpile TypeScript to JavaScript and packages code and its dependencies
+    before deploying to AWS'
+  - 'Getting Started: 1. Run cdk deploy CoreStack'
+  - 'Getting Started: 1. Create an Amazon Connect instance if one is not already available'
+  - 'Getting Started: 1. From the AWS Amazon Connect console, select the target Connect instance and click on the
+    Contact Flows option'
+  - 'Getting Started: 1. Associate the secure_LexInput bot to the Connect instance'
+  - 'Getting Started: 1. Log into the Amazon Connect Administrative Console and create a new contact flow called
+    Secure_Lex_Input by importing this file'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-encryption/blob/main/README.md
+  path: README.md
+  blob_sha: 5c977a34b60fe8aa02776f41a2e648aa35bab199
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 372db82f83a2b3bed02366546c049beddeffe0a2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 20577
+    JavaScript: 9809
+- type: Git tree
+  status: captured
+  sha: 31324058c9767864106e3581441ef5daac330fcc
+  truncated: false
+- type: source_file
+  path: src/app.ts
+  blob_sha: 02e04f49872bfa3c5f29853b973bcf721654b7d9
+  retrieved: true
+- type: source_file
+  path: src/stack-core/lambdas/assemble-lex-bot/index.ts
+  blob_sha: e12a3976827839d222881292d9bd95b1b53e8ffd
+  retrieved: true
+- type: source_file
+  path: src/stack-core/lambdas/decrypt/index.ts
+  blob_sha: 0999a6e31ff18f8654de419cecef73f500985832
+  retrieved: true
+- type: source_file
+  path: src/stack-core/lambdas/encrypt/index.ts
+  blob_sha: 4ac535426b1abf054bc2374402dd56d1ddd21239
+  retrieved: true

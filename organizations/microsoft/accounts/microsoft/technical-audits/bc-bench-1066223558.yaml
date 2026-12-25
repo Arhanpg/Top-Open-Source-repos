@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:19:00+00:00'
+evidence_fingerprint: 6a996603ad14c595fd4236363500655a508491cd7c8975576b7c81bb0bb566a2
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BC-Bench
+  repository_id: 1066223558
+  url: https://github.com/microsoft/BC-Bench
+  description: Inspired by SWE-Bench, for Business Central (AL) ecosystem.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T03:46:29Z'
+  stars: 61
+  readme_url: https://github.com/microsoft/BC-Bench/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 0264d457fe1857795a235ff5e27ea29178a8714b
+  manifest_paths:
+  - pyproject.toml
+  - packages/bcbench-core/pyproject.toml
+  source_files_inspected:
+  - src/bcbench/__main__.py
+  - src/bcbench/cli.py
+  repository_tree:
+    status: captured
+    sha: db10ec4974e501a9cacf8ba9fff1355a3bfdcf1d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A benchmark for evaluating coding agents on real-world Business Central (AL) development tasks, inspired
+    by SWE-Bench.
+  why_used: Inspired by SWE-Bench, for Business Central (AL) ecosystem.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - TeX
+    - PowerShell
+    - AL
+    frameworks_and_libraries: []
+    dependencies:
+    - bcbench-core
+    - jinja2
+    - jsonschema
+    - numpy
+    - packaging
+    - pydantic
+    - python-dotenv
+    - pyyaml
+    - requests
+    - rich
+    - scipy
+    - textual
+    - typer
+    - typing-extensions
+    - unidiff
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/bcbench/__main__.py,
+    src/bcbench/cli.py, packages/bcbench-core/src/bcbench_core/__init__.py, packages/bcbench-core/src/bcbench_core/agent/__init__.py'
+  setup_and_usage:
+  - 'Getting Started: BC-Bench is open source, and you''re welcome to fork and adapt it for your own use. We are
+    not accepting external contributions in this repository at this time. You can run evaluations locally and replace
+    the dataset under dataset/ with tasks from your own codebase.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BC-Bench/blob/main/README.md
+  path: README.md
+  blob_sha: 0264d457fe1857795a235ff5e27ea29178a8714b
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 8c6f40d5e52aded997b4dde4ef0ab27dee4af55d
+  retrieved: true
+- type: manifest
+  path: packages/bcbench-core/pyproject.toml
+  blob_sha: 4023e0a89a6bf8722de16603257516892adbec31
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1376519
+    Python: 1087459
+    TeX: 164655
+    PowerShell: 99613
+    AL: 1130
+- type: Git tree
+  status: captured
+  sha: db10ec4974e501a9cacf8ba9fff1355a3bfdcf1d
+  truncated: false
+- type: source_file
+  path: src/bcbench/__main__.py
+  blob_sha: 0c2b414b5e63e48dcabfcbdebee643638d74430f
+  retrieved: true
+- type: source_file
+  path: src/bcbench/cli.py
+  blob_sha: a92cf6a385c087156ebce426ec5e5b0f0c6f5c47
+  retrieved: true
+- type: source_file
+  path: packages/bcbench-core/src/bcbench_core/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: packages/bcbench-core/src/bcbench_core/agent/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:23:24+00:00'
+evidence_fingerprint: 45c7d9b91466c603eaeef8b92b482cef0b83e6784d4f71dac48c8977045b4dcd
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-dynamic-ivr-menus
+  repository_id: 348993182
+  url: https://github.com/aws-samples/amazon-connect-dynamic-ivr-menus
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-09-06T16:50:26Z'
+  stars: 6
+  readme_url: https://github.com/aws-samples/amazon-connect-dynamic-ivr-menus/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c6a4ee3bab95c758d901612838e17022a2b826b2
+  manifest_paths:
+  - cdk-app/package.json
+  source_files_inspected:
+  - cdk-app/lib/cdk-app-stack.ts
+  - cdk-app/bin/cdk-app.ts
+  - cdk-app/jest.config.js
+  - lambda/menu-option/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 243058d51d410c477b9beed9d09d7a0a178308f4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Example of a simple dynamic menu implementation in Amazon Connect using Amazon Lambda and Amazon DynamoDB
+  why_used: Example of a simple dynamic menu implementation in Amazon Connect using Amazon Lambda and Amazon DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assert'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-lambda'
+    - '@aws-cdk/core'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk-app/lib/cdk-app-stack.ts,
+    cdk-app/bin/cdk-app.ts, cdk-app/jest.config.js, lambda/menu-option/lambda_function.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-dynamic-ivr-menus/blob/main/README.md
+  path: README.md
+  blob_sha: c6a4ee3bab95c758d901612838e17022a2b826b2
+  retrieved: true
+- type: manifest
+  path: cdk-app/package.json
+  blob_sha: ee512eeb7b1de7f0fe9b698e5f4a9b96c6c53ab6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 3606
+    TypeScript: 2693
+    JavaScript: 343
+- type: Git tree
+  status: captured
+  sha: 243058d51d410c477b9beed9d09d7a0a178308f4
+  truncated: false
+- type: source_file
+  path: cdk-app/lib/cdk-app-stack.ts
+  blob_sha: 76c7834a81fd5ee6b01f23dcc4d8b62affcc71dd
+  retrieved: true
+- type: source_file
+  path: cdk-app/bin/cdk-app.ts
+  blob_sha: af018072b71be88aacdd10baa5a945df0b2825fd
+  retrieved: true
+- type: source_file
+  path: cdk-app/jest.config.js
+  blob_sha: 772f974903b79473434ed7c9f844f3c17bb12aab
+  retrieved: true
+- type: source_file
+  path: lambda/menu-option/lambda_function.py
+  blob_sha: a341ef47a3e2417a8c5458e4d97cea2458634537
+  retrieved: true

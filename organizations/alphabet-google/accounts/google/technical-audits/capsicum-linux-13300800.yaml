@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:09:26+00:00'
+evidence_fingerprint: 999eb94864208e88d9015889301cb567a4d231a8cf821ae72c6333e43a6b8952
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/capsicum-linux
+  repository_id: 13300800
+  url: https://github.com/google/capsicum-linux
+  description: Linux kernel with Capsicum support
+  default_branch: capsicum
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-03T14:14:44Z'
+  stars: 211
+  readme_url: https://github.com/google/capsicum-linux/blob/capsicum/README.md
+  readme_path: README.md
+  readme_sha: 81130d5b8f6d27b9066e9c3f9146c5a2579ac32e
+  manifest_paths:
+  - Makefile
+  - block/Makefile
+  - certs/Makefile
+  - crypto/Makefile
+  - Documentation/Makefile
+  - drivers/Makefile
+  source_files_inspected:
+  - drivers/net/ethernet/mellanox/mlx5/core/main.c
+  - arch/alpha/boot/main.c
+  - arch/powerpc/boot/main.c
+  - arch/um/os-Linux/main.c
+  repository_tree:
+    status: captured
+    sha: 403da47af1c75e2d17f298d4e1997fe3586d9302
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Capsicum Object-Capabilities on Linux =====================================
+  why_used: Linux kernel with Capsicum support
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Assembly
+    - C++
+    - Objective-C
+    - Makefile
+    - Perl
+    - Shell
+    - Python
+    - Yacc
+    - SmPL
+    - Lex
+    - Roff
+    - Awk
+    - GDB
+    - UnrealScript
+    - Gherkin
+    - M4
+    - XS
+    - Raku
+    - Clojure
+    - sed
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: drivers/net/ethernet/mellanox/mlx5/core/main.c,
+    arch/alpha/boot/main.c, arch/powerpc/boot/main.c, arch/um/os-Linux/main.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/capsicum-linux/blob/capsicum/README.md
+  path: README.md
+  blob_sha: 81130d5b8f6d27b9066e9c3f9146c5a2579ac32e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3d14b6ace30c95fc8f24874feea24e399e879430
+  retrieved: true
+- type: manifest
+  path: block/Makefile
+  blob_sha: 081bb680789bc8f191d22950a1ab71cc97443e07
+  retrieved: true
+- type: manifest
+  path: certs/Makefile
+  blob_sha: 2773c4afa24c0af0d8bfd73ab05a01606c292a7d
+  retrieved: true
+- type: manifest
+  path: crypto/Makefile
+  blob_sha: 8a44057240d5ac5466ebdc39579aa35673b088e6
+  retrieved: true
+- type: manifest
+  path: Documentation/Makefile
+  blob_sha: c2a469112c37bbc95d4a58e671eab5344b4aa428
+  retrieved: true
+- type: manifest
+  path: drivers/Makefile
+  blob_sha: 2eced9afba5323ac16fa0f6a9a4459450f9f1fab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 588084072
+    Assembly: 10524483
+    C++: 8818320
+    Objective-C: 3508736
+    Makefile: 1740716
+    Perl: 886404
+    Shell: 467538
+    Python: 436606
+    Yacc: 114277
+    SmPL: 101834
+    Lex: 57960
+    Roff: 53093
+    Awk: 53018
+    GDB: 18113
+    UnrealScript: 16715
+    Gherkin: 7610
+    M4: 3325
+    XS: 1239
+    Raku: 1157
+    Clojure: 1010
+    sed: 379
+- type: Git tree
+  status: captured
+  sha: 403da47af1c75e2d17f298d4e1997fe3586d9302
+  truncated: false
+- type: source_file
+  path: drivers/net/ethernet/mellanox/mlx5/core/main.c
+  blob_sha: 0ad66324247f71c212f44f98679c80f05a2650d3
+  retrieved: true
+- type: source_file
+  path: arch/alpha/boot/main.c
+  blob_sha: dd6eb4a33582e63def4b015c0a1ad496889feacd
+  retrieved: true
+- type: source_file
+  path: arch/powerpc/boot/main.c
+  blob_sha: 78aaf4ffd7ab07156990a4d5a68118dec6944213
+  retrieved: true
+- type: source_file
+  path: arch/um/os-Linux/main.c
+  blob_sha: 9d499de87e63e5e5b46a5dca97224fefd9067512
+  retrieved: true

@@ -1,0 +1,80 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:22:27+00:00'
+evidence_fingerprint: 743f5e580d96da0099c5800ee5af5c83160de663d8f3c3f85f5ef14b1d02e3ec
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MachineLearningSamples-NotebookTemplate
+  repository_id: 111443792
+  url: https://github.com/Azure/MachineLearningSamples-NotebookTemplate
+  description: Project Template for Jupyter Notebooks in Azure Machine Learning Workbench
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-31T18:48:50Z'
+  stars: 6
+  readme_url: https://github.com/Azure/MachineLearningSamples-NotebookTemplate/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: a41391e2a077d48cab69a99affcb596fd1e55f8d
+  manifest_paths: []
+  source_files_inspected:
+  - aml_config/jupyter_notebook_config.py
+  repository_tree:
+    status: captured
+    sha: b6ef68e7d16a36ff23213697a0290f37a8feb841
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Jupyter Notebooks in Azure Machine Learning. For more information go to How to Use Jupyter
+    Notebooks
+  why_used: Project Template for Jupyter Notebooks in Azure Machine Learning Workbench
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aml_config/jupyter_notebook_config.py'
+  setup_and_usage:
+  - 'Getting Started: Welcome to Jupyter Notebooks in Azure Machine Learning. For more information go to How to
+    Use Jupyter Notebooks'
+  - 'Getting Started: Go to **Notebooks** tab and select the sample Notebook to view it. To edit and run cells,
+    click **Launch Notebook Server**. Select a kernel, and wait for it to start to run cells.'
+  - 'Getting Started: **_Note_**: Do not select _Python 3_ kernel. Instead, select one of the kernels named after
+    your project.'
+  - 'Getting Started: You can also launch Notebook server by opening **File**, **Open Command Prompt**, and entering
+    _az ml notebook start_.'
+  - 'Getting Started: You can explore past runs of Notebook cells using the **Run History** tab. Click the gear
+    icon next to the list of runs, and select _Cell_ as one of colums to find specific cell runs.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MachineLearningSamples-NotebookTemplate/blob/master/readme.md
+  path: readme.md
+  blob_sha: a41391e2a077d48cab69a99affcb596fd1e55f8d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 22607
+    Jupyter Notebook: 2147
+- type: Git tree
+  status: captured
+  sha: b6ef68e7d16a36ff23213697a0290f37a8feb841
+  truncated: false
+- type: source_file
+  path: aml_config/jupyter_notebook_config.py
+  blob_sha: 96636aae2becff6437ee3b866b94ba4498f66b55
+  retrieved: true

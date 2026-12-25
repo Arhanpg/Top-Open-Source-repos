@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:13:48+00:00'
+evidence_fingerprint: b9c98a6a55aa6f29be6266937e6321b414f6ed007017535940a51825fad6a9e8
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-collect-feedback-via-phone-ivr
+  repository_id: 325278136
+  url: https://github.com/aws-samples/amazon-connect-collect-feedback-via-phone-ivr
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-05-10T07:16:03Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-connect-collect-feedback-via-phone-ivr/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a6e2f9cbeb27d2cf302cf38319b03b9018e7fa3a
+  manifest_paths:
+  - src/IVR-ExtractVoiceFromVideoStream/build.gradle
+  source_files_inspected:
+  - src/IVR-AddRatings2DynamoDB/create_result_map.py
+  - src/IVR-AddRatings2DynamoDB/lambda_handler.py
+  repository_tree:
+    status: captured
+    sha: c238775bffcb3617edddef4c5162f62055960798
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'We guide you through the following steps, all of which may be done in only a few minutes:'
+  why_used: 'We guide you through the following steps, all of which may be done in only a few minutes:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/IVR-AddRatings2DynamoDB/__init__.py,
+    src/IVR-AddRatings2DynamoDB/create_result_map.py, src/IVR-AddRatings2DynamoDB/lambda_handler.py, src/IVR-Comprehend2DynamoDB/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-collect-feedback-via-phone-ivr/blob/main/README.md
+  path: README.md
+  blob_sha: a6e2f9cbeb27d2cf302cf38319b03b9018e7fa3a
+  retrieved: true
+- type: manifest
+  path: src/IVR-ExtractVoiceFromVideoStream/build.gradle
+  blob_sha: 7a2ba5bdd7f12440bbd5cc315b440564cffc31e4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 85342
+    Python: 12180
+    Shell: 2648
+- type: Git tree
+  status: captured
+  sha: c238775bffcb3617edddef4c5162f62055960798
+  truncated: false
+- type: source_file
+  path: src/IVR-AddRatings2DynamoDB/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/IVR-AddRatings2DynamoDB/create_result_map.py
+  blob_sha: e722facce8cd531423fbb12b6176649e6cfd026c
+  retrieved: true
+- type: source_file
+  path: src/IVR-AddRatings2DynamoDB/lambda_handler.py
+  blob_sha: 22b231e0d3a5c8806f88b31b8ba6e564a50da46d
+  retrieved: true
+- type: source_file
+  path: src/IVR-Comprehend2DynamoDB/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

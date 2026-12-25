@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-25T09:42:45+00:00
+Updated: 2026-12-25T20:26:39+00:00
 
 ## Status counts
 
-- evidence_only: 325
+- evidence_only: 346
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -242,11 +242,32 @@ Updated: 2026-12-25T09:42:45+00:00
 | earth2studio-782634112 | evidence_only | [earth2studio-782634112.md](earth2studio-782634112.md) | [earth2studio-782634112.yaml](earth2studio-782634112.yaml) |
 | edk2-464693189 | evidence_only | [edk2-464693189.md](edk2-464693189.md) | [edk2-464693189.yaml](edk2-464693189.yaml) |
 | edk2-edkrepo-manifest-464693586 | evidence_only | [edk2-edkrepo-manifest-464693586.md](edk2-edkrepo-manifest-464693586.md) | [edk2-edkrepo-manifest-464693586.yaml](edk2-edkrepo-manifest-464693586.yaml) |
+| edk2-infineon-841577367 | evidence_only | [edk2-infineon-841577367.md](edk2-infineon-841577367.md) | [edk2-infineon-841577367.yaml](edk2-infineon-841577367.yaml) |
+| edk2-non-osi-525459830 | evidence_only | [edk2-non-osi-525459830.md](edk2-non-osi-525459830.md) | [edk2-non-osi-525459830.yaml](edk2-non-osi-525459830.yaml) |
+| edk2-nvidia-464693406 | evidence_only | [edk2-nvidia-464693406.md](edk2-nvidia-464693406.md) | [edk2-nvidia-464693406.yaml](edk2-nvidia-464693406.yaml) |
+| edk2-nvidia-non-osi-464693505 | evidence_only | [edk2-nvidia-non-osi-464693505.md](edk2-nvidia-non-osi-464693505.md) | [edk2-nvidia-non-osi-464693505.yaml](edk2-nvidia-non-osi-464693505.yaml) |
+| edk2-platforms-464693306 | evidence_only | [edk2-platforms-464693306.md](edk2-platforms-464693306.md) | [edk2-platforms-464693306.yaml](edk2-platforms-464693306.yaml) |
+| edk2-redfish-client-730283369 | evidence_only | [edk2-redfish-client-730283369.md](edk2-redfish-client-730283369.md) | [edk2-redfish-client-730283369.yaml](edk2-redfish-client-730283369.yaml) |
+| egl-gbm-440281463 | evidence_only | [egl-gbm-440281463.md](egl-gbm-440281463.md) | [egl-gbm-440281463.yaml](egl-gbm-440281463.yaml) |
+| egl-wayland-76882500 | evidence_only | [egl-wayland-76882500.md](egl-wayland-76882500.md) | [egl-wayland-76882500.yaml](egl-wayland-76882500.yaml) |
+| egl-wayland2-970133675 | evidence_only | [egl-wayland2-970133675.md](egl-wayland2-970133675.md) | [egl-wayland2-970133675.yaml](egl-wayland2-970133675.yaml) |
+| egl-x11-850027159 | evidence_only | [egl-x11-850027159.md](egl-x11-850027159.md) | [egl-x11-850027159.yaml](egl-x11-850027159.yaml) |
+| eglexternalplatform-76882392 | evidence_only | [eglexternalplatform-76882392.md](eglexternalplatform-76882392.md) | [eglexternalplatform-76882392.yaml](eglexternalplatform-76882392.yaml) |
 | eigensolver-gpu-92551715 | evidence_only | [eigensolver-gpu-92551715.md](eigensolver-gpu-92551715.md) | [eigensolver-gpu-92551715.yaml](eigensolver-gpu-92551715.yaml) |
+| elements-1170974915 | evidence_only | [elements-1170974915.md](elements-1170974915.md) | [elements-1170974915.yaml](elements-1170974915.yaml) |
+| energy-sdk-297391974 | evidence_only | [energy-sdk-297391974.md](energy-sdk-297391974.md) | [energy-sdk-297391974.yaml](energy-sdk-297391974.yaml) |
+| energy-sdk-l2rpn-490762483 | evidence_only | [energy-sdk-l2rpn-490762483.md](energy-sdk-l2rpn-490762483.md) | [energy-sdk-l2rpn-490762483.yaml](energy-sdk-l2rpn-490762483.yaml) |
+| enroot-153509896 | evidence_only | [enroot-153509896.md](enroot-153509896.md) | [enroot-153509896.yaml](enroot-153509896.yaml) |
+| enterprise-ras-975056271 | evidence_only | [enterprise-ras-975056271.md](enterprise-ras-975056271.md) | [enterprise-ras-975056271.yaml](enterprise-ras-975056271.yaml) |
+| entity-manager-796799567 | evidence_only | [entity-manager-796799567.md](entity-manager-796799567.md) | [entity-manager-796799567.yaml](entity-manager-796799567.yaml) |
+| example-slang-ml-kernels-1355013260 | evidence_only | [example-slang-ml-kernels-1355013260.md](example-slang-ml-kernels-1355013260.md) | [example-slang-ml-kernels-1355013260.yaml](example-slang-ml-kernels-1355013260.yaml) |
 | fabric-manager-client-943478182 | evidence_only | [fabric-manager-client-943478182.md](fabric-manager-client-943478182.md) | [fabric-manager-client-943478182.yaml](fabric-manager-client-943478182.yaml) |
 | falcor-64880686 | evidence_only | [falcor-64880686.md](falcor-64880686.md) | [falcor-64880686.yaml](falcor-64880686.yaml) |
+| farm-1153957669 | evidence_only | [farm-1153957669.md](farm-1153957669.md) | [farm-1153957669.yaml](farm-1153957669.yaml) |
 | fastertransformer-354138793 | manual_reviewed | [fastertransformer-354138793.md](fastertransformer-354138793.md) | [fastertransformer-354138793.yaml](fastertransformer-354138793.yaml) |
 | fastphotostyle-121539858 | manual_reviewed | [fastphotostyle-121539858.md](fastphotostyle-121539858.md) | [fastphotostyle-121539858.yaml](fastphotostyle-121539858.yaml) |
+| fission-211952632 | evidence_only | [fission-211952632.md](fission-211952632.md) | [fission-211952632.yaml](fission-211952632.yaml) |
+| flashdreams-1218835372 | evidence_only | [flashdreams-1218835372.md](flashdreams-1218835372.md) | [flashdreams-1218835372.yaml](flashdreams-1218835372.yaml) |
 | forma-64423949 | evidence_only | [forma-64423949.md](forma-64423949.md) | [forma-64423949.yaml](forma-64423949.yaml) |
 | fuser-612216943 | manual_reviewed | [fuser-612216943.md](fuser-612216943.md) | [fuser-612216943.yaml](fuser-612216943.yaml) |
 | g-assist-917854168 | manual_reviewed | [g-assist-917854168.md](g-assist-917854168.md) | [g-assist-917854168.yaml](g-assist-917854168.yaml) |

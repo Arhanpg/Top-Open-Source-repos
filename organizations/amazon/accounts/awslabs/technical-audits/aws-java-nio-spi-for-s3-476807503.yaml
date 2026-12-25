@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:10:04+00:00'
+evidence_fingerprint: 959b883620deb935813bf4bcb6ef8726a47a4ba1e40eae7408c3b693ce98a59c
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-java-nio-spi-for-s3
+  repository_id: 476807503
+  url: https://github.com/awslabs/aws-java-nio-spi-for-s3
+  description: A Java NIO.2 service provider for Amazon S3
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T20:02:37Z'
+  stars: 93
+  readme_url: https://github.com/awslabs/aws-java-nio-spi-for-s3/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 18a511482a1814f2d013653a2428977007f48b74
+  manifest_paths:
+  - build.gradle
+  - src/examples/Dockerfile
+  source_files_inspected:
+  - src/integrationTest/java/software/amazon/nio/spi/s3/Containers.java
+  - src/integrationTest/java/software/amazon/nio/spi/s3/FileChannelOpenTest.java
+  - src/integrationTest/java/software/amazon/nio/spi/s3/FilesCopyTest.java
+  - src/integrationTest/java/software/amazon/nio/spi/s3/FilesDirectoryStreamTest.java
+  repository_tree:
+    status: captured
+    sha: e4b9bfce6f0f0809a34ea358c003bd752ae2593e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Java NIO.2 service provider for S3, allowing Java NIO operations to be performed on paths using the
+    s3 scheme. This package implements the service provider interface (SPI) defined for Java NIO.2 in JDK 1.7 providing
+    "plug-in" non-blocking access to S3 objects for Java applications using Java NIO.2 for file access. Using this
+    package allows Java applications to access S3 without having to modify or recompile the application. You also
+    avoid having to set up any kind of FUSE mount.
+  why_used: A Java NIO.2 service provider for Amazon S3
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/integrationTest/java/software/amazon/nio/spi/s3/Containers.java,
+    src/integrationTest/java/software/amazon/nio/spi/s3/FileChannelOpenTest.java, src/integrationTest/java/software/amazon/nio/spi/s3/FilesCopyTest.java,
+    src/integrationTest/java/software/amazon/nio/spi/s3/FilesDirectoryStreamTest.java'
+  setup_and_usage:
+  - 'Example usage: Assuming that myExecutableJar is a Java application that has been built to read from java.nio.file.Paths
+    and'
+  - 'Example usage: this library has been exposed by one of the mechanisms above then S3 URIs may be used to identify
+    inputs. For example:'
+  - 'Example usage: java -jar myExecutableJar --input s3://some-bucket/input/file'
+  - 'Example usage: java -jar myExecutableJar --input s3x://my-s3-service:9000/some-bucket/input/file'
+  - 'Example usage: If this library is exposed as an extension (see above), then no code changes or recompilation
+    of myExecutable are'
+  - 'Example usage: Several examples are included in the examples module. In most cases it is sufficient to use
+    Java Path objects constructed'
+  - 'Example usage: with a URI representing s3:// URI. Constructing Paths with Strings (as opposed to URIs) will
+    normally default'
+  - 'Example usage: to the local filesystems NIO provider rather than this provider so use of URIs should always
+    be preferred over Strings'
+  limitations:
+  - 'Java compatibility: | Library version | Java |'
+  - 'Java compatibility: |-----------------|--------|'
+  - 'Java compatibility: | \>= 2.x.x | \>= 11 |'
+  - 'Java compatibility: Versions 1.2.2 until 2.x.x are compatible with java 8 and above,'
+  - 'Java compatibility: but will need to exclude logback dependency if using with java 8:'
+  - 'Java compatibility: implementation("software.amazon.nio.s3:aws-java-nio-spi-for-s3:1.2.2") {'
+  - 'Java compatibility: exclude group: ''ch.qos.logback'', module: ''logback-core'''
+  - 'Java compatibility: exclude group: ''ch.qos.logback'', module: ''logback-classic'''
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-java-nio-spi-for-s3/blob/main/README.md
+  path: README.md
+  blob_sha: 18a511482a1814f2d013653a2428977007f48b74
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 7dd2d30ae761fe2bd5614a8f616c708b53c38224
+  retrieved: true
+- type: manifest
+  path: src/examples/Dockerfile
+  blob_sha: 75de0479d53005d250377ec0e5024e5e1e1e6dc4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 771857
+    Dockerfile: 356
+- type: Git tree
+  status: captured
+  sha: e4b9bfce6f0f0809a34ea358c003bd752ae2593e
+  truncated: false
+- type: source_file
+  path: src/integrationTest/java/software/amazon/nio/spi/s3/Containers.java
+  blob_sha: e19499202767f45cf4b6fbe3ca28b15b1e9e8fac
+  retrieved: true
+- type: source_file
+  path: src/integrationTest/java/software/amazon/nio/spi/s3/FileChannelOpenTest.java
+  blob_sha: 55d978158eb24211845e6f215d1967e55d36eb3a
+  retrieved: true
+- type: source_file
+  path: src/integrationTest/java/software/amazon/nio/spi/s3/FilesCopyTest.java
+  blob_sha: 2a699c2a79daa226df931124675eef48cfe704e6
+  retrieved: true
+- type: source_file
+  path: src/integrationTest/java/software/amazon/nio/spi/s3/FilesDirectoryStreamTest.java
+  blob_sha: 0a884ae667a03b925915bc9592a04a109ecd6b15
+  retrieved: true

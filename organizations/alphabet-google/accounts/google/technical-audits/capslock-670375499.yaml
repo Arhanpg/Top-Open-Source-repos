@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:13:24+00:00'
+evidence_fingerprint: 3e4f530c4a0004675c0bd991a97de866bcf3da916a764ca057bc78fafe553522
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/capslock
+  repository_id: 670375499
+  url: https://github.com/google/capslock
+  description: null
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T03:12:01Z'
+  stars: 1198
+  readme_url: https://github.com/google/capslock/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba97fe54f6b4fe19cab94d7eb76e6f8738b60b62
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - cmd/capslock-git-diff/main.go
+  - cmd/capslock/capslock.go
+  - analyzer/analyzer.go
+  - analyzer/analyzer_test.go
+  repository_tree:
+    status: captured
+    sha: d5cffc63ab2bce2ad7052e82c692ac709b2a30ef
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Capslock is a capability analysis CLI for Go packages that informs users of which privileged operations
+    a given package can access. This works by classifying the **capabilities** of Go packages by following transitive
+    calls to privileged standard library operations.
+  why_used: Capslock is a capability analysis CLI for Go packages that informs users of which privileged operations
+    a given package can access. This works by classifying the **capabilities** of Go packages by following transitive
+    calls to privileged standard library operations.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Go Template
+    - Assembly
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/fatih/color
+    - github.com/google/go-cmp
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - golang.org/x/mod
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/tools
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/capslock-git-diff/main.go,
+    cmd/capslock/capslock.go, analyzer/analyzer.go, analyzer/analyzer_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/capslock/blob/main/README.md
+  path: README.md
+  blob_sha: ba97fe54f6b4fe19cab94d7eb76e6f8738b60b62
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: ba02135962848adaaa96330c1718a204c70bc00f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 197027
+    Go Template: 1798
+    Assembly: 308
+- type: Git tree
+  status: captured
+  sha: d5cffc63ab2bce2ad7052e82c692ac709b2a30ef
+  truncated: false
+- type: source_file
+  path: cmd/capslock-git-diff/main.go
+  blob_sha: ef8e89b1fef7b01628f61401065588ec4eedb54c
+  retrieved: true
+- type: source_file
+  path: cmd/capslock/capslock.go
+  blob_sha: 53a93840e96a0908b67bfe28412e24c2a2cbba64
+  retrieved: true
+- type: source_file
+  path: analyzer/analyzer.go
+  blob_sha: f065d4b44c347f9c0ba6694a38dbf62c33e2bc6b
+  retrieved: true
+- type: source_file
+  path: analyzer/analyzer_test.go
+  blob_sha: bbb9185390bcaa31bc5204e02b497df7f0dde6ce
+  retrieved: true

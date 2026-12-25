@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:17:16+00:00'
+evidence_fingerprint: 552d1b277ab8a1497b6e2d4409c7a8725bd7d5f6d1c50a8e2da64b09b4b55507
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-xray-sdk-ruby
+  repository_id: 109222526
+  url: https://github.com/aws/aws-xray-sdk-ruby
+  description: The official AWS X-Ray Recorder SDK for Ruby
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T00:17:31Z'
+  stars: 60
+  readme_url: https://github.com/aws/aws-xray-sdk-ruby/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 1c5ba0ce1cd68d50fa42a2e3baea4e81b8cbf561
+  manifest_paths:
+  - Gemfile
+  source_files_inspected:
+  - lib/aws-xray-sdk.rb
+  - lib/aws-xray-sdk/configuration.rb
+  - lib/aws-xray-sdk/context/context.rb
+  - lib/aws-xray-sdk/context/default_context.rb
+  repository_tree:
+    status: captured
+    sha: 12a0c5a49ce28fabc02aa5a1b92798a10fb60810
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[The AWS X-Ray SDKs will enter maintenance mode on **February 25, 2026**][xray-sdk-daemon-timeline].
+    During maintenance mode, the X-Ray SDKs and Daemon will only receive critical bug fixes and security updates,
+    and will not be updated to support new features.'
+  why_used: The official AWS X-Ray Recorder SDK for Ruby
+  core_features: []
+  technology_stack:
+    languages:
+    - Ruby
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Bundler manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/aws-xray-sdk.rb,
+    lib/aws-xray-sdk/configuration.rb, lib/aws-xray-sdk/context/context.rb, lib/aws-xray-sdk/context/default_context.rb'
+  setup_and_usage:
+  - 'Quick Start: require ''aws-xray-sdk'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-xray-sdk-ruby/blob/master/README.md
+  path: README.md
+  blob_sha: 1c5ba0ce1cd68d50fa42a2e3baea4e81b8cbf561
+  retrieved: true
+- type: manifest
+  path: Gemfile
+  blob_sha: 35623eeb55a1e17b098a276088c93e463b67a769
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Ruby: 169680
+    HTML: 279
+- type: Git tree
+  status: captured
+  sha: 12a0c5a49ce28fabc02aa5a1b92798a10fb60810
+  truncated: false
+- type: source_file
+  path: lib/aws-xray-sdk.rb
+  blob_sha: b335b0ae8bae45e2785a7fac48ca2d961be25a19
+  retrieved: true
+- type: source_file
+  path: lib/aws-xray-sdk/configuration.rb
+  blob_sha: 2a594fb31411efff6ff33974efa96d13cbe1f930
+  retrieved: true
+- type: source_file
+  path: lib/aws-xray-sdk/context/context.rb
+  blob_sha: 630f7401ad903f8048cb26162e3e6f0d44bed95b
+  retrieved: true
+- type: source_file
+  path: lib/aws-xray-sdk/context/default_context.rb
+  blob_sha: 0c4afe9dc01cdac2d95c630fbed56fec87e04aa4
+  retrieved: true

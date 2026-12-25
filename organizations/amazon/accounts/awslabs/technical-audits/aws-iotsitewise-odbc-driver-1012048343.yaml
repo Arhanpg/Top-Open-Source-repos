@@ -1,0 +1,145 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:08:44+00:00'
+evidence_fingerprint: a6d8cbf77fa0b4733e903b75e9940354cbf434be43d97b584c544a0357642ef3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iotsitewise-odbc-driver
+  repository_id: 1012048343
+  url: https://github.com/awslabs/aws-iotsitewise-odbc-driver
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-15T09:52:07Z'
+  stars: 1
+  readme_url: https://github.com/awslabs/aws-iotsitewise-odbc-driver/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 56c8f541c5002fb5306dea8d9237ea2fb63da596
+  manifest_paths:
+  - performance/CMakeLists.txt
+  - src/CMakeLists.txt
+  - performance/PerformanceHelper/CMakeLists.txt
+  - performance/PTODBCExecution/CMakeLists.txt
+  - performance/PTODBCResults/CMakeLists.txt
+  - src/odbc/CMakeLists.txt
+  source_files_inspected:
+  - src/odbc/include/ignite/common/include/common/big_integer.h
+  - src/odbc/include/ignite/common/include/common/bits.h
+  - src/odbc/include/ignite/common/include/common/concurrent.h
+  - src/odbc/include/ignite/common/include/common/decimal.h
+  repository_tree:
+    status: captured
+    sha: 695a15a13fe1909f8573ff82879beea70a656feb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The ODBC driver for the Amazon Iot SiteWise serverless time series database provides an SQL-relational
+    interface for developers and BI tool users.
+  why_used: The ODBC driver for the Amazon Iot SiteWise serverless time series database provides an SQL-relational
+    interface for developers and BI tool users.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - PowerShell
+    - Shell
+    - Batchfile
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/odbc/include/ignite/common/include/common/big_integer.h,
+    src/odbc/include/ignite/common/include/common/bits.h, src/odbc/include/ignite/common/include/common/concurrent.h,
+    src/odbc/include/ignite/common/include/common/decimal.h'
+  setup_and_usage:
+  - 'Setup and Usage: To setup and use the Iot SiteWise ODBC driver, follow these directions.'
+  - 'Setup and Usage: See Azure Active Directory set-up guide for setting up Azure AD account and'
+  - 'Setup and Usage: connecting to Iot SiteWise. See Okta set-up guide for setting up Okta account and'
+  - 'Setup and Usage: connecting to Iot SiteWise.'
+  - 'Setup and Usage: See PowerBI oveview for using PowerBI with Iot'
+  - 'Setup and Usage: SiteWise ODBC driver and connector.'
+  - 'Setup and Usage: See performance testing setup for setting up and running performance tests.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  - 'Known Issues: 1. Iot SiteWise does not support fully qualified table names. Iot SiteWise ODBC driver reports
+    databases as schemas'
+  - 'Known Issues: instead of catalogs by default, as a result, tools like Tableau may not work as expected. For
+    details,'
+  - 'Known Issues: see odbc-support-and-limitations.'
+  - 'Known Issues: 2. The Iot SiteWise ODBC driver is a unicode driver and will convert non-ANSI characters from
+    data sources to ANSI; the'
+  - 'Known Issues: environment variable ANSI_STRING_ONLY can be set to TRUE to indicate a data source only uses
+    ANSI characters and'
+  - 'Known Issues: skip conversion. For details, see unicode-support.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iotsitewise-odbc-driver/blob/main/README.md
+  path: README.md
+  blob_sha: 56c8f541c5002fb5306dea8d9237ea2fb63da596
+  retrieved: true
+- type: manifest
+  path: performance/CMakeLists.txt
+  blob_sha: 6f4d0b269c46cd4c67d83758085a529e339b6aca
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: 8738ea9d3162a20c4bfb1e9bc4961667b1be03b4
+  retrieved: true
+- type: manifest
+  path: performance/PerformanceHelper/CMakeLists.txt
+  blob_sha: 64425d6a27a5499b702cdb65e7f28f64c426bb04
+  retrieved: true
+- type: manifest
+  path: performance/PTODBCExecution/CMakeLists.txt
+  blob_sha: 0921d36ea6c6b604d76a0b24610e1e58fcc1daae
+  retrieved: true
+- type: manifest
+  path: performance/PTODBCResults/CMakeLists.txt
+  blob_sha: ed1dd39d42927c8462ddc83cbc9a147714f1e595
+  retrieved: true
+- type: manifest
+  path: src/odbc/CMakeLists.txt
+  blob_sha: c6af23fc8d70aa1cce32c93367c6f3bf6971a1ba
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1907078
+    CMake: 82591
+    PowerShell: 29342
+    Shell: 12004
+    Batchfile: 5140
+    C: 2240
+- type: Git tree
+  status: captured
+  sha: 695a15a13fe1909f8573ff82879beea70a656feb
+  truncated: false
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/big_integer.h
+  blob_sha: 7e8ad04fa2098b5c77c9a0c3ad863b2bbe65d156
+  retrieved: true
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/bits.h
+  blob_sha: 938eef72401b0dbf2cc3d6c7490cc2223f45cf19
+  retrieved: true
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/concurrent.h
+  blob_sha: 71e646b452b66a0b478e90eb5a4ad7bdc1a676ba
+  retrieved: true
+- type: source_file
+  path: src/odbc/include/ignite/common/include/common/decimal.h
+  blob_sha: d6be11dcc5d15c8829a7e61c7a7908397533f107
+  retrieved: true

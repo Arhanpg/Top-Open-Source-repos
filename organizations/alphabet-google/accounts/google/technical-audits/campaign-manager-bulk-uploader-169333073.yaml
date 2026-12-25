@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:01:28+00:00'
+evidence_fingerprint: 6e4dce2785e371f1dbe5dcd82e5f9e18b842a82ac4501d3d743cc4e45f232a6f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/campaign-manager-bulk-uploader
+  repository_id: 169333073
+  url: https://github.com/google/campaign-manager-bulk-uploader
+  description: Reference implementation of a Python and Angular application utilizing the Campaign Manager API to
+    do ad trafficking.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-10-28T17:36:01Z'
+  stars: 10
+  readme_url: https://github.com/google/campaign-manager-bulk-uploader/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3b7b10bff9437ceed570b0c8d42d930a5b26899f
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - frontend/javascripts/app.js
+  - main.py
+  - appengine_config.py
+  - dcm_dao.py
+  repository_tree:
+    status: captured
+    sha: 09f9d694c2e88d11e3d0ac62e4f9622e79cca220
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This is not an officially supported Google product. It is a reference implementation.**'
+  why_used: Reference implementation of a Python and Angular application utilizing the Campaign Manager API to do
+    ad trafficking.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - JavaScript
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - google-api-python-client
+    - oauth2client
+    - python-dateutil
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: frontend/javascripts/app.js,
+    main.py, appengine_config.py, dcm_dao.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/campaign-manager-bulk-uploader/blob/master/README.md
+  path: README.md
+  blob_sha: 3b7b10bff9437ceed570b0c8d42d930a5b26899f
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0f996750e2594140b6a02646f9c3641bc1f6be4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 46526
+    HTML: 18718
+    JavaScript: 15957
+    CSS: 2136
+    Shell: 1135
+- type: Git tree
+  status: captured
+  sha: 09f9d694c2e88d11e3d0ac62e4f9622e79cca220
+  truncated: false
+- type: source_file
+  path: frontend/javascripts/app.js
+  blob_sha: 1290b42d7433dd671ff85529daf73f670e2e1e06
+  retrieved: true
+- type: source_file
+  path: main.py
+  blob_sha: 1aa3099baad31d58060ec6f24458e06937202114
+  retrieved: true
+- type: source_file
+  path: appengine_config.py
+  blob_sha: 8ba32b4ea7d7cdb93f2dfee0e5c7e5bacf0d86a6
+  retrieved: true
+- type: source_file
+  path: dcm_dao.py
+  blob_sha: 4d3203009f20492f27bc1ed9d658a91b9451e63c
+  retrieved: true

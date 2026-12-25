@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:13:16+00:00'
+evidence_fingerprint: 6f9ef9b13503d1904cbb56f1c26bfd88dd8de35fb410dd548910ae5db9b1bcf5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/egl-x11
+  repository_id: 850027159
+  url: https://github.com/NVIDIA/egl-x11
+  description: The X11/XCB external platform library
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T14:33:20Z'
+  stars: 32
+  readme_url: https://github.com/NVIDIA/egl-x11/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ba58cf6a4576b6dbe26ffb8fd49af92eb1b30e38
+  manifest_paths: []
+  source_files_inspected:
+  - src/base/config-list.c
+  - src/base/config-list.h
+  - src/base/glvnd_list.h
+  - src/base/platform-base.c
+  repository_tree:
+    status: captured
+    sha: eb27f93ccdf4baf9f03f9641f9debfa476e8584e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA XLib and XCB EGL Platform Library ================================
+  why_used: The X11/XCB external platform library
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/base/config-list.c,
+    src/base/config-list.h, src/base/glvnd_list.h, src/base/platform-base.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/egl-x11/blob/main/README.md
+  path: README.md
+  blob_sha: ba58cf6a4576b6dbe26ffb8fd49af92eb1b30e38
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 327911
+    Meson: 4910
+- type: Git tree
+  status: captured
+  sha: eb27f93ccdf4baf9f03f9641f9debfa476e8584e
+  truncated: false
+- type: source_file
+  path: src/base/config-list.c
+  blob_sha: 43fa96c04ea89219d9354ea3d5a4776973ea5cbd
+  retrieved: true
+- type: source_file
+  path: src/base/config-list.h
+  blob_sha: e674991d163bce278db6e80e76cbc41b254e954d
+  retrieved: true
+- type: source_file
+  path: src/base/glvnd_list.h
+  blob_sha: 0b4de55665561a91fed8371c4dc0698018a35b2b
+  retrieved: true
+- type: source_file
+  path: src/base/platform-base.c
+  blob_sha: e4aa71460ec231f9ba654854dab88df51fbd7d18
+  retrieved: true

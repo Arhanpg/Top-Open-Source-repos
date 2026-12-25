@@ -1,0 +1,155 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:00:16+00:00'
+evidence_fingerprint: c4f76bdb950f8cbea51e799981a7a692e326f4459f9c0378569d026188f24a0b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-daisy
+  repository_id: 275234136
+  url: https://github.com/GoogleCloudPlatform/compute-daisy
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T09:10:16Z'
+  stars: 24
+  readme_url: https://github.com/GoogleCloudPlatform/compute-daisy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 911913c28a660d2fea2d84476b10cca482a77b8f
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  source_files_inspected:
+  - cli/main.go
+  - daisy_test_runner/main.go
+  - cli/main_test.go
+  - common.go
+  repository_tree:
+    status: captured
+    sha: a1929b566ef91323ea516400b2855a85f4c3eec5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Daisy is a solution for running multi-step workflows on GCE.
+  why_used: Daisy is a solution for running multi-step workflows on GCE.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Dockerfile
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - cel.dev/expr
+    - cloud.google.com/go
+    - cloud.google.com/go/auth
+    - cloud.google.com/go/auth/oauth2adapt
+    - cloud.google.com/go/compute/metadata
+    - cloud.google.com/go/iam
+    - cloud.google.com/go/logging
+    - cloud.google.com/go/longrunning
+    - cloud.google.com/go/monitoring
+    - cloud.google.com/go/storage
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric
+    - github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping
+    - github.com/cespare/xxhash/v2
+    - github.com/cncf/xds/go
+    - github.com/davecgh/go-spew
+    - github.com/envoyproxy/go-control-plane/envoy
+    - github.com/envoyproxy/protoc-gen-validate
+    - github.com/felixge/httpsnoop
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/golang/groupcache
+    - github.com/google/s2a-go
+    - github.com/google/uuid
+    - github.com/googleapis/enterprise-certificate-proxy
+    - github.com/googleapis/gax-go/v2
+    - github.com/kylelemons/godebug
+    - github.com/planetscale/vtprotobuf
+    - github.com/spiffe/go-spiffe/v2
+    - github.com/stretchr/testify
+    - go.opentelemetry.io/auto/sdk
+    - go.opentelemetry.io/contrib/detectors/gcp
+    - go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc
+    - go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp
+    - go.opentelemetry.io/otel
+    - go.opentelemetry.io/otel/log
+    - go.opentelemetry.io/otel/metric
+    - go.opentelemetry.io/otel/sdk
+    - go.opentelemetry.io/otel/sdk/metric
+    - go.opentelemetry.io/otel/trace
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/api
+    - google.golang.org/genproto
+    - google.golang.org/genproto/googleapis/api
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cli/main.go, daisy_test_runner/main.go,
+    cli/main_test.go, common.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-daisy/blob/master/README.md
+  path: README.md
+  blob_sha: 911913c28a660d2fea2d84476b10cca482a77b8f
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: d0412762c08b647f5f1e2326a7faae11a43bac91
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 515f3cf31ef13c7cb1b4ec9c95b71fb803d05282
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 815283
+    Shell: 4455
+    Dockerfile: 2773
+    Go Template: 1176
+- type: Git tree
+  status: captured
+  sha: a1929b566ef91323ea516400b2855a85f4c3eec5
+  truncated: false
+- type: source_file
+  path: cli/main.go
+  blob_sha: f363afefb9132f57197e478ce10419aa1376a2b9
+  retrieved: true
+- type: source_file
+  path: daisy_test_runner/main.go
+  blob_sha: 7bbf51f24b36a7940b6a8f137429a1dd2b240803
+  retrieved: true
+- type: source_file
+  path: cli/main_test.go
+  blob_sha: fa8f740028a6d1d441e035f0e66de0598e381e30
+  retrieved: true
+- type: source_file
+  path: common.go
+  blob_sha: 1cb01718b299d0dece31c0f0dd25b882ae661949
+  retrieved: true

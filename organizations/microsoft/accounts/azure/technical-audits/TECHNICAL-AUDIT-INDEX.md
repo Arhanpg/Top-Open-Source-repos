@@ -1,10 +1,10 @@
 # Technical audits — azure
 
-Updated: 2026-12-25T09:42:35+00:00
+Updated: 2026-12-25T20:27:02+00:00
 
 ## Status counts
 
-- evidence_only: 404
+- evidence_only: 425
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -415,4 +415,25 @@ Updated: 2026-12-25T09:42:35+00:00
 | logicappstemplates-794199964 | evidence_only | [logicappstemplates-794199964.md](logicappstemplates-794199964.md) | [logicappstemplates-794199964.yaml](logicappstemplates-794199964.yaml) |
 | logicappsux-399618999 | evidence_only | [logicappsux-399618999.md](logicappsux-399618999.md) | [logicappsux-399618999.yaml](logicappsux-399618999.yaml) |
 | logicappsuxredesign-1042223949 | evidence_only | [logicappsuxredesign-1042223949.md](logicappsuxredesign-1042223949.md) | [logicappsuxredesign-1042223949.yaml](logicappsuxredesign-1042223949.yaml) |
+| lunaaiprojecttemplate-281238504 | evidence_only | [lunaaiprojecttemplate-281238504.md](lunaaiprojecttemplate-281238504.md) | [lunaaiprojecttemplate-281238504.yaml](lunaaiprojecttemplate-281238504.yaml) |
+| lunchbytes-570136944 | evidence_only | [lunchbytes-570136944.md](lunchbytes-570136944.md) | [lunchbytes-570136944.yaml](lunchbytes-570136944.yaml) |
+| machinelearningdesigner-245059033 | evidence_only | [machinelearningdesigner-245059033.md](machinelearningdesigner-245059033.md) | [machinelearningdesigner-245059033.yaml](machinelearningdesigner-245059033.yaml) |
+| machinelearningnotebooks-145148726 | evidence_only | [machinelearningnotebooks-145148726.md](machinelearningnotebooks-145148726.md) | [machinelearningnotebooks-145148726.yaml](machinelearningnotebooks-145148726.yaml) |
+| machinelearningsamples-amltextpackage-twittersentimentprediction-126852303 | evidence_only | [machinelearningsamples-amltextpackage-twittersentimentprediction-126852303.md](machinelearningsamples-amltextpackage-twittersentimentprediction-126852303.md) | [machinelearningsamples-amltextpackage-twittersentimentprediction-126852303.yaml](machinelearningsamples-amltextpackage-twittersentimentprediction-126852303.yaml) |
+| machinelearningsamples-notebooktemplate-111443792 | evidence_only | [machinelearningsamples-notebooktemplate-111443792.md](machinelearningsamples-notebooktemplate-111443792.md) | [machinelearningsamples-notebooktemplate-111443792.yaml](machinelearningsamples-notebooktemplate-111443792.yaml) |
+| managed-instance-on-azure-app-service-1088742273 | evidence_only | [managed-instance-on-azure-app-service-1088742273.md](managed-instance-on-azure-app-service-1088742273.md) | [managed-instance-on-azure-app-service-1088742273.yaml](managed-instance-on-azure-app-service-1088742273.yaml) |
+| mcp-988000468 | evidence_only | [mcp-988000468.md](mcp-988000468.md) | [mcp-988000468.yaml](mcp-988000468.yaml) |
+| mdcc-for-premium-ssd-v2-and-ultra-disks-1113667533 | evidence_only | [mdcc-for-premium-ssd-v2-and-ultra-disks-1113667533.md](mdcc-for-premium-ssd-v2-and-ultra-disks-1113667533.md) | [mdcc-for-premium-ssd-v2-and-ultra-disks-1113667533.yaml](mdcc-for-premium-ssd-v2-and-ultra-disks-1113667533.yaml) |
+| mdeasm-solutions-518920986 | evidence_only | [mdeasm-solutions-518920986.md](mdeasm-solutions-518920986.md) | [mdeasm-solutions-518920986.yaml](mdeasm-solutions-518920986.yaml) |
+| mdti-solutions-558016128 | evidence_only | [mdti-solutions-558016128.md](mdti-solutions-558016128.md) | [mdti-solutions-558016128.yaml](mdti-solutions-558016128.yaml) |
+| mediaentertainment-265239156 | evidence_only | [mediaentertainment-265239156.md](mediaentertainment-265239156.md) | [mediaentertainment-265239156.yaml](mediaentertainment-265239156.yaml) |
+| medical-claims-processing-hackathon-687549969 | evidence_only | [medical-claims-processing-hackathon-687549969.md](medical-claims-processing-hackathon-687549969.md) | [medical-claims-processing-hackathon-687549969.yaml](medical-claims-processing-hackathon-687549969.yaml) |
 | microsoft-defender-for-iot-498780144 | evidence_only | [microsoft-defender-for-iot-498780144.md](microsoft-defender-for-iot-498780144.md) | [microsoft-defender-for-iot-498780144.yaml](microsoft-defender-for-iot-498780144.yaml) |
+| mlads2017ml-110762217 | evidence_only | [mlads2017ml-110762217.md](mlads2017ml-110762217.md) | [mlads2017ml-110762217.yaml](mlads2017ml-110762217.yaml) |
+| mlaksdeployment-140288411 | evidence_only | [mlaksdeployment-140288411.md](mlaksdeployment-140288411.md) | [mlaksdeployment-140288411.yaml](mlaksdeployment-140288411.yaml) |
+| mlopenhack-computervision-125356454 | evidence_only | [mlopenhack-computervision-125356454.md](mlopenhack-computervision-125356454.md) | [mlopenhack-computervision-125356454.yaml](mlopenhack-computervision-125356454.yaml) |
+| mlops-tdsp-template-169436841 | evidence_only | [mlops-tdsp-template-169436841.md](mlops-tdsp-template-169436841.md) | [mlops-tdsp-template-169436841.yaml](mlops-tdsp-template-169436841.yaml) |
+| mlworkbenchtemplate-258009037 | evidence_only | [mlworkbenchtemplate-258009037.md](mlworkbenchtemplate-258009037.md) | [mlworkbenchtemplate-258009037.yaml](mlworkbenchtemplate-258009037.yaml) |
+| ms-amp-595045697 | evidence_only | [ms-amp-595045697.md](ms-amp-595045697.md) | [ms-amp-595045697.yaml](ms-amp-595045697.yaml) |
+| ms-amp-examples-618306111 | evidence_only | [ms-amp-examples-618306111.md](ms-amp-examples-618306111.md) | [ms-amp-examples-618306111.yaml](ms-amp-examples-618306111.yaml) |
+| msmanagedcustomscripts-987484185 | evidence_only | [msmanagedcustomscripts-987484185.md](msmanagedcustomscripts-987484185.md) | [msmanagedcustomscripts-987484185.yaml](msmanagedcustomscripts-987484185.yaml) |

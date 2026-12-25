@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:10:12+00:00'
+evidence_fingerprint: 575a6e2abdb5d5ca787c9cdd7743bfbc32ff29373910bbe147bf98b3b1715b8f
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MLAKSDeployment
+  repository_id: 140288411
+  url: https://github.com/Azure/MLAKSDeployment
+  description: 'How to deploy Python models on a Kubernetes cluster '
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-01T19:07:33Z'
+  stars: 14
+  readme_url: https://github.com/Azure/MLAKSDeployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7739e52ae69244424dba9a7a980d1af9d85e0599
+  manifest_paths: []
+  source_files_inspected:
+  - duplicate_model.py
+  - ItemSelector.py
+  - label_rank.py
+  - timer.py
+  repository_tree:
+    status: captured
+    sha: b252ac212ba3633d267af5db59ea6f708a28ce60
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This scenario shows how to deploy a Frequently Asked Questions (FAQ) matching model as a web service
+    to provide predictions for user questions. For this scenario, “Input Data” in the architecture diagram refers
+    to text strings containing the user questions to match with a list of FAQs. The scenario is designed for the
+    Scikit-Learn machine learning library for Python but can be generalized to any scenario that uses Python models
+    to make real-time predictions.
+  why_used: How to deploy Python models on a Kubernetes cluster
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: duplicate_model.py,
+    ItemSelector.py, label_rank.py, timer.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MLAKSDeployment/blob/master/README.md
+  path: README.md
+  blob_sha: 7739e52ae69244424dba9a7a980d1af9d85e0599
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 4922953
+    Python: 7392
+- type: Git tree
+  status: captured
+  sha: b252ac212ba3633d267af5db59ea6f708a28ce60
+  truncated: false
+- type: source_file
+  path: duplicate_model.py
+  blob_sha: 1bae2257e36d2426362582fd9a0dd043a1438fa3
+  retrieved: true
+- type: source_file
+  path: ItemSelector.py
+  blob_sha: 6e8e1e113ee9d74559a0096a71e1d17000fdf6e9
+  retrieved: true
+- type: source_file
+  path: label_rank.py
+  blob_sha: e9b59b503703ffb879715b26de5bd7b89fcbec93
+  retrieved: true
+- type: source_file
+  path: timer.py
+  blob_sha: a7969b0cb8f0acd2a4385b209317f45ac8f2ebd0
+  retrieved: true

@@ -1,0 +1,103 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:18:27+00:00'
+evidence_fingerprint: 236debd804548c8deb1543a250ee2a7b9694439ab485811053186e9c67e6e6e5
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/awsui-documentation
+  repository_id: 342500889
+  url: https://github.com/aws/awsui-documentation
+  description: Information on how to get started using AWS UI components
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-27T10:04:40Z'
+  stars: 241
+  readme_url: https://github.com/aws/awsui-documentation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 75bdf853f2c464851cdb724c9666bfce05364cdb
+  manifest_paths:
+  - example/package.json
+  source_files_inspected:
+  - example/src/App.tsx
+  - example/src/main.tsx
+  - example/src/vite-env.d.ts
+  - example/vite.config.ts
+  repository_tree:
+    status: captured
+    sha: 2a82a258ea0335859feb14b9816b2dd70933861f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: On July 19th, 2022, we launched Cloudscape Design System. Cloudscape is an evolution of AWS-UI. It offers
+    user interface guidelines, front-end components, design resources, and development tools for building intuitive,
+    engaging, and inclusive user experiences at scale. As part of the release, we have begun to publish npm packages
+    to the new @cloudscape-design namespace.
+  why_used: Information on how to get started using AWS UI components
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@awsui/components-react'
+    - '@awsui/global-styles'
+    - '@types/react'
+    - '@types/react-dom'
+    - react
+    - react-dom
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/src/App.tsx,
+    example/src/main.tsx, example/src/vite-env.d.ts, example/vite.config.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/awsui-documentation/blob/main/README.md
+  path: README.md
+  blob_sha: 75bdf853f2c464851cdb724c9666bfce05364cdb
+  retrieved: true
+- type: manifest
+  path: example/package.json
+  blob_sha: bc20563eb050bb1644afd31148ef54e544843485
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 3008
+    HTML: 303
+- type: Git tree
+  status: captured
+  sha: 2a82a258ea0335859feb14b9816b2dd70933861f
+  truncated: false
+- type: source_file
+  path: example/src/App.tsx
+  blob_sha: f565a850451a7d6f090f5888e7810a3bb55a34ad
+  retrieved: true
+- type: source_file
+  path: example/src/main.tsx
+  blob_sha: 5991d6b0fe900af5acb129f0cbe5b91afc28fc18
+  retrieved: true
+- type: source_file
+  path: example/src/vite-env.d.ts
+  blob_sha: 11f02fe2a0061d6e6e1f271b21da95423b448b32
+  retrieved: true
+- type: source_file
+  path: example/vite.config.ts
+  blob_sha: d2f0c4f880f168549acd04c9512c7d3505f6b4c4
+  retrieved: true

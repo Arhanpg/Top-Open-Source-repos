@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:18:11+00:00'
+evidence_fingerprint: cd2c387b54262fa90313f565a4b5b5ff35ae5ac9daccfb17cb80a5ea57bd0b72
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cartoonset
+  repository_id: 126048285
+  url: https://github.com/google/cartoonset
+  description: 'Code for the Cartoon Set webpage. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-21T16:43:23Z'
+  stars: 15
+  readme_url: https://github.com/google/cartoonset/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 415d2ddd29e7045b04a27e4576e58cda348a4228
+  manifest_paths: []
+  source_files_inspected:
+  - ga.js
+  repository_tree:
+    status: captured
+    sha: a3879288fc8ef5a6caa2a1a73607e0e43d48d36b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the code for the Cartoon Set web page.
+  why_used: Code for the Cartoon Set webpage.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ga.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cartoonset/blob/master/README.md
+  path: README.md
+  blob_sha: 415d2ddd29e7045b04a27e4576e58cda348a4228
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 16168
+    CSS: 7226
+    JavaScript: 968
+- type: Git tree
+  status: captured
+  sha: a3879288fc8ef5a6caa2a1a73607e0e43d48d36b
+  truncated: false
+- type: source_file
+  path: ga.js
+  blob_sha: a54409cdebb369053011600c58ce3dbf4340d16b
+  retrieved: true

@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:07:08+00:00'
+evidence_fingerprint: 8f6298ab2b22a18c22693223ce557ad91ad4bf5cf521c8fdf21f64505a162da4
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-xray-daemon
+  repository_id: 121416611
+  url: https://github.com/aws/aws-xray-daemon
+  description: The AWS X-Ray daemon listens for traffic on UDP port 2000, gathers raw segment data, and relays it
+    to the AWS X-Ray API.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T18:40:28Z'
+  stars: 193
+  readme_url: https://github.com/aws/aws-xray-daemon/blob/master/README.md
+  readme_path: README.md
+  readme_sha: af3177b7cb3aa449907835ecb7f09751d588d18d
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - makefile
+  source_files_inspected:
+  - cmd/tracing/daemon.go
+  - cmd/tracing/tracing.go
+  - cmd/tracing/tracing_windows.go
+  - pkg/bufferpool/bufferpool.go
+  repository_tree:
+    status: captured
+    sha: 8a055ee9ebbb3d191ca17b468d3408d9453cf40d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS X-Ray daemon is a software application that listens for traffic on UDP port 2000, gathers raw
+    segment data, and relays it to the AWS X-Ray API. The daemon works in conjunction with the AWS X-Ray SDKs and
+    must be running so that data sent by the SDKs can reach the X-Ray service. For more information, see AWS X-Ray
+    Daemon.
+  why_used: The AWS X-Ray daemon listens for traffic on UDP port 2000, gathers raw segment data, and relays it to
+    the AWS X-Ray API.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - HCL
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/StackExchange/wmi
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/aws-sdk-go-v2/service/xray
+    - github.com/aws/smithy-go
+    - github.com/cihub/seelog
+    - github.com/davecgh/go-spew
+    - github.com/go-ole/go-ole
+    - github.com/pmezard/go-difflib
+    - github.com/shirou/gopsutil
+    - github.com/stretchr/objx
+    - github.com/stretchr/testify
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - gopkg.in/yaml.v2
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/tracing/daemon.go,
+    cmd/tracing/tracing.go, cmd/tracing/tracing_windows.go, pkg/bufferpool/bufferpool.go'
+  setup_and_usage:
+  - 'Daemon Usage (command line args): Usage: xray [options]'
+  - 'Daemon Usage (command line args): | -a | --resource-arn | Amazon Resource Name (ARN) of the AWS resource running
+    the daemon. |'
+  - 'Daemon Usage (command line args): | -o | --local-mode | Don''t check for EC2 instance metadata. |'
+  - 'Daemon Usage (command line args): | -m | --buffer-memory | Change the amount of memory in MB that buffers can
+    use (minimum 3). |'
+  - 'Daemon Usage (command line args): | -n | --region | Send segments to X-Ray service in a specific region. |'
+  - 'Daemon Usage (command line args): | -b | --bind | Overrides default UDP address (127.0.0.1:2000). |'
+  - 'Daemon Usage (command line args): | -t | --bind-tcp | Overrides default TCP address (127.0.0.1:2000). |'
+  - 'Daemon Usage (command line args): | -r | --role-arn | Assume the specified IAM role to upload segments to a
+    different account. |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-xray-daemon/blob/master/README.md
+  path: README.md
+  blob_sha: af3177b7cb3aa449907835ecb7f09751d588d18d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: be5f8dbe04839df90970e31cd972f734a2eb81d0
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: d95818e8a5b12030f1dea02f44b5d74b76426983
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: 29af9723d1657cc28608ea81ee50f54b7e0fa3c5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 195630
+    Shell: 12515
+    HCL: 9930
+    Makefile: 3497
+    Dockerfile: 608
+- type: Git tree
+  status: captured
+  sha: 8a055ee9ebbb3d191ca17b468d3408d9453cf40d
+  truncated: false
+- type: source_file
+  path: cmd/tracing/daemon.go
+  blob_sha: 0ed3b8272f98b9d6226866846ea2ee0d3c052227
+  retrieved: true
+- type: source_file
+  path: cmd/tracing/tracing.go
+  blob_sha: 5bdf0cf02fe096e21e37054de229c995bca785eb
+  retrieved: true
+- type: source_file
+  path: cmd/tracing/tracing_windows.go
+  blob_sha: 536e8cfd36530bc5ca9f09ebe04ff89ea309425f
+  retrieved: true
+- type: source_file
+  path: pkg/bufferpool/bufferpool.go
+  blob_sha: fe9b30c2b2f2395f7b9fa0689aefac73c85ccb36
+  retrieved: true

@@ -1,0 +1,214 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:15:40+00:00'
+evidence_fingerprint: a9361099703e9aaaa303aaafe8188e18ce0f843434c059fddc3d4a6559144266
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/elements
+  repository_id: 1170974915
+  url: https://github.com/NVIDIA/elements
+  description: The UI SDK and agent-ready developer toolkit for AI factories, robotics, and autonomous vehicles.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T06:18:41Z'
+  stars: 126
+  readme_url: https://github.com/NVIDIA/elements/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e83472caa2aa96d7645a988dab705fb9d1d94968
+  manifest_paths:
+  - package.json
+  - projects/cli/package.json
+  - projects/code/package.json
+  - projects/core/package.json
+  - projects/create/package.json
+  - projects/forms/package.json
+  source_files_inspected:
+  - projects/cli/src/index.ts
+  - projects/cli/src/mcp/index.ts
+  - projects/cli/src/mcp/ui/index.ts
+  - projects/code/src/code-block/index.ts
+  repository_tree:
+    status: captured
+    sha: 01aa59dff6a3c8988f0dafac27b190a2a821909e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA Design System and UI Agent Harness for AI/ML Factories, Robotics, and Autonomous Vehicles.
+  why_used: The UI SDK and agent-ready developer toolkit for AI factories, robotics, and autonomous vehicles.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - HTML
+    - CSS
+    - Shell
+    - Vue
+    - Go
+    - Svelte
+    - PowerShell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@eslint/js'
+    - '@inquirer/prompts'
+    - '@internals/eslint'
+    - '@internals/testing'
+    - '@internals/tools'
+    - '@internals/vite'
+    - '@lezer/common'
+    - '@lezer/css'
+    - '@lezer/go'
+    - '@lezer/highlight'
+    - '@lezer/html'
+    - '@lezer/javascript'
+    - '@lezer/json'
+    - '@lezer/markdown'
+    - '@lezer/python'
+    - '@lezer/xml'
+    - '@lezer/yaml'
+    - '@lit-labs/ssr-client'
+    - '@modelcontextprotocol/ext-apps'
+    - '@modelcontextprotocol/server'
+    - '@nvidia-elements/code'
+    - '@nvidia-elements/core'
+    - '@nvidia-elements/forms'
+    - '@nvidia-elements/foundations'
+    - '@nvidia-elements/lint'
+    - '@nvidia-elements/styles'
+    - '@nvidia-elements/themes'
+    - '@semantic-release/changelog'
+    - '@semantic-release/commit-analyzer'
+    - '@semantic-release/exec'
+    - '@semantic-release/git'
+    - '@semantic-release/github'
+    - '@semantic-release/npm'
+    - '@semantic-release/release-notes-generator'
+    - '@types/node'
+    - '@types/yargs'
+    - '@typescript/lib-dom'
+    - '@vitest/browser'
+    - '@vitest/browser-playwright'
+    - '@vitest/coverage-istanbul'
+    - '@vitest/istanbul-lib-coverage'
+    - '@vitest/istanbul-lib-report'
+    - '@weiran.zsd/multi-eslint-rule-config'
+    - adm-zip
+    - archiver
+    - axe-core
+    - bun
+    - commitlint
+    - conventional-changelog-conventionalcommits
+    - esbuild
+    - eslint
+    - fast-glob
+    - glob
+    - husky
+    - ignore
+    - knip
+    - lint-staged
+    - lit
+    - lit-html
+    - marked
+    - marked-terminal
+    - ora
+    - oxfmt
+    - playwright
+    - proper-lockfile
+    - publint
+    - semantic-release
+    - semantic-release-replace-plugin
+    - sharp
+    - stylelint
+    - stylelint-config-standard
+    - svgo
+    - typescript
+    - typescript-7
+    - vite
+    - vite-plugin-singlefile
+    - vitest
+    - wireit
+    - yargs
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: projects/cli/src/index.ts,
+    projects/cli/src/mcp/index.ts, projects/cli/src/mcp/ui/index.ts, projects/code/src/code-block/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/elements/blob/main/README.md
+  path: README.md
+  blob_sha: e83472caa2aa96d7645a988dab705fb9d1d94968
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 22f36f8bc4a450652116837baffa4edd1de87e7b
+  retrieved: true
+- type: manifest
+  path: projects/cli/package.json
+  blob_sha: 812fd185c30cdba7e34b5edc810fa7ed7ef9c1c9
+  retrieved: true
+- type: manifest
+  path: projects/code/package.json
+  blob_sha: 0456443d861e25b839df23420c6becf610b78feb
+  retrieved: true
+- type: manifest
+  path: projects/core/package.json
+  blob_sha: 9f63067ac0ca748386312c4b6c635c36cf6e18e6
+  retrieved: true
+- type: manifest
+  path: projects/create/package.json
+  blob_sha: fadb13ad972fe988f1a1ecc99c335a5987e3b634
+  retrieved: true
+- type: manifest
+  path: projects/forms/package.json
+  blob_sha: 3668b707b8285f4a47c8a18dda2410a63d0d4663
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 10238398
+    JavaScript: 1344404
+    HTML: 665758
+    CSS: 412997
+    Shell: 20453
+    Vue: 6254
+    Go: 3722
+    Svelte: 2311
+    PowerShell: 1433
+    Python: 671
+- type: Git tree
+  status: captured
+  sha: 01aa59dff6a3c8988f0dafac27b190a2a821909e
+  truncated: false
+- type: source_file
+  path: projects/cli/src/index.ts
+  blob_sha: ff5dbccb81327bf694a8d49368bd768e34ae30ae
+  retrieved: true
+- type: source_file
+  path: projects/cli/src/mcp/index.ts
+  blob_sha: 2c9ddfc491d7e13bbbed7da71667b1b3a5562971
+  retrieved: true
+- type: source_file
+  path: projects/cli/src/mcp/ui/index.ts
+  blob_sha: 6c2b010ed9e355a7a7d08bc7cf57af345d4adbb5
+  retrieved: true
+- type: source_file
+  path: projects/code/src/code-block/index.ts
+  blob_sha: 3acddae20a52a3d222e3446f071291635ecdeb33
+  retrieved: true

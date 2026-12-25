@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:19:08+00:00'
+evidence_fingerprint: 8ad9bd8772a586cc5fb6e8e3c9f83887bdac049933973c8a27c1ef39b27654c6
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-oxford-implement-cicd-iot-edge
+  repository_id: 270965667
+  url: https://github.com/MicrosoftDocs/mslearn-oxford-implement-cicd-iot-edge
+  description: Implementing CICD for IoT Edge - AI Edge Engineer Learning Path
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-02T16:18:18Z'
+  stars: 11
+  readme_url: https://github.com/MicrosoftDocs/mslearn-oxford-implement-cicd-iot-edge/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 615e132553aa5c8c9580b5da8d87745458a8db01
+  manifest_paths: []
+  source_files_inspected:
+  - EdgeSolution/modules/SampleModule/Program.cs
+  - scripts/edgeRemoveQADevices.sh
+  - scripts/edgeSmokeTest.sh
+  repository_tree:
+    status: captured
+    sha: eef98cc1447992c44b5998a12b5d033951915d01
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A living repository of best practices and examples for developing AzureIoT Edge solutions doubly presented
+    as a hands-on-lab.
+  why_used: Implementing CICD for IoT Edge - AI Edge Engineer Learning Path
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: EdgeSolution/modules/SampleModule/Program.cs,
+    scripts/edgeRemoveQADevices.sh, scripts/edgeSmokeTest.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-oxford-implement-cicd-iot-edge/blob/master/README.md
+  path: README.md
+  blob_sha: 615e132553aa5c8c9580b5da8d87745458a8db01
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6210
+    C#: 3409
+- type: Git tree
+  status: captured
+  sha: eef98cc1447992c44b5998a12b5d033951915d01
+  truncated: false
+- type: source_file
+  path: EdgeSolution/modules/SampleModule/Program.cs
+  blob_sha: 11a51f43e065e77e63e860fee241aba23c6b68db
+  retrieved: true
+- type: source_file
+  path: scripts/edgeRemoveQADevices.sh
+  blob_sha: 3f9580be3cb3ae7fd92aa0aa84c78e8242954e5a
+  retrieved: true
+- type: source_file
+  path: scripts/edgeSmokeTest.sh
+  blob_sha: 47e85ddea9ca935202c5423b5a10680c3d57616e
+  retrieved: true

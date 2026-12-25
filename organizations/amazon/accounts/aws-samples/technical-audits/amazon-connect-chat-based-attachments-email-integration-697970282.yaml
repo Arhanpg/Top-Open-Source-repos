@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:05:56+00:00'
+evidence_fingerprint: 66c285e9118c12444f4506fe6b28540fa268d81ce6d310f56f2e12e6efa0619d
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-chat-based-attachments-email-integration
+  repository_id: 697970282
+  url: https://github.com/aws-samples/amazon-connect-chat-based-attachments-email-integration
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-11-08T16:50:19Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-connect-chat-based-attachments-email-integration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3b21a6b06cb36882c91633fa62a19be3b2d3988e
+  manifest_paths:
+  - Connect-Email-Attach/requirements.txt
+  - Connect-Email-Chat/requirements.txt
+  - Connect-Email-Layer/requirements.txt
+  - Connect-Email-Reply/requirements.txt
+  source_files_inspected:
+  - Connect-Email-Attach/lambda_function.py
+  - Connect-Email-Chat/lambda_function.py
+  - Connect-Email-Reply/lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 2c43daa7842e2f4a0727c38819ec793d9c42baea
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project contains source code and supporting files for supporting email integration as chat conversations.
+    An SES ruleset is created to deliver emails to an S3 bucket, which in turn triggers a Lambda processing function
+    to inject this messages to Amazon Connect. Attachments are supported by means of the chat channel and email
+    visualization is done through Step by Step Guides in the agent workspace.
+  why_used: This project contains source code and supporting files for supporting email integration as chat conversations.
+    An SES ruleset is created to deliver emails to an S3 bucket, which in turn triggers a Lambda processing function
+    to inject this messages to Amazon Connect. Attachments are supported by means of the chat channel and email
+    visualization is done through Step by Step Guides in the agent workspace.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - requests
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Connect-Email-Attach/lambda_function.py,
+    Connect-Email-Chat/lambda_function.py, Connect-Email-Reply/lambda_function.py'
+  setup_and_usage:
+  - 'Usage: 1. Agents enabled to receive chat conversations with the queue specified on the flow will receive email
+    messages.'
+  - 'Usage: 2. Responses can be provided on the Visual Step by Step guide.'
+  - 'Usage: 3. Attachments can be added on the chat conversaton. No message is sent until the associated visual
+    guide is completed.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-chat-based-attachments-email-integration/blob/main/README.md
+  path: README.md
+  blob_sha: 3b21a6b06cb36882c91633fa62a19be3b2d3988e
+  retrieved: true
+- type: manifest
+  path: Connect-Email-Attach/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: Connect-Email-Chat/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: Connect-Email-Layer/requirements.txt
+  blob_sha: 663bd1f6a2ae02f29df59fb4963c17934034f731
+  retrieved: true
+- type: manifest
+  path: Connect-Email-Reply/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: GitHub Languages API
+  values:
+    Python: 13904
+- type: Git tree
+  status: captured
+  sha: 2c43daa7842e2f4a0727c38819ec793d9c42baea
+  truncated: false
+- type: source_file
+  path: Connect-Email-Attach/lambda_function.py
+  blob_sha: 4c02fc7793e97023d7189a886bf9bbd1e2bdccff
+  retrieved: true
+- type: source_file
+  path: Connect-Email-Chat/lambda_function.py
+  blob_sha: d9460eff069520bfe43db629f49de86e9201a50b
+  retrieved: true
+- type: source_file
+  path: Connect-Email-Reply/lambda_function.py
+  blob_sha: bff4f588a1432de836c55e75e34301a6748587b7
+  retrieved: true

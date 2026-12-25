@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-25T09:42:38+00:00
+Updated: 2026-12-25T20:27:00+00:00
 
 ## Status counts
 
-- evidence_only: 341
+- evidence_only: 362
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -355,6 +355,27 @@ Updated: 2026-12-25T09:42:38+00:00
 | aws-toolkit-azure-devops-91133634 | evidence_only | [aws-toolkit-azure-devops-91133634.md](aws-toolkit-azure-devops-91133634.md) | [aws-toolkit-azure-devops-91133634.yaml](aws-toolkit-azure-devops-91133634.yaml) |
 | aws-toolkit-common-232870983 | evidence_only | [aws-toolkit-common-232870983.md](aws-toolkit-common-232870983.md) | [aws-toolkit-common-232870983.yaml](aws-toolkit-common-232870983.yaml) |
 | aws-toolkit-eclipse-1176081 | evidence_only | [aws-toolkit-eclipse-1176081.md](aws-toolkit-eclipse-1176081.md) | [aws-toolkit-eclipse-1176081.yaml](aws-toolkit-eclipse-1176081.yaml) |
+| aws-toolkit-jetbrains-91485909 | evidence_only | [aws-toolkit-jetbrains-91485909.md](aws-toolkit-jetbrains-91485909.md) | [aws-toolkit-jetbrains-91485909.yaml](aws-toolkit-jetbrains-91485909.yaml) |
+| aws-toolkit-visual-studio-186067819 | evidence_only | [aws-toolkit-visual-studio-186067819.md](aws-toolkit-visual-studio-186067819.md) | [aws-toolkit-visual-studio-186067819.yaml](aws-toolkit-visual-studio-186067819.yaml) |
+| aws-toolkit-vscode-141753419 | evidence_only | [aws-toolkit-vscode-141753419.md](aws-toolkit-vscode-141753419.md) | [aws-toolkit-vscode-141753419.yaml](aws-toolkit-vscode-141753419.yaml) |
+| aws-tools-for-powershell-177839526 | evidence_only | [aws-tools-for-powershell-177839526.md](aws-tools-for-powershell-177839526.md) | [aws-tools-for-powershell-177839526.yaml](aws-tools-for-powershell-177839526.yaml) |
+| aws-workload-credentials-provider-823770032 | evidence_only | [aws-workload-credentials-provider-823770032.md](aws-workload-credentials-provider-823770032.md) | [aws-workload-credentials-provider-823770032.yaml](aws-workload-credentials-provider-823770032.yaml) |
+| aws-xray-daemon-121416611 | evidence_only | [aws-xray-daemon-121416611.md](aws-xray-daemon-121416611.md) | [aws-xray-daemon-121416611.yaml](aws-xray-daemon-121416611.yaml) |
+| aws-xray-dotnet-agent-269438542 | evidence_only | [aws-xray-dotnet-agent-269438542.md](aws-xray-dotnet-agent-269438542.md) | [aws-xray-dotnet-agent-269438542.yaml](aws-xray-dotnet-agent-269438542.yaml) |
+| aws-xray-java-agent-224061261 | evidence_only | [aws-xray-java-agent-224061261.md](aws-xray-java-agent-224061261.md) | [aws-xray-java-agent-224061261.yaml](aws-xray-java-agent-224061261.yaml) |
+| aws-xray-sdk-dotnet-83717674 | evidence_only | [aws-xray-sdk-dotnet-83717674.md](aws-xray-sdk-dotnet-83717674.md) | [aws-xray-sdk-dotnet-83717674.yaml](aws-xray-sdk-dotnet-83717674.yaml) |
+| aws-xray-sdk-go-97753296 | evidence_only | [aws-xray-sdk-go-97753296.md](aws-xray-sdk-go-97753296.md) | [aws-xray-sdk-go-97753296.yaml](aws-xray-sdk-go-97753296.yaml) |
+| aws-xray-sdk-java-84104620 | evidence_only | [aws-xray-sdk-java-84104620.md](aws-xray-sdk-java-84104620.md) | [aws-xray-sdk-java-84104620.yaml](aws-xray-sdk-java-84104620.yaml) |
+| aws-xray-sdk-node-84590860 | evidence_only | [aws-xray-sdk-node-84590860.md](aws-xray-sdk-node-84590860.md) | [aws-xray-sdk-node-84590860.yaml](aws-xray-sdk-node-84590860.yaml) |
+| aws-xray-sdk-python-103969019 | evidence_only | [aws-xray-sdk-python-103969019.md](aws-xray-sdk-python-103969019.md) | [aws-xray-sdk-python-103969019.yaml](aws-xray-sdk-python-103969019.yaml) |
+| aws-xray-sdk-ruby-109222526 | evidence_only | [aws-xray-sdk-ruby-109222526.md](aws-xray-sdk-ruby-109222526.md) | [aws-xray-sdk-ruby-109222526.yaml](aws-xray-sdk-ruby-109222526.yaml) |
+| awsui-documentation-342500889 | evidence_only | [awsui-documentation-342500889.md](awsui-documentation-342500889.md) | [awsui-documentation-342500889.yaml](awsui-documentation-342500889.yaml) |
+| base64io-python-124919892 | evidence_only | [base64io-python-124919892.md](base64io-python-124919892.md) | [base64io-python-124919892.yaml](base64io-python-124919892.yaml) |
+| bedrock-agentcore-sdk-python-1015684263 | evidence_only | [bedrock-agentcore-sdk-python-1015684263.md](bedrock-agentcore-sdk-python-1015684263.md) | [bedrock-agentcore-sdk-python-1015684263.yaml](bedrock-agentcore-sdk-python-1015684263.yaml) |
+| bedrock-agentcore-sdk-rust-1461651613 | evidence_only | [bedrock-agentcore-sdk-rust-1461651613.md](bedrock-agentcore-sdk-rust-1461651613.md) | [bedrock-agentcore-sdk-rust-1461651613.yaml](bedrock-agentcore-sdk-rust-1461651613.yaml) |
+| bedrock-agentcore-sdk-typescript-1100999807 | evidence_only | [bedrock-agentcore-sdk-typescript-1100999807.md](bedrock-agentcore-sdk-typescript-1100999807.md) | [bedrock-agentcore-sdk-typescript-1100999807.yaml](bedrock-agentcore-sdk-typescript-1100999807.yaml) |
+| bedrock-agentcore-starter-toolkit-1018391377 | evidence_only | [bedrock-agentcore-starter-toolkit-1018391377.md](bedrock-agentcore-starter-toolkit-1018391377.md) | [bedrock-agentcore-starter-toolkit-1018391377.yaml](bedrock-agentcore-starter-toolkit-1018391377.yaml) |
+| boto3-s3-access-grants-plugin-782673044 | evidence_only | [boto3-s3-access-grants-plugin-782673044.md](boto3-s3-access-grants-plugin-782673044.md) | [boto3-s3-access-grants-plugin-782673044.yaml](boto3-s3-access-grants-plugin-782673044.yaml) |
 | cicd-for-sagemakerunifiedstudio-1129251564 | evidence_only | [cicd-for-sagemakerunifiedstudio-1129251564.md](cicd-for-sagemakerunifiedstudio-1129251564.md) | [cicd-for-sagemakerunifiedstudio-1129251564.yaml](cicd-for-sagemakerunifiedstudio-1129251564.yaml) |
 | device-defender-for-aws-iot-embedded-sdk-295881054 | evidence_only | [device-defender-for-aws-iot-embedded-sdk-295881054.md](device-defender-for-aws-iot-embedded-sdk-295881054.md) | [device-defender-for-aws-iot-embedded-sdk-295881054.yaml](device-defender-for-aws-iot-embedded-sdk-295881054.yaml) |
 | device-shadow-for-aws-iot-embedded-sdk-292416858 | evidence_only | [device-shadow-for-aws-iot-embedded-sdk-292416858.md](device-shadow-for-aws-iot-embedded-sdk-292416858.md) | [device-shadow-for-aws-iot-embedded-sdk-292416858.yaml](device-shadow-for-aws-iot-embedded-sdk-292416858.yaml) |

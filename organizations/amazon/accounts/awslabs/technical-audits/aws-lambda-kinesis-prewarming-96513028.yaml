@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:22:20+00:00'
+evidence_fingerprint: 8ad00c3885e572dd9357cbca6b73d6d3f65bb49f9678965974bf58260d6af02d
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-lambda-kinesis-prewarming
+  repository_id: 96513028
+  url: https://github.com/awslabs/aws-lambda-kinesis-prewarming
+  description: Provides canary based prewarming of lambda functions for Kinesis Event Sources.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-13T23:58:41Z'
+  stars: 15
+  readme_url: https://github.com/awslabs/aws-lambda-kinesis-prewarming/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 35c3c314fc9ecb2a7e5a9c7701915afe03f1c204
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazonaws/services/kinesis/scaling/AdjacentShards.java
+  - src/main/java/com/amazonaws/services/kinesis/scaling/PercentDoubleSerialiser.java
+  - src/main/java/com/amazonaws/services/kinesis/scaling/ShardHashInfo.java
+  - src/main/java/com/amazonaws/services/lambda/kinesis/prewarming/KinesisShardPrewarmer.java
+  repository_tree:
+    status: captured
+    sha: e9e9bb60d26a05b791cfad9bb7d30ccaaddbbdf2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This project aims to give customers a simple ability to ensure that AWS Lambda functions are ''warm''
+    and ready to process messages when they are received from Amazon Kinesis. When you create an AWS Lambda function
+    with an Event Source which reads from Amazon Kinesis Streams, AWS Lambda will run up to 1 container per Shard
+    in the Stream:'
+  why_used: Provides canary based prewarming of lambda functions for Kinesis Event Sources.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-core
+    - aws-java-sdk-kinesis
+    - aws-lambda-java-core
+    - junit
+    - kinesis-prewarming
+    - lombok
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazonaws/services/kinesis/scaling/AdjacentShards.java,
+    src/main/java/com/amazonaws/services/kinesis/scaling/PercentDoubleSerialiser.java, src/main/java/com/amazonaws/services/kinesis/scaling/ShardHashInfo.java,
+    src/main/java/com/amazonaws/services/lambda/kinesis/prewarming/KinesisShardPrewarmer.java'
+  setup_and_usage:
+  - 'Getting Started: This functionality is provided via the Serverless Application Model, which enables you to
+    deploy Lambda applications, with their associated event sources and permissions, via AWS CloudFormation.'
+  - 'Getting Started: You can launch the SAM stack which sets up the utility using the following templates:'
+  - 'Getting Started: | --------------------------|'
+  - 'Getting Started: | in ap-northeast-2 |'
+  - 'Getting Started: | in ap-northeast-1 |'
+  - 'Getting Started: | in ap-southeast-1 |'
+  - 'Getting Started: | in ap-southeast-2 |'
+  - 'Getting Started: This will load the template into the CloudFormation Web Console. Click ''Next'' to go the
+    the detail configuration:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-lambda-kinesis-prewarming/blob/master/README.md
+  path: README.md
+  blob_sha: 35c3c314fc9ecb2a7e5a9c7701915afe03f1c204
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: f5b71ac34ff5f1498c3f92527abd0e428ffce528
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 19443
+- type: Git tree
+  status: captured
+  sha: e9e9bb60d26a05b791cfad9bb7d30ccaaddbbdf2
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/scaling/AdjacentShards.java
+  blob_sha: db4356763c325d6e3801882ac708e0ac0ea7d8bf
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/scaling/PercentDoubleSerialiser.java
+  blob_sha: 7afb90c70cd672d0ff8743951f1139bca8b1f2df
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/kinesis/scaling/ShardHashInfo.java
+  blob_sha: 4f50c28fb332086d7b558f862a70fc39fd3fb786
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazonaws/services/lambda/kinesis/prewarming/KinesisShardPrewarmer.java
+  blob_sha: c8a65a23f278a0a20e8afe3a3e8cd1d84cbd16f2
+  retrieved: true

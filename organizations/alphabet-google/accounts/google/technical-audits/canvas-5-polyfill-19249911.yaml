@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:02:44+00:00'
+evidence_fingerprint: 924c90f912dfa669cf2267daec9537d1d18b23c553934e600ad5646aaa0a20be
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/canvas-5-polyfill
+  repository_id: 19249911
+  url: https://github.com/google/canvas-5-polyfill
+  description: HTML 5 Canvas Polyfill
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-20T11:45:30Z'
+  stars: 190
+  readme_url: https://github.com/google/canvas-5-polyfill/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 98b2ad3e76250e67e98917ee4f244f1ae3e2091e
+  manifest_paths:
+  - Makefile
+  - package.json
+  source_files_inspected:
+  - canvas.js
+  - canvasv5.js
+  - karma.conf.js
+  - svgpath.js
+  repository_tree:
+    status: captured
+    sha: 41dc1e081fe03206af942abdd8135b328a5cab3a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Canvas 5 Polyfill is a Javascript polyfill library to fill in new features for HTML 5 Canvas that browsers
+    may not have implemented yet, such as Path2D objects and ellipse() on CanvasRenderingContext2D.
+  why_used: HTML 5 Canvas Polyfill
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - chai
+    - karma
+    - karma-chai
+    - karma-chrome-launcher
+    - karma-coffee-preprocessor
+    - karma-firefox-launcher
+    - karma-html2js-preprocessor
+    - karma-ie-launcher
+    - karma-jasmine
+    - karma-mocha
+    - karma-phantomjs-launcher
+    - karma-requirejs
+    - karma-script-launcher
+    - mocha
+    - pegjs
+    - requirejs
+    - rigger
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: canvas.js, canvasv5.js,
+    karma.conf.js, svgpath.js'
+  setup_and_usage:
+  - 'Installation: Canvas 5 Polyfill uses Bower to make installation easy:'
+  - 'Installation: bower install --save canvas-5-polyfill'
+  - 'Installation: You can also get the code directly at GitHub.'
+  - 'Usage: src=''bower_components/canvas-5-polyfill/canvas.js'''
+  - 'Usage: type=''text/javascript''>'
+  - 'Usage: var ctx = document.getElementById(''ID'').getContext(''2d'');'
+  - 'Usage: var p = new Path2D();'
+  - 'Usage: ctx.strokeStyle = ''#555'';'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/canvas-5-polyfill/blob/master/README.md
+  path: README.md
+  blob_sha: 98b2ad3e76250e67e98917ee4f244f1ae3e2091e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 63c64f337253d51fc9443cdb5f80ac5237bdcc0d
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 64f40876f4da4200b08d546c05808d208114cc3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 112770
+    Makefile: 326
+- type: Git tree
+  status: captured
+  sha: 41dc1e081fe03206af942abdd8135b328a5cab3a
+  truncated: false
+- type: source_file
+  path: canvas.js
+  blob_sha: b931ead711a8d9f5b9a08594052c4fac5055e4ff
+  retrieved: true
+- type: source_file
+  path: canvasv5.js
+  blob_sha: eeaa97a6b7f705cf7527c0c44f7d3699c00a1269
+  retrieved: true
+- type: source_file
+  path: karma.conf.js
+  blob_sha: c7a3cb1320d7b1dfe7fa7c66f9b493b75e2683b8
+  retrieved: true
+- type: source_file
+  path: svgpath.js
+  blob_sha: 778daee03966f8bd63f183213fceb916458dd2bc
+  retrieved: true

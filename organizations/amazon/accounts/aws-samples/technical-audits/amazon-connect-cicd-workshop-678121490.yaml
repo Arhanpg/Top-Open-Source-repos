@@ -1,0 +1,178 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:12:36+00:00'
+evidence_fingerprint: 73ff83fcd5e31fdc61b7612b3187531227ab23f45f6e6242584fa650cd3fee65
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-cicd-workshop
+  repository_id: 678121490
+  url: https://github.com/aws-samples/amazon-connect-cicd-workshop
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-11T14:25:46Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-connect-cicd-workshop/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ddc9fcd4ee529d60478f0092fafb993ecaade96f
+  manifest_paths:
+  - package.json
+  - amzconnect-contact-flows/package.json
+  - amzconnect-devops-pipelines/package.json
+  - amzconnect-instance/package.json
+  - amzconnect-lambdas/package.json
+  - amzconnect-supporting-infra/package.json
+  source_files_inspected:
+  - amzconnect-devops-pipelines/lib/pipeline-stack/lambdas/githubRouter/index.ts
+  - amzconnect-lambdas/lib/lambda-stack/lambdas/callflowProvisioner/index.ts
+  - amzconnect-lambdas/lib/lambda-stack/lambdas/mappingFunction/index.ts
+  - amzconnect-devops-pipelines/lib/common/construct-factory.ts
+  repository_tree:
+    status: captured
+    sha: c9f2ee324d75a056a6ded110133874922938c072
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This workshop will teach you how to implement a Continuous Integration and Continuous Delivery (CI/CD)
+    process for a contact center built using AWS services. This solution has Multi-Region support, which can be
+    tailored for Amazon Connect Global Resiliency
+  why_used: This workshop will teach you how to implement a Continuous Integration and Continuous Delivery (CI/CD)
+    process for a contact center built using AWS services. This solution has Multi-Region support, which can be
+    tailored for Amazon Connect Global Resiliency
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/aws-logs'
+    - '@aws-lambda-powertools/logger'
+    - '@aws-lambda-powertools/metrics'
+    - '@aws-lambda-powertools/tracer'
+    - '@aws-sdk/client-codecommit'
+    - '@aws-sdk/client-codepipeline'
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-lambda'
+    - '@aws-sdk/client-lex-models-v2'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-secrets-manager'
+    - '@aws-sdk/client-ssm'
+    - '@aws-sdk/lib-storage'
+    - '@middy/core'
+    - '@types/aws-lambda'
+    - '@types/aws-regions'
+    - '@types/jest'
+    - '@types/js-beautify'
+    - '@types/node'
+    - '@types/node-fetch'
+    - '@types/prettier'
+    - '@types/readable-stream'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - aws-regions
+    - aws-xray-sdk-core
+    - cdk-nag
+    - constructs
+    - crypto
+    - eslint
+    - fs-extra
+    - install
+    - jest
+    - js-beautify
+    - jszip
+    - node-fetch
+    - rmdir-cli
+    - shelljs
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amzconnect-devops-pipelines/lib/pipeline-stack/lambdas/githubRouter/index.ts,
+    amzconnect-lambdas/lib/lambda-stack/lambdas/callflowProvisioner/index.ts, amzconnect-lambdas/lib/lambda-stack/lambdas/mappingFunction/index.ts,
+    amzconnect-devops-pipelines/lib/common/construct-factory.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: 1. If your solution uses multiple Lambda functions, then you will need to insert a Set contact
+    attributes definition. This will move the mapping variables from the external memory space to the user memory
+    space. This is required because the next Lambda function that runs will overwrite the external memory space.
+    For the purposes of this Workshop, i'
+  - 'Limitations: - ![[set-contact-attributes.png]](images/set-contact-attributes.png)'
+  - 'Limitations: 1. ACME_customer_queue is a Customer queue flow that contains a Loop prompts definition. This
+    definition does not support dynamic attributes so it''s deployed with only a text prompt. In reality, you will
+    add an audio prompt after the flow has been deployed.'
+  - 'Limitations: 1. This solution only supports one AWS Region. The next version will include Multi-Region support.
+    This is required for Amazon Connect Global Resiliency.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-cicd-workshop/blob/main/README.md
+  path: README.md
+  blob_sha: ddc9fcd4ee529d60478f0092fafb993ecaade96f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 0967ef424bce6791893e9a57bb952f80fd536e93
+  retrieved: true
+- type: manifest
+  path: amzconnect-contact-flows/package.json
+  blob_sha: cf9a1bf56b81b5ed296f70a152587bf10db420d8
+  retrieved: true
+- type: manifest
+  path: amzconnect-devops-pipelines/package.json
+  blob_sha: 815614b1a06c6621f22692fd1dd40f0ce764dca5
+  retrieved: true
+- type: manifest
+  path: amzconnect-instance/package.json
+  blob_sha: cc351f715d398e647a7ebb953e77b2c35d53e608
+  retrieved: true
+- type: manifest
+  path: amzconnect-lambdas/package.json
+  blob_sha: 3d014322fd53c5a36bf0d921cb0ec6a9a3f38e6c
+  retrieved: true
+- type: manifest
+  path: amzconnect-supporting-infra/package.json
+  blob_sha: bee3d6fa8155305986322a7ff3fef121672ba56d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 122432
+    JavaScript: 45927
+    Shell: 445
+- type: Git tree
+  status: captured
+  sha: c9f2ee324d75a056a6ded110133874922938c072
+  truncated: false
+- type: source_file
+  path: amzconnect-devops-pipelines/lib/pipeline-stack/lambdas/githubRouter/index.ts
+  blob_sha: c41451711c20b80c19ff312c8a4b68d284b092b2
+  retrieved: true
+- type: source_file
+  path: amzconnect-lambdas/lib/lambda-stack/lambdas/callflowProvisioner/index.ts
+  blob_sha: 0b4679940948435ba337fb7688d67073ae061773
+  retrieved: true
+- type: source_file
+  path: amzconnect-lambdas/lib/lambda-stack/lambdas/mappingFunction/index.ts
+  blob_sha: 15e9a8202970f13051b5f1b5f4b429babed2d5b3
+  retrieved: true
+- type: source_file
+  path: amzconnect-devops-pipelines/lib/common/construct-factory.ts
+  blob_sha: 540bcfdacb247e557b8b0b2401a25890abb73f63
+  retrieved: true

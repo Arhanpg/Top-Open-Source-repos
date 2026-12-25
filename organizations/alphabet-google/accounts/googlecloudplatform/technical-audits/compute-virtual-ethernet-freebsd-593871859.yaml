@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:25:32+00:00'
+evidence_fingerprint: fddc5935898e0af8bf3cea824b5450ced8b94e1be70d5d91db3a43bb1d8752cf
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-virtual-ethernet-freebsd
+  repository_id: 593871859
+  url: https://github.com/GoogleCloudPlatform/compute-virtual-ethernet-freebsd
+  description: Compute Engine Virtual Ethernet FreeBSD driver.
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-06-16T17:23:31Z'
+  stars: 11
+  readme_url: https://github.com/GoogleCloudPlatform/compute-virtual-ethernet-freebsd/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 87c67b1a3411321fb22d9bf3b824f217370b5574
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - build_src.sh
+  - gve.h
+  - gve_adminq.c
+  - gve_adminq.h
+  repository_tree:
+    status: captured
+    sha: a4fc7bd4277297dc4386a6cf88eb6475457686bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Google Virtual NIC (gVNIC) is a virtual network interface designed specifically for Compute Engine. It
+    is required to support per VM Tier1 networking performance, and for using certain VM shapes. gve is the driver
+    for gVNIC.
+  why_used: Compute Engine Virtual Ethernet FreeBSD driver.
+  core_features:
+  - name: RX checksum offload
+    description: RX checksum offload
+    evidence:
+    - README.md#Features
+  - name: TX chesksum offload
+    description: TX chesksum offload
+    evidence:
+    - README.md#Features
+  - name: Changing queue count
+    description: Changing queue count
+    evidence:
+    - README.md#Features
+  - name: Changing ring size
+    description: Changing ring size
+    evidence:
+    - README.md#Features
+  - name: 4K RX Buffers
+    description: 4K RX Buffers
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build_src.sh, gve.h,
+    gve_adminq.c, gve_adminq.h'
+  setup_and_usage:
+  - 'Installation: The following instructions are for installing the driver as an out-of-tree module.'
+  - 'Installation: They refer to the gcloud command, but many of them can also be performed on the web UI.'
+  - 'Installation: 1. Create a FreeBSD 13 instance in your project, log into it, and become root.'
+  - 'Installation: 2. Install bash: pkg install bash.'
+  - 'Installation: 3. Install git: pkg install git and then clone this repository and cd into it.'
+  - 'Installation: 4. Run ./build_src.sh; this should create a build/ directory.'
+  - 'Installation: 5. Run make -C build/ to compile the driver and verify that a gve.ko exists in'
+  - 'Installation: 6. To have the driver automatically load on boot, run:'
+  limitations:
+  - 'Limitations: gve does not yet support the following features:'
+  - 'Limitations: * Ability to change RSS config from userspace'
+  - 'Limitations: * Polling (4) support'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-virtual-ethernet-freebsd/blob/main/README.md
+  path: README.md
+  blob_sha: 87c67b1a3411321fb22d9bf3b824f217370b5574
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: a476901498bbcbe24884cc62b3d37b7bb21d3f85
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 258860
+    Shell: 16796
+    Makefile: 283
+- type: Git tree
+  status: captured
+  sha: a4fc7bd4277297dc4386a6cf88eb6475457686bb
+  truncated: false
+- type: source_file
+  path: build_src.sh
+  blob_sha: e34b87e747123b78c449614b7435387f87635acb
+  retrieved: true
+- type: source_file
+  path: gve.h
+  blob_sha: dd432dc0eb45d2b462b13ba2ff72fa2421654fc6
+  retrieved: true
+- type: source_file
+  path: gve_adminq.c
+  blob_sha: 9b59570a2af459324f5aacb51877a21eff5c0598
+  retrieved: true
+- type: source_file
+  path: gve_adminq.h
+  blob_sha: 531a844f7d90a153cf952e44dbd12ca61952b5a8
+  retrieved: true

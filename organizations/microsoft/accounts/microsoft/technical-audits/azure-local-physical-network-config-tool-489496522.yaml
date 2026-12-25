@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:07:40+00:00'
+evidence_fingerprint: 69422c90e6e773374e97293e0e9807412bb856191347da02025729aaa83f654f
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure_Local_Physical_Network_Config_Tool
+  repository_id: 489496522
+  url: https://github.com/microsoft/Azure_Local_Physical_Network_Config_Tool
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-14T16:43:19Z'
+  stars: 3
+  readme_url: https://github.com/microsoft/Azure_Local_Physical_Network_Config_Tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 47fd2414ea660ad143663e9a0c1a9f9e2d9f53ff
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/main.py
+  - src/__init__.py
+  - src/constants.py
+  - src/convertors/__init__.py
+  repository_tree:
+    status: captured
+    sha: 5d33eba1f32c0043291296e9f833b2d856613c2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This tool generates vendor-specific network switch configurations (e.g., Cisco NX-OS, Dell OS10) using
+    JSON input and Jinja2 templates. It supports both Python source usage and standalone executables.
+  why_used: This tool generates vendor-specific network switch configurations (e.g., Cisco NX-OS, Dell OS10) using
+    JSON input and Jinja2 templates. It supports both Python source usage and standalone executables.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - Jinja
+    frameworks_and_libraries: []
+    dependencies:
+    - jinja2
+    - pytest
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.py, src/__init__.py,
+    src/constants.py, src/convertors/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure_Local_Physical_Network_Config_Tool/blob/main/README.md
+  path: README.md
+  blob_sha: 47fd2414ea660ad143663e9a0c1a9f9e2d9f53ff
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1833d00f35a0a31f2d35bac0a7df7ae0c43e547f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 169452
+    PowerShell: 168677
+    Jinja: 28974
+- type: Git tree
+  status: captured
+  sha: 5d33eba1f32c0043291296e9f833b2d856613c2b
+  truncated: false
+- type: source_file
+  path: src/main.py
+  blob_sha: 2f9f8b3fe0610fd56e00f36db6d9fe5dd484e044
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 8219b8788fe8dd74e973bef3d62d02ec1adaf1bd
+  retrieved: true
+- type: source_file
+  path: src/constants.py
+  blob_sha: e8eca035072055cbd5987d19927c7ec0ea75c620
+  retrieved: true
+- type: source_file
+  path: src/convertors/__init__.py
+  blob_sha: 21bf1d56a0feb1ae9bc2470b6d85b765a5cd28c0
+  retrieved: true

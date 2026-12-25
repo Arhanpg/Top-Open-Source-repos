@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:20:13+00:00'
+evidence_fingerprint: 5903843d2a71339f922deee0537c84a3968d7bebbdf1521358d50276f543432a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BCApps
+  repository_id: 639472514
+  url: https://github.com/microsoft/BCApps
+  description: Repository for collaboration on Microsoft Dynamics 365 Business Central applications.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T01:35:25Z'
+  stars: 746
+  readme_url: https://github.com/microsoft/BCApps/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 942ddfa815225da01c9f5aeb3f27facb1c0276cf
+  manifest_paths: []
+  source_files_inspected:
+  - src/Apps/GB/UKMakingTaxDigital/app/src/FraudPrevention/MTDFPHeaders.js
+  - src/Apps/W1/ClientAddIns/app/src/oauth/js/OAuthIntegration.js
+  - src/Apps/W1/EDocument/App/src/ControlAddIn/script.js
+  - src/Apps/W1/EDocument/App/src/ControlAddIn/startup.js
+  repository_tree:
+    status: captured
+    sha: 3b94e25dd1e086a382b6989575cf7ba184d97532
+    truncated: true
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**BCApps is the single, open collaboration hub for everything _Business Central application platform_
+    development.**'
+  why_used: Repository for collaboration on Microsoft Dynamics 365 Business Central applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - AL
+    - PowerShell
+    - JavaScript
+    - Perl
+    - HTML
+    - Python
+    - CSS
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Apps/GB/UKMakingTaxDigital/app/src/FraudPrevention/MTDFPHeaders.js,
+    src/Apps/W1/ClientAddIns/app/src/oauth/js/OAuthIntegration.js, src/Apps/W1/EDocument/App/src/ControlAddIn/script.js,
+    src/Apps/W1/EDocument/App/src/ControlAddIn/startup.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BCApps/blob/main/README.md
+  path: README.md
+  blob_sha: 942ddfa815225da01c9f5aeb3f27facb1c0276cf
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    AL: 727040763
+    PowerShell: 1928648
+    JavaScript: 1345567
+    Perl: 361149
+    HTML: 129459
+    Python: 47527
+    CSS: 15875
+    Batchfile: 63
+- type: Git tree
+  status: captured
+  sha: 3b94e25dd1e086a382b6989575cf7ba184d97532
+  truncated: true
+- type: source_file
+  path: src/Apps/GB/UKMakingTaxDigital/app/src/FraudPrevention/MTDFPHeaders.js
+  blob_sha: 99e412b3bc548e0b693926dd795580881d634d6b
+  retrieved: true
+- type: source_file
+  path: src/Apps/W1/ClientAddIns/app/src/oauth/js/OAuthIntegration.js
+  blob_sha: 84abc11092759ee9c5dc6dca1cf018aed8f0d1b2
+  retrieved: true
+- type: source_file
+  path: src/Apps/W1/EDocument/App/src/ControlAddIn/script.js
+  blob_sha: 43c6a88eb4865cb0badc72453c7e33f320ba53a4
+  retrieved: true
+- type: source_file
+  path: src/Apps/W1/EDocument/App/src/ControlAddIn/startup.js
+  blob_sha: e824a2bec7909224c0d01de375fda022b4832f7d
+  retrieved: true

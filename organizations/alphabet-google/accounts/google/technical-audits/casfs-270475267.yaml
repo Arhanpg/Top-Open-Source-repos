@@ -1,0 +1,111 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:20:36+00:00'
+evidence_fingerprint: 2d9100a998788e8195c8ece73749c2ea125792621c828ef98ab2274fcde51b02
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/casfs
+  repository_id: 270475267
+  url: https://github.com/google/casfs
+  description: Content-addressable storage, implemented over pyfilesystem2.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-06-17T20:35:46Z'
+  stars: 17
+  readme_url: https://github.com/google/casfs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 297d2d446037291daa2dde2ab7a8e19b65220c40
+  manifest_paths:
+  - Makefile
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - casfs/__init__.py
+  - casfs/_version.py
+  - casfs/base.py
+  - casfs/util.py
+  repository_tree:
+    status: captured
+    sha: 64219891a73c8f1c925961a1e13ef7cd151b0c4f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CASFS is a content-addressable filestore library, built on pyfilesystem2. CASFS was inspired by hashfs.
+  why_used: Content-addressable storage, implemented over pyfilesystem2.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - sphinx
+    - sphinx_rtd_theme
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: casfs/__init__.py,
+    casfs/_version.py, casfs/base.py, casfs/util.py'
+  setup_and_usage:
+  - 'Installation and Usage: Install CASFS via pip:'
+  - 'Installation and Usage: Full documentation for CASFS lives at [Read The'
+  - 'Installation and Usage: Docs](https://casfs.readthedocs.io/en/latest).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/casfs/blob/master/README.md
+  path: README.md
+  blob_sha: 297d2d446037291daa2dde2ab7a8e19b65220c40
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2ef93f6f355af8cfbbddc664f8e064af0289d6d5
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 62941b212388a2c07660ab6918de79ba9d1e758b
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 9f3104964fa294ee55e7ad08e985b43fe14e79f7
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 004be74d96a3f710283a3818acb05552f2bcaf60
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 112296
+    Makefile: 1515
+- type: Git tree
+  status: captured
+  sha: 64219891a73c8f1c925961a1e13ef7cd151b0c4f
+  truncated: false
+- type: source_file
+  path: casfs/__init__.py
+  blob_sha: c643f95479cc878f4d72968edc6faca2ba20f556
+  retrieved: true
+- type: source_file
+  path: casfs/_version.py
+  blob_sha: 795e34ee04ac6ad00fafad1c5e2f47df99858122
+  retrieved: true
+- type: source_file
+  path: casfs/base.py
+  blob_sha: aa34efd56dc7610da541beb38bd55a1a1f46dc2b
+  retrieved: true
+- type: source_file
+  path: casfs/util.py
+  blob_sha: aa44625442b6e89fe79be7dcaaf24e15cd9ce757
+  retrieved: true

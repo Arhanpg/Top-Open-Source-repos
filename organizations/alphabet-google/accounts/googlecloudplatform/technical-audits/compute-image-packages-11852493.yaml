@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:08:12+00:00'
+evidence_fingerprint: fa2dafa2711169927669b9e72cb87f813d6bc99a261fad18b5f52b023a135554
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-image-packages
+  repository_id: 11852493
+  url: https://github.com/GoogleCloudPlatform/compute-image-packages
+  description: Packages for Google Compute Engine Linux images.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-10-28T19:42:19Z'
+  stars: 369
+  readme_url: https://github.com/GoogleCloudPlatform/compute-image-packages/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 478628edc8618d72d593360032c6bc96417bb4e9
+  manifest_paths:
+  - packages/python-google-compute-engine/setup.py
+  source_files_inspected:
+  - packages/python-google-compute-engine/google_compute_engine/accounts/accounts_daemon.py
+  - packages/python-google-compute-engine/google_compute_engine/accounts/accounts_utils.py
+  repository_tree:
+    status: captured
+    sha: b06437eddb77e6d4fb6a4196295fce08845874b0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository historically stored the collection of packages installed on Google supported Compute
+    Engine images. Documentation here summarizes these packages and points to new locations for various software
+    components.
+  why_used: Packages for Google Compute Engine Linux images.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/python-google-compute-engine/google_compute_engine/__init__.py,
+    packages/python-google-compute-engine/google_compute_engine/accounts/__init__.py, packages/python-google-compute-engine/google_compute_engine/accounts/accounts_daemon.py,
+    packages/python-google-compute-engine/google_compute_engine/accounts/accounts_utils.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-image-packages/blob/master/README.md
+  path: README.md
+  blob_sha: 478628edc8618d72d593360032c6bc96417bb4e9
+  retrieved: true
+- type: manifest
+  path: packages/python-google-compute-engine/setup.py
+  blob_sha: c30febd453248c4aab7c6b37471941ae54c27659
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 395436
+- type: Git tree
+  status: captured
+  sha: b06437eddb77e6d4fb6a4196295fce08845874b0
+  truncated: false
+- type: source_file
+  path: packages/python-google-compute-engine/google_compute_engine/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: packages/python-google-compute-engine/google_compute_engine/accounts/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: packages/python-google-compute-engine/google_compute_engine/accounts/accounts_daemon.py
+  blob_sha: ecc47d38f284fbe269993379bcabcb1e7d1ffee4
+  retrieved: true
+- type: source_file
+  path: packages/python-google-compute-engine/google_compute_engine/accounts/accounts_utils.py
+  blob_sha: 56732c539bae15385d43489a7a0d4fe5d6b31fb9
+  retrieved: true

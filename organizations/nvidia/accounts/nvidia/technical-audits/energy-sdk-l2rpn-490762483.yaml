@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:18:04+00:00'
+evidence_fingerprint: cacd88b37251d440204d339cb57babd20e3b65d143c69c15a02d19b71246c975
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/energy-sdk-l2rpn
+  repository_id: 490762483
+  url: https://github.com/NVIDIA/energy-sdk-l2rpn
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-02-11T00:20:05Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/energy-sdk-l2rpn/blob/master/nvgridui/README.md
+  readme_path: nvgridui/README.md
+  readme_sha: 6f25686eea5b9c5c9710c851ea01c2614e648e90
+  manifest_paths:
+  - nvgridui/requirements.txt
+  source_files_inspected:
+  - nvgridui/nvapp/app.py
+  - nvgridui/nvgrid/app.py
+  - nvgridui/nvapp/appLoader.py
+  repository_tree:
+    status: captured
+    sha: e13ead90e06ab1b45d227468385eb715a78e6dad
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Visualization and control tool for problems related to the L2RPN competition.
+  why_used: Visualization and control tool for problems related to the L2RPN competition.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Vue
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - black
+    - grid2op
+    - ipyleaflet
+    - ipympl
+    - ipyvuetify
+    - lightsim2grid
+    - matplotlib
+    - notebook
+    - numba
+    - voila
+    - wheel
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: nvgridui/nvapp/app.py,
+    nvgridui/nvgrid/app.py, nvgridui/nvapp/__init__.py, nvgridui/nvapp/appLoader.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/energy-sdk-l2rpn/blob/master/nvgridui/README.md
+  path: nvgridui/README.md
+  blob_sha: 6f25686eea5b9c5c9710c851ea01c2614e648e90
+  retrieved: true
+- type: manifest
+  path: nvgridui/requirements.txt
+  blob_sha: d8a7f73bf2183cc9c9eff018bd3a533185771243
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 47816
+    Vue: 17067
+    Jupyter Notebook: 1831
+    Shell: 96
+- type: Git tree
+  status: captured
+  sha: e13ead90e06ab1b45d227468385eb715a78e6dad
+  truncated: false
+- type: source_file
+  path: nvgridui/nvapp/app.py
+  blob_sha: f8f79b15c86e3550f7b98dc3c553f5fa7045f797
+  retrieved: true
+- type: source_file
+  path: nvgridui/nvgrid/app.py
+  blob_sha: d83247664b5c1bf6821faae376eb6b1c8384ce4b
+  retrieved: true
+- type: source_file
+  path: nvgridui/nvapp/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: nvgridui/nvapp/appLoader.py
+  blob_sha: fb8df9f2fdb4b8242611e7c237701310082426c0
+  retrieved: true

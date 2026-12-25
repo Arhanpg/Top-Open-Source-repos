@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:25:40+00:00'
+evidence_fingerprint: e311cb02881d15301b5ad9ff89e6735d2cbaede19350bab33d661f3252b12b01
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/boto3-s3-access-grants-plugin
+  repository_id: 782673044
+  url: https://github.com/aws/boto3-s3-access-grants-plugin
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-25T20:35:58Z'
+  stars: 7
+  readme_url: https://github.com/aws/boto3-s3-access-grants-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dfbe6cbcd82abb6b52c4bbdf719cc3212ec3f381
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - aws_s3_access_grants_boto3_plugin/cache/access_denied_cache.py
+  - aws_s3_access_grants_boto3_plugin/cache/access_grants_cache.py
+  repository_tree:
+    status: captured
+    sha: 5be0039df25c0abb7e74ef90569e26c29b540116
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon S3 Access Grants Plugin provides the functionality to enable S3 customers to configure S3 ACCESS
+    GRANTS as a permission layer on top of the S3 Clients.
+  why_used: Amazon S3 Access Grants Plugin provides the functionality to enable S3 customers to configure S3 ACCESS
+    GRANTS as a permission layer on top of the S3 Clients.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - botocore
+    - cacheout
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws_s3_access_grants_boto3_plugin/__init__.py,
+    aws_s3_access_grants_boto3_plugin/cache/__init__.py, aws_s3_access_grants_boto3_plugin/cache/access_denied_cache.py,
+    aws_s3_access_grants_boto3_plugin/cache/access_grants_cache.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/boto3-s3-access-grants-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: dfbe6cbcd82abb6b52c4bbdf719cc3212ec3f381
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: d64c5b75fc0355c0b92514c493e4faf86664d8a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 35334
+- type: Git tree
+  status: captured
+  sha: 5be0039df25c0abb7e74ef90569e26c29b540116
+  truncated: false
+- type: source_file
+  path: aws_s3_access_grants_boto3_plugin/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: aws_s3_access_grants_boto3_plugin/cache/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: aws_s3_access_grants_boto3_plugin/cache/access_denied_cache.py
+  blob_sha: 1bec0d74c26a647a5c51d5592bc31d634d951b46
+  retrieved: true
+- type: source_file
+  path: aws_s3_access_grants_boto3_plugin/cache/access_grants_cache.py
+  blob_sha: 898ff6076afb9e3a215fd5002c5ae7056cf50405
+  retrieved: true

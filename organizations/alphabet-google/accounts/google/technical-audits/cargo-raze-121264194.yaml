@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:17:00+00:00'
+evidence_fingerprint: 161498d37b78e0f98a38f359a1f25ad5c207a66f88a8c6fd17a80a1bf6db9ec2
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cargo-raze
+  repository_id: 121264194
+  url: https://github.com/google/cargo-raze
+  description: Generate Bazel BUILD from Cargo dependencies!
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-22T18:03:10Z'
+  stars: 479
+  readme_url: https://github.com/google/cargo-raze/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ac2418e027dc782c88536cb387aec4d630c855cd
+  manifest_paths:
+  - impl/Cargo.toml
+  - examples/remote/binary_dependencies/Cargo.toml
+  - examples/remote/build_dependencies/Cargo.toml
+  - examples/remote/cargo_workspace/Cargo.toml
+  - examples/remote/complicated_cargo_library/Cargo.toml
+  - examples/remote/dev_dependencies/Cargo.toml
+  source_files_inspected:
+  - impl/src/lib.rs
+  - tools/dump_metadata/src/lib.rs
+  - impl/src/bin/cargo-raze.rs
+  repository_tree:
+    status: captured
+    sha: 3fca418be8455e483cce9a2221551dd1a5b28d24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**cargo-raze is currently an unmaintained and unsupported product**.'
+  why_used: Generate Bazel BUILD from Cargo dependencies!
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Starlark
+    - Shell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - anyhow
+    - camino
+    - cargo-clone-crate
+    - cargo-lock
+    - cargo-platform
+    - cargo_metadata
+    - cargo_toml
+    - cfg-expr
+    - crates-index
+    - ctor
+    - docopt
+    - ferris-says
+    - flate2
+    - glob
+    - hamcrest2
+    - httpmock
+    - indoc
+    - itertools
+    - lazy_static
+    - libloading
+    - log
+    - pathdiff
+    - regex
+    - rustc-serialize
+    - security-framework-sys
+    - semver
+    - serde
+    - serde_derive
+    - serde_json
+    - slug
+    - spdx
+    - specs
+    - tar
+    - tempfile
+    - tera
+    - toml
+    - url
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: impl/src/lib.rs, impl/src/testing/cargo_tree/per_platform_features/src/lib.rs,
+    tools/dump_metadata/src/lib.rs, impl/src/bin/cargo-raze.rs'
+  setup_and_usage:
+  - 'Usage: cargo-raze can generate buildable targets in one of two modes: Vendoring, or'
+  - 'Usage: Non-Vendoring. In the vendoring mode, developers use the common cargo vendor'
+  - 'Usage: subcommand to retrieve the dependencies indicated by their workspace Cargo.toml into'
+  - 'Usage: directories that cargo-raze then populates with BUILD files. In the'
+  - 'Usage: non-vendoring mode, cargo-raze generates a flat list of BUILD files, and a'
+  - 'Usage: workspace-level macro that can be invoked in the WORKSPACE file to pull down the'
+  - 'Usage: dependencies automatically in similar fashion to Cargo itself.'
+  - 'Usage: In both cases, the first step is to decide where to situate the Cargo'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cargo-raze/blob/main/README.md
+  path: README.md
+  blob_sha: ac2418e027dc782c88536cb387aec4d630c855cd
+  retrieved: true
+- type: manifest
+  path: impl/Cargo.toml
+  blob_sha: 9dd6dd992d094cd84d97fafbfef0dc9fdc44108f
+  retrieved: true
+- type: manifest
+  path: examples/remote/binary_dependencies/Cargo.toml
+  blob_sha: cf53ba734826af1951c8f9909ed4f7f1b8f3ba7f
+  retrieved: true
+- type: manifest
+  path: examples/remote/build_dependencies/Cargo.toml
+  blob_sha: 0ccaf2d13add80c886207cef05cdfd9c941a0d76
+  retrieved: true
+- type: manifest
+  path: examples/remote/cargo_workspace/Cargo.toml
+  blob_sha: 6148737d2c235aae297363229dfc763e554ffcce
+  retrieved: true
+- type: manifest
+  path: examples/remote/complicated_cargo_library/Cargo.toml
+  blob_sha: bb1d4ab577e31ffc150e02e8a4c5109687e24a26
+  retrieved: true
+- type: manifest
+  path: examples/remote/dev_dependencies/Cargo.toml
+  blob_sha: 250bdb285425e8c7fa4b8a9ff50a476345222600
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 234717
+    Starlark: 12529
+    Shell: 5794
+    Batchfile: 1028
+- type: Git tree
+  status: captured
+  sha: 3fca418be8455e483cce9a2221551dd1a5b28d24
+  truncated: false
+- type: source_file
+  path: impl/src/lib.rs
+  blob_sha: ef7434603eeacdab668aa2482d432e1d148115ef
+  retrieved: true
+- type: source_file
+  path: impl/src/testing/cargo_tree/per_platform_features/src/lib.rs
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: tools/dump_metadata/src/lib.rs
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: impl/src/bin/cargo-raze.rs
+  blob_sha: c58ba97eee3100420ac5b38ce526305c65bf393e
+  retrieved: true

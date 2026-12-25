@@ -1,0 +1,116 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:07:24+00:00'
+evidence_fingerprint: fbcde1df87694e57d7e2db200ad623682c8d514ec318c346eae1cc7635e30f4b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-greengrass-edge-connector-for-kinesis-video-stream
+  repository_id: 424037442
+  url: https://github.com/awslabs/aws-iot-greengrass-edge-connector-for-kinesis-video-stream
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-16T01:12:40Z'
+  stars: 23
+  readme_url: https://github.com/awslabs/aws-iot-greengrass-edge-connector-for-kinesis-video-stream/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aa5b3b501c86566eee7785701cc37332b5a906e6
+  manifest_paths:
+  - build.gradle
+  source_files_inspected:
+  - src/main/java/com/aws/iot/edgeconnectorforkvs/controller/HistoricalVideoController.java
+  - src/main/java/com/aws/iot/edgeconnectorforkvs/controller/LiveVideoStreamingController.java
+  - src/main/java/com/aws/iot/edgeconnectorforkvs/controller/RecordingController.java
+  - src/main/java/com/aws/iot/edgeconnectorforkvs/dataaccessor/KvsClient.java
+  repository_tree:
+    status: captured
+    sha: f2e6a385ff7d340cc0f965dda7cedf3bf05324db
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS IoT Greengrass Edge Connector for Kinesis Video Streams is a reference design of a Greengrass v2
+    Component for ingesting video from the edge to AWS Kinesis Video Streams. The Component connects to IP Cameras
+    within the same network, reads the feed via RTSP and uploads the video fragments to AWS Kinesis Video Streams.
+    This component supports features like Edge Video Caching, Scheduled Video Recording, Scheduled Video Uploading,
+    Live Streaming and Historical Video Uploading via MQTT.
+  why_used: AWS IoT Greengrass Edge Connector for Kinesis Video Streams is a reference design of a Greengrass v2
+    Component for ingesting video from the edge to AWS Kinesis Video Streams. The Component connects to IP Cameras
+    within the same network, reads the feed via RTSP and uploads the video fragments to AWS Kinesis Video Streams.
+    This component supports features like Edge Video Caching, Scheduled Video Recording, Scheduled Video Uploading,
+    Live Streaming and Historical Video Uploading via MQTT.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/aws/iot/edgeconnectorforkvs/controller/HistoricalVideoController.java,
+    src/main/java/com/aws/iot/edgeconnectorforkvs/controller/LiveVideoStreamingController.java, src/main/java/com/aws/iot/edgeconnectorforkvs/controller/RecordingController.java,
+    src/main/java/com/aws/iot/edgeconnectorforkvs/dataaccessor/KvsClient.java'
+  setup_and_usage:
+  - 'Getting Started: Please follow the Getting Started guide to bootstrap resources like SiteWise Models, Assets
+    and Secrets in your AWS account which are used by the Edge Connector for KVS Component. Then follow the below
+    steps to deploy the EdgeConnectorForKVS component on your Greengrass core device'
+  - 'Getting Started: 1. Sign in to the AWS Greengrass Console. In the navigation menu, choose **Components**.'
+  - 'Getting Started: 2. On the **Components** page, on the **Public components** tab, select aws.iot.EdgeConnectorForKVS
+    .'
+  - 'Getting Started: 3. On the **aws.iot.EdgeConnectorForKVS** page, choose **Deploy**.'
+  - 'Getting Started: 4. On the **Add to deployment** popup, select an existing deployment group that was created
+    when you installed the Greeengrass core software (Nucleus), then choose **Next**.'
+  - 'Getting Started: 5. On the **Specify target**, you do not need to update any options, simply choose **Next**.'
+  - 'Getting Started: 6. On the **Select components** page, verify that the **aws.iot.EdgeConnectorForKVS** component
+    is selected, and choose **Next**.'
+  - 'Getting Started: 7. On the **Configure components** page, select the **aws.iot.EdgeConnectorForKVS**, and choose
+    **Configure component** from the top right of the menu. This will open the **Configuration update** page.'
+  limitations:
+  - 'Platform: This component requires that the Greengrass device be running a Linux operating system. It supports
+    all architectures supported by Greengrass.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-greengrass-edge-connector-for-kinesis-video-stream/blob/main/README.md
+  path: README.md
+  blob_sha: aa5b3b501c86566eee7785701cc37332b5a906e6
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: e387e215dbf342972255a819e4c14c3388b54d79
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 905582
+    Python: 20165
+- type: Git tree
+  status: captured
+  sha: f2e6a385ff7d340cc0f965dda7cedf3bf05324db
+  truncated: false
+- type: source_file
+  path: src/main/java/com/aws/iot/edgeconnectorforkvs/controller/HistoricalVideoController.java
+  blob_sha: 088055a53cbccb625938deb4b983f8cb3a136fff
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/aws/iot/edgeconnectorforkvs/controller/LiveVideoStreamingController.java
+  blob_sha: bab774068efbe279c8369ae416c8246f542c3358
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/aws/iot/edgeconnectorforkvs/controller/RecordingController.java
+  blob_sha: 82f99cb645173b038750ab81707748493a1c8eda
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/aws/iot/edgeconnectorforkvs/dataaccessor/KvsClient.java
+  blob_sha: 9a8fbe9c47ba2c7b17543a18751a622249c47832
+  retrieved: true

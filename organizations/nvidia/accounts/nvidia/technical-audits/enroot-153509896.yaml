@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:19:16+00:00'
+evidence_fingerprint: 4314120d4fe349855f509ce403598f288340be0185b5616ce9d7c8efa367a364
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/enroot
+  repository_id: 153509896
+  url: https://github.com/NVIDIA/enroot
+  description: A simple yet powerful tool to turn traditional container/OS images into unprivileged sandboxes.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T17:02:44Z'
+  stars: 1135
+  readme_url: https://github.com/NVIDIA/enroot/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 77b1d6bf5a4cac85642d4521244345748bec4d69
+  manifest_paths:
+  - Makefile
+  - deps/Makefile
+  source_files_inspected:
+  - deps/libbsd/src/closefrom.c
+  - deps/libbsd/src/fparseln.c
+  - deps/libbsd/src/strtoi.c
+  - deps/libbsd/src/strtonum.c
+  repository_tree:
+    status: captured
+    sha: 560f0d096cb14f1787c6b650bc67961f7c58c8bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A simple, yet powerful tool to turn traditional container/OS images into unprivileged sandboxes.
+  why_used: A simple yet powerful tool to turn traditional container/OS images into unprivileged sandboxes.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - C
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deps/libbsd/src/closefrom.c,
+    deps/libbsd/src/fparseln.c, deps/libbsd/src/strtoi.c, deps/libbsd/src/strtonum.c'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: When reporting a security issue, do not create an issue or file a pull request.'
+  - 'Reporting Security Issues: Instead, disclose the issue responsibly by sending an email to psirt nvidia.com.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/enroot/blob/main/README.md
+  path: README.md
+  blob_sha: 77b1d6bf5a4cac85642d4521244345748bec4d69
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: f5c6d7be623dc7e5aa6c894a762c1df9a88b3758
+  retrieved: true
+- type: manifest
+  path: deps/Makefile
+  blob_sha: 193d180d989289602864636e00d06a50d6c3d62b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 123322
+    C: 87990
+    Makefile: 7308
+- type: Git tree
+  status: captured
+  sha: 560f0d096cb14f1787c6b650bc67961f7c58c8bd
+  truncated: false
+- type: source_file
+  path: deps/libbsd/src/closefrom.c
+  blob_sha: 9cd2fecb0b13876fcd20fd0ef1fbbf1c971bf25a
+  retrieved: true
+- type: source_file
+  path: deps/libbsd/src/fparseln.c
+  blob_sha: 6eada04ff2160da14fbffbce150647a4ff554d04
+  retrieved: true
+- type: source_file
+  path: deps/libbsd/src/strtoi.c
+  blob_sha: 9e3771db4f288b2fbc43360a62e035355e77dac8
+  retrieved: true
+- type: source_file
+  path: deps/libbsd/src/strtonum.c
+  blob_sha: 2fa0fcffb80923cba36938949c907a340ffbcfe0
+  retrieved: true

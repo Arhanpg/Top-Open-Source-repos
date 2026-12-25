@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:25:16+00:00'
+evidence_fingerprint: 2564aab82deea919745e3cbca2bf008f8032a9c4e39f743c6878363cb537b9fd
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/fission
+  repository_id: 211952632
+  url: https://github.com/NVIDIA/fission
+  description: Go package enabling the implementation of a multi-threaded low-level FUSE file system.
+  default_branch: development
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-04T01:52:07Z'
+  stars: 12
+  readme_url: https://github.com/NVIDIA/fission/blob/development/README.md
+  readme_path: README.md
+  readme_sha: 821b688458bee43e5334c91e16bc7ed022e4f80d
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - examples/fission-hellofs/Makefile
+  - examples/fission-ramfs/Makefile
+  - examples/fission-s3rofs/Makefile
+  source_files_inspected:
+  - api.go
+  - callbacks.go
+  - volume.go
+  repository_tree:
+    status: captured
+    sha: 45c1acf32829dd504776c4f42b157d04a39e706b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Go package enabling the implementation of a multi-threaded low-level FUSE file system.
+  why_used: Go package enabling the implementation of a multi-threaded low-level FUSE file system.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Dockerfile
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/NVIDIA/cstruct
+    - github.com/NVIDIA/sortedmap
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api.go, callbacks.go,
+    volume.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/fission/blob/development/README.md
+  path: README.md
+  blob_sha: 821b688458bee43e5334c91e16bc7ed022e4f80d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 75b984ba292fc7563b20b6005fecbc58846fd332
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 4c1165a3c70802fc541f2ce02f794b5d54a8ed8f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8b2d57f453b1a7dce63853080ca2b0bddf70ebac
+  retrieved: true
+- type: manifest
+  path: examples/fission-hellofs/Makefile
+  blob_sha: a4df958e5ef98d383177758c68f8cdb7f48d6bc0
+  retrieved: true
+- type: manifest
+  path: examples/fission-ramfs/Makefile
+  blob_sha: a4df958e5ef98d383177758c68f8cdb7f48d6bc0
+  retrieved: true
+- type: manifest
+  path: examples/fission-s3rofs/Makefile
+  blob_sha: c5f46db83b056d2a2ce2a5b0d7c4a44f193978c2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 120419
+    Dockerfile: 2164
+    Makefile: 1387
+- type: Git tree
+  status: captured
+  sha: 45c1acf32829dd504776c4f42b157d04a39e706b
+  truncated: false
+- type: source_file
+  path: api.go
+  blob_sha: a9be37fedfa854b03c1970eaeea6ca097f266531
+  retrieved: true
+- type: source_file
+  path: callbacks.go
+  blob_sha: 802955fd303da455570387d071c700d8d0b41bcc
+  retrieved: true
+- type: source_file
+  path: volume.go
+  blob_sha: d32731a83b410224280e427cc2994379c967ebdb
+  retrieved: true

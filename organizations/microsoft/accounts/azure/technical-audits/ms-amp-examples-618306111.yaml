@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:16:28+00:00'
+evidence_fingerprint: 428a5c419817ed6e7673a9b7ff25e8bd8dab02864a1ff89e694969ee3d7a80c9
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MS-AMP-Examples
+  repository_id: 618306111
+  url: https://github.com/Azure/MS-AMP-Examples
+  description: Examples for MS-AMP package.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-17T18:25:16Z'
+  stars: 30
+  readme_url: https://github.com/Azure/MS-AMP-Examples/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b0b060d85bfff323022cc9568d7a460027ab3198
+  manifest_paths:
+  - deit/requirements.txt
+  - Swin-Transformer/requirements.txt
+  source_files_inspected:
+  - common/stat_communication.py
+  - common/te_utils.py
+  - deit/run.sh
+  - gpt3/prepare_wikipedia.sh
+  repository_tree:
+    status: captured
+    sha: 4c247e8b9bfd16b63aa34bf6160db59cf9953f87
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains various training examples including DeiT, Swin-Transformer, RoBERTa and GPT-3
+    that use MS-AMP.
+  why_used: Examples for MS-AMP package.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - fvcore
+    - opencv-python
+    - pyyaml
+    - scipy
+    - termcolor
+    - timm
+    - yacs
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: common/stat_communication.py,
+    common/te_utils.py, deit/run.sh, gpt3/prepare_wikipedia.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MS-AMP-Examples/blob/main/README.md
+  path: README.md
+  blob_sha: b0b060d85bfff323022cc9568d7a460027ab3198
+  retrieved: true
+- type: manifest
+  path: deit/requirements.txt
+  blob_sha: a9d40082a7db5195bc6f4a057c3ef8223f9eda6a
+  retrieved: true
+- type: manifest
+  path: Swin-Transformer/requirements.txt
+  blob_sha: 67337621586971ead6db774b7aa6bf6da93c2319
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 25308
+    Python: 10091
+- type: Git tree
+  status: captured
+  sha: 4c247e8b9bfd16b63aa34bf6160db59cf9953f87
+  truncated: false
+- type: source_file
+  path: common/stat_communication.py
+  blob_sha: 032de338c75172b42879d342baa96eb378cf8a5d
+  retrieved: true
+- type: source_file
+  path: common/te_utils.py
+  blob_sha: ae94d1778baea906da257f171e0ce49d276c116f
+  retrieved: true
+- type: source_file
+  path: deit/run.sh
+  blob_sha: e45913156dfba1178633d3cdbf7f74dcd710eff6
+  retrieved: true
+- type: source_file
+  path: gpt3/prepare_wikipedia.sh
+  blob_sha: 84a77fa5024345f4e8652908a79f0cd5f18305cc
+  retrieved: true

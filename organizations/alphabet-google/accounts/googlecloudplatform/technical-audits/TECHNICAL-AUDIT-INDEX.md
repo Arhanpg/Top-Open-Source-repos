@@ -1,11 +1,11 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-25T09:42:32+00:00
+Updated: 2026-12-25T20:26:57+00:00
 
 ## Status counts
 
-- evidence_only: 419
-- insufficient_evidence: 5
+- evidence_only: 439
+- insufficient_evidence: 6
 
 ## Repository dossiers
 
@@ -413,6 +413,27 @@ Updated: 2026-12-25T09:42:32+00:00
 | compute-centos5-drivers-65237157 | evidence_only | [compute-centos5-drivers-65237157.md](compute-centos5-drivers-65237157.md) | [compute-centos5-drivers-65237157.yaml](compute-centos5-drivers-65237157.yaml) |
 | compute-class-api-1087177428 | evidence_only | [compute-class-api-1087177428.md](compute-class-api-1087177428.md) | [compute-class-api-1087177428.yaml](compute-class-api-1087177428.yaml) |
 | compute-custom-boot-images-158264744 | evidence_only | [compute-custom-boot-images-158264744.md](compute-custom-boot-images-158264744.md) | [compute-custom-boot-images-158264744.yaml](compute-custom-boot-images-158264744.yaml) |
+| compute-daisy-275234136 | evidence_only | [compute-daisy-275234136.md](compute-daisy-275234136.md) | [compute-daisy-275234136.yaml](compute-daisy-275234136.yaml) |
+| compute-engine-service-proxy-agent-345620889 | insufficient_evidence | [compute-engine-service-proxy-agent-345620889.md](compute-engine-service-proxy-agent-345620889.md) | [compute-engine-service-proxy-agent-345620889.yaml](compute-engine-service-proxy-agent-345620889.yaml) |
+| compute-getting-started-javascript-6990569 | evidence_only | [compute-getting-started-javascript-6990569.md](compute-getting-started-javascript-6990569.md) | [compute-getting-started-javascript-6990569.yaml](compute-getting-started-javascript-6990569.yaml) |
+| compute-gpu-installation-401284293 | evidence_only | [compute-gpu-installation-401284293.md](compute-gpu-installation-401284293.md) | [compute-gpu-installation-401284293.yaml](compute-gpu-installation-401284293.yaml) |
+| compute-gpu-monitoring-375264074 | evidence_only | [compute-gpu-monitoring-375264074.md](compute-gpu-monitoring-375264074.md) | [compute-gpu-monitoring-375264074.yaml](compute-gpu-monitoring-375264074.yaml) |
+| compute-image-import-479555952 | evidence_only | [compute-image-import-479555952.md](compute-image-import-479555952.md) | [compute-image-import-479555952.yaml](compute-image-import-479555952.yaml) |
+| compute-image-packages-11852493 | evidence_only | [compute-image-packages-11852493.md](compute-image-packages-11852493.md) | [compute-image-packages-11852493.yaml](compute-image-packages-11852493.yaml) |
+| compute-image-tools-81856040 | evidence_only | [compute-image-tools-81856040.md](compute-image-tools-81856040.md) | [compute-image-tools-81856040.yaml](compute-image-tools-81856040.yaml) |
+| compute-image-windows-31079594 | evidence_only | [compute-image-windows-31079594.md](compute-image-windows-31079594.md) | [compute-image-windows-31079594.yaml](compute-image-windows-31079594.yaml) |
+| compute-internal-loadbalancer-48621107 | evidence_only | [compute-internal-loadbalancer-48621107.md](compute-internal-loadbalancer-48621107.md) | [compute-internal-loadbalancer-48621107.yaml](compute-internal-loadbalancer-48621107.yaml) |
+| compute-logstash-install-shell-13163459 | evidence_only | [compute-logstash-install-shell-13163459.md](compute-logstash-install-shell-13163459.md) | [compute-logstash-install-shell-13163459.yaml](compute-logstash-install-shell-13163459.yaml) |
+| compute-logstash-packaging-shell-13162923 | evidence_only | [compute-logstash-packaging-shell-13162923.md](compute-logstash-packaging-shell-13162923.md) | [compute-logstash-packaging-shell-13162923.yaml](compute-logstash-packaging-shell-13162923.yaml) |
+| compute-migration-scripts-400439235 | evidence_only | [compute-migration-scripts-400439235.md](compute-migration-scripts-400439235.md) | [compute-migration-scripts-400439235.yaml](compute-migration-scripts-400439235.yaml) |
+| compute-phabricator-60823503 | evidence_only | [compute-phabricator-60823503.md](compute-phabricator-60823503.md) | [compute-phabricator-60823503.yaml](compute-phabricator-60823503.yaml) |
+| compute-sabayon-image-builder-28194176 | evidence_only | [compute-sabayon-image-builder-28194176.md](compute-sabayon-image-builder-28194176.md) | [compute-sabayon-image-builder-28194176.yaml](compute-sabayon-image-builder-28194176.yaml) |
+| compute-ssh-diagnostic-sh-21248021 | evidence_only | [compute-ssh-diagnostic-sh-21248021.md](compute-ssh-diagnostic-sh-21248021.md) | [compute-ssh-diagnostic-sh-21248021.yaml](compute-ssh-diagnostic-sh-21248021.yaml) |
+| compute-video-demo-ansible-17640520 | evidence_only | [compute-video-demo-ansible-17640520.md](compute-video-demo-ansible-17640520.md) | [compute-video-demo-ansible-17640520.yaml](compute-video-demo-ansible-17640520.yaml) |
+| compute-video-demo-chef-20573616 | evidence_only | [compute-video-demo-chef-20573616.md](compute-video-demo-chef-20573616.md) | [compute-video-demo-chef-20573616.yaml](compute-video-demo-chef-20573616.yaml) |
+| compute-video-demo-puppet-20573124 | evidence_only | [compute-video-demo-puppet-20573124.md](compute-video-demo-puppet-20573124.md) | [compute-video-demo-puppet-20573124.yaml](compute-video-demo-puppet-20573124.yaml) |
+| compute-video-demo-salt-17379168 | evidence_only | [compute-video-demo-salt-17379168.md](compute-video-demo-salt-17379168.md) | [compute-video-demo-salt-17379168.yaml](compute-video-demo-salt-17379168.yaml) |
+| compute-virtual-ethernet-freebsd-593871859 | evidence_only | [compute-virtual-ethernet-freebsd-593871859.md](compute-virtual-ethernet-freebsd-593871859.md) | [compute-virtual-ethernet-freebsd-593871859.yaml](compute-virtual-ethernet-freebsd-593871859.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |
 | dataflowpythonsdk-52123243 | evidence_only | [dataflowpythonsdk-52123243.md](dataflowpythonsdk-52123243.md) | [dataflowpythonsdk-52123243.yaml](dataflowpythonsdk-52123243.yaml) |

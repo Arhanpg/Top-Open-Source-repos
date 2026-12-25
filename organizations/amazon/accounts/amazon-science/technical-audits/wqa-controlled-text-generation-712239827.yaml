@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:04:20+00:00'
+evidence_fingerprint: 13ae3c67d6ccc31c9889a8cd0434bcc0340d057576574dfb6358bff692598e02
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/wqa-controlled-text-generation
+  repository_id: 712239827
+  url: https://github.com/amazon-science/wqa-controlled-text-generation
+  description: null
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-31T05:14:14Z'
+  stars: 6
+  readme_url: https://github.com/amazon-science/wqa-controlled-text-generation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 319becb8eb5c5fa058075badfe95b87151b4faf6
+  manifest_paths: []
+  source_files_inspected:
+  - src/finetune_gpt2.py
+  - src/generate.py
+  - src/model.py
+  - src/train.py
+  repository_tree:
+    status: captured
+    sha: 51203b62d7221af7f1be7603c5ea60bcdc30b5bd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the code repository for our paper submitted to ACL 2023: Controlled Text Generation with Hidden
+    Representation Transformations'
+  why_used: 'This is the code repository for our paper submitted to ACL 2023: Controlled Text Generation with Hidden
+    Representation Transformations'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/finetune_gpt2.py,
+    src/generate.py, src/model.py, src/train.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/wqa-controlled-text-generation/blob/main/README.md
+  path: README.md
+  blob_sha: 319becb8eb5c5fa058075badfe95b87151b4faf6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 40015
+    Shell: 16
+- type: Git tree
+  status: captured
+  sha: 51203b62d7221af7f1be7603c5ea60bcdc30b5bd
+  truncated: false
+- type: source_file
+  path: src/finetune_gpt2.py
+  blob_sha: 569ceca0b8c269eda7d6022ba85047f66cb3ef65
+  retrieved: true
+- type: source_file
+  path: src/generate.py
+  blob_sha: 3e798168342898075cb439ecd3027e1fa8149322
+  retrieved: true
+- type: source_file
+  path: src/model.py
+  blob_sha: 61d300088829d333b95e219df7a5b56e5c80e314
+  retrieved: true
+- type: source_file
+  path: src/train.py
+  blob_sha: 02f66b0ff652b54df45aa87294d798c83d7568ca
+  retrieved: true

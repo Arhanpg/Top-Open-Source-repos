@@ -1,10 +1,10 @@
 # Technical audits — google
 
-Updated: 2026-12-25T09:42:46+00:00
+Updated: 2026-12-25T20:26:42+00:00
 
 ## Status counts
 
-- evidence_only: 425
+- evidence_only: 447
 - insufficient_evidence: 10
 - manual_reviewed: 8
 
@@ -372,6 +372,28 @@ Updated: 2026-12-25T09:42:46+00:00
 | calliope-paper-robot-531466875 | evidence_only | [calliope-paper-robot-531466875.md](calliope-paper-robot-531466875.md) | [calliope-paper-robot-531466875.yaml](calliope-paper-robot-531466875.yaml) |
 | cameraraw-22998478 | evidence_only | [cameraraw-22998478.md](cameraraw-22998478.md) | [cameraraw-22998478.yaml](cameraraw-22998478.yaml) |
 | cameratrapai-853459855 | evidence_only | [cameratrapai-853459855.md](cameratrapai-853459855.md) | [cameratrapai-853459855.yaml](cameratrapai-853459855.yaml) |
+| cameraview-64904916 | evidence_only | [cameraview-64904916.md](cameraview-64904916.md) | [cameraview-64904916.yaml](cameraview-64904916.yaml) |
+| campaign-manager-bulk-uploader-169333073 | evidence_only | [campaign-manager-bulk-uploader-169333073.md](campaign-manager-bulk-uploader-169333073.md) | [campaign-manager-bulk-uploader-169333073.yaml](campaign-manager-bulk-uploader-169333073.yaml) |
+| canvas-5-polyfill-19249911 | evidence_only | [canvas-5-polyfill-19249911.md](canvas-5-polyfill-19249911.md) | [canvas-5-polyfill-19249911.yaml](canvas-5-polyfill-19249911.yaml) |
+| cap-library-24733952 | evidence_only | [cap-library-24733952.md](cap-library-24733952.md) | [cap-library-24733952.yaml](cap-library-24733952.yaml) |
+| capillary-135332674 | evidence_only | [capillary-135332674.md](capillary-135332674.md) | [capillary-135332674.yaml](capillary-135332674.yaml) |
+| capirca-40198544 | evidence_only | [capirca-40198544.md](capirca-40198544.md) | [capirca-40198544.yaml](capirca-40198544.yaml) |
+| capsem-1064830827 | evidence_only | [capsem-1064830827.md](capsem-1064830827.md) | [capsem-1064830827.yaml](capsem-1064830827.yaml) |
+| capsicum-linux-13300800 | evidence_only | [capsicum-linux-13300800.md](capsicum-linux-13300800.md) | [capsicum-linux-13300800.yaml](capsicum-linux-13300800.yaml) |
+| capsicum-man-pages-19615989 | evidence_only | [capsicum-man-pages-19615989.md](capsicum-man-pages-19615989.md) | [capsicum-man-pages-19615989.yaml](capsicum-man-pages-19615989.yaml) |
+| capsicum-test-13300808 | evidence_only | [capsicum-test-13300808.md](capsicum-test-13300808.md) | [capsicum-test-13300808.yaml](capsicum-test-13300808.yaml) |
+| capslock-670375499 | evidence_only | [capslock-670375499.md](capslock-670375499.md) | [capslock-670375499.yaml](capslock-670375499.yaml) |
+| capture-thread-88765346 | evidence_only | [capture-thread-88765346.md](capture-thread-88765346.md) | [capture-thread-88765346.yaml](capture-thread-88765346.yaml) |
+| carfac-11507786 | evidence_only | [carfac-11507786.md](carfac-11507786.md) | [carfac-11507786.yaml](carfac-11507786.yaml) |
+| cargo-raze-121264194 | evidence_only | [cargo-raze-121264194.md](cargo-raze-121264194.md) | [cargo-raze-121264194.yaml](cargo-raze-121264194.yaml) |
+| cartoonset-126048285 | evidence_only | [cartoonset-126048285.md](cartoonset-126048285.md) | [cartoonset-126048285.yaml](cartoonset-126048285.yaml) |
+| casa-android-574976165 | evidence_only | [casa-android-574976165.md](casa-android-574976165.md) | [casa-android-574976165.yaml](casa-android-574976165.yaml) |
+| casfs-270475267 | evidence_only | [casfs-270475267.md](casfs-270475267.md) | [casfs-270475267.yaml](casfs-270475267.yaml) |
+| casimir-1021706517 | evidence_only | [casimir-1021706517.md](casimir-1021706517.md) | [casimir-1021706517.yaml](casimir-1021706517.yaml) |
+| cassowary-dart-161100035 | evidence_only | [cassowary-dart-161100035.md](cassowary-dart-161100035.md) | [cassowary-dart-161100035.yaml](cassowary-dart-161100035.yaml) |
+| cast-moderator-centipede-557281329 | evidence_only | [cast-moderator-centipede-557281329.md](cast-moderator-centipede-557281329.md) | [cast-moderator-centipede-557281329.yaml](cast-moderator-centipede-557281329.yaml) |
+| categorybuilder-133875387 | evidence_only | [categorybuilder-133875387.md](categorybuilder-133875387.md) | [categorybuilder-133875387.yaml](categorybuilder-133875387.yaml) |
+| catnip-21360081 | evidence_only | [catnip-21360081.md](catnip-21360081.md) | [catnip-21360081.yaml](catnip-21360081.yaml) |
 | causalimpact-22765467 | manual_reviewed | [causalimpact-22765467.md](causalimpact-22765467.md) | [causalimpact-22765467.yaml](causalimpact-22765467.yaml) |
 | cfu-playground-346151420 | evidence_only | [cfu-playground-346151420.md](cfu-playground-346151420.md) | [cfu-playground-346151420.yaml](cfu-playground-346151420.yaml) |
 | channelplate-5511393 | evidence_only | [channelplate-5511393.md](channelplate-5511393.md) | [channelplate-5511393.yaml](channelplate-5511393.yaml) |

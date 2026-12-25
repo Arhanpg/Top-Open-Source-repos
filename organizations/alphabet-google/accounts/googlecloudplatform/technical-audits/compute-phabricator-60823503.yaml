@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:17:08+00:00'
+evidence_fingerprint: cdf7f674e0d80936cebb79d3c718a516f6180d99e0e24ed9b596b6c17b074dfd
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-phabricator
+  repository_id: 60823503
+  url: https://github.com/GoogleCloudPlatform/compute-phabricator
+  description: Scripts for managing a Phabricator server on Google's Cloud Platform.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2016-08-01T21:19:01Z'
+  stars: 14
+  readme_url: https://github.com/GoogleCloudPlatform/compute-phabricator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: fb6e8e8d487f59df7c866522f035e54ac9df497c
+  manifest_paths:
+  - nginx/Dockerfile
+  source_files_inspected:
+  - lib/init.sh
+  - nginx/install.sh
+  - vm/configure_apache.sh
+  - vm/configure_gcloud.sh
+  repository_tree:
+    status: captured
+    sha: 7301cbfeedb8308fee0a53451240552c5c93b74a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This script tries its darndest to automate the process of setting up a Phabricator server on Google's
+    Compute Engine.
+  why_used: Scripts for managing a Phabricator server on Google's Cloud Platform.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/init.sh, nginx/install.sh,
+    vm/configure_apache.sh, vm/configure_gcloud.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-phabricator/blob/master/README.md
+  path: README.md
+  blob_sha: fb6e8e8d487f59df7c866522f035e54ac9df497c
+  retrieved: true
+- type: manifest
+  path: nginx/Dockerfile
+  blob_sha: b066f17f7305337645a07110ad7911f63285be1e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 56505
+- type: Git tree
+  status: captured
+  sha: 7301cbfeedb8308fee0a53451240552c5c93b74a
+  truncated: false
+- type: source_file
+  path: lib/init.sh
+  blob_sha: 3f47ee04412a3868beaf5f95dca63cd51f64e5d0
+  retrieved: true
+- type: source_file
+  path: nginx/install.sh
+  blob_sha: 68b7eca199cd81f0ef1f8d34d78402af94f4c3b7
+  retrieved: true
+- type: source_file
+  path: vm/configure_apache.sh
+  blob_sha: 9a5aeff9de0c27b230a72afd869b4c4602e9bbde
+  retrieved: true
+- type: source_file
+  path: vm/configure_gcloud.sh
+  blob_sha: 94efa4ef16206413139311e36f2954abf7e94b11
+  retrieved: true

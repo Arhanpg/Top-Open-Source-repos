@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:14:11+00:00'
+evidence_fingerprint: ea409ac099b62990a2ef6b1e1d9d84cca15a52176669a451ba8c21726a685652
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BANG
+  repository_id: 433711592
+  url: https://github.com/microsoft/BANG
+  description: BANG is a new pretraining model to Bridge the gap between Autoregressive (AR) and Non-autoregressive
+    (NAR) Generation. AR and NAR generation can be uniformly regarded as to what extent previous tokens can be attended,
+    and BANG bridges AR and NAR generation by designing a novel model structure for large-scale pretraining. The
+    pretrained BANG model can simultaneously support AR, NAR and semi-NAR generation to meet different requirements.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-02-06T20:57:27Z'
+  stars: 28
+  readme_url: https://github.com/microsoft/BANG/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c839c5560eeb8e0662879c3bc6e1612b1f29c23e
+  manifest_paths: []
+  source_files_inspected:
+  - bang/bang/__init__.py
+  - bang/bang/bang_AR.py
+  - bang/bang/bang_AR_NAR_mixed.py
+  - bang/bang/bang_NAR.py
+  repository_tree:
+    status: captured
+    sha: 79031b7e5411e204e9a37a2e28112abba9d87397
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo provides the code for reproducing the experiments in *BANG*. \ In the paper, we propose a new
+    pre-trained language model called BANG for sequence-to-sequence learning, which considers autoregressive, non-autoregressive
+    and semi-autoregressive generation as its pretraining tasks.
+  why_used: BANG is a new pretraining model to Bridge the gap between Autoregressive (AR) and Non-autoregressive
+    (NAR) Generation. AR and NAR generation can be uniformly regarded as to what extent previous tokens can be attended,
+    and BANG bridges AR and NAR generation by designing a novel model structure for large-scale pretraining. The
+    pretrained BANG model can simultaneously support AR, NAR and semi-NAR generation to meet different requirements.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: bang/bang/__init__.py,
+    bang/bang/bang_AR.py, bang/bang/bang_AR_NAR_mixed.py, bang/bang/bang_NAR.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BANG/blob/main/README.md
+  path: README.md
+  blob_sha: c839c5560eeb8e0662879c3bc6e1612b1f29c23e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 219546
+- type: Git tree
+  status: captured
+  sha: 79031b7e5411e204e9a37a2e28112abba9d87397
+  truncated: false
+- type: source_file
+  path: bang/bang/__init__.py
+  blob_sha: 302f47a87996a1596433154535b4b43320ab41cb
+  retrieved: true
+- type: source_file
+  path: bang/bang/bang_AR.py
+  blob_sha: 792e17ea4b5cd6d28de08fe4db5c0f6da1979485
+  retrieved: true
+- type: source_file
+  path: bang/bang/bang_AR_NAR_mixed.py
+  blob_sha: 0c6328b39bd7000f9afe291a3c6fb458427c734b
+  retrieved: true
+- type: source_file
+  path: bang/bang/bang_NAR.py
+  blob_sha: 0bef6e07c0e53f80db87e715ae19f79fd279734f
+  retrieved: true

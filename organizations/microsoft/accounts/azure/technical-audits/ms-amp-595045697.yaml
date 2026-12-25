@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:15:16+00:00'
+evidence_fingerprint: a6e3acd23d72fb39454026db60b70bfbbc82f4bf9f4f89d1786aa35c491f14f2
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MS-AMP
+  repository_id: 595045697
+  url: https://github.com/Azure/MS-AMP
+  description: Microsoft Automatic Mixed Precision Library
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-01T20:35:44Z'
+  stars: 636
+  readme_url: https://github.com/Azure/MS-AMP/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 74b4f5558166d02f2b354f642607d54adf1e9327
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  - website/package.json
+  - msamp/optim/setup.py
+  - msamp/operators/arithmetic/setup.py
+  source_files_inspected:
+  - website/src/pages/index.js
+  - website/src/components/HomepageHeader.js
+  - dockerfile/entrypoint.sh
+  - msamp/__init__.py
+  repository_tree:
+    status: captured
+    sha: 121eb8ef9ed7bb905326bac90dd14183d2958ca1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: __MS-AMP__ is an automatic mixed precision package for deep learning developed by Microsoft.
+  why_used: Microsoft Automatic Mixed Precision Library
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - JavaScript
+    - Dockerfile
+    - CMake
+    - CSS
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@docusaurus/core'
+    - '@docusaurus/preset-classic'
+    - '@docusaurus/theme-search-algolia'
+    - '@mdx-js/react'
+    - '@svgr/webpack'
+    - clsx
+    - colorlog
+    - deepspeed
+    - file-loader
+    - mpi4py
+    - prism-react-renderer
+    - react
+    - react-dom
+    - torch
+    - transformer-engine@git+https://github.com/NVIDIA/TransformerEngine.git@v1.1
+    - url-loader
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: website/src/pages/index.js,
+    website/src/components/HomepageHeader.js, dockerfile/entrypoint.sh, msamp/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MS-AMP/blob/main/README.md
+  path: README.md
+  blob_sha: 74b4f5558166d02f2b354f642607d54adf1e9327
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3565b35c26d217d1789f3a28674c90f1d8e423f3
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 7382c59b7327be9c173c8a286d826f008498fc41
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 1f68d16a06c0115f594cc9c3d93b8622420e3b91
+  retrieved: true
+- type: manifest
+  path: website/package.json
+  blob_sha: 784f4e40e830689dddabef2310684a049dc5b008
+  retrieved: true
+- type: manifest
+  path: msamp/optim/setup.py
+  blob_sha: 9d580afa7032d6bcdadb991e2ff88b95e83262eb
+  retrieved: true
+- type: manifest
+  path: msamp/operators/arithmetic/setup.py
+  blob_sha: fc5ad3692221b78f90168a35b602f5601fdd8195
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 481190
+    Cuda: 48696
+    C++: 30363
+    JavaScript: 5578
+    Dockerfile: 2967
+    CMake: 1385
+    CSS: 1356
+    Makefile: 997
+    Shell: 313
+- type: Git tree
+  status: captured
+  sha: 121eb8ef9ed7bb905326bac90dd14183d2958ca1
+  truncated: false
+- type: source_file
+  path: website/src/pages/index.js
+  blob_sha: ed968a77236a25f28665e5ebd38cf2ae78f08ed2
+  retrieved: true
+- type: source_file
+  path: website/src/components/HomepageHeader.js
+  blob_sha: 2f90951b901aca5a39d4eca48ac061b22f9fa710
+  retrieved: true
+- type: source_file
+  path: dockerfile/entrypoint.sh
+  blob_sha: 9e42135f9a46349e0d243d6c17e4a2182ab147de
+  retrieved: true
+- type: source_file
+  path: msamp/__init__.py
+  blob_sha: c0841e1c88c45c2e94292dff9ad897fcf3c8b134
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-25T09:42:42+00:00
+Updated: 2026-12-25T20:27:05+00:00
 
 ## Status counts
 
-- evidence_only: 398
+- evidence_only: 419
 
 ## Repository dossiers
 
@@ -376,6 +376,27 @@ Updated: 2026-12-25T09:42:42+00:00
 | aws-iot-core-integration-with-nvidia-deepstream-246167034 | evidence_only | [aws-iot-core-integration-with-nvidia-deepstream-246167034.md](aws-iot-core-integration-with-nvidia-deepstream-246167034.md) | [aws-iot-core-integration-with-nvidia-deepstream-246167034.yaml](aws-iot-core-integration-with-nvidia-deepstream-246167034.yaml) |
 | aws-iot-core-websockets-194748442 | evidence_only | [aws-iot-core-websockets-194748442.md](aws-iot-core-websockets-194748442.md) | [aws-iot-core-websockets-194748442.yaml](aws-iot-core-websockets-194748442.yaml) |
 | aws-iot-device-client-314410175 | evidence_only | [aws-iot-device-client-314410175.md](aws-iot-device-client-314410175.md) | [aws-iot-device-client-314410175.yaml](aws-iot-device-client-314410175.yaml) |
+| aws-iot-expresslink-library-arduino-588589870 | evidence_only | [aws-iot-expresslink-library-arduino-588589870.md](aws-iot-expresslink-library-arduino-588589870.md) | [aws-iot-expresslink-library-arduino-588589870.yaml](aws-iot-expresslink-library-arduino-588589870.yaml) |
+| aws-iot-expresslink-library-python-588592843 | evidence_only | [aws-iot-expresslink-library-python-588592843.md](aws-iot-expresslink-library-python-588592843.md) | [aws-iot-expresslink-library-python-588592843.yaml](aws-iot-expresslink-library-python-588592843.yaml) |
+| aws-iot-framework-for-agl-122237744 | evidence_only | [aws-iot-framework-for-agl-122237744.md](aws-iot-framework-for-agl-122237744.md) | [aws-iot-framework-for-agl-122237744.yaml](aws-iot-framework-for-agl-122237744.yaml) |
+| aws-iot-fuse-60629610 | evidence_only | [aws-iot-fuse-60629610.md](aws-iot-fuse-60629610.md) | [aws-iot-fuse-60629610.yaml](aws-iot-fuse-60629610.yaml) |
+| aws-iot-greengrass-component-kvs-webrtc-620923372 | evidence_only | [aws-iot-greengrass-component-kvs-webrtc-620923372.md](aws-iot-greengrass-component-kvs-webrtc-620923372.md) | [aws-iot-greengrass-component-kvs-webrtc-620923372.yaml](aws-iot-greengrass-component-kvs-webrtc-620923372.yaml) |
+| aws-iot-greengrass-edge-connector-for-kinesis-video-stream-424037442 | evidence_only | [aws-iot-greengrass-edge-connector-for-kinesis-video-stream-424037442.md](aws-iot-greengrass-edge-connector-for-kinesis-video-stream-424037442.md) | [aws-iot-greengrass-edge-connector-for-kinesis-video-stream-424037442.yaml](aws-iot-greengrass-edge-connector-for-kinesis-video-stream-424037442.yaml) |
+| aws-iotsitewise-odbc-driver-1012048343 | evidence_only | [aws-iotsitewise-odbc-driver-1012048343.md](aws-iotsitewise-odbc-driver-1012048343.md) | [aws-iotsitewise-odbc-driver-1012048343.yaml](aws-iotsitewise-odbc-driver-1012048343.yaml) |
+| aws-java-nio-spi-for-s3-476807503 | evidence_only | [aws-java-nio-spi-for-s3-476807503.md](aws-java-nio-spi-for-s3-476807503.md) | [aws-java-nio-spi-for-s3-476807503.yaml](aws-java-nio-spi-for-s3-476807503.yaml) |
+| aws-js-s3-explorer-32109794 | evidence_only | [aws-js-s3-explorer-32109794.md](aws-js-s3-explorer-32109794.md) | [aws-js-s3-explorer-32109794.yaml](aws-js-s3-explorer-32109794.yaml) |
+| aws-jwt-verify-407226090 | evidence_only | [aws-jwt-verify-407226090.md](aws-jwt-verify-407226090.md) | [aws-jwt-verify-407226090.yaml](aws-jwt-verify-407226090.yaml) |
+| aws-kinesis-beanstalk-workers-88078582 | evidence_only | [aws-kinesis-beanstalk-workers-88078582.md](aws-kinesis-beanstalk-workers-88078582.md) | [aws-kinesis-beanstalk-workers-88078582.yaml](aws-kinesis-beanstalk-workers-88078582.yaml) |
+| aws-kms-compliance-checker-157612311 | evidence_only | [aws-kms-compliance-checker-157612311.md](aws-kms-compliance-checker-157612311.md) | [aws-kms-compliance-checker-157612311.yaml](aws-kms-compliance-checker-157612311.yaml) |
+| aws-kubernetes-migration-factory-445319082 | evidence_only | [aws-kubernetes-migration-factory-445319082.md](aws-kubernetes-migration-factory-445319082.md) | [aws-kubernetes-migration-factory-445319082.yaml](aws-kubernetes-migration-factory-445319082.yaml) |
+| aws-lambda-cpp-156278608 | evidence_only | [aws-lambda-cpp-156278608.md](aws-lambda-cpp-156278608.md) | [aws-lambda-cpp-156278608.yaml](aws-lambda-cpp-156278608.yaml) |
+| aws-lambda-dart-runtime-237093241 | evidence_only | [aws-lambda-dart-runtime-237093241.md](aws-lambda-dart-runtime-237093241.md) | [aws-lambda-dart-runtime-237093241.yaml](aws-lambda-dart-runtime-237093241.yaml) |
+| aws-lambda-go-api-proxy-119417294 | evidence_only | [aws-lambda-go-api-proxy-119417294.md](aws-lambda-go-api-proxy-119417294.md) | [aws-lambda-go-api-proxy-119417294.yaml](aws-lambda-go-api-proxy-119417294.yaml) |
+| aws-lambda-invoke-store-1045169168 | evidence_only | [aws-lambda-invoke-store-1045169168.md](aws-lambda-invoke-store-1045169168.md) | [aws-lambda-invoke-store-1045169168.yaml](aws-lambda-invoke-store-1045169168.yaml) |
+| aws-lambda-kinesis-prewarming-96513028 | evidence_only | [aws-lambda-kinesis-prewarming-96513028.md](aws-lambda-kinesis-prewarming-96513028.md) | [aws-lambda-kinesis-prewarming-96513028.yaml](aws-lambda-kinesis-prewarming-96513028.yaml) |
+| aws-lambda-powershell-runtime-493283892 | evidence_only | [aws-lambda-powershell-runtime-493283892.md](aws-lambda-powershell-runtime-493283892.md) | [aws-lambda-powershell-runtime-493283892.yaml](aws-lambda-powershell-runtime-493283892.yaml) |
+| aws-lambda-python-aurora-version-check-159548636 | evidence_only | [aws-lambda-python-aurora-version-check-159548636.md](aws-lambda-python-aurora-version-check-159548636.md) | [aws-lambda-python-aurora-version-check-159548636.yaml](aws-lambda-python-aurora-version-check-159548636.yaml) |
+| aws-lambda-redshift-loader-31708026 | evidence_only | [aws-lambda-redshift-loader-31708026.md](aws-lambda-redshift-loader-31708026.md) | [aws-lambda-redshift-loader-31708026.yaml](aws-lambda-redshift-loader-31708026.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

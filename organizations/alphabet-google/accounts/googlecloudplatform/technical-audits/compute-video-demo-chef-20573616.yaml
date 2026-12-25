@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:21:56+00:00'
+evidence_fingerprint: a5551567217768108220e996e4300e8c5ea6b1bb730daa2ca0a987c8caa2d167
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-video-demo-chef
+  repository_id: 20573616
+  url: https://github.com/GoogleCloudPlatform/compute-video-demo-chef
+  description: Supporting details for the Using Chef and Compute Engine video demo
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-08-10T12:37:21Z'
+  stars: 7
+  readme_url: https://github.com/GoogleCloudPlatform/compute-video-demo-chef/blob/master/README.md
+  readme_path: README.md
+  readme_sha: b30e63b994e3b71ffc412dc9a0ca3f1cfa96aca1
+  manifest_paths: []
+  source_files_inspected:
+  - cookbooks/chefconf2014/metadata.rb
+  - cookbooks/chefconf2014/recipes/default.rb
+  - install.sh
+  - recipes/clean-up-demo.rb
+  repository_tree:
+    status: captured
+    sha: 2296d928f60c734392c9a9930db093cd869d6475
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the supporting documentation for the demo video,
+  why_used: Supporting details for the Using Chef and Compute Engine video demo
+  core_features: []
+  technology_stack:
+    languages:
+    - ApacheConf
+    - Ruby
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cookbooks/chefconf2014/metadata.rb,
+    cookbooks/chefconf2014/recipes/default.rb, install.sh, recipes/clean-up-demo.rb'
+  setup_and_usage: []
+  limitations:
+  - 'Google Cloud Platform Project: 1. You will need to create a Google Cloud Platform Project as a first step.'
+  - 'Google Cloud Platform Project: Make sure you are logged in to your Google Account (gmail, Google+, etc) and'
+  - 'Google Cloud Platform Project: point your browser to https://console.developers.google.com/. You should see
+    a'
+  - 'Google Cloud Platform Project: page asking you to create your first Project.'
+  - 'Google Cloud Platform Project: 1. When creating a Project, you will see a pop-up dialog box. You can specify'
+  - 'Google Cloud Platform Project: custom names but the *Project ID* is globally unique across all Google Cloud'
+  - 'Google Cloud Platform Project: 1. It''s OK to create a Project first, but you will need to set up billing'
+  - 'Google Cloud Platform Project: before you can create any virtual machines with Compute Engine. Look for the'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-video-demo-chef/blob/master/README.md
+  path: README.md
+  blob_sha: b30e63b994e3b71ffc412dc9a0ca3f1cfa96aca1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    ApacheConf: 9908
+    Ruby: 6952
+    HTML: 2433
+    Shell: 2345
+- type: Git tree
+  status: captured
+  sha: 2296d928f60c734392c9a9930db093cd869d6475
+  truncated: false
+- type: source_file
+  path: cookbooks/chefconf2014/metadata.rb
+  blob_sha: a02cce4eb6e860013e6bb7826e60ba0a31b8478e
+  retrieved: true
+- type: source_file
+  path: cookbooks/chefconf2014/recipes/default.rb
+  blob_sha: a89d5296089ce47a283acd37e73930df7cd566fb
+  retrieved: true
+- type: source_file
+  path: install.sh
+  blob_sha: ddecf66ac12ebba70b9308eee6f73d3ad43182de
+  retrieved: true
+- type: source_file
+  path: recipes/clean-up-demo.rb
+  blob_sha: 38acc64495c9bddf964e73cbf0fa6d9593986664
+  retrieved: true

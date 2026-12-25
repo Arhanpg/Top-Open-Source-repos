@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:21:40+00:00'
+evidence_fingerprint: c09d4fb2257b3781448c1b86a74b2fd8bc97b782351cd431ca97ae689cb20ff0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/entity-manager
+  repository_id: 796799567
+  url: https://github.com/NVIDIA/entity-manager
+  description: Run-time JSON driven system configuration manager
+  default_branch: develop
+  license_spdx: NOASSERTION
+  archived: false
+  fork: true
+  disabled: false
+  pushed_at: '2026-12-19T04:31:03Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/entity-manager/blob/develop/README.md
+  readme_path: README.md
+  readme_sha: 143149b2d31ca34278b47dd0ceb651766aa17cbb
+  manifest_paths: []
+  source_files_inspected:
+  - src/entity_manager/main.cpp
+  - src/gpio-presence/main.cpp
+  - src/cbc_tray_topology_parser.cpp
+  - src/dbus_util.cpp
+  repository_tree:
+    status: captured
+    sha: 60cb6c6d41adf461a22dc5f500293d962f24ea6f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Entity manager is a design for managing physical system components, and mapping them to software resources
+    within the BMC. Said resources are designed to allow the flexible adjustment of the system at runtime, as well
+    as the reduction in the number of independent system configurations one needs to create.
+  why_used: Run-time JSON driven system configuration manager
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Meson
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/entity_manager/main.cpp,
+    src/gpio-presence/main.cpp, src/cbc_tray_topology_parser.cpp, src/dbus_util.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/entity-manager/blob/develop/README.md
+  path: README.md
+  blob_sha: 143149b2d31ca34278b47dd0ceb651766aa17cbb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 561255
+    Python: 52033
+    Meson: 35772
+    Shell: 1401
+- type: Git tree
+  status: captured
+  sha: 60cb6c6d41adf461a22dc5f500293d962f24ea6f
+  truncated: false
+- type: source_file
+  path: src/entity_manager/main.cpp
+  blob_sha: 91c80ac83f5f8300e31733c1109c9e09b0335a65
+  retrieved: true
+- type: source_file
+  path: src/gpio-presence/main.cpp
+  blob_sha: c6802106e7a037ccbcda354cbd9041b72705b1ad
+  retrieved: true
+- type: source_file
+  path: src/cbc_tray_topology_parser.cpp
+  blob_sha: 36a847d782ad07eb97d2f77a99e1aabdd086f9d9
+  retrieved: true
+- type: source_file
+  path: src/dbus_util.cpp
+  blob_sha: d4a25d52a612e853cab089a09ea97fc448055a26
+  retrieved: true

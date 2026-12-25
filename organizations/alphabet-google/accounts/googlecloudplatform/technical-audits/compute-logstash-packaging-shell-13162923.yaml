@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:14:43+00:00'
+evidence_fingerprint: 8c195141b0cfcf8069986cd9625933e10a2594cdaeafe4630f36065f54fe5b58
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-logstash-packaging-shell
+  repository_id: 13162923
+  url: https://github.com/GoogleCloudPlatform/compute-logstash-packaging-shell
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-09T05:10:22Z'
+  stars: 2
+  readme_url: https://github.com/GoogleCloudPlatform/compute-logstash-packaging-shell/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6f1b4fcc18ac3bddce2e44fb11bd6f7112ec4020
+  manifest_paths: []
+  source_files_inspected:
+  - package-common.sh
+  - package-server.sh
+  - package-shipper.sh
+  repository_tree:
+    status: captured
+    sha: c85cd2b1496d4d65a4883b7360d5d78abcb167df
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Scripts to create Debian packages for Logstash installation.
+  why_used: Scripts to create Debian packages for Logstash installation.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: package-common.sh,
+    package-server.sh, package-shipper.sh'
+  setup_and_usage:
+  - 'Project setup, installation, and configuration: 1. git clone https://github.com/GoogleCloudPlatform/compute-logstash-packaging-shell.git'
+  - 'Project setup, installation, and configuration: This command clones repository locally.'
+  - 'Project setup, installation, and configuration: 2. ./package-common.sh'
+  - 'Project setup, installation, and configuration: It creates the common Debian package used by server and shipper'
+  - 'Project setup, installation, and configuration: 3. ./package-server.sh'
+  - 'Project setup, installation, and configuration: It creates the server Debian package'
+  - 'Project setup, installation, and configuration: 4. ./package-shipper.sh'
+  - 'Project setup, installation, and configuration: It creates the shipper Debian package'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-logstash-packaging-shell/blob/master/README.md
+  path: README.md
+  blob_sha: 6f1b4fcc18ac3bddce2e44fb11bd6f7112ec4020
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 8545
+- type: Git tree
+  status: captured
+  sha: c85cd2b1496d4d65a4883b7360d5d78abcb167df
+  truncated: false
+- type: source_file
+  path: package-common.sh
+  blob_sha: 46822c3aed07225a1dad4a0231ff7c27d1ecbbf0
+  retrieved: true
+- type: source_file
+  path: package-server.sh
+  blob_sha: 59fed63832a243394ef4513eccc2df6153fe8a96
+  retrieved: true
+- type: source_file
+  path: package-shipper.sh
+  blob_sha: 2f9e4eafacd2619d31aae01b8eb84711b9ac6b2b
+  retrieved: true

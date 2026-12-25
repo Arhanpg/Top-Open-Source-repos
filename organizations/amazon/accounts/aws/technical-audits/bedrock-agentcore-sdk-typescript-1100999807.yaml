@@ -1,0 +1,207 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:23:16+00:00'
+evidence_fingerprint: aba107d61b3f13c7b34ea89d319b2320c19904ab6788c71497843e2fed161851
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/bedrock-agentcore-sdk-typescript
+  repository_id: 1100999807
+  url: https://github.com/aws/bedrock-agentcore-sdk-typescript
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T15:32:30Z'
+  stars: 102
+  readme_url: https://github.com/aws/bedrock-agentcore-sdk-typescript/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7c66b8f6821f883f2d971784d6f8f57013eb4038
+  manifest_paths:
+  - package.json
+  - test-package/package.json
+  source_files_inspected:
+  - src/identity/index.ts
+  - src/index.ts
+  - src/memory/integrations/strands/index.ts
+  - src/runtime/a2a/app.ts
+  repository_tree:
+    status: captured
+    sha: 7853bb634950da7de9689b1d74407335517790e9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '&nbsp;&nbsp;|&nbsp;&nbsp; &nbsp;&nbsp;|&nbsp;&nbsp;'
+  why_used: '&nbsp;&nbsp;|&nbsp;&nbsp; &nbsp;&nbsp;|&nbsp;&nbsp;'
+  core_features:
+  - name: '**Runtime** — Secure, session-isolated compute → Examples'
+    description: '**Runtime** — Secure, session-isolated compute → Examples'
+    evidence:
+    - README.md#Features
+  - name: '**A2A** — Agent-to-agent communication on the A2A protocol path → Guide'
+    description: '**A2A** — Agent-to-agent communication on the A2A protocol path → Guide'
+    evidence:
+    - README.md#Features
+  - name: '**Code Interpreter** — Execute Python/JS/TS in a sandbox → Examples'
+    description: '**Code Interpreter** — Execute Python/JS/TS in a sandbox → Examples'
+    evidence:
+    - README.md#Features
+  - name: '**Browser** — Cloud-based web automation → Examples'
+    description: '**Browser** — Cloud-based web automation → Examples'
+    evidence:
+    - README.md#Features
+  - name: '**Web Search** — Search the web through a Gateway connector target → Guide'
+    description: '**Web Search** — Search the web through a Gateway connector target → Guide'
+    evidence:
+    - README.md#Features
+  - name: '**Identity** — Manage API keys and OAuth tokens → Examples'
+    description: '**Identity** — Manage API keys and OAuth tokens → Examples'
+    evidence:
+    - README.md#Features
+  - name: '**Memory** — Persistent knowledge across sessions → Guide'
+    description: '**Memory** — Persistent knowledge across sessions → Guide'
+    evidence:
+    - README.md#Features
+  - name: '**Gateway** — Transform APIs into MCP tools (coming soon)'
+    description: '**Gateway** — Transform APIs into MCP tools (coming soon)'
+    evidence:
+    - README.md#Features
+  - name: '**Observability** — OpenTelemetry tracing (coming soon)'
+    description: '**Observability** — OpenTelemetry tracing (coming soon)'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@a2a-js/sdk'
+    - '@ai-sdk/amazon-bedrock'
+    - '@aws-crypto/sha256-js'
+    - '@aws-sdk/client-bedrock-agentcore'
+    - '@aws-sdk/client-bedrock-agentcore-control'
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@aws-sdk/credential-providers'
+    - '@aws-sdk/protocol-http'
+    - '@aws-sdk/signature-v4'
+    - '@aws-sdk/types'
+    - '@aws-sdk/util-endpoints'
+    - '@bedrock-agentcore/sdk'
+    - '@eslint/js'
+    - '@fastify/sse'
+    - '@fastify/websocket'
+    - '@modelcontextprotocol/client'
+    - '@modelcontextprotocol/sdk'
+    - '@opentelemetry/api'
+    - '@opentelemetry/sdk-trace-base'
+    - '@opentelemetry/sdk-trace-node'
+    - '@smithy/protocol-http'
+    - '@smithy/signature-v4'
+    - '@smithy/types'
+    - '@smithy/util-utf8'
+    - '@strands-agents/sdk'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@types/express'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - '@types/supertest'
+    - '@types/ws'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - '@vitest/coverage-v8'
+    - ai
+    - eslint
+    - eslint-plugin-tsdoc
+    - express
+    - fastify
+    - husky
+    - jsdom
+    - lint-staged
+    - playwright
+    - prettier
+    - react
+    - react-dom
+    - supertest
+    - tsx
+    - typescript
+    - vitest
+    - ws
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/identity/index.ts,
+    src/index.ts, src/memory/integrations/strands/index.ts, src/runtime/a2a/app.ts'
+  setup_and_usage:
+  - 'Quick Start: npm install bedrock-agentcore @strands-agents/sdk'
+  - 'Quick Start: import { BedrockAgentCoreApp } from ''bedrock-agentcore/runtime'''
+  - 'Quick Start: import { Agent, BedrockModel } from ''@strands-agents/sdk'''
+  - 'Quick Start: import { z } from ''zod'''
+  - 'Quick Start: const agent = new Agent({'
+  - 'Quick Start: model: new BedrockModel({ modelId: ''global.amazon.nova-2-lite-v1:0'' }),'
+  - 'Quick Start: const app = new BedrockAgentCoreApp({'
+  - 'Quick Start: requestSchema: z.object({ prompt: z.string() }),'
+  limitations:
+  - 'Framework Compatibility: The SDK is designed to work with any agent framework. Here''s how:'
+  - 'Framework Compatibility: - **Runtime** — Deploy agents built with any framework. The BedrockAgentCoreApp accepts
+    any request handler — plug in Strands Agents, Vercel AI SDK, LangChain, or your own custom logic.'
+  - 'Framework Compatibility: - **Tools** — Code Interpreter and Browser tools include built-in integrations for
+    Strands Agents and Vercel AI SDK, so tools can be passed directly to those frameworks'' agents. For other frameworks,
+    use the core clients (CodeInterpreter, PlaywrightBrowser) directly and wire them into your own tool definitions.'
+  - 'Framework Compatibility: - **Identity** — Credential wrappers (withAccessToken, withApiKey) work with any async
+    function, regardless of framework.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/bedrock-agentcore-sdk-typescript/blob/main/README.md
+  path: README.md
+  blob_sha: 7c66b8f6821f883f2d971784d6f8f57013eb4038
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: e3e8d962bda5d4e80414b98badb86580252c433a
+  retrieved: true
+- type: manifest
+  path: test-package/package.json
+  blob_sha: 995d5b4f60aed981eb3fa2e3cbb29d55f69e0022
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 1143509
+    JavaScript: 29705
+    Python: 13543
+    HTML: 589
+- type: Git tree
+  status: captured
+  sha: 7853bb634950da7de9689b1d74407335517790e9
+  truncated: false
+- type: source_file
+  path: src/identity/index.ts
+  blob_sha: 22f737b21bd239c3a6f98f92de3e3fc378e378fd
+  retrieved: true
+- type: source_file
+  path: src/index.ts
+  blob_sha: 4c6a22160c0a62cd0f34b389879d1a84d2fe4216
+  retrieved: true
+- type: source_file
+  path: src/memory/integrations/strands/index.ts
+  blob_sha: f7dcc2bdaa50d66aa3557fbff7beab4824a88b02
+  retrieved: true
+- type: source_file
+  path: src/runtime/a2a/app.ts
+  blob_sha: 1f55f40b4b1124919bc3f181fb0c11b477cae403
+  retrieved: true

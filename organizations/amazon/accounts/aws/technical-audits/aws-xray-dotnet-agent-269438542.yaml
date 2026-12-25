@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:08:27+00:00'
+evidence_fingerprint: a5fdac019346f2ea1da3dbe13b1e38c2444bc8652c4a467b9ddf2a08caed0bca
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-xray-dotnet-agent
+  repository_id: 269438542
+  url: https://github.com/aws/aws-xray-dotnet-agent
+  description: The official AWS X-Ray Auto Instrumentation Agent for .Net.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-20T19:11:12Z'
+  stars: 24
+  readme_url: https://github.com/aws/aws-xray-dotnet-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 05a40472c4b86476dccee5ee71a46b28a01286a3
+  manifest_paths: []
+  source_files_inspected:
+  - src/profiler/src/ClassFactory.cpp
+  - src/profiler/src/ClassFactory.h
+  - src/profiler/src/CorProfiler.cpp
+  - src/profiler/src/CorProfiler.h
+  repository_tree:
+    status: captured
+    sha: ab42eb0a7c0472ccf4d804b6cd761ee4fe4ed1e8
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFF# AWS X-Ray .NET Agent"
+  why_used: The official AWS X-Ray Auto Instrumentation Agent for .Net.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/profiler/src/ClassFactory.cpp,
+    src/profiler/src/ClassFactory.h, src/profiler/src/CorProfiler.cpp, src/profiler/src/CorProfiler.h'
+  setup_and_usage: []
+  limitations:
+  - 'Compatibility Chart: | **Feature** | **X-Ray SDK(.NET)** | **X-Ray SDK(.NET Core)** | **X-Ray Agent(.NET)**
+    | **X-Ray Agent(.NET Core)**|'
+  - 'Compatibility Chart: | ----------- | ----------- | ----------- | ----------- | ----------- |'
+  - 'Compatibility Chart: | AWS | ✔ | ✔ | ✔ | ✔ |'
+  - 'Compatibility Chart: | Incoming Http | ✔ | ✔ | ✔ | ✔ |'
+  - 'Compatibility Chart: | HttpClient | ✔ | ✔ | ✔ | ✔ |'
+  - 'Compatibility Chart: | HttpWebRequest | ✔ | ✔ | ✔ | ✔ |'
+  - 'Compatibility Chart: | System.Data.SqlClient | ✔ | ✔ | ✔ | ✔ |'
+  - 'Compatibility Chart: | Microsoft.Data.SqlClient | ❌ | ❌ | ❌ | ✔ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-xray-dotnet-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 05a40472c4b86476dccee5ee71a46b28a01286a3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 150031
+    C++: 43673
+    C: 248
+- type: Git tree
+  status: captured
+  sha: ab42eb0a7c0472ccf4d804b6cd761ee4fe4ed1e8
+  truncated: false
+- type: source_file
+  path: src/profiler/src/ClassFactory.cpp
+  blob_sha: 05467d6cae9c232dbba97c9c8acf55c62aace355
+  retrieved: true
+- type: source_file
+  path: src/profiler/src/ClassFactory.h
+  blob_sha: b1d0ac96efce5fb4d092b5d1f37a12c60462d3c8
+  retrieved: true
+- type: source_file
+  path: src/profiler/src/CorProfiler.cpp
+  blob_sha: afd0f9354a93fb8c48bb7e4fd7e5f63a798f6b51
+  retrieved: true
+- type: source_file
+  path: src/profiler/src/CorProfiler.h
+  blob_sha: e47db9bf1564313d6110bb5568df6934939b22c6
+  retrieved: true

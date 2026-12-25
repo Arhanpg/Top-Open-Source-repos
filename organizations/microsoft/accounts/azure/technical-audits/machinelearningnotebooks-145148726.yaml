@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:20:04+00:00'
+evidence_fingerprint: a279663f2e53ff819c2091ab8813ae6d4687ba3c6e5f0d77b63d48fc4a614e45
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MachineLearningNotebooks
+  repository_id: 145148726
+  url: https://github.com/Azure/MachineLearningNotebooks
+  description: Python notebooks with ML and deep learning examples with Azure Machine Learning Python SDK | Microsoft
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-03-14T16:42:02Z'
+  stars: 4456
+  readme_url: https://github.com/Azure/MachineLearningNotebooks/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d3c0581dca223c7ddd8adf4cdb0b9a779e34ec4d
+  manifest_paths:
+  - Dockerfiles/1.0.10/Dockerfile
+  - Dockerfiles/1.0.15/Dockerfile
+  - Dockerfiles/1.0.17/Dockerfile
+  - Dockerfiles/1.0.18/Dockerfile
+  - Dockerfiles/1.0.2/Dockerfile
+  - Dockerfiles/1.0.21/Dockerfile
+  source_files_inspected:
+  - tutorials/compute-instance-quickstarts/quickstart-azureml-python-sdk/src/train.py
+  - tutorials/compute-instance-quickstarts/quickstart-azureml-python-sdk/src/utils.py
+  - contrib/RAPIDS/process_data.py
+  - how-to-use-azureml/automated-machine-learning/automl_setup_linux.sh
+  repository_tree:
+    status: captured
+    sha: d79c4e8cc6d8599fee79e96d6383f166e2e213cd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the Azure Machine Learning Python SDK notebooks repository!
+  why_used: Python notebooks with ML and deep learning examples with Azure Machine Learning Python SDK | Microsoft
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Dockerfile
+    - Shell
+    - Batchfile
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tutorials/compute-instance-quickstarts/quickstart-azureml-python-sdk/src/train.py,
+    tutorials/compute-instance-quickstarts/quickstart-azureml-python-sdk/src/utils.py, contrib/RAPIDS/process_data.py,
+    how-to-use-azureml/automated-machine-learning/automl_setup_linux.sh'
+  setup_and_usage:
+  - 'Getting started: These notebooks are recommended for use in an Azure Machine Learning Compute Instance, where
+    you can run them without any additional set up.'
+  - 'Getting started: However, the notebooks can be run in any development environment with the correct azureml
+    packages installed.'
+  - 'Getting started: Install the azureml.core Python package:'
+  - 'Getting started: pip install azureml-core'
+  - 'Getting started: Install additional packages as needed:'
+  - 'Getting started: pip install azureml-mlflow'
+  - 'Getting started: pip install azureml-dataset-runtime'
+  - 'Getting started: pip install azureml-automl-runtime'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MachineLearningNotebooks/blob/master/README.md
+  path: README.md
+  blob_sha: d3c0581dca223c7ddd8adf4cdb0b9a779e34ec4d
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/1.0.10/Dockerfile
+  blob_sha: fe55aeae5715ca7c7f675b5f2109200ba9af027b
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/1.0.15/Dockerfile
+  blob_sha: 9aebe8bee084dbd6a83e95ed309406d32d3a574b
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/1.0.17/Dockerfile
+  blob_sha: 44d385e66e50673acf9e6591526ad4a94714a5b5
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/1.0.18/Dockerfile
+  blob_sha: 5c81534f000c2a85221c22e2863462f450708dd8
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/1.0.2/Dockerfile
+  blob_sha: 3d990785a5f6235b4c224cbe3d3301c4d88cb490
+  retrieved: true
+- type: manifest
+  path: Dockerfiles/1.0.21/Dockerfile
+  blob_sha: 3d11cecad2f1e10b9b3fd2b77528bc6968005a64
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 2091408
+    Python: 226450
+    Dockerfile: 17498
+    Shell: 6267
+    Batchfile: 4309
+    R: 872
+- type: Git tree
+  status: captured
+  sha: d79c4e8cc6d8599fee79e96d6383f166e2e213cd
+  truncated: false
+- type: source_file
+  path: tutorials/compute-instance-quickstarts/quickstart-azureml-python-sdk/src/train.py
+  blob_sha: b0eb5390ef9c1418c14e0b934d49e6dfdaf8c596
+  retrieved: true
+- type: source_file
+  path: tutorials/compute-instance-quickstarts/quickstart-azureml-python-sdk/src/utils.py
+  blob_sha: ba3a7ce33262d84f45b4538e5df9d4c754347479
+  retrieved: true
+- type: source_file
+  path: contrib/RAPIDS/process_data.py
+  blob_sha: be8d54de9422f6aa51a42426964b259c22ce560b
+  retrieved: true
+- type: source_file
+  path: how-to-use-azureml/automated-machine-learning/automl_setup_linux.sh
+  blob_sha: 744f3e9f960aa1b6cc76b9c80a4f066ab6397e99
+  retrieved: true

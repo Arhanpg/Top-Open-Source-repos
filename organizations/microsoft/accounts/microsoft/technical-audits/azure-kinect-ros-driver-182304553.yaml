@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:06:20+00:00'
+evidence_fingerprint: 0d0adf110412bd1c5244a59c2e6144cec6d7b6dcda523571c60b84cdf26e9221
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure_Kinect_ROS_Driver
+  repository_id: 182304553
+  url: https://github.com/microsoft/Azure_Kinect_ROS_Driver
+  description: A ROS sensor driver for the Azure Kinect Developer Kit.
+  default_branch: melodic
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-06T12:27:16Z'
+  stars: 321
+  readme_url: https://github.com/microsoft/Azure_Kinect_ROS_Driver/blob/melodic/README.md
+  readme_path: README.md
+  readme_sha: 5974d5ac75ed92988b0be3a5302780917bc1ae8b
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/k4a_calibration_transform_data.cpp
+  - src/k4a_ros_bridge_node.cpp
+  - src/k4a_ros_bridge_nodelet.cpp
+  - src/k4a_ros_device.cpp
+  repository_tree:
+    status: captured
+    sha: 6b93d9d629307db3662592d9c8e2afe9917419e2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> NOTE: The Azure Kinect DK has been retired and no longer available. The Azure Kinect DK SDK and ROS
+    Node are no longer maintained.'
+  why_used: A ROS sensor driver for the Azure Kinect Developer Kit.
+  core_features:
+  - name: A PointCloud2, optionally colored using the color camera
+    description: A PointCloud2, optionally colored using the color camera
+    evidence:
+    - README.md#Features
+  - name: Raw color, depth and infrared Images, including CameraInfo messages containing calibration information
+    description: Raw color, depth and infrared Images, including CameraInfo messages containing calibration information
+    evidence:
+    - README.md#Features
+  - name: Rectified depth Images in the color camera resolution
+    description: Rectified depth Images in the color camera resolution
+    evidence:
+    - README.md#Features
+  - name: Rectified color Images in the depth camera resolution
+    description: Rectified color Images in the depth camera resolution
+    evidence:
+    - README.md#Features
+  - name: The IMU sensor stream
+    description: The IMU sensor stream
+    evidence:
+    - README.md#Features
+  - name: A TF2 model representing the extrinsic calibration of the camera
+    description: A TF2 model representing the extrinsic calibration of the camera
+    evidence:
+    - README.md#Features
+  - name: Microphone array
+    description: Microphone array
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/k4a_calibration_transform_data.cpp,
+    src/k4a_ros_bridge_node.cpp, src/k4a_ros_bridge_nodelet.cpp, src/k4a_ros_device.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the'
+  - 'Reporting Security Issues: Microsoft Security Response Center (MSRC) at .'
+  - 'Reporting Security Issues: You should receive a response within 24 hours. If for some reason you do not, please
+    follow up via'
+  - 'Reporting Security Issues: email to ensure we received your original message. Further information, including
+    the'
+  - 'Reporting Security Issues: MSRC PGP key, can be found in the'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure_Kinect_ROS_Driver/blob/melodic/README.md
+  path: README.md
+  blob_sha: 5974d5ac75ed92988b0be3a5302780917bc1ae8b
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 00d789c91a96605d546c122661fdbed8b7866764
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 108281
+    CMake: 30985
+- type: Git tree
+  status: captured
+  sha: 6b93d9d629307db3662592d9c8e2afe9917419e2
+  truncated: false
+- type: source_file
+  path: src/k4a_calibration_transform_data.cpp
+  blob_sha: 890addf2ad65a72d4136f5226ab9ac0f13a80169
+  retrieved: true
+- type: source_file
+  path: src/k4a_ros_bridge_node.cpp
+  blob_sha: 0b6937a20f5895114a46fc015caa78f31e4ff43b
+  retrieved: true
+- type: source_file
+  path: src/k4a_ros_bridge_nodelet.cpp
+  blob_sha: a072dc60cb9a3af0399a5e0c7ee7e80bf9a56ec2
+  retrieved: true
+- type: source_file
+  path: src/k4a_ros_device.cpp
+  blob_sha: 8a38b50d9d9de9e857600b6393ab0c42c8fc8c87
+  retrieved: true

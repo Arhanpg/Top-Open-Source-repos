@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:21:08+00:00'
+evidence_fingerprint: a7effe44884276102b02cdde687910b4156dda3c6554fbb24d342189a82d77ac
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-lambda-invoke-store
+  repository_id: 1045169168
+  url: https://github.com/awslabs/aws-lambda-invoke-store
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-09T02:07:16Z'
+  stars: 11
+  readme_url: https://github.com/awslabs/aws-lambda-invoke-store/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 056cf1ac0275c11ee25f1c8d6680faee09317d2f
+  manifest_paths:
+  - package.json
+  - scripts/test-pkg/package.json
+  source_files_inspected:
+  - scripts/test-pkg/index.js
+  - src/invoke-store.async-context.spec.ts
+  - src/invoke-store.benchmark.ts
+  - src/invoke-store.concurrency.spec.ts
+  repository_tree:
+    status: captured
+    sha: 7bb4574a797f057f99cf1f15dd99fd092f491f3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '@aws/lambda-invoke-store provides a generic, per-invocation context store for AWS Lambda Node.js Runtime
+    Environment. It enables storing and retrieving data within the scope of a single Lambda invocation, with proper
+    isolation between concurrent executions.'
+  why_used: '@aws/lambda-invoke-store provides a generic, per-invocation context store for AWS Lambda Node.js Runtime
+    Environment. It enables storing and retrieving data within the scope of a single Lambda invocation, with proper
+    isolation between concurrent executions.'
+  core_features:
+  - name: '**Invocation Isolation**: Safely store and retrieve data within a single Lambda invocation.'
+    description: '**Invocation Isolation**: Safely store and retrieve data within a single Lambda invocation.'
+    evidence:
+    - README.md#Features
+  - name: '**Protected Lambda Context**: Built-in protection for Lambda execution metadata (requestId, traceId,
+      W3C Trace Context, W3C Baggage)'
+    description: '**Protected Lambda Context**: Built-in protection for Lambda execution metadata (requestId, traceId,
+      W3C Trace Context, W3C Baggage)'
+    evidence:
+    - README.md#Features
+  - name: '**Custom Data Storage**: Store any custom data within the invocation context'
+    description: '**Custom Data Storage**: Store any custom data within the invocation context'
+    evidence:
+    - README.md#Features
+  - name: '**Async/Await Support**: Full support for asynchronous operations with context preservation'
+    description: '**Async/Await Support**: Full support for asynchronous operations with context preservation'
+    evidence:
+    - README.md#Features
+  - name: '**Type Safety**: Complete TypeScript type definitions'
+    description: '**Type Safety**: Complete TypeScript type definitions'
+    evidence:
+    - README.md#Features
+  - name: '**Singleton Pattern**: Ensures a single shared instance across all imports'
+    description: '**Singleton Pattern**: Ensures a single shared instance across all imports'
+    evidence:
+    - README.md#Features
+  - name: '**Global Namespace Integration**: Integrates with the Lambda runtime global namespace'
+    description: '**Global Namespace Integration**: Integrates with the Lambda runtime global namespace'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@changesets/cli'
+    - '@rollup/plugin-node-resolve'
+    - '@rollup/plugin-typescript'
+    - '@tsconfig/node18'
+    - '@types/node'
+    - rollup
+    - tslib
+    - typescript
+    - vitest
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/test-pkg/index.js,
+    src/invoke-store.async-context.spec.ts, src/invoke-store.benchmark.ts, src/invoke-store.concurrency.spec.ts'
+  setup_and_usage:
+  - 'Installation: npm install @aws/lambda-invoke-store'
+  - 'Quick Start: > **Note**: In the AWS Lambda environment, the Runtime Interface Client (RIC) automatically initializes
+    the InvokeStore context at the beginning of each invocation. Lambda function developers typically don''t need
+    to call InvokeStore.run() directly.'
+  - 'Quick Start: import { InvokeStore } from "@aws/lambda-invoke-store";'
+  - 'Quick Start: // Lambda handler with invoke store'
+  - 'Quick Start: export const handler = async (event, context) => {'
+  - 'Quick Start: // The RIC has already initialized the InvokeStore with requestId and X-Ray traceId'
+  - 'Quick Start: // Access Lambda context data'
+  - 'Quick Start: const invokeStore = await InvokeStore.getInstanceAsync();'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-lambda-invoke-store/blob/main/README.md
+  path: README.md
+  blob_sha: 056cf1ac0275c11ee25f1c8d6680faee09317d2f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 5f8b07339d9c7594137f369b2aab835fa1b073f0
+  retrieved: true
+- type: manifest
+  path: scripts/test-pkg/package.json
+  blob_sha: 3dbc1ca591c0557e35b6004aeba250e6a70b56e3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 49357
+    JavaScript: 2852
+- type: Git tree
+  status: captured
+  sha: 7bb4574a797f057f99cf1f15dd99fd092f491f3f
+  truncated: false
+- type: source_file
+  path: scripts/test-pkg/index.js
+  blob_sha: f7f73a5c6606bc2084dd760a55c89375644e3416
+  retrieved: true
+- type: source_file
+  path: src/invoke-store.async-context.spec.ts
+  blob_sha: c60d20e27710d6b27bb665e855bd9b1a30622a60
+  retrieved: true
+- type: source_file
+  path: src/invoke-store.benchmark.ts
+  blob_sha: 19508fc26adf8c9bf52c115f9de5bd64dfd230a3
+  retrieved: true
+- type: source_file
+  path: src/invoke-store.concurrency.spec.ts
+  blob_sha: 3cf771d2a76209e917257abc9c1e9cf689b4f9d3
+  retrieved: true

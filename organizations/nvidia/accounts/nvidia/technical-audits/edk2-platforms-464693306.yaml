@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:06:36+00:00'
+evidence_fingerprint: 1394035dd8120e69c878e6f7d47e142dda1f13516142f95464dcd915104d7e3d
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/edk2-platforms
+  repository_id: 464693306
+  url: https://github.com/NVIDIA/edk2-platforms
+  description: NVIDIA fork of tianocore/edk2-platforms
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T10:07:16Z'
+  stars: 14
+  readme_url: https://github.com/NVIDIA/edk2-platforms/blob/master/Readme.md
+  readme_path: Readme.md
+  readme_sha: 546d9fda219090fd3b941508d7e0941a56716d89
+  manifest_paths:
+  - Silicon/Intel/Tools/Makefile
+  - Silicon/Intel/Tools/FitGen/Makefile
+  source_files_inspected:
+  - Platform/AMD/PlatformTools/Server/support/overrides.py
+  - Platform/AMD/PlatformTools/Server/support/postbuild.py
+  - Platform/AMD/PlatformTools/Server/support/prebuild.py
+  - Platform/AMD/PlatformTools/Server/support/prepostbuild_launcher.py
+  repository_tree:
+    status: captured
+    sha: a7b3ef651c3658ba515012d4706c4b80ea2c16fd
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This branch holds platforms and drivers actively maintained against the edk2 default branch. If any platform
+    or driver is failing to build against current edk2 and (if applicable) edk2-non-osi, please raise a github issue.
+  why_used: NVIDIA fork of tianocore/edk2-platforms
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - DenizenScript
+    - ASL
+    - BitBake
+    - Python
+    - Assembly
+    - NASL
+    - Shell
+    - Makefile
+    - Batchfile
+    - C++
+    - Linker Script
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Platform/AMD/PlatformTools/Server/support/overrides.py,
+    Platform/AMD/PlatformTools/Server/support/postbuild.py, Platform/AMD/PlatformTools/Server/support/prebuild.py,
+    Platform/AMD/PlatformTools/Server/support/prepostbuild_launcher.py'
+  setup_and_usage: []
+  limitations:
+  - 'Build a platform: The main build process runs in parallel natively. For the toolchain tag, use'
+  - 'Build a platform: GCC for gcc version 5 or later, GCC4x for earlier versions, or'
+  - 'Build a platform: CLANGPDB/CLANGDWARF as appropriate when building with clang.'
+  - 'Build a platform: $ build -a AARCH64 -t GCC -p Platform/ARM/JunoPkg/ArmJuno.dsc'
+  - 'Build a platform: (Note that the description file gets resolved by the build command through'
+  - 'Build a platform: searching in all locations specified in **PACKAGES_PATH**.)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/edk2-platforms/blob/master/Readme.md
+  path: Readme.md
+  blob_sha: 546d9fda219090fd3b941508d7e0941a56716d89
+  retrieved: true
+- type: manifest
+  path: Silicon/Intel/Tools/Makefile
+  blob_sha: e52c95b7b5b30c38bc6d4fd2633d17c0aaa51244
+  retrieved: true
+- type: manifest
+  path: Silicon/Intel/Tools/FitGen/Makefile
+  blob_sha: fd286b26beade090b01d065c74e0447c7bd1a43f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 17560568
+    DenizenScript: 1000565
+    ASL: 740559
+    BitBake: 504353
+    Python: 275455
+    Assembly: 195891
+    NASL: 71633
+    Shell: 55249
+    Makefile: 2090
+    Batchfile: 1034
+    C++: 397
+    Linker Script: 267
+- type: Git tree
+  status: captured
+  sha: a7b3ef651c3658ba515012d4706c4b80ea2c16fd
+  truncated: false
+- type: source_file
+  path: Platform/AMD/PlatformTools/Server/support/overrides.py
+  blob_sha: 556b04423486f32db13970565643214608ea06bd
+  retrieved: true
+- type: source_file
+  path: Platform/AMD/PlatformTools/Server/support/postbuild.py
+  blob_sha: 24110a55e0b39a13844e4fc737c4fa297331b0af
+  retrieved: true
+- type: source_file
+  path: Platform/AMD/PlatformTools/Server/support/prebuild.py
+  blob_sha: 3341fc3c8259850c21342003ad76540a0cbe1b0e
+  retrieved: true
+- type: source_file
+  path: Platform/AMD/PlatformTools/Server/support/prepostbuild_launcher.py
+  blob_sha: 8caba4e63127d45620a0d2a5897d93cfd741183d
+  retrieved: true

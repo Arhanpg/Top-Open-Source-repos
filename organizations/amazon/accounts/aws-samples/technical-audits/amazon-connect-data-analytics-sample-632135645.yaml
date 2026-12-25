@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:22:12+00:00'
+evidence_fingerprint: ab3d49ff37c8a34f1523ca3a8632d6b9a1ba2a419ee7eb11b5ee87e4f124de6b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-data-analytics-sample
+  repository_id: 632135645
+  url: https://github.com/aws-samples/amazon-connect-data-analytics-sample
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T22:27:08Z'
+  stars: 24
+  readme_url: https://github.com/aws-samples/amazon-connect-data-analytics-sample/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5539c537ce8efa899c9af26ca3168f1874c5f57a
+  manifest_paths:
+  - cdk-stacks/package.json
+  - cdk-stacks/lambdas/package.json
+  source_files_inspected:
+  - cdk-stacks/lambdas/lib/CommonUtility.js
+  - cdk-stacks/lambdas/lib/EFScoringUtil.js
+  - cdk-stacks/lib/agent-events/ae-stack.ts
+  - cdk-stacks/lib/cdk-backend-stack.ts
+  repository_tree:
+    status: captured
+    sha: 6d9d24156650cb0f0517127ded92c4313676c547
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon Connect Data Analytics Sample solution enables you to get started with enabling advanced, end-to-end
+    reporting for Amazon Connect contact centre, by processing and querying a collection of data sources with different
+    record structures. The sample solution leverage Amazon Connect with other AWS services to create a unified data
+    repository, then drill down into the details by using Amazon Athena, and leverage Amazon QuickSight business
+    intelligence service to easily create and publish analytical dashboards to your business owners. Amazon Connect
+    Data Analytics Sample doesn't require any additional servers and/or databases, and keeps the operational cost
+    as low as possible.
+  why_used: Amazon Connect Data Analytics Sample solution enables you to get started with enabling advanced, end-to-end
+    reporting for Amazon Connect contact centre, by processing and querying a collection of data sources with different
+    record structures. The sample solution leverage Amazon Connect with other AWS services to create a unified data
+    repository, then drill down into the details by using Amazon Athena, and leverage Amazon QuickSight business
+    intelligence service to easily create and publish analytical dashboards to your business owners. Amazon Connect
+    Data Analytics Sample doesn't require any additional servers and/or databases, and keeps the operational cost
+    as low as possible.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-athena'
+    - '@aws-sdk/client-firehose'
+    - '@aws-sdk/client-kinesis'
+    - '@aws-sdk/client-s3'
+    - '@aws-sdk/client-sqs'
+    - '@aws-sdk/client-ssm'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - esbuild
+    - eslint
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cdk-stacks/lambdas/lib/CommonUtility.js,
+    cdk-stacks/lambdas/lib/EFScoringUtil.js, cdk-stacks/lib/agent-events/ae-stack.ts, cdk-stacks/lib/cdk-backend-stack.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security mitigations: This project uses cdk-nag for security checks. You can run the following command to check
+    for security issues:'
+  - 'Security mitigations: We made a number of mitigations and people can adjust them to meet their own security
+    requirements. Please search for'
+  - 'Security mitigations: the following keywords in the code to find the mitigations: NagSuppressions.addResourceSuppressions'
+  - 'Security mitigations: and NagSuppressions.addStackSuppressions.'
+  - 'Known limitations: The Evaluation Forms stack does not handle deletes of submitted Evaluation Forms at the
+    moment. Please take this into'
+  - 'Known limitations: when implementing your reporting.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-data-analytics-sample/blob/main/README.md
+  path: README.md
+  blob_sha: 5539c537ce8efa899c9af26ca3168f1874c5f57a
+  retrieved: true
+- type: manifest
+  path: cdk-stacks/package.json
+  blob_sha: 06dd5b22aaa2d49c0250c51f2ee572b2aee66595
+  retrieved: true
+- type: manifest
+  path: cdk-stacks/lambdas/package.json
+  blob_sha: edb7d59d1091be48b534a75fe950a16ff2de0407
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 112439
+    JavaScript: 58763
+- type: Git tree
+  status: captured
+  sha: 6d9d24156650cb0f0517127ded92c4313676c547
+  truncated: false
+- type: source_file
+  path: cdk-stacks/lambdas/lib/CommonUtility.js
+  blob_sha: ba2b0905baf69bda26ba877e12c2290cff52ff09
+  retrieved: true
+- type: source_file
+  path: cdk-stacks/lambdas/lib/EFScoringUtil.js
+  blob_sha: 6d773c343b59604d1e4fd3d9844d585c9d3d5239
+  retrieved: true
+- type: source_file
+  path: cdk-stacks/lib/agent-events/ae-stack.ts
+  blob_sha: 6a52d7a4b7a7d3496e8e9f48dffb03e2886fdc47
+  retrieved: true
+- type: source_file
+  path: cdk-stacks/lib/cdk-backend-stack.ts
+  blob_sha: 6f2885c46e016ca400d56eb766607668e86568df
+  retrieved: true

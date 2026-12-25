@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:24:19+00:00'
+evidence_fingerprint: 89e2dafae74e5e62b13b2299ee1d047fac6b8c44371b7cc7d4b24b8e8dd9a2a0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-video-demo-salt
+  repository_id: 17379168
+  url: https://github.com/GoogleCloudPlatform/compute-video-demo-salt
+  description: Supporting details for the Using Salt on Compute Engine video demo
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-02-02T03:58:06Z'
+  stars: 15
+  readme_url: https://github.com/GoogleCloudPlatform/compute-video-demo-salt/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3ea78237459a365b63fdc4682fa4bb2625abb89f
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 7924d8f279704b642092c3d411ede3c6e5e8c622
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the supporting documentation for **Using SaltStack with Google Compute Engine**, one of the topics
+    covered in the *video-shorts series*, https://www.youtube.com/watch?v=0dOXbhenFl0
+  why_used: Supporting details for the Using Salt on Compute Engine video demo
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - SaltStack
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Google Cloud Platform Project: 1. You will need to create a Google Cloud Platform Project as a first step.'
+  - 'Google Cloud Platform Project: Make sure you are logged in to your Google Account (gmail, Google+, etc) and'
+  - 'Google Cloud Platform Project: point your browser to https://console.cloud.google.com/projectselector/compute/instances.
+    You should see a'
+  - 'Google Cloud Platform Project: page asking you to create your first Project.'
+  - 'Google Cloud Platform Project: 1. When creating a Project, you will see a pop-up dialog box. You can specify'
+  - 'Google Cloud Platform Project: custom names but the *Project ID* is globally unique across all Google Cloud'
+  - 'Google Cloud Platform Project: 1. It''s OK to create a Project first, but you will need to set up billing'
+  - 'Google Cloud Platform Project: before you can create any virtual machines with Compute Engine. Find the menu
+    icon at the top left,'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-video-demo-salt/blob/master/README.md
+  path: README.md
+  blob_sha: 3ea78237459a365b63fdc4682fa4bb2625abb89f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 2401
+    SaltStack: 711
+- type: Git tree
+  status: captured
+  sha: 7924d8f279704b642092c3d411ede3c6e5e8c622
+  truncated: false

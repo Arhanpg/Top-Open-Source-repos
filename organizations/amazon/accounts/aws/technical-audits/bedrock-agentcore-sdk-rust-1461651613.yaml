@@ -1,0 +1,153 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:22:04+00:00'
+evidence_fingerprint: ebebbc49f14075b174dbe7ba9c961a8951a2cb318a1bd228b765972c468805c6
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/bedrock-agentcore-sdk-rust
+  repository_id: 1461651613
+  url: https://github.com/aws/bedrock-agentcore-sdk-rust
+  description: Rust SDK for transforming any AI agent into a production-ready application. Framework-agnostic primitives
+    for runtime, authentication, and tools with AWS-managed infrastructure
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-01T21:42:08Z'
+  stars: 4
+  readme_url: https://github.com/aws/bedrock-agentcore-sdk-rust/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 8e111d97cb3f3af75d8ef479e93e33b834fc3f98
+  manifest_paths:
+  - Cargo.toml
+  - integration/Cargo.toml
+  - integration/Dockerfile
+  source_files_inspected:
+  - integration/src/lib.rs
+  - src/identity/mod.rs
+  - src/lib.rs
+  - src/runtime/mod.rs
+  repository_tree:
+    status: captured
+    sha: 66000c94cddb26efd2ed953fa56021a221322057
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Host Rust agents on Amazon Bedrock AgentCore Runtime and use AgentCore Identity to get credentials for
+    the services they call.
+  why_used: Rust SDK for transforming any AI agent into a production-ready application. Framework-agnostic primitives
+    for runtime, authentication, and tools with AWS-managed infrastructure
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Shell
+    - Just
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - async-stream
+    - aws-config
+    - aws-credential-types
+    - aws-runtime
+    - aws-sdk-bedrockagentcore
+    - aws-sdk-bedrockagentcorecontrol
+    - aws-sdk-cognitoidentityprovider
+    - aws-smithy-async
+    - aws-smithy-http-client
+    - aws-smithy-mocks
+    - aws-smithy-runtime
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - aws-types
+    - axum
+    - bedrock-agentcore
+    - bytes
+    - futures-core
+    - futures-util
+    - http
+    - http-body
+    - http-body-util
+    - reqwest
+    - serde
+    - serde_json
+    - sha2
+    - strands
+    - tokio
+    - tower
+    - tower-layer
+    - tower-service
+    - tracing
+    - tracing-subscriber
+    - uuid
+    build_and_package_tools:
+    - Cargo manifest
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: integration/src/lib.rs,
+    src/identity/mod.rs, src/lib.rs, src/runtime/mod.rs'
+  setup_and_usage:
+  - 'Installation: The SDK requires Rust 1.94.1 or later. Create a binary crate for the quick start.'
+  - 'Installation: cargo new --bin echo-agent'
+  - 'Installation: Replace the [dependencies] section in Cargo.toml with the dependencies for the runtime quick
+    start.'
+  - 'Installation: bedrock-agentcore = { version = "0.1.0", default-features = false, features = ["runtime"] }'
+  - 'Installation: tokio = { version = "1", features = ["macros", "rt-multi-thread"] }'
+  - 'Quick start: This handler echoes its input locally without AWS credentials. Save it as src/main.rs.'
+  - 'Quick start: use bedrock_agentcore::{RequestContext, runtime::BedrockAgentCoreApp};'
+  - 'Quick start: use serde_json::{Value, json};'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/bedrock-agentcore-sdk-rust/blob/main/README.md
+  path: README.md
+  blob_sha: 8e111d97cb3f3af75d8ef479e93e33b834fc3f98
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: e1fa8b0b86716f4dc80e350ff3ed34cdf6fc8683
+  retrieved: true
+- type: manifest
+  path: integration/Cargo.toml
+  blob_sha: 6d7da278cc7662ba62351a35056cfff9d4dafd71
+  retrieved: true
+- type: manifest
+  path: integration/Dockerfile
+  blob_sha: 39f3bac5d8aaa86dc5c49ca2cec2e3a9c47b0b40
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 526120
+    Shell: 12390
+    Just: 8575
+    Dockerfile: 2491
+- type: Git tree
+  status: captured
+  sha: 66000c94cddb26efd2ed953fa56021a221322057
+  truncated: false
+- type: source_file
+  path: integration/src/lib.rs
+  blob_sha: 7f6c787fb67f849fc12f13a25016bce4b207e977
+  retrieved: true
+- type: source_file
+  path: src/identity/mod.rs
+  blob_sha: f7b5922596f48fca9eed082cd19fb2ca96a04eb7
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 5165042c1476dfae355898eee9dfd273c0005535
+  retrieved: true
+- type: source_file
+  path: src/runtime/mod.rs
+  blob_sha: c52be1468325228e183bd298e3159f450aacae8c
+  retrieved: true

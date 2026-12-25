@@ -1,0 +1,104 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:01:04+00:00'
+evidence_fingerprint: 162c818809203d7179026cea0e11ea54bfae39f5252c786eea0c774842096068
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/AzureTRE-Deployment
+  repository_id: 517593853
+  url: https://github.com/microsoft/AzureTRE-Deployment
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-27T14:56:36Z'
+  stars: 18
+  readme_url: https://github.com/microsoft/AzureTRE-Deployment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d4ec520bcb958759565f888b4c12c425c55b8e5d
+  manifest_paths:
+  - Makefile
+  - .devcontainer/Dockerfile
+  source_files_inspected:
+  - .devcontainer/scripts/azure-cli.sh
+  - .devcontainer/scripts/consolidate_env.sh
+  - .devcontainer/scripts/docker-client.sh
+  - .devcontainer/scripts/gh.sh
+  repository_tree:
+    status: captured
+    sha: f68a1e4cf0cf1bf57ddaeb148a49d0c58f56ea68
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is intended to assist the deployment of the Azure TRE project in real world environments.
+    This includes deploying using a dev container from your local machine, deploying using GitHub Actions, and publishing
+    custom templates.
+  why_used: This project is intended to assist the deployment of the Azure TRE project in real world environments.
+    This includes deploying using a dev container from your local machine, deploying using GitHub Actions, and publishing
+    custom templates.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Dockerfile
+    - Makefile
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .devcontainer/scripts/azure-cli.sh,
+    .devcontainer/scripts/consolidate_env.sh, .devcontainer/scripts/docker-client.sh, .devcontainer/scripts/gh.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/AzureTRE-Deployment/blob/main/README.md
+  path: README.md
+  blob_sha: d4ec520bcb958759565f888b4c12c425c55b8e5d
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 533cd4530a302605aed62a5fdf2365e2dbc5a045
+  retrieved: true
+- type: manifest
+  path: .devcontainer/Dockerfile
+  blob_sha: cec6c9f475ed72afaa3d66c778753881774fb389
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 6279
+    Dockerfile: 5570
+    Makefile: 883
+    Batchfile: 72
+- type: Git tree
+  status: captured
+  sha: f68a1e4cf0cf1bf57ddaeb148a49d0c58f56ea68
+  truncated: false
+- type: source_file
+  path: .devcontainer/scripts/azure-cli.sh
+  blob_sha: 2def69d4341b068b8ecf43a0dfb414c8337371a8
+  retrieved: true
+- type: source_file
+  path: .devcontainer/scripts/consolidate_env.sh
+  blob_sha: f64465b78dd6050d6a340ba46628b790c4c329ae
+  retrieved: true
+- type: source_file
+  path: .devcontainer/scripts/docker-client.sh
+  blob_sha: 58b9436330d3f8dc6241a30af7fa6f81cf82cf1d
+  retrieved: true
+- type: source_file
+  path: .devcontainer/scripts/gh.sh
+  blob_sha: e14ca49e85cbc7cb827d3ae50b77d4baf51f1c5c
+  retrieved: true

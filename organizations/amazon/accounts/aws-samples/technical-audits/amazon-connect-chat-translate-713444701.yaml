@@ -1,0 +1,159 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:08:36+00:00'
+evidence_fingerprint: 71915fba483bcaf72b95d7ab679bf25d36bfc295953cd76ea4524ff6c02ef365
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-chat-translate
+  repository_id: 713444701
+  url: https://github.com/aws-samples/amazon-connect-chat-translate
+  description: AWS Amplify project to demonstrate Amazon Connect Chat with realtime language detection and translation
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-09T17:21:18Z'
+  stars: 19
+  readme_url: https://github.com/aws-samples/amazon-connect-chat-translate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 85afee4453c1193da69bbbc4b33fed32a7ffac3f
+  manifest_paths:
+  - package.json
+  - amplify/backend/function/amazonTranslateLambda/src/package.json
+  - amplify/backend/function/postInstallScript/src/package.json
+  source_files_inspected:
+  - amplify/backend/function/amazonTranslateLambda/src/index.js
+  - amplify/backend/function/postInstallScript/src/index.js
+  - src/App.js
+  - src/index.js
+  repository_tree:
+    status: captured
+    sha: d848d3dd0f8414917273835813c92c1144c845d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**NOTE: This is a fork of VoiceFoundry''s GitHub repository that addresses deployment issues reported
+    by users and provides ability to address any future user concerns.**'
+  why_used: AWS Amplify project to demonstrate Amazon Connect Chat with realtime language detection and translation
+  core_features:
+  - name: 'The web app looks for a contact attribute of x_lang if set then the language will be set accordingly.
+      (Supported languages for translation: https://docs.aws.ama'
+    description: 'The web app looks for a contact attribute of x_lang if set then the language will be set accordingly.
+      (Supported languages for translation: https://docs.aws.amazon.com/translate/latest/dg/what-is.html)'
+    evidence:
+    - README.md#Features
+  - name: If no x_lang contact attribute is set, the FIRST message from the customer will be used to perform language
+      detection using Amazon Comprehend. (Supported langua
+    description: 'If no x_lang contact attribute is set, the FIRST message from the customer will be used to perform
+      language detection using Amazon Comprehend. (Supported languages for detection: https://docs.aws.amazon.com/comprehend/latest/dg/how-languages.html)'
+    evidence:
+    - README.md#Features
+  - name: Agent side is hardcoded to 'en'
+    description: Agent side is hardcoded to 'en'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - JavaScript
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-amplify/auth'
+    - '@aws-amplify/core'
+    - '@aws-amplify/predictions'
+    - '@aws-amplify/storage'
+    - '@aws-amplify/ui-react'
+    - '@babel/core'
+    - '@babel/plugin-proposal-private-property-in-object'
+    - '@babel/plugin-syntax-flow'
+    - '@babel/plugin-transform-react-jsx'
+    - '@craco/craco'
+    - '@semantic-ui-react/craco-less'
+    - '@svgr/webpack'
+    - '@testing-library/dom'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/node'
+    - amazon-connect-chatjs
+    - amazon-connect-streams
+    - aws-amplify
+    - aws-cdk-lib
+    - aws-sdk
+    - constructs
+    - craco-less
+    - dompurify
+    - json5
+    - nth-check
+    - postcss
+    - postinstallscript
+    - react
+    - react-dom
+    - react-hooks-global-state
+    - react-router-dom
+    - react-scripts
+    - semantic-ui-less
+    - semantic-ui-react
+    - typescript
+    - web-vitals
+    - webpack
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: amplify/backend/function/amazonTranslateLambda/src/index.js,
+    amplify/backend/function/postInstallScript/src/index.js, src/App.js, src/index.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-chat-translate/blob/main/README.md
+  path: README.md
+  blob_sha: 85afee4453c1193da69bbbc4b33fed32a7ffac3f
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d129ee92ab4658d1339d2f9b8bc5fd632c683bf0
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/amazonTranslateLambda/src/package.json
+  blob_sha: 9c51d41bd9f29331981663834a572236be7bad43
+  retrieved: true
+- type: manifest
+  path: amplify/backend/function/postInstallScript/src/package.json
+  blob_sha: 1941d3a4fd371180f66fdde4479613657189e7d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 33040
+    CSS: 2693
+    HTML: 1762
+- type: Git tree
+  status: captured
+  sha: d848d3dd0f8414917273835813c92c1144c845d9
+  truncated: false
+- type: source_file
+  path: amplify/backend/function/amazonTranslateLambda/src/index.js
+  blob_sha: 46e7556d432e938d7f8e08d7d9c028b58e73fd76
+  retrieved: true
+- type: source_file
+  path: amplify/backend/function/postInstallScript/src/index.js
+  blob_sha: 3906fd58194c710f09ecbe5c32e8f344ececdf57
+  retrieved: true
+- type: source_file
+  path: src/App.js
+  blob_sha: 353e2be3e6442c4a79b0a904f936ab5277972fbf
+  retrieved: true
+- type: source_file
+  path: src/index.js
+  blob_sha: f561e415e9820c65610f0fc7ace6642fe5de9998
+  retrieved: true

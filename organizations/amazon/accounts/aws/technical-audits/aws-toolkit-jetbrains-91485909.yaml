@@ -1,0 +1,148 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:00:32+00:00'
+evidence_fingerprint: 829969469fdac2e7cad0f9141bccd9d6ba2e2ca23b6bfbd58f38516815320d73
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-toolkit-jetbrains
+  repository_id: 91485909
+  url: https://github.com/aws/aws-toolkit-jetbrains
+  description: AWS Toolkit for JetBrains - a plugin for interacting with AWS from JetBrains IDEs
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T13:23:00Z'
+  stars: 871
+  readme_url: https://github.com/aws/aws-toolkit-jetbrains/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6cc2da25f59da064af25512de021376f774a6c0b
+  manifest_paths:
+  - build.gradle.kts
+  - buildSrc/build.gradle.kts
+  - detekt-rules/build.gradle.kts
+  - noop/build.gradle.kts
+  - sandbox-all/build.gradle.kts
+  - tmp-all/build.gradle.kts
+  source_files_inspected:
+  - plugins/core/webview/src/q-ui/index.ts
+  - testdata/samProjects/image/go1.x/main.go
+  - testdata/samProjects/image/nodejs16.x/hello-world/app.js
+  - testdata/samProjects/image/nodejs18.x/hello-world/app.js
+  repository_tree:
+    status: captured
+    sha: a9ac4b0d44bcd25c916eba1b26c02120645daccc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Toolkit for JetBrains is a plugin for JetBrains IDEs that make it easier to write applications built
+    on Amazon Web Services
+  why_used: AWS Toolkit for JetBrains - a plugin for interacting with AWS from JetBrains IDEs
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    - C#
+    - Vue
+    - Java
+    - TypeScript
+    - HTML
+    - JavaScript
+    - Shell
+    - Python
+    - Dockerfile
+    - SCSS
+    - CSS
+    - PowerShell
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: plugins/core/webview/src/q-ui/index.ts,
+    testdata/samProjects/image/go1.x/main.go, testdata/samProjects/image/nodejs16.x/hello-world/app.js, testdata/samProjects/image/nodejs18.x/hello-world/app.js'
+  setup_and_usage:
+  - 'Installation: See Installing the AWS Toolkit for JetBrains in the AWS Toolkit for JetBrains User Guide.'
+  - 'Installation: To use this AWS Toolkit, you will first need an AWS account, a user within that account, and
+    an access key for that'
+  - 'Installation: user. To use the AWS Toolkit to do AWS serverless application development and to run/debug AWS
+    Lambda functions locally,'
+  - 'Installation: you will also need to install the AWS CLI, Docker, and the AWS SAM CLI. The installation guide
+    covers setting up all of'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-toolkit-jetbrains/blob/main/README.md
+  path: README.md
+  blob_sha: 6cc2da25f59da064af25512de021376f774a6c0b
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: b83ff0ca97ba13ccef0d4b7c5fbba445af96bfd2
+  retrieved: true
+- type: manifest
+  path: buildSrc/build.gradle.kts
+  blob_sha: ac8a21473dd2ed8230ef621f5912aee1259563e7
+  retrieved: true
+- type: manifest
+  path: detekt-rules/build.gradle.kts
+  blob_sha: 69d16f839e1463ca082ccd009c7763e7a1361275
+  retrieved: true
+- type: manifest
+  path: noop/build.gradle.kts
+  blob_sha: 1e1e680c6067ae14655680d056f32bf90f1fd77e
+  retrieved: true
+- type: manifest
+  path: sandbox-all/build.gradle.kts
+  blob_sha: 6e52a0ae4aff95da741df703192ed6142a916b31
+  retrieved: true
+- type: manifest
+  path: tmp-all/build.gradle.kts
+  blob_sha: 3f29176499b41db4e63222d2288d198b07089582
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 5878147
+    C#: 70761
+    Vue: 56125
+    Java: 19591
+    TypeScript: 13844
+    HTML: 5878
+    JavaScript: 3637
+    Shell: 2920
+    Python: 2871
+    Dockerfile: 2209
+    SCSS: 1803
+    CSS: 1514
+    PowerShell: 386
+    Batchfile: 77
+- type: Git tree
+  status: captured
+  sha: a9ac4b0d44bcd25c916eba1b26c02120645daccc
+  truncated: false
+- type: source_file
+  path: plugins/core/webview/src/q-ui/index.ts
+  blob_sha: 28b7cf6a96cd34b23c6b8e5f0978e65270112dd4
+  retrieved: true
+- type: source_file
+  path: testdata/samProjects/image/go1.x/main.go
+  blob_sha: 8a41b7f4d438aa233984ce02de82e91733a0fee4
+  retrieved: true
+- type: source_file
+  path: testdata/samProjects/image/nodejs16.x/hello-world/app.js
+  blob_sha: 285e8a5453f3e4e18e1cb298dbdec24bea373078
+  retrieved: true
+- type: source_file
+  path: testdata/samProjects/image/nodejs18.x/hello-world/app.js
+  blob_sha: 0c041668af5e5c36b6cc3261d1acf366d187e1e6
+  retrieved: true

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:00:47+00:00'
+evidence_fingerprint: cd5fd997d2841e4aa3254669a241b8dddc21951b4b2b888f83ad76b8db20aed4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-expresslink-library-arduino
+  repository_id: 588589870
+  url: https://github.com/awslabs/aws-iot-expresslink-library-arduino
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-28T15:24:36Z'
+  stars: 2
+  readme_url: https://github.com/awslabs/aws-iot-expresslink-library-arduino/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f30079e2d70418eaf331d66fdcc7dcce80bb497f
+  manifest_paths:
+  - tests/Makefile
+  source_files_inspected:
+  - src/ExpressLink.cpp
+  - src/ExpressLink.h
+  repository_tree:
+    status: captured
+    sha: 802256f96cfa0324390324b1baeb6f7ed59584f6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project is a library to interface with AWS IoT ExpressLink modules with Arduino microcontrollers.
+    It uses the AT commands and provides a C++ wrapper for parsing and integrating into your Arduino sketches using
+    setup+loop functions.
+  why_used: This project is a library to interface with AWS IoT ExpressLink modules with Arduino microcontrollers.
+    It uses the AT commands and provides a C++ wrapper for parsing and integrating into your Arduino sketches using
+    setup+loop functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ExpressLink.cpp,
+    src/ExpressLink.h'
+  setup_and_usage:
+  - 'Installation using PlatformIO: You can install this library using PlatformIO:'
+  - 'Installation using PlatformIO: pio pkg install https://github.com/awslabs/aws-iot-expresslink-library-arduino.git'
+  - 'Installation using PlatformIO: See this PlatformIO CLI documentation page for more install options.'
+  - 'Installation using PlatformIO: See this PlatformIO documentation page for more details on dependency management
+    in PlatformIO projects.'
+  - 'Installation using PlatformIO: This library is currently not available in the PlatformIO Library Registry -
+    please install it instead via the direct GitHub URL as shown above.'
+  - 'Installation using Arduino CLI: You can install this library using the Arduino CLI:'
+  - 'Installation using Arduino CLI: arduino-cli config init'
+  - 'Installation using Arduino CLI: arduino-cli config set library.enable_unsafe_install true'
+  limitations:
+  - 'Installation using PlatformIO: You can install this library using PlatformIO:'
+  - 'Installation using PlatformIO: pio pkg install https://github.com/awslabs/aws-iot-expresslink-library-arduino.git'
+  - 'Installation using PlatformIO: See this PlatformIO CLI documentation page for more install options.'
+  - 'Installation using PlatformIO: See this PlatformIO documentation page for more details on dependency management
+    in PlatformIO projects.'
+  - 'Installation using PlatformIO: This library is currently not available in the PlatformIO Library Registry -
+    please install it instead via the direct GitHub URL as shown above.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-expresslink-library-arduino/blob/main/README.md
+  path: README.md
+  blob_sha: f30079e2d70418eaf331d66fdcc7dcce80bb497f
+  retrieved: true
+- type: manifest
+  path: tests/Makefile
+  blob_sha: 24230ae501355fbd1c2dd77dbff1c77a05b088eb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 31586
+    Makefile: 229
+- type: Git tree
+  status: captured
+  sha: 802256f96cfa0324390324b1baeb6f7ed59584f6
+  truncated: false
+- type: source_file
+  path: src/ExpressLink.cpp
+  blob_sha: f67ab7b5aa7f169802832762de773c9292b187e9
+  retrieved: true
+- type: source_file
+  path: src/ExpressLink.h
+  blob_sha: 06b1892a058bc0e7ed329f89c25f40bd5f41bc71
+  retrieved: true

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:00:56+00:00'
+evidence_fingerprint: dcf3b8ca7b62305c62984677b4fc2b824025de181add71a3102b1b2ad0662671
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/LunaAIProjectTemplate
+  repository_id: 281238504
+  url: https://github.com/Azure/LunaAIProjectTemplate
+  description: The ML project template for Luna.AI
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-10-24T00:12:57Z'
+  stars: 0
+  readme_url: https://github.com/Azure/LunaAIProjectTemplate/blob/main/README.md
+  readme_path: README.md
+  readme_sha: caa2573d0b1e97574a330e93683d0feaf27f80a8
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - src/luna_publish/azureml/publish_azureml_pipelines.py
+  - src/luna_publish/azureml/train_and_deploy_model.py
+  repository_tree:
+    status: captured
+    sha: 84d93ffe44d836ddf16199d85e0ffc6d7ffa78f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this article, we will show you how to use Luna service to publish an AI service to train regression
+    model and use it to do batch inference or real time scoring.
+  why_used: The ML project template for Luna.AI
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/luna_publish/__init__.py,
+    src/luna_publish/azureml/publish_azureml_pipelines.py, src/luna_publish/azureml/train_and_deploy_model.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/LunaAIProjectTemplate/blob/main/README.md
+  path: README.md
+  blob_sha: caa2573d0b1e97574a330e93683d0feaf27f80a8
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 9c6ba40d70f3b55d8c71a6e2d3cbaa07dbbf8554
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 20263
+- type: Git tree
+  status: captured
+  sha: 84d93ffe44d836ddf16199d85e0ffc6d7ffa78f1
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/luna_publish/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/luna_publish/azureml/publish_azureml_pipelines.py
+  blob_sha: a73ded7730627e3d3cb8f69e54d40cd8666d8a0b
+  retrieved: true
+- type: source_file
+  path: src/luna_publish/azureml/train_and_deploy_model.py
+  blob_sha: aa00e7783b11c06265951a6d0690cd2ba3461ceb
+  retrieved: true

@@ -1,0 +1,88 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:18:43+00:00'
+evidence_fingerprint: 87c5b5c13cd1ce4f35deafab7b3ea3efe806dd694f27995cf2e554e073b74ac4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-lambda-dart-runtime
+  repository_id: 237093241
+  url: https://github.com/awslabs/aws-lambda-dart-runtime
+  description: A Dart runtime for AWS Lambda
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-12T22:23:44Z'
+  stars: 153
+  readme_url: https://github.com/awslabs/aws-lambda-dart-runtime/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ca544c3ed6e192a9008bf20a1e29e5025d7b3f81
+  manifest_paths: []
+  source_files_inspected:
+  - example/build.sh
+  repository_tree:
+    status: captured
+    sha: 84b585df9e1c7906f2a98ba8afd5dd3af24ec0a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A 🎯 Dart Runtime for ƛ AWS Lambda
+  why_used: A Dart runtime for AWS Lambda
+  core_features:
+  - name: Great performance < 10ms on event processing and < 50MB memory consumption
+    description: Great performance < 10ms on event processing and < 50MB memory consumption
+    evidence:
+    - README.md#Features
+  - name: No need to ship the Dart runtime
+    description: No need to ship the Dart runtime
+    evidence:
+    - README.md#Features
+  - name: Multiple event handlers
+    description: Multiple event handlers
+    evidence:
+    - README.md#Features
+  - name: Custom events
+    description: Custom events
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Dart
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: example/build.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: - No Just-in-time (JIT) support'
+  - 'Limitations: - Requires Dart >= 2.6'
+  - 'Limitations: - No cross-platform compile support (see #28617).'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-lambda-dart-runtime/blob/master/README.md
+  path: README.md
+  blob_sha: ca544c3ed6e192a9008bf20a1e29e5025d7b3f81
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dart: 66689
+    Shell: 323
+- type: Git tree
+  status: captured
+  sha: 84b585df9e1c7906f2a98ba8afd5dd3af24ec0a7
+  truncated: false
+- type: source_file
+  path: example/build.sh
+  blob_sha: 75608f356e230796444fbe845177494f287cc803
+  retrieved: true

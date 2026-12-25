@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:12:04+00:00'
+evidence_fingerprint: 0b72bbe91511c895ca37bd4757de366da03b3cad368841f3eadf23770c4ffa72
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/capsicum-test
+  repository_id: 13300808
+  url: https://github.com/google/capsicum-test
+  description: Test suite for Capsicum
+  default_branch: dev
+  license_spdx: BSD-2-Clause
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-09T10:38:13Z'
+  stars: 45
+  readme_url: https://github.com/google/capsicum-test/blob/dev/README.md
+  readme_path: README.md
+  readme_sha: f7d3b2f4bb16c80f7da78769efd5e3e3c9be6f8b
+  manifest_paths:
+  - makefile
+  - gtest-1.10.0/CMakeLists.txt
+  - casper/gtest-1.6.0/CMakeLists.txt
+  - casper/tests/makefile
+  - casper/gtest-1.6.0/make/Makefile
+  - casper/src/casper/Makefile
+  source_files_inspected:
+  - casper/gtest-1.6.0/src/gtest-all.cc
+  - casper/gtest-1.6.0/src/gtest-death-test.cc
+  - casper/gtest-1.6.0/src/gtest-filepath.cc
+  - casper/gtest-1.6.0/src/gtest-internal-inl.h
+  repository_tree:
+    status: captured
+    sha: 7af79541648d853beb466385a009dce2df5e53eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***'
+  why_used: Test suite for Capsicum
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - C
+    - Shell
+    - Makefile
+    - Roff
+    - CMake
+    - M4
+    - Starlark
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: casper/gtest-1.6.0/src/gtest-all.cc,
+    casper/gtest-1.6.0/src/gtest-death-test.cc, casper/gtest-1.6.0/src/gtest-filepath.cc, casper/gtest-1.6.0/src/gtest-internal-inl.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/capsicum-test/blob/dev/README.md
+  path: README.md
+  blob_sha: f7d3b2f4bb16c80f7da78769efd5e3e3c9be6f8b
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: e55393bbf131a37917322225e6c9f6be2cc76419
+  retrieved: true
+- type: manifest
+  path: gtest-1.10.0/CMakeLists.txt
+  blob_sha: db292946a59453e09929229c1fbdb3701f2bd6ab
+  retrieved: true
+- type: manifest
+  path: casper/gtest-1.6.0/CMakeLists.txt
+  blob_sha: 0fe26540b345fcab7b3260a8d7f6e784a1128e14
+  retrieved: true
+- type: manifest
+  path: casper/tests/makefile
+  blob_sha: 0d55f55d1f562135f48da679df1d7ea5e3ecb620
+  retrieved: true
+- type: manifest
+  path: casper/gtest-1.6.0/make/Makefile
+  blob_sha: 5b27b6a2cbb13e380ee75d186f553bfb5fa144b5
+  retrieved: true
+- type: manifest
+  path: casper/src/casper/Makefile
+  blob_sha: ed6bd7b42aa665bc0f5d191201dec5e932b4bde3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 5296989
+    Python: 488599
+    C: 406906
+    Shell: 316135
+    Makefile: 87341
+    Roff: 52280
+    CMake: 45086
+    M4: 28375
+    Starlark: 13532
+- type: Git tree
+  status: captured
+  sha: 7af79541648d853beb466385a009dce2df5e53eb
+  truncated: false
+- type: source_file
+  path: casper/gtest-1.6.0/src/gtest-all.cc
+  blob_sha: 0a9cee52233328b1bafdc4bc402699fa14038f73
+  retrieved: true
+- type: source_file
+  path: casper/gtest-1.6.0/src/gtest-death-test.cc
+  blob_sha: 8b2e4131cadfa3b12358a857c0afffeb8b206dba
+  retrieved: true
+- type: source_file
+  path: casper/gtest-1.6.0/src/gtest-filepath.cc
+  blob_sha: 91b257138052d0816958395d6eeecf6d7e01d762
+  retrieved: true
+- type: source_file
+  path: casper/gtest-1.6.0/src/gtest-internal-inl.h
+  blob_sha: 65a2101a4d8194a4fea7709240579b9e535c35aa
+  retrieved: true

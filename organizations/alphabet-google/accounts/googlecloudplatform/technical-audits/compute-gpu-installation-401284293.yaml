@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:04:11+00:00'
+evidence_fingerprint: 0c426d41fb3b802851701fdd55ee338a593365066ca4b0acaf67ca77ef27eab2
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-gpu-installation
+  repository_id: 401284293
+  url: https://github.com/GoogleCloudPlatform/compute-gpu-installation
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-29T12:36:03Z'
+  stars: 89
+  readme_url: https://github.com/GoogleCloudPlatform/compute-gpu-installation/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c290197415e55f84d775fe23922202813dda4159
+  manifest_paths:
+  - linux/cuda_installer/tests/requirements.txt
+  source_files_inspected:
+  - linux/cuda_installer/__main__.py
+  - linux/cuda_installer/config.py
+  - linux/cuda_installer/decorators.py
+  - linux/cuda_installer/drivers_list.py
+  repository_tree:
+    status: captured
+    sha: 55f64d1ff2430fb8b5ad9f67d7c44409943b0925
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this repository you can find scripts that will help you automate GPU driver and CUDA toolkit installation
+    for your Compute Engine instance.
+  why_used: In this repository you can find scripts that will help you automate GPU driver and CUDA toolkit installation
+    for your Compute Engine instance.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - google-cloud-compute
+    - google-cloud-iam
+    - google-cloud-storage
+    - pytest
+    - pytest-xdist
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: linux/cuda_installer/__main__.py,
+    linux/cuda_installer/config.py, linux/cuda_installer/decorators.py, linux/cuda_installer/drivers_list.py'
+  setup_and_usage:
+  - 'GPU installation scripts for Google Cloud Platform: In this repository you can find scripts that will help
+    you automate'
+  - 'GPU installation scripts for Google Cloud Platform: GPU driver and CUDA toolkit installation for your Compute
+    Engine'
+  - 'GPU installation scripts for Google Cloud Platform: There are separate scripts available for Linux'
+  limitations:
+  - 'GPU installation scripts for Google Cloud Platform: In this repository you can find scripts that will help
+    you automate'
+  - 'GPU installation scripts for Google Cloud Platform: GPU driver and CUDA toolkit installation for your Compute
+    Engine'
+  - 'GPU installation scripts for Google Cloud Platform: There are separate scripts available for Linux'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-gpu-installation/blob/main/README.md
+  path: README.md
+  blob_sha: c290197415e55f84d775fe23922202813dda4159
+  retrieved: true
+- type: manifest
+  path: linux/cuda_installer/tests/requirements.txt
+  blob_sha: 4b97c484fce1f1e8a024663fd421dd783343ff9f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 185440
+    PowerShell: 8483
+    Shell: 838
+- type: Git tree
+  status: captured
+  sha: 55f64d1ff2430fb8b5ad9f67d7c44409943b0925
+  truncated: false
+- type: source_file
+  path: linux/cuda_installer/__main__.py
+  blob_sha: f7b16c6d8418b2f17bee1b2188506366ce87dc3f
+  retrieved: true
+- type: source_file
+  path: linux/cuda_installer/config.py
+  blob_sha: 2ba29d3d7e50358adebdfe506719a3cd0ae45e2d
+  retrieved: true
+- type: source_file
+  path: linux/cuda_installer/decorators.py
+  blob_sha: 7e8eac6ba420b9f496aa285882c258af2b4ae8c5
+  retrieved: true
+- type: source_file
+  path: linux/cuda_installer/drivers_list.py
+  blob_sha: 946b32412549183a5130dd00e1cc3cf15aebf5f9
+  retrieved: true

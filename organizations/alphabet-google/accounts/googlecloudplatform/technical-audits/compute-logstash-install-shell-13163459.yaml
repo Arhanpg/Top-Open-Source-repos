@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:13:31+00:00'
+evidence_fingerprint: 7a0aad2b9042f06e8afc523eec07b813c4379f38a263b20036c2f68dcaa7a88b
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-logstash-install-shell
+  repository_id: 13163459
+  url: https://github.com/GoogleCloudPlatform/compute-logstash-install-shell
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-09T05:10:32Z'
+  stars: 1
+  readme_url: https://github.com/GoogleCloudPlatform/compute-logstash-install-shell/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c7359a589dbb23792ac2f8242a8d7788b0ce4d18
+  manifest_paths: []
+  source_files_inspected:
+  - install-logstash-server-debian7.sh
+  - install-logstash-shipper-debian7.sh
+  repository_tree:
+    status: captured
+    sha: f0034854774d03eb70def10c1c1ab22217672583
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Scripts to install Logstash on Google Compute Engine instances.
+  why_used: Scripts to install Logstash on Google Compute Engine instances.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: install-logstash-server-debian7.sh,
+    install-logstash-shipper-debian7.sh'
+  setup_and_usage:
+  - 'Logstash Installation: Scripts to install Logstash on Google Compute Engine instances.'
+  - 'Logstash Installation: This repository provides scripts for Log server and shipper installation.'
+  - 'Logstash Installation: Author: Rodrigo De Castro'
+  - 'Project setup, installation, and configuration: 1. Spin up a new Debian-7 GCE instance for your development
+    and log into the system via SSH'
+  - 'Project setup, installation, and configuration: 2. sudo apt-get -y install git'
+  - 'Project setup, installation, and configuration: This command installs git.'
+  - 'Project setup, installation, and configuration: 3. git clone https://github.com/GoogleCloudPlatform/compute-logstash-install-shell.git'
+  - 'Project setup, installation, and configuration: This command clones repository locally.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-logstash-install-shell/blob/master/README.md
+  path: README.md
+  blob_sha: c7359a589dbb23792ac2f8242a8d7788b0ce4d18
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 4639
+- type: Git tree
+  status: captured
+  sha: f0034854774d03eb70def10c1c1ab22217672583
+  truncated: false
+- type: source_file
+  path: install-logstash-server-debian7.sh
+  blob_sha: 96fca9b3d1624fdbb3d9df060073d959592fee3d
+  retrieved: true
+- type: source_file
+  path: install-logstash-shipper-debian7.sh
+  blob_sha: 4cb1184a309689dea9c15e24d025c739ccccc8e1
+  retrieved: true

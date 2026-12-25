@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:01:56+00:00'
+evidence_fingerprint: a9da88528e7691d928919cc89b1cf41584f1dd6fcc3e1fb49e0e0e607e95e10b
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-callbackmgmt
+  repository_id: 685079009
+  url: https://github.com/aws-samples/amazon-connect-callbackmgmt
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-30T00:32:04Z'
+  stars: 3
+  readme_url: https://github.com/aws-samples/amazon-connect-callbackmgmt/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b7c53e3993cddae9d2193278014f5afb75f1ad47
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lib/lambda/get-10-digit-phone/index.js
+  - lib/lambda/get-current-time/index.js
+  - lib/lambda/process-ctr/index.js
+  - lib/lambda/read-callback/index.js
+  repository_tree:
+    status: captured
+    sha: 3848836780e9561ba7448944416ccdda1569ebba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a blank project for CDK development with JavaScript.
+  why_used: This is a blank project for CDK development with JavaScript.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-connect'
+    - '@aws-sdk/client-dynamodb'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - esbuild
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/lambda/get-10-digit-phone/index.js,
+    lib/lambda/get-current-time/index.js, lib/lambda/process-ctr/index.js, lib/lambda/read-callback/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-callbackmgmt/blob/main/README.md
+  path: README.md
+  blob_sha: b7c53e3993cddae9d2193278014f5afb75f1ad47
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 8a8e316c16c4f25da4b465e89fc4145293692218
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 16930
+- type: Git tree
+  status: captured
+  sha: 3848836780e9561ba7448944416ccdda1569ebba
+  truncated: false
+- type: source_file
+  path: lib/lambda/get-10-digit-phone/index.js
+  blob_sha: 951a195f1a1bb004ce35e234f958894567ac66a3
+  retrieved: true
+- type: source_file
+  path: lib/lambda/get-current-time/index.js
+  blob_sha: fa9c85e3323abb90dc1b61939f4a1429944e5ec9
+  retrieved: true
+- type: source_file
+  path: lib/lambda/process-ctr/index.js
+  blob_sha: f52ed560f9e26ca5304e8171ccb3389b865cb2b6
+  retrieved: true
+- type: source_file
+  path: lib/lambda/read-callback/index.js
+  blob_sha: 5696e9bd01bf306ff81a0528ca2541ec5cbc91c6
+  retrieved: true

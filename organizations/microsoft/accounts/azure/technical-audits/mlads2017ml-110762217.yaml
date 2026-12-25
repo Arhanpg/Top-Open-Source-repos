@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:08:51+00:00'
+evidence_fingerprint: b8b016ac679bd1c472c6703a9cd781cc505a7ff3bb715d39293cfc79ec9aeced
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MLADS2017ML
+  repository_id: 110762217
+  url: https://github.com/Azure/MLADS2017ML
+  description: 'Custom Image Classification Tutorial: Building domain-specific image classifiers using Deep Learning
+    and Transfer Learning with Microsoft ML Server'
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-03-04T00:25:45Z'
+  stars: 7
+  readme_url: https://github.com/Azure/MLADS2017ML/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e44527e0e424161fc4ebf5e98a25f2e28d19e23d
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: c68fcd246f89d8db4339c0925e89766091d9604b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The use case (labeling knots in lumber) and concepts of image featurization are described in our blog
+    post entitled Featurizing Images: the shallow end of deep learning. Briefly, a pre-trained DNN image classification
+    model is used to generate features for a set of images, which are then used to train a custom classifier. This
+    is the simplest form of transfer learning, where the values leading into the last layer of the network are used
+    as features, and we do not use backpropagation on the original DNN model.'
+  why_used: 'Custom Image Classification Tutorial: Building domain-specific image classifiers using Deep Learning
+    and Transfer Learning with Microsoft ML Server'
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - R
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MLADS2017ML/blob/master/README.md
+  path: README.md
+  blob_sha: e44527e0e424161fc4ebf5e98a25f2e28d19e23d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 2080808
+    R: 20787
+- type: Git tree
+  status: captured
+  sha: c68fcd246f89d8db4339c0925e89766091d9604b
+  truncated: false

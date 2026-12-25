@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:09:00+00:00'
+evidence_fingerprint: 6118ff5bafb3ea64243e4e82f24774896ffa10cb69dcd82422c29c38939cac09
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Azure_OpenAI_Summarization
+  repository_id: 798105795
+  url: https://github.com/microsoft/Azure_OpenAI_Summarization
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-11-04T15:56:02Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/Azure_OpenAI_Summarization/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5058295c86af21ef780a43afb5d37fba026085c5
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - generate_summary.py
+  - summary/doc_summary.py
+  - summary/utility.py
+  repository_tree:
+    status: captured
+    sha: 45df7e7fe265ecc6e90d4a87e45b7759853787f1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The repository is structured to facilitate document summarization, featuring an application for user
+    interaction and a core algorithm suite for processing documents of varying lengths. It includes:'
+  why_used: 'The repository is structured to facilitate document summarization, featuring an application for user
+    interaction and a core algorithm suite for processing documents of varying lengths. It includes:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - langchain
+    - openai
+    - requests
+    - scikit-learn
+    - streamlit
+    - tiktoken
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: generate_summary.py,
+    summary/__init__.py, summary/doc_summary.py, summary/utility.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Azure_OpenAI_Summarization/blob/main/README.md
+  path: README.md
+  blob_sha: 5058295c86af21ef780a43afb5d37fba026085c5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 85fe8fcdb164e9008cc1ad5aaa90f2aa37dde6ab
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 51340
+    Python: 14819
+- type: Git tree
+  status: captured
+  sha: 45df7e7fe265ecc6e90d4a87e45b7759853787f1
+  truncated: false
+- type: source_file
+  path: generate_summary.py
+  blob_sha: a641d2561084caafa5e2050489518d049ee912cd
+  retrieved: true
+- type: source_file
+  path: summary/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: summary/doc_summary.py
+  blob_sha: c22b01d1c489443448c76931205c7d6839b42361
+  retrieved: true
+- type: source_file
+  path: summary/utility.py
+  blob_sha: b58a77892416aff9d50156c55d905edf17106615
+  retrieved: true

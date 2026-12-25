@@ -1,0 +1,100 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:10:35+00:00'
+evidence_fingerprint: 851d657576a359cca832ccec1e5fce9ea034c7282007420b65515eba39d436ef
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/egl-wayland
+  repository_id: 76882500
+  url: https://github.com/NVIDIA/egl-wayland
+  description: The EGLStream-based Wayland external platform
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-07T00:08:07Z'
+  stars: 332
+  readme_url: https://github.com/NVIDIA/egl-wayland/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3c8987f556f82434c9b24b16112a9dc0ef77ce0e
+  manifest_paths: []
+  source_files_inspected:
+  - src/wayland-drm.c
+  - src/wayland-egldevice.c
+  - src/wayland-egldisplay.c
+  - src/wayland-eglhandle.c
+  repository_tree:
+    status: captured
+    sha: d07fe7cf21d715e22e2592c5cd294df79fda9d89
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Wayland EGL External Platform library =====================================
+  why_used: The EGLStream-based Wayland external platform
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - M4
+    - Makefile
+    - Meson
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/wayland-drm.c,
+    src/wayland-egldevice.c, src/wayland-egldisplay.c, src/wayland-eglhandle.c'
+  setup_and_usage: []
+  limitations:
+  - 'Wayland EGL External platform library: The Wayland EGL External platform library itself is licensed as follows:'
+  - 'Wayland EGL External platform library: Copyright (c) 2016, NVIDIA CORPORATION. All rights reserved.'
+  - 'Wayland EGL External platform library: Permission is hereby granted, free of charge, to any person obtaining
+    a'
+  - 'Wayland EGL External platform library: copy of this software and associated documentation files (the "Software"),'
+  - 'Wayland EGL External platform library: to deal in the Software without restriction, including without limitation'
+  - 'Wayland EGL External platform library: the rights to use, copy, modify, merge, publish, distribute, sublicense,'
+  - 'Wayland EGL External platform library: and/or sell copies of the Software, and to permit persons to whom the'
+  - 'Wayland EGL External platform library: Software is furnished to do so, subject to the following conditions:'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/egl-wayland/blob/master/README.md
+  path: README.md
+  blob_sha: 3c8987f556f82434c9b24b16112a9dc0ef77ce0e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 298464
+    M4: 26471
+    Makefile: 7717
+    Meson: 7375
+    Shell: 199
+- type: Git tree
+  status: captured
+  sha: d07fe7cf21d715e22e2592c5cd294df79fda9d89
+  truncated: false
+- type: source_file
+  path: src/wayland-drm.c
+  blob_sha: a08d82f60c508183412c439cb207ac6c7199617c
+  retrieved: true
+- type: source_file
+  path: src/wayland-egldevice.c
+  blob_sha: c927d5bc89a86fab5221bb1c2370bee983c6efb0
+  retrieved: true
+- type: source_file
+  path: src/wayland-egldisplay.c
+  blob_sha: ba30150dc51fa3222494979b86dd5a3cf3a95b22
+  retrieved: true
+- type: source_file
+  path: src/wayland-eglhandle.c
+  blob_sha: 33cbb06342ab1f1ef991b453671b1259bc035ab8
+  retrieved: true

@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:05:40+00:00'
+evidence_fingerprint: fd79ccb660ee72d8e1b2cd57a8b4a691b98e26aab677d27bf6cb6c77b1304c6b
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/wqa-multi-sentence-inference
+  repository_id: 511211047
+  url: https://github.com/amazon-science/wqa-multi-sentence-inference
+  description: This repository contains code used for our Multi Sentence Inference NAACL'22 paper.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-06T19:54:01Z'
+  stars: 12
+  readme_url: https://github.com/amazon-science/wqa-multi-sentence-inference/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57254d24772ca9c9bbe9f776bdc65a8505d17ad3
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  source_files_inspected:
+  - process_datasets/__main__.py
+  - transformers_framework/__main__.py
+  - process_datasets/loaders/__init__.py
+  repository_tree:
+    status: captured
+    sha: 03f1306a7e4762dbd75ac5dc6a2f892d8a171d9b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the code to reproduce the results of the paper: Paragraph-based Transformer
+    Pretraining for Multi-Sentence Inference. The framework is based on the libraries datasets, transformers and
+    pytorch-lightning to be as extensible as possible.'
+  why_used: This repository contains code used for our Multi Sentence Inference NAACL'22 paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - blingfire
+    - datasets
+    - matplotlib
+    - pytorch-lightning
+    - rich
+    - scipy
+    - sentencepiece
+    - tokenizers
+    - torch
+    - torchmetrics
+    - torchvision
+    - transformers
+    - transformers-lightning
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: process_datasets/__main__.py,
+    transformers_framework/__main__.py, process_datasets/__init__.py, process_datasets/loaders/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/wqa-multi-sentence-inference/blob/main/README.md
+  path: README.md
+  blob_sha: 57254d24772ca9c9bbe9f776bdc65a8505d17ad3
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 3b1784b05dae14e671e4dfceb83a5d8d2ae1c64e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8e4efeae03bdc6522db2097e6482252fdec70b83
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 195531
+    Shell: 24248
+    Makefile: 2416
+- type: Git tree
+  status: captured
+  sha: 03f1306a7e4762dbd75ac5dc6a2f892d8a171d9b
+  truncated: false
+- type: source_file
+  path: process_datasets/__main__.py
+  blob_sha: 304ed7b0c291ab3bc1995b580ac60885c6b9d186
+  retrieved: true
+- type: source_file
+  path: transformers_framework/__main__.py
+  blob_sha: 2620a2667215efa3d690448c79447ad7c9b7a0bc
+  retrieved: true
+- type: source_file
+  path: process_datasets/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: process_datasets/loaders/__init__.py
+  blob_sha: 14c444603d16f483c929e3d3ffdedfefebb629c0
+  retrieved: true

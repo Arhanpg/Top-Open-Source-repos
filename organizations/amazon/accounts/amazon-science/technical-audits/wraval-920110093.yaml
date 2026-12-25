@@ -1,0 +1,220 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:09:40+00:00'
+evidence_fingerprint: 279ab268c899e2a90b1905d3a47a92b48c59c3a567486c859d968a57b84cf821
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/wraval
+  repository_id: 920110093
+  url: https://github.com/amazon-science/wraval
+  description: WRAVAL helps in evaluating LLMs for writing assistant tasks like summarization, professional tone,
+    witty tone, etc.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-27T10:59:23Z'
+  stars: 8
+  readme_url: https://github.com/amazon-science/wraval/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 7da98aa696fabd15fb61233b48bdbcbbd0100265
+  manifest_paths:
+  - pyproject.toml
+  - requirements.txt
+  - setup.py
+  - src/wraval/model_artifacts/code/requirements.txt
+  source_files_inspected:
+  - src/wraval/main.py
+  - src/wraval/actions/action_deploy.py
+  repository_tree:
+    status: captured
+    sha: 157ed1c21b55d8d2f3ff73bd04c9e9e0d9fdfb7d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: WRAVAL helps in evaluating LLMs for writing assistant tasks like summarization, professional tone, witty
+    tone, etc.
+  why_used: WRAVAL helps in evaluating LLMs for writing assistant tasks like summarization, professional tone, witty
+    tone, etc.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - HTML
+    - Go Template
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - aiohappyeyeballs
+    - aiohttp
+    - aiosignal
+    - annotated-types
+    - antlr4-python3-runtime
+    - anyio
+    - async-timeout
+    - attrs
+    - beautifulsoup4
+    - bitsandbytes
+    - boto3
+    - botocore
+    - certifi
+    - charset-normalizer
+    - click
+    - cloudpickle
+    - datasets
+    - dill
+    - docker
+    - dynaconf
+    - evaluate
+    - exceptiongroup
+    - fastapi
+    - filelock
+    - frozenlist
+    - fsspec
+    - google-pasta
+    - h11
+    - hf-xet
+    - huggingface-hub
+    - idna
+    - importlib-metadata
+    - jinja2
+    - jmespath
+    - jsonschema
+    - jsonschema-specifications
+    - lingua-language-detector
+    - markdown-it-py
+    - markupsafe
+    - mdurl
+    - mock
+    - mpmath
+    - multidict
+    - multiprocess
+    - networkx
+    - numpy
+    - nvidia-cublas-cu12
+    - nvidia-cuda-cupti-cu12
+    - nvidia-cuda-nvrtc-cu12
+    - nvidia-cuda-runtime-cu12
+    - nvidia-cudnn-cu12
+    - nvidia-cufft-cu12
+    - nvidia-curand-cu12
+    - nvidia-cusolver-cu12
+    - nvidia-cusparse-cu12
+    - nvidia-cusparselt-cu12
+    - nvidia-nccl-cu12
+    - nvidia-nvjitlink-cu12
+    - nvidia-nvtx-cu12
+    - omegaconf
+    - openpyxl
+    - packaging
+    - pandas
+    - pathos
+    - pillow
+    - platformdirs
+    - plotly
+    - pox
+    - ppft
+    - propcache
+    - protobuf
+    - psutil
+    - pyarrow
+    - pydantic
+    - pydantic-core
+    - pygments
+    - python-dateutil
+    - pytz
+    - pyyaml
+    - referencing
+    - regex
+    - requests
+    - rich
+    - rpds-py
+    - s3transfer
+    - safetensors
+    - sagemaker
+    - sagemaker-core
+    - schema
+    - six
+    - smdebug-rulesconfig
+    - sniffio
+    - soupsieve
+    - starlette
+    - sympy
+    - tblib
+    - tenacity
+    - tokenizers
+    - torch
+    - torchvision
+    - tqdm
+    - transformers
+    - typer
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/wraval/main.py,
+    src/wraval/__init__.py, src/wraval/actions/__init__.py, src/wraval/actions/action_deploy.py'
+  setup_and_usage:
+  - 'Quick start: source .venv/bin/activate'
+  - 'Quick start: > Disclaimer: the deploy action requires a machine that supports bitsandbytes and CUDA. See below.'
+  - 'Notebook quick start: You can use the CloudFormation yaml to start a Sagemaker notebook with the permissions
+    to call Bedrock models (make sure you enable the Bedrock models in your AWS console beforehand).'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/wraval/blob/main/README.md
+  path: README.md
+  blob_sha: 7da98aa696fabd15fb61233b48bdbcbbd0100265
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 6a7a64fe1ca9883d2d9fed1113e034987f439452
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 0e60ddc485cc7d2cbb106507ed7aa823e6ca6010
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 421518afd52e380877ea58710a42f9b51322344e
+  retrieved: true
+- type: manifest
+  path: src/wraval/model_artifacts/code/requirements.txt
+  blob_sha: 0d8010ac842ff85e7af45ce5ccad8cfae7a7582d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 193890
+    Python: 105395
+    HTML: 5382
+    Go Template: 109
+- type: Git tree
+  status: captured
+  sha: 157ed1c21b55d8d2f3ff73bd04c9e9e0d9fdfb7d
+  truncated: false
+- type: source_file
+  path: src/wraval/main.py
+  blob_sha: f1c555c2cc76dc3efa8e3408118aad8489241f2b
+  retrieved: true
+- type: source_file
+  path: src/wraval/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/wraval/actions/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/wraval/actions/action_deploy.py
+  blob_sha: 1ff18ffe370d14dadf073ba7f444349002badc2a
+  retrieved: true

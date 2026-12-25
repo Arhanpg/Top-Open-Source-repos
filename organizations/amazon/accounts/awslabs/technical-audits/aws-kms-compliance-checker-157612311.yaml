@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:15:08+00:00'
+evidence_fingerprint: a103a29151b79bdd124f4c6ca493d9e7c30e36c6e822631849f02a13e2e6f8f4
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-kms-compliance-checker
+  repository_id: 157612311
+  url: https://github.com/awslabs/aws-kms-compliance-checker
+  description: A Java compiler plugin that proves, at compile-time, that Java code only requests 256-bit data keys
+    from AWS KMS.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-11T13:42:03Z'
+  stars: 4
+  readme_url: https://github.com/awslabs/aws-kms-compliance-checker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f4091f6c66763a98682b845c69e332524dc6c816
+  manifest_paths:
+  - build.gradle
+  - examples/build.gradle
+  - examples/pom.xml
+  source_files_inspected:
+  - src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceAnnotatedTypeFactory.java
+  - src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceChecker.java
+  - src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceVisitor.java
+  repository_tree:
+    status: captured
+    sha: 2dfaaa4796a1f3eebda71cc84ef527c4b7191aa4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Java compiler plugin that proves, at compile-time, that Java code only requests 256-bit data keys from
+    AWS KMS.
+  why_used: A Java compiler plugin that proves, at compile-time, that Java code only requests 256-bit data keys
+    from AWS KMS.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-kms
+    - aws-kms-compliance-checker
+    - aws-kms-example
+    - checker
+    - checker-qual
+    - jdk8
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    build_and_package_tools:
+    - Gradle build file
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceAnnotatedTypeFactory.java,
+    src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceChecker.java, src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceVisitor.java'
+  setup_and_usage:
+  - 'Usage: The Maven coordinates for the latest version are'
+  - 'Usage: software.amazon.checkerframework:aws-kms-compliance-checker:1.0.2'
+  - 'Usage: The (https://github.com/awslabs/aws-kms-compliance-checker/tree/master/examples)[examples] directory'
+  - 'Usage: has examples of how to use the checker with some popular Java build systems.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-kms-compliance-checker/blob/master/README.md
+  path: README.md
+  blob_sha: f4091f6c66763a98682b845c69e332524dc6c816
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 153d4040af4d43cfaf52dbc032485f8ead8d9ad0
+  retrieved: true
+- type: manifest
+  path: examples/build.gradle
+  blob_sha: 52f55eaeee0eb30c492c1f20e197b539dbd13283
+  retrieved: true
+- type: manifest
+  path: examples/pom.xml
+  blob_sha: 1e6a5dda65665a75d808f139d965e12f54a35445
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 11770
+- type: Git tree
+  status: captured
+  sha: 2dfaaa4796a1f3eebda71cc84ef527c4b7191aa4
+  truncated: false
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceAnnotatedTypeFactory.java
+  blob_sha: c167ec81180db9b0cad4e896922681e7e15876d8
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceChecker.java
+  blob_sha: 3b820d50822831e9bf27d27a2dd10acab4df83dc
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/amazon/checkerframework/compliance/kms/ComplianceVisitor.java
+  blob_sha: 788716fd8648bb8b6376c1fabb37faf99040dc5f
+  retrieved: true

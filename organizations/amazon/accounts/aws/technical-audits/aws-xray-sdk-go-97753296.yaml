@@ -1,0 +1,165 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:12:28+00:00'
+evidence_fingerprint: 9ee38b6e90fba99e8dc8985fa32e4fb992a25aa14838a70d4ae5baea093fe370
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-xray-sdk-go
+  repository_id: 97753296
+  url: https://github.com/aws/aws-xray-sdk-go
+  description: AWS X-Ray SDK for the Go programming language.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T18:40:22Z'
+  stars: 286
+  readme_url: https://github.com/aws/aws-xray-sdk-go/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 09483589f204f1fc0fff76a3a6b6d9a4acb3ee32
+  manifest_paths:
+  - go.mod
+  - makefile
+  - integration-tests/distributioncheck/go.mod
+  - sample-apps/http-server/Dockerfile
+  - sample-apps/http-server/go.mod
+  source_files_inspected:
+  - awsplugins/beanstalk/beanstalk.go
+  - awsplugins/ec2/ec2.go
+  - awsplugins/ec2/ec2_test.go
+  - awsplugins/ecs/ecs.go
+  repository_tree:
+    status: captured
+    sha: 9561eef4382a9f65a65a8b837699b0782a3a775b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[The AWS X-Ray SDKs will enter maintenance mode on **February 25, 2026**][xray-sdk-daemon-timeline].
+    During maintenance mode, the X-Ray SDKs and Daemon will only receive critical bug fixes and security updates,
+    and will not be updated to support new features.'
+  why_used: AWS X-Ray SDK for the Go programming language.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HCL
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/DATA-DOG/go-sqlmock
+    - github.com/aws/aws-lambda-go
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/route53
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/aws-xray-sdk-go/v2
+    - github.com/aws/smithy-go
+    - github.com/davecgh/go-spew
+    - github.com/grpc-ecosystem/go-grpc-middleware/v2
+    - github.com/jmespath/go-jmespath
+    - github.com/klauspost/compress
+    - github.com/molecule-man/go-brrr
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/stretchr/testify
+    - github.com/valyala/bytebufferpool
+    - github.com/valyala/fasthttp
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - google.golang.org/genproto/googleapis/rpc
+    - google.golang.org/grpc
+    - google.golang.org/protobuf
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: awsplugins/beanstalk/beanstalk.go,
+    awsplugins/ec2/ec2.go, awsplugins/ec2/ec2_test.go, awsplugins/ecs/ecs.go'
+  setup_and_usage:
+  - 'Quick Start: import "github.com/aws/aws-xray-sdk-go/v2/xray"'
+  - 'Quick Start: xray.Configure(xray.Config{'
+  - 'Quick Start: DaemonAddr: "127.0.0.1:2000", // default'
+  - 'Quick Start: ServiceVersion: "1.2.3",'
+  - 'Quick Start: xray uses an interface for its logger:'
+  - 'Quick Start: type Logger interface {'
+  - 'Quick Start: Log(level LogLevel, msg fmt.Stringer)'
+  - 'Quick Start: LogLevelDebug LogLevel = iota + 1'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-xray-sdk-go/blob/master/README.md
+  path: README.md
+  blob_sha: 09483589f204f1fc0fff76a3a6b6d9a4acb3ee32
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: df3112a486148dc53ce2465233850dbdbdfe2430
+  retrieved: true
+- type: manifest
+  path: makefile
+  blob_sha: c11dcb8f7be26e5ff8d5decbe65c3e69e011befd
+  retrieved: true
+- type: manifest
+  path: integration-tests/distributioncheck/go.mod
+  blob_sha: c40dd53100fa1d823853d01af11c39894fb59528
+  retrieved: true
+- type: manifest
+  path: sample-apps/http-server/Dockerfile
+  blob_sha: 08df7c33be20a23c75929efc74fcba5417a25591
+  retrieved: true
+- type: manifest
+  path: sample-apps/http-server/go.mod
+  blob_sha: 3abafc2f769c586136f43db81409e3044979e89a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 458193
+    HCL: 2700
+    Makefile: 2604
+    Dockerfile: 287
+- type: Git tree
+  status: captured
+  sha: 9561eef4382a9f65a65a8b837699b0782a3a775b
+  truncated: false
+- type: source_file
+  path: awsplugins/beanstalk/beanstalk.go
+  blob_sha: b9348ee8556441c049a699e31bcd4ab4de880584
+  retrieved: true
+- type: source_file
+  path: awsplugins/ec2/ec2.go
+  blob_sha: ca21c39b4060a85553340649fb8e912bc04566c1
+  retrieved: true
+- type: source_file
+  path: awsplugins/ec2/ec2_test.go
+  blob_sha: 551526659247a7b00d81e93a4485da32468d34aa
+  retrieved: true
+- type: source_file
+  path: awsplugins/ecs/ecs.go
+  blob_sha: 72c23547e3bfb02e91e3030190a6c2103141f073
+  retrieved: true

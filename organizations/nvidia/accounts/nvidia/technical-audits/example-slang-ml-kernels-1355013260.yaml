@@ -1,0 +1,133 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:22:52+00:00'
+evidence_fingerprint: 0194beb4eba9853bb35f194231c665e4dbc3f71198680075a9c1e20ff0bc03e0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/example-slang-ml-kernels
+  repository_id: 1355013260
+  url: https://github.com/NVIDIA/example-slang-ml-kernels
+  description: A collection of GPU machine learning kernels written in Slang, with a C++ host API for building inference
+    pipelines with explicit kernel fusion. Includes complete Stable Diffusion 1.5 and Flux-2 Klein implementations,
+    plus text-to-image generation tools.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-08T19:15:12Z'
+  stars: 0
+  readme_url: https://github.com/NVIDIA/example-slang-ml-kernels/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e9c5dbc92be3472a2e4d64fc8c2e83d6035e5e82
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/batch-gemm.cpp
+  - src/batch-gemm.h
+  - src/blit.cpp
+  - src/blit.h
+  repository_tree:
+    status: captured
+    sha: 5887ed016a46bc5de3aeb210e317f18022c6a837
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A collection of GPU machine learning kernels written in Slang, with a C++ host API for building inference
+    pipelines with explicit kernel fusion. Includes complete Stable Diffusion 1.5 and Flux-2 Klein implementations,
+    plus CLI and GUI tools for text-to-image generation.
+  why_used: A collection of GPU machine learning kernels written in Slang, with a C++ host API for building inference
+    pipelines with explicit kernel fusion. Includes complete Stable Diffusion 1.5 and Flux-2 Klein implementations,
+    plus text-to-image generation tools.
+  core_features:
+  - name: '**Slang Kernels for Model Inferencing** — Linear, Conv2D, FlashAttention, GroupNorm, LayerNorm, RMSNorm,
+      Softmax, BatchGemm, and more. See Features.'
+    description: '**Slang Kernels for Model Inferencing** — Linear, Conv2D, FlashAttention, GroupNorm, LayerNorm,
+      RMSNorm, Softmax, BatchGemm, and more. See Features.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Explicit Kernel Fusion** — Fuse activations, residual adds, and permutations into kernel prologues/epilogues
+      using a C++ expression API — no shader code requi'
+    description: '**Explicit Kernel Fusion** — Fuse activations, residual adds, and permutations into kernel prologues/epilogues
+      using a C++ expression API — no shader code required. See Kernel Fusion.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Multiple Precisions** — Float32, Float16, BFloat16, and FP8 (E4M3 / E5M2).'
+    description: '**Multiple Precisions** — Float32, Float16, BFloat16, and FP8 (E4M3 / E5M2).'
+    evidence:
+    - README.md#Key Features
+  - name: '**SafeTensors Weight Loading** — Zero-copy memory-mapped loading with automatic dtype conversion.'
+    description: '**SafeTensors Weight Loading** — Zero-copy memory-mapped loading with automatic dtype conversion.'
+    evidence:
+    - README.md#Key Features
+  - name: '**Diffusion Model Implementations** — Stable Diffusion 1.5 and Flux-2 Klein 4B, runnable via diffusion.exe
+      (CLI) or diffusion-studio.exe (GUI). See Examples.'
+    description: '**Diffusion Model Implementations** — Stable Diffusion 1.5 and Flux-2 Klein 4B, runnable via diffusion.exe
+      (CLI) or diffusion-studio.exe (GUI). See Examples.'
+    evidence:
+    - README.md#Key Features
+  technology_stack:
+    languages:
+    - C++
+    - Slang
+    - Python
+    - C
+    - CMake
+    - Batchfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/batch-gemm.cpp,
+    src/batch-gemm.h, src/blit.cpp, src/blit.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/example-slang-ml-kernels/blob/main/README.md
+  path: README.md
+  blob_sha: e9c5dbc92be3472a2e4d64fc8c2e83d6035e5e82
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: cba9f60167636d3dccf5a986b0b410dc146c42b9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1471245
+    Slang: 430895
+    Python: 230238
+    C: 71221
+    CMake: 26636
+    Batchfile: 2968
+    Shell: 2349
+- type: Git tree
+  status: captured
+  sha: 5887ed016a46bc5de3aeb210e317f18022c6a837
+  truncated: false
+- type: source_file
+  path: src/batch-gemm.cpp
+  blob_sha: b63f4474b5fb241f9801be8f801f1614ebcb9949
+  retrieved: true
+- type: source_file
+  path: src/batch-gemm.h
+  blob_sha: c91a49707fd1e90eb732fbc75517bf68cac72b59
+  retrieved: true
+- type: source_file
+  path: src/blit.cpp
+  blob_sha: 7d45aeda44993361f225ccf8a0a2dea3c65862f4
+  retrieved: true
+- type: source_file
+  path: src/blit.h
+  blob_sha: 74df3be366706ffbcc84d9b0f1605455afd97509
+  retrieved: true

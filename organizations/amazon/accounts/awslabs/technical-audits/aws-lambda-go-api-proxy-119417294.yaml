@@ -1,0 +1,190 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:19:56+00:00'
+evidence_fingerprint: 6cb4c42d28b5aba32ec582115b8f8ace35170f70550982f0d209aa6de95fdde8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-lambda-go-api-proxy
+  repository_id: 119417294
+  url: https://github.com/awslabs/aws-lambda-go-api-proxy
+  description: lambda-go-api-proxy makes it easy to port APIs written with Go frameworks such as Gin (https://gin-gonic.github.io/gin/
+    ) to AWS Lambda and Amazon API Gateway.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-11T23:39:13Z'
+  stars: 1153
+  readme_url: https://github.com/awslabs/aws-lambda-go-api-proxy/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 207351bb1f2a357222ecb93dc745610238669c1a
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - sample/go.mod
+  source_files_inspected:
+  - sample/main.go
+  - core/core_suite_test.go
+  - core/request.go
+  - core/request_test.go
+  repository_tree:
+    status: captured
+    sha: 9b1f1d9846cf089443d1105ea0ae7cb69cb8d19f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: aws-lambda-go-api-proxy makes it easy to run Go APIs written with frameworks such as Gin with AWS Lambda
+    and Amazon API Gateway.
+  why_used: lambda-go-api-proxy makes it easy to port APIs written with Go frameworks such as Gin (https://gin-gonic.github.io/gin/
+    ) to AWS Lambda and Amazon API Gateway.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/BurntSushi/toml
+    - github.com/CloudyKit/fastprinter
+    - github.com/CloudyKit/jet/v6
+    - github.com/Joker/jade
+    - github.com/Shopify/goreferrer
+    - github.com/andybalholm/brotli
+    - github.com/aws/aws-lambda-go
+    - github.com/awslabs/aws-lambda-go-api-proxy
+    - github.com/aymerick/douceur
+    - github.com/bytedance/sonic
+    - github.com/chenzhuoyu/base64x
+    - github.com/fatih/structs
+    - github.com/flosch/pongo2/v4
+    - github.com/fsnotify/fsnotify
+    - github.com/gabriel-vasile/mimetype
+    - github.com/gin-contrib/sse
+    - github.com/gin-gonic/gin
+    - github.com/go-chi/chi/v5
+    - github.com/go-playground/locales
+    - github.com/go-playground/universal-translator
+    - github.com/go-playground/validator/v10
+    - github.com/goccy/go-json
+    - github.com/gofiber/fiber/v2
+    - github.com/golang/snappy
+    - github.com/gomarkdown/markdown
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/gorilla/css
+    - github.com/gorilla/mux
+    - github.com/iris-contrib/schema
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/kataras/blocks
+    - github.com/kataras/golog
+    - github.com/kataras/iris/v12
+    - github.com/kataras/pio
+    - github.com/kataras/sitemap
+    - github.com/kataras/tunnel
+    - github.com/klauspost/compress
+    - github.com/klauspost/cpuid/v2
+    - github.com/kr/pretty
+    - github.com/labstack/echo/v4
+    - github.com/labstack/gommon
+    - github.com/leodido/go-urn
+    - github.com/mailgun/raymond/v2
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/microcosm-cc/bluemonday
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/nxadm/tail
+    - github.com/onsi/ginkgo
+    - github.com/onsi/gomega
+    - github.com/pelletier/go-toml/v2
+    - github.com/rivo/uniseg
+    - github.com/rogpeppe/go-internal
+    - github.com/russross/blackfriday/v2
+    - github.com/schollz/closestmatch
+    - github.com/sirupsen/logrus
+    - github.com/tdewolff/minify/v2
+    - github.com/tdewolff/parse/v2
+    - github.com/twitchyliquid64/golang-asm
+    - github.com/ugorji/go/codec
+    - github.com/urfave/negroni
+    - github.com/valyala/bytebufferpool
+    - github.com/valyala/fasthttp
+    - github.com/valyala/fasttemplate
+    - github.com/valyala/tcplisten
+    - github.com/vmihailenco/msgpack/v5
+    - github.com/vmihailenco/tagparser/v2
+    - github.com/yosssi/ace
+    - golang.org/x/arch
+    - golang.org/x/crypto
+    - golang.org/x/exp
+    - golang.org/x/net
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/time
+    - google.golang.org/protobuf
+    - gopkg.in/ini.v1
+    - gopkg.in/tomb.v1
+    - gopkg.in/yaml.v2
+    - gopkg.in/yaml.v3
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: sample/main.go, core/core_suite_test.go,
+    core/request.go, core/request_test.go'
+  setup_and_usage:
+  - 'Getting started: Install required dependencies.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-lambda-go-api-proxy/blob/master/README.md
+  path: README.md
+  blob_sha: 207351bb1f2a357222ecb93dc745610238669c1a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3049b4792beb1c4f1f6367ba683a2b1b92a70b8f
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: d9a8830536f196b8ca7ad8e991854719801d9da1
+  retrieved: true
+- type: manifest
+  path: sample/go.mod
+  blob_sha: 7e72af48386e8203eea05427f122c62608c7ec67
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 177955
+    Makefile: 504
+- type: Git tree
+  status: captured
+  sha: 9b1f1d9846cf089443d1105ea0ae7cb69cb8d19f
+  truncated: false
+- type: source_file
+  path: sample/main.go
+  blob_sha: 527b0e5b48293ec429a397ed760da5001ea76b1b
+  retrieved: true
+- type: source_file
+  path: core/core_suite_test.go
+  blob_sha: ae6f001855ded4cab5e4fd24fdc0907787a7a0a9
+  retrieved: true
+- type: source_file
+  path: core/request.go
+  blob_sha: ebb1e642171c3710dd407ef1180957b74aee88fa
+  retrieved: true
+- type: source_file
+  path: core/request_test.go
+  blob_sha: b91563b4da3475125ce5d62023d23ac7a4e79d59
+  retrieved: true

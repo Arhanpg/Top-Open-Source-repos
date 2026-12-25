@@ -1,0 +1,120 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:20:28+00:00'
+evidence_fingerprint: e7fa6c442b23f73cd4bfae5eaa4d34fd31ae23c2de33ebc343ecd240c93f0e4c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/enterprise-ras
+  repository_id: 975056271
+  url: https://github.com/NVIDIA/enterprise-ras
+  description: All assets and scripts associated to NVIDIA’s Enterprise Reference Architecture program for OEMs
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T00:50:02Z'
+  stars: 11
+  readme_url: https://github.com/NVIDIA/enterprise-ras/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 58fe05824f0eae1be1b99bb16975c49a0aedd5e9
+  manifest_paths:
+  - net-configurator/Makefile
+  - net-configurator/requirements.txt
+  - net-configurator/tests/requirements.txt
+  source_files_inspected:
+  - net-configurator/output/2-2-1-NA/default/configs/core-01-config.sh
+  - net-configurator/output/2-2-1-NA/default/configs/core-02-config.sh
+  - net-configurator/output/2-2-1-NA/default/configs/oob-switch-01-config.sh
+  - net-configurator/output/2-2-1-NA/default/configs/oob-switch-02-config.sh
+  repository_tree:
+    status: captured
+    sha: 358c83f140ae8ec2e17382e320b2644d07b66e3d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Enterprise Reference Architecture Program**'
+  why_used: All assets and scripts associated to NVIDIA’s Enterprise Reference Architecture program for OEMs
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Python
+    - Jinja
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - ansible
+    - ansible-core
+    - flake8
+    - httpx
+    - jinja2
+    - openpyxl
+    - pexpect
+    - pytest
+    - pytest-cov
+    - pytest-xdist
+    - pyyaml
+    - rich
+    - ruamel.yaml
+    - yamllint
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: net-configurator/output/2-2-1-NA/default/configs/core-01-config.sh,
+    net-configurator/output/2-2-1-NA/default/configs/core-02-config.sh, net-configurator/output/2-2-1-NA/default/configs/oob-switch-01-config.sh,
+    net-configurator/output/2-2-1-NA/default/configs/oob-switch-02-config.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/enterprise-ras/blob/main/README.md
+  path: README.md
+  blob_sha: 58fe05824f0eae1be1b99bb16975c49a0aedd5e9
+  retrieved: true
+- type: manifest
+  path: net-configurator/Makefile
+  blob_sha: c24af2413a05740d8d93103d18951e8c03f3f3c2
+  retrieved: true
+- type: manifest
+  path: net-configurator/requirements.txt
+  blob_sha: ef2e08a63b38de22006d7daedcf72d3c75e7af69
+  retrieved: true
+- type: manifest
+  path: net-configurator/tests/requirements.txt
+  blob_sha: 47fb9504446b5d5e2d357fa432b384a42de28068
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 8657411
+    Python: 4317276
+    Jinja: 196751
+    Makefile: 132042
+- type: Git tree
+  status: captured
+  sha: 358c83f140ae8ec2e17382e320b2644d07b66e3d
+  truncated: false
+- type: source_file
+  path: net-configurator/output/2-2-1-NA/default/configs/core-01-config.sh
+  blob_sha: 9a1ea72e633f4b71d4a1475efc309243c512c65e
+  retrieved: true
+- type: source_file
+  path: net-configurator/output/2-2-1-NA/default/configs/core-02-config.sh
+  blob_sha: 7fbf64c829e94576bf99b9b2d860120e7c7948b3
+  retrieved: true
+- type: source_file
+  path: net-configurator/output/2-2-1-NA/default/configs/oob-switch-01-config.sh
+  blob_sha: 97e1216c43c72beb923a1b1316a633394dbe2364
+  retrieved: true
+- type: source_file
+  path: net-configurator/output/2-2-1-NA/default/configs/oob-switch-02-config.sh
+  blob_sha: 33ac8d8e63a2536d297e9edf60a555a89efb0e1b
+  retrieved: true

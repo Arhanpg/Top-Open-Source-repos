@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:03:00+00:00'
+evidence_fingerprint: 65afaf9348bbdd1ce30cc88f265d7e5686bfca888232197cd7a3be16f9fd4240
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/wqa-contextual-qa
+  repository_id: 388032704
+  url: https://github.com/amazon-science/wqa-contextual-qa
+  description: Coala is a python package for Contextual Answer Sentence Selection.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-12T21:30:13Z'
+  stars: 15
+  readme_url: https://github.com/amazon-science/wqa-contextual-qa/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed6a6b9de3d624a6a668124696aa6921ac8b6b19
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - coala/__init__.py
+  - coala/datasets.py
+  - coala/evaluation.py
+  - coala/loader.py
+  repository_tree:
+    status: captured
+    sha: 708fe866c276f9da4473b7c576ed8b386e35717d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**Coala** is a python package for Contextual Answer Sentence Selection.'
+  why_used: Coala is a python package for Contextual Answer Sentence Selection.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - nltk
+    - pandas
+    - sklearn
+    - torch
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: coala/__init__.py,
+    coala/datasets.py, coala/evaluation.py, coala/loader.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/wqa-contextual-qa/blob/main/README.md
+  path: README.md
+  blob_sha: ed6a6b9de3d624a6a668124696aa6921ac8b6b19
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cf3947b69bfde51260a411d0071bd77dc8dcf315
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 6a6bddfc31760ec6179f242927526cf978e711f1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 44772
+- type: Git tree
+  status: captured
+  sha: 708fe866c276f9da4473b7c576ed8b386e35717d
+  truncated: false
+- type: source_file
+  path: coala/__init__.py
+  blob_sha: 6e89d304fbe1441e639729921d7414d90e9c3ef1
+  retrieved: true
+- type: source_file
+  path: coala/datasets.py
+  blob_sha: 2be4af157043f369a14747b7f50b4575c15d1d54
+  retrieved: true
+- type: source_file
+  path: coala/evaluation.py
+  blob_sha: 8eab070670a8980d7eb18eaba5907dc590ffaf40
+  retrieved: true
+- type: source_file
+  path: coala/loader.py
+  blob_sha: 7b6b2e57e5801d88d67690ce535a68ab5e2cb533
+  retrieved: true

@@ -1,0 +1,77 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:06:03+00:00'
+evidence_fingerprint: 0326cf844bcd2449a2430897c333dadb03147848dfee42291ceb3ea2137f4211
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-iot-greengrass-component-kvs-webrtc
+  repository_id: 620923372
+  url: https://github.com/awslabs/aws-iot-greengrass-component-kvs-webrtc
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-29T16:45:11Z'
+  stars: 7
+  readme_url: https://github.com/awslabs/aws-iot-greengrass-component-kvs-webrtc/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 80580c9fe2f342861a7400c905672184e49c4b1d
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f29ad91f15116bf232332a6639941232aef77725
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Using this project, you can create an AWS IoT Greengrass V2 (GGv2) Component that will acquire video
+    from a Video for Linux (v4l) device, open an Amazon Kinesis Video Streams (KVS) with WebRTC signaling channel
+    as 'Master', and when a 'Viewer' connects to that signaling channel, publish the acquired video. This project
+    uses GStreamer to acquire, process, and encode video. The 'pipeline' and source can easily be changed or customized
+    to suit different video sources, processing, or formats.
+  why_used: Using this project, you can create an AWS IoT Greengrass V2 (GGv2) Component that will acquire video
+    from a Video for Linux (v4l) device, open an Amazon Kinesis Video Streams (KVS) with WebRTC signaling channel
+    as 'Master', and when a 'Viewer' connects to that signaling channel, publish the acquired video. This project
+    uses GStreamer to acquire, process, and encode video. The 'pipeline' and source can easily be changed or customized
+    to suit different video sources, processing, or formats.
+  core_features: []
+  technology_stack:
+    languages:
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'modify the user if your GGv2 installation has a different user account: sudo usermod -aG docker ggc_user'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-iot-greengrass-component-kvs-webrtc/blob/main/README.md
+  path: README.md
+  blob_sha: 80580c9fe2f342861a7400c905672184e49c4b1d
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 3eda9b582dee5fe3079a07509bfda2394d91dade
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Dockerfile: 1895
+- type: Git tree
+  status: captured
+  sha: f29ad91f15116bf232332a6639941232aef77725
+  truncated: false

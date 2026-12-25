@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:06:11+00:00'
+evidence_fingerprint: 0ed8ec0b70f96932828f7876f918920df6c26270cdcc3917249fa3d27b459f3d
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/MDEASM-Solutions
+  repository_id: 518920986
+  url: https://github.com/Azure/MDEASM-Solutions
+  description: Solutions developed by the MDEASM Customer Experience Engineering (CxE) Go-To Production (GTP) team
+    for Azure MDEASM
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-02-03T19:48:25Z'
+  stars: 30
+  readme_url: https://github.com/Azure/MDEASM-Solutions/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e145b1626d135de42de19813eee93b01d61ad618
+  manifest_paths: []
+  source_files_inspected:
+  - Scripts/billable_assets.py
+  repository_tree:
+    status: captured
+    sha: c251c77b541929cefad3f3d93fe5d08dab5327f3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Solutions developed by the MDEASM Customer Experience Engineering (CxE) Go-To Production (GTP) team
+    for Azure MDEASM
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Scripts/billable_assets.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/MDEASM-Solutions/blob/main/README.md
+  path: README.md
+  blob_sha: e145b1626d135de42de19813eee93b01d61ad618
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 68086
+    Python: 1914
+- type: Git tree
+  status: captured
+  sha: c251c77b541929cefad3f3d93fe5d08dab5327f3
+  truncated: false
+- type: source_file
+  path: Scripts/billable_assets.py
+  blob_sha: 41d335dc69f62db89486883bdc8d613e188b3cf1
+  retrieved: true

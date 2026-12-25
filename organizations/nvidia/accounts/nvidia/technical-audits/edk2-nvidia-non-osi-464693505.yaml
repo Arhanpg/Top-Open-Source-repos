@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:05:15+00:00'
+evidence_fingerprint: c050ea92f306a713d080e4714f0fb57d6b22c01d1d82f15f54db2d9b33c5add4
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/edk2-nvidia-non-osi
+  repository_id: 464693505
+  url: https://github.com/NVIDIA/edk2-nvidia-non-osi
+  description: NVIDIA EDK2 non-OSI licensed content
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T21:35:43Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/edk2-nvidia-non-osi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: d9995eeae81338bd5d3c3d4326acd32bfa97fa5e
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 3456bd56424c8d3c7994d0206194b8cf97576d81
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains UEFI for NVIDIA Platforms files not compatible with the normal edk2 and edk2-platforms
+    licensing requirements.
+  why_used: NVIDIA EDK2 non-OSI licensed content
+  core_features: []
+  technology_stack:
+    languages:
+    - BitBake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'UEFI for NVIDIA Platforms non-OSI files: This repository contains UEFI for NVIDIA Platforms files not compatible
+    with'
+  - 'UEFI for NVIDIA Platforms non-OSI files: the normal edk2 and edk2-platforms licensing requirements.'
+  - 'UEFI for NVIDIA Platforms non-OSI files: See the main repository for more'
+  - 'UEFI for NVIDIA Platforms non-OSI files: information about UEFI for NVIDIA Platforms.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/edk2-nvidia-non-osi/blob/main/README.md
+  path: README.md
+  blob_sha: d9995eeae81338bd5d3c3d4326acd32bfa97fa5e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    BitBake: 1441
+- type: Git tree
+  status: captured
+  sha: 3456bd56424c8d3c7994d0206194b8cf97576d81
+  truncated: false

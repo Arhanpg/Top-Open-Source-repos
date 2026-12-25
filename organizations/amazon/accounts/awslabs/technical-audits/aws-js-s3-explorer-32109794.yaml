@@ -1,0 +1,78 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:11:23+00:00'
+evidence_fingerprint: 01b61c840c97c8b6cce43950cf1102cad8fa59a3261161ad09d2566fe5631d33
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-js-s3-explorer
+  repository_id: 32109794
+  url: https://github.com/awslabs/aws-js-s3-explorer
+  description: 'AWS JavaScript S3 Explorer is a JavaScript application that uses AWS''s JavaScript SDK and S3 APIs
+    to make the contents of an S3 bucket easy to browse via a web browser. '
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-07T14:58:46Z'
+  stars: 861
+  readme_url: https://github.com/awslabs/aws-js-s3-explorer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bc8bd42e566c6dc9cc621aa8a206cf78e9f2929e
+  manifest_paths:
+  - package.json
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d393131f7acf3b9d611806c20ecbd6ed9efbf391
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Note: if you are looking for the v2-alpha branch of this tool that supported non-public S3 buckets,
+    we have retired that branch. See issues/148.'
+  why_used: AWS JavaScript S3 Explorer is a JavaScript application that uses AWS's JavaScript SDK and S3 APIs to
+    make the contents of an S3 bucket easy to browse via a web browser.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/js'
+    - eslint
+    - eslint-plugin-html
+    - globals
+    - prettier
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-js-s3-explorer/blob/master/README.md
+  path: README.md
+  blob_sha: bc8bd42e566c6dc9cc621aa8a206cf78e9f2929e
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: ef4419e8e53f654675a13a4d3afa29a0e20effc3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 39939
+    JavaScript: 2160
+- type: Git tree
+  status: captured
+  sha: d393131f7acf3b9d611806c20ecbd6ed9efbf391
+  truncated: false

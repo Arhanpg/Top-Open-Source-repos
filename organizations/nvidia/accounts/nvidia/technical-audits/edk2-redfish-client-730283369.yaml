@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:07:57+00:00'
+evidence_fingerprint: c7cd8d1d6883d0c04ffafa01326b06b28e8773d6fddfa2732b101f8eb0ea93cc
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/edk2-redfish-client
+  repository_id: 730283369
+  url: https://github.com/NVIDIA/edk2-redfish-client
+  description: NVIDIA fork of tianocore/edk2-redfish-client
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T21:36:12Z'
+  stars: 3
+  readme_url: https://github.com/NVIDIA/edk2-redfish-client/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 545b6b4274704872b5bee83954bc58bd9f908545
+  manifest_paths:
+  - Tools/Redfish-Profile-Simulator/requirements.txt
+  - RedfishClientPkg/ConverterLib/src/_build/CMakeLists.txt
+  source_files_inspected:
+  - RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_0/AccelerationFunction.V1_0_0.c
+  - RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_1/AccelerationFunction.V1_0_1.c
+  - RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_2/AccelerationFunction.V1_0_2.c
+  - RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_3/AccelerationFunction.V1_0_3.c
+  repository_tree:
+    status: captured
+    sha: f3b09ae6529f292130455ff262be6b1a0813ae2f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository holds EDKII Redfish client libraries, drivers and applications. EDKII Redfish client
+    work with EDKII RedfishPkg, and provides the functionality to support Redfish service hosted by Board Management
+    Controller (BMC) in server. Please check Readme.md for the design of UEFI Redfish EDK2 implementation.
+  why_used: NVIDIA fork of tianocore/edk2-redfish-client
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - NASL
+    - CMake
+    - Python
+    - BitBake
+    frameworks_and_libraries: []
+    dependencies:
+    - Werkzeug
+    - flask
+    - pyOpenSSL
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_0/AccelerationFunction.V1_0_0.c,
+    RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_1/AccelerationFunction.V1_0_1.c,
+    RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_2/AccelerationFunction.V1_0_2.c,
+    RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_3/AccelerationFunction.V1_0_3.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/edk2-redfish-client/blob/main/README.md
+  path: README.md
+  blob_sha: 545b6b4274704872b5bee83954bc58bd9f908545
+  retrieved: true
+- type: manifest
+  path: Tools/Redfish-Profile-Simulator/requirements.txt
+  blob_sha: 83d2d813033dfe6b0bd1121756b60ea2c13c06bf
+  retrieved: true
+- type: manifest
+  path: RedfishClientPkg/ConverterLib/src/_build/CMakeLists.txt
+  blob_sha: b6bacb663d14f79089ec7eb558a5ca6e678e668d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 235714231
+    NASL: 1609759
+    CMake: 278408
+    Python: 87332
+    BitBake: 10638
+- type: Git tree
+  status: captured
+  sha: f3b09ae6529f292130455ff262be6b1a0813ae2f
+  truncated: false
+- type: source_file
+  path: RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_0/AccelerationFunction.V1_0_0.c
+  blob_sha: 873fa780f447ced332f510f5636afda617ef8cc3
+  retrieved: true
+- type: source_file
+  path: RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_1/AccelerationFunction.V1_0_1.c
+  blob_sha: 2c191436fcd4122337bf0d55266ee9b94ceaf67a
+  retrieved: true
+- type: source_file
+  path: RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_2/AccelerationFunction.V1_0_2.c
+  blob_sha: 814a25755cb9846930cebefd8b554f3ae2bd52b6
+  retrieved: true
+- type: source_file
+  path: RedfishClientPkg/ConverterLib/src/AccelerationFunction/AccelerationFunction.V1_0_3/AccelerationFunction.V1_0_3.c
+  blob_sha: d67e51e52b7430acf2773f3e73e7747cff1f656f
+  retrieved: true

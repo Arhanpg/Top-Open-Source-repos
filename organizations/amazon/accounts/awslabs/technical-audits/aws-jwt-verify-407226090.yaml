@@ -1,0 +1,167 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:12:44+00:00'
+evidence_fingerprint: e71fabe151df260480581c34115f10db6bf328d2d75469d6a914dbbad5fea3a9
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-jwt-verify
+  repository_id: 407226090
+  url: https://github.com/awslabs/aws-jwt-verify
+  description: JS library for verifying JWTs signed by Amazon Cognito, and any OIDC-compatible IDP that signs JWTs
+    with RS256, RS384, RS512, ES256, ES384, ES512, Ed25519 and Ed448
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T07:30:05Z'
+  stars: 751
+  readme_url: https://github.com/awslabs/aws-jwt-verify/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 02f42d833ee9aa900dab40f0b64f3a393baa184a
+  manifest_paths:
+  - package.json
+  - tests/cognito/package.json
+  - tests/import-tests/package.json
+  - tests/installation-and-basic-usage/package.json
+  - tests/vite-app/package.json
+  - tests/vite-app/util/package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/alb-cache.ts
+  - src/alb-verifier.ts
+  - src/assert.ts
+  repository_tree:
+    status: captured
+    sha: 4ab85f07249636b7f7ec603c5b4cfb6204272eee
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**JavaScript** library for **verifying** JWTs signed by **Amazon Cognito**, **Application Load Balancer**,
+    and any **OIDC-compatible IDP**.'
+  why_used: JS library for verifying JWTs signed by Amazon Cognito, and any OIDC-compatible IDP that signs JWTs
+    with RS256, RS384, RS512, ES256, ES384, ES512, Ed25519 and Ed448
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - HTML
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-sdk/client-cognito-identity-provider'
+    - '@cypress/webpack-preprocessor'
+    - '@eslint/compat'
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@rollup/plugin-node-resolve'
+    - '@tsconfig/node16'
+    - '@types/jest'
+    - '@types/jsdom'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - cdk-nag
+    - constructs
+    - cypress
+    - dotenv
+    - eslint
+    - eslint-plugin-security
+    - globals
+    - jest
+    - jest-junit
+    - jsdom
+    - nock
+    - prettier
+    - source-map-support
+    - ts-jest
+    - ts-loader
+    - ts-node
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/alb-cache.ts,
+    src/alb-verifier.ts, src/assert.ts'
+  setup_and_usage:
+  - 'Installation: npm install aws-jwt-verify'
+  - 'Installation: This library can be used with Node.js 18 or higher. If used with TypeScript, TypeScript 4 or
+    higher is required.'
+  - 'Installation: This library can also be used in Web browsers.'
+  - 'Intended Usage: This library was specifically designed to be easy to use in:'
+  - 'Intended Usage: - API Gateway Lambda authorizers'
+  - 'Intended Usage: - AppSync Lambda authorizers'
+  - 'Intended Usage: - CloudFront Lambda@Edge'
+  - 'Intended Usage: - Node.js APIs, e.g. running in AWS Fargate, that need to verify incoming JWTs'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-jwt-verify/blob/main/README.md
+  path: README.md
+  blob_sha: 02f42d833ee9aa900dab40f0b64f3a393baa184a
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: bd1158218035877237536a3bc34891247f4a52f1
+  retrieved: true
+- type: manifest
+  path: tests/cognito/package.json
+  blob_sha: cde303f87b54acf9545a15b749099166616ce340
+  retrieved: true
+- type: manifest
+  path: tests/import-tests/package.json
+  blob_sha: 0a3ed8fca47cf03e878c21e612716ee48945e62c
+  retrieved: true
+- type: manifest
+  path: tests/installation-and-basic-usage/package.json
+  blob_sha: 588ac8665f0f3124cb399510827789a035bfd1bf
+  retrieved: true
+- type: manifest
+  path: tests/vite-app/package.json
+  blob_sha: 99f43c24484bd861f151deaf5c0d46341cbac40e
+  retrieved: true
+- type: manifest
+  path: tests/vite-app/util/package.json
+  blob_sha: 5bbefffbabee392d1855491b84dc0a716b6a3bf2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 330490
+    JavaScript: 8373
+    Shell: 2177
+    HTML: 1250
+    CSS: 474
+- type: Git tree
+  status: captured
+  sha: 4ab85f07249636b7f7ec603c5b4cfb6204272eee
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: ec82dc76646cab81abcf8acf97dd1a988174c375
+  retrieved: true
+- type: source_file
+  path: src/alb-cache.ts
+  blob_sha: 2f1dc2dda729bac7c0e39598445210dcfc09eee0
+  retrieved: true
+- type: source_file
+  path: src/alb-verifier.ts
+  blob_sha: ca8ede2971d15b60f927fd13a6f65745649b723e
+  retrieved: true
+- type: source_file
+  path: src/assert.ts
+  blob_sha: 37758c198ab6f9fe8f5cd1b340951377782a9fd0
+  retrieved: true

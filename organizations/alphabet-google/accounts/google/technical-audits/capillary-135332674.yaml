@@ -1,0 +1,124 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:05:24+00:00'
+evidence_fingerprint: fb72b46e1a0efec3a9ebb9d8bdec3e4f4f69b5a5cd8d95e927872cec0a3c8186
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/capillary
+  repository_id: 135332674
+  url: https://github.com/google/capillary
+  description: Capillary is a library to simplify the sending of end-to-end encrypted push messages from Java-based
+    application servers to Android clients.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-12-12T17:57:31Z'
+  stars: 495
+  readme_url: https://github.com/google/capillary/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ca2fbba3a570b8aa85df8880482dc63ac8fb53db
+  manifest_paths:
+  - build.gradle
+  - lib-android/build.gradle
+  - lib/build.gradle
+  - tools/build.gradle
+  - demo/android/build.gradle
+  - demo/common/build.gradle
+  source_files_inspected:
+  - demo/android/src/main/java/com/google/capillary/demo/android/AndroidConstants.java
+  - demo/android/src/main/java/com/google/capillary/demo/android/callables/DecryptSavedCiphertexts.java
+  - demo/android/src/main/java/com/google/capillary/demo/android/callables/DelIid.java
+  - demo/android/src/main/java/com/google/capillary/demo/android/callables/DelKey.java
+  repository_tree:
+    status: captured
+    sha: 5623e90548a8bc006720a80b316d5dc35cf711f2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a library to simplify the sending of end-to-end (E2E) encrypted push messages from Java-based
+    application servers to Android clients. Please check the instructions below and the demo for more details.
+  why_used: Capillary is a library to simplify the sending of end-to-end encrypted push messages from Java-based
+    application servers to Android clients.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: demo/android/src/main/java/com/google/capillary/demo/android/AndroidConstants.java,
+    demo/android/src/main/java/com/google/capillary/demo/android/callables/DecryptSavedCiphertexts.java, demo/android/src/main/java/com/google/capillary/demo/android/callables/DelIid.java,
+    demo/android/src/main/java/com/google/capillary/demo/android/callables/DelKey.java'
+  setup_and_usage:
+  - 'Installation: To add a dependency using Maven:'
+  - 'Installation: - For a Java-based server:'
+  - 'Installation: To add a dependency using Gradle:'
+  - 'Installation: - For a Java-based server:'
+  - 'Installation: compile ''com.google.capillary:lib:1.0.0'''
+  - 'Installation: compile ''com.google.capillary:lib-android:1.0.0'''
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/capillary/blob/master/README.md
+  path: README.md
+  blob_sha: ca2fbba3a570b8aa85df8880482dc63ac8fb53db
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 07fd11b1a24099434e2f1bd3a43d0ea80a3a7df2
+  retrieved: true
+- type: manifest
+  path: lib-android/build.gradle
+  blob_sha: 5df1f1b6a5838a99ad53984f450ac647e5c1ad24
+  retrieved: true
+- type: manifest
+  path: lib/build.gradle
+  blob_sha: aedc7c23251d987e9d0a342206404552711a9484
+  retrieved: true
+- type: manifest
+  path: tools/build.gradle
+  blob_sha: aa18d5a91cc03220ae1fc48f538de04b625b2757
+  retrieved: true
+- type: manifest
+  path: demo/android/build.gradle
+  blob_sha: e66c19e26efbe6a13a1c029860767deb2a3e41d2
+  retrieved: true
+- type: manifest
+  path: demo/common/build.gradle
+  blob_sha: 9900fd60df65ce3f27ec9294d0373c251b918fc4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 170936
+- type: Git tree
+  status: captured
+  sha: 5623e90548a8bc006720a80b316d5dc35cf711f2
+  truncated: false
+- type: source_file
+  path: demo/android/src/main/java/com/google/capillary/demo/android/AndroidConstants.java
+  blob_sha: 8daa58e51fc5e3d99df63d3951f46adb1d4ec085
+  retrieved: true
+- type: source_file
+  path: demo/android/src/main/java/com/google/capillary/demo/android/callables/DecryptSavedCiphertexts.java
+  blob_sha: 0111b88b1a5594a5b845d3b620c86ad4bb6fed9b
+  retrieved: true
+- type: source_file
+  path: demo/android/src/main/java/com/google/capillary/demo/android/callables/DelIid.java
+  blob_sha: 007d0eb509fb6d7d4e5669268e62ce75182d20b2
+  retrieved: true
+- type: source_file
+  path: demo/android/src/main/java/com/google/capillary/demo/android/callables/DelKey.java
+  blob_sha: e0c0e310757538ce19e37367c4d07bde040db6fb
+  retrieved: true

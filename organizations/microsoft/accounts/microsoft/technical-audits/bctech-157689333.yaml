@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:23:49+00:00'
+evidence_fingerprint: 5d77a268314e11533c8a777318776645dc4ff591a2e45e30be6a94ebc9d27f35
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BCTech
+  repository_id: 157689333
+  url: https://github.com/microsoft/BCTech
+  description: Business Central technology samples
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T08:05:53Z'
+  stars: 749
+  readme_url: https://github.com/microsoft/BCTech/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f145d3cb07da5d1d56ead624311b4da84bc30e2a
+  manifest_paths:
+  - samples/BcMCPProxyPython/pyproject.toml
+  - samples/MachineLearning/Dockerfile
+  - samples/TranslateExtension/TranslateXLIFF/package.json
+  - samples/AIDataGeneration/HarmsData/bc-evaluation/pyproject.toml
+  - samples/AIDataGeneration/QualityData/structured-data-generation/pyproject.toml
+  - samples/EDocument/DirectionsEMEA2024/api/requirements.txt
+  source_files_inspected:
+  - samples/PowerBi/TranslateYourApp/TranslationsBuilderTestClient/App/app.ts
+  - samples/AIDataGeneration/HarmsData/bc-evaluation/bc_evaluation/cli.py
+  - samples/BcMCPProxyPython/bc_mcp_proxy/__main__.py
+  - samples/EDocument/DirectionsEMEA2024/api/app.py
+  repository_tree:
+    status: captured
+    sha: 38c27d2a7a0728d5d872a6648d6256e9b13dbfb0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In the Business Central development team, we are passionate about technology. If you are a Business Central
+    developer or simply a BC tech enthusiast and you share the same passion, this repo is for you. In the R&D team,
+    we work hard for each release to implement new features to make this product great, but if you are a developer,
+    you know that there are a lot of other things happening in the process. We do prototypes, investigate new technologies,
+    set some intricate experiments to test performance, try out new processes and more. Most of this work never
+    makes it out of the four walls of Microsoft and we realized that some of it might be of value to you, the members
+    of the tech community. So instead of keeping all this good stuff for ourselves, we have decided to share. Don't
+    hesitat to provide feedback, comments and opinions but also let us know what you want to hear about.
+  why_used: Business Central technology samples
+  core_features: []
+  technology_stack:
+    languages:
+    - AL
+    - Perl
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - azure-ai-evaluation
+    - azure-identity
+    - httpx
+    - mcp
+    - msal
+    - msal-extensions
+    - openai
+    - pyyaml
+    - swarm
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: samples/PowerBi/TranslateYourApp/TranslationsBuilderTestClient/App/app.ts,
+    samples/AIDataGeneration/HarmsData/bc-evaluation/bc_evaluation/cli.py, samples/BcMCPProxyPython/bc_mcp_proxy/__main__.py,
+    samples/EDocument/DirectionsEMEA2024/api/app.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BCTech/blob/master/README.md
+  path: README.md
+  blob_sha: f145d3cb07da5d1d56ead624311b4da84bc30e2a
+  retrieved: true
+- type: manifest
+  path: samples/BcMCPProxyPython/pyproject.toml
+  blob_sha: 17cd0b5e1001e167503130e721055b71b7c681b9
+  retrieved: true
+- type: manifest
+  path: samples/MachineLearning/Dockerfile
+  blob_sha: 9ff18fd6cd9aa9cda0bcd75f7c28d69bda55add6
+  retrieved: true
+- type: manifest
+  path: samples/TranslateExtension/TranslateXLIFF/package.json
+  blob_sha: 5ecdefbbf1e782c1175218de67e0381525dd9114
+  retrieved: true
+- type: manifest
+  path: samples/AIDataGeneration/HarmsData/bc-evaluation/pyproject.toml
+  blob_sha: d50d1c232adad5fd0eb8298f07a6d5ff10fdea28
+  retrieved: true
+- type: manifest
+  path: samples/AIDataGeneration/QualityData/structured-data-generation/pyproject.toml
+  blob_sha: 4f0b524da104b403c093d95721546d909b3321ab
+  retrieved: true
+- type: manifest
+  path: samples/EDocument/DirectionsEMEA2024/api/requirements.txt
+  blob_sha: 2077213c37cc027f3b2ee884c940c2f41d7adea7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    AL: 53173
+    Perl: 823
+- type: Git tree
+  status: captured
+  sha: 38c27d2a7a0728d5d872a6648d6256e9b13dbfb0
+  truncated: false
+- type: source_file
+  path: samples/PowerBi/TranslateYourApp/TranslationsBuilderTestClient/App/app.ts
+  blob_sha: 864ceb111b64b333a0e47f4fcef3b06098ef7509
+  retrieved: true
+- type: source_file
+  path: samples/AIDataGeneration/HarmsData/bc-evaluation/bc_evaluation/cli.py
+  blob_sha: 30c7225722f54659d4378ee365781a520a4c0af9
+  retrieved: true
+- type: source_file
+  path: samples/BcMCPProxyPython/bc_mcp_proxy/__main__.py
+  blob_sha: 9474813e872a4348129721c5cb799ddb3059a42a
+  retrieved: true
+- type: source_file
+  path: samples/EDocument/DirectionsEMEA2024/api/app.py
+  blob_sha: d25ffc7d2bba8264b153e38f9247b0b0ac62bfae
+  retrieved: true

@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:21:48+00:00'
+evidence_fingerprint: d86a288b69bf7bffa2ac331e83f1c38ab9d7f4b49cecce1c3885e9d0edaa0804
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/casimir
+  repository_id: 1021706517
+  url: https://github.com/google/casimir
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T21:56:33Z'
+  stars: 5
+  readme_url: https://github.com/google/casimir/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c1a0514420689f902808036661c869f170fb1ce3
+  manifest_paths:
+  - Cargo.toml
+  - crates/casimir-tag/Cargo.toml
+  source_files_inspected:
+  - crates/casimir-tag/src/lib.rs
+  - crates/casimir-tag/src/t4at/mod.rs
+  - src/controller/mod.rs
+  - src/lib.rs
+  repository_tree:
+    status: captured
+    sha: 625bb841a0de6b5bbd4c3cccaf785edbb836401c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Casimir aims to provide virtual tag discovery and emulation for NFC applications, in order to unlock
+    NFC capability in various testing contexes.
+  why_used: Casimir aims to provide virtual tag discovery and emulation for NFC applications, in order to unlock
+    NFC capability in various testing contexes.
+  core_features:
+  - name: '[NCI] NFC Controller Interface Technical Specification Version 2.2'
+    description: '[NCI] NFC Controller Interface Technical Specification Version 2.2'
+    evidence:
+    - README.md#Supported features
+  - name: '[DIGITAL] Digital Protocol Technical Specification Version 2.3'
+    description: '[DIGITAL] Digital Protocol Technical Specification Version 2.3'
+    evidence:
+    - README.md#Supported features
+  - name: '[ACTIVITY] Activity Technical Specification Version 2.2'
+    description: '[ACTIVITY] Activity Technical Specification Version 2.2'
+    evidence:
+    - README.md#Supported features
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - Starlark
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - argh
+    - bytes
+    - casimir
+    - command-fds
+    - env_logger
+    - futures
+    - grpcio
+    - log
+    - parking_lot
+    - pdl-compiler
+    - pdl-runtime
+    - protobuf
+    - protoc-grpcio
+    - thiserror
+    - tokio
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: crates/casimir-tag/src/lib.rs,
+    crates/casimir-tag/src/t4at/mod.rs, src/controller/mod.rs, src/lib.rs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/casimir/blob/main/README.md
+  path: README.md
+  blob_sha: c1a0514420689f902808036661c869f170fb1ce3
+  retrieved: true
+- type: manifest
+  path: Cargo.toml
+  blob_sha: 20e7969524e130e86279d96f2a06b2afcccd0dbd
+  retrieved: true
+- type: manifest
+  path: crates/casimir-tag/Cargo.toml
+  blob_sha: cd00076d191a27b681a3a35675a524f1cc134c77
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 276330
+    Python: 24912
+    Starlark: 2327
+    CMake: 814
+- type: Git tree
+  status: captured
+  sha: 625bb841a0de6b5bbd4c3cccaf785edbb836401c
+  truncated: false
+- type: source_file
+  path: crates/casimir-tag/src/lib.rs
+  blob_sha: 3afc710421cf663f8747cdfbbb20cf747c24518d
+  retrieved: true
+- type: source_file
+  path: crates/casimir-tag/src/t4at/mod.rs
+  blob_sha: 36266363c3f613cb0e146f5b0f9fe679c7acc145
+  retrieved: true
+- type: source_file
+  path: src/controller/mod.rs
+  blob_sha: 9cd5beb3e41209a68f3323f206f66630b66fa8e3
+  retrieved: true
+- type: source_file
+  path: src/lib.rs
+  blob_sha: 60fcd652861b7471d245f52c8dee6899e0be6a4c
+  retrieved: true

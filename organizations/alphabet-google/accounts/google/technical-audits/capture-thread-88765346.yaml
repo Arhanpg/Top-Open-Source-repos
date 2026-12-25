@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:14:36+00:00'
+evidence_fingerprint: 04728aea61eeb6286f8fda1a6f152c4c6ae24c82d1f360f0e610190e8fefe5bf
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/capture-thread
+  repository_id: 88765346
+  url: https://github.com/google/capture-thread
+  description: Lock-free framework for loggers, tracers, and mockers in multithreaded C++ programs.
+  default_branch: current
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-11-21T19:51:29Z'
+  stars: 96
+  readme_url: https://github.com/google/capture-thread/blob/current/README.md
+  readme_path: README.md
+  readme_sha: c858c38c43fe2bfd889f31f4815c5290aa3bd1c5
+  manifest_paths:
+  - CMakeLists.txt
+  source_files_inspected:
+  - src/thread-crosser.cc
+  - archive.sh
+  - common/callback-queue.cc
+  - common/callback-queue.h
+  repository_tree:
+    status: captured
+    sha: 92939d835b1cb7c7d55b1cf7820b2886f76f85cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Framework for loggers, tracers, and mockers in multithreaded C++ programs.
+  why_used: Lock-free framework for loggers, tracers, and mockers in multithreaded C++ programs.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - CMake
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/thread-crosser.cc,
+    archive.sh, common/callback-queue.cc, common/callback-queue.h'
+  setup_and_usage:
+  - 'Quick Start: Instrumenting a project has four steps. These assume that your project is'
+  - 'Quick Start: already functional, and is just lacking instrumentation.'
+  - 'Quick Start: 1. Create an instrumentation class to contain the state to be shared.'
+  - 'Quick Start: 2. Instrument your project with logging points, tracing points, or mocking'
+  - 'Quick Start: substitutions, depending on which you implemented.'
+  - 'Quick Start: 3. Where control is passed between threads, e.g., creating a thread or passing'
+  - 'Quick Start: a callback between threads, use the logic in ThreadCrosser to ensure that'
+  - 'Quick Start: the instrumentation crosses threads.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/capture-thread/blob/current/README.md
+  path: README.md
+  blob_sha: c858c38c43fe2bfd889f31f4815c5290aa3bd1c5
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: ddc5b361b4e743478ea5751597a7936a183f108e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 99657
+    CMake: 3468
+    Shell: 166
+- type: Git tree
+  status: captured
+  sha: 92939d835b1cb7c7d55b1cf7820b2886f76f85cb
+  truncated: false
+- type: source_file
+  path: src/thread-crosser.cc
+  blob_sha: 67154d386b9cf416b601332fbfb5da5d3a2cac6a
+  retrieved: true
+- type: source_file
+  path: archive.sh
+  blob_sha: b75a79ccbb16bab820f91108721a6757720afc8c
+  retrieved: true
+- type: source_file
+  path: common/callback-queue.cc
+  blob_sha: 6ed3bc205640f20e4bfbaea4e22453bc8881d9c5
+  retrieved: true
+- type: source_file
+  path: common/callback-queue.h
+  blob_sha: 9d247155ccfad9ecb584fa78341d2c393397e8b3
+  retrieved: true

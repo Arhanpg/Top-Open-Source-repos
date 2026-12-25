@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:01:39+00:00'
+evidence_fingerprint: 7a4a60da403ad026ff7cdb949b8e7d04490d9c1bd006c9e66a06c8cd70bf828c
+repository_metadata:
+  company: Amazon
+  account: amazon-science
+  full_name: amazon-science/wqa-cerberus
+  repository_id: 614971808
+  url: https://github.com/amazon-science/wqa-cerberus
+  description: '[EMNLP 2022 (Long, Findings)] CERBERUS: Multi-head Student Model to distill knowledge in ensemble
+    of teacher models'
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-13T00:01:47Z'
+  stars: 7
+  readme_url: https://github.com/amazon-science/wqa-cerberus/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1ccca19a20a16072a977a404c0f90d6bf154b604
+  manifest_paths: []
+  source_files_inspected:
+  - cerberus.py
+  repository_tree:
+    status: captured
+    sha: 6bbbfa953df2e6ac3f2e49b41924f0655acd4830
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This is the official CERBERUS model code repository for our long paper in Findings of EMNLP 2022, "Ensemble
+    Transformer for Efficient and Accurate Ranking Tasks: an Application to Question Answering Systems".'
+  why_used: '[EMNLP 2022 (Long, Findings)] CERBERUS: Multi-head Student Model to distill knowledge in ensemble of
+    teacher models'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cerberus.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/amazon-science/wqa-cerberus/blob/main/README.md
+  path: README.md
+  blob_sha: 1ccca19a20a16072a977a404c0f90d6bf154b604
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13642
+- type: Git tree
+  status: captured
+  sha: 6bbbfa953df2e6ac3f2e49b41924f0655acd4830
+  truncated: false
+- type: source_file
+  path: cerberus.py
+  blob_sha: eeb9fbc0792e2bedaf1b4145a64b2a43f2af2fd8
+  retrieved: true

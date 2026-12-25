@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-25T09:42:37+00:00
+Updated: 2026-12-25T20:26:53+00:00
 
 ## Status counts
 
-- evidence_only: 399
+- evidence_only: 420
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -300,6 +300,7 @@ Updated: 2026-12-25T09:42:37+00:00
 | azure-ai-apps-769361297 | evidence_only | [azure-ai-apps-769361297.md](azure-ai-apps-769361297.md) | [azure-ai-apps-769361297.yaml](azure-ai-apps-769361297.yaml) |
 | azure-ai-contents-generation-849157299 | evidence_only | [azure-ai-contents-generation-849157299.md](azure-ai-contents-generation-849157299.md) | [azure-ai-contents-generation-849157299.yaml](azure-ai-contents-generation-849157299.yaml) |
 | azure-analytics-and-ai-engagement-279688353 | evidence_only | [azure-analytics-and-ai-engagement-279688353.md](azure-analytics-and-ai-engagement-279688353.md) | [azure-analytics-and-ai-engagement-279688353.yaml](azure-analytics-and-ai-engagement-279688353.yaml) |
+| azure-arc-workshop-984339409 | evidence_only | [azure-arc-workshop-984339409.md](azure-arc-workshop-984339409.md) | [azure-arc-workshop-984339409.yaml](azure-arc-workshop-984339409.yaml) |
 | azure-boost-observability-1454297814 | evidence_only | [azure-boost-observability-1454297814.md](azure-boost-observability-1454297814.md) | [azure-boost-observability-1454297814.yaml](azure-boost-observability-1454297814.yaml) |
 | azure-data-wrappers-93679871 | evidence_only | [azure-data-wrappers-93679871.md](azure-data-wrappers-93679871.md) | [azure-data-wrappers-93679871.yaml](azure-data-wrappers-93679871.yaml) |
 | azure-databases-community-content-932401794 | evidence_only | [azure-databases-community-content-932401794.md](azure-databases-community-content-932401794.md) | [azure-databases-community-content-932401794.yaml](azure-databases-community-content-932401794.yaml) |
@@ -316,13 +317,16 @@ Updated: 2026-12-25T09:42:37+00:00
 | azure-integration-reports-299838516 | evidence_only | [azure-integration-reports-299838516.md](azure-integration-reports-299838516.md) | [azure-integration-reports-299838516.yaml](azure-integration-reports-299838516.yaml) |
 | azure-invoice-process-automation-solution-accelerator-471533424 | evidence_only | [azure-invoice-process-automation-solution-accelerator-471533424.md](azure-invoice-process-automation-solution-accelerator-471533424.md) | [azure-invoice-process-automation-solution-accelerator-471533424.yaml](azure-invoice-process-automation-solution-accelerator-471533424.yaml) |
 | azure-key-vault-plugin-gmsa-468128093 | evidence_only | [azure-key-vault-plugin-gmsa-468128093.md](azure-key-vault-plugin-gmsa-468128093.md) | [azure-key-vault-plugin-gmsa-468128093.yaml](azure-key-vault-plugin-gmsa-468128093.yaml) |
+| azure-kinect-ros-driver-182304553 | evidence_only | [azure-kinect-ros-driver-182304553.md](azure-kinect-ros-driver-182304553.md) | [azure-kinect-ros-driver-182304553.yaml](azure-kinect-ros-driver-182304553.yaml) |
 | azure-kinect-samples-173036508 | evidence_only | [azure-kinect-samples-173036508.md](azure-kinect-samples-173036508.md) | [azure-kinect-samples-173036508.yaml](azure-kinect-samples-173036508.yaml) |
 | azure-kinect-sensor-sdk-161214378 | evidence_only | [azure-kinect-sensor-sdk-161214378.md](azure-kinect-sensor-sdk-161214378.md) | [azure-kinect-sensor-sdk-161214378.yaml](azure-kinect-sensor-sdk-161214378.yaml) |
 | azure-lab-services-retirement-scripts-1100145458 | evidence_only | [azure-lab-services-retirement-scripts-1100145458.md](azure-lab-services-retirement-scripts-1100145458.md) | [azure-lab-services-retirement-scripts-1100145458.yaml](azure-lab-services-retirement-scripts-1100145458.yaml) |
 | azure-ledger-explorer-982333346 | evidence_only | [azure-ledger-explorer-982333346.md](azure-ledger-explorer-982333346.md) | [azure-ledger-explorer-982333346.yaml](azure-ledger-explorer-982333346.yaml) |
+| azure-local-physical-network-config-tool-489496522 | evidence_only | [azure-local-physical-network-config-tool-489496522.md](azure-local-physical-network-config-tool-489496522.md) | [azure-local-physical-network-config-tool-489496522.yaml](azure-local-physical-network-config-tool-489496522.yaml) |
 | azure-managed-instance-link-346371476 | evidence_only | [azure-managed-instance-link-346371476.md](azure-managed-instance-link-346371476.md) | [azure-managed-instance-link-346371476.yaml](azure-managed-instance-link-346371476.yaml) |
 | azure-non-fungible-token-solution-accelerator-450604718 | evidence_only | [azure-non-fungible-token-solution-accelerator-450604718.md](azure-non-fungible-token-solution-accelerator-450604718.md) | [azure-non-fungible-token-solution-accelerator-450604718.yaml](azure-non-fungible-token-solution-accelerator-450604718.yaml) |
 | azure-odspmarketplace-292538246 | evidence_only | [azure-odspmarketplace-292538246.md](azure-odspmarketplace-292538246.md) | [azure-odspmarketplace-292538246.yaml](azure-odspmarketplace-292538246.yaml) |
+| azure-openai-summarization-798105795 | evidence_only | [azure-openai-summarization-798105795.md](azure-openai-summarization-798105795.md) | [azure-openai-summarization-798105795.yaml](azure-openai-summarization-798105795.yaml) |
 | azure-paas-chefclient-32487472 | evidence_only | [azure-paas-chefclient-32487472.md](azure-paas-chefclient-32487472.md) | [azure-paas-chefclient-32487472.yaml](azure-paas-chefclient-32487472.yaml) |
 | azure-pdf-form-processing-automation-solution-accelerator-545082493 | evidence_only | [azure-pdf-form-processing-automation-solution-accelerator-545082493.md](azure-pdf-form-processing-automation-solution-accelerator-545082493.md) | [azure-pdf-form-processing-automation-solution-accelerator-545082493.yaml](azure-pdf-form-processing-automation-solution-accelerator-545082493.yaml) |
 | azure-percept-devkit-private-preview-375522481 | evidence_only | [azure-percept-devkit-private-preview-375522481.md](azure-percept-devkit-private-preview-375522481.md) | [azure-percept-devkit-private-preview-375522481.yaml](azure-percept-devkit-private-preview-375522481.yaml) |
@@ -344,6 +348,7 @@ Updated: 2026-12-25T09:42:37+00:00
 | azure-synapse-solution-accelerator-commodity-price-prediction-352786061 | evidence_only | [azure-synapse-solution-accelerator-commodity-price-prediction-352786061.md](azure-synapse-solution-accelerator-commodity-price-prediction-352786061.md) | [azure-synapse-solution-accelerator-commodity-price-prediction-352786061.yaml](azure-synapse-solution-accelerator-commodity-price-prediction-352786061.yaml) |
 | azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281 | evidence_only | [azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.md](azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.md) | [azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.yaml](azure-synapse-solution-accelerator-financial-analytics-customer-revenue-growth-factor-304457281.yaml) |
 | azure-synapse-solution-accelerator-part-comparator-362613165 | evidence_only | [azure-synapse-solution-accelerator-part-comparator-362613165.md](azure-synapse-solution-accelerator-part-comparator-362613165.md) | [azure-synapse-solution-accelerator-part-comparator-362613165.yaml](azure-synapse-solution-accelerator-part-comparator-362613165.yaml) |
+| azure-synapse-toolbox-151138178 | evidence_only | [azure-synapse-toolbox-151138178.md](azure-synapse-toolbox-151138178.md) | [azure-synapse-toolbox-151138178.yaml](azure-synapse-toolbox-151138178.yaml) |
 | azure-threat-research-matrix-519303120 | evidence_only | [azure-threat-research-matrix-519303120.md](azure-threat-research-matrix-519303120.md) | [azure-threat-research-matrix-519303120.yaml](azure-threat-research-matrix-519303120.yaml) |
 | azure-toolkit-for-intellij-41832066 | evidence_only | [azure-toolkit-for-intellij-41832066.md](azure-toolkit-for-intellij-41832066.md) | [azure-toolkit-for-intellij-41832066.yaml](azure-toolkit-for-intellij-41832066.yaml) |
 | azure-trusted-launch-vms-private-preview-738886254 | evidence_only | [azure-trusted-launch-vms-private-preview-738886254.md](azure-trusted-launch-vms-private-preview-738886254.md) | [azure-trusted-launch-vms-private-preview-738886254.yaml](azure-trusted-launch-vms-private-preview-738886254.yaml) |
@@ -391,6 +396,7 @@ Updated: 2026-12-25T09:42:37+00:00
 | azuremonitoraddonforsplunk-82345707 | evidence_only | [azuremonitoraddonforsplunk-82345707.md](azuremonitoraddonforsplunk-82345707.md) | [azuremonitoraddonforsplunk-82345707.yaml](azuremonitoraddonforsplunk-82345707.yaml) |
 | azuremonitorcommunity-272258715 | evidence_only | [azuremonitorcommunity-272258715.md](azuremonitorcommunity-272258715.md) | [azuremonitorcommunity-272258715.yaml](azuremonitorcommunity-272258715.yaml) |
 | azurenamingtool-873856477 | evidence_only | [azurenamingtool-873856477.md](azurenamingtool-873856477.md) | [azurenamingtool-873856477.yaml](azurenamingtool-873856477.yaml) |
+| azurenaut-678445095 | evidence_only | [azurenaut-678445095.md](azurenaut-678445095.md) | [azurenaut-678445095.yaml](azurenaut-678445095.yaml) |
 | azurenetworkwatchernsgflowlogsconnector-100424588 | evidence_only | [azurenetworkwatchernsgflowlogsconnector-100424588.md](azurenetworkwatchernsgflowlogsconnector-100424588.md) | [azurenetworkwatchernsgflowlogsconnector-100424588.yaml](azurenetworkwatchernsgflowlogsconnector-100424588.yaml) |
 | azurenotebooktests-196111043 | evidence_only | [azurenotebooktests-196111043.md](azurenotebooktests-196111043.md) | [azurenotebooktests-196111043.yaml](azurenotebooktests-196111043.yaml) |
 | azureopenai-with-apim-690700274 | evidence_only | [azureopenai-with-apim-690700274.md](azureopenai-with-apim-690700274.md) | [azureopenai-with-apim-690700274.yaml](azureopenai-with-apim-690700274.yaml) |
@@ -410,8 +416,23 @@ Updated: 2026-12-25T09:42:37+00:00
 | azuresuperpowers-195146686 | evidence_only | [azuresuperpowers-195146686.md](azuresuperpowers-195146686.md) | [azuresuperpowers-195146686.yaml](azuresuperpowers-195146686.yaml) |
 | azuresynapseendtoenddemo-531673538 | evidence_only | [azuresynapseendtoenddemo-531673538.md](azuresynapseendtoenddemo-531673538.md) | [azuresynapseendtoenddemo-531673538.yaml](azuresynapseendtoenddemo-531673538.yaml) |
 | azuresynapsescriptsandaccelerators-285613005 | evidence_only | [azuresynapsescriptsandaccelerators-285613005.md](azuresynapsescriptsandaccelerators-285613005.md) | [azuresynapsescriptsandaccelerators-285613005.yaml](azuresynapsescriptsandaccelerators-285613005.yaml) |
+| azuretrailblazeracademy-252772070 | evidence_only | [azuretrailblazeracademy-252772070.md](azuretrailblazeracademy-252772070.md) | [azuretrailblazeracademy-252772070.yaml](azuretrailblazeracademy-252772070.yaml) |
 | azuretre-344511263 | evidence_only | [azuretre-344511263.md](azuretre-344511263.md) | [azuretre-344511263.yaml](azuretre-344511263.yaml) |
+| azuretre-deployment-517593853 | evidence_only | [azuretre-deployment-517593853.md](azuretre-deployment-517593853.md) | [azuretre-deployment-517593853.yaml](azuretre-deployment-517593853.yaml) |
+| azureusageandbillingportal-56877539 | evidence_only | [azureusageandbillingportal-56877539.md](azureusageandbillingportal-56877539.md) | [azureusageandbillingportal-56877539.yaml](azureusageandbillingportal-56877539.yaml) |
 | azurlshortener-246278300 | evidence_only | [azurlshortener-246278300.md](azurlshortener-246278300.md) | [azurlshortener-246278300.yaml](azurlshortener-246278300.yaml) |
+| bam-frontier-hack-1089130287 | evidence_only | [bam-frontier-hack-1089130287.md](bam-frontier-hack-1089130287.md) | [bam-frontier-hack-1089130287.yaml](bam-frontier-hack-1089130287.yaml) |
+| bang-433711592 | evidence_only | [bang-433711592.md](bang-433711592.md) | [bang-433711592.yaml](bang-433711592.yaml) |
+| bas-ecosystem-engineering-317692973 | evidence_only | [bas-ecosystem-engineering-317692973.md](bas-ecosystem-engineering-317692973.md) | [bas-ecosystem-engineering-317692973.yaml](bas-ecosystem-engineering-317692973.yaml) |
+| basic-m6502-1020977032 | evidence_only | [basic-m6502-1020977032.md](basic-m6502-1020977032.md) | [basic-m6502-1020977032.yaml](basic-m6502-1020977032.yaml) |
+| bc-alagents-1293630738 | evidence_only | [bc-alagents-1293630738.md](bc-alagents-1293630738.md) | [bc-alagents-1293630738.yaml](bc-alagents-1293630738.yaml) |
+| bc-bench-1066223558 | evidence_only | [bc-bench-1066223558.md](bc-bench-1066223558.md) | [bc-bench-1066223558.yaml](bc-bench-1066223558.yaml) |
+| bcapps-639472514 | evidence_only | [bcapps-639472514.md](bcapps-639472514.md) | [bcapps-639472514.yaml](bcapps-639472514.yaml) |
+| bcp-1326273059 | evidence_only | [bcp-1326273059.md](bcp-1326273059.md) | [bcp-1326273059.yaml](bcp-1326273059.yaml) |
+| bcquality-1212471969 | evidence_only | [bcquality-1212471969.md](bcquality-1212471969.md) | [bcquality-1212471969.yaml](bcquality-1212471969.yaml) |
+| bctech-157689333 | evidence_only | [bctech-157689333.md](bctech-157689333.md) | [bctech-157689333.yaml](bctech-157689333.yaml) |
+| bcupgrade-221895097 | evidence_only | [bcupgrade-221895097.md](bcupgrade-221895097.md) | [bcupgrade-221895097.yaml](bcupgrade-221895097.yaml) |
+| bipia-738936550 | evidence_only | [bipia-738936550.md](bipia-738936550.md) | [bipia-738936550.yaml](bipia-738936550.yaml) |
 | github-194898737 | evidence_only | [github-194898737.md](github-194898737.md) | [github-194898737.yaml](github-194898737.yaml) |
 | net-interactive-kernels-ads-342423762 | evidence_only | [net-interactive-kernels-ads-342423762.md](net-interactive-kernels-ads-342423762.md) | [net-interactive-kernels-ads-342423762.yaml](net-interactive-kernels-ads-342423762.yaml) |
 | net-modernization-in-a-day-255536764 | evidence_only | [net-modernization-in-a-day-255536764.md](net-modernization-in-a-day-255536764.md) | [net-modernization-in-a-day-255536764.yaml](net-modernization-in-a-day-255536764.yaml) |

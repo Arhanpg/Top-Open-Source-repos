@@ -1,10 +1,10 @@
 # Technical audits — amazon-science
 
-Updated: 2026-12-25T09:42:40+00:00
+Updated: 2026-12-25T20:26:51+00:00
 
 ## Status counts
 
-- evidence_only: 529
+- evidence_only: 539
 - insufficient_evidence: 1
 
 ## Repository dossiers
@@ -539,5 +539,15 @@ Updated: 2026-12-25T09:42:40+00:00
 | widerface-demographics-608354710 | evidence_only | [widerface-demographics-608354710.md](widerface-demographics-608354710.md) | [widerface-demographics-608354710.yaml](widerface-demographics-608354710.yaml) |
 | wikiwiki-dataset-485508639 | evidence_only | [wikiwiki-dataset-485508639.md](wikiwiki-dataset-485508639.md) | [wikiwiki-dataset-485508639.yaml](wikiwiki-dataset-485508639.yaml) |
 | wire-1446217940 | evidence_only | [wire-1446217940.md](wire-1446217940.md) | [wire-1446217940.yaml](wire-1446217940.yaml) |
+| wqa-cascade-transformers-260312202 | evidence_only | [wqa-cascade-transformers-260312202.md](wqa-cascade-transformers-260312202.md) | [wqa-cascade-transformers-260312202.yaml](wqa-cascade-transformers-260312202.yaml) |
+| wqa-cerberus-614971808 | evidence_only | [wqa-cerberus-614971808.md](wqa-cerberus-614971808.md) | [wqa-cerberus-614971808.yaml](wqa-cerberus-614971808.yaml) |
+| wqa-contextual-qa-388032704 | evidence_only | [wqa-contextual-qa-388032704.md](wqa-contextual-qa-388032704.md) | [wqa-contextual-qa-388032704.yaml](wqa-contextual-qa-388032704.yaml) |
+| wqa-controlled-text-generation-712239827 | evidence_only | [wqa-controlled-text-generation-712239827.md](wqa-controlled-text-generation-712239827.md) | [wqa-controlled-text-generation-712239827.yaml](wqa-controlled-text-generation-712239827.yaml) |
+| wqa-listqa-463629593 | evidence_only | [wqa-listqa-463629593.md](wqa-listqa-463629593.md) | [wqa-listqa-463629593.yaml](wqa-listqa-463629593.yaml) |
+| wqa-multi-sentence-inference-511211047 | evidence_only | [wqa-multi-sentence-inference-511211047.md](wqa-multi-sentence-inference-511211047.md) | [wqa-multi-sentence-inference-511211047.yaml](wqa-multi-sentence-inference-511211047.yaml) |
+| wqa-tanda-222008871 | evidence_only | [wqa-tanda-222008871.md](wqa-tanda-222008871.md) | [wqa-tanda-222008871.yaml](wqa-tanda-222008871.yaml) |
+| wraval-920110093 | evidence_only | [wraval-920110093.md](wraval-920110093.md) | [wraval-920110093.yaml](wraval-920110093.yaml) |
 | xplainrecommendation-1353867861 | evidence_only | [xplainrecommendation-1353867861.md](xplainrecommendation-1353867861.md) | [xplainrecommendation-1353867861.yaml](xplainrecommendation-1353867861.yaml) |
 | xrag-989250745 | evidence_only | [xrag-989250745.md](xrag-989250745.md) | [xrag-989250745.yaml](xrag-989250745.yaml) |
+| xstreet-767242810 | evidence_only | [xstreet-767242810.md](xstreet-767242810.md) | [xstreet-767242810.yaml](xstreet-767242810.yaml) |
+| zero-shot-e2e-slu-579813327 | evidence_only | [zero-shot-e2e-slu-579813327.md](zero-shot-e2e-slu-579813327.md) | [zero-shot-e2e-slu-579813327.yaml](zero-shot-e2e-slu-579813327.yaml) |

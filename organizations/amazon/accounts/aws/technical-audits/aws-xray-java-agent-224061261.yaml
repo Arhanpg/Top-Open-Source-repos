@@ -1,0 +1,129 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:09:48+00:00'
+evidence_fingerprint: 4240daa31af2c2531aa72f84c73d40200af41a459bf5decf52618874ff0a87ae
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-xray-java-agent
+  repository_id: 224061261
+  url: https://github.com/aws/aws-xray-java-agent
+  description: The official AWS X-Ray Auto Instrumentation Agent for Java.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T19:41:56Z'
+  stars: 46
+  readme_url: https://github.com/aws/aws-xray-java-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 016f9d69b5a2093c12a20044a714b7f683bce426
+  manifest_paths:
+  - build.gradle.kts
+  - aws-xray-agent-benchmark/build.gradle.kts
+  - aws-xray-agent-plugin/build.gradle.kts
+  - aws-xray-agent/build.gradle.kts
+  source_files_inspected:
+  - aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/AwsSdkBenchmark.java
+  - aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/HttpDownstreamBenchmark.java
+  - aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/ServletBenchmark.java
+  - aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/source/StatementImpl.java
+  repository_tree:
+    status: captured
+    sha: d716646ae63cc4cab09f7d6d4588cc38103c41a4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The AWS X-Ray Java Agent is a drop-in solution that enables the propagation of X-Ray traces within your
+    Java web applications and servlet-based microservices. This includes automatic tracing for supported frameworks
+    and libraries, including Spring, the AWS SDK, Apache HTTP clients, and JDBC-based SQL queries. The agent enables
+    you to use the X-Ray SDK out of box, and requires no code changes to enable the basic propagation of traces.
+    See the chart below for the current feature parity between the AWS X-Ray SDK and the AWS X-Ray Java Agent.
+  why_used: The official AWS X-Ray Auto Instrumentation Agent for Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/AwsSdkBenchmark.java,
+    aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/HttpDownstreamBenchmark.java, aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/ServletBenchmark.java,
+    aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/source/StatementImpl.java'
+  setup_and_usage:
+  - 'Installation: You can download the latest version of the X-Ray Agent here,'
+  - 'Installation: or you can browse the releases to download earlier versions.'
+  - 'Installation: Alternatively, you can download the agent from Maven Central by adding a dependency on it. This
+    approach is'
+  - 'Installation: not recommended because you will be responsible for assembling all the JARs into the required
+    file structure.'
+  - 'Installation: To depend on the agent from your project, just add these dependencies:'
+  - 'Installation: software.amazon.disco'
+  - 'Installation: software.amazon.disco'
+  - 'Installation: software.amazon.disco'
+  limitations:
+  - 'Compatibility Chart: | *Feature* | *X-Ray SDK* | *X-Ray Agent* |'
+  - 'Compatibility Chart: | ----------- | ----------- | ----------- |'
+  - 'Compatibility Chart: | AWS SDK V1 Instrumentation (Confirmed on 1.11.x) | ✔ | ✔ |'
+  - 'Compatibility Chart: | AWS SDK V2 Instrumentation | ✔ | ✔ |'
+  - 'Compatibility Chart: | Centralized Sampling | ✔ | ✔ |'
+  - 'Compatibility Chart: | Automatic Multi-threaded Support | ❌ | ✔ |'
+  - 'Compatibility Chart: | Custom manual instrumentation | ✔ | ✔ |'
+  - 'Compatibility Chart: | SQL Queries | ✔ | ✔ |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-xray-java-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 016f9d69b5a2093c12a20044a714b7f683bce426
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 905be4390ca0391a2460a2668b46a2e026869693
+  retrieved: true
+- type: manifest
+  path: aws-xray-agent-benchmark/build.gradle.kts
+  blob_sha: f8d8b697bf81da8b34cacd8a2b2abeab6adbbf56
+  retrieved: true
+- type: manifest
+  path: aws-xray-agent-plugin/build.gradle.kts
+  blob_sha: 2edeb7d6e08fc3d5e67ee747b616870f4222856a
+  retrieved: true
+- type: manifest
+  path: aws-xray-agent/build.gradle.kts
+  blob_sha: d28e0e5fd1972669b491bbd2491e8736134e3847
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 277021
+    Shell: 1025
+- type: Git tree
+  status: captured
+  sha: d716646ae63cc4cab09f7d6d4588cc38103c41a4
+  truncated: false
+- type: source_file
+  path: aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/AwsSdkBenchmark.java
+  blob_sha: 20aeb48becd72cc9c41b01e097fdf467756cd8e4
+  retrieved: true
+- type: source_file
+  path: aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/HttpDownstreamBenchmark.java
+  blob_sha: 48af206f9b7be00e25af500c2e9ffd67dca93607
+  retrieved: true
+- type: source_file
+  path: aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/ServletBenchmark.java
+  blob_sha: c7d8ae25524081d6698c9642b4456d0758dea5c4
+  retrieved: true
+- type: source_file
+  path: aws-xray-agent-benchmark/src/jmh/java/com/amazonaws/xray/agent/benchmark/source/StatementImpl.java
+  blob_sha: ce024fb7d743e2eef8a752f84759381594281b02
+  retrieved: true

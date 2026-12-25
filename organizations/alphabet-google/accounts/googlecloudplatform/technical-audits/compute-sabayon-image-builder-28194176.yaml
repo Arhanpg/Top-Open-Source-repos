@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:18:19+00:00'
+evidence_fingerprint: a1a767bbc3ad3dca6ca7870be2caf9cc38194596599d4f81c56d1f53ea12af91
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/compute-sabayon-image-builder
+  repository_id: 28194176
+  url: https://github.com/GoogleCloudPlatform/compute-sabayon-image-builder
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-01-09T08:07:14Z'
+  stars: 3
+  readme_url: https://github.com/GoogleCloudPlatform/compute-sabayon-image-builder/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d55bc3c54ccb3841c4ddf43b6435420dd5f9f2d5
+  manifest_paths: []
+  source_files_inspected:
+  - build.sh
+  - setup_rootfs.sh
+  repository_tree:
+    status: captured
+    sha: 2d7edcffb147607e44e9939bf1f8d23638cf80dc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Creates a Sabayon Linux image that can run on Google Compute Engine.
+  why_used: Creates a Sabayon Linux image that can run on Google Compute Engine.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: build.sh, setup_rootfs.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/compute-sabayon-image-builder/blob/master/README.md
+  path: README.md
+  blob_sha: d55bc3c54ccb3841c4ddf43b6435420dd5f9f2d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 10277
+- type: Git tree
+  status: captured
+  sha: 2d7edcffb147607e44e9939bf1f8d23638cf80dc
+  truncated: false
+- type: source_file
+  path: build.sh
+  blob_sha: 15e24c666eb03369f0ade35b9eff5bb7c30623ba
+  retrieved: true
+- type: source_file
+  path: setup_rootfs.sh
+  blob_sha: 620814fc9d9e231293316fbff38999ce3632f9ca
+  retrieved: true

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:22:36+00:00'
+evidence_fingerprint: 59204077fe55a33a561f41f4a27bde64ba32aad9437ab2daaa3c699ac160418d
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BCQuality
+  repository_id: 1212471969
+  url: https://github.com/microsoft/BCQuality
+  description: Quality skills and knowledge for Business Central development. The shared bar for humans and agents
+    alike.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T11:02:14Z'
+  stars: 261
+  readme_url: https://github.com/microsoft/BCQuality/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 940bdebe438635fabbd9d0900a73564bdb35b9cd
+  manifest_paths: []
+  source_files_inspected:
+  - .github/scripts/test_knowledge_response.py
+  - .github/scripts/test_knowledge_response_semantics.py
+  - .github/scripts/validate_frontmatter.py
+  - microsoft/knowledge/ui/control-addin-package-resource-ajax-needs-withcredentials.bad.js
+  repository_tree:
+    status: captured
+    sha: 2112c18773d48d13b5bd83974fcd864188ee5790
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Quality skills and knowledge that help AI tools make better Business Central development decisions:
+    catch BC-specific defects, avoid misleading advice, and explain findings with references you can read.'
+  why_used: Quality skills and knowledge for Business Central development. The shared bar for humans and agents
+    alike.
+  core_features: []
+  technology_stack:
+    languages:
+    - AL
+    - PowerShell
+    - Python
+    - Perl
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/test_knowledge_response.py,
+    .github/scripts/test_knowledge_response_semantics.py, .github/scripts/validate_frontmatter.py, microsoft/knowledge/ui/control-addin-package-resource-ajax-needs-withcredentials.bad.js'
+  setup_and_usage:
+  - '⚡ Quick start: Install the plugin and run your first review. You need'
+  - '⚡ Quick start: GitHub Copilot CLI, installed and signed in,'
+  - '⚡ Quick start: with an account and organization policy that allow its use. You do not need to'
+  - '⚡ Quick start: clone BCQuality, build a runner, or deploy an app to Business Central.'
+  - '⚡ Quick start: > Copilot CLI runs in any terminal, including the **integrated terminal in VS'
+  - '⚡ Quick start: > Code**. A plugin installed in Copilot CLI is not automatically available in the'
+  - '⚡ Quick start: > Copilot Chat panel.'
+  - '⚡ Quick start: 1. Install the plugin:'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BCQuality/blob/main/README.md
+  path: README.md
+  blob_sha: 940bdebe438635fabbd9d0900a73564bdb35b9cd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    AL: 1040431
+    PowerShell: 430091
+    Python: 18482
+    Perl: 12867
+    JavaScript: 2745
+- type: Git tree
+  status: captured
+  sha: 2112c18773d48d13b5bd83974fcd864188ee5790
+  truncated: false
+- type: source_file
+  path: .github/scripts/test_knowledge_response.py
+  blob_sha: cbe7d80b4418c142948dedbb0b4bb910f99e4d38
+  retrieved: true
+- type: source_file
+  path: .github/scripts/test_knowledge_response_semantics.py
+  blob_sha: 93c5c46b7e6a6196418b7f6e284af78316e182cf
+  retrieved: true
+- type: source_file
+  path: .github/scripts/validate_frontmatter.py
+  blob_sha: 60545da12786e6c2105d5ea1b05447fb45bb57f0
+  retrieved: true
+- type: source_file
+  path: microsoft/knowledge/ui/control-addin-package-resource-ajax-needs-withcredentials.bad.js
+  blob_sha: d36c3635b4c2cebaeb6da511a92e63e16816b8c2
+  retrieved: true

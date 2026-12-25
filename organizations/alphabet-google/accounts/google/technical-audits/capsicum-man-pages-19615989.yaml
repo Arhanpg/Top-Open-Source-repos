@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:10:44+00:00'
+evidence_fingerprint: 85354e6a4301e70c95c67738e3ec64c7ecb594dbc96232e9e270bdd852c48918
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/capsicum-man-pages
+  repository_id: 19615989
+  url: https://github.com/google/capsicum-man-pages
+  description: Man page updates for Capsicum on Linux
+  default_branch: capsicum
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-09-17T10:19:29Z'
+  stars: 10
+  readme_url: https://github.com/google/capsicum-man-pages/blob/capsicum/README
+  readme_path: README
+  readme_sha: 0ec038fed28b05f3438db39a1a2746417169b5ae
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - scripts/add_parens_for_own_funcs.sh
+  - scripts/convert_to_utf_8.sh
+  - scripts/find_dots_no_parens.sh
+  - scripts/find_repeated_words.sh
+  repository_tree:
+    status: captured
+    sha: b17068b8281ab58253554ea16d639b8f4a5f0fba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This package contains Linux man pages for sections 2, 3, 4, 5, and 7. Some more information is given
+    in the Announce' file.
+  why_used: Man page updates for Capsicum on Linux
+  core_features: []
+  technology_stack:
+    languages:
+    - Groff
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/add_parens_for_own_funcs.sh,
+    scripts/convert_to_utf_8.sh, scripts/find_dots_no_parens.sh, scripts/find_repeated_words.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/capsicum-man-pages/blob/capsicum/README
+  path: README
+  blob_sha: 0ec038fed28b05f3438db39a1a2746417169b5ae
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 50a457956603ae08ac441e6275cffaec38c65a3c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Groff: 6499447
+    Shell: 26160
+    Makefile: 2144
+- type: Git tree
+  status: captured
+  sha: b17068b8281ab58253554ea16d639b8f4a5f0fba
+  truncated: false
+- type: source_file
+  path: scripts/add_parens_for_own_funcs.sh
+  blob_sha: 1bf6d2ac6e2bb9cc47962ff0dafdccd009d6453d
+  retrieved: true
+- type: source_file
+  path: scripts/convert_to_utf_8.sh
+  blob_sha: b8a5e83baee11627a660cc922934be3b2026cf9b
+  retrieved: true
+- type: source_file
+  path: scripts/find_dots_no_parens.sh
+  blob_sha: 79d1c321cbaf03e891e456b27a422c8ea6467c37
+  retrieved: true
+- type: source_file
+  path: scripts/find_repeated_words.sh
+  blob_sha: 747872e3ba29b92b5dcf1cdd1e8160691c8f1ef6
+  retrieved: true

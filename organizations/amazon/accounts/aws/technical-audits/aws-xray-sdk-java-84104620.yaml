@@ -1,0 +1,118 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:13:40+00:00'
+evidence_fingerprint: fd53aa310f81368b1f7616560fd426fbadc970edf854ace20d81edf5b332be34
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/aws-xray-sdk-java
+  repository_id: 84104620
+  url: https://github.com/aws/aws-xray-sdk-java
+  description: The official AWS X-Ray Recorder SDK for Java.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-16T19:41:41Z'
+  stars: 99
+  readme_url: https://github.com/aws/aws-xray-sdk-java/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6192b9036becd83054cfbc9a46ca9ebf606abc33
+  manifest_paths:
+  - build.gradle.kts
+  - aws-xray-recorder-sdk-apache-http/build.gradle.kts
+  - aws-xray-recorder-sdk-aws-sdk-core/build.gradle.kts
+  - aws-xray-recorder-sdk-aws-sdk-instrumentor/build.gradle.kts
+  - aws-xray-recorder-sdk-aws-sdk-v2-instrumentor/build.gradle.kts
+  - aws-xray-recorder-sdk-aws-sdk-v2/build.gradle.kts
+  source_files_inspected:
+  - aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/DefaultHttpClient.java
+  - aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/HttpClientBuilder.java
+  - aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/TracedHttpClient.java
+  - aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/TracedResponseHandler.java
+  repository_tree:
+    status: captured
+    sha: 7bd2a35d1bbc8a6c301509b299592c7579fb8aac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[The AWS X-Ray SDKs will enter maintenance mode on **February 25, 2026**][xray-sdk-daemon-timeline].
+    During maintenance mode, the X-Ray SDKs and Daemon will only receive critical bug fixes and security updates,
+    and will not be updated to support new features.'
+  why_used: The official AWS X-Ray Recorder SDK for Java.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/DefaultHttpClient.java,
+    aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/HttpClientBuilder.java,
+    aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/TracedHttpClient.java,
+    aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/TracedResponseHandler.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/aws-xray-sdk-java/blob/master/README.md
+  path: README.md
+  blob_sha: 6192b9036becd83054cfbc9a46ca9ebf606abc33
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: ded539023fbd0a9ca19c6836b78e04915e3a122c
+  retrieved: true
+- type: manifest
+  path: aws-xray-recorder-sdk-apache-http/build.gradle.kts
+  blob_sha: 5c174f5db232d0aeb127275d960adb01fbaa3eda
+  retrieved: true
+- type: manifest
+  path: aws-xray-recorder-sdk-aws-sdk-core/build.gradle.kts
+  blob_sha: 2d2239c5447476b477da8c0e16583d6e66cfaf03
+  retrieved: true
+- type: manifest
+  path: aws-xray-recorder-sdk-aws-sdk-instrumentor/build.gradle.kts
+  blob_sha: bf25c50986889afc88ee107b51cfd128670512be
+  retrieved: true
+- type: manifest
+  path: aws-xray-recorder-sdk-aws-sdk-v2-instrumentor/build.gradle.kts
+  blob_sha: 32eb7bc14188f0605f54b8b035cf5d38426a5293
+  retrieved: true
+- type: manifest
+  path: aws-xray-recorder-sdk-aws-sdk-v2/build.gradle.kts
+  blob_sha: a5c030ae9b232abaf2d097ffe9316260b873ef82
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 1130453
+- type: Git tree
+  status: captured
+  sha: 7bd2a35d1bbc8a6c301509b299592c7579fb8aac
+  truncated: false
+- type: source_file
+  path: aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/DefaultHttpClient.java
+  blob_sha: 00696f37bf15b7445897f63af64a8aab6cf6dcdf
+  retrieved: true
+- type: source_file
+  path: aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/HttpClientBuilder.java
+  blob_sha: 3adff6f52649e841ca894df799b23e6771900094
+  retrieved: true
+- type: source_file
+  path: aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/TracedHttpClient.java
+  blob_sha: 71bc3dceb8f17e4967f7d3577dee32c5f979c993
+  retrieved: true
+- type: source_file
+  path: aws-xray-recorder-sdk-apache-http/src/main/java/com/amazonaws/xray/proxies/apache/http/TracedResponseHandler.java
+  blob_sha: d345aca7347858d1eb2a49aaee6a118156c1b3dd
+  retrieved: true

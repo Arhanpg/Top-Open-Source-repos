@@ -1,0 +1,131 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-25T20:09:56+00:00'
+evidence_fingerprint: 361f222a22e0c832b7a1a6b7c06cb409c01a9b0a43efea0516f29a1e846210b6
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-connect-chat-ui
+  repository_id: 492050458
+  url: https://github.com/aws-samples/amazon-connect-chat-ui
+  description: These tools will allow for the building of a fully customized and expandable customer experience
+    for use with any Amazon Connect chat instance. All of the tools are built using Typescript, the client uses
+    the AWS SDK for Javascript to connect to the instance, the component library builds upon Material UI components
+    and uses React framework, and the sample widget is built using React. The components are styled using node-sass.
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-16T19:07:38Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-connect-chat-ui/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 184a9346c9a9d15edeebf2785f2b0b82ef565ab9
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/client/events/index.ts
+  - src/client/index.ts
+  - src/client/session/index.ts
+  - src/client/client.ts
+  repository_tree:
+    status: captured
+    sha: 7c05f2fd7b9135bae8a872a6b9f1649613b8e42b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This package contains three tools: 1. An Amazon Connect client based on amazon-connect-chatjs that simplifies
+    connect to a chat instance for use in React components 2. A React component library with flexible React components
+    that can be used to build a custom Amazon Connect chat experience 3. A React-based sample widget'
+  why_used: These tools will allow for the building of a fully customized and expandable customer experience for
+    use with any Amazon Connect chat instance. All of the tools are built using Typescript, the client uses the
+    AWS SDK for Javascript to connect to the instance, the component library builds upon Material UI components
+    and uses React framework, and the sample widget is built using React. The components are styled using node-sass.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - SCSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - '@emotion/react'
+    - '@emotion/styled'
+    - '@mui/icons-material'
+    - '@mui/lab'
+    - '@mui/material'
+    - '@testing-library/jest-dom'
+    - '@testing-library/react'
+    - '@testing-library/user-event'
+    - '@types/jest'
+    - '@types/node'
+    - '@types/react'
+    - '@types/react-dom'
+    - amazon-connect-chatjs
+    - amazon-connect-streams
+    - aws-sdk
+    - moment
+    - node-sass
+    - react
+    - react-dom
+    - react-scripts
+    - typescript
+    - util
+    - uuid
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client/events/index.ts,
+    src/client/index.ts, src/client/session/index.ts, src/client/client.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: There are two sides to the Amazon Connect chat experience: the customer side and the agent side.
+    These tools are configured specifically for the customer side and need some further configuration in order to
+    be used with the agent experience.'
+  - 'Limitations: Also, the components are built with a focus on showing how Connect-enabled components can be customized,
+    and some chat features would need to be further configured in order to be used.'
+  - 'Limitations: Amazon Connect also has service quotas for chat that will affect testing and use.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-connect-chat-ui/blob/main/README.md
+  path: README.md
+  blob_sha: 184a9346c9a9d15edeebf2785f2b0b82ef565ab9
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: fb3005716cf7c8a8ec2ec09bee975206ae64a139
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 43380
+    SCSS: 3360
+    HTML: 1704
+- type: Git tree
+  status: captured
+  sha: 7c05f2fd7b9135bae8a872a6b9f1649613b8e42b
+  truncated: false
+- type: source_file
+  path: src/client/events/index.ts
+  blob_sha: dd508003f35a6ddeeb9f4915eb2bb86aea4680a2
+  retrieved: true
+- type: source_file
+  path: src/client/index.ts
+  blob_sha: d60edfe4b4492b10ff64a49fa4a28cb1f743cd21
+  retrieved: true
+- type: source_file
+  path: src/client/session/index.ts
+  blob_sha: 052d9808fb3e266da4b7110f4dbfa509b56791b8
+  retrieved: true
+- type: source_file
+  path: src/client/client.ts
+  blob_sha: 00a52bdf905e381408631aee75bf7ebfc5e87656
+  retrieved: true
