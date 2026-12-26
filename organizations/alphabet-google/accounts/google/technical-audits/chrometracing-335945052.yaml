@@ -1,0 +1,109 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:07:03+00:00'
+evidence_fingerprint: 7b8118b758d6ee880ac778b74f5e5726fd19b9b914a31822f2b0d2b9de16679d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chrometracing
+  repository_id: 335945052
+  url: https://github.com/google/chrometracing
+  description: libraries for various programming languages that make it easy to generate per-process trace files
+    that can be loaded into chrome://tracing
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-06-29T08:41:50Z'
+  stars: 45
+  readme_url: https://github.com/google/chrometracing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e7035b43cc8b312b9f47980f1111c501165acad1
+  manifest_paths:
+  - CMakeLists.txt
+  - go.mod
+  - cc/CMakeLists.txt
+  source_files_inspected:
+  - cmd/combine/combinetraces.go
+  - _demo/demo.go
+  - cc/chrometracing.cc
+  - cc/chrometracing.h
+  repository_tree:
+    status: captured
+    sha: 2698d041c1e6edb99757ed2146ab4a4e0356e91e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The chrometracing directory contains libraries for various programming languages that make it easy to
+    generate per-process trace files that can be loaded into chrome://tracing.
+  why_used: libraries for various programming languages that make it easy to generate per-process trace files that
+    can be loaded into chrome://tracing
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - C++
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/combine/combinetraces.go,
+    _demo/demo.go, cc/chrometracing.cc, cc/chrometracing.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chrometracing/blob/main/README.md
+  path: README.md
+  blob_sha: e7035b43cc8b312b9f47980f1111c501165acad1
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 0d59fac5548247ce89e0459d7d41feb7b63ede37
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: cf4de3f3055937b8350d4effe9da3176f690a45e
+  retrieved: true
+- type: manifest
+  path: cc/CMakeLists.txt
+  blob_sha: 24f9af94a61ec57d4f640db5ecb1c867f47cfca5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 16296
+    C++: 9308
+    Python: 3194
+    CMake: 2333
+- type: Git tree
+  status: captured
+  sha: 2698d041c1e6edb99757ed2146ab4a4e0356e91e
+  truncated: false
+- type: source_file
+  path: cmd/combine/combinetraces.go
+  blob_sha: ff1285d2ff468d81c271d8ef3f2d4e0378e6d9aa
+  retrieved: true
+- type: source_file
+  path: _demo/demo.go
+  blob_sha: 8b7299c3950f8ca9eb48fd0cc671471f39c19a3f
+  retrieved: true
+- type: source_file
+  path: cc/chrometracing.cc
+  blob_sha: 38530997091b84d3e95d35e8566079a49a605d2c
+  retrieved: true
+- type: source_file
+  path: cc/chrometracing.h
+  blob_sha: 30db18e4740a9767190329d8b6c21f228523020d
+  retrieved: true

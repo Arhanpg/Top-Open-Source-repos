@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:16:34+00:00'
+evidence_fingerprint: f49acf880d7c44223f07b95a67ba8841e1706fe5e814709a1ed9fa839590a886
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clang-lens
+  repository_id: 44971764
+  url: https://github.com/google/clang-lens
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2015-10-26T14:53:56Z'
+  stars: 20
+  readme_url: https://github.com/google/clang-lens/blob/master/README
+  readme_path: README
+  readme_sha: 0a4cc54d47b48b0ee918d62d3aa5b284836bbcd3
+  manifest_paths: []
+  source_files_inspected:
+  - cbits/utils.h
+  repository_tree:
+    status: captured
+    sha: 321525f64e0f616f7f5ec25b57be26d8a2d96177
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Pure bindings to libclang =========================
+  why_used: Pure bindings to libclang =========================
+  core_features: []
+  technology_stack:
+    languages:
+    - Haskell
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cbits/utils.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clang-lens/blob/master/README
+  path: README
+  blob_sha: 0a4cc54d47b48b0ee918d62d3aa5b284836bbcd3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Haskell: 42140
+    C: 1381
+- type: Git tree
+  status: captured
+  sha: 321525f64e0f616f7f5ec25b57be26d8a2d96177
+  truncated: false
+- type: source_file
+  path: cbits/utils.h
+  blob_sha: 50a44cfb29c98120b6321141c5bda31825e05049
+  retrieved: true

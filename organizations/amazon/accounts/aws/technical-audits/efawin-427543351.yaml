@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:07:18+00:00'
+evidence_fingerprint: 2c6ddfc8df36e9696726bfb7fc17652cc3b4166454bcab691d7d4747e39ad182
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/efawin
+  repository_id: 427543351
+  url: https://github.com/aws/efawin
+  description: This library provides the necessary interface for applications and libraries to interact with AWS
+    Elastic Fabric Adapter on Windows.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-05-07T18:13:26Z'
+  stars: 6
+  readme_url: https://github.com/aws/efawin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 845dd5cde32bc660c7e0076e7ea788969fa6ea53
+  manifest_paths: []
+  source_files_inspected:
+  - efawin/efa.c
+  - efawin/efa_win_cmd.c
+  - efawin/efawin.c
+  - efawin/efawinif.c
+  repository_tree:
+    status: captured
+    sha: 4e7cfae4fad6df6f70df05d40714a1a44431ba64
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Efawin library helps applications on Windows to interact with Elastic Fabric Adapter hardware on AWS
+    EC2. It provides the necessary functionality through an interface that is very close to infiniband verbs interface.
+    At this time, this library is scoped to support the libfabric efa provider that is part of the Open Fabrics
+    Interfaces (OFI). See the OFI web site for more information on libfabric. Any other use of the library is not
+    tested or supported.
+  why_used: This library provides the necessary interface for applications and libraries to interact with AWS Elastic
+    Fabric Adapter on Windows.
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - C++
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: efawin/efa.c, efawin/efa_win_cmd.c,
+    efawin/efawin.c, efawin/efawinif.c'
+  setup_and_usage:
+  - 'Validate installation: There is no separate test for efawin installation at this time.'
+  - 'Validate installation: The fi_info utility from libfabric can be used to validate efawin installation. It will
+    return the efa fabric attributes on successful installation.'
+  - 'Validate installation: See libfabric validation for details.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/efawin/blob/main/README.md
+  path: README.md
+  blob_sha: 845dd5cde32bc660c7e0076e7ea788969fa6ea53
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 261011
+    C++: 93626
+- type: Git tree
+  status: captured
+  sha: 4e7cfae4fad6df6f70df05d40714a1a44431ba64
+  truncated: false
+- type: source_file
+  path: efawin/efa.c
+  blob_sha: 96d082f033167acf3b51d9bb551517373ef9d59b
+  retrieved: true
+- type: source_file
+  path: efawin/efa_win_cmd.c
+  blob_sha: 28c50ff7f02957f242389daa6f9cbd3034856dd8
+  retrieved: true
+- type: source_file
+  path: efawin/efawin.c
+  blob_sha: a485f4c8f9c535301e504ad0c31c4970572eab2b
+  retrieved: true
+- type: source_file
+  path: efawin/efawinif.c
+  blob_sha: 0885dd113b19f81a31da6916b01fd22a1719dc2c
+  retrieved: true

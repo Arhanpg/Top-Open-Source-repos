@@ -1,0 +1,108 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:04:31+00:00'
+evidence_fingerprint: bc90518d73da4a65e0954e7b21ae5a00376f3d9f13821155daca25e2c1d9ead6
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/hpc-container-maker
+  repository_id: 126385168
+  url: https://github.com/NVIDIA/hpc-container-maker
+  description: HPC Container Maker
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-21T23:20:35Z'
+  stars: 521
+  readme_url: https://github.com/NVIDIA/hpc-container-maker/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 35bdc354d5f5d6beb919abeda3ccd9191648e9df
+  manifest_paths:
+  - setup.py
+  - recipes/hpccm/Dockerfile
+  - recipes/jupyter/requirements.txt
+  source_files_inspected:
+  - hpccm/cli.py
+  - hpccm.sh
+  - hpccm/__init__.py
+  - hpccm/base_object.py
+  repository_tree:
+    status: captured
+    sha: 145d195981aef14d4740318936bb804b9e8415eb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: HPC Container Maker (HPCCM - pronounced H-P-see-M) is an open source tool to make it easier to generate
+    container specification files.
+  why_used: HPC Container Maker
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Jupyter Notebook
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - hpccm
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hpccm/cli.py, hpccm.sh,
+    hpccm/__init__.py, hpccm/base_object.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/hpc-container-maker/blob/main/README.md
+  path: README.md
+  blob_sha: 35bdc354d5f5d6beb919abeda3ccd9191648e9df
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 2f4067f37d05e07084b9130bcc9fdac39bad333b
+  retrieved: true
+- type: manifest
+  path: recipes/hpccm/Dockerfile
+  blob_sha: f0c9c10c3e86b705f3b9b2d115cbf028e2bc1efe
+  retrieved: true
+- type: manifest
+  path: recipes/jupyter/requirements.txt
+  blob_sha: 3c574928fa0e6118336d421c20d6746bfb28732c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1320441
+    Shell: 5167
+    Jupyter Notebook: 733
+    Dockerfile: 402
+- type: Git tree
+  status: captured
+  sha: 145d195981aef14d4740318936bb804b9e8415eb
+  truncated: false
+- type: source_file
+  path: hpccm/cli.py
+  blob_sha: 1ab5e1e2f24543fb0ee28a896bf1dd54dd945a71
+  retrieved: true
+- type: source_file
+  path: hpccm.sh
+  blob_sha: ce8c333b85b1d76e5b028e9a43d6db431533d89f
+  retrieved: true
+- type: source_file
+  path: hpccm/__init__.py
+  blob_sha: e63ca15ece4d63d49f0e01ff06110e416cb12382
+  retrieved: true
+- type: source_file
+  path: hpccm/base_object.py
+  blob_sha: ef898e2c5ba746eefdd95ea4f18a0d5bf59a19ca
+  retrieved: true

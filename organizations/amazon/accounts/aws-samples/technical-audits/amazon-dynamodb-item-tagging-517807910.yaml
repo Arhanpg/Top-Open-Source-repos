@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:12:14+00:00'
+evidence_fingerprint: 9244ef0242a522670e2415796212f4911f549bdedd19438413756c6e478e6ed5
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-item-tagging
+  repository_id: 517807910
+  url: https://github.com/aws-samples/amazon-dynamodb-item-tagging
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-06-20T15:04:09Z'
+  stars: 18
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-item-tagging/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c9f9d2c7a5fcfd500e546c6d84031f71f52a83ad
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/infra/amazon-dynamodb-item-tagging-stack.ts
+  - src/infra/amazon-dynamodb-item-tagging.ts
+  - src/lambda/create.handler.ts
+  - src/lambda/create.spec.ts
+  repository_tree:
+    status: captured
+    sha: 385d4d5534ee544fd8b854ff848d0324c0f28217
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DynamoDB is a fast and flexible NoSQL database service for single-digit millisecond performance
+    at any scale. But in order to provide this scalability and performance, data access patterns must be known up
+    front so that optimum keys and indexes can be designed. This is difficult in scenarios such as allowing the
+    users of your platform to define any attributes for their data, then search that data filtering by any number
+    of those attributes. This pattern outlines an approach to solve this problem by demonstrating how to structure
+    a table and its indexes within DynamoDB to allow searching, then at the application layer how to efficiently
+    aggregate results that match the multiple requests attributes.
+  why_used: Amazon DynamoDB is a fast and flexible NoSQL database service for single-digit millisecond performance
+    at any scale. But in order to provide this scalability and performance, data access patterns must be known up
+    front so that optimum keys and indexes can be designed. This is difficult in scenarios such as allowing the
+    users of your platform to define any attributes for their data, then search that data filtering by any number
+    of those attributes. This pattern outlines an approach to solve this problem by demonstrating how to structure
+    a table and its indexes within DynamoDB to allow searching, then at the application layer how to efficiently
+    aggregate results that match the multiple requests attributes.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk
+    - aws-cdk-lib
+    - aws-lambda
+    - cdk-nag
+    - constructs
+    - eslint
+    - jest
+    - jest-create-mock-instance
+    - jest-haste-map
+    - jest-mock
+    - jest-mock-extended
+    - jest-resolve
+    - ow
+    - short-unique-id
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/infra/amazon-dynamodb-item-tagging-stack.ts,
+    src/infra/amazon-dynamodb-item-tagging.ts, src/lambda/create.handler.ts, src/lambda/create.spec.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The algorithm used to implement the application is optimized for scalability and performance.
+    However, its effectiveness is still heavily dependent on the cardinality of data of those user defined tags.'
+  - 'Limitations: As an example, let''s say we have the following to indicate a best case scenario:'
+  - 'Limitations: * 50 tasks tagged with project of self improvement'
+  - 'Limitations: * 80 tasks tagged with priority of high'
+  - 'Limitations: * 20 tasks tagged with severity of low'
+  - 'Limitations: * 3 tasks that match all tags'
+  - 'Limitations: Best case is that the 3 tasks with all matching tags happen to be in the first page of results
+    we return for each tag. This would entail 60 tag item reads (a page of 20 tag items per tag) followed by 3 task
+    item reads.'
+  - 'Limitations: Worst case is that the 3 tasks with all matching tags happen to be in the last page of results
+    we return for each tag. This would entail 150 tag item reads (all tag items returned) followed by 3 task item
+    reads.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-item-tagging/blob/main/README.md
+  path: README.md
+  blob_sha: c9f9d2c7a5fcfd500e546c6d84031f71f52a83ad
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: d34c45067ac783b6e3973dab9d23c2c383089cce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 63121
+    JavaScript: 1814
+- type: Git tree
+  status: captured
+  sha: 385d4d5534ee544fd8b854ff848d0324c0f28217
+  truncated: false
+- type: source_file
+  path: src/infra/amazon-dynamodb-item-tagging-stack.ts
+  blob_sha: 9f133251ce0b5f1d0642bcc263560897edfc875c
+  retrieved: true
+- type: source_file
+  path: src/infra/amazon-dynamodb-item-tagging.ts
+  blob_sha: 444be675e2a970c14c7a5b2a1683c8561eb34176
+  retrieved: true
+- type: source_file
+  path: src/lambda/create.handler.ts
+  blob_sha: f73d92d4f7708306f040dc32e18c66d8404f3535
+  retrieved: true
+- type: source_file
+  path: src/lambda/create.spec.ts
+  blob_sha: c21e0c61363abbf45d63e2a6beab9b5122f507ef
+  retrieved: true

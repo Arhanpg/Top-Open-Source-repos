@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:10+00:00'
+evidence_fingerprint: 6b2d0fe410c1a69850f58bad010b06ffbaeeaa5b033fab792b8938141a120712
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-serverless-financial-functions
+  repository_id: 126059403
+  url: https://github.com/awslabs/aws-serverless-financial-functions
+  description: Contains a collection of serverless apps that wrap common financial functions as AWS Lambda functions
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-09T20:05:02Z'
+  stars: 62
+  readme_url: https://github.com/awslabs/aws-serverless-financial-functions/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f3d7fb0fda61169a33e4dd04dfb1d09fa20a5960
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - financial_functions/core.py
+  - financial_functions/lambda_handlers.py
+  - financial_functions/log_helper.py
+  repository_tree:
+    status: captured
+    sha: 013ffb9d716c362a14158791c38704eff5469977
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a collection of serverless apps that wrap common financial functions in AWS Lambda functions.
+    The financial functions' names and interfaces are identical to the corresponding functions in Microsoft Excel
+    for convenience.
+  why_used: Contains a collection of serverless apps that wrap common financial functions as AWS Lambda functions
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: financial_functions/lib/__init__.py,
+    financial_functions/core.py, financial_functions/lambda_handlers.py, financial_functions/log_helper.py'
+  setup_and_usage:
+  - 'Installation Steps: 1. Create an AWS account if you do not already have one and login'
+  - 'Installation Steps: 1. Search for the desired financial function application in the AWS Serverless Application
+    Repository'
+  - 'Installation Steps: 1. Click on the desired financial function application and click "Deploy"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-serverless-financial-functions/blob/master/README.md
+  path: README.md
+  blob_sha: f3d7fb0fda61169a33e4dd04dfb1d09fa20a5960
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 7882cdb068e681959b8c4fa1b44956d4455c0e99
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 47413
+    Makefile: 5099
+- type: Git tree
+  status: captured
+  sha: 013ffb9d716c362a14158791c38704eff5469977
+  truncated: false
+- type: source_file
+  path: financial_functions/lib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: financial_functions/core.py
+  blob_sha: 9923a4e6364332d171d91469062b51e8f7a758f6
+  retrieved: true
+- type: source_file
+  path: financial_functions/lambda_handlers.py
+  blob_sha: e9a7836f8e57cd5cdf3415cdb34f1aa0c7c393ed
+  retrieved: true
+- type: source_file
+  path: financial_functions/log_helper.py
+  blob_sha: a026cce579a3fc5eada550414d773954904165bc
+  retrieved: true

@@ -1,0 +1,98 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:12:30+00:00'
+evidence_fingerprint: 61a3806c1377470fadf97cfbd85bae651394a8a8cd4690bd82813deec9fc9cb1
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RVToolsAnalyzer
+  repository_id: 1236221100
+  url: https://github.com/Azure/RVToolsAnalyzer
+  description: A lightweight, 100% client-side web app for quickly extracting key information from one or more RVTools
+    .xlsx exports
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T00:51:02Z'
+  stars: 1
+  readme_url: https://github.com/Azure/RVToolsAnalyzer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c14d17c5c024223de0138371daef166bf57de9de
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: f44de0e5091bf0a701e43f853d84c929d07c27c9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A single-file, client-side analyzer for VMware RVTools exports. Upload your RVTools .xlsx and get instant
+    inventory insights, VCF 9 / vSphere 9 compatibility analysis, Azure migration sizing (Native VMs, AVS, SQL on
+    Azure), and live pricing across 18 currencies — all without sending data anywhere.
+  why_used: A lightweight, 100% client-side web app for quickly extracting key information from one or more RVTools
+    .xlsx exports
+  core_features:
+  - name: VM inventory, host/cluster summaries, storage and snapshot breakdowns
+    description: VM inventory, host/cluster summaries, storage and snapshot breakdowns
+    evidence:
+    - README.md#Features
+  - name: VCF 9 / vSphere 9 hardware and CPU support analysis
+    description: VCF 9 / vSphere 9 hardware and CPU support analysis
+    evidence:
+    - README.md#Features
+  - name: Azure Native VM sizing & pricing (PAYG, 1y/3y RI, 1y/3y Savings Plan, AHUB)
+    description: Azure Native VM sizing & pricing (PAYG, 1y/3y RI, 1y/3y Savings Plan, AHUB)
+    evidence:
+    - README.md#Features
+  - name: Azure VMware Solution (AVS) sizing and pricing
+    description: Azure VMware Solution (AVS) sizing and pricing
+    evidence:
+    - README.md#Features
+  - name: Azure SQL sizing (MI, Hyperscale, SQL on IaaS) with AHB savings
+    description: Azure SQL sizing (MI, Hyperscale, SQL on IaaS) with AHB savings
+    evidence:
+    - README.md#Features
+  - name: Live Azure Retail Prices API integration with weekly snapshot refresh
+    description: Live Azure Retail Prices API integration with weekly snapshot refresh
+    evidence:
+    - README.md#Features
+  - name: 18 currencies, 60+ Azure regions
+    description: 18 currencies, 60+ Azure regions
+    evidence:
+    - README.md#Features
+  - name: Export to Excel / CSV / PDF
+    description: Export to Excel / CSV / PDF
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RVToolsAnalyzer/blob/main/README.md
+  path: README.md
+  blob_sha: c14d17c5c024223de0138371daef166bf57de9de
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 5604553
+- type: Git tree
+  status: captured
+  sha: f44de0e5091bf0a701e43f853d84c929d07c27c9
+  truncated: false

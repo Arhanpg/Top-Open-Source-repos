@@ -1,10 +1,10 @@
 # Technical audits — aws-samples
 
-Updated: 2026-12-26T09:17:53+00:00
+Updated: 2026-12-26T19:26:22+00:00
 
 ## Status counts
 
-- evidence_only: 506
+- evidence_only: 528
 
 ## Repository dossiers
 
@@ -434,6 +434,28 @@ Updated: 2026-12-26T09:17:53+00:00
 | amazon-devopsguru-samples-319473101 | evidence_only | [amazon-devopsguru-samples-319473101.md](amazon-devopsguru-samples-319473101.md) | [amazon-devopsguru-samples-319473101.yaml](amazon-devopsguru-samples-319473101.yaml) |
 | amazon-dms-guid-uuid-blog-442966638 | evidence_only | [amazon-dms-guid-uuid-blog-442966638.md](amazon-dms-guid-uuid-blog-442966638.md) | [amazon-dms-guid-uuid-blog-442966638.yaml](amazon-dms-guid-uuid-blog-442966638.yaml) |
 | amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130 | evidence_only | [amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.md](amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.md) | [amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.yaml](amazon-documentdb-and-amazon-elacticache-caching-for-performance-example-263969130.yaml) |
+| amazon-documentdb-integration-with-application-autoscaler-316986189 | evidence_only | [amazon-documentdb-integration-with-application-autoscaler-316986189.md](amazon-documentdb-integration-with-application-autoscaler-316986189.md) | [amazon-documentdb-integration-with-application-autoscaler-316986189.yaml](amazon-documentdb-integration-with-application-autoscaler-316986189.yaml) |
+| amazon-documentdb-samples-274241483 | evidence_only | [amazon-documentdb-samples-274241483.md](amazon-documentdb-samples-274241483.md) | [amazon-documentdb-samples-274241483.yaml](amazon-documentdb-samples-274241483.yaml) |
+| amazon-documentdb-serverless-samples-186024434 | evidence_only | [amazon-documentdb-serverless-samples-186024434.md](amazon-documentdb-serverless-samples-186024434.md) | [amazon-documentdb-serverless-samples-186024434.yaml](amazon-documentdb-serverless-samples-186024434.yaml) |
+| amazon-documentdb-streams-msk-349582329 | evidence_only | [amazon-documentdb-streams-msk-349582329.md](amazon-documentdb-streams-msk-349582329.md) | [amazon-documentdb-streams-msk-349582329.yaml](amazon-documentdb-streams-msk-349582329.yaml) |
+| amazon-dotnet-api-to-lambda-460365601 | evidence_only | [amazon-dotnet-api-to-lambda-460365601.md](amazon-dotnet-api-to-lambda-460365601.md) | [amazon-dotnet-api-to-lambda-460365601.yaml](amazon-dotnet-api-to-lambda-460365601.yaml) |
+| amazon-dynamodb-approximate-count-442466182 | evidence_only | [amazon-dynamodb-approximate-count-442466182.md](amazon-dynamodb-approximate-count-442466182.md) | [amazon-dynamodb-approximate-count-442466182.yaml](amazon-dynamodb-approximate-count-442466182.yaml) |
+| amazon-dynamodb-chat-sample-218862155 | evidence_only | [amazon-dynamodb-chat-sample-218862155.md](amazon-dynamodb-chat-sample-218862155.md) | [amazon-dynamodb-chat-sample-218862155.yaml](amazon-dynamodb-chat-sample-218862155.yaml) |
+| amazon-dynamodb-design-patterns-292833605 | evidence_only | [amazon-dynamodb-design-patterns-292833605.md](amazon-dynamodb-design-patterns-292833605.md) | [amazon-dynamodb-design-patterns-292833605.yaml](amazon-dynamodb-design-patterns-292833605.yaml) |
+| amazon-dynamodb-getting-started-for-game-developers-204535250 | evidence_only | [amazon-dynamodb-getting-started-for-game-developers-204535250.md](amazon-dynamodb-getting-started-for-game-developers-204535250.md) | [amazon-dynamodb-getting-started-for-game-developers-204535250.yaml](amazon-dynamodb-getting-started-for-game-developers-204535250.yaml) |
+| amazon-dynamodb-implementing-priority-queuing-215357604 | evidence_only | [amazon-dynamodb-implementing-priority-queuing-215357604.md](amazon-dynamodb-implementing-priority-queuing-215357604.md) | [amazon-dynamodb-implementing-priority-queuing-215357604.yaml](amazon-dynamodb-implementing-priority-queuing-215357604.yaml) |
+| amazon-dynamodb-item-tagging-517807910 | evidence_only | [amazon-dynamodb-item-tagging-517807910.md](amazon-dynamodb-item-tagging-517807910.md) | [amazon-dynamodb-item-tagging-517807910.yaml](amazon-dynamodb-item-tagging-517807910.yaml) |
+| amazon-dynamodb-labs-233690414 | evidence_only | [amazon-dynamodb-labs-233690414.md](amazon-dynamodb-labs-233690414.md) | [amazon-dynamodb-labs-233690414.yaml](amazon-dynamodb-labs-233690414.yaml) |
+| amazon-dynamodb-monitoring-218615642 | evidence_only | [amazon-dynamodb-monitoring-218615642.md](amazon-dynamodb-monitoring-218615642.md) | [amazon-dynamodb-monitoring-218615642.yaml](amazon-dynamodb-monitoring-218615642.yaml) |
+| amazon-dynamodb-pitr-table-sync-553298967 | evidence_only | [amazon-dynamodb-pitr-table-sync-553298967.md](amazon-dynamodb-pitr-table-sync-553298967.md) | [amazon-dynamodb-pitr-table-sync-553298967.yaml](amazon-dynamodb-pitr-table-sync-553298967.yaml) |
+| amazon-dynamodb-protection-policies-580550480 | evidence_only | [amazon-dynamodb-protection-policies-580550480.md](amazon-dynamodb-protection-policies-580550480.md) | [amazon-dynamodb-protection-policies-580550480.yaml](amazon-dynamodb-protection-policies-580550480.yaml) |
+| amazon-dynamodb-reviews-inserter-blog-224311384 | evidence_only | [amazon-dynamodb-reviews-inserter-blog-224311384.md](amazon-dynamodb-reviews-inserter-blog-224311384.md) | [amazon-dynamodb-reviews-inserter-blog-224311384.yaml](amazon-dynamodb-reviews-inserter-blog-224311384.yaml) |
+| amazon-dynamodb-sample-restaurant-app-613899325 | evidence_only | [amazon-dynamodb-sample-restaurant-app-613899325.md](amazon-dynamodb-sample-restaurant-app-613899325.md) | [amazon-dynamodb-sample-restaurant-app-613899325.yaml](amazon-dynamodb-sample-restaurant-app-613899325.yaml) |
+| amazon-dynamodb-store-stream-sports-data-419360538 | evidence_only | [amazon-dynamodb-store-stream-sports-data-419360538.md](amazon-dynamodb-store-stream-sports-data-419360538.md) | [amazon-dynamodb-store-stream-sports-data-419360538.yaml](amazon-dynamodb-store-stream-sports-data-419360538.yaml) |
+| amazon-dynamodb-table-to-global-table-cdk-610450952 | evidence_only | [amazon-dynamodb-table-to-global-table-cdk-610450952.md](amazon-dynamodb-table-to-global-table-cdk-610450952.md) | [amazon-dynamodb-table-to-global-table-cdk-610450952.yaml](amazon-dynamodb-table-to-global-table-cdk-610450952.yaml) |
+| amazon-dynamodb-table-to-global-table-cfn-715831376 | evidence_only | [amazon-dynamodb-table-to-global-table-cfn-715831376.md](amazon-dynamodb-table-to-global-table-cfn-715831376.md) | [amazon-dynamodb-table-to-global-table-cfn-715831376.yaml](amazon-dynamodb-table-to-global-table-cfn-715831376.yaml) |
+| amazon-dynamodb-transaction-framework-614008763 | evidence_only | [amazon-dynamodb-transaction-framework-614008763.md](amazon-dynamodb-transaction-framework-614008763.md) | [amazon-dynamodb-transaction-framework-614008763.yaml](amazon-dynamodb-transaction-framework-614008763.yaml) |
+| amazon-ebs-default-encryption-431127945 | evidence_only | [amazon-ebs-default-encryption-431127945.md](amazon-ebs-default-encryption-431127945.md) | [amazon-ebs-default-encryption-431127945.yaml](amazon-ebs-default-encryption-431127945.yaml) |
 | amazon-eks-pod-logs-to-cloudtrail-lake-801303781 | evidence_only | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.md) | [amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml](amazon-eks-pod-logs-to-cloudtrail-lake-801303781.yaml) |
 | amazon-prometheus-bedrock-agent-example-842113150 | evidence_only | [amazon-prometheus-bedrock-agent-example-842113150.md](amazon-prometheus-bedrock-agent-example-842113150.md) | [amazon-prometheus-bedrock-agent-example-842113150.yaml](amazon-prometheus-bedrock-agent-example-842113150.yaml) |
 | amazon-s3-cache-with-amazon-elasticache-redis-175710154 | evidence_only | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.md](amazon-s3-cache-with-amazon-elasticache-redis-175710154.md) | [amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml](amazon-s3-cache-with-amazon-elasticache-redis-175710154.yaml) |

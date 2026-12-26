@@ -1,0 +1,166 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:10:38+00:00'
+evidence_fingerprint: 4961963921f6e3477c532e79bf6d320142e4763337266844cd6264b77e198ffb
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/ci_edit
+  repository_id: 92321329
+  url: https://github.com/google/ci_edit
+  description: A terminal text editor with mouse support and ctrl+Q to quit.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-11T23:30:50Z'
+  stars: 225
+  readme_url: https://github.com/google/ci_edit/blob/master/readme.md
+  readme_path: readme.md
+  readme_sha: 49da7f9dba8ae9b4000d1d93ef83491576cc3d35
+  manifest_paths:
+  - setup.py
+  - rust/Cargo.toml
+  source_files_inspected:
+  - rust/src/main.rs
+  - __main__.py
+  - app/actions.py
+  repository_tree:
+    status: captured
+    sha: ce87c9e92b4438a2f5ec9f784a967d39b9becb5c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ci_edit is a text editor. It can help you view or edit text files.
+  why_used: A terminal text editor with mouse support and ctrl+Q to quit.
+  core_features:
+  - name: nested grammars
+    description: nested grammars
+    evidence:
+    - README.md#Stand out features
+  - name: A source file being edited may start in one grammar such as HTML and
+    description: A source file being edited may start in one grammar such as HTML and
+    evidence:
+    - README.md#Stand out features
+  - name: terminal mouse support and GUI shortcuts by default (enabled out-of-the-box).
+    description: terminal mouse support and GUI shortcuts by default (enabled out-of-the-box).
+    evidence:
+    - README.md#Stand out features
+  - name: open the file you meant
+    description: open the file you meant
+    evidence:
+    - README.md#Stand out features
+  - name: If a given path doesn't exist, ci_edit will try to estimate "what you
+    description: If a given path doesn't exist, ci_edit will try to estimate "what you
+    evidence:
+    - README.md#Stand out features
+  - name: This is disabled by passing a line number parameter, such as +1 (which
+    description: This is disabled by passing a line number parameter, such as +1 (which
+    evidence:
+    - README.md#Stand out features
+  - name: A path such as a/foo/bar.cc can open foo/bar.cc.
+    description: A path such as a/foo/bar.cc can open foo/bar.cc.
+    evidence:
+    - README.md#Stand out features
+  - name: 'Why: git diff may add a/ or b/ prefixes to files in diff output.'
+    description: 'Why: git diff may add a/ or b/ prefixes to files in diff output.'
+    evidence:
+    - README.md#Stand out features
+  - name: A path such as foo/bar.cc:421 can open foo/bar.cc to line number 421
+    description: A path such as foo/bar.cc:421 can open foo/bar.cc to line number 421
+    evidence:
+    - README.md#Stand out features
+  - name: 'Why: some compiler or log output us a : notation to'
+    description: 'Why: some compiler or log output us a : notation to'
+    evidence:
+    - README.md#Stand out features
+  - name: file path tab-completion
+    description: file path tab-completion
+    evidence:
+    - README.md#Uncommon features
+  - name: i.e. when opening files
+    description: i.e. when opening files
+    evidence:
+    - README.md#Uncommon features
+  - name: written in Python
+    description: written in Python
+    evidence:
+    - README.md#Uncommon features
+  - name: No Python experience is required. Being written in Python means that many
+    description: No Python experience is required. Being written in Python means that many
+    evidence:
+    - README.md#Uncommon features
+  - name: Python 3.7+ and Python 2.7+ are supported.
+    description: Python 3.7+ and Python 2.7+ are supported.
+    evidence:
+    - README.md#Uncommon features
+  technology_stack:
+    languages:
+    - Python
+    - Rust
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - ncurses
+    build_and_package_tools:
+    - Cargo manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: rust/src/main.rs,
+    __main__.py, app/__init__.py, app/actions.py'
+  setup_and_usage:
+  - 'Installation (Linux / Mac OS): * Execute the install script with root privileges. Either change directory'
+  - 'Installation (Linux / Mac OS): cd to the downloaded directory (or local repository): ci_edit, or use'
+  - 'Installation (Linux / Mac OS): the path to the installation file (i.e. ./[PATH_TO_FILE]/install.sh).'
+  - 'Installation (Linux / Mac OS): * **Note:** This script creates a copy of the repository in the directory'
+  - 'Installation (Linux / Mac OS): /opt/ci_edit/; the **update**, overwrites that copy. Then a symbolic'
+  - 'Installation (Linux / Mac OS): link is created in the directory /usr/local/bin/, which is generally'
+  - 'Installation (Linux / Mac OS): designated for user programs not managed by the distribution package manager'
+  - 'Usage: * This command opens the text editor from any directory. The execution command'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/ci_edit/blob/master/readme.md
+  path: readme.md
+  blob_sha: 49da7f9dba8ae9b4000d1d93ef83491576cc3d35
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 4747d463b4f5bddfe693f5691c1166ec8b476a91
+  retrieved: true
+- type: manifest
+  path: rust/Cargo.toml
+  blob_sha: 5787b94e486e116dfb8064f82cda7156d355a03a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 865502
+    Rust: 9249
+    Shell: 5986
+- type: Git tree
+  status: captured
+  sha: ce87c9e92b4438a2f5ec9f784a967d39b9becb5c
+  truncated: false
+- type: source_file
+  path: rust/src/main.rs
+  blob_sha: 3c48883e6ef6cc1eb3743911d6450814349804a2
+  retrieved: true
+- type: source_file
+  path: __main__.py
+  blob_sha: 85205196fd2520167afc463979e483b119b3fc09
+  retrieved: true
+- type: source_file
+  path: app/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: app/actions.py
+  blob_sha: 0ec23d4602d295e7ce16e6e93f55617ed6fe9644
+  retrieved: true

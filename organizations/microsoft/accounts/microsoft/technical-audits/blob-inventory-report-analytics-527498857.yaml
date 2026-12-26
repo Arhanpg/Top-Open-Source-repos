@@ -1,0 +1,68 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:16:10+00:00'
+evidence_fingerprint: 418e00d44c83c04d819c86c9cd4af546854e261566acf58099c4647655cc794a
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/Blob-Inventory-Report-Analytics
+  repository_id: 527498857
+  url: https://github.com/microsoft/Blob-Inventory-Report-Analytics
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-17T05:26:54Z'
+  stars: 8
+  readme_url: https://github.com/microsoft/Blob-Inventory-Report-Analytics/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 844b07d1c4784579630ea99dbc7e3e11c13d7b98
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 5b48ca74501754e42589c3a889321e67864c0f87
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The Azure Storage blob inventory feature provides an overview of your containers, blobs, snapshots, and
+    blob versions within a storage account. The inventory report can be used to understand various attributes of
+    blobs and containers such as total data size, age, encryption status, immutability policy, legal hold and so
+    on.
+  why_used: The Azure Storage blob inventory feature provides an overview of your containers, blobs, snapshots,
+    and blob versions within a storage account. The inventory report can be used to understand various attributes
+    of blobs and containers such as total data size, age, encryption status, immutability policy, legal hold and
+    so on.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/Blob-Inventory-Report-Analytics/blob/main/README.md
+  path: README.md
+  blob_sha: 844b07d1c4784579630ea99dbc7e3e11c13d7b98
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 35723
+- type: Git tree
+  status: captured
+  sha: 5b48ca74501754e42589c3a889321e67864c0f87
+  truncated: false

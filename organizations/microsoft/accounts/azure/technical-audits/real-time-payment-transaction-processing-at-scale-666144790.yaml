@@ -1,0 +1,135 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:14:51+00:00'
+evidence_fingerprint: ca1d032f950e921561a0ed91afb9a4e0ac6d6a792fe2003b0f8cf55020630e84
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/Real-time-Payment-Transaction-Processing-at-Scale
+  repository_id: 666144790
+  url: https://github.com/Azure/Real-time-Payment-Transaction-Processing-at-Scale
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-03T16:33:52Z'
+  stars: 45
+  readme_url: https://github.com/Azure/Real-time-Payment-Transaction-Processing-at-Scale/blob/main/README.md
+  readme_path: README.md
+  readme_sha: f3c8fc01fdbf74506044d61d66fd3bf74cd6730f
+  manifest_paths:
+  - ui/package.json
+  - src/CorePayments.WebAPI/Dockerfile
+  - src/CorePayments.WorkerService/Dockerfile
+  source_files_inspected:
+  - src/account-generator/GeneratorOptions.cs
+  - src/account-generator/Program.cs
+  - src/CorePayments.Infrastructure/Constants.cs
+  - src/CorePayments.Infrastructure/Domain/Entities/AccountSummary.cs
+  repository_tree:
+    status: captured
+    sha: 9c9bbbaa0bea5f301a7536b270250947fb81f81a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository provides a code sample in .NET on how you might use a combination of Azure Functions,
+    Azure Cosmos DB, Azure OpenAI Service and Azure Event Hubs to implement a payment tracking process.
+  why_used: This repository provides a code sample in .NET on how you might use a combination of Azure Functions,
+    Azure Cosmos DB, Azure OpenAI Service and Azure Event Hubs to implement a payment tracking process.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - JavaScript
+    - PowerShell
+    - Bicep
+    - Mustache
+    - Shell
+    - Dockerfile
+    - CSS
+    frameworks_and_libraries: []
+    dependencies:
+    - '@heroicons/react'
+    - autoprefixer
+    - axios
+    - eslint
+    - eslint-config-next
+    - eslint-config-prettier
+    - eslint-plugin-prettier
+    - flowbite
+    - flowbite-react
+    - lodash
+    - moment
+    - next
+    - postcss
+    - prettier
+    - react
+    - react-dom
+    - react-query
+    - swr
+    - tailwindcss
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/account-generator/GeneratorOptions.cs,
+    src/account-generator/Program.cs, src/CorePayments.Infrastructure/Constants.cs, src/CorePayments.Infrastructure/Domain/Entities/AccountSummary.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/Real-time-Payment-Transaction-Processing-at-Scale/blob/main/README.md
+  path: README.md
+  blob_sha: f3c8fc01fdbf74506044d61d66fd3bf74cd6730f
+  retrieved: true
+- type: manifest
+  path: ui/package.json
+  blob_sha: 7e7335f7987b27dff8628a05abe99f99c6869b48
+  retrieved: true
+- type: manifest
+  path: src/CorePayments.WebAPI/Dockerfile
+  blob_sha: 2d99bdc71e99b71c0217e717e1a84f93c17728bc
+  retrieved: true
+- type: manifest
+  path: src/CorePayments.WorkerService/Dockerfile
+  blob_sha: 1e25675732e582ee8ec0914cceed3f804ccc4aad
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 129722
+    JavaScript: 65192
+    PowerShell: 46854
+    Bicep: 36255
+    Mustache: 3554
+    Shell: 2608
+    Dockerfile: 1671
+    CSS: 426
+- type: Git tree
+  status: captured
+  sha: 9c9bbbaa0bea5f301a7536b270250947fb81f81a
+  truncated: false
+- type: source_file
+  path: src/account-generator/GeneratorOptions.cs
+  blob_sha: 93602f3f2fd2ece8ac09e686a33f73fede296b7a
+  retrieved: true
+- type: source_file
+  path: src/account-generator/Program.cs
+  blob_sha: 46ce2d6bc10342c8f90dfb3fff5772cc4e4b3031
+  retrieved: true
+- type: source_file
+  path: src/CorePayments.Infrastructure/Constants.cs
+  blob_sha: 28a3fad0623ca413d70127e15e8a0851a30d162c
+  retrieved: true
+- type: source_file
+  path: src/CorePayments.Infrastructure/Domain/Entities/AccountSummary.cs
+  blob_sha: fc55ba51ea284c90538f99b87ee389d21201549c
+  retrieved: true

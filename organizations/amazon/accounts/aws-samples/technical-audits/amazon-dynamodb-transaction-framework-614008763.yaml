@@ -1,0 +1,91 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:24:10+00:00'
+evidence_fingerprint: 0cbdbc98ae439ac74fdd182f227b6bd9432cfb3334663b5684ae1676cc033730
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-transaction-framework
+  repository_id: 614008763
+  url: https://github.com/aws-samples/amazon-dynamodb-transaction-framework
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-04-12T12:38:55Z'
+  stars: 7
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-transaction-framework/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fba9b0a9455539de37beae5d0088c30b89fab56a
+  manifest_paths: []
+  source_files_inspected:
+  - BootCamp.DataAccess.Common/AWS/DynamoDB/AttributeValueExtensions.cs
+  - BootCamp.DataAccess.Common/AWS/DynamoDB/Transaction/TransactExtensions.cs
+  - BootCamp.DataAccess.Common/AWS/DynamoDB/Transaction/TransactScope.cs
+  - BootCamp.DataAccess.Common/AWS/Factory/AwsServiceFactory.cs
+  repository_tree:
+    status: captured
+    sha: 9d129ac131767acfcda64aced284405034be5c15
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DynamoDB is a key-value database store which delivers single-digit millisecond performance and
+    infinite scaling capability. The ACID transaction operation is supported in the DynamoDB through its API. By
+    using the API, you can enforce the ACID attributes across one or more tables within a single AWS account and
+    region.
+  why_used: Amazon DynamoDB is a key-value database store which delivers single-digit millisecond performance and
+    infinite scaling capability. The ACID transaction operation is supported in the DynamoDB through its API. By
+    using the API, you can enforce the ACID attributes across one or more tables within a single AWS account and
+    region.
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BootCamp.DataAccess.Common/AWS/DynamoDB/AttributeValueExtensions.cs,
+    BootCamp.DataAccess.Common/AWS/DynamoDB/Transaction/TransactExtensions.cs, BootCamp.DataAccess.Common/AWS/DynamoDB/Transaction/TransactScope.cs,
+    BootCamp.DataAccess.Common/AWS/Factory/AwsServiceFactory.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-transaction-framework/blob/main/README.md
+  path: README.md
+  blob_sha: fba9b0a9455539de37beae5d0088c30b89fab56a
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 46600
+- type: Git tree
+  status: captured
+  sha: 9d129ac131767acfcda64aced284405034be5c15
+  truncated: false
+- type: source_file
+  path: BootCamp.DataAccess.Common/AWS/DynamoDB/AttributeValueExtensions.cs
+  blob_sha: beceb4a77da5db5ec565b427f08f6538223cfc8c
+  retrieved: true
+- type: source_file
+  path: BootCamp.DataAccess.Common/AWS/DynamoDB/Transaction/TransactExtensions.cs
+  blob_sha: 92797b6c48bbf1c1c3c652204e925c09992a4de1
+  retrieved: true
+- type: source_file
+  path: BootCamp.DataAccess.Common/AWS/DynamoDB/Transaction/TransactScope.cs
+  blob_sha: affcc59ff866541d6f87bb65d5dc67aa366be09c
+  retrieved: true
+- type: source_file
+  path: BootCamp.DataAccess.Common/AWS/Factory/AwsServiceFactory.cs
+  blob_sha: 0567708b7c7acdf8493e0fc092bf66cbc75c9551
+  retrieved: true

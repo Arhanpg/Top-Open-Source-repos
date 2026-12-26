@@ -1,0 +1,95 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:51+00:00'
+evidence_fingerprint: ba43330499f9d83be1b23e3b95b4c8ddd00617012567e24009349ed3cc767df7
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/citest
+  repository_id: 40497615
+  url: https://github.com/google/citest
+  description: Library and tools that facilitate writing integration-tests for cloud services
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-01-22T18:50:31Z'
+  stars: 60
+  readme_url: https://github.com/google/citest/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ec6b45850ffa6d86089185582d6a8d01b48cbb67
+  manifest_paths:
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - citest/__init__.py
+  - citest/aws_testing/__init__.py
+  - citest/aws_testing/aws_cli_agent.py
+  - citest/aws_testing/aws_cli_contract.py
+  repository_tree:
+    status: captured
+    sha: 2db8a7dc23d1afe5402573ea1bf5c4874752f1a6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cloud Integration Testing Framework (citest) is a python package to facilitate writing integration tests
+    against the REST style APIs typically used by cloud services.
+  why_used: Library and tools that facilitate writing integration-tests for cloud services
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: citest/__init__.py,
+    citest/aws_testing/__init__.py, citest/aws_testing/aws_cli_agent.py, citest/aws_testing/aws_cli_contract.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/citest/blob/master/README.md
+  path: README.md
+  blob_sha: ec6b45850ffa6d86089185582d6a8d01b48cbb67
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: cd8c47d3d7e46ef695ddb5cc3b9c2d4dfc633d8d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: b590cfdeb1f7e831260c65bc87d7617fba757ac7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 993608
+- type: Git tree
+  status: captured
+  sha: 2db8a7dc23d1afe5402573ea1bf5c4874752f1a6
+  truncated: false
+- type: source_file
+  path: citest/__init__.py
+  blob_sha: b794fd409a5e3b3b65ad76a43d6a01a318877640
+  retrieved: true
+- type: source_file
+  path: citest/aws_testing/__init__.py
+  blob_sha: a328634df75da169798a79804ba8713c19c24558
+  retrieved: true
+- type: source_file
+  path: citest/aws_testing/aws_cli_agent.py
+  blob_sha: cb788cb5e3470af2146edd9e98fd4c3a6295d60d
+  retrieved: true
+- type: source_file
+  path: citest/aws_testing/aws_cli_contract.py
+  blob_sha: b5105789b480ea9fa673fcf3f71987cf404a8978
+  retrieved: true

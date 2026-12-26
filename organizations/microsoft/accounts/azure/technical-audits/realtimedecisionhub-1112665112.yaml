@@ -1,0 +1,75 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:16:02+00:00'
+evidence_fingerprint: 68af738161e31fd3f7b188cf7e7b92f7648d8038d8a87dd22cd99dcadb45d3d1
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RealTimeDecisionHub
+  repository_id: 1112665112
+  url: https://github.com/Azure/RealTimeDecisionHub
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-10T21:52:07Z'
+  stars: 2
+  readme_url: https://github.com/Azure/RealTimeDecisionHub/blob/main/README.md
+  readme_path: README.md
+  readme_sha: dd83bec93a9b55165d348062c5da85651808d90f
+  manifest_paths: []
+  source_files_inspected:
+  - Instructions/2MCPDeployment/test_kusto_tools_live_http_func.py
+  repository_tree:
+    status: captured
+    sha: c7326e590175036571b4d6bf44c6dd4098577ceb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This hands-on project demonstrates how to build an end-to-end real‑time data interaction flow using Microsoft
+    Fabric Real-Time Intelligence (RTI), Microsoft Foundry AI Agents, and the Model Context Protocol (MCP). The
+    goal is to enable applications or AI agents to query real-time streaming data, reason over results, and deliver
+    meaningful responses to users.
+  why_used: This hands-on project demonstrates how to build an end-to-end real‑time data interaction flow using
+    Microsoft Fabric Real-Time Intelligence (RTI), Microsoft Foundry AI Agents, and the Model Context Protocol (MCP).
+    The goal is to enable applications or AI agents to query real-time streaming data, reason over results, and
+    deliver meaningful responses to users.
+  core_features: []
+  technology_stack:
+    languages:
+    - Bicep
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Instructions/2MCPDeployment/test_kusto_tools_live_http_func.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RealTimeDecisionHub/blob/main/README.md
+  path: README.md
+  blob_sha: dd83bec93a9b55165d348062c5da85651808d90f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Bicep: 39101
+    Python: 15080
+- type: Git tree
+  status: captured
+  sha: c7326e590175036571b4d6bf44c6dd4098577ceb
+  truncated: false
+- type: source_file
+  path: Instructions/2MCPDeployment/test_kusto_tools_live_http_func.py
+  blob_sha: 9c93cf8e264708d822fee55708614f953a99afa3
+  retrieved: true

@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:08:54+00:00'
+evidence_fingerprint: f88c3a814e637e0a0f2d7caa980b365d04b1550f11cb9139ce58616fb7caab19
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RDS-Templates
+  repository_id: 75023883
+  url: https://github.com/Azure/RDS-Templates
+  description: ARM Templates for Remote Desktop Services deployments
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-23T01:52:40Z'
+  stars: 529
+  readme_url: https://github.com/Azure/RDS-Templates/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8b48fa2dac2f6a38a1fa4d5c08484215452318b1
+  manifest_paths: []
+  source_files_inspected:
+  - wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/Constants.cs
+  - wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/DiagnosticActivity.cs
+  - wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/ErrorDetails.cs
+  - wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/IUserService.cs
+  repository_tree:
+    status: captured
+    sha: f777465c3662a03c1da0260880980ed8c4303999
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains latest version of RDS deployment templates and DSC resources.
+  why_used: ARM Templates for Remote Desktop Services deployments
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - HTML
+    - C#
+    - CSS
+    - HCL
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/Constants.cs,
+    wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/DiagnosticActivity.cs, wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/ErrorDetails.cs,
+    wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/IUserService.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RDS-Templates/blob/master/README.md
+  path: README.md
+  blob_sha: 8b48fa2dac2f6a38a1fa4d5c08484215452318b1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 1771341
+    HTML: 207946
+    C#: 112460
+    CSS: 41666
+    HCL: 37519
+    JavaScript: 13036
+- type: Git tree
+  status: captured
+  sha: f777465c3662a03c1da0260880980ed8c4303999
+  truncated: false
+- type: source_file
+  path: wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/Constants.cs
+  blob_sha: 605702181c256eacb6a8efa48e01533c9ad89005
+  retrieved: true
+- type: source_file
+  path: wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/DiagnosticActivity.cs
+  blob_sha: 668796a1da112e8954439e959d0198b165674e49
+  retrieved: true
+- type: source_file
+  path: wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/ErrorDetails.cs
+  blob_sha: 3cc37c205e3d759d1413ef1f141ed1064fa1200e
+  retrieved: true
+- type: source_file
+  path: wvd-templates/diagnostics-sample/src/MSFT.WVD.Diagnostics.Common/Models/IUserService.cs
+  blob_sha: 96dc04a0435f429133d3de813c152f1c0694529d
+  retrieved: true

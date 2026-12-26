@@ -1,0 +1,149 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:13:31+00:00'
+evidence_fingerprint: 07fb91230ba6572afdb078f92bd2b5d900ed57b08cff8e24d9c5844e21b5e6ab
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-serverless-prometheus-push-gateway
+  repository_id: 683098084
+  url: https://github.com/awslabs/aws-serverless-prometheus-push-gateway
+  description: '  AWS Serverless Prometheus Push Gateway enables you to push metrics into Prometheus from any source
+    without modifying your application or running an always-on service for Prometheus to scrape.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-11T15:08:55Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-serverless-prometheus-push-gateway/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 01eddaa66f25a2e53dc17ff4c6d7448d60385271
+  manifest_paths:
+  - package.json
+  - aws-serverless-prometheus-push-gateway/package.json
+  - cdk/package.json
+  source_files_inspected:
+  - aws-serverless-prometheus-push-gateway/src/index.ts
+  - cdk/src/index.ts
+  - aws-serverless-prometheus-push-gateway/src/metrics.ts
+  - cdk/src/prometheus-lambda-push.ts
+  repository_tree:
+    status: captured
+    sha: c0cfeeeb4a37243fd3596d9978665415c35b400c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Serverless Prometheus Push Gateway enables you to push metrics into Prometheus from any source without
+    modifying your application or running an always-on service for Prometheus to scrape. It includes an AWS CDK
+    construct library that deploys an AWS Lambda function using the Amazon Distribution for OpenTelemetry ( ADOT)
+    extension layer and connects it with an Amazon SQS queue and an Amazon Managed Service for Prometheus (AMP)
+    workspace.
+  why_used: AWS Serverless Prometheus Push Gateway enables you to push metrics into Prometheus from any source without
+    modifying your application or running an always-on service for Prometheus to scrape.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-prototyping-sdk/nx-monorepo'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@opentelemetry/api'
+    - '@opentelemetry/core'
+    - '@opentelemetry/exporter-metrics-otlp-proto'
+    - '@opentelemetry/resources'
+    - '@opentelemetry/sdk-metrics'
+    - '@types/aws-lambda'
+    - '@types/jest'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - '@typescript-eslint/parser'
+    - aws-cdk-lib
+    - cdk-nag
+    - commitizen
+    - constructs
+    - cz-conventional-changelog
+    - esbuild
+    - eslint
+    - eslint-config-prettier
+    - eslint-import-resolver-typescript
+    - eslint-plugin-import
+    - eslint-plugin-prettier
+    - jest
+    - jest-junit
+    - jsii
+    - jsii-diff
+    - jsii-docgen
+    - jsii-pacmak
+    - jsii-rosetta
+    - loglevel
+    - npm-check-updates
+    - nx
+    - prettier
+    - projen
+    - syncpack
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: aws-serverless-prometheus-push-gateway/src/index.ts,
+    cdk/src/index.ts, aws-serverless-prometheus-push-gateway/src/metrics.ts, cdk/src/prometheus-lambda-push.ts'
+  setup_and_usage:
+  - 'Usage: This construct creates a Lambda that can be invoked with single events or by SQS with batches. API'
+  - 'Usage: See example/ for a sample CDK app that implements this construct.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-serverless-prometheus-push-gateway/blob/main/README.md
+  path: README.md
+  blob_sha: 01eddaa66f25a2e53dc17ff4c6d7448d60385271
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 35ba26d97ef21842247d2f5979888626c659884b
+  retrieved: true
+- type: manifest
+  path: aws-serverless-prometheus-push-gateway/package.json
+  blob_sha: 4e10b437de7aea389bc46a8b025f3949b019f24f
+  retrieved: true
+- type: manifest
+  path: cdk/package.json
+  blob_sha: c8ef286c8661c3f0e3d966281b040764a15ae5fc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 26046
+    Python: 1414
+- type: Git tree
+  status: captured
+  sha: c0cfeeeb4a37243fd3596d9978665415c35b400c
+  truncated: false
+- type: source_file
+  path: aws-serverless-prometheus-push-gateway/src/index.ts
+  blob_sha: 16a592fa9255c3787eb9d97f439e070012eb4409
+  retrieved: true
+- type: source_file
+  path: cdk/src/index.ts
+  blob_sha: 05fe7bbef3ba57a9d82b0ef992b48243179e1cdc
+  retrieved: true
+- type: source_file
+  path: aws-serverless-prometheus-push-gateway/src/metrics.ts
+  blob_sha: d07574ccc282952f9d7afaaf9b71c6c70a84df10
+  retrieved: true
+- type: source_file
+  path: cdk/src/prometheus-lambda-push.ts
+  blob_sha: d1f2665151cf4044d2f93e540fe06f8156ad3a8d
+  retrieved: true

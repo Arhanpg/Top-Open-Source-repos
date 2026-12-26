@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:05:26+00:00'
+evidence_fingerprint: b948708c992ff0f60a1a695fb8ac5fa85849b28ecdea8b0afffcd4612acdf672
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BiomedCLIP_data_pipeline
+  repository_id: 916266738
+  url: https://github.com/microsoft/BiomedCLIP_data_pipeline
+  description: BiomedCLIP data pipeline
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-14T18:03:54Z'
+  stars: 141
+  readme_url: https://github.com/microsoft/BiomedCLIP_data_pipeline/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4c6f01268ceaa3bfc86be3b0aa67a60737bd5c5e
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - pmc15_pipeline/constants.py
+  - pmc15_pipeline/data.py
+  - pmc15_pipeline/types.py
+  repository_tree:
+    status: captured
+    sha: 29bf0cf565befa4185bfca5851dec5d1d1818019
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '*A pipeline to construct millions of image-caption figures from PubMed.*'
+  why_used: BiomedCLIP data pipeline
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - PILLOW
+    - fire
+    - ipykernel
+    - ipython
+    - matplotlib
+    - opencv-python
+    - pubmed_parser
+    - pytest
+    - requests
+    - rich
+    - seaborn
+    - tqdm
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: pmc15_pipeline/__init__.py,
+    pmc15_pipeline/constants.py, pmc15_pipeline/data.py, pmc15_pipeline/types.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BiomedCLIP_data_pipeline/blob/main/README.md
+  path: README.md
+  blob_sha: 4c6f01268ceaa3bfc86be3b0aa67a60737bd5c5e
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1ba00b5a69ec11b2d3d2b7c97210ddc8b7d02630
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 61779
+    Python: 10606
+- type: Git tree
+  status: captured
+  sha: 29bf0cf565befa4185bfca5851dec5d1d1818019
+  truncated: false
+- type: source_file
+  path: pmc15_pipeline/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: pmc15_pipeline/constants.py
+  blob_sha: fdd4b258cc6498e8db64b734f1257ebdb1d7a592
+  retrieved: true
+- type: source_file
+  path: pmc15_pipeline/data.py
+  blob_sha: 4b1a34c4a437d8cf4a6fb6e95a49e2c8f20b5c36
+  retrieved: true
+- type: source_file
+  path: pmc15_pipeline/types.py
+  blob_sha: 83c09229583c765bc21f0cce1d4834c81a0c6488
+  retrieved: true

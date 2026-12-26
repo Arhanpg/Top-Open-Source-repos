@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:34+00:00'
+evidence_fingerprint: ae3a7dfdc58065ffeaca86591a2931761718cda32a70c79605df41e94be4b12e
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-vue-components
+  repository_id: 346175946
+  url: https://github.com/MicrosoftDocs/mslearn-vue-components
+  description: Sample code repo for Vue.
+  default_branch: main
+  license_spdx: CC-BY-4.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-03-09T23:46:54Z'
+  stars: 2
+  readme_url: https://github.com/MicrosoftDocs/mslearn-vue-components/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  manifest_paths:
+  - end/package.json
+  source_files_inspected:
+  - end/src/main.js
+  repository_tree:
+    status: captured
+    sha: 36f0651680e5a203a52ea4c85f22b806ab4df357
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.opensource.microsoft.com.
+  why_used: Sample code repo for Vue.
+  core_features: []
+  technology_stack:
+    languages:
+    - Vue
+    - HTML
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@vue/cli-service'
+    - '@vue/compiler-sfc'
+    - vue
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: end/src/main.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-vue-components/blob/main/README.md
+  path: README.md
+  blob_sha: 50ad99183e81faa94727cdccc9ad7b7243ec6614
+  retrieved: true
+- type: manifest
+  path: end/package.json
+  blob_sha: d767cbc3b66f3d1b3dd4aa0cbc4dfb58b8b68b00
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Vue: 6462
+    HTML: 628
+    JavaScript: 106
+- type: Git tree
+  status: captured
+  sha: 36f0651680e5a203a52ea4c85f22b806ab4df357
+  truncated: false
+- type: source_file
+  path: end/src/main.js
+  blob_sha: cff578377b1fff5d04bd16d8692c9c2173a4edf1
+  retrieved: true

@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:06:39+00:00'
+evidence_fingerprint: 6e534485363221db530670b047e2d31b3920df1638079f4707c82c0e4ae31d2b
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BiomedParse
+  repository_id: 802326907
+  url: https://github.com/microsoft/BiomedParse
+  description: 'BiomedParse: A Foundation Model for Joint Segmentation, Detection, and Recognition of Biomedical
+    Objects Across Nine Modalities'
+  default_branch: v2
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-09T21:55:16Z'
+  stars: 720
+  readme_url: https://github.com/microsoft/BiomedParse/blob/v2/README.md
+  readme_path: README.md
+  readme_sha: b92c869fb4fbcac9ab1757cdaf47699263b1d1e0
+  manifest_paths:
+  - assets/requirements/requirements.txt
+  - src/model/pixel_decoder/ops/setup.py
+  source_files_inspected:
+  - src/checkpoint_loaders/biomedparse_checkpoint_loader.py
+  - src/CVPR25_text_eval.py
+  repository_tree:
+    status: captured
+    sha: 9ea8a8961f306c71b3c37fe6f5879b791d485bba
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[Notice] This is v2 of the BiomedParse model, with improved code and model architecture using BoltzFormer,
+    supporting end-to-end 3D inference. Check v1 if you are looking for the original version.'
+  why_used: 'BiomedParse: A Foundation Model for Joint Segmentation, Detection, and Recognition of Biomedical Objects
+    Across Nine Modalities'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jupyter Notebook
+    - Cuda
+    - C++
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-ml
+    - azureml-acft-image-components
+    - deepspeed
+    - kornia
+    - lightning
+    - marshmallow
+    - ninja
+    - open-clip-torch
+    - packaging
+    - pandas
+    - python-dotenv
+    - scikit-learn
+    - sentencepiece
+    - setuptools
+    - torch
+    - torchaudio
+    - torchvision
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/checkpoint_loaders/__init__.py,
+    src/checkpoint_loaders/biomedparse_checkpoint_loader.py, src/CVPR25_text_eval.py'
+  setup_and_usage:
+  - 'Installation: git clone --branch v2 https://github.com/microsoft/BiomedParse.git'
+  - 'Usage and License Notices: The model described in this repository is provided for research and development
+    use only. The model is not intended for use in clinical decision-making or for any other clinical use, and the
+    performance of the model for clinical use has not been established. You bear sole responsibility for any use
+    of this model, including incorporation into any pr'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BiomedParse/blob/v2/README.md
+  path: README.md
+  blob_sha: b92c869fb4fbcac9ab1757cdaf47699263b1d1e0
+  retrieved: true
+- type: manifest
+  path: assets/requirements/requirements.txt
+  blob_sha: 2f1be3d2547df7e9708bdf5d924db11abef075aa
+  retrieved: true
+- type: manifest
+  path: src/model/pixel_decoder/ops/setup.py
+  blob_sha: 3b57ad313ac8f9b6586892142da8ba943e516cec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 435534
+    Jupyter Notebook: 212298
+    Cuda: 62296
+    C++: 6887
+    Shell: 729
+- type: Git tree
+  status: captured
+  sha: 9ea8a8961f306c71b3c37fe6f5879b791d485bba
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/checkpoint_loaders/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/checkpoint_loaders/biomedparse_checkpoint_loader.py
+  blob_sha: b9f20543d984dd5ed712f8017e6df7be5e1bbc36
+  retrieved: true
+- type: source_file
+  path: src/CVPR25_text_eval.py
+  blob_sha: ad15b490873a74cb82ef5f403f66e3f51fdc8397
+  retrieved: true

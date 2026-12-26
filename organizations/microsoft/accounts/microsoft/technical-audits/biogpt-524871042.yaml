@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:01:51+00:00'
+evidence_fingerprint: dc3e511496918e66d7b026e0e3454ee3edf5e09bcf7e9fc6a0aa4d92e59c5e9e
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BioGPT
+  repository_id: 524871042
+  url: https://github.com/microsoft/BioGPT
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-25T10:33:53Z'
+  stars: 4474
+  readme_url: https://github.com/microsoft/BioGPT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: aaa441c9bbdc4e700159d150dfd2910346b063dc
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - src/__init__.py
+  - src/constrained_generator.py
+  - src/language_model_prompt_dataset.py
+  - src/language_modeling_prompt.py
+  repository_tree:
+    status: captured
+    sha: cedbedf5bc7bee1172f4132b44a654e567e55251
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains the implementation of BioGPT: Generative Pre-trained Transformer for Biomedical
+    Text Generation and Mining, by Renqian Luo, Liai Sun, Yingce Xia, Tao Qin, Sheng Zhang, Hoifung Poon and Tie-Yan
+    Liu.'
+  why_used: 'This repository contains the implementation of BioGPT: Generative Pre-trained Transformer for Biomedical
+    Text Generation and Mining, by Renqian Luo, Liai Sun, Yingce Xia, Tao Qin, Sheng Zhang, Hoifung Poon and Tie-Yan
+    Liu.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - Cython
+    - PyYAML
+    - antlr4-python3-runtime
+    - bitarray
+    - cffi
+    - click
+    - colorama
+    - fairseq
+    - hydra-core
+    - joblib
+    - lxml
+    - numpy
+    - omegaconf
+    - portalocker
+    - protobuf
+    - pycparser
+    - regex
+    - sacrebleu
+    - sacremoses
+    - scikit-learn
+    - scipy
+    - six
+    - tabulate
+    - tensorboardX
+    - threadpoolctl
+    - torch
+    - torchaudio
+    - tqdm
+    - typing-extensions
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/__init__.py, src/constrained_generator.py,
+    src/language_model_prompt_dataset.py, src/language_modeling_prompt.py'
+  setup_and_usage:
+  - 'Requirements and Installation: * PyTorch version == 1.12.0'
+  - 'Requirements and Installation: * Python version == 3.10'
+  - 'Requirements and Installation: * fairseq version == 0.12.0:'
+  - 'Requirements and Installation: git clone https://github.com/pytorch/fairseq'
+  - 'Requirements and Installation: python setup.py build_ext --inplace'
+  - 'Requirements and Installation: git clone https://github.com/moses-smt/mosesdecoder.git'
+  - 'Requirements and Installation: export MOSES=${PWD}/mosesdecoder'
+  - 'Requirements and Installation: git clone https://github.com/glample/fastBPE.git'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BioGPT/blob/main/README.md
+  path: README.md
+  blob_sha: aaa441c9bbdc4e700159d150dfd2910346b063dc
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 1b8500c94d0a5af14fd1290e594ff45301fc77a0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 63833
+    Shell: 780
+- type: Git tree
+  status: captured
+  sha: cedbedf5bc7bee1172f4132b44a654e567e55251
+  truncated: false
+- type: source_file
+  path: src/__init__.py
+  blob_sha: 673fe3996a7285820b63f81a1736e567d99b4119
+  retrieved: true
+- type: source_file
+  path: src/constrained_generator.py
+  blob_sha: d77e02498cf138e998ebd4585c2771a6f6778400
+  retrieved: true
+- type: source_file
+  path: src/language_model_prompt_dataset.py
+  blob_sha: 5a7700dbf5f57732867a0e7e7bcc8c4e989f6f6e
+  retrieved: true
+- type: source_file
+  path: src/language_modeling_prompt.py
+  blob_sha: a4633d78c2034592892a9a0e5918911d523b548c
+  retrieved: true

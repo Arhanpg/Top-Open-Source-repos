@@ -1,0 +1,243 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:19:15+00:00'
+evidence_fingerprint: 427dfd22f7c78cc972b42d526c06813ecb7a582787ffb7baf04edc8da15b3f4a
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/eks-hybrid
+  repository_id: 801051598
+  url: https://github.com/aws/eks-hybrid
+  description: Use your on-premises and edge infrastructure as nodes in EKS clusters with EKS Hybrid Nodes
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-12T01:32:56Z'
+  stars: 69
+  readme_url: https://github.com/aws/eks-hybrid/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a7efde447978eee49891cc4d5e0edb3e2fe2d09a
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - hybrid-nodes-cdk/go.mod
+  - hybrid-nodes-cdk/package.json
+  - test/integration/infra/Dockerfile
+  source_files_inspected:
+  - cmd/e2e-test/main.go
+  - cmd/nodeadm/main.go
+  - hybrid-nodes-cdk/lib/app.ts
+  - cmd/e2e-test/cleanup/cleanup.go
+  repository_tree:
+    status: captured
+    sha: f28409a71d5db22341eb9702677499ca493113c0
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: With EKS Hybrid Nodes, you can use your on-premises and edge infrastructure as nodes in EKS clusters.
+    The EKS Hybrid Nodes CLI (nodeadm) used for hybrid nodes lifecycle management differs from the nodeadm version
+    used for bootstrapping EC2 instances as nodes in EKS clusters. You should not use the hybrid nodes nodeadm version
+    for nodes running on EC2 instances. This repository is for the hybrid nodes nodeadm version. For the nodeadm
+    version for EC2 instances, see the EKS AMI GitHub repository and documentation.
+  why_used: Use your on-premises and edge infrastructure as nodes in EKS clusters with EKS Hybrid Nodes
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - TypeScript
+    - HCL
+    - Makefile
+    - Dockerfile
+    - Go Template
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@eslint/eslintrc'
+    - '@eslint/js'
+    - '@types/node'
+    - '@typescript-eslint/eslint-plugin'
+    - aws-cdk
+    - aws-cdk-lib
+    - constructs
+    - dario.cat/mergo
+    - eslint
+    - eslint-config-prettier
+    - github.com/Azure/go-ansiterm
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/semver/v3
+    - github.com/Microsoft/go-winio
+    - github.com/ProtonMail/go-crypto
+    - github.com/ProtonMail/gopenpgp/v3
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/feature/s3/manager
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/ini
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/acmpca
+    - github.com/aws/aws-sdk-go-v2/service/cloudformation
+    - github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/ec2instanceconnect
+    - github.com/aws/aws-sdk-go-v2/service/ecr
+    - github.com/aws/aws-sdk-go-v2/service/ecrpublic
+    - github.com/aws/aws-sdk-go-v2/service/eks
+    - github.com/aws/aws-sdk-go-v2/service/fsx
+    - github.com/aws/aws-sdk-go-v2/service/iam
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/checksum
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/internal/s3shared
+    - github.com/aws/aws-sdk-go-v2/service/resourcegroupstaggingapi
+    - github.com/aws/aws-sdk-go-v2/service/rolesanywhere
+    - github.com/aws/aws-sdk-go-v2/service/route53
+    - github.com/aws/aws-sdk-go-v2/service/s3
+    - github.com/aws/aws-sdk-go-v2/service/secretsmanager
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/ssm
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/cert-manager/aws-privateca-issuer
+    - github.com/cert-manager/cert-manager
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/cloudflare/circl
+    - github.com/containerd/containerd
+    - github.com/coreos/go-systemd/v22
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/exponent-io/jsonpath
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-ini/ini
+    - github.com/go-logr/logr
+    - github.com/go-logr/zapr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-task/slim-sprig/v3
+    - github.com/godbus/dbus/v5
+    - github.com/gogo/protobuf
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/google/shlex
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/gregjones/httpcache
+    - github.com/inconshreveable/mousetrap
+    - github.com/integrii/flaggy
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/liggitt/tabwriter
+    - github.com/lmittmann/tint
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-isatty
+    - github.com/mitchellh/go-wordwrap
+    - github.com/moby/spdystream
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/mxk/go-flowrate
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/peterbourgon/diskv
+    - github.com/pkg/errors
+    - github.com/pmezard/go-difflib
+    - github.com/prometheus/client_golang
+    - github.com/prometheus/client_model
+    - github.com/prometheus/common
+    - github.com/prometheus/procfs
+    - github.com/rogpeppe/go-internal
+    - github.com/russross/blackfriday/v2
+    - prettier
+    - source-map-support
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/e2e-test/main.go,
+    cmd/nodeadm/main.go, hybrid-nodes-cdk/lib/app.ts, cmd/e2e-test/cleanup/cleanup.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/eks-hybrid/blob/main/README.md
+  path: README.md
+  blob_sha: a7efde447978eee49891cc4d5e0edb3e2fe2d09a
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 2ad50f2d0ea0810b995e8d3f8ee5596efd086b74
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 53ecc44031be7a27f3452f40bfa1ca8469299156
+  retrieved: true
+- type: manifest
+  path: hybrid-nodes-cdk/go.mod
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: hybrid-nodes-cdk/package.json
+  blob_sha: 26ba3355997a03865209325dab2d3acf3439cee2
+  retrieved: true
+- type: manifest
+  path: test/integration/infra/Dockerfile
+  blob_sha: b736b65428f8f1206ed79984f402ca63e7d38488
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 1493715
+    Shell: 114496
+    TypeScript: 45269
+    HCL: 18636
+    Makefile: 10107
+    Dockerfile: 3142
+    Go Template: 1572
+    JavaScript: 870
+- type: Git tree
+  status: captured
+  sha: f28409a71d5db22341eb9702677499ca493113c0
+  truncated: false
+- type: source_file
+  path: cmd/e2e-test/main.go
+  blob_sha: 1e21686c877f1f261d4ea3cfda9c8a84bb4e5f41
+  retrieved: true
+- type: source_file
+  path: cmd/nodeadm/main.go
+  blob_sha: 1a86db4e981f8015da92ba42ec04833d306834de
+  retrieved: true
+- type: source_file
+  path: hybrid-nodes-cdk/lib/app.ts
+  blob_sha: f207e5ab123ffe27a81a0a604ad88560d2450705
+  retrieved: true
+- type: source_file
+  path: cmd/e2e-test/cleanup/cleanup.go
+  blob_sha: aaf1e66d257d85cfe59e41d5cb224045183c767d
+  retrieved: true

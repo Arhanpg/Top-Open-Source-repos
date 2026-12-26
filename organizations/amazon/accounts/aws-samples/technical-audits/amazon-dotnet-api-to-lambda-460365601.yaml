@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:05:02+00:00'
+evidence_fingerprint: 287624b07cd16ab598a9a75c29ffb91f4d60fdbe9d952c78b5b4a4e87b5e29db
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dotnet-api-to-lambda
+  repository_id: 460365601
+  url: https://github.com/aws-samples/amazon-dotnet-api-to-lambda
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-09T21:31:03Z'
+  stars: 27
+  readme_url: https://github.com/aws-samples/amazon-dotnet-api-to-lambda/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 44d48b42d24d3cafb3e50bba3b7680e2c3312210
+  manifest_paths: []
+  source_files_inspected:
+  - src/DotnetToLambda.Api/DotnetToLambda.Api/Controllers/BookingController.cs
+  - src/DotnetToLambda.Api/DotnetToLambda.Api/Program.cs
+  - src/DotnetToLambda.Api/DotnetToLambda.Api/Startup.cs
+  - src/DotnetToLambda.Api/DotnetToLambda.Core/Exceptions/DuplicateRequestException.cs
+  repository_tree:
+    status: captured
+    sha: 6660cf1c089d351c38af72da90667dbc5122666e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repo contains sample code that is related to the AWS blog post here **link to be added** on migrating
+    a .NET core Web Api to use Serverless compute. The API is a simple one that implements functionality for storing/retriving
+    airline bookings. It interacts with:'
+  why_used: 'This repo contains sample code that is related to the AWS blog post here **link to be added** on migrating
+    a .NET core Web Api to use Serverless compute. The API is a simple one that implements functionality for storing/retriving
+    airline bookings. It interacts with:'
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/DotnetToLambda.Api/DotnetToLambda.Api/Controllers/BookingController.cs,
+    src/DotnetToLambda.Api/DotnetToLambda.Api/Program.cs, src/DotnetToLambda.Api/DotnetToLambda.Api/Startup.cs,
+    src/DotnetToLambda.Api/DotnetToLambda.Core/Exceptions/DuplicateRequestException.cs'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dotnet-api-to-lambda/blob/main/README.md
+  path: README.md
+  blob_sha: 44d48b42d24d3cafb3e50bba3b7680e2c3312210
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 45501
+- type: Git tree
+  status: captured
+  sha: 6660cf1c089d351c38af72da90667dbc5122666e
+  truncated: false
+- type: source_file
+  path: src/DotnetToLambda.Api/DotnetToLambda.Api/Controllers/BookingController.cs
+  blob_sha: 282caf1bfe085dfe01d9cf069da160da41d68146
+  retrieved: true
+- type: source_file
+  path: src/DotnetToLambda.Api/DotnetToLambda.Api/Program.cs
+  blob_sha: f89edf5cf0d51e9139502f9218edafe8298cd953
+  retrieved: true
+- type: source_file
+  path: src/DotnetToLambda.Api/DotnetToLambda.Api/Startup.cs
+  blob_sha: 58703589e92eaf212b452444c1c0b2489de0d195
+  retrieved: true
+- type: source_file
+  path: src/DotnetToLambda.Api/DotnetToLambda.Core/Exceptions/DuplicateRequestException.cs
+  blob_sha: d6f81795cce33c7b79ca1382e1bf93b46997e255
+  retrieved: true

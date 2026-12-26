@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:14:26+00:00'
+evidence_fingerprint: 1ef0acb7b6aa30556114f52059835eb3b50dd6bce5411b69b6047c3aa8c66c6e
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/eks-charts
+  repository_id: 211971675
+  url: https://github.com/aws/eks-charts
+  description: Amazon EKS Helm chart repository
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T17:04:46Z'
+  stars: 1313
+  readme_url: https://github.com/aws/eks-charts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 0857d906642a8360615e2c6bdcedadbecc5cab47
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - hack/update-efa-instance-types.sh
+  - scripts/draft-release.sh
+  - scripts/install-toolchain.sh
+  - scripts/lint-charts.sh
+  repository_tree:
+    status: captured
+    sha: dd3715213c02fcae018aa001a2571a678a325e86
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Add the EKS repository to Helm:'
+  why_used: Amazon EKS Helm chart repository
+  core_features: []
+  technology_stack:
+    languages:
+    - Mustache
+    - Shell
+    - Go Template
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hack/update-efa-instance-types.sh,
+    scripts/draft-release.sh, scripts/install-toolchain.sh, scripts/lint-charts.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/eks-charts/blob/master/README.md
+  path: README.md
+  blob_sha: 0857d906642a8360615e2c6bdcedadbecc5cab47
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 322a99391c271d694c0e2bd08e446df76da85127
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Mustache: 30401
+    Shell: 17868
+    Go Template: 6011
+    Makefile: 812
+- type: Git tree
+  status: captured
+  sha: dd3715213c02fcae018aa001a2571a678a325e86
+  truncated: false
+- type: source_file
+  path: hack/update-efa-instance-types.sh
+  blob_sha: 1168926112780f05cad4f06d0199583d0e43cf75
+  retrieved: true
+- type: source_file
+  path: scripts/draft-release.sh
+  blob_sha: 0e0ca0269f2b5a77c9face79e6a02b3ba89de5b9
+  retrieved: true
+- type: source_file
+  path: scripts/install-toolchain.sh
+  blob_sha: 077bf658b1a44fe96300cf5339191c9fd70e6619
+  retrieved: true
+- type: source_file
+  path: scripts/lint-charts.sh
+  blob_sha: b2677189b8b8eecdd413fbeed4206e1da378e699
+  retrieved: true

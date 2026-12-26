@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:13:06+00:00'
+evidence_fingerprint: 75ad4c606255ae0f4774b1d5494ea07e2ec96e20e4c6492ae278dd0bfadedcc8
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-timeseries-java
+  repository_id: 76236231
+  url: https://github.com/GoogleCloudPlatform/data-timeseries-java
+  description: Repository for streaming and batch samples of timeseries data
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-02-23T23:14:37Z'
+  stars: 26
+  readme_url: https://github.com/GoogleCloudPlatform/data-timeseries-java/blob/master/README.MD
+  readme_path: README.MD
+  readme_sha: dbb5d2b0b68f16bc1ea2fbb2e3d0295be345fe84
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/coders/TimeSeriesCoders.java
+  - src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/ComputationUtils.java
+  - src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/ComputeCorrelationsDoFn.java
+  - src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/PartitionedComputeCorrelationsDoFn.java
+  repository_tree:
+    status: captured
+    sha: 53f0f50b9a6142446052b9c342dd1e2f586d850d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: These samples are designed to be used as demonstrators and are not intended for production usage. Timeseries
+    data has relevance in many sectors and industries with the problems being solved having relevance to financial
+    data to the internet of things and instrumentation data from virtual machines.
+  why_used: Repository for streaming and batch samples of timeseries data
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Protocol Buffer
+    frameworks_and_libraries: []
+    dependencies:
+    - com-google-cloud-solutions-samples
+    - commons-math3
+    - exec-maven-plugin
+    - google-cloud-dataflow-java-sdk-all
+    - hamcrest-library
+    - jcl-over-slf4j
+    - junit
+    - log4j-over-slf4j
+    - maven-compiler-plugin
+    - mockito-all
+    - slf4j-jdk14
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/coders/TimeSeriesCoders.java,
+    src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/ComputationUtils.java,
+    src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/ComputeCorrelationsDoFn.java,
+    src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/PartitionedComputeCorrelationsDoFn.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-timeseries-java/blob/master/README.MD
+  path: README.MD
+  blob_sha: dbb5d2b0b68f16bc1ea2fbb2e3d0295be345fe84
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 35e1479cea02cbea3b1f4cc08153fd4372f175cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 485417
+    Protocol Buffer: 2314
+- type: Git tree
+  status: captured
+  sha: 53f0f50b9a6142446052b9c342dd1e2f586d850d
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/coders/TimeSeriesCoders.java
+  blob_sha: ef30168c1c300ef4d059c64cb4b65dc0663399c2
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/ComputationUtils.java
+  blob_sha: ca76355308ef5958dd77eb714f62b59523124a96
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/ComputeCorrelationsDoFn.java
+  blob_sha: 7f88781598113c879d62c7d8fade51c98724f290
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/samples/timeseries/dataflow/application/computation/PartitionedComputeCorrelationsDoFn.java
+  blob_sha: f5c360701aa7d10146b4605adc17ee971a15736f
+  retrieved: true

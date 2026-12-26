@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:09:35+00:00'
+evidence_fingerprint: a71c0470b53604e0ab0a311856b476741117c8427ae6e62972c3afbd5489b731
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-migration-tool
+  repository_id: 686852054
+  url: https://github.com/GoogleCloudPlatform/data-migration-tool
+  description: DMT is an end to end automation of data warehouse migration, focused on extraction, SQL translation,
+    data migration, data validation, etc. The main goal is to reduce migration delivery time
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-04-13T23:39:46Z'
+  stars: 45
+  readme_url: https://github.com/GoogleCloudPlatform/data-migration-tool/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57902801db99b17fe0b54c4458f165e8b1a3929c
+  manifest_paths:
+  - src/translation/dvt/Dockerfile
+  - src/translation/dvt/requirements.txt
+  - src/translation/event_listener/Dockerfile
+  - src/translation/event_listener/requirements.txt
+  - src/datamigration/scripts/teradata/agent_controller/requirements.txt
+  source_files_inspected:
+  - src/datamigration/scripts/teradata/agent_controller/main.py
+  - src/translation/dvt/main.py
+  - src/translation/event_listener/main.py
+  repository_tree:
+    status: captured
+    sha: 503a2ed63f6281a8278db9a01dffd6331bb98f1c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: As customers migrate from on-prem enterprise data warehouses to the Cloud and specifically BigQuery,
+    there is no single end-to-end migration path and/or solution, to make it easy and scalable. There are several
+    tools available for SQL translation, data transfer and data validation, but these need to be configured, run
+    and managed separately. All of this adds additional time, complexity and risk to the data warehouse migration
+    effort.
+  why_used: DMT is an end to end automation of data warehouse migration, focused on extraction, SQL translation,
+    data migration, data validation, etc. The main goal is to reduce migration delivery time
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HCL
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyYAML
+    - Werkzeug
+    - cx_Oracle
+    - google-api-python-client
+    - google-auth
+    - google-cloud-logging
+    - google-cloud-pubsub
+    - google-cloud-secret-manager
+    - google-pso-data-validator
+    - gunicorn
+    - hdfs
+    - jsonpath-ng
+    - teradata
+    - teradatasql
+    - thrift-sasl
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/datamigration/scripts/teradata/agent_controller/main.py,
+    src/translation/dvt/main.py, src/translation/event_listener/main.py, src/common_utils/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-migration-tool/blob/main/README.md
+  path: README.md
+  blob_sha: 57902801db99b17fe0b54c4458f165e8b1a3929c
+  retrieved: true
+- type: manifest
+  path: src/translation/dvt/Dockerfile
+  blob_sha: e2d7de59ce5352fc3500cc4e87b8463989b98208
+  retrieved: true
+- type: manifest
+  path: src/translation/dvt/requirements.txt
+  blob_sha: 301508aa715c3c56a47aee961206fba2c9440b0f
+  retrieved: true
+- type: manifest
+  path: src/translation/event_listener/Dockerfile
+  blob_sha: efeab43326bc40d9bc36d35393038eea7e808b43
+  retrieved: true
+- type: manifest
+  path: src/translation/event_listener/requirements.txt
+  blob_sha: 97929b00971b34652593928aaaaacfcde74e7193
+  retrieved: true
+- type: manifest
+  path: src/datamigration/scripts/teradata/agent_controller/requirements.txt
+  blob_sha: 8542e61671978bfe23fb8b9b7acdabdcdcd436d4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 422264
+    HCL: 124877
+    Shell: 25807
+    Dockerfile: 3697
+- type: Git tree
+  status: captured
+  sha: 503a2ed63f6281a8278db9a01dffd6331bb98f1c
+  truncated: false
+- type: source_file
+  path: src/datamigration/scripts/teradata/agent_controller/main.py
+  blob_sha: 954b131cdca46459ba12524d24b013bdd196b2a2
+  retrieved: true
+- type: source_file
+  path: src/translation/dvt/main.py
+  blob_sha: 6063e317bfec9e0a9952b5696d5c4dc8d755710d
+  retrieved: true
+- type: source_file
+  path: src/translation/event_listener/main.py
+  blob_sha: 531c1630966bef81bd196360e724cb7d8a8bb124
+  retrieved: true
+- type: source_file
+  path: src/common_utils/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

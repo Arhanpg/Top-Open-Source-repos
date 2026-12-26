@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:09:18+00:00'
+evidence_fingerprint: cc9b7f86472c93fae88475be90a3752ce48d44f9747db87f1e1bfc071554c52e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/image-captioner
+  repository_id: 1042989358
+  url: https://github.com/NVIDIA/image-captioner
+  description: A tool for captioning, visualizing and analyzing image datasets
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-10-23T16:53:44Z'
+  stars: 26
+  readme_url: https://github.com/NVIDIA/image-captioner/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 91a86ae02cfeb3efced8833bf2a5112f0cb9ea77
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - scripts/DAM_utils.py
+  - scripts/gradio_interface.py
+  - scripts/model_call.py
+  - scripts/tagging_utils.py
+  repository_tree:
+    status: captured
+    sha: d4b3976c7c36d1184161e9526990369881ef6f4d
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This image captioning and visualization tool leverages state-of-the-art generative AI image-to-text models
+    to automatically generate, edit, and manage captions and tags for image datasets. The tool provides a unified
+    interface for accessing multiple vision-language models hosted by leading inference services, including NVIDIA
+    NIM and Hugging Face, enabling users to generate high-quality image descriptions with a single click.
+  why_used: A tool for captioning, visualizing and analyzing image datasets
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - accelerate
+    - fastapi
+    - gradio
+    - httpx
+    - huggingface_hub
+    - keras
+    - matplotlib
+    - numpy
+    - openai
+    - opencv-python
+    - pandas
+    - pillow
+    - plotly
+    - protobuf
+    - pydantic
+    - requests
+    - scikit-learn
+    - scipy
+    - sentence-transformers
+    - sentencepiece
+    - tensorflow
+    - tf_keras
+    - tokenizers
+    - torch
+    - torchvision
+    - transformers
+    - uvicorn
+    - wordcloud
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/DAM_utils.py,
+    scripts/gradio_interface.py, scripts/model_call.py, scripts/tagging_utils.py'
+  setup_and_usage:
+  - 'Installation Steps: 1. **Clone the repository with submodules**'
+  - 'Installation Steps: **Option A: Clone with submodules flag**'
+  - 'Installation Steps: git clone --recurse-submodules'
+  - 'Installation Steps: **If the dam folder appears empty after cloning:**'
+  - 'Installation Steps: git submodule update --init --recursive'
+  - 'Installation Steps: 2. **Set up a virtual environment**'
+  - 'Installation Steps: 3. **Install dependencies**'
+  - 'Installation Steps: pip install -r requirements.txt'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/image-captioner/blob/main/README.md
+  path: README.md
+  blob_sha: 91a86ae02cfeb3efced8833bf2a5112f0cb9ea77
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: e5c3c806220875d31518038854d3f16f42a108da
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 75821
+- type: Git tree
+  status: captured
+  sha: d4b3976c7c36d1184161e9526990369881ef6f4d
+  truncated: false
+- type: source_file
+  path: scripts/DAM_utils.py
+  blob_sha: 9bb530d88611040bb0e9fadad8101ed751f360db
+  retrieved: true
+- type: source_file
+  path: scripts/gradio_interface.py
+  blob_sha: 6aec98e0ac02d0b5de0f48cf68bbdc560ef5b316
+  retrieved: true
+- type: source_file
+  path: scripts/model_call.py
+  blob_sha: 91d9fbc6aa96e6c767321850426fac876b9f122f
+  retrieved: true
+- type: source_file
+  path: scripts/tagging_utils.py
+  blob_sha: 68130c63b6345f869828b5947ad29644e50619a6
+  retrieved: true

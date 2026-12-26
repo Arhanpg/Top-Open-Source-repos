@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:19:22+00:00'
+evidence_fingerprint: 14eab06341c61994aa8e2a92ebd891fbbdcca4f233e241346df6779b0d22521f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-sample-restaurant-app
+  repository_id: 613899325
+  url: https://github.com/aws-samples/amazon-dynamodb-sample-restaurant-app
+  description: Sample Amazon DynamoDB restaurant app with utility scripts
+  default_branch: main
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-14T13:53:44Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-sample-restaurant-app/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 398807784a73e923a9e286d0cfe73d5f35a6e272
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - application/create_restaurant.py
+  - application/create_review.py
+  - application/entities.py
+  - application/fetch_restaurant_summary.py
+  repository_tree:
+    status: captured
+    sha: 7ba9d9180983c48a72a908dbc2a3156085b0a49f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Sample restaurant app with utility scripts used in the High performance and scale with Amazon DynamoDB
+    tutorial.
+  why_used: Sample Amazon DynamoDB restaurant app with utility scripts
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - ksuid
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: application/create_restaurant.py,
+    application/create_review.py, application/entities.py, application/fetch_restaurant_summary.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-sample-restaurant-app/blob/main/README.md
+  path: README.md
+  blob_sha: 398807784a73e923a9e286d0cfe73d5f35a6e272
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 2ba81bd80e1d50379d0b0954ad10ef55a9d473c6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 7105
+- type: Git tree
+  status: captured
+  sha: 7ba9d9180983c48a72a908dbc2a3156085b0a49f
+  truncated: false
+- type: source_file
+  path: application/create_restaurant.py
+  blob_sha: 8d22f6d00ddaf177214125ce1a37e5100dc63699
+  retrieved: true
+- type: source_file
+  path: application/create_review.py
+  blob_sha: 5aab58d87bf597e29e30eee398fdbf2946b858b8
+  retrieved: true
+- type: source_file
+  path: application/entities.py
+  blob_sha: dba60e1bd59d93bdd7476d458442eb798e500698
+  retrieved: true
+- type: source_file
+  path: application/fetch_restaurant_summary.py
+  blob_sha: 61c9060ff5f48d562ba7497936810a8530c61704
+  retrieved: true

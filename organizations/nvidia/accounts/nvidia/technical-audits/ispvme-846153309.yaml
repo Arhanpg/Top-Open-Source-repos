@@ -1,0 +1,86 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:15:14+00:00'
+evidence_fingerprint: 2ed3627f2464eed46024d2ce1ffae5b1a8e5983d44623cf0600e3861bae4f48c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ispvme
+  repository_id: 846153309
+  url: https://github.com/NVIDIA/ispvme
+  description: Lattice CPLD Firmware Update Service
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-08-27T17:22:16Z'
+  stars: 5
+  readme_url: https://github.com/NVIDIA/ispvme/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 3db9442b5a2ece6236bf7b482da3e8be30660238
+  manifest_paths: []
+  source_files_inspected:
+  - hardware.c
+  - ispvm_ui.c
+  - ivm_core.c
+  - jtag.h
+  repository_tree:
+    status: captured
+    sha: 715ee81198fd9956c54864f8a23e12c4f57ce1da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: ispvme is used to update Lattice CPLD's over JTAG The code is origniated by Lattice. See LICENSE for
+    license text
+  why_used: Lattice CPLD Firmware Update Service
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - Meson
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: hardware.c, ispvm_ui.c,
+    ivm_core.c, jtag.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ispvme/blob/main/README.md
+  path: README.md
+  blob_sha: 3db9442b5a2ece6236bf7b482da3e8be30660238
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 129846
+    Meson: 894
+- type: Git tree
+  status: captured
+  sha: 715ee81198fd9956c54864f8a23e12c4f57ce1da
+  truncated: false
+- type: source_file
+  path: hardware.c
+  blob_sha: bc5130e78be25e98e4a4169fafd2d2818bb7083c
+  retrieved: true
+- type: source_file
+  path: ispvm_ui.c
+  blob_sha: 96f878641289c0a6a891e89498df7fc4b95706bf
+  retrieved: true
+- type: source_file
+  path: ivm_core.c
+  blob_sha: 291b9c1379977c423d20dceb4c3aa8d702fe1b89
+  retrieved: true
+- type: source_file
+  path: jtag.h
+  blob_sha: 7a3aafac6b17329814c1ac934d9ffb9f5ab695d4
+  retrieved: true

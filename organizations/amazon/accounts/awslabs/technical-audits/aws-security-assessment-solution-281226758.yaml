@@ -1,0 +1,89 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:07:34+00:00'
+evidence_fingerprint: a77b209014b636f71edd221c19fd71866be01218b848d49e49cee14878e2832f
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-security-assessment-solution
+  repository_id: 281226758
+  url: https://github.com/awslabs/aws-security-assessment-solution
+  description: An AWS tool to help you create a point in time assessment of your AWS account using Prowler.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-08T15:33:01Z'
+  stars: 650
+  readme_url: https://github.com/awslabs/aws-security-assessment-solution/blob/main/README.md
+  readme_path: README.md
+  readme_sha: af97f9f8424129668b0c4ab6cb8b15e16bbd45d9
+  manifest_paths: []
+  source_files_inspected:
+  - checks/get-checks.sh
+  repository_tree:
+    status: captured
+    sha: 852c4bc7ff167b88573bd0ad57145aec8323efa6
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Cybersecurity remains a very important topic and point of concern for many CIOs, CISOs, and their customers.
+    To meet these important concerns, AWS has developed a primary set of services customers should use to aid in
+    protecting their accounts. Amazon GuardDuty, AWS Security Hub, AWS Config, and AWS Well-Architected reviews
+    help customers maintain a strong security posture over their AWS accounts. As more organizations deploy to the
+    cloud, especially if they are doing so quickly, and they have not yet implemented the recommended AWS Services,
+    there may be a need to conduct a rapid security assessment of the cloud environment.
+  why_used: An AWS tool to help you create a point in time assessment of your AWS account using Prowler.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: checks/get-checks.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Self-Service Security Assessment Solutions (v2.0): Cybersecurity remains a very important topic and point of
+    concern for many CIOs, CISOs, and their customers. To meet these important concerns, AWS has developed a primary
+    set of services customers should use to aid in protecting their accounts. Amazon GuardDuty, AWS Security Hub,
+    AWS Config, and AWS Well-Architected reviews help customers maintain '
+  - 'Self-Service Security Assessment Solutions (v2.0): We have developed an inexpensive, easy to deploy, secure,
+    and fast solution to provide our customers with a security assessment report. These reports are generated using
+    the open source project Prowler. Prowler performs point in time security assessment based on AWS best practices
+    and can help quickly identify any potential risk areas in a customer'
+  - 'Self-Service Security Assessment Solutions (v2.0): >Note: Prowler is not an AWS owned solution. Customers should
+    independently review Prowler before running this solution. Any dependencies associated with Prowler should be
+    kept up to date. This solution installs a pinned version of Prowler (currently 5.41.0) from the pip package
+    installer, so that a change to Prowler''s output format cannot break a '
+  - 'Self-Service Security Assessment Solutions (v2.0): 📕 For more in depth step-by-step instructions, visit module
+    2 in the SHIP Workshop.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-security-assessment-solution/blob/main/README.md
+  path: README.md
+  blob_sha: af97f9f8424129668b0c4ab6cb8b15e16bbd45d9
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 129069
+    Shell: 1970
+- type: Git tree
+  status: captured
+  sha: 852c4bc7ff167b88573bd0ad57145aec8323efa6
+  truncated: false
+- type: source_file
+  path: checks/get-checks.sh
+  blob_sha: 5e0ac5e4f284f3cd83b2811e3841d5441f747c80
+  retrieved: true

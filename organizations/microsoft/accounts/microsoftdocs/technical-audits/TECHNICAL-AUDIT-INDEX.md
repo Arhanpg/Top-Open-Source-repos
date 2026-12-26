@@ -1,10 +1,10 @@
 # Technical audits — microsoftdocs
 
-Updated: 2026-12-26T09:17:44+00:00
+Updated: 2026-12-26T19:26:17+00:00
 
 ## Status counts
 
-- evidence_only: 496
+- evidence_only: 518
 - insufficient_evidence: 11
 
 ## Repository dossiers
@@ -429,6 +429,28 @@ Updated: 2026-12-26T09:17:44+00:00
 | mslearn-train-package-module-iot-edge-287059364 | evidence_only | [mslearn-train-package-module-iot-edge-287059364.md](mslearn-train-package-module-iot-edge-287059364.md) | [mslearn-train-package-module-iot-edge-287059364.yaml](mslearn-train-package-module-iot-edge-287059364.yaml) |
 | mslearn-troubleshoot-azure-network-infrastructure-213968232 | evidence_only | [mslearn-troubleshoot-azure-network-infrastructure-213968232.md](mslearn-troubleshoot-azure-network-infrastructure-213968232.md) | [mslearn-troubleshoot-azure-network-infrastructure-213968232.yaml](mslearn-troubleshoot-azure-network-infrastructure-213968232.yaml) |
 | mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241 | evidence_only | [mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.md](mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.md) | [mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.yaml](mslearn-troubleshoot-connectivity-issues-virtual-machines-474888241.yaml) |
+| mslearn-troubleshoot-inbound-network-connectivity-azure-load-balancer-202378631 | evidence_only | [mslearn-troubleshoot-inbound-network-connectivity-azure-load-balancer-202378631.md](mslearn-troubleshoot-inbound-network-connectivity-azure-load-balancer-202378631.md) | [mslearn-troubleshoot-inbound-network-connectivity-azure-load-balancer-202378631.yaml](mslearn-troubleshoot-inbound-network-connectivity-azure-load-balancer-202378631.yaml) |
+| mslearn-troubleshoot-network-security-issues-474887491 | evidence_only | [mslearn-troubleshoot-network-security-issues-474887491.md](mslearn-troubleshoot-network-security-issues-474887491.md) | [mslearn-troubleshoot-network-security-issues-474887491.yaml](mslearn-troubleshoot-network-security-issues-474887491.yaml) |
+| mslearn-troubleshoot-platform-as-service-issues-474886766 | evidence_only | [mslearn-troubleshoot-platform-as-service-issues-474886766.md](mslearn-troubleshoot-platform-as-service-issues-474886766.md) | [mslearn-troubleshoot-platform-as-service-issues-474886766.yaml](mslearn-troubleshoot-platform-as-service-issues-474886766.yaml) |
+| mslearn-troubleshoot-vn-connectivity-issues-473227910 | evidence_only | [mslearn-troubleshoot-vn-connectivity-issues-473227910.md](mslearn-troubleshoot-vn-connectivity-issues-473227910.md) | [mslearn-troubleshoot-vn-connectivity-issues-473227910.yaml](mslearn-troubleshoot-vn-connectivity-issues-473227910.yaml) |
+| mslearn-troubleshoot-vpn-gateways-472727286 | evidence_only | [mslearn-troubleshoot-vpn-gateways-472727286.md](mslearn-troubleshoot-vpn-gateways-472727286.md) | [mslearn-troubleshoot-vpn-gateways-472727286.yaml](mslearn-troubleshoot-vpn-gateways-472727286.yaml) |
+| mslearn-typescript-338400684 | evidence_only | [mslearn-typescript-338400684.md](mslearn-typescript-338400684.md) | [mslearn-typescript-338400684.yaml](mslearn-typescript-338400684.yaml) |
+| mslearn-understanding-the-sql-dw-connector-with-azure-databricks-169457453 | evidence_only | [mslearn-understanding-the-sql-dw-connector-with-azure-databricks-169457453.md](mslearn-understanding-the-sql-dw-connector-with-azure-databricks-169457453.md) | [mslearn-understanding-the-sql-dw-connector-with-azure-databricks-169457453.yaml](mslearn-understanding-the-sql-dw-connector-with-azure-databricks-169457453.yaml) |
+| mslearn-use-forms-in-blazor-web-apps-424734757 | evidence_only | [mslearn-use-forms-in-blazor-web-apps-424734757.md](mslearn-use-forms-in-blazor-web-apps-424734757.md) | [mslearn-use-forms-in-blazor-web-apps-424734757.yaml](mslearn-use-forms-in-blazor-web-apps-424734757.yaml) |
+| mslearn-use-git-from-vs-code-249537922 | evidence_only | [mslearn-use-git-from-vs-code-249537922.md](mslearn-use-git-from-vs-code-249537922.md) | [mslearn-use-git-from-vs-code-249537922.yaml](mslearn-use-git-from-vs-code-249537922.yaml) |
+| mslearn-vue-components-346175946 | evidence_only | [mslearn-vue-components-346175946.md](mslearn-vue-components-346175946.md) | [mslearn-vue-components-346175946.yaml](mslearn-vue-components-346175946.yaml) |
+| mslearn-vue-data-events-346172560 | evidence_only | [mslearn-vue-data-events-346172560.md](mslearn-vue-data-events-346172560.md) | [mslearn-vue-data-events-346172560.yaml](mslearn-vue-data-events-346172560.yaml) |
+| mslearn-vue-dynamic-render-344951807 | evidence_only | [mslearn-vue-dynamic-render-344951807.md](mslearn-vue-dynamic-render-344951807.md) | [mslearn-vue-dynamic-render-344951807.yaml](mslearn-vue-dynamic-render-344951807.yaml) |
+| mslearn-vue-get-started-343499529 | evidence_only | [mslearn-vue-get-started-343499529.md](mslearn-vue-get-started-343499529.md) | [mslearn-vue-get-started-343499529.yaml](mslearn-vue-get-started-343499529.yaml) |
+| mslearn-welcome-to-azure-148688901 | evidence_only | [mslearn-welcome-to-azure-148688901.md](mslearn-welcome-to-azure-148688901.md) | [mslearn-welcome-to-azure-148688901.yaml](mslearn-welcome-to-azure-148688901.yaml) |
+| mslearn-work-with-vision-cognitive-services-164501210 | evidence_only | [mslearn-work-with-vision-cognitive-services-164501210.md](mslearn-work-with-vision-cognitive-services-164501210.md) | [mslearn-work-with-vision-cognitive-services-164501210.yaml](mslearn-work-with-vision-cognitive-services-164501210.yaml) |
+| mslearn-write-internet-connected-windows-apps-172838435 | evidence_only | [mslearn-write-internet-connected-windows-apps-172838435.md](mslearn-write-internet-connected-windows-apps-172838435.md) | [mslearn-write-internet-connected-windows-apps-172838435.yaml](mslearn-write-internet-connected-windows-apps-172838435.yaml) |
+| mslearn-xamarin-android-intro-182291846 | evidence_only | [mslearn-xamarin-android-intro-182291846.md](mslearn-xamarin-android-intro-182291846.md) | [mslearn-xamarin-android-intro-182291846.yaml](mslearn-xamarin-android-intro-182291846.yaml) |
+| mslearn-xamarin-consume-rest-services-182291933 | evidence_only | [mslearn-xamarin-consume-rest-services-182291933.md](mslearn-xamarin-consume-rest-services-182291933.md) | [mslearn-xamarin-consume-rest-services-182291933.yaml](mslearn-xamarin-consume-rest-services-182291933.yaml) |
+| mslearn-xamarin-forms-create-mobile-app-182281510 | evidence_only | [mslearn-xamarin-forms-create-mobile-app-182281510.md](mslearn-xamarin-forms-create-mobile-app-182281510.md) | [mslearn-xamarin-forms-create-mobile-app-182281510.yaml](mslearn-xamarin-forms-create-mobile-app-182281510.yaml) |
+| mslearn-xamarin-forms-custom-renderers-182292135 | evidence_only | [mslearn-xamarin-forms-custom-renderers-182292135.md](mslearn-xamarin-forms-custom-renderers-182292135.md) | [mslearn-xamarin-forms-custom-renderers-182292135.yaml](mslearn-xamarin-forms-custom-renderers-182292135.yaml) |
+| mslearn-xamarin-forms-customize-listview-182288813 | evidence_only | [mslearn-xamarin-forms-customize-listview-182288813.md](mslearn-xamarin-forms-customize-listview-182288813.md) | [mslearn-xamarin-forms-customize-listview-182288813.yaml](mslearn-xamarin-forms-customize-listview-182288813.yaml) |
+| mslearn-xamarin-forms-customize-xaml-layout-182288633 | evidence_only | [mslearn-xamarin-forms-customize-xaml-layout-182288633.md](mslearn-xamarin-forms-customize-xaml-layout-182288633.md) | [mslearn-xamarin-forms-customize-xaml-layout-182288633.yaml](mslearn-xamarin-forms-customize-xaml-layout-182288633.yaml) |
 | objectivec-ref-template-115095508 | evidence_only | [objectivec-ref-template-115095508.md](objectivec-ref-template-115095508.md) | [objectivec-ref-template-115095508.yaml](objectivec-ref-template-115095508.yaml) |
 | odata-docs-168217431 | evidence_only | [odata-docs-168217431.md](odata-docs-168217431.md) | [odata-docs-168217431.yaml](odata-docs-168217431.yaml) |
 | office365dsc-185458381 | evidence_only | [office365dsc-185458381.md](office365dsc-185458381.md) | [office365dsc-185458381.yaml](office365dsc-185458381.yaml) |

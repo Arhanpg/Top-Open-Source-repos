@@ -1,0 +1,139 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:15:39+00:00'
+evidence_fingerprint: 071fb249da68b2b175f13b0d176f8b5ca284dae983f31a6e8028e4a0e46e8c95
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/eks-distro
+  repository_id: 313741735
+  url: https://github.com/aws/eks-distro
+  description: Amazon EKS Distro (EKS-D) is a Kubernetes distribution based on and used by Amazon Elastic Kubernetes
+    Service (EKS) to create reliable and secure Kubernetes clusters.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-15T15:02:44Z'
+  stars: 1461
+  readme_url: https://github.com/aws/eks-distro/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a6f6ce21da4c9fa917cbcba71d69183c5dd4e434
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - docs/Makefile
+  - docs/requirements.txt
+  - projects/containernetworking/plugins/Makefile
+  - projects/coredns/coredns/Makefile
+  source_files_inspected:
+  - cmd/print-versions/main.go
+  - cmd/release/gh-release/main.go
+  - cmd/release/minor/main.go
+  - cmd/release/number/main.go
+  repository_tree:
+    status: captured
+    sha: 1b580abc8758c91435d819029bb46263f7b4bc07
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '---'
+  why_used: Amazon EKS Distro (EKS-D) is a Kubernetes distribution based on and used by Amazon Elastic Kubernetes
+    Service (EKS) to create reliable and secure Kubernetes clusters.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - Makefile
+    - Go
+    - Go Template
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/ProtonMail/go-crypto
+    - github.com/cloudflare/circl
+    - github.com/google/go-cmp
+    - github.com/google/go-querystring
+    - golang.org/x/crypto
+    - golang.org/x/oauth2
+    - golang.org/x/sys
+    - jinja2
+    - mkdocs
+    - mkdocs-material
+    build_and_package_tools:
+    - Go module manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/print-versions/main.go,
+    cmd/release/gh-release/main.go, cmd/release/minor/main.go, cmd/release/number/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Security: If you discover a potential security issue in this project, or think you may'
+  - 'Security: have discovered a security issue, we ask that you notify AWS Security via our'
+  - 'Security: vulnerability reporting page.'
+  - 'Security: Please do **not** create a public GitHub issue.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/eks-distro/blob/main/README.md
+  path: README.md
+  blob_sha: a6f6ce21da4c9fa917cbcba71d69183c5dd4e434
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 3f809459e6d70fef5c9e17e7e32a4b7b2eba90e2
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 62250a0ca263ae32f864d109773b560980d290c1
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: ac6827f020b4aebdf9f30785ba90daab752018ce
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 9511aab0ea763c02d6dab99ba0f873dcadc6816e
+  retrieved: true
+- type: manifest
+  path: projects/containernetworking/plugins/Makefile
+  blob_sha: 02fa3ec03fa68c9640e96073eb55f8dfc7a886d0
+  retrieved: true
+- type: manifest
+  path: projects/coredns/coredns/Makefile
+  blob_sha: 1c941540a48d2b7d82a01411b771aaedf450c19e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 264393
+    Makefile: 115695
+    Go: 78434
+    Go Template: 13624
+    Dockerfile: 9971
+- type: Git tree
+  status: captured
+  sha: 1b580abc8758c91435d819029bb46263f7b4bc07
+  truncated: false
+- type: source_file
+  path: cmd/print-versions/main.go
+  blob_sha: f4b01f90e881c73dac092613be0b1afd887f14d1
+  retrieved: true
+- type: source_file
+  path: cmd/release/gh-release/main.go
+  blob_sha: b133e791dc0a4d18e88ef0af23d84855f795726c
+  retrieved: true
+- type: source_file
+  path: cmd/release/minor/main.go
+  blob_sha: dd3438b3f25a4d2c33356fa677e5531618f76ba9
+  retrieved: true
+- type: source_file
+  path: cmd/release/number/main.go
+  blob_sha: 262f96aa8af3d68f2c3f87cd46da461fc0e1061f
+  retrieved: true

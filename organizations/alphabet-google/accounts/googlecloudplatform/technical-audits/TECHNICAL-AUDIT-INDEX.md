@@ -1,10 +1,10 @@
 # Technical audits — googlecloudplatform
 
-Updated: 2026-12-26T09:17:52+00:00
+Updated: 2026-12-26T19:26:27+00:00
 
 ## Status counts
 
-- evidence_only: 485
+- evidence_only: 508
 - insufficient_evidence: 6
 
 ## Repository dossiers
@@ -480,7 +480,30 @@ Updated: 2026-12-26T09:17:52+00:00
 | cymbal-superstore-727435006 | evidence_only | [cymbal-superstore-727435006.md](cymbal-superstore-727435006.md) | [cymbal-superstore-727435006.yaml](cymbal-superstore-727435006.yaml) |
 | dagify-782039921 | evidence_only | [dagify-782039921.md](dagify-782039921.md) | [dagify-782039921.yaml](dagify-782039921.yaml) |
 | dart-samples-330015229 | evidence_only | [dart-samples-330015229.md](dart-samples-330015229.md) | [dart-samples-330015229.yaml](dart-samples-330015229.yaml) |
+| data-agent-deployer-1470839356 | evidence_only | [data-agent-deployer-1470839356.md](data-agent-deployer-1470839356.md) | [data-agent-deployer-1470839356.yaml](data-agent-deployer-1470839356.yaml) |
+| data-agent-kit-plugin-1199601476 | evidence_only | [data-agent-kit-plugin-1199601476.md](data-agent-kit-plugin-1199601476.md) | [data-agent-kit-plugin-1199601476.yaml](data-agent-kit-plugin-1199601476.yaml) |
+| data-analytics-golden-demo-482957456 | evidence_only | [data-analytics-golden-demo-482957456.md](data-analytics-golden-demo-482957456.md) | [data-analytics-golden-demo-482957456.yaml](data-analytics-golden-demo-482957456.yaml) |
+| data-analytics-migration-agent-1499693508 | evidence_only | [data-analytics-migration-agent-1499693508.md](data-analytics-migration-agent-1499693508.md) | [data-analytics-migration-agent-1499693508.yaml](data-analytics-migration-agent-1499693508.yaml) |
+| data-beans-741560998 | evidence_only | [data-beans-741560998.md](data-beans-741560998.md) | [data-beans-741560998.yaml](data-beans-741560998.yaml) |
+| data-cloud-plugins-1209716746 | evidence_only | [data-cloud-plugins-1209716746.md](data-cloud-plugins-1209716746.md) | [data-cloud-plugins-1209716746.yaml](data-cloud-plugins-1209716746.yaml) |
+| data-lineage-producer-java-library-811259724 | evidence_only | [data-lineage-producer-java-library-811259724.md](data-lineage-producer-java-library-811259724.md) | [data-lineage-producer-java-library-811259724.yaml](data-lineage-producer-java-library-811259724.yaml) |
+| data-mesh-demo-551615225 | evidence_only | [data-mesh-demo-551615225.md](data-mesh-demo-551615225.md) | [data-mesh-demo-551615225.yaml](data-mesh-demo-551615225.yaml) |
+| data-migration-tool-686852054 | evidence_only | [data-migration-tool-686852054.md](data-migration-tool-686852054.md) | [data-migration-tool-686852054.yaml](data-migration-tool-686852054.yaml) |
 | data-pipeline-14596461 | evidence_only | [data-pipeline-14596461.md](data-pipeline-14596461.md) | [data-pipeline-14596461.yaml](data-pipeline-14596461.yaml) |
+| data-sage-genai-799163707 | evidence_only | [data-sage-genai-799163707.md](data-sage-genai-799163707.md) | [data-sage-genai-799163707.yaml](data-sage-genai-799163707.yaml) |
+| data-science-on-gcp-81585547 | evidence_only | [data-science-on-gcp-81585547.md](data-science-on-gcp-81585547.md) | [data-science-on-gcp-81585547.yaml](data-science-on-gcp-81585547.yaml) |
+| data-timeseries-java-76236231 | evidence_only | [data-timeseries-java-76236231.md](data-timeseries-java-76236231.md) | [data-timeseries-java-76236231.yaml](data-timeseries-java-76236231.yaml) |
+| data-to-ai-906479942 | evidence_only | [data-to-ai-906479942.md](data-to-ai-906479942.md) | [data-to-ai-906479942.yaml](data-to-ai-906479942.yaml) |
+| database-assessment-362532529 | evidence_only | [database-assessment-362532529.md](database-assessment-362532529.md) | [database-assessment-362532529.yaml](database-assessment-362532529.yaml) |
+| database-migration-1396525612 | evidence_only | [database-migration-1396525612.md](database-migration-1396525612.md) | [database-migration-1396525612.yaml](database-migration-1396525612.yaml) |
+| database-migration-wave-orchestrator-537083883 | evidence_only | [database-migration-wave-orchestrator-537083883.md](database-migration-wave-orchestrator-537083883.md) | [database-migration-wave-orchestrator-537083883.yaml](database-migration-wave-orchestrator-537083883.yaml) |
+| datacatalog-connectors-259464664 | evidence_only | [datacatalog-connectors-259464664.md](datacatalog-connectors-259464664.md) | [datacatalog-connectors-259464664.yaml](datacatalog-connectors-259464664.yaml) |
+| datacatalog-connectors-bi-259464922 | evidence_only | [datacatalog-connectors-bi-259464922.md](datacatalog-connectors-bi-259464922.md) | [datacatalog-connectors-bi-259464922.yaml](datacatalog-connectors-bi-259464922.yaml) |
+| datacatalog-connectors-hive-259464953 | evidence_only | [datacatalog-connectors-hive-259464953.md](datacatalog-connectors-hive-259464953.md) | [datacatalog-connectors-hive-259464953.yaml](datacatalog-connectors-hive-259464953.yaml) |
+| datacatalog-connectors-rdbms-259464905 | evidence_only | [datacatalog-connectors-rdbms-259464905.md](datacatalog-connectors-rdbms-259464905.md) | [datacatalog-connectors-rdbms-259464905.yaml](datacatalog-connectors-rdbms-259464905.yaml) |
+| datacatalog-tag-engine-328757765 | evidence_only | [datacatalog-tag-engine-328757765.md](datacatalog-tag-engine-328757765.md) | [datacatalog-tag-engine-328757765.yaml](datacatalog-tag-engine-328757765.yaml) |
+| datacatalog-tag-history-296186264 | evidence_only | [datacatalog-tag-history-296186264.md](datacatalog-tag-history-296186264.md) | [datacatalog-tag-history-296186264.yaml](datacatalog-tag-history-296186264.yaml) |
+| datacatalog-templates-288255674 | evidence_only | [datacatalog-templates-288255674.md](datacatalog-templates-288255674.md) | [datacatalog-templates-288255674.yaml](datacatalog-templates-288255674.yaml) |
 | dataflowjavasdk-27503425 | evidence_only | [dataflowjavasdk-27503425.md](dataflowjavasdk-27503425.md) | [dataflowjavasdk-27503425.yaml](dataflowjavasdk-27503425.yaml) |
 | dataflowpythonsdk-52123243 | evidence_only | [dataflowpythonsdk-52123243.md](dataflowpythonsdk-52123243.md) | [dataflowpythonsdk-52123243.yaml](dataflowpythonsdk-52123243.yaml) |
 | dataflowsdk-examples-40148405 | evidence_only | [dataflowsdk-examples-40148405.md](dataflowsdk-examples-40148405.md) | [dataflowsdk-examples-40148405.yaml](dataflowsdk-examples-40148405.yaml) |

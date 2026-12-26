@@ -1,0 +1,90 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:09:50+00:00'
+evidence_fingerprint: eb203d34256e341ecf0a6478340da9d4bb80b3e37e479eaf932b8d488bdd0894
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-getting-started-for-game-developers
+  repository_id: 204535250
+  url: https://github.com/aws-samples/amazon-dynamodb-getting-started-for-game-developers
+  description: A very basic client/server implementation in C++ showing how game developers can integrate DynamoDB
+    calls in to their game server.
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-11-21T19:35:20Z'
+  stars: 8
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-getting-started-for-game-developers/blob/master/README.md
+  readme_path: README.md
+  readme_sha: c22b82519434269649e7b236faebe7e6efbc2a14
+  manifest_paths: []
+  source_files_inspected:
+  - Common/common.h
+  - GameClient/GameClient.cpp
+  - GameClient/Settings.h
+  - GameServer/GameServer.cpp
+  repository_tree:
+    status: captured
+    sha: b8d77d91b3809a6594b4f37787d82a0fd601579f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A very basic client/server implementation in C++ showing how game developers can integrate Amazon DynamoDB
+    calls in to their game server.
+  why_used: A very basic client/server implementation in C++ showing how game developers can integrate DynamoDB
+    calls in to their game server.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: Common/common.h, GameClient/GameClient.cpp,
+    GameClient/Settings.h, GameServer/GameServer.cpp'
+  setup_and_usage:
+  - 'Amazon DynamoDB Getting Started For Game Developers: A very basic client/server implementation in C++ showing
+    how game developers can integrate Amazon DynamoDB calls in to their game server.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-getting-started-for-game-developers/blob/master/README.md
+  path: README.md
+  blob_sha: c22b82519434269649e7b236faebe7e6efbc2a14
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 33022
+    C: 13
+- type: Git tree
+  status: captured
+  sha: b8d77d91b3809a6594b4f37787d82a0fd601579f
+  truncated: false
+- type: source_file
+  path: Common/common.h
+  blob_sha: c5f9d549a9b3850a07db0e2e372ed7e7e9bf27f4
+  retrieved: true
+- type: source_file
+  path: GameClient/GameClient.cpp
+  blob_sha: 5de173bc5eaf1621136512890e997edafb23614a
+  retrieved: true
+- type: source_file
+  path: GameClient/Settings.h
+  blob_sha: 6f70f09beec2219624baeca92e2cd7deaa104fb4
+  retrieved: true
+- type: source_file
+  path: GameServer/GameServer.cpp
+  blob_sha: 59e0223146273bcba7b46d558032f9d3290b50c2
+  retrieved: true

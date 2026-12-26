@@ -1,0 +1,101 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:22:10+00:00'
+evidence_fingerprint: d9ef769c91ee4fb73a70d05987eb548fceb78dbeb98748ce1522aaaaf5e1a2c6
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BooTORL
+  repository_id: 610595775
+  url: https://github.com/microsoft/BooTORL
+  description: An implementation of the NeurIPS 2022 paper.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-07T04:59:17Z'
+  stars: 12
+  readme_url: https://github.com/microsoft/BooTORL/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 573f198d6d2d305b731a7f1bf52787c377220bbe
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected:
+  - BooT/analysis/calc_distance.py
+  - BooT/analysis/visualize_distribution.py
+  - BooT/analysis/visualize_state.py
+  - BooT/main/analyze_plan.py
+  repository_tree:
+    status: captured
+    sha: 7ef2c54ddac62c87bfe1ed9ff97cf241d4c48931
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Source code for NeurIPS 2022 paper *Bootstrapped Transformer for Offline Reinforcement Learning*.
+  why_used: An implementation of the NeurIPS 2022 paper.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: BooT/analysis/calc_distance.py,
+    BooT/analysis/visualize_distribution.py, BooT/analysis/visualize_state.py, BooT/main/analyze_plan.py'
+  setup_and_usage:
+  - 'Usage: To train the model, run with'
+  - 'Usage: python main/train.py --dataset hopper-medium-replay-v2 \'
+  - 'Usage: --bootstrap_type once \'
+  - 'Usage: --generation_type autoregressive'
+  - 'Usage: python main/train.py --dataset hopper-medium-replay-v2 \'
+  - 'Usage: --bootstrap_type repeat \'
+  - 'Usage: --generation_type teacherforcing'
+  - 'Usage: depending on your choice of hyperparameters and bootstrap schemes. All default hyperparameters used
+    in our experiments are placed at ./utils/argparser.py. You can find it in DEFAULT_ARGS at the beginning of this
+    file. By default, training logs and saved models are output to ./logs/ - / directory.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BooTORL/blob/main/README.md
+  path: README.md
+  blob_sha: 573f198d6d2d305b731a7f1bf52787c377220bbe
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: dcc80b5ed662e436228e78157b97e629e51229e8
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 130228
+    Dockerfile: 1827
+- type: Git tree
+  status: captured
+  sha: 7ef2c54ddac62c87bfe1ed9ff97cf241d4c48931
+  truncated: false
+- type: source_file
+  path: BooT/analysis/calc_distance.py
+  blob_sha: c3c622ad5d2499f40277796fc8805a41bd0c8ebe
+  retrieved: true
+- type: source_file
+  path: BooT/analysis/visualize_distribution.py
+  blob_sha: aec24207795601449c5a105dacddb033a09f89b7
+  retrieved: true
+- type: source_file
+  path: BooT/analysis/visualize_state.py
+  blob_sha: 3ee9de8cf0e6f14d021cbe5c8a90b94a02cb0f3e
+  retrieved: true
+- type: source_file
+  path: BooT/main/analyze_plan.py
+  blob_sha: 17e483baabe190cc2d7c71eb33f6cf9a87768eed
+  retrieved: true

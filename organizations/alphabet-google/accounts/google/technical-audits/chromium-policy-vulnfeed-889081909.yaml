@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:08:14+00:00'
+evidence_fingerprint: c78d3068aa5e5c276aa50794f03b60e3c1b9e019ddf42d1078ed0737d6368a25
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chromium-policy-vulnfeed
+  repository_id: 889081909
+  url: https://github.com/google/chromium-policy-vulnfeed
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-20T00:28:33Z'
+  stars: 14
+  readme_url: https://github.com/google/chromium-policy-vulnfeed/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 60c8d3a854663fd1f1595cef26e3cb79fa9801bc
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - src/main.go
+  - src/main_test.go
+  repository_tree:
+    status: captured
+    sha: 2620ac8dfea7072541045fa8a2e97f9267bf1e21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Chromium Policy Vulnfeed is a project that aims to add the capability to vulnerability scanners to find
+    repositories that are using outdated, and therefore security vulnerable versions of packages such as V8.
+  why_used: Chromium Policy Vulnfeed is a project that aims to add the capability to vulnerability scanners to find
+    repositories that are using outdated, and therefore security vulnerable versions of packages such as V8.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/google/go-cmp
+    - github.com/google/go-github/v66
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main.go, src/main_test.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chromium-policy-vulnfeed/blob/main/README.md
+  path: README.md
+  blob_sha: 60c8d3a854663fd1f1595cef26e3cb79fa9801bc
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: c78abda37ba572e6766b60944c997be960774d13
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 18009
+- type: Git tree
+  status: captured
+  sha: 2620ac8dfea7072541045fa8a2e97f9267bf1e21
+  truncated: false
+- type: source_file
+  path: src/main.go
+  blob_sha: ba17d2b6e08af0368edacbbf5bbf2dd2067edf4a
+  retrieved: true
+- type: source_file
+  path: src/main_test.go
+  blob_sha: 8bb9e0638bddf8117633f118406a68ee9e57fcf1
+  retrieved: true

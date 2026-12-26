@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:07:10+00:00'
+evidence_fingerprint: bdf20c0cce5657a9aec4e1ccafd78cdaf789a044017b5fdd7e7a1976bccb92e0
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-lineage-producer-java-library
+  repository_id: 811259724
+  url: https://github.com/GoogleCloudPlatform/data-lineage-producer-java-library
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T15:15:30Z'
+  stars: 6
+  readme_url: https://github.com/GoogleCloudPlatform/data-lineage-producer-java-library/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 923d2b3d13fedf5fe4c0cf5c9f0cacb49b437ffe
+  manifest_paths:
+  - lib/build.gradle
+  source_files_inspected:
+  - lib/src/main/java/com/google/cloud/datalineage/producerclient/ApiEnablementCache.java
+  - lib/src/main/java/com/google/cloud/datalineage/producerclient/ApiEnablementCacheFactory.java
+  - lib/src/main/java/com/google/cloud/datalineage/producerclient/CacheOptions.java
+  - lib/src/main/java/com/google/cloud/datalineage/producerclient/CacheSettings.java
+  repository_tree:
+    status: captured
+    sha: d3301a30a76c7bbb067f1d6426079007c6a33c97
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Java producer library for [Data Lineage][product-docs].
+  why_used: Java producer library for [Data Lineage][product-docs].
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/src/main/java/com/google/cloud/datalineage/producerclient/ApiEnablementCache.java,
+    lib/src/main/java/com/google/cloud/datalineage/producerclient/ApiEnablementCacheFactory.java, lib/src/main/java/com/google/cloud/datalineage/producerclient/CacheOptions.java,
+    lib/src/main/java/com/google/cloud/datalineage/producerclient/CacheSettings.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-lineage-producer-java-library/blob/main/README.md
+  path: README.md
+  blob_sha: 923d2b3d13fedf5fe4c0cf5c9f0cacb49b437ffe
+  retrieved: true
+- type: manifest
+  path: lib/build.gradle
+  blob_sha: 3608ef417448de41b4830a2f659649fb00e1b4d3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 185984
+    Shell: 641
+- type: Git tree
+  status: captured
+  sha: d3301a30a76c7bbb067f1d6426079007c6a33c97
+  truncated: false
+- type: source_file
+  path: lib/src/main/java/com/google/cloud/datalineage/producerclient/ApiEnablementCache.java
+  blob_sha: a579ab926564028dfb0bcdf584c4b71e87ae0daf
+  retrieved: true
+- type: source_file
+  path: lib/src/main/java/com/google/cloud/datalineage/producerclient/ApiEnablementCacheFactory.java
+  blob_sha: 63c64ad82d519cd098cc9a08d3a5423a53148275
+  retrieved: true
+- type: source_file
+  path: lib/src/main/java/com/google/cloud/datalineage/producerclient/CacheOptions.java
+  blob_sha: 99e6359034460b58d1a83e0dd939ff11139bea7d
+  retrieved: true
+- type: source_file
+  path: lib/src/main/java/com/google/cloud/datalineage/producerclient/CacheSettings.java
+  blob_sha: 3ec3add024d613d7a35a0925396df0a06545696a
+  retrieved: true

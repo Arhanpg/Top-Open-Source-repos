@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:15:30+00:00'
+evidence_fingerprint: 9118e4bfc9e3dcd163021efdb55d4b6d21bb205ee08a7748d501d3c30be4b30d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/database-assessment
+  repository_id: 362532529
+  url: https://github.com/GoogleCloudPlatform/database-assessment
+  description: Database Migration Assessment
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-11T20:54:32Z'
+  stars: 85
+  readme_url: https://github.com/GoogleCloudPlatform/database-assessment/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 20e6b760bf0466d820a70aea02c9c4d18aacfe65
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  source_files_inspected:
+  - tools/__init__.py
+  - tools/publish_dma_collectors.py
+  - tools/setup-local-env.sh
+  repository_tree:
+    status: captured
+    sha: 68d19dee10883cb90d7475d7a40ba6761ebd51b5
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository distributes the DMA collectors, which gather database metadata for a migration assessment.
+  why_used: Database Migration Assessment
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: tools/__init__.py,
+    tools/publish_dma_collectors.py, tools/setup-local-env.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/database-assessment/blob/main/README.md
+  path: README.md
+  blob_sha: 20e6b760bf0466d820a70aea02c9c4d18aacfe65
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: ff76a73b9662c314b80ee81dd90e5b8ad75f4d78
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 9565259081cfb4d6e74d78423a61148fe85c31f3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 51524
+    Makefile: 5790
+    Shell: 541
+- type: Git tree
+  status: captured
+  sha: 68d19dee10883cb90d7475d7a40ba6761ebd51b5
+  truncated: false
+- type: source_file
+  path: tools/__init__.py
+  blob_sha: ad6571fff90fcdc5c541dd4597fa5353245447b7
+  retrieved: true
+- type: source_file
+  path: tools/publish_dma_collectors.py
+  blob_sha: 74a435a40fe266f58dca5ce05cc4147fa69a0c8b
+  retrieved: true
+- type: source_file
+  path: tools/setup-local-env.sh
+  blob_sha: 629ff4669098529c8847ad903689fe10fb419f95
+  retrieved: true

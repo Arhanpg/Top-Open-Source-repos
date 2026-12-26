@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:00:22+00:00'
+evidence_fingerprint: 4cc4926d063f2a5927f63e1aa8a4263aa8f0bb5bdd20c5990b3715f5a1a8d0c8
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sdk-python-signers
+  repository_id: 795670386
+  url: https://github.com/awslabs/aws-sdk-python-signers
+  description: DEPRECATED - AWS SDK Python Signers provides stand-alone SigV4 signing functionality.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2025-07-24T20:33:47Z'
+  stars: 13
+  readme_url: https://github.com/awslabs/aws-sdk-python-signers/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 73ca10da90cbc1fb59655814a541d62db56d3b6d
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - src/aws_sdk_signers/__init__.py
+  - src/aws_sdk_signers/_http.py
+  - src/aws_sdk_signers/_identity.py
+  - src/aws_sdk_signers/_io.py
+  repository_tree:
+    status: captured
+    sha: 6065a96bc1d4712649f53350a0e5b5eeef3afca3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!IMPORTANT] > This repository is no longer maintained. The project has been moved to Smithy Python
+    where you can find the latest releases of aws-sdk-signers.'
+  why_used: DEPRECATED - AWS SDK Python Signers provides stand-alone SigV4 signing functionality.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/aws_sdk_signers/__init__.py,
+    src/aws_sdk_signers/_http.py, src/aws_sdk_signers/_identity.py, src/aws_sdk_signers/_io.py'
+  setup_and_usage:
+  - 'Getting Started: Currently, the aws-sdk-signers module provides two high level signers,'
+  - 'Getting Started: AsyncSigV4Signer and SigV4Signer.'
+  - 'Getting Started: Both of these signers takes three inputs to their primary sign method.'
+  - 'Getting Started: * A **SigV4SigningProperties** object defining:'
+  - 'Getting Started: * The service for the request,'
+  - 'Getting Started: * The intended AWS region (e.g. us-west-2),'
+  - 'Getting Started: * An optional date that will be auto-populated with the current time if not supplied,'
+  - 'Getting Started: * An optional boolean, payload_signing_enabled to toggle payload signing. True by default.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sdk-python-signers/blob/main/README.md
+  path: README.md
+  blob_sha: 73ca10da90cbc1fb59655814a541d62db56d3b6d
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 3b3d6a14a639d4c39322360a5a8003b87f9b46c3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 85918
+- type: Git tree
+  status: captured
+  sha: 6065a96bc1d4712649f53350a0e5b5eeef3afca3
+  truncated: false
+- type: source_file
+  path: src/aws_sdk_signers/__init__.py
+  blob_sha: f77d74583762c64f8c16dddf33c3a0aac8675163
+  retrieved: true
+- type: source_file
+  path: src/aws_sdk_signers/_http.py
+  blob_sha: 8eef6d9e6eddb3c43a27167097942178e35985ca
+  retrieved: true
+- type: source_file
+  path: src/aws_sdk_signers/_identity.py
+  blob_sha: 8b66ed92e4d6c760ca67605b2bd2ffb3c656004d
+  retrieved: true
+- type: source_file
+  path: src/aws_sdk_signers/_io.py
+  blob_sha: 477ab3b2b8e029c3e8cebba1cb11b690159c44e3
+  retrieved: true

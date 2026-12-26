@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:21:47+00:00'
+evidence_fingerprint: 7314f0c4a25bf219fe20541da857465af6aff0c421603f8717b6df3258c048d1
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-table-to-global-table-cdk
+  repository_id: 610450952
+  url: https://github.com/aws-samples/amazon-dynamodb-table-to-global-table-cdk
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-09T11:35:46Z'
+  stars: 5
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-table-to-global-table-cdk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 6521cfce8d39da0d856598220dd867c460cb1732
+  manifest_paths:
+  - lambda/pom.xml
+  - ondemand/pom.xml
+  - provisioned/pom.xml
+  source_files_inspected:
+  - lambda/src/main/java/software/amazon/samples/lambda/Handler.java
+  - ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandApp.java
+  - ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandStack0.java
+  - ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandStack1.java
+  repository_tree:
+    status: captured
+    sha: cad4a6af77bcabd4bfb82c46bc7a8f813c9ee350
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: In this repository, we are going to walk you through step-by-step instructions on how to change an existing
+    DynamoDB table created using Table L2 construct to CfnGlobalTable without any data loss. You can deploy the
+    example applications under this repository in your own AWS account.
+  why_used: In this repository, we are going to walk you through step-by-step instructions on how to change an existing
+    DynamoDB table created using Table L2 construct to CfnGlobalTable without any data loss. You can deploy the
+    example applications under this repository in your own AWS account.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-cdk-lib
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - aws-lambda-java-log4j2
+    - bom
+    - constructs
+    - dynamodb
+    - exec-maven-plugin
+    - lambda
+    - maven-assembly-plugin
+    - maven-compiler-plugin
+    - ondemand
+    - provisioned
+    - slf4j-nop
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/src/main/java/software/amazon/samples/lambda/Handler.java,
+    ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandApp.java, ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandStack0.java,
+    ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandStack1.java'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-table-to-global-table-cdk/blob/main/README.md
+  path: README.md
+  blob_sha: 6521cfce8d39da0d856598220dd867c460cb1732
+  retrieved: true
+- type: manifest
+  path: lambda/pom.xml
+  blob_sha: 248bf02b9739fa9a6a6cee92248f1f366eb4aecf
+  retrieved: true
+- type: manifest
+  path: ondemand/pom.xml
+  blob_sha: 22b3ac85aac3013145ea8f5dae206645e8c4922f
+  retrieved: true
+- type: manifest
+  path: provisioned/pom.xml
+  blob_sha: 5af648cf41d8a256e16db83ea63ab8a33c63c386
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 99319
+- type: Git tree
+  status: captured
+  sha: cad4a6af77bcabd4bfb82c46bc7a8f813c9ee350
+  truncated: false
+- type: source_file
+  path: lambda/src/main/java/software/amazon/samples/lambda/Handler.java
+  blob_sha: 42f69de91c1cf75e15dc9f8384a6d90d291b3ee2
+  retrieved: true
+- type: source_file
+  path: ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandApp.java
+  blob_sha: 17dd1f65d7b390a9e4099ca4ff311dc81ee8b83c
+  retrieved: true
+- type: source_file
+  path: ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandStack0.java
+  blob_sha: 616c19cd6ab7ed775058baf446d67ef5c262ccab
+  retrieved: true
+- type: source_file
+  path: ondemand/src/main/java/software/amazon/samples/ondemand/OnDemandStack1.java
+  blob_sha: e59f70f515a7b91ffdf6a6afaa2f05f5bf2251d5
+  retrieved: true

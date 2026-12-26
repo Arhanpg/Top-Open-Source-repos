@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:05:51+00:00'
+evidence_fingerprint: a6a1cc274a9a8ab59aac8d2cc71a1f24a101e049e5afc9a6a366a846dcab200d
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chromeosnavigationdemo
+  repository_id: 185832817
+  url: https://github.com/google/chromeosnavigationdemo
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2019-05-09T16:21:21Z'
+  stars: 11
+  readme_url: https://github.com/google/chromeosnavigationdemo/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8905f15213813ebb65af33347b4427c2670cfad7
+  manifest_paths:
+  - build.gradle
+  - app/build.gradle
+  source_files_inspected:
+  - app/src/androidTest/java/com/emilieroberts/chromeosnavigationdemo/ExampleInstrumentedTest.kt
+  - app/src/main/java/com/emilieroberts/chromeosnavigationdemo/AboutDialog.kt
+  - app/src/main/java/com/emilieroberts/chromeosnavigationdemo/AdaptableDemoViewModel.kt
+  - app/src/main/java/com/emilieroberts/chromeosnavigationdemo/FileBrowserFragment.kt
+  repository_tree:
+    status: captured
+    sha: b644ebc01467cab722507764de506a085fd5d5bb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Android apps should look good on all sorts of screen sizes. This demo shows one way to handle navigation
+    across portrait, landscape wide portait, and wide landscape layouts by switching between a bottom navigation,
+    side navigation, and expanded side navigation pattern, depending on available screen width.
+  why_used: Android apps should look good on all sorts of screen sizes. This demo shows one way to handle navigation
+    across portrait, landscape wide portait, and wide landscape layouts by switching between a bottom navigation,
+    side navigation, and expanded side navigation pattern, depending on available screen width.
+  core_features: []
+  technology_stack:
+    languages:
+    - Kotlin
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app/src/androidTest/java/com/emilieroberts/chromeosnavigationdemo/ExampleInstrumentedTest.kt,
+    app/src/main/java/com/emilieroberts/chromeosnavigationdemo/AboutDialog.kt, app/src/main/java/com/emilieroberts/chromeosnavigationdemo/AdaptableDemoViewModel.kt,
+    app/src/main/java/com/emilieroberts/chromeosnavigationdemo/FileBrowserFragment.kt'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chromeosnavigationdemo/blob/master/README.md
+  path: README.md
+  blob_sha: 8905f15213813ebb65af33347b4427c2670cfad7
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: dbb489fae9e81fdf5cdcb73afcbcf59b57067695
+  retrieved: true
+- type: manifest
+  path: app/build.gradle
+  blob_sha: 8b9e2b659dfdded4a65cd2b6ca35571c3ebdbfa6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Kotlin: 24196
+- type: Git tree
+  status: captured
+  sha: b644ebc01467cab722507764de506a085fd5d5bb
+  truncated: false
+- type: source_file
+  path: app/src/androidTest/java/com/emilieroberts/chromeosnavigationdemo/ExampleInstrumentedTest.kt
+  blob_sha: 7fb8ad0cf649bbf38f310d7001e0c5e7886e87fe
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/emilieroberts/chromeosnavigationdemo/AboutDialog.kt
+  blob_sha: 5b6a7ce19086d8bf244cf3e41259a9cc2d1d701e
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/emilieroberts/chromeosnavigationdemo/AdaptableDemoViewModel.kt
+  blob_sha: 0be0d523ad965878a04d16bb690a8ecfb1512b3c
+  retrieved: true
+- type: source_file
+  path: app/src/main/java/com/emilieroberts/chromeosnavigationdemo/FileBrowserFragment.kt
+  blob_sha: d94cc91903735084e911f40386b7207602ed6ec6
+  retrieved: true

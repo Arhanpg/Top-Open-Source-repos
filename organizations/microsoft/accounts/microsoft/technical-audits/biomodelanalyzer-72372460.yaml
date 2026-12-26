@@ -1,0 +1,205 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:03:03+00:00'
+evidence_fingerprint: 1a21a7352d043743fbe8fb681afa3d9b440d62b8936e64212dd879d3f2e799e8
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BioModelAnalyzer
+  repository_id: 72372460
+  url: https://github.com/microsoft/BioModelAnalyzer
+  description: BioModelAnalyzer is a user-friendly tool for constructing biological models and verifying them
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-06-14T15:16:28Z'
+  stars: 80
+  readme_url: https://github.com/microsoft/BioModelAnalyzer/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 049702d3e62376a8e7c6506da95b731fb228af0e
+  manifest_paths:
+  - ChatBot/package.json
+  - src/bma.package/package.json
+  - src/CodedUITests/package.json
+  - ext/FParsec/fparsec-main-c234349e7b73/Build/Makefile
+  source_files_inspected:
+  - ChatBot/src/app.ts
+  - src/bma.package/app.ts
+  - ext/CUDD/cudd-3.0.0/nanotrav/main.c
+  - LineageUI/AzureCloudService/WebApp/app.js
+  repository_tree:
+    status: captured
+    sha: 69a1357dc1f0ca6e157161910c3f0d352f7631cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: "\uFEFFThe BioModelAnalyzer is a tool that allows biologists to easily and quickly build complex models\
+    \ of biological behaviour, and to analyse them using techniques derived from the field of formal verification.\
+    \ Its backend is written in F#, and its graphical frontend is an HTML5 application. It uses the SMT solver Z3."
+  why_used: BioModelAnalyzer is a user-friendly tool for constructing biological models and verifying them
+  core_features: []
+  technology_stack:
+    languages:
+    - C
+    - HTML
+    - F#
+    - TypeScript
+    - C#
+    - Shell
+    - C++
+    - Makefile
+    - JavaScript
+    - CSS
+    - Less
+    - Tcl
+    - PowerShell
+    - Roff
+    - M4
+    - Batchfile
+    - Python
+    - ASP.NET
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/async'
+    - '@types/chai'
+    - '@types/config'
+    - '@types/cors'
+    - '@types/express'
+    - '@types/js-yaml'
+    - '@types/mime'
+    - '@types/mocha'
+    - '@types/natural'
+    - '@types/node'
+    - '@types/node-uuid'
+    - '@types/promise'
+    - '@types/request'
+    - '@types/underscore'
+    - async
+    - azure-storage
+    - botbuilder
+    - browserify
+    - chai
+    - chevrotain
+    - config
+    - cors
+    - express
+    - grunt
+    - grunt-base64
+    - grunt-bower-task
+    - grunt-cli
+    - grunt-contrib-concat
+    - grunt-contrib-copy
+    - grunt-contrib-jasmine
+    - grunt-contrib-less
+    - grunt-contrib-uglify
+    - grunt-protractor-runner
+    - http-server
+    - istanbul
+    - js-yaml
+    - less
+    - mime
+    - mocha
+    - monaco-editor
+    - natural
+    - node-uuid
+    - promise
+    - querystring
+    - request
+    - standardts
+    - ts-node
+    - tslint
+    - typescript
+    - underscore
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: ChatBot/src/app.ts,
+    src/bma.package/app.ts, ext/CUDD/cudd-3.0.0/nanotrav/main.c, LineageUI/AzureCloudService/WebApp/app.js'
+  setup_and_usage: []
+  limitations:
+  - '1. Choose the platform for the solution.: Use Visual Studio interface to select the solution platform, either
+    x86 or x64.'
+  - '1. Choose the platform for the solution.: In Visual Studio menu, click Tools/Options/Projects and Solutions/Web
+    Projects and check or uncheck the option'
+  - '1. Choose the platform for the solution.: Use the 64 bit version of IIS Express for web sites and projects.'
+  - 'Choosing the platform architecture (32-bit or 64-bit): In Visual Studio, change current platform for the solution
+    to either x86 or x64.'
+  - 'Choosing the platform architecture (32-bit or 64-bit): Note that applications built for x86 work on x64 platform,
+    but not vice versa.'
+  - 'Choosing the platform architecture (32-bit or 64-bit): If you deploy it then, this selection must correspond
+    to settings of web hosting or Azure application settings,'
+  - 'Choosing the platform architecture (32-bit or 64-bit): otherwise you will get Internal Server Error when trying
+    to access the services.'
+  - 'Choosing the platform architecture (32-bit or 64-bit): This error is caused by BadImageFormatException thrown
+    by the web application.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BioModelAnalyzer/blob/master/README.md
+  path: README.md
+  blob_sha: 049702d3e62376a8e7c6506da95b731fb228af0e
+  retrieved: true
+- type: manifest
+  path: ChatBot/package.json
+  blob_sha: 0b4d30dff58c851a7d9447bd01e13a98f32f47f4
+  retrieved: true
+- type: manifest
+  path: src/bma.package/package.json
+  blob_sha: 77732950499d872947f8d61e15e8a2956087d4bc
+  retrieved: true
+- type: manifest
+  path: src/CodedUITests/package.json
+  blob_sha: 6023d990f8267a3457f97b21de9b38b05acc418b
+  retrieved: true
+- type: manifest
+  path: ext/FParsec/fparsec-main-c234349e7b73/Build/Makefile
+  blob_sha: c0149ae266abd66907a03ea686796546a9b222b0
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C: 2955114
+    HTML: 2890898
+    F#: 1777723
+    TypeScript: 1591811
+    C#: 799896
+    Shell: 417043
+    C++: 310498
+    Makefile: 261820
+    JavaScript: 187374
+    CSS: 177290
+    Less: 155732
+    Tcl: 23028
+    PowerShell: 18194
+    Roff: 14291
+    M4: 7120
+    Batchfile: 4749
+    Python: 3038
+    ASP.NET: 275
+- type: Git tree
+  status: captured
+  sha: 69a1357dc1f0ca6e157161910c3f0d352f7631cb
+  truncated: false
+- type: source_file
+  path: ChatBot/src/app.ts
+  blob_sha: 00bf37195962174805aa33a153e2eb2f74703c2d
+  retrieved: true
+- type: source_file
+  path: src/bma.package/app.ts
+  blob_sha: 5887a0fd403e86d31f3a2b3f9b8a8a6f8109339f
+  retrieved: true
+- type: source_file
+  path: ext/CUDD/cudd-3.0.0/nanotrav/main.c
+  blob_sha: 03898b3697dd88a695a2b07fc6dd24ad466e8ccb
+  retrieved: true
+- type: source_file
+  path: LineageUI/AzureCloudService/WebApp/app.js
+  blob_sha: 1798d3a68806fa127908da14e523bc029a17ecfb
+  retrieved: true

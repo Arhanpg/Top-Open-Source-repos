@@ -1,10 +1,10 @@
 # Technical audits — nvidia
 
-Updated: 2026-12-26T09:17:46+00:00
+Updated: 2026-12-26T19:26:20+00:00
 
 ## Status counts
 
-- evidence_only: 390
+- evidence_only: 412
 - manual_reviewed: 38
 
 ## Repository dossiers
@@ -327,13 +327,35 @@ Updated: 2026-12-26T09:17:46+00:00
 | harmonizer-1243714244 | evidence_only | [harmonizer-1243714244.md](harmonizer-1243714244.md) | [harmonizer-1243714244.yaml](harmonizer-1243714244.yaml) |
 | healthcare-on-tap-trt-triton-demo-291838998 | evidence_only | [healthcare-on-tap-trt-triton-demo-291838998.md](healthcare-on-tap-trt-triton-demo-291838998.md) | [healthcare-on-tap-trt-triton-demo-291838998.yaml](healthcare-on-tap-trt-triton-demo-291838998.yaml) |
 | hmm-sample-code-674660449 | evidence_only | [hmm-sample-code-674660449.md](hmm-sample-code-674660449.md) | [hmm-sample-code-674660449.yaml](hmm-sample-code-674660449.yaml) |
+| holodeck-733565010 | evidence_only | [holodeck-733565010.md](holodeck-733565010.md) | [holodeck-733565010.yaml](holodeck-733565010.yaml) |
+| homebrew-aicr-1132977235 | evidence_only | [homebrew-aicr-1132977235.md](homebrew-aicr-1132977235.md) | [homebrew-aicr-1132977235.yaml](homebrew-aicr-1132977235.yaml) |
+| hoti-gpu-comms-tutorial-1078325924 | evidence_only | [hoti-gpu-comms-tutorial-1078325924.md](hoti-gpu-comms-tutorial-1078325924.md) | [hoti-gpu-comms-tutorial-1078325924.yaml](hoti-gpu-comms-tutorial-1078325924.yaml) |
+| hpc-container-maker-126385168 | evidence_only | [hpc-container-maker-126385168.md](hpc-container-maker-126385168.md) | [hpc-container-maker-126385168.yaml](hpc-container-maker-126385168.yaml) |
+| hyperflare-inference-1427329124 | evidence_only | [hyperflare-inference-1427329124.md](hyperflare-inference-1427329124.md) | [hyperflare-inference-1427329124.yaml](hyperflare-inference-1427329124.yaml) |
+| ib-traffic-monitor-984905419 | evidence_only | [ib-traffic-monitor-984905419.md](ib-traffic-monitor-984905419.md) | [ib-traffic-monitor-984905419.yaml](ib-traffic-monitor-984905419.yaml) |
+| icons-1337414200 | evidence_only | [icons-1337414200.md](icons-1337414200.md) | [icons-1337414200.yaml](icons-1337414200.yaml) |
+| image-captioner-1042989358 | evidence_only | [image-captioner-1042989358.md](image-captioner-1042989358.md) | [image-captioner-1042989358.yaml](image-captioner-1042989358.yaml) |
 | imageinary-308750502 | evidence_only | [imageinary-308750502.md](imageinary-308750502.md) | [imageinary-308750502.yaml](imageinary-308750502.yaml) |
+| infra-controller-rest-1090605434 | evidence_only | [infra-controller-rest-1090605434.md](infra-controller-rest-1090605434.md) | [infra-controller-rest-1090605434.yaml](infra-controller-rest-1090605434.yaml) |
+| instant-nurec-1246936444 | evidence_only | [instant-nurec-1246936444.md](instant-nurec-1246936444.md) | [instant-nurec-1246936444.yaml](instant-nurec-1246936444.yaml) |
+| ipyparaview-211404343 | evidence_only | [ipyparaview-211404343.md](ipyparaview-211404343.md) | [ipyparaview-211404343.yaml](ipyparaview-211404343.yaml) |
 | isaac-gr00t-946829547 | evidence_only | [isaac-gr00t-946829547.md](isaac-gr00t-946829547.md) | [isaac-gr00t-946829547.yaml](isaac-gr00t-946829547.yaml) |
 | isaaccapture-1092046207 | manual_reviewed | [isaaccapture-1092046207.md](isaaccapture-1092046207.md) | [isaaccapture-1092046207.yaml](isaaccapture-1092046207.yaml) |
 | ising-1196753550 | evidence_only | [ising-1196753550.md](ising-1196753550.md) | [ising-1196753550.yaml](ising-1196753550.yaml) |
 | ising-decoding-1171196334 | evidence_only | [ising-decoding-1171196334.md](ising-decoding-1171196334.md) | [ising-decoding-1171196334.yaml](ising-decoding-1171196334.yaml) |
+| ising-gpu-191660963 | evidence_only | [ising-gpu-191660963.md](ising-gpu-191660963.md) | [ising-gpu-191660963.yaml](ising-gpu-191660963.yaml) |
+| ispvme-846153309 | evidence_only | [ispvme-846153309.md](ispvme-846153309.md) | [ispvme-846153309.yaml](ispvme-846153309.yaml) |
+| jam-player-788536453 | evidence_only | [jam-player-788536453.md](jam-player-788536453.md) | [jam-player-788536453.yaml](jam-player-788536453.yaml) |
 | jax-toolbox-601182235 | manual_reviewed | [jax-toolbox-601182235.md](jax-toolbox-601182235.md) | [jax-toolbox-601182235.yaml](jax-toolbox-601182235.yaml) |
+| jax-tvm-ffi-1073285971 | evidence_only | [jax-tvm-ffi-1073285971.md](jax-tvm-ffi-1073285971.md) | [jax-tvm-ffi-1073285971.yaml](jax-tvm-ffi-1073285971.yaml) |
+| jaxpp-953964308 | evidence_only | [jaxpp-953964308.md](jaxpp-953964308.md) | [jaxpp-953964308.yaml](jaxpp-953964308.yaml) |
+| jetson-gpio-178059279 | evidence_only | [jetson-gpio-178059279.md](jetson-gpio-178059279.md) | [jetson-gpio-178059279.yaml](jetson-gpio-178059279.yaml) |
+| jetson-rdma-picoevb-178947777 | evidence_only | [jetson-rdma-picoevb-178947777.md](jetson-rdma-picoevb-178947777.md) | [jetson-rdma-picoevb-178947777.yaml](jetson-rdma-picoevb-178947777.yaml) |
+| jitify-90589123 | evidence_only | [jitify-90589123.md](jitify-90589123.md) | [jitify-90589123.yaml](jitify-90589123.yaml) |
 | judges-verdict-1070799158 | evidence_only | [judges-verdict-1070799158.md](judges-verdict-1070799158.md) | [judges-verdict-1070799158.yaml](judges-verdict-1070799158.yaml) |
+| k8s-cc-manager-679420158 | evidence_only | [k8s-cc-manager-679420158.md](k8s-cc-manager-679420158.md) | [k8s-cc-manager-679420158.yaml](k8s-cc-manager-679420158.yaml) |
+| k8s-device-plugin-106473613 | evidence_only | [k8s-device-plugin-106473613.md](k8s-device-plugin-106473613.md) | [k8s-device-plugin-106473613.yaml](k8s-device-plugin-106473613.yaml) |
+| k8s-driver-manager-588275611 | evidence_only | [k8s-driver-manager-588275611.md](k8s-driver-manager-588275611.md) | [k8s-driver-manager-588275611.yaml](k8s-driver-manager-588275611.yaml) |
 | korgi-189627525 | evidence_only | [korgi-189627525.md](korgi-189627525.md) | [korgi-189627525.yaml](korgi-189627525.yaml) |
 | kumo-ts-1189925573 | evidence_only | [kumo-ts-1189925573.md](kumo-ts-1189925573.md) | [kumo-ts-1189925573.yaml](kumo-ts-1189925573.yaml) |
 | lddl-516437663 | evidence_only | [lddl-516437663.md](lddl-516437663.md) | [lddl-516437663.yaml](lddl-516437663.yaml) |

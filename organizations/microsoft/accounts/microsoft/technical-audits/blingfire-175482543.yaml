@@ -1,0 +1,142 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:14:59+00:00'
+evidence_fingerprint: b7ef47d8294ebd48328150a94122f607bcdb1d7ad8e92c790896ce4adb8a1339
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BlingFire
+  repository_id: 175482543
+  url: https://github.com/microsoft/BlingFire
+  description: A lightning fast Finite State machine and REgular expression manipulation library.
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-12-08T20:01:56Z'
+  stars: 1894
+  readme_url: https://github.com/microsoft/BlingFire/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 7514055d6973d4337d2871b93dd3d59ed2fcfda3
+  manifest_paths:
+  - CMakeLists.txt
+  - dist-pypi/setup.py
+  - scripts/requirements.txt
+  - wasm/Makefile
+  source_files_inspected:
+  - wasm/main.cpp
+  - blingfireclient.library/src/blingfire-client_src_pch.cpp
+  - blingfireclient.library/src/FAAllocator.cpp
+  - blingfireclient.library/src/FAArray_pack.cpp
+  repository_tree:
+    status: captured
+    sha: 706f794a62eeff7a3b251368f2ab2f53d140cd56
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Hi, we are a team at Microsoft called Bling (Beyond Language Understanding), we help Bing be smarter.
+    Here we wanted to share with all of you our **FI**nite State machine and **RE**gular expression manipulation
+    library (**FIRE**). We use Fire for many linguistic operations inside Bing such as Tokenization, Multi-word
+    expression matching, Unknown word-guessing, Stemming / Lemmatization just to mention a few.
+  why_used: A lightning fast Finite State machine and REgular expression manipulation library.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Batchfile
+    - Perl
+    - Python
+    - C#
+    - Gnuplot
+    - C
+    - CMake
+    - Yacc
+    - JavaScript
+    - HTML
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: wasm/main.cpp, blingfireclient.library/src/blingfire-client_src_pch.cpp,
+    blingfireclient.library/src/FAAllocator.cpp, blingfireclient.library/src/FAArray_pack.cpp'
+  setup_and_usage: []
+  limitations:
+  - 'Supported Platforms: Bling Fire is supported for Windows, Linux and Mac (Thanks to Andrew Kane!)'
+  - 'Reporting Security Issues: Security issues and bugs should be reported privately, via email, to the Microsoft
+    Security'
+  - 'Reporting Security Issues: Response Center (MSRC) at secure@microsoft.com. You should'
+  - 'Reporting Security Issues: receive a response within 24 hours. If for some reason you do not, please follow
+    up via'
+  - 'Reporting Security Issues: email to ensure we received your original message. Further information, including
+    the'
+  - 'Reporting Security Issues: MSRC PGP key, can be found in'
+  - 'Reporting Security Issues: the Security TechCenter.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BlingFire/blob/master/README.md
+  path: README.md
+  blob_sha: 7514055d6973d4337d2871b93dd3d59ed2fcfda3
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: e1c8a508b777cb0e6fb437dd4ac9b10488fefd33
+  retrieved: true
+- type: manifest
+  path: dist-pypi/setup.py
+  blob_sha: d3b1e6849aa8f4a7669ca68e0a8407c3944a140c
+  retrieved: true
+- type: manifest
+  path: scripts/requirements.txt
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: manifest
+  path: wasm/Makefile
+  blob_sha: 07e3e695118aa8a40fb7b5ab357d210ace29b249
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 9249854
+    Batchfile: 197384
+    Perl: 178881
+    Python: 110316
+    C#: 38781
+    Gnuplot: 28995
+    C: 27854
+    CMake: 6756
+    Yacc: 5805
+    JavaScript: 5230
+    HTML: 2994
+    Makefile: 2249
+    Shell: 293
+- type: Git tree
+  status: captured
+  sha: 706f794a62eeff7a3b251368f2ab2f53d140cd56
+  truncated: false
+- type: source_file
+  path: wasm/main.cpp
+  blob_sha: fee91d2c5cb89e15c78c82f1916a87aa3b830c8b
+  retrieved: true
+- type: source_file
+  path: blingfireclient.library/src/blingfire-client_src_pch.cpp
+  blob_sha: d4a2f65a94c4626803d85bc20a3c69e324945a05
+  retrieved: true
+- type: source_file
+  path: blingfireclient.library/src/FAAllocator.cpp
+  blob_sha: b19da2c8f6325a42047e88fc9281906c43b9d3b0
+  retrieved: true
+- type: source_file
+  path: blingfireclient.library/src/FAArray_pack.cpp
+  blob_sha: b2f29904c6a16109905fec1f18b802cd66996c05
+  retrieved: true

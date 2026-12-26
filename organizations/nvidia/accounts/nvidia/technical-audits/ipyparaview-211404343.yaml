@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:12:55+00:00'
+evidence_fingerprint: bb1eaab30cbad18d7d0ac8a7c715f121b8c3d95f6f4441c803f7c2bee0aa97b0
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/ipyparaview
+  repository_id: 211404343
+  url: https://github.com/NVIDIA/ipyparaview
+  description: iPython widget for server-side ParaView rendering in Jupyter.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2022-08-16T19:01:02Z'
+  stars: 101
+  readme_url: https://github.com/NVIDIA/ipyparaview/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e0f741635a287b370eae27b983434b9acb8b77c0
+  manifest_paths:
+  - Dockerfile
+  - setup.py
+  - js/package.json
+  source_files_inspected:
+  - js/lib/index.js
+  - js/lib/embed.js
+  - js/lib/extension.js
+  - js/lib/labplugin.js
+  repository_tree:
+    status: captured
+    sha: 022d9280bc09ff62be0a79b96816369954601cfc
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Learn more at: https://developer.nvidia.com/gtc/2020/video/s22111'
+  why_used: iPython widget for server-side ParaView rendering in Jupyter.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - JavaScript
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - '@jupyter-widgets/base'
+    - lodash
+    - rimraf
+    - webpack
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: js/lib/index.js, js/lib/embed.js,
+    js/lib/extension.js, js/lib/labplugin.js'
+  setup_and_usage:
+  - 'Installation: There are two ways to install ipyparaview, both of which rely on pip. The lightweight method
+    is to point pip at the GitHub repo, and then enable the notebook extension (note: this will not enable the extension
+    for Jupyter lab). The more fully-featured method is to download a copy of the source code and install from the
+    local version. We typically r'
+  - 'Fully-featured local source installation: $ git clone https://github.com/NVIDIA/ipyparaview.git'
+  - 'Fully-featured local source installation (with conda): $ git clone https://github.com/NVIDIA/ipyparaview.git'
+  - 'Fully-featured local source installation (with conda): $ jupyter nbextension install --py --symlink --sys-prefix
+    ipyparaview'
+  - 'Fully-featured local source installation (with conda): $ jupyter nbextension enable --py --sys-prefix ipyparaview'
+  - 'Fully-featured local source installation (with conda): $ jupyter labextension install js'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/ipyparaview/blob/master/README.md
+  path: README.md
+  blob_sha: e0f741635a287b370eae27b983434b9acb8b77c0
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8239cba1b65a58e8e464f6ecc360651fc1ff419d
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: e0e9ad983ee472ddc4b4cb07324915f01c004263
+  retrieved: true
+- type: manifest
+  path: js/package.json
+  blob_sha: a424846e5c4ebf8930cb20e6f95530f3526c756b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 35632
+    Python: 25223
+    JavaScript: 11937
+    Shell: 1722
+    Dockerfile: 1239
+- type: Git tree
+  status: captured
+  sha: 022d9280bc09ff62be0a79b96816369954601cfc
+  truncated: false
+- type: source_file
+  path: js/lib/index.js
+  blob_sha: 298b54c82b5ab9355ad5e686311da70b3cb390a4
+  retrieved: true
+- type: source_file
+  path: js/lib/embed.js
+  blob_sha: d3ddbba2fb63c10d6b05a30e3b17206fe1d44f89
+  retrieved: true
+- type: source_file
+  path: js/lib/extension.js
+  blob_sha: eebe1997ebe9a6247f08679a95c773ee51182504
+  retrieved: true
+- type: source_file
+  path: js/lib/labplugin.js
+  blob_sha: e6c8d6651c16234a60cacb7a94285a1201e85a8f
+  retrieved: true

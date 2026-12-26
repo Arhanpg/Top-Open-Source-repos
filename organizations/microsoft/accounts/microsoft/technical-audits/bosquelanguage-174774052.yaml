@@ -1,0 +1,132 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:24:35+00:00'
+evidence_fingerprint: 03a96ad35ebe49ab369e9066b7459a27f332b2737894ab1e931140dd5ed83b24
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BosqueLanguage
+  repository_id: 174774052
+  url: https://github.com/microsoft/BosqueLanguage
+  description: 'The Bosque programming language is an experiment in regularized design for a machine assisted rapid
+    and reliable software development lifecycle. '
+  default_branch: master
+  license_spdx: NOASSERTION
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-10-27T20:39:01Z'
+  stars: 5193
+  readme_url: https://github.com/microsoft/BosqueLanguage/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3a27588cb2982890690551b8f7143652589a9589
+  manifest_paths:
+  - bosque-language-tools/package.json
+  - impl/package.json
+  - impl/src/test/apps/db/package.json
+  - impl/src/test/apps/lcr/package.json
+  - impl/src/test/apps/nbody/package.json
+  - impl/src/test/apps/order/package.json
+  source_files_inspected:
+  - impl/src/ast/body.ts
+  - impl/src/ast/bsqregex.ts
+  - impl/src/ast/parser_env.ts
+  - impl/src/ast/resolved_type.ts
+  repository_tree:
+    status: captured
+    sha: 030f4ef49c968a8bad5a8ba4aaba35b6306f9862
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository is archived and active development of the Bosque Language is moving to an external
+    open-source repository under @BosqueLanguage (github repo is here)!**'
+  why_used: The Bosque programming language is an experiment in regularized design for a machine assisted rapid
+    and reliable software development lifecycle.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - C++
+    - C
+    - SMT
+    - Elm
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@types/node'
+    - '@types/vscode'
+    - chalk
+    - fs-extra
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: impl/src/ast/body.ts,
+    impl/src/ast/bsqregex.ts, impl/src/ast/parser_env.ts, impl/src/ast/resolved_type.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BosqueLanguage/blob/master/README.md
+  path: README.md
+  blob_sha: 3a27588cb2982890690551b8f7143652589a9589
+  retrieved: true
+- type: manifest
+  path: bosque-language-tools/package.json
+  blob_sha: 96467e9686ec37fba1eee1a8029bdf1a930a4486
+  retrieved: true
+- type: manifest
+  path: impl/package.json
+  blob_sha: a1cffe878a382dc8c5b3237ef2702aa1a13c343c
+  retrieved: true
+- type: manifest
+  path: impl/src/test/apps/db/package.json
+  blob_sha: 6933c630b06f0592981b57d22a8fb5692307369d
+  retrieved: true
+- type: manifest
+  path: impl/src/test/apps/lcr/package.json
+  blob_sha: 697e934a7e154fc3194353c6d236460c1ac559cc
+  retrieved: true
+- type: manifest
+  path: impl/src/test/apps/nbody/package.json
+  blob_sha: a3a6013d4f53dcc106f475efbb2590f09cda8f65
+  retrieved: true
+- type: manifest
+  path: impl/src/test/apps/order/package.json
+  blob_sha: a5eed6d2e4ca35adfff1bc049c104480dc0424fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2288114
+    C++: 1971610
+    C: 348542
+    SMT: 23233
+    Elm: 19550
+    JavaScript: 10812
+- type: Git tree
+  status: captured
+  sha: 030f4ef49c968a8bad5a8ba4aaba35b6306f9862
+  truncated: false
+- type: source_file
+  path: impl/src/ast/body.ts
+  blob_sha: 45d9976d73f845e8bdd3de36363cb261afa1aac5
+  retrieved: true
+- type: source_file
+  path: impl/src/ast/bsqregex.ts
+  blob_sha: 573e71d2265f05671a5dfc9188e980a10da5161d
+  retrieved: true
+- type: source_file
+  path: impl/src/ast/parser_env.ts
+  blob_sha: 23b9ae2068c3fa356b9eebfcec681472a5fadf59
+  retrieved: true
+- type: source_file
+  path: impl/src/ast/resolved_type.ts
+  blob_sha: 457696dd477927a38e2aad9b92a38c542e4381c6
+  retrieved: true

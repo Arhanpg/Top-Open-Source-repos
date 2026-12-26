@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:18:51+00:00'
+evidence_fingerprint: d606e5a7333eca5621bc27811cea067911f14411e1af86615d257f1e3558edb1
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/jaxpp
+  repository_id: 953964308
+  url: https://github.com/NVIDIA/jaxpp
+  description: JaxPP is a library for JAX that enables flexible MPMD pipeline parallelism for large-scale LLM training
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-10T20:07:42Z'
+  stars: 89
+  readme_url: https://github.com/NVIDIA/jaxpp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1ff0fb1cf17bf01f5f1edb5155a1dc74b2d07ecc
+  manifest_paths:
+  - pyproject.toml
+  - examples/maximoe/pyproject.toml
+  - scripts/docker/Dockerfile
+  source_files_inspected:
+  - src/jaxpp/__init__.py
+  - src/jaxpp/api.py
+  - src/jaxpp/array.py
+  - src/jaxpp/array_ops.py
+  repository_tree:
+    status: captured
+    sha: e49ba848da9ee83f494312b8dd0eac4bbf372a24
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JaxPP is a JAX library enabling Multiple-Program Multiple-Data (MPMD) pipeline parallelism through simple
+    user annotations mark_stage_end(layer) and decorators @mpmd_jit_with_loop.
+  why_used: JaxPP is a library for JAX that enables flexible MPMD pipeline parallelism for large-scale LLM training
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - cuda.core
+    - einops
+    - jax
+    - jaxpp
+    - jaxtyping
+    - nccl4py
+    - numpy
+    - nvidia-nccl-cu13
+    build_and_package_tools:
+    - Docker build configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/jaxpp/__init__.py,
+    src/jaxpp/api.py, src/jaxpp/array.py, src/jaxpp/array_ops.py'
+  setup_and_usage:
+  - 'Installation instructions: JaxPP dependencies and supported JAX versions are listed in pyproject.toml.'
+  - 'Installation instructions: git clone https://github.com/NVIDIA/jaxpp.git'
+  - 'Installation instructions: You can verify the setup with examples/basic.py on a single-node.'
+  - 'Installation instructions: python examples/basic.py'
+  - 'Installation instructions: For multiple local JAX processes, use scripts/jax-run from the repository'
+  - 'Installation instructions: root. It assigns process ranks and GPUs and retains per-rank logs and compiler'
+  - 'Installation instructions: artifacts under logs/.'
+  - 'Installation instructions: ./scripts/jax-run --n-procs 2 --n-gpus-per-proc 2 -- \'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/jaxpp/blob/main/README.md
+  path: README.md
+  blob_sha: 1ff0fb1cf17bf01f5f1edb5155a1dc74b2d07ecc
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 23a5ba874afb21e4a56165f4cfaec5f719194d7f
+  retrieved: true
+- type: manifest
+  path: examples/maximoe/pyproject.toml
+  blob_sha: a18a64824e0e032a2352936cb390b59558428d9e
+  retrieved: true
+- type: manifest
+  path: scripts/docker/Dockerfile
+  blob_sha: 6cf361f7c9b1587869e44328061af02880e8b149
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 639129
+    Shell: 26054
+    Dockerfile: 982
+- type: Git tree
+  status: captured
+  sha: e49ba848da9ee83f494312b8dd0eac4bbf372a24
+  truncated: false
+- type: source_file
+  path: src/jaxpp/__init__.py
+  blob_sha: 34cd1c4eba9ff18db333d207134478076bf33d87
+  retrieved: true
+- type: source_file
+  path: src/jaxpp/api.py
+  blob_sha: 14026a156e42a352ece0489aabe8aad21ef36124
+  retrieved: true
+- type: source_file
+  path: src/jaxpp/array.py
+  blob_sha: 8c7ca6bc9f9c7a41b6835ff6e8935bca9d237973
+  retrieved: true
+- type: source_file
+  path: src/jaxpp/array_ops.py
+  blob_sha: be07bfc085c9ccf00f44371e1468bb9539cc1fd4
+  retrieved: true

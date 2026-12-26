@@ -1,0 +1,99 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:23:22+00:00'
+evidence_fingerprint: 5adfde5d490246beebaef4ee44945080035515d3f1cc9b3aa69ff641c9696a48
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BootcampLabTestPlugin
+  repository_id: 1238340472
+  url: https://github.com/microsoft/BootcampLabTestPlugin
+  description: Test the Agents Bootcamp Labs in automated fashion and raise PRs for the issues.
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-19T19:15:17Z'
+  stars: 1
+  readme_url: https://github.com/microsoft/BootcampLabTestPlugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 99dc39cecc4d3ff780a2ade9d6f5b763520445d6
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/Build-OverviewPdf.py
+  repository_tree:
+    status: captured
+    sha: 946d9566de614f35bb64245b7ca3b56e588e9e90
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A Claude Code plugin that **audits and builds** labs in a target lab repository end-to-end, driving the
+    live product UI with Playwright.
+  why_used: Test the Agents Bootcamp Labs in automated fashion and raise PRs for the issues.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/Build-OverviewPdf.py'
+  setup_and_usage:
+  - 'Installation: The plugin works in both **Claude Code** and **GitHub Copilot CLI** (same skill-discovery model).
+    Both runtimes resolve the plugin from the same marketplace — microsoft/BootcampLabTestPlugin — so there are
+    no per-machine path edits to clone into. Pick whichever runtime(s) you want.'
+  - 'Installation: > **✅ Preferred install method (both runtimes): add the marketplace, then install the plugin.**
+    This is the recommended path — it handles placement and updates for you. Manual git clone is only a fallback
+    (see docs/installation.md).'
+  - 'Installation: **Claude Code** (primary, fully tested) — run these two slash commands:'
+  - 'Installation: /plugin marketplace add microsoft/BootcampLabTestPlugin'
+  - 'Installation: /plugin install mcs-lab-auditor@BootcampLabTestPlugin'
+  - 'Installation: **GitHub Copilot CLI** — add the marketplace, **then** install (the order matters: install resolves
+    @BootcampLabTestPlugin only after the marketplace is registered). Use either the non-interactive copilot subcommands
+    **or** the interactive slash commands:'
+  - 'Installation: copilot plugin marketplace add microsoft/BootcampLabTestPlugin'
+  - 'Installation: copilot plugin install mcs-lab-auditor@BootcampLabTestPlugin'
+  limitations:
+  - 'Limitations: - **Windows-only**, due to DPAPI.'
+  - 'Limitations: - **No per-machine path edits.** The mcs-labs repo path is resolved (and auto-cloned if missing)
+    by scripts/Resolve-LabRepo.ps1 for **both** audit and build modes; all plugin-internal paths use $env:CLAUDE_PLUGIN_ROOT.
+    Override the repo location with $env:MCS_LABS_REPO or the mcs_labs_repo_path_candidates list in config/judge-config.yml
+    (details).'
+  - 'Limitations: - **mcs-labs new-lab toolchain drift**: the root lab-config.yml + Generate-Labs.ps1 documented
+    in that repo''s NEW_LAB_CHECKLIST.md are absent upstream, so build mode registers new labs by writing _labs/
+    .md + the _data/lab-config.yml entry directly (it auto-detects and uses the generator if it returns).'
+  - 'Limitations: - **Per-instance workshop-portal flow** (Skillable-style). The default mcs-labs instance uses
+    config/workshop.yml; a custom instance sets its own portal in its lab-instances.yml entry. Adapting the redemption
+    flow itself (e.g. a non-Skillable portal) still requires editing references/workshop-redemption.md (how-to).'
+  - 'Limitations: - **Screenshots aren''t attached to issues** — gh issue create doesn''t support inline file uploads;
+    screenshots stay in local run artifacts and are referenced by path in the issue body.'
+  - 'Limitations: - **No automatic tenant cleanup**. Orphan agents created during testing accumulate; the user manages
+    tenant hygiene separately. (Deliberate — see ADR-004.)'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BootcampLabTestPlugin/blob/main/README.md
+  path: README.md
+  blob_sha: 99dc39cecc4d3ff780a2ade9d6f5b763520445d6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 60247
+    PowerShell: 27950
+- type: Git tree
+  status: captured
+  sha: 946d9566de614f35bb64245b7ca3b56e588e9e90
+  truncated: false
+- type: source_file
+  path: scripts/Build-OverviewPdf.py
+  blob_sha: d962e0ce66241eda3973e0ee066c51f803eb558b
+  retrieved: true

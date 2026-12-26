@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:17:38+00:00'
+evidence_fingerprint: 8cfd96d47d935a6f51c174b84dcda9735e61058d67a36cc387e526de0f4e5251
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/jax-tvm-ffi
+  repository_id: 1073285971
+  url: https://github.com/NVIDIA/jax-tvm-ffi
+  description: JAX support for tvm-ffi abi
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-14T22:26:55Z'
+  stars: 27
+  readme_url: https://github.com/NVIDIA/jax-tvm-ffi/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 54a1a2b4aa9ef1a37270a21221ca0a8e61e2a6f6
+  manifest_paths:
+  - CMakeLists.txt
+  - pyproject.toml
+  source_files_inspected:
+  - src/jax_tvm_ffi.cc
+  - python/jax_tvm_ffi/__init__.py
+  repository_tree:
+    status: captured
+    sha: fcd60187a9eae77d63b960862d1d7739bf7b4f6c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: JAX TVM FFI is a library that enables seamless integration between JAX and TVM FFI, allowing you to expose
+    any function that is compatible with TVM FFI ABI to JAX.
+  why_used: JAX support for tvm-ffi abi
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C++
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - apache-tvm-ffi
+    - jax
+    build_and_package_tools:
+    - CMake configuration
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/jax_tvm_ffi.cc,
+    python/jax_tvm_ffi/__init__.py'
+  setup_and_usage:
+  - 'Quick Start: python run_example.py'
+  - 'Usage: The API allows users to take a tvm_ffi.Function and connect it as a JAX FFI function.'
+  - 'Usage: The example below shows how to do this:'
+  - 'Usage: import jax.numpy as jnp'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/jax-tvm-ffi/blob/main/README.md
+  path: README.md
+  blob_sha: 54a1a2b4aa9ef1a37270a21221ca0a8e61e2a6f6
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 074f040d72efed04c16b4b7ba911b684af1b963a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 691e08653367422ed2a85cb3448d8052b6ca2a6d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 59234
+    C++: 43532
+    CMake: 1413
+- type: Git tree
+  status: captured
+  sha: fcd60187a9eae77d63b960862d1d7739bf7b4f6c
+  truncated: false
+- type: source_file
+  path: src/jax_tvm_ffi.cc
+  blob_sha: 9ca5a6f5938b6464e28fc82cc405597e776d82f4
+  retrieved: true
+- type: source_file
+  path: python/jax_tvm_ffi/__init__.py
+  blob_sha: bd8e132846a43c3c860c2516f14a88e3ac0ca372
+  retrieved: true

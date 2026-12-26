@@ -1,0 +1,113 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:43+00:00'
+evidence_fingerprint: 087ec3da0c7ef6d53d98492915805e8a176e2244fbf3fce68bf6a75a01bcdce5
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/instant-nurec
+  repository_id: 1246936444
+  url: https://github.com/NVIDIA/instant-nurec
+  description: 'InstantNuRec: Feed-Forward 3D Gaussian Reconstruction from Driving Logs'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-15T13:07:02Z'
+  stars: 291
+  readme_url: https://github.com/NVIDIA/instant-nurec/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e783278e33a66c2fff79a9cd0d83661fc19d8f89
+  manifest_paths:
+  - pyproject.toml
+  source_files_inspected:
+  - instant_nurec/cli.py
+  - conftest.py
+  - instant_nurec/__init__.py
+  - instant_nurec/config_schema/__init__.py
+  repository_tree:
+    status: captured
+    sha: 229e56954490234b3be95476fd3b8b97686ef2b1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: NVIDIA InstantNuRec is a feed-forward neural reconstruction model for autonomous vehicle simulation that
+    turns a multi-camera driving log into a fully simulatable 3D Gaussian scene in a single forward pass. It emits
+    a Gaussian primitive per pixel covering geometry, appearance, and motion, renderable in real time, and its output
+    can initialize downstream Omniverse NuRec training for higher fidelity.
+  why_used: 'InstantNuRec: Feed-Forward 3D Gaussian Reconstruction from Driving Logs'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - einops
+    - huggingface_hub
+    - numcodecs
+    - numpy
+    - nvidia-ncore
+    - pandas
+    - pillow
+    - point-cloud-utils
+    - pydantic
+    - pyyaml
+    - scipy
+    - shortuuid
+    - torch
+    - torch-scatter
+    - torchvision
+    - tqdm
+    - universal-pathlib
+    - urllib3
+    - zarr
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: instant_nurec/cli.py,
+    conftest.py, instant_nurec/__init__.py, instant_nurec/config_schema/__init__.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/instant-nurec/blob/main/README.md
+  path: README.md
+  blob_sha: e783278e33a66c2fff79a9cd0d83661fc19d8f89
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: 1242bf2ab6a6ed478bf31d115d12fc4a6aace709
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1200323
+    Shell: 4855
+- type: Git tree
+  status: captured
+  sha: 229e56954490234b3be95476fd3b8b97686ef2b1
+  truncated: false
+- type: source_file
+  path: instant_nurec/cli.py
+  blob_sha: b511eabbba35251d77f735242fb4467c977ba376
+  retrieved: true
+- type: source_file
+  path: conftest.py
+  blob_sha: e901cbbe4c9fdf08beeb987ffafad50733cb353e
+  retrieved: true
+- type: source_file
+  path: instant_nurec/__init__.py
+  blob_sha: 467079831e16b82ab14d173aa9f6b5fe840fd5ed
+  retrieved: true
+- type: source_file
+  path: instant_nurec/config_schema/__init__.py
+  blob_sha: 1275d78dff50fedb6c882661d6287a6c3406af0d
+  retrieved: true

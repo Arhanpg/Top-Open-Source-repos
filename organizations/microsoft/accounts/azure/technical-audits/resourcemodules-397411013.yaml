@@ -1,0 +1,82 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:22:02+00:00'
+evidence_fingerprint: 380d5592647b24ba5b521c09abb8c83ddc2a2ad0e2f51bb899db39561b33f402
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/ResourceModules
+  repository_id: 397411013
+  url: https://github.com/Azure/ResourceModules
+  description: This repository includes a CI platform for and collection of mature and curated Bicep modules. The
+    platform supports both ARM and Bicep and can be leveraged using GitHub actions as well as Azure DevOps pipelines.
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-20T03:36:01Z'
+  stars: 738
+  readme_url: https://github.com/Azure/ResourceModules/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ae81aa87f5062f1e5c049849c66cc136ad6904fd
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 83d91fc9afa3f5d8ba84c6f4607a2f8e7fd31427
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**CARML evolved to and has been rebranded as the Bicep version of Azure Verified Modules (AVM).** AVM
+    is a straight-line successor of CARML, the next evolutionary step. A lot of CARML’s principles and architecture
+    decisions have formed the basis for AVM.'
+  why_used: This repository includes a CI platform for and collection of mature and curated Bicep modules. The platform
+    supports both ARM and Bicep and can be leveraged using GitHub actions as well as Azure DevOps pipelines.
+  core_features: []
+  technology_stack:
+    languages:
+    - PowerShell
+    - Bicep
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Platform: |--------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|'
+  - 'Platform: | Update API Specs file | [](https://github.com/Azure/ResourceModules/actions/workflows/platform.apiSpecs.yml)
+    |'
+  - 'Platform: | Assign Pull Request to Author | [](https://github.com/Azure/ResourceModules/actions/workflows/platform.assignPrToAuthor.yml)
+    |'
+  - 'Platform: | Test - ConvertTo-ARMTemplate.ps1 | [](https://github.com/Azure/ResourceModules/actions/workflows/platform.convertToArmTemplate.tests.yml)
+    |'
+  - 'Platform: | Clean up deployment history | [](https://github.com/Azure/ResourceModules/actions/workflows/platform.deployment.history.cleanup.yml)
+    |'
+  - 'Platform: | Library PSRule pre-flight validation | [](https://github.com/Azure/ResourceModules/actions/workflows/platform.librarycheck.psrule.yml)
+    |'
+  - 'Platform: | Broken Links Check | [](https://github.com/Azure/ResourceModules/actions/workflows/platform.linkcheck.yml)
+    |'
+  - 'Platform: | Linter (audit) | /badge.svg) |'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/ResourceModules/blob/main/README.md
+  path: README.md
+  blob_sha: ae81aa87f5062f1e5c049849c66cc136ad6904fd
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    PowerShell: 549168
+    Bicep: 65273
+- type: Git tree
+  status: captured
+  sha: 83d91fc9afa3f5d8ba84c6f4607a2f8e7fd31427
+  truncated: false

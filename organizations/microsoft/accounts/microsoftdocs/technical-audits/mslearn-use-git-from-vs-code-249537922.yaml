@@ -1,0 +1,115 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:10:23+00:00'
+evidence_fingerprint: d6e190d55ee917fd4bd8dd00b8b87f1704d65cca8240381092b6df647580ceac
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-use-git-from-vs-code
+  repository_id: 249537922
+  url: https://github.com/MicrosoftDocs/mslearn-use-git-from-vs-code
+  description: Sample code for MS Learn module
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2024-07-08T23:20:17Z'
+  stars: 18
+  readme_url: https://github.com/MicrosoftDocs/mslearn-use-git-from-vs-code/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 921018d62002665afcc1b2e8282bbe97d031dd6f
+  manifest_paths:
+  - dotnet/Dockerfile
+  - node/Dockerfile
+  - node/package.json
+  source_files_inspected:
+  - node/app.js
+  - node/routes/index.js
+  - dotnet/SampleWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  - dotnet/SampleWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  repository_tree:
+    status: captured
+    sha: bd306953668da021d7384e799339bfa202c224e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '--- page_type: sample languages: products: description: "Add 150 character max description" urlFragment:
+    "update-this-to-unique-url-stub" ---'
+  why_used: Sample code for MS Learn module
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - C#
+    - JavaScript
+    - CSS
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cookie-parser
+    - debug
+    - express
+    - http-errors
+    - morgan
+    - pug
+    build_and_package_tools:
+    - Docker build configuration
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: node/app.js, node/routes/index.js,
+    dotnet/SampleWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js, dotnet/SampleWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-use-git-from-vs-code/blob/master/README.md
+  path: README.md
+  blob_sha: 921018d62002665afcc1b2e8282bbe97d031dd6f
+  retrieved: true
+- type: manifest
+  path: dotnet/Dockerfile
+  blob_sha: f3da840d5131fd51ca5fea4b4444108ef5067b57
+  retrieved: true
+- type: manifest
+  path: node/Dockerfile
+  blob_sha: 575c7161c4c2d6bf4b166f6e8bf881e2b2ca19c2
+  retrieved: true
+- type: manifest
+  path: node/package.json
+  blob_sha: 49d5a853ee5e34a96b7ff68a15011ef74fd6d1f6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 13074
+    C#: 4272
+    JavaScript: 1708
+    CSS: 952
+    Dockerfile: 591
+- type: Git tree
+  status: captured
+  sha: bd306953668da021d7384e799339bfa202c224e3
+  truncated: false
+- type: source_file
+  path: node/app.js
+  blob_sha: ab7aed4d9a2ca8fc83dba4ee8ca340e9f06b35c8
+  retrieved: true
+- type: source_file
+  path: node/routes/index.js
+  blob_sha: ecca96a56b309a315ddf6399155fd2f953031d3b
+  retrieved: true
+- type: source_file
+  path: dotnet/SampleWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 6af3efad07803f24e47c9255afd95ac702eebe37
+  retrieved: true
+- type: source_file
+  path: dotnet/SampleWeb/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js
+  blob_sha: 5f6e039b62e1c1c9f6583a11608bdc8ec8bf9d6c
+  retrieved: true

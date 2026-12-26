@@ -1,0 +1,130 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:09:03+00:00'
+evidence_fingerprint: f213f357d6fb888141f13631717bb0b0911246491e0a89c10f99b2be66086e21
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BitNet
+  repository_id: 838253246
+  url: https://github.com/microsoft/BitNet
+  description: Official inference framework for 1-bit LLMs
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-27T05:52:06Z'
+  stars: 42910
+  readme_url: https://github.com/microsoft/BitNet/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 952ba3efbcd8f46be258f1b6229c6a1ea55f25d0
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - gpu/requirements.txt
+  - src/CMakeLists.txt
+  - gpu/bitnet_kernels/setup.py
+  source_files_inspected:
+  - src/ggml-bitnet-lut.cpp
+  - src/ggml-bitnet-mad.cpp
+  - gpu/bitnet_kernels/bitnet_kernels.h
+  - gpu/bitnet_kernels/compile.sh
+  repository_tree:
+    status: captured
+    sha: 424563b0246f12575756523ad845a99028b3f998
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '07/16/2026: 📣 Released BitNet Embeddings 0.6B/270M: I2_S Conversion and Inference Optimization — detailed
+    guide for converting and running BitNet embedding models with optimized I2_S kernels.'
+  why_used: Official inference framework for 1-bit LLMs
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Shell
+    - CMake
+    - C
+    - Cuda
+    frameworks_and_libraries: []
+    dependencies:
+    - blobfile
+    - einops
+    - fire
+    - flask
+    - sentencepiece
+    - tiktoken
+    - torch
+    - transformers
+    - xformers
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/ggml-bitnet-lut.cpp,
+    src/ggml-bitnet-mad.cpp, gpu/bitnet_kernels/bitnet_kernels.h, gpu/bitnet_kernels/compile.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BitNet/blob/main/README.md
+  path: README.md
+  blob_sha: 952ba3efbcd8f46be258f1b6229c6a1ea55f25d0
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 5c8382e342abe4208db68f358d2ba04e6b9234b5
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 3f5c547278b2d120e4d362582ade697118cceaea
+  retrieved: true
+- type: manifest
+  path: gpu/requirements.txt
+  blob_sha: f626436118d13f14ad3a968472e7fb497a29cfa8
+  retrieved: true
+- type: manifest
+  path: src/CMakeLists.txt
+  blob_sha: bac8459611a161ae3b6684d54b804dcd6668526c
+  retrieved: true
+- type: manifest
+  path: gpu/bitnet_kernels/setup.py
+  blob_sha: 1b8660feae68ce38a09c7b0baf33e5a364367930
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 466926
+    Python: 461580
+    Shell: 24627
+    CMake: 3193
+    C: 3111
+    Cuda: 2247
+- type: Git tree
+  status: captured
+  sha: 424563b0246f12575756523ad845a99028b3f998
+  truncated: false
+- type: source_file
+  path: src/ggml-bitnet-lut.cpp
+  blob_sha: 676351ddc3332f8e8cb5372266898cc6dd7a4a2c
+  retrieved: true
+- type: source_file
+  path: src/ggml-bitnet-mad.cpp
+  blob_sha: ad18bac046371fc92e2ec1d9fb880ecef5e1fd52
+  retrieved: true
+- type: source_file
+  path: gpu/bitnet_kernels/bitnet_kernels.h
+  blob_sha: 1d897908f26c4a3951630763e7361f3d286e6eff
+  retrieved: true
+- type: source_file
+  path: gpu/bitnet_kernels/compile.sh
+  blob_sha: 1e22741da248abd090df0553430f8eae3646a3d9
+  retrieved: true

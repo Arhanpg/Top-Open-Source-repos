@@ -1,0 +1,70 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:25:22+00:00'
+evidence_fingerprint: 6004d2ceb6746310bd021c550d227ea6f0cfc0355a1cf83e8364f8a4262e8947
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-ebs-default-encryption
+  repository_id: 431127945
+  url: https://github.com/aws-samples/amazon-ebs-default-encryption
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-23T14:41:01Z'
+  stars: 0
+  readme_url: https://github.com/aws-samples/amazon-ebs-default-encryption/blob/main/Readme.md
+  readme_path: Readme.md
+  readme_sha: 444ba8c0b882aaff2bdeb356001d4e4186cdd420
+  manifest_paths: []
+  source_files_inspected:
+  - lambda_function.py
+  repository_tree:
+    status: captured
+    sha: 07af41fd6c29c6121e07b8f4fabf3865073626ac
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This lambda function enables the EBS Default Encryption functionality on demand for the specified Regions
+    on the AWS Account. To have an understanding on the EBS Default Encryption feature, please refer to:'
+  why_used: 'This lambda function enables the EBS Default Encryption functionality on demand for the specified Regions
+    on the AWS Account. To have an understanding on the EBS Default Encryption feature, please refer to:'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda_function.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-ebs-default-encryption/blob/main/Readme.md
+  path: Readme.md
+  blob_sha: 444ba8c0b882aaff2bdeb356001d4e4186cdd420
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2736
+- type: Git tree
+  status: captured
+  sha: 07af41fd6c29c6121e07b8f4fabf3865073626ac
+  truncated: false
+- type: source_file
+  path: lambda_function.py
+  blob_sha: 2a7ba314cea74c32f8737478507e6e88b263e63c
+  retrieved: true

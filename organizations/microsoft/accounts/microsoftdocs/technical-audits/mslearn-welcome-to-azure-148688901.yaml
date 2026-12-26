@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:16:18+00:00'
+evidence_fingerprint: 95a9931fb8c6fa864907e60d2aaaff469844eeacf087970b066d8242b0dbb4d3
+repository_metadata:
+  company: Microsoft
+  account: MicrosoftDocs
+  full_name: MicrosoftDocs/mslearn-welcome-to-azure
+  repository_id: 148688901
+  url: https://github.com/MicrosoftDocs/mslearn-welcome-to-azure
+  description: Code used in the Welcome to Azure module for Microsoft Learn
+  default_branch: master
+  license_spdx: CC-BY-4.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-01-15T15:06:45Z'
+  stars: 23
+  readme_url: https://github.com/MicrosoftDocs/mslearn-welcome-to-azure/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  manifest_paths: []
+  source_files_inspected:
+  - configure-nginx.sh
+  repository_tree:
+    status: captured
+    sha: 59ee1612dda048c8ee9ced4bd303986d7b08bbe1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Code used in the Welcome to Azure module for Microsoft Learn
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: configure-nginx.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/MicrosoftDocs/mslearn-welcome-to-azure/blob/master/README.md
+  path: README.md
+  blob_sha: f88d52f73515ae9a26d7a03ab73ed6eea076e184
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 458
+    PowerShell: 253
+- type: Git tree
+  status: captured
+  sha: 59ee1612dda048c8ee9ced4bd303986d7b08bbe1
+  truncated: false
+- type: source_file
+  path: configure-nginx.sh
+  blob_sha: c011b644db5b9fe84d46ff68b6ac81477f853ed4
+  retrieved: true

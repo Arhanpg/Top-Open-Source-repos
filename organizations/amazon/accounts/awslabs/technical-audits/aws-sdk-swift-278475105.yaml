@@ -1,0 +1,127 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:02:48+00:00'
+evidence_fingerprint: 7c09793e924631031e77b44f15a3f76ea0717d57f4c6b2d66b444b2b1f8756d0
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-sdk-swift
+  repository_id: 278475105
+  url: https://github.com/awslabs/aws-sdk-swift
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T19:19:38Z'
+  stars: 483
+  readme_url: https://github.com/awslabs/aws-sdk-swift/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e179dabe79af697d3a3884fff7593b66f4d79bb6
+  manifest_paths:
+  - build.gradle.kts
+  - codegen/protocol-test-codegen-local/build.gradle.kts
+  - codegen/protocol-test-codegen/build.gradle.kts
+  - codegen/sdk-codegen/build.gradle.kts
+  - codegen/smithy-aws-swift-codegen/build.gradle.kts
+  - IntegrationTests/Services/AWSEC2IntegrationTests/Resources/IMDSIntegTestApp/Dockerfile
+  source_files_inspected:
+  - codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AddProtocols.kt
+  - codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSAuthUtils.kt
+  - codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSClientConfigurationIntegration.kt
+  - codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSHTTPProtocolCustomizations.kt
+  repository_tree:
+    status: captured
+    sha: 957b51d0af338222b3e51bfa0bd65a3354eba4da
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '[apache-badge]: https://img.shields.io/badge/License-Apache%202.0-blue.svg [apache-url]: LICENSE'
+  why_used: '[apache-badge]: https://img.shields.io/badge/License-Apache%202.0-blue.svg [apache-url]: LICENSE'
+  core_features: []
+  technology_stack:
+    languages:
+    - Swift
+    - Kotlin
+    - Smithy
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle Kotlin build file
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AddProtocols.kt,
+    codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSAuthUtils.kt, codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSClientConfigurationIntegration.kt,
+    codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSHTTPProtocolCustomizations.kt'
+  setup_and_usage:
+  - 'Getting Started: To get started using the SDK, follow the setup instructions at Set up the AWS SDK for Swift,
+    then check out our step-by-step tutorial at Get started with the AWS SDK for Swift.'
+  limitations:
+  - 'Security: Please refer to our security policy.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-sdk-swift/blob/main/README.md
+  path: README.md
+  blob_sha: e179dabe79af697d3a3884fff7593b66f4d79bb6
+  retrieved: true
+- type: manifest
+  path: build.gradle.kts
+  blob_sha: 3f7f6357eaa2ee40bfac34734bbac83f261bb148
+  retrieved: true
+- type: manifest
+  path: codegen/protocol-test-codegen-local/build.gradle.kts
+  blob_sha: 451187efd62ceafcf33f512ad05c74ae2c9110ed
+  retrieved: true
+- type: manifest
+  path: codegen/protocol-test-codegen/build.gradle.kts
+  blob_sha: 7dad23d120e5ac06a4fd733a8805bec9dfd2bac4
+  retrieved: true
+- type: manifest
+  path: codegen/sdk-codegen/build.gradle.kts
+  blob_sha: 3376c850a50fe90143bf6989e8b5b764a5312c44
+  retrieved: true
+- type: manifest
+  path: codegen/smithy-aws-swift-codegen/build.gradle.kts
+  blob_sha: fb3614a43b9d2316d3f3e5ba21af01b79102b3e4
+  retrieved: true
+- type: manifest
+  path: IntegrationTests/Services/AWSEC2IntegrationTests/Resources/IMDSIntegTestApp/Dockerfile
+  blob_sha: 6d3a4ce37d0a072320c7a7c65492cf3be0844add
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Swift: 1094046
+    Kotlin: 395752
+    Smithy: 86796
+    Shell: 47401
+    Dockerfile: 879
+- type: Git tree
+  status: captured
+  sha: 957b51d0af338222b3e51bfa0bd65a3354eba4da
+  truncated: false
+- type: source_file
+  path: codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AddProtocols.kt
+  blob_sha: 85bd2a9e0c868f32c5b49c52017eb3a5e8b93a8d
+  retrieved: true
+- type: source_file
+  path: codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSAuthUtils.kt
+  blob_sha: fe966ed93168dd6a844db4d0d416a2ad545e6b61
+  retrieved: true
+- type: source_file
+  path: codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSClientConfigurationIntegration.kt
+  blob_sha: 7db85c2be7be92db1869fe91c1c106f10ad89dcc
+  retrieved: true
+- type: source_file
+  path: codegen/smithy-aws-swift-codegen/src/main/kotlin/software/amazon/smithy/aws/swift/codegen/AWSHTTPProtocolCustomizations.kt
+  blob_sha: 7708aa7f69e2f66d792e7cecceafc40c0639bf6a
+  retrieved: true

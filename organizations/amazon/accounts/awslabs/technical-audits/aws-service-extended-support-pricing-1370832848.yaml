@@ -1,0 +1,81 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:21:54+00:00'
+evidence_fingerprint: 80fbeb51de3372f39dc1284a86ff98e432d325607457488b6a6bc6a091ae3782
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-service-extended-support-pricing
+  repository_id: 1370832848
+  url: https://github.com/awslabs/aws-service-extended-support-pricing
+  description: 'Machine-readable JSON dataset of AWS Extended Support pricing models: per-vCPU-hour, per-cluster-hour,
+    and per-node-hour rates, tier escalation, and regional variations across EKS, RDS, Aurora, ElastiCache, OpenSearch,
+    and DocumentDB. Sourced from public AWS pricing.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T23:57:55Z'
+  stars: 6
+  readme_url: https://github.com/awslabs/aws-service-extended-support-pricing/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 57c8d16ff06c77c80c02c684fe40445a2367b8e6
+  manifest_paths: []
+  source_files_inspected:
+  - scripts/check_eol_join.py
+  - scripts/check_pricing_freshness.py
+  repository_tree:
+    status: captured
+    sha: ec5bdbd01c7ffbcd37f304ba8e6e40b54f1c14fe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **NOT AN OFFICIAL AWS API.** This is a community republication of AWS pricing data, not an official
+    AWS product, service, or commitment. The rates are drawn from the first-party AWS Price List and the official
+    AWS pricing pages, and each entry links its source in sourceUrl so you can confirm any rate before you act on
+    it. These are public list prices and do not account for negotiated discounts, EDPs, or private pricing agreements.'
+  why_used: 'Machine-readable JSON dataset of AWS Extended Support pricing models: per-vCPU-hour, per-cluster-hour,
+    and per-node-hour rates, tier escalation, and regional variations across EKS, RDS, Aurora, ElastiCache, OpenSearch,
+    and DocumentDB. Sourced from public AWS pricing.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/check_eol_join.py,
+    scripts/check_pricing_freshness.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for our security policy and vulnerability reporting process.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-service-extended-support-pricing/blob/main/README.md
+  path: README.md
+  blob_sha: 57c8d16ff06c77c80c02c684fe40445a2367b8e6
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 56719
+- type: Git tree
+  status: captured
+  sha: ec5bdbd01c7ffbcd37f304ba8e6e40b54f1c14fe
+  truncated: false
+- type: source_file
+  path: scripts/check_eol_join.py
+  blob_sha: 5f3b73d0d86c0689228256e62e596264fa31e0c9
+  retrieved: true
+- type: source_file
+  path: scripts/check_pricing_freshness.py
+  blob_sha: 3ba9600e0de8b582f6ca71deb38d6621553e6dc2
+  retrieved: true

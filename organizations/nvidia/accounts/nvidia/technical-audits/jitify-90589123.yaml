@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:22:26+00:00'
+evidence_fingerprint: 841589d31804b0d8253db3d27e9da80f5e0cf2425e29e88fd2b2e50f382f82e7
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/jitify
+  repository_id: 90589123
+  url: https://github.com/NVIDIA/jitify
+  description: A single-header C++ library for simplifying the use of CUDA Runtime Compilation (NVRTC).
+  default_branch: master
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-15T22:06:02Z'
+  stars: 575
+  readme_url: https://github.com/NVIDIA/jitify/blob/master/README.md
+  readme_path: README.md
+  readme_sha: d59f6e519a0437ffe925c4033577095e624f82b8
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - jitify_example.cpp
+  - nvrtc_cli.cpp
+  - nvrtc_cli_test.sh
+  - stringify.cpp
+  repository_tree:
+    status: captured
+    sha: a74a10ab7f85403f812901d9e1a87de2f5a828aa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A single-header C++ library for simplifying the use of CUDA Runtime Compilation (NVRTC).
+  why_used: A single-header C++ library for simplifying the use of CUDA Runtime Compilation (NVRTC).
+  core_features:
+  - name: All NVRTC and CUDA Driver API calls
+    description: All NVRTC and CUDA Driver API calls
+    evidence:
+    - README.md#Features
+  - name: Simple kernel instantiation and launch syntax
+    description: Simple kernel instantiation and launch syntax
+    evidence:
+    - README.md#Features
+  - name: Caching compiled kernels
+    description: Caching compiled kernels
+    evidence:
+    - README.md#Features
+  - name: Loading source code from strings, files, or embedded in an executable
+    description: Loading source code from strings, files, or embedded in an executable
+    evidence:
+    - README.md#Features
+  - name: Ignoring host code in runtime-compiled sources
+    description: Ignoring host code in runtime-compiled sources
+    evidence:
+    - README.md#Features
+  - name: Skipping unneeded headers
+    description: Skipping unneeded headers
+    evidence:
+    - README.md#Features
+  - name: Support for JIT-safe standard library headers (e.g., float.h, stdint.h etc.)
+    description: Support for JIT-safe standard library headers (e.g., float.h, stdint.h etc.)
+    evidence:
+    - README.md#Features
+  - name: Dealing with kernel name mangling
+    description: Dealing with kernel name mangling
+    evidence:
+    - README.md#Features
+  - name: Reflecting kernel template parameters into strings
+    description: Reflecting kernel template parameters into strings
+    evidence:
+    - README.md#Features
+  - name: Compiling specifically for the current device's compute capability
+    description: Compiling specifically for the current device's compute capability
+    evidence:
+    - README.md#Features
+  - name: Linking to pre-compiled PTX/CUBIN/FATBIN/object/library files
+    description: Linking to pre-compiled PTX/CUBIN/FATBIN/object/library files
+    evidence:
+    - README.md#Features
+  - name: Support for CUDA versions 7.0, 7.5, 8.0, 9.x, 10.x, on both Linux and Windows
+    description: Support for CUDA versions 7.0, 7.5, 8.0, 9.x, 10.x, on both Linux and Windows
+    evidence:
+    - README.md#Features
+  - name: Convenient parallel_for function and lambda support
+    description: Convenient parallel_for function and lambda support
+    evidence:
+    - README.md#Features
+  - name: \*New\* jitify::experimental API provides serialization capabilities to enable user-managed hashing and
+      caching
+    description: \*New\* jitify::experimental API provides serialization capabilities to enable user-managed hashing
+      and caching
+    evidence:
+    - README.md#Features
+  - name: '*Rapidly port existing code* to use CUDA Runtime Compilation'
+    description: '*Rapidly port existing code* to use CUDA Runtime Compilation'
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - C++
+    - Cuda
+    - Makefile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: jitify_example.cpp,
+    nvrtc_cli.cpp, nvrtc_cli_test.sh, stringify.cpp'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/jitify/blob/master/README.md
+  path: README.md
+  blob_sha: d59f6e519a0437ffe925c4033577095e624f82b8
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: c8efcb7ad22068396fefe3c8695bf5f5daa07f20
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 205034
+    Cuda: 53108
+    Makefile: 3070
+    Shell: 1927
+- type: Git tree
+  status: captured
+  sha: a74a10ab7f85403f812901d9e1a87de2f5a828aa
+  truncated: false
+- type: source_file
+  path: jitify_example.cpp
+  blob_sha: 8ef12ebb102ef81808729b144534ab54e359a99a
+  retrieved: true
+- type: source_file
+  path: nvrtc_cli.cpp
+  blob_sha: 9915536edcc12010b24553eeaae300af37082e1c
+  retrieved: true
+- type: source_file
+  path: nvrtc_cli_test.sh
+  blob_sha: 4e16b85a4e4a00ef0cbe03fc8ab94dfbd5224b21
+  retrieved: true
+- type: source_file
+  path: stringify.cpp
+  blob_sha: 6b817588cff452d49bec3cc8b41d523c8374c6a0
+  retrieved: true

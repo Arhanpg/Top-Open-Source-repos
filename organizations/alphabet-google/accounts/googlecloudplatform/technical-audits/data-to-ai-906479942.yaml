@@ -1,0 +1,173 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:14:19+00:00'
+evidence_fingerprint: 29bf9aa28507ff3bf0ae537179349878003b1172de53d4d96b4c1da59f6d9f0d
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-to-ai
+  repository_id: 906479942
+  url: https://github.com/GoogleCloudPlatform/data-to-ai
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-30T20:47:39Z'
+  stars: 48
+  readme_url: https://github.com/GoogleCloudPlatform/data-to-ai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b73f8e7014728a06a75adf8d52e556ee2902cdf5
+  manifest_paths:
+  - notebooks/pyproject.toml
+  - agents/maintenance-scheduler/pyproject.toml
+  - agents/maintenance-scheduler/maintenance_explorer/requirements.txt
+  - infrastructure/terraform/functions/image-process-invoker/package.json
+  source_files_inspected:
+  - agents/maintenance-scheduler/deployment/deploy.py
+  - agents/maintenance-scheduler/eval/__init__.py
+  - agents/maintenance-scheduler/eval/test_eval.py
+  - agents/maintenance-scheduler/maintenance_explorer/__init__.py
+  repository_tree:
+    status: captured
+    sha: c9723a050de561c9b5decd745af6cee337ed2e6e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository implements a fully functional demo showcasing BigQuery's advanced image processing capabilities
+    through Google Cloud's multimodal GenAI. It illustrates three distinct methods for time-series forecasting within
+    BigQuery and demonstrates the implementation of a sophisticated Agent that leverages BigQuery data for decision-making.
+  why_used: This repository implements a fully functional demo showcasing BigQuery's advanced image processing capabilities
+    through Google Cloud's multimodal GenAI. It illustrates three distinct methods for time-series forecasting within
+    BigQuery and demonstrates the implementation of a sophisticated Agent that leverages BigQuery data for decision-making.
+  core_features:
+  - name: Ability to automatically make images uploaded to Cloud Storage available for processing via
+    description: Ability to automatically make images uploaded to Cloud Storage available for processing via
+    evidence:
+    - README.md#Features
+  - name: Ability to extract complex image attributes without the need to train custom models
+    description: Ability to extract complex image attributes without the need to train custom models
+    evidence:
+    - README.md#Features
+  - name: Full text search on the automatically generated description of the images
+    description: Full text search on the automatically generated description of the images
+    evidence:
+    - README.md#Features
+  - name: Vector search for images with similar attributes
+    description: Vector search for images with similar attributes
+    evidence:
+    - README.md#Features
+  - name: See the ObjectRef branch for how to utilize the BigQuery ObjectRef feature
+    description: See the ObjectRef branch for how to utilize the BigQuery ObjectRef feature
+    evidence:
+    - README.md#Features
+  - name: An ADK based agent which can schedule bus stop maintenance based on the rules defined in a natural language
+      using BigQuery data
+    description: An ADK based agent which can schedule bus stop maintenance based on the rules defined in a natural
+      language using BigQuery data
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@google-cloud/bigquery'
+    - '@google-cloud/functions-framework'
+    - altair
+    - cloudpickle
+    - google-adk
+    - google-cloud-aiplatform
+    - google-cloud-geminidataanalytics
+    - ipython
+    - pydantic-settings
+    - pylint
+    - tabulate
+    - toolbox-core
+    - tzdata
+    - vl-convert-python
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: agents/maintenance-scheduler/deployment/deploy.py,
+    agents/maintenance-scheduler/eval/__init__.py, agents/maintenance-scheduler/eval/test_eval.py, agents/maintenance-scheduler/maintenance_explorer/__init__.py'
+  setup_and_usage:
+  - 'Getting Started with the Notebooks: By using the provided notebooks, you will create the following solution'
+  - 'Getting Started with the Notebooks: The following notebooks are provided:'
+  - 'Getting Started with the Notebooks: 1. CleanSight (Part 1): Multimodal Analysis and Search of Bus Stops'
+  - 'Getting Started with the Notebooks: This notebook showcases the power of multimodal Gemini models and BigQuery
+    vector search for a real-world image analysis use case. This notebook is'
+  - 'Getting Started with the Notebooks: self-sufficient and can be run independently without needing any other
+    components of this repository.'
+  - 'Getting Started with the Notebooks: 2. CleanSight (Part 2): Large-scale multimodal understanding This notebook
+    is the second part of the CleanSight example application. Whereas Part 1 represents an operational system that
+    ingests and processes bus stop images as they arrive, this notebook focuses on the large-scale AI capabilities
+    available once a large number of images has been coll'
+  - 'Getting Started with the Notebooks: 3. CleanSight (Part 3): Predictions of bus stop related events This notebook
+    is the third part of the CleanSight example application. In this notebook, we''ll explore how advanced time-series
+    predictions can be combined with data produced using multimodal analysis. __Note__ This notebook requires access
+    to the WeatherNext dataset. See the notebook f'
+  - 'Getting Started with the Notebooks: You can run the notebooks in a Vertex AI Workbench instance, in Google
+    Colab Enterprise, or directly'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-to-ai/blob/main/README.md
+  path: README.md
+  blob_sha: b73f8e7014728a06a75adf8d52e556ee2902cdf5
+  retrieved: true
+- type: manifest
+  path: notebooks/pyproject.toml
+  blob_sha: 05305e2953cb0e6b7f3287ce088610dd211a8573
+  retrieved: true
+- type: manifest
+  path: agents/maintenance-scheduler/pyproject.toml
+  blob_sha: 30fe20215fe044f8ab998ffb2a29045b816d267c
+  retrieved: true
+- type: manifest
+  path: agents/maintenance-scheduler/maintenance_explorer/requirements.txt
+  blob_sha: 82f8099b00073bcbf5a63026e7828861591fe2b6
+  retrieved: true
+- type: manifest
+  path: infrastructure/terraform/functions/image-process-invoker/package.json
+  blob_sha: f3696e3f94afdddc53ae5391c6c395a5c2d9098f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 846361
+    Python: 718674
+    HCL: 59558
+    Shell: 4995
+- type: Git tree
+  status: captured
+  sha: c9723a050de561c9b5decd745af6cee337ed2e6e
+  truncated: false
+- type: source_file
+  path: agents/maintenance-scheduler/deployment/deploy.py
+  blob_sha: 2c317bde18592ae16976dc3f3a3fcad4102fd32a
+  retrieved: true
+- type: source_file
+  path: agents/maintenance-scheduler/eval/__init__.py
+  blob_sha: 0a2669d7a25a137ae4164f2460f3c4db756c2e43
+  retrieved: true
+- type: source_file
+  path: agents/maintenance-scheduler/eval/test_eval.py
+  blob_sha: 3c078ead87278c3fa7408ccd11557cc4af07a60e
+  retrieved: true
+- type: source_file
+  path: agents/maintenance-scheduler/maintenance_explorer/__init__.py
+  blob_sha: c48963cdc7bbe0aab7041d0281ca0619aea85bc2
+  retrieved: true

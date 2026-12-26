@@ -1,0 +1,251 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:24:52+00:00'
+evidence_fingerprint: 62405a5c504d34fc14e06251d8da93eb73503f6cc0ef37c8016262f31f89ce75
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/k8s-device-plugin
+  repository_id: 106473613
+  url: https://github.com/NVIDIA/k8s-device-plugin
+  description: NVIDIA device plugin for Kubernetes
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T17:57:31Z'
+  stars: 3948
+  readme_url: https://github.com/NVIDIA/k8s-device-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 260d98d4315d760510018f7e9df0308a58f4a4d6
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - tests/go.mod
+  - deployments/container/Dockerfile
+  - deployments/container/Makefile
+  - deployments/devel/go.mod
+  source_files_inspected:
+  - cmd/config-manager/main.go
+  - cmd/gpu-feature-discovery/main.go
+  - cmd/mps-control-daemon/main.go
+  - cmd/nvidia-device-plugin/main.go
+  repository_tree:
+    status: captured
+    sha: dbc03ab7ab9c91fe58a8c5b322fcf0bcbd825ebe
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'The NVIDIA device plugin for Kubernetes is a Daemonset that allows you to automatically:'
+  why_used: NVIDIA device plugin for Kubernetes
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Mustache
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - cyphar.com/go-pathrs
+    - dario.cat/mergo
+    - filippo.io/edwards25519
+    - github.com/Azure/go-ansiterm
+    - github.com/BurntSushi/toml
+    - github.com/MakeNowJust/heredoc
+    - github.com/Masterminds/goutils
+    - github.com/Masterminds/semver/v3
+    - github.com/Masterminds/sprig/v3
+    - github.com/Masterminds/squirrel
+    - github.com/NVIDIA/go-gpuallocator
+    - github.com/NVIDIA/go-nvlib
+    - github.com/NVIDIA/go-nvml
+    - github.com/NVIDIA/nvidia-container-toolkit
+    - github.com/ProtonMail/go-crypto
+    - github.com/asaskevich/govalidator
+    - github.com/aws/aws-sdk-go
+    - github.com/beorn7/perks
+    - github.com/blang/semver/v4
+    - github.com/boombuler/barcode
+    - github.com/cespare/xxhash/v2
+    - github.com/chai2010/gettext-go
+    - github.com/cloudflare/circl
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/cyphar/filepath-securejoin
+    - github.com/davecgh/go-spew
+    - github.com/dylibso/observe-sdk/go
+    - github.com/emicklei/go-restful/v3
+    - github.com/evanphx/json-patch/v5
+    - github.com/exponent-io/jsonpath
+    - github.com/extism/go-sdk
+    - github.com/fatih/color
+    - github.com/fatih/structs
+    - github.com/fluxcd/cli-utils
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/ghodss/yaml
+    - github.com/go-errors/errors
+    - github.com/go-gorp/gorp/v3
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/go-sql-driver/mysql
+    - github.com/go-task/slim-sprig/v3
+    - github.com/go-viper/mapstructure/v2
+    - github.com/gobwas/glob
+    - github.com/gofrs/flock
+    - github.com/gogo/protobuf
+    - github.com/golang/groupcache
+    - github.com/gonvenience/bunt
+    - github.com/gonvenience/neat
+    - github.com/gonvenience/term
+    - github.com/gonvenience/text
+    - github.com/gonvenience/wrap
+    - github.com/gonvenience/ytbx
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/go-licenses/v2
+    - github.com/google/licenseclassifier/v2
+    - github.com/google/pprof
+    - github.com/google/renameio
+    - github.com/google/uuid
+    - github.com/gorilla/websocket
+    - github.com/gosuri/uitable
+    - github.com/gruntwork-io/go-commons
+    - github.com/gruntwork-io/terratest
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-multierror
+    - github.com/homeport/dyff
+    - github.com/huandu/xstrings
+    - github.com/ianlancetaylor/demangle
+    - github.com/inconshreveable/mousetrap
+    - github.com/jmespath/go-jmespath
+    - github.com/jmoiron/sqlx
+    - github.com/json-iterator/go
+    - github.com/knadh/koanf/maps
+    - github.com/knadh/koanf/providers/file
+    - github.com/knadh/koanf/providers/posflag
+    - github.com/knadh/koanf/providers/structs
+    - github.com/knadh/koanf/v2
+    - github.com/lann/builder
+    - github.com/lann/ps
+    - github.com/lib/pq
+    - github.com/liggitt/tabwriter
+    - github.com/losisin/helm-values-schema-json/v2
+    - github.com/lucasb-eyer/go-colorful
+    - github.com/matryer/moq
+    - github.com/mattn/go-ciede2000
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/mattn/go-runewidth
+    - github.com/mattn/go-zglob
+    - github.com/mitchellh/copystructure
+    - github.com/mitchellh/go-homedir
+    - github.com/mitchellh/go-ps
+    - github.com/mitchellh/go-wordwrap
+    - github.com/mitchellh/hashstructure
+    - github.com/mitchellh/reflectwalk
+    - github.com/mittwald/go-helm-client
+    - github.com/moby/spdystream
+    - github.com/moby/sys/devices
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/config-manager/main.go,
+    cmd/gpu-feature-discovery/main.go, cmd/mps-control-daemon/main.go, cmd/nvidia-device-plugin/main.go'
+  setup_and_usage: []
+  limitations:
+  - 'Known Limitations: - Health checks are not supported on GPUs of the Maxwell architecture or older. The'
+  - 'Known Limitations: plugin still advertises these GPUs to the kubelet, but does not monitor their'
+  - 'Known Limitations: - Ignoring an XID does not guarantee that it cannot mark a GPU unhealthy, and'
+  - 'Known Limitations: setting DP_DISABLE_HEALTHCHECKS is discouraged. The driver reports a single'
+  - 'Known Limitations: recovery action for the whole GPU and does not record which XID caused it. If'
+  - 'Known Limitations: an ignored XID leaves a recovery action in place, the plugin sees that action'
+  - 'Known Limitations: the next time it reads the GPU: at startup, after an XID that is not ignored,'
+  - 'Known Limitations: or during the short period that follows such an XID. The GPU is then marked'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/k8s-device-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 260d98d4315d760510018f7e9df0308a58f4a4d6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: a1e5a1b5deceae0d312a0e353a04fc3fbc2405b7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 8dbbc8457bbe1416e3cfc28010e5959e6123d070
+  retrieved: true
+- type: manifest
+  path: tests/go.mod
+  blob_sha: a42a94e7d10f2943702a58d1cdadfc7973cfb22d
+  retrieved: true
+- type: manifest
+  path: deployments/container/Dockerfile
+  blob_sha: 2aa48d76a8dd4da0fa246b5bf084c39b144aac1d
+  retrieved: true
+- type: manifest
+  path: deployments/container/Makefile
+  blob_sha: 3dab2202ef8c2ebeef00c07e9b4a9f6421eec284
+  retrieved: true
+- type: manifest
+  path: deployments/devel/go.mod
+  blob_sha: 4c0bbbaa0978f04b653ecefc50dc1e719b191a96
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 638424
+    Shell: 32685
+    Makefile: 16180
+    Mustache: 9606
+    Dockerfile: 4084
+- type: Git tree
+  status: captured
+  sha: dbc03ab7ab9c91fe58a8c5b322fcf0bcbd825ebe
+  truncated: false
+- type: source_file
+  path: cmd/config-manager/main.go
+  blob_sha: 8cef51c2ac4fcba91db682fb82765460a67af817
+  retrieved: true
+- type: source_file
+  path: cmd/gpu-feature-discovery/main.go
+  blob_sha: 691cf78332f282434bb1bea2c05b90639054e254
+  retrieved: true
+- type: source_file
+  path: cmd/mps-control-daemon/main.go
+  blob_sha: 28b491ac8602d88bf4ec90bebba6097eb5790c4d
+  retrieved: true
+- type: source_file
+  path: cmd/nvidia-device-plugin/main.go
+  blob_sha: fbe9ddffa3dd175390fe78b2a4134084127f528e
+  retrieved: true

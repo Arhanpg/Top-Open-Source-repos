@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:59+00:00'
+evidence_fingerprint: 0c082da710c09ed493de0edb41d446dbc20ce92e03943e3725907be8c772bc7e
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-science-on-gcp
+  repository_id: 81585547
+  url: https://github.com/GoogleCloudPlatform/data-science-on-gcp
+  description: 'Source code accompanying book: Data Science on the Google Cloud Platform, Valliappa Lakshmanan,
+    O''Reilly 2017'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T21:04:56Z'
+  stars: 1428
+  readme_url: https://github.com/GoogleCloudPlatform/data-science-on-gcp/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c0d4c24a5d4789d4c79b6fff519f66a74f30a61e
+  manifest_paths:
+  - 11_realtime/setup.py
+  - 02_ingest/monthlyupdate/Dockerfile
+  - 02_ingest/monthlyupdate/requirements.txt
+  - 04_streaming/transform/setup.py
+  source_files_inspected:
+  - 02_ingest/monthlyupdate/main.py
+  - 02_ingest/bqload.sh
+  - 02_ingest/download.sh
+  - 02_ingest/ingest.sh
+  repository_tree:
+    status: captured
+    sha: 1a0f8c1e0343e740d310b844ba730a16797b8491
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Source code accompanying book:'
+  why_used: 'Source code accompanying book: Data Science on the Google Cloud Platform, Valliappa Lakshmanan, O''Reilly
+    2017'
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - google-cloud-bigquery
+    - google-cloud-storage
+    - gunicorn
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 02_ingest/monthlyupdate/main.py,
+    02_ingest/bqload.sh, 02_ingest/download.sh, 02_ingest/ingest.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Try out the code on Google Cloud Platform: The code on Qwiklabs (see below) is **continually tested**, and
+    this repo is kept up-to-date.'
+  - 'Try out the code on Google Cloud Platform: If the code doesn''t work for you, I recommend that you try the
+    corresponding Qwiklab lab to see if there is some step that you missed.'
+  - 'Try out the code on Google Cloud Platform: If you still have problems, please leave feedback in Qwiklabs, or
+    file an issue in this repo.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-science-on-gcp/blob/main/README.md
+  path: README.md
+  blob_sha: c0d4c24a5d4789d4c79b6fff519f66a74f30a61e
+  retrieved: true
+- type: manifest
+  path: 11_realtime/setup.py
+  blob_sha: ab4ab3e7031a264b1eca1024e5b1b525f7a63ae2
+  retrieved: true
+- type: manifest
+  path: 02_ingest/monthlyupdate/Dockerfile
+  blob_sha: 2de9219ede816b1f85fa1d8d3056a7c05fb67ab4
+  retrieved: true
+- type: manifest
+  path: 02_ingest/monthlyupdate/requirements.txt
+  blob_sha: 06e68e7a7570b936a8737f126ef967c84f91cf1e
+  retrieved: true
+- type: manifest
+  path: 04_streaming/transform/setup.py
+  blob_sha: 55b61239e8b4681245f87e4f0e993a95646426a1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1503901
+    Python: 134422
+    Shell: 18451
+    Dockerfile: 801
+- type: Git tree
+  status: captured
+  sha: 1a0f8c1e0343e740d310b844ba730a16797b8491
+  truncated: false
+- type: source_file
+  path: 02_ingest/monthlyupdate/main.py
+  blob_sha: cd761f1894c690715da39a1f831aec3abee60eb0
+  retrieved: true
+- type: source_file
+  path: 02_ingest/bqload.sh
+  blob_sha: c60bb6b26e66d6223878bb80a282443374d68bb1
+  retrieved: true
+- type: source_file
+  path: 02_ingest/download.sh
+  blob_sha: daaec3f715da484eeba4f619a8701b60e2871b14
+  retrieved: true
+- type: source_file
+  path: 02_ingest/ingest.sh
+  blob_sha: 3d19005a098b37d955147ba5edbb31d57f286225
+  retrieved: true

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:18+00:00'
+evidence_fingerprint: 6b0f5cddb85496d9a5421cd1087506b3baee26dfeb0872accf28d34b69d1b854
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RSL
+  repository_id: 120963670
+  url: https://github.com/Azure/RSL
+  description: Replicated State Library. RSL is the Azure Paxos implementation which is used by multiple products
+    in Azure and Bing. It provides the traditional Paxos functionality in a real world implementation. RSL includes
+    support for dynamic replica set reconfiguration, including dynamic growth/srinking of the cluster, and also
+    service-healing (replica replacement). RSL automates the durability of the state (by means of both durable journal
+    files, and periodic snapshots). RSL allows multi-rings per process, allowing a single process to be part of
+    multiple rings at the same time. RSL is implemented in C/C++ and provides a C# wrapper that naturally integrates
+    with C# applications. RSL is widely used in Azure for a large number of infrastructure components, ranging from
+    Azure Fabric Controller, to Azure Storage.
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-03-28T16:45:50Z'
+  stars: 86
+  readme_url: https://github.com/Azure/RSL/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 064d7787ac557f8eb4af60d40c123cbd0b9e5497
+  manifest_paths: []
+  source_files_inspected:
+  - src/RSL/UnitTest/RslMigration/TestHarness/main.cpp
+  - src/RSL/UnitTest/RslStateMachine/main.cpp
+  - src/common/src/apdiskio.cpp
+  - src/common/src/apdiskio.h
+  repository_tree:
+    status: captured
+    sha: d6da887470ac9c4a5bf6f2c9b4860582be03aa2b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor
+    License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your
+    contribution. For details, visit https://cla.microsoft.com.
+  why_used: Replicated State Library. RSL is the Azure Paxos implementation which is used by multiple products in
+    Azure and Bing. It provides the traditional Paxos functionality in a real world implementation. RSL includes
+    support for dynamic replica set reconfiguration, including dynamic growth/srinking of the cluster, and also
+    service-healing (replica replacement). RSL automates the durability of the state (by means of both durable journal
+    files, and periodic snapshots). RSL allows multi-rings per process, allowing a single process to be part of
+    multiple rings at the same time. RSL is implemented in C/C++ and provides a C# wrapper that naturally integrates
+    with C# applications. RSL is widely used in Azure for a large number of infrastructure components, ranging from
+    Azure Fabric Controller, to Azure Storage.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - C
+    - C#
+    - PowerShell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/RSL/UnitTest/RslMigration/TestHarness/main.cpp,
+    src/RSL/UnitTest/RslStateMachine/main.cpp, src/common/src/apdiskio.cpp, src/common/src/apdiskio.h'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RSL/blob/master/README.md
+  path: README.md
+  blob_sha: 064d7787ac557f8eb4af60d40c123cbd0b9e5497
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 1531115
+    C: 263984
+    C#: 69357
+    PowerShell: 2817
+- type: Git tree
+  status: captured
+  sha: d6da887470ac9c4a5bf6f2c9b4860582be03aa2b
+  truncated: false
+- type: source_file
+  path: src/RSL/UnitTest/RslMigration/TestHarness/main.cpp
+  blob_sha: 7ce095b7f6667f84a76d62e0e9023d433e372d20
+  retrieved: true
+- type: source_file
+  path: src/RSL/UnitTest/RslStateMachine/main.cpp
+  blob_sha: a843f77c00ede29c65575f9174e47d8d80b342b6
+  retrieved: true
+- type: source_file
+  path: src/common/src/apdiskio.cpp
+  blob_sha: 183b06c2ea021ad81dd1ba0e0cad819991c01844
+  retrieved: true
+- type: source_file
+  path: src/common/src/apdiskio.h
+  blob_sha: 29705a4a4cc0e94792869fecaa04d2eb6105e75d
+  retrieved: true

@@ -1,0 +1,69 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:20:42+00:00'
+evidence_fingerprint: 971784d0fcf43d853e0978e9c2e3ae80a21faa3ecc699640135aac5b2b881d2b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-service-eol-data
+  repository_id: 1372112781
+  url: https://github.com/awslabs/aws-service-eol-data
+  description: 'Machine-readable JSON dataset of AWS service version lifecycle dates (EKS, RDS, Aurora, Lambda,
+    ElastiCache, OpenSearch, MSK, EMR, Amazon MQ, DocumentDB, Bedrock): end of standard support, extended support,
+    and what happens next. Built on the AWS Health Version Catalog API plus documentation-sourced entries, each
+    marked in provenance.'
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-14T23:48:43Z'
+  stars: 32
+  readme_url: https://github.com/awslabs/aws-service-eol-data/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 59ea28a4192090ba3e348869bc2d644e3c1132f5
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 5f934eae23bbd87ab3468a9ec78d420a181e0de9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **NOT AN OFFICIAL AWS API.** This is a community republication of AWS lifecycle data, not an official
+    AWS product, service, or commitment. The dates come from the first-party AWS Health Version Catalog API, plus
+    a small, clearly marked set of entries from official AWS documentation for versions the API does not return
+    yet (provenance.source DOCS_CRAWLED, with the page in provenance.sourceUrl). Each lifecycle event''s behavior.sourceUrl
+    links the official AWS documentation for what happens at that milestone.'
+  why_used: 'Machine-readable JSON dataset of AWS service version lifecycle dates (EKS, RDS, Aurora, Lambda, ElastiCache,
+    OpenSearch, MSK, EMR, Amazon MQ, DocumentDB, Bedrock): end of standard support, extended support, and what happens
+    next. Built on the AWS Health Version Catalog API plus documentation-sourced entries, each marked in provenance.'
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-service-eol-data/blob/main/README.md
+  path: README.md
+  blob_sha: 59ea28a4192090ba3e348869bc2d644e3c1132f5
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: 5f934eae23bbd87ab3468a9ec78d420a181e0de9
+  truncated: false

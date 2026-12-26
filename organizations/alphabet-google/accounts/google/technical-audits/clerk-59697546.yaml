@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:21:22+00:00'
+evidence_fingerprint: ab7d14010f299c270aae318ce66ffe928e3de91e846be6b5bb2ef149c5117555
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clerk
+  repository_id: 59697546
+  url: https://github.com/google/clerk
+  description: Clerk is an open-source IPFIX generator using https://github.com/google/testimony for packet sniffing
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-03T16:46:20Z'
+  stars: 40
+  readme_url: https://github.com/google/clerk/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6c723147c772bd83b805ca2c32dde399f6c86b3e
+  manifest_paths:
+  - Makefile
+  source_files_inspected:
+  - asn_map.cc
+  - asn_map.h
+  - asn_map_test.cc
+  - clerk.cc
+  repository_tree:
+    status: captured
+    sha: c83bf48f96865be54e3b69e117046acbdd46f50a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Clerk is a passive netflow/IPFIX generator designed for high-throughput and testimony-based packet sharing.
+  why_used: Clerk is an open-source IPFIX generator using https://github.com/google/testimony for packet sniffing
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: asn_map.cc, asn_map.h,
+    asn_map_test.cc, clerk.cc'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clerk/blob/master/README.md
+  path: README.md
+  blob_sha: 6c723147c772bd83b805ca2c32dde399f6c86b3e
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 0b677153e8345f283d6062daa6937348de995ee1
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 73565
+    Python: 2120
+    Makefile: 1689
+- type: Git tree
+  status: captured
+  sha: c83bf48f96865be54e3b69e117046acbdd46f50a
+  truncated: false
+- type: source_file
+  path: asn_map.cc
+  blob_sha: 4777301d3d982d6e94c556e15b606cb6e14f55c8
+  retrieved: true
+- type: source_file
+  path: asn_map.h
+  blob_sha: 49766d74f740414019895ee88186010ec5851595
+  retrieved: true
+- type: source_file
+  path: asn_map_test.cc
+  blob_sha: d25cc4d1d379cb0e335e265f727d7ce3b107f39e
+  retrieved: true
+- type: source_file
+  path: clerk.cc
+  blob_sha: bb3c2b692532c3eea21e4f3d81b2d8f6c45888f8
+  retrieved: true

@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:08:07+00:00'
+evidence_fingerprint: f79600e80f0810d37b0d9bb09d9b6e6b4d1ce33fe390340d5a0343d839ea034a
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/icons
+  repository_id: 1337414200
+  url: https://github.com/NVIDIA/icons
+  description: A monorepo publishing official NVIDIA icon packages. They contain SVG assets and dependency-free
+    React components for web and React applications.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T03:44:56Z'
+  stars: 2
+  readme_url: https://github.com/NVIDIA/icons/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a3d9f9decd9c08f2b8fdd00ec84d78c5583bba56
+  manifest_paths:
+  - package.json
+  - packages/gui-icons/package.json
+  - packages/micro-gui-icons/package.json
+  - packages/react-gui-icons/package.json
+  - packages/react-micro-gui-icons/package.json
+  source_files_inspected:
+  - packages/gui-icons/src/index.ts
+  - packages/micro-gui-icons/src/index.ts
+  - packages/react-gui-icons/src/icons/index.ts
+  - packages/react-gui-icons/src/index.ts
+  repository_tree:
+    status: captured
+    sha: 13c9f2300327f239e495afeb9e36bd79965cc7a7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Official NVIDIA GUI icon packages for web and React applications: raw SVG assets, and React components
+    that render via a lightweight sprite-injection runtime. All icon path data ships in the package and is bundled
+    at install time; there is no CDN or web-font dependency at runtime. See Rendering model below for how the React
+    components work and their SSR caveat.'
+  why_used: A monorepo publishing official NVIDIA icon packages. They contain SVG assets and dependency-free React
+    components for web and React applications.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@biomejs/biome'
+    - '@commitlint/cli'
+    - '@commitlint/config-conventional'
+    - '@types/jsdom'
+    - '@types/node'
+    - '@types/react'
+    - '@vitejs/plugin-react'
+    - dom-accessibility-api
+    - husky
+    - jsdom
+    - react
+    - react-dom
+    - tsx
+    - turbo
+    - typescript
+    - vite
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/gui-icons/src/index.ts,
+    packages/micro-gui-icons/src/index.ts, packages/react-gui-icons/src/icons/index.ts, packages/react-gui-icons/src/index.ts'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See SECURITY.md for the vulnerability reporting policy. Please'
+  - 'Security: do not report security issues through public GitHub issues.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/icons/blob/main/README.md
+  path: README.md
+  blob_sha: a3d9f9decd9c08f2b8fdd00ec84d78c5583bba56
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: cf7101eb3c06f42b230c00a4cb9b08a118aaf0fc
+  retrieved: true
+- type: manifest
+  path: packages/gui-icons/package.json
+  blob_sha: 7f3445c2714c3ff042484e4fc2c4a5280b1ee8f8
+  retrieved: true
+- type: manifest
+  path: packages/micro-gui-icons/package.json
+  blob_sha: 37fb050c45dc4610d8398353a9c5abafeebc97bc
+  retrieved: true
+- type: manifest
+  path: packages/react-gui-icons/package.json
+  blob_sha: 6b607b5740697bdfd258378433aaa10f0abdca5a
+  retrieved: true
+- type: manifest
+  path: packages/react-micro-gui-icons/package.json
+  blob_sha: 8589ebfb045cf924b02fa2ba82ffb7b76397c51e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 354915
+    JavaScript: 33859
+- type: Git tree
+  status: captured
+  sha: 13c9f2300327f239e495afeb9e36bd79965cc7a7
+  truncated: false
+- type: source_file
+  path: packages/gui-icons/src/index.ts
+  blob_sha: 87dc58e08c6541dc47878ec43ffe186e740046db
+  retrieved: true
+- type: source_file
+  path: packages/micro-gui-icons/src/index.ts
+  blob_sha: 08184abba7567fb4e7eb1bc5fed44ee136f2fff2
+  retrieved: true
+- type: source_file
+  path: packages/react-gui-icons/src/icons/index.ts
+  blob_sha: 107c55e707c4f1cba0461650db206c382837ddf3
+  retrieved: true
+- type: source_file
+  path: packages/react-gui-icons/src/index.ts
+  blob_sha: 33a9ba8c4859dc2fbfc48b17db8462bcbc875ef0
+  retrieved: true

@@ -1,0 +1,72 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:22:58+00:00'
+evidence_fingerprint: 3ca337650e9b69ac4ad6963091d57026bc14efe5f7c7bc2fc689285756101679
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-table-to-global-table-cfn
+  repository_id: 715831376
+  url: https://github.com/aws-samples/amazon-dynamodb-table-to-global-table-cfn
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-12-05T00:13:12Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-table-to-global-table-cfn/blob/main/README.md
+  readme_path: README.md
+  readme_sha: db2d6af8281f4cca12affe8d0c33814f24c1046e
+  manifest_paths: []
+  source_files_inspected:
+  - cfn-execution.sh
+  repository_tree:
+    status: captured
+    sha: 3b77dbe0d79c6cbbf6f86ed1907a86e60d915fc7
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DynamoDB global tables is a feature that provides fully-managed, multi-active, multi-Region replication,
+    making it easier to build highly available applications. A Regional DynamoDB table is converted to a global
+    table by adding one or more replicas.
+  why_used: DynamoDB global tables is a feature that provides fully-managed, multi-active, multi-Region replication,
+    making it easier to build highly available applications. A Regional DynamoDB table is converted to a global
+    table by adding one or more replicas.
+  core_features: []
+  technology_stack:
+    languages:
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cfn-execution.sh'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-table-to-global-table-cfn/blob/main/README.md
+  path: README.md
+  blob_sha: db2d6af8281f4cca12affe8d0c33814f24c1046e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Shell: 8386
+- type: Git tree
+  status: captured
+  sha: 3b77dbe0d79c6cbbf6f86ed1907a86e60d915fc7
+  truncated: false
+- type: source_file
+  path: cfn-execution.sh
+  blob_sha: 60268a830d2ff29e21c7fe0c1030034e0e2bafee
+  retrieved: true

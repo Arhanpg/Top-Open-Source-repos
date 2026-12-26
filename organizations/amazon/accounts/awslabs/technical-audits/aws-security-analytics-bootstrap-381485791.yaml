@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:06:22+00:00'
+evidence_fingerprint: 6b41fc581de24c84bd43d1421bcd35b76c43aebf98af6327339980e9007285d3
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-security-analytics-bootstrap
+  repository_id: 381485791
+  url: https://github.com/awslabs/aws-security-analytics-bootstrap
+  description: AWS Security Analytics Bootstrap enables customers to perform security investigations on AWS service
+    logs by providing an Amazon Athena analysis environment that's quick to deploy, ready to use, and easy to maintain.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T23:02:59Z'
+  stars: 285
+  readme_url: https://github.com/awslabs/aws-security-analytics-bootstrap/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c534c61743f04162277cfd9b756e8d1246403de2
+  manifest_paths: []
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: d5e8d8eef53c0953a0d78bc90796c455d27338fa
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: AWS Security Analytics Bootstrap enables customers to perform security investigations on AWS service
+    logs by providing an Amazon Athena analysis environment that's quick to deploy, ready to use, and easy to maintain.
+  why_used: AWS Security Analytics Bootstrap enables customers to perform security investigations on AWS service
+    logs by providing an Amazon Athena analysis environment that's quick to deploy, ready to use, and easy to maintain.
+  core_features: []
+  technology_stack:
+    languages: []
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage:
+  - 'Getting Started: The Athena Infrastructure CloudFormation Template will deploy a fully functional security
+    analytics environment including:'
+  - 'Getting Started: **Athena Workgroup** | - Configured to provide encrypted output to a specified S3 location
+    - Includes pre-configured demo queries as Named Queries'
+  - 'Getting Started: **Glue Database** | - Contains associated Glue Tables'
+  - 'Getting Started: **Glue Tables** | Standardized table schemas with dynamic partitions for account, region,
+    and date for: - CloudTrail Logs - VPC Flow Logs - Route53 DNS Resolver Logs'
+  - 'Getting Started: **Deployment time:** ~10 minutes'
+  - 'Getting Started: Comments are provided in the CloudFormation Parameters section to assist with the parameters
+    required for deployment, and a detailed walk-through of the deployment process is provided in the AWS Security
+    Analytics Bootstrap Deployment Guide.'
+  limitations:
+  - 'AWS Security Analytics Bootstrap: AWS Security Analytics Bootstrap enables customers to perform security investigations
+    on AWS service logs by providing an Amazon Athena analysis environment that''s quick to deploy, ready to use,
+    and easy to maintain.'
+  - 'AWS Security Analytics Bootstrap: If you''re ready to deploy Athena Analytics Bootstrap, jump directly to Deploying
+    AWS Security Analytics Bootstrap'
+  - 'AWS Security Analytics Bootstrap Use Cases: AWS Security Analytics Bootstrap is for Amazon Web Services (AWS)
+    customers who need a quick method to setup Athena and perform investigations on AWS service logs archived in
+    Amazon S3 buckets.'
+  - 'AWS Security Analytics Bootstrap Use Cases: AWS Security Analytics Bootstrap is designed to be ready to use
+    for common security investigation use-cases, quick to deploy, and easy to maintain. AWS Security Analytics Bootstrap
+    provides AWS CloudFormation templates to quickly create a fully configured Athena analysis environment including
+    an Amazon Athena Workgroup, AWS Glue Databases, AWS Glue'
+  - 'Common Use Cases for AWS Security Analytics Bootstrap are When AWS Customers:: - Want to search AWS service
+    logs natively in AWS'
+  - 'Common Use Cases for AWS Security Analytics Bootstrap are When AWS Customers:: - Currently have no SIEM available/accessible'
+  - 'Common Use Cases for AWS Security Analytics Bootstrap are When AWS Customers:: - Need to search logs beyond
+    SIEM retention period'
+  - 'Common Use Cases for AWS Security Analytics Bootstrap are When AWS Customers:: - Don''t have the required AWS
+    service logs indexed in the SIEM'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-security-analytics-bootstrap/blob/main/README.md
+  path: README.md
+  blob_sha: c534c61743f04162277cfd9b756e8d1246403de2
+  retrieved: true
+- type: GitHub Languages API
+  values: {}
+- type: Git tree
+  status: captured
+  sha: d5e8d8eef53c0953a0d78bc90796c455d27338fa
+  truncated: false

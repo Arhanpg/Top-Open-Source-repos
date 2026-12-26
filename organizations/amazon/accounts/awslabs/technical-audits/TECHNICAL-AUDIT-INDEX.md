@@ -1,10 +1,10 @@
 # Technical audits — awslabs
 
-Updated: 2026-12-26T09:17:43+00:00
+Updated: 2026-12-26T19:26:25+00:00
 
 ## Status counts
 
-- evidence_only: 463
+- evidence_only: 485
 
 ## Repository dossiers
 
@@ -441,6 +441,28 @@ Updated: 2026-12-26T09:17:43+00:00
 | aws-sdk-js-find-v2-1116601714 | evidence_only | [aws-sdk-js-find-v2-1116601714.md](aws-sdk-js-find-v2-1116601714.md) | [aws-sdk-js-find-v2-1116601714.yaml](aws-sdk-js-find-v2-1116601714.yaml) |
 | aws-sdk-net-samples-39041757 | evidence_only | [aws-sdk-net-samples-39041757.md](aws-sdk-net-samples-39041757.md) | [aws-sdk-net-samples-39041757.yaml](aws-sdk-net-samples-39041757.yaml) |
 | aws-sdk-php-resources-27793122 | evidence_only | [aws-sdk-php-resources-27793122.md](aws-sdk-php-resources-27793122.md) | [aws-sdk-php-resources-27793122.yaml](aws-sdk-php-resources-27793122.yaml) |
+| aws-sdk-python-signers-795670386 | evidence_only | [aws-sdk-python-signers-795670386.md](aws-sdk-python-signers-795670386.md) | [aws-sdk-python-signers-795670386.yaml](aws-sdk-python-signers-795670386.yaml) |
+| aws-sdk-rust-357284448 | evidence_only | [aws-sdk-rust-357284448.md](aws-sdk-rust-357284448.md) | [aws-sdk-rust-357284448.yaml](aws-sdk-rust-357284448.yaml) |
+| aws-sdk-swift-278475105 | evidence_only | [aws-sdk-swift-278475105.md](aws-sdk-swift-278475105.md) | [aws-sdk-swift-278475105.yaml](aws-sdk-swift-278475105.yaml) |
+| aws-sdk-v3-js-proxy-373594007 | evidence_only | [aws-sdk-v3-js-proxy-373594007.md](aws-sdk-v3-js-proxy-373594007.md) | [aws-sdk-v3-js-proxy-373594007.yaml](aws-sdk-v3-js-proxy-373594007.yaml) |
+| aws-sdlc-controltower-extension-337478760 | evidence_only | [aws-sdlc-controltower-extension-337478760.md](aws-sdlc-controltower-extension-337478760.md) | [aws-sdlc-controltower-extension-337478760.yaml](aws-sdlc-controltower-extension-337478760.yaml) |
+| aws-security-analytics-bootstrap-381485791 | evidence_only | [aws-security-analytics-bootstrap-381485791.md](aws-security-analytics-bootstrap-381485791.md) | [aws-security-analytics-bootstrap-381485791.yaml](aws-security-analytics-bootstrap-381485791.yaml) |
+| aws-security-assessment-solution-281226758 | evidence_only | [aws-security-assessment-solution-281226758.md](aws-security-assessment-solution-281226758.md) | [aws-security-assessment-solution-281226758.yaml](aws-security-assessment-solution-281226758.yaml) |
+| aws-security-automation-53611430 | evidence_only | [aws-security-automation-53611430.md](aws-security-automation-53611430.md) | [aws-security-automation-53611430.yaml](aws-security-automation-53611430.yaml) |
+| aws-securityhub-multiaccount-scripts-159429673 | evidence_only | [aws-securityhub-multiaccount-scripts-159429673.md](aws-securityhub-multiaccount-scripts-159429673.md) | [aws-securityhub-multiaccount-scripts-159429673.yaml](aws-securityhub-multiaccount-scripts-159429673.yaml) |
+| aws-serverless-financial-functions-126059403 | evidence_only | [aws-serverless-financial-functions-126059403.md](aws-serverless-financial-functions-126059403.md) | [aws-serverless-financial-functions-126059403.yaml](aws-serverless-financial-functions-126059403.yaml) |
+| aws-serverless-metrics-publisher-137280853 | evidence_only | [aws-serverless-metrics-publisher-137280853.md](aws-serverless-metrics-publisher-137280853.md) | [aws-serverless-metrics-publisher-137280853.yaml](aws-serverless-metrics-publisher-137280853.yaml) |
+| aws-serverless-prometheus-push-gateway-683098084 | evidence_only | [aws-serverless-prometheus-push-gateway-683098084.md](aws-serverless-prometheus-push-gateway-683098084.md) | [aws-serverless-prometheus-push-gateway-683098084.yaml](aws-serverless-prometheus-push-gateway-683098084.yaml) |
+| aws-serverless-twitter-event-source-123649619 | evidence_only | [aws-serverless-twitter-event-source-123649619.md](aws-serverless-twitter-event-source-123649619.md) | [aws-serverless-twitter-event-source-123649619.yaml](aws-serverless-twitter-event-source-123649619.yaml) |
+| aws-service-catalog-enforce-template-constraints-100397652 | evidence_only | [aws-service-catalog-enforce-template-constraints-100397652.md](aws-service-catalog-enforce-template-constraints-100397652.md) | [aws-service-catalog-enforce-template-constraints-100397652.yaml](aws-service-catalog-enforce-template-constraints-100397652.yaml) |
+| aws-service-catalog-factory-180665776 | evidence_only | [aws-service-catalog-factory-180665776.md](aws-service-catalog-factory-180665776.md) | [aws-service-catalog-factory-180665776.yaml](aws-service-catalog-factory-180665776.yaml) |
+| aws-service-catalog-products-187069705 | evidence_only | [aws-service-catalog-products-187069705.md](aws-service-catalog-products-187069705.md) | [aws-service-catalog-products-187069705.yaml](aws-service-catalog-products-187069705.yaml) |
+| aws-service-catalog-puppet-180656533 | evidence_only | [aws-service-catalog-puppet-180656533.md](aws-service-catalog-puppet-180656533.md) | [aws-service-catalog-puppet-180656533.yaml](aws-service-catalog-puppet-180656533.yaml) |
+| aws-service-eol-data-1372112781 | evidence_only | [aws-service-eol-data-1372112781.md](aws-service-eol-data-1372112781.md) | [aws-service-eol-data-1372112781.yaml](aws-service-eol-data-1372112781.yaml) |
+| aws-service-extended-support-pricing-1370832848 | evidence_only | [aws-service-extended-support-pricing-1370832848.md](aws-service-extended-support-pricing-1370832848.md) | [aws-service-extended-support-pricing-1370832848.yaml](aws-service-extended-support-pricing-1370832848.yaml) |
+| aws-servicebroker-125404208 | evidence_only | [aws-servicebroker-125404208.md](aws-servicebroker-125404208.md) | [aws-servicebroker-125404208.yaml](aws-servicebroker-125404208.yaml) |
+| aws-servicebroker-documentation-111019740 | evidence_only | [aws-servicebroker-documentation-111019740.md](aws-servicebroker-documentation-111019740.md) | [aws-servicebroker-documentation-111019740.yaml](aws-servicebroker-documentation-111019740.yaml) |
+| aws-servicebroker-redshift-111019104 | evidence_only | [aws-servicebroker-redshift-111019104.md](aws-servicebroker-redshift-111019104.md) | [aws-servicebroker-redshift-111019104.yaml](aws-servicebroker-redshift-111019104.yaml) |
 | awscodepipeline-jenkins-awscodedeploy-windows-38643531 | evidence_only | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.md](awscodepipeline-jenkins-awscodedeploy-windows-38643531.md) | [awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml](awscodepipeline-jenkins-awscodedeploy-windows-38643531.yaml) |
 | chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204 | evidence_only | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.md) | [chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml](chatbot-to-help-security-teams-perform-vulnerability-assessments-911790204.yaml) |
 | clear-1200842024 | evidence_only | [clear-1200842024.md](clear-1200842024.md) | [clear-1200842024.yaml](clear-1200842024.yaml) |

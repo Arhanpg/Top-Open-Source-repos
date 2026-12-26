@@ -1,0 +1,164 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:05:19+00:00'
+evidence_fingerprint: ff9d3d4a53c2941dd8491fa6b66de06039615510f6c785bc59493aa7a7b68238
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RAI-vNext-Preview
+  repository_id: 423494912
+  url: https://github.com/Azure/RAI-vNext-Preview
+  description: A Repository for the public preview of Responsible AI in AML vNext
+  default_branch: main
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-11T20:49:10Z'
+  stars: 11
+  readme_url: https://github.com/Azure/RAI-vNext-Preview/blob/main/README.md
+  readme_path: README.md
+  readme_sha: c5a015c63398903b55370c5e3ad430437bfd00b1
+  manifest_paths:
+  - requirements.txt
+  - src/responsibleai/docker_env/Dockerfile
+  source_files_inspected:
+  - single-rai-job/src/run_rai.py
+  - src/responsibleai/docker_env/patch_mlflow_sklearn.py
+  - src/responsibleai/rai_analyse/_score_card/_rai_insight_data.py
+  - src/responsibleai/rai_analyse/_score_card/classification_components.py
+  repository_tree:
+    status: captured
+    sha: f970243978f813133e5787e8766bdbfdfbe2998a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the public preview for the new Responsible AI dashboard in Azure Machine Learning (AzureML)
+    SDK/CLIv2 and studio. The following is a guide for you to onboard to the new capabilities. For questions, please
+    contact mithigpe@microsoft.com. Visit the Microsoft how-to docs relating to this repo.
+  why_used: A Repository for the public preview of Responsible AI in AML vNext
+  core_features:
+  - name: Setting your global data cohort to any cohort of interest will update the error tree instead of disabling
+      it.
+    description: Setting your global data cohort to any cohort of interest will update the error tree instead of
+      disabling it.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: Selecting other error or performance metrics is supported.
+    description: Selecting other error or performance metrics is supported.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: Selecting any subset of features for training the error tree map is supported.
+    description: Selecting any subset of features for training the error tree map is supported.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: Changing the minimum number of samples required per leaf node and error tree depth is supported.
+    description: Changing the minimum number of samples required per leaf node and error tree depth is supported.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: Dynamically updating the heatmap for up to two features is supported.
+    description: Dynamically updating the heatmap for up to two features is supported.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: An individual conditional expectation (ICE) plot in the individual feature importance tab is supported.
+    description: An individual conditional expectation (ICE) plot in the individual feature importance tab is supported.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: Generating a new what-if counterfactual datapoint to understand the minimum change required for a desired
+      outcome is supported.
+    description: Generating a new what-if counterfactual datapoint to understand the minimum change required for
+      a desired outcome is supported.
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  - name: Selecting any individual datapoint, perturbing its treatment features, and seeing the expected causal
+      outcome of causal what-if is supported (only for regressio
+    description: Selecting any individual datapoint, perturbing its treatment features, and seeing the expected
+      causal outcome of causal what-if is supported (only for regression ML scenarios).
+    evidence:
+    - README.md#Accessing full functionality with a connected compute resource in Azure ML studio
+  technology_stack:
+    languages:
+    - Python
+    - PowerShell
+    - Dockerfile
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - azure-ai-ml
+    - azure-common
+    - azureml_dataprep
+    - azureml_dataprep_rslex
+    - jupyter
+    - mltable
+    - numpy
+    - pandas
+    - pyarrow
+    - raiwidgets
+    - responsibleai
+    - shap
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: single-rai-job/src/run_rai.py,
+    src/responsibleai/docker_env/patch_mlflow_sklearn.py, src/responsibleai/rai_analyse/_score_card/_rai_insight_data.py,
+    src/responsibleai/rai_analyse/_score_card/classification_components.py'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: The current set of components have a number of limitations on their use:'
+  - 'Limitations: - All models must be in registered in AzureML in MLFlow format with an sklearn flavour'
+  - 'Limitations: - The models must be loadable in the component environment'
+  - 'Limitations: - The models must be pickleable'
+  - 'Limitations: - The models must be supplied to the RAI components using the ''Fetch Registered Model'' component
+    which we provide. We plan to switch to the new AzureML ''model-as-input'' feature in the near future'
+  - 'Limitations: - The dataset inputs must be pandas DataFrames in Parquet format. We plan to start using AzureML''s
+    new MLTable feature in the near future'
+  - 'Limitations: - A model must still be supplied even if only a causal analysis of the data is performed. The
+    DummyClassifier and DummyRegressor estimators from SciKit-Learn can be used for this purpose'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RAI-vNext-Preview/blob/main/README.md
+  path: README.md
+  blob_sha: c5a015c63398903b55370c5e3ad430437bfd00b1
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 434c5d4cc3da300eef8d1785aa5540ddede36f10
+  retrieved: true
+- type: manifest
+  path: src/responsibleai/docker_env/Dockerfile
+  blob_sha: b1c430d19b11aee36a1ec4d2afc2565c3ec7ff10
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 275028
+    PowerShell: 17872
+    Dockerfile: 3408
+    Shell: 1222
+- type: Git tree
+  status: captured
+  sha: f970243978f813133e5787e8766bdbfdfbe2998a
+  truncated: false
+- type: source_file
+  path: single-rai-job/src/run_rai.py
+  blob_sha: 1a9ad66d6aeb8db16cdc45d370732c1e5670d010
+  retrieved: true
+- type: source_file
+  path: src/responsibleai/docker_env/patch_mlflow_sklearn.py
+  blob_sha: 202a81ce68b50b8e4acc13b3ffdb4704eba8d0ab
+  retrieved: true
+- type: source_file
+  path: src/responsibleai/rai_analyse/_score_card/_rai_insight_data.py
+  blob_sha: 5e96a501cdc5068dfca88861d774286eb43cc902
+  retrieved: true
+- type: source_file
+  path: src/responsibleai/rai_analyse/_score_card/classification_components.py
+  blob_sha: cee17069842ea151bdabe052eedc4948a1e70c5a
+  retrieved: true

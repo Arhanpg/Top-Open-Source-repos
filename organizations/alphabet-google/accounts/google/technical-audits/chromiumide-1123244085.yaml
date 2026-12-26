@@ -1,0 +1,161 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:09:27+00:00'
+evidence_fingerprint: 568cd424b6a889efb23aa313d79e0edbd371388566d9ccbeb16491182e53c9c8
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chromiumide
+  repository_id: 1123244085
+  url: https://github.com/google/chromiumide
+  description: Chromium(OS) Development in Visual Studio Code
+  default_branch: main
+  license_spdx: BSD-3-Clause
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-07T03:41:59Z'
+  stars: 7
+  readme_url: https://github.com/google/chromiumide/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5aae381b9dc66c4858861aa004e94d971a27e15b
+  manifest_paths:
+  - package.json
+  - server/package.json
+  - third_party/java-language-server/pom.xml
+  - third_party/java-language-server/src/test/examples/maven-project/pom.xml
+  source_files_inspected:
+  - server/ebuild_lsp/index.ts
+  - shared/app/common/chromiumos/board_or_host/index.ts
+  - shared/app/features/cros_format/index.ts
+  - shared/app/features/lint/index.ts
+  repository_tree:
+    status: captured
+    sha: 670c029081acd7ca8542d540b093b4beeba3e707
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This VSCode extension is designed to make Chromium/ChromiumOS development easier and faster by anchoring
+    core tools in one place, and making them discoverable and easy to use.
+  why_used: Chromium(OS) Development in Visual Studio Code
+  core_features:
+  - name: Autocompletion, x-ref searching, and symbol definition for C++
+    description: Autocompletion, x-ref searching, and symbol definition for C++
+    evidence:
+    - README.md#Features
+  - name: Linting (C++, Python, Shell, GN)
+    description: Linting (C++, Python, Shell, GN)
+    evidence:
+    - README.md#Features
+  - name: Device management (SSH, VNC)
+    description: Device management (SSH, VNC)
+    evidence:
+    - README.md#Features
+  - name: Boards and packages viewer
+    description: Boards and packages viewer
+    evidence:
+    - README.md#Features
+  - name: Code Search integration
+    description: Code Search integration
+    evidence:
+    - README.md#Features
+  - name: Integrated short links support (Click to open)
+    description: Integrated short links support (Click to open)
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Shell
+    - Python
+    - CSS
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - example-project
+    - gson
+    - hamcrest-all
+    - javac-services
+    - jmh-core
+    - jmh-generator-annprocess
+    - junit
+    - maven-clean-plugin
+    - maven-compiler-plugin
+    - maven-dependency-plugin
+    - maven-deploy-plugin
+    - maven-enforcer-plugin
+    - maven-install-plugin
+    - maven-jar-plugin
+    - maven-resources-plugin
+    - maven-site-plugin
+    - maven-surefire-plugin
+    - protobuf-java
+    - vscode-languageserver
+    - vscode-languageserver-textdocument
+    - vscode-uri
+    build_and_package_tools:
+    - npm-compatible manifest
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: server/ebuild_lsp/index.ts,
+    shared/app/common/chromiumos/board_or_host/index.ts, shared/app/features/cros_format/index.ts, shared/app/features/lint/index.ts'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chromiumide/blob/main/README.md
+  path: README.md
+  blob_sha: 5aae381b9dc66c4858861aa004e94d971a27e15b
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 2240993b164c6b986f6569eaf6a2cb6a6d5752eb
+  retrieved: true
+- type: manifest
+  path: server/package.json
+  blob_sha: 447286a84bc791d01b2ddffb7d5acd234144f66f
+  retrieved: true
+- type: manifest
+  path: third_party/java-language-server/pom.xml
+  blob_sha: a448b270b1643daa7bd77f927c3e32cbb640c8be
+  retrieved: true
+- type: manifest
+  path: third_party/java-language-server/src/test/examples/maven-project/pom.xml
+  blob_sha: 86a611157ff66520337a6cac9300d59834f0eb0c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 2146652
+    JavaScript: 8784
+    Shell: 3365
+    Python: 1547
+    CSS: 739
+    HTML: 675
+- type: Git tree
+  status: captured
+  sha: 670c029081acd7ca8542d540b093b4beeba3e707
+  truncated: false
+- type: source_file
+  path: server/ebuild_lsp/index.ts
+  blob_sha: eca7dc033f993f31b96d8ed965ce78814da0a905
+  retrieved: true
+- type: source_file
+  path: shared/app/common/chromiumos/board_or_host/index.ts
+  blob_sha: 471aac2b367783c59d0c713a2e1139981b65ce9d
+  retrieved: true
+- type: source_file
+  path: shared/app/features/cros_format/index.ts
+  blob_sha: 8dff5303bddd09f27ea62ea2aebb009fb5e4d25d
+  retrieved: true
+- type: source_file
+  path: shared/app/features/lint/index.ts
+  blob_sha: 59715d5bac7663fcb05cb1625dee087e1b0664f2
+  retrieved: true

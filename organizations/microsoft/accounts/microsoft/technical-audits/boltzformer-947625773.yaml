@@ -1,0 +1,128 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:20:59+00:00'
+evidence_fingerprint: 60218a26671c89acd5bebaf3d7bb1cf80c5251acdffc5bb9ac3f3be43ad409ac
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BoltzFormer
+  repository_id: 947625773
+  url: https://github.com/microsoft/BoltzFormer
+  description: Boltzmann Attention Sampling for Image Analysis with Small Objects
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-10T12:50:51Z'
+  stars: 39
+  readme_url: https://github.com/microsoft/BoltzFormer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 426ac00f32d356b56011c9ca3154dcdfb18df3cc
+  manifest_paths:
+  - assets/requirements.txt
+  - modeling/pixel_decoder/ops/setup.py
+  source_files_inspected:
+  - modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.cpp
+  - modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.h
+  - modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.h
+  - modeling/pixel_decoder/ops/src/ms_deform_attn.h
+  repository_tree:
+    status: captured
+    sha: 295585dd845d0e7a197bc59c38e311476ad82229
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Theodore Zhao*, Sid Kiblawi*, Naoto Usuyama, Ho Hin Lee, Sam Preston, Hoifung Poon, Mu Wei‡
+  why_used: Boltzmann Attention Sampling for Image Analysis with Small Objects
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Cuda
+    - C++
+    - Jupyter Notebook
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - deepspeed
+    - hydra-core
+    - kornia
+    - lightning
+    - ninja
+    - numpy
+    - open-clip-torch
+    - opencv-python
+    - packaging
+    - pandas
+    - python-dotenv
+    - scikit-learn
+    - sentencepiece
+    - setuptools
+    - timm
+    - torch
+    - torchaudio
+    - torchvision
+    - transformers
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.cpp,
+    modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.h, modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.h,
+    modeling/pixel_decoder/ops/src/ms_deform_attn.h'
+  setup_and_usage:
+  - 'Installation: git clone https://github.com/microsoft/BoltzFormer.git'
+  - 'Example Usage: We provide the basic model forward pass usage below. We will release the associated training
+    and evaluation framework soon.'
+  - 'Example Usage: from PIL import Image'
+  - 'Example Usage: from hydra import compose'
+  - 'Example Usage: from hydra.core.global_hydra import GlobalHydra'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BoltzFormer/blob/main/README.md
+  path: README.md
+  blob_sha: 426ac00f32d356b56011c9ca3154dcdfb18df3cc
+  retrieved: true
+- type: manifest
+  path: assets/requirements.txt
+  blob_sha: d7d52b566d4d9d9543ce6db8faf97b1739bf34a7
+  retrieved: true
+- type: manifest
+  path: modeling/pixel_decoder/ops/setup.py
+  blob_sha: 3b57ad313ac8f9b6586892142da8ba943e516cec
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 298289
+    Cuda: 62296
+    C++: 6887
+    Jupyter Notebook: 4605
+    Shell: 729
+- type: Git tree
+  status: captured
+  sha: 295585dd845d0e7a197bc59c38e311476ad82229
+  truncated: false
+- type: source_file
+  path: modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.cpp
+  blob_sha: 48757e2b0156b2c1513b615d2a17e5aee5172ae7
+  retrieved: true
+- type: source_file
+  path: modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.h
+  blob_sha: 51bb27e9ee828f967e8aa854c2d55574040c6d7e
+  retrieved: true
+- type: source_file
+  path: modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.h
+  blob_sha: 4f0658e8668a11f0e7d71deff9adac71884f2e87
+  retrieved: true
+- type: source_file
+  path: modeling/pixel_decoder/ops/src/ms_deform_attn.h
+  blob_sha: 2f80a1b294c55b37d13bb3558ff7aeadba3b37de
+  retrieved: true

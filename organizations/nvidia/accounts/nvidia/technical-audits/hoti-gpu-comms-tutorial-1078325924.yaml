@@ -1,0 +1,125 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:03:19+00:00'
+evidence_fingerprint: 67076d321e28813dd181ed1aba3e23880b6fa448802827851511e649321905ae
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/hoti-gpu-comms-tutorial
+  repository_id: 1078325924
+  url: https://github.com/NVIDIA/hoti-gpu-comms-tutorial
+  description: Tutorial Exercises and Code for GPU Communications Tutorial at HOT Interconnects 2026
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-09-28T21:55:36Z'
+  stars: 52
+  readme_url: https://github.com/NVIDIA/hoti-gpu-comms-tutorial/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 606b074f36a4f15cf6f0b295436dd33e4003b6c0
+  manifest_paths:
+  - 00-hello-world/Makefile
+  - 05-nccl-device-apis/Makefile
+  - 09-alltoallv/Makefile
+  - 10-monte-carlo/Makefile
+  - 01-nccl-host-apis/01-send-recv-on-stream/Makefile
+  - 01-nccl-host-apis/02-allreduce-on-stream/Makefile
+  source_files_inspected:
+  - 01-nccl-host-apis/01-send-recv-on-stream/send_recv_on_stream.c
+  - 01-nccl-host-apis/01-send-recv-on-stream/send_recv_on_stream_SOLVED.c
+  - 01-nccl-host-apis/02-allreduce-on-stream/allreduce_on_stream.c
+  - 01-nccl-host-apis/02-allreduce-on-stream/allreduce_on_stream_SOLVED.c
+  repository_tree:
+    status: captured
+    sha: 76d32ca608ed0bdb08334b9853eee51bd283fdc9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the hands-on exercises for the HOTI 2026 GPU communications tutorial. The labs
+    cover NCCL and NVSHMEM, from host-launched operations through device APIs, Python bindings, and fused applications.
+  why_used: Tutorial Exercises and Code for GPU Communications Tutorial at HOT Interconnects 2026
+  core_features: []
+  technology_stack:
+    languages:
+    - Cuda
+    - Python
+    - C++
+    - Makefile
+    - C
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: 01-nccl-host-apis/01-send-recv-on-stream/send_recv_on_stream.c,
+    01-nccl-host-apis/01-send-recv-on-stream/send_recv_on_stream_SOLVED.c, 01-nccl-host-apis/02-allreduce-on-stream/allreduce_on_stream.c,
+    01-nccl-host-apis/02-allreduce-on-stream/allreduce_on_stream_SOLVED.c'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/hoti-gpu-comms-tutorial/blob/main/README.md
+  path: README.md
+  blob_sha: 606b074f36a4f15cf6f0b295436dd33e4003b6c0
+  retrieved: true
+- type: manifest
+  path: 00-hello-world/Makefile
+  blob_sha: 1322aebf08961d8ec7a64b998e120e4826410df7
+  retrieved: true
+- type: manifest
+  path: 05-nccl-device-apis/Makefile
+  blob_sha: 1b342876f7535fcee2869b182ea38a3d701829bc
+  retrieved: true
+- type: manifest
+  path: 09-alltoallv/Makefile
+  blob_sha: a9ac60b94b0fb90712abddb505a1a2960c8d088e
+  retrieved: true
+- type: manifest
+  path: 10-monte-carlo/Makefile
+  blob_sha: e65d6ed694e541d300208801c0bc0aeaac936d53
+  retrieved: true
+- type: manifest
+  path: 01-nccl-host-apis/01-send-recv-on-stream/Makefile
+  blob_sha: f9325a7aaab3db1c8ddd983740aaf100946e8903
+  retrieved: true
+- type: manifest
+  path: 01-nccl-host-apis/02-allreduce-on-stream/Makefile
+  blob_sha: 06cd1107ad5155e66f2517394413d601fe9a86c4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Cuda: 303696
+    Python: 94926
+    C++: 74225
+    Makefile: 31892
+    C: 21677
+    Shell: 1221
+- type: Git tree
+  status: captured
+  sha: 76d32ca608ed0bdb08334b9853eee51bd283fdc9
+  truncated: false
+- type: source_file
+  path: 01-nccl-host-apis/01-send-recv-on-stream/send_recv_on_stream.c
+  blob_sha: 8a6118fac9dcfaa7dc2e9029fcfbcca726d7ee8a
+  retrieved: true
+- type: source_file
+  path: 01-nccl-host-apis/01-send-recv-on-stream/send_recv_on_stream_SOLVED.c
+  blob_sha: 1ecbb03fe5cad0767f0524c71e06d743bcb1e427
+  retrieved: true
+- type: source_file
+  path: 01-nccl-host-apis/02-allreduce-on-stream/allreduce_on_stream.c
+  blob_sha: a10ee4b977678ae7826024241160096efa8ca417
+  retrieved: true
+- type: source_file
+  path: 01-nccl-host-apis/02-allreduce-on-stream/allreduce_on_stream_SOLVED.c
+  blob_sha: 453493e2bfa8150961852379d477603b2547cf67
+  retrieved: true

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:15:47+00:00'
+evidence_fingerprint: c8c4ff817dabaa561a13292b036d5cb28ffaafcf99eefcce1f19c66dab077643
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-pitr-table-sync
+  repository_id: 553298967
+  url: https://github.com/aws-samples/amazon-dynamodb-pitr-table-sync
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-04-25T06:32:55Z'
+  stars: 2
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-pitr-table-sync/blob/main/README.md
+  readme_path: README.md
+  readme_sha: ed1f7437bc637bfaf8f771c1edee4e1e0dcbb9cd
+  manifest_paths:
+  - src/requirements.txt
+  - tests/requirements.txt
+  source_files_inspected:
+  - src/table_sync/app.py
+  repository_tree:
+    status: captured
+    sha: e7fbbfb46a2aa394926aa4c6eb283cc012efb0ec
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This serverless application deploys an AWS lambda function that reacts on a PointInTimeRecovery Amazon
+    DynamoDB event and clones the settings on the target Amazon DynamoDB table such that source and target table
+    have the same settings.
+  why_used: This serverless application deploys an AWS lambda function that reacts on a PointInTimeRecovery Amazon
+    DynamoDB event and clones the settings on the target Amazon DynamoDB table such that source and target table
+    have the same settings.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-lambda-powertools
+    - aws-xray-sdk
+    - boto3
+    - mock
+    - pydantic
+    - pytest
+    - pytest-mock
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/table_sync/app.py,
+    src/__init__.py, src/model/__init__.py, src/model/aws/__init__.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security: Please update Pydantic, boto3, aws-lambda-powertools as and when updates are available.'
+  - 'Security: Alternatively, you can use pip-audit to detect any vulnerabilities.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-pitr-table-sync/blob/main/README.md
+  path: README.md
+  blob_sha: ed1f7437bc637bfaf8f771c1edee4e1e0dcbb9cd
+  retrieved: true
+- type: manifest
+  path: src/requirements.txt
+  blob_sha: 268be4aed6c634e6fed7a0fff3862dd5f23e5273
+  retrieved: true
+- type: manifest
+  path: tests/requirements.txt
+  blob_sha: 57beb9f5dd8387d00139913576cbf780808b1498
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 154570
+- type: Git tree
+  status: captured
+  sha: e7fbbfb46a2aa394926aa4c6eb283cc012efb0ec
+  truncated: false
+- type: source_file
+  path: src/table_sync/app.py
+  blob_sha: 6ccf9716001014fb5a46b2517f2d7894089e8e61
+  retrieved: true
+- type: source_file
+  path: src/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/model/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: src/model/aws/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false

@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:13:23+00:00'
+evidence_fingerprint: 407f8b3c1e6b4883f922b5049bed6e6ac9897424298c2a75c678bf12373a8b8c
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-labs
+  repository_id: 233690414
+  url: https://github.com/aws-samples/amazon-dynamodb-labs
+  description: Hands on workshop and design scenarios for Amazon DynamoDB
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-08-19T18:12:38Z'
+  stars: 169
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-labs/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a1d90444aaa5f8375fdb8ab50d9d9e539a4b12aa
+  manifest_paths:
+  - design-patterns/requirements.txt
+  - global-serverless/global-serverless/requirements.txt
+  source_files_inspected:
+  - global-serverless/global-serverless/app.py
+  - global-serverless/web/index.js
+  - .github/scripts/build-assets.py
+  - design-patterns/cloudformation/UserDataC9.sh
+  repository_tree:
+    status: captured
+    sha: 3b1a681d14aec4703d6752889a4b11f241312e51
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The repo for https://catalog.workshops.aws/dynamodb-labs/en-US , formerly https://amazon-dynamodb-labs.com
+  why_used: Hands on workshop and design scenarios for Amazon DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - Python
+    - HTML
+    - CSS
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - awscli
+    - boto3
+    - chalice
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: global-serverless/global-serverless/app.py,
+    global-serverless/web/index.js, .github/scripts/build-assets.py, design-patterns/cloudformation/UserDataC9.sh'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-labs/blob/master/README.md
+  path: README.md
+  blob_sha: a1d90444aaa5f8375fdb8ab50d9d9e539a4b12aa
+  retrieved: true
+- type: manifest
+  path: design-patterns/requirements.txt
+  blob_sha: a67071da5007e0a32799c5aac696fbfc657ca079
+  retrieved: true
+- type: manifest
+  path: global-serverless/global-serverless/requirements.txt
+  blob_sha: 58608b6a8aeee2d17edd800b91510aee102669c7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 134879
+    Python: 106965
+    HTML: 45010
+    CSS: 37650
+    Shell: 8645
+- type: Git tree
+  status: captured
+  sha: 3b1a681d14aec4703d6752889a4b11f241312e51
+  truncated: false
+- type: source_file
+  path: global-serverless/global-serverless/app.py
+  blob_sha: 47fad2a804b2cc47af751f6fa76f489805177e3d
+  retrieved: true
+- type: source_file
+  path: global-serverless/web/index.js
+  blob_sha: b0ae7a2f4fd7ede87914bc92ad1f7ab6f2bdd56f
+  retrieved: true
+- type: source_file
+  path: .github/scripts/build-assets.py
+  blob_sha: bb199f4646a1b83736ec1bc649d8d72d4d3f956b
+  retrieved: true
+- type: source_file
+  path: design-patterns/cloudformation/UserDataC9.sh
+  blob_sha: a260210de0b43fd1da910060ce8a4daa6ac4f26a
+  retrieved: true

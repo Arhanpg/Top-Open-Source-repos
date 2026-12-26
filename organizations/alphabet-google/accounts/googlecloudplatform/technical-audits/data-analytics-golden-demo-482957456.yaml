@@ -1,0 +1,185 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:02:23+00:00'
+evidence_fingerprint: 756b4a7d74be8732dcb541cc96a27d37addd481c9df4594a02aae8e8ff849b3c
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-analytics-golden-demo
+  repository_id: 482957456
+  url: https://github.com/GoogleCloudPlatform/data-analytics-golden-demo
+  description: An end to end demo of Google's Cloud data and analytic stack.
+  default_branch: main
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T00:25:39Z'
+  stars: 311
+  readme_url: https://github.com/GoogleCloudPlatform/data-analytics-golden-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 29d53c7677bffa00f2d4aaf594855525d307928c
+  manifest_paths:
+  - data-analytics-demos/data-analytics-golden-demo/Dockerfile
+  - blogs/adk-anonymizer/code/requirements.txt
+  - data-analytics-demos/data-analytics-agent/agent-code/Dockerfile
+  - data-analytics-demos/data-analytics-agent/agent-code/requirements.txt
+  - data-analytics-demos/data-analytics-agent/cloud-function/requirements.txt
+  - data-analytics-demos/data-analytics-golden-demo/cloud-functions/bigquery-external-function/requirements.txt
+  source_files_inspected:
+  - data-analytics-demos/data-analytics-agent/cloud-function/main.py
+  - data-analytics-demos/data-analytics-golden-demo/cloud-functions/bigquery-external-function/main.py
+  - data-analytics-demos/data-analytics-golden-demo/cloud-functions/rideshare-plus-rest-api/main.py
+  - data-analytics-demos/data-analytics-golden-demo/cloud-run/rideshare-plus-website/RidesharePlus/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  repository_tree:
+    status: captured
+    sha: dfc2c4c20d3cfbfed2862c5d6d03856120905f5b
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to the central hub for fully-functional, deployable Data and AI demonstrations on Google Cloud.
+  why_used: An end to end demo of Google's Cloud data and analytic stack.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - Python
+    - HCL
+    - Shell
+    - HTML
+    - C#
+    - Dockerfile
+    - CSS
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Werkzeug
+    - aiosqlite
+    - annotated-doc
+    - annotated-types
+    - anyio
+    - attrs
+    - authlib
+    - certifi
+    - cffi
+    - charset-normalizer
+    - click
+    - cryptography
+    - distro
+    - fastapi
+    - functions-framework
+    - google-adk
+    - google-api-core
+    - google-auth
+    - google-cloud-bigquery
+    - google-cloud-speech
+    - google-cloud-vision
+    - google-genai
+    - graphviz
+    - greenlet
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - importlib-metadata
+    - json-stream
+    - json-stream-rs-tokenizer
+    - jsonschema
+    - jsonschema-specifications
+    - opentelemetry-api
+    - opentelemetry-sdk
+    - opentelemetry-semantic-conventions
+    - packaging
+    - pandas
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - pydantic
+    - pydantic-core
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: data-analytics-demos/data-analytics-agent/cloud-function/main.py,
+    data-analytics-demos/data-analytics-golden-demo/cloud-functions/bigquery-external-function/main.py, data-analytics-demos/data-analytics-golden-demo/cloud-functions/rideshare-plus-rest-api/main.py,
+    data-analytics-demos/data-analytics-golden-demo/cloud-run/rideshare-plus-website/RidesharePlus/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js'
+  setup_and_usage:
+  - 'Getting Started: 1. **Prerequisites:** You will need a Google Cloud project with appropriate permissions (typically
+    Owner or Org Admin roles) and a configured billing account.'
+  - 'Getting Started: 2. **Choose a Demo:** Click on one of the demos above to navigate to its dedicated directory
+    or external repository.'
+  - 'Getting Started: 3. **Follow the Guide:** Each demo contains its own README.md with detailed, step-by-step
+    deployment instructions.'
+  - 'Getting Started: These demos are designed to be robust starting points. Feel free to clone the repository,
+    adapt the Terraform scripts, and customize the logic to fit your specific use cases.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-analytics-golden-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 29d53c7677bffa00f2d4aaf594855525d307928c
+  retrieved: true
+- type: manifest
+  path: data-analytics-demos/data-analytics-golden-demo/Dockerfile
+  blob_sha: 7963c50f4c4d9c84734b9599b7668f4c003abd2e
+  retrieved: true
+- type: manifest
+  path: blogs/adk-anonymizer/code/requirements.txt
+  blob_sha: 7cac9790a90cd09a50d94168e6f7e2ced59a644f
+  retrieved: true
+- type: manifest
+  path: data-analytics-demos/data-analytics-agent/agent-code/Dockerfile
+  blob_sha: 7548387a1572051c8d63fcd5ace9b3aba39bddde
+  retrieved: true
+- type: manifest
+  path: data-analytics-demos/data-analytics-agent/agent-code/requirements.txt
+  blob_sha: 46212a3492e056ff585112f2d34e4cb569167eb5
+  retrieved: true
+- type: manifest
+  path: data-analytics-demos/data-analytics-agent/cloud-function/requirements.txt
+  blob_sha: be794c7648efbede0aa63e32e7fd89c377a03de5
+  retrieved: true
+- type: manifest
+  path: data-analytics-demos/data-analytics-golden-demo/cloud-functions/bigquery-external-function/requirements.txt
+  blob_sha: 60b21c3232951cdaeba9661f1bfb8a5eee812ec4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 3784222
+    Python: 2344513
+    HCL: 898471
+    Shell: 329500
+    HTML: 122733
+    C#: 23494
+    Dockerfile: 7308
+    CSS: 1410
+    JavaScript: 1388
+- type: Git tree
+  status: captured
+  sha: dfc2c4c20d3cfbfed2862c5d6d03856120905f5b
+  truncated: false
+- type: source_file
+  path: data-analytics-demos/data-analytics-agent/cloud-function/main.py
+  blob_sha: 2809006f3720fd22338f92ada74bc45c332c33f3
+  retrieved: true
+- type: source_file
+  path: data-analytics-demos/data-analytics-golden-demo/cloud-functions/bigquery-external-function/main.py
+  blob_sha: 4e6bac3e296d2fe5d4054ae36eecf0173c9c5b79
+  retrieved: true
+- type: source_file
+  path: data-analytics-demos/data-analytics-golden-demo/cloud-functions/rideshare-plus-rest-api/main.py
+  blob_sha: b92f792899ca81f9e938c88593f6d2a8be337580
+  retrieved: true
+- type: source_file
+  path: data-analytics-demos/data-analytics-golden-demo/cloud-run/rideshare-plus-website/RidesharePlus/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js
+  blob_sha: 73f5298394483947e1ce966c01630a32de962f4b
+  retrieved: true

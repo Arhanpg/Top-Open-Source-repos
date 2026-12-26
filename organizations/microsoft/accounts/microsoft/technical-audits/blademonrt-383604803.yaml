@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:12:38+00:00'
+evidence_fingerprint: ab1a5706c5df56e03666bd43aac5693da191360a24adcc7ddd67895aeedf9bc4
+repository_metadata:
+  company: Microsoft
+  account: microsoft
+  full_name: microsoft/BladeMonRT
+  repository_id: 383604803
+  url: https://github.com/microsoft/BladeMonRT
+  description: null
+  default_branch: main
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-03-29T20:27:04Z'
+  stars: 5
+  readme_url: https://github.com/microsoft/BladeMonRT/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fc0c772352e440b7b250f8f2d5c91f494ae15f16
+  manifest_paths:
+  - go.mod
+  source_files_inspected:
+  - main.go
+  - configs/config.go
+  - end_to_end_test.go
+  - logging/logger_factory.go
+  repository_tree:
+    status: captured
+    sha: bc65446201028cf82c7f99ea81cd279e87b07736
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  why_used: '> This repo has been populated by an initial template to help get you started. Please > make sure to
+    update the content to build a great experience for community-building.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Batchfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/0xrawsec/golang-win32
+    - github.com/antchfx/xmlquery
+    - github.com/antchfx/xpath
+    - github.com/golang/mock
+    - github.com/google/go-cmp
+    - github.com/google/uuid
+    - github.com/mattn/go-sqlite3
+    - github.com/pkg/errors
+    - gotest.tools
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, configs/config.go,
+    end_to_end_test.go, logging/logger_factory.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/microsoft/BladeMonRT/blob/main/README.md
+  path: README.md
+  blob_sha: fc0c772352e440b7b250f8f2d5c91f494ae15f16
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: cf15116b8446ac13a6a0e03746fcadd738065d3d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 61582
+    Batchfile: 264
+- type: Git tree
+  status: captured
+  sha: bc65446201028cf82c7f99ea81cd279e87b07736
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 3029af99fd5695c2d624f3ecc071fcfdd430b4c2
+  retrieved: true
+- type: source_file
+  path: configs/config.go
+  blob_sha: 5e4d2c6339a1847c64369353f8368401005ced73
+  retrieved: true
+- type: source_file
+  path: end_to_end_test.go
+  blob_sha: eec9eea916e17e4e78b11bd25382ece9ae4fd6b8
+  retrieved: true
+- type: source_file
+  path: logging/logger_factory.go
+  blob_sha: cf616bded51c765d31f8e3c5f8c0596afdc087b4
+  retrieved: true

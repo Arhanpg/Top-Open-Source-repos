@@ -1,0 +1,106 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:09:58+00:00'
+evidence_fingerprint: ecfa9e703a3ebcb02477113ad678d7ffa61d4fc76d5cfff32cb6f560daa1fb6b
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-securityhub-multiaccount-scripts
+  repository_id: 159429673
+  url: https://github.com/awslabs/aws-securityhub-multiaccount-scripts
+  description: This script automates the process of running the Security Hub multi-account workflow across a group
+    of accounts that are in your control
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-23T00:26:44Z'
+  stars: 282
+  readme_url: https://github.com/awslabs/aws-securityhub-multiaccount-scripts/blob/master/README.md
+  readme_path: README.md
+  readme_sha: a9c1ab3f9a054b7e2404baebcef0961c6e0a8ed4
+  manifest_paths: []
+  source_files_inspected:
+  - automation_rules/automation-rules-create.py
+  - automation_rules/list-automation-rules.py
+  - cis14-enable/enablecis14.py
+  - cis14-enable/utils.py
+  repository_tree:
+    status: captured
+    sha: 1592db2a278f4e16aebcfc72e8d7ea2a626b1dd2
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '***** > **Note:** > Security Hub now supports central configuration for security standards and controls
+    across accounts. > > Security Hub''s central configration feature addresses many of the scenarios that are covered
+    by the scripts in this repository, reducing or eliminating the need to run these scripts. Please refer to the
+    Security Hub central configuration documentation first before going forward with using these scripts. *****'
+  why_used: This script automates the process of running the Security Hub multi-account workflow across a group
+    of accounts that are in your control
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: automation_rules/automation-rules-create.py,
+    automation_rules/list-automation-rules.py, cis14-enable/enablecis14.py, cis14-enable/utils.py'
+  setup_and_usage: []
+  limitations:
+  - 'AWS Security Hub multi-account scripts: > Security Hub now supports central configuration for security standards
+    and controls across accounts.'
+  - 'AWS Security Hub multi-account scripts: > Security Hub''s central configration feature addresses many of the
+    scenarios that are covered by the scripts in this repository, reducing or eliminating the need to run these
+    scripts. Please refer to the Security Hub central configuration documentation first before going forward with
+    using these scripts.'
+  - 'AWS Security Hub multi-account scripts: This repository contains scripts and guidance for enabling and configuring
+    Security Hub and Security Hub features across multiple accounts.'
+  - 'AWS Security Hub multi-account scripts: The five scenarios addressed by this repository are:'
+  - 'AWS Security Hub multi-account scripts: * Multi-account enablement scripts - scripts focused on enabling or
+    disabling Security Hub across many accounts. Applicable for accounts that are not managed by a delegated administrator
+    account.'
+  - 'AWS Security Hub multi-account scripts: * Multi-account CIS 1.4 enable scripts - scripts focused on enabling
+    the Center for Internet Security AWS Foundational Best Practices v1.4 security standard across many accounts.'
+  - 'AWS Security Hub multi-account scripts: * Multi-account NIST 800-53 enable scripts - scripts focused on enabling
+    or disabling the NIST 800-53 security standard across many accounts.'
+  - 'AWS Security Hub multi-account scripts: * Multi-region automation rules deployment - scripts focused on deploying
+    automation rules across multiple regions in an account.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-securityhub-multiaccount-scripts/blob/master/README.md
+  path: README.md
+  blob_sha: a9c1ab3f9a054b7e2404baebcef0961c6e0a8ed4
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 82423
+- type: Git tree
+  status: captured
+  sha: 1592db2a278f4e16aebcfc72e8d7ea2a626b1dd2
+  truncated: false
+- type: source_file
+  path: automation_rules/automation-rules-create.py
+  blob_sha: bd881a90cd211ce854e2b97ea8f35abc4e5d495f
+  retrieved: true
+- type: source_file
+  path: automation_rules/list-automation-rules.py
+  blob_sha: aee8fa4c27bc9a78c4a565c5f4ab63346a899223
+  retrieved: true
+- type: source_file
+  path: cis14-enable/enablecis14.py
+  blob_sha: 218a32ee2943ed5fd3a1a63d100707149e8ca28a
+  retrieved: true
+- type: source_file
+  path: cis14-enable/utils.py
+  blob_sha: 5e6fa47fafa7b23de094b82cd629ad98bbea99a4
+  retrieved: true

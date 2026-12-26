@@ -1,0 +1,122 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:20:11+00:00'
+evidence_fingerprint: d05032bf6860df3b26cea4cbd8ba3efea4c269d9d7d8ecbcf629c62f40540475
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/cld3
+  repository_id: 60294668
+  url: https://github.com/google/cld3
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-05-24T16:13:46Z'
+  stars: 886
+  readme_url: https://github.com/google/cld3/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 462dd8e60e3c01dfaf886fa520b7288fc70513a8
+  manifest_paths:
+  - CMakeLists.txt
+  - requirements.txt
+  - setup.py
+  source_files_inspected:
+  - src/base.cc
+  - src/base.h
+  - src/casts.h
+  - src/embedding_feature_extractor.cc
+  repository_tree:
+    status: captured
+    sha: cd07b0747b2a2676b6762b3d866024d4c000a383
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: CLD3 is a neural network model for language identification. This package contains the inference code
+    and a trained model. The inference code extracts character ngrams from the input text and computes the fraction
+    of times each of them appears. For example, as shown in the figure below, if the input text is "banana", then
+    one of the extracted trigrams is "ana" and the corresponding fraction is 2/4. The ngrams are hashed down to
+    an id within a small range, and each id is represented by a dense embedding vector estimated during training.
+  why_used: CLD3 is a neural network model for language identification. This package contains the inference code
+    and a trained model. The inference code extracts character ngrams from the input text and computes the fraction
+    of times each of them appears. For example, as shown in the figure below, if the input text is "banana", then
+    one of the extracted trigrams is "ana" and the corresponding fraction is 2/4. The ngrams are hashed down to
+    an id within a small range, and each id is represented by a dense embedding vector estimated during training.
+  core_features: []
+  technology_stack:
+    languages:
+    - C++
+    - Python
+    - CMake
+    frameworks_and_libraries: []
+    dependencies:
+    - protobuf
+    - pybind11
+    - wheel
+    build_and_package_tools:
+    - CMake configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/base.cc, src/base.h,
+    src/casts.h, src/embedding_feature_extractor.cc'
+  setup_and_usage:
+  - 'Installation: CLD3 is designed to run in the Chrome browser, so it relies on code in'
+  - 'Installation: The steps for building and running the demo of the language detection model are:'
+  - 'Installation: - copy the code to //third_party/cld_3'
+  - 'Installation: - Uncomment language_identifier_main executable in src/BUILD.gn.'
+  - 'Installation: - build and run the model using the commands:'
+  - 'Installation: ninja -C out/Default third_party/cld_3/src/src:language_identifier_main'
+  - 'Installation: out/Default/language_identifier_main'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/cld3/blob/master/README.md
+  path: README.md
+  blob_sha: 462dd8e60e3c01dfaf886fa520b7288fc70513a8
+  retrieved: true
+- type: manifest
+  path: CMakeLists.txt
+  blob_sha: 2fa3908799c2cef538013ffe1deedaa1f7b0e7ee
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 8d0ba11fa121536ddb656bc29a9d7c93ed6983f7
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 385189fc99e881b6a9fd5ff32549e09505507104
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C++: 2437980
+    Python: 5271
+    CMake: 4914
+- type: Git tree
+  status: captured
+  sha: cd07b0747b2a2676b6762b3d866024d4c000a383
+  truncated: false
+- type: source_file
+  path: src/base.cc
+  blob_sha: aaa363c9c6d8eb3ff9401ca08a833f9717ffe682
+  retrieved: true
+- type: source_file
+  path: src/base.h
+  blob_sha: 20189e2cd09e4736a2d0e7fbd0facbe0f3941502
+  retrieved: true
+- type: source_file
+  path: src/casts.h
+  blob_sha: 4c9ecd788a18fc9f65a8866b661491a80363a591
+  retrieved: true
+- type: source_file
+  path: src/embedding_feature_extractor.cc
+  blob_sha: 16692b3937d6b63e618e13b1992cd856ecb097b4
+  retrieved: true

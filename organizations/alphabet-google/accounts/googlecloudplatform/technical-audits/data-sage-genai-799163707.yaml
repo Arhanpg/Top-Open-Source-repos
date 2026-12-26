@@ -1,0 +1,196 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:10:47+00:00'
+evidence_fingerprint: 201fb26accafc31550e0df1a5e47b107115d67836fde2bd61168a8a3d2dd36d9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-sage-genai
+  repository_id: 799163707
+  url: https://github.com/GoogleCloudPlatform/data-sage-genai
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-02-20T21:16:41Z'
+  stars: 16
+  readme_url: https://github.com/GoogleCloudPlatform/data-sage-genai/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4f94d1fff31eea8457055280dec36d0eda6fdd08
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - data-ingestion/Dockerfile
+  - data-ingestion/requirements.txt
+  source_files_inspected:
+  - app.py
+  - data-ingestion/main.py
+  - data-ingestion/createuploadembeddings.py
+  - static/script.js
+  repository_tree:
+    status: captured
+    sha: cf6318bd4a483399e18e1861147e9ae783db12d9
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains sample code for creating a chatbot designed to act as a personal guide. It helps
+    users access and process information from various sources. **Please note that this is an example code repository
+    intended to provide a foundation for your application development.** This code utilizes advanced AI technologies
+    to demonstrate how you can integrate features such as text embeddings, generative AI, and cloud integration.
+    It is **not intended to be a ready-to-use product** but rather a starting point for your own projects.
+  why_used: This repository contains sample code for creating a chatbot designed to act as a personal guide. It
+    helps users access and process information from various sources. **Please note that this is an example code
+    repository intended to provide a foundation for your application development.** This code utilizes advanced
+    AI technologies to demonstrate how you can integrate features such as text embeddings, generative AI, and cloud
+    integration. It is **not intended to be a ready-to-use product** but rather a starting point for your own projects.
+  core_features:
+  - name: '**Text Embeddings**: Utilizes Vertex AI Embeddings Model "textembedding-gecko@001" to convert text data
+      into embeddings, enabling semantic search capabilities.'
+    description: '**Text Embeddings**: Utilizes Vertex AI Embeddings Model "textembedding-gecko@001" to convert
+      text data into embeddings, enabling semantic search capabilities.'
+    evidence:
+    - README.md#Features
+  - name: '**Generative AI**: Generates context-based responses to user inquiries.'
+    description: '**Generative AI**: Generates context-based responses to user inquiries.'
+    evidence:
+    - README.md#Features
+  - name: '**Interactive Web Interface**: Provides a Google Cloud Platform user-friendly chat interface for real-time
+      interaction.'
+    description: '**Interactive Web Interface**: Provides a Google Cloud Platform user-friendly chat interface for
+      real-time interaction.'
+    evidence:
+    - README.md#Features
+  - name: '**Google Cloud Integration**: Leverages Google Cloud services for scalable storage, AI model management
+      and application scalabity and security.'
+    description: '**Google Cloud Integration**: Leverages Google Cloud services for scalable storage, AI model management
+      and application scalabity and security.'
+    evidence:
+    - README.md#Features
+  - name: 'XML to PDF Conversion : Converts XML data from specified URLs into formatted PDFs.'
+    description: 'XML to PDF Conversion : Converts XML data from specified URLs into formatted PDFs.'
+    evidence:
+    - README.md#Features
+  - name: 'Cloud Storage Integration : Uploads the generated PDFs to Google Cloud Storage.'
+    description: 'Cloud Storage Integration : Uploads the generated PDFs to Google Cloud Storage.'
+    evidence:
+    - README.md#Features
+  - name: Generate Embeddings out of the new PDF files.
+    description: Generate Embeddings out of the new PDF files.
+    evidence:
+    - README.md#Features
+  - name: Update the Vertex AI Search Index with new embeddings for use in machine learning or other data-driven
+      applications.
+    description: Update the Vertex AI Search Index with new embeddings for use in machine learning or other data-driven
+      applications.
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - Jupyter Notebook
+    - CSS
+    - Dockerfile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - PyPDF2
+    - Werkzeug
+    - faiss-cpu
+    - flask_cors
+    - google-api-python-client
+    - google-cloud
+    - google-cloud-aiplatform
+    - google-cloud-bigquery
+    - google-cloud-bigquery-storage
+    - google-cloud-logging
+    - google-cloud-pubsub
+    - google-cloud-storage
+    - gunicorn
+    - lxml
+    - pdfkit
+    - pdfminer.six
+    - requests
+    - tiktoken
+    - weasyprint
+    - werkzeug
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, data-ingestion/main.py,
+    data-ingestion/createuploadembeddings.py, static/script.js'
+  setup_and_usage:
+  - 'The Installation: 1. **Clone the repository**'
+  - 'The Installation: git clone https://github.com/GoogleCloudPlatform/data-sage-genai.git'
+  - 'The Installation: 2. **Set up a virtual environment** (optional but recommended):'
+  - 'The Installation: source venv/bin/activate # On Windows use venv\Scripts\activate'
+  - 'The Installation: 3. **Install dependencies**:'
+  - 'The Installation: pip install -r requirements.txt'
+  - 'Usage , replace the Cloud-Run-URL with your cloud run URL: Trigger the PDF generation and upload process by
+    sending a POST request to /trigger-pdf. This can be done using curl or any HTTP client:'
+  - 'Usage , replace the Cloud-Run-URL with your cloud run URL: curl -X POST https:// /trigger-pdf'
+  limitations:
+  - 'Deployment on Google Cloud Platform: Utilize the provided cloudbuild.yaml for deploying the application to
+    Google Cloud Run. Ensure you have configured Cloud Build and Cloud Run in your GCP project.'
+  - 'Deployment on Google Cloud Platform: gcloud builds submit --config cloudbuild.yaml'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-sage-genai/blob/main/README.md
+  path: README.md
+  blob_sha: 4f94d1fff31eea8457055280dec36d0eda6fdd08
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 63b289a99fbcf11ac229377e4d2a2d756c67a93c
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 9c11ab087071763e357906c7de02769d732bc005
+  retrieved: true
+- type: manifest
+  path: data-ingestion/Dockerfile
+  blob_sha: 72bd58a24e8508bac3fa7904469f28ffb07c7716
+  retrieved: true
+- type: manifest
+  path: data-ingestion/requirements.txt
+  blob_sha: dc516100b030aa613b2e0aa2e2a6fa90731e4a70
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 13572
+    JavaScript: 3360
+    Jupyter Notebook: 3265
+    CSS: 2832
+    Dockerfile: 2160
+    HTML: 2150
+- type: Git tree
+  status: captured
+  sha: cf6318bd4a483399e18e1861147e9ae783db12d9
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: fb73d69841151fa8cd097bac8421d82edd550eeb
+  retrieved: true
+- type: source_file
+  path: data-ingestion/main.py
+  blob_sha: 7a61334c1fa8d8d2b1876d4ae3a59397d65f66bb
+  retrieved: true
+- type: source_file
+  path: data-ingestion/createuploadembeddings.py
+  blob_sha: 93ab74ac48871c46b0d969c9962e62218f675919
+  retrieved: true
+- type: source_file
+  path: static/script.js
+  blob_sha: b066eeaf49fbe7903c0c1fdc74827223918e395a
+  retrieved: true

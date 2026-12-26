@@ -1,0 +1,96 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:05:58+00:00'
+evidence_fingerprint: 1389bc2517c4ff263915380b1f0d5f6ede3d8a02c92230582fbed63f4e3c61e3
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-cloud-plugins
+  repository_id: 1209716746
+  url: https://github.com/GoogleCloudPlatform/data-cloud-plugins
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-04T22:33:16Z'
+  stars: 87
+  readme_url: https://github.com/GoogleCloudPlatform/data-cloud-plugins/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 677fb513ad573a7118beb1497608ee4cff77c5d7
+  manifest_paths: []
+  source_files_inspected:
+  - .github/scripts/check-submodule-pins.sh
+  - ucp-analytics/quickstart.py
+  - ucp-analytics/sample_agent.py
+  - ucp-analytics/smoke_test.py
+  repository_tree:
+    status: captured
+    sha: 71503e687f1428a747cc96dd235fdc941f17c5cb
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository serves as the central hub for embedding the Agentic Data Cloud across your favorite developer-focused
+    AI tools.
+  why_used: This repository serves as the central hub for embedding the Agentic Data Cloud across your favorite
+    developer-focused AI tools.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: .github/scripts/check-submodule-pins.sh,
+    ucp-analytics/quickstart.py, ucp-analytics/sample_agent.py, ucp-analytics/smoke_test.py'
+  setup_and_usage: []
+  limitations:
+  - 'Security Reminder: Agent Environment Hardening: Your agent can execute tools and commands on your behalf. Protect
+    your Google'
+  - 'Security Reminder: Agent Environment Hardening: Cloud resources by enforcing **The Principle of Least Privilege**
+    across all'
+  - 'Security Reminder: Agent Environment Hardening: CLIs, MCP servers and other resources available to your agents.'
+  - 'Security Reminder: Agent Environment Hardening: * **Service Accounts:** Use'
+  - 'Security Reminder: Agent Environment Hardening: instead of end user credentials to access Google Cloud resources.'
+  - 'Security Reminder: Agent Environment Hardening: * **Limited Permissions:** Assign roles with'
+  - 'Security Reminder: Agent Environment Hardening: to the service account that you''re using for authentication.'
+  - 'Security Reminder: Agent Environment Hardening: * **Principal Access Boundaries:** Prevent unwanted cross-org
+    agent access by'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-cloud-plugins/blob/main/README.md
+  path: README.md
+  blob_sha: 677fb513ad573a7118beb1497608ee4cff77c5d7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 53158
+- type: Git tree
+  status: captured
+  sha: 71503e687f1428a747cc96dd235fdc941f17c5cb
+  truncated: false
+- type: source_file
+  path: .github/scripts/check-submodule-pins.sh
+  blob_sha: 1abea9ebbe05da821fb0ebf2e4bd628c752d98e4
+  retrieved: true
+- type: source_file
+  path: ucp-analytics/quickstart.py
+  blob_sha: 076f4bcb863175129a804068ad6bf82afb91863e
+  retrieved: true
+- type: source_file
+  path: ucp-analytics/sample_agent.py
+  blob_sha: 3422bbd37fef447fa85f9388ebb2b11401dcfd09
+  retrieved: true
+- type: source_file
+  path: ucp-analytics/smoke_test.py
+  blob_sha: 7d706cb446de0ec3940b3663f9873bfd8ad47811
+  retrieved: true

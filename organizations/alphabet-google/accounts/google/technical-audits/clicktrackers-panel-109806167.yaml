@@ -1,0 +1,84 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:22:34+00:00'
+evidence_fingerprint: 86307d7f436d8a71c6a164fdc71474d4919bcd1f6afc6e3fc34884f807cc9588
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clicktrackers-panel
+  repository_id: 109806167
+  url: https://github.com/google/clicktrackers-panel
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2017-11-07T11:10:18Z'
+  stars: 7
+  readme_url: https://github.com/google/clicktrackers-panel/blob/master/README.md
+  readme_path: README.md
+  readme_sha: f5378034eaa184b5e23b8b7f86c327cce1f24145
+  manifest_paths: []
+  source_files_inspected:
+  - main.py
+  - appengine_config.py
+  - static/main.js
+  repository_tree:
+    status: captured
+    sha: bf8a0af3b318ef0faaa956159224935903582c8a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a Python web application that allows a quick and simple creation of click tracking ads in DCM.
+    It exposes a simple webpage with a backend meant to be hosted on Google AppEngine Standard environment.
+  why_used: This is a Python web application that allows a quick and simple creation of click tracking ads in DCM.
+    It exposes a simple webpage with a backend meant to be hosted on Google AppEngine Standard environment.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.py, appengine_config.py,
+    static/main.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clicktrackers-panel/blob/master/README.md
+  path: README.md
+  blob_sha: f5378034eaa184b5e23b8b7f86c327cce1f24145
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 6086
+    JavaScript: 5073
+    HTML: 4645
+- type: Git tree
+  status: captured
+  sha: bf8a0af3b318ef0faaa956159224935903582c8a
+  truncated: false
+- type: source_file
+  path: main.py
+  blob_sha: a0752110b27d26ad3656c38c0e1a67744f7c9668
+  retrieved: true
+- type: source_file
+  path: appengine_config.py
+  blob_sha: 870654956cbe0b29da98d32a5e3d8c791f98d54f
+  retrieved: true
+- type: source_file
+  path: static/main.js
+  blob_sha: 263f091d93ce58a96962ec206af3c65892c1fe7c
+  retrieved: true

@@ -1,0 +1,110 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:14:34+00:00'
+evidence_fingerprint: 5fe4ac7cd53a82abe68551eda7e5b0784a3ca6465da05a001402c7e2cbb16cc1
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-monitoring
+  repository_id: 218615642
+  url: https://github.com/aws-samples/amazon-dynamodb-monitoring
+  description: null
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-09T01:01:05Z'
+  stars: 13
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-monitoring/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 9307cc42fcc20d9117149dafbb1d679b38fe37cf
+  manifest_paths:
+  - Dockerfile
+  - dynamodb_metrics_lambda/requirements.txt
+  source_files_inspected:
+  - deploy_cf.sh
+  - deploy_lambda.sh
+  - dynamodb_alarms_cf/deploy.sh
+  - dynamodb_alarms_cf/undeploy.sh
+  repository_tree:
+    status: captured
+    sha: 5d1903978c564fdb9f47fc144862c3685ce57280
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon DynamoDB Monitoring Tools including a sample cloudformation template for monitoring various types
+    of DynamoDB tables, indices, global tables, streams, and related lambda functions.
+  why_used: Amazon DynamoDB Monitoring Tools including a sample cloudformation template for monitoring various types
+    of DynamoDB tables, indices, global tables, streams, and related lambda functions.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - retrying
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deploy_cf.sh, deploy_lambda.sh,
+    dynamodb_alarms_cf/deploy.sh, dynamodb_alarms_cf/undeploy.sh'
+  setup_and_usage:
+  - 'Getting Started: These instructions will get you a copy of the project up and running in your AWS account.
+    See deployment for notes on how to deploy the project on a live system.'
+  - 'Getting Started: The cloudformation template will deploy a DynamoDB on-demand table, a DynamoDB provisioned
+    throughput table, a GSI on each table, a set of reference cloudwatch alarms for monitoring the resources as
+    well as an SNS topic for receiving these cloudwatch alarm notifications.'
+  - 'Getting Started: There also is a lambda function which is responsible for gathering and publishing custom cloudwatch
+    metrics.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-monitoring/blob/master/README.md
+  path: README.md
+  blob_sha: 9307cc42fcc20d9117149dafbb1d679b38fe37cf
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: ce529ef6013388bdb4d35de414121342868fe5cf
+  retrieved: true
+- type: manifest
+  path: dynamodb_metrics_lambda/requirements.txt
+  blob_sha: 650d0b91aee808a1d6612949f3150c2c10a23920
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 19374
+    Shell: 7181
+    Dockerfile: 819
+- type: Git tree
+  status: captured
+  sha: 5d1903978c564fdb9f47fc144862c3685ce57280
+  truncated: false
+- type: source_file
+  path: deploy_cf.sh
+  blob_sha: 1b68dedbe3c49f996e61f19a52f278c7c647b4fd
+  retrieved: true
+- type: source_file
+  path: deploy_lambda.sh
+  blob_sha: 03547ea5cd300ef59198a6fa03c4176183fc59da
+  retrieved: true
+- type: source_file
+  path: dynamodb_alarms_cf/deploy.sh
+  blob_sha: 18cb54037b348a4075704337af4c2a7c5419d3af
+  retrieved: true
+- type: source_file
+  path: dynamodb_alarms_cf/undeploy.sh
+  blob_sha: c9178771b8e867e02369d9e20ea64050d551c535
+  retrieved: true

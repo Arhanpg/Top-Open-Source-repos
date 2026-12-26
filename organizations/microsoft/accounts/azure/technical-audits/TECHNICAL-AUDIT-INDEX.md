@@ -1,11 +1,11 @@
 # Technical audits — azure
 
-Updated: 2026-12-26T09:17:48+00:00
+Updated: 2026-12-26T19:26:23+00:00
 
 ## Status counts
 
-- evidence_only: 469
-- insufficient_evidence: 1
+- evidence_only: 488
+- insufficient_evidence: 4
 
 ## Repository dossiers
 
@@ -481,3 +481,25 @@ Updated: 2026-12-26T09:17:48+00:00
 | psdocs-azure-quickstart-387448393 | evidence_only | [psdocs-azure-quickstart-387448393.md](psdocs-azure-quickstart-387448393.md) | [psdocs-azure-quickstart-387448393.yaml](psdocs-azure-quickstart-387448393.yaml) |
 | psrule-rules-azure-184154668 | evidence_only | [psrule-rules-azure-184154668.md](psrule-rules-azure-184154668.md) | [psrule-rules-azure-184154668.yaml](psrule-rules-azure-184154668.yaml) |
 | psrule-rules-azure-quickstart-421026959 | evidence_only | [psrule-rules-azure-quickstart-421026959.md](psrule-rules-azure-quickstart-421026959.md) | [psrule-rules-azure-quickstart-421026959.yaml](psrule-rules-azure-quickstart-421026959.yaml) |
+| purview-samples-318041708 | insufficient_evidence | [purview-samples-318041708.md](purview-samples-318041708.md) | [purview-samples-318041708.yaml](purview-samples-318041708.yaml) |
+| purview-tools-511238295 | insufficient_evidence | [purview-tools-511238295.md](purview-tools-511238295.md) | [purview-tools-511238295.yaml](purview-tools-511238295.yaml) |
+| pyrit-1191146757 | evidence_only | [pyrit-1191146757.md](pyrit-1191146757.md) | [pyrit-1191146757.yaml](pyrit-1191146757.yaml) |
+| pyspark-predictive-maintenance-89938193 | evidence_only | [pyspark-predictive-maintenance-89938193.md](pyspark-predictive-maintenance-89938193.md) | [pyspark-predictive-maintenance-89938193.yaml](pyspark-predictive-maintenance-89938193.yaml) |
+| rai-vnext-preview-423494912 | evidence_only | [rai-vnext-preview-423494912.md](rai-vnext-preview-423494912.md) | [rai-vnext-preview-423494912.yaml](rai-vnext-preview-423494912.yaml) |
+| rbatchscoring-149166153 | evidence_only | [rbatchscoring-149166153.md](rbatchscoring-149166153.md) | [rbatchscoring-149166153.yaml](rbatchscoring-149166153.yaml) |
+| rdp-azurerepairscripts-748359006 | evidence_only | [rdp-azurerepairscripts-748359006.md](rdp-azurerepairscripts-748359006.md) | [rdp-azurerepairscripts-748359006.yaml](rdp-azurerepairscripts-748359006.yaml) |
+| rds-templates-75023883 | evidence_only | [rds-templates-75023883.md](rds-templates-75023883.md) | [rds-templates-75023883.yaml](rds-templates-75023883.yaml) |
+| real-time-payment-transaction-processing-at-scale-666144790 | evidence_only | [real-time-payment-transaction-processing-at-scale-666144790.md](real-time-payment-transaction-processing-at-scale-666144790.md) | [real-time-payment-transaction-processing-at-scale-666144790.yaml](real-time-payment-transaction-processing-at-scale-666144790.yaml) |
+| real-time-transactions-hackathon-687545277 | evidence_only | [real-time-transactions-hackathon-687545277.md](real-time-transactions-hackathon-687545277.md) | [real-time-transactions-hackathon-687545277.yaml](real-time-transactions-hackathon-687545277.yaml) |
+| realtimedecisionhub-1112665112 | evidence_only | [realtimedecisionhub-1112665112.md](realtimedecisionhub-1112665112.md) | [realtimedecisionhub-1112665112.yaml](realtimedecisionhub-1112665112.yaml) |
+| realtimerdeployment-152151039 | evidence_only | [realtimerdeployment-152151039.md](realtimerdeployment-152151039.md) | [realtimerdeployment-152151039.yaml](realtimerdeployment-152151039.yaml) |
+| realtimesync-synapse-mongodb-534190480 | evidence_only | [realtimesync-synapse-mongodb-534190480.md](realtimesync-synapse-mongodb-534190480.md) | [realtimesync-synapse-mongodb-534190480.yaml](realtimesync-synapse-mongodb-534190480.yaml) |
+| remote-desktop-services-protocol-sample-375164478 | evidence_only | [remote-desktop-services-protocol-sample-375164478.md](remote-desktop-services-protocol-sample-375164478.md) | [remote-desktop-services-protocol-sample-375164478.yaml](remote-desktop-services-protocol-sample-375164478.yaml) |
+| resiliencyinazure-986091519 | evidence_only | [resiliencyinazure-986091519.md](resiliencyinazure-986091519.md) | [resiliencyinazure-986091519.yaml](resiliencyinazure-986091519.yaml) |
+| resourcemodules-397411013 | evidence_only | [resourcemodules-397411013.md](resourcemodules-397411013.md) | [resourcemodules-397411013.yaml](resourcemodules-397411013.yaml) |
+| rgcopy-437927645 | evidence_only | [rgcopy-437927645.md](rgcopy-437927645.md) | [rgcopy-437927645.yaml](rgcopy-437927645.yaml) |
+| ringmaster-120964002 | evidence_only | [ringmaster-120964002.md](ringmaster-120964002.md) | [ringmaster-120964002.yaml](ringmaster-120964002.yaml) |
+| rsl-120963670 | evidence_only | [rsl-120963670.md](rsl-120963670.md) | [rsl-120963670.yaml](rsl-120963670.yaml) |
+| rvtoolsanalyzer-1236221100 | evidence_only | [rvtoolsanalyzer-1236221100.md](rvtoolsanalyzer-1236221100.md) | [rvtoolsanalyzer-1236221100.yaml](rvtoolsanalyzer-1236221100.yaml) |
+| s3toadl-133632779 | evidence_only | [s3toadl-133632779.md](s3toadl-133632779.md) | [s3toadl-133632779.yaml](s3toadl-133632779.yaml) |
+| sai-msft-905514905 | insufficient_evidence | [sai-msft-905514905.md](sai-msft-905514905.md) | [sai-msft-905514905.yaml](sai-msft-905514905.yaml) |

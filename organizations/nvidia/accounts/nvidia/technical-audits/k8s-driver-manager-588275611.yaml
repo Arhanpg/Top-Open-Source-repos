@@ -1,0 +1,212 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:26:00+00:00'
+evidence_fingerprint: 0b1b1a23b16fd889ebf95bef9eac56403612e0360a209101e22549fca3fe1ea9
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/k8s-driver-manager
+  repository_id: 588275611
+  url: https://github.com/NVIDIA/k8s-driver-manager
+  description: 'The NVIDIA Driver Manager is a Kubernetes component which assist in seamless upgrades of NVIDIA
+    Driver on each node of the cluster. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T05:52:22Z'
+  stars: 55
+  readme_url: https://github.com/NVIDIA/k8s-driver-manager/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 64fd3d6f03f7d880e8d6834799bf139c6ef3a8e5
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - deployments/container/Makefile
+  - deployments/devel/Dockerfile
+  - deployments/devel/go.mod
+  - deployments/devel/Makefile
+  source_files_inspected:
+  - cmd/driver-manager/main.go
+  - cmd/vfio-manage/main.go
+  - cmd/driver-manager/main_test.go
+  - cmd/driver-manager/messages.go
+  repository_tree:
+    status: captured
+    sha: babd6ee7fbdf33455e339062aad134fba5bdf757
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: The NVIDIA Driver Manager is a Kubernetes component which assist in seamless upgrades of NVIDIA Driver
+    on each node of the cluster. This component ensure that all pre-requisites are met before driver upgrades can
+    be performed using NVIDIA GPU Driver. Following are the actions performed by this component when upgrade is
+    required.
+  why_used: The NVIDIA Driver Manager is a Kubernetes component which assist in seamless upgrades of NVIDIA Driver
+    on each node of the cluster.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Azure/go-ansiterm
+    - github.com/MakeNowJust/heredoc
+    - github.com/NVIDIA/go-nvlib
+    - github.com/blang/semver/v4
+    - github.com/chai2010/gettext-go
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/emicklei/go-restful/v3
+    - github.com/exponent-io/jsonpath
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-errors/errors
+    - github.com/go-logr/logr
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-openapi/swag/cmdutils
+    - github.com/go-openapi/swag/conv
+    - github.com/go-openapi/swag/fileutils
+    - github.com/go-openapi/swag/jsonutils
+    - github.com/go-openapi/swag/loading
+    - github.com/go-openapi/swag/mangling
+    - github.com/go-openapi/swag/netutils
+    - github.com/go-openapi/swag/pools
+    - github.com/go-openapi/swag/stringutils
+    - github.com/go-openapi/swag/typeutils
+    - github.com/go-openapi/swag/yamlutils
+    - github.com/golang/groupcache
+    - github.com/google/btree
+    - github.com/google/gnostic-models
+    - github.com/google/go-licenses/v2
+    - github.com/google/licenseclassifier/v2
+    - github.com/google/uuid
+    - github.com/inconshreveable/mousetrap
+    - github.com/json-iterator/go
+    - github.com/liggitt/tabwriter
+    - github.com/matryer/moq
+    - github.com/mitchellh/go-wordwrap
+    - github.com/moby/sys/mount
+    - github.com/moby/sys/mountinfo
+    - github.com/moby/term
+    - github.com/modern-go/concurrent
+    - github.com/modern-go/reflect2
+    - github.com/monochromegane/go-gitignore
+    - github.com/munnerz/goautoneg
+    - github.com/otiai10/copy
+    - github.com/peterbourgon/diskv
+    - github.com/russross/blackfriday/v2
+    - github.com/sergi/go-diff
+    - github.com/sirupsen/logrus
+    - github.com/spf13/cobra
+    - github.com/spf13/pflag
+    - github.com/stretchr/testify
+    - github.com/urfave/cli/v2
+    - github.com/x448/float16
+    - github.com/xlab/treeprint
+    - github.com/xrash/smetrics
+    - go.opencensus.io
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/oauth2
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/term
+    - golang.org/x/text
+    - golang.org/x/time
+    - golang.org/x/tools
+    - google.golang.org/protobuf
+    - gopkg.in/evanphx/json-patch.v4
+    - gopkg.in/inf.v0
+    - k8s.io/api
+    - k8s.io/apimachinery
+    - k8s.io/cli-runtime
+    - k8s.io/client-go
+    - k8s.io/component-base
+    - k8s.io/klog/v2
+    - k8s.io/kube-openapi
+    - k8s.io/kubectl
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/kustomize/api
+    - sigs.k8s.io/kustomize/kyaml
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v6
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/driver-manager/main.go,
+    cmd/vfio-manage/main.go, cmd/driver-manager/main_test.go, cmd/driver-manager/messages.go'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/k8s-driver-manager/blob/main/README.md
+  path: README.md
+  blob_sha: 64fd3d6f03f7d880e8d6834799bf139c6ef3a8e5
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 30b720f5ffddb0590916e17af0cbec3b3efeb605
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e4570014c974d260fd8ebdc5ba0daec3581643da
+  retrieved: true
+- type: manifest
+  path: deployments/container/Makefile
+  blob_sha: f912c25471b64922f71a008ab96a461085e127ae
+  retrieved: true
+- type: manifest
+  path: deployments/devel/Dockerfile
+  blob_sha: ef477fb44de725a7875aa2b1415eb9c0d40e415f
+  retrieved: true
+- type: manifest
+  path: deployments/devel/go.mod
+  blob_sha: c1ab8d3cf9d9eb08552575862430a09a92c9f3fb
+  retrieved: true
+- type: manifest
+  path: deployments/devel/Makefile
+  blob_sha: ace377dd1e3eb969dfaaed15583db4e8ca545d2d
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 168246
+    Shell: 24155
+    Makefile: 10861
+    Dockerfile: 1008
+- type: Git tree
+  status: captured
+  sha: babd6ee7fbdf33455e339062aad134fba5bdf757
+  truncated: false
+- type: source_file
+  path: cmd/driver-manager/main.go
+  blob_sha: a6e8ecb2efcd13de5363c6b096ca0f3f141cd078
+  retrieved: true
+- type: source_file
+  path: cmd/vfio-manage/main.go
+  blob_sha: f09ff8e570ed622f09c4bedab6c3d10db4b31c87
+  retrieved: true
+- type: source_file
+  path: cmd/driver-manager/main_test.go
+  blob_sha: c63b28894034ffd78fe6845ec9c0a09f79c827ba
+  retrieved: true
+- type: source_file
+  path: cmd/driver-manager/messages.go
+  blob_sha: c369629c030c7f52e0010553013513da8bff2bcf
+  retrieved: true

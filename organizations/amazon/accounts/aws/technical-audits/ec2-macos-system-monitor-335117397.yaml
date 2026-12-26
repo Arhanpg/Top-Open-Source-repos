@@ -1,0 +1,119 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:03:43+00:00'
+evidence_fingerprint: 7e7f2c8f0905db1461b289e28d56821d73964936054d11603d3e5a1175036ef3
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/ec2-macos-system-monitor
+  repository_id: 335117397
+  url: https://github.com/aws/ec2-macos-system-monitor
+  description: 'Amazon EC2 System Monitor for macOS is the on instance agent that provides basic CloudWatch metrics
+    like CPU Utilization. '
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-09-08T16:48:48Z'
+  stars: 13
+  readme_url: https://github.com/aws/ec2-macos-system-monitor/blob/main/README.md
+  readme_path: README.md
+  readme_sha: eaf183de205b8e67a78c2ced811ca572eae395a6
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - ci/Makefile
+  source_files_inspected:
+  - main.go
+  - lib/ec2macossystemmonitor/cpuutilization.go
+  - lib/ec2macossystemmonitor/logging.go
+  - lib/ec2macossystemmonitor/relayd.go
+  repository_tree:
+    status: captured
+    sha: fb423503a74feb33cd921e4cdb60f61cdce6899c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon EC2 System Monitor for macOS is a small agent that runs on every mac1.metal instance to provide
+    on-instance metrics in CloudWatch. Currently the primary use case for this agent is to send CPU utilization
+    metrics. This uses a serial connection attached via the AWS Nitro System and is forwarded to CloudWatch for
+    the instance automatically.
+  why_used: Amazon EC2 System Monitor for macOS is the on instance agent that provides basic CloudWatch metrics
+    like CPU Utilization.
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/creack/goselect
+    - github.com/go-ole/go-ole
+    - github.com/shirou/gopsutil
+    - github.com/tklauser/go-sysconf
+    - github.com/tklauser/numcpus
+    - github.com/yusufpapurcu/wmi
+    - go.bug.st/serial
+    - golang.org/x/sys
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: main.go, lib/ec2macossystemmonitor/cpuutilization.go,
+    lib/ec2macossystemmonitor/logging.go, lib/ec2macossystemmonitor/relayd.go'
+  setup_and_usage:
+  - 'Usage: The agent is installed and enabled by default for all AMIs vended by AWS. It logs to'
+  - 'Usage: /var/log/amazon/ec2/system-monitoring.log and can be updated via Homebrew.'
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/ec2-macos-system-monitor/blob/main/README.md
+  path: README.md
+  blob_sha: eaf183de205b8e67a78c2ced811ca572eae395a6
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 69ef0cbc9ad76673d553e120b8accdc16ebffbe5
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 22dad715323e5218db54dc4a8d7f3b8c47b20682
+  retrieved: true
+- type: manifest
+  path: ci/Makefile
+  blob_sha: 892e008224512d722733d35a724e06365c8a2ec3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 22942
+    Shell: 4262
+    Makefile: 1035
+- type: Git tree
+  status: captured
+  sha: fb423503a74feb33cd921e4cdb60f61cdce6899c
+  truncated: false
+- type: source_file
+  path: main.go
+  blob_sha: 4e0cda71ee017c88b7a9fd9fcf6beb83ab095de6
+  retrieved: true
+- type: source_file
+  path: lib/ec2macossystemmonitor/cpuutilization.go
+  blob_sha: 72841afcf94242b8c98000528622e000598332fb
+  retrieved: true
+- type: source_file
+  path: lib/ec2macossystemmonitor/logging.go
+  blob_sha: 23ea1379b8b0aa0393a97417309176ead6859302
+  retrieved: true
+- type: source_file
+  path: lib/ec2macossystemmonitor/relayd.go
+  blob_sha: eab4a95e1bb50ab9187991bbe6b48b440562dfba
+  retrieved: true

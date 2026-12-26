@@ -1,0 +1,136 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:01:10+00:00'
+evidence_fingerprint: 6ad81b821ce78dd266c77d0d6e9be4bcfb042987cf1dc4881979943c24be8f91
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-agent-kit-plugin
+  repository_id: 1199601476
+  url: https://github.com/GoogleCloudPlatform/data-agent-kit-plugin
+  description: Your entire data stack in your favorite agentic tool.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T21:38:49Z'
+  stars: 267
+  readme_url: https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 1e1cc45421c397a27105f102162a979c673974f5
+  manifest_paths:
+  - mcp/package.json
+  - skills/dak-setup/scripts/package.json
+  source_files_inspected:
+  - mcp/server.ts
+  - skills/gcp-managed-airflow-recommendations/scripts/lib/__init__.py
+  - skills/gcp-managed-airflow-recommendations/scripts/lib/flagutils.py
+  - skills/gcp-managed-airflow-recommendations/scripts/lib/monitoring.py
+  repository_tree:
+    status: captured
+    sha: bd4a4e2bad6877eded2adb74155b63fbf413dc11
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Data Agent Kit is a **free** plugin that connects your coding agent to 15+ Google Data Cloud services,
+    including BigQuery, Cloud Storage, Spanner, AlloyDB, Managed Service for Apache Spark, and Knowledge Catalog.
+  why_used: Your entire data stack in your favorite agentic tool.
+  core_features:
+  - name: '**Data engineering:** Build pipelines that turn source data into'
+    description: '**Data engineering:** Build pipelines that turn source data into'
+    evidence:
+    - README.md#Features and Common Uses
+  - name: '**Data science:** Develop experiments in Jupyter notebooks on local Python or'
+    description: '**Data science:** Develop experiments in Jupyter notebooks on local Python or'
+    evidence:
+    - README.md#Features and Common Uses
+  - name: '**Data analysis:** Explore data across BigQuery, AlloyDB, and Cloud SQL. Find'
+    description: '**Data analysis:** Explore data across BigQuery, AlloyDB, and Cloud SQL. Find'
+    evidence:
+    - README.md#Features and Common Uses
+  technology_stack:
+    languages:
+    - Python
+    - JavaScript
+    - TypeScript
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@modelcontextprotocol/sdk'
+    - '@types/node'
+    - esbuild
+    - ps-list
+    - tsx
+    - typescript
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: mcp/server.ts, skills/gcp-managed-airflow-recommendations/scripts/lib/__init__.py,
+    skills/gcp-managed-airflow-recommendations/scripts/lib/flagutils.py, skills/gcp-managed-airflow-recommendations/scripts/lib/monitoring.py'
+  setup_and_usage:
+  - 'Installation: agy plugin install https://github.com/GoogleCloudPlatform/data-agent-kit-plugin'
+  - 'Installation: claude plugin marketplace add https://github.com/GoogleCloudPlatform/data-agent-kit-plugin'
+  - 'Installation: claude plugin install dak@dak-marketplace'
+  - 'Installation: codex plugin marketplace add GoogleCloudPlatform/data-agent-kit-plugin'
+  - 'Installation: codex plugin add dak@dak-marketplace'
+  - 'Installation: Any Agent Plugins–compatible client'
+  - 'Installation: Point your client''s plugin install command at this repository:'
+  - 'Installation: https://github.com/GoogleCloudPlatform/data-agent-kit-plugin'
+  limitations:
+  - 'Security: Your agent can run tools and commands on your behalf. Apply the **principle of'
+  - 'Security: least privilege** to every CLI, MCP server, and resource it can access:'
+  - 'Security: service account impersonation'
+  - 'Security: instead of end-user credentials.'
+  - 'Security: - Grant the service account only the'
+  - 'Security: Principal Access Boundary policies'
+  - 'Security: with a condition in the policy binding to restrict your agent''s service'
+  - 'Security: accounts to intended projects.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-agent-kit-plugin/blob/main/README.md
+  path: README.md
+  blob_sha: 1e1cc45421c397a27105f102162a979c673974f5
+  retrieved: true
+- type: manifest
+  path: mcp/package.json
+  blob_sha: 91adf049da27d6817772c61bf84a5fa3ef3aa92b
+  retrieved: true
+- type: manifest
+  path: skills/dak-setup/scripts/package.json
+  blob_sha: 93518871a707df1457c62e23a7b267a1b04edaae
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1133589
+    JavaScript: 73003
+    TypeScript: 36544
+    Shell: 7622
+- type: Git tree
+  status: captured
+  sha: bd4a4e2bad6877eded2adb74155b63fbf413dc11
+  truncated: false
+- type: source_file
+  path: mcp/server.ts
+  blob_sha: 34e7a285f8761821e177183500274fc24311821e
+  retrieved: true
+- type: source_file
+  path: skills/gcp-managed-airflow-recommendations/scripts/lib/__init__.py
+  blob_sha: 75edc9bba7f3e7ec22e8282aa66852a536959013
+  retrieved: true
+- type: source_file
+  path: skills/gcp-managed-airflow-recommendations/scripts/lib/flagutils.py
+  blob_sha: aa38cde3d6366f1abd3c72b4807e15adc73eff27
+  retrieved: true
+- type: source_file
+  path: skills/gcp-managed-airflow-recommendations/scripts/lib/monitoring.py
+  blob_sha: 02e7788220f905cbf3c4ed253901c183302ce932
+  retrieved: true

@@ -1,0 +1,156 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:23:55+00:00'
+evidence_fingerprint: 0056356400d74e617b34f6078e4e7ecc953e5f6333d64259ac73a5cad25bba85
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datacatalog-tag-engine
+  repository_id: 328757765
+  url: https://github.com/GoogleCloudPlatform/datacatalog-tag-engine
+  description: Tag Engine automates the process of creating, updating, deleting, and populating metadata in bulk
+    with the Google Cloud services Data Catalog and Dataplex. Tag Engine is licensed under the Apache 2 license
+    terms. Please make sure to read, understand and agree to the terms of the LICENSE and CONTRIBUTING files before
+    proceeding.
+  default_branch: dataplex
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-01-05T12:43:24Z'
+  stars: 62
+  readme_url: https://github.com/GoogleCloudPlatform/datacatalog-tag-engine/blob/dataplex/README.md
+  readme_path: README.md
+  readme_sha: 9d65e2bb5ed61338d4addd391f42b6335c678891
+  manifest_paths:
+  - Dockerfile
+  - requirements.txt
+  - extensions/query_cookbook/summarize_sql/requirements.txt
+  - extensions/query_cookbook/summarize_users/requirements.txt
+  - extensions/usage_tracking/entry_clicks/requirements.txt
+  - extensions/usage_tracking/tag_creates/requirements.txt
+  source_files_inspected:
+  - extensions/query_cookbook/summarize_sql/main.py
+  - extensions/query_cookbook/summarize_users/main.py
+  - extensions/usage_tracking/entry_clicks/main.py
+  - extensions/usage_tracking/tag_creates/main.py
+  repository_tree:
+    status: captured
+    sha: e6dfc6d2008643a0ac63707cb2915bc8ed54534c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is the Dataplex branch for Tag Engine. Tag Engine v3 is the newest flavor of Tag Engine that is
+    compatible with both Data Catalog and Dataplex. It is based on the Cloud Run branch and therefore supports VPC-SC,
+    user authentication, role based access control.
+  why_used: Tag Engine automates the process of creating, updating, deleting, and populating metadata in bulk with
+    the Google Cloud services Data Catalog and Dataplex. Tag Engine is licensed under the Apache 2 license terms.
+    Please make sure to read, understand and agree to the terms of the LICENSE and CONTRIBUTING files before proceeding.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    - HCL
+    - CSS
+    - Smarty
+    - Shell
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - Flask
+    - Flask-Session
+    - cachelib
+    - google-api-python-client
+    - google-auth
+    - google-auth-oauthlib
+    - google-cloud-bigquery
+    - google-cloud-core
+    - google-cloud-datacatalog
+    - google-cloud-dataplex
+    - google-cloud-firestore
+    - google-cloud-logging
+    - google-cloud-pubsub
+    - google-cloud-resource-manager
+    - google-cloud-storage
+    - google-cloud-tasks
+    - gunicorn
+    - jsonlines
+    - oauth2client
+    - pytz
+    - pyyaml
+    - requests
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: extensions/query_cookbook/summarize_sql/main.py,
+    extensions/query_cookbook/summarize_users/main.py, extensions/usage_tracking/entry_clicks/main.py, extensions/usage_tracking/tag_creates/main.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datacatalog-tag-engine/blob/dataplex/README.md
+  path: README.md
+  blob_sha: 9d65e2bb5ed61338d4addd391f42b6335c678891
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 31c9befb3f1c451a64ab21e67352147b1ec4fd77
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: f49b3d7d2c10704461f3546adc612ddeabf3a4b3
+  retrieved: true
+- type: manifest
+  path: extensions/query_cookbook/summarize_sql/requirements.txt
+  blob_sha: 11a0e54e584f46632c5fbad4a4ef3897a866553c
+  retrieved: true
+- type: manifest
+  path: extensions/query_cookbook/summarize_users/requirements.txt
+  blob_sha: 3700b272e24db2f37e4651130d642fc47de0925d
+  retrieved: true
+- type: manifest
+  path: extensions/usage_tracking/entry_clicks/requirements.txt
+  blob_sha: 7549d1782c56a6dc346d9036a8467711ca068c7b
+  retrieved: true
+- type: manifest
+  path: extensions/usage_tracking/tag_creates/requirements.txt
+  blob_sha: 7549d1782c56a6dc346d9036a8467711ca068c7b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 396351
+    HTML: 85854
+    HCL: 23085
+    CSS: 1366
+    Smarty: 717
+    Shell: 378
+    Dockerfile: 289
+- type: Git tree
+  status: captured
+  sha: e6dfc6d2008643a0ac63707cb2915bc8ed54534c
+  truncated: false
+- type: source_file
+  path: extensions/query_cookbook/summarize_sql/main.py
+  blob_sha: 9ff3a90b31808b5f129afc9aafc78914499ee38a
+  retrieved: true
+- type: source_file
+  path: extensions/query_cookbook/summarize_users/main.py
+  blob_sha: 8d9f133c7613310ed4082c6f331cbcd8ab4fcf9c
+  retrieved: true
+- type: source_file
+  path: extensions/usage_tracking/entry_clicks/main.py
+  blob_sha: 4ce5a9b0192d8b70549223461457ea1061ffdc76
+  retrieved: true
+- type: source_file
+  path: extensions/usage_tracking/tag_creates/main.py
+  blob_sha: 4680e2f835727eee5f3e5fb4049d57f82fc27225
+  retrieved: true

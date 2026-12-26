@@ -1,0 +1,85 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:03:26+00:00'
+evidence_fingerprint: 836da3cbe17a73a7eba134ddac194b82257569debd9916d25e56c225a2071b96
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/chrome-tabber
+  repository_id: 135429244
+  url: https://github.com/google/chrome-tabber
+  description: null
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2018-05-30T11:19:30Z'
+  stars: 14
+  readme_url: https://github.com/google/chrome-tabber/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 00b612c3269925665660ccf29b0dcdea9b8efed3
+  manifest_paths: []
+  source_files_inspected:
+  - src/js/externs.js
+  - src/js/interns.js
+  - src/js/popup.js
+  - src/js/sync_phase_handler.js
+  repository_tree:
+    status: captured
+    sha: 6431afeacaa77e88b6dc526aa1dd5ab40de823e3
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository contains the open source project Chrome Tabber.
+  why_used: This repository contains the open source project Chrome Tabber.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/js/externs.js,
+    src/js/interns.js, src/js/popup.js, src/js/sync_phase_handler.js'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/chrome-tabber/blob/master/README.md
+  path: README.md
+  blob_sha: 00b612c3269925665660ccf29b0dcdea9b8efed3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 74912
+    HTML: 2692
+- type: Git tree
+  status: captured
+  sha: 6431afeacaa77e88b6dc526aa1dd5ab40de823e3
+  truncated: false
+- type: source_file
+  path: src/js/externs.js
+  blob_sha: f8ffc394500619c7f8e3c8c36ba6fa28bc11799f
+  retrieved: true
+- type: source_file
+  path: src/js/interns.js
+  blob_sha: 0cb765fe2e9027572f5c4cd0b53d7881aa0056df
+  retrieved: true
+- type: source_file
+  path: src/js/popup.js
+  blob_sha: a22f6c8f5d110e57ab598db5001e9778917b0a75
+  retrieved: true
+- type: source_file
+  path: src/js/sync_phase_handler.js
+  blob_sha: 21aa0dffec1948864d0c2ed809849e1605a5f7c6
+  retrieved: true

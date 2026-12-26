@@ -1,0 +1,73 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:21:38+00:00'
+evidence_fingerprint: 150f8fdcbad5369f74302d5970df52bafec21098e6803080b5ad67ea1f5bab09
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/eks-news
+  repository_id: 447958369
+  url: https://github.com/aws/eks-news
+  description: The latest and greatest on all things AWS Elastic Kubernetes Service, Kubernetes, and Cloud Native.
+    Keeping up with what’s happening so you can stay on top of this evolving space.
+  default_branch: main
+  license_spdx: NOASSERTION
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-05-05T15:37:13Z'
+  stars: 45
+  readme_url: https://github.com/aws/eks-news/blob/main/README.md
+  readme_path: README.md
+  readme_sha: e6f40a860e35d0f9ecc148fe2c452d71451d2335
+  manifest_paths:
+  - go.mod
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 28f859c3524fb92240c63d0325ff6e9cda1e72ae
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: EKS News is curated by the Amazon Elastic Kubernetes Service (Amazon EKS) team.
+  why_used: The latest and greatest on all things AWS Elastic Kubernetes Service, Kubernetes, and Cloud Native.
+    Keeping up with what’s happening so you can stay on top of this evolving space.
+  core_features: []
+  technology_stack:
+    languages:
+    - HTML
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/eks-news/blob/main/README.md
+  path: README.md
+  blob_sha: e6f40a860e35d0f9ecc148fe2c452d71451d2335
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 54264973c217847aa72a893a7ef60aac0e3e5ef5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    HTML: 9875
+    SCSS: 1487
+- type: Git tree
+  status: captured
+  sha: 28f859c3524fb92240c63d0325ff6e9cda1e72ae
+  truncated: false

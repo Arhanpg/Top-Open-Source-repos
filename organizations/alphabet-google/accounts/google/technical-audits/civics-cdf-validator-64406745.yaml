@@ -1,0 +1,94 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:15:22+00:00'
+evidence_fingerprint: db25c2c484d3bac4a2b98a5ba13e2f4342e31bff1429c2666fed01b47a908f51
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/civics_cdf_validator
+  repository_id: 64406745
+  url: https://github.com/google/civics_cdf_validator
+  description: null
+  default_branch: master
+  license_spdx: null
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T14:24:32Z'
+  stars: 41
+  readme_url: https://github.com/google/civics_cdf_validator/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 3086b38fdc811dac25c7910b2e8fdc52c9b4f84e
+  manifest_paths:
+  - setup.py
+  source_files_inspected:
+  - base.py
+  - gpunit_rules.py
+  - loggers.py
+  repository_tree:
+    status: captured
+    sha: 7bbd640509180420221d7eda6511588abcd5a0ff
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: civics_cdf_validator is a script that checks if a CDF XML data feed follows best practices. It will output
+    errors, warnings, and info messages for common issues.
+  why_used: civics_cdf_validator is a script that checks if a CDF XML data feed follows best practices. It will
+    output errors, warnings, and info messages for common issues.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: __init__.py, base.py,
+    gpunit_rules.py, loggers.py'
+  setup_and_usage:
+  - 'INSTALLATION: The package is available from PyPi and can be installed using the command'
+  - 'INSTALLATION: pip install civics_cdf_validator'
+  - 'INSTALLATION: civics_cdf_validator relies on lxml which will be installed if it'
+  - 'INSTALLATION: isn''t already installed. You may need to install libxslt development libraries'
+  - 'INSTALLATION: in order to build lxml.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/civics_cdf_validator/blob/master/README.md
+  path: README.md
+  blob_sha: 3086b38fdc811dac25c7910b2e8fdc52c9b4f84e
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 997f539b1631cfe5955075f063069499f1811d4c
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 1085000
+- type: Git tree
+  status: captured
+  sha: 7bbd640509180420221d7eda6511588abcd5a0ff
+  truncated: false
+- type: source_file
+  path: __init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: base.py
+  blob_sha: 5b04b924ef264ef5b705506a29d5393330230fd5
+  retrieved: true
+- type: source_file
+  path: gpunit_rules.py
+  blob_sha: af3542381de96ecaded5ab08066233aab09e1161
+  retrieved: true
+- type: source_file
+  path: loggers.py
+  blob_sha: dadb5b7d521b0b98eaeb7564262e647b0cb0d19b
+  retrieved: true

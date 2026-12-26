@@ -1,0 +1,105 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:24:59+00:00'
+evidence_fingerprint: 7a7a20db94ab40c945bbe79d9467a2c61ff6e5b2200f86770320ac4da0468596
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/climb-tracker
+  repository_id: 43578255
+  url: https://github.com/google/climb-tracker
+  description: Climbing tracker app for Android and Android Wear, using Firebase
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-11-03T16:25:08Z'
+  stars: 33
+  readme_url: https://github.com/google/climb-tracker/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 812412b78cf6e840cd0bcebefca0ec6cd3c343e2
+  manifest_paths:
+  - build.gradle
+  - climblib/build.gradle
+  - mobile/build.gradle
+  - wear/build.gradle
+  source_files_inspected:
+  - climblib/src/main/java/fr/steren/climblib/Grade.java
+  - climblib/src/main/java/fr/steren/climblib/GradeList.java
+  - climblib/src/main/java/fr/steren/climblib/Path.java
+  - mobile/src/main/java/fr/steren/climbtracker/Climb.java
+  repository_tree:
+    status: captured
+    sha: fa5ca977a6ca03378ac0bcd7bc21ef83a8569070
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '**This repository is no longer being maintained**'
+  why_used: Climbing tracker app for Android and Android Wear, using Firebase
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: climblib/src/main/java/fr/steren/climblib/Grade.java,
+    climblib/src/main/java/fr/steren/climblib/GradeList.java, climblib/src/main/java/fr/steren/climblib/Path.java,
+    mobile/src/main/java/fr/steren/climbtracker/Climb.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/climb-tracker/blob/master/README.md
+  path: README.md
+  blob_sha: 812412b78cf6e840cd0bcebefca0ec6cd3c343e2
+  retrieved: true
+- type: manifest
+  path: build.gradle
+  blob_sha: 2381a2e73fc3dbb810946d1f0d8c5c93e2b9a74c
+  retrieved: true
+- type: manifest
+  path: climblib/build.gradle
+  blob_sha: d90a4a0eaa771de85fe58c667c1368a6e8015209
+  retrieved: true
+- type: manifest
+  path: mobile/build.gradle
+  blob_sha: 48c6b6bc59735b613a91709338b23c98f19537ed
+  retrieved: true
+- type: manifest
+  path: wear/build.gradle
+  blob_sha: 67e0f6a7c5169131dfd483f74ea58625c18fff47
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 90768
+- type: Git tree
+  status: captured
+  sha: fa5ca977a6ca03378ac0bcd7bc21ef83a8569070
+  truncated: false
+- type: source_file
+  path: climblib/src/main/java/fr/steren/climblib/Grade.java
+  blob_sha: 6250c45ddec7c2e07622807d9dc620e3ea840734
+  retrieved: true
+- type: source_file
+  path: climblib/src/main/java/fr/steren/climblib/GradeList.java
+  blob_sha: 659976cf9896ce6a1bf9451da40cc5b674b35cda
+  retrieved: true
+- type: source_file
+  path: climblib/src/main/java/fr/steren/climblib/Path.java
+  blob_sha: de4d033642196f2dc882e0f2f68a168eb7a17d70
+  retrieved: true
+- type: source_file
+  path: mobile/src/main/java/fr/steren/climbtracker/Climb.java
+  blob_sha: 1e64facfe694dd68f8f36889dc5445b2e2a9fd5d
+  retrieved: true

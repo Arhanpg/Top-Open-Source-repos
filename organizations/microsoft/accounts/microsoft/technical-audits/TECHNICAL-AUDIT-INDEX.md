@@ -1,10 +1,10 @@
 # Technical audits — microsoft
 
-Updated: 2026-12-26T09:17:41+00:00
+Updated: 2026-12-26T19:26:16+00:00
 
 ## Status counts
 
-- evidence_only: 464
+- evidence_only: 486
 - insufficient_evidence: 1
 - manual_reviewed: 3
 
@@ -468,9 +468,31 @@ Updated: 2026-12-26T09:17:41+00:00
 | bingmapsv8codesamples-80563923 | evidence_only | [bingmapsv8codesamples-80563923.md](bingmapsv8codesamples-80563923.md) | [bingmapsv8codesamples-80563923.yaml](bingmapsv8codesamples-80563923.yaml) |
 | bingo-1034365347 | evidence_only | [bingo-1034365347.md](bingo-1034365347.md) | [bingo-1034365347.yaml](bingo-1034365347.yaml) |
 | binha-332300871 | evidence_only | [binha-332300871.md](binha-332300871.md) | [binha-332300871.yaml](binha-332300871.yaml) |
+| bio-compliancy-801566045 | evidence_only | [bio-compliancy-801566045.md](bio-compliancy-801566045.md) | [bio-compliancy-801566045.yaml](bio-compliancy-801566045.yaml) |
+| biodiversity-152634113 | evidence_only | [biodiversity-152634113.md](biodiversity-152634113.md) | [biodiversity-152634113.yaml](biodiversity-152634113.yaml) |
+| biogpt-524871042 | evidence_only | [biogpt-524871042.md](biogpt-524871042.md) | [biogpt-524871042.yaml](biogpt-524871042.yaml) |
+| biomedclip-data-pipeline-916266738 | evidence_only | [biomedclip-data-pipeline-916266738.md](biomedclip-data-pipeline-916266738.md) | [biomedclip-data-pipeline-916266738.yaml](biomedclip-data-pipeline-916266738.yaml) |
+| biomedparse-802326907 | evidence_only | [biomedparse-802326907.md](biomedparse-802326907.md) | [biomedparse-802326907.yaml](biomedparse-802326907.yaml) |
+| biomodelanalyzer-72372460 | evidence_only | [biomodelanalyzer-72372460.md](biomodelanalyzer-72372460.md) | [biomodelanalyzer-72372460.yaml](biomodelanalyzer-72372460.yaml) |
 | bipia-738936550 | evidence_only | [bipia-738936550.md](bipia-738936550.md) | [bipia-738936550.yaml](bipia-738936550.yaml) |
+| bitblas-762181983 | evidence_only | [bitblas-762181983.md](bitblas-762181983.md) | [bitblas-762181983.yaml](bitblas-762181983.yaml) |
+| bitnet-838253246 | evidence_only | [bitnet-838253246.md](bitnet-838253246.md) | [bitnet-838253246.yaml](bitnet-838253246.yaml) |
 | bits-manager-157477886 | evidence_only | [bits-manager-157477886.md](bits-manager-157477886.md) | [bits-manager-157477886.yaml](bits-manager-157477886.yaml) |
+| bizapps-isv-engagement-219991859 | evidence_only | [bizapps-isv-engagement-219991859.md](bizapps-isv-engagement-219991859.md) | [bizapps-isv-engagement-219991859.yaml](bizapps-isv-engagement-219991859.yaml) |
+| bizgeneval-1182509099 | evidence_only | [bizgeneval-1182509099.md](bizgeneval-1182509099.md) | [bizgeneval-1182509099.yaml](bizgeneval-1182509099.yaml) |
+| blademonrt-383604803 | evidence_only | [blademonrt-383604803.md](blademonrt-383604803.md) | [blademonrt-383604803.yaml](blademonrt-383604803.yaml) |
+| blademonrt-rust-651736171 | evidence_only | [blademonrt-rust-651736171.md](blademonrt-rust-651736171.md) | [blademonrt-rust-651736171.yaml](blademonrt-rust-651736171.yaml) |
 | blas-on-flash-136537259 | evidence_only | [blas-on-flash-136537259.md](blas-on-flash-136537259.md) | [blas-on-flash-136537259.yaml](blas-on-flash-136537259.yaml) |
+| blingfire-175482543 | evidence_only | [blingfire-175482543.md](blingfire-175482543.md) | [blingfire-175482543.yaml](blingfire-175482543.yaml) |
+| blob-inventory-report-analytics-527498857 | evidence_only | [blob-inventory-report-analytics-527498857.md](blob-inventory-report-analytics-527498857.md) | [blob-inventory-report-analytics-527498857.yaml](blob-inventory-report-analytics-527498857.yaml) |
+| blockoptimizers-926413807 | evidence_only | [blockoptimizers-926413807.md](blockoptimizers-926413807.md) | [blockoptimizers-926413807.yaml](blockoptimizers-926413807.yaml) |
+| bluetoothleexplorer-99261657 | evidence_only | [bluetoothleexplorer-99261657.md](bluetoothleexplorer-99261657.md) | [bluetoothleexplorer-99261657.yaml](bluetoothleexplorer-99261657.yaml) |
+| bogusdependencies-282040488 | evidence_only | [bogusdependencies-282040488.md](bogusdependencies-282040488.md) | [bogusdependencies-282040488.yaml](bogusdependencies-282040488.yaml) |
+| boltzformer-947625773 | evidence_only | [boltzformer-947625773.md](boltzformer-947625773.md) | [boltzformer-947625773.yaml](boltzformer-947625773.yaml) |
+| bootcamplabtestplugin-1238340472 | evidence_only | [bootcamplabtestplugin-1238340472.md](bootcamplabtestplugin-1238340472.md) | [bootcamplabtestplugin-1238340472.yaml](bootcamplabtestplugin-1238340472.yaml) |
+| bootorl-610595775 | evidence_only | [bootorl-610595775.md](bootorl-610595775.md) | [bootorl-610595775.yaml](bootorl-610595775.yaml) |
+| bosquelanguage-174774052 | evidence_only | [bosquelanguage-174774052.md](bosquelanguage-174774052.md) | [bosquelanguage-174774052.yaml](bosquelanguage-174774052.yaml) |
+| botbuilder-azure-73223862 | evidence_only | [botbuilder-azure-73223862.md](botbuilder-azure-73223862.md) | [botbuilder-azure-73223862.yaml](botbuilder-azure-73223862.yaml) |
 | bperf-66505813 | evidence_only | [bperf-66505813.md](bperf-66505813.md) | [bperf-66505813.yaml](bperf-66505813.yaml) |
 | brk142-finetuning-example-800185116 | evidence_only | [brk142-finetuning-example-800185116.md](brk142-finetuning-example-800185116.md) | [brk142-finetuning-example-800185116.yaml](brk142-finetuning-example-800185116.yaml) |
 | bst-960566787 | evidence_only | [bst-960566787.md](bst-960566787.md) | [bst-960566787.yaml](bst-960566787.yaml) |

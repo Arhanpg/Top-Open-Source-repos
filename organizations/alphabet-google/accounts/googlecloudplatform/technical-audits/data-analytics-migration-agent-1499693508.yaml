@@ -1,0 +1,134 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:03:35+00:00'
+evidence_fingerprint: adf16a8ebbfc7a60a46b6ca9ab2ee74be6bc2606d8d9987e1457cd76c768987f
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-analytics-migration-agent
+  repository_id: 1499693508
+  url: https://github.com/GoogleCloudPlatform/data-analytics-migration-agent
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T14:31:40Z'
+  stars: 0
+  readme_url: https://github.com/GoogleCloudPlatform/data-analytics-migration-agent/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 4dc175289d78ac09ea80832336f5026dbb3b0888
+  manifest_paths:
+  - packages/dbx_dumper/pyproject.toml
+  - packages/gcp_dama_tools/pyproject.toml
+  - packages/gcp_spark_utils/pyproject.toml
+  - packages/gcp_spark_utils/setup.py
+  source_files_inspected:
+  - packages/dbx_dumper/dbx_dumper/cli.py
+  - packages/gcp_spark_utils/cli.py
+  - hooks/session_start.sh
+  - packages/dbx_dumper/dbx_dumper/__init__.py
+  repository_tree:
+    status: captured
+    sha: 3d32358f796202975e222405806ce329cb99f11c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> **Note:** This plugin, its skills, and companion packages are in **Preview**.'
+  why_used: '> **Note:** This plugin, its skills, and companion packages are in **Preview**.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - absl-py
+    - databricks-sdk
+    - dbx-dumper
+    - fsspec
+    - gcsfs
+    - google-api-core
+    - google-cloud-secret-manager
+    - immutabledict
+    - pydantic
+    - pyyaml
+    build_and_package_tools:
+    - Python project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: packages/dbx_dumper/dbx_dumper/cli.py,
+    packages/gcp_spark_utils/cli.py, hooks/session_start.sh, packages/dbx_dumper/dbx_dumper/__init__.py'
+  setup_and_usage:
+  - 'Installation: Install the full multi-harness plugin (all 21 skills and plugin hooks) into your'
+  - 'Installation: coding agent, or install individual skills via npx skills add. For pinned'
+  - 'Installation: release tags, commit SHAs, or internal mirrors across any harness below, see'
+  - 'Installation: Pinning and mirroring external downloads.'
+  - 'Installation: claude plugin marketplace add https://github.com/GoogleCloudPlatform/data-analytics-migration-agent'
+  - 'Installation: claude plugin install data-analytics-migration-agent@data-analytics-migration-agent'
+  - 'Installation: agy plugin install https://github.com/GoogleCloudPlatform/data-analytics-migration-agent'
+  - 'Installation: Add the plugin repository URL in Cursor''s plugin configuration:'
+  limitations:
+  - 'Security: Coding agents can execute commands and invoke cloud APIs on your behalf. Apply'
+  - 'Security: the principle of least privilege:'
+  - 'Security: service account impersonation'
+  - 'Security: instead of broad end-user credentials where possible.'
+  - 'Security: - Grant service accounts only the'
+  - 'Security: - Restrict automated test execution to dedicated development environments.'
+  - 'Security: To report a security vulnerability, follow the Security Policy'
+  - 'Security: and submit a report through'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-analytics-migration-agent/blob/main/README.md
+  path: README.md
+  blob_sha: 4dc175289d78ac09ea80832336f5026dbb3b0888
+  retrieved: true
+- type: manifest
+  path: packages/dbx_dumper/pyproject.toml
+  blob_sha: 91bade7c15e021ddc2b028436bfec08f45bffccf
+  retrieved: true
+- type: manifest
+  path: packages/gcp_dama_tools/pyproject.toml
+  blob_sha: 1e522e28046a95c875f7e7bea56ffc8ee4d86573
+  retrieved: true
+- type: manifest
+  path: packages/gcp_spark_utils/pyproject.toml
+  blob_sha: fd0e9b9c08ae738359f0a56a86353f3dbae4616f
+  retrieved: true
+- type: manifest
+  path: packages/gcp_spark_utils/setup.py
+  blob_sha: 0c95e5f22d7ada61a39e94bae6fef2275b44c486
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 2752032
+    Shell: 37901
+    HTML: 21283
+- type: Git tree
+  status: captured
+  sha: 3d32358f796202975e222405806ce329cb99f11c
+  truncated: false
+- type: source_file
+  path: packages/dbx_dumper/dbx_dumper/cli.py
+  blob_sha: 99a0c0f501095d53ccd9b9ec7c26ac1bb0a950b7
+  retrieved: true
+- type: source_file
+  path: packages/gcp_spark_utils/cli.py
+  blob_sha: 470cb3aae026b76a7308f486ac3f5e43be620799
+  retrieved: true
+- type: source_file
+  path: hooks/session_start.sh
+  blob_sha: b53ba4a87ad32fd663290a396a8b17317f28bc85
+  retrieved: true
+- type: source_file
+  path: packages/dbx_dumper/dbx_dumper/__init__.py
+  blob_sha: c1174515439516749002ce705c9fc4cdf7afbed9
+  retrieved: true

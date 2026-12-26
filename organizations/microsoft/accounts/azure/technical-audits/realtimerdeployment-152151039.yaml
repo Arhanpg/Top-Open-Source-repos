@@ -1,0 +1,71 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:18:26+00:00'
+evidence_fingerprint: 3034c20cb3e0c78d9e9170d781500f10afefdd87dafea1f7126ac91c33e8f6f4
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RealtimeRDeployment
+  repository_id: 152151039
+  url: https://github.com/Azure/RealtimeRDeployment
+  description: Sample code for deploying R model for real-time scoring on Azure
+  default_branch: master
+  license_spdx: MIT
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2020-05-03T10:16:52Z'
+  stars: 19
+  readme_url: https://github.com/Azure/RealtimeRDeployment/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 2fbea0dbc607ed6476034e7a863cee0bf1b41098
+  manifest_paths:
+  - Dockerfile
+  source_files_inspected: []
+  repository_tree:
+    status: captured
+    sha: 68f062ca934c4b8c767af09b647a07bfc177422a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository hosts deployment artifacts for the reference architecture "Real-time model deployment
+    with R". You can use these artifacts to deploy a containerised predictive service in Azure.
+  why_used: Sample code for deploying R model for real-time scoring on Azure
+  core_features: []
+  technology_stack:
+    languages:
+    - R
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: none'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RealtimeRDeployment/blob/master/README.md
+  path: README.md
+  blob_sha: 2fbea0dbc607ed6476034e7a863cee0bf1b41098
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 8c21399957a42543b4a145c1861a0d17e6f64576
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    R: 5894
+    Dockerfile: 366
+- type: Git tree
+  status: captured
+  sha: 68f062ca934c4b8c767af09b647a07bfc177422a
+  truncated: false

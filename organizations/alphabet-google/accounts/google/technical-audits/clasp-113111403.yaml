@@ -1,0 +1,180 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:17:46+00:00'
+evidence_fingerprint: e9c0f7389f1359bf3256134d3ce54ae76f80b5868dd4ce200e21a16f72aa466f
+repository_metadata:
+  company: Alphabet (Google)
+  account: google
+  full_name: google/clasp
+  repository_id: 113111403
+  url: https://github.com/google/clasp
+  description: 🔗 Command Line Apps Script Projects
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-17T21:29:42Z'
+  stars: 5936
+  readme_url: https://github.com/google/clasp/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6b8d69e311916e2bbe549913ad9e2a72eda82217
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - src/index.ts
+  - src/mcp/server.ts
+  - src/auth/auth.ts
+  - src/auth/auth_code_flow.ts
+  repository_tree:
+    status: captured
+    sha: 31728bac36428c89033a7298a9d0075b251f9177
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'Note: This is not an officially supported Google product.'
+  why_used: 🔗 Command Line Apps Script Projects
+  core_features:
+  - name: '_On script.google.com_:'
+    description: '_On script.google.com_:'
+    evidence:
+    - README.md#Features
+  - name: tests/slides.gs
+    description: tests/slides.gs
+    evidence:
+    - README.md#Features
+  - name: tests/sheets.gs
+    description: tests/sheets.gs
+    evidence:
+    - README.md#Features
+  - name: _Instant_ deployment.
+    description: _Instant_ deployment.
+    evidence:
+    - README.md#Features
+  - name: Suggested functions Autocomplete (Fuzzy)
+    description: Suggested functions Autocomplete (Fuzzy)
+    evidence:
+    - README.md#Features
+  - name: Easily add custom Google OAuth scopes
+    description: Easily add custom Google OAuth scopes
+    evidence:
+    - README.md#Features
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    - Nix
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - '@biomejs/biome'
+    - '@commander-js/extra-typings'
+    - '@formatjs/intl'
+    - '@formatjs/ts-transformer'
+    - '@modelcontextprotocol/sdk'
+    - '@types/chai'
+    - '@types/chai-as-promised'
+    - '@types/debug'
+    - '@types/micromatch'
+    - '@types/mocha'
+    - '@types/mock-fs'
+    - '@types/node'
+    - '@types/normalize-path'
+    - '@types/picomatch'
+    - '@types/server-destroy'
+    - '@types/sinon'
+    - c8
+    - chai
+    - chai-as-promised
+    - chalk
+    - chokidar
+    - cli-truncate
+    - commander
+    - debug
+    - esmock
+    - fdir
+    - find-up
+    - fuzzy
+    - google-auth-library
+    - googleapis
+    - googleapis-common
+    - inflection
+    - inquirer
+    - inquirer-autocomplete-standalone
+    - json5
+    - loud-rejection
+    - micromatch
+    - mocha
+    - mock-fs
+    - nock
+    - normalize-path
+    - open
+    - ora
+    - p-map
+    - picomatch
+    - read-package-up
+    - server-destroy
+    - sinon
+    - source-map-support
+    - split-lines
+    - strip-bom
+    - ts-node
+    - ts-patch
+    - type-fest
+    - typescript
+    - zod
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/index.ts, src/mcp/server.ts,
+    src/auth/auth.ts, src/auth/auth_code_flow.ts'
+  setup_and_usage:
+  - '2. Manual Installation: You can manually add clasp as an MCP server using the provided configuration file or
+    by running:'
+  - '2. Manual Installation: claude mcp add clasp -- npx -y @google/clasp mcp'
+  - '2. Manual Installation: Or by referencing the configuration file included in the repository:'
+  - '2. Manual Installation: claude mcp add-json clasp "$(cat claude-mcp.json)"'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/google/clasp/blob/master/README.md
+  path: README.md
+  blob_sha: 6b8d69e311916e2bbe549913ad9e2a72eda82217
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 9a0d465ca2f49b88f98b1803d29ee54bccebdd88
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 519967
+    JavaScript: 1119
+    Nix: 470
+    Shell: 108
+- type: Git tree
+  status: captured
+  sha: 31728bac36428c89033a7298a9d0075b251f9177
+  truncated: false
+- type: source_file
+  path: src/index.ts
+  blob_sha: 48e41174b042c09856fefe339210fd1977fa861d
+  retrieved: true
+- type: source_file
+  path: src/mcp/server.ts
+  blob_sha: e886f0edcaf60e2f1c6ce38e89735f075c7085ae
+  retrieved: true
+- type: source_file
+  path: src/auth/auth.ts
+  blob_sha: b320f9c6c43453738f0289f3d0b29baaf4c25955
+  retrieved: true
+- type: source_file
+  path: src/auth/auth_code_flow.ts
+  blob_sha: 451b75f23caf0b11b8d8e6fb8789d7607d5a6120
+  retrieved: true

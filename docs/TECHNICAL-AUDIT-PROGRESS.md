@@ -1,6 +1,6 @@
 # Repository technical-audit progress
 
-Updated: 2026-12-26T09:18:32+00:00
+Updated: 2026-12-26T19:27:00+00:00
 
 ## Latest run
 
@@ -11,10 +11,10 @@ Updated: 2026-12-26T09:18:32+00:00
 ## Catalogue coverage
 
 - Inventory records: 33926
-- YAML audit records: 9365
-- Markdown dossiers expected: 9365
-- evidence_only: 9152
-- insufficient_evidence: 80
+- YAML audit records: 9565
+- Markdown dossiers expected: 9565
+- evidence_only: 9348
+- insufficient_evidence: 84
 - manual_reviewed: 133
 
 ## Status definitions

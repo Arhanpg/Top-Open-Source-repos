@@ -1,0 +1,83 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:03:50+00:00'
+evidence_fingerprint: adc38bc22f90604465251f23ec5c10b7e1dd20e2ff7165bbf0e231d2cd5b3677
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-documentdb-streams-msk
+  repository_id: 349582329
+  url: https://github.com/aws-samples/amazon-documentdb-streams-msk
+  description: null
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-04-12T23:14:39Z'
+  stars: 4
+  readme_url: https://github.com/aws-samples/amazon-documentdb-streams-msk/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 008736ed01234c1fafc9bd1de8aaac3ea31d4257
+  manifest_paths:
+  - function-documentdb-stream-processor/package.json
+  source_files_inspected:
+  - function-documentdb-stream-processor/index.js
+  repository_tree:
+    status: captured
+    sha: 1025ef6818fc372bfc81ff280f5e9cf125743198
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Capturing Changes from Amazon DocumentDB (with MongoDB compatibility) via AWS Lambda and Publishing them
+    to Amazon MSK. Please refer to the accompanying AWS Blog post for architecture details.
+  why_used: Capturing Changes from Amazon DocumentDB (with MongoDB compatibility) via AWS Lambda and Publishing
+    them to Amazon MSK. Please refer to the accompanying AWS Blog post for architecture details.
+  core_features: []
+  technology_stack:
+    languages:
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-sdk
+    - bson
+    - kafkajs
+    - mongodb
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: function-documentdb-stream-processor/index.js'
+  setup_and_usage: []
+  limitations:
+  - 'Capturing Changes from Amazon DocumentDB (with MongoDB compatibility) via AWS Lambda and Publishing them to
+    Amazon MSK: Capturing Changes from Amazon DocumentDB (with MongoDB compatibility) via AWS Lambda and Publishing
+    them to Amazon MSK. Please refer to the accompanying AWS Blog post for architecture details.'
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-documentdb-streams-msk/blob/main/README.md
+  path: README.md
+  blob_sha: 008736ed01234c1fafc9bd1de8aaac3ea31d4257
+  retrieved: true
+- type: manifest
+  path: function-documentdb-stream-processor/package.json
+  blob_sha: 671ec68715f34898a0a46d50808f45705c262fe2
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    JavaScript: 4057
+- type: Git tree
+  status: captured
+  sha: 1025ef6818fc372bfc81ff280f5e9cf125743198
+  truncated: false
+- type: source_file
+  path: function-documentdb-stream-processor/index.js
+  blob_sha: 109258d3469ae0a4b6850acdaba1fc2d88edaf10
+  retrieved: true

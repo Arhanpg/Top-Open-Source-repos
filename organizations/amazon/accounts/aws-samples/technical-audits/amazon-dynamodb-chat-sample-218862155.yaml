@@ -1,0 +1,92 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:07:26+00:00'
+evidence_fingerprint: 79a0e4cbed8ce3a5411bcb3b00cc7d773cd37cfcf2a7da68769283d32e638553
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-chat-sample
+  repository_id: 218862155
+  url: https://github.com/aws-samples/amazon-dynamodb-chat-sample
+  description: This project is Amazon DynamoDB sample app for workshop
+  default_branch: master
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-11-08T23:50:36Z'
+  stars: 15
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-chat-sample/blob/master/README.md
+  readme_path: README.md
+  readme_sha: ee6007ccf200ac0f07213f870a97e0686141630b
+  manifest_paths:
+  - requirements.txt
+  source_files_inspected:
+  - app.py
+  - chalicelib/ddb.py
+  repository_tree:
+    status: captured
+    sha: ddcf58bb84082a9ff8788d1f350f59e003198e4a
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Realtime Comment Demo App
+  why_used: This project is Amazon DynamoDB sample app for workshop
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - boto3
+    - chalice
+    - flake8
+    - moto
+    - pytest
+    - pytest-chalice
+    - pytest-env
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: app.py, chalicelib/__init__.py,
+    chalicelib/ddb.py'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-chat-sample/blob/master/README.md
+  path: README.md
+  blob_sha: ee6007ccf200ac0f07213f870a97e0686141630b
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: fecb744f20fe549da0f5b7af7178e973367922f7
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 11586
+    HTML: 6343
+- type: Git tree
+  status: captured
+  sha: ddcf58bb84082a9ff8788d1f350f59e003198e4a
+  truncated: false
+- type: source_file
+  path: app.py
+  blob_sha: a5d59a4ffc15f209993e18762d00bde00f2c48a6
+  retrieved: true
+- type: source_file
+  path: chalicelib/__init__.py
+  blob_sha: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+  retrieved: false
+- type: source_file
+  path: chalicelib/ddb.py
+  blob_sha: aef865d7076e98734cf84e2a00de5b4bbd35b325
+  retrieved: true

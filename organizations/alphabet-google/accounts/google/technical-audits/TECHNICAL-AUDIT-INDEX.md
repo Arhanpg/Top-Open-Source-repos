@@ -1,11 +1,11 @@
 # Technical audits — google
 
-Updated: 2026-12-26T09:17:50+00:00
+Updated: 2026-12-26T19:26:19+00:00
 
 ## Status counts
 
-- evidence_only: 491
-- insufficient_evidence: 12
+- evidence_only: 513
+- insufficient_evidence: 13
 - manual_reviewed: 8
 
 ## Repository dossiers
@@ -444,7 +444,30 @@ Updated: 2026-12-26T09:17:50+00:00
 | chrome-docs-41880252 | evidence_only | [chrome-docs-41880252.md](chrome-docs-41880252.md) | [chrome-docs-41880252.yaml](chrome-docs-41880252.yaml) |
 | chrome-enterprise-premium-mcp-1197751104 | evidence_only | [chrome-enterprise-premium-mcp-1197751104.md](chrome-enterprise-premium-mcp-1197751104.md) | [chrome-enterprise-premium-mcp-1197751104.yaml](chrome-enterprise-premium-mcp-1197751104.yaml) |
 | chrome-language-immersion-20902835 | evidence_only | [chrome-language-immersion-20902835.md](chrome-language-immersion-20902835.md) | [chrome-language-immersion-20902835.yaml](chrome-language-immersion-20902835.yaml) |
+| chrome-media-audio-papers-239611581 | evidence_only | [chrome-media-audio-papers-239611581.md](chrome-media-audio-papers-239611581.md) | [chrome-media-audio-papers-239611581.yaml](chrome-media-audio-papers-239611581.yaml) |
+| chrome-opt-out-extension-33924235 | evidence_only | [chrome-opt-out-extension-33924235.md](chrome-opt-out-extension-33924235.md) | [chrome-opt-out-extension-33924235.yaml](chrome-opt-out-extension-33924235.yaml) |
+| chrome-ssh-agent-116766110 | evidence_only | [chrome-ssh-agent-116766110.md](chrome-ssh-agent-116766110.md) | [chrome-ssh-agent-116766110.yaml](chrome-ssh-agent-116766110.yaml) |
+| chrome-tabber-135429244 | evidence_only | [chrome-tabber-135429244.md](chrome-tabber-135429244.md) | [chrome-tabber-135429244.yaml](chrome-tabber-135429244.yaml) |
 | chromebrowserenterprise-419020781 | evidence_only | [chromebrowserenterprise-419020781.md](chromebrowserenterprise-419020781.md) | [chromebrowserenterprise-419020781.yaml](chromebrowserenterprise-419020781.yaml) |
+| chromeos-filesystems-22891528 | evidence_only | [chromeos-filesystems-22891528.md](chromeos-filesystems-22891528.md) | [chromeos-filesystems-22891528.yaml](chromeos-filesystems-22891528.yaml) |
+| chromeosnavigationdemo-185832817 | evidence_only | [chromeosnavigationdemo-185832817.md](chromeosnavigationdemo-185832817.md) | [chromeosnavigationdemo-185832817.yaml](chromeosnavigationdemo-185832817.yaml) |
+| chrometracing-335945052 | evidence_only | [chrometracing-335945052.md](chrometracing-335945052.md) | [chrometracing-335945052.yaml](chrometracing-335945052.yaml) |
+| chromium-policy-vulnfeed-889081909 | evidence_only | [chromium-policy-vulnfeed-889081909.md](chromium-policy-vulnfeed-889081909.md) | [chromium-policy-vulnfeed-889081909.yaml](chromium-policy-vulnfeed-889081909.yaml) |
+| chromiumide-1123244085 | evidence_only | [chromiumide-1123244085.md](chromiumide-1123244085.md) | [chromiumide-1123244085.yaml](chromiumide-1123244085.yaml) |
+| ci-edit-92321329 | evidence_only | [ci-edit-92321329.md](ci-edit-92321329.md) | [ci-edit-92321329.yaml](ci-edit-92321329.yaml) |
+| citest-40497615 | evidence_only | [citest-40497615.md](citest-40497615.md) | [citest-40497615.yaml](citest-40497615.yaml) |
+| citizen-x-31114587 | insufficient_evidence | [citizen-x-31114587.md](citizen-x-31114587.md) | [citizen-x-31114587.yaml](citizen-x-31114587.yaml) |
+| cityhash-40736127 | evidence_only | [cityhash-40736127.md](cityhash-40736127.md) | [cityhash-40736127.yaml](cityhash-40736127.yaml) |
+| civics-cdf-validator-64406745 | evidence_only | [civics-cdf-validator-64406745.md](civics-cdf-validator-64406745.md) | [civics-cdf-validator-64406745.yaml](civics-cdf-validator-64406745.yaml) |
+| clang-lens-44971764 | evidence_only | [clang-lens-44971764.md](clang-lens-44971764.md) | [clang-lens-44971764.yaml](clang-lens-44971764.yaml) |
+| clasp-113111403 | evidence_only | [clasp-113111403.md](clasp-113111403.md) | [clasp-113111403.yaml](clasp-113111403.yaml) |
+| classp-32048179 | evidence_only | [classp-32048179.md](classp-32048179.md) | [classp-32048179.yaml](classp-32048179.yaml) |
+| cld3-60294668 | evidence_only | [cld3-60294668.md](cld3-60294668.md) | [cld3-60294668.yaml](cld3-60294668.yaml) |
+| clerk-59697546 | evidence_only | [clerk-59697546.md](clerk-59697546.md) | [clerk-59697546.yaml](clerk-59697546.yaml) |
+| clicktrackers-panel-109806167 | evidence_only | [clicktrackers-panel-109806167.md](clicktrackers-panel-109806167.md) | [clicktrackers-panel-109806167.yaml](clicktrackers-panel-109806167.yaml) |
+| clif-88560371 | evidence_only | [clif-88560371.md](clif-88560371.md) | [clif-88560371.yaml](clif-88560371.yaml) |
+| climb-tracker-43578255 | evidence_only | [climb-tracker-43578255.md](climb-tracker-43578255.md) | [climb-tracker-43578255.yaml](climb-tracker-43578255.yaml) |
+| clojure-turtle-37356262 | evidence_only | [clojure-turtle-37356262.md](clojure-turtle-37356262.md) | [clojure-turtle-37356262.yaml](clojure-turtle-37356262.yaml) |
 | codecity-75521723 | evidence_only | [codecity-75521723.md](codecity-75521723.md) | [codecity-75521723.yaml](codecity-75521723.yaml) |
 | comma-997602476 | evidence_only | [comma-997602476.md](comma-997602476.md) | [comma-997602476.yaml](comma-997602476.yaml) |
 | commonlooputils-294654664 | evidence_only | [commonlooputils-294654664.md](commonlooputils-294654664.md) | [commonlooputils-294654664.yaml](commonlooputils-294654664.yaml) |

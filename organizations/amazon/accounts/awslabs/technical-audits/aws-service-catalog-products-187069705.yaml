@@ -1,0 +1,141 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:18:20+00:00'
+evidence_fingerprint: b751790b62e3c229b24935a9f6886bbac7427bf7ee9bd83579c139d5373a30db
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-service-catalog-products
+  repository_id: 187069705
+  url: https://github.com/awslabs/aws-service-catalog-products
+  description: This repository contains a number of CloudFormation templates which can be used independently or
+    as Products with AWS Service Catalog including the Open Source Tools AWS Service Catalog Factory and AWS Service
+    Catalog Puppet. The templates include a number of the foundational AWS Services you may choose to manage Account
+    Compliance including AWS Config, AWS CloudTrail and GuardDuty
+  default_branch: main
+  license_spdx: MIT-0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2022-05-12T20:34:26Z'
+  stars: 164
+  readme_url: https://github.com/awslabs/aws-service-catalog-products/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 24f8f31695aa51082ff2ca1eb510e3293e32e3e0
+  manifest_paths:
+  - unsorted/s3-event-notifier/v1/requirements.txt
+  - unsorted/account-vending/account-bootstrap-shared/v1/requirements.txt
+  - unsorted/account-vending/account-bootstrap-shared/v2/requirements.txt
+  - unsorted/account-vending/account-creation-shared/v1/requirements.txt
+  - unsorted/account-vending/account-creation-shared/v2/requirements.txt
+  - unsorted/account-vending/account-creation-shared/v3/requirements.txt
+  source_files_inspected:
+  - unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_helpers/index.ts
+  - unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_models/index.ts
+  - unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_services/index.ts
+  - foundational/account-vending/stacks/prereqs-puppet-account/v1/src/AccountCreationCustomResourceBacker/handler.py
+  repository_tree:
+    status: captured
+    sha: a7d2135ca94722932a0a0edbaf1935055f5fe901
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'This repository contains a number of solutions that can be easily deployed by the Service Catalog Tools
+    (aws-service-catalog-factory and aws-service-catalog-puppet). The solutions are grouped by functional area:'
+  why_used: This repository contains a number of CloudFormation templates which can be used independently or as
+    Products with AWS Service Catalog including the Open Source Tools AWS Service Catalog Factory and AWS Service
+    Catalog Puppet. The templates include a number of the foundational AWS Services you may choose to manage Account
+    Compliance including AWS Config, AWS CloudTrail and GuardDuty
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - TypeScript
+    - HTML
+    - JavaScript
+    - SCSS
+    frameworks_and_libraries: []
+    dependencies:
+    - better-boto
+    - boto3
+    build_and_package_tools:
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_helpers/index.ts,
+    unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_models/index.ts, unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_services/index.ts,
+    foundational/account-vending/stacks/prereqs-puppet-account/v1/src/AccountCreationCustomResourceBacker/handler.py'
+  setup_and_usage:
+  - 'Getting started: Within the functional area directories you will see a list of solutions:'
+  - 'Getting started: drwxr-xr-x 8 user group 256 18 Nov 21:49 .'
+  - 'Getting started: drwxr-xr-x 15 user group 480 29 Nov 09:55 ..'
+  - 'Getting started: drwxr-xr-x 7 user group 224 19 Nov 14:39 amazon-guardduty-multi-account'
+  - 'Getting started: drwxr-xr-x 6 user group 192 19 Nov 14:44 aws-securityhub-multi-account'
+  - 'Getting started: drwxr-xr-x 6 user group 192 19 Nov 12:58 delete-default-networking'
+  - 'Getting started: Each solution should be deployable independently and each solution should be deployable with
+    all other solutions in this'
+  - 'Getting started: repository without issue.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-service-catalog-products/blob/main/README.md
+  path: README.md
+  blob_sha: 24f8f31695aa51082ff2ca1eb510e3293e32e3e0
+  retrieved: true
+- type: manifest
+  path: unsorted/s3-event-notifier/v1/requirements.txt
+  blob_sha: 30ddf823b87c17f4bc8ab389649385f682173e38
+  retrieved: true
+- type: manifest
+  path: unsorted/account-vending/account-bootstrap-shared/v1/requirements.txt
+  blob_sha: 1c71a17a28aa4c2a2e8dee79d8157c5ae98f4228
+  retrieved: true
+- type: manifest
+  path: unsorted/account-vending/account-bootstrap-shared/v2/requirements.txt
+  blob_sha: 1c71a17a28aa4c2a2e8dee79d8157c5ae98f4228
+  retrieved: true
+- type: manifest
+  path: unsorted/account-vending/account-creation-shared/v1/requirements.txt
+  blob_sha: 9f4707bc561ab9d6aa37cd6937db5871b6ab1bdf
+  retrieved: true
+- type: manifest
+  path: unsorted/account-vending/account-creation-shared/v2/requirements.txt
+  blob_sha: 8c66e131de32a0ca06bda6b0f508f7b0d7d2fc3e
+  retrieved: true
+- type: manifest
+  path: unsorted/account-vending/account-creation-shared/v3/requirements.txt
+  blob_sha: 8c66e131de32a0ca06bda6b0f508f7b0d7d2fc3e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 136381
+    TypeScript: 20501
+    HTML: 5563
+    JavaScript: 1967
+    SCSS: 1579
+- type: Git tree
+  status: captured
+  sha: a7d2135ca94722932a0a0edbaf1935055f5fe901
+  truncated: false
+- type: source_file
+  path: unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_helpers/index.ts
+  blob_sha: ba2436bd296fbd4196e3b9e457c0c45872a846eb
+  retrieved: true
+- type: source_file
+  path: unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_models/index.ts
+  blob_sha: a5c67675b0741bc1f7d5a7d83b93c0b7dfb0c12c
+  retrieved: true
+- type: source_file
+  path: unsorted/service-catalog-tools-dashboard/static-web-app/v4/src/app/_services/index.ts
+  blob_sha: 4744b17bd5321af883ee631d102bb35c16bd7760
+  retrieved: true
+- type: source_file
+  path: foundational/account-vending/stacks/prereqs-puppet-account/v1/src/AccountCreationCustomResourceBacker/handler.py
+  blob_sha: 60c52319670e8d4a7fdc092fba8c31a19e95105c
+  retrieved: true

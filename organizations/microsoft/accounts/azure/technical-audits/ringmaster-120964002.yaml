@@ -1,0 +1,93 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:23:14+00:00'
+evidence_fingerprint: f6b750eeb49e9a0978022b0953d39fc335bb2f46be7436488fba5bdf3cf8849b
+repository_metadata:
+  company: Microsoft
+  account: Azure
+  full_name: Azure/RingMaster
+  repository_id: 120964002
+  url: https://github.com/Azure/RingMaster
+  description: Configuration store with Notifications for Azure Service Fabric
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-10-02T01:26:23Z'
+  stars: 11
+  readme_url: https://github.com/Azure/RingMaster/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 8460f0d478c7f98ba09a673310cefb09147f94cc
+  manifest_paths: []
+  source_files_inspected:
+  - src/Applications/RingMasterApplication/RingMasterService/entryPoint.sh
+  - src/Applications/RingMasterApplication/RingMasterService/LogFileEventTracer.cs
+  - src/Applications/RingMasterApplication/RingMasterService/Program.cs
+  - src/Applications/RingMasterApplication/RingMasterService/RingMasterService.cs
+  repository_tree:
+    status: captured
+    sha: 96c9ccd00044d658bc5f527478b19c67885a1d3f
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: RingMaster is a reliable hierarchical key-value store with change notification. This repository contains
+    the common libraries, backend core, client tools, and Service Fabric applications.
+  why_used: Configuration store with Notifications for Azure Service Fabric
+  core_features: []
+  technology_stack:
+    languages:
+    - C#
+    - PowerShell
+    - Batchfile
+    - Shell
+    - HTML
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/Applications/RingMasterApplication/RingMasterService/entryPoint.sh,
+    src/Applications/RingMasterApplication/RingMasterService/LogFileEventTracer.cs, src/Applications/RingMasterApplication/RingMasterService/Program.cs,
+    src/Applications/RingMasterApplication/RingMasterService/RingMasterService.cs'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/Azure/RingMaster/blob/master/README.md
+  path: README.md
+  blob_sha: 8460f0d478c7f98ba09a673310cefb09147f94cc
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    C#: 4797770
+    PowerShell: 88749
+    Batchfile: 12355
+    Shell: 3699
+    HTML: 1648
+- type: Git tree
+  status: captured
+  sha: 96c9ccd00044d658bc5f527478b19c67885a1d3f
+  truncated: false
+- type: source_file
+  path: src/Applications/RingMasterApplication/RingMasterService/entryPoint.sh
+  blob_sha: 994fe1cf3fa1192cf961c9bc25be31ff4e1b6797
+  retrieved: true
+- type: source_file
+  path: src/Applications/RingMasterApplication/RingMasterService/LogFileEventTracer.cs
+  blob_sha: 34a7eee0d4680b00aaff16d583461b90915048e3
+  retrieved: true
+- type: source_file
+  path: src/Applications/RingMasterApplication/RingMasterService/Program.cs
+  blob_sha: d4f74a50cbf2ec062da13ff86d18e34dac5d65be
+  retrieved: true
+- type: source_file
+  path: src/Applications/RingMasterApplication/RingMasterService/RingMasterService.cs
+  blob_sha: d7ea203d412412a81e2d7f2ec75ab1bcd202cf62
+  retrieved: true

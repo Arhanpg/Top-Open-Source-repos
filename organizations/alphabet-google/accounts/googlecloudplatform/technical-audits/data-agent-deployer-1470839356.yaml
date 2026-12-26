@@ -1,0 +1,150 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T18:59:58+00:00'
+evidence_fingerprint: c5e707eb6a5435f9b6464a0d3f8be5dce3862677b3fc04a151e072862244d5b1
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-agent-deployer
+  repository_id: 1470839356
+  url: https://github.com/GoogleCloudPlatform/data-agent-deployer
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-25T21:20:31Z'
+  stars: 4
+  readme_url: https://github.com/GoogleCloudPlatform/data-agent-deployer/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5efb60abd39888531d543d475db8103d01273652
+  manifest_paths:
+  - requirements.txt
+  - deployer/Dockerfile
+  - helper_scripts/requirements.txt
+  source_files_inspected:
+  - deployer/__main__.py
+  - deployer/cli.py
+  - deployer/__init__.py
+  - deployer/auth.py
+  repository_tree:
+    status: captured
+    sha: ee3ac5653dc9efb400525fb02fdb7a7aad828f74
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repository deploys **BigQuery Conversational Analytics (Gemini Data Analytics) Data Agents** from
+    definitions kept in Git, and registers them in **Google Cloud Agent Registry** so other agents and **Gemini
+    Enterprise** can discover them over the **Agent-to-Agent (A2A) protocol**.
+  why_used: This repository deploys **BigQuery Conversational Analytics (Gemini Data Analytics) Data Agents** from
+    definitions kept in Git, and registers them in **Google Cloud Agent Registry** so other agents and **Gemini
+    Enterprise** can discover them over the **Agent-to-Agent (A2A) protocol**.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - a2a-sdk
+    - anyio
+    - certifi
+    - cffi
+    - charset-normalizer
+    - cryptography
+    - google-api-core
+    - google-auth
+    - google-cloud-geminidataanalytics
+    - googleapis-common-protos
+    - grpc-google-iam-v1
+    - grpcio
+    - grpcio-status
+    - h11
+    - httpcore
+    - httpx
+    - idna
+    - iniconfig
+    - packaging
+    - pluggy
+    - proto-plus
+    - protobuf
+    - pyasn1
+    - pyasn1-modules
+    - pycparser
+    - pygments
+    - pytest
+    - requests
+    - typing-extensions
+    - urllib3
+    build_and_package_tools:
+    - Docker build configuration
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: deployer/__main__.py,
+    deployer/cli.py, deployer/__init__.py, deployer/auth.py'
+  setup_and_usage:
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): Connect the GitHub repository to **Google Cloud Build** and
+    create triggers under **Cloud Build > Triggers** pointing at /cloudbuild.yaml. The pipeline:'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): 1. pulls the previous agent-deployer:latest image to use as
+    a layer cache'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): 2. builds the dependencies-only image (deployer/Dockerfile)'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): 3. pushes the image (unless _PUSH_IMAGE=false), and runs the
+    unit tests at the same time'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): 4. runs python -m deployer --project_id=$PROJECT_ID ${_DEPLOY_ARGS}'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): | Example Trigger Name | Config File | Substitutions | Description
+    |'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): | :--- | :--- | :--- | :--- |'
+  - '🛠️ Usage (Deploying via Cloud Build Triggers): | **deploy-bq-data-agent** *(push to main)* | /cloudbuild.yaml
+    | *None* (uses built-in $PROJECT_ID) | Creates/updates only the changed Data Agents and syncs Agent Registry
+    (global by default). |'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-agent-deployer/blob/main/README.md
+  path: README.md
+  blob_sha: 5efb60abd39888531d543d475db8103d01273652
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 6e87b1b849fe211a256dcff23d4f1ff5dfda786e
+  retrieved: true
+- type: manifest
+  path: deployer/Dockerfile
+  blob_sha: f4f7c54e303acc7ddfac77c2e819052817f1c5ca
+  retrieved: true
+- type: manifest
+  path: helper_scripts/requirements.txt
+  blob_sha: 0ba6ef57610ece11965be5fb0f4a24a298b48454
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 155423
+    Dockerfile: 927
+- type: Git tree
+  status: captured
+  sha: ee3ac5653dc9efb400525fb02fdb7a7aad828f74
+  truncated: false
+- type: source_file
+  path: deployer/__main__.py
+  blob_sha: b6155de3d86e0862478772a2f518aea7d0c9c80a
+  retrieved: true
+- type: source_file
+  path: deployer/cli.py
+  blob_sha: 69a8877773ec7438da0039a0e2a0bd07a80bd358
+  retrieved: true
+- type: source_file
+  path: deployer/__init__.py
+  blob_sha: a37332989ec8da8f46aa8adc03e3a19c3069954e
+  retrieved: true
+- type: source_file
+  path: deployer/auth.py
+  blob_sha: b98b33974146da799056f35bcb1f097819fa8f38
+  retrieved: true

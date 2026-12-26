@@ -1,0 +1,107 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:04:46+00:00'
+evidence_fingerprint: 14478636ec44dc1521fc212b71d6e258c9fab4710f848742d3c6d74ae8bb7ef9
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-beans
+  repository_id: 741560998
+  url: https://github.com/GoogleCloudPlatform/data-beans
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-11-13T00:11:09Z'
+  stars: 129
+  readme_url: https://github.com/GoogleCloudPlatform/data-beans/blob/main/README.md
+  readme_path: README.md
+  readme_sha: b71058b2d0857b5bb08b59ad4cf6402b80398844
+  manifest_paths: []
+  source_files_inspected:
+  - clean-up.sh
+  - deploy-use-existing-project-non-org-admin.sh
+  - deploy.sh
+  repository_tree:
+    status: captured
+    sha: c74c49623577a6ad64c89113fb1dce9a501cf482
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Welcome to Data Beans, a fictitious company that has a fleet of coffee trucks located in cities around
+    the world. The source code provided here is design to high how you can use GenAI along with BigQuery on Google
+    Cloud. The code is all working and was used to construct the demo. The demo consists of a web frontend along
+    with the backend code contained in the project. The frontend code is not part of this repository. To see the
+    frontend demo please contact your account team or customer engineer.
+  why_used: Welcome to Data Beans, a fictitious company that has a fleet of coffee trucks located in cities around
+    the world. The source code provided here is design to high how you can use GenAI along with BigQuery on Google
+    Cloud. The code is all working and was used to construct the demo. The demo consists of a web frontend along
+    with the backend code contained in the project. The frontend code is not part of this repository. To see the
+    frontend demo please contact your account team or customer engineer.
+  core_features: []
+  technology_stack:
+    languages:
+    - Jupyter Notebook
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools: []
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: clean-up.sh, deploy-use-existing-project-non-org-admin.sh,
+    deploy.sh'
+  setup_and_usage:
+  - 'Usage Notes: - The notebooks use the **Latest** version of the **Gemini** models. This means that some of the
+    generated output might break the notebooks. As the GenAI models are updated (new releases on Google Cloud) you
+    might need to adjust the prompt and/or temperature. For production purposes you would tie your LLM code to a
+    specific version to avoid this is'
+  - 'Usage Notes: - Make sure you connect to the "colab-enterprise-runtime". Press the down arrow on the connect
+    box: Connect ▼'
+  - 'Usage Notes: - Some SQL statements might fail to generate (contain special characters or other items). This
+    can cause a loop. If this occurs try adjusting the temperature down or filtering out the special characters
+    in the following method:'
+  - 'Usage Notes: E.g. result = result.replace("sql","")'
+  - 'Usage Notes: - If you get an error message that “query must contain at least one batch” that means you tried
+    to select rows, but nothing was returned. Maybe you ran the notebooks out of order.'
+  - 'Usage Notes: - A dataset named “data_beans_synthetic_data” will be created. The purpose of this is to keep
+    the newly generated data away from the data_beans_curated dataset in order not to break certain things. Think
+    of data_beans_synthetic_data as a temporary work area.'
+  - 'Usage Notes: - Once the Data Beans deploys, the Colab notebooks will take several more minutes. If you do not
+    see them immediately, press refresh in a minute or two.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-beans/blob/main/README.md
+  path: README.md
+  blob_sha: b71058b2d0857b5bb08b59ad4cf6402b80398844
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Jupyter Notebook: 1832730
+    HCL: 146648
+    Shell: 15236
+- type: Git tree
+  status: captured
+  sha: c74c49623577a6ad64c89113fb1dce9a501cf482
+  truncated: false
+- type: source_file
+  path: clean-up.sh
+  blob_sha: 41dbef0210c0f36729cfe8ff74becc64e3dbfae2
+  retrieved: true
+- type: source_file
+  path: deploy-use-existing-project-non-org-admin.sh
+  blob_sha: ba9d5a9c14ff464a67fcfc0b47c90745b739375f
+  retrieved: true
+- type: source_file
+  path: deploy.sh
+  blob_sha: 38003407f42d60539be40f421770d038aef6cb94
+  retrieved: true

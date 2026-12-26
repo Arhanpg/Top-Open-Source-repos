@@ -1,0 +1,114 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:06:14+00:00'
+evidence_fingerprint: 84c09a4efb7e7a9203bb8098112cbfaad258213109966b586fb8a8c6560e611f
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-approximate-count
+  repository_id: 442466182
+  url: https://github.com/aws-samples/amazon-dynamodb-approximate-count
+  description: null
+  default_branch: main
+  license_spdx: null
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-17T12:22:46Z'
+  stars: 1
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-approximate-count/blob/main/README.md
+  readme_path: README.md
+  readme_sha: a59a2e54be6970fee9057005a61a5ed674cf3fcb
+  manifest_paths:
+  - package.json
+  source_files_inspected:
+  - lambda/app.ts
+  - lib/approximate-dynamodb-count-stack.ts
+  - bin/approximate-dynamodb-count.ts
+  - jest.config.js
+  repository_tree:
+    status: captured
+    sha: 1aa055475052c6a100ee9780ee6733223e82494c
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: DynamoDB Count currently can be retrieved either by a full table scan and count or relying on the ItemCount
+    attribute of the describe-table command from aws cli. The former approach is inefficient and very costly. The
+    latter approach is only accurate as of six hours ago.
+  why_used: DynamoDB Count currently can be retrieved either by a full table scan and count or relying on the ItemCount
+    attribute of the describe-table command from aws cli. The former approach is inefficient and very costly. The
+    latter approach is only accurate as of six hours ago.
+  core_features: []
+  technology_stack:
+    languages:
+    - TypeScript
+    - JavaScript
+    frameworks_and_libraries: []
+    dependencies:
+    - '@aws-cdk/assertions'
+    - '@aws-cdk/aws-dynamodb'
+    - '@aws-cdk/aws-lambda-event-sources'
+    - '@aws-cdk/aws-lambda-nodejs'
+    - '@aws-cdk/aws-sqs'
+    - '@aws-cdk/core'
+    - '@types/aws-lambda'
+    - '@types/chai'
+    - '@types/jest'
+    - '@types/node'
+    - aws-cdk
+    - aws-sdk
+    - chai
+    - jest
+    - source-map-support
+    - ts-jest
+    - ts-node
+    - typescript
+    build_and_package_tools:
+    - npm-compatible manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lambda/app.ts, lib/approximate-dynamodb-count-stack.ts,
+    bin/approximate-dynamodb-count.ts, jest.config.js'
+  setup_and_usage: []
+  limitations:
+  - 'Security: See CONTRIBUTING for more information.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-approximate-count/blob/main/README.md
+  path: README.md
+  blob_sha: a59a2e54be6970fee9057005a61a5ed674cf3fcb
+  retrieved: true
+- type: manifest
+  path: package.json
+  blob_sha: 046d11d1e272ec47795d63a87adca639f980136f
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    TypeScript: 4588
+    JavaScript: 541
+- type: Git tree
+  status: captured
+  sha: 1aa055475052c6a100ee9780ee6733223e82494c
+  truncated: false
+- type: source_file
+  path: lambda/app.ts
+  blob_sha: f47e41bdecf08a7a67caa013a96d3dad0ba60dce
+  retrieved: true
+- type: source_file
+  path: lib/approximate-dynamodb-count-stack.ts
+  blob_sha: 040551176c53f28f2d1e109666086abfda72c6a0
+  retrieved: true
+- type: source_file
+  path: bin/approximate-dynamodb-count.ts
+  blob_sha: 993a7e21b660cd5348a4a739856f83f99da7c874
+  retrieved: true
+- type: source_file
+  path: jest.config.js
+  blob_sha: 08263b8954a4237f482c48466fa39295f5ac347b
+  retrieved: true

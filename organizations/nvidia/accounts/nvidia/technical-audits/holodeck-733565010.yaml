@@ -1,0 +1,213 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:00:54+00:00'
+evidence_fingerprint: bc679f30204fbbf2167e252b0a7d79e7e22f1cc16eab4ef56910ee3c17f72dc8
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/holodeck
+  repository_id: 733565010
+  url: https://github.com/NVIDIA/holodeck
+  description: Holodeck is a project to create test environments optimised for GPU projects.
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-18T00:32:24Z'
+  stars: 31
+  readme_url: https://github.com/NVIDIA/holodeck/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 42f82ed9968ded317e56800f05860296b2aabaeb
+  manifest_paths:
+  - Dockerfile
+  - go.mod
+  - Makefile
+  - tests/Makefile
+  - vendor/sigs.k8s.io/json/Makefile
+  - vendor/github.com/aws/smithy-go/Makefile
+  source_files_inspected:
+  - cmd/action/main.go
+  - cmd/cli/main.go
+  - cmd/action/ci/aws_isolation_test.go
+  - cmd/action/ci/ci.go
+  repository_tree:
+    status: captured
+    sha: 214b275af6604c5a5c35cb9ef859e3d2b7ae1378
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: A tool for creating and managing GPU-ready Cloud test environments.
+  why_used: Holodeck is a project to create test environments optimised for GPU projects.
+  core_features:
+  - name: '**Multi-OS Support**: Ubuntu, Rocky Linux 9, Amazon Linux 2023 with'
+    description: '**Multi-OS Support**: Ubuntu, Rocky Linux 9, Amazon Linux 2023 with'
+    evidence:
+    - README.md#✨ Features
+  - name: '**Multi-Architecture**: x86_64 and ARM64 with automatic architecture'
+    description: '**Multi-Architecture**: x86_64 and ARM64 with automatic architecture'
+    evidence:
+    - README.md#✨ Features
+  - name: '**Custom Templates**: Run user-provided scripts at any provisioning'
+    description: '**Custom Templates**: Run user-provided scripts at any provisioning'
+    evidence:
+    - README.md#✨ Features
+  - name: '**Multi-Node Clusters**: HA Kubernetes clusters with kubeadm'
+    description: '**Multi-Node Clusters**: HA Kubernetes clusters with kubeadm'
+    evidence:
+    - README.md#✨ Features
+  - name: '**Amazon EKS**: EKS clusters with managed CPU or GPU node groups, the'
+    description: '**Amazon EKS**: EKS clusters with managed CPU or GPU node groups, the'
+    evidence:
+    - README.md#✨ Features
+  - name: '**Flexible Sources**: Install components from packages, git, runfiles,'
+    description: '**Flexible Sources**: Install components from packages, git, runfiles,'
+    evidence:
+    - README.md#✨ Features
+  - name: '**Automatic IP Detection**: No manual IP configuration needed for AWS'
+    description: '**Automatic IP Detection**: No manual IP configuration needed for AWS'
+    evidence:
+    - README.md#✨ Features
+  technology_stack:
+    languages:
+    - Go
+    - Shell
+    - Makefile
+    - Ruby
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies:
+    - github.com/Masterminds/semver/v3
+    - github.com/aws/aws-sdk-go-v2
+    - github.com/aws/aws-sdk-go-v2/config
+    - github.com/aws/aws-sdk-go-v2/credentials
+    - github.com/aws/aws-sdk-go-v2/feature/ec2/imds
+    - github.com/aws/aws-sdk-go-v2/internal/configsources
+    - github.com/aws/aws-sdk-go-v2/internal/endpoints/v2
+    - github.com/aws/aws-sdk-go-v2/internal/v4a
+    - github.com/aws/aws-sdk-go-v2/service/ec2
+    - github.com/aws/aws-sdk-go-v2/service/eks
+    - github.com/aws/aws-sdk-go-v2/service/elasticloadbalancing
+    - github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2
+    - github.com/aws/aws-sdk-go-v2/service/iam
+    - github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding
+    - github.com/aws/aws-sdk-go-v2/service/internal/presigned-url
+    - github.com/aws/aws-sdk-go-v2/service/servicequotas
+    - github.com/aws/aws-sdk-go-v2/service/signin
+    - github.com/aws/aws-sdk-go-v2/service/ssm
+    - github.com/aws/aws-sdk-go-v2/service/sso
+    - github.com/aws/aws-sdk-go-v2/service/ssooidc
+    - github.com/aws/aws-sdk-go-v2/service/sts
+    - github.com/aws/smithy-go
+    - github.com/fxamacker/cbor/v2
+    - github.com/go-logr/logr
+    - github.com/go-task/slim-sprig/v3
+    - github.com/google/go-cmp
+    - github.com/google/pprof
+    - github.com/kr/fs
+    - github.com/mattn/go-isatty
+    - github.com/onsi/ginkgo/v2
+    - github.com/onsi/gomega
+    - github.com/pkg/sftp
+    - github.com/stretchr/testify
+    - github.com/urfave/cli/v3
+    - github.com/x448/float16
+    - go.yaml.in/yaml/v2
+    - go.yaml.in/yaml/v3
+    - golang.org/x/crypto
+    - golang.org/x/mod
+    - golang.org/x/net
+    - golang.org/x/sync
+    - golang.org/x/sys
+    - golang.org/x/text
+    - golang.org/x/tools
+    - gopkg.in/inf.v0
+    - gopkg.in/yaml.v3
+    - k8s.io/apimachinery
+    - k8s.io/klog/v2
+    - k8s.io/utils
+    - sigs.k8s.io/json
+    - sigs.k8s.io/randfill
+    - sigs.k8s.io/structured-merge-diff/v7
+    - sigs.k8s.io/yaml
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: cmd/action/main.go,
+    cmd/cli/main.go, cmd/action/ci/aws_isolation_test.go, cmd/action/ci/ci.go'
+  setup_and_usage:
+  - '🚀 Quick Start: See docs/quick-start.md for a full walkthrough.'
+  - '🧑‍💻 Usage: See docs/commands/ for detailed command documentation and examples.'
+  limitations:
+  - '⚠️ Important: Kernel Compatibility: When installing NVIDIA drivers, Holodeck requires kernel headers matching
+    your running kernel'
+  - '⚠️ Important: Kernel Compatibility: version. If exact headers are unavailable, Holodeck will attempt to find
+    compatible ones,'
+  - '⚠️ Important: Kernel Compatibility: though this may cause driver compilation issues.'
+  - '⚠️ Important: Kernel Compatibility: For kernel compatibility details and troubleshooting, see'
+  - '⚠️ Important: Kernel Compatibility: Kernel Compatibility in the prerequisites documentation.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/holodeck/blob/main/README.md
+  path: README.md
+  blob_sha: 42f82ed9968ded317e56800f05860296b2aabaeb
+  retrieved: true
+- type: manifest
+  path: Dockerfile
+  blob_sha: 2a5ab79470bdb2061bab36a1b0cf71aaeed8c808
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 046bc70e1f277eec34d162e0ae4f3cd492f68041
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: de5a72fad1ad9cb59992a82289fb509ee0d82bab
+  retrieved: true
+- type: manifest
+  path: tests/Makefile
+  blob_sha: bc0096a980067ff8f623260713c849e1a04c8c48
+  retrieved: true
+- type: manifest
+  path: vendor/sigs.k8s.io/json/Makefile
+  blob_sha: fb6cf040f5c81b6814ee8d3e40322a23a9c572c7
+  retrieved: true
+- type: manifest
+  path: vendor/github.com/aws/smithy-go/Makefile
+  blob_sha: fb0670f0ef65376f3c77102001ee26783d549b87
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 2624183
+    Shell: 38232
+    Makefile: 5195
+    Ruby: 2014
+    Dockerfile: 747
+- type: Git tree
+  status: captured
+  sha: 214b275af6604c5a5c35cb9ef859e3d2b7ae1378
+  truncated: false
+- type: source_file
+  path: cmd/action/main.go
+  blob_sha: cf8768a09856949b6afcef0bcfb8c60c6c6ae68b
+  retrieved: true
+- type: source_file
+  path: cmd/cli/main.go
+  blob_sha: d4290756874769f3739f2dd289902f7843c6fb30
+  retrieved: true
+- type: source_file
+  path: cmd/action/ci/aws_isolation_test.go
+  blob_sha: 4d3b51316978df0d54ddc87ce284b7f33d240c66
+  retrieved: true
+- type: source_file
+  path: cmd/action/ci/ci.go
+  blob_sha: d248d2052b475ea54adf2d8502ac7d9a10de4f4e
+  retrieved: true

@@ -1,10 +1,10 @@
 # Technical audits — aws
 
-Updated: 2026-12-26T09:17:55+00:00
+Updated: 2026-12-26T19:26:28+00:00
 
 ## Status counts
 
-- evidence_only: 406
+- evidence_only: 428
 - insufficient_evidence: 1
 - manual_reviewed: 12
 
@@ -423,6 +423,28 @@ Updated: 2026-12-26T09:17:55+00:00
 | duckdb-athena-1448839345 | evidence_only | [duckdb-athena-1448839345.md](duckdb-athena-1448839345.md) | [duckdb-athena-1448839345.yaml](duckdb-athena-1448839345.yaml) |
 | duckdb-redshift-1448570015 | evidence_only | [duckdb-redshift-1448570015.md](duckdb-redshift-1448570015.md) | [duckdb-redshift-1448570015.yaml](duckdb-redshift-1448570015.yaml) |
 | ec2-hibernate-linux-agent-111071339 | evidence_only | [ec2-hibernate-linux-agent-111071339.md](ec2-hibernate-linux-agent-111071339.md) | [ec2-hibernate-linux-agent-111071339.yaml](ec2-hibernate-linux-agent-111071339.yaml) |
+| ec2-hibernate-windows-agent-111071280 | evidence_only | [ec2-hibernate-windows-agent-111071280.md](ec2-hibernate-windows-agent-111071280.md) | [ec2-hibernate-windows-agent-111071280.yaml](ec2-hibernate-windows-agent-111071280.yaml) |
+| ec2-image-builder-roadmap-295844961 | evidence_only | [ec2-image-builder-roadmap-295844961.md](ec2-image-builder-roadmap-295844961.md) | [ec2-image-builder-roadmap-295844961.yaml](ec2-image-builder-roadmap-295844961.yaml) |
+| ec2-macos-init-288842558 | evidence_only | [ec2-macos-init-288842558.md](ec2-macos-init-288842558.md) | [ec2-macos-init-288842558.yaml](ec2-macos-init-288842558.yaml) |
+| ec2-macos-system-monitor-335117397 | evidence_only | [ec2-macos-system-monitor-335117397.md](ec2-macos-system-monitor-335117397.md) | [ec2-macos-system-monitor-335117397.yaml](ec2-macos-system-monitor-335117397.yaml) |
+| ec2-macos-utils-436406629 | evidence_only | [ec2-macos-utils-436406629.md](ec2-macos-utils-436406629.md) | [ec2-macos-utils-436406629.yaml](ec2-macos-utils-436406629.yaml) |
+| ec2-spot-instances-integrations-roadmap-277652313 | evidence_only | [ec2-spot-instances-integrations-roadmap-277652313.md](ec2-spot-instances-integrations-roadmap-277652313.md) | [ec2-spot-instances-integrations-roadmap-277652313.yaml](ec2-spot-instances-integrations-roadmap-277652313.yaml) |
+| efawin-427543351 | evidence_only | [efawin-427543351.md](efawin-427543351.md) | [efawin-427543351.yaml](efawin-427543351.yaml) |
+| efs-utils-114183120 | evidence_only | [efs-utils-114183120.md](efs-utils-114183120.md) | [efs-utils-114183120.yaml](efs-utils-114183120.yaml) |
+| eks-anywhere-388260896 | evidence_only | [eks-anywhere-388260896.md](eks-anywhere-388260896.md) | [eks-anywhere-388260896.yaml](eks-anywhere-388260896.yaml) |
+| eks-anywhere-build-tooling-388272557 | evidence_only | [eks-anywhere-build-tooling-388272557.md](eks-anywhere-build-tooling-388272557.md) | [eks-anywhere-build-tooling-388272557.yaml](eks-anywhere-build-tooling-388272557.yaml) |
+| eks-anywhere-packages-460436412 | evidence_only | [eks-anywhere-packages-460436412.md](eks-anywhere-packages-460436412.md) | [eks-anywhere-packages-460436412.yaml](eks-anywhere-packages-460436412.yaml) |
+| eks-anywhere-prow-jobs-388261483 | evidence_only | [eks-anywhere-prow-jobs-388261483.md](eks-anywhere-prow-jobs-388261483.md) | [eks-anywhere-prow-jobs-388261483.yaml](eks-anywhere-prow-jobs-388261483.yaml) |
+| eks-charts-211971675 | evidence_only | [eks-charts-211971675.md](eks-charts-211971675.md) | [eks-charts-211971675.yaml](eks-charts-211971675.yaml) |
+| eks-distro-313741735 | evidence_only | [eks-distro-313741735.md](eks-distro-313741735.md) | [eks-distro-313741735.yaml](eks-distro-313741735.yaml) |
+| eks-distro-build-tooling-314375566 | evidence_only | [eks-distro-build-tooling-314375566.md](eks-distro-build-tooling-314375566.md) | [eks-distro-build-tooling-314375566.yaml](eks-distro-build-tooling-314375566.yaml) |
+| eks-distro-prow-jobs-314376140 | evidence_only | [eks-distro-prow-jobs-314376140.md](eks-distro-prow-jobs-314376140.md) | [eks-distro-prow-jobs-314376140.yaml](eks-distro-prow-jobs-314376140.yaml) |
+| eks-hybrid-801051598 | evidence_only | [eks-hybrid-801051598.md](eks-hybrid-801051598.md) | [eks-hybrid-801051598.yaml](eks-hybrid-801051598.yaml) |
+| eks-hybrid-nodes-gateway-1199868588 | evidence_only | [eks-hybrid-nodes-gateway-1199868588.md](eks-hybrid-nodes-gateway-1199868588.md) | [eks-hybrid-nodes-gateway-1199868588.yaml](eks-hybrid-nodes-gateway-1199868588.yaml) |
+| eks-news-447958369 | evidence_only | [eks-news-447958369.md](eks-news-447958369.md) | [eks-news-447958369.yaml](eks-news-447958369.yaml) |
+| eks-node-monitoring-agent-932448370 | evidence_only | [eks-node-monitoring-agent-932448370.md](eks-node-monitoring-agent-932448370.md) | [eks-node-monitoring-agent-932448370.yaml](eks-node-monitoring-agent-932448370.yaml) |
+| eks-pod-identity-agent-808319768 | evidence_only | [eks-pod-identity-agent-808319768.md](eks-pod-identity-agent-808319768.md) | [eks-pod-identity-agent-808319768.yaml](eks-pod-identity-agent-808319768.yaml) |
+| elastic-beanstalk-roadmap-220571312 | evidence_only | [elastic-beanstalk-roadmap-220571312.md](elastic-beanstalk-roadmap-220571312.md) | [elastic-beanstalk-roadmap-220571312.yaml](elastic-beanstalk-roadmap-220571312.yaml) |
 | fleet-provisioning-for-aws-iot-embedded-sdk-356429788 | evidence_only | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.md) | [fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml](fleet-provisioning-for-aws-iot-embedded-sdk-356429788.yaml) |
 | github-171341606 | insufficient_evidence | [github-171341606.md](github-171341606.md) | [github-171341606.yaml](github-171341606.yaml) |
 | interconnect-1021739901 | evidence_only | [interconnect-1021739901.md](interconnect-1021739901.md) | [interconnect-1021739901.yaml](interconnect-1021739901.yaml) |

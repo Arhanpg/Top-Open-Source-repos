@@ -1,0 +1,198 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:08:31+00:00'
+evidence_fingerprint: 0e91ac2043eaff2ca9424be6e099a0482bf9eaa3d8882d7473797a1111a6ffec
+repository_metadata:
+  company: Amazon
+  account: aws
+  full_name: aws/efs-utils
+  repository_id: 114183120
+  url: https://github.com/aws/efs-utils
+  description: Utilities for Amazon Elastic File System (EFS)
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-10T15:44:35Z'
+  stars: 363
+  readme_url: https://github.com/aws/efs-utils/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 6f1c7c9b89fbf56086cab646708ebf019c051ae7
+  manifest_paths:
+  - Makefile
+  - requirements.txt
+  - src/Cargo.toml
+  - src/client-core/Cargo.toml
+  - src/nfs-xdr-bindings/Cargo.toml
+  - src/proxy/Cargo.toml
+  source_files_inspected:
+  - src/client-core/src/aws/cw_publisher/mod.rs
+  - src/client-core/src/aws/mod.rs
+  - src/client-core/src/aws/s3_client/mod.rs
+  - src/client-core/src/aws/utils/mod.rs
+  repository_tree:
+    status: captured
+    sha: 63fb9b9772dfd64c86ceec99fe0585e44873ebf4
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Amazon utilities for Amazon Elastic File System (EFS) and Amazon S3 Files. efs-utils is an open-source
+    toolkit for mounting and managing Amazon EFS and S3 file systems (S3 support added in version 3.0.0). The package
+    includes mount helpers that simplify mounting file systems and enable Amazon CloudWatch monitoring your mount
+    status.
+  why_used: Utilities for Amazon Elastic File System (EFS)
+  core_features: []
+  technology_stack:
+    languages:
+    - Rust
+    - Python
+    - RPC
+    - Shell
+    - Makefile
+    frameworks_and_libraries: []
+    dependencies:
+    - amzn-efs-client-core
+    - amzn-nfs-xdr-bindings
+    - anyhow
+    - async-trait
+    - atomic_enum
+    - aws-config
+    - aws-credential-types
+    - aws-sdk-cloudwatch
+    - aws-sdk-cloudwatchlogs
+    - aws-sdk-efs
+    - aws-sdk-s3
+    - aws-sdk-s3files
+    - aws-smithy-http-client
+    - aws-smithy-mocks
+    - aws-smithy-runtime-api
+    - aws-smithy-types
+    - botocore
+    - bytes
+    - chrono
+    - clap
+    - configparser
+    - coverage
+    - crc32c
+    - dashmap
+    - dashmap-version-constraint
+    - data-encoding
+    - dyn-clone
+    - flake8
+    - futures
+    - hex-literal
+    - http
+    - libc
+    - log
+    - log4rs
+    - lru
+    - mock
+    - mockall
+    - moka
+    - nix
+    - onc-rpc
+    - pytest
+    - pytest-cov
+    - pytest-html
+    - pytest-metadata
+    - pytest-mock
+    - rand
+    - regex
+    - regex-lite
+    - s2n-tls
+    - s2n-tls-tokio
+    - serde
+    - serde_ini
+    - serde_json
+    - serial_test
+    - shuttle
+    - shuttle-sync
+    - socket2
+    - static_assertions
+    - strum_macros
+    - sysinfo
+    - tempfile
+    - test-case
+    - thiserror
+    - tokio
+    - tokio-util
+    - tokio-util-version-constraint
+    - tokio-version-constraint
+    - uuid
+    - xdr_codec
+    - xdrgen
+    - zeroize
+    build_and_package_tools:
+    - Cargo manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/client-core/src/aws/cw_publisher/mod.rs,
+    src/client-core/src/aws/mod.rs, src/client-core/src/aws/s3_client/mod.rs, src/client-core/src/aws/utils/mod.rs'
+  setup_and_usage:
+  - 'Installation: For installation instructions, see INSTALL.md.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws/efs-utils/blob/master/README.md
+  path: README.md
+  blob_sha: 6f1c7c9b89fbf56086cab646708ebf019c051ae7
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: e081e039b75a66bbc9f74f1b9ee18f6d0a4fd799
+  retrieved: true
+- type: manifest
+  path: requirements.txt
+  blob_sha: 02d0c9e75b895a8288b4c25b73a84d156b286341
+  retrieved: true
+- type: manifest
+  path: src/Cargo.toml
+  blob_sha: 79289a6236d015de700decbd28c9ecb3f162bced
+  retrieved: true
+- type: manifest
+  path: src/client-core/Cargo.toml
+  blob_sha: 2a804847014714e97accfc2b9587c01a91a570f0
+  retrieved: true
+- type: manifest
+  path: src/nfs-xdr-bindings/Cargo.toml
+  blob_sha: 57f9cae08f99ca9dd59c4dfb83ff68ab5b2af70b
+  retrieved: true
+- type: manifest
+  path: src/proxy/Cargo.toml
+  blob_sha: 75f66360582c5211f9e935fdee6c4a5a09eab983
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Rust: 1870502
+    Python: 1315063
+    RPC: 183512
+    Shell: 5853
+    Makefile: 2781
+- type: Git tree
+  status: captured
+  sha: 63fb9b9772dfd64c86ceec99fe0585e44873ebf4
+  truncated: false
+- type: source_file
+  path: src/client-core/src/aws/cw_publisher/mod.rs
+  blob_sha: 94508e522544b7fbc3264f8c6c2ce3be2aa08246
+  retrieved: true
+- type: source_file
+  path: src/client-core/src/aws/mod.rs
+  blob_sha: 1cd23ff670288f98efdf1d6f441d173b5121dacd
+  retrieved: true
+- type: source_file
+  path: src/client-core/src/aws/s3_client/mod.rs
+  blob_sha: c471ec24883415d45ddac2befd5a15af8dea47aa
+  retrieved: true
+- type: source_file
+  path: src/client-core/src/aws/utils/mod.rs
+  blob_sha: 3e3b7cb804b50ca190e4d2ed69a0fe6a0160af62
+  retrieved: true

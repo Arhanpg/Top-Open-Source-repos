@@ -1,0 +1,117 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:11:02+00:00'
+evidence_fingerprint: 2b62df130767fe15d5639b9930c27a6766c729106037fed05ec15987cd6b36c0
+repository_metadata:
+  company: Amazon
+  account: aws-samples
+  full_name: aws-samples/amazon-dynamodb-implementing-priority-queuing
+  repository_id: 215357604
+  url: https://github.com/aws-samples/amazon-dynamodb-implementing-priority-queuing
+  description: Implementing Priority Queuing with Amazon DynamoDB
+  default_branch: master
+  license_spdx: MIT-0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2025-12-19T22:50:06Z'
+  stars: 34
+  readme_url: https://github.com/aws-samples/amazon-dynamodb-implementing-priority-queuing/blob/master/README.md
+  readme_path: README.md
+  readme_sha: bf9e4d00fa7571181b5a4d9918aad3b91557de30
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/awsblog/queueing/appdata/Shipment.java
+  - src/main/java/com/awsblog/queueing/appdata/ShipmentData.java
+  - src/main/java/com/awsblog/queueing/appdata/ShipmentItem.java
+  - src/main/java/com/awsblog/queueing/cdk/CDK_App.java
+  repository_tree:
+    status: captured
+    sha: a26854ffcce4c1799b9a9f4a365c24392205f388
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Implementing Priority Queuing with Amazon DynamoDB
+  why_used: Implementing Priority Queuing with Amazon DynamoDB
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    frameworks_and_libraries: []
+    dependencies:
+    - aws-java-sdk-dynamodb
+    - aws-java-sdk-lambda
+    - aws-java-sdk-sns
+    - aws-java-sdk-sts
+    - aws-lambda-java-core
+    - aws-lambda-java-events
+    - awsblog-queueing
+    - commons-logging
+    - core
+    - dynamodb
+    - jsii-runtime
+    - junit
+    - lambda
+    - log4j-api
+    - log4j-core
+    - maven-compiler-plugin
+    - maven-shade-plugin
+    - s3
+    - sns
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/awsblog/queueing/appdata/Shipment.java,
+    src/main/java/com/awsblog/queueing/appdata/ShipmentData.java, src/main/java/com/awsblog/queueing/appdata/ShipmentItem.java,
+    src/main/java/com/awsblog/queueing/cdk/CDK_App.java'
+  setup_and_usage:
+  - 'Quick start: 1) Generate DynamoDB table using the CloudFromation script, as shown below'
+  - 'Quick start: aws cloudformation create-stack --stack-name q-ddb-stack --template-body file://aws-blog-queue-dynamodb-stack.template.json'
+  - 'Quick start: 2) Build your Java code'
+  - 'Quick start: In the root of the project, type on the terminal: mvn clean install'
+  - 'Quick start: Above command should build a JAR in the /target folder.'
+  - 'Quick start: 3) Start our own CLI using Java JAR command'
+  - 'Quick start: java -cp awsblog-queueing-1.0.0.jar com.awsblog.queueing.cli.CLI --profile=default --region=us-east-1'
+  - 'Quick start: 4) Run Shipment & Queue simulation: follow the test script'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/aws-samples/amazon-dynamodb-implementing-priority-queuing/blob/master/README.md
+  path: README.md
+  blob_sha: bf9e4d00fa7571181b5a4d9918aad3b91557de30
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 642c2bab85bae1c55f26acbe8e98245b8c3c888b
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 150808
+- type: Git tree
+  status: captured
+  sha: a26854ffcce4c1799b9a9f4a365c24392205f388
+  truncated: false
+- type: source_file
+  path: src/main/java/com/awsblog/queueing/appdata/Shipment.java
+  blob_sha: 84e6b9f99e1271a5b7df11294432cdf6aeda3d8d
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/awsblog/queueing/appdata/ShipmentData.java
+  blob_sha: 952a5e708d15d43af7c20e04d5f109b498ab0714
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/awsblog/queueing/appdata/ShipmentItem.java
+  blob_sha: f4bc3cff8a37ded6b63dfe06c0ca7a960e568a7b
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/awsblog/queueing/cdk/CDK_App.java
+  blob_sha: 7db277dcf2c4fe2bb4d2711a4e2eb266a8aefd9a
+  retrieved: true

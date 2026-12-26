@@ -1,0 +1,137 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:25:07+00:00'
+evidence_fingerprint: c1433c8c59537e6d778c5c0c9924315974e44880191da99671725946bfbaa460
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/datacatalog-tag-history
+  repository_id: 296186264
+  url: https://github.com/GoogleCloudPlatform/datacatalog-tag-history
+  description: Historical metadata of your data warehouse is a treasure trove to discover not just insights about
+    changing data patterns, but also quality and user behaviour. This solution creates Data Catalog Tags history
+    in BigQuery since Data Catalog keeps only the latest version of metadata for fast searchability.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2021-07-21T13:15:36Z'
+  stars: 13
+  readme_url: https://github.com/GoogleCloudPlatform/datacatalog-tag-history/blob/master/README.md
+  readme_path: README.md
+  readme_sha: e12fbbee9de3c6925f8ba08b20aeb300efa537b2
+  manifest_paths:
+  - pom.xml
+  source_files_inspected:
+  - src/main/java/com/google/cloud/solutions/catalogtagrecording/CatalogTagConverter.java
+  - src/main/java/com/google/cloud/solutions/catalogtagrecording/CatalogTagRecordingPipeline.java
+  - src/main/java/com/google/cloud/solutions/catalogtagrecording/DataCatalogService.java
+  - src/main/java/com/google/cloud/solutions/catalogtagrecording/EntityTagOperationRecordExtractor.java
+  repository_tree:
+    status: captured
+    sha: 1d94a94771a3af239b3482ea319ee4de778aed21
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Historical metadata of your data-warehouse is a treasure trove to discover not just insights about changing
+    data patterns, but also quality and user behavior. The challenge is Data Catalog keeps a single version of metadata
+    for fast searchability.
+  why_used: Historical metadata of your data warehouse is a treasure trove to discover not just insights about changing
+    data patterns, but also quality and user behaviour. This solution creates Data Catalog Tags history in BigQuery
+    since Data Catalog keeps only the latest version of metadata for fast searchability.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - Shell
+    frameworks_and_libraries: []
+    dependencies:
+    - auto-value
+    - auto-value-annotations
+    - beam-runners-direct-java
+    - beam-runners-google-cloud-dataflow-java
+    - beam-sdks-java-core
+    - beam-sdks-java-extensions-protobuf
+    - beam-sdks-java-io-google-cloud-platform
+    - datacatalog-tag-history
+    - exec-maven-plugin
+    - flogger
+    - flogger-system-backend
+    - google-cloud-datacatalog
+    - google-extensions
+    - guava
+    - hamcrest-all
+    - jacoco-maven-plugin
+    - json-path
+    - jsonassert
+    - junit
+    - libraries-bom
+    - maven-compiler-plugin
+    - maven-jar-plugin
+    - maven-shade-plugin
+    - maven-surefire-plugin
+    - mockito-all
+    - protobuf-bom
+    - protobuf-java
+    - protobuf-java-util
+    - protoc-jar-maven-plugin
+    - slf4j-api
+    - slf4j-jdk14
+    - sonar-maven-plugin
+    - surefire-junit47
+    - truth
+    - truth-java8-extension
+    build_and_package_tools:
+    - Maven project manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: src/main/java/com/google/cloud/solutions/catalogtagrecording/CatalogTagConverter.java,
+    src/main/java/com/google/cloud/solutions/catalogtagrecording/CatalogTagRecordingPipeline.java, src/main/java/com/google/cloud/solutions/catalogtagrecording/DataCatalogService.java,
+    src/main/java/com/google/cloud/solutions/catalogtagrecording/EntityTagOperationRecordExtractor.java'
+  setup_and_usage: []
+  limitations:
+  - 'Limitations: * This implementation handles only the operations listed below.'
+  - 'Limitations: * Single Data Catalog operation creates multiple tag record entries due to multiple AuditLog events'
+  - 'Limitations: * The tool polls the Data Catalog service for Entry/Tag information, as the audit logs don''t
+    contain change-information. This can result in some changes to an Entry/Tags getting missed.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/datacatalog-tag-history/blob/master/README.md
+  path: README.md
+  blob_sha: e12fbbee9de3c6925f8ba08b20aeb300efa537b2
+  retrieved: true
+- type: manifest
+  path: pom.xml
+  blob_sha: 860a101ca766312efee991536dc32facf0f628d5
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 85359
+    Shell: 3058
+- type: Git tree
+  status: captured
+  sha: 1d94a94771a3af239b3482ea319ee4de778aed21
+  truncated: false
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/catalogtagrecording/CatalogTagConverter.java
+  blob_sha: 9754faa0ba6a2d7c123eca418a21a7c2d95a9596
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/catalogtagrecording/CatalogTagRecordingPipeline.java
+  blob_sha: fb8b340246ced9a7b8f4011f94b3f9e7484102d4
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/catalogtagrecording/DataCatalogService.java
+  blob_sha: bcf13cab994055857d666b493ae324d16709fe76
+  retrieved: true
+- type: source_file
+  path: src/main/java/com/google/cloud/solutions/catalogtagrecording/EntityTagOperationRecordExtractor.java
+  blob_sha: d434ba4e640f2d87a5b950ce022f50a9e72b8463
+  retrieved: true

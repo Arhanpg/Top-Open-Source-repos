@@ -1,0 +1,147 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:17:07+00:00'
+evidence_fingerprint: d60a58ed2eb1492178533cffed9e9f18d5b64631beac4d0458676710abca618a
+repository_metadata:
+  company: Amazon
+  account: awslabs
+  full_name: awslabs/aws-service-catalog-factory
+  repository_id: 180665776
+  url: https://github.com/awslabs/aws-service-catalog-factory
+  description: This is a framework where you define a Service Catalog portfolio, products and versions using YAML.
+    For versions of your products you specify where the source code for them can be found and the framework publishes
+    the portfolio, products and versions in every* AWS Region after validating, linting and testing them.
+  default_branch: master
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2023-10-18T02:27:01Z'
+  stars: 131
+  readme_url: https://github.com/awslabs/aws-service-catalog-factory/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 866de437a144ae46a0275092152476097da43928
+  manifest_paths:
+  - Makefile
+  - pyproject.toml
+  - setup.py
+  - docs/Makefile
+  - docs/requirements.txt
+  source_files_inspected:
+  - servicecatalog_factory/cli.py
+  - servicecatalog_factory/__init__.py
+  - servicecatalog_factory/aws.py
+  - servicecatalog_factory/cloudformation_servicecatalog_deploy_action.py
+  repository_tree:
+    status: captured
+    sha: 8362842b2647906e41ec1436d471c2b59471fc96
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This is a python3 framework that makes it easier to build multi region AWS Service Catalog portfolios.
+  why_used: This is a framework where you define a Service Catalog portfolio, products and versions using YAML.
+    For versions of your products you specify where the source code for them can be found and the framework publishes
+    the portfolio, products and versions in every* AWS Region after validating, linting and testing them.
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - Makefile
+    - HTML
+    frameworks_and_libraries: []
+    dependencies:
+    - PyYAML
+    - aws-service-catalog-factory
+    - better-boto
+    - black
+    - boto3
+    - cfn-flip
+    - click
+    - codecov
+    - colorclass
+    - deepmerge
+    - docutils
+    - jinja2
+    - luigi
+    - networkx
+    - nose2
+    - orjson
+    - pylint
+    - recommonmark
+    - requests
+    - setuptools
+    - sphinx
+    - terminaltables
+    - troposphere
+    - yamale
+    build_and_package_tools:
+    - Python project manifest
+    - pip requirements file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: servicecatalog_factory/cli.py,
+    servicecatalog_factory/__init__.py, servicecatalog_factory/aws.py, servicecatalog_factory/cloudformation_servicecatalog_deploy_action.py'
+  setup_and_usage:
+  - 'Getting started: You can read the installation how to'
+  - 'Getting started: or you can read through the every day use'
+  - 'Getting started: You can read the documentation to understand the inner'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/awslabs/aws-service-catalog-factory/blob/master/README.md
+  path: README.md
+  blob_sha: 866de437a144ae46a0275092152476097da43928
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: eabe0278e03845a4f570d2db24e8869d8bd99f4a
+  retrieved: true
+- type: manifest
+  path: pyproject.toml
+  blob_sha: c05078a9271cd5bb641fd2cbb4facb6220715161
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 19585adc9a1ee9eab785328f0eb29b4f8a61f815
+  retrieved: true
+- type: manifest
+  path: docs/Makefile
+  blob_sha: 69fe55ecfa9aade66e1412aef0ee7d04a9bcde86
+  retrieved: true
+- type: manifest
+  path: docs/requirements.txt
+  blob_sha: 564bebb74c4265775d4e1a6924eaac58d6640285
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 433307
+    Jinja: 18638
+    Makefile: 1496
+    HTML: 882
+- type: Git tree
+  status: captured
+  sha: 8362842b2647906e41ec1436d471c2b59471fc96
+  truncated: false
+- type: source_file
+  path: servicecatalog_factory/cli.py
+  blob_sha: 3c8c27aace4ae6b83d994ae5d584c118e6f4123c
+  retrieved: true
+- type: source_file
+  path: servicecatalog_factory/__init__.py
+  blob_sha: 144f9e5ee07ab14bdbb50bc812c79053bfb0fa7a
+  retrieved: true
+- type: source_file
+  path: servicecatalog_factory/aws.py
+  blob_sha: de8631ba33d3551d8245d25f7ce9132d593e0a69
+  retrieved: true
+- type: source_file
+  path: servicecatalog_factory/cloudformation_servicecatalog_deploy_action.py
+  blob_sha: 64072f54025e58c52f1fadf4b60fe313341953c4
+  retrieved: true

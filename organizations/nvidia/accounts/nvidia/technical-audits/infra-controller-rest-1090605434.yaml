@@ -1,0 +1,241 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:10:31+00:00'
+evidence_fingerprint: 9825b85717388d5efbcafeac8cd363307f1b002921becdacf1ed25b5e215c32e
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/infra-controller-rest
+  repository_id: 1090605434
+  url: https://github.com/NVIDIA/infra-controller-rest
+  description: NVIDIA Infra Controller - Hardware Lifecycle Management (REST API)
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2026-06-02T04:30:02Z'
+  stars: 38
+  readme_url: https://github.com/NVIDIA/infra-controller-rest/blob/main/README.md
+  readme_path: README.md
+  readme_sha: fa3e34be2c48468ff482038e46191e25646df9b4
+  manifest_paths:
+  - go.mod
+  - Makefile
+  - flow/Dockerfile
+  - flow/Makefile
+  - nvswitch-manager/Makefile
+  - powershelf-manager/Dockerfile
+  source_files_inspected:
+  - api/cmd/api/main.go
+  - cert-manager/cmd/credsmgr/main.go
+  - cli/cmd/cli/main.go
+  - db/cmd/migrations/main.go
+  repository_tree:
+    status: captured
+    sha: 4805c2ddadeec968a6c23cdeaf722f2ca4d7bc2e
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: 'SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved. SPDX-License-Identifier:
+    Apache-2.0 -->'
+  why_used: NVIDIA Infra Controller - Hardware Lifecycle Management (REST API)
+  core_features: []
+  technology_stack:
+    languages:
+    - Go
+    - HTML
+    - Shell
+    - Makefile
+    - Mustache
+    - Python
+    - Go Template
+    - Dockerfile
+    - PLpgSQL
+    frameworks_and_libraries: []
+    dependencies:
+    - connectrpc.com/connect
+    - connectrpc.com/grpchealth
+    - connectrpc.com/grpcreflect
+    - connectrpc.com/otelconnect
+    - dario.cat/mergo
+    - github.com/Azure/go-ansiterm
+    - github.com/DATA-DOG/go-sqlmock
+    - github.com/Microsoft/go-winio
+    - github.com/NVIDIA/infra-controller-rest/sdk/standard
+    - github.com/Nerzal/gocloak/v13
+    - github.com/PagerDuty/go-pagerduty
+    - github.com/asaskevich/govalidator
+    - github.com/avast/retry-go/v4
+    - github.com/beorn7/perks
+    - github.com/buger/jsonparser
+    - github.com/cenkalti/backoff/v4
+    - github.com/cespare/xxhash/v2
+    - github.com/containerd/errdefs
+    - github.com/containerd/errdefs/pkg
+    - github.com/containerd/log
+    - github.com/containerd/platforms
+    - github.com/coreos/go-semver
+    - github.com/coreos/go-systemd/v22
+    - github.com/cpuguy83/dockercfg
+    - github.com/cpuguy83/go-md2man/v2
+    - github.com/davecgh/go-spew
+    - github.com/deckarep/golang-set/v2
+    - github.com/dgryski/go-rendezvous
+    - github.com/distribution/reference
+    - github.com/docker/docker
+    - github.com/docker/go-connections
+    - github.com/docker/go-units
+    - github.com/ebitengine/purego
+    - github.com/emicklei/go-restful/v3
+    - github.com/facebookgo/clock
+    - github.com/fatih/color
+    - github.com/felixge/httpsnoop
+    - github.com/fsnotify/fsnotify
+    - github.com/fxamacker/cbor/v2
+    - github.com/getsentry/sentry-go
+    - github.com/getsentry/sentry-go/zerolog
+    - github.com/go-jose/go-jose/v4
+    - github.com/go-logr/logr
+    - github.com/go-logr/stdr
+    - github.com/go-ole/go-ole
+    - github.com/go-openapi/jsonpointer
+    - github.com/go-openapi/jsonreference
+    - github.com/go-openapi/swag
+    - github.com/go-ozzo/ozzo-validation/v4
+    - github.com/go-resty/resty/v2
+    - github.com/go-viper/mapstructure/v2
+    - github.com/gogo/googleapis
+    - github.com/gogo/protobuf
+    - github.com/gogo/status
+    - github.com/golang-jwt/jwt/v5
+    - github.com/golang/mock
+    - github.com/golang/protobuf
+    - github.com/golang/snappy
+    - github.com/google/gnostic-models
+    - github.com/google/go-cmp
+    - github.com/google/go-querystring
+    - github.com/google/uuid
+    - github.com/gorilla/mux
+    - github.com/grpc-ecosystem/go-grpc-middleware
+    - github.com/grpc-ecosystem/go-grpc-middleware/v2
+    - github.com/grpc-ecosystem/grpc-gateway/v2
+    - github.com/hashicorp/errwrap
+    - github.com/hashicorp/go-cleanhttp
+    - github.com/hashicorp/go-multierror
+    - github.com/hashicorp/go-retryablehttp
+    - github.com/hashicorp/go-rootcerts
+    - github.com/hashicorp/go-secure-stdlib/parseutil
+    - github.com/hashicorp/go-secure-stdlib/strutil
+    - github.com/hashicorp/go-sockaddr
+    - github.com/hashicorp/hcl
+    - github.com/hashicorp/vault/api
+    - github.com/inconshreveable/mousetrap
+    - github.com/jackc/pgerrcode
+    - github.com/jackc/pgpassfile
+    - github.com/jackc/pgservicefile
+    - github.com/jackc/pgx/v5
+    - github.com/jackc/puddle/v2
+    - github.com/jinzhu/inflection
+    - github.com/jmoiron/sqlx
+    - github.com/joho/godotenv
+    - github.com/josharian/intern
+    - github.com/json-iterator/go
+    - github.com/klauspost/compress
+    - github.com/klauspost/connect-compress/v2
+    - github.com/labstack/echo-contrib
+    - github.com/labstack/echo/v4
+    - github.com/labstack/gommon
+    - github.com/lib/pq
+    - github.com/lufia/plan9stats
+    - github.com/magiconair/properties
+    - github.com/mailru/easyjson
+    - github.com/mattn/go-colorable
+    - github.com/mattn/go-isatty
+    - github.com/metal-stack/v
+    - github.com/mitchellh/go-homedir
+    build_and_package_tools:
+    - Docker build configuration
+    - Go module manifest
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: api/cmd/api/main.go,
+    cert-manager/cmd/credsmgr/main.go, cli/cmd/cli/main.go, db/cmd/migrations/main.go'
+  setup_and_usage:
+  - 'Usage: Once installed, TruffleHog automatically scans your changes on every git commit and git push.'
+  - 'Usage: To manually run the scan on all files:'
+  - 'Usage: ❯ make pre-commit-run'
+  - 'Usage: pre-commit run --all-files'
+  - 'Usage: [INFO] Initializing environment for https://github.com/trufflesecurity/trufflehog.'
+  - 'Usage: TruffleHog Secret Scan...................................................Passed'
+  limitations:
+  - 'Core Compatibility Matrix: | NICo REST Version | NICo Core Version |'
+  - 'Core Compatibility Matrix: |------------------|------------------|'
+  - 'Core Compatibility Matrix: Versions older than v1.3.0 are no longer supported.'
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/infra-controller-rest/blob/main/README.md
+  path: README.md
+  blob_sha: fa3e34be2c48468ff482038e46191e25646df9b4
+  retrieved: true
+- type: manifest
+  path: go.mod
+  blob_sha: 0edcb6df82ba9f488305f54d0176774e5f0f05bc
+  retrieved: true
+- type: manifest
+  path: Makefile
+  blob_sha: 2c0e36552bc072d059e43a173d551ae83aa5a987
+  retrieved: true
+- type: manifest
+  path: flow/Dockerfile
+  blob_sha: 3e21e95c454a3ad796d68beb3ff00fe8d5688a18
+  retrieved: true
+- type: manifest
+  path: flow/Makefile
+  blob_sha: e4a381c16ee624c3e8345917ca991d37a35940f8
+  retrieved: true
+- type: manifest
+  path: nvswitch-manager/Makefile
+  blob_sha: 417b1f8dd3d79c6fe73c017086f2ea0df27082bb
+  retrieved: true
+- type: manifest
+  path: powershelf-manager/Dockerfile
+  blob_sha: e6e711eba56c0f77275bf9211ed458c69d91bcb3
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Go: 15527065
+    HTML: 237127
+    Shell: 87781
+    Makefile: 37217
+    Mustache: 15348
+    Python: 12196
+    Go Template: 7421
+    Dockerfile: 783
+    PLpgSQL: 435
+- type: Git tree
+  status: captured
+  sha: 4805c2ddadeec968a6c23cdeaf722f2ca4d7bc2e
+  truncated: false
+- type: source_file
+  path: api/cmd/api/main.go
+  blob_sha: bb780f2e21e9a34440ad671067e986bc4d2895e9
+  retrieved: true
+- type: source_file
+  path: cert-manager/cmd/credsmgr/main.go
+  blob_sha: e72b5df0d5290ca56143bb2b84bcd659b125a753
+  retrieved: true
+- type: source_file
+  path: cli/cmd/cli/main.go
+  blob_sha: 9c890c4d60ed82c495086c32a95bfcd58527e04d
+  retrieved: true
+- type: source_file
+  path: db/cmd/migrations/main.go
+  blob_sha: cbeffb6c2147383a02cfc137e747af12edf9207b
+  retrieved: true

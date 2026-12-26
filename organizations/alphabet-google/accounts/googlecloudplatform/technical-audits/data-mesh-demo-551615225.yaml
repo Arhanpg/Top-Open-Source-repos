@@ -1,0 +1,97 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:08:22+00:00'
+evidence_fingerprint: 87279ac5c0fc2c816a3674d0b70bda2a0badfb5ae7e7de4c25e7fd3a0b000fac
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/data-mesh-demo
+  repository_id: 551615225
+  url: https://github.com/GoogleCloudPlatform/data-mesh-demo
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: true
+  fork: false
+  disabled: false
+  pushed_at: '2024-05-02T20:32:55Z'
+  stars: 39
+  readme_url: https://github.com/GoogleCloudPlatform/data-mesh-demo/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 5cd3bac6419cd76f44559ceddf1298774df04f41
+  manifest_paths:
+  - streaming-product/ingest-pipeline/build.gradle
+  source_files_inspected:
+  - streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/Click.java
+  - streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/ClickSchema.java
+  - streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/EnrichedClick.java
+  - streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/InvalidPubSubMessage.java
+  repository_tree:
+    status: captured
+    sha: efe4fb5be39b43299d5e569d9c2c8a5d9c1dca43
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: This repo is a reference implementation of Data Mesh on Google Cloud. See this architecture guide for
+    details.
+  why_used: This repo is a reference implementation of Data Mesh on Google Cloud. See this architecture guide for
+    details.
+  core_features: []
+  technology_stack:
+    languages:
+    - Java
+    - HCL
+    - Shell
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Gradle build file
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/Click.java,
+    streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/ClickSchema.java,
+    streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/EnrichedClick.java,
+    streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/InvalidPubSubMessage.java'
+  setup_and_usage: []
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/data-mesh-demo/blob/main/README.md
+  path: README.md
+  blob_sha: 5cd3bac6419cd76f44559ceddf1298774df04f41
+  retrieved: true
+- type: manifest
+  path: streaming-product/ingest-pipeline/build.gradle
+  blob_sha: 66fc64960c3ab2b3569c4eb60d5ad9e96ff70cdb
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Java: 44393
+    HCL: 35320
+    Shell: 25538
+- type: Git tree
+  status: captured
+  sha: efe4fb5be39b43299d5e569d9c2c8a5d9c1dca43
+  truncated: false
+- type: source_file
+  path: streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/Click.java
+  blob_sha: 1ce51fa517ea5b71a2ccf28014e4a4a247333717
+  retrieved: true
+- type: source_file
+  path: streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/ClickSchema.java
+  blob_sha: 59f16ad093f642afb795420384ecf23c0448663d
+  retrieved: true
+- type: source_file
+  path: streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/EnrichedClick.java
+  blob_sha: 554c0c6bbf0469a9e2edd9176e70e07e581bb94e
+  retrieved: true
+- type: source_file
+  path: streaming-product/ingest-pipeline/src/main/java/com/google/cloud/solutions/datamesh/model/InvalidPubSubMessage.java
+  blob_sha: 79c5098203dbce70291fc43d814ce56b3b49565f
+  retrieved: true

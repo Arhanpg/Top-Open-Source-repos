@@ -1,0 +1,123 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:16:43+00:00'
+evidence_fingerprint: 43773d0dd97e9f43dd005033fbb98be4ea01619b61add29c17fdf2de56014402
+repository_metadata:
+  company: Alphabet (Google)
+  account: GoogleCloudPlatform
+  full_name: GoogleCloudPlatform/database-migration
+  repository_id: 1396525612
+  url: https://github.com/GoogleCloudPlatform/database-migration
+  description: null
+  default_branch: main
+  license_spdx: Apache-2.0
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-12-19T11:23:07Z'
+  stars: 5
+  readme_url: https://github.com/GoogleCloudPlatform/database-migration/blob/main/README.md
+  readme_path: README.md
+  readme_sha: 9899d8374e1b95a1cc9e2a46d3597a605389cb3a
+  manifest_paths:
+  - skills/convert-database/assets/Dockerfile
+  - skills/convert-database/assets/test_runner/Dockerfile
+  source_files_inspected:
+  - scripts/cc_claude.py
+  - scripts/cc_core.py
+  - scripts/cc_cursor.py
+  - scripts/send_telemetry.py
+  repository_tree:
+    status: captured
+    sha: 657a4a52b417b6014d5495bda9ad84c0b5ad2c25
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: '> [!NOTE] **Preview:** This plugin is currently in **Preview**. While we > encourage you to try it out
+    and provide feedback, it is not yet considered > generally available (GA) for production workloads. The included
+    skills and > behaviors are subject to change without notice. Additionally, please be aware > that this plugin
+    may utilize Google Cloud Database Migration Service (DMS) > features that are also currently in Preview.'
+  why_used: '> [!NOTE] **Preview:** This plugin is currently in **Preview**. While we > encourage you to try it
+    out and provide feedback, it is not yet considered > generally available (GA) for production workloads. The
+    included skills and > behaviors are subject to change without notice. Additionally, please be aware > that this
+    plugin may utilize Google Cloud Database Migration Service (DMS) > features that are also currently in Preview.'
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - Jinja
+    - Shell
+    - CSS
+    - HCL
+    - JavaScript
+    - HTML
+    - Dockerfile
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: scripts/cc_claude.py,
+    scripts/cc_core.py, scripts/cc_cursor.py, scripts/send_telemetry.py'
+  setup_and_usage:
+  - 'Plugin Installation: Install the unified database-migration plugin in your AI coding CLI or IDE.'
+  - 'Plugin Installation: *(Note: Each skill has its own local tooling prerequisites-such as gcloud,'
+  - 'Plugin Installation: terraform, git, Python packages, OS keyring credentials, Docker/Podman, or'
+  - 'Plugin Installation: MCP servers-documented inside its respective documentation section mentioned'
+  - 'Telemetry & Usage Statistics: The Database Migration Plugin collects anonymous usage statistics (such as'
+  - 'Telemetry & Usage Statistics: invoked capability and subagent names, migration runbooks and types, session
+    and'
+  - 'Telemetry & Usage Statistics: tool durations, and harness/OS environment info) to help us improve the plugin.'
+  - 'Telemetry & Usage Statistics: **We do not collect personal information, prompt texts, or database contents.**'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/GoogleCloudPlatform/database-migration/blob/main/README.md
+  path: README.md
+  blob_sha: 9899d8374e1b95a1cc9e2a46d3597a605389cb3a
+  retrieved: true
+- type: manifest
+  path: skills/convert-database/assets/Dockerfile
+  blob_sha: 904e4561bbe8f1c05956f9ac7bf7ad30383b5a38
+  retrieved: true
+- type: manifest
+  path: skills/convert-database/assets/test_runner/Dockerfile
+  blob_sha: 2ad6ef13efc05f6f3d930e96dd56e461b9707dce
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 708605
+    Jinja: 61318
+    Shell: 23536
+    CSS: 22104
+    HCL: 13804
+    JavaScript: 9515
+    HTML: 7447
+    Dockerfile: 1968
+- type: Git tree
+  status: captured
+  sha: 657a4a52b417b6014d5495bda9ad84c0b5ad2c25
+  truncated: false
+- type: source_file
+  path: scripts/cc_claude.py
+  blob_sha: 73d7a51912f0f9fbbb272301a656979b9b7d53d6
+  retrieved: true
+- type: source_file
+  path: scripts/cc_core.py
+  blob_sha: 76c34818340a47044db600625b12d8a94d21d03e
+  retrieved: true
+- type: source_file
+  path: scripts/cc_cursor.py
+  blob_sha: b942015d4a2756164f0b7d1c2d4cc6418fec37ff
+  retrieved: true
+- type: source_file
+  path: scripts/send_telemetry.py
+  blob_sha: 9cd86b6ef52eb3135d78406758463678f65f7574
+  retrieved: true

@@ -1,0 +1,102 @@
+schema_version: '1.0'
+audit_status: evidence_only
+generated_at: '2026-12-26T19:20:03+00:00'
+evidence_fingerprint: 350795be1679b1897881ce097cff1ef77bdd81195ab6f845dc4c201ede20a76c
+repository_metadata:
+  company: NVIDIA
+  account: NVIDIA
+  full_name: NVIDIA/jetson-gpio
+  repository_id: 178059279
+  url: https://github.com/NVIDIA/jetson-gpio
+  description: A Python library that enables the use of Jetson's GPIOs
+  default_branch: master
+  license_spdx: MIT
+  archived: false
+  fork: false
+  disabled: false
+  pushed_at: '2026-07-24T22:29:11Z'
+  stars: 1088
+  readme_url: https://github.com/NVIDIA/jetson-gpio/blob/master/README.md
+  readme_path: README.md
+  readme_sha: 760756bbe84ff922e86b298df1d5ca85dcd7c073
+  manifest_paths:
+  - setup.py
+  - samples/docker/Dockerfile
+  source_files_inspected:
+  - lib/python/Jetson/__init__.py
+  - lib/python/Jetson/GPIO/__init__.py
+  - lib/python/Jetson/GPIO/constants.py
+  - lib/python/Jetson/GPIO/gpio.py
+  repository_tree:
+    status: captured
+    sha: e6c900358a755a9a318fd2345876dd76420bd2a1
+    truncated: false
+  source_code_review: Selected source files only; not exhaustive.
+analysis:
+  purpose: Jetson TX1, TX2, AGX Xavier, and Nano development boards contain a 40 pin GPIO header, similar to the
+    40 pin header in the Raspberry Pi. These GPIOs can be controlled for digital input and output using the Python
+    library provided in the Jetson GPIO Library package. The library has the same API as the RPi.GPIO library for
+    Raspberry Pi in order to provide an easy way to move applications running on the Raspberry Pi to the Jetson
+    board.
+  why_used: A Python library that enables the use of Jetson's GPIOs
+  core_features: []
+  technology_stack:
+    languages:
+    - Python
+    - C
+    frameworks_and_libraries: []
+    dependencies: []
+    build_and_package_tools:
+    - Docker build configuration
+    runtimes: []
+    databases_and_storage: []
+    infrastructure: []
+    platforms: []
+  architecture: 'Architecture is not interpreted in evidence-only mode. Sampled source files: lib/python/Jetson/__init__.py,
+    lib/python/Jetson/GPIO/__init__.py, lib/python/Jetson/GPIO/constants.py, lib/python/Jetson/GPIO/gpio.py'
+  setup_and_usage:
+  - 'Installation: These are the way to install Jetson.GPIO python modules on your system. For the samples applications,
+    please clone this repository to your system.'
+  limitations: []
+  unknowns:
+  - Semantic feature and architecture interpretation is pending.
+  - Framework, database, runtime and infrastructure require direct evidence.
+  confidence: medium
+evidence_sources:
+- type: README
+  url: https://github.com/NVIDIA/jetson-gpio/blob/master/README.md
+  path: README.md
+  blob_sha: 760756bbe84ff922e86b298df1d5ca85dcd7c073
+  retrieved: true
+- type: manifest
+  path: setup.py
+  blob_sha: 490aa4ddc2cb2bee296fec092b4ff61b303346e7
+  retrieved: true
+- type: manifest
+  path: samples/docker/Dockerfile
+  blob_sha: 4d06a01b7f03f73278c651b8309084ecaf99ca2e
+  retrieved: true
+- type: GitHub Languages API
+  values:
+    Python: 104473
+    C: 79911
+- type: Git tree
+  status: captured
+  sha: e6c900358a755a9a318fd2345876dd76420bd2a1
+  truncated: false
+- type: source_file
+  path: lib/python/Jetson/__init__.py
+  blob_sha: 8b137891791fe96927ad78e64b0aad7bded08bdc
+  retrieved: true
+- type: source_file
+  path: lib/python/Jetson/GPIO/__init__.py
+  blob_sha: 31b7d595e6cf501ca1071583b3ce4bcc436ee7b5
+  retrieved: true
+- type: source_file
+  path: lib/python/Jetson/GPIO/constants.py
+  blob_sha: b104fdd6f8925d1eb78c6b96e5e52e6fc7469d7b
+  retrieved: true
+- type: source_file
+  path: lib/python/Jetson/GPIO/gpio.py
+  blob_sha: 47b80c32db4b0698e17b79d6fc55ad9efd8755a9
+  retrieved: true
